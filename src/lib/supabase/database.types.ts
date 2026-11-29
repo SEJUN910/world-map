@@ -298,6 +298,8 @@ export type Database = {
       admin_analytics_summary: { Args: { p_days?: number; p_retention_days?: number }; Returns: Json };
       search_suggestion: { Args: { p_country: string; p_query: string; p_today: string }; Returns: string | null };
       recommended_events: { Args: { p_country: string; p_today: string; p_region?: string; p_category?: string; p_tag?: string; p_words?: string[]; p_limit?: number }; Returns: string[] };
+      ranked_event_ids: { Args: { p_ids: string[]; p_day: string }; Returns: { id: string; ord: number }[] };
+      category_counts: { Args: { p_country: string; p_today: string }; Returns: { category: string; n: number }[] };
       purge_analytics_hits: { Args: { p_key: string; p_days?: number }; Returns: number };
       traffic_totals: { Args: { p_key: string }; Returns: Json };
       is_admin: { Args: never; Returns: boolean };

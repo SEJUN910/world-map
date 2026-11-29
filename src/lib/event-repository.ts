@@ -9,12 +9,13 @@ import { getSupabaseConfig } from "./supabase/config";
 import type { Database } from "./supabase/database.types";
 import type { FestivalEvent } from "./events";
 import { isEventId, todayInCountry } from "./events";
-import { isEventCategory } from "./event-categories";
+import { isEventCategory, type EventCategory } from "./event-categories";
 import { cache } from "react";
 import { normalizeRichText } from "./rich-text";
 import { applySearch } from "./event-search";
-import { applyDiscoveryFilters, emptyDiscoveryFilters, type DiscoveryFilters, type EventSort } from "./discovery-filters";
+import { applyDiscoveryFilters, DEFAULT_SORT, discoveryDateRange, emptyDiscoveryFilters, type DiscoveryFilters, type EventSort } from "./discovery-filters";
 import { eventHasEnded, SAVED_EVENTS_LIMIT } from "./saved-events";
+import { THEME_KEYS, themeClause, type EventTheme } from "./event-themes";
 
 function activeSourceFilter() {
   // Imported events disappear once they end, by the date in their own country.
@@ -102,9 +103,15 @@ export async function listEvents({
   page = 1,
   pageSize = 24,
   filters = emptyDiscoveryFilters,
-  sort = "latest",
-}: { country?: CountryCode; region?: string; query?: string; page?: number; pageSize?: number; filters?: DiscoveryFilters; sort?: EventSort } = {}) {
+  sort = DEFAULT_SORT,
+}: { country?: CountryCode; region?: string; query?: string; page?: number; pageSize?: number; filters?: DiscoveryFilters; sort?: EventSort } = {}): Promise<{ events: CloudEvent[]; total: number }> {
   const client = publicClient();
+  if (sort === "recommended") {
+    // Falls back to "newly added" when ranking is unavailable (RPC missing or > 5,000 matches).
+    const ranked = await listRecommendedPage({ client, country, region, query, page, pageSize, filters }).catch(() => null);
+    if (ranked) return ranked;
+    sort = "latest";
+  }
   let request = client
     .from("events")
     .select("*, event_images(storage_path)", { count: "exact" })
@@ -139,10 +146,11 @@ export async function listEvents({
 // withTags also returns each point's tags (used to count tag chips; strip before sending to the client).
 export async function listEventMapPoints({ country, region = "", query = "", filters = emptyDiscoveryFilters, withTags = false }: { country?: CountryCode; region?: string; query?: string; filters?: DiscoveryFilters; withTags?: boolean } = {}) {
   const client = publicClient();
-  const result: { id: string; slug: string; title: string; latitude: number; longitude: number; countryCode?: CountryCode; tags?: string[] }[] = [];
+  // category colours the marker; startDate/endDate are for server-side counts only (strip before sending).
+  const result: { id: string; slug: string; title: string; latitude: number; longitude: number; countryCode?: CountryCode; category: EventCategory; startDate: string | null; endDate: string | null; tags?: string[] }[] = [];
   for (let offset = 0; offset < 5000; offset += 1000) {
     let request = client.from("events")
-      .select("id,slug,title,latitude,longitude,country_code,tags")
+      .select("id,slug,title,latitude,longitude,country_code,tags,category,start_date,end_date")
       .eq("publication_status", "published")
       .or(activeSourceFilter())
       .order("created_at", { ascending: false }).order("id");
@@ -152,7 +160,7 @@ export async function listEventMapPoints({ country, region = "", query = "", fil
     request = applyDiscoveryFilters(request, filters, country || "kr");
     const { data, error } = await request.range(offset, offset + 999);
     if (error) throw new Error("지도 위치를 불러오지 못했어요.");
-    result.push(...(data || []).map(({ tags, ...row }) => ({ ...row, countryCode: isCountryCode(row.country_code) ? row.country_code : "kr" as const, ...(withTags ? { tags } : {}) })));
+    result.push(...(data || []).map(({ tags, category, start_date, end_date, ...row }) => ({ ...row, countryCode: isCountryCode(row.country_code) ? row.country_code : "kr" as const, category: isEventCategory(category) ? category : "other" as const, startDate: start_date, endDate: end_date, ...(withTags ? { tags } : {}) })));
     if (!data || data.length < 1000) break;
   }
   return result;
@@ -303,4 +311,67 @@ export async function listRecommendedEvents({ country, region = "", category = "
   const order = new Map(ids.map((id, index) => [id, index]));
   const events = (await mapEvents(client, data || [])).map(publicEvent);
   return events.sort((a, b) => (order.get(a.id) ?? 0) - (order.get(b.id) ?? 0));
+}
+
+// ---- Recommended order (.omc/plans/sort-and-filters.md).
+
+const RANK_LIMIT = 5000;
+/** The day the recommended order is relative to: today, or the first day of a date filter if later. */
+export function rankDay(filters: DiscoveryFilters, country: CountryCode) {
+  const today = todayInCountry(country);
+  const from = discoveryDateRange(filters, country, today)?.from;
+  return from && from > today ? from : today;
+}
+// Every matching id (same filters as the list), ranked in the database, then
+// only the requested page is loaded with images. null = fall back to another order.
+async function listRecommendedPage({ client, country, region, query, page, pageSize, filters }: {
+  client: SupabaseClient<Database>; country: CountryCode; region: string; query: string; page: number; pageSize: number; filters: DiscoveryFilters;
+}): Promise<{ events: CloudEvent[]; total: number } | null> {
+  const ids: string[] = [];
+  for (let offset = 0; offset < RANK_LIMIT; offset += 1000) {
+    let request = client.from("events").select("id").eq("country_code", country).eq("publication_status", "published")
+      .or(activeSourceFilter()).order("id");
+    if (region) request = request.eq("region_code", region);
+    request = applySearch(request, query);
+    request = applyDiscoveryFilters(request, filters, country);
+    const { data, error } = await request.range(offset, offset + 999);
+    if (error) throw new Error("행사를 불러오지 못했어요.");
+    ids.push(...(data || []).map((row) => row.id));
+    if (!data || data.length < 1000) break;
+    if (ids.length >= RANK_LIMIT) return null;
+  }
+  if (!ids.length) return { events: [], total: 0 };
+  const { data: ranked, error } = await client.rpc("ranked_event_ids", { p_ids: ids, p_day: rankDay(filters, country) });
+  if (error || !ranked) return null;
+  const order = [...ranked].sort((a, b) => a.ord - b.ord).map((row) => row.id);
+  const pageIds = order.slice((page - 1) * pageSize, page * pageSize);
+  if (!pageIds.length) return { events: [], total: order.length };
+  const { data, error: rowsError } = await client.from("events").select("*, event_images(storage_path)").in("id", pageIds);
+  if (rowsError) throw new Error("행사를 불러오지 못했어요. 잠시 후 다시 시도해주세요.");
+  const position = new Map(pageIds.map((id, index) => [id, index]));
+  const events = (await mapEvents(client, data || [])).sort((a, b) => (position.get(a.id) ?? 0) - (position.get(b.id) ?? 0));
+  return { events, total: order.length };
+}
+
+/** Listed events per category in a country; null when unknown (then every chip shows). */
+export async function getCategoryCounts(country: CountryCode): Promise<Partial<Record<string, number>> | null> {
+  const { data, error } = await publicClient().rpc("category_counts", { p_country: country, p_today: todayInCountry(country) });
+  if (error || !data) return null;
+  return Object.fromEntries(data.map((row) => [row.category, row.n]));
+}
+
+/** Listed events per theme in a country (head counts); null when unknown. */
+export async function getThemeCounts(country: CountryCode): Promise<Partial<Record<EventTheme, number>> | null> {
+  const client = publicClient();
+  try {
+    const counts = await Promise.all(THEME_KEYS.map(async (theme) => {
+      const { count, error } = await client.from("events").select("id", { count: "exact", head: true })
+        .eq("country_code", country).eq("publication_status", "published").or(activeSourceFilter()).or(themeClause(theme));
+      if (error) throw error;
+      return [theme, count || 0] as const;
+    }));
+    return Object.fromEntries(counts);
+  } catch {
+    return null;
+  }
 }

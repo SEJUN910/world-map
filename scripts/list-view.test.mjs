@@ -37,9 +37,12 @@ test("view and sort accept only known values and stay out of URLs by default", (
   for (const value of [undefined, "", "map", "LIST", "foo", ["list"]]) assert.equal(normalizeView(value), "map");
   assert.equal(normalizeSort("soon"), "soon");
   assert.equal(normalizeSort("ending"), "ending");
-  for (const value of [undefined, "", "latest", "nearest", "Soon"]) assert.equal(normalizeSort(value), "latest");
-  assert.deepEqual(viewParams("map", "latest"), {});
-  assert.deepEqual(viewParams("list", "latest"), { view: "list" });
+  // "recommended" is the default and stays out of URLs; "latest" (newly added) is now explicit.
+  assert.equal(normalizeSort("latest"), "latest");
+  for (const value of [undefined, "", "recommended", "nearest", "Soon"]) assert.equal(normalizeSort(value), "recommended");
+  assert.deepEqual(viewParams("map", "recommended"), {});
+  assert.deepEqual(viewParams("list", "recommended"), { view: "list" });
+  assert.deepEqual(viewParams("map", "latest"), { sort: "latest" });
   assert.deepEqual(viewParams("map", "ending"), { sort: "ending" });
   assert.deepEqual(viewParams("list", "soon"), { view: "list", sort: "soon" });
 });

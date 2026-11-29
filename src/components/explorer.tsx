@@ -7,7 +7,7 @@ import { useTranslations } from "./language-provider";
 import { COUNTRY_PAGE_TITLES, localizedPath, REGION_PAGE_TITLE } from "@/lib/seo";
 import { countries, type CountryCode } from "@/lib/countries";
 import { todayInCountry, type FestivalEvent } from "@/lib/events";
-import { discoveryParams, emptyDiscoveryFilters, normalizeView, validDate, viewParams, type DateChoice, type DiscoveryFilters, type EventSort, type ExplorerView, type MapBounds } from "@/lib/discovery-filters";
+import { DEFAULT_SORT, discoveryParams, emptyDiscoveryFilters, normalizeView, validDate, viewParams, type DateChoice, type DiscoveryFilters, type EventSort, type ExplorerView, type MapBounds } from "@/lib/discovery-filters";
 import { EventListItem } from "./event-list-item";
 import { EventMap, type EventMapPoint, type MapFocusTarget } from "./event-map";
 import { MinimalMasthead } from "./minimal-masthead";
@@ -31,11 +31,15 @@ import { ZeroResultHelp } from "./zero-result-help";
 import { APPROXIMATE_METERS, NO_DISTANCE_METERS, countryAt, formatDistance, handOffPosition, nearbyEvents, takeHandedOffPosition, zoomForAccuracy, type Position } from "@/lib/nearby";
 const MobileEventSheet = dynamic(() => import("./mobile-event-sheet").then(module => module.MobileEventSheet), { ssr: false });
 
-export function Explorer({ country = "kr", events, mapPoints, total, regions, initialRegion = "", initialQuery = "", page = 1, initialEvent = null, filters = emptyDiscoveryFilters, initialView = "map", sort = "latest", tagChips = [], featured = [], zeroResult = null }: {
+export function Explorer({ country = "kr", events, mapPoints, total, regions, initialRegion = "", initialQuery = "", page = 1, initialEvent = null, filters = emptyDiscoveryFilters, initialView = "map", sort = DEFAULT_SORT, tagChips = [], featured = [], zeroResult = null, chipCounts = null, weekendShort = null }: {
   country?: CountryCode; events: FestivalEvent[]; mapPoints: EventMapPoint[]; total: number;
   regions: { code: string; name: string }[]; initialRegion?: string; initialQuery?: string; page?: number;
   initialEvent?: FestivalEvent | null; filters?: DiscoveryFilters; initialView?: ExplorerView; sort?: EventSort; tagChips?: EventTag[]; featured?: FestivalEvent[];
   zeroResult?: ZeroResult | null;
+  /** Per-country counts that hide empty category/theme chips (null = show all). */
+  chipCounts?: { categories: Partial<Record<string, number>> | null; themes: Partial<Record<string, number>> | null } | null;
+  /** With "this weekend": how many matches are short (3 days or less). */
+  weekendShort?: number | null;
 }) {
   const { t, locale } = useTranslations();
   const router = useRouter();
@@ -84,7 +88,7 @@ export function Explorer({ country = "kr", events, mapPoints, total, regions, in
     return () => clearTimeout(timer);
   }, [initialQuery, total, locale]);
   useEffect(() => {
-    const applied: [FilterKey, string][] = [["when", filters.when === "all" ? "" : filters.when], ["category", filters.category], ["tag", filters.tag], ["theme", filters.theme], ["sort", sort === "latest" ? "" : sort], ["view", urlView === "map" ? "" : urlView]];
+    const applied: [FilterKey, string][] = [["when", filters.when === "all" ? "" : filters.when], ["category", filters.category], ["tag", filters.tag], ["theme", filters.theme], ["sort", sort === DEFAULT_SORT ? "" : sort], ["view", urlView === "map" ? "" : urlView]];
     const timer = setTimeout(() => { for (const [key, value] of applied) if (value) sendFilter(locale, key, value); }, 300);
     return () => clearTimeout(timer);
   }, [filters.when, filters.category, filters.tag, filters.theme, sort, urlView, locale]);
@@ -290,7 +294,7 @@ export function Explorer({ country = "kr", events, mapPoints, total, regions, in
   const pages = Math.max(1, Math.ceil(total / 24));
 
   const sortSelect = <select className="list-view__sort" aria-label={t("정렬")} value={sort} disabled={pending || (!isMobile && !!selectedIds)} onChange={event => applySort(event.target.value as EventSort)}>
-    <option value="latest">{t("최신 등록순")}</option><option value="soon">{t("일정 빠른 순")}</option><option value="ending">{t("종료 임박순")}</option>
+    <option value="recommended">{t("추천순")}</option><option value="soon">{t("일정 빠른 순")}</option><option value="ending">{t("종료 임박순")}</option><option value="latest">{t("새로 추가된 순")}</option>
   </select>;
   const searchAreaButton = viewportDirty && viewportBounds && !(isMobile && (locating || notice)) && <button type="button" className="atlas-search-area" disabled={pending} onClick={() => apply(initialRegion, initialQuery, { ...filters, bounds: viewportBounds.map(n => Number(n.toFixed(5))).join(",") })}>{t("이 지역에서 검색")}</button>;
   const panelLabel = t(catalogOpen ? "목록 접기" : "목록 펼치기");
@@ -318,7 +322,7 @@ export function Explorer({ country = "kr", events, mapPoints, total, regions, in
           </form>
           <MobileMenu country={country} onCreate={() => createOpener.current?.querySelector("a")?.click()} />
           </div>
-          <div className="atlas-top__chips"><CategoryChips value={filters.category} disabled={pending} onChange={category => apply(initialRegion, initialQuery, { ...filters, category, tag: "" })} /></div>
+          <div className="atlas-top__chips"><CategoryChips value={filters.category} counts={chipCounts?.categories} disabled={pending} onChange={category => apply(initialRegion, initialQuery, { ...filters, category, tag: "" })} /></div>
         </div>
         {/* The one "post an event" dialog on phones: opened from the menu or by ?create=1. */}
         <span ref={createOpener}><EventCreateButton openFromQuery className="atlas-create-opener" /></span>
@@ -328,16 +332,16 @@ export function Explorer({ country = "kr", events, mapPoints, total, regions, in
           {!initialEvent && <h1 className="visually-hidden">{pageHeading}</h1>}
           <MinimalMasthead back actions={<CountrySwitch country={country} heading="p" />} />
           {searchForm}
-          <CategoryChips value={filters.category} disabled={pending} onChange={category => apply(initialRegion, initialQuery, { ...filters, category, tag: "" })} />
+          <CategoryChips value={filters.category} counts={chipCounts?.categories} disabled={pending} onChange={category => apply(initialRegion, initialQuery, { ...filters, category, tag: "" })} />
           <TagChips tags={tagChips} value={filters.tag} disabled={pending} onChange={tag => apply(initialRegion, initialQuery, { ...filters, tag })} />
-          <QuickChips filters={filters} disabled={pending} onChange={next => { if (next.when !== "custom") setCustomDates(false); apply(initialRegion, initialQuery, next); }} />
+          <QuickChips filters={filters} themeCounts={chipCounts?.themes} disabled={pending} onChange={next => { if (next.when !== "custom") setCustomDates(false); apply(initialRegion, initialQuery, next); }} />
           <div className="split-panel__filters">{dateFilter}{sortSelect}</div>
         </div>
         <div className={`split-panel__summary${selectedIds ? " is-selection" : ""}`}>
           {selectedIds ? <>
             <span><strong>{nearbyActive ? t("내 주변 행사") : t("선택한 위치의 행사")}</strong>{nearbyActive && <> · {t("반경 {km}km", { km: nearby!.radiusKm })}</>} · {t("총 {count}개", { count: selectedIds.length })}</span>
             <button type="button" className="list-view__chip" onClick={() => { setSelectedIds(null); setSelectedId(""); listRef.current?.scrollTo({ top: 0 }); listRef.current?.focus({ preventScroll: true }); }}>{t("전체 목록")}</button>
-          </> : <span>{t("총 {count}개", { count: total })}</span>}
+          </> : <span>{t("총 {count}개", { count: total })}{weekendShort != null && total > 0 && <> · {t("주말 기간 행사 {count}개", { count: weekendShort })}</>}</span>}
           {filters.bounds && <button type="button" className="list-view__chip" onClick={() => apply(initialRegion, initialQuery, { ...filters, bounds: "" })}>{t("현재 지도 영역")} <span aria-hidden="true">×</span><span className="visually-hidden">{t("영역 해제")}</span></button>}
         </div>
         <div ref={listRef} className="split-panel__list" aria-busy={pending || group.loading} tabIndex={-1}>
@@ -391,7 +395,7 @@ export function Explorer({ country = "kr", events, mapPoints, total, regions, in
       </div>
     </div>
     {isMobile ? <>
-      <MobileEventSheet country={country} events={events} total={total} page={page} regions={options} region={initialRegion} query={initialQuery} filters={filters} pending={pending} tagChips={tagChips} featured={featured} zeroResult={zeroResult} onSearchInstead={searchInstead}
+      <MobileEventSheet country={country} events={events} total={total} page={page} regions={options} region={initialRegion} query={initialQuery} filters={filters} pending={pending} tagChips={tagChips} featured={featured} zeroResult={zeroResult} onSearchInstead={searchInstead} themeCounts={chipCounts?.themes} weekendShort={weekendShort}
         selectedIds={selectedIds} selectedId={selectedId} onSelect={setSelectedId}
         selectionLabel={nearbyActive ? t("내 주변 {km}km", { km: nearby!.radiusKm }) : undefined}
         distanceOf={nearbyActive && nearby!.distances ? (id) => nearby!.distances!.get(id) : undefined} onSelectionClear={() => { setSelectedIds(null); setSelectedId(""); }}

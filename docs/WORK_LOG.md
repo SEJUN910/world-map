@@ -1,5 +1,14 @@
 # Work Log
 
+## 2026-11-29 - Recommended order, no empty chips, category colours
+
+- User picked "기본 정렬·필터 다듬기" from the UI review and, mid-way, asked for marks telling performances from festivals (list and map dots). Plan `.omc/plans/sort-and-filters.md` (Claude, approved "(1) first"); the "now / popular + weather" recommender is planned separately in `.omc/plans/now-picks-weather.md` (Open-Meteo chosen) for later.
+- Default order is now **추천순** (`sort` absent = `recommended`): on now and ≤ 14 days or starting within 7 days → longer runs on now (ending sooner first) → 8–30 days → later → undated → over. Relative to today, or the first day of a later date filter. `ranked_event_ids(ids, day)` (migration `202611300003_listing_rank.sql`) orders the ids of the filtered list (one extra id-only query); only the page's 24 rows are loaded with images. Over 5,000 matches or an RPC error falls back to newly added. Old "최신 등록순" is `sort=latest` "새로 추가된 순"; default URLs stay indexable, other orders `noindex`.
+- Category chips hide categories with no listed events in the country (`category_counts`; Korea loses 기타, France 공연); theme chips hide empty themes (head counts with `themeClause`). A chosen value always stays visible. No counts = all shown.
+- "이번 주말" shows how many matches run 3 days or less ("주말 기간 행사 26개" of 341 today); recommended order puts them before months-long exhibitions.
+- Category colours (`CATEGORY_COLORS`): dot + coloured name on every list row and chip; map points coloured by category, clusters by a category with ≥ 60% of their events (MapLibre `clusterProperties`), else slate. Selected marker now dark navy (exhibition took the blue).
+- Verification: PGlite run of the ranking/count functions (bucket edges, weekend day, hidden/empty input, ended imports); `npm test` 93 (sort defaults updated), typecheck, build. Migration applied to the live DB first (additive). Local dev on live data: 624 events over 26 pages with no duplicates or gaps, chips as above, `?category=other` keeps its chip, weekend note, map colours, phone sheet heading (weekend note moved under the chips so the heading isn't cut).
+
 ## 2026-11-29 - Empty search results: one way out and picks
 
 - User asked for recommendations when a search finds nothing; Claude planned it (`.omc/plans/zero-result-suggestions.md`, Antigravity not on this PC) and the user approved it as planned.

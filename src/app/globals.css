@@ -2721,3 +2721,13 @@ body:has(.site-header) .site-tools { top: auto; bottom: 16px; }
 .zero-help__picks h3 { margin: 0 0 8px; font-size: 15px; font-weight: 600; letter-spacing: -0.3px; color: var(--ink); }
 .zero-help__rows { display: grid; gap: 8px; }
 .event-sheet__empty .zero-help { margin-top: 8px; }
+
+/* Category marks: a coloured dot with the name (list rows, chips; chips double as the map legend). */
+.category-dot { display: inline-block; flex: 0 0 auto; width: 7px; height: 7px; margin-right: 5px; border-radius: 50%; vertical-align: 1px; }
+.event-row__category { display: inline-flex; align-items: center; }
+.event-row__category--festival { color: #c4520c; }
+.event-row__category--exhibition { color: #175fa3; }
+.event-row__category--performance { color: #6634bd; }
+.event-row__category--other { color: #5c6577; font-weight: 500; }
+.category-chips button[aria-pressed="true"] .category-dot { box-shadow: 0 0 0 1.5px #fff; }
+.event-sheet__note { margin: 2px 0 0; color: #6a7891; font-size: 12px; }

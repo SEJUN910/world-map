@@ -10,10 +10,12 @@ export type DateChoice = "all" | "today" | "weekend" | "month" | "custom";
 export type DiscoveryFilters = { when: DateChoice; from: string; to: string; bounds: string; category: EventCategory | ""; tag: EventTag | ""; theme: EventTheme | "" };
 export const emptyDiscoveryFilters: DiscoveryFilters = { when: "all", from: "", to: "", bounds: "", category: "", tag: "", theme: "" };
 export type MapBounds = [number, number, number, number];
-// List order. "latest" is the default and is never written to URLs.
-export type EventSort = "latest" | "soon" | "ending";
+// List order. "recommended" (on now and soon first, see ranked_event_ids) is the
+// default and is never written to URLs; "latest" is "newly added".
+export type EventSort = "recommended" | "latest" | "soon" | "ending";
+export const DEFAULT_SORT: EventSort = "recommended";
 export function normalizeSort(value: unknown): EventSort {
-  return value === "soon" || value === "ending" ? value : "latest";
+  return value === "latest" || value === "soon" || value === "ending" ? value : DEFAULT_SORT;
 }
 export type ExplorerView = "map" | "list";
 export function normalizeView(value: unknown): ExplorerView {
@@ -21,7 +23,7 @@ export function normalizeView(value: unknown): ExplorerView {
 }
 // Extra URL values for the list view and sort; both stay out of canonical URLs.
 export function viewParams(view: ExplorerView, sort: EventSort) {
-  return { ...(view === "list" ? { view } : {}), ...(sort !== "latest" ? { sort } : {}) };
+  return { ...(view === "list" ? { view } : {}), ...(sort !== DEFAULT_SORT ? { sort } : {}) };
 }
 export function validDate(value: unknown): value is string {
   return typeof value === "string" && /^20\d{2}-\d{2}-\d{2}$/.test(value) && Number.isFinite(Date.parse(value)) && new Date(value).toISOString().slice(0, 10) === value;

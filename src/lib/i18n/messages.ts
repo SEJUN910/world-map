@@ -510,4 +510,7 @@ export const messages: [string, string, string][] = [
   ["'{word}'만 맞는 행사 {count}건", "{count} events match just “{word}”", "只符合「{word}」的活動 {count} 筆"],
   ["혹시 이걸 찾으셨나요?", "Did you mean", "您是不是要找"],
   ["이런 행사는 어때요?", "How about these?", "不妨看看這些活動"],
+  ["추천순", "Recommended", "推薦"],
+  ["새로 추가된 순", "Newly added", "最新加入"],
+  ["주말 기간 행사 {count}개", "{count} weekend-only events", "週末短期活動 {count} 個"],
 ];

@@ -12,12 +12,21 @@ import { EventMapPosters, type MapPosterGroup } from "./event-map-posters";
 import { eventPath, type FestivalEvent } from "@/lib/events";
 import { EventPosterDialog } from "./event-poster-dialog";
 import type { MapBounds } from "@/lib/discovery-filters";
+import { CATEGORY_COLORS, EVENT_CATEGORIES, type EventCategory } from "@/lib/event-categories";
 import { BASEMAP_ATTACH_ZOOM, BASEMAP_BACKGROUND, BASEMAP_FADE, BASEMAP_GLYPHS, BASEMAP_LABEL_LAYERS, BASEMAP_SOURCE, LOCAL_IDEOGRAPH_FONTS, basemapLayers, basemapSource, fadeOut, labelField, BASEMAP_CREDITS } from "@/lib/map-style";
 
 // Changing `nonce` re-centres the map on the coordinates, even for the same event.
 // zoom: exact zoom to fly to (e.g. "near me"); otherwise at least 10.
 export type MapFocusTarget = { latitude: number; longitude: number; nonce: number; zoom?: number };
-export type EventMapPoint = { countryCode?: CountryCode; id: string; slug: string; title: string; latitude: number; longitude: number };
+export type EventMapPoint = { countryCode?: CountryCode; id: string; slug: string; title: string; latitude: number; longitude: number; category?: EventCategory };
+
+// Marker colours by category (src/lib/event-categories.ts). A cluster takes the
+// colour of a category with at least 60% of its events, else a neutral slate.
+const SELECTED_MARKER = "#14213d";
+const MIXED_CLUSTER = "#56657f";
+const pointColor = ["match", ["get", "category"], ...EVENT_CATEGORIES.flatMap((category) => [category, CATEGORY_COLORS[category]]), CATEGORY_COLORS.other] as unknown as ExpressionSpecification;
+const clusterColor = ["case", ...EVENT_CATEGORIES.flatMap((category) => [[">=", ["/", ["get", category], ["get", "point_count"]], 0.6], CATEGORY_COLORS[category]]), MIXED_CLUSTER] as unknown as ExpressionSpecification;
+const clusterProperties: Record<string, unknown> = Object.fromEntries(EVENT_CATEGORIES.map((category) => [category, ["+", ["case", ["==", ["get", "category"], category], 1, 0]]]));
 type Coordinates = { latitude: number; longitude: number };
 type Props = ({ points: EventMapPoint[]; fitToPoints?: boolean; point?: never; onPick?: never } | { points?: never; fitToPoints?: never; point: Coordinates | null; onPick: (point: Coordinates) => void }) & { country?: CountryCode; overview?: boolean; onReady?: (focusCountry: (country: CountryCode) => void) => void; onCountryFocused?: () => void; onSelectEvents?: (ids: string[]) => void; onSelectGroup?: (ids: string[]) => void; selectedEventId?: string; onViewportChange?: (bounds: MapBounds, userChanged: boolean) => void; onEventHighlight?: (id: string | null) => void; highlightedId?: string | null; onCountryClick?: (country: CountryCode) => void; focusTarget?: MapFocusTarget | null; onLocate?: () => void; locating?: boolean; userLocation?: Position | null };
 
@@ -29,7 +38,7 @@ function collection(points: EventMapPoint[]): FeatureCollection<Point> {
   return {
     type: "FeatureCollection",
     features: points.filter((event) => Number.isFinite(event.longitude) && Number.isFinite(event.latitude) && Math.abs(event.longitude) <= 180 && Math.abs(event.latitude) <= 85)
-      .map((event) => ({ type: "Feature", geometry: { type: "Point", coordinates: [event.longitude, event.latitude] }, properties: { id: event.id, slug: event.slug, title: event.title, countryCode: event.countryCode || "kr" } })),
+      .map((event) => ({ type: "Feature", geometry: { type: "Point", coordinates: [event.longitude, event.latitude] }, properties: { id: event.id, slug: event.slug, title: event.title, countryCode: event.countryCode || "kr", category: event.category || "other" } })),
   };
 }
 
@@ -404,9 +413,9 @@ export function EventMap({ points, point, onPick, fitToPoints = false, country =
               return true;
             };
           }
-          instance.addSource("events", { type: "geojson", data: collection(latestPoints.current), cluster: true, clusterMaxZoom: 15, clusterRadius: 40 });
-          instance.addLayer({ id: "event-clusters", type: "circle", source: "events", filter: ["has", "point_count"], paint: { "circle-color": "#f39451", "circle-radius": ["step", ["get", "point_count"], 9, 10, 13, 50, 17], "circle-stroke-width": 2, "circle-stroke-color": "#ffffff", "circle-opacity": 1 } });
-          instance.addLayer({ id: "event-points", type: "circle", source: "events", filter: ["!", ["has", "point_count"]], paint: { "circle-color": "#f39451", "circle-radius": 5, "circle-stroke-width": 2, "circle-stroke-color": "#ffffff", "circle-opacity": 1 } });
+          instance.addSource("events", { type: "geojson", data: collection(latestPoints.current), cluster: true, clusterMaxZoom: 15, clusterRadius: 40, clusterProperties });
+          instance.addLayer({ id: "event-clusters", type: "circle", source: "events", filter: ["has", "point_count"], paint: { "circle-color": clusterColor, "circle-radius": ["step", ["get", "point_count"], 9, 10, 13, 50, 17], "circle-stroke-width": 2, "circle-stroke-color": "#ffffff", "circle-opacity": 1 } });
+          instance.addLayer({ id: "event-points", type: "circle", source: "events", filter: ["!", ["has", "point_count"]], paint: { "circle-color": pointColor, "circle-radius": 5, "circle-stroke-width": 2, "circle-stroke-color": "#ffffff", "circle-opacity": 1 } });
           // The visitor's position ("near me"), under the event markers so they stay clickable.
           instance.addSource("user-location", { type: "geojson", data: { type: "FeatureCollection", features: [] } });
           instance.addLayer({ id: "user-accuracy", type: "fill", source: "user-location", filter: ["==", ["geometry-type"], "Polygon"], paint: { "fill-color": "#2865c5", "fill-opacity": 0.12 } }, "event-clusters");
@@ -595,7 +604,7 @@ export function EventMap({ points, point, onPick, fitToPoints = false, country =
   }, [locating, userLocation, posterMap]);
 
   useEffect(() => {
-    if (map.current?.getLayer("event-points")) map.current.setPaintProperty("event-points", "circle-color", ["case", ["==", ["get", "id"], selectedEventId || ""], "#2865c5", "#f39451"]);
+    if (map.current?.getLayer("event-points")) map.current.setPaintProperty("event-points", "circle-color", ["case", ["==", ["get", "id"], selectedEventId || ""], SELECTED_MARKER, pointColor] as unknown as ExpressionSpecification);
   }, [selectedEventId, posterMap]);
 
   useEffect(() => {

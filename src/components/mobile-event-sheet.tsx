@@ -5,7 +5,7 @@ import { useMotionValueEvent, useReducedMotion } from "motion/react";
 import Link from "next/link";
 import { todayInCountry, type FestivalEvent } from "@/lib/events";
 import type { CountryCode } from "@/lib/countries";
-import { validDate, type DateChoice, type DiscoveryFilters, type EventSort, type ExplorerView } from "@/lib/discovery-filters";
+import { DEFAULT_SORT, validDate, type DateChoice, type DiscoveryFilters, type EventSort, type ExplorerView } from "@/lib/discovery-filters";
 import { useTranslations } from "./language-provider";
 import { EventListItem } from "./event-list-item";
 import { TrafficCounter } from "./traffic-counter";
@@ -35,6 +35,7 @@ type Props = {
   featured?: FestivalEvent[];
   // An empty result's way out and picks (src/lib/zero-result.ts).
   zeroResult?: ZeroResult | null; onSearchInstead?: (query: string, clearFilters: boolean) => void;
+  themeCounts?: Partial<Record<string, number>> | null; weekendShort?: number | null;
 };
 function TrackHeight({ onHeight }: { onHeight: Props["onHeight"] }) {
   const { yInverted } = Sheet.useContext();
@@ -48,7 +49,7 @@ function TrackHeight({ onHeight }: { onHeight: Props["onHeight"] }) {
 const SNAP_MIN = 84, SNAP_PREVIEW = 188, LIST = 4;
 
 export function MobileEventSheet(props: Props) {
-  const { country, events, total, page, regions, region, query, filters, pending, tagChips, selectedIds, selectedId, onSelect, onApply, onSelectionClear, pageHref, onHeight, view, onViewChange, sort, onSort, onShowOnMap, selectionLabel, distanceOf, featured = [], zeroResult = null, onSearchInstead } = props;
+  const { country, events, total, page, regions, region, query, filters, pending, tagChips, selectedIds, selectedId, onSelect, onApply, onSelectionClear, pageHref, onHeight, view, onViewChange, sort, onSort, onShowOnMap, selectionLabel, distanceOf, featured = [], zeroResult = null, onSearchInstead, themeCounts = null, weekendShort = null } = props;
   const { t } = useTranslations();
   const reduced = useReducedMotion();
   const sheet = useRef<SheetRef>(null);
@@ -175,9 +176,9 @@ export function MobileEventSheet(props: Props) {
           {/* Two rows by role: what to sort and narrow by (select chips), then one-tap picks. */}
           <div className="event-sheet__controls">
             <div className="event-sheet__filters">
-              <SelectChip display={t(sort === "soon" ? "일정 빠른 순" : sort === "ending" ? "종료 임박순" : "최신순")} active={sort !== "latest"}
+              <SelectChip display={t(sort === "soon" ? "일정 빠른 순" : sort === "ending" ? "종료 임박순" : sort === "latest" ? "새로 추가된 순" : "추천순")} active={sort !== DEFAULT_SORT}
                 aria-label={t("정렬")} value={sort} disabled={pending || !!selectedIds} onChange={event => onSort(event.target.value as EventSort)}>
-                <option value="latest">{t("최신 등록순")}</option><option value="soon">{t("일정 빠른 순")}</option><option value="ending">{t("종료 임박순")}</option>
+                <option value="recommended">{t("추천순")}</option><option value="soon">{t("일정 빠른 순")}</option><option value="ending">{t("종료 임박순")}</option><option value="latest">{t("새로 추가된 순")}</option>
               </SelectChip>
               <SelectChip display={dateLabel} active={custom || filters.when !== "all"}
                 aria-label={t("기간 필터")} value={custom ? "custom" : filters.when === "custom" ? "applied" : filters.when} disabled={pending} onChange={event => applyDate(event.target.value as DateChoice)}>
@@ -203,7 +204,8 @@ export function MobileEventSheet(props: Props) {
               <div className="event-sheet__apply"><button type="button" onClick={closeDates}>{t("취소")}</button><button type="submit" disabled={pending}>{t("적용")}</button></div>
               {formError && <p role="alert">{formError}</p>}
             </form>}
-            <QuickChips filters={filters} disabled={pending} onChange={next => { if (next.when !== "custom") setCustom(false); onApply(region, query, next); }} />
+            <QuickChips filters={filters} themeCounts={themeCounts} disabled={pending} onChange={next => { if (next.when !== "custom") setCustom(false); onApply(region, query, next); }} />
+            {!selectedIds && weekendShort != null && total > 0 && <p className="event-sheet__note">{t("주말 기간 행사 {count}개", { count: weekendShort })}</p>}
             <TagChips tags={tagChips} value={filters.tag} disabled={pending} onChange={tag => onApply(region, query, { ...filters, tag })} />
           </div>
           {snap === LIST && !selectedIds && !narrowed && !filters.category && page === 1 && <FeaturedStrip events={featured} onShowOnMap={onShowOnMap} />}
