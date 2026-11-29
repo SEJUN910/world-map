@@ -10,7 +10,7 @@ const countriesModule = compile(await readFile(new URL("../src/lib/countries.ts"
 const withCountries = (code) => code.replace('"./countries"', JSON.stringify(countriesModule));
 const pathModule = compile(withCountries(await readFile(new URL("../src/lib/analytics-path.ts", import.meta.url), "utf8")));
 const source = await readFile(new URL("../src/lib/analytics.ts", import.meta.url), "utf8");
-const { analyticsInput, analyticsPath, isLocalHost } = await import(compile(withCountries(source).replace('"./analytics-path"', JSON.stringify(pathModule)).replace('"zod"', JSON.stringify(pathToFileURL(require.resolve("zod")).href))));
+const { analyticsInput, analyticsPath, isLocalHost, normalizeSearchQuery, deviceFromUserAgent, visitorCountryFromHeader, analyticsRetentionDays } = await import(compile(withCountries(source).replace('"./analytics-path"', JSON.stringify(pathModule)).replace('"zod"', JSON.stringify(pathToFileURL(require.resolve("zod")).href))));
 const { publicTraffic } = await import(compile(await readFile(new URL("../src/lib/traffic.ts", import.meta.url), "utf8")));
 
 test("public traffic exposes only three valid counters, preserving genuine zero totals", () => {
@@ -42,4 +42,69 @@ test("client avoids refresh/language/reopen inflation and honors tracking opt-ou
   assert.equal(calls.length, 2); assert.equal(calls[0].referrer, "example.com"); assert.equal(calls[1].eventId, id);
   leaveAnalyticsPage(); sendAnalytics("page_view", "en"); await new Promise(setImmediate); assert.equal(calls.length, 3);
   navigator.doNotTrack = "1"; leaveAnalyticsPage(); sendAnalytics("page_view", "en"); await new Promise(setImmediate); assert.equal(calls.length, 3);
+});
+test("new analytics kinds have strict shapes", () => {
+  const base = { id: crypto.randomUUID(), path: "/korea", country: "kr", locale: "ko", referrer: "" };
+  const ok = (value) => analyticsInput.safeParse({ ...base, ...value }).success;
+  assert.equal(ok({ kind: "search", eventId: null, query: "불꽃축제", resultCount: 0 }), true);
+  assert.equal(ok({ kind: "search", eventId: null, query: "", resultCount: 1 }), false);
+  assert.equal(ok({ kind: "search", eventId: null, query: "x", resultCount: -1 }), false);
+  assert.equal(ok({ kind: "search", eventId: null, query: "x" }), false);
+  assert.equal(ok({ kind: "filter", eventId: null, filterKey: "category", filterValue: "festival" }), true);
+  assert.equal(ok({ kind: "filter", eventId: null, filterKey: "region", filterValue: "seoul" }), false);
+  assert.equal(ok({ kind: "filter", eventId: null, filterKey: "tag", filterValue: "Bad Value" }), false);
+  const eventId = crypto.randomUUID();
+  assert.equal(ok({ kind: "outbound", eventId, linkType: "directions", linkService: "naver" }), true);
+  assert.equal(ok({ kind: "outbound", eventId, linkType: "official", linkService: null }), true);
+  assert.equal(ok({ kind: "outbound", eventId: null, linkType: "official", linkService: null }), false);
+  assert.equal(ok({ kind: "outbound", eventId, linkType: "ads", linkService: null }), false);
+  // Fields of another kind (or client-supplied country/device) are rejected.
+  assert.equal(ok({ kind: "page_view", eventId: null, query: "x" }), false);
+  assert.equal(ok({ kind: "page_view", eventId: null, visitorCountry: "KR" }), false);
+  assert.equal(ok({ kind: "page_view", eventId: null, device: "mobile" }), false);
+});
+test("search queries are normalized and personal-looking ones dropped", () => {
+  assert.equal(normalizeSearchQuery("  Seoul   LANTERN  "), "seoul lantern");
+  assert.equal(normalizeSearchQuery("서울 빛초롱"), "서울 빛초롱");
+  assert.equal(normalizeSearchQuery("２０２６ 축제"), "2026 축제");
+  assert.equal(normalizeSearchQuery("2026-12-25"), "2026-12-25");
+  assert.equal(Array.from(normalizeSearchQuery("가".repeat(100))).length, 60);
+  for (const value of ["   ", "me@example.com", "010-1234-5678", "+82 10 1234 5678", "https://example.com", "www.example.com", "1234567"]) assert.equal(normalizeSearchQuery(value), null, value);
+});
+test("device class, visitor country and retention are derived safely", () => {
+  assert.equal(deviceFromUserAgent("Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) Mobile/15E148"), "mobile");
+  assert.equal(deviceFromUserAgent("Mozilla/5.0 (Linux; Android 15; SM-S928N) AppleWebKit/537.36 Chrome/131.0 Mobile Safari/537.36"), "mobile");
+  assert.equal(deviceFromUserAgent("Mozilla/5.0 (Linux; Android 15; SM-X910) AppleWebKit/537.36 Chrome/131.0 Safari/537.36"), "tablet");
+  assert.equal(deviceFromUserAgent("Mozilla/5.0 (iPad; CPU OS 18_0 like Mac OS X)"), "tablet");
+  assert.equal(deviceFromUserAgent("Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0 Safari/537.36"), "desktop");
+  assert.equal(deviceFromUserAgent(null), null);
+  assert.equal(visitorCountryFromHeader("KR"), "KR"); assert.equal(visitorCountryFromHeader("us"), "US");
+  for (const value of [null, "", "XX", "KOR", "K1"]) assert.equal(visitorCountryFromHeader(value), null);
+  assert.equal(analyticsRetentionDays(undefined), 90); assert.equal(analyticsRetentionDays("45"), 45);
+  for (const value of ["29", "366", "abc", "60.5"]) assert.equal(analyticsRetentionDays(value), 90);
+});
+test("client sends each search, filter value and link once and honors opt-out", async () => {
+  const calls = [];
+  Object.defineProperty(globalThis, "navigator", { value: { doNotTrack: "0" }, configurable: true });
+  globalThis.document = { visibilityState: "visible", referrer: "" };
+  globalThis.location = { pathname: "/korea", host: "festiva.test" };
+  globalThis.fetch = async (_url, options) => { calls.push(JSON.parse(options.body)); return { ok: true }; };
+  const source = await readFile(new URL("../src/lib/analytics-client.ts", import.meta.url), "utf8");
+  const { sendSearch, sendFilter, sendOutbound } = await import(compile(withCountries(source).replace('"./analytics-path"', JSON.stringify(pathModule)) + "\n// fresh module state"));
+  sendSearch("ko", "축제", 3); sendSearch("ko", "축제", 3); sendSearch("ko", "  ", 3);
+  sendFilter("ko", "category", "festival"); sendFilter("ko", "category", "festival"); sendFilter("ko", "tag", "Not Valid");
+  const id = crypto.randomUUID();
+  sendOutbound("ko", id, "directions", "naver"); sendOutbound("ko", id, "directions", "naver"); sendOutbound("ko", id, "directions", "kakao");
+  await new Promise(setImmediate);
+  assert.deepEqual(calls.map((c) => c.kind), ["search", "filter", "outbound", "outbound"]);
+  assert.equal(calls[0].query, "축제"); assert.equal(calls[0].resultCount, 3); assert.equal(calls[0].country, "kr");
+  assert.equal(calls[1].filterValue, "festival"); assert.equal(calls[2].linkService, "naver");
+  for (const call of calls) assert.equal(analyticsInput.safeParse(call).success, true, JSON.stringify(call));
+  for (let i = 0; i < 60; i++) sendFilter("ko", "tag", `t${i}`);
+  await new Promise(setImmediate);
+  assert.equal(calls.filter((c) => c.kind === "filter").length, 50);
+  navigator.doNotTrack = "1"; sendSearch("ko", "other", 1); sendOutbound("ko", id, "official");
+  await new Promise(setImmediate); assert.equal(calls.length, 4 + 49);
+  navigator.doNotTrack = "0"; location.pathname = "/me/saved"; sendSearch("ko", "elsewhere", 1);
+  await new Promise(setImmediate); assert.equal(calls.length, 4 + 49);
 });

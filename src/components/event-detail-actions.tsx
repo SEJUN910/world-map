@@ -4,6 +4,7 @@ import { eventDate, todayInCountry, type FestivalEvent } from "@/lib/events";
 import { eventShareUrl } from "@/lib/saved-events";
 import { calendarPlan, directionsLinks, googleCalendarUrl, icsFile } from "@/lib/event-actions";
 import { useTranslations } from "./language-provider";
+import { sendOutbound } from "@/lib/analytics-client";
 
 // Directions and "add to calendar" in the event detail, right under the facts.
 // Each opens an inline row (a popover would be clipped by the scrolling dialog);
@@ -22,6 +23,7 @@ export function EventDetailActions({ event }: { event: FestivalEvent }) {
   const details = (url: string) => [`${t("일정")}: ${t(eventDate(event))}`, url, event.officialUrl ? `${t("공식 안내 ↗")} ${event.officialUrl}` : ""].filter(Boolean).join("\n");
   function download() {
     if (!range) return;
+    sendOutbound(locale, event.id, "calendar_ics");
     const url = shareUrl();
     const blob = new Blob([icsFile(event, range.start, range.end, details(url), url)], { type: "text/calendar;charset=utf-8" });
     const href = URL.createObjectURL(blob);
@@ -36,12 +38,12 @@ export function EventDetailActions({ event }: { event: FestivalEvent }) {
   return <div className="detail-actions">
     <div className="detail-actions__buttons">
       {links.length === 1
-        ? <a className="share-event__button" href={links[0].href} target="_blank" rel="noopener noreferrer">{t("길찾기")} ↗</a>
+        ? <a className="share-event__button" href={links[0].href} target="_blank" rel="noopener noreferrer" onClick={() => sendOutbound(locale, event.id, "directions", links[0].service)}>{t("길찾기")} ↗</a>
         : links.length > 1 && <button type="button" className="share-event__button" aria-expanded={open === "directions"} aria-controls={`${id}-directions`} onClick={() => toggle("directions")}>{t("길찾기")}</button>}
       {plan.kind !== "none" && <button type="button" className="share-event__button" aria-expanded={open === "calendar"} aria-controls={`${id}-calendar`} onClick={() => toggle("calendar")}>{t("캘린더에 추가")}</button>}
     </div>
     {open === "directions" && <div id={`${id}-directions`} className="detail-actions__panel">
-      {links.map((link) => <a key={link.service} href={link.href} target="_blank" rel="noopener noreferrer">{t(link.label)} ↗</a>)}
+      {links.map((link) => <a key={link.service} href={link.href} target="_blank" rel="noopener noreferrer" onClick={() => sendOutbound(locale, event.id, "directions", link.service)}>{t(link.label)} ↗</a>)}
     </div>}
     {open === "calendar" && plan.kind !== "none" && <div id={`${id}-calendar`} className="detail-actions__panel">
       {plan.kind === "pick" && <label className="detail-actions__day">{t("방문할 날")}
@@ -49,7 +51,7 @@ export function EventDetailActions({ event }: { event: FestivalEvent }) {
       </label>}
       {range
         ? <>
-          <a href={googleCalendarUrl(event, range.start, range.end, details(typeof window === "undefined" ? "" : shareUrl()))} target="_blank" rel="noopener noreferrer">{t("Google 캘린더")} ↗</a>
+          <a href={googleCalendarUrl(event, range.start, range.end, details(typeof window === "undefined" ? "" : shareUrl()))} target="_blank" rel="noopener noreferrer" onClick={() => sendOutbound(locale, event.id, "calendar_google")}>{t("Google 캘린더")} ↗</a>
           <button type="button" onClick={download}>{t("일정 파일 (.ics)")}</button>
         </>
         : <p role="alert">{t("행사 기간 안의 날짜를 골라주세요.")}</p>}

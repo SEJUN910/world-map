@@ -24,6 +24,8 @@ import { CategoryChips } from "./category-chips";
 import { TagChips } from "./tag-chips";
 import { useGroupEvents } from "./use-group-events";
 import type { EventTag } from "@/lib/event-tags";
+import { sendFilter, sendSearch } from "@/lib/analytics-client";
+import type { FilterKey } from "@/lib/analytics";
 import { APPROXIMATE_METERS, NO_DISTANCE_METERS, countryAt, formatDistance, handOffPosition, nearbyEvents, takeHandedOffPosition, zoomForAccuracy, type Position } from "@/lib/nearby";
 const MobileEventSheet = dynamic(() => import("./mobile-event-sheet").then(module => module.MobileEventSheet), { ssr: false });
 
@@ -71,6 +73,18 @@ export function Explorer({ country = "kr", events, mapPoints, total, regions, in
   const urlView = normalizeView(useSearchParams().get("view"));
   useEffect(() => { viewRef.current = urlView; setView(urlView); }, [urlView]);
   useEffect(() => { setQuery(initialQuery); }, [initialQuery]);
+  // Analytics: a search result page (query + result count) and each applied
+  // non-default filter/sort/view value. Defaults are never sent.
+  useEffect(() => {
+    if (!initialQuery.trim()) return;
+    const timer = setTimeout(() => sendSearch(locale, initialQuery, total), 300);
+    return () => clearTimeout(timer);
+  }, [initialQuery, total, locale]);
+  useEffect(() => {
+    const applied: [FilterKey, string][] = [["when", filters.when === "all" ? "" : filters.when], ["category", filters.category], ["tag", filters.tag], ["theme", filters.theme], ["sort", sort === "latest" ? "" : sort], ["view", urlView === "map" ? "" : urlView]];
+    const timer = setTimeout(() => { for (const [key, value] of applied) if (value) sendFilter(locale, key, value); }, 300);
+    return () => clearTimeout(timer);
+  }, [filters.when, filters.category, filters.tag, filters.theme, sort, urlView, locale]);
   useEffect(() => {
     setSelectedIds(null); setSelectedId(""); setViewportDirty(false); setFocus(null);
     listRef.current?.scrollTo({ top: 0 });

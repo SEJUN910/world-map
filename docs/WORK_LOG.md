@@ -1,5 +1,15 @@
 # Work Log
 
+## 2026-11-29 - Admin statistics, richer anonymous analytics, daily rollup
+
+- User wanted visitor country/traffic and an admin statistics view. Antigravity/omc were not on this PC, so the user had Claude write the plan (`.omc/plans/admin-analytics.md`); user chose "as planned", committing straight to `main`.
+- Migration `202611290001_analytics_insights.sql`: `analytics_hits` gains `visitor_country` (Vercel `x-vercel-ip-country`, `XX`/missing → null), `device` (mobile/tablet/desktop from the UA, UA itself not stored) and kinds `search` (normalized query ≤ 60 chars + result count), `filter` (when/category/tag/theme/sort/view value) and `outbound` (official/directions+service/calendar_google/calendar_ics/source). One row per session per search result, filter value and link; at most 50 filter rows per session. `record_analytics_v2`; v1 kept so the deployment before this one keeps recording. `traffic_totals` today-visitors counts only page/event views.
+- `analytics_daily` rollup (Seoul days, top 100 referrers / 200 queries per day, rest `(other)`), `rollup_analytics_daily` (idempotent; first run backfills raw; never re-rolls a day whose raw may be purged) and admin-only `admin_analytics_summary(7|30|90)` (rolled days from the rollup, today and unrolled days live from raw; period visitors exact while the period fits raw retention).
+- Cron now daily `0 18 * * *` UTC (03:00 KST): rollup, then purge with `ANALYTICS_RETENTION_DAYS` (30–365, default 90); a failed rollup skips the purge.
+- Search queries with emails, URLs, phone-like numbers (≥ 9 digits) or 6+ digit runs are dropped. DNT/GPC, bots, localhost and previews still excluded. Not tracked on `/events/[id]` pages (not an analytics path, as before).
+- `/admin` statistics section on top: totals, conversion, daily table, visitor country, device, locale, content country, referrers, links, top events with clicks, searches, zero-result searches, filters.
+- Verification: SQL exercised in PGlite against the analytics migrations (ingest/dedup/checks/cap/rollup idempotency/purge safety/summary/roles); `npm run typecheck`, `npm test` 87, `npm run build` passed. Live DB migration not applied from this PC.
+
 ## 2026-11-27 - Taiwan: weekly import from the tourism activity feed
 
 - User picked "대만 행사 채우기": Taiwan had 3 current events (six hand-curated, half ended) against Korea 769 and France 395. The Taiwan Tourism Administration feed (`…/v2.0/Zh_tw/EventList.json`, OGDL-1.0, daily, no key) lists 134 current events, all with coordinates and images, Chinese only (no English feed). Owner chose original Chinese text (as Paris keeps French).

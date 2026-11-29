@@ -1,6 +1,6 @@
 import { NextRequest, NextResponse } from "next/server";
 import { createHmac, randomUUID } from "node:crypto";
-import { analyticsInput, isLocalHost } from "@/lib/analytics";
+import { analyticsInput, deviceFromUserAgent, isLocalHost, normalizeSearchQuery, visitorCountryFromHeader } from "@/lib/analytics";
 import { publicClient } from "@/lib/event-repository";
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
@@ -31,7 +31,17 @@ export async function POST(request: NextRequest) {
   const validId = (name: string) => { const value = request.cookies.get(name)?.value; return value && /^[0-9a-f-]{36}$/i.test(value) ? value : randomUUID(); };
   const visitor = validId("festiva-visitor-stats"), session = validId("festiva-session-stats");
   const value = parsed.data;
-  const { error } = await publicClient().rpc("record_analytics", { p_key: key, p_id: value.id, p_kind: value.kind, p_event_id: value.eventId, p_visitor: hash(`visitor:${visitor}`), p_session: hash(`session:${session}`), p_path: value.path, p_country: value.country, p_locale: value.locale, p_referrer: value.referrer });
+  // Search terms that look like personal data are dropped entirely.
+  const searchQuery = value.kind === "search" ? normalizeSearchQuery(value.query) : null;
+  if (value.kind === "search" && !searchQuery) return new NextResponse(null, { status: 204, headers });
+  const { error } = await publicClient().rpc("record_analytics_v2", {
+    p_key: key, p_id: value.id, p_kind: value.kind, p_event_id: value.eventId, p_visitor: hash(`visitor:${visitor}`), p_session: hash(`session:${session}`), p_path: value.path, p_country: value.country, p_locale: value.locale, p_referrer: value.referrer,
+    // Only the country code and device class are derived from the request; the IP and user agent are not stored.
+    p_visitor_country: visitorCountryFromHeader(request.headers.get("x-vercel-ip-country")), p_device: deviceFromUserAgent(request.headers.get("user-agent")),
+    p_search_query: searchQuery, p_result_count: value.kind === "search" ? value.resultCount : null,
+    p_filter_key: value.kind === "filter" ? value.filterKey : null, p_filter_value: value.kind === "filter" ? value.filterValue : null,
+    p_link_type: value.kind === "outbound" ? value.linkType : null, p_link_service: value.kind === "outbound" ? value.linkService : null,
+  });
   if (error) return new NextResponse(null, { status: 503, headers });
   const response = new NextResponse(null, { status: 204, headers });
   const secure = new URL(request.url).protocol === "https:" || request.headers.get("x-forwarded-proto") === "https";

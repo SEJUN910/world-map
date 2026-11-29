@@ -3,7 +3,7 @@ import { EventDetailActions } from "./event-detail-actions";
 import { useTranslations } from "@/components/language-provider";
 
 import { useEffect, useLayoutEffect, useRef, useState } from "react";
-import { sendAnalytics } from "@/lib/analytics-client";
+import { sendAnalytics, sendOutbound } from "@/lib/analytics-client";
 import { eventDate, type FestivalEvent } from "@/lib/events";
 import { ReportEvent } from "./event-controls";
 import { useRouter } from "next/navigation";
@@ -91,7 +91,7 @@ export function EventPosterDialog({ event, opener, onDismiss, initiallyOpen = fa
               </div>}
               {event.sourceName && event.sourceUrl && (
                 <p className="poster-modal__source">
-                  {t("이미지·행사 정보:")}{" "}<a href={event.sourceUrl} target="_blank" rel="noopener noreferrer">{isTourImage ? t("한국관광공사 TourAPI") : event.sourceName === "taiwan_tourism" ? "Taiwan Tourism Administration" : isParis ? "Que faire à Paris (Ville de Paris)" : event.sourceName === "kcisa_culture" ? t("문화포털 한눈에보는문화정보") : t("공공데이터포털")} ↗</a>
+                  {t("이미지·행사 정보:")}{" "}<a href={event.sourceUrl} target="_blank" rel="noopener noreferrer" onClick={() => sendOutbound(locale, event.id, "source")}>{isTourImage ? t("한국관광공사 TourAPI") : event.sourceName === "taiwan_tourism" ? "Taiwan Tourism Administration" : isParis ? "Que faire à Paris (Ville de Paris)" : event.sourceName === "kcisa_culture" ? t("문화포털 한눈에보는문화정보") : t("공공데이터포털")} ↗</a>
                   {event.sourceProvider && <> {t("· 제공:")} {event.sourceProvider}</>}
                   {event.sourceImageLicense === "OGDL-1.0" && <> · <a href="https://data.gov.tw/license" target="_blank" rel="noopener noreferrer">Open Government Data License 1.0</a></>}
                   {event.sourceImageLicense === "ODbL" && <> · <a href="https://opendatacommons.org/licenses/odbl/1-0/" target="_blank" rel="noopener noreferrer">Open Database License (ODbL)</a></>}
@@ -101,7 +101,7 @@ export function EventPosterDialog({ event, opener, onDismiss, initiallyOpen = fa
                 </p>
               )}
               <div className="poster-modal__actions">
-                {event.officialUrl && <a className="poster-modal__official" href={event.officialUrl} target="_blank" rel="noopener noreferrer">{t("공식 안내 ↗")}</a>}
+                {event.officialUrl && <a className="poster-modal__official" href={event.officialUrl} target="_blank" rel="noopener noreferrer" onClick={() => sendOutbound(locale, event.id, "official")}>{t("공식 안내 ↗")}</a>}
                 <SaveEventButton id={event.id} variant="label" />
                 <ShareEventButton event={event} />
                 {onShowOnMap && <button type="button" className="share-event__button" onClick={() => onShowOnMap(event)}>{t("지도에서 보기")}</button>}

@@ -293,6 +293,9 @@ export type Database = {
       begin_event_account_handoff: { Args: never; Returns: string };
       complete_event_account_handoff: { Args: { p_token: string }; Returns: number };
       record_analytics: { Args: { p_key: string; p_id: string; p_kind: string; p_event_id: string | null; p_visitor: string; p_session: string; p_path: string; p_country: string | null; p_locale: string; p_referrer: string }; Returns: undefined };
+      record_analytics_v2: { Args: { p_key: string; p_id: string; p_kind: string; p_event_id: string | null; p_visitor: string; p_session: string; p_path: string; p_country: string | null; p_locale: string; p_referrer: string; p_visitor_country: string | null; p_device: string | null; p_search_query: string | null; p_result_count: number | null; p_filter_key: string | null; p_filter_value: string | null; p_link_type: string | null; p_link_service: string | null }; Returns: undefined };
+      rollup_analytics_daily: { Args: { p_key: string; p_from?: string; p_to?: string }; Returns: number };
+      admin_analytics_summary: { Args: { p_days?: number; p_retention_days?: number }; Returns: Json };
       purge_analytics_hits: { Args: { p_key: string; p_days?: number }; Returns: number };
       traffic_totals: { Args: { p_key: string }; Returns: Json };
       is_admin: { Args: never; Returns: boolean };

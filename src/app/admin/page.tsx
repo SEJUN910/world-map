@@ -4,6 +4,8 @@ import { adminDeleteEventAction, adminResolveReportAction } from "./actions";
 import Link from "next/link";
 import { countries, isCountryCode } from "@/lib/countries";
 import { countryName } from "@/lib/requestable-countries";
+import { analyticsRetentionDays } from "@/lib/analytics";
+import { AnalyticsSection, statPeriod, type AnalyticsSummary } from "./analytics-section";
 
 export const dynamic = "force-dynamic";
 export const metadata = { title: "Admin", robots: { index: false, follow: false } };
@@ -19,11 +21,13 @@ const RESULTS: Record<string, { text: string; failed: boolean }> = {
 type ReportRow = { id: string; reason: string; created_at: string; status: string; events: { id: string; title: string; publication_status: string } | null };
 type EventRow = { id: string; title: string; publication_status: string; created_at: string; country_code: string };
 
-export default async function AdminPage({ searchParams }: { searchParams: Promise<{ result?: string | string[]; reqSort?: string | string[] }> }) {
+export default async function AdminPage({ searchParams }: { searchParams: Promise<{ result?: string | string[]; reqSort?: string | string[]; stats?: string | string[] }> }) {
   const client = await requireAdmin();
   if (!client) notFound();
-  const { result: resultParam, reqSort } = await searchParams;
+  const { result: resultParam, reqSort, stats } = await searchParams;
   const sortRecent = reqSort === "30d";
+  const period = statPeriod(stats);
+  const statsQuery = period !== 30 ? `stats=${period}` : "";
   const result = typeof resultParam === "string" ? RESULTS[resultParam] : undefined;
 
   const [{ data: reports, error: reportsError }, { data: events, error: eventsError }, { data: requests, error: requestsError }] = await Promise.all([
@@ -33,6 +37,8 @@ export default async function AdminPage({ searchParams }: { searchParams: Promis
       .order("created_at", { ascending: false }).limit(50),
     client.rpc("country_request_summary"),
   ]);
+  // Statistics load on their own so a failure (e.g. migration not applied yet) leaves the rest usable.
+  const { data: summary, error: summaryError } = await client.rpc("admin_analytics_summary", { p_days: period, p_retention_days: analyticsRetentionDays(process.env.ANALYTICS_RETENTION_DAYS) });
   // Requested countries, most wanted first (all time or the last 30 days).
   const requestRows = [...(requests ?? [])].sort((a, b) => sortRecent
     ? Number(b.recent_count) - Number(a.recent_count) || Number(b.total_count) - Number(a.total_count)
@@ -55,7 +61,9 @@ export default async function AdminPage({ searchParams }: { searchParams: Promis
         </p>
       )}
 
-      <section>
+      <AnalyticsSection summary={summaryError || !summary ? null : summary as unknown as AnalyticsSummary} failed={!!summaryError} period={period} reqSort={sortRecent ? "30d" : ""} />
+
+      <section style={{ marginTop: "3rem" }}>
         <h2 style={{ fontSize: "1.1rem", marginBottom: "1rem" }}>신고 대기 ({typedReports.length})</h2>
         {typedReports.length === 0 ? (
           <p style={{ color: "#666" }}>신고 없음</p>
@@ -141,7 +149,7 @@ export default async function AdminPage({ searchParams }: { searchParams: Promis
       <section style={{ marginTop: "3rem" }}>
         <h2 style={{ fontSize: "1.1rem", marginBottom: "0.5rem" }}>나라 추가 요청 ({requestRows.length}개국)</h2>
         <p style={{ marginBottom: "1rem", fontSize: "0.875rem" }}>
-          정렬: <Link href="/admin" style={{ fontWeight: sortRecent ? 400 : 700 }}>전체순</Link> · <Link href="/admin?reqSort=30d" style={{ fontWeight: sortRecent ? 700 : 400 }}>최근 30일순</Link>
+          정렬: <Link href={statsQuery ? `/admin?${statsQuery}` : "/admin"} style={{ fontWeight: sortRecent ? 400 : 700 }}>전체순</Link> · <Link href={`/admin?reqSort=30d${statsQuery ? `&${statsQuery}` : ""}`} style={{ fontWeight: sortRecent ? 700 : 400 }}>최근 30일순</Link>
         </p>
         {requestsError ? <p role="alert" style={{ color: "#a00" }}>요청 집계를 불러오지 못했어요.</p> : requestRows.length === 0 ? (
           <p style={{ color: "#666" }}>아직 요청 없음</p>
