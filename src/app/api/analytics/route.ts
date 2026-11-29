@@ -41,6 +41,8 @@ export async function POST(request: NextRequest) {
     p_search_query: searchQuery, p_result_count: value.kind === "search" ? value.resultCount : null,
     p_filter_key: value.kind === "filter" ? value.filterKey : null, p_filter_value: value.kind === "filter" ? value.filterValue : null,
     p_link_type: value.kind === "outbound" ? value.linkType : null, p_link_service: value.kind === "outbound" ? value.linkService : null,
+    // Only sent when set, so the call also resolves against the function before 202611300001.
+    ...(value.kind === "event_view" && value.via ? { p_via: value.via } : {}),
   });
   if (error) return new NextResponse(null, { status: 503, headers });
   const response = new NextResponse(null, { status: 204, headers });

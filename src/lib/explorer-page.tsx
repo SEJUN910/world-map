@@ -3,7 +3,9 @@ import { cache } from "react";
 import { notFound } from "next/navigation";
 import { Explorer } from "@/components/explorer";
 import { StructuredData } from "@/components/structured-data";
-import { listEvents, listEventMapPoints, getRegions, getPublicEvent } from "./event-repository";
+import { listEvents, listEventMapPoints, getRegions, getPublicEvent, countEvents, searchSuggestion, listRecommendedEvents } from "./event-repository";
+import { pickAlternative, recommendationHints, type ZeroResult } from "./zero-result";
+import type { DiscoveryFilters } from "./discovery-filters";
 import { countries, type CountryCode } from "./countries";
 import { todayInCountry, type FestivalEvent } from "./events";
 import { getLocale, getTranslations } from "./i18n/server";
@@ -20,7 +22,7 @@ const load = cache(async (country: CountryCode, region: string, query: string, p
   if (eventId) {
     const event = await getPublicEvent(eventId);
     if (!event || event.countryCode !== country) notFound();
-    return { result: { events: [event], total: 1 }, regions: [], mapPoints: [event], initialEvent: event, tagChips: [] as EventTag[], featured: [] as FestivalEvent[] };
+    return { result: { events: [event], total: 1 }, regions: [], mapPoints: [event], initialEvent: event, tagChips: [] as EventTag[], featured: [] as FestivalEvent[], zeroResult: null as ZeroResult | null };
   }
   // Tag chips count the category's events under every filter except the tag
   // itself, so choosing one tag keeps the others. Without a tag that is the
@@ -39,8 +41,22 @@ const load = cache(async (country: CountryCode, region: string, query: string, p
   const tagChips = tagged ? selectVisibleTags(countTags(tagged), tagged.length, filters.tag) : [];
   const mapPoints = points.map(({ tags: _tags, ...point }) => point);
   const featured = (weekend?.events || []).filter((event) => event.poster).slice(0, 10);
-  return { result, regions, mapPoints, initialEvent: null, tagChips, featured };
+  // An empty first page offers one way out and a few picks; pages with results run no extra queries.
+  const zeroResult = !result.total && page === 1 ? await zeroResultHelp(country, region, query, filters, regions) : null;
+  return { result, regions, mapPoints, initialEvent: null, tagChips, featured, zeroResult };
 });
+async function zeroResultHelp(country: CountryCode, region: string, query: string, filters: DiscoveryFilters, regions: { code: string; name: string }[]): Promise<ZeroResult> {
+  const hints = recommendationHints(query, region, filters, regions);
+  const [alternative, recommended] = await Promise.all([
+    pickAlternative({
+      query, region, filters,
+      count: (text, where, nextFilters) => countEvents({ country, region: where, query: text, filters: nextFilters }),
+      suggest: (text) => searchSuggestion(country, text),
+    }).catch(() => null),
+    listRecommendedEvents({ country, ...hints }).catch(() => [] as FestivalEvent[]),
+  ]);
+  return { alternative, recommended };
+}
 async function context(country: CountryCode, params: ExplorerParams, regionPath?: string) {
   const value = normalized(params);
   const [data, locale, t] = await Promise.all([load(country, value.region, value.query, value.page, value.eventId, JSON.stringify(value.filters), value.sort), getLocale(), getTranslations()]);
@@ -64,6 +80,6 @@ export async function ExplorerPage({ country, params, regionPath }: { country: C
   return <main id="main" className="country-entrance">
     <StructuredData value={data.initialEvent ? eventStructuredData(data.initialEvent, ctx.locale) : collectionStructuredData(ctx.title, ctx.path, data.result.events, ctx.locale, ctx.page, ctx.values)} />
     <StructuredData value={breadcrumbData(country, ctx.locale, ctx.region && ctx.path.startsWith("/regions/") ? { name: ctx.region.name, path: ctx.path } : undefined)} />
-    <Explorer country={country} regions={data.regions} key={country} filters={ctx.filters} events={data.result.events} initialEvent={data.initialEvent} mapPoints={data.mapPoints} total={data.result.total} initialRegion={data.initialEvent ? "" : ctx.region?.code || params.region || ""} initialQuery={data.initialEvent ? "" : ctx.query} page={data.initialEvent ? 1 : ctx.page} initialView={data.initialEvent ? "map" : ctx.view} sort={data.initialEvent ? "latest" : ctx.sort} tagChips={data.tagChips} featured={data.featured} />
+    <Explorer country={country} regions={data.regions} key={country} filters={ctx.filters} events={data.result.events} initialEvent={data.initialEvent} mapPoints={data.mapPoints} total={data.result.total} initialRegion={data.initialEvent ? "" : ctx.region?.code || params.region || ""} initialQuery={data.initialEvent ? "" : ctx.query} page={data.initialEvent ? 1 : ctx.page} initialView={data.initialEvent ? "map" : ctx.view} sort={data.initialEvent ? "latest" : ctx.sort} tagChips={data.tagChips} featured={data.featured} zeroResult={data.zeroResult} />
   </main>;
 }

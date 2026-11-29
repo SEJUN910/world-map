@@ -108,3 +108,12 @@ test("client sends each search, filter value and link once and honors opt-out", 
   navigator.doNotTrack = "0"; location.pathname = "/me/saved"; sendSearch("ko", "elsewhere", 1);
   await new Promise(setImmediate); assert.equal(calls.length, 4 + 49);
 });
+
+test("only event views may be marked as opened from an empty result's pick", () => {
+  const base = { id: crypto.randomUUID(), path: "/korea", country: "kr", locale: "ko", referrer: "" };
+  const view = { ...base, kind: "event_view", eventId: crypto.randomUUID() };
+  assert.equal(analyticsInput.safeParse({ ...view, via: "suggestion" }).success, true);
+  assert.equal(analyticsInput.safeParse(view).success, true);
+  assert.equal(analyticsInput.safeParse({ ...view, via: "other" }).success, false);
+  assert.equal(analyticsInput.safeParse({ ...base, kind: "page_view", eventId: null, via: "suggestion" }).success, false);
+});

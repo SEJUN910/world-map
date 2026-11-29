@@ -26,13 +26,16 @@ import { useGroupEvents } from "./use-group-events";
 import type { EventTag } from "@/lib/event-tags";
 import { sendFilter, sendSearch } from "@/lib/analytics-client";
 import type { FilterKey } from "@/lib/analytics";
+import type { ZeroResult } from "@/lib/zero-result";
+import { ZeroResultHelp } from "./zero-result-help";
 import { APPROXIMATE_METERS, NO_DISTANCE_METERS, countryAt, formatDistance, handOffPosition, nearbyEvents, takeHandedOffPosition, zoomForAccuracy, type Position } from "@/lib/nearby";
 const MobileEventSheet = dynamic(() => import("./mobile-event-sheet").then(module => module.MobileEventSheet), { ssr: false });
 
-export function Explorer({ country = "kr", events, mapPoints, total, regions, initialRegion = "", initialQuery = "", page = 1, initialEvent = null, filters = emptyDiscoveryFilters, initialView = "map", sort = "latest", tagChips = [], featured = [] }: {
+export function Explorer({ country = "kr", events, mapPoints, total, regions, initialRegion = "", initialQuery = "", page = 1, initialEvent = null, filters = emptyDiscoveryFilters, initialView = "map", sort = "latest", tagChips = [], featured = [], zeroResult = null }: {
   country?: CountryCode; events: FestivalEvent[]; mapPoints: EventMapPoint[]; total: number;
   regions: { code: string; name: string }[]; initialRegion?: string; initialQuery?: string; page?: number;
   initialEvent?: FestivalEvent | null; filters?: DiscoveryFilters; initialView?: ExplorerView; sort?: EventSort; tagChips?: EventTag[]; featured?: FestivalEvent[];
+  zeroResult?: ZeroResult | null;
 }) {
   const { t, locale } = useTranslations();
   const router = useRouter();
@@ -241,6 +244,10 @@ export function Explorer({ country = "kr", events, mapPoints, total, regions, in
     setSelectedIds(null); setSelectedId(""); setViewportDirty(false);
     startTransition(() => router.push(pathFor(region, text, nextFilters), { scroll: false }));
   }
+  // An empty result's way out: the same page with other words, optionally without region and filters.
+  function searchInstead(text: string, clearFilters: boolean) {
+    apply(clearFilters ? "" : initialRegion, text, clearFilters ? emptyDiscoveryFilters : filters);
+  }
   function applySort(next: EventSort) {
     setSelectedIds(null); setSelectedId("");
     startTransition(() => router.push(pathFor(initialRegion, initialQuery, filters, 1, next), { scroll: false }));
@@ -348,7 +355,8 @@ export function Explorer({ country = "kr", events, mapPoints, total, regions, in
           {events.length
             ? <div className="split-panel__rows">{events.map(event => <EventListItem key={event.id} event={event} selected={selectedId === event.id} highlighted={highlightedId === event.id} onHover={handleCardHighlight} onShowOnMap={showOnMap} />)}</div>
             : <div className="empty-state"><span aria-hidden="true">✳</span><h2>{t("아직 발견하지 못했어요.")}</h2>
-              {filtered && <Link className="button button-secondary empty-state__reset" href={pathFor("", "", emptyDiscoveryFilters)} onClick={() => setQuery("")}>{t("검색·필터 지우기")}</Link>}</div>}
+              {filtered && <Link className="button button-secondary empty-state__reset" href={pathFor("", "", emptyDiscoveryFilters)} onClick={() => setQuery("")}>{t("검색·필터 지우기")}</Link>}
+              <ZeroResultHelp help={zeroResult} onSearch={searchInstead} onShowOnMap={showOnMap} /></div>}
           {(page > 1 || page * 24 < total) && <nav className="pagination" aria-label={t("행사 목록 페이지")}>
             {page > 1 && <Link className="button button-secondary" href={pageHref(page - 1)}>{t("← 이전")}</Link>}
             <span className="list-view__page">{t("{current} / {total} 페이지", { current: page, total: pages })}</span>
@@ -383,7 +391,7 @@ export function Explorer({ country = "kr", events, mapPoints, total, regions, in
       </div>
     </div>
     {isMobile ? <>
-      <MobileEventSheet country={country} events={events} total={total} page={page} regions={options} region={initialRegion} query={initialQuery} filters={filters} pending={pending} tagChips={tagChips} featured={featured}
+      <MobileEventSheet country={country} events={events} total={total} page={page} regions={options} region={initialRegion} query={initialQuery} filters={filters} pending={pending} tagChips={tagChips} featured={featured} zeroResult={zeroResult} onSearchInstead={searchInstead}
         selectedIds={selectedIds} selectedId={selectedId} onSelect={setSelectedId}
         selectionLabel={nearbyActive ? t("내 주변 {km}km", { km: nearby!.radiusKm }) : undefined}
         distanceOf={nearbyActive && nearby!.distances ? (id) => nearby!.distances!.get(id) : undefined} onSelectionClear={() => { setSelectedIds(null); setSelectedId(""); }}

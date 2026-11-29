@@ -505,4 +505,9 @@ export const messages: [string, string, string][] = [
   ["최신순", "Newest", "最新"],
   ["기간", "Dates", "期間"],
   ["나라", "Country", "國家"],
+  ["필터 없이 찾으면 {count}건 있어요.", "{count} results without the filters.", "不加篩選可找到 {count} 筆。"],
+  ["보기", "Show", "查看"],
+  ["'{word}'만 맞는 행사 {count}건", "{count} events match just “{word}”", "只符合「{word}」的活動 {count} 筆"],
+  ["혹시 이걸 찾으셨나요?", "Did you mean", "您是不是要找"],
+  ["이런 행사는 어때요?", "How about these?", "不妨看看這些活動"],
 ];

@@ -1,5 +1,13 @@
 # Work Log
 
+## 2026-11-29 - Empty search results: one way out and picks
+
+- User asked for recommendations when a search finds nothing; Claude planned it (`.omc/plans/zero-result-suggestions.md`, Antigravity not on this PC) and the user approved it as planned.
+- An empty first page now shows one alternative, the first that finds something: the same words without region/filters ("필터 없이 찾으면 N건"), then with several words the single word that finds the most (filters kept), then "did you mean" (closest listed title/region/venue). Below it up to 6 picks from the same country. Pages with results run no extra queries; empty pages stay `noindex`.
+- Migration `202611300001_search_suggestions.sql`: `pg_trgm`; `suggestion_candidates` (internal; listed = published, not cancelled, not over, imported only until they end), `search_suggestion`, `recommended_events` (ids only; 0.4 popularity from 14 days of views + 2×outbound, 0.3 timeliness, 0.2 relevance to region/category/tag/words, 0.1 freshness; poster then ending sooner break ties), `analytics_hits.via = 'suggestion'` on event views opened from a pick, `record_analytics_v2(…, p_via default null)` (old 18-argument calls still resolve), admin summary `suggestions {zeroSearchSessions, clickedSessions}`.
+- `202611300002_search_suggestion_jamo.sql`: Korean typos compared as decomposed jamo (NFD) with bar 0.58. On live data a one-letter typo scored 0.25 by syllables, 0.60 by jamo: 불꼿축제→운정호수공원 불꽃축제, 호두까끼인형→호두까기인형, 크리스머스→크리스마스 caught; 빛축제/부산불꽃 no longer get weak matches. Known loose match: 서울숲→서울시복지재단; tune with the admin zero-result list.
+- Verification: PGlite run of the analytics + new migrations (old call shape, via checks, suggestions incl. excluded events and other countries, ordering with and without views, limit cap, summary counts, rollup, anon privileges); `npm test` 93 (new `scripts/zero-result.test.mjs`), typecheck, `npm run build`. Applied both migrations to the live DB; anon can run `search_suggestion`/`recommended_events` only. Local dev against the live DB (public key only): typo → suggestion → 1 result, filters → "3건", two words → "'호두까기인형'만 맞는 행사 3건", English copy, phone sheet, pick opens send `via: "suggestion"`.
+
 ## 2026-11-29 - Admin statistics, richer anonymous analytics, daily rollup
 
 - User wanted visitor country/traffic and an admin statistics view. Antigravity/omc were not on this PC, so the user had Claude write the plan (`.omc/plans/admin-analytics.md`); user chose "as planned", committing straight to `main`.
@@ -8,7 +16,7 @@
 - Cron now daily `0 18 * * *` UTC (03:00 KST): rollup, then purge with `ANALYTICS_RETENTION_DAYS` (30–365, default 90); a failed rollup skips the purge.
 - Search queries with emails, URLs, phone-like numbers (≥ 9 digits) or 6+ digit runs are dropped. DNT/GPC, bots, localhost and previews still excluded. Not tracked on `/events/[id]` pages (not an analytics path, as before).
 - `/admin` statistics section on top: totals, conversion, daily table, visitor country, device, locale, content country, referrers, links, top events with clicks, searches, zero-result searches, filters.
-- Verification: SQL exercised in PGlite against the analytics migrations (ingest/dedup/checks/cap/rollup idempotency/purge safety/summary/roles); `npm run typecheck`, `npm test` 87, `npm run build` passed. Live DB migration not applied from this PC.
+- Verification: SQL exercised in PGlite against the analytics migrations (ingest/dedup/checks/cap/rollup idempotency/purge safety/summary/roles); `npm run typecheck`, `npm test` 87, `npm run build` passed. Later the same day both migrations were applied to the live DB via the Supabase MCP and verified.
 
 ## 2026-11-27 - Taiwan: weekly import from the tourism activity feed
 

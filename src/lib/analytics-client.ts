@@ -11,7 +11,8 @@ let filtersSent = 0;
 const MAX_FILTERS_PER_TAB = 50;
 
 type Extra =
-  | { kind: "page_view" | "event_view"; eventId: string | null }
+  | { kind: "page_view"; eventId: null }
+  | { kind: "event_view"; eventId: string; via?: "suggestion" }
   | { kind: "search"; eventId: null; query: string; resultCount: number }
   | { kind: "filter"; eventId: null; filterKey: string; filterValue: string }
   | { kind: "outbound"; eventId: string; linkType: string; linkService: string | null };
@@ -32,17 +33,22 @@ function trackedPath() {
   return path && document.visibilityState === "visible" ? path : null;
 }
 
-export function sendAnalytics(kind: "page_view" | "event_view", locale: Locale, eventId: string | null = null) {
+// via marks an event view opened from an empty result's pick.
+export function sendAnalytics(kind: "page_view" | "event_view", locale: Locale, eventId: string | null = null, via?: "suggestion") {
   const path = trackedPath();
   if (!path) return;
-  if (kind === "page_view") { if (lastPage === location.pathname) return; lastPage = location.pathname; }
-  else if (eventId) {
-    const last = viewedEvents.get(eventId) || 0;
-    if (Date.now() - last < 30 * 60_000) return;
-    viewedEvents.set(eventId, Date.now());
-    if (viewedEvents.size > 500) viewedEvents.delete(viewedEvents.keys().next().value!);
+  if (kind === "page_view") {
+    if (lastPage === location.pathname) return;
+    lastPage = location.pathname;
+    send(locale, path, { kind, eventId: null });
+    return;
   }
-  send(locale, path, { kind, eventId });
+  if (!eventId) return;
+  const last = viewedEvents.get(eventId) || 0;
+  if (Date.now() - last < 30 * 60_000) return;
+  viewedEvents.set(eventId, Date.now());
+  if (viewedEvents.size > 500) viewedEvents.delete(viewedEvents.keys().next().value!);
+  send(locale, path, via ? { kind, eventId, via } : { kind, eventId });
 }
 export function leaveAnalyticsPage() { lastPage = ""; }
 

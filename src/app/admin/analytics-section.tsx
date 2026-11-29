@@ -18,6 +18,7 @@ export type AnalyticsSummary = {
   zeroSearches: { query: string; sessions: number }[];
   filters: { key: string; value: string; sessions: number }[];
   links: { type: string; service: string | null; clicks: number }[];
+  suggestions?: { zeroSearchSessions: number; clickedSessions: number };
 };
 export const STAT_PERIODS = [7, 30, 90] as const;
 export type StatPeriod = typeof STAT_PERIODS[number];
@@ -142,6 +143,11 @@ export function AnalyticsSection({ summary, failed, period, reqSort }: { summary
             <thead><tr style={head}><th style={cell}>검색어</th><th style={cell}>세션</th></tr></thead>
             <tbody>{s.zeroSearches.map((q) => <tr key={q.query} style={row}><td style={cell}>{q.query}</td><td style={cell}>{num(q.sessions)}</td></tr>)}</tbody>
           </table>}
+          {/* Picks shown on empty result pages (.omc/plans/zero-result-suggestions.md). Missing before 202611300001. */}
+          {s.suggestions && <p style={{ margin: "0.75rem 0 0", fontSize: "0.8rem", color: "#555" }}>
+            0건 검색 세션 {num(s.suggestions.zeroSearchSessions)} · 추천 클릭 세션 {num(s.suggestions.clickedSessions)}
+            {s.suggestions.zeroSearchSessions > 0 && <> (클릭률 {Math.round(s.suggestions.clickedSessions / s.suggestions.zeroSearchSessions * 100)}%)</>}
+          </p>}
         </Block>
       </div>
 

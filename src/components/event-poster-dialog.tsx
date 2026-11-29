@@ -23,8 +23,9 @@ export function LinkedEventDialog({ event }: { event: FestivalEvent }) {
   }} />;
 }
 
-export function EventPosterDialog({ event, opener, onDismiss, initiallyOpen = false, onShowOnMap }: {
+export function EventPosterDialog({ event, opener, onDismiss, initiallyOpen = false, onShowOnMap, via }: {
   initiallyOpen?: boolean;
+  via?: "suggestion";
   onShowOnMap?: (event: FestivalEvent) => void;
   event: FestivalEvent;
   opener: React.RefObject<HTMLAnchorElement | null>;
@@ -34,9 +35,9 @@ export function EventPosterDialog({ event, opener, onDismiss, initiallyOpen = fa
   const dialog = useRef<HTMLDialogElement>(null);
   const closeButton = useRef<HTMLButtonElement>(null);
   useEffect(() => {
-    const timer = setTimeout(() => sendAnalytics("event_view", locale, event.id), 250);
+    const timer = setTimeout(() => sendAnalytics("event_view", locale, event.id, via), 250);
     return () => clearTimeout(timer);
-  }, [event.id, locale]);
+  }, [event.id, locale, via]);
 
   useLayoutEffect(() => {
     const element = dialog.current;

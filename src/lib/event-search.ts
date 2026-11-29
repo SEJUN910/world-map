@@ -78,3 +78,8 @@ export function applySearch<T extends { or(filters: string): T }>(request: T, qu
   for (const clause of searchClauses(query)) request = request.or(clause);
   return request;
 }
+
+/** The tag or category a search word stands for ("뮤지컬" → musical), if any. */
+export function searchTarget(word: string): Target | undefined {
+  return index.get(normal(word)) ?? index.get(compact(word));
+}

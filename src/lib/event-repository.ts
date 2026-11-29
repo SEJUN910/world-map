@@ -270,3 +270,37 @@ export async function getRegions(country: CountryCode = "kr") {
     if (!data || data.length < 1000) return result;
   }
 }
+
+// ---- Empty result pages (src/lib/zero-result.ts).
+
+/** How many events the same listing would show (head count, no rows). */
+export async function countEvents({ country, region = "", query = "", filters = emptyDiscoveryFilters }: { country: CountryCode; region?: string; query?: string; filters?: DiscoveryFilters }) {
+  const client = publicClient();
+  let request = client.from("events").select("id", { count: "exact", head: true })
+    .eq("country_code", country).eq("publication_status", "published").or(activeSourceFilter());
+  if (region) request = request.eq("region_code", region);
+  request = applySearch(request, query);
+  request = applyDiscoveryFilters(request, filters, country);
+  const { count, error } = await request;
+  if (error) throw new Error("행사 수를 세지 못했어요.");
+  return count || 0;
+}
+
+/** "Did you mean": the closest listed title, region or venue, or null. */
+export async function searchSuggestion(country: CountryCode, query: string) {
+  const { data, error } = await publicClient().rpc("search_suggestion", { p_country: country, p_query: query.slice(0, 100), p_today: todayInCountry(country) });
+  return error ? null : data || null;
+}
+
+/** Picks for an empty result page, best first (see recommended_events in 202611300001_search_suggestions.sql). */
+export async function listRecommendedEvents({ country, region = "", category = "", tag = "", words = [], limit = 6 }: { country: CountryCode; region?: string; category?: string; tag?: string; words?: string[]; limit?: number }): Promise<FestivalEvent[]> {
+  const client = publicClient();
+  const { data: ids, error } = await client.rpc("recommended_events", { p_country: country, p_today: todayInCountry(country), p_region: region, p_category: category, p_tag: tag, p_words: words.slice(0, 4), p_limit: limit });
+  if (error || !ids?.length) return [];
+  const { data, error: rowsError } = await client.from("events").select("*, event_images(storage_path)")
+    .in("id", ids).eq("publication_status", "published").or(activeSourceFilter());
+  if (rowsError) return [];
+  const order = new Map(ids.map((id, index) => [id, index]));
+  const events = (await mapEvents(client, data || [])).map(publicEvent);
+  return events.sort((a, b) => (order.get(a.id) ?? 0) - (order.get(b.id) ?? 0));
+}

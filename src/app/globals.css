@@ -2708,3 +2708,16 @@ body:has(.site-header) .site-tools { top: auto; bottom: 16px; }
   .event-sheet__scroll .featured-strip { margin-top: 0; border-top: 0; }
   .event-sheet__scroll .event-sheet__list { margin-top: 4px; }
 }
+
+/* Empty result: one way out and a few picks (src/components/zero-result-help.tsx). */
+.zero-help { display: grid; gap: 18px; width: 100%; margin-top: 22px; }
+.empty-state .zero-help__alternative,
+.zero-help__alternative { margin: 0; color: var(--ink); font-size: 14px; line-height: 1.6; }
+.zero-help__alternative button {
+  margin-left: 4px; padding: 0; border: 0; background: none; color: var(--blue);
+  font: inherit; font-weight: 600; text-decoration: underline; text-underline-offset: 3px; cursor: pointer;
+}
+.zero-help__picks { text-align: left; border-top: 1px solid var(--line); padding-top: 16px; }
+.zero-help__picks h3 { margin: 0 0 8px; font-size: 15px; font-weight: 600; letter-spacing: -0.3px; color: var(--ink); }
+.zero-help__rows { display: grid; gap: 8px; }
+.event-sheet__empty .zero-help { margin-top: 8px; }

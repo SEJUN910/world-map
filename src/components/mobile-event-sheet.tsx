@@ -15,6 +15,8 @@ import { QuickChips } from "./quick-chips";
 import { SelectChip } from "./select-chip";
 import { FeaturedStrip } from "./featured-strip";
 import type { EventTag } from "@/lib/event-tags";
+import type { ZeroResult } from "@/lib/zero-result";
+import { ZeroResultHelp } from "./zero-result-help";
 
 type Props = {
   country: CountryCode; events: FestivalEvent[]; total: number; page: number;
@@ -31,6 +33,8 @@ type Props = {
   selectionLabel?: string; distanceOf?: (id: string) => string | undefined;
   // This weekend's picks, shown as a strip above the full list when nothing is filtered.
   featured?: FestivalEvent[];
+  // An empty result's way out and picks (src/lib/zero-result.ts).
+  zeroResult?: ZeroResult | null; onSearchInstead?: (query: string, clearFilters: boolean) => void;
 };
 function TrackHeight({ onHeight }: { onHeight: Props["onHeight"] }) {
   const { yInverted } = Sheet.useContext();
@@ -44,7 +48,7 @@ function TrackHeight({ onHeight }: { onHeight: Props["onHeight"] }) {
 const SNAP_MIN = 84, SNAP_PREVIEW = 188, LIST = 4;
 
 export function MobileEventSheet(props: Props) {
-  const { country, events, total, page, regions, region, query, filters, pending, tagChips, selectedIds, selectedId, onSelect, onApply, onSelectionClear, pageHref, onHeight, view, onViewChange, sort, onSort, onShowOnMap, selectionLabel, distanceOf, featured = [] } = props;
+  const { country, events, total, page, regions, region, query, filters, pending, tagChips, selectedIds, selectedId, onSelect, onApply, onSelectionClear, pageHref, onHeight, view, onViewChange, sort, onSort, onShowOnMap, selectionLabel, distanceOf, featured = [], zeroResult = null, onSearchInstead } = props;
   const { t } = useTranslations();
   const reduced = useReducedMotion();
   const sheet = useRef<SheetRef>(null);
@@ -206,7 +210,8 @@ export function MobileEventSheet(props: Props) {
           {loading ? <p className="event-sheet__notice" role="status">{t("불러오는 중…")}</p> : error ? <div className="event-sheet__notice" role="alert"><p>{t("행사를 불러오지 못했어요.")}</p><button type="button" onClick={() => setRetry(value => value + 1)}>{t("다시 시도")}</button></div> : items.length ? <div className="event-sheet__list">
             {items.map(event => <EventListItem key={event.id} event={event} selected={event.id === selectedId} onOpen={() => onSelect(event.id)} onShowOnMap={onShowOnMap} distance={distanceOf?.(event.id)} />)}
           </div> : <div className="event-sheet__empty"><span aria-hidden="true">✳</span><p>{t("아직 발견하지 못했어요.")}</p>
-            {(narrowed || filters.category) && <button type="button" className="button button-secondary" onClick={() => onApply("", "", { when: "all", from: "", to: "", bounds: "", category: "", tag: "", theme: "" })}>{t("검색·필터 지우기")}</button>}</div>}
+            {(narrowed || filters.category) && <button type="button" className="button button-secondary" onClick={() => onApply("", "", { when: "all", from: "", to: "", bounds: "", category: "", tag: "", theme: "" })}>{t("검색·필터 지우기")}</button>}
+            {!selectedIds && onSearchInstead && <ZeroResultHelp help={zeroResult} onSearch={onSearchInstead} onShowOnMap={onShowOnMap} onOpen={(event) => onSelect(event.id)} />}</div>}
           {!loading && !error && <nav className="event-sheet__pages" aria-label={t("행사 목록 페이지")}>
             {selectedIds ? <>
               {groupPage > 0 && <button type="button" onClick={() => setGroupPage(value => value - 1)}>{t("← 이전")}</button>}
