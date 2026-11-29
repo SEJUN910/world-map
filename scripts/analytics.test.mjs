@@ -117,3 +117,9 @@ test("only event views may be marked as opened from an empty result's pick", () 
   assert.equal(analyticsInput.safeParse({ ...view, via: "other" }).success, false);
   assert.equal(analyticsInput.safeParse({ ...base, kind: "page_view", eventId: null, via: "suggestion" }).success, false);
 });
+
+test("event views may also come from the now / popular strips", () => {
+  const view = { id: crypto.randomUUID(), path: "/korea", country: "kr", locale: "ko", referrer: "", kind: "event_view", eventId: crypto.randomUUID() };
+  for (const via of ["now", "popular", "suggestion"]) assert.equal(analyticsInput.safeParse({ ...view, via }).success, true, via);
+  assert.equal(analyticsInput.safeParse({ ...view, via: "ads" }).success, false);
+});

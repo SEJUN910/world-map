@@ -3,7 +3,7 @@ import { EventDetailActions } from "./event-detail-actions";
 import { useTranslations } from "@/components/language-provider";
 
 import { useEffect, useLayoutEffect, useRef, useState } from "react";
-import { sendAnalytics, sendOutbound } from "@/lib/analytics-client";
+import { sendAnalytics, sendOutbound, type EventVia } from "@/lib/analytics-client";
 import { eventDate, type FestivalEvent } from "@/lib/events";
 import { ReportEvent } from "./event-controls";
 import { useRouter } from "next/navigation";
@@ -25,7 +25,7 @@ export function LinkedEventDialog({ event }: { event: FestivalEvent }) {
 
 export function EventPosterDialog({ event, opener, onDismiss, initiallyOpen = false, onShowOnMap, via }: {
   initiallyOpen?: boolean;
-  via?: "suggestion";
+  via?: EventVia;
   onShowOnMap?: (event: FestivalEvent) => void;
   event: FestivalEvent;
   opener: React.RefObject<HTMLAnchorElement | null>;

@@ -1,5 +1,14 @@
 # Work Log
 
+## 2026-11-29 - "Good to go now" (weather-aware) and "popular now" strips
+
+- User asked for "지금 인기 / 지금 가기 좋은" picks where the weather matters; plan `.omc/plans/now-picks-weather.md`, Open-Meteo chosen, done after the sort/filter work.
+- Migrations `202611300004_now_picks.sql` (+ `202611300005` label fix): `weather_daily` (0.5° cells, public read, written only by `store_weather` with the analytics key, days older than a week dropped), `weather_cells` (cells of events listed now or within two weeks, ≤ 200; 58 today), `event_setting` (festival or outdoor words/tags → outdoor; exhibition/performance → indoor), `popularity_signal` (14 days: view sessions + 2×outbound + 3×saves; internal), `now_picks` (open today or this weekend; 0.45 timeliness + 0.30 weather fit + 0.15 popularity; forecasts older than 30 h ignored; returns reason codes only) and `popular_now` (only when the country's signal sums to ≥ 30 over ≥ 3 events — not yet). `via` accepts `now`/`popular`; admin summary `picks {via: sessions}`.
+- Cron `/api/cron/weather` daily 21:00 UTC (06:00 KST): Open-Meteo 7-day daily forecast in batches of 50 cells → `store_weather`. Seeded once by hand for today (406 rows) so the strip had weather before the first run.
+- Strip "지금 가기 좋은" on the plain first page of each country (phone sheet, and now also above the desktop list), badges like "오늘까지 · ☀️ 6° · 야외 나들이" / "🌧️ 8° · 실내라 괜찮아요"; "지금 인기" appears once there is enough signal; falls back to this weekend's strip with fewer than 3 picks. Live today: Seoul clear and cold, Paris rain → indoor exhibitions first.
+- Not done: distance from the visitor (needs location on the server), per-hour weather.
+- Verification: PGlite (cells, reasons, rain → indoor before outdoor, clear Busan before rainy Seoul, weekend uses Saturday's forecast, stale forecasts ignored, popular bar, via, summary, anon privileges); `npm test` 98 (`scripts/weather.test.mjs`), typecheck, build; local dev on live data (desktop + phone, card opens send `via: "now"`).
+
 ## 2026-11-29 - Recommended order, no empty chips, category colours
 
 - User picked "기본 정렬·필터 다듬기" from the UI review and, mid-way, asked for marks telling performances from festivals (list and map dots). Plan `.omc/plans/sort-and-filters.md` (Claude, approved "(1) first"); the "now / popular + weather" recommender is planned separately in `.omc/plans/now-picks-weather.md` (Open-Meteo chosen) for later.

@@ -13,7 +13,8 @@ import { SourceNotice } from "./source-notice";
 import { TagChips } from "./tag-chips";
 import { QuickChips } from "./quick-chips";
 import { SelectChip } from "./select-chip";
-import { FeaturedStrip } from "./featured-strip";
+import { NowStrips } from "./featured-strip";
+import type { NowPick } from "@/lib/weather";
 import type { EventTag } from "@/lib/event-tags";
 import type { ZeroResult } from "@/lib/zero-result";
 import { ZeroResultHelp } from "./zero-result-help";
@@ -36,6 +37,8 @@ type Props = {
   // An empty result's way out and picks (src/lib/zero-result.ts).
   zeroResult?: ZeroResult | null; onSearchInstead?: (query: string, clearFilters: boolean) => void;
   themeCounts?: Partial<Record<string, number>> | null; weekendShort?: number | null;
+  // "Good to go now" and "popular now" strips (fall back to this weekend's picks).
+  nowPicks?: { event: FestivalEvent; pick: NowPick }[]; popular?: FestivalEvent[];
 };
 function TrackHeight({ onHeight }: { onHeight: Props["onHeight"] }) {
   const { yInverted } = Sheet.useContext();
@@ -49,7 +52,7 @@ function TrackHeight({ onHeight }: { onHeight: Props["onHeight"] }) {
 const SNAP_MIN = 84, SNAP_PREVIEW = 188, LIST = 4;
 
 export function MobileEventSheet(props: Props) {
-  const { country, events, total, page, regions, region, query, filters, pending, tagChips, selectedIds, selectedId, onSelect, onApply, onSelectionClear, pageHref, onHeight, view, onViewChange, sort, onSort, onShowOnMap, selectionLabel, distanceOf, featured = [], zeroResult = null, onSearchInstead, themeCounts = null, weekendShort = null } = props;
+  const { country, events, total, page, regions, region, query, filters, pending, tagChips, selectedIds, selectedId, onSelect, onApply, onSelectionClear, pageHref, onHeight, view, onViewChange, sort, onSort, onShowOnMap, selectionLabel, distanceOf, featured = [], zeroResult = null, onSearchInstead, themeCounts = null, weekendShort = null, nowPicks = [], popular = [] } = props;
   const { t } = useTranslations();
   const reduced = useReducedMotion();
   const sheet = useRef<SheetRef>(null);
@@ -208,7 +211,7 @@ export function MobileEventSheet(props: Props) {
             {!selectedIds && weekendShort != null && total > 0 && <p className="event-sheet__note">{t("주말 기간 행사 {count}개", { count: weekendShort })}</p>}
             <TagChips tags={tagChips} value={filters.tag} disabled={pending} onChange={tag => onApply(region, query, { ...filters, tag })} />
           </div>
-          {snap === LIST && !selectedIds && !narrowed && !filters.category && page === 1 && <FeaturedStrip events={featured} onShowOnMap={onShowOnMap} />}
+          {snap === LIST && !selectedIds && !narrowed && !filters.category && page === 1 && <NowStrips nowPicks={nowPicks} popular={popular} featured={featured} onShowOnMap={onShowOnMap} />}
           {loading ? <p className="event-sheet__notice" role="status">{t("불러오는 중…")}</p> : error ? <div className="event-sheet__notice" role="alert"><p>{t("행사를 불러오지 못했어요.")}</p><button type="button" onClick={() => setRetry(value => value + 1)}>{t("다시 시도")}</button></div> : items.length ? <div className="event-sheet__list">
             {items.map(event => <EventListItem key={event.id} event={event} selected={event.id === selectedId} onOpen={() => onSelect(event.id)} onShowOnMap={onShowOnMap} distance={distanceOf?.(event.id)} />)}
           </div> : <div className="event-sheet__empty"><span aria-hidden="true">✳</span><p>{t("아직 발견하지 못했어요.")}</p>

@@ -12,7 +12,7 @@ const MAX_FILTERS_PER_TAB = 50;
 
 type Extra =
   | { kind: "page_view"; eventId: null }
-  | { kind: "event_view"; eventId: string; via?: "suggestion" }
+  | { kind: "event_view"; eventId: string; via?: EventVia }
   | { kind: "search"; eventId: null; query: string; resultCount: number }
   | { kind: "filter"; eventId: null; filterKey: string; filterValue: string }
   | { kind: "outbound"; eventId: string; linkType: string; linkService: string | null };
@@ -33,8 +33,10 @@ function trackedPath() {
   return path && document.visibilityState === "visible" ? path : null;
 }
 
-// via marks an event view opened from an empty result's pick.
-export function sendAnalytics(kind: "page_view" | "event_view", locale: Locale, eventId: string | null = null, via?: "suggestion") {
+/** Where an opened event was picked from: an empty result's picks, "good to go now" or "popular now". */
+export type EventVia = "suggestion" | "now" | "popular";
+// via marks an event view opened from one of those strips.
+export function sendAnalytics(kind: "page_view" | "event_view", locale: Locale, eventId: string | null = null, via?: EventVia) {
   const path = trackedPath();
   if (!path) return;
   if (kind === "page_view") {

@@ -7,13 +7,14 @@ import { EventPosterDialog } from "./event-poster-dialog";
 import { SaveEventButton } from "./saved-events";
 import { CATEGORY_COLORS, CATEGORY_LABELS } from "@/lib/event-categories";
 import { fallBackToOriginal, posterSrc } from "@/lib/poster-image";
+import type { EventVia } from "@/lib/analytics-client";
 
 // One row of the list view (mobile sheet and desktop list): thumbnail, progress
 // badge, title, dates and place, with save and "show on map" actions.
 export function EventListItem({ event, selected = false, highlighted = false, onHover, onOpen, onShowOnMap, distance, via }: {
   event: FestivalEvent;
   /** Where the card was shown, recorded with the event view ("suggestion": an empty result's pick). */
-  via?: "suggestion";
+  via?: EventVia;
   selected?: boolean;
   highlighted?: boolean;
   onHover?: (id: string | null) => void;

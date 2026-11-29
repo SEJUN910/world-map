@@ -16,6 +16,7 @@ import { applySearch } from "./event-search";
 import { applyDiscoveryFilters, DEFAULT_SORT, discoveryDateRange, emptyDiscoveryFilters, type DiscoveryFilters, type EventSort } from "./discovery-filters";
 import { eventHasEnded, SAVED_EVENTS_LIMIT } from "./saved-events";
 import { THEME_KEYS, themeClause, type EventTheme } from "./event-themes";
+import { weekendEnd, type NowPick, type WeatherCode, type WhenCode } from "./weather";
 
 function activeSourceFilter() {
   // Imported events disappear once they end, by the date in their own country.
@@ -374,4 +375,43 @@ export async function getThemeCounts(country: CountryCode): Promise<Partial<Reco
   } catch {
     return null;
   }
+}
+
+// ---- "Good to go now" and "popular now" strips (.omc/plans/now-picks-weather.md).
+
+async function eventsInOrder(client: SupabaseClient<Database>, ids: string[]) {
+  if (!ids.length) return [] as FestivalEvent[];
+  const { data, error } = await client.from("events").select("*, event_images(storage_path)").in("id", ids).eq("publication_status", "published");
+  if (error) throw new Error("행사를 불러오지 못했어요.");
+  const position = new Map(ids.map((id, index) => [id, index]));
+  return (await mapEvents(client, data || [])).map(publicEvent).sort((a, b) => (position.get(a.id) ?? 0) - (position.get(b.id) ?? 0));
+}
+
+/** Open today or this weekend, ranked with the stored forecast; each with its reason codes. */
+export async function listNowPicks(country: CountryCode, limit = 10): Promise<{ event: FestivalEvent; pick: NowPick }[]> {
+  const client = publicClient();
+  const today = todayInCountry(country);
+  const { data, error } = await client.rpc("now_picks", { p_country: country, p_today: today, p_until: weekendEnd(today), p_limit: limit });
+  if (error || !data?.length) return [];
+  const events = await eventsInOrder(client, data.map((row) => row.id));
+  const byId = new Map(data.map((row) => [row.id, row]));
+  return events.flatMap((event) => {
+    const row = byId.get(event.id);
+    if (!row) return [];
+    const pick: NowPick = {
+      id: event.id, when: (["today_last", "today", "weekend"].includes(row.when_code) ? row.when_code : "today") as WhenCode,
+      weather: (["clear", "cloudy", "wet", "hot", "cold"].includes(row.weather || "") ? row.weather : null) as WeatherCode | null,
+      tempMax: row.temp_max === null ? null : Number(row.temp_max),
+      setting: (["indoor", "outdoor"].includes(row.setting) ? row.setting : "unknown") as NowPick["setting"],
+    };
+    return [{ event, pick }];
+  });
+}
+
+/** Most viewed, clicked and saved in 14 days; empty until there is enough signal. */
+export async function listPopularNow(country: CountryCode, limit = 10): Promise<FestivalEvent[]> {
+  const client = publicClient();
+  const { data, error } = await client.rpc("popular_now", { p_country: country, p_today: todayInCountry(country), p_limit: limit });
+  if (error || !data?.length) return [];
+  return eventsInOrder(client, data);
 }

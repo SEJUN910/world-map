@@ -26,7 +26,7 @@
 | `NEXT_PUBLIC_SITE_URL` | 실제 프로덕션 주소. localhost를 복사하지 않음 |
 | `GOOGLE_SITE_VERIFICATION` / `NAVER_SITE_VERIFICATION` | 검색 서비스 확인 토큰이 있을 때만 |
 | `ANTHROPIC_API_KEY` | AI 포스터 자동 입력용, 서버 전용. 없으면 이 기능만 꺼짐 |
-| `CRON_SECRET` | 임의의 긴 문자열, 서버 전용. 없으면 매일 도는 통계 집계·정리 cron이 401로 실패 |
+| `CRON_SECRET` | 임의의 긴 문자열, 서버 전용. 없으면 매일 도는 통계 집계·정리 cron과 날씨 cron(06:00 KST, Open-Meteo 예보 → `weather_daily`)이 401로 실패 |
 | `ANALYTICS_RETENTION_DAYS` | 선택. 원본 통계 기록 보관 일수(30~365, 기본 90). 일별 집계는 계속 보관 |
 | `ADMIN_USER_ID` | `/admin`을 쓸 Supabase 계정 ID. 그 계정에 `app_metadata.role = "admin"`도 필요 |
 

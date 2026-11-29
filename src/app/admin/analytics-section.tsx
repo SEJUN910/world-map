@@ -19,6 +19,8 @@ export type AnalyticsSummary = {
   filters: { key: string; value: string; sessions: number }[];
   links: { type: string; service: string | null; clicks: number }[];
   suggestions?: { zeroSearchSessions: number; clickedSessions: number };
+  /** Sessions that opened an event from each strip (via): now, popular, suggestion. Missing before 202611300004. */
+  picks?: Record<string, number>;
 };
 export const STAT_PERIODS = [7, 30, 90] as const;
 export type StatPeriod = typeof STAT_PERIODS[number];
@@ -147,6 +149,10 @@ export function AnalyticsSection({ summary, failed, period, reqSort }: { summary
           {s.suggestions && <p style={{ margin: "0.75rem 0 0", fontSize: "0.8rem", color: "#555" }}>
             0건 검색 세션 {num(s.suggestions.zeroSearchSessions)} · 추천 클릭 세션 {num(s.suggestions.clickedSessions)}
             {s.suggestions.zeroSearchSessions > 0 && <> (클릭률 {Math.round(s.suggestions.clickedSessions / s.suggestions.zeroSearchSessions * 100)}%)</>}
+          </p>}
+          {s.picks && <p style={{ margin: "0.4rem 0 0", fontSize: "0.8rem", color: "#555" }}>
+            추천 줄에서 연 세션: 지금 가기 좋은 {num(s.picks.now ?? 0)} · 지금 인기 {num(s.picks.popular ?? 0)}
+            {s.totals.sessions > 0 && <> (전체 세션 대비 {Math.round(((s.picks.now ?? 0) + (s.picks.popular ?? 0)) / s.totals.sessions * 100)}%)</>}
           </p>}
         </Block>
       </div>
