@@ -23,6 +23,11 @@ export const EVENT_THEMES = {
     tags: ["gugak", "history"],
     words: ["국악", "전통", "판소리", "한복", "궁중", "patrimoine", "傳統"],
   },
+  night: {
+    label: "밤 나들이",
+    tags: ["night"],
+    words: ["야경", "야간", "빛축제", "불빛", "불꽃", "별빛", "달빛", "등불", "일루미네이션", "루미나", "미디어파사드", "nocturne", "nuit", "燈會", "燈節", "光節", "夜間", "夜市"],
+  },
 } as const satisfies Record<string, { label: string; tags: readonly EventTag[]; words: readonly string[] }>;
 export type EventTheme = keyof typeof EVENT_THEMES;
 export const THEME_KEYS = Object.keys(EVENT_THEMES) as EventTheme[];

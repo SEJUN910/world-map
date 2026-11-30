@@ -4,7 +4,8 @@ import { isEventCategory, type EventCategory } from "./event-categories";
 import { isEventTag, type EventTag } from "./event-tags";
 import { isEventTheme, themeClause, type EventTheme } from "./event-themes";
 
-export type DateChoice = "all" | "today" | "weekend" | "month" | "custom";
+// "ending": on now and ending within three days (today to the day after tomorrow).
+export type DateChoice = "all" | "today" | "weekend" | "ending" | "month" | "custom";
 // category "" means every category; tag narrows a chosen category and is "" without one;
 // theme is a ready-made filter (src/lib/event-themes.ts) that works with or without a category.
 export type DiscoveryFilters = { when: DateChoice; from: string; to: string; bounds: string; category: EventCategory | ""; tag: EventTag | ""; theme: EventTheme | "" };
@@ -35,7 +36,7 @@ export function parseBounds(value: unknown): MapBounds | null {
   return values.every(Number.isFinite) && west >= -180 && east <= 180 && south >= -85 && north <= 85 && west < east && south < north ? values as MapBounds : null;
 }
 export function normalizeDiscoveryFilters(input: { when?: unknown; from?: unknown; to?: unknown; bounds?: unknown; category?: unknown; tag?: unknown; theme?: unknown }): DiscoveryFilters {
-  let when: DateChoice = ["today", "weekend", "month", "custom"].includes(String(input.when)) ? input.when as DateChoice : "all";
+  let when: DateChoice = ["today", "weekend", "ending", "month", "custom"].includes(String(input.when)) ? input.when as DateChoice : "all";
   if (when === "custom" && (!validDate(input.from) || !validDate(input.to) || input.from > input.to)) when = "all";
   const bounds = parseBounds(input.bounds);
   return { when, from: when === "custom" ? String(input.from) : "", to: when === "custom" ? String(input.to) : "", bounds: bounds && parseBounds(bounds.map(n => Number(n.toFixed(5))).join(",")) ? bounds.map(n => Number(n.toFixed(5))).join(",") : "", category: isEventCategory(input.category) ? input.category : "", tag: isEventCategory(input.category) && isEventTag(input.tag) ? input.tag : "", theme: isEventTheme(input.theme) ? input.theme : "" };
@@ -46,6 +47,7 @@ export function discoveryDateRange(filters: DiscoveryFilters, country: CountryCo
   if (filters.when === "today") return { from: today, to: today };
   const date = new Date(`${today}T00:00:00Z`);
   const iso = (value: Date) => value.toISOString().slice(0, 10);
+  if (filters.when === "ending") { date.setUTCDate(date.getUTCDate() + 2); return { from: today, to: iso(date) }; }
   if (filters.when === "weekend") {
     const weekday = date.getUTCDay();
     date.setUTCDate(date.getUTCDate() + (weekday === 0 ? -1 : 6 - weekday));
@@ -61,7 +63,10 @@ export function discoveryParams(filters: DiscoveryFilters) {
 // Both the paginated catalog and full marker query must apply the same filters.
 export function applyDiscoveryFilters<T extends { lte(column: string, value: string | number): T; gte(column: string, value: string | number): T; or(value: string): T; eq(column: string, value: string): T; contains(column: string, value: string[]): T }>(request: T, filters: DiscoveryFilters, country: CountryCode): T {
   const range = discoveryDateRange(filters, country);
-  if (range) request = request.lte("start_date", range.to).or(`end_date.gte.${range.from},and(end_date.is.null,start_date.gte.${range.from})`);
+  // Ending soon: already started, last day within the range. A one-day event without an end
+  // date ends on its start day (as everywhere else), so it matches on that day.
+  if (range && filters.when === "ending") request = request.or(`and(start_date.lte.${range.from},end_date.gte.${range.from},end_date.lte.${range.to}),and(end_date.is.null,start_date.eq.${range.from})`);
+  else if (range) request = request.lte("start_date", range.to).or(`end_date.gte.${range.from},and(end_date.is.null,start_date.gte.${range.from})`);
   const bounds = parseBounds(filters.bounds);
   if (bounds) request = request.gte("longitude", bounds[0]).lte("longitude", bounds[2]).gte("latitude", bounds[1]).lte("latitude", bounds[3]);
   if (isEventCategory(filters.category)) {

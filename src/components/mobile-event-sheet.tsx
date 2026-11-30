@@ -120,7 +120,7 @@ export function MobileEventSheet(props: Props) {
   const short = (date: string) => date.slice(5).replace("-", ".");
   const dateLabel = custom ? t("기간 선택")
     : filters.when === "custom" ? `${short(filters.from)}–${short(filters.to)}`
-    : t(({ all: "기간", today: "오늘", weekend: "이번 주말", month: "이번 달", custom: "기간 선택" } as const)[filters.when]);
+    : t(({ all: "기간", today: "오늘", weekend: "이번 주말", ending: "곧 끝나요", month: "이번 달", custom: "기간 선택" } as const)[filters.when]);
   // Close the date fields and drop unapplied edits.
   function closeDates() { setCustom(false); setFormError(""); setFrom(filters.from || todayInCountry(country)); setTo(filters.to || todayInCountry(country)); }
   function applyDate(value: DateChoice) {
@@ -185,7 +185,7 @@ export function MobileEventSheet(props: Props) {
               </SelectChip>
               <SelectChip display={dateLabel} active={custom || filters.when !== "all"}
                 aria-label={t("기간 필터")} value={custom ? "custom" : filters.when === "custom" ? "applied" : filters.when} disabled={pending} onChange={event => applyDate(event.target.value as DateChoice)}>
-                {filters.when === "custom" && <option value="applied">{`${short(filters.from)}–${short(filters.to)}`}</option>}<option value="all">{t("기간 전체")}</option><option value="today">{t("오늘")}</option><option value="weekend">{t("이번 주말")}</option><option value="month">{t("이번 달")}</option><option value="custom">{t("기간 선택")}</option>
+                {filters.when === "custom" && <option value="applied">{`${short(filters.from)}–${short(filters.to)}`}</option>}<option value="all">{t("기간 전체")}</option><option value="today">{t("오늘")}</option><option value="weekend">{t("이번 주말")}</option><option value="ending">{t("곧 끝나요")}</option><option value="month">{t("이번 달")}</option><option value="custom">{t("기간 선택")}</option>
               </SelectChip>
               <SelectChip display={regions.find(item => item.code === region)?.name || t(country === "kr" ? "전국" : "전체")} active={!!region}
                 aria-label={t("지역 필터")} value={region} disabled={pending} onChange={event => onApply(event.target.value, query, { ...filters, bounds: "" })}>

@@ -515,6 +515,8 @@ export const messages: [string, string, string][] = [
   ["주말 기간 행사 {count}개", "{count} weekend-only events", "週末短期活動 {count} 個"],
   ["지금 가기 좋은", "Good to go now", "現在就去"],
   ["지금 인기", "Popular now", "現在熱門"],
+  ["곧 끝나요", "Ending soon", "即將結束"],
+  ["밤 나들이", "Night out", "夜間出遊"],
   ["오늘까지", "Last day today", "今天截止"],
   ["오늘 열려요", "Open today", "今天開放"],
   ["{weather} · 실내라 괜찮아요", "{weather} · indoors, no worries", "{weather} · 室內不受影響"],

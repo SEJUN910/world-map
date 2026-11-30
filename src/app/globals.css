@@ -2338,11 +2338,31 @@ body:has(.site-header) .site-tools { top: auto; bottom: 16px; }
 .split-map .country-split { display: contents; }
 .split-map .country-map { position: absolute; inset: 0; z-index: 0; }
 .split-map :is(.event-map-shell, .event-map) { height: 100%; border-radius: 0; }
-.split-map .region-chips { position: absolute; z-index: 2; top: 16px; left: 36px; right: 250px; display: flex; flex-wrap: nowrap; justify-content: flex-start; gap: 8px; margin: 0; padding: 4px; overflow-x: auto; scrollbar-width: none; }
-.split-map .region-chips::-webkit-scrollbar { display: none; }
-.split-map .region-chips :is(button, a) { flex: 0 0 auto; display: inline-flex; align-items: center; height: 38px; padding: 0 16px; border: 0; border-radius: 19px; background: #fff; color: #222; font-size: 14px; font-weight: 700; white-space: nowrap; box-shadow: 0 1px 4px #0000002e; }
-.split-map .region-chips :is(button, a):hover { background: #f5f5f5; }
-.split-map .region-chips :is(button, a).active { background: #1f5fd1; color: #fff; }
+/* Desktop bar over the map: one region menu, then quick chips with counts (discover-bar.tsx). */
+.discover-bar { position: absolute; z-index: 3; top: 16px; left: 36px; right: 250px; display: flex; align-items: flex-start; gap: 10px; pointer-events: none; }
+.discover-bar > * { pointer-events: auto; }
+.discover-bar__chips { display: flex; flex: 1; flex-wrap: nowrap; gap: 8px; min-width: 0; padding: 4px; overflow-x: auto; scrollbar-width: none; -webkit-mask-image: linear-gradient(to right, #000 calc(100% - 24px), transparent); mask-image: linear-gradient(to right, #000 calc(100% - 24px), transparent); }
+.discover-bar__chips::-webkit-scrollbar { display: none; }
+.discover-chip, .region-menu > summary { flex: 0 0 auto; display: inline-flex; align-items: center; gap: 6px; height: 38px; padding: 0 14px; border: 0; border-radius: 19px; background: #fff; color: #222; font: inherit; font-size: 14px; font-weight: 700; white-space: nowrap; box-shadow: 0 1px 4px #0000002e; cursor: pointer; }
+.discover-chip:hover:not(:disabled), .region-menu > summary:hover { background: #f5f5f5; }
+.discover-chip[aria-pressed="true"] { background: #1f5fd1; color: #fff; }
+.discover-chip[aria-pressed="true"]:hover:not(:disabled) { background: #1a52b8; }
+.discover-chip:disabled { cursor: progress; opacity: .7; }
+.discover-chip:focus-visible, .region-menu > summary:focus-visible, .region-menu__list a:focus-visible { outline: 2px solid #1f5fd1; outline-offset: 2px; }
+.discover-chip__count { color: #1f5fd1; font-size: 12px; font-weight: 700; font-variant-numeric: tabular-nums; }
+.discover-chip[aria-pressed="true"] .discover-chip__count { color: #dce8ff; }
+/* Above the chips row (its mask makes a stacking context) so the open list is never covered. */
+.region-menu { position: relative; z-index: 2; flex: 0 0 auto; margin: 4px 0; }
+.region-menu > summary { list-style: none; }
+.region-menu > summary::-webkit-details-marker { display: none; }
+.region-menu > summary svg { color: #666; transition: transform .15s ease; }
+.region-menu[open] > summary svg { transform: rotate(180deg); }
+.region-menu > summary.is-active { color: #1f5fd1; }
+.region-menu__list { position: absolute; top: calc(100% + 8px); left: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2px; width: 300px; max-height: min(60vh, 460px); padding: 8px; overflow-y: auto; border-radius: 14px; background: #fff; box-shadow: 0 8px 28px #182c4c33; }
+.region-menu__list a { display: block; padding: 9px 12px; border-radius: 8px; color: #222; font-size: 14px; font-weight: 500; text-decoration: none; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.region-menu__list a:hover { background: #f2f6fc; }
+.region-menu__list a.active { background: #edf4ff; color: #1f5fd1; font-weight: 700; }
+@media (prefers-reduced-motion: reduce) { .region-menu > summary svg { transition: none; } }
 .split-map .maplibregl-ctrl-top-right { top: 72px; }
 .split-map .event-map__coordinates { top: auto; bottom: 28px; left: 36px; }
 .split-map .atlas-search-area { bottom: 32px; }
@@ -2353,7 +2373,7 @@ body:has(.site-header) .site-tools { top: auto; bottom: 16px; }
 /* The server renders the desktop tree; on a phone show only the map until the
    client switches to the mobile layout. */
 @media (max-width: 700px) {
-  .country-page--split :is(.split-panel, .split-panel-toggle, .site-tools, .region-chips) { display: none; }
+  .country-page--split :is(.split-panel, .split-panel-toggle, .site-tools, .discover-bar) { display: none; }
 }
 
 /* Mobile sheet: compact pill filters and divider rows like the desktop list. */
@@ -2447,7 +2467,7 @@ body:has(.site-header) .site-tools { top: auto; bottom: 16px; }
 .poster-modal__actions a.poster-modal__official:hover { background: #2055ad; text-decoration: none; }
 @media (max-width: 700px) { .poster-modal__actions a.poster-modal__official { min-height: 44px; } }
 /* Region chips fade out at the edge instead of being cut, so they read as scrollable. */
-.split-map .region-chips, .country-page--atlas .region-chips { -webkit-mask-image: linear-gradient(to right, #000 calc(100% - 24px), transparent); mask-image: linear-gradient(to right, #000 calc(100% - 24px), transparent); }
+.country-page--atlas .region-chips { -webkit-mask-image: linear-gradient(to right, #000 calc(100% - 24px), transparent); mask-image: linear-gradient(to right, #000 calc(100% - 24px), transparent); }
 /* The coordinate readout is decoration: keep it on the home globe, not over country maps. */
 .country-page .event-map__coordinates { display: none; }
 /* Home: the add button says what it does; a circle on narrow phones. */

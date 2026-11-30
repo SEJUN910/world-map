@@ -15,7 +15,8 @@ import { LinkedEventDialog } from "./event-poster-dialog";
 import { TrafficCounter } from "./traffic-counter";
 import { SiteTools } from "./site-tools";
 import { MobileMenu } from "./mobile-menu";
-import { QuickChips } from "./quick-chips";
+import { DiscoverBar, type PickKind } from "./discover-bar";
+import type { QuickCounts } from "@/lib/explorer-page";
 import { EventCreateButton } from "./event-create-button";
 import { useMobileAtlas } from "./mobile-atlas-controls";
 import { CountrySwitch } from "./country-switch";
@@ -33,13 +34,15 @@ import type { NowPick } from "@/lib/weather";
 import { APPROXIMATE_METERS, NO_DISTANCE_METERS, countryAt, formatDistance, handOffPosition, nearbyEvents, takeHandedOffPosition, zoomForAccuracy, type Position } from "@/lib/nearby";
 const MobileEventSheet = dynamic(() => import("./mobile-event-sheet").then(module => module.MobileEventSheet), { ssr: false });
 
-export function Explorer({ country = "kr", events, mapPoints, total, regions, initialRegion = "", initialQuery = "", page = 1, initialEvent = null, filters = emptyDiscoveryFilters, initialView = "map", sort = DEFAULT_SORT, tagChips = [], featured = [], zeroResult = null, chipCounts = null, weekendShort = null, nowPicks = [], popular = [] }: {
+export function Explorer({ country = "kr", events, mapPoints, total, regions, initialRegion = "", initialQuery = "", page = 1, initialEvent = null, filters = emptyDiscoveryFilters, initialView = "map", sort = DEFAULT_SORT, tagChips = [], featured = [], zeroResult = null, chipCounts = null, quickCounts = null, weekendShort = null, nowPicks = [], popular = [] }: {
   country?: CountryCode; events: FestivalEvent[]; mapPoints: EventMapPoint[]; total: number;
   regions: { code: string; name: string }[]; initialRegion?: string; initialQuery?: string; page?: number;
   initialEvent?: FestivalEvent | null; filters?: DiscoveryFilters; initialView?: ExplorerView; sort?: EventSort; tagChips?: EventTag[]; featured?: FestivalEvent[];
   zeroResult?: ZeroResult | null;
   /** Per-country counts that hide empty category/theme chips (null = show all). */
   chipCounts?: { categories: Partial<Record<string, number>> | null; themes: Partial<Record<string, number>> | null } | null;
+  /** Desktop quick chips: how many events each chip would list (null = no numbers). */
+  quickCounts?: QuickCounts | null;
   /** With "this weekend": how many matches are short (3 days or less). */
   weekendShort?: number | null;
   /** Strips on the plain first page: "good to go now" (weather-aware) and "popular now". */
@@ -69,6 +72,8 @@ export function Explorer({ country = "kr", events, mapPoints, total, regions, in
   }
   const [pending, startTransition] = useTransition();
   const [selectedIds, setSelectedIds] = useState<string[] | null>(null);
+  // A quick chip's picks ("good to go now" / "popular now") shown as a selection; active while those ids are selected.
+  const [pick, setPick] = useState<{ kind: PickKind; ids: string[] } | null>(null);
   const [selectedId, setSelectedId] = useState("");
   const [viewportBounds, setViewportBounds] = useState<MapBounds | null>(null);
   const [viewportDirty, setViewportDirty] = useState(false);
@@ -154,6 +159,15 @@ export function Explorer({ country = "kr", events, mapPoints, total, regions, in
   const [notice, setNotice] = useState<Notice | null>(null);
   const locateRequest = useRef(0);
   const nearbyActive = !!nearby && nearby.ids === selectedIds;
+  const activePick = pick && pick.ids === selectedIds ? pick.kind : null;
+  // The strip shows "good to go now" from three picks up (fewer falls back to this weekend's strip).
+  const pickIds: Record<PickKind, string[]> = { now: nowPicks.length >= 3 ? nowPicks.map(({ event }) => event.id) : [], popular: popular.map((event) => event.id) };
+  function choosePick(kind: PickKind) {
+    if (activePick === kind) { setSelectedIds(null); setSelectedId(""); setPick(null); return; }
+    const ids = pickIds[kind];
+    setPick({ kind, ids }); setSelectedIds(ids); setSelectedId(""); setHighlightedId(null); setCatalogOpen(true);
+    listRef.current?.scrollTo({ top: 0 });
+  }
   const partialView = !!(initialRegion || filters.bounds || initialEvent);
   useEffect(() => {
     if (!notice || notice.action) return;
@@ -279,7 +293,7 @@ export function Explorer({ country = "kr", events, mapPoints, total, regions, in
       setCustomDates(when === "custom");
       if (when !== "custom") apply(initialRegion, initialQuery, { ...filters, when, from: "", to: "" });
     }}>
-      <option value="all">{t("기간 전체")}</option><option value="today">{t("오늘")}</option><option value="weekend">{t("이번 주말")}</option><option value="month">{t("이번 달")}</option><option value="custom">{t("기간 선택")}</option>
+      <option value="all">{t("기간 전체")}</option><option value="today">{t("오늘")}</option><option value="weekend">{t("이번 주말")}</option><option value="ending">{t("곧 끝나요")}</option><option value="month">{t("이번 달")}</option><option value="custom">{t("기간 선택")}</option>
     </select>
     {customDates && <form onSubmit={event => {
       event.preventDefault();
@@ -291,10 +305,9 @@ export function Explorer({ country = "kr", events, mapPoints, total, regions, in
       <button type="submit">{t("적용")}</button>{dateError && <p role="alert">{t("시작일과 종료일을 확인해주세요.")}</p>}
     </form>}
   </div>;
-  const regionChips = <nav className="region-chips" aria-label={t("지역 필터")}>
-    <Link prefetch={false} href={pathFor("", initialQuery, { ...filters, bounds: "" })} className={!initialRegion ? "active" : ""} aria-current={!initialRegion ? "page" : undefined}>{t(country === "kr" ? "전국" : "전체")}</Link>
-    {options.map(item => <Link key={item.code} prefetch={false} href={pathFor(item.code, initialQuery, { ...filters, bounds: "" })} className={initialRegion === item.code ? "active" : ""} aria-current={initialRegion === item.code ? "page" : undefined}>{item.name}</Link>)}
-  </nav>;
+  const discoverBar = <DiscoverBar country={country} regions={options} region={initialRegion} regionHref={code => pathFor(code, initialQuery, { ...filters, bounds: "" })}
+    filters={filters} counts={quickCounts} picks={{ now: pickIds.now.length, popular: pickIds.popular.length }} activePick={activePick} onPick={choosePick} disabled={pending}
+    onChange={next => { if (next.when !== "custom") setCustomDates(false); apply(initialRegion, initialQuery, next); }} />;
   const pages = Math.max(1, Math.ceil(total / 24));
 
   const sortSelect = <select className="list-view__sort" aria-label={t("정렬")} value={sort} disabled={pending || (!isMobile && !!selectedIds)} onChange={event => applySort(event.target.value as EventSort)}>
@@ -338,12 +351,11 @@ export function Explorer({ country = "kr", events, mapPoints, total, regions, in
           {searchForm}
           <CategoryChips value={filters.category} counts={chipCounts?.categories} disabled={pending} onChange={category => apply(initialRegion, initialQuery, { ...filters, category, tag: "" })} />
           <TagChips tags={tagChips} value={filters.tag} disabled={pending} onChange={tag => apply(initialRegion, initialQuery, { ...filters, tag })} />
-          <QuickChips filters={filters} themeCounts={chipCounts?.themes} disabled={pending} onChange={next => { if (next.when !== "custom") setCustomDates(false); apply(initialRegion, initialQuery, next); }} />
           <div className="split-panel__filters">{dateFilter}{sortSelect}</div>
         </div>
         <div className={`split-panel__summary${selectedIds ? " is-selection" : ""}`}>
           {selectedIds ? <>
-            <span><strong>{nearbyActive ? t("내 주변 행사") : t("선택한 위치의 행사")}</strong>{nearbyActive && <> · {t("반경 {km}km", { km: nearby!.radiusKm })}</>} · {t("총 {count}개", { count: selectedIds.length })}</span>
+            <span><strong>{activePick ? t(activePick === "now" ? "지금 가기 좋은" : "지금 인기") : nearbyActive ? t("내 주변 행사") : t("선택한 위치의 행사")}</strong>{nearbyActive && <> · {t("반경 {km}km", { km: nearby!.radiusKm })}</>} · {t("총 {count}개", { count: selectedIds.length })}</span>
             <button type="button" className="list-view__chip" onClick={() => { setSelectedIds(null); setSelectedId(""); listRef.current?.scrollTo({ top: 0 }); listRef.current?.focus({ preventScroll: true }); }}>{t("전체 목록")}</button>
           </> : <span>{t("총 {count}개", { count: total })}{weekendShort != null && total > 0 && <> · {t("주말 기간 행사 {count}개", { count: weekendShort })}</>}</span>}
           {filters.bounds && <button type="button" className="list-view__chip" onClick={() => apply(initialRegion, initialQuery, { ...filters, bounds: "" })}>{t("현재 지도 영역")} <span aria-hidden="true">×</span><span className="visually-hidden">{t("영역 해제")}</span></button>}
@@ -380,7 +392,7 @@ export function Explorer({ country = "kr", events, mapPoints, total, regions, in
       {!isMobile && <button type="button" className="split-panel-toggle" aria-controls="atlas-catalog" aria-expanded={catalogOpen} aria-label={panelLabel} title={panelLabel} onClick={() => setCatalogOpen(value => !value)}>
         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d={catalogOpen ? "m14 6-6 6 6 6" : "m10 6 6 6-6 6"} stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" /></svg>
       </button>}
-      {!isMobile && regionChips}
+      {!isMobile && discoverBar}
       <div className="country-split" aria-busy={pending}>
         <aside className="country-map" aria-label={t("지역 지도")}>
           {/* Fit once per region page; a bounds search must not rebuild the map and lose the user's viewport. */}

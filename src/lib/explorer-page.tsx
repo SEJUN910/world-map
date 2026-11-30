@@ -13,6 +13,7 @@ import { getLocale, getTranslations } from "./i18n/server";
 import { breadcrumbData, collectionStructuredData, COUNTRY_PAGE_TITLES, eventDescription, eventStructuredData, pageMetadata, REGION_PAGE_TITLE } from "./seo";
 import { normalizeDiscoveryFilters, discoveryParams, emptyDiscoveryFilters, normalizeSort, normalizeView, DEFAULT_SORT, type EventSort } from "./discovery-filters";
 import { countTags, selectVisibleTags, type EventTag } from "./event-tags";
+import { THEME_KEYS, type EventTheme } from "./event-themes";
 export type ExplorerParams = { q?: string; region?: string; page?: string; event?: string; lang?: string; when?: string; from?: string; to?: string; bounds?: string; category?: string; tag?: string; theme?: string; view?: string; sort?: string };
 function normalized(params: ExplorerParams) {
   const text = (value: unknown) => typeof value === "string" ? value.slice(0, 100) : "";
@@ -23,7 +24,7 @@ const load = cache(async (country: CountryCode, region: string, query: string, p
   if (eventId) {
     const event = await getPublicEvent(eventId);
     if (!event || event.countryCode !== country) notFound();
-    return { result: { events: [event], total: 1 }, regions: [], mapPoints: [event], initialEvent: event, tagChips: [] as EventTag[], featured: [] as FestivalEvent[], zeroResult: null as ZeroResult | null, chipCounts: null as ChipCounts | null, weekendShort: null as number | null, nowPicks: [] as { event: FestivalEvent; pick: NowPick }[], popular: [] as FestivalEvent[] };
+    return { result: { events: [event], total: 1 }, regions: [], mapPoints: [event], initialEvent: event, tagChips: [] as EventTag[], featured: [] as FestivalEvent[], zeroResult: null as ZeroResult | null, chipCounts: null as ChipCounts | null, quickCounts: null as QuickCounts | null, weekendShort: null as number | null, nowPicks: [] as { event: FestivalEvent; pick: NowPick }[], popular: [] as FestivalEvent[] };
   }
   // Tag chips count the category's events under every filter except the tag
   // itself, so choosing one tag keeps the others. Without a tag that is the
@@ -36,10 +37,10 @@ const load = cache(async (country: CountryCode, region: string, query: string, p
   // "Good to go now" (weather-aware) and "popular now" strips, on the same plain first page.
   const now = plain ? listNowPicks(country).catch(() => []) : [];
   const popularNow = plain ? listPopularNow(country).catch(() => []) : [];
-  const [result, regions, points, tagged, weekend, chipCounts, nowPicks, popular] = await Promise.all([
+  const [result, regions, points, tagged, weekend, chipCounts, nowPicks, popular, quickCounts] = await Promise.all([
     listEvents({ country, region, query, page, filters, sort }), getRegions(country),
     tagScope && !filters.tag ? tagScope : listEventMapPoints({ country, region, query, filters }),
-    tagScope, picks, chipCountsFor(country), now, popularNow,
+    tagScope, picks, chipCountsFor(country), now, popularNow, quickCountsFor(country, region, query, filters),
   ]);
   if (page > 1 && !result.events.length) notFound();
   const tagChips = tagged ? selectVisibleTags(countTags(tagged), tagged.length, filters.tag) : [];
@@ -49,13 +50,32 @@ const load = cache(async (country: CountryCode, region: string, query: string, p
   const featured = (weekend?.events || []).filter((event) => event.poster).slice(0, 10);
   // An empty first page offers one way out and a few picks; pages with results run no extra queries.
   const zeroResult = !result.total && page === 1 ? await zeroResultHelp(country, region, query, filters, regions) : null;
-  return { result, regions, mapPoints, initialEvent: null, tagChips, featured, zeroResult, chipCounts, weekendShort, nowPicks: nowPicks.filter(({ event }) => event.poster), popular: popular.filter((event) => event.poster) };
+  return { result, regions, mapPoints, initialEvent: null, tagChips, featured, zeroResult, chipCounts, quickCounts, weekendShort, nowPicks: nowPicks.filter(({ event }) => event.poster), popular: popular.filter((event) => event.poster) };
 });
 /** Per-country counts that hide empty category and theme chips; null = show every chip. */
 export type ChipCounts = { categories: Partial<Record<string, number>> | null; themes: Partial<Record<string, number>> | null };
 async function chipCountsFor(country: CountryCode): Promise<ChipCounts | null> {
   const [categories, themes] = await Promise.all([getCategoryCounts(country).catch(() => null), getThemeCounts(country).catch(() => null)]);
   return categories || themes ? { categories, themes } : null;
+}
+/**
+ * Counts for the desktop quick chips: what tapping each chip would list under the current
+ * region, search, category and area (a date chip replaces the date filter, a theme chip the
+ * theme). Null when counting fails, so the chips show without numbers.
+ */
+export type QuickWhen = "today" | "weekend" | "ending";
+export type QuickCounts = { when: Record<QuickWhen, number>; themes: Record<EventTheme, number> };
+async function quickCountsFor(country: CountryCode, region: string, query: string, filters: DiscoveryFilters): Promise<QuickCounts | null> {
+  const whens: QuickWhen[] = ["today", "weekend", "ending"];
+  try {
+    const [dates, themes] = await Promise.all([
+      Promise.all(whens.map((when) => countEvents({ country, region, query, filters: { ...filters, when, from: "", to: "" } }))),
+      Promise.all(THEME_KEYS.map((theme) => countEvents({ country, region, query, filters: { ...filters, theme } }))),
+    ]);
+    return { when: Object.fromEntries(whens.map((when, i) => [when, dates[i]])) as Record<QuickWhen, number>, themes: Object.fromEntries(THEME_KEYS.map((theme, i) => [theme, themes[i]])) as Record<EventTheme, number> };
+  } catch {
+    return null;
+  }
 }
 function isShortEvent(start: string | null, end: string | null) {
   if (!start) return false;
@@ -96,6 +116,6 @@ export async function ExplorerPage({ country, params, regionPath }: { country: C
   return <main id="main" className="country-entrance">
     <StructuredData value={data.initialEvent ? eventStructuredData(data.initialEvent, ctx.locale) : collectionStructuredData(ctx.title, ctx.path, data.result.events, ctx.locale, ctx.page, ctx.values)} />
     <StructuredData value={breadcrumbData(country, ctx.locale, ctx.region && ctx.path.startsWith("/regions/") ? { name: ctx.region.name, path: ctx.path } : undefined)} />
-    <Explorer country={country} regions={data.regions} key={country} filters={ctx.filters} events={data.result.events} initialEvent={data.initialEvent} mapPoints={data.mapPoints} total={data.result.total} initialRegion={data.initialEvent ? "" : ctx.region?.code || params.region || ""} initialQuery={data.initialEvent ? "" : ctx.query} page={data.initialEvent ? 1 : ctx.page} initialView={data.initialEvent ? "map" : ctx.view} sort={data.initialEvent ? DEFAULT_SORT : ctx.sort} tagChips={data.tagChips} featured={data.featured} zeroResult={data.zeroResult} chipCounts={data.chipCounts} weekendShort={data.weekendShort} nowPicks={data.nowPicks} popular={data.popular} />
+    <Explorer country={country} regions={data.regions} key={country} filters={ctx.filters} events={data.result.events} initialEvent={data.initialEvent} mapPoints={data.mapPoints} total={data.result.total} initialRegion={data.initialEvent ? "" : ctx.region?.code || params.region || ""} initialQuery={data.initialEvent ? "" : ctx.query} page={data.initialEvent ? 1 : ctx.page} initialView={data.initialEvent ? "map" : ctx.view} sort={data.initialEvent ? DEFAULT_SORT : ctx.sort} tagChips={data.tagChips} featured={data.featured} zeroResult={data.zeroResult} chipCounts={data.chipCounts} quickCounts={data.quickCounts} weekendShort={data.weekendShort} nowPicks={data.nowPicks} popular={data.popular} />
   </main>;
 }

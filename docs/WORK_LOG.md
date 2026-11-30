@@ -1,5 +1,14 @@
 # Work Log
 
+## 2026-11-30 - Desktop map top bar: region menu + quick chips with counts
+
+- User (screenshot of the desktop region chip row): the bar over the map only lists regions; make it richer like Naver Map. Claude proposed ideas; user chose "1+2+4" (`.omc/plans/top-bar.md`): season chips and map layers later. Phones unchanged (user: no phone-specific extras, the site is informational).
+- `src/components/discover-bar.tsx`: one `📍 {region} ▾` menu (`<details>` with the same crawlable region links, closes on Escape / outside click / choice) replaces the 17-chip row; then chips with counts: ☀️ 지금 가기 좋은 / 🔥 지금 인기 (only when the strip has picks; tapping lists exactly those events as a selection, again clears), 📅 오늘, 🗓️ 이번 주말, ⏳ 곧 끝나요, 🌙 밤 나들이, 👶 아이랑, 💑 데이트, 🏯 전통·역사. Theme chips moved up from the desktop left panel. A chip with 0 hides unless active.
+- New date filter `when=ending` (started, last day today..today+2; a one-day event without an end date counts on its day), also in both date selects. New theme `night` (tag night + 야경/야간/빛축제/불꽃/별빛/일루미네이션/nocturne/nuit/燈會/燈節/夜間/夜市 …).
+- Counts: `quickCountsFor` (explorer-page) — 7 head counts per listing page, scoped to region/search/category/area; failure → chips without numbers; not run for event-modal pages.
+- Review (sonnet): undated one-day events missing from 곧 끝나요, the bar not hidden on phones before hydration (`.discover-bar` in the ≤700px hide rule), menu z-index, looser Chinese night words — fixed.
+- Checks: `npm test` 99, typecheck, build; local browser `qa-topbar.mjs` 17/17 (chip counts, menu open/Escape/navigate, 곧 끝나요 chip 26 = list 26, toggle off, picks selection, night theme, phone has no bar, no page errors).
+
 ## 2026-11-29 - "Good to go now" (weather-aware) and "popular now" strips
 
 - User asked for "지금 인기 / 지금 가기 좋은" picks where the weather matters; plan `.omc/plans/now-picks-weather.md`, Open-Meteo chosen, done after the sort/filter work.

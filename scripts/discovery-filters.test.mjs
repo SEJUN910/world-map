@@ -43,6 +43,17 @@ test("catalog and map filters use inclusive event overlap and exclude undated ev
   ]);
 });
 
+test("ending soon: started already, last day within today..today+2 (a one-day event without an end date counts), kept in URLs", () => {
+  assert.deepEqual(discoveryDateRange(filter("ending"), "kr", "2026-11-30"), { from: "2026-11-30", to: "2026-12-02" });
+  assert.deepEqual(discoveryDateRange(filter("ending"), "fr", "2026-12-31"), { from: "2026-12-31", to: "2027-01-02" });
+  assert.deepEqual(discoveryParams(normalizeDiscoveryFilters({ when: "ending" })), { when: "ending" });
+  const calls = [];
+  const request = { lte: (...args) => { calls.push(["lte", ...args]); return request; }, gte: (...args) => { calls.push(["gte", ...args]); return request; }, or: (value) => { calls.push(["or", value]); return request; } };
+  applyDiscoveryFilters(request, normalizeDiscoveryFilters({ when: "ending" }), "kr");
+  const { from, to } = discoveryDateRange(filter("ending"), "kr");
+  assert.deepEqual(calls, [["or", `and(start_date.lte.${from},end_date.gte.${from},end_date.lte.${to}),and(end_date.is.null,start_date.eq.${from})`]]);
+});
+
 test("category filter accepts only known categories, travels in URLs and filters the query", () => {
   assert.equal(normalizeDiscoveryFilters({ category: "exhibition" }).category, "exhibition");
   for (const value of [undefined, "", "music", "Exhibition", ["festival"], "__proto__"]) assert.equal(normalizeDiscoveryFilters({ category: value }).category, "", String(value));
