@@ -13,7 +13,7 @@ import { getLocale, getTranslations } from "./i18n/server";
 import { breadcrumbData, collectionStructuredData, COUNTRY_PAGE_TITLES, eventDescription, eventStructuredData, pageMetadata, REGION_PAGE_TITLE } from "./seo";
 import { normalizeDiscoveryFilters, discoveryParams, emptyDiscoveryFilters, normalizeSort, normalizeView, DEFAULT_SORT, type EventSort } from "./discovery-filters";
 import { countTags, selectVisibleTags, type EventTag } from "./event-tags";
-import { THEME_KEYS, type EventTheme } from "./event-themes";
+import { seasonThemesOn, YEAR_ROUND_THEMES, type EventTheme } from "./event-themes";
 export type ExplorerParams = { q?: string; region?: string; page?: string; event?: string; lang?: string; when?: string; from?: string; to?: string; bounds?: string; category?: string; tag?: string; theme?: string; view?: string; sort?: string };
 function normalized(params: ExplorerParams) {
   const text = (value: unknown) => typeof value === "string" ? value.slice(0, 100) : "";
@@ -61,18 +61,20 @@ async function chipCountsFor(country: CountryCode): Promise<ChipCounts | null> {
 /**
  * Counts for the desktop quick chips: what tapping each chip would list under the current
  * region, search, category and area (a date chip replaces the date filter, a theme chip the
- * theme). Null when counting fails, so the chips show without numbers.
+ * theme). Season themes are counted (and offered) only in their window. Null when counting
+ * fails, so the chips show without numbers.
  */
 export type QuickWhen = "today" | "weekend" | "ending";
-export type QuickCounts = { when: Record<QuickWhen, number>; themes: Record<EventTheme, number> };
+export type QuickCounts = { when: Record<QuickWhen, number>; themes: Partial<Record<EventTheme, number>> };
 async function quickCountsFor(country: CountryCode, region: string, query: string, filters: DiscoveryFilters): Promise<QuickCounts | null> {
   const whens: QuickWhen[] = ["today", "weekend", "ending"];
+  const themeKeys = [...YEAR_ROUND_THEMES, ...seasonThemesOn(todayInCountry(country))];
   try {
     const [dates, themes] = await Promise.all([
       Promise.all(whens.map((when) => countEvents({ country, region, query, filters: { ...filters, when, from: "", to: "" } }))),
-      Promise.all(THEME_KEYS.map((theme) => countEvents({ country, region, query, filters: { ...filters, theme } }))),
+      Promise.all(themeKeys.map((theme) => countEvents({ country, region, query, filters: { ...filters, theme } }))),
     ]);
-    return { when: Object.fromEntries(whens.map((when, i) => [when, dates[i]])) as Record<QuickWhen, number>, themes: Object.fromEntries(THEME_KEYS.map((theme, i) => [theme, themes[i]])) as Record<EventTheme, number> };
+    return { when: Object.fromEntries(whens.map((when, i) => [when, dates[i]])) as Record<QuickWhen, number>, themes: Object.fromEntries(themeKeys.map((theme, i) => [theme, themes[i]])) };
   } catch {
     return null;
   }
@@ -116,6 +118,6 @@ export async function ExplorerPage({ country, params, regionPath }: { country: C
   return <main id="main" className="country-entrance">
     <StructuredData value={data.initialEvent ? eventStructuredData(data.initialEvent, ctx.locale) : collectionStructuredData(ctx.title, ctx.path, data.result.events, ctx.locale, ctx.page, ctx.values)} />
     <StructuredData value={breadcrumbData(country, ctx.locale, ctx.region && ctx.path.startsWith("/regions/") ? { name: ctx.region.name, path: ctx.path } : undefined)} />
-    <Explorer country={country} regions={data.regions} key={country} filters={ctx.filters} events={data.result.events} initialEvent={data.initialEvent} mapPoints={data.mapPoints} total={data.result.total} initialRegion={data.initialEvent ? "" : ctx.region?.code || params.region || ""} initialQuery={data.initialEvent ? "" : ctx.query} page={data.initialEvent ? 1 : ctx.page} initialView={data.initialEvent ? "map" : ctx.view} sort={data.initialEvent ? DEFAULT_SORT : ctx.sort} tagChips={data.tagChips} featured={data.featured} zeroResult={data.zeroResult} chipCounts={data.chipCounts} quickCounts={data.quickCounts} weekendShort={data.weekendShort} nowPicks={data.nowPicks} popular={data.popular} />
+    <Explorer country={country} regions={data.regions} key={country} filters={ctx.filters} events={data.result.events} initialEvent={data.initialEvent} mapPoints={data.mapPoints} total={data.result.total} initialRegion={data.initialEvent ? "" : ctx.region?.code || params.region || ""} initialQuery={data.initialEvent ? "" : ctx.query} page={data.initialEvent ? 1 : ctx.page} initialView={data.initialEvent ? "map" : ctx.view} sort={data.initialEvent ? DEFAULT_SORT : ctx.sort} tagChips={data.tagChips} featured={data.featured} zeroResult={data.zeroResult} chipCounts={data.chipCounts} quickCounts={data.quickCounts} seasons={seasonThemesOn(todayInCountry(country))} weekendShort={data.weekendShort} nowPicks={data.nowPicks} popular={data.popular} />
   </main>;
 }

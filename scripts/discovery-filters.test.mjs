@@ -8,7 +8,7 @@ const countries = compile(await file("countries"));
 const eventTags = compile(await file("event-tags"));
 const { selectVisibleTags, countTags } = await import(eventTags);
 const eventThemes = compile(await file("event-themes"));
-const { EVENT_THEMES, themeClause, isEventTheme } = await import(eventThemes);
+const { EVENT_THEMES, themeClause, isEventTheme, seasonThemesOn, YEAR_ROUND_THEMES } = await import(eventThemes);
 const events = compile((await file("events")).replace('"./countries"', JSON.stringify(countries)));
 const { normalizeDiscoveryFilters, discoveryDateRange, parseBounds, discoveryParams, applyDiscoveryFilters } = await import(compile((await file("discovery-filters")).replace('"./event-categories"', JSON.stringify(compile(await file("event-categories")))).replace('"./event-tags"', JSON.stringify(eventTags)).replace('"./event-themes"', JSON.stringify(eventThemes)).replace('"./events"', JSON.stringify(events))));
 const filter = when => normalizeDiscoveryFilters({ when });
@@ -113,4 +113,22 @@ test("every theme has a label, known tags and words that are safe inside a Postg
     assert.ok(!/[()"']/.test(clause), clause);
   }
   assert.equal(isEventTheme("toString"), false);
+});
+
+test("season themes appear only in their window, which may wrap the new year", () => {
+  assert.deepEqual(seasonThemesOn("2026-11-19"), ["autumn"]);
+  assert.deepEqual(seasonThemesOn("2026-11-20"), ["christmas"]);
+  assert.deepEqual(seasonThemesOn("2026-12-01"), ["christmas", "yearend"]);
+  assert.deepEqual(seasonThemesOn("2026-12-25"), ["christmas", "yearend"]);
+  assert.deepEqual(seasonThemesOn("2026-12-26"), ["yearend"]);
+  assert.deepEqual(seasonThemesOn("2027-01-03"), ["yearend"]);
+  assert.deepEqual(seasonThemesOn("2027-01-04"), ["winter"]);
+  assert.deepEqual(seasonThemesOn("2028-02-29"), ["winter"]);
+  assert.deepEqual(seasonThemesOn("2027-03-01"), []);
+  assert.deepEqual(seasonThemesOn("2027-03-10"), ["spring"]);
+  assert.deepEqual(seasonThemesOn("2027-06-15"), []);
+  assert.deepEqual(seasonThemesOn("2027-08-31"), ["summer"]);
+  assert.deepEqual(seasonThemesOn("2027-09-20"), ["autumn"]);
+  assert.deepEqual(YEAR_ROUND_THEMES, ["kids", "date", "tradition", "night"]);
+  assert.equal(normalizeDiscoveryFilters({ theme: "christmas" }).theme, "christmas");
 });

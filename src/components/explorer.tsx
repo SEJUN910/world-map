@@ -16,6 +16,7 @@ import { TrafficCounter } from "./traffic-counter";
 import { SiteTools } from "./site-tools";
 import { MobileMenu } from "./mobile-menu";
 import { DiscoverBar, type PickKind } from "./discover-bar";
+import type { EventTheme } from "@/lib/event-themes";
 import type { QuickCounts } from "@/lib/explorer-page";
 import { EventCreateButton } from "./event-create-button";
 import { useMobileAtlas } from "./mobile-atlas-controls";
@@ -34,7 +35,7 @@ import type { NowPick } from "@/lib/weather";
 import { APPROXIMATE_METERS, NO_DISTANCE_METERS, countryAt, formatDistance, handOffPosition, nearbyEvents, takeHandedOffPosition, zoomForAccuracy, type Position } from "@/lib/nearby";
 const MobileEventSheet = dynamic(() => import("./mobile-event-sheet").then(module => module.MobileEventSheet), { ssr: false });
 
-export function Explorer({ country = "kr", events, mapPoints, total, regions, initialRegion = "", initialQuery = "", page = 1, initialEvent = null, filters = emptyDiscoveryFilters, initialView = "map", sort = DEFAULT_SORT, tagChips = [], featured = [], zeroResult = null, chipCounts = null, quickCounts = null, weekendShort = null, nowPicks = [], popular = [] }: {
+export function Explorer({ country = "kr", events, mapPoints, total, regions, initialRegion = "", initialQuery = "", page = 1, initialEvent = null, filters = emptyDiscoveryFilters, initialView = "map", sort = DEFAULT_SORT, tagChips = [], featured = [], zeroResult = null, chipCounts = null, quickCounts = null, seasons = [], weekendShort = null, nowPicks = [], popular = [] }: {
   country?: CountryCode; events: FestivalEvent[]; mapPoints: EventMapPoint[]; total: number;
   regions: { code: string; name: string }[]; initialRegion?: string; initialQuery?: string; page?: number;
   initialEvent?: FestivalEvent | null; filters?: DiscoveryFilters; initialView?: ExplorerView; sort?: EventSort; tagChips?: EventTag[]; featured?: FestivalEvent[];
@@ -43,6 +44,8 @@ export function Explorer({ country = "kr", events, mapPoints, total, regions, in
   chipCounts?: { categories: Partial<Record<string, number>> | null; themes: Partial<Record<string, number>> | null } | null;
   /** Desktop quick chips: how many events each chip would list (null = no numbers). */
   quickCounts?: QuickCounts | null;
+  /** Season themes on today (the country's date), offered in the desktop bar. */
+  seasons?: EventTheme[];
   /** With "this weekend": how many matches are short (3 days or less). */
   weekendShort?: number | null;
   /** Strips on the plain first page: "good to go now" (weather-aware) and "popular now". */
@@ -306,7 +309,7 @@ export function Explorer({ country = "kr", events, mapPoints, total, regions, in
     </form>}
   </div>;
   const discoverBar = <DiscoverBar country={country} regions={options} region={initialRegion} regionHref={code => pathFor(code, initialQuery, { ...filters, bounds: "" })}
-    filters={filters} counts={quickCounts} picks={{ now: pickIds.now.length, popular: pickIds.popular.length }} activePick={activePick} onPick={choosePick} disabled={pending}
+    filters={filters} counts={quickCounts} seasons={seasons} picks={{ now: pickIds.now.length, popular: pickIds.popular.length }} activePick={activePick} onPick={choosePick} disabled={pending}
     onChange={next => { if (next.when !== "custom") setCustomDates(false); apply(initialRegion, initialQuery, next); }} />;
   const pages = Math.max(1, Math.ceil(total / 24));
 

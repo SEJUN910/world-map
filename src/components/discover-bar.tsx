@@ -2,7 +2,7 @@
 import { useEffect, useRef } from "react";
 import Link from "next/link";
 import type { DiscoveryFilters } from "@/lib/discovery-filters";
-import { EVENT_THEMES, type EventTheme } from "@/lib/event-themes";
+import { EVENT_THEMES, isEventTheme, isSeasonTheme, themeIcon, type EventTheme } from "@/lib/event-themes";
 import type { QuickCounts, QuickWhen } from "@/lib/explorer-page";
 import { useTranslations } from "./language-provider";
 
@@ -21,13 +21,14 @@ const THEME_CHIPS: { theme: EventTheme; icon: string }[] = [
  * chips — the weather/popular picks (when there are some), date shortcuts and themes —
  * each with how many events tapping it would list. Tapping an active chip clears it.
  */
-export function DiscoverBar({ country, regions, region, regionHref, filters, counts, picks, activePick, onPick, onChange, disabled = false }: {
+export function DiscoverBar({ country, regions, region, regionHref, filters, counts, seasons = [], picks, activePick, onPick, onChange, disabled = false }: {
   country: string;
   regions: { code: string; name: string }[];
   region: string;
   regionHref: (code: string) => string;
   filters: DiscoveryFilters;
   counts: QuickCounts | null;
+  seasons?: EventTheme[];
   picks: Partial<Record<PickKind, number>>;
   activePick: PickKind | null;
   onPick: (kind: PickKind) => void;
@@ -55,6 +56,10 @@ export function DiscoverBar({ country, regions, region, regionHref, filters, cou
   }, []);
   const count = (value: number | undefined) => value != null && <span className="discover-chip__count">{value.toLocaleString()}</span>;
   const pickChips: { kind: PickKind; icon: string; label: string }[] = [{ kind: "now", icon: "☀️", label: "지금 가기 좋은" }, { kind: "popular", icon: "🔥", label: "지금 인기" }];
+  // Season chips (in their window) come before the year-round themes; a chosen season
+  // theme stays visible out of season so it can be cleared.
+  const activeSeason = isEventTheme(filters.theme) && isSeasonTheme(filters.theme) && !seasons.includes(filters.theme) ? [filters.theme] : [];
+  const themeChips = [...[...activeSeason, ...seasons].map((theme) => ({ theme, icon: themeIcon(theme) })), ...THEME_CHIPS];
   return <div className="discover-bar">
     <details ref={menu} className="region-menu">
       <summary className={region ? "is-active" : ""} aria-label={`${t("지역 필터")}: ${current}`}>
@@ -76,7 +81,7 @@ export function DiscoverBar({ country, regions, region, regionHref, filters, cou
           onClick={() => onChange({ ...filters, when: filters.when === when ? "all" : when, from: "", to: "" })}>
           <span aria-hidden="true">{icon}</span>{t(label)}{count(counts?.when[when])}
         </button>)}
-      {THEME_CHIPS.filter(({ theme }) => !counts || counts.themes[theme] > 0 || filters.theme === theme).map(({ theme, icon }) =>
+      {themeChips.filter(({ theme }) => !counts || (counts.themes[theme] ?? 0) > 0 || filters.theme === theme).map(({ theme, icon }) =>
         <button key={theme} type="button" className="discover-chip" aria-pressed={filters.theme === theme} disabled={disabled}
           onClick={() => onChange({ ...filters, theme: filters.theme === theme ? "" : theme })}>
           <span aria-hidden="true">{icon}</span>{t(EVENT_THEMES[theme].label)}{count(counts?.themes[theme])}

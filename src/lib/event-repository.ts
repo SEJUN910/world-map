@@ -15,7 +15,7 @@ import { normalizeRichText } from "./rich-text";
 import { applySearch } from "./event-search";
 import { applyDiscoveryFilters, DEFAULT_SORT, discoveryDateRange, emptyDiscoveryFilters, type DiscoveryFilters, type EventSort } from "./discovery-filters";
 import { eventHasEnded, SAVED_EVENTS_LIMIT } from "./saved-events";
-import { THEME_KEYS, themeClause, type EventTheme } from "./event-themes";
+import { themeClause, YEAR_ROUND_THEMES, type EventTheme } from "./event-themes";
 import { weekendEnd, type NowPick, type WeatherCode, type WhenCode } from "./weather";
 
 function activeSourceFilter() {
@@ -361,11 +361,11 @@ export async function getCategoryCounts(country: CountryCode): Promise<Partial<R
   return Object.fromEntries(data.map((row) => [row.category, row.n]));
 }
 
-/** Listed events per theme in a country (head counts); null when unknown. */
+/** Listed events per year-round theme in a country (head counts); null when unknown. */
 export async function getThemeCounts(country: CountryCode): Promise<Partial<Record<EventTheme, number>> | null> {
   const client = publicClient();
   try {
-    const counts = await Promise.all(THEME_KEYS.map(async (theme) => {
+    const counts = await Promise.all(YEAR_ROUND_THEMES.map(async (theme) => {
       const { count, error } = await client.from("events").select("id", { count: "exact", head: true })
         .eq("country_code", country).eq("publication_status", "published").or(activeSourceFilter()).or(themeClause(theme));
       if (error) throw error;

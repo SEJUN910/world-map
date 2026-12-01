@@ -1,5 +1,14 @@
 # Work Log
 
+## 2026-12-01 - Season chips on the desktop top bar
+
+- User: "계절 칩 해줘"; plan `.omc/plans/season-chips.md` (Claude; approved "이대로 진행"). Phones unchanged.
+- `src/lib/event-themes.ts`: six season themes with an icon and an "MM-DD" window (every year, the country's local date; a window may wrap the new year): 🎄 크리스마스 11-20–12-25, 🎆 연말·새해 12-01–01-03, ❄️ 겨울 축제 01-04–02-29, 🌸 봄꽃 03-10–04-30, 🎇 여름 축제 07-01–08-31, 🍁 단풍·가을꽃 09-20–11-19. `seasonThemesOn(day)`, `YEAR_ROUND_THEMES`. They reuse the theme filter and URL (`?theme=christmas`, noindex like other themes) and work all year.
+- Desktop bar: in-season chips with count > 0 after the date chips (≤ 2 extra head counts); computed on the server and passed as `seasons`, so they also show on event-link pages without counts. The list/phone theme chips stay year-round only (a chosen season theme shows so it can be cleared); `getThemeCounts` counts year-round themes only.
+- Words checked against live titles ("트리" matched 트리오). Review (code-reviewer): 국화⊂한국화, 유채⊂유채화, noel (names), 일출⊂성산일출봉, 스케이트⊂스케이트보드 → 국화축제/국화전시, 유채꽃, dropped, 일출제/일출축제, 스케이트장; leap day in the winter window; chips missing when counts are null — fixed.
+- Live today: 크리스마스 kr 24 / fr 14 / tw 8; 연말·새해 kr 36 / tw 2 (France 0 → hidden).
+- Checks: `npm test` 101 (season windows incl. wrap and 02-29), typecheck, build; local browser `qa-season.mjs` (chips and counts in 3 countries, chip 24 = list 24, toggle off, English labels, event-link page, phone unchanged, no page errors).
+
 ## 2026-12-01 - First scheduled syncs checked; Taiwan feed keeps an event's row when its listing changes
 
 - User: "이어서 해줘" (continue: check the first scheduled syncs). All four green: TourAPI (inserted 21, refreshed 35), Culture info (119 / 477), Paris (88 / 336, retired 2), Taiwan's first scheduled `--apply` (inserted 8, refreshed 47, retired 3; 55 public). Published now: kr 634, fr 419, tw 55. Weather runs to 12-07, analytics rollup to 11-30.
