@@ -2822,3 +2822,28 @@ body:has(.site-header) .site-tools { top: auto; bottom: 16px; }
 .event-comments__meta > span { margin-left: auto; }
 .event-comments__more { margin-top: 12px; border: 0; background: none; padding: 4px 0; color: #1f5fd1; font: inherit; font-size: 13px; font-weight: 600; cursor: pointer; }
 .event-row__reactions { display: inline-flex; gap: 6px; color: #e0457b; font-weight: 600; }
+
+/* "실시간 HOT" and "최근 댓글" (src/components/featured-strip.tsx), under "지금 가기 좋은". */
+.hot-list, .recent-comments { padding: 14px 16px 6px; border-bottom: 1px solid #ececec; }
+.hot-list__head { display: flex; align-items: center; justify-content: space-between; }
+.hot-list h2, .recent-comments h2 { display: flex; align-items: center; gap: 4px; margin: 0; font-size: 15px; font-weight: 700; color: #1d1d1f; }
+.hot-list__head button { border: 0; background: none; padding: 4px 0; color: #1f5fd1; font: inherit; font-size: 12px; font-weight: 600; cursor: pointer; }
+.hot-list ol, .recent-comments ul { list-style: none; margin: 8px 0 0; padding: 0; display: grid; gap: 2px; }
+.hot-list a, .recent-comments a { display: flex; align-items: center; gap: 10px; padding: 6px 4px; border-radius: 8px; color: inherit; text-decoration: none; }
+.hot-list a:hover, .recent-comments a:hover { background: #f4f7fd; }
+.hot-list__rank { flex: 0 0 20px; color: #888; font-size: 15px; font-weight: 800; text-align: center; }
+.hot-list__rank.is-top { color: #e8590c; }
+.hot-list__thumb { flex: 0 0 36px; width: 36px; height: 48px; border-radius: 4px; overflow: hidden; background: #f1f1f1; }
+.hot-list__thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.hot-list__text { display: grid; min-width: 0; gap: 3px; }
+.hot-list__text strong { overflow: hidden; color: #1d1d1f; font-size: 13px; font-weight: 600; text-overflow: ellipsis; white-space: nowrap; }
+.hot-list__text span { display: flex; gap: 8px; color: #777; font-size: 12px; }
+.hot-list__text em { font-style: normal; }
+.hot-list__text em.is-heart { color: #e0457b; font-weight: 600; }
+.recent-comments a { display: grid; gap: 3px; }
+.recent-comments__meta { color: #888; font-size: 12px; }
+.recent-comments__meta strong { color: #333; }
+.recent-comments__body { display: -webkit-box; overflow: hidden; color: #222; font-size: 13px; line-height: 1.45; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow-wrap: anywhere; }
+.recent-comments__event { overflow: hidden; color: #1f5fd1; font-size: 12px; text-overflow: ellipsis; white-space: nowrap; }
+.recent-comments__event::before { content: "└ "; color: #bbb; }
+.event-sheet__scroll :is(.hot-list, .recent-comments) { padding-left: 0; padding-right: 0; }

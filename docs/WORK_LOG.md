@@ -1,5 +1,14 @@
 # Work Log
 
+## 2026-12-01 - "실시간 HOT" ranking and "최근 댓글" feed
+
+- User (after posting a comment, "잘 돼"): show the comments and heart/popularity order somewhere — "실시간 HOT, 댓글". Plan `.omc/plans/hot-and-comments-feed.md` (Claude; approved "이대로 진행").
+- Data was thin (3 days: Korea 10 viewed events, France 1, Taiwan 0; 1 heart, 1 comment), so views count too.
+- Migration `202612010003_hot_and_recent_comments.sql` (tested in a rolled-back transaction, then applied): `hot_events(country, today, limit)` — listed events by the last 72 h: view sessions ×1, official-link clicks ×2, hearts ×3, visible comments ×4; nothing until 3 events have activity. `recent_comments(country, limit)` — newest visible comments on published events (masked names, no user ids). Both public, read-only. `popular_now` is no longer used by the site.
+- Country first page (desktop list and phone sheet), under "지금 가기 좋은": 🔥 실시간 HOT (ranked 1–5, "더 보기" to 10; ♥/💬 all-time, 조회 72 h; rows open the detail, via `popular`) and 💬 최근 댓글 (5 newest: masked name · "n분 전", two lines, event title; opens the event). The top-bar chip "🔥 지금 인기" became "🔥 실시간 HOT" (selects the 10); admin summary label renamed.
+- Review (code-reviewer): approve; two leftovers (stale comment, admin label) fixed.
+- Checks: SQL (kr 10 rows, top 8 = 1 view + heart + comment; fr/tw 0; anon can't read comments directly); `npm test` 107, typecheck, build; local browser `qa-hot.mjs` 14/14 (HOT ranked with the user's comment event first, 더 보기 10, recent comment opens its event, chip lists 10, France/Taiwan hidden, filtered page none, English, phone, no page errors).
+
 ## 2026-12-01 - Hearts and comments on events
 
 - User: "행사마다 댓글달거나 하트 이런거 눌러주는게 있으면 좋겠어". Decisions: hearts for anyone (one per browser), comments for Google members, names masked. Plan `.omc/plans/hearts-comments.md` (Claude; approved "이대로 진행" incl. the production migration).

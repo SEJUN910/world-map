@@ -325,6 +325,8 @@ export type Database = {
       store_weather: { Args: { p_key: string; p_rows: Json }; Returns: number };
       now_picks: { Args: { p_country: string; p_today: string; p_until: string; p_limit?: number }; Returns: { id: string; when_code: string; weather: string | null; temp_max: number | null; setting: string }[] };
       popular_now: { Args: { p_country: string; p_today: string; p_limit?: number }; Returns: string[] };
+      hot_events: { Args: { p_country: string; p_today: string; p_limit?: number }; Returns: { event_id: string; score: number; views: number }[] };
+      recent_comments: { Args: { p_country: string; p_limit?: number }; Returns: { id: string; event_id: string; author_name: string; body: string; created_at: string }[] };
       purge_analytics_hits: { Args: { p_key: string; p_days?: number }; Returns: number };
       traffic_totals: { Args: { p_key: string }; Returns: Json };
       is_admin: { Args: never; Returns: boolean };

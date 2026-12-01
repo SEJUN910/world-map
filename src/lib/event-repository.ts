@@ -416,12 +416,27 @@ export async function listNowPicks(country: CountryCode, limit = 10): Promise<{ 
   });
 }
 
-/** Most viewed, clicked and saved in 14 days; empty until there is enough signal. */
-export async function listPopularNow(country: CountryCode, limit = 10): Promise<FestivalEvent[]> {
+// ---- "실시간 HOT" and "최근 댓글" (.omc/plans/hot-and-comments-feed.md).
+export type HotEvent = { event: FestivalEvent; views: number };
+export type RecentComment = { id: string; name: string; body: string; at: string; event: FestivalEvent };
+/** Listed events ranked by the last 72 hours of views, clicks, hearts and comments (3+ or none). */
+export async function listHotEvents(country: CountryCode, limit = 10): Promise<HotEvent[]> {
   const client = publicClient();
-  const { data, error } = await client.rpc("popular_now", { p_country: country, p_today: todayInCountry(country), p_limit: limit });
+  const { data, error } = await client.rpc("hot_events", { p_country: country, p_today: todayInCountry(country), p_limit: limit });
   if (error || !data?.length) return [];
-  return eventsInOrder(client, data);
+  const views = new Map(data.map((row) => [row.event_id, Number(row.views)]));
+  return (await eventsInOrder(client, data.map((row) => row.event_id))).map((event) => ({ event, views: views.get(event.id) ?? 0 }));
+}
+/** The newest visible comments in a country, each with its event. */
+export async function listRecentComments(country: CountryCode, limit = 5): Promise<RecentComment[]> {
+  const client = publicClient();
+  const { data, error } = await client.rpc("recent_comments", { p_country: country, p_limit: limit });
+  if (error || !data?.length) return [];
+  const events = new Map((await eventsInOrder(client, [...new Set(data.map((row) => row.event_id))])).map((event) => [event.id, event]));
+  return data.flatMap((row) => {
+    const event = events.get(row.event_id);
+    return event ? [{ id: row.id, name: row.author_name, body: row.body, at: row.created_at, event }] : [];
+  });
 }
 
 // ---- Weather layer on the map (.omc/plans/map-weather.md).

@@ -53,7 +53,7 @@ export function DiscoverBar({ country, regions, region, regionHref, filters, cou
     return () => { document.removeEventListener("pointerdown", close); document.removeEventListener("keydown", close); };
   }, []);
   const count = (value: number | undefined) => value != null && <span className="discover-chip__count">{value.toLocaleString(locale)}</span>;
-  const pickChips: { kind: PickKind; icon: string; label: string }[] = [{ kind: "now", icon: "☀️", label: "지금 가기 좋은" }, { kind: "popular", icon: "🔥", label: "지금 인기" }];
+  const pickChips: { kind: PickKind; icon: string; label: string }[] = [{ kind: "now", icon: "☀️", label: "지금 가기 좋은" }, { kind: "popular", icon: "🔥", label: "실시간 HOT" }];
   // Season chips (in their window) come before the year-round themes; a chosen season
   // theme stays visible out of season so it can be cleared.
   const activeSeason = isEventTheme(filters.theme) && isSeasonTheme(filters.theme) && !seasons.includes(filters.theme) ? [filters.theme] : [];

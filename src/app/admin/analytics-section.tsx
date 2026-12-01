@@ -151,7 +151,7 @@ export function AnalyticsSection({ summary, failed, period, reqSort }: { summary
             {s.suggestions.zeroSearchSessions > 0 && <> (클릭률 {Math.round(s.suggestions.clickedSessions / s.suggestions.zeroSearchSessions * 100)}%)</>}
           </p>}
           {s.picks && <p style={{ margin: "0.4rem 0 0", fontSize: "0.8rem", color: "#555" }}>
-            추천 줄에서 연 세션: 지금 가기 좋은 {num(s.picks.now ?? 0)} · 지금 인기 {num(s.picks.popular ?? 0)}
+            추천 줄에서 연 세션: 지금 가기 좋은 {num(s.picks.now ?? 0)} · 실시간 HOT {num(s.picks.popular ?? 0)}
             {s.totals.sessions > 0 && <> (전체 세션 대비 {Math.round(((s.picks.now ?? 0) + (s.picks.popular ?? 0)) / s.totals.sessions * 100)}%)</>}
           </p>}
         </Block>
