@@ -14,6 +14,13 @@ export type Database = {
   };
   public: {
     Tables: {
+      // Public read; written only by store_weather (supabase/migrations/202611300004_now_picks.sql).
+      weather_daily: {
+        Row: { cell_lat: number; cell_lon: number; day: string; weather_code: number; temp_max: number | null; temp_min: number | null; precip_prob: number | null; fetched_at: string };
+        Insert: never;
+        Update: never;
+        Relationships: [];
+      };
       event_images: {
         Row: {
           created_at: string;

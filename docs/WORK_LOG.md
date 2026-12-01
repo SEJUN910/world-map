@@ -1,5 +1,15 @@
 # Work Log
 
+## 2026-12-01 - Weather layer on the country maps
+
+- User: "지도 날씨 표시 해줘"; plan `.omc/plans/map-weather.md` (Claude; approved desktop + phone).
+- Map control "날씨 보기" (cloud-sun, under 내 주변 보기) on country maps only (not the home globe or the location picker); off by default, remembered in the browser. Phones: the round control becomes a two-button pill.
+- `GET /api/map-weather?country&day` (day = yesterday..today+7 in the country; 30 min edge cache) → `getMapWeather` reads `weather_daily` (already filled daily from Open-Meteo for the cells of listed events: kr 44, tw 15, fr 3) inside the country bounds. Minimal `weather_daily` type added to `database.types.ts`.
+- `src/components/map-weather.tsx`: each label ("☀️ 6° / -2°", "💧70%" from 50%; `weatherIcon`/`mapWeatherLabel` in `src/lib/weather.ts`, WMO codes) drawn once into a canvas image (no glyph dependence) in a symbol layer: under city/town names and the grid/event layers (events stay clickable), above province/road/water names (otherwise most labels vanished when zoomed out). Collisions thin labels. Caption "오늘 날씨 · Open-Meteo" (credit, CC BY 4.0); with 이번 주말 it shows Saturday ("12. 5. (토) 날씨").
+- Data checked against Open-Meteo directly (Seoul today 12.1° / 3.4°). The cell south of Jeju (33.0, 126.5) is a sea grid point (19° / 19°); events near Seogwipo fall in it — left as is.
+- Review (code-reviewer): phone caption covered the map-credits (i) button, desktop caption covered the 5,000-point note, labels hid place names, a one-frame wrong caption — fixed (caption beside (i) and hidden with a tall sheet; above the note; layer order; idle = loading).
+- Checks: `npm test` 107 (icons, labels, weekend day), typecheck, build; local browser `qa-weather.mjs` 15/15 (API 44 cells and validation, toggle on/off, remembered, weekend Saturday, English, Taiwan/France, globe without button, phone, no page errors).
+
 ## 2026-12-01 - "{place} 한눈에": a chosen region or map area grouped by tag
 
 - User saw it in a Naver Map clip: choose a place, its events are gathered by tag and listed. Chose "지역·지도 영역 요약" (not a venue card or nearby grouping), desktop and phone. Plan `.omc/plans/area-summary.md` (Claude; approved).

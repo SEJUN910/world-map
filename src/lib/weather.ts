@@ -61,3 +61,31 @@ export function weekendEnd(today: string) {
   date.setUTCDate(date.getUTCDate() + (weekday === 0 ? 0 : 7 - weekday));
   return date.toISOString().slice(0, 10);
 }
+
+// ---- Weather layer on the map (.omc/plans/map-weather.md).
+export type MapWeatherCell = { lat: number; lon: number; code: number; tmax: number | null; tmin: number | null; pop: number | null };
+
+/** WMO weather code → one icon (Open-Meteo daily weather_code). */
+export function weatherIcon(code: number) {
+  if (code === 0) return "☀️";
+  if (code <= 2) return "🌤️";
+  if (code === 3) return "☁️";
+  if (code === 45 || code === 48) return "🌫️";
+  if (code >= 51 && code <= 57) return "🌦️";
+  if ((code >= 61 && code <= 67) || (code >= 80 && code <= 82)) return "🌧️";
+  if ((code >= 71 && code <= 77) || code === 85 || code === 86) return "🌨️";
+  if (code >= 95) return "⛈️";
+  return "☁️";
+}
+
+/** "☀️ 6° / -2°", plus "💧70%" when rain is likely (50% or more). */
+export function mapWeatherLabel(cell: MapWeatherCell) {
+  const temps = [cell.tmax, cell.tmin].filter((value): value is number => value !== null).map((value) => `${Math.round(value) === 0 ? 0 : Math.round(value)}°`).join(" / ");
+  const rain = cell.pop !== null && cell.pop >= 50 ? ` 💧${cell.pop}%` : "";
+  return `${weatherIcon(cell.code)} ${temps}${rain}`.trim();
+}
+
+/** The day the layer shows: today, or the weekend's first day still ahead when the weekend filter is on. */
+export function mapWeatherDay(today: string, weekendFrom: string | null) {
+  return weekendFrom && weekendFrom > today ? weekendFrom : today;
+}

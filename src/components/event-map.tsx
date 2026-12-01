@@ -9,6 +9,7 @@ import type { ExpressionSpecification, GeoJSONSource, Map as MapLibreMap, Marker
 import { KoreaMap } from "./korea-map";
 import { EventClusterDialog } from "./event-cluster-dialog";
 import { EventMapPosters, type MapPosterGroup } from "./event-map-posters";
+import { MapWeather } from "./map-weather";
 import { eventPath, type FestivalEvent } from "@/lib/events";
 import { EventPosterDialog } from "./event-poster-dialog";
 import type { MapBounds } from "@/lib/discovery-filters";
@@ -28,7 +29,7 @@ const pointColor = ["match", ["get", "category"], ...EVENT_CATEGORIES.flatMap((c
 const clusterColor = ["case", ...EVENT_CATEGORIES.flatMap((category) => [[">=", ["/", ["get", category], ["get", "point_count"]], 0.6], CATEGORY_COLORS[category]]), MIXED_CLUSTER] as unknown as ExpressionSpecification;
 const clusterProperties: Record<string, unknown> = Object.fromEntries(EVENT_CATEGORIES.map((category) => [category, ["+", ["case", ["==", ["get", "category"], category], 1, 0]]]));
 type Coordinates = { latitude: number; longitude: number };
-type Props = ({ points: EventMapPoint[]; fitToPoints?: boolean; point?: never; onPick?: never } | { points?: never; fitToPoints?: never; point: Coordinates | null; onPick: (point: Coordinates) => void }) & { country?: CountryCode; overview?: boolean; onReady?: (focusCountry: (country: CountryCode) => void) => void; onCountryFocused?: () => void; onSelectEvents?: (ids: string[]) => void; onSelectGroup?: (ids: string[]) => void; selectedEventId?: string; onViewportChange?: (bounds: MapBounds, userChanged: boolean) => void; onEventHighlight?: (id: string | null) => void; highlightedId?: string | null; onCountryClick?: (country: CountryCode) => void; focusTarget?: MapFocusTarget | null; onLocate?: () => void; locating?: boolean; userLocation?: Position | null };
+type Props = ({ points: EventMapPoint[]; fitToPoints?: boolean; point?: never; onPick?: never } | { points?: never; fitToPoints?: never; point: Coordinates | null; onPick: (point: Coordinates) => void }) & { country?: CountryCode; overview?: boolean; onReady?: (focusCountry: (country: CountryCode) => void) => void; onCountryFocused?: () => void; onSelectEvents?: (ids: string[]) => void; onSelectGroup?: (ids: string[]) => void; selectedEventId?: string; onViewportChange?: (bounds: MapBounds, userChanged: boolean) => void; onEventHighlight?: (id: string | null) => void; highlightedId?: string | null; onCountryClick?: (country: CountryCode) => void; focusTarget?: MapFocusTarget | null; onLocate?: () => void; locating?: boolean; userLocation?: Position | null; /** Country pages: the day the weather layer shows (it gets a toggle button). */ weatherDay?: string };
 
 function globeZoom(element: HTMLElement) {
   return Math.log2(Math.min(element.clientWidth * 0.8, element.clientHeight * 0.65, 740) * Math.PI / 512);
@@ -69,7 +70,8 @@ function coordinateGrid(map: MapLibreMap): FeatureCollection<LineString> {
   return { type: "FeatureCollection", features };
 }
 
-export function EventMap({ points, point, onPick, fitToPoints = false, country = "kr", overview = false, onReady, onCountryFocused, onSelectEvents, onSelectGroup, selectedEventId, onViewportChange, onEventHighlight, highlightedId, onCountryClick, focusTarget, onLocate, locating = false, userLocation = null }: Props) {
+const WEATHER_KEY = "festiva-map-weather";
+export function EventMap({ points, point, onPick, fitToPoints = false, country = "kr", overview = false, onReady, onCountryFocused, onSelectEvents, onSelectGroup, selectedEventId, onViewportChange, onEventHighlight, highlightedId, onCountryClick, focusTarget, onLocate, locating = false, userLocation = null, weatherDay }: Props) {
   const locate = useRef(onLocate);
   locate.current = onLocate;
   const { t, locale } = useTranslations();
@@ -113,6 +115,17 @@ export function EventMap({ points, point, onPick, fitToPoints = false, country =
   const onEventHighlightRef = useRef(onEventHighlight);
   onEventHighlightRef.current = onEventHighlight;
   const [retry, setRetry] = useState(0);
+  // Weather layer: off by default, the choice remembered in this browser.
+  const hasWeather = useRef(!!weatherDay);
+  hasWeather.current = !!weatherDay;
+  const [weatherOn, setWeatherOn] = useState(false);
+  useEffect(() => { try { setWeatherOn(localStorage.getItem(WEATHER_KEY) === "1"); } catch { /* storage blocked */ } }, []);
+  const toggleWeather = useRef(() => {});
+  toggleWeather.current = () => {
+    const next = !weatherOn;
+    setWeatherOn(next);
+    try { if (next) localStorage.setItem(WEATHER_KEY, "1"); else localStorage.removeItem(WEATHER_KEY); } catch { /* storage blocked */ }
+  };
   const isPicker = !!onPick;
   const ready = useRef(onReady);
   const focused = useRef(onCountryFocused);
@@ -202,6 +215,18 @@ export function EventMap({ points, point, onPick, fitToPoints = false, country =
           near.innerHTML = '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="6.5" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="2.2" fill="currentColor"/><path d="M12 2.5v3M12 18.5v3M2.5 12h3M18.5 12h3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>';
           near.onclick = () => locate.current?.();
           control.appendChild(near);
+        }
+        if (!overview && hasWeather.current) {
+          const weather = document.createElement("button");
+          weather.type = "button";
+          weather.dataset.weather = "true";
+          weather.className = "map-weather-toggle";
+          weather.title = t("날씨 보기");
+          weather.setAttribute("aria-label", weather.title);
+          weather.setAttribute("aria-pressed", "false");
+          weather.innerHTML = '<svg width="19" height="19" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="9" cy="8.5" r="3.2" stroke="currentColor" stroke-width="1.6"/><path d="M9 2.5v1.3M3 8.5h1.3M4.8 4.3l.9.9M13.2 4.3l-.9.9" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><path d="M8.5 19.5h9a3.5 3.5 0 0 0 .3-7 4.6 4.6 0 0 0-8.6 1.3 2.9 2.9 0 0 0-.7 5.7Z" fill="#fff" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>';
+          weather.onclick = () => toggleWeather.current();
+          control.appendChild(weather);
         }
         const button = document.createElement("button");
         button.type = "button";
@@ -596,6 +621,13 @@ export function EventMap({ points, point, onPick, fitToPoints = false, country =
   }, [userLocation, posterMap]);
 
   useEffect(() => {
+    const button = container.current?.querySelector<HTMLButtonElement>("[data-weather]");
+    if (!button) return;
+    button.setAttribute("aria-pressed", String(weatherOn));
+    button.classList.toggle("is-active", weatherOn);
+  }, [weatherOn, posterMap]);
+
+  useEffect(() => {
     const button = container.current?.querySelector<HTMLButtonElement>("[data-locate-me]");
     if (!button) return;
     button.setAttribute("aria-busy", String(locating));
@@ -609,7 +641,7 @@ export function EventMap({ points, point, onPick, fitToPoints = false, country =
 
   useEffect(() => {
     const root = container.current;
-    for (const [selector, label] of [[".maplibregl-ctrl-zoom-in", t("확대")], [".maplibregl-ctrl-zoom-out", t("축소")], ["[data-globe-reset]", t("지구 전체 보기")], ["[data-locate-me]", t("내 주변 보기")]]) {
+    for (const [selector, label] of [[".maplibregl-ctrl-zoom-in", t("확대")], [".maplibregl-ctrl-zoom-out", t("축소")], ["[data-globe-reset]", t("지구 전체 보기")], ["[data-locate-me]", t("내 주변 보기")], ["[data-weather]", t("날씨 보기")]]) {
       const button = root?.querySelector<HTMLElement>(selector);
       if (button) { button.title = label; button.setAttribute("aria-label", label); }
     }
@@ -640,6 +672,7 @@ export function EventMap({ points, point, onPick, fitToPoints = false, country =
     <div className={`event-map-shell${overview ? " event-map-shell--overview" : ""}`}>
       <div ref={container} className={`event-map${isPicker ? " event-map--picker" : ""}`} role="region" aria-label={isPicker ? t("행사 위치 선택 지도") : t("행사 지도")} />
       {!isPicker && posterMap && <EventMapPosters map={posterMap} points={points || []} selectedEventId={selectedEventId} onSelectEvent={onSelectEvents ? event => selection.current?.([event.id]) : undefined} onOpenGroup={(group) => openGroup.current?.(group)} onHoverGroup={(group, position) => hoverGroup.current?.(group, position)} onLeaveGroup={() => leaveGroup.current?.()} onEventHighlight={onEventHighlightRef.current} highlightedId={highlightedId} />}
+      {!isPicker && !overview && posterMap && weatherDay && <MapWeather map={posterMap} country={country} day={weatherDay} enabled={weatherOn} />}
       {!isPicker && <output ref={coordinates} className="event-map__coordinates" aria-hidden="true" />}
       {phoneCredits && <div className="map-credits">
         <button type="button" className="map-credits__toggle" aria-expanded={creditsOpen} aria-label={t("지도 출처")} title={t("지도 출처")} onClick={() => setCreditsOpen((value) => !value)}>i</button>

@@ -2498,7 +2498,7 @@ body:has(.site-header) .site-tools { top: auto; bottom: 16px; }
   .is-mobile-atlas .atlas-search-area, .is-mobile-atlas .map-notice { top: calc(var(--atlas-mobile-header-height, 69px) + 12px); bottom: auto; }
   .is-mobile-atlas .map-notice { width: calc(100% - 24px); max-width: 420px; }
   /* While the sheet covers most of the screen the map buttons step aside. */
-  .is-sheet-tall .country-map :is(.maplibregl-ctrl-top-right, .map-credits, .atlas-search-area) { opacity: 0; pointer-events: none; }
+  .is-sheet-tall .country-map :is(.maplibregl-ctrl-top-right, .map-credits, .atlas-search-area, .map-weather-caption) { opacity: 0; pointer-events: none; }
   /* Map ⇄ list in the sheet heading. */
   .event-sheet__heading { display: flex; align-items: center; gap: 8px; }
   .event-sheet__heading > span { margin-left: auto; }
@@ -2782,3 +2782,16 @@ body:has(.site-header) .site-tools { top: auto; bottom: 16px; }
 .area-summary__all { margin: 14px 0 6px; color: #888; font-size: 12px; font-weight: 600; }
 /* The phone sheet's scroll area has its own side padding. */
 .event-sheet__scroll .area-summary { padding-left: 0; padding-right: 0; }
+
+/* Weather layer (src/components/map-weather.tsx): toggle in the map controls and a caption with the day and the Open-Meteo credit. */
+.maplibregl-ctrl-group button.map-weather-toggle { display: grid; place-items: center; color: #2865c5; }
+.maplibregl-ctrl-group button.map-weather-toggle.is-active { color: #1f5fd1; background: #eef3fd; }
+.map-weather-caption { position: absolute; left: 12px; bottom: 12px; z-index: 3; margin: 0; padding: 5px 10px; border-radius: 12px; background: #ffffffeb; box-shadow: 0 1px 4px #0000002e; color: #334155; font-size: 12px; font-weight: 600; pointer-events: auto; }
+.map-weather-caption a { color: #2865c5; font-weight: 500; }
+/* Desktop: above the "최대 5,000개" note; phones: right of the map-credits (i) button. */
+.split-map .map-weather-caption { bottom: 30px; }
+.is-mobile-atlas .map-weather-caption { left: 48px; bottom: calc(var(--mobile-sheet-height, 144px) + 18px); }
+@media (max-width: 700px) {
+  .is-mobile-atlas .country-map .maplibregl-ctrl-group:has(.map-weather-toggle) { border-radius: 22px; }
+  .is-mobile-atlas .country-map .maplibregl-ctrl-group button.map-weather-toggle { width: 44px; height: 44px; border-radius: 50%; }
+}

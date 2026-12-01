@@ -7,7 +7,8 @@ import { useTranslations } from "./language-provider";
 import { COUNTRY_PAGE_TITLES, localizedPath, REGION_PAGE_TITLE } from "@/lib/seo";
 import { countries, type CountryCode } from "@/lib/countries";
 import { todayInCountry, type FestivalEvent } from "@/lib/events";
-import { DEFAULT_SORT, discoveryParams, emptyDiscoveryFilters, normalizeView, validDate, viewParams, type DateChoice, type DiscoveryFilters, type EventSort, type ExplorerView, type MapBounds } from "@/lib/discovery-filters";
+import { mapWeatherDay } from "@/lib/weather";
+import { DEFAULT_SORT, discoveryDateRange, discoveryParams, emptyDiscoveryFilters, normalizeView, validDate, viewParams, type DateChoice, type DiscoveryFilters, type EventSort, type ExplorerView, type MapBounds } from "@/lib/discovery-filters";
 import { EventListItem } from "./event-list-item";
 import { EventMap, type EventMapPoint, type MapFocusTarget } from "./event-map";
 import { MinimalMasthead } from "./minimal-masthead";
@@ -315,6 +316,8 @@ export function Explorer({ country = "kr", events, mapPoints, total, regions, in
     filters={filters} counts={quickCounts} seasons={seasons} picks={{ now: pickIds.now.length, popular: pickIds.popular.length }} activePick={activePick} onPick={choosePick} disabled={pending}
     onChange={next => { if (next.when !== "custom") setCustomDates(false); apply(initialRegion, initialQuery, next); }} />;
   const pages = Math.max(1, Math.ceil(total / 24));
+  // Weather layer: today, or the coming weekend's first day under the weekend filter.
+  const weatherDay = mapWeatherDay(todayInCountry(country), filters.when === "weekend" ? discoveryDateRange(filters, country)?.from ?? null : null);
 
   const sortSelect = <select className="list-view__sort" aria-label={t("정렬")} value={sort} disabled={pending || (!isMobile && !!selectedIds)} onChange={event => applySort(event.target.value as EventSort)}>
     <option value="recommended">{t("추천순")}</option><option value="soon">{t("일정 빠른 순")}</option><option value="ending">{t("종료 임박순")}</option><option value="latest">{t("새로 추가된 순")}</option>
@@ -406,7 +409,7 @@ export function Explorer({ country = "kr", events, mapPoints, total, regions, in
           <EventMap country={country} points={mapPoints} fitToPoints={!!initialRegion}
             onSelectEvents={isMobile ? selectMapEvents : undefined} onSelectGroup={isMobile ? undefined : selectDesktopGroup} selectedEventId={selectedId} onViewportChange={onViewportChange} focusTarget={focus}
             onEventHighlight={isMobile ? undefined : handleMapHighlight} highlightedId={isMobile ? undefined : highlightedId}
-            onLocate={locate} locating={locating} userLocation={userLocation} />
+            onLocate={locate} locating={locating} userLocation={userLocation} weatherDay={weatherDay} />
           {searchAreaButton}
           {locating && <p className="map-notice" role="status">{t("내 위치 찾는 중…")}</p>}
           {!locating && notice && <div className={`map-notice${notice.alert ? " is-alert" : ""}`} role={notice.alert ? "alert" : "status"}>

@@ -1,5 +1,5 @@
 import "server-only";
-import { COUNTRY_CODES, isCountryCode, type CountryCode } from "./countries";
+import { countries, COUNTRY_CODES, isCountryCode, type CountryCode } from "./countries";
 import {
   createClient as createSupabaseClient,
   type SupabaseClient,
@@ -16,7 +16,7 @@ import { applySearch } from "./event-search";
 import { applyDiscoveryFilters, DEFAULT_SORT, discoveryDateRange, emptyDiscoveryFilters, type DiscoveryFilters, type EventSort } from "./discovery-filters";
 import { eventHasEnded, SAVED_EVENTS_LIMIT } from "./saved-events";
 import { themeClause, YEAR_ROUND_THEMES, type EventTheme } from "./event-themes";
-import { weekendEnd, type NowPick, type WeatherCode, type WhenCode } from "./weather";
+import { weekendEnd, type MapWeatherCell, type NowPick, type WeatherCode, type WhenCode } from "./weather";
 
 function activeSourceFilter() {
   // Imported events disappear once they end, by the date in their own country.
@@ -414,4 +414,16 @@ export async function listPopularNow(country: CountryCode, limit = 10): Promise<
   const { data, error } = await client.rpc("popular_now", { p_country: country, p_today: todayInCountry(country), p_limit: limit });
   if (error || !data?.length) return [];
   return eventsInOrder(client, data);
+}
+
+// ---- Weather layer on the map (.omc/plans/map-weather.md).
+/** Forecast cells inside the country's bounds for one day (stored by /api/cron/weather). */
+export async function getMapWeather(country: CountryCode, day: string): Promise<MapWeatherCell[]> {
+  const [west, south, east, north] = countries[country].bounds;
+  const { data, error } = await publicClient().from("weather_daily")
+    .select("cell_lat,cell_lon,weather_code,temp_max,temp_min,precip_prob")
+    .eq("day", day).gte("cell_lon", west).lte("cell_lon", east).gte("cell_lat", south).lte("cell_lat", north)
+    .limit(500);
+  if (error) throw new Error("Weather unavailable");
+  return (data || []).map((row) => ({ lat: Number(row.cell_lat), lon: Number(row.cell_lon), code: row.weather_code, tmax: row.temp_max === null ? null : Number(row.temp_max), tmin: row.temp_min === null ? null : Number(row.temp_min), pop: row.precip_prob }));
 }
