@@ -9,22 +9,22 @@ import type { EventTag } from "./event-tags";
 
 export const EVENT_THEMES = {
   kids: {
-    label: "아이랑",
+    label: "아이랑", icon: "👶",
     tags: ["kids", "circus"],
     words: ["어린이", "가족", "키즈", "아동", "유아", "인형극", "동화", "enfant", "famille", "jeune public", "親子", "兒童"],
   },
   date: {
-    label: "데이트",
+    label: "데이트", icon: "💑",
     tags: ["musical", "night", "photo", "painting"],
     words: ["재즈", "야경", "불빛", "빛축제", "크리스마스", "로맨틱", "jazz", "nocturne", "noël"],
   },
   tradition: {
-    label: "전통·역사",
+    label: "전통·역사", icon: "🏯",
     tags: ["gugak", "history"],
     words: ["국악", "전통", "판소리", "한복", "궁중", "patrimoine", "傳統"],
   },
   night: {
-    label: "밤 나들이",
+    label: "밤 나들이", icon: "🌙",
     tags: ["night"],
     words: ["야경", "야간", "빛축제", "불빛", "불꽃", "별빛", "달빛", "등불", "일루미네이션", "루미나", "미디어파사드", "nocturne", "nuit", "燈會", "燈節", "光節", "夜間", "夜市"],
   },

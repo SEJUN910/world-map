@@ -12,9 +12,7 @@ const WHEN_CHIPS: { when: QuickWhen; icon: string; label: string }[] = [
   { when: "weekend", icon: "🗓️", label: "이번 주말" },
   { when: "ending", icon: "⏳", label: "곧 끝나요" },
 ];
-const THEME_CHIPS: { theme: EventTheme; icon: string }[] = [
-  { theme: "night", icon: "🌙" }, { theme: "kids", icon: "👶" }, { theme: "date", icon: "💑" }, { theme: "tradition", icon: "🏯" },
-];
+const THEME_CHIPS = (["night", "kids", "date", "tradition"] as const).map((theme) => ({ theme: theme as EventTheme, icon: themeIcon(theme) }));
 
 /**
  * Desktop bar over the map (like a map app's category row): one region menu, then quick
@@ -35,7 +33,7 @@ export function DiscoverBar({ country, regions, region, regionHref, filters, cou
   onChange: (filters: DiscoveryFilters) => void;
   disabled?: boolean;
 }) {
-  const { t } = useTranslations();
+  const { t, locale } = useTranslations();
   const menu = useRef<HTMLDetailsElement>(null);
   const all = t(country === "kr" ? "전국" : "전체");
   const current = regions.find((item) => item.code === region)?.name || all;
@@ -54,7 +52,7 @@ export function DiscoverBar({ country, regions, region, regionHref, filters, cou
     document.addEventListener("keydown", close);
     return () => { document.removeEventListener("pointerdown", close); document.removeEventListener("keydown", close); };
   }, []);
-  const count = (value: number | undefined) => value != null && <span className="discover-chip__count">{value.toLocaleString()}</span>;
+  const count = (value: number | undefined) => value != null && <span className="discover-chip__count">{value.toLocaleString(locale)}</span>;
   const pickChips: { kind: PickKind; icon: string; label: string }[] = [{ kind: "now", icon: "☀️", label: "지금 가기 좋은" }, { kind: "popular", icon: "🔥", label: "지금 인기" }];
   // Season chips (in their window) come before the year-round themes; a chosen season
   // theme stays visible out of season so it can be cleared.

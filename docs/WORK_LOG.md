@@ -1,5 +1,14 @@
 # Work Log
 
+## 2026-12-01 - "{place} 한눈에": a chosen region or map area grouped by tag
+
+- User saw it in a Naver Map clip: choose a place, its events are gathered by tag and listed. Chose "지역·지도 영역 요약" (not a venue card or nearby grouping), desktop and phone. Plan `.omc/plans/area-summary.md` (Claude; approved).
+- `src/lib/area-summary.ts` `buildAreaSummary`: from the map points of the region / `?bounds=` area (loaded with tags; no extra query), groups = in-season themes, year-round themes, (category, tag) pairs (a tag counted under the category holding most of its events, as the tag filter needs one), categories; ≥ 2 and < all, same member set dropped, ≤ 8 chips, in-season first then by size. First 3 groups carry ≤ 3 preview events (on now ending soonest, then soonest to start); their cards come from one `getMapPosterEvents` call. `matchesTheme` mirrors `themeClause` (DB folds accents too: en_US.UTF-8).
+- `src/components/area-summary.tsx` above the list (desktop panel and phone sheet), only on page 1 with no category/tag/theme and no selection: "📍 서울특별시 한눈에", chips with counts (tap = that filter, region/area/search kept), previews (row opens the poster dialog), "모두 보기 ›", 접기/펼치기 remembered in the browser. Year-round theme icons moved into the theme table.
+- Shown only when the points are exactly the listed events (not over the 5,000 cap, not a date order that leaves out ended/undated events), so each count is what a tap lists.
+- Review (code-reviewer): count mismatch under sort=soon/ending and the 5,000 cap (guard above), `toLocaleString` without locale (also fixed in the top bar), phone padding selector — fixed.
+- Checks: `npm test` 106 (`scripts/area-summary.test.mjs`), typecheck, build; local browser `qa-area.mjs` 23/23 — Seoul: 연말·새해 16, 크리스마스 10, 공연 232, #콘서트 138, 전시 64, #연극 41, 데이트 38, #뮤지컬 31, each equal to the list after tapping; area search, collapse, preview dialog, English, phone, no page errors.
+
 ## 2026-12-01 - Season chips on the desktop top bar
 
 - User: "계절 칩 해줘"; plan `.omc/plans/season-chips.md` (Claude; approved "이대로 진행"). Phones unchanged.
