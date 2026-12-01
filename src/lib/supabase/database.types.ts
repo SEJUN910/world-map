@@ -14,6 +14,20 @@ export type Database = {
   };
   public: {
     Tables: {
+      // Hearts and comments (supabase/migrations/202612010001_hearts_comments.sql). Comments are
+      // reached only through the list/post/delete/report functions below.
+      event_reaction_counts: {
+        Row: { event_id: string; hearts: number; comments: number };
+        Insert: never;
+        Update: never;
+        Relationships: [];
+      };
+      event_hearts: {
+        Row: { event_id: string; user_id: string; created_at: string };
+        Insert: { event_id: string; user_id: string; created_at?: string };
+        Update: never;
+        Relationships: [];
+      };
       // Public read; written only by store_weather (supabase/migrations/202611300004_now_picks.sql).
       weather_daily: {
         Row: { cell_lat: number; cell_lon: number; day: string; weather_code: number; temp_max: number | null; temp_min: number | null; precip_prob: number | null; fetched_at: string };
@@ -314,6 +328,12 @@ export type Database = {
       purge_analytics_hits: { Args: { p_key: string; p_days?: number }; Returns: number };
       traffic_totals: { Args: { p_key: string }; Returns: Json };
       is_admin: { Args: never; Returns: boolean };
+      list_comments: { Args: { p_event: string; p_before?: string | null; p_limit?: number }; Returns: { id: string; author_name: string; body: string; created_at: string; mine: boolean }[] };
+      post_comment: { Args: { p_event: string; p_body: string }; Returns: string };
+      delete_comment: { Args: { p_id: string }; Returns: boolean };
+      report_comment: { Args: { p_id: string }; Returns: boolean };
+      admin_comments: { Args: { p_limit?: number }; Returns: { id: string; event_id: string; event_title: string; author_name: string; body: string; status: string; reports: number; created_at: string }[] };
+      admin_set_comment_status: { Args: { p_id: string; p_status: string }; Returns: boolean };
       record_country_request: { Args: { p_key: string; p_visitor: string; p_country: string; p_ip_day: string }; Returns: string };
       country_request_summary: { Args: never; Returns: { country_code: string; total_count: number; recent_count: number; last_requested_at: string }[] };
     };

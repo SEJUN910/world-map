@@ -56,6 +56,11 @@ async function mapEvents(
   );
   const unique = [...new Set(paths.filter((path): path is string => !!path))];
   const urls = new Map<string, string>();
+  // ♥ and comment counts for these rows; a failure only hides the counts.
+  const reactions = new Map<string, { hearts: number; comments: number }>();
+  const ids = rows.map((row) => row.id);
+  const counting = ids.length ? Promise.resolve(client.from("event_reaction_counts").select("event_id,hearts,comments").in("event_id", ids))
+    .then(({ data }) => { for (const row of data || []) reactions.set(row.event_id, row); }, () => {}) : null;
   if (unique.length) {
     const { data, error } = await client.storage
       .from("event-posters")
@@ -64,6 +69,7 @@ async function mapEvents(
     for (const image of data || [])
       if (image.path && image.signedUrl) urls.set(image.path, image.signedUrl);
   }
+  await counting;
   return rows.map((row, index) => ({
     countryCode: isCountryCode(row.country_code) ? row.country_code : "kr",
     id: row.id,
@@ -95,6 +101,8 @@ async function mapEvents(
     sourceImageCredit: row.source_image_credit ?? null,
     category: isEventCategory(row.category) ? row.category : "other",
     tags: row.tags ?? [],
+    hearts: reactions.get(row.id)?.hearts ?? 0,
+    comments: reactions.get(row.id)?.comments ?? 0,
   }));
 }
 export async function listEvents({

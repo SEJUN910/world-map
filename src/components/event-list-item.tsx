@@ -48,6 +48,10 @@ export function EventListItem({ event, selected = false, highlighted = false, on
           {event.category && <span className={`event-row__category event-row__category--${event.category}`}><span className="category-dot" style={{ background: CATEGORY_COLORS[event.category] }} aria-hidden="true" />{t(CATEGORY_LABELS[event.category])}</span>}
           {event.region && <span>{event.region}</span>}
           {distance && <span className="event-row__distance">{t("약 {distance}", { distance })}</span>}
+          {!!(event.hearts || event.comments) && <span className="event-row__reactions">
+            {!!event.hearts && <span aria-hidden="true">♥ {event.hearts}</span>}{!!event.comments && <span aria-hidden="true">💬 {event.comments}</span>}
+            <span className="visually-hidden">{t("하트 {hearts}개, 댓글 {comments}개", { hearts: event.hearts || 0, comments: event.comments || 0 })}</span>
+          </span>}
         </span>
         <strong className="event-row__title" lang={event.sourceName === "paris_qfap" ? "fr" : undefined}>{event.title}</strong>
         <span className="event-row__date">{t(eventDate(event))}</span>

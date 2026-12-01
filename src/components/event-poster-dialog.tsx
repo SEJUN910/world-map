@@ -9,6 +9,7 @@ import { ReportEvent } from "./event-controls";
 import { useRouter } from "next/navigation";
 import { RichTextView } from "./rich-text-view";
 import { SaveEventButton, ShareEventButton } from "./saved-events";
+import { EventComments, HeartButton, useEventReactions } from "./event-reactions";
 
 export function LinkedEventDialog({ event }: { event: FestivalEvent }) {
   const opener = useRef<HTMLAnchorElement | null>(null);
@@ -63,6 +64,7 @@ export function EventPosterDialog({ event, opener, onDismiss, initiallyOpen = fa
   // Paris listings are shown in the original French.
   const textLang = isParis ? "fr" : undefined;
   const Title = initiallyOpen ? "h1" : "h2";
+  const reactions = useEventReactions(event);
   return (
     <dialog open={initiallyOpen || undefined} ref={dialog} className="poster-modal" aria-label={event.title}
       onCancel={(e) => { e.preventDefault(); onDismiss(); }}
@@ -102,12 +104,14 @@ export function EventPosterDialog({ event, opener, onDismiss, initiallyOpen = fa
                 </p>
               )}
               <div className="poster-modal__actions">
+                <HeartButton state={reactions} />
                 {event.officialUrl && <a className="poster-modal__official" href={event.officialUrl} target="_blank" rel="noopener noreferrer" onClick={() => sendOutbound(locale, event.id, "official")}>{t("공식 안내 ↗")}</a>}
                 <SaveEventButton id={event.id} variant="label" />
                 <ShareEventButton event={event} />
                 {onShowOnMap && <button type="button" className="share-event__button" onClick={() => onShowOnMap(event)}>{t("지도에서 보기")}</button>}
               </div>
               <ReportEvent id={event.id} />
+              <EventComments state={reactions} />
             </div>
         <button ref={closeButton} className="poster-modal__close" type="button" onClick={onDismiss} aria-label={t("행사 소개 닫기")}>
           <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" /></svg>

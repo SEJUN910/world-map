@@ -1,6 +1,6 @@
 import { notFound } from "next/navigation";
 import { requireAdmin } from "@/lib/admin";
-import { adminDeleteEventAction, adminResolveReportAction } from "./actions";
+import { adminCommentStatusAction, adminDeleteEventAction, adminResolveReportAction } from "./actions";
 import Link from "next/link";
 import { countries, isCountryCode } from "@/lib/countries";
 import { countryName } from "@/lib/requestable-countries";
@@ -16,6 +16,9 @@ const RESULTS: Record<string, { text: string; failed: boolean }> = {
   "delete-failed": { text: "행사를 삭제하지 못했어요. 이미 처리됐거나 관리자 권한(app_metadata.role)이 없는지 확인해주세요.", failed: true },
   "resolve-failed": { text: "신고를 처리 완료로 바꾸지 못했어요. 이미 처리됐거나 관리자 권한(app_metadata.role)이 없는지 확인해주세요.", failed: true },
   forbidden: { text: "관리자 권한이 확인되지 않아 처리하지 못했어요. 다시 로그인해주세요.", failed: true },
+  "comment-hidden": { text: "댓글을 숨겼어요.", failed: false },
+  "comment-restored": { text: "댓글을 다시 보이게 했어요.", failed: false },
+  "comment-failed": { text: "댓글 상태를 바꾸지 못했어요. 이미 지워졌거나 관리자 권한이 없는지 확인해주세요.", failed: true },
 };
 
 type ReportRow = { id: string; reason: string; created_at: string; status: string; events: { id: string; title: string; publication_status: string } | null };
@@ -37,6 +40,8 @@ export default async function AdminPage({ searchParams }: { searchParams: Promis
       .order("created_at", { ascending: false }).limit(50),
     client.rpc("country_request_summary"),
   ]);
+  // Comments: reported first, then the newest (on their own, like the statistics).
+  const { data: comments, error: commentsError } = await client.rpc("admin_comments", { p_limit: 50 });
   // Statistics load on their own so a failure (e.g. migration not applied yet) leaves the rest usable.
   const { data: summary, error: summaryError } = await client.rpc("admin_analytics_summary", { p_days: period, p_retention_days: analyticsRetentionDays(process.env.ANALYTICS_RETENTION_DAYS) });
   // Requested countries, most wanted first (all time or the last 30 days).
@@ -62,6 +67,34 @@ export default async function AdminPage({ searchParams }: { searchParams: Promis
       )}
 
       <AnalyticsSection summary={summaryError || !summary ? null : summary as unknown as AnalyticsSummary} failed={!!summaryError} period={period} reqSort={sortRecent ? "30d" : ""} />
+
+      <section style={{ marginTop: "3rem" }}>
+        <h2 style={{ fontSize: "1.1rem", marginBottom: "1rem" }}>댓글 (신고된 것 먼저, 최근 50개)</h2>
+        {commentsError ? <p role="alert" style={{ color: "#a00" }}>댓글을 불러오지 못했어요.</p>
+          : !comments?.length ? <p style={{ color: "#666" }}>댓글 없음</p>
+          : <table style={{ width: "100%", borderCollapse: "collapse", fontSize: "0.875rem" }}>
+            <thead>
+              <tr style={{ borderBottom: "2px solid #eee", textAlign: "left" }}>
+                <th style={{ padding: "0.5rem" }}>행사</th><th style={{ padding: "0.5rem" }}>작성자 · 내용</th><th style={{ padding: "0.5rem" }}>신고</th><th style={{ padding: "0.5rem" }}>상태</th><th style={{ padding: "0.5rem" }}>액션</th>
+              </tr>
+            </thead>
+            <tbody>
+              {comments.map((c) => (
+                <tr key={c.id} style={{ borderBottom: "1px solid #f0f0f0", background: Number(c.reports) > 0 ? "#fff7f0" : undefined }}>
+                  <td style={{ padding: "0.5rem", maxWidth: "180px" }}>{c.event_title}</td>
+                  <td style={{ padding: "0.5rem", maxWidth: "320px" }}><strong>{c.author_name}</strong> <span style={{ color: "#888" }}>{c.created_at.slice(0, 16).replace("T", " ")}</span><br />{c.body}</td>
+                  <td style={{ padding: "0.5rem" }}>{Number(c.reports)}</td>
+                  <td style={{ padding: "0.5rem", color: c.status === "hidden" ? "#c00" : "#0a5c1f" }}>{c.status === "hidden" ? "숨김" : "보임"}</td>
+                  <td style={{ padding: "0.5rem" }}>
+                    <form action={adminCommentStatusAction.bind(null, c.id, c.status === "hidden" ? "visible" : "hidden")}>
+                      <button type="submit" style={{ background: c.status === "hidden" ? "#eee" : "#c00", color: c.status === "hidden" ? "#222" : "#fff", border: "none", borderRadius: "4px", padding: "0.25rem 0.75rem", cursor: "pointer", fontSize: "0.8rem" }}>{c.status === "hidden" ? "다시 보이기" : "숨기기"}</button>
+                    </form>
+                  </td>
+                </tr>
+              ))}
+            </tbody>
+          </table>}
+      </section>
 
       <section style={{ marginTop: "3rem" }}>
         <h2 style={{ fontSize: "1.1rem", marginBottom: "1rem" }}>신고 대기 ({typedReports.length})</h2>

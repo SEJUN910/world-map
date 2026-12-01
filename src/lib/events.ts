@@ -29,6 +29,9 @@ export type FestivalEvent = {
   category?: EventCategory;
   tags?: string[];
   eventStatus?: string;
+  /** Public ♥ and visible comment counts (event_reaction_counts); absent = 0. */
+  hearts?: number;
+  comments?: number;
 };
 export function todayInCountry(country: CountryCode = "kr") {
   return new Intl.DateTimeFormat("en-CA", {

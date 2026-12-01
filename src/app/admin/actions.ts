@@ -35,3 +35,17 @@ export async function adminResolveReportAction(reportId: string): Promise<void> 
   revalidatePath("/admin");
   redirect("/admin?result=resolved");
 }
+
+// Comments (202612010001_hearts_comments.sql): hide or restore one; the database checks is_admin too.
+export async function adminCommentStatusAction(commentId: string, status: "visible" | "hidden"): Promise<void> {
+  if (!UUID.test(commentId) || (status !== "visible" && status !== "hidden")) redirect("/admin?result=comment-failed");
+  const client = await requireAdmin();
+  if (!client) redirect("/admin?result=forbidden");
+  const { data, error } = await client.rpc("admin_set_comment_status", { p_id: commentId, p_status: status });
+  if (error || !data) {
+    if (error) console.error("[admin] comment status failed", error.code);
+    redirect("/admin?result=comment-failed");
+  }
+  revalidatePath("/admin");
+  redirect(`/admin?result=${status === "hidden" ? "comment-hidden" : "comment-restored"}`);
+}
