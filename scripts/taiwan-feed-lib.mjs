@@ -83,3 +83,27 @@ export function classifyTaiwanEvent(title, startDate, endDate) {
 export function duplicateKey(title, region) {
   return `${region}:${String(title).normalize("NFKC").replace(/台/g, "臺").replace(/20\d{2}(?:\s*[-–~]\s*20\d{2})?|115年|116年/g, "").replace(/[^\p{L}\p{N}]+/gu, "").toLowerCase()}`;
 }
+
+/**
+ * New listings that replace a published row which left the feed under another ID (the
+ * national office drops its copy while a city office's stays). Each such listing takes over
+ * the old row, so the event keeps its link and saves. A match needs the same duplicate key
+ * and overlapping dates, so next year's edition never inherits this year's row.
+ */
+export function pairReplacements(newRows, leavingRows) {
+  const leaving = new Map();
+  for (const row of leavingRows) {
+    const key = duplicateKey(row.title, row.region_code);
+    if (!leaving.has(key)) leaving.set(key, []);
+    leaving.get(key).push(row);
+  }
+  const pairs = [], inserts = [];
+  for (const row of newRows) {
+    const candidates = leaving.get(duplicateKey(row.title, row.region_code)) || [];
+    const index = candidates.findIndex((old) => row.start_date <= old.end_date && row.end_date >= old.start_date);
+    if (index < 0) { inserts.push(row); continue; }
+    pairs.push({ old: candidates[index], row });
+    candidates.splice(index, 1);
+  }
+  return { pairs, inserts };
+}

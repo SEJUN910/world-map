@@ -1,5 +1,13 @@
 # Work Log
 
+## 2026-12-01 - First scheduled syncs checked; Taiwan feed keeps an event's row when its listing changes
+
+- User: "이어서 해줘" (continue: check the first scheduled syncs). All four green: TourAPI (inserted 21, refreshed 35), Culture info (119 / 477), Paris (88 / 336, retired 2), Taiwan's first scheduled `--apply` (inserted 8, refreshed 47, retired 3; 55 public). Published now: kr 634, fr 419, tw 55. Weather runs to 12-07, analytics rollup to 11-30.
+- Found: the 3 "retired" Taiwan events were the national office's copies (`Event_A15010000H_*`) dropped from the feed, while city offices' copies of the same events remained; the sync hid the old rows and inserted new ones, so those event links changed (old ones 404). No saves or views were lost this time (0 / 0), so the 3 rows were left as they are.
+- Fix: `pairReplacements` (taiwan-feed-lib) pairs a newly seen listing with a published, upcoming row that just left the feed when the duplicate key matches and the dates overlap; the new listing takes over that row (same id, so links and saves survive) instead of insert + retire. An insert whose derived id is already used gets a fresh UUID. The takeover only touches a row that is still published. Log line gains "taken over N".
+- Review (code-reviewer): apply path correct (order, unique key, next-run dedupe). Noted: `--sql` mode doesn't read the DB (documented as first-seed only); a rare path where the other listing already exists as a hidden row still swaps rows (needs an image-check failure first) — left.
+- Checks: `npm test` 100 (+1 pairing test), dry run against today's feed.
+
 ## 2026-11-30 - Desktop map top bar: region menu + quick chips with counts
 
 - User (screenshot of the desktop region chip row): the bar over the map only lists regions; make it richer like Naver Map. Claude proposed ideas; user chose "1+2+4" (`.omc/plans/top-bar.md`): season chips and map layers later. Phones unchanged (user: no phone-specific extras, the site is informational).

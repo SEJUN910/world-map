@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
-import { campaignText, classifyTaiwanEvent, duplicateKey, taiwanDates, taiwanDay, taiwanRegion, TAIWAN_IMAGE_HOST } from "./taiwan-feed-lib.mjs";
+import { campaignText, classifyTaiwanEvent, duplicateKey, pairReplacements, taiwanDates, taiwanDay, taiwanRegion, TAIWAN_IMAGE_HOST } from "./taiwan-feed-lib.mjs";
 import { readFile } from "node:fs/promises";
 import ts from "typescript";
 const compile = (source) => `data:text/javascript;base64,${Buffer.from(ts.transpileModule(source, { compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2022 } }).outputText).toString("base64")}`;
@@ -80,4 +80,18 @@ test("image hosts: the feed list, the optimizer list and the blocked host agree"
   for (const url of ["https://khh.travel/image/1/640x480", "https://images.plurk.com/a.png", "http://kinmen.travel/a.jpg", "https://evilkinmen.travel/a.jpg", "https://kinmen.travel.evil.com/a.jpg", "https://taiwan.net.tw/a.jpg", "https://gov.tw/a.jpg"]) {
     assert.equal(TAIWAN_IMAGE_HOST.test(url), false, url);
   }
+});
+
+test("a city listing takes over the row of a national listing that left the feed", () => {
+  const old = { id: "a", source_id: "Event_A15010000H_081713", title: "2026新北歡樂耶誕城", region_code: "tw-new-taipei", start_date: "2026-11-13", end_date: "2026-12-27" };
+  const city = { source_id: "Event_382000000A_004068", title: "2026 新北歡樂耶誕城", region_code: "tw-new-taipei", start_date: "2026-11-13", end_date: "2026-12-27" };
+  const other = { source_id: "Event_382000000A_004130", title: "新北歡樂耶誕城 萌幻巨星耶誕演唱會", region_code: "tw-new-taipei", start_date: "2026-12-12", end_date: "2026-12-13" };
+  assert.deepEqual(pairReplacements([city, other], [old]), { pairs: [{ old, row: city }], inserts: [other] });
+  // Next year's edition, another region, or a second listing of the same event gets its own row.
+  const nextYear = { ...city, start_date: "2027-11-12", end_date: "2027-12-26" };
+  assert.deepEqual(pairReplacements([nextYear], [old]), { pairs: [], inserts: [nextYear] });
+  const elsewhere = { ...city, region_code: "tw-taipei" };
+  assert.deepEqual(pairReplacements([elsewhere], [old]), { pairs: [], inserts: [elsewhere] });
+  const second = { ...city, source_id: "Event_X" };
+  assert.deepEqual(pairReplacements([city, second], [old]), { pairs: [{ old, row: city }], inserts: [second] });
 });

@@ -1,14 +1,16 @@
 // Imports current events from the Taiwan Tourism Administration activity open data
 // (OGDL-1.0, no key, refreshed daily). Dry run by default.
 //   --apply       write through the service key (GitHub Actions weekly sync)
-//   --sql FILE    write a reviewed upsert for the database Management API
+//   --sql FILE    write a reviewed upsert for the database Management API (first seed only:
+//                 it does not read the database, so after --apply has handed a row to
+//                 another listing it can pick a different listing and clash on the id)
 // Events are stored in the original Traditional Chinese, like Paris keeps French.
 // The six hand-written English entries in data/taiwan-events.json stay as they are
 // (scripts/import-taiwan.mjs) while they last; this feed never overwrites or retires them.
-import { createHash } from "node:crypto";
+import { createHash, randomUUID } from "node:crypto";
 import { readFile, writeFile } from "node:fs/promises";
 import { createClient } from "@supabase/supabase-js";
-import { campaignText, classifyTaiwanEvent, duplicateKey, taiwanDates, taiwanDay, taiwanRegion, TAIWAN_IMAGE_HOST } from "./taiwan-feed-lib.mjs";
+import { campaignText, classifyTaiwanEvent, duplicateKey, pairReplacements, taiwanDates, taiwanDay, taiwanRegion, TAIWAN_IMAGE_HOST } from "./taiwan-feed-lib.mjs";
 
 const apply = process.argv.includes("--apply");
 const sqlIndex = process.argv.indexOf("--sql");
@@ -116,7 +118,7 @@ function sqlFor(rows) {
 async function readExisting(client) {
   const existing = new Map();
   for (let offset = 0; ; offset += 1000) {
-    const { data, error } = await client.from("events").select("id,source_id,publication_status,end_date").eq("source_name", sourceName).range(offset, offset + 999);
+    const { data, error } = await client.from("events").select("id,source_id,publication_status,title,region_code,start_date,end_date").eq("source_name", sourceName).range(offset, offset + 999);
     if (error) throw new Error(`Could not read existing imports (${error.code})`);
     for (const row of data) if (!curatedIds.has(row.source_id)) existing.set(row.source_id, row);
     if (data.length < 1000) break;
@@ -193,8 +195,25 @@ async function main() {
 
   const active = [...existing.values()].filter((row) => row.publication_status === "published" && row.end_date >= today).length;
   if (active && rows.length < active * MIN_KEPT_SHARE) throw new Error(`Only ${rows.length} usable events for ${active} published; refusing to write`);
-  const inserts = rows.filter((row) => !existing.has(row.source_id));
+  // Upcoming events that left the feed (cancelled, removed, or now filtered out) are
+  // hidden below, not deleted, so reports and saves keep their rows and a returning event
+  // is published again. Unverified images and the curated entries never count as gone.
+  const current = new Set(rows.map((row) => row.source_id));
+  const leaving = [...existing.values()].filter((row) => !current.has(row.source_id) && !unverified.has(row.source_id) && row.publication_status === "published" && row.end_date >= today);
+  // When the same event is still listed under another ID, that listing takes over the old
+  // row instead (same id, so links and saves keep working).
+  const { pairs, inserts } = pairReplacements(rows.filter((row) => !existing.has(row.source_id)), leaving);
   const updates = rows.filter((row) => existing.has(row.source_id));
+  // A row that was taken over keeps the id derived from its first listing; if that listing
+  // ever comes back as a separate event it needs a fresh id.
+  const usedIds = new Set([...existing.values()].map((row) => row.id));
+  for (const row of inserts) if (usedIds.has(row.id)) row.id = randomUUID();
+  for (const { old, row } of pairs) {
+    // The old row is published; filtering on that keeps an admin deletion made meanwhile.
+    const { id, source_name, publication_status, ...fields } = row;
+    const { error } = await client.from("events").update(fields).eq("id", old.id).eq("source_name", sourceName).eq("source_id", old.source_id).eq("publication_status", "published");
+    if (error) throw new Error(`Could not hand a Taiwan record to its new listing (${error.code})`);
+  }
   for (let offset = 0; offset < inserts.length; offset += 200) {
     const { error } = await client.from("events").insert(inserts.slice(offset, offset + 200));
     if (error) throw new Error(`Could not insert Taiwan records (${error.code})`);
@@ -215,15 +234,12 @@ async function main() {
     const { data, error } = await publicClient.from("events").select("source_id").eq("source_name", sourceName).eq("publication_status", "published").in("source_id", ids);
     if (error || data.length !== ids.length) throw new Error("Public verification failed");
   }
-  // Upcoming events that left the feed (cancelled, removed, or now filtered out) are
-  // hidden, not deleted, so reports and saves keep their rows and a returning event is
-  // published again. Unverified images and the curated entries never count as gone.
-  const current = new Set(rows.map((row) => row.source_id));
-  const gone = [...existing.values()].filter((row) => !current.has(row.source_id) && !unverified.has(row.source_id) && row.publication_status === "published" && row.end_date >= today).map((row) => row.id);
+  const handedOver = new Set(pairs.map(({ old }) => old.id));
+  const gone = leaving.filter((row) => !handedOver.has(row.id)).map((row) => row.id);
   for (let offset = 0; offset < gone.length; offset += 100) {
     const { error } = await client.from("events").update({ publication_status: "hidden" }).in("id", gone.slice(offset, offset + 100)).eq("source_name", sourceName);
     if (error) throw new Error(`Could not retire removed Taiwan records (${error.code})`);
   }
-  console.log(`Taiwan: inserted ${inserts.length}, refreshed ${updates.length}, retired ${gone.length}; verified ${expected.length} public events.`);
+  console.log(`Taiwan: inserted ${inserts.length}, taken over ${pairs.length}, refreshed ${updates.length}, retired ${gone.length}; verified ${expected.length} public events.`);
 }
 main().catch((error) => { console.error(`Import stopped: ${error.message}`); process.exitCode = 1; });
