@@ -11,7 +11,8 @@ import type { DiscoveryFilters } from "./discovery-filters";
 import { countries, type CountryCode } from "./countries";
 import { todayInCountry, type FestivalEvent } from "./events";
 import { getLocale, getTranslations } from "./i18n/server";
-import { breadcrumbData, collectionStructuredData, COUNTRY_PAGE_TITLES, eventDescription, eventStructuredData, pageMetadata, REGION_PAGE_TITLE } from "./seo";
+import { breadcrumbData, collectionStructuredData, eventDescription, eventStructuredData, explorerHeading, pageMetadata, pageTopic, topicInSeason, TOPIC_MIN_EVENTS } from "./seo";
+import { isResizablePoster } from "./poster-hosts";
 import { normalizeDiscoveryFilters, discoveryParams, emptyDiscoveryFilters, normalizeSort, normalizeView, DEFAULT_SORT, type EventSort } from "./discovery-filters";
 import { countTags, selectVisibleTags, type EventTag } from "./event-tags";
 import { seasonThemesOn, YEAR_ROUND_THEMES, type EventTheme } from "./event-themes";
@@ -123,15 +124,26 @@ async function context(country: CountryCode, params: ExplorerParams, regionPath?
   if (regionPath && !region) notFound();
   const path = !value.query && region && country === "kr" ? `/regions/${encodeURIComponent(region.code)}` : countries[country].path;
   const values = data.initialEvent ? { event: data.initialEvent.id } : { ...discoveryParams(value.filters), ...(value.region && path === countries[country].path ? { region: value.region } : {}), ...(value.page > 1 ? { page: value.page } : {}), ...(value.query ? { q: value.query } : {}) };
-  const title = data.initialEvent?.title || (region ? t(REGION_PAGE_TITLE, { region: region.name }) : t(COUNTRY_PAGE_TITLES[country])) + (value.page > 1 ? ` · ${t("{page}페이지", { page: value.page })}` : "");
-  const description = data.initialEvent ? eventDescription(data.initialEvent) : t("{place}의 축제와 행사를 지도에서 찾아보세요. 포스터, 일정, 장소와 행사 소개를 확인하고 가까운 행사를 발견하세요.", { place: region?.name || t(countries[country].name) });
-  return { ...value, data, locale, t, region, path: data.initialEvent ? countries[country].path : path, values, title, description };
+  const topic = pageTopic(value.filters, value.query);
+  const heading = explorerHeading(t, country, region?.name, value.filters, value.query);
+  const title = data.initialEvent?.title || heading + (value.page > 1 ? ` · ${t("{page}페이지", { page: value.page })}` : "");
+  const description = data.initialEvent ? eventDescription(data.initialEvent)
+    : topic ? t("{title} {count}개를 지도에서 확인하세요. 포스터, 일정, 장소를 한눈에 볼 수 있어요.", { title: heading, count: data.result.total.toLocaleString(locale) })
+    : t("{place}의 축제와 행사를 지도에서 찾아보세요. 포스터, 일정, 장소와 행사 소개를 확인하고 가까운 행사를 발견하세요.", { place: region?.name || t(countries[country].name) });
+  return { ...value, data, locale, t, region, topic, path: data.initialEvent ? countries[country].path : path, values, title, description };
 }
 export async function explorerMetadata(country: CountryCode, params: ExplorerParams, regionPath?: string) {
   const ctx = await context(country, params, regionPath);
   const event = ctx.data.initialEvent;
   const expired = !!event?.endDate && event.endDate < todayInCountry(country);
-  return pageMetadata({ title: ctx.title, description: ctx.description, path: ctx.path, locale: ctx.locale, values: ctx.values, noindex: event ? expired : ctx.view === "list" || ctx.sort !== DEFAULT_SORT || !!ctx.query || ctx.filters.when !== "all" || !!ctx.filters.bounds || !!ctx.filters.category || !!ctx.filters.tag || !!ctx.filters.theme || !ctx.data.result.total || (!!params.region && !ctx.region), image: event?.poster ? `/images/events/${event.id}` : "/og" });
+  // A topic page ("대한민국 축제", "서울특별시 이번 주말 행사") is indexed when it has enough listings;
+  // any other narrowing (two topics, search, tag, map area, custom dates) stays out of search.
+  const narrowed = ctx.filters.when !== "all" || !!ctx.filters.bounds || !!ctx.filters.category || !!ctx.filters.tag || !!ctx.filters.theme;
+  const indexableTopic = !!ctx.topic && topicInSeason(ctx.topic, todayInCountry(country)) && ctx.data.result.total >= TOPIC_MIN_EVENTS;
+  // Event share card: our own 1200×630 card, except posters that may not be altered
+  // (KOGL Type 3 TourAPI images, member uploads), which are shared as they are.
+  const image = !event ? "/og" : event.poster && !isResizablePoster(event.poster) ? `/images/events/${event.id}` : `/og/event/${event.id}?lang=${ctx.locale}`;
+  return pageMetadata({ title: ctx.title, description: ctx.description, path: ctx.path, locale: ctx.locale, values: ctx.values, noindex: event ? expired : ctx.view === "list" || ctx.sort !== DEFAULT_SORT || !!ctx.query || (narrowed && !indexableTopic) || !ctx.data.result.total || (!!params.region && !ctx.region), image, imageSize: image.startsWith("/og") ? { width: 1200, height: 630 } : undefined });
 }
 export async function ExplorerPage({ country, params, regionPath }: { country: CountryCode; params: ExplorerParams; regionPath?: string }) {
   const ctx = await context(country, params, regionPath);

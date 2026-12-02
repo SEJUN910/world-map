@@ -303,6 +303,19 @@ export async function countEvents({ country, region = "", query = "", filters = 
   return count || 0;
 }
 
+/** RSS (src/app/rss.xml): the newest listed events that have not ended, newest first. */
+export async function listNewestEvents(country: CountryCode, limit = 50) {
+  const today = todayInCountry(country);
+  const { data, error } = await publicClient().from("events")
+    .select("id,title,description,venue,region,address,start_date,end_date,created_at")
+    .eq("country_code", country).eq("publication_status", "published").or(activeSourceFilter())
+    // Same "not ended" rule as the lists: an event without an end date ends on its start day.
+    .or(`end_date.gte.${today},and(end_date.is.null,start_date.gte.${today})`)
+    .order("created_at", { ascending: false }).order("id").limit(limit);
+  if (error) throw new Error("Could not load the newest events");
+  return (data || []).map((row) => ({ id: row.id, createdAt: row.created_at, title: row.title, description: row.description, venue: row.venue, region: row.region, address: row.address, startDate: row.start_date, endDate: row.end_date }));
+}
+
 /** "Did you mean": the closest listed title, region or venue, or null. */
 export async function searchSuggestion(country: CountryCode, query: string) {
   const { data, error } = await publicClient().rpc("search_suggestion", { p_country: country, p_query: query.slice(0, 100), p_today: todayInCountry(country) });

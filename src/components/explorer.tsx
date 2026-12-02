@@ -4,7 +4,7 @@ import dynamic from "next/dynamic";
 import Link from "next/link";
 import { useRouter, useSearchParams } from "next/navigation";
 import { useTranslations } from "./language-provider";
-import { COUNTRY_PAGE_TITLES, localizedPath, REGION_PAGE_TITLE } from "@/lib/seo";
+import { explorerHeading, localizedPath } from "@/lib/seo";
 import { countries, type CountryCode } from "@/lib/countries";
 import { todayInCountry, type FestivalEvent } from "@/lib/events";
 import { mapWeatherDay } from "@/lib/weather";
@@ -284,9 +284,9 @@ export function Explorer({ country = "kr", events, mapPoints, total, regions, in
   }
   const pageHref = (nextPage: number) => pathFor(initialRegion, initialQuery, filters, nextPage);
   const options = [...regions];
-  // The page's one <h1>, the same words as its <title> ("서울특별시의 축제와 행사").
+  // The page's one <h1>, the same words as its <title> ("서울특별시의 축제와 행사", "대한민국 축제").
   const regionName = regions.find(item => item.code === initialRegion)?.name;
-  const pageHeading = regionName ? t(REGION_PAGE_TITLE, { region: regionName }) : t(COUNTRY_PAGE_TITLES[country]);
+  const pageHeading = explorerHeading(t, country, regionName, filters, initialQuery);
   for (const event of events) if (event.region.trim() && !options.some(item => item.code === event.regionCode)) options.push({ code: event.regionCode, name: event.region });
 
   const searchForm = <form className="search-field country-search" onSubmit={event => { event.preventDefault(); apply(initialRegion, query, filters); }}>

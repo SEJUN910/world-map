@@ -12,9 +12,17 @@ process.env.NEXT_PUBLIC_SITE_URL = "https://festiva.test";
 process.env.VERCEL_ENV = "production";
 const site = compile(await file("site"));
 const { resolveSiteUrl } = await import(site);
+const eventTags = compile(await file("event-tags"));
+const eventThemes = compile(await file("event-themes"));
+const eventCategories = compile(await file("event-categories"));
+let filtersSource = await file("discovery-filters");
+for (const [name, value] of [["./events",events],["./event-categories",eventCategories],["./event-tags",eventTags],["./event-themes",eventThemes]]) filtersSource = filtersSource.replace(JSON.stringify(name), JSON.stringify(value));
+const discoveryFilters = compile(filtersSource);
+const { normalizeDiscoveryFilters } = await import(discoveryFilters);
+const { translate } = await import(i18n);
 let source = await file("seo");
-for (const [name, value] of [["./i18n",i18n],["./site",site],["./countries",countries],["./events",events]]) source = source.replace(JSON.stringify(name), JSON.stringify(value));
-const { pageMetadata, localizedPath, eventStructuredData, serializeJsonLd, collectionStructuredData, sitemapEntry, sitemapUrl, eventDescription } = await import(compile(source));
+for (const [name, value] of [["./i18n",i18n],["./site",site],["./countries",countries],["./events",events],["./discovery-filters",discoveryFilters],["./event-themes",eventThemes]]) source = source.replace(JSON.stringify(name), JSON.stringify(value));
+const { pageMetadata, localizedPath, eventStructuredData, serializeJsonLd, collectionStructuredData, sitemapEntry, sitemapUrl, eventDescription, pageTopic, explorerHeading, topicInSeason, sitemapTopics, topicFilters } = await import(compile(source));
 test("canonical language/event/page URLs stay distinct and share reciprocal alternates", () => {
   const metadata = pageMetadata({ title:"Events",description:"Explore",path:"/korea",locale:"en",values:{page:2} });
   assert.equal(metadata.alternates.canonical,"https://festiva.test/korea?page=2&lang=en");
@@ -65,4 +73,43 @@ test("event snippets lead with when and where, then the description, within 160 
   assert.equal(eventDescription({ title: "Only a title" }), "Only a title");
   const long = eventDescription({ ...event, description: "가".repeat(400) });
   assert.equal(Array.from(long).length, 160); assert.ok(long.endsWith("…"));
+});
+
+test("topic pages: exactly one category, theme or weekend, with nothing else narrowing", () => {
+  const f = (values) => normalizeDiscoveryFilters(values);
+  assert.deepEqual(pageTopic(f({ category: "festival" })), { kind: "category", value: "festival" });
+  assert.deepEqual(pageTopic(f({ theme: "kids" })), { kind: "theme", value: "kids" });
+  assert.deepEqual(pageTopic(f({ when: "weekend" })), { kind: "weekend" });
+  assert.equal(pageTopic(f({})), null);
+  assert.equal(pageTopic(f({ category: "other" })), null);
+  assert.equal(pageTopic(f({ category: "festival", theme: "kids" })), null);
+  assert.equal(pageTopic(f({ category: "festival", when: "weekend" })), null);
+  assert.equal(pageTopic(f({ category: "festival", tag: "food" })), null);
+  assert.equal(pageTopic(f({ when: "today" })), null);
+  assert.equal(pageTopic(f({ theme: "kids", when: "month" })), null);
+  assert.equal(pageTopic(f({ category: "festival", bounds: "126,37,127,38" })), null);
+  assert.equal(pageTopic(f({ category: "festival" }), "불꽃"), null);
+});
+test("topic titles name the place and topic in each language; plain pages keep their titles", () => {
+  const ko = (key, values) => translate("ko", key, values), en = (key, values) => translate("en", key, values), zh = (key, values) => translate("zh-TW", key, values);
+  const f = (values) => normalizeDiscoveryFilters(values);
+  assert.equal(explorerHeading(ko, "kr", undefined, f({ category: "festival" })), "대한민국 축제");
+  assert.equal(explorerHeading(ko, "kr", "서울특별시", f({ when: "weekend" })), "서울특별시 이번 주말 행사");
+  assert.equal(explorerHeading(ko, "kr", undefined, f({ theme: "christmas" })), "대한민국 크리스마스 행사");
+  assert.equal(explorerHeading(en, "fr", undefined, f({ category: "exhibition" })), "Exhibitions in France");
+  assert.equal(explorerHeading(en, "kr", undefined, f({ theme: "kids" })), "With kids: events in South Korea");
+  assert.equal(explorerHeading(zh, "tw", undefined, f({ category: "performance" })), "台灣表演");
+  assert.equal(explorerHeading(ko, "kr", undefined, f({})), "한국의 축제와 동네 행사");
+  assert.equal(explorerHeading(ko, "kr", "부산광역시", f({ category: "festival", theme: "kids" })), "부산광역시의 축제와 행사");
+});
+test("season topics count only in their window; sitemap topics follow the season", () => {
+  assert.equal(topicInSeason({ kind: "theme", value: "christmas" }, "2026-12-02"), true);
+  assert.equal(topicInSeason({ kind: "theme", value: "christmas" }, "2026-06-01"), false);
+  assert.equal(topicInSeason({ kind: "theme", value: "kids" }, "2026-06-01"), true);
+  assert.equal(topicInSeason({ kind: "weekend" }, "2026-06-01"), true);
+  const december = sitemapTopics("2026-12-02", true).map((topic) => topic.value || topic.kind);
+  assert.ok(december.includes("christmas") && december.includes("yearend") && !december.includes("spring"));
+  assert.deepEqual(sitemapTopics("2026-12-02", false).map((topic) => topic.value || topic.kind), ["festival", "exhibition", "performance", "weekend"]);
+  assert.equal(topicFilters({ kind: "weekend" }).when, "weekend");
+  assert.equal(topicFilters({ kind: "category", value: "festival" }).category, "festival");
 });

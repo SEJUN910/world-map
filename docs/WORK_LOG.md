@@ -1,5 +1,17 @@
 # Work Log
 
+## 2026-12-02 - Search topic pages, event share cards, RSS and Daum line
+
+- User: "다음 작업은?" → "방문자 늘리기". Plan `.omc/plans/search-and-share.md` (Claude; approved "이대로 진행").
+- Audit first: robots, sitemap (1,113 URLs), event titles/descriptions/JSON-LD and Google verification were already in place; gaps were the share image (a 302 to the source site's poster), noindex topic pages, and no Naver/Daum setup.
+- Topic pages: a country or region page narrowed by exactly one category (not "기타"), theme, or "이번 주말" gets its own title, h1 and description ("대한민국 축제", "서울특별시 이번 주말 행사", "Christmas: events in South Korea", "{title} N개를 지도에서 확인하세요…"). Indexed when it has ≥ 3 listings, with default sort and map view (season themes only in their window); two topics, tags, search, map area or other dates stay noindex. `src/lib/seo.ts` (pageTopic, explorerHeading, sitemapTopics), shared by the server title and the client h1.
+- Sitemap adds topic pages with ≥ 3 events: countries × categories, year-round and in-season themes, weekend; Korean regions × categories and weekend (December: 73 topic URLs, 1,186 total).
+- Share card `/og/event/<id>?lang=`: 1200×630 PNG with category, title, date, place and brand; the poster is drawn only for hosts that may be resized (culture.go.kr, paris.fr, Taiwan); TourAPI (KOGL Type 3, no alteration) and member uploads keep the original poster as og:image. Poster fetch: 4 s timeout, streamed 8 MB cap, JPEG/PNG/GIF bytes; resized to 720×1020 JPEG with sharp (bundled with Next.js; GIFs, about a fifth of culture.go.kr posters, need it), else a text card. Korean (and Traditional Chinese) fonts are fetched explicitly with a timeout; on failure or any render error → 307 to /og, not cached. Only `?lang=<locale>` URLs render (others 308). Cached a day; a missed poster an hour.
+- `/rss.xml`: 50 newest listed Korean events (for Naver Search Advisor). `robots.txt` is now a route so `DAUM_WEBMASTER_PIN` can add Daum's ownership line; the proxy skips rss.xml.
+- Sitemap topic counts cached an hour (`unstable_cache`); RSS uses the lists' "not ended" rule.
+- Review (code-reviewer): approve; fixed font-failure caching, cache-busting query strings, uncached sitemap counts, 500s, title overflow, RSS end dates, stream cap, stale window, proxy on og/.
+- Checks: `npm test` 110 (new topic tests in scripts/seo.test.mjs), typecheck, build; local `qa-seo.mjs` 32/32 (cards kr/fr/TourAPI 1200×630, og tags, index/noindex matrix, sitemap 1,186 URLs with 73 topics, RSS 50 items, robots with and without the Daum PIN); browser check of topic h1 on desktop and phone, no hydration errors; cards viewed for kr, fr, tw, a long title, a GIF poster and a TourAPI event.
+
 ## 2026-12-01 - "실시간 HOT" ranking and "최근 댓글" feed
 
 - User (after posting a comment, "잘 돼"): show the comments and heart/popularity order somewhere — "실시간 HOT, 댓글". Plan `.omc/plans/hot-and-comments-feed.md` (Claude; approved "이대로 진행").
