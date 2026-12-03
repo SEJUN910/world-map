@@ -4,7 +4,9 @@ import { useTranslations } from "@/components/language-provider";
 
 import { useEffect, useLayoutEffect, useRef, useState } from "react";
 import { sendAnalytics, sendOutbound, type EventVia } from "@/lib/analytics-client";
-import { eventDate, type FestivalEvent } from "@/lib/events";
+import { eventDate, todayInCountry, type FestivalEvent } from "@/lib/events";
+import Link from "next/link";
+import { localizedPath, regionPath } from "@/lib/seo";
 import { ReportEvent } from "./event-controls";
 import { useRouter } from "next/navigation";
 import { RichTextView } from "./rich-text-view";
@@ -84,7 +86,10 @@ export function EventPosterDialog({ event, opener, onDismiss, initiallyOpen = fa
               <dl className="poster-modal__facts">
                 <div><dt>{t("일정")}</dt><dd>{t(eventDate(event))}</dd></div>
                 {(event.venue || event.address) && <div><dt>{t("장소")}</dt><dd>{event.venue}{event.address && <small>{event.address}</small>}</dd></div>}
-                {event.region && <div><dt>{t("지역")}</dt><dd>{event.region}</dd></div>}
+                {event.region && <div><dt>{t("지역")}</dt><dd>{event.region}
+                  {/* District page link while the event is listed (ended events drop out of the district list). */}
+                  {event.countryCode === "kr" && event.district && event.regionCode && (!event.endDate || event.endDate >= todayInCountry("kr")) && <Link className="poster-modal__district" href={localizedPath(regionPath(event.regionCode, event.district), locale)}>{t("{district} 행사 더 보기", { district: event.district })}</Link>}
+                </dd></div>}
               </dl>
               <EventDetailActions key={event.id} event={event} />
               {/* Some imported listings carry no description; the official link covers them. */}

@@ -78,6 +78,8 @@ export type Database = {
           publication_status: string;
           region: string;
           region_code: string;
+          /** Generated from the address (Korea): district (si/gun/gu) or null. */
+          district: string | null;
           slug: string;
           source_name: string | null;
           source_id: string | null;
@@ -306,6 +308,16 @@ export type Database = {
           country_code: string | null;
           code: string | null;
           name: string | null;
+        };
+        Relationships: [];
+      };
+      event_districts: {
+        Row: {
+          country_code: string | null;
+          region_code: string | null;
+          region: string | null;
+          district: string | null;
+          listed: number | null;
         };
         Relationships: [];
       };

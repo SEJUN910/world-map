@@ -22,7 +22,7 @@ const { normalizeDiscoveryFilters } = await import(discoveryFilters);
 const { translate } = await import(i18n);
 let source = await file("seo");
 for (const [name, value] of [["./i18n",i18n],["./site",site],["./countries",countries],["./events",events],["./discovery-filters",discoveryFilters],["./event-themes",eventThemes]]) source = source.replace(JSON.stringify(name), JSON.stringify(value));
-const { pageMetadata, localizedPath, eventStructuredData, serializeJsonLd, collectionStructuredData, sitemapEntry, sitemapUrl, eventDescription, pageTopic, explorerHeading, topicInSeason, sitemapTopics, topicFilters } = await import(compile(source));
+const { pageMetadata, localizedPath, eventStructuredData, serializeJsonLd, collectionStructuredData, sitemapEntry, sitemapUrl, eventDescription, pageTopic, explorerHeading, topicInSeason, sitemapTopics, topicFilters, regionPath, breadcrumbData } = await import(compile(source));
 test("canonical language/event/page URLs stay distinct and share reciprocal alternates", () => {
   const metadata = pageMetadata({ title:"Events",description:"Explore",path:"/korea",locale:"en",values:{page:2} });
   assert.equal(metadata.alternates.canonical,"https://festiva.test/korea?page=2&lang=en");
@@ -112,4 +112,18 @@ test("season topics count only in their window; sitemap topics follow the season
   assert.deepEqual(sitemapTopics("2026-12-02", false).map((topic) => topic.value || topic.kind), ["festival", "exhibition", "performance", "weekend"]);
   assert.equal(topicFilters({ kind: "weekend" }).when, "weekend");
   assert.equal(topicFilters({ kind: "category", value: "festival" }).category, "festival");
+});
+
+test("district pages: encoded paths under the 시·도, place names in headings, four-level breadcrumbs", () => {
+  assert.equal(regionPath("서울특별시"), "/regions/%EC%84%9C%EC%9A%B8%ED%8A%B9%EB%B3%84%EC%8B%9C");
+  assert.equal(regionPath("대구광역시", "중구"), "/regions/%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C/%EC%A4%91%EA%B5%AC");
+  assert.notEqual(regionPath("서울특별시", "중구"), regionPath("대구광역시", "중구"));
+  const ko = (key, values) => translate("ko", key, values);
+  const f = (values) => normalizeDiscoveryFilters(values);
+  assert.equal(explorerHeading(ko, "kr", "서울특별시 종로구", f({})), "서울특별시 종로구의 축제와 행사");
+  assert.equal(explorerHeading(ko, "kr", "서울특별시 종로구", f({ category: "performance" })), "서울특별시 종로구 공연");
+  const crumbs = breadcrumbData("kr", "ko", [{ name: "서울특별시", path: regionPath("서울특별시") }, { name: "종로구", path: regionPath("서울특별시", "종로구") }]);
+  assert.deepEqual(crumbs.itemListElement.map((item) => item.name), ["루크맵", "SOUTH KOREA", "서울특별시", "종로구"]);
+  assert.equal(crumbs.itemListElement[3].item, "https://festiva.test/regions/%EC%84%9C%EC%9A%B8%ED%8A%B9%EB%B3%84%EC%8B%9C/%EC%A2%85%EB%A1%9C%EA%B5%AC?lang=ko");
+  assert.equal(breadcrumbData("kr", "ko").itemListElement.length, 2);
 });

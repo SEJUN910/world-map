@@ -18,6 +18,12 @@ import { eventHasEnded, SAVED_EVENTS_LIMIT } from "./saved-events";
 import { themeClause, YEAR_ROUND_THEMES, type EventTheme } from "./event-themes";
 import { weekendEnd, type MapWeatherCell, type NowPick, type WeatherCode, type WhenCode } from "./weather";
 
+/** A 시·도 and, within it, a 시·군·구 (events.district; .omc/plans/district-pages.md). */
+function applyPlace<T extends { eq(column: string, value: string): T }>(request: T, region: string, district = "") {
+  if (region) request = request.eq("region_code", region);
+  if (region && district) request = request.eq("district", district);
+  return request;
+}
 function activeSourceFilter() {
   // Imported events disappear once they end, by the date in their own country.
   return ["source_name.is.null", ...COUNTRY_CODES.map((code) => `and(country_code.eq.${code},end_date.gte.${todayInCountry(code)})`)].join(",");
@@ -79,6 +85,7 @@ async function mapEvents(
     descriptionContent: normalizeRichText(row.description_content),
     region: row.region,
     regionCode: row.region_code,
+    district: row.district || undefined,
     venue: row.venue,
     address: row.address,
     latitude: row.latitude,
@@ -108,16 +115,17 @@ async function mapEvents(
 export async function listEvents({
   country = "kr",
   region = "",
+  district = "",
   query = "",
   page = 1,
   pageSize = 24,
   filters = emptyDiscoveryFilters,
   sort = DEFAULT_SORT,
-}: { country?: CountryCode; region?: string; query?: string; page?: number; pageSize?: number; filters?: DiscoveryFilters; sort?: EventSort } = {}): Promise<{ events: CloudEvent[]; total: number }> {
+}: { country?: CountryCode; region?: string; district?: string; query?: string; page?: number; pageSize?: number; filters?: DiscoveryFilters; sort?: EventSort } = {}): Promise<{ events: CloudEvent[]; total: number }> {
   const client = publicClient();
   if (sort === "recommended") {
     // Falls back to "newly added" when ranking is unavailable (RPC missing or > 5,000 matches).
-    const ranked = await listRecommendedPage({ client, country, region, query, page, pageSize, filters }).catch(() => null);
+    const ranked = await listRecommendedPage({ client, country, region, district, query, page, pageSize, filters }).catch(() => null);
     if (ranked) return ranked;
     sort = "latest";
   }
@@ -137,7 +145,7 @@ export async function listEvents({
     if (sort === "ending") request = request.order("start_date", { ascending: true, nullsFirst: false });
   }
   request = request.order("id");
-  if (region) request = request.eq("region_code", region);
+  request = applyPlace(request, region, district);
   // Words, tags, categories and long-enough description matches (src/lib/event-search.ts).
   request = applySearch(request, query);
   request = applyDiscoveryFilters(request, filters, country);
@@ -153,7 +161,7 @@ export async function listEvents({
 // The map must not inherit the poster grid's 24-item pagination. Fetch only
 // public marker fields, in bounded batches, without generating image URLs.
 // withTags also returns each point's tags (used to count tag chips; strip before sending to the client).
-export async function listEventMapPoints({ country, region = "", query = "", filters = emptyDiscoveryFilters, withTags = false }: { country?: CountryCode; region?: string; query?: string; filters?: DiscoveryFilters; withTags?: boolean } = {}) {
+export async function listEventMapPoints({ country, region = "", district = "", query = "", filters = emptyDiscoveryFilters, withTags = false }: { country?: CountryCode; region?: string; district?: string; query?: string; filters?: DiscoveryFilters; withTags?: boolean } = {}) {
   const client = publicClient();
   // category colours the marker; startDate/endDate are for server-side counts only (strip before sending).
   const result: { id: string; slug: string; title: string; latitude: number; longitude: number; countryCode?: CountryCode; category: EventCategory; startDate: string | null; endDate: string | null; tags?: string[] }[] = [];
@@ -164,7 +172,7 @@ export async function listEventMapPoints({ country, region = "", query = "", fil
       .or(activeSourceFilter())
       .order("created_at", { ascending: false }).order("id");
     if (country) request = request.eq("country_code", country);
-    if (region) request = request.eq("region_code", region);
+    request = applyPlace(request, region, district);
     request = applySearch(request, query);
     request = applyDiscoveryFilters(request, filters, country || "kr");
     const { data, error } = await request.range(offset, offset + 999);
@@ -288,14 +296,23 @@ export async function getRegions(country: CountryCode = "kr") {
   }
 }
 
+/** A 시·도's districts with listed events, most events first (Korea only). */
+export async function getDistricts(region: string): Promise<{ name: string; count: number }[]> {
+  if (!region) return [];
+  const { data, error } = await publicClient().from("event_districts").select("district, listed")
+    .eq("country_code", "kr").eq("region_code", region).order("listed", { ascending: false }).order("district");
+  if (error) throw new Error("동네 목록을 불러오지 못했어요.");
+  return (data || []).flatMap((row) => row.district ? [{ name: row.district, count: row.listed ?? 0 }] : []);
+}
+
 // ---- Empty result pages (src/lib/zero-result.ts).
 
 /** How many events the same listing would show (head count, no rows). */
-export async function countEvents({ country, region = "", query = "", filters = emptyDiscoveryFilters }: { country: CountryCode; region?: string; query?: string; filters?: DiscoveryFilters }) {
+export async function countEvents({ country, region = "", district = "", query = "", filters = emptyDiscoveryFilters }: { country: CountryCode; region?: string; district?: string; query?: string; filters?: DiscoveryFilters }) {
   const client = publicClient();
   let request = client.from("events").select("id", { count: "exact", head: true })
     .eq("country_code", country).eq("publication_status", "published").or(activeSourceFilter());
-  if (region) request = request.eq("region_code", region);
+  request = applyPlace(request, region, district);
   request = applySearch(request, query);
   request = applyDiscoveryFilters(request, filters, country);
   const { count, error } = await request;
@@ -346,14 +363,14 @@ export function rankDay(filters: DiscoveryFilters, country: CountryCode) {
 }
 // Every matching id (same filters as the list), ranked in the database, then
 // only the requested page is loaded with images. null = fall back to another order.
-async function listRecommendedPage({ client, country, region, query, page, pageSize, filters }: {
-  client: SupabaseClient<Database>; country: CountryCode; region: string; query: string; page: number; pageSize: number; filters: DiscoveryFilters;
+async function listRecommendedPage({ client, country, region, district, query, page, pageSize, filters }: {
+  client: SupabaseClient<Database>; country: CountryCode; region: string; district: string; query: string; page: number; pageSize: number; filters: DiscoveryFilters;
 }): Promise<{ events: CloudEvent[]; total: number } | null> {
   const ids: string[] = [];
   for (let offset = 0; offset < RANK_LIMIT; offset += 1000) {
     let request = client.from("events").select("id").eq("country_code", country).eq("publication_status", "published")
       .or(activeSourceFilter()).order("id");
-    if (region) request = request.eq("region_code", region);
+    request = applyPlace(request, region, district);
     request = applySearch(request, query);
     request = applyDiscoveryFilters(request, filters, country);
     const { data, error } = await request.range(offset, offset + 999);

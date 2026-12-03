@@ -1,5 +1,17 @@
 # Work Log
 
+## 2026-12-03 - District (시·군·구) pages
+
+- User: "다음 작업을 기획해보자" → "동네(시·군·구) 페이지". Plan `.omc/plans/district-pages.md` (Claude; Antigravity CLI not installed; approved "이대로 진행", including the DB change).
+- Data check: the 2nd address word is a 시/군/구 for 595 of 598 listed Korean events (Sejong has none); 123 districts, 50 with ≥ 3 events. Names repeat across 시·도 (중구 ×5), so a district always sits under its 시·도.
+- Migration `202612030001_event_districts.sql` (tested in a rolled-back transaction, then applied): stored generated column `events.district`, index, view `event_districts` (listed count per 시·도 + district), readable by anon.
+- Pages: `/regions/<시·도>/<시·군·구>` (and `?region=&district=` on the country page for searches): title/h1 "서울특별시 종로구의 축제와 행사", topic pages "서울특별시 종로구 공연", 4-level breadcrumb, canonical; noindex under 3 listings; a district the 시·도 does not list → 404. Queries narrow through `applyPlace` (region_code + district).
+- "동네별로 보기" chip row (src/components/district-chips.tsx) on 시·도 and district pages, desktop list and phone sheet: districts by count, top 8 then "더 보기" (all are links), current marked, "{시·도} 전체". Filters, sort and search keep the district; another 시·도 drops it. Event detail: "{district} 행사 더 보기" while the event is listed.
+- Sitemap: district pages and district × 축제/전시/공연/이번 주말 with ≥ 3 events (December: 143 district URLs, 1,302 total), counted through the cached topic counts.
+- Review (code-reviewer) → migration `202612030002_event_districts_stricter.sql` (applied): the 1st address word must be a 시·도 and the 2nd must not be a 시·도 or "…도시" ("대한민국 서울특별시 …", "인천 송도국제도시 …" gave wrong districts); 1,095 events with a district, 123 districts.
+- Review fixes: a failed district lookup on a district page is an error, not a 404; an unknown `?district=` redirects to the page without it; chip links keep only category/theme/this weekend and hide counts while filters narrow; the row also shows on a 시·도 with one district; screen-reader separator and "더 보기" aria-controls; sitemap counts are settled one by one, and a run with a failure is not cached.
+- Verified locally: tsc, 111 unit tests, build, HTTP QA 22/22 (district) + 32/32 (SEO), headless Chrome 10/10 (chips, filters, 더 보기, phone sheet, no hydration errors); re-review APPROVE.
+
 ## 2026-12-02 - Search topic pages, event share cards, RSS and Daum line
 
 - User: "다음 작업은?" → "방문자 늘리기". Plan `.omc/plans/search-and-share.md` (Claude; approved "이대로 진행").

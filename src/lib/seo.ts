@@ -112,8 +112,13 @@ export function collectionStructuredData(title: string, path: string, events: Fe
     mainEntity: { "@type": "ItemList", itemListElement: events.map((event, index) => ({ "@type": "ListItem", position: (page - 1) * 24 + index + 1, name: event.title, url: absoluteUrl(localizedPath(eventPath(event), locale)) })) },
   };
 }
-export function breadcrumbData(country: keyof typeof countries, locale: Locale, region?: { name: string; path: string }) {
-  const items = [{ name: brandName(locale), path: "/" }, { name: countries[country].english, path: countries[country].path }, ...(region ? [region] : [])];
+/** "/regions/서울특별시", or with a district "/regions/서울특별시/종로구" (.omc/plans/district-pages.md). */
+export function regionPath(region: string, district = "") {
+  return `/regions/${encodeURIComponent(region)}${district ? `/${encodeURIComponent(district)}` : ""}`;
+}
+/** 루크맵 › SOUTH KOREA › then the 시·도 and 시·군·구 pages, when the page is one of them. */
+export function breadcrumbData(country: keyof typeof countries, locale: Locale, places: { name: string; path: string }[] = []) {
+  const items = [{ name: brandName(locale), path: "/" }, { name: countries[country].english, path: countries[country].path }, ...places];
   return { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: items.map((item, index) => ({ "@type": "ListItem", position: index + 1, name: item.name, item: absoluteUrl(localizedPath(item.path, locale)) })) };
 }
 export function serializeJsonLd(value: unknown) { return JSON.stringify(value).replace(/</g, "\\u003c").replace(/\u2028/g, "\\u2028").replace(/\u2029/g, "\\u2029"); }

@@ -4,7 +4,8 @@ import dynamic from "next/dynamic";
 import Link from "next/link";
 import { useRouter, useSearchParams } from "next/navigation";
 import { useTranslations } from "./language-provider";
-import { explorerHeading, localizedPath } from "@/lib/seo";
+import { explorerHeading, localizedPath, regionPath } from "@/lib/seo";
+import { DistrictChips } from "./district-chips";
 import { countries, type CountryCode } from "@/lib/countries";
 import { todayInCountry, type FestivalEvent } from "@/lib/events";
 import { mapWeatherDay } from "@/lib/weather";
@@ -38,7 +39,7 @@ import type { NowPick } from "@/lib/weather";
 import { APPROXIMATE_METERS, NO_DISTANCE_METERS, countryAt, formatDistance, handOffPosition, nearbyEvents, takeHandedOffPosition, zoomForAccuracy, type Position } from "@/lib/nearby";
 const MobileEventSheet = dynamic(() => import("./mobile-event-sheet").then(module => module.MobileEventSheet), { ssr: false });
 
-export function Explorer({ country = "kr", events, mapPoints, total, regions, initialRegion = "", initialQuery = "", page = 1, initialEvent = null, filters = emptyDiscoveryFilters, initialView = "map", sort = DEFAULT_SORT, tagChips = [], featured = [], zeroResult = null, chipCounts = null, quickCounts = null, seasons = [], weekendShort = null, areaSummary = null, nowPicks = [], hot = [], recentComments = [] }: {
+export function Explorer({ country = "kr", events, mapPoints, total, regions, initialRegion = "", initialQuery = "", page = 1, initialEvent = null, filters = emptyDiscoveryFilters, initialView = "map", sort = DEFAULT_SORT, tagChips = [], featured = [], zeroResult = null, chipCounts = null, quickCounts = null, seasons = [], weekendShort = null, areaSummary = null, nowPicks = [], hot = [], recentComments = [], districts = [], initialDistrict = "" }: {
   country?: CountryCode; events: FestivalEvent[]; mapPoints: EventMapPoint[]; total: number;
   regions: { code: string; name: string }[]; initialRegion?: string; initialQuery?: string; page?: number;
   initialEvent?: FestivalEvent | null; filters?: DiscoveryFilters; initialView?: ExplorerView; sort?: EventSort; tagChips?: EventTag[]; featured?: FestivalEvent[];
@@ -55,6 +56,8 @@ export function Explorer({ country = "kr", events, mapPoints, total, regions, in
   areaSummary?: AreaSummaryData | null;
   /** Plain first page: "good to go now" (weather-aware), "실시간 HOT" and the newest comments. */
   nowPicks?: { event: FestivalEvent; pick: NowPick }[]; hot?: HotEvent[]; recentComments?: RecentComment[];
+  /** The 시·도's 시·군·구 with listed events, and the one this page shows (.omc/plans/district-pages.md). */
+  districts?: { name: string; count: number }[]; initialDistrict?: string;
 }) {
   const { t, locale } = useTranslations();
   const router = useRouter();
@@ -260,11 +263,15 @@ export function Explorer({ country = "kr", events, mapPoints, total, regions, in
   }, []);
   // Anything narrowing the list (used to offer a way back from an empty result).
   const filtered = !!(initialRegion || initialQuery || filters.when !== "all" || filters.bounds || filters.category || filters.theme);
+  // The district stays while the 시·도 stays; choosing another 시·도 drops it.
   function pathFor(region: string, text: string, nextFilters: DiscoveryFilters, targetPage = 1, nextSort: EventSort = sort) {
-    const path = country === "kr" && region && !text.trim() ? `/regions/${encodeURIComponent(region)}` : countries[country].path;
+    return placePath(region, region && region === initialRegion ? initialDistrict : "", text, nextFilters, targetPage, nextSort);
+  }
+  function placePath(region: string, district: string, text: string, nextFilters: DiscoveryFilters, targetPage = 1, nextSort: EventSort = sort) {
+    const path = country === "kr" && region && !text.trim() ? regionPath(region, district) : countries[country].path;
     return localizedPath(path, locale, {
       ...discoveryParams(nextFilters), ...(text.trim() ? { q: text.trim() } : {}),
-      ...(region && !path.startsWith("/regions/") ? { region } : {}), ...(targetPage > 1 ? { page: targetPage } : {}),
+      ...(region && !path.startsWith("/regions/") ? { region, ...(district ? { district } : {}) } : {}), ...(targetPage > 1 ? { page: targetPage } : {}),
       ...viewParams(isMobile ? viewRef.current : "map", nextSort),
     });
   }
@@ -286,7 +293,16 @@ export function Explorer({ country = "kr", events, mapPoints, total, regions, in
   const options = [...regions];
   // The page's one <h1>, the same words as its <title> ("서울특별시의 축제와 행사", "대한민국 축제").
   const regionName = regions.find(item => item.code === initialRegion)?.name;
-  const pageHeading = explorerHeading(t, country, regionName, filters, initialQuery);
+  const placeName = regionName && initialDistrict ? `${regionName} ${initialDistrict}` : regionName;
+  const pageHeading = explorerHeading(t, country, placeName, filters, initialQuery);
+  // "동네별로 보기" on a 시·도 or 시·군·구 page. Links keep only the topic filters (category, theme,
+  // this weekend), so crawlers are not led through every filter × district; counts are the
+  // district's whole listing, so they are hidden while anything narrows the page.
+  const chipFilters: DiscoveryFilters = { ...emptyDiscoveryFilters, category: filters.category, theme: filters.theme, when: filters.when === "weekend" ? "weekend" : "all" };
+  const districtNav = country === "kr" && regionName && (initialDistrict || districts.length > 1)
+    ? <DistrictChips regionName={regionName} districts={districts} current={initialDistrict} showCounts={!initialQuery && !Object.keys(discoveryParams(filters)).length}
+      allHref={placePath(initialRegion, "", "", chipFilters, 1, DEFAULT_SORT)} hrefFor={district => placePath(initialRegion, district, "", chipFilters, 1, DEFAULT_SORT)} />
+    : null;
   for (const event of events) if (event.region.trim() && !options.some(item => item.code === event.regionCode)) options.push({ code: event.regionCode, name: event.region });
 
   const searchForm = <form className="search-field country-search" onSubmit={event => { event.preventDefault(); apply(initialRegion, query, filters); }}>
@@ -382,7 +398,8 @@ export function Explorer({ country = "kr", events, mapPoints, total, regions, in
               {(group.groupPage + 1) * 24 < selectedIds.length && <button type="button" className="button button-secondary" onClick={() => { group.setGroupPage(value => value + 1); listRef.current?.focus({ preventScroll: true }); }}>{t("다음 →")}</button>}
             </nav>}
           </> : <>
-          {areaSummary && <AreaSummary summary={areaSummary} place={regionName || t("이 지도 영역")} filters={filters} disabled={pending} onShowOnMap={showOnMap} onChange={next => apply(initialRegion, initialQuery, next)} />}
+          {districtNav}
+          {areaSummary && <AreaSummary summary={areaSummary} place={placeName || t("이 지도 영역")} filters={filters} disabled={pending} onShowOnMap={showOnMap} onChange={next => apply(initialRegion, initialQuery, next)} />}
           {!filtered && page === 1 && sort === DEFAULT_SORT && <NowStrips nowPicks={nowPicks} hot={hot} recentComments={recentComments} featured={featured} onShowOnMap={showOnMap} />}
           {events.length
             ? <div className="split-panel__rows">{events.map(event => <EventListItem key={event.id} event={event} selected={selectedId === event.id} highlighted={highlightedId === event.id} onHover={handleCardHighlight} onShowOnMap={showOnMap} />)}</div>
@@ -423,7 +440,7 @@ export function Explorer({ country = "kr", events, mapPoints, total, regions, in
       </div>
     </div>
     {isMobile ? <>
-      <MobileEventSheet country={country} events={events} total={total} page={page} regions={options} region={initialRegion} query={initialQuery} filters={filters} pending={pending} tagChips={tagChips} featured={featured} zeroResult={zeroResult} onSearchInstead={searchInstead} themeCounts={chipCounts?.themes} weekendShort={weekendShort} nowPicks={nowPicks} hot={hot} recentComments={recentComments} areaSummary={areaSummary}
+      <MobileEventSheet country={country} events={events} total={total} page={page} regions={options} region={initialRegion} query={initialQuery} filters={filters} pending={pending} tagChips={tagChips} featured={featured} zeroResult={zeroResult} onSearchInstead={searchInstead} themeCounts={chipCounts?.themes} weekendShort={weekendShort} nowPicks={nowPicks} hot={hot} recentComments={recentComments} areaSummary={areaSummary} districtNav={districtNav} placeName={placeName}
         selectedIds={selectedIds} selectedId={selectedId} onSelect={setSelectedId}
         selectionLabel={nearbyActive ? t("내 주변 {km}km", { km: nearby!.radiusKm }) : undefined}
         distanceOf={nearbyActive && nearby!.distances ? (id) => nearby!.distances!.get(id) : undefined} onSelectionClear={() => { setSelectedIds(null); setSelectedId(""); }}

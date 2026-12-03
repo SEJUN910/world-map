@@ -11,6 +11,8 @@ export type FestivalEvent = {
   descriptionContent?: RichDocument | null;
   region: string;
   regionCode: string;
+  /** 시·군·구 from the address (Korea), for district pages. */
+  district?: string;
   venue: string;
   address: string;
   latitude: number;
