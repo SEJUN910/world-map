@@ -446,6 +446,47 @@ export async function listNowPicks(country: CountryCode, limit = 10): Promise<{ 
   });
 }
 
+// ---- "포스터 넘겨보기" (.omc/plans/poster-swipe.md).
+export type SwipeCandidate = { id: string; category: string; region: string };
+/**
+ * The deck's events under a page's conditions: listed, not ended, with a poster. Without a
+ * date filter it keeps those on now or starting within 14 days, unless that leaves under 20.
+ */
+export async function listSwipeCandidates({ country, region = "", district = "", query = "", filters = emptyDiscoveryFilters }: { country: CountryCode; region?: string; district?: string; query?: string; filters?: DiscoveryFilters }): Promise<SwipeCandidate[]> {
+  const client = publicClient();
+  const today = todayInCountry(country);
+  const rows: { id: string; category: string; region_code: string; start_date: string | null }[] = [];
+  for (let offset = 0; offset < 2000; offset += 1000) {
+    let request = client.from("events")
+      .select("id,category,region_code,start_date,source_image_url,event_images(storage_path)")
+      .eq("country_code", country)
+      .eq("publication_status", "published")
+      .or(activeSourceFilter())
+      .or(`end_date.gte.${today},and(end_date.is.null,start_date.gte.${today})`)
+      .order("id");
+    request = applyPlace(request, region, district);
+    request = applySearch(request, query);
+    request = applyDiscoveryFilters(request, filters, country);
+    const { data, error } = await request.range(offset, offset + 999);
+    if (error) throw new Error("넘겨볼 행사를 불러오지 못했어요.");
+    for (const row of data || []) {
+      const images = Array.isArray(row.event_images) ? row.event_images : row.event_images ? [row.event_images] : [];
+      if (row.source_image_url || images.length) rows.push(row);
+    }
+    if (!data || data.length < 1000) break;
+  }
+  const soonest = new Date(`${today}T00:00:00Z`);
+  soonest.setUTCDate(soonest.getUTCDate() + 14);
+  const horizon = soonest.toISOString().slice(0, 10);
+  const soon = filters.when === "all" ? rows.filter((row) => !row.start_date || row.start_date <= horizon) : rows;
+  return (soon.length >= 20 ? soon : rows).map((row) => ({ id: row.id, category: row.category, region: row.region_code }));
+}
+/** HOT event ids (the "실시간 HOT" score), for the deck's first cards. */
+export async function listHotEventIds(country: CountryCode, limit = 10): Promise<string[]> {
+  const { data, error } = await publicClient().rpc("hot_events", { p_country: country, p_today: todayInCountry(country), p_limit: limit });
+  return error || !data ? [] : data.map((row) => row.event_id);
+}
+
 // ---- "실시간 HOT" and "최근 댓글" (.omc/plans/hot-and-comments-feed.md).
 export type HotEvent = { event: FestivalEvent; views: number };
 export type RecentComment = { id: string; name: string; body: string; at: string; event: FestivalEvent };

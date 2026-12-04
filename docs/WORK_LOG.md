@@ -1,5 +1,17 @@
 # Work Log
 
+## 2026-12-04 - Poster swipe ("포스터 넘겨보기") and strip arrows
+
+- Traffic check first (analytics_hits, last 45 days): 22 visitors in 25 days, almost no search arrivals yet; "겨울" searched 6× with 0 results, a typo ("불꼿축제") too. Too little traffic to steer by numbers.
+- User: "오락적인 기능… 둘러보기가 편하진 않잖아?" → "포스터 넘겨보기", asked how it picks (by region? random?). Plan `.omc/plans/poster-swipe.md` (Claude; approved "이대로 진행", including the DB check change).
+- Also from the user's screenshot: the "지금 가기 좋은" strip could not be scrolled with a mouse → ‹ › buttons on desktop (hover + fine pointer), hidden at either end (commit 49649a6).
+- Deck: "넘겨보기" button on country / 시·도 / 시·군·구 pages (desktop summary row, phone sheet heading); takes the page's own conditions (place, search, filters); `?swipe=1` reopens it (noindex). Full screen, one poster per screen: CSS scroll snapping on phones (swipe up), ↑/↓ keys and buttons on computers; ♥ (existing hearts), share, "자세히 보기" (existing detail, analytics via 'swipe').
+- Order (src/lib/swipe-order.ts, unit-tested): candidates on now or starting within 14 days (all if under 20), daily seeded shuffle (same day + conditions = same order), HOT in the first ten, no third of a category (and, on the country deck, of a 시·도) in a row when the rest allows it, posters seen on the device in the last 7 days at the end. Data: every listed event has a poster; Korea 574 (공연 355, 전시 163, 축제 56), so plain random would be mostly Seoul performances.
+- Server: `/api/swipe-deck` (ids, category, 시·도 + HOT ids); posters load ten at a time through `/api/map-posters`.
+- Migration `202612040001_analytics_via_swipe.sql` (tested in a rolled-back transaction, then applied): analytics via also accepts 'swipe'; admin summary shows it.
+- Review (code-reviewer) fixes: opening the deck is a history entry (phone back closes it); the page behind is inert while open; a failed poster batch shows "다시 시도"; loading shows as a notice over the deck, not a card in it (Chrome re-snaps to a snapped card and followed a trailing "loading" card to the end); stale batches from a reloaded deck are dropped; the counter leaves out ids without a poster; tapping the poster opens the detail; HOT placed before the single spread (stays in the first ten, runs ≤ 2); deck API cached 5 minutes at the edge; admin share includes swipe.
+- Verified locally: tsc, 120 unit tests, build, headless Chrome 35/35 (desktop and phone, filters carried, order stable, seen last, detail + via, ♥ parity, back closes, focus kept inside, noindex, English, no hydration errors) plus a failed-batch retry check. Test event views with via 'swipe' reached the production analytics table from these checks.
+
 ## 2026-12-03 - District (시·군·구) pages
 
 - User: "다음 작업을 기획해보자" → "동네(시·군·구) 페이지". Plan `.omc/plans/district-pages.md` (Claude; Antigravity CLI not installed; approved "이대로 진행", including the DB change).

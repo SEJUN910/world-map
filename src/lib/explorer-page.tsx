@@ -16,7 +16,7 @@ import { isResizablePoster } from "./poster-hosts";
 import { normalizeDiscoveryFilters, discoveryParams, emptyDiscoveryFilters, normalizeSort, normalizeView, viewParams, DEFAULT_SORT, type EventSort } from "./discovery-filters";
 import { countTags, selectVisibleTags, type EventTag } from "./event-tags";
 import { seasonThemesOn, YEAR_ROUND_THEMES, type EventTheme } from "./event-themes";
-export type ExplorerParams = { q?: string; region?: string; district?: string; page?: string; event?: string; lang?: string; when?: string; from?: string; to?: string; bounds?: string; category?: string; tag?: string; theme?: string; view?: string; sort?: string };
+export type ExplorerParams = { q?: string; region?: string; district?: string; swipe?: string; page?: string; event?: string; lang?: string; when?: string; from?: string; to?: string; bounds?: string; category?: string; tag?: string; theme?: string; view?: string; sort?: string };
 function normalized(params: ExplorerParams) {
   const text = (value: unknown) => typeof value === "string" ? value.slice(0, 100) : "";
   return { region: text(params.region), district: text(params.district).trim(), query: text(params.q).trim(), page: Math.max(1, Math.min(10000, Math.floor(Number(params.page) || 1))), eventId: text(params.event), filters: normalizeDiscoveryFilters(params), view: normalizeView(params.view), sort: normalizeSort(params.sort) };
@@ -157,7 +157,7 @@ export async function explorerMetadata(country: CountryCode, params: ExplorerPar
   // Event share card: our own 1200×630 card, except posters that may not be altered
   // (KOGL Type 3 TourAPI images, member uploads), which are shared as they are.
   const image = !event ? "/og" : event.poster && !isResizablePoster(event.poster) ? `/images/events/${event.id}` : `/og/event/${event.id}?lang=${ctx.locale}`;
-  return pageMetadata({ title: ctx.title, description: ctx.description, path: ctx.path, locale: ctx.locale, values: ctx.values, noindex: event ? expired : ctx.view === "list" || ctx.sort !== DEFAULT_SORT || !!ctx.query || (narrowed && !indexableTopic) || !ctx.data.result.total || (!!params.region && !ctx.region) || (!!params.district && !ctx.district) || (!!ctx.district && ctx.data.result.total < TOPIC_MIN_EVENTS), image, imageSize: image.startsWith("/og") ? { width: 1200, height: 630 } : undefined });
+  return pageMetadata({ title: ctx.title, description: ctx.description, path: ctx.path, locale: ctx.locale, values: ctx.values, noindex: event ? expired : ctx.view === "list" || !!params.swipe || ctx.sort !== DEFAULT_SORT || !!ctx.query || (narrowed && !indexableTopic) || !ctx.data.result.total || (!!params.region && !ctx.region) || (!!params.district && !ctx.district) || (!!ctx.district && ctx.data.result.total < TOPIC_MIN_EVENTS), image, imageSize: image.startsWith("/og") ? { width: 1200, height: 630 } : undefined });
 }
 export async function ExplorerPage({ country, params, routePath, districtRoute = false }: { country: CountryCode; params: ExplorerParams; routePath?: string; districtRoute?: boolean }) {
   const ctx = await context(country, params, routePath, districtRoute);

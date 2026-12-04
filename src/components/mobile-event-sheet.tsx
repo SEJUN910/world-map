@@ -1,4 +1,5 @@
 "use client";
+import { SwipeIcon } from "./swipe-icon";
 import type { ReactNode } from "react";
 import { useCallback, useEffect, useRef, useState } from "react";
 import { Sheet, type SheetRef } from "react-modal-sheet";
@@ -32,6 +33,8 @@ type Props = {
   pageHref: (page: number) => string;
   onHeight: (height: number) => void;
   view: ExplorerView; onViewChange: (view: ExplorerView) => void;
+  /** Opens "포스터 넘겨보기" (absent when there is nothing to swipe). */
+  onSwipe?: (button: HTMLButtonElement) => void;
   sort: EventSort; onSort: (sort: EventSort) => void;
   onShowOnMap: (event: FestivalEvent) => void;
   // "Near me": heading for the selection and the distance of each row.
@@ -59,7 +62,7 @@ function TrackHeight({ onHeight }: { onHeight: Props["onHeight"] }) {
 const SNAP_MIN = 84, SNAP_PREVIEW = 188, LIST = 4;
 
 export function MobileEventSheet(props: Props) {
-  const { country, events, total, page, regions, region, query, filters, pending, tagChips, selectedIds, selectedId, onSelect, onApply, onSelectionClear, pageHref, onHeight, view, onViewChange, sort, onSort, onShowOnMap, selectionLabel, distanceOf, featured = [], zeroResult = null, onSearchInstead, themeCounts = null, weekendShort = null, nowPicks = [], hot = [], recentComments = [], areaSummary = null, districtNav = null, placeName } = props;
+  const { country, events, total, page, regions, region, query, filters, pending, tagChips, selectedIds, selectedId, onSelect, onApply, onSelectionClear, pageHref, onHeight, view, onViewChange, sort, onSort, onShowOnMap, selectionLabel, distanceOf, featured = [], zeroResult = null, onSearchInstead, themeCounts = null, weekendShort = null, nowPicks = [], hot = [], recentComments = [], areaSummary = null, districtNav = null, placeName, onSwipe } = props;
   const { t } = useTranslations();
   const reduced = useReducedMotion();
   const sheet = useRef<SheetRef>(null);
@@ -167,6 +170,7 @@ export function MobileEventSheet(props: Props) {
             <span>{t("총 {count}개", { count: selectedIds ? selectedIds.length : total })}{!selectedIds && filterCount > 0 && <em className="event-sheet__filtered"> · {t("필터 {count}", { count: filterCount })}</em>}</span>
             {/* Leaving a map selection or "near me": one chip here instead of a row of its own. */}
             {selectedIds && <button type="button" className="event-sheet__clear" onClick={onSelectionClear} aria-label={t("전체 목록")}><span aria-hidden="true">×</span> {t("전체")}</button>}
+            {!selectedIds && onSwipe && <button type="button" className="swipe-open" onClick={(click) => onSwipe(click.currentTarget)}><SwipeIcon />{t("넘겨보기")}</button>}
             {/* Map ⇄ list lives here, not floating over the map or the rows. */}
             <button type="button" className="atlas-view-switch" onClick={() => onViewChange(view === "list" ? "map" : "list")}>
               {view === "list"
