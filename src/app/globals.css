@@ -2086,7 +2086,6 @@ body:has(.site-header) .language-select--floating { top: auto; bottom: 16px; }
 body:has(.site-header) .site-tools { top: auto; bottom: 16px; }
 @media (max-width: 700px) {
   .site-tools { top: auto; right: 16px; bottom: 16px; }
-  .site-tools--atlas { top: 190px; bottom: auto; }
 }
 
 .atlas-mobile-actions { display: none; }
@@ -2873,11 +2872,9 @@ body:has(.site-header) .site-tools { top: auto; bottom: 16px; }
 .event-sheet__scroll :is(.hot-list, .recent-comments) { padding-left: 0; padding-right: 0; }
 
 /* "포스터 넘겨보기" (src/components/poster-swipe.tsx, .omc/plans/poster-swipe.md). */
-.swipe-open { display: inline-flex; align-items: center; gap: 5px; min-height: 30px; margin-left: auto; padding: 0 12px; border: 0; border-radius: 15px; background: linear-gradient(135deg, #ff6a3d, #e4387a); color: #fff; font: inherit; font-size: 12.5px; font-weight: 700; box-shadow: 0 2px 8px #e4387a40; cursor: pointer; }
+.swipe-open { display: inline-flex; align-items: center; justify-content: center; gap: 5px; min-height: 30px; padding: 0 12px; border: 0; border-radius: 15px; background: linear-gradient(135deg, #ff6a3d, #e4387a); color: #fff; font: inherit; font-size: 12.5px; font-weight: 700; box-shadow: 0 2px 8px #e4387a40; cursor: pointer; }
 .swipe-open:hover { filter: brightness(1.06); }
 .swipe-open:focus-visible { outline: 2px solid #1f5fd1; outline-offset: 2px; }
-.event-sheet__heading > .swipe-open { flex: 0 0 auto; min-height: 32px; margin-left: auto; padding: 0 12px; border: 0; border-radius: 16px; background: linear-gradient(135deg, #ff6a3d, #e4387a); color: #fff; font-size: 12px; font-weight: 700; white-space: nowrap; }
-.event-sheet__heading > .swipe-open + .atlas-view-switch { margin-left: 0; }
 .poster-swipe { position: fixed; inset: 0; z-index: 2147483000; display: flex; flex-direction: column; background: #0d1119; color: #fff; outline: none; }
 .poster-swipe__head { position: absolute; inset: 0 0 auto; z-index: 3; display: flex; align-items: center; gap: 10px; padding: max(10px, env(safe-area-inset-top)) 12px 18px 16px; background: linear-gradient(#0d1119d9, #0d111900); pointer-events: none; }
 .poster-swipe__head > * { pointer-events: auto; }
@@ -2937,13 +2934,9 @@ body:has(.site-header) .site-tools { top: auto; bottom: 16px; }
 }
 
 /* 지도 다트 던지기 (/dart): one full screen, big type, made to be played together on one screen. */
-.dart-open { display: inline-flex; align-items: center; gap: 4px; min-height: 30px; margin-left: auto; padding: 0 11px; border-radius: 15px; background: #fff3e6; color: #b23c0a; font-size: 12.5px; font-weight: 700; text-decoration: none; white-space: nowrap; box-shadow: inset 0 0 0 1px #ffc89e; }
-.swipe-open + .dart-open { margin-left: 6px; }
+.dart-open { display: inline-flex; align-items: center; justify-content: center; gap: 4px; min-height: 30px; padding: 0 11px; border-radius: 15px; background: #fff3e6; color: #b23c0a; font-size: 12.5px; font-weight: 700; text-decoration: none; white-space: nowrap; box-shadow: inset 0 0 0 1px #ffc89e; }
 .dart-open:hover { background: #ffe8d1; }
 .dart-open:focus-visible { outline: 2px solid #1f5fd1; outline-offset: 2px; }
-.event-sheet__heading > .dart-open { flex: 0 0 auto; justify-content: center; width: 32px; min-height: 32px; padding: 0; border-radius: 16px; font-size: 16px; }
-.event-sheet__heading > .swipe-open + .dart-open { margin-left: 4px; }
-.event-sheet__heading > .dart-open + .atlas-view-switch { margin-left: 0; }
 
 .dart-page { position: fixed; inset: 0; overflow: hidden; background: #dbe8f7; color: #1c2433; font-family: "Noto Sans KR", Arial, sans-serif; }
 /* .maplibregl-map sets position: relative; this keeps the map filling the screen. */
@@ -3047,3 +3040,28 @@ body:has(.site-header) .site-tools { top: auto; bottom: 16px; }
   .dart-page__turn ~ .dart-history { top: calc(max(10px, env(safe-area-inset-top)) + 146px); }
 }
 @media (prefers-reduced-motion: reduce) { .dart-page__dart { display: none; } }
+
+/* "넘겨보기" and "다트" at the top right: beside saved/account on desktop, end of the chips row on phones. */
+.atlas-play { position: fixed; top: 22px; right: 24px; z-index: 6; display: flex; align-items: center; gap: 8px; }
+.atlas-play > .site-tools { position: static; }
+.atlas-play > :is(.swipe-open, .dart-open) { min-height: 40px; padding: 0 15px; border-radius: 12px; font-size: 13.5px; box-shadow: 0 1px 4px #0000002e; }
+.atlas-play > .dart-open { background: #fff; }
+.atlas-play > .dart-open:hover { background: #fff3e6; }
+.split-map .discover-bar { right: 330px; }
+/* Narrow desktops and tablets: icons only, so the chips bar keeps its room. */
+@media (min-width: 701px) and (max-width: 1100px) {
+  .atlas-play > :is(.swipe-open, .dart-open) { width: 40px; padding: 0; font-size: 16px; }
+  .atlas-play__label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+  .split-map .discover-bar { right: 230px; }
+}
+@media (max-width: 700px) {
+  .country-page--split .atlas-play { display: none; }
+}
+.atlas-top__play { display: none; }
+@media (max-width: 700px) {
+  .atlas-top__chips { display: flex; align-items: center; gap: 6px; }
+  .atlas-top__chips .category-chips { flex: 1; min-width: 0; }
+  .atlas-top__play { display: flex; flex: 0 0 auto; gap: 6px; padding-right: 12px; pointer-events: auto; }
+  .atlas-top__play > :is(.swipe-open, .dart-open) { width: 36px; min-height: 36px; padding: 0; border-radius: 50%; font-size: 17px; box-shadow: 0 2px 6px #182c4c33; }
+  .atlas-top__play > .dart-open { background: #fff; }
+}

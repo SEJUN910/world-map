@@ -135,6 +135,44 @@ export function PosterSwipe({ country, query, place, byRegion, onClose }: {
     const target = Math.max(0, Math.min(next, el.children.length - 1));
     el.scrollTo({ top: target * el.clientHeight, behavior: still() ? "auto" : "smooth" });
   }, []);
+  // Mouse wheel / trackpad: one poster per notch or gesture. With mandatory snapping Chrome pulls a
+  // single notch (~100px) back to the same poster, so the wheel is handled here, over the whole
+  // deck (buttons and header too) but not inside the detail dialog. Pinch zoom (ctrl + wheel) is
+  // left alone. Every other wheel is cancelled from its first event (Chrome only lets the first
+  // one be cancelled for the rest of a gesture). A trackpad's fading tail — small or shrinking
+  // deltas — keeps the lock, so one flick is one step; equal mouse notches step each time.
+  const indexRef = useRef(index);
+  indexRef.current = index;
+  const ready = status === "ready" && order.length > 0;
+  useEffect(() => {
+    const deck = root.current;
+    if (!ready || !deck) return;
+    let sum = 0, lockedUntil = 0, last = 0, previous = 0;
+    const onWheel = (event: WheelEvent) => {
+      if (event.ctrlKey || (event.target as Element | null)?.closest?.("dialog")) return;
+      event.preventDefault();
+      if (Math.abs(event.deltaY) < Math.abs(event.deltaX)) return;
+      const el = track.current;
+      if (!el) return;
+      const delta = event.deltaY * (event.deltaMode === 1 ? 40 : event.deltaMode === 2 ? el.clientHeight : 1);
+      const size = Math.abs(delta), now = performance.now();
+      const gap = now - last;
+      last = now;
+      if (now < lockedUntil) {
+        if (size < 40 || size < previous) lockedUntil = Math.max(lockedUntil, now + 150);
+        previous = size; sum = 0;
+        return;
+      }
+      if (gap > 200) sum = 0;
+      previous = size;
+      sum += delta;
+      if (Math.abs(sum) < 30) return;
+      go(indexRef.current + Math.sign(sum));
+      sum = 0; lockedUntil = now + 450;
+    };
+    deck.addEventListener("wheel", onWheel, { passive: false });
+    return () => deck.removeEventListener("wheel", onWheel);
+  }, [ready, go]);
   const onScroll = () => {
     const el = track.current;
     if (!el || !el.clientHeight) return;

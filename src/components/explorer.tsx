@@ -332,6 +332,11 @@ export function Explorer({ country = "kr", events, mapPoints, total, regions, in
   // "지도 다트 던지기" with this page's country, 시·도, category and weekend choice.
   const dartHref = localizedPath("/dart", locale, { country: country === "kr" ? undefined : country, region: country === "kr" ? initialRegion || undefined : undefined, category: filters.category && filters.category !== "other" ? filters.category : undefined, when: filters.when === "weekend" ? "weekend" : undefined });
   const openSwipe = (button: HTMLButtonElement) => { swipeOpener.current = button; toggleSwipe(true); };
+  // "넘겨보기" and "다트": top right, beside saved/account (desktop) or at the end of the chips row (phone).
+  const playButtons = (compact: boolean) => <>
+    {total > 0 && <button type="button" className="swipe-open" title={t("포스터를 한 장씩 넘겨보기")} aria-label={compact ? t("포스터 넘겨보기") : undefined} onClick={(click) => openSwipe(click.currentTarget)}><SwipeIcon />{!compact && <span className="atlas-play__label">{t("넘겨보기")}</span>}</button>}
+    <Link prefetch={false} className="dart-open" href={dartHref} title={t("지도 다트 던지기")} aria-label={compact ? t("지도 다트 던지기") : undefined}><span aria-hidden="true">🎯</span>{!compact && <span className="atlas-play__label">{t("다트")}</span>}</Link>
+  </>;
   const pageHeading = explorerHeading(t, country, placeName, filters, initialQuery);
   // "동네별로 보기" on a 시·도 or 시·군·구 page. Links keep only the topic filters (category, theme,
   // this weekend), so crawlers are not led through every filter × district; counts are the
@@ -403,7 +408,7 @@ export function Explorer({ country = "kr", events, mapPoints, total, regions, in
           </form>
           <MobileMenu country={country} onCreate={() => createOpener.current?.querySelector("a")?.click()} />
           </div>
-          <div className="atlas-top__chips"><CategoryChips value={filters.category} counts={chipCounts?.categories} disabled={pending} onChange={category => apply(initialRegion, initialQuery, { ...filters, category, tag: "" })} /></div>
+          <div className="atlas-top__chips"><CategoryChips value={filters.category} counts={chipCounts?.categories} disabled={pending} onChange={category => apply(initialRegion, initialQuery, { ...filters, category, tag: "" })} /><div className="atlas-top__play">{playButtons(true)}</div></div>
         </div>
         {/* The one "post an event" dialog on phones: opened from the menu or by ?create=1. */}
         <span ref={createOpener}><EventCreateButton openFromQuery className="atlas-create-opener" /></span>
@@ -423,8 +428,6 @@ export function Explorer({ country = "kr", events, mapPoints, total, regions, in
             <button type="button" className="list-view__chip" onClick={() => { setSelectedIds(null); setSelectedId(""); listRef.current?.scrollTo({ top: 0 }); listRef.current?.focus({ preventScroll: true }); }}>{t("전체 목록")}</button>
           </> : <span>{t("총 {count}개", { count: total })}{weekendShort != null && total > 0 && <> · {t("주말 기간 행사 {count}개", { count: weekendShort })}</>}</span>}
           {filters.bounds && <button type="button" className="list-view__chip" onClick={() => apply(initialRegion, initialQuery, { ...filters, bounds: "" })}>{t("현재 지도 영역")} <span aria-hidden="true">×</span><span className="visually-hidden">{t("영역 해제")}</span></button>}
-          {!selectedIds && total > 0 && <button type="button" className="swipe-open" title={t("포스터를 한 장씩 넘겨보기")} onClick={(click) => openSwipe(click.currentTarget)}><SwipeIcon />{t("넘겨보기")}</button>}
-          {!selectedIds && <Link prefetch={false} className="dart-open" href={dartHref} title={t("지도 다트 던지기")}><span aria-hidden="true">🎯</span>{t("다트")}</Link>}
         </div>
         <div ref={listRef} className="split-panel__list" aria-busy={pending || group.loading} tabIndex={-1}>
           {selectedIds ? <>
@@ -485,8 +488,8 @@ export function Explorer({ country = "kr", events, mapPoints, total, regions, in
         selectionLabel={nearbyActive ? t("내 주변 {km}km", { km: nearby!.radiusKm }) : undefined}
         distanceOf={nearbyActive && nearby!.distances ? (id) => nearby!.distances!.get(id) : undefined} onSelectionClear={() => { setSelectedIds(null); setSelectedId(""); }}
         onApply={apply} pageHref={pageHref} onHeight={onHeight}
-        view={view} onViewChange={changeView} sort={sort} onSort={applySort} onShowOnMap={showOnMap} onSwipe={total > 0 ? openSwipe : undefined} dartHref={dartHref} />
-    </> : <SiteTools atlas />}
+        view={view} onViewChange={changeView} sort={sort} onSort={applySort} onShowOnMap={showOnMap} />
+    </> : <div className="atlas-play">{playButtons(false)}<SiteTools atlas /></div>}
     {swipeOpen && <PosterSwipe country={country} query={swipeQuery} place={placeName || t(countries[country].name)} byRegion={!initialRegion} onClose={() => toggleSwipe(false)} />}
   </div>;
 }

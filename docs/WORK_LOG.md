@@ -1,5 +1,12 @@
 # Work Log
 
+## 2026-12-04 - Mouse wheel in 넘겨보기; 넘겨보기/다트 buttons to the top right
+
+- User (screenshot of the deck): "스크롤로 안넘겨지네?" — with mandatory snapping Chrome pulled each wheel notch (~100px) back to the same poster. Now the whole deck handles the wheel: one poster per notch or trackpad gesture (fading or shrinking tail keeps the lock; sideways jitter cancelled from the first event; pinch zoom and the detail dialog left alone).
+- User: "다트 버튼도 위치가 애매한데 우측상단이 나을거 같기도" → desktop: "넘겨보기" and "다트" beside saved/account at the map's top right (icons only from 701 to 1100px so the chips bar keeps room); phone: two round buttons at the end of the 전체/축제/전시/공연 row. Removed from the list summary row and the phone sheet heading (its title shows in full again).
+- Review (code-reviewer) fixes: preventDefault on the first wheel event, decaying deltas extend the lock, wheel over the deck's buttons pages too, tablet widths icons-only, leftover comments/dead CSS.
+- Verified locally: tsc, 127 unit tests, build, headless Chrome 12/12 (placement desktop/768/900/phone, wheel notches, up, trackpad burst, strong flick, jitter, over side buttons, no hydration errors), swipe 35/35, darts 39/39.
+
 ## 2026-12-04 - Map darts ("지도 다트 던지기", /dart)
 
 - User: "미니게임같은것도 넣고싶은데" → asked for ideas with sources first → "지도 다트 던지기 하자"; unlimited throws; "화면 가득차서… 게임전용 풀페이지로… 사람들 다같이 보여서". Plan `.omc/plans/map-dart.md` (Claude; approved, including the DB check change).
