@@ -626,4 +626,11 @@ export const messages: [string, string, string][] = [
   ["다음 사람 던지기", "Next player throws", "換下一位射"],
   ["다시 던지기", "Throw again", "再射一次"],
   ["던지기", "Throw", "射出"],
+  ["세기", "Power", "力道"],
+  ["놓으면 발사!", "Release to shoot!", "放開就發射！"],
+  ["꾹 눌러서 쏘기", "Press and hold to shoot", "按住來射"],
+  ["방향 고정! 세기를 보고 놓으세요", "Direction locked! Watch the power and release", "方向固定！看準力道再放開"],
+  ["누르는 순간 방향 고정 · 놓으면 발사 · 스페이스바도 돼요", "Press to lock the direction · release to shoot · Space works too", "按下固定方向 · 放開發射 · 也可用空白鍵"],
+  ["랜덤으로 던지기", "Throw at random", "隨機射一支"],
+  ["풍덩! 땅을 벗어났어요. 다시 쏴요", "Splash! That missed the land. Shoot again", "撲通！沒射中陸地，再射一次"],
 ];

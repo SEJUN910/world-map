@@ -1,5 +1,14 @@
 # Work Log
 
+## 2026-12-04 - Darts: aim and shoot (direction swing + power gauge), page design; deck mouse drag
+
+- User: the deck did not move by dragging, ♥ count cut off → mouse drag pages the deck (60px or more, a drag is not a poster click); the deck's ♥ kept the shared 36px height (commit a4d21aa).
+- User (screenshot of the dart button): "텍스트랑 디자인 무슨일이야… 게이지나 세기 방향 조절해서 활쏘는것처럼". Asked how; user: no score ("점수가 높다고 지역 고를 때 무슨 장점?") — aiming well is the skill (you land where you want to go); "누르고 있다가 놓기", sea → "풍덩! 다시".
+- Aim view: a dart launcher below the landing area swings (src/lib/dart.ts `launchSetup`, `swingAt`); press (button, Space/Enter, touch) locks the direction, holding runs the power gauge (`powerAt`), release shoots on an arc to `aimSpot(launch, bearing, reachAt(power))`. Off the country's land: splash + "풍덩! 땅을 벗어났어요. 다시 쏴요", same player again. On land: the result view as before; Space or "다시 던지기" returns to aiming. "랜덤으로 던지기" keeps the random throw; reduced motion uses it as the main button.
+- Design: one control panel (gauge, hold button, hint, count + random link), SVG dart instead of the emoji, weight 700 instead of a synthesized 800.
+- Review (code-reviewer) fixes: a shared `?at=` link's zoom was overridden by the aim fit; pointercancel/blur cancel instead of shooting; players locked mid-flight; camera stopped before the flight is measured; links keep their own Enter; no redundant per-frame map updates.
+- Verified locally: tsc, 129 unit tests (every part of Korea within reach of some direction/power), build, headless Chrome aim 14/14 (swing, key/mouse/touch hold, splash, random, reduced motion, phone, shared-link camera), darts 39/39, swipe 35/35 + drag 9/9.
+
 ## 2026-12-04 - Mouse wheel in 넘겨보기; 넘겨보기/다트 buttons to the top right
 
 - User (screenshot of the deck): "스크롤로 안넘겨지네?" — with mandatory snapping Chrome pulled each wheel notch (~100px) back to the same poster. Now the whole deck handles the wheel: one poster per notch or trackpad gesture (fading or shrinking tail keeps the lock; sideways jitter cancelled from the first event; pinch zoom and the detail dialog left alone).

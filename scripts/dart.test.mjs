@@ -6,7 +6,7 @@ import { geoContains } from "d3-geo";
 const compile = (source) => `data:text/javascript;base64,${Buffer.from(ts.transpileModule(source, { compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2022 } }).outputText).toString("base64")}`;
 const file = (name) => readFile(new URL(`../src/lib/${name}.ts`, import.meta.url), "utf8");
 const nearbyUrl = compile((await file("nearby")).replace('"./countries"', JSON.stringify(compile(await file("countries")))));
-const { boxAround, randomSpot, dartResult, circleRing, parseSpot, formatSpot, cleanPlayers } = await import(compile((await file("dart")).replace('"./nearby"', JSON.stringify(nearbyUrl))));
+const { boxAround, randomSpot, dartResult, circleRing, parseSpot, formatSpot, cleanPlayers, launchSetup, aimSpot, swingAt, powerAt, reachAt } = await import(compile((await file("dart")).replace('"./nearby"', JSON.stringify(nearbyUrl))));
 const outline = async (name) => JSON.parse(await readFile(new URL(`../public/assets/${name}.json`, import.meta.url), "utf8"));
 const seeded = (seed) => () => { seed = (seed * 1664525 + 1013904223) >>> 0; return seed / 4294967296; };
 
@@ -70,4 +70,36 @@ test("shared spots parse only inside the box", () => {
 test("players: trimmed, unique, at most eight of 12 characters", () => {
   assert.deepEqual(cleanPlayers(["  민수 ", "민수", "", "지영", "a very long name here"]), ["민수", "지영", "a very long"]);
   assert.equal(cleanPlayers(Array.from({ length: 12 }, (_, i) => `p${i}`)).length, 8);
+});
+
+test("aimed throws: launcher below the box, every part of Korea within reach", async () => {
+  const box = [124, 33, 132, 39];
+  const { launch, swingDeg, reachKm } = launchSetup(box);
+  assert.ok(launch.latitude < 33 && launch.longitude === 128);
+  assert.ok(swingDeg >= 30 && swingDeg <= 70);
+  const north = aimSpot(launch, 0, 100);
+  assert.ok(Math.abs((north.latitude - launch.latitude) * 111.32 - 100) < 0.01 && north.longitude === launch.longitude);
+  const east = aimSpot(launch, 90, 100);
+  assert.ok(Math.abs(east.latitude - launch.latitude) < 1e-9 && east.longitude > launch.longitude);
+  // Seoul, Busan, Jeju and Gangneung can all be reached by some direction and power.
+  const geometry = await outline("korea");
+  for (const [lat, lng] of [[37.57, 126.98], [35.18, 129.08], [33.5, 126.53], [37.75, 128.88]]) {
+    let best = Infinity;
+    for (let b = -swingDeg; b <= swingDeg; b += 0.5) for (let p = 0; p <= 1; p += 0.01) {
+      const s = aimSpot(launch, b, reachAt(p, reachKm));
+      best = Math.min(best, Math.hypot((s.latitude - lat) * 111.32, (s.longitude - lng) * 90));
+    }
+    assert.ok(best < 15, `${lat},${lng} within reach (${best.toFixed(1)} km)`);
+  }
+  assert.ok(geoContains(geometry, [127.5, 36.5]));
+});
+
+test("swing and power stay in range and come back", () => {
+  for (let ms = 0; ms < 5000; ms += 37) {
+    assert.ok(Math.abs(swingAt(ms, 40)) <= 40);
+    const p = powerAt(ms);
+    assert.ok(p >= 0 && p <= 1);
+  }
+  assert.equal(powerAt(0), 0); assert.equal(powerAt(650), 1); assert.ok(powerAt(1300) < 1e-9);
+  assert.ok(reachAt(0, 100) > 0 && reachAt(1, 100) === 100 && reachAt(5, 100) === 100);
 });

@@ -96,3 +96,35 @@ export function cleanPlayers(names: readonly string[]): string[] {
   }
   return out;
 }
+
+// ---- Aimed throws: a swinging direction and a power gauge (press, hold, release).
+/** Where darts are launched from (below the box's bottom centre), how far the direction swings and the reach at full power. */
+export function launchSetup(box: Box): { launch: LatLng; swingDeg: number; reachKm: number } {
+  const [west, south, east, north] = box;
+  const heightKm = (north - south) * KM_PER_DEGREE;
+  const halfWidthKm = ((east - west) / 2) * KM_PER_DEGREE * Math.cos(((south + north) / 2) * Math.PI / 180);
+  const gapKm = heightKm * 0.22;
+  // The swing reaches the middle of the box's sides; full power reaches its top corners.
+  const swingDeg = Math.max(30, Math.min(70, Math.atan2(halfWidthKm, heightKm / 2 + gapKm) * 180 / Math.PI));
+  return { launch: { latitude: south - gapKm / KM_PER_DEGREE, longitude: (west + east) / 2 }, swingDeg, reachKm: Math.hypot(halfWidthKm, heightKm + gapKm) * 1.03 };
+}
+/** The spot `km` away from `from`, `bearingDeg` clockwise from north (flat-map approximation, fine at country size). */
+export function aimSpot(from: LatLng, bearingDeg: number, km: number): LatLng {
+  const angle = bearingDeg * Math.PI / 180;
+  const latitude = from.latitude + (km * Math.cos(angle)) / KM_PER_DEGREE;
+  const middle = ((from.latitude + latitude) / 2) * Math.PI / 180;
+  return { latitude, longitude: from.longitude + (km * Math.sin(angle)) / (KM_PER_DEGREE * Math.max(0.01, Math.cos(middle))) };
+}
+/** The swinging direction at `ms`: a pendulum between −swingDeg and +swingDeg. */
+export function swingAt(ms: number, swingDeg: number, periodMs = 1900): number {
+  return swingDeg * Math.sin((ms / periodMs) * 2 * Math.PI);
+}
+/** The power gauge at `ms` after the press: 0 → 1 → 0 → … */
+export function powerAt(ms: number, periodMs = 1300): number {
+  const phase = ((ms % periodMs) + periodMs) % periodMs / periodMs;
+  return phase < 0.5 ? phase * 2 : 2 - phase * 2;
+}
+/** Distance for a power of 0–1: even the weakest shot leaves the launcher. */
+export function reachAt(power: number, reachKm: number): number {
+  return (0.06 + 0.94 * Math.max(0, Math.min(1, power))) * reachKm;
+}
