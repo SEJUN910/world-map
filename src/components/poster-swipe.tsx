@@ -173,6 +173,63 @@ export function PosterSwipe({ country, query, place, byRegion, onClose }: {
     deck.addEventListener("wheel", onWheel, { passive: false });
     return () => deck.removeEventListener("wheel", onWheel);
   }, [ready, go]);
+
+  // Mouse drag (touch scrolls natively): the deck follows the pointer, and on release a pull of
+  // 60px or more goes one poster that way, less snaps back. A drag is not a click on the poster.
+  useEffect(() => {
+    const el = track.current;
+    if (!ready || !el) return;
+    let drag: { y: number; top: number; moved: boolean } | null = null;
+    let swallowClick = false;
+    const onDown = (event: PointerEvent) => {
+      if (event.pointerType !== "mouse" || event.button !== 0) return;
+      if ((event.target as Element | null)?.closest("input, textarea, select, dialog, .poster-swipe__actions")) return;
+      drag = { y: event.clientY, top: el.scrollTop, moved: false };
+    };
+    const onMove = (event: PointerEvent) => {
+      if (!drag) return;
+      const dy = event.clientY - drag.y;
+      if (!drag.moved) {
+        if (Math.abs(dy) < 6) return;
+        drag.moved = true;
+        el.setPointerCapture(event.pointerId);
+        el.classList.add("is-dragging");
+      }
+      event.preventDefault();
+      el.scrollTop = drag.top - dy;
+    };
+    const onUp = (event: PointerEvent) => {
+      const done = drag;
+      drag = null;
+      if (!done?.moved) return;
+      if (el.hasPointerCapture(event.pointerId)) el.releasePointerCapture(event.pointerId);
+      swallowClick = true;
+      setTimeout(() => { swallowClick = false; }, 0);
+      const dy = event.type === "pointercancel" ? 0 : event.clientY - done.y;
+      const start = Math.round(done.top / el.clientHeight);
+      go(Math.abs(dy) >= 60 ? start - Math.sign(dy) : start);
+      // Snapping comes back once the deck has settled (it would jump to the nearest poster mid-way).
+      const settle = () => { if (!drag?.moved) el.classList.remove("is-dragging"); };
+      el.addEventListener("scrollend", settle, { once: true });
+      setTimeout(settle, 900);
+    };
+    const onClick = (event: MouseEvent) => { if (swallowClick) { swallowClick = false; event.preventDefault(); event.stopPropagation(); } };
+    const noNativeDrag = (event: DragEvent) => event.preventDefault();
+    el.addEventListener("pointerdown", onDown);
+    el.addEventListener("pointermove", onMove);
+    el.addEventListener("pointerup", onUp);
+    el.addEventListener("pointercancel", onUp);
+    el.addEventListener("click", onClick, true);
+    el.addEventListener("dragstart", noNativeDrag);
+    return () => {
+      el.removeEventListener("pointerdown", onDown);
+      el.removeEventListener("pointermove", onMove);
+      el.removeEventListener("pointerup", onUp);
+      el.removeEventListener("pointercancel", onUp);
+      el.removeEventListener("click", onClick, true);
+      el.removeEventListener("dragstart", noNativeDrag);
+    };
+  }, [ready, go]);
   const onScroll = () => {
     const el = track.current;
     if (!el || !el.clientHeight) return;
