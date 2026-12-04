@@ -1,0 +1,98 @@
+// "지도 다트 던지기" (.omc/plans/map-dart.md): where a dart lands and what is around it.
+// Pure: the land test (a country outline) is passed in, so this runs in tests without d3.
+import { distanceMeters, NEARBY_RADII_KM } from "./nearby";
+
+export type LatLng = { latitude: number; longitude: number };
+/** [west, south, east, north] */
+export type Box = [number, number, number, number];
+export type DartPoint = LatLng & { id: string };
+
+const KM_PER_DEGREE = 111.32;
+/** The box around points, widened by padKm on each side (null without points). */
+export function boxAround(points: readonly LatLng[], padKm: number): Box | null {
+  const valid = points.filter((point) => Number.isFinite(point.latitude) && Number.isFinite(point.longitude));
+  if (!valid.length) return null;
+  let [west, south, east, north] = [Infinity, Infinity, -Infinity, -Infinity];
+  for (const { latitude, longitude } of valid) {
+    west = Math.min(west, longitude); east = Math.max(east, longitude);
+    south = Math.min(south, latitude); north = Math.max(north, latitude);
+  }
+  const padLat = padKm / KM_PER_DEGREE;
+  const padLng = padKm / (KM_PER_DEGREE * Math.max(0.2, Math.cos(((south + north) / 2) * Math.PI / 180)));
+  return [west - padLng, south - padLat, east + padLng, north + padLat];
+}
+
+/**
+ * A random spot in the box that is on land. Uniform by area (latitude by sine), so every
+ * square kilometre is as likely; after `tries` misses, a random point's own spot.
+ */
+export function randomSpot(box: Box, onLand: (point: LatLng) => boolean, random: () => number = Math.random, fallback: readonly LatLng[] = [], tries = 2000): LatLng {
+  const [west, south, east, north] = box;
+  const sinS = Math.sin(south * Math.PI / 180), sinN = Math.sin(north * Math.PI / 180);
+  for (let i = 0; i < tries; i++) {
+    const latitude = Math.asin(sinS + random() * (sinN - sinS)) * 180 / Math.PI;
+    const point = { latitude, longitude: west + random() * (east - west) };
+    if (onLand(point)) return point;
+  }
+  if (fallback.length) {
+    const pick = fallback[Math.floor(random() * fallback.length)];
+    return { latitude: pick.latitude, longitude: pick.longitude };
+  }
+  return { latitude: (south + north) / 2, longitude: (west + east) / 2 };
+}
+
+export type DartResult = {
+  /** "hit": something within 10 km; "near": within 30 or 50 km; "empty": nothing within 50 km. */
+  tier: "hit" | "near" | "empty";
+  radiusKm: number;
+  /** Every event within radiusKm (for "empty": the nearest five), nearest first. */
+  items: { id: string; meters: number }[];
+  nearestMeters: number | null;
+};
+export function dartResult(points: readonly DartPoint[], spot: LatLng): DartResult {
+  const measured = points
+    .filter((point) => Number.isFinite(point.latitude) && Number.isFinite(point.longitude))
+    .map((point) => ({ id: point.id, meters: distanceMeters(spot, point) }))
+    .sort((a, b) => a.meters - b.meters || (a.id < b.id ? -1 : 1));
+  const nearestMeters = measured[0]?.meters ?? null;
+  for (const radiusKm of NEARBY_RADII_KM) {
+    const items = measured.filter((item) => item.meters <= radiusKm * 1000);
+    if (items.length) return { tier: radiusKm === NEARBY_RADII_KM[0] ? "hit" : "near", radiusKm, items, nearestMeters };
+  }
+  return { tier: "empty", radiusKm: NEARBY_RADII_KM[NEARBY_RADII_KM.length - 1], items: measured.slice(0, 5), nearestMeters };
+}
+
+/** A circle of radiusKm around center as a closed ring of [lng, lat] (for a map polygon). */
+export function circleRing(center: LatLng, radiusKm: number, steps = 64): [number, number][] {
+  const ring: [number, number][] = [];
+  const dLat = radiusKm / KM_PER_DEGREE;
+  const dLng = radiusKm / (KM_PER_DEGREE * Math.max(0.01, Math.cos(center.latitude * Math.PI / 180)));
+  for (let i = 0; i <= steps; i++) {
+    const angle = (i / steps) * 2 * Math.PI;
+    ring.push([center.longitude + dLng * Math.cos(angle), center.latitude + dLat * Math.sin(angle)]);
+  }
+  return ring;
+}
+
+/** "36.4152,129.3651" → a spot inside the box, else null (shared links). */
+export function parseSpot(value: unknown, box: Box): LatLng | null {
+  if (typeof value !== "string" || value.length > 40) return null;
+  const match = /^(-?\d{1,2}(?:\.\d{1,6})?),(-?\d{1,3}(?:\.\d{1,6})?)$/.exec(value.trim());
+  if (!match) return null;
+  const latitude = Number(match[1]), longitude = Number(match[2]);
+  const [west, south, east, north] = box;
+  return latitude >= south && latitude <= north && longitude >= west && longitude <= east ? { latitude, longitude } : null;
+}
+export function formatSpot(spot: LatLng) {
+  return `${spot.latitude.toFixed(4)},${spot.longitude.toFixed(4)}`;
+}
+
+/** Up to eight player names: trimmed, 1–12 characters, no repeats. */
+export function cleanPlayers(names: readonly string[]): string[] {
+  const out: string[] = [];
+  for (const name of names) {
+    const value = name.replace(/\s+/g, " ").trim().slice(0, 12).trim();
+    if (value && !out.includes(value) && out.length < 8) out.push(value);
+  }
+  return out;
+}

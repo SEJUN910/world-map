@@ -5,7 +5,7 @@ import { COUNTRY_CODES, COUNTRY_PATHS } from "./countries";
 // visitor country and device class itself and never trusts the client for them.
 const base = {
   id: z.uuid(),
-  path: z.enum(["/", ...COUNTRY_PATHS, "/regions"]), country: z.enum(COUNTRY_CODES).nullable(),
+  path: z.enum(["/", ...COUNTRY_PATHS, "/regions", "/dart"]), country: z.enum(COUNTRY_CODES).nullable(),
   locale: z.enum(["ko", "en", "zh-TW"]), referrer: z.string().max(253).regex(/^$|^[a-zA-Z0-9.-]+$/),
 };
 export const FILTER_KEYS = ["when", "category", "tag", "theme", "sort", "view"] as const;
@@ -14,7 +14,7 @@ export const LINK_TYPES = ["official", "directions", "calendar_google", "calenda
 export type LinkType = typeof LINK_TYPES[number];
 export const analyticsInput = z.discriminatedUnion("kind", [
   z.object({ ...base, kind: z.literal("page_view"), eventId: z.null() }).strict(),
-  z.object({ ...base, kind: z.literal("event_view"), eventId: z.uuid(), via: z.enum(["suggestion", "now", "popular", "swipe"]).optional() }).strict(),
+  z.object({ ...base, kind: z.literal("event_view"), eventId: z.uuid(), via: z.enum(["suggestion", "now", "popular", "swipe", "dart"]).optional() }).strict(),
   // The raw query is normalized (and possibly dropped) on the server.
   z.object({ ...base, kind: z.literal("search"), eventId: z.null(), query: z.string().min(1).max(100), resultCount: z.number().int().min(0).max(1_000_000) }).strict(),
   z.object({ ...base, kind: z.literal("filter"), eventId: z.null(), filterKey: z.enum(FILTER_KEYS), filterValue: z.string().regex(/^[a-z0-9_-]{1,40}$/) }).strict(),

@@ -12,12 +12,13 @@ export function SiteChrome({ children }: { children: React.ReactNode }) {
   const { t } = useTranslations();
   const pathname = usePathname();
   const isAtlas = !!countryByPath(pathname) || pathname.startsWith("/regions/");
-  const isHome = pathname === "/" || isAtlas;
+  const isGame = pathname === "/dart";
+  const isHome = pathname === "/" || isAtlas || isGame;
   return (
     <>
       <AnalyticsTracker />
       {pathname === "/" && <TrafficCounter />}
-      {!isAtlas && <SiteTools language={pathname === "/"} />}
+      {!isAtlas && !isGame && <SiteTools language={pathname === "/"} />}
       {!isHome && <Header />}
       {children}
       {!isHome && (

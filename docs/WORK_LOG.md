@@ -1,5 +1,16 @@
 # Work Log
 
+## 2026-12-04 - Map darts ("지도 다트 던지기", /dart)
+
+- User: "미니게임같은것도 넣고싶은데" → asked for ideas with sources first → "지도 다트 던지기 하자"; unlimited throws; "화면 가득차서… 게임전용 풀페이지로… 사람들 다같이 보여서". Plan `.omc/plans/map-dart.md` (Claude; approved, including the DB check change).
+- Page `/dart` (src/app/dart/page.tsx, src/components/dart-game.tsx): full screen, no site header/footer/tools; country, 시·도 (Korea), 종류, 이번 주말; big "던지기" and Space/Enter; full-screen toggle; "함께 하기" names (up to 8) with turns and named pins; flight animation (none with reduced motion), rings 10/30/50 km, result card ("🎯 명중!" / "근처에 행사" / "허허벌판…" with the nearest five), place from the nearest event, up to 8 posters → existing detail (via 'dart'); "다시 던지기", "링크 복사" (`?…&at=lat,lng`, noindex), throw history.
+- Landing (src/lib/dart.ts, unit-tested): uniform by area over land (country outline via d3 `geoContains`); a 시·도 → its events' box (+8 km); France → the area with events (Paris); after 2000 misses an event's spot.
+- Results follow the current choices (card, dots and a shared link agree); event points cached 10 minutes per country and day.
+- Entry: 🎯 "다트" link next to "넘겨보기" (desktop list, phone sheet), carrying country, 시·도, category and weekend. `/dart` in the sitemap.
+- Migration `202612040002_analytics_dart.sql` (applied): analytics path '/dart', via 'dart'; admin summary counts it.
+- Review (code-reviewer) fixes: Space after clicking a button with the mouse throws instead of pressing it again (keyboard-focused controls keep their own key); "링크 복사" keeps the choices; results recomputed from the current filters; options and history locked during a flight; a shared spot stays in the URL until placed; turns start with the first player and reset when names change; zoom padding capped on short screens; live region only on the headline; focus moves to the result after a keyboard throw; 기타 not passed to the game.
+- Verified locally: tsc, 127 unit tests, build, headless Chrome 38/39 (the one miss was the test expecting a literal "," where the copied URL has "%2C"; reopening that link gave the same result). Test event views with via 'dart' reached the production analytics table from these checks.
+
 ## 2026-12-04 - Poster swipe ("포스터 넘겨보기") and strip arrows
 
 - Traffic check first (analytics_hits, last 45 days): 22 visitors in 25 days, almost no search arrivals yet; "겨울" searched 6× with 0 results, a typo ("불꼿축제") too. Too little traffic to steer by numbers.

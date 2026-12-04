@@ -34,7 +34,7 @@ function trackedPath() {
 }
 
 /** Where an opened event was picked from: an empty result's picks, "good to go now" or "popular now". */
-export type EventVia = "suggestion" | "now" | "popular" | "swipe";
+export type EventVia = "suggestion" | "now" | "popular" | "swipe" | "dart";
 // via marks an event view opened from one of those strips.
 export function sendAnalytics(kind: "page_view" | "event_view", locale: Locale, eventId: string | null = null, via?: EventVia) {
   const path = trackedPath();

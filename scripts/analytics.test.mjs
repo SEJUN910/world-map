@@ -21,6 +21,7 @@ test("analytics allowlists public routes and bounded non-sensitive payloads", ()
   assert.equal(analyticsPath("/admin/analytics"), null); assert.equal(analyticsPath("/me/events"), null);
   assert.equal(analyticsPath("/regions/taipei"), "/regions");
   assert.equal(analyticsPath("/france"), "/france"); assert.equal(analyticsPath("/francex"), null);
+  assert.equal(analyticsPath("/dart"), "/dart"); assert.equal(analyticsPath("/dart/x"), null);
   assert.equal(isLocalHost("127.0.0.1:3011"), true); assert.equal(isLocalHost("localhost.evil.com"), false);
   const valid = { id: crypto.randomUUID(), kind: "page_view", eventId: null, path: "/taiwan", country: "tw", locale: "en", referrer: "example.com" };
   assert.equal(analyticsInput.safeParse(valid).success, true);
@@ -120,6 +121,6 @@ test("only event views may be marked as opened from an empty result's pick", () 
 
 test("event views may also come from the now / popular strips", () => {
   const view = { id: crypto.randomUUID(), path: "/korea", country: "kr", locale: "ko", referrer: "", kind: "event_view", eventId: crypto.randomUUID() };
-  for (const via of ["now", "popular", "suggestion", "swipe"]) assert.equal(analyticsInput.safeParse({ ...view, via }).success, true, via);
+  for (const via of ["now", "popular", "suggestion", "swipe", "dart"]) assert.equal(analyticsInput.safeParse({ ...view, via }).success, true, via);
   assert.equal(analyticsInput.safeParse({ ...view, via: "ads" }).success, false);
 });

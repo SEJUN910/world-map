@@ -27,7 +27,7 @@ const topicCounts = unstable_cache(async (targets: TopicTarget[]) => {
 }, ["sitemap-topic-counts"], { revalidate: 3600 });
 export const dynamic = "force-dynamic";
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
-  const entries: MetadataRoute.Sitemap = ["/", ...COUNTRY_PATHS].map((path) => sitemapEntry(path));
+  const entries: MetadataRoute.Sitemap = ["/", ...COUNTRY_PATHS, "/dart"].map((path) => sitemapEntry(path));
   const client = publicClient();
   const regions = new Map<string,string>();
   const regionCodes = new Set<string>();

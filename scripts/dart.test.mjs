@@ -1,0 +1,73 @@
+import assert from "node:assert/strict";
+import { test } from "node:test";
+import { readFile } from "node:fs/promises";
+import ts from "typescript";
+import { geoContains } from "d3-geo";
+const compile = (source) => `data:text/javascript;base64,${Buffer.from(ts.transpileModule(source, { compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2022 } }).outputText).toString("base64")}`;
+const file = (name) => readFile(new URL(`../src/lib/${name}.ts`, import.meta.url), "utf8");
+const nearbyUrl = compile((await file("nearby")).replace('"./countries"', JSON.stringify(compile(await file("countries")))));
+const { boxAround, randomSpot, dartResult, circleRing, parseSpot, formatSpot, cleanPlayers } = await import(compile((await file("dart")).replace('"./nearby"', JSON.stringify(nearbyUrl))));
+const outline = async (name) => JSON.parse(await readFile(new URL(`../public/assets/${name}.json`, import.meta.url), "utf8"));
+const seeded = (seed) => () => { seed = (seed * 1664525 + 1013904223) >>> 0; return seed / 4294967296; };
+
+test("200 darts land on Korea, Taiwan and France", async () => {
+  for (const [name, box] of [["korea", [124, 33, 132, 39]], ["taiwan", [118, 21.8, 123, 26.5]], ["france", [-5.5, 41.3, 9.8, 51.2]]]) {
+    const geometry = await outline(name);
+    const onLand = (p) => geoContains(geometry, [p.longitude, p.latitude]);
+    const random = seeded(name.length * 7919);
+    for (let i = 0; i < 200; i++) {
+      const spot = randomSpot(box, onLand, random);
+      assert.ok(onLand(spot), `${name} #${i} ${formatSpot(spot)}`);
+    }
+  }
+});
+
+test("a 시·도 box keeps darts near its events", () => {
+  const busan = [{ latitude: 35.1, longitude: 129.0 }, { latitude: 35.2, longitude: 129.2 }];
+  const box = boxAround(busan, 10);
+  const random = seeded(3);
+  for (let i = 0; i < 100; i++) {
+    const spot = randomSpot(box, () => true, random);
+    assert.ok(spot.latitude >= box[1] && spot.latitude <= box[3] && spot.longitude >= box[0] && spot.longitude <= box[2]);
+  }
+  assert.ok(box[1] < 35.1 - 0.08 && box[3] > 35.2 + 0.08, "padded by about 10 km");
+  assert.equal(boxAround([], 10), null);
+});
+
+test("never-land falls back to an event's spot", () => {
+  const spot = randomSpot([0, 0, 1, 1], () => false, seeded(1), [{ latitude: 5, longitude: 6 }], 10);
+  assert.deepEqual(spot, { latitude: 5, longitude: 6 });
+});
+
+test("result tiers: hit within 10 km, near within 30/50, empty beyond with nearest five", () => {
+  const seoul = { latitude: 37.5663, longitude: 126.9779 };
+  const at = (km, id) => ({ id, latitude: seoul.latitude + km / 111.32, longitude: seoul.longitude });
+  const points = [at(3, "a"), at(8, "b"), at(25, "c"), at(45, "d"), at(80, "e"), at(90, "f"), at(100, "g"), at(110, "h"), at(120, "i")];
+  const hit = dartResult(points, seoul);
+  assert.equal(hit.tier, "hit"); assert.equal(hit.radiusKm, 10); assert.deepEqual(hit.items.map((i) => i.id), ["a", "b"]);
+  const near = dartResult(points.slice(2), seoul);
+  assert.equal(near.tier, "near"); assert.equal(near.radiusKm, 30); assert.deepEqual(near.items.map((i) => i.id), ["c"]);
+  const empty = dartResult(points.slice(4), seoul);
+  assert.equal(empty.tier, "empty"); assert.deepEqual(empty.items.map((i) => i.id), ["e", "f", "g", "h", "i"]);
+  assert.ok(Math.abs(empty.nearestMeters - 80_000) < 500);
+  assert.equal(dartResult([], seoul).nearestMeters, null);
+});
+
+test("circle ring is closed and about the radius", () => {
+  const ring = circleRing({ latitude: 36, longitude: 128 }, 10, 32);
+  assert.equal(ring.length, 33);
+  assert.deepEqual(ring[0], ring[32]);
+  assert.ok(Math.abs((ring[8][1] - 36) * 111.32 - 10) < 0.01);
+});
+
+test("shared spots parse only inside the box", () => {
+  const box = [124, 33, 132, 39];
+  assert.deepEqual(parseSpot("36.4152,129.3651", box), { latitude: 36.4152, longitude: 129.3651 });
+  assert.equal(parseSpot(formatSpot({ latitude: 36.41523, longitude: 129.36512 }), box)?.latitude, 36.4152);
+  for (const bad of ["", "abc", "36.4", "10,10", "36.4,129.3;x", "1e1,2", 42, null, "36.4152, 129.3651 extra"]) assert.equal(parseSpot(bad, box), null, String(bad));
+});
+
+test("players: trimmed, unique, at most eight of 12 characters", () => {
+  assert.deepEqual(cleanPlayers(["  민수 ", "민수", "", "지영", "a very long name here"]), ["민수", "지영", "a very long"]);
+  assert.equal(cleanPlayers(Array.from({ length: 12 }, (_, i) => `p${i}`)).length, 8);
+});

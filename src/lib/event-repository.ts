@@ -487,6 +487,31 @@ export async function listHotEventIds(country: CountryCode, limit = 10): Promise
   return error || !data ? [] : data.map((row) => row.event_id);
 }
 
+// ---- "지도 다트 던지기" (.omc/plans/map-dart.md).
+export type DartEventPoint = { id: string; latitude: number; longitude: number; category: string; region: string; startDate: string | null; endDate: string | null };
+/** A country's listed, not-ended events as light map points (the game filters them in the browser). */
+export async function listDartPoints(country: CountryCode): Promise<DartEventPoint[]> {
+  const client = publicClient();
+  const today = todayInCountry(country);
+  const out: DartEventPoint[] = [];
+  for (let offset = 0; offset < 5000; offset += 1000) {
+    const { data, error } = await client.from("events")
+      .select("id,latitude,longitude,category,region_code,start_date,end_date")
+      .eq("country_code", country)
+      .eq("publication_status", "published")
+      .or(activeSourceFilter())
+      .or(`end_date.gte.${today},and(end_date.is.null,start_date.gte.${today})`)
+      .order("id")
+      .range(offset, offset + 999);
+    if (error) throw new Error("행사 위치를 불러오지 못했어요.");
+    for (const row of data || []) {
+      if (Number.isFinite(row.latitude) && Number.isFinite(row.longitude)) out.push({ id: row.id, latitude: row.latitude, longitude: row.longitude, category: row.category, region: row.region_code, startDate: row.start_date, endDate: row.end_date });
+    }
+    if (!data || data.length < 1000) break;
+  }
+  return out;
+}
+
 // ---- "실시간 HOT" and "최근 댓글" (.omc/plans/hot-and-comments-feed.md).
 export type HotEvent = { event: FestivalEvent; views: number };
 export type RecentComment = { id: string; name: string; body: string; at: string; event: FestivalEvent };
