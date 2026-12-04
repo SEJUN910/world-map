@@ -2665,6 +2665,14 @@ body:has(.site-header) .site-tools { top: auto; bottom: 16px; }
 .featured-strip h2 { margin: 0 16px 8px; color: #1d2b44; font-size: 14px; font-weight: 700; }
 .featured-strip ul { display: flex; gap: 10px; margin: 0; padding: 0 16px; overflow-x: auto; list-style: none; scroll-snap-type: x proximity; scroll-padding-left: 16px; scrollbar-width: none; }
 .featured-strip ul::-webkit-scrollbar { display: none; }
+.featured-strip__track { position: relative; }
+.featured-strip__nav { position: absolute; top: 26px; z-index: 1; display: none; place-items: center; width: 32px; height: 32px; border: 1px solid #d7deea; border-radius: 50%; background: rgba(255,255,255,.95); box-shadow: 0 2px 8px rgba(29,43,68,.18); color: #1d2b44; font-size: 22px; line-height: 1; cursor: pointer; }
+.featured-strip__nav span { margin-top: -3px; }
+.featured-strip__nav.is-prev { left: 6px; }
+.featured-strip__nav.is-next { right: 6px; }
+.featured-strip__nav:hover { background: #fff; color: #1f5fd1; }
+.featured-strip__nav:focus-visible { outline: 2px solid #1f5fd1; outline-offset: 2px; }
+@media (hover: hover) and (pointer: fine) { .featured-strip__nav { display: grid; } }
 .featured-strip li { flex: 0 0 132px; min-width: 0; scroll-snap-align: start; }
 .featured-strip a { display: grid; gap: 3px; min-width: 0; color: inherit; text-decoration: none; }
 .featured-strip img { width: 132px; height: 84px; border-radius: 10px; background: #e8eef6; object-fit: cover; }

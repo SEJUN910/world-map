@@ -173,6 +173,8 @@ export const messages: [string, string, string][] = [
   ["다음 →", "Next →", "下一步 →"],
   ["이전", "Previous", "上一頁"],
   ["다음", "Next", "下一頁"],
+  ["이전 행사", "Previous events", "上一組活動"],
+  ["다음 행사", "More events", "下一組活動"],
   ["이 위치의 행사", "Events at this location", "此位置的活動"],
   ["개", "events", "個活動"],
   ["{count}개 행사", "{count} events", "{count} 個活動"],

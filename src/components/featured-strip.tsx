@@ -1,5 +1,5 @@
 "use client";
-import { useId, useRef, useState } from "react";
+import { useCallback, useEffect, useId, useRef, useState } from "react";
 import Link from "next/link";
 import { eventDate, eventPath, type FestivalEvent } from "@/lib/events";
 import { fallBackToOriginal, posterSrc } from "@/lib/poster-image";
@@ -20,10 +20,34 @@ export function PicksStrip({ title, items, via, onShowOnMap }: {
   const [open, setOpen] = useState<FestivalEvent | null>(null);
   const opener = useRef<HTMLAnchorElement | null>(null);
   const heading = useId();
+  const list = useRef<HTMLUListElement | null>(null);
+  // ‹ › for a mouse without sideways scrolling; hidden on touch screens (CSS) and at either end.
+  const [ends, setEnds] = useState({ start: true, end: true });
+  const measure = useCallback(() => {
+    const ul = list.current;
+    if (ul) setEnds({ start: ul.scrollLeft <= 2, end: ul.scrollLeft + ul.clientWidth >= ul.scrollWidth - 2 });
+  }, []);
+  useEffect(() => {
+    const ul = list.current;
+    if (!ul) return;
+    measure();
+    const observer = new ResizeObserver(measure);
+    observer.observe(ul);
+    return () => observer.disconnect();
+  }, [measure, items.length]);
+  const page = (direction: 1 | -1) => {
+    const ul = list.current;
+    if (!ul) return;
+    const still = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    ul.scrollBy({ left: direction * Math.max(142, ul.clientWidth - 142), behavior: still ? "auto" : "smooth" });
+  };
   if (items.length < 3) return null;
   return <section className="featured-strip" aria-labelledby={heading}>
     <h2 id={heading}>{t(title)}</h2>
-    <ul>
+    <div className="featured-strip__track">
+    {!ends.start && <button type="button" className="featured-strip__nav is-prev" aria-label={t("이전 행사")} onClick={() => page(-1)}><span aria-hidden="true">‹</span></button>}
+    {!ends.end && <button type="button" className="featured-strip__nav is-next" aria-label={t("다음 행사")} onClick={() => page(1)}><span aria-hidden="true">›</span></button>}
+    <ul ref={list} onScroll={measure}>
       {items.map(({ event, badges }) => <li key={event.id}>
         <Link prefetch={false} href={eventPath(event)} onClick={(click) => {
           if (click.button !== 0 || click.metaKey || click.ctrlKey || click.shiftKey || click.altKey) return;
@@ -38,6 +62,7 @@ export function PicksStrip({ title, items, via, onShowOnMap }: {
         </Link>
       </li>)}
     </ul>
+    </div>
     {open && <EventPosterDialog event={open} via={via} opener={opener} onDismiss={() => setOpen(null)}
       onShowOnMap={onShowOnMap && ((target) => { setOpen(null); onShowOnMap(target); })} />}
   </section>;
