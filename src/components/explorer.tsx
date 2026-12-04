@@ -35,7 +35,7 @@ import type { FilterKey } from "@/lib/analytics";
 import type { ZeroResult } from "@/lib/zero-result";
 import { ZeroResultHelp } from "./zero-result-help";
 import { NowStrips } from "./featured-strip";
-import { SwipeIcon } from "./swipe-icon";
+import { DartIcon, SwipeIcon } from "./swipe-icon";
 import type { NowPick } from "@/lib/weather";
 import { APPROXIMATE_METERS, NO_DISTANCE_METERS, countryAt, formatDistance, handOffPosition, nearbyEvents, takeHandedOffPosition, zoomForAccuracy, type Position } from "@/lib/nearby";
 const MobileEventSheet = dynamic(() => import("./mobile-event-sheet").then(module => module.MobileEventSheet), { ssr: false });
@@ -335,7 +335,7 @@ export function Explorer({ country = "kr", events, mapPoints, total, regions, in
   // "넘겨보기" and "다트": top right, beside saved/account (desktop) or at the end of the chips row (phone).
   const playButtons = (compact: boolean) => <>
     {total > 0 && <button type="button" className="swipe-open" title={t("포스터를 한 장씩 넘겨보기")} aria-label={compact ? t("포스터 넘겨보기") : undefined} onClick={(click) => openSwipe(click.currentTarget)}><SwipeIcon />{!compact && <span className="atlas-play__label">{t("넘겨보기")}</span>}</button>}
-    <Link prefetch={false} className="dart-open" href={dartHref} title={t("지도 다트 던지기")} aria-label={compact ? t("지도 다트 던지기") : undefined}><span aria-hidden="true">🎯</span>{!compact && <span className="atlas-play__label">{t("다트")}</span>}</Link>
+    <Link prefetch={false} className="dart-open" href={dartHref} title={t("지도 다트 던지기")} aria-label={compact ? t("지도 다트 던지기") : undefined}><DartIcon />{!compact && <span className="atlas-play__label">{t("다트")}</span>}</Link>
   </>;
   const pageHeading = explorerHeading(t, country, placeName, filters, initialQuery);
   // "동네별로 보기" on a 시·도 or 시·군·구 page. Links keep only the topic filters (category, theme,

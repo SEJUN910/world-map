@@ -87,16 +87,6 @@ export function formatSpot(spot: LatLng) {
   return `${spot.latitude.toFixed(4)},${spot.longitude.toFixed(4)}`;
 }
 
-/** Up to eight player names: trimmed, 1–12 characters, no repeats. */
-export function cleanPlayers(names: readonly string[]): string[] {
-  const out: string[] = [];
-  for (const name of names) {
-    const value = name.replace(/\s+/g, " ").trim().slice(0, 12).trim();
-    if (value && !out.includes(value) && out.length < 8) out.push(value);
-  }
-  return out;
-}
-
 // ---- Aimed throws: a swinging direction and a power gauge (press, hold, release).
 /** Where darts are launched from (below the box's bottom centre), how far the direction swings and the reach at full power. */
 export function launchSetup(box: Box): { launch: LatLng; swingDeg: number; reachKm: number } {
@@ -127,4 +117,37 @@ export function powerAt(ms: number, periodMs = 1300): number {
 /** Distance for a power of 0–1: even the weakest shot leaves the launcher. */
 export function reachAt(power: number, reachKm: number): number {
   return (0.06 + 0.94 * Math.max(0, Math.min(1, power))) * reachKm;
+}
+/**
+ * The closest spot on land to `spot`: the nearest point of the outline's edge, moved a little
+ * inland. `outline` is a GeoJSON Polygon or MultiPolygon; null when no such spot is found.
+ */
+export function nearestLand(spot: LatLng, onLand: (point: LatLng) => boolean, outline: { type: string; coordinates?: unknown } | null): LatLng | null {
+  if (onLand(spot)) return spot;
+  const polygons = outline?.type === "Polygon" ? [outline.coordinates as number[][][]] : outline?.type === "MultiPolygon" ? outline.coordinates as number[][][][] : [];
+  // Flat kilometres around the spot: fine at these distances, and far cheaper than testing rings of points.
+  const scale = KM_PER_DEGREE * Math.max(0.01, Math.cos(spot.latitude * Math.PI / 180));
+  const best: { x: number; y: number; km: number }[] = [];
+  for (const polygon of polygons) for (const ring of polygon) {
+    for (let i = 1; i < ring.length; i++) {
+      const ax = (ring[i - 1][0] - spot.longitude) * scale, ay = (ring[i - 1][1] - spot.latitude) * KM_PER_DEGREE;
+      const bx = (ring[i][0] - spot.longitude) * scale, by = (ring[i][1] - spot.latitude) * KM_PER_DEGREE;
+      const dx = bx - ax, dy = by - ay, length = dx * dx + dy * dy;
+      const along = length ? Math.max(0, Math.min(1, -(ax * dx + ay * dy) / length)) : 0;
+      const x = ax + dx * along, y = ay + dy * along, km = Math.hypot(x, y);
+      if (best.length < 6 || km < best[best.length - 1].km) {
+        best.push({ x, y, km });
+        best.sort((one, other) => one.km - other.km);
+        if (best.length > 6) best.pop();
+      }
+    }
+  }
+  for (const edge of best) {
+    for (const inland of [0.4, 1.5, 4, 0]) {
+      const reach = edge.km ? (edge.km + inland) / edge.km : 1;
+      const point = { latitude: spot.latitude + (edge.y * reach) / KM_PER_DEGREE, longitude: spot.longitude + (edge.x * reach) / scale };
+      if (onLand(point)) return point;
+    }
+  }
+  return null;
 }

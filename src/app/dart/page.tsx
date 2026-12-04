@@ -7,8 +7,8 @@ import { todayInCountry } from "@/lib/events";
 import { getLocale, getTranslations } from "@/lib/i18n/server";
 import { pageMetadata } from "@/lib/seo";
 
-// "지도 다트 던지기" (.omc/plans/map-dart.md): a full-screen game page, made to be shown on one
-// screen and played together. The site header and footer are left out (src/components/site-chrome.tsx).
+// "지도 다트 던지기" (.omc/plans/map-dart.md): a full-screen game page laid out like a
+// country page. The site header and footer are left out (src/components/site-chrome.tsx).
 export const dynamic = "force-dynamic";
 // The same few hundred points for everyone: kept 10 minutes per country and day.
 const dartPoints = unstable_cache((country: CountryCode, day: string) => { void day; return listDartPoints(country); }, ["dart-points"], { revalidate: 600 });
@@ -27,7 +27,7 @@ export async function generateMetadata({ searchParams }: Props): Promise<Metadat
   const [t, locale] = await Promise.all([getTranslations(), getLocale()]);
   return pageMetadata({
     title: t("지도 다트 던지기 — 루크맵"),
-    description: t("지도에 다트를 던져 꽂힌 곳 근처의 축제와 행사를 찾아보세요. 친구들과 한 화면에서 같이 즐겨요."),
+    description: t("지도에 다트를 던져 꽂힌 곳 근처의 축제와 행사를 찾아보세요."),
     path: "/dart", locale, values: value.country === "kr" ? {} : { country: value.country },
     noindex: !!(value.at || value.region || value.category || value.weekend),
   });

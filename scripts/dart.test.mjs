@@ -6,7 +6,7 @@ import { geoContains } from "d3-geo";
 const compile = (source) => `data:text/javascript;base64,${Buffer.from(ts.transpileModule(source, { compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2022 } }).outputText).toString("base64")}`;
 const file = (name) => readFile(new URL(`../src/lib/${name}.ts`, import.meta.url), "utf8");
 const nearbyUrl = compile((await file("nearby")).replace('"./countries"', JSON.stringify(compile(await file("countries")))));
-const { boxAround, randomSpot, dartResult, circleRing, parseSpot, formatSpot, cleanPlayers, launchSetup, aimSpot, swingAt, powerAt, reachAt } = await import(compile((await file("dart")).replace('"./nearby"', JSON.stringify(nearbyUrl))));
+const { boxAround, randomSpot, dartResult, circleRing, parseSpot, formatSpot, launchSetup, aimSpot, swingAt, powerAt, reachAt, nearestLand } = await import(compile((await file("dart")).replace('"./nearby"', JSON.stringify(nearbyUrl))));
 const outline = async (name) => JSON.parse(await readFile(new URL(`../public/assets/${name}.json`, import.meta.url), "utf8"));
 const seeded = (seed) => () => { seed = (seed * 1664525 + 1013904223) >>> 0; return seed / 4294967296; };
 
@@ -67,11 +67,6 @@ test("shared spots parse only inside the box", () => {
   for (const bad of ["", "abc", "36.4", "10,10", "36.4,129.3;x", "1e1,2", 42, null, "36.4152, 129.3651 extra"]) assert.equal(parseSpot(bad, box), null, String(bad));
 });
 
-test("players: trimmed, unique, at most eight of 12 characters", () => {
-  assert.deepEqual(cleanPlayers(["  민수 ", "민수", "", "지영", "a very long name here"]), ["민수", "지영", "a very long"]);
-  assert.equal(cleanPlayers(Array.from({ length: 12 }, (_, i) => `p${i}`)).length, 8);
-});
-
 test("aimed throws: launcher below the box, every part of Korea within reach", async () => {
   const box = [124, 33, 132, 39];
   const { launch, swingDeg, reachKm } = launchSetup(box);
@@ -102,4 +97,17 @@ test("swing and power stay in range and come back", () => {
   }
   assert.equal(powerAt(0), 0); assert.equal(powerAt(650), 1); assert.ok(powerAt(1300) < 1e-9);
   assert.ok(reachAt(0, 100) > 0 && reachAt(1, 100) === 100 && reachAt(5, 100) === 100);
+});
+
+test("a sea spot moves to the nearest land", async () => {
+  const geometry = await outline("korea");
+  const onLand = (p) => geoContains(geometry, [p.longitude, p.latitude]);
+  const sea = { latitude: 36.0, longitude: 130.4 };
+  const land = nearestLand(sea, onLand, geometry);
+  assert.ok(land && onLand(land));
+  assert.ok(Math.hypot((land.latitude - sea.latitude) * 111.32, (land.longitude - sea.longitude) * 90) < 120, "the east coast, not far inland");
+  const inland = { latitude: 36.5, longitude: 127.9 };
+  assert.deepEqual(nearestLand(inland, onLand, geometry), inland);
+  assert.equal(nearestLand(sea, () => false, geometry), null);
+  assert.equal(nearestLand(sea, onLand, null), null);
 });

@@ -1,5 +1,14 @@
 # Work Log
 
+## 2026-12-04 - Darts redesigned to the site's own layout; single player, speed level, optional sea
+
+- User: "다트 너무 AI스럽고 안이뻐 … 여러명 초대해서 하는건 필요없어 … 왔다갔다 속도 레벨 / 바다로 빠지는 건 옵셔널 … 기존 디자인과 튀지 않도록".
+- Layout: `/dart` is now a country page (`.country-page--split`: white list panel + map) built from `CategoryChips`, `SelectChip`, `EventListItem`, the masthead and `.list-view__chip`. No gradients, emoji or glass cards; ink #222 and blue #1f5fd1 only. Results are the site's event rows (with distance), not a custom poster grid. Phone: filters, map, summary, list stacked.
+- Removed: players, turns, names on pins, fullscreen, `cleanPlayers`. The 🎯 emoji on the map page's "다트" button is an SVG icon (`DartIcon`).
+- Added: speed (느리게/보통/빠르게, a multiplier on the swing and gauge periods) and "바다에 빠지기" (on: splash and retry; off: `nearestLand` moves the dart to the closest point of the outline's edge, nudged inland).
+- Review fixes: `nearestLand` searches the outline's edges (the first ring-search version froze up to ~0.4 s); the map is resized before each fit; the phone map keeps 42dvh; focus goes to the shoot button after a throw; the summary text is a standing live region; Space/Enter leave the map credit's toggle alone; selects blur after a change so Space shoots.
+- Verification: tsc, 129 unit tests, build, headless Chrome 23/23 (desktop, phone 390 and 375x553, Taiwan in English).
+
 ## 2026-12-04 - Darts: aim and shoot (direction swing + power gauge), page design; deck mouse drag
 
 - User: the deck did not move by dragging, ♥ count cut off → mouse drag pages the deck (60px or more, a drag is not a poster click); the deck's ♥ kept the shared 36px height (commit a4d21aa).
