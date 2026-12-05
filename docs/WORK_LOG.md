@@ -1,5 +1,13 @@
 # Work Log
 
+## 2026-12-05 - Darts: pull and release (slingshot), landing circle, shadow flight and impact
+
+- User: "꾹눌러쏘기랑 애니메이션이 맘에 안들어 좋은 소스좀 보고와봐". Researched mobile slingshot games (drag back, dotted preview, capped power), flick darts (reviews: imprecise), golf 3-click meters, top-down "fake height" arcs and game-feel talks (squash and stretch, short screen shake). Proposed pull-and-release with a landing circle + shadow arc + impact; user: "해바".
+- Aim: press anywhere on the map and pull back; the dart goes the opposite way, farther the longer the pull (capped at 38% of the map's short side, 110–220px; 12px dead zone, so a tap does not shoot). The dart lands somewhere in a blue circle that grows with power and an unsteady hand and shrinks while the finger holds still (src/lib/dart.ts `pullAim`, `steadyAfter`, `spreadKm`, `scatter`, unit-tested). The map does not pan or zoom while aiming (it does in the result view). Keyboard: ←/→ direction, ↑/↓ power (Shift: bigger steps), Space/Enter shoots with a still hand.
+- Removed: the swinging direction, the power gauge and "꾹 눌러서 쏘기". "속도" became "난이도: 쉬움/보통/어려움" (the circle's size). Random throws fly from the launcher too; reduced motion keeps the single "던지기" button (no flight).
+- Flight: the shadow slides along the ground while the dart rises and falls over it (a parabola, peak 30% of the distance, 50–150px), turned along its path and larger when high. Landing: the dart sticks tail-up, squashes and its tail shakes, a dust ring spreads and the map shakes for 0.2s, then the result zooms in. A sea landing keeps the splash.
+- Verified locally: tsc, 131 unit tests, build; headless Chrome on Pixel 7 (pull, steady circle, flight and impact frames, splash, a tap does not shoot), desktop keys and Space in the result view, reduced motion and back. No console errors.
+
 ## 2026-12-05 - Darts: phone layout, launcher, sea option, and fixes after a throw
 
 - User (phone screenshot of /dart): asked for an assessment, then "전부개선하고 쏜 이후도 버그있어 다 점검 후 수정". No separate plan file: the changes are the assessment's list, approved as a whole (Antigravity CLI not installed here).

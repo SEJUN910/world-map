@@ -10,7 +10,7 @@ import type { FeatureCollection, Geometry } from "geojson";
 import { geoContains } from "d3-geo";
 import { COUNTRY_CODES, countries, type CountryCode } from "@/lib/countries";
 import { CATEGORY_COLORS, CATEGORY_LABELS, type EventCategory } from "@/lib/event-categories";
-import { aimSpot, boxAround, circleRing, dartResult, formatSpot, launchSetup, nearestLand, parseSpot, powerAt, randomSpot, reachAt, settleInland, swingAt, type Box, type DartResult, type LatLng } from "@/lib/dart";
+import { aimSpot, boxAround, circleRing, dartResult, formatSpot, launchSetup, LEVELS, nearestLand, parseSpot, pullAim, randomSpot, reachAt, scatter, settleInland, spreadKm, steadyAfter, type Box, type DartResult, type LatLng, type Level } from "@/lib/dart";
 import { discoveryDateRange, emptyDiscoveryFilters } from "@/lib/discovery-filters";
 import type { FestivalEvent } from "@/lib/events";
 import { formatDistance } from "@/lib/nearby";
@@ -27,21 +27,17 @@ type Category = EventCategory | "";
 type Throw = { n: number; spot: LatLng };
 type Phase = "loading" | "ready" | "charging" | "flying" | "failed";
 const SHOWN = 12;
-// How fast the direction and the gauge go back and forth (a multiplier on their periods).
-const SPEEDS = { slow: 1.6, normal: 1, fast: 0.6 } as const;
-type Speed = keyof typeof SPEEDS;
-const SPEED_LABELS: Record<Speed, string> = { slow: "느리게", normal: "보통", fast: "빠르게" };
+// How wide the landing circle is (a multiplier on it).
+const LEVEL_LABELS: Record<Level, string> = { easy: "쉬움", normal: "보통", hard: "어려움" };
 const INK = "#222222", BLUE = "#1f5fd1";
 const still = () => window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 // The dart, pointing up (static markup, no user data). White flights with an ink edge, so it
 // does not read as the blue "my location" arrow of map apps.
 const DART_SVG = `<svg viewBox="0 0 24 60" width="24" height="60" aria-hidden="true"><path d="M12 0 14.6 14H9.4z" fill="${INK}"/><rect x="10.4" y="12" width="3.2" height="28" rx="1.6" fill="${INK}"/><path d="M12 37 20.5 53 12 48.5 3.5 53z" fill="#fff" stroke="${INK}" stroke-width="1.8" stroke-linejoin="round"/></svg>`;
-// The launcher: a base, the arc the dart swings over (its range), and the dart on a pivot.
+// The launcher: a base and the dart on a pivot; pulling draws the dart back along its axis.
 // 120×120 with the pivot in the middle, so the marker's centre is the launch point.
-function launcherMarkup(swingDeg: number) {
-  const r = 50, at = (deg: number) => `${(60 + r * Math.sin(deg * Math.PI / 180)).toFixed(1)} ${(60 - r * Math.cos(deg * Math.PI / 180)).toFixed(1)}`;
-  return `<svg class="dart-launcher__arc" viewBox="0 0 120 120" width="120" height="120" aria-hidden="true"><path d="M${at(-swingDeg)} A${r} ${r} 0 0 1 ${at(swingDeg)}" fill="none" stroke="${INK}" stroke-opacity=".28" stroke-width="2" stroke-dasharray="2 5" stroke-linecap="round"/><ellipse cx="60" cy="61" rx="13" ry="5" fill="${INK}" fill-opacity=".22"/><circle cx="60" cy="60" r="4" fill="${INK}"/></svg><span class="dart-launcher__dart">${DART_SVG}</span>`;
-}
+const LAUNCHER_MARKUP = `<svg class="dart-launcher__base" viewBox="0 0 120 120" width="120" height="120" aria-hidden="true"><ellipse cx="60" cy="62" rx="15" ry="6" fill="${INK}" fill-opacity=".2"/><circle cx="60" cy="60" r="4.5" fill="${INK}"/></svg><span class="dart-launcher__dart">${DART_SVG}</span>`;
+const clamp = (value: number, low: number, high: number) => Math.min(high, Math.max(low, value));
 // Korea's aim view: the mainland, Jeju and Ulleungdo (not the far bounds around Dokdo), so the
 // country fills more of a phone's map.
 const AIM_BOXES: Partial<Record<CountryCode, Box>> = { kr: [125.9, 33.1, 131.0, 38.65] };
@@ -59,7 +55,7 @@ export function DartGame({ country, points, regions, initial, backHref }: {
   const [region, setRegion] = useState(initial.region);
   const [category, setCategory] = useState<Category>(initial.category);
   const [weekend, setWeekend] = useState(initial.weekend);
-  const [speed, setSpeed] = useState<Speed>("normal");
+  const [level, setLevel] = useState<Level>("normal");
   // On: a dart off the land is a splash and a retry. Off: it moves to the nearest land.
   const [sea, setSea] = useState(true);
   const [throws, setThrows] = useState<Throw[]>([]);
@@ -68,8 +64,12 @@ export function DartGame({ country, points, regions, initial, backHref }: {
   // "aim": the whole area with the launcher; "result": zoomed in on a dart with its events.
   const [view, setView] = useState<"aim" | "result">("aim");
   const [splash, setSplash] = useState<{ x: number; y: number; id: number } | null>(null);
-  // Reduced motion: no swinging aim; the button throws at random.
+  // Reduced motion: no aiming; the button throws at random.
   const [calm, setCalm] = useState(false);
+  // A touch screen (the hint speaks of dragging, not of keys).
+  const [coarse, setCoarse] = useState(false);
+  // While pulling: whether the pull is past the dead zone (the hint changes).
+  const [armed, setArmed] = useState(false);
   // Events by the ids they were asked for ("failed" when the request failed).
   const [posters, setPosters] = useState<Record<string, FestivalEvent[] | "failed">>({});
   const [copied, setCopied] = useState(false);
@@ -102,12 +102,17 @@ export function DartGame({ country, points, regions, initial, backHref }: {
   const placedShared = useRef(false);
   // Set when a shared spot is placed: the aim fit queued in the same commit is skipped.
   const skipFit = useRef(false);
-  const gauge = useRef<HTMLDivElement | null>(null);
+  const shadow = useRef<HTMLDivElement | null>(null);
+  const stuck = useRef<HTMLDivElement | null>(null);
+  const dust = useRef<HTMLDivElement | null>(null);
   const fireButton = useRef<HTMLButtonElement | null>(null);
   const phaseRef = useRef<Phase>(phase);
   const mark = useCallback((next: Phase) => { phaseRef.current = next; setPhase(next); }, []);
-  const aimState = useRef({ swingFrom: 0, bearing: 0, locked: 0, chargeFrom: 0, power: 0, aimed: true });
-  const pace = SPEEDS[speed];
+  // The aim: kept between throws, so the next one starts from the last. Pulling changes it;
+  // so do the arrow keys. `moved` collects the pointer's movement until the next frame.
+  const aimState = useRef({ bearing: 0, power: 0.55, wobble: 0, moved: 0, pulling: false, armed: false, startX: 0, startY: 0, x: 0, y: 0, pointer: -1, maxPull: 160 });
+  const levelRef = useRef<Level>(level);
+  useEffect(() => { levelRef.current = level; }, [level]);
   const busy = phase === "flying" || phase === "charging";
   const mapReady = phase !== "loading" && phase !== "failed";
 
@@ -193,7 +198,7 @@ export function DartGame({ country, points, regions, initial, backHref }: {
     else setView("aim");
   }, []);
 
-  useEffect(() => { setCalm(still()); }, []);
+  useEffect(() => { setCalm(still()); setCoarse(window.matchMedia("(pointer: coarse)").matches); }, []);
 
   // The map: land, the country's outline, the detailed basemap from zoom 4, event dots, rings.
   useEffect(() => {
@@ -254,8 +259,12 @@ export function DartGame({ country, points, regions, initial, backHref }: {
         instance.addLayer({ id: "ring-fill", type: "fill", source: "rings", filter: ["==", ["get", "km"], 10], paint: { "fill-color": BLUE, "fill-opacity": 0.07 } });
         instance.addLayer({ id: "ring-line", type: "line", source: "rings", paint: { "line-color": BLUE, "line-width": 1.5, "line-dasharray": [3, 2], "line-opacity": ["match", ["get", "km"], 10, 0.9, 30, 0.55, 0.35] } });
         instance.addSource("aim", { type: "geojson", data: { type: "FeatureCollection", features: [] } });
-        instance.addLayer({ id: "aim-line", type: "line", source: "aim", filter: ["==", ["geometry-type"], "LineString"], layout: { "line-cap": "round" }, paint: { "line-color": INK, "line-width": 2.5, "line-dasharray": [1, 2.2], "line-opacity": 0.7 } });
-        instance.addLayer({ id: "aim-tip", type: "circle", source: "aim", filter: ["==", ["geometry-type"], "Point"], paint: { "circle-radius": 7, "circle-color": "#ffffff", "circle-stroke-color": BLUE, "circle-stroke-width": 3 } });
+        // The aim: a dotted line to the aimed spot and the circle the dart will land in ("live" while pulling).
+        const live: ExpressionSpecification = ["case", ["get", "live"], 1, 0.45];
+        instance.addLayer({ id: "aim-spread", type: "fill", source: "aim", filter: ["==", ["geometry-type"], "Polygon"], paint: { "fill-color": BLUE, "fill-opacity": ["case", ["get", "live"], 0.16, 0.07] } });
+        instance.addLayer({ id: "aim-spread-edge", type: "line", source: "aim", filter: ["==", ["geometry-type"], "Polygon"], paint: { "line-color": BLUE, "line-width": 2, "line-opacity": live } });
+        instance.addLayer({ id: "aim-line", type: "line", source: "aim", filter: ["==", ["geometry-type"], "LineString"], layout: { "line-cap": "round" }, paint: { "line-color": INK, "line-width": 2.5, "line-dasharray": [1, 2.2], "line-opacity": ["case", ["get", "live"], 0.75, 0.3] } });
+        instance.addLayer({ id: "aim-tip", type: "circle", source: "aim", filter: ["==", ["geometry-type"], "Point"], paint: { "circle-radius": 4, "circle-color": BLUE, "circle-stroke-color": "#ffffff", "circle-stroke-width": 2, "circle-opacity": live, "circle-stroke-opacity": live } });
         instance.addSource("events", { type: "geojson", data: { type: "FeatureCollection", features: [] } });
         const color: ExpressionSpecification = ["match", ["get", "category"], "festival", CATEGORY_COLORS.festival, "exhibition", CATEGORY_COLORS.exhibition, "performance", CATEGORY_COLORS.performance, CATEGORY_COLORS.other];
         instance.addLayer({ id: "event-dots", type: "circle", source: "events", paint: { "circle-color": color, "circle-radius": ["interpolate", ["linear"], ["zoom"], 5, ["case", ["get", "hit"], 4, 2.5], 11, ["case", ["get", "hit"], 9, 5]], "circle-stroke-color": "#ffffff", "circle-stroke-width": ["case", ["get", "hit"], 2, 1], "circle-opacity": ["case", ["get", "hit"], 1, 0.75] } });
@@ -355,37 +364,48 @@ export function DartGame({ country, points, regions, initial, backHref }: {
     if (mapReady && view === "aim") fitAim(true);
   }, [mapReady, view, fitAim]);
 
-  // The launcher swings, the dashed line shows where the dart would go; while charging the
-  // direction is locked and the line follows the power gauge. Drawn outside React, every frame.
+  // Aiming the map is the slingshot: it does not pan or zoom then (the result view does).
+  useEffect(() => {
+    const instance = map.current;
+    if (!mapReady || !instance) return;
+    const on = view === "result";
+    for (const handler of [instance.dragPan, instance.scrollZoom, instance.touchZoomRotate, instance.doubleClickZoom, instance.keyboard, instance.boxZoom]) {
+      if (on) handler.enable(); else handler.disable();
+    }
+    if (on) instance.touchZoomRotate.disableRotation();
+  }, [mapReady, view]);
+
+  // The launcher points along the aim; the dotted line and the landing circle follow it. While
+  // pulling, the circle shrinks as the hand holds still. Drawn outside React, every frame.
   useEffect(() => {
     const lib = libRef.current, instance = map.current;
     if (!mapReady || view !== "aim" || calm || !lib || !instance) return;
     const element = document.createElement("div");
     element.className = "dart-launcher";
-    element.innerHTML = launcherMarkup(aim.swingDeg);
+    element.innerHTML = LAUNCHER_MARKUP;
     const marker = new lib.Marker({ element }).setLngLat([aim.launch.longitude, aim.launch.latitude]).addTo(instance);
+    const arrow = element.querySelector<HTMLElement>(".dart-launcher__dart");
     const state = aimState.current;
-    state.swingFrom = performance.now();
-    let frame = 0, drawn = "";
+    let frame = 0, last = performance.now(), drawn = "";
     const tick = () => {
       const now = performance.now(), at = phaseRef.current;
-      const held = at === "charging" || at === "flying";
-      state.bearing = held ? state.locked : swingAt(now - state.swingFrom, aim.swingDeg, 1900 * pace);
-      if (at === "charging") state.power = powerAt(now - state.chargeFrom, 1300 * pace);
-      const power = held ? state.power : 0.28;
-      const shown = at !== "flying" || state.aimed;
-      const key = `${at}|${state.bearing}|${power}|${shown}`;
+      state.wobble = steadyAfter(state.wobble, state.moved, now - last);
+      state.moved = 0; last = now;
+      const live = state.pulling && state.armed;
+      const hidden = at === "flying";
+      const tip = aimSpot(aim.launch, state.bearing, reachAt(state.power, aim.reachKm));
+      const spread = spreadKm(aim.reachKm, state.power, live ? state.wobble : 0, levelRef.current);
+      const key = `${hidden}|${live}|${state.bearing.toFixed(2)}|${state.power.toFixed(3)}|${spread.toFixed(1)}`;
       if (key !== drawn) {
         drawn = key;
-        const tip = aimSpot(aim.launch, state.bearing, reachAt(power, aim.reachKm));
-        const svg = element.querySelector<HTMLElement>(".dart-launcher__dart");
-        if (svg) svg.style.transform = `rotate(${state.bearing}deg)`;
-        element.style.visibility = at === "flying" ? "hidden" : "";
-        (instance.getSource("aim") as GeoJSONSource | undefined)?.setData({ type: "FeatureCollection", features: !shown ? [] : [
-          { type: "Feature" as const, properties: {}, geometry: { type: "LineString" as const, coordinates: [[aim.launch.longitude, aim.launch.latitude], [tip.longitude, tip.latitude]] } },
-          ...(held ? [{ type: "Feature" as const, properties: {}, geometry: { type: "Point" as const, coordinates: [tip.longitude, tip.latitude] } }] : []),
+        // Pulled back along its own axis, up to 26px at full power.
+        if (arrow) arrow.style.transform = `rotate(${state.bearing}deg) translateY(${live ? state.power * 26 : 0}px)`;
+        element.style.visibility = hidden ? "hidden" : "";
+        (instance.getSource("aim") as GeoJSONSource | undefined)?.setData({ type: "FeatureCollection", features: hidden ? [] : [
+          { type: "Feature" as const, properties: { live }, geometry: { type: "Polygon" as const, coordinates: [circleRing(tip, spread, 48)] } },
+          { type: "Feature" as const, properties: { live }, geometry: { type: "LineString" as const, coordinates: [[aim.launch.longitude, aim.launch.latitude], [tip.longitude, tip.latitude]] } },
+          { type: "Feature" as const, properties: { live }, geometry: { type: "Point" as const, coordinates: [tip.longitude, tip.latitude] } },
         ] });
-        if (gauge.current) gauge.current.style.transform = `scaleX(${held ? state.power : 0})`;
       }
       frame = requestAnimationFrame(tick);
     };
@@ -395,7 +415,7 @@ export function DartGame({ country, points, regions, initial, backHref }: {
       marker.remove();
       (instance.getSource("aim") as GeoJSONSource | undefined)?.setData({ type: "FeatureCollection", features: [] });
     };
-  }, [mapReady, view, calm, aim, pace]);
+  }, [mapReady, view, calm, aim]);
 
   const landed = useCallback((spot: LatLng) => {
     pushNext.current = true;
@@ -406,120 +426,176 @@ export function DartGame({ country, points, regions, initial, backHref }: {
     requestAnimationFrame(() => { if (document.activeElement === document.body) fireButton.current?.focus({ preventScroll: true }); });
   }, [zoomTo, place, mark]);
 
-  // A throw at random (also the only throw with reduced motion): the dart drops in from above.
-  const throwRandom = useCallback(async () => {
-    const instance = map.current, element = dart.current;
-    if (phaseRef.current !== "ready" || !instance) return;
-    aimState.current.aimed = false;
-    mark("flying"); setCopied(false); setSplash(null);
-    const spot = settleInland(randomSpot(box, onLand, Math.random, (points || []).filter((point) => !region || point.region === region)), onLand, outline.current);
-    if (element && !still()) {
-      const target = instance.project([spot.longitude, spot.latitude]);
-      element.hidden = false;
-      await element.animate([
-        { transform: `translate(${target.x}px, ${target.y - 260}px) rotate(180deg) scale(2.2)`, opacity: 0 },
-        { transform: `translate(${target.x}px, ${target.y - 130}px) rotate(180deg) scale(1.6)`, opacity: 1, offset: 0.5 },
-        { transform: `translate(${target.x}px, ${target.y}px) rotate(180deg) scale(1)`, opacity: 1 },
-      ], { duration: 650, easing: "cubic-bezier(.4,0,.8,.4)" }).finished.catch(() => {});
-      element.hidden = true;
-    }
-    if (map.current !== instance) return;
-    landed(spot);
-  }, [box, onLand, points, region, landed, mark]);
+  // The flight, in screen pixels: the shadow slides along the ground from `from` to `to` while
+  // the dart rises over it and comes down (a parabola), turned along its path, larger when high.
+  const fly = useCallback(async (from: { x: number; y: number }, to: { x: number; y: number }) => {
+    const element = dart.current, ground = shadow.current;
+    if (!element || !ground || still()) return;
+    const length = Math.hypot(to.x - from.x, to.y - from.y);
+    const peak = clamp(length * 0.3, 50, 150), steps = 30;
+    const points = Array.from({ length: steps + 1 }, (_, index) => {
+      const at = index / steps, lift = 4 * peak * at * (1 - at), high = lift / peak;
+      const x = from.x + (to.x - from.x) * at, y = from.y + (to.y - from.y) * at;
+      const vx = to.x - from.x, vy = to.y - from.y - 4 * peak * (1 - 2 * at);
+      return { x, y, lift, high, angle: Math.atan2(vx, -vy) * 180 / Math.PI };
+    });
+    const duration = clamp(480 + length * 0.9, 700, 1300);
+    element.hidden = false; ground.hidden = false;
+    await Promise.all([
+      element.animate(points.map((p) => ({ transform: `translate(${p.x}px, ${p.y - p.lift}px) rotate(${p.angle}deg) scale(${1 + 0.55 * p.high})` })), { duration, easing: "linear" }).finished,
+      ground.animate(points.map((p) => ({ transform: `translate(${p.x}px, ${p.y}px) scale(${1 - 0.55 * p.high})`, opacity: 0.5 - 0.3 * p.high })), { duration, easing: "linear" }).finished,
+    ]).catch(() => {});
+    element.hidden = true; ground.hidden = true;
+  }, []);
 
-  // The aimed shot: an arc from the launcher to where direction and power point. Off the
-  // country's land it is a splash and a retry, or (with that turned off) the nearest land.
-  const fire = useCallback(async (power: number) => {
-    const instance = map.current, element = dart.current, state = aimState.current;
+  // The landing: the dart sticks (squashed, then its tail shakes), dust rings, a short shake of
+  // the map. Then the result view zooms in.
+  const impact = useCallback(async (to: { x: number; y: number }, angle: number) => {
+    const element = stuck.current, ring = dust.current, frame = container.current;
+    if (!element || !ring || still()) return;
+    element.hidden = false; ring.hidden = false;
+    const at = `translate(${to.x}px, ${to.y}px)`;
+    const tilt = clamp(angle, -35, 35);
+    frame?.animate([{ transform: "translate(0, 0)" }, { transform: "translate(0, 3px)" }, { transform: "translate(-2px, -1px)" }, { transform: "translate(1px, 1px)" }, { transform: "translate(0, 0)" }], { duration: 200, easing: "ease-out" });
+    ring.animate([{ transform: `${at} scale(.3)`, opacity: 0.9 }, { transform: `${at} scale(1.6)`, opacity: 0 }], { duration: 520, easing: "cubic-bezier(.2,.7,.3,1)" });
+    await element.animate([
+      { transform: `${at} rotate(${tilt}deg) scale(1.08, .7)` },
+      { transform: `${at} rotate(${tilt + 9}deg) scale(.96, 1.06)`, offset: 0.22 },
+      { transform: `${at} rotate(${tilt - 6}deg) scale(1)`, offset: 0.45 },
+      { transform: `${at} rotate(${tilt + 3}deg) scale(1)`, offset: 0.68 },
+      { transform: `${at} rotate(${tilt}deg) scale(1)`, opacity: 1, offset: 0.85 },
+      { transform: `${at} rotate(${tilt}deg) scale(1)`, opacity: 0 },
+    ], { duration: 620, easing: "ease-out" }).finished.catch(() => {});
+    element.hidden = true; ring.hidden = true;
+  }, []);
+
+  // A shot from the launcher at `aimed`: off the country's land it is a splash and a retry, or
+  // (with that turned off) the nearest land. Aimed and random throws both fly this way.
+  const shoot = useCallback(async (aimed: LatLng) => {
+    const instance = map.current;
     if (!instance) return;
-    state.power = power; state.aimed = true;
     instance.stop();
     mark("flying"); setCopied(false); setSplash(null);
-    const aimed = aimSpot(aim.launch, state.locked, reachAt(power, aim.reachKm));
     const onTarget = !!outline.current && onLand(aimed);
     const found = onTarget || sea ? aimed : nearestLand(aimed, onLand, outline.current);
     // On land by the simplified outline, then a few km inland so it is on the basemap's land too.
     const spot = found && (onTarget || !sea) ? settleInland(found, onLand, outline.current) : found;
     const lands = spot ?? aimed;
     const from = instance.project([aim.launch.longitude, aim.launch.latitude]), to = instance.project([lands.longitude, lands.latitude]);
-    if (element) {
-      const length = Math.hypot(to.x - from.x, to.y - from.y), height = Math.min(110, length * 0.22), steps = 24;
-      const frames = Array.from({ length: steps + 1 }, (_, index) => {
-        const at = index / steps, lift = Math.sin(Math.PI * at) * height;
-        const vx = to.x - from.x, vy = to.y - from.y - Math.PI * Math.cos(Math.PI * at) * height;
-        return { transform: `translate(${from.x + (to.x - from.x) * at}px, ${from.y + (to.y - from.y) * at - lift}px) rotate(${Math.atan2(vx, -vy) * 180 / Math.PI}deg) scale(${1 + Math.sin(Math.PI * at) * 0.8})` };
-      });
-      element.hidden = false;
-      await element.animate(frames, { duration: Math.max(600, Math.min(1200, 450 + length * 0.9)), easing: "linear" }).finished.catch(() => {});
-      element.hidden = true;
-    }
+    await fly(from, to);
     if (map.current !== instance) return;
     if (!spot || (!onTarget && sea)) {
       setSplash({ x: to.x, y: to.y, id: Date.now() });
-      state.swingFrom = performance.now();
       mark("ready");
       return;
     }
+    await impact(to, Math.atan2(to.x - from.x, from.y - to.y) * 180 / Math.PI);
+    if (map.current !== instance) return;
     landed(spot);
-  }, [aim, onLand, sea, landed, mark]);
+  }, [aim, onLand, sea, landed, mark, fly, impact]);
+
+  // The aimed shot: somewhere in the landing circle around where the aim points.
+  const fire = useCallback(() => {
+    const state = aimState.current;
+    const tip = aimSpot(aim.launch, state.bearing, reachAt(state.power, aim.reachKm));
+    void shoot(scatter(tip, spreadKm(aim.reachKm, state.power, state.wobble, levelRef.current)));
+  }, [aim, shoot]);
+
+  // A throw at random (the only throw with reduced motion: no flight, it just lands).
+  const throwRandom = useCallback(async () => {
+    const instance = map.current;
+    if (phaseRef.current !== "ready" || !instance) return;
+    const spot = settleInland(randomSpot(box, onLand, Math.random, (points || []).filter((point) => !region || point.region === region)), onLand, outline.current);
+    await shoot(spot);
+  }, [box, onLand, points, region, shoot]);
   useEffect(() => {
     if (!splash) return;
     const timer = setTimeout(() => setSplash(null), 2400);
     return () => clearTimeout(timer);
   }, [splash]);
 
-  // Press: lock the direction and start the gauge (from a result: back to aiming). Release: shoot.
+  // Pull and release, anywhere on the map: press, drag back (the dart goes the other way, the
+  // longer the farther), hold still to steady the circle, let go to shoot.
+  const pullStart = (event: React.PointerEvent<HTMLDivElement>) => {
+    if (view !== "aim" || calm || phaseRef.current !== "ready" || event.button !== 0) return;
+    if ((event.target as HTMLElement).closest("button, a, .maplibregl-ctrl, .dart-hud")) return;
+    const state = aimState.current, box = event.currentTarget.getBoundingClientRect();
+    event.currentTarget.setPointerCapture(event.pointerId);
+    Object.assign(state, { pulling: true, armed: false, pointer: event.pointerId, startX: event.clientX, startY: event.clientY, x: event.clientX, y: event.clientY, wobble: 0.6, maxPull: clamp(Math.min(box.width, box.height) * 0.38, 110, 220) });
+    setArmed(false);
+    mark("charging");
+  };
+  const pullMove = (event: React.PointerEvent<HTMLDivElement>) => {
+    const state = aimState.current;
+    if (!state.pulling || event.pointerId !== state.pointer) return;
+    state.moved += Math.hypot(event.clientX - state.x, event.clientY - state.y);
+    state.x = event.clientX; state.y = event.clientY;
+    const pulled = pullAim(state.x - state.startX, state.y - state.startY, state.maxPull);
+    if (pulled) { state.bearing = pulled.bearing; state.power = pulled.power; }
+    if (!!pulled !== state.armed) { state.armed = !!pulled; setArmed(!!pulled); }
+  };
+  const pullEnd = (event: React.PointerEvent<HTMLDivElement>, shot: boolean) => {
+    const state = aimState.current;
+    if (!state.pulling || event.pointerId !== state.pointer) return;
+    state.pulling = false;
+    const go = shot && state.armed;
+    state.armed = false; setArmed(false);
+    if (go) fire(); else mark("ready");
+  };
+
+  // From a result: back to aiming. With reduced motion: a random throw.
   const press = useCallback(() => {
     if (view === "result") { backToAim(); return; }
     if (phaseRef.current !== "ready") return;
-    if (calm) { void throwRandom(); return; }
-    const state = aimState.current;
-    state.locked = state.bearing; state.chargeFrom = performance.now(); state.power = 0;
-    mark("charging");
-  }, [view, calm, throwRandom, mark, backToAim]);
-  const cancel = useCallback(() => {
-    if (phaseRef.current !== "charging") return;
-    aimState.current.swingFrom = performance.now();
-    mark("ready");
-  }, [mark]);
-  const release = useCallback(() => {
-    if (phaseRef.current !== "charging") return;
-    void fire(powerAt(performance.now() - aimState.current.chargeFrom, 1300 * pace));
-  }, [fire, pace]);
+    if (calm) void throwRandom(); else fire();
+  }, [view, calm, throwRandom, fire, backToAim]);
 
-  // Space / Enter: hold and release like the button, unless typing, a dialog is open, or another
-  // button or link was reached with the keyboard (then the key is that control's own). A button
-  // last clicked with the pointer keeps focus, so Space still shoots instead of pressing it again.
+  // Keys: ←/→ turn the aim, ↑/↓ change the power (Shift: bigger steps), Space/Enter shoots (a
+  // still hand: the smallest circle). Not while typing, in a dialog, or when another button or
+  // link was reached with the keyboard (the key is that control's own). A button last clicked
+  // with the pointer keeps focus, so Space still shoots instead of pressing it again.
   const clicked = useRef<Element | null>(null);
   useEffect(() => {
     const onPointer = (event: PointerEvent) => { clicked.current = (event.target as HTMLElement | null)?.closest("button, a") ?? null; };
-    const ours = (event: KeyboardEvent) => {
-      if (event.key !== " " && event.key !== "Enter") return false;
+    const free = (event: KeyboardEvent) => {
       if (document.querySelector("dialog[open]")) return false;
       const target = event.target as HTMLElement | null;
-      if (target?.closest("input, textarea, select, [contenteditable='true']")) return false;
-      const control = target?.closest("button, a, summary");
-      return !control || (control === clicked.current && control.tagName === "BUTTON") || control.classList.contains("dart-fire");
+      return !target?.closest("input, textarea, select, [contenteditable='true']");
     };
     const onDown = (event: KeyboardEvent) => {
       if (event.key === "Tab") { clicked.current = null; return; }
-      if (event.altKey || event.ctrlKey || event.metaKey || !ours(event)) return;
+      if (event.altKey || event.ctrlKey || event.metaKey || !free(event)) return;
+      const state = aimState.current;
+      const turn = { ArrowLeft: -1, ArrowRight: 1 }[event.key], push = { ArrowUp: 1, ArrowDown: -1 }[event.key];
+      if ((turn || push) && view === "aim" && !calm && phaseRef.current === "ready") {
+        const target = event.target as HTMLElement | null;
+        if (target?.closest("button, a, summary") && target !== clicked.current) return;
+        event.preventDefault();
+        if (turn) state.bearing = clamp(state.bearing + turn * (event.shiftKey ? 6 : 1.5), -120, 120);
+        if (push) state.power = clamp(state.power + push * (event.shiftKey ? 0.1 : 0.025), 0, 1);
+        state.wobble = 0;
+        return;
+      }
+      if (event.key !== " " && event.key !== "Enter") return;
+      const control = (event.target as HTMLElement | null)?.closest("button, a, summary");
+      if (control && !(control === clicked.current && control.tagName === "BUTTON") && !control.classList.contains("dart-fire")) return;
       event.preventDefault();
-      if (!event.repeat) press();
+      if (event.repeat) return;
+      state.wobble = 0;
+      press();
     };
-    const onUp = (event: KeyboardEvent) => {
-      if (phaseRef.current !== "charging" || (event.key !== " " && event.key !== "Enter")) return;
-      event.preventDefault();
-      release();
+    // Leaving the window mid-pull cancels the shot.
+    const onBlur = () => {
+      const state = aimState.current;
+      if (!state.pulling) return;
+      state.pulling = false; state.armed = false; setArmed(false);
+      mark("ready");
     };
-    // Leaving the window mid-charge cancels the shot.
-    const onBlur = () => cancel();
     window.addEventListener("pointerdown", onPointer, true);
     window.addEventListener("keydown", onDown);
-    window.addEventListener("keyup", onUp);
     window.addEventListener("blur", onBlur);
-    return () => { window.removeEventListener("pointerdown", onPointer, true); window.removeEventListener("keydown", onDown); window.removeEventListener("keyup", onUp); window.removeEventListener("blur", onBlur); };
-  }, [press, release, cancel]);
+    return () => { window.removeEventListener("pointerdown", onPointer, true); window.removeEventListener("keydown", onDown); window.removeEventListener("blur", onBlur); };
+  }, [press, view, calm, mark]);
 
   async function copyLink() {
     if (!current) return;
@@ -553,7 +629,7 @@ export function DartGame({ country, points, regions, initial, backHref }: {
   // Phones fold the choices behind one button that says what is chosen.
   const choiceSummary = [t(countries[country].name), regionName, category ? t(CATEGORY_LABELS[category]) : "", weekend ? t("이번 주말") : ""].filter(Boolean).join(" · ");
   const showing = view === "result" && current && result;
-  const fireLabel = phase === "loading" ? "불러오는 중…" : view === "result" ? "다시 던지기" : calm ? "던지기" : phase === "charging" ? "놓으면 발사!" : "꾹 눌러서 쏘기";
+  const fireLabel = phase === "loading" ? "불러오는 중…" : view === "result" ? "다시 던지기" : "던지기";
 
   return <div className="country-page country-page--split dart-page" data-view={view}>
     <section className="split-panel" aria-label={t("지도 다트 던지기")}>
@@ -589,8 +665,8 @@ export function DartGame({ country, points, regions, initial, backHref }: {
         {!calm && <>
           <p className="dart-group-label" id="dart-settings-label">{t("게임 설정")}</p>
           <div className="dart-options" role="group" aria-labelledby="dart-settings-label">
-            <SelectChip display={t("속도: {speed}", { speed: t(SPEED_LABELS[speed]) })} active={speed !== "normal"} aria-label={t("왔다 갔다 하는 속도")} value={speed} disabled={busy} onChange={(change) => { setSpeed(change.target.value as Speed); change.target.blur(); }}>
-              {(Object.keys(SPEEDS) as Speed[]).map((value) => <option key={value} value={value}>{t(SPEED_LABELS[value])}</option>)}
+            <SelectChip display={t("난이도: {level}", { level: t(LEVEL_LABELS[level]) })} active={level !== "normal"} aria-label={t("착지 원의 크기")} value={level} disabled={busy} onChange={(change) => { setLevel(change.target.value as Level); change.target.blur(); }}>
+              {(Object.keys(LEVELS) as Level[]).map((value) => <option key={value} value={value}>{t(LEVEL_LABELS[value])}</option>)}
             </SelectChip>
             <SelectChip display={t("바다에 빠지면: {mode}", { mode: t(sea ? "다시 쏘기" : "가까운 땅에") })} active={!sea} aria-label={t("땅을 벗어났을 때")} value={sea ? "retry" : "land"} disabled={busy} onChange={(change) => { setSea(change.target.value === "retry"); change.target.blur(); }}>
               <option value="retry">{t("다시 쏘기")}</option>
@@ -622,9 +698,10 @@ export function DartGame({ country, points, regions, initial, backHref }: {
               </>)
             : <>
               {!calm && <ol className="dart-howto">
-                <li>{t("다트가 좌우로 움직여요. 버튼이나 스페이스바를 누르면 방향이 정해져요.")}</li>
-                <li>{t("누르고 있는 동안 세기가 오르내려요.")}</li>
+                <li>{t("지도를 누른 채 뒤로 당기세요. 당긴 반대쪽으로, 길게 당길수록 멀리 날아가요.")}</li>
+                <li>{t("다트는 파란 원 안 어딘가에 꽂혀요. 손을 멈추고 기다리면 원이 작아져요.")}</li>
                 <li>{t("놓으면 날아가요. 꽂힌 곳 근처의 행사를 보여줘요.")}</li>
+                <li>{t("키보드: ←→ 방향, ↑↓ 세기, 스페이스바로 쏴요.")}</li>
               </ol>}
               {throws.length > 0 && <nav className="dart-history" aria-label={t("던진 기록")}>
                 <h2>{t("던진 기록")}</h2>
@@ -642,20 +719,21 @@ export function DartGame({ country, points, regions, initial, backHref }: {
       </div>
     </section>
 
-    <div className="split-map">
+    <div className="split-map" onPointerDown={pullStart} onPointerMove={pullMove} onPointerUp={(up) => pullEnd(up, true)} onPointerCancel={(cancelled) => pullEnd(cancelled, false)} onLostPointerCapture={(lost) => pullEnd(lost, false)}>
       <div ref={container} className="dart-map" aria-label={t("지도")} role="region" />
+      <div ref={shadow} className="dart-shadow" hidden aria-hidden="true" />
       <div ref={dart} className="dart-flying" hidden aria-hidden="true" dangerouslySetInnerHTML={{ __html: DART_SVG }} />
+      <div ref={dust} className="dart-dust" hidden aria-hidden="true" />
+      <div ref={stuck} className="dart-stuck" hidden aria-hidden="true" dangerouslySetInnerHTML={{ __html: DART_SVG }} />
       {splash && <div key={splash.id} className="dart-splash" style={{ left: splash.x, top: splash.y }} aria-hidden="true" />}
       {splash && <p className="dart-miss" role="status">{t("풍덩! 땅을 벗어났어요. 다시 쏴요")}</p>}
-      {phase !== "failed" && <div className={`dart-hud${phase === "charging" ? " is-charging" : ""}`}>
-        {view === "aim" && !calm && <div className="dart-gauge" aria-hidden="true"><div ref={gauge} className="dart-gauge__fill" /></div>}
-        <button ref={fireButton} type="button" className="dart-fire" disabled={phase === "loading"} aria-disabled={phase === "flying" || undefined}
-          onPointerDown={(down) => { if (down.button !== 0) return; if (view === "aim") down.currentTarget.setPointerCapture(down.pointerId); press(); }}
-          onPointerUp={release} onPointerCancel={cancel} onContextMenu={(menu) => menu.preventDefault()}>
+      {phase !== "failed" && <div className="dart-hud">
+        {(view === "result" || calm) && <button ref={fireButton} type="button" className="dart-fire" disabled={phase === "loading"} aria-disabled={phase === "flying" || undefined}
+          onClick={() => press()}>
           {t(fireLabel)}
-        </button>
+        </button>}
         {view === "aim" && <div className="dart-hud__row">
-          <p className="dart-hud__hint">{t(calm ? "스페이스바를 눌러도 던져요" : phase === "charging" ? "방향 고정! 세기를 보고 놓으세요" : "누르면 방향 고정 · 놓으면 발사")}</p>
+          <p className="dart-hud__hint" aria-live="polite">{t(calm ? "스페이스바를 눌러도 던져요" : phase === "loading" ? "불러오는 중…" : phase === "charging" ? (armed ? "손을 멈추면 원이 작아져요 · 놓으면 발사" : "뒤로 더 당겨요") : coarse ? "지도를 누른 채 뒤로 당겼다 놓으세요" : "지도를 끌어당겼다 놓거나 방향키 + 스페이스바")}</p>
           {!calm && <button type="button" className="dart-hud__random" disabled={phase !== "ready"} onClick={() => void throwRandom()}>{t("랜덤")}</button>}
         </div>}
       </div>}

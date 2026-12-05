@@ -6,7 +6,7 @@ import { geoContains } from "d3-geo";
 const compile = (source) => `data:text/javascript;base64,${Buffer.from(ts.transpileModule(source, { compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2022 } }).outputText).toString("base64")}`;
 const file = (name) => readFile(new URL(`../src/lib/${name}.ts`, import.meta.url), "utf8");
 const nearbyUrl = compile((await file("nearby")).replace('"./countries"', JSON.stringify(compile(await file("countries")))));
-const { boxAround, randomSpot, dartResult, circleRing, parseSpot, formatSpot, launchSetup, aimSpot, swingAt, powerAt, reachAt, nearestLand, settleInland, coastKm } = await import(compile((await file("dart")).replace('"./nearby"', JSON.stringify(nearbyUrl))));
+const { boxAround, randomSpot, dartResult, circleRing, parseSpot, formatSpot, launchSetup, aimSpot, reachAt, nearestLand, settleInland, coastKm, pullAim, steadyAfter, spreadKm, scatter, PULL_DEADZONE_PX } = await import(compile((await file("dart")).replace('"./nearby"', JSON.stringify(nearbyUrl))));
 const outline = async (name) => JSON.parse(await readFile(new URL(`../public/assets/${name}.json`, import.meta.url), "utf8"));
 const seeded = (seed) => () => { seed = (seed * 1664525 + 1013904223) >>> 0; return seed / 4294967296; };
 
@@ -89,14 +89,29 @@ test("aimed throws: launcher below the box, every part of Korea within reach", a
   assert.ok(geoContains(geometry, [127.5, 36.5]));
 });
 
-test("swing and power stay in range and come back", () => {
-  for (let ms = 0; ms < 5000; ms += 37) {
-    assert.ok(Math.abs(swingAt(ms, 40)) <= 40);
-    const p = powerAt(ms);
-    assert.ok(p >= 0 && p <= 1);
-  }
-  assert.equal(powerAt(0), 0); assert.equal(powerAt(650), 1); assert.ok(powerAt(1300) < 1e-9);
+test("pulling back aims the other way; length is power, capped", () => {
+  assert.equal(pullAim(3, 4, 150), null, "a tap is not a pull");
+  const down = pullAim(0, 100, 150); // pulled down → shoots north
+  assert.ok(Math.abs(down.bearing) < 1e-9 && down.power > 0.6 && down.power < 0.7);
+  assert.ok(Math.abs(pullAim(-100, 0, 150).bearing - 90) < 1e-9, "pulled left → east");
+  assert.ok(Math.abs(pullAim(100, 0, 150).bearing + 90) < 1e-9, "pulled right → west");
+  assert.equal(pullAim(0, 900, 150).power, 1);
+  assert.ok(pullAim(0, PULL_DEADZONE_PX, 150).power === 0);
   assert.ok(reachAt(0, 100) > 0 && reachAt(1, 100) === 100 && reachAt(5, 100) === 100);
+});
+
+test("a still hand settles; the landing circle grows with power and wobble", () => {
+  let w = steadyAfter(0, 140, 16);
+  assert.equal(w, 1);
+  for (let i = 0; i < 120; i++) w = steadyAfter(w, 0, 16);
+  assert.ok(w < 0.02, "about two seconds of stillness");
+  assert.ok(spreadKm(500, 1, 1) > spreadKm(500, 1, 0) && spreadKm(500, 1, 0) > spreadKm(500, 0, 0));
+  assert.ok(spreadKm(500, 1, 1, "hard") > spreadKm(500, 1, 1) && spreadKm(500, 1, 1, "easy") < spreadKm(500, 1, 1));
+  const random = seeded(9), center = { latitude: 36, longitude: 128 };
+  for (let i = 0; i < 200; i++) {
+    const s = scatter(center, 20, random);
+    assert.ok(Math.hypot((s.latitude - 36) * 111.32, (s.longitude - 128) * 111.32 * Math.cos(36 * Math.PI / 180)) <= 20.05);
+  }
 });
 
 test("a sea spot moves to the nearest land", async () => {

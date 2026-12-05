@@ -105,14 +105,36 @@ export function aimSpot(from: LatLng, bearingDeg: number, km: number): LatLng {
   const middle = ((from.latitude + latitude) / 2) * Math.PI / 180;
   return { latitude, longitude: from.longitude + (km * Math.sin(angle)) / (KM_PER_DEGREE * Math.max(0.01, Math.cos(middle))) };
 }
-/** The swinging direction at `ms`: a pendulum between −swingDeg and +swingDeg. */
-export function swingAt(ms: number, swingDeg: number, periodMs = 1900): number {
-  return swingDeg * Math.sin((ms / periodMs) * 2 * Math.PI);
+// ---- Pull and release (a slingshot): drag back on the map, the dart goes the other way.
+/** Below this many pixels a drag is a tap, not a pull. */
+export const PULL_DEADZONE_PX = 12;
+/**
+ * A pull of (dx, dy) screen pixels (from where the finger went down to where it is now) as a
+ * direction (degrees clockwise from north, the opposite of the pull) and a power of 0–1
+ * (the pull's length over maxPullPx, capped). null within the dead zone.
+ */
+export function pullAim(dx: number, dy: number, maxPullPx: number): { bearing: number; power: number } | null {
+  const length = Math.hypot(dx, dy);
+  if (!Number.isFinite(length) || length < PULL_DEADZONE_PX) return null;
+  // The shot goes along (-dx, -dy); screen y grows downwards, north is up.
+  const bearing = Math.atan2(-dx, dy) * 180 / Math.PI;
+  return { bearing, power: Math.min(1, (length - PULL_DEADZONE_PX) / Math.max(1, maxPullPx - PULL_DEADZONE_PX)) };
 }
-/** The power gauge at `ms` after the press: 0 → 1 → 0 → … */
-export function powerAt(ms: number, periodMs = 1300): number {
-  const phase = ((ms % periodMs) + periodMs) % periodMs / periodMs;
-  return phase < 0.5 ? phase * 2 : 2 - phase * 2;
+/** How unsteady the hand is: 0 (still) – 1. Movement raises it, holding still lets it settle. */
+export function steadyAfter(wobble: number, movedPx: number, elapsedMs: number): number {
+  const settled = wobble * Math.exp(-Math.max(0, elapsedMs) / 420);
+  return Math.min(1, settled + Math.max(0, movedPx) / 70);
+}
+export const LEVELS = { easy: 0.55, normal: 1, hard: 1.7 } as const;
+export type Level = keyof typeof LEVELS;
+/** The radius (km) the dart may land in around the aimed spot: wider with power and an unsteady hand. */
+export function spreadKm(reachKm: number, power: number, wobble: number, level: Level = "normal"): number {
+  const p = Math.max(0, Math.min(1, power)), w = Math.max(0, Math.min(1, wobble));
+  return reachKm * (0.015 + 0.07 * p) * (0.35 + 0.65 * w) * LEVELS[level];
+}
+/** A spot uniformly inside the circle of radiusKm around center. */
+export function scatter(center: LatLng, radiusKm: number, random: () => number = Math.random): LatLng {
+  return aimSpot(center, random() * 360, radiusKm * Math.sqrt(random()));
 }
 /** Distance for a power of 0–1: even the weakest shot leaves the launcher. */
 export function reachAt(power: number, reachKm: number): number {
