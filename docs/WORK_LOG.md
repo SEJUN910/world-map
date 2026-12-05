@@ -1,5 +1,10 @@
 # Work Log
 
+## 2026-12-05 - Darts: "다시 던지기" below the map
+
+- User: "저 던지기 버튼이 맘에 안들어" → chose "지도 밖 아래로". The result view no longer has the big black button over the map: "↺ 다시 던지기" sits beside "링크 복사" in the result's summary row (focus goes there after a throw; Space/Enter still return to aiming). The result zoom no longer leaves room at the bottom for it. The floating "던지기" button remains only with reduced motion.
+- Verified locally: 131 unit tests, build; headless Chrome on Pixel 7, 375×553 and desktop (random throw, then "다시 던지기" back to aiming). No page errors.
+
 ## 2026-12-05 - Darts: pull and release (slingshot), landing circle, shadow flight and impact
 
 - User: "꾹눌러쏘기랑 애니메이션이 맘에 안들어 좋은 소스좀 보고와봐". Researched mobile slingshot games (drag back, dotted preview, capped power), flick darts (reviews: imprecise), golf 3-click meters, top-down "fake height" arcs and game-feel talks (squash and stretch, short screen shake). Proposed pull-and-release with a landing circle + shadow arc + impact; user: "해바".

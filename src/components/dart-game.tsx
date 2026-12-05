@@ -106,6 +106,8 @@ export function DartGame({ country, points, regions, initial, backHref }: {
   const stuck = useRef<HTMLDivElement | null>(null);
   const dust = useRef<HTMLDivElement | null>(null);
   const fireButton = useRef<HTMLButtonElement | null>(null);
+  // "다시 던지기": in the result's summary row, below the map (not over it).
+  const againButton = useRef<HTMLButtonElement | null>(null);
   const phaseRef = useRef<Phase>(phase);
   const mark = useCallback((next: Phase) => { phaseRef.current = next; setPhase(next); }, []);
   // The aim: kept between throws, so the next one starts from the last. Pulling changes it;
@@ -327,7 +329,7 @@ export function DartGame({ country, points, regions, initial, backHref }: {
     const { clientWidth: width, clientHeight: height } = instance.getContainer();
     const side = Math.min(60, width / 8);
     instance.fitBounds([[Math.min(...lngs), Math.min(...lats)], [Math.max(...lngs), Math.max(...lats)]], {
-      padding: { top: Math.min(60, height / 6), bottom: Math.min(76, height * 0.3), left: side, right: side }, duration: animate && !still() ? 1600 : 0, maxZoom: 12,
+      padding: { top: Math.min(60, height / 6), bottom: Math.min(40, height / 6), left: side, right: side }, duration: animate && !still() ? 1600 : 0, maxZoom: 12,
     });
     }));
   }, []);
@@ -423,7 +425,7 @@ export function DartGame({ country, points, regions, initial, backHref }: {
     zoomTo(spot, place(spot), true);
     mark("ready");
     // The control that threw may be gone (a disabled chip, a history row): keep focus on the button.
-    requestAnimationFrame(() => { if (document.activeElement === document.body) fireButton.current?.focus({ preventScroll: true }); });
+    requestAnimationFrame(() => { if (document.activeElement === document.body) againButton.current?.focus({ preventScroll: true }); });
   }, [zoomTo, place, mark]);
 
   // The flight, in screen pixels: the shadow slides along the ground from `from` to `to` while
@@ -578,7 +580,7 @@ export function DartGame({ country, points, regions, initial, backHref }: {
       }
       if (event.key !== " " && event.key !== "Enter") return;
       const control = (event.target as HTMLElement | null)?.closest("button, a, summary");
-      if (control && !(control === clicked.current && control.tagName === "BUTTON") && !control.classList.contains("dart-fire")) return;
+      if (control && !(control === clicked.current && control.tagName === "BUTTON") && !control.matches(".dart-fire, .dart-again")) return;
       event.preventDefault();
       if (event.repeat) return;
       state.wobble = 0;
@@ -629,7 +631,7 @@ export function DartGame({ country, points, regions, initial, backHref }: {
   // Phones fold the choices behind one button that says what is chosen.
   const choiceSummary = [t(countries[country].name), regionName, category ? t(CATEGORY_LABELS[category]) : "", weekend ? t("이번 주말") : ""].filter(Boolean).join(" · ");
   const showing = view === "result" && current && result;
-  const fireLabel = phase === "loading" ? "불러오는 중…" : view === "result" ? "다시 던지기" : "던지기";
+  const fireLabel = phase === "loading" ? "불러오는 중…" : "던지기";
 
   return <div className="country-page country-page--split dart-page" data-view={view}>
     <section className="split-panel" aria-label={t("지도 다트 던지기")}>
@@ -679,7 +681,13 @@ export function DartGame({ country, points, regions, initial, backHref }: {
 
       {showing ? <div className="split-panel__summary is-selection">
         <span aria-live="polite"><strong>{placeOf(current.spot, result)}</strong> · {headline(result)}</span>
-        <button type="button" className="list-view__chip" onClick={() => void copyLink()}>{t(copied ? "링크를 복사했어요." : "링크 복사")}</button>
+        <div className="dart-summary-actions">
+          <button ref={againButton} type="button" className="list-view__chip dart-again" onClick={() => press()}>
+            <svg viewBox="0 0 24 24" width="14" height="14" fill="none" aria-hidden="true"><path d="M4.5 12a7.5 7.5 0 1 0 2.2-5.3M4.5 4.5v3.8h3.8" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" /></svg>
+            {t("다시 던지기")}
+          </button>
+          <button type="button" className="list-view__chip" onClick={() => void copyLink()}>{t(copied ? "링크를 복사했어요." : "링크 복사")}</button>
+        </div>
       </div> : <div className="split-panel__summary">
         <span aria-live="polite">{t("행사 {count}개가 기다려요", { count: waiting.toLocaleString(locale) })}</span>
         {!calm && <button type="button" className="list-view__chip" disabled={phase !== "ready"} onClick={() => void throwRandom()}>{t("랜덤으로 던지기")}</button>}
@@ -728,7 +736,7 @@ export function DartGame({ country, points, regions, initial, backHref }: {
       {splash && <div key={splash.id} className="dart-splash" style={{ left: splash.x, top: splash.y }} aria-hidden="true" />}
       {splash && <p className="dart-miss" role="status">{t("풍덩! 땅을 벗어났어요. 다시 쏴요")}</p>}
       {phase !== "failed" && <div className="dart-hud">
-        {(view === "result" || calm) && <button ref={fireButton} type="button" className="dart-fire" disabled={phase === "loading"} aria-disabled={phase === "flying" || undefined}
+        {calm && view === "aim" && <button ref={fireButton} type="button" className="dart-fire" disabled={phase === "loading"} aria-disabled={phase === "flying" || undefined}
           onClick={() => press()}>
           {t(fireLabel)}
         </button>}
