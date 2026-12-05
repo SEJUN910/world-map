@@ -6,7 +6,7 @@ import { geoContains } from "d3-geo";
 const compile = (source) => `data:text/javascript;base64,${Buffer.from(ts.transpileModule(source, { compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2022 } }).outputText).toString("base64")}`;
 const file = (name) => readFile(new URL(`../src/lib/${name}.ts`, import.meta.url), "utf8");
 const nearbyUrl = compile((await file("nearby")).replace('"./countries"', JSON.stringify(compile(await file("countries")))));
-const { boxAround, randomSpot, dartResult, circleRing, parseSpot, formatSpot, launchSetup, aimSpot, swingAt, powerAt, reachAt, nearestLand } = await import(compile((await file("dart")).replace('"./nearby"', JSON.stringify(nearbyUrl))));
+const { boxAround, randomSpot, dartResult, circleRing, parseSpot, formatSpot, launchSetup, aimSpot, swingAt, powerAt, reachAt, nearestLand, settleInland, coastKm } = await import(compile((await file("dart")).replace('"./nearby"', JSON.stringify(nearbyUrl))));
 const outline = async (name) => JSON.parse(await readFile(new URL(`../public/assets/${name}.json`, import.meta.url), "utf8"));
 const seeded = (seed) => () => { seed = (seed * 1664525 + 1013904223) >>> 0; return seed / 4294967296; };
 
@@ -110,4 +110,25 @@ test("a sea spot moves to the nearest land", async () => {
   assert.deepEqual(nearestLand(inland, onLand, geometry), inland);
   assert.equal(nearestLand(sea, () => false, geometry), null);
   assert.equal(nearestLand(sea, onLand, null), null);
+});
+
+test("a landed dart is settled a few km inland (the outlines are simplified)", async () => {
+  const geometry = await outline("korea");
+  const onLand = (p) => geoContains(geometry, [p.longitude, p.latitude]);
+  const random = seeded(77);
+  let near = 0;
+  for (let i = 0; i < 300; i++) {
+    const spot = randomSpot([125.9, 33.1, 131.0, 38.65], onLand, random);
+    const settled = settleInland(spot, onLand, geometry);
+    assert.ok(onLand(settled), formatSpot(settled));
+    const before = coastKm(spot, geometry), after = coastKm(settled, geometry);
+    assert.ok(after >= Math.min(before, 5) - 1e-6, `${formatSpot(spot)} ${before} → ${after}`);
+    if (before < 5) { near++; assert.ok(after > before, `${formatSpot(spot)} moved inland`); }
+  }
+  assert.ok(near > 0);
+  // Inland already: unchanged. Off the land: unchanged (the caller decides what a miss is).
+  const seoul = { latitude: 37.55, longitude: 127.0 };
+  assert.deepEqual(settleInland(seoul, onLand, geometry), seoul);
+  const sea = { latitude: 36.0, longitude: 130.3 };
+  assert.deepEqual(settleInland(sea, onLand, geometry), sea);
 });

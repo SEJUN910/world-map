@@ -2972,6 +2972,10 @@ body:has(.site-header) .site-tools { top: auto; bottom: 16px; }
 .dart-intro h1 { margin: 0; color: #111; font-size: 18px; font-weight: 700; letter-spacing: -0.02em; }
 .dart-intro p { margin: 0; color: #666; font-size: 13px; }
 .dart-options { display: flex; flex-wrap: wrap; gap: 6px; }
+/* The choices: what to find, then how to play. Phones fold them behind .dart-choices-toggle. */
+.dart-choices { display: grid; gap: 8px; }
+.dart-group-label { margin: 2px 0 -2px; color: #767676; font-size: 12px; font-weight: 600; }
+.dart-choices-toggle { display: none; }
 :where(.dart-page) .select-chip { height: 32px; border-color: #d6d6d6; color: #333; font-size: 13px; font-weight: 600; }
 .dart-toggle { height: 32px; padding: 0 14px; border: 1px solid #d6d6d6; border-radius: 16px; background: #fff; color: #333; font: inherit; font-size: 13px; font-weight: 600; cursor: pointer; }
 .dart-toggle:hover:not(:disabled) { border-color: #9a9a9a; }
@@ -3003,14 +3007,17 @@ body:has(.site-header) .site-tools { top: auto; bottom: 16px; }
 .dart-flying { position: absolute; top: 0; left: 0; z-index: 6; width: 24px; height: 60px; margin-left: -12px; transform-origin: 12px 0; pointer-events: none; filter: drop-shadow(0 6px 5px #00000040); will-change: transform; }
 .dart-flying[hidden] { display: none; }
 .dart-flying svg { display: block; }
-.dart-launcher { width: 28px; height: 70px; pointer-events: none; filter: drop-shadow(0 2px 3px #00000040); }
-.dart-launcher svg { display: block; width: 100%; height: 100%; transform-origin: 50% 85%; }
+/* The launcher: 120×120 with the pivot (the launch point) in the middle; the dart turns on it. */
+.dart-launcher { position: relative; width: 120px; height: 120px; pointer-events: none; }
+.dart-launcher__arc { position: absolute; inset: 0; display: block; }
+.dart-launcher__dart { position: absolute; left: 48px; top: 9px; width: 24px; height: 60px; transform-origin: 12px 51px; filter: drop-shadow(0 2px 3px #00000040); }
+.dart-launcher__dart svg { display: block; }
 .dart-splash { position: absolute; z-index: 6; width: 12px; height: 12px; margin: -6px 0 0 -6px; border-radius: 50%; background: #1f5fd1; pointer-events: none; animation: dart-sink 1.6s ease-out forwards; }
 .dart-splash::before, .dart-splash::after { content: ""; position: absolute; inset: -4px; border: 2px solid #1f5fd1; border-radius: 50%; opacity: 0; animation: dart-ripple 1.2s ease-out 2; }
 .dart-splash::after { animation-delay: .3s; }
 @keyframes dart-ripple { 0% { opacity: .9; transform: scale(.6); } 100% { opacity: 0; transform: scale(5); } }
 @keyframes dart-sink { 0%, 70% { opacity: 1; } 100% { opacity: 0; } }
-.dart-miss { position: absolute; top: 18px; left: 50%; z-index: 5; max-width: calc(100% - 32px); margin: 0; padding: 9px 16px; border-radius: 20px; background: #222; color: #fff; font-size: 13px; font-weight: 600; transform: translateX(-50%); box-shadow: 0 1px 4px #0000002e; }
+.dart-miss { position: absolute; top: 18px; left: 50%; z-index: 5; width: max-content; max-width: calc(100% - 32px); margin: 0; padding: 9px 16px; border-radius: 20px; background: #222; color: #fff; font-size: 13px; font-weight: 600; transform: translateX(-50%); box-shadow: 0 1px 4px #0000002e; }
 .dart-hud { position: absolute; left: 50%; bottom: max(30px, calc(env(safe-area-inset-bottom) + 18px)); z-index: 3; display: grid; justify-items: center; gap: 8px; width: min(300px, calc(100% - 32px)); transform: translateX(-50%); }
 .dart-gauge { width: 100%; height: 8px; overflow: hidden; border-radius: 4px; background: #fff; box-shadow: 0 1px 4px #0000002e; opacity: 0; transition: opacity .15s; }
 .dart-hud.is-charging .dart-gauge { opacity: 1; }
@@ -3019,13 +3026,38 @@ body:has(.site-header) .site-tools { top: auto; bottom: 16px; }
 .dart-fire:hover:not(:disabled, [aria-disabled="true"]) { background: #000; }
 .dart-fire:disabled, .dart-fire[aria-disabled="true"] { opacity: .6; cursor: default; }
 .dart-hud.is-charging .dart-fire { background: #1f5fd1; }
+/* Result view: a compact button, so it covers less of the rings and pins. */
+.dart-page[data-view="result"] .dart-hud { width: auto; bottom: max(16px, calc(env(safe-area-inset-bottom) + 10px)); }
+.dart-page[data-view="result"] .dart-fire { min-height: 42px; padding: 0 26px; font-size: 14px; }
+.dart-hud__row { display: flex; align-items: center; justify-content: center; gap: 6px; max-width: 100%; }
+.dart-hud__random { display: none; flex: 0 0 auto; height: 26px; padding: 0 11px; border: 1px solid #1f5fd1; border-radius: 13px; background: #fff; color: #1f5fd1; font: inherit; font-size: 12px; font-weight: 600; cursor: pointer; }
+.dart-hud__random:disabled { opacity: .5; cursor: default; }
+.dart-hud__random:focus-visible { outline: 2px solid #1f5fd1; outline-offset: 2px; }
 .dart-hud__hint { margin: 0; padding: 4px 10px; border-radius: 12px; background: #ffffffeb; color: #555; font-size: 12px; text-align: center; white-space: nowrap; }
 
 @media (max-width: 700px) {
   /* Phone: the panel's parts stack around the map (filters, map, summary, list). */
   .dart-page.country-page.country-page--split { flex-direction: column; }
   .dart-page.country-page--split .split-panel { display: contents; }
-  .dart-page .split-panel__top { order: 1; gap: 8px; padding: max(10px, env(safe-area-inset-top)) 12px 10px; border-bottom: 1px solid #ebebeb; background: #fff; }
+  /* One row: back, title, and the folded choices; the panel opens over the map, so the map keeps its size. */
+  .dart-page .split-panel__top { position: relative; z-index: 4; order: 1; display: flex; align-items: center; gap: 8px; padding: max(8px, env(safe-area-inset-top)) 12px 8px 8px; border-bottom: 1px solid #ebebeb; background: #fff; }
+  .dart-page .home-masthead { flex: 0 0 auto; }
+  .dart-page .home-wordmark { display: none; }
+  .dart-page .home-back { position: static; transform: none; width: 36px; height: 36px; border: 0; color: #222; }
+  .dart-intro { flex: 1 1 auto; min-width: 0; }
+  .dart-intro h1 { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .dart-intro p { display: none; }
+  .dart-choices-toggle { display: inline-flex; flex: 0 1 auto; align-items: center; gap: 6px; min-width: 0; max-width: 62%; height: 34px; padding: 0 12px; border: 1px solid #d6d6d6; border-radius: 17px; background: #fff; color: #222; font: inherit; font-size: 13px; font-weight: 600; cursor: pointer; }
+  .dart-choices-toggle > span:first-of-type { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .dart-choices-toggle__count { flex: 0 0 auto; color: #1f5fd1; }
+  .dart-choices-toggle[aria-expanded="true"] { border-color: #222; }
+  .dart-choices-toggle:disabled { opacity: .6; }
+  .dart-choices-toggle:focus-visible { outline: 2px solid #1f5fd1; outline-offset: 2px; }
+  .dart-choices { position: absolute; top: 100%; left: 0; right: 0; display: none; padding: 10px 12px 14px; border-bottom: 1px solid #ebebeb; background: #fff; box-shadow: 0 8px 16px #0000001f; }
+  .dart-choices[data-open] { display: grid; }
+  /* Aiming: the count is on the choices button and "랜덤" beside the hint, so the row goes. */
+  .dart-page[data-view="aim"] .split-panel__summary { display: none; }
+  .dart-hud__random { display: inline-block; }
   .dart-page .split-map { order: 2; flex: 1 0 42dvh; min-height: 0; }
   .dart-page .split-panel__summary { order: 3; border-bottom: 0; padding: 9px 12px; }
   .dart-page .split-panel__list { order: 4; flex: 0 1 auto; min-height: 0; max-height: 38dvh; border-top: 1px solid #ebebeb; background: #fff; }
@@ -3033,12 +3065,7 @@ body:has(.site-header) .site-tools { top: auto; bottom: 16px; }
   .dart-page[data-view="result"] .split-panel__list { flex-basis: 38dvh; }
   .dart-page[data-view="aim"] .split-panel__list { max-height: 24dvh; }
   .dart-page[data-view="aim"] .split-panel__list:not(:has(.dart-history, .split-panel__notice)) { display: none; }
-  .dart-intro { display: flex; align-items: baseline; gap: 8px; }
   .dart-intro h1 { font-size: 16px; }
-  .dart-intro p { overflow: hidden; font-size: 12px; text-overflow: ellipsis; white-space: nowrap; }
-  .dart-options { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; }
-  .dart-options::-webkit-scrollbar { display: none; }
-  .dart-options > * { flex: 0 0 auto; }
   .dart-howto { display: none; }
   .dart-history { padding: 8px 0 max(8px, env(safe-area-inset-bottom)); }
   .dart-history h2 { padding-inline: 12px; }

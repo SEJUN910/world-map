@@ -93,7 +93,7 @@ export function launchSetup(box: Box): { launch: LatLng; swingDeg: number; reach
   const [west, south, east, north] = box;
   const heightKm = (north - south) * KM_PER_DEGREE;
   const halfWidthKm = ((east - west) / 2) * KM_PER_DEGREE * Math.cos(((south + north) / 2) * Math.PI / 180);
-  const gapKm = heightKm * 0.22;
+  const gapKm = heightKm * 0.14;
   // The swing reaches the middle of the box's sides; full power reaches its top corners.
   const swingDeg = Math.max(30, Math.min(70, Math.atan2(halfWidthKm, heightKm / 2 + gapKm) * 180 / Math.PI));
   return { launch: { latitude: south - gapKm / KM_PER_DEGREE, longitude: (west + east) / 2 }, swingDeg, reachKm: Math.hypot(halfWidthKm, heightKm + gapKm) * 1.03 };
@@ -122,10 +122,13 @@ export function reachAt(power: number, reachKm: number): number {
  * The closest spot on land to `spot`: the nearest point of the outline's edge, moved a little
  * inland. `outline` is a GeoJSON Polygon or MultiPolygon; null when no such spot is found.
  */
-export function nearestLand(spot: LatLng, onLand: (point: LatLng) => boolean, outline: { type: string; coordinates?: unknown } | null): LatLng | null {
-  if (onLand(spot)) return spot;
+type Outline = { type: string; coordinates?: unknown } | null;
+/**
+ * The closest points of the outline's edges to `spot` (up to `keep`, nearest first), as flat
+ * kilometres east (x) and north (y) of the spot. Flat is fine at these distances.
+ */
+function nearestEdges(spot: LatLng, outline: Outline, keep: number) {
   const polygons = outline?.type === "Polygon" ? [outline.coordinates as number[][][]] : outline?.type === "MultiPolygon" ? outline.coordinates as number[][][][] : [];
-  // Flat kilometres around the spot: fine at these distances, and far cheaper than testing rings of points.
   const scale = KM_PER_DEGREE * Math.max(0.01, Math.cos(spot.latitude * Math.PI / 180));
   const best: { x: number; y: number; km: number }[] = [];
   for (const polygon of polygons) for (const ring of polygon) {
@@ -135,13 +138,44 @@ export function nearestLand(spot: LatLng, onLand: (point: LatLng) => boolean, ou
       const dx = bx - ax, dy = by - ay, length = dx * dx + dy * dy;
       const along = length ? Math.max(0, Math.min(1, -(ax * dx + ay * dy) / length)) : 0;
       const x = ax + dx * along, y = ay + dy * along, km = Math.hypot(x, y);
-      if (best.length < 6 || km < best[best.length - 1].km) {
+      if (best.length < keep || km < best[best.length - 1].km) {
         best.push({ x, y, km });
         best.sort((one, other) => one.km - other.km);
-        if (best.length > 6) best.pop();
+        if (best.length > keep) best.pop();
       }
     }
   }
+  return { best, scale };
+}
+/** Kilometres from `spot` to the outline's nearest edge (Infinity without an outline). */
+export function coastKm(spot: LatLng, outline: Outline): number {
+  return nearestEdges(spot, outline, 1).best[0]?.km ?? Infinity;
+}
+
+/**
+ * The outlines are simplified (a few hundred points), so a spot on their land can sit in the
+ * basemap's sea by a few kilometres. A landed dart is moved straight away from the nearest
+ * edge until it is `marginKm` inland (less on islands too small for that); else it stays.
+ */
+export function settleInland(spot: LatLng, onLand: (point: LatLng) => boolean, outline: Outline, marginKm = 5): LatLng {
+  if (!onLand(spot)) return spot;
+  const { best, scale } = nearestEdges(spot, outline, 1);
+  const edge = best[0];
+  if (!edge || edge.km >= marginKm) return spot;
+  // Inland: from the edge point through the spot. On the edge itself there is no direction.
+  if (edge.km < 1e-6) return spot;
+  for (const margin of [marginKm, marginKm * 0.6, marginKm * 0.3]) {
+    if (margin <= edge.km) break;
+    const move = (edge.km - margin) / edge.km; // negative: away from the edge
+    const point = { latitude: spot.latitude + (edge.y * move) / KM_PER_DEGREE, longitude: spot.longitude + (edge.x * move) / scale };
+    if (onLand(point) && coastKm(point, outline) >= margin * 0.8) return point;
+  }
+  return spot;
+}
+
+export function nearestLand(spot: LatLng, onLand: (point: LatLng) => boolean, outline: Outline): LatLng | null {
+  if (onLand(spot)) return spot;
+  const { best, scale } = nearestEdges(spot, outline, 6);
   for (const edge of best) {
     for (const inland of [0.4, 1.5, 4, 0]) {
       const reach = edge.km ? (edge.km + inland) / edge.km : 1;

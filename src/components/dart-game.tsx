@@ -9,8 +9,8 @@ import type { ExpressionSpecification, GeoJSONSource, Map as MapLibreMap, Marker
 import type { FeatureCollection, Geometry } from "geojson";
 import { geoContains } from "d3-geo";
 import { COUNTRY_CODES, countries, type CountryCode } from "@/lib/countries";
-import { CATEGORY_COLORS, type EventCategory } from "@/lib/event-categories";
-import { aimSpot, boxAround, circleRing, dartResult, formatSpot, launchSetup, nearestLand, parseSpot, powerAt, randomSpot, reachAt, swingAt, type Box, type DartResult, type LatLng } from "@/lib/dart";
+import { CATEGORY_COLORS, CATEGORY_LABELS, type EventCategory } from "@/lib/event-categories";
+import { aimSpot, boxAround, circleRing, dartResult, formatSpot, launchSetup, nearestLand, parseSpot, powerAt, randomSpot, reachAt, settleInland, swingAt, type Box, type DartResult, type LatLng } from "@/lib/dart";
 import { discoveryDateRange, emptyDiscoveryFilters } from "@/lib/discovery-filters";
 import type { FestivalEvent } from "@/lib/events";
 import { formatDistance } from "@/lib/nearby";
@@ -33,8 +33,18 @@ type Speed = keyof typeof SPEEDS;
 const SPEED_LABELS: Record<Speed, string> = { slow: "느리게", normal: "보통", fast: "빠르게" };
 const INK = "#222222", BLUE = "#1f5fd1";
 const still = () => window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-// The dart, pointing up (static markup, no user data): also the launcher on the map.
-const DART_SVG = `<svg viewBox="0 0 24 60" width="24" height="60" aria-hidden="true"><path d="M12 0 14.6 14H9.4z" fill="${INK}"/><rect x="10.4" y="12" width="3.2" height="26" rx="1.6" fill="${INK}"/><path d="M12 36 21 54l-9-5-9 5z" fill="${BLUE}"/></svg>`;
+// The dart, pointing up (static markup, no user data). White flights with an ink edge, so it
+// does not read as the blue "my location" arrow of map apps.
+const DART_SVG = `<svg viewBox="0 0 24 60" width="24" height="60" aria-hidden="true"><path d="M12 0 14.6 14H9.4z" fill="${INK}"/><rect x="10.4" y="12" width="3.2" height="28" rx="1.6" fill="${INK}"/><path d="M12 37 20.5 53 12 48.5 3.5 53z" fill="#fff" stroke="${INK}" stroke-width="1.8" stroke-linejoin="round"/></svg>`;
+// The launcher: a base, the arc the dart swings over (its range), and the dart on a pivot.
+// 120×120 with the pivot in the middle, so the marker's centre is the launch point.
+function launcherMarkup(swingDeg: number) {
+  const r = 50, at = (deg: number) => `${(60 + r * Math.sin(deg * Math.PI / 180)).toFixed(1)} ${(60 - r * Math.cos(deg * Math.PI / 180)).toFixed(1)}`;
+  return `<svg class="dart-launcher__arc" viewBox="0 0 120 120" width="120" height="120" aria-hidden="true"><path d="M${at(-swingDeg)} A${r} ${r} 0 0 1 ${at(swingDeg)}" fill="none" stroke="${INK}" stroke-opacity=".28" stroke-width="2" stroke-dasharray="2 5" stroke-linecap="round"/><ellipse cx="60" cy="61" rx="13" ry="5" fill="${INK}" fill-opacity=".22"/><circle cx="60" cy="60" r="4" fill="${INK}"/></svg><span class="dart-launcher__dart">${DART_SVG}</span>`;
+}
+// Korea's aim view: the mainland, Jeju and Ulleungdo (not the far bounds around Dokdo), so the
+// country fills more of a phone's map.
+const AIM_BOXES: Partial<Record<CountryCode, Box>> = { kr: [125.9, 33.1, 131.0, 38.65] };
 
 export function DartGame({ country, points, regions, initial, backHref }: {
   country: CountryCode;
@@ -63,6 +73,26 @@ export function DartGame({ country, points, regions, initial, backHref }: {
   // Events by the ids they were asked for ("failed" when the request failed).
   const [posters, setPosters] = useState<Record<string, FestivalEvent[] | "failed">>({});
   const [copied, setCopied] = useState(false);
+  // Phones: the choices panel under the top bar.
+  const [panelOpen, setPanelOpen] = useState(false);
+  const panel = useRef<HTMLDivElement | null>(null);
+  const panelButton = useRef<HTMLButtonElement | null>(null);
+  // It closes on a tap outside it or Escape (focus back on its button).
+  useEffect(() => {
+    if (!panelOpen) return;
+    const onDown = (event: PointerEvent) => {
+      const target = event.target as Node | null;
+      if (target && !panel.current?.contains(target) && !panelButton.current?.contains(target)) setPanelOpen(false);
+    };
+    const onKey = (event: KeyboardEvent) => {
+      if (event.key !== "Escape") return;
+      setPanelOpen(false);
+      panelButton.current?.focus({ preventScroll: true });
+    };
+    window.addEventListener("pointerdown", onDown, true);
+    window.addEventListener("keydown", onKey);
+    return () => { window.removeEventListener("pointerdown", onDown, true); window.removeEventListener("keydown", onKey); };
+  }, [panelOpen]);
   const container = useRef<HTMLDivElement | null>(null);
   const dart = useRef<HTMLDivElement | null>(null);
   const map = useRef<MapLibreMap | null>(null);
@@ -97,7 +127,7 @@ export function DartGame({ country, points, regions, initial, backHref }: {
     const all = points || [];
     if (region) return boxAround(all.filter((point) => point.region === region), 8) ?? countries[country].bounds as Box;
     if (country === "fr") return boxAround(all, 15) ?? countries.fr.bounds as Box;
-    return countries[country].bounds as Box;
+    return AIM_BOXES[country] ?? countries[country].bounds as Box;
   }, [points, region, country]);
   const aim = useMemo(() => launchSetup(box), [box]);
   const regionName = regions.find((item) => item.code === region)?.name || "";
@@ -135,10 +165,33 @@ export function DartGame({ country, points, regions, initial, backHref }: {
     country: country === "kr" ? undefined : country, region: region || undefined, category: category || undefined,
     when: weekend ? "weekend" : undefined, at: spot ? formatSpot(spot) : undefined,
   }), [country, region, category, weekend]);
+  // Showing a dart (a landing or a history row) is a history entry, so the phone's back button
+  // returns to aiming instead of leaving the game and its throws.
+  const pushNext = useRef(false);
+  const pushed = useRef(false);
   useEffect(() => {
     if (!placedShared.current && phase !== "ready") return;
-    window.history.replaceState(null, "", localizedPath("/dart", locale, query(view === "result" ? current?.spot ?? null : null)));
+    const url = localizedPath("/dart", locale, query(view === "result" ? current?.spot ?? null : null));
+    if (pushNext.current && view === "result") {
+      pushNext.current = false;
+      if (!pushed.current) { window.history.pushState(null, "", url); pushed.current = true; return; }
+    }
+    window.history.replaceState(null, "", url);
   }, [query, current, view, phase, locale]);
+  useEffect(() => {
+    const onPop = () => {
+      if (!pushed.current) return;
+      pushed.current = false;
+      setView("aim");
+    };
+    window.addEventListener("popstate", onPop);
+    return () => window.removeEventListener("popstate", onPop);
+  }, []);
+  // Back to aiming: through the history entry when there is one.
+  const backToAim = useCallback(() => {
+    if (pushed.current) window.history.back();
+    else setView("aim");
+  }, []);
 
   useEffect(() => { setCalm(still()); }, []);
 
@@ -191,6 +244,9 @@ export function DartGame({ country, points, regions, initial, backHref }: {
           for (const layer of basemapLayers(locale)) instance.addLayer(layer);
           instance.setPaintProperty("space", "background-color", BASEMAP_BACKGROUND);
           instance.setPaintProperty("land-fill", "fill-opacity", fadeOut(1));
+          // Country names only get clipped at the map's edge or sit on the event dots here.
+          // Province names (경기도, 황해북도…) only crowd the event dots in this view.
+          for (const id of ["basemap-place-country", "basemap-place-state"]) instance.setLayoutProperty(id, "visibility", "none");
         } catch (error) { console.error(error); }
         // The landing area's edge. The outline files are simplified, so the line fades out close up.
         instance.addLayer({ id: "outline", type: "line", source: "outline", paint: { "line-color": BLUE, "line-width": 1.5, "line-opacity": ["interpolate", ["linear"], ["zoom"], 6, 0.45, 8, 0] } });
@@ -262,7 +318,7 @@ export function DartGame({ country, points, regions, initial, backHref }: {
     const { clientWidth: width, clientHeight: height } = instance.getContainer();
     const side = Math.min(60, width / 8);
     instance.fitBounds([[Math.min(...lngs), Math.min(...lats)], [Math.max(...lngs), Math.max(...lats)]], {
-      padding: { top: Math.min(60, height / 6), bottom: Math.min(110, height * 0.42), left: side, right: side }, duration: animate && !still() ? 1600 : 0, maxZoom: 12,
+      padding: { top: Math.min(60, height / 6), bottom: Math.min(76, height * 0.3), left: side, right: side }, duration: animate && !still() ? 1600 : 0, maxZoom: 12,
     });
     }));
   }, []);
@@ -290,7 +346,8 @@ export function DartGame({ country, points, regions, initial, backHref }: {
     instance.resize();
     const { clientHeight: height } = instance.getContainer();
     instance.fitBounds([[box[0], aim.launch.latitude], [box[2], box[3]]], {
-      padding: { top: Math.min(50, height / 8), bottom: Math.min(215, height * 0.38), left: 30, right: 30 }, duration: animate && !still() ? 700 : 0,
+      // Bottom: the shoot button and its hint (about 120px) plus the launcher's base.
+      padding: { top: Math.min(40, height / 8), bottom: Math.min(165, height * 0.34), left: 24, right: 24 }, duration: animate && !still() ? 700 : 0,
     });
   }, [box, aim]);
   useEffect(() => {
@@ -305,7 +362,7 @@ export function DartGame({ country, points, regions, initial, backHref }: {
     if (!mapReady || view !== "aim" || calm || !lib || !instance) return;
     const element = document.createElement("div");
     element.className = "dart-launcher";
-    element.innerHTML = DART_SVG;
+    element.innerHTML = launcherMarkup(aim.swingDeg);
     const marker = new lib.Marker({ element }).setLngLat([aim.launch.longitude, aim.launch.latitude]).addTo(instance);
     const state = aimState.current;
     state.swingFrom = performance.now();
@@ -321,7 +378,7 @@ export function DartGame({ country, points, regions, initial, backHref }: {
       if (key !== drawn) {
         drawn = key;
         const tip = aimSpot(aim.launch, state.bearing, reachAt(power, aim.reachKm));
-        const svg = element.firstElementChild as HTMLElement | null;
+        const svg = element.querySelector<HTMLElement>(".dart-launcher__dart");
         if (svg) svg.style.transform = `rotate(${state.bearing}deg)`;
         element.style.visibility = at === "flying" ? "hidden" : "";
         (instance.getSource("aim") as GeoJSONSource | undefined)?.setData({ type: "FeatureCollection", features: !shown ? [] : [
@@ -341,6 +398,7 @@ export function DartGame({ country, points, regions, initial, backHref }: {
   }, [mapReady, view, calm, aim, pace]);
 
   const landed = useCallback((spot: LatLng) => {
+    pushNext.current = true;
     setView("result");
     zoomTo(spot, place(spot), true);
     mark("ready");
@@ -354,7 +412,7 @@ export function DartGame({ country, points, regions, initial, backHref }: {
     if (phaseRef.current !== "ready" || !instance) return;
     aimState.current.aimed = false;
     mark("flying"); setCopied(false); setSplash(null);
-    const spot = randomSpot(box, onLand, Math.random, (points || []).filter((point) => !region || point.region === region));
+    const spot = settleInland(randomSpot(box, onLand, Math.random, (points || []).filter((point) => !region || point.region === region)), onLand, outline.current);
     if (element && !still()) {
       const target = instance.project([spot.longitude, spot.latitude]);
       element.hidden = false;
@@ -379,7 +437,9 @@ export function DartGame({ country, points, regions, initial, backHref }: {
     mark("flying"); setCopied(false); setSplash(null);
     const aimed = aimSpot(aim.launch, state.locked, reachAt(power, aim.reachKm));
     const onTarget = !!outline.current && onLand(aimed);
-    const spot = onTarget || sea ? aimed : nearestLand(aimed, onLand, outline.current);
+    const found = onTarget || sea ? aimed : nearestLand(aimed, onLand, outline.current);
+    // On land by the simplified outline, then a few km inland so it is on the basemap's land too.
+    const spot = found && (onTarget || !sea) ? settleInland(found, onLand, outline.current) : found;
     const lands = spot ?? aimed;
     const from = instance.project([aim.launch.longitude, aim.launch.latitude]), to = instance.project([lands.longitude, lands.latitude]);
     if (element) {
@@ -410,13 +470,13 @@ export function DartGame({ country, points, regions, initial, backHref }: {
 
   // Press: lock the direction and start the gauge (from a result: back to aiming). Release: shoot.
   const press = useCallback(() => {
-    if (view === "result") { setView("aim"); return; }
+    if (view === "result") { backToAim(); return; }
     if (phaseRef.current !== "ready") return;
     if (calm) { void throwRandom(); return; }
     const state = aimState.current;
     state.locked = state.bearing; state.chargeFrom = performance.now(); state.power = 0;
     mark("charging");
-  }, [view, calm, throwRandom, mark]);
+  }, [view, calm, throwRandom, mark, backToAim]);
   const cancel = useCallback(() => {
     if (phaseRef.current !== "charging") return;
     aimState.current.swingFrom = performance.now();
@@ -470,17 +530,28 @@ export function DartGame({ country, points, regions, initial, backHref }: {
     if (next !== country) router.push(localizedPath("/dart", locale, next === "kr" ? {} : { country: next }));
   };
 
-  const headline = (found: DartResult) => found.tier === "hit"
-    ? t("명중! 반경 10km에 행사 {count}개", { count: found.items.length })
-    : found.tier === "near" ? t("근처에 행사 {count}개 (반경 {km}km)", { count: found.items.length, km: found.radiusKm })
-      : found.nearestMeters != null ? t("허허벌판… 가장 가까운 행사까지 {distance}", { distance: formatDistance(found.nearestMeters) }) : t("허허벌판… 조건에 맞는 행사가 없어요");
-  // The spot's name comes from the nearest event (once loaded); until then its coordinates.
-  const placeOf = (spot: LatLng, found: DartResult) => {
+  // The nearest loaded event with a place ("서울특별시 종로구"), once the list has loaded.
+  const nearestPlace = (found: DartResult) => {
     const list = posters[keyOf(found)];
     const first = Array.isArray(list) ? list.find((event) => event.region) : undefined;
-    if (found.tier === "empty" || !first) return `${Math.abs(spot.latitude).toFixed(2)}°${spot.latitude < 0 ? "S" : "N"} ${Math.abs(spot.longitude).toFixed(2)}°${spot.longitude < 0 ? "W" : "E"}`;
-    return t("{place} 근처", { place: first.district ? `${first.region} ${first.district}` : first.region });
+    return first ? (first.district ? `${first.region} ${first.district}` : first.region) : "";
   };
+  const headline = (found: DartResult) => {
+    if (found.tier === "hit") return t("명중! 반경 10km에 행사 {count}개", { count: found.items.length });
+    if (found.tier === "near") return t("근처에 행사 {count}개 (반경 {km}km)", { count: found.items.length, km: found.radiusKm });
+    if (found.nearestMeters == null) return t("조건에 맞는 행사가 없어요");
+    const place = nearestPlace(found), distance = formatDistance(found.nearestMeters);
+    return place ? t("가장 가까운 행사는 {place}, {distance}", { place, distance }) : t("가장 가까운 행사까지 {distance}", { distance });
+  };
+  // The spot's name comes from the nearest event (once loaded); far from any, "허허벌판".
+  const placeOf = (spot: LatLng, found: DartResult) => {
+    if (found.tier === "empty") return t("허허벌판");
+    const place = nearestPlace(found);
+    if (!place) return `${Math.abs(spot.latitude).toFixed(2)}°${spot.latitude < 0 ? "S" : "N"} ${Math.abs(spot.longitude).toFixed(2)}°${spot.longitude < 0 ? "W" : "E"}`;
+    return t("{place} 근처", { place });
+  };
+  // Phones fold the choices behind one button that says what is chosen.
+  const choiceSummary = [t(countries[country].name), regionName, category ? t(CATEGORY_LABELS[category]) : "", weekend ? t("이번 주말") : ""].filter(Boolean).join(" · ");
   const showing = view === "result" && current && result;
   const fireLabel = phase === "loading" ? "불러오는 중…" : view === "result" ? "다시 던지기" : calm ? "던지기" : phase === "charging" ? "놓으면 발사!" : "꾹 눌러서 쏘기";
 
@@ -497,6 +568,13 @@ export function DartGame({ country, points, regions, initial, backHref }: {
           <h1>{t("지도 다트 던지기")}</h1>
           <p>{t("다트가 꽂힌 곳 근처의 행사를 찾아요")}</p>
         </div>
+        <button ref={panelButton} type="button" className="dart-choices-toggle" aria-expanded={panelOpen} aria-controls="dart-choices" disabled={busy} onClick={() => setPanelOpen((open) => !open)}>
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" aria-hidden="true"><path d="M4 7h10M18 7h2M4 17h4M12 17h8" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" /><circle cx="16" cy="7" r="2" stroke="currentColor" strokeWidth="1.6" /><circle cx="10" cy="17" r="2" stroke="currentColor" strokeWidth="1.6" /></svg>
+          <span>{choiceSummary}</span>
+          <span className="dart-choices-toggle__count">{t("{count}개", { count: waiting.toLocaleString(locale) })}</span>
+        </button>
+        <div ref={panel} id="dart-choices" className="dart-choices" data-open={panelOpen || undefined}>
+        <p className="dart-group-label">{t("찾을 행사")}</p>
         <CategoryChips value={category} counts={categoryCounts} disabled={busy} onChange={setCategory} />
         <div className="dart-options">
           <SelectChip display={t(countries[country].name)} aria-label={t("나라")} value={country} disabled={busy} onChange={(change) => changeCountry(change.target.value as CountryCode)}>
@@ -508,12 +586,19 @@ export function DartGame({ country, points, regions, initial, backHref }: {
           </SelectChip>}
           <button type="button" className={`dart-toggle${weekend ? " is-on" : ""}`} aria-pressed={weekend} disabled={busy} onClick={() => setWeekend((value) => !value)}>{t("이번 주말")}</button>
         </div>
-        {!calm && <div className="dart-options" role="group" aria-label={t("게임 설정")}>
-          <SelectChip display={t("속도: {speed}", { speed: t(SPEED_LABELS[speed]) })} active={speed !== "normal"} aria-label={t("왔다 갔다 하는 속도")} value={speed} disabled={busy} onChange={(change) => { setSpeed(change.target.value as Speed); change.target.blur(); }}>
-            {(Object.keys(SPEEDS) as Speed[]).map((value) => <option key={value} value={value}>{t(SPEED_LABELS[value])}</option>)}
-          </SelectChip>
-          <button type="button" className={`dart-toggle${sea ? " is-on" : ""}`} aria-pressed={sea} disabled={busy} title={t(sea ? "땅을 벗어나면 다시 쏴요" : "땅을 벗어나면 가장 가까운 땅에 꽂혀요")} onClick={() => setSea((value) => !value)}>{t("바다에 빠지기")}</button>
-        </div>}
+        {!calm && <>
+          <p className="dart-group-label" id="dart-settings-label">{t("게임 설정")}</p>
+          <div className="dart-options" role="group" aria-labelledby="dart-settings-label">
+            <SelectChip display={t("속도: {speed}", { speed: t(SPEED_LABELS[speed]) })} active={speed !== "normal"} aria-label={t("왔다 갔다 하는 속도")} value={speed} disabled={busy} onChange={(change) => { setSpeed(change.target.value as Speed); change.target.blur(); }}>
+              {(Object.keys(SPEEDS) as Speed[]).map((value) => <option key={value} value={value}>{t(SPEED_LABELS[value])}</option>)}
+            </SelectChip>
+            <SelectChip display={t("바다에 빠지면: {mode}", { mode: t(sea ? "다시 쏘기" : "가까운 땅에") })} active={!sea} aria-label={t("땅을 벗어났을 때")} value={sea ? "retry" : "land"} disabled={busy} onChange={(change) => { setSea(change.target.value === "retry"); change.target.blur(); }}>
+              <option value="retry">{t("다시 쏘기")}</option>
+              <option value="land">{t("가까운 땅에")}</option>
+            </SelectChip>
+          </div>
+        </>}
+        </div>
       </div>
 
       {showing ? <div className="split-panel__summary is-selection">
@@ -545,7 +630,7 @@ export function DartGame({ country, points, regions, initial, backHref }: {
                 <h2>{t("던진 기록")}</h2>
                 <ol>
                   {throws.map((item, index) => <li key={item.n}>
-                    <button type="button" disabled={busy} onClick={() => { setShown(index); setView("result"); zoomTo(item.spot, results[index], true); }}>
+                    <button type="button" disabled={busy} onClick={() => { pushNext.current = true; setShown(index); setView("result"); zoomTo(item.spot, results[index], true); }}>
                       <b>{item.n}</b>
                       <span>{placeOf(item.spot, results[index])}</span>
                       <em>{results[index].tier === "empty" ? "—" : t("{count}개", { count: results[index].items.length })}</em>
@@ -569,7 +654,10 @@ export function DartGame({ country, points, regions, initial, backHref }: {
           onPointerUp={release} onPointerCancel={cancel} onContextMenu={(menu) => menu.preventDefault()}>
           {t(fireLabel)}
         </button>
-        {view === "aim" && <p className="dart-hud__hint">{t(calm ? "스페이스바를 눌러도 던져요" : phase === "charging" ? "방향 고정! 세기를 보고 놓으세요" : "누르면 방향 고정 · 놓으면 발사")}</p>}
+        {view === "aim" && <div className="dart-hud__row">
+          <p className="dart-hud__hint">{t(calm ? "스페이스바를 눌러도 던져요" : phase === "charging" ? "방향 고정! 세기를 보고 놓으세요" : "누르면 방향 고정 · 놓으면 발사")}</p>
+          {!calm && <button type="button" className="dart-hud__random" disabled={phase !== "ready"} onClick={() => void throwRandom()}>{t("랜덤")}</button>}
+        </div>}
       </div>}
     </div>
   </div>;

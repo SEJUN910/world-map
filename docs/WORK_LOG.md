@@ -1,5 +1,19 @@
 # Work Log
 
+## 2026-12-05 - Darts: phone layout, launcher, sea option, and fixes after a throw
+
+- User (phone screenshot of /dart): asked for an assessment, then "전부개선하고 쏜 이후도 버그있어 다 점검 후 수정". No separate plan file: the changes are the assessment's list, approved as a whole (Antigravity CLI not installed here).
+- Phone layout: one top row (back, title, a choices button showing the country, 시·도, kind, weekend and the event count). The choices open as a panel over the map, so the map keeps its size; it closes on a tap outside or Escape. "찾을 행사" and "게임 설정" are labelled groups on phone and desktop. In the aim view the summary row is hidden and "랜덤" sits beside the hint.
+- Map: Korea's aim view uses the mainland, Jeju and Ulleungdo (not the bounds out to Dokdo), with a smaller launcher gap (14%) and bottom padding, so the country fills the phone's width. Country and province names are hidden on this map.
+- Launcher: a dashed arc for the swing range, a base and a dart with white flights (it read as the blue "my location" arrow).
+- Sea option: "바다에 빠지면: 다시 쏘기 / 가까운 땅에" select chip instead of an on/off chip that looked like a chosen filter.
+- Bugs after a throw, reproduced in headless Chrome on a phone viewport:
+  - The phone's back button left the game (and its throws). Showing a dart is now a history entry; back returns to aiming, and "다시 던지기" goes through it.
+  - Darts landed in the basemap's sea next to the coast (the outlines have 68–603 points). `settleInland` (src/lib/dart.ts, unit-tested) moves a landed dart straight away from the nearest edge until it is 5 km inland (less on small islands). It applies to random throws, aimed hits and "가까운 땅에".
+  - A dart far from every event showed raw coordinates. It now reads "허허벌판 · 가장 가까운 행사는 {place}, {distance}".
+  - The "풍덩!" notice wrapped into two lines (its width was half the map). The result view's button is compact, so it covers less of the rings.
+- Verified locally (public Supabase key, network allowed for the project and tiles): tsc, 130 unit tests, build; headless Chrome on Pixel 7, 375×553, desktop 1366×820, Taiwan in English and reduced motion. No console errors. Poster thumbnails could not load here (culture.go.kr not reachable), so they were not checked.
+
 ## 2026-12-04 - Darts redesigned to the site's own layout; single player, speed level, optional sea
 
 - User: "다트 너무 AI스럽고 안이뻐 … 여러명 초대해서 하는건 필요없어 … 왔다갔다 속도 레벨 / 바다로 빠지는 건 옵셔널 … 기존 디자인과 튀지 않도록".
