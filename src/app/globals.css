@@ -3032,11 +3032,8 @@ body:has(.site-header) .site-tools { top: auto; bottom: 16px; }
 .dart-fire { width: 100%; min-height: 48px; border: 0; border-radius: 24px; background: #222; color: #fff; font: inherit; font-size: 15px; font-weight: 700; cursor: pointer; box-shadow: 0 1px 4px #0000002e; touch-action: none; user-select: none; -webkit-user-select: none; -webkit-touch-callout: none; }
 .dart-fire:hover:not(:disabled, [aria-disabled="true"]) { background: #000; }
 .dart-fire:disabled, .dart-fire[aria-disabled="true"] { opacity: .6; cursor: default; }
-/* Result view: "다시 던지기" and "링크 복사" side by side in the summary row. */
-.dart-summary-actions { display: flex; flex: 0 0 auto; gap: 6px; }
-.dart-again { display: inline-flex; align-items: center; gap: 4px; border-color: #222; background: #222; color: #fff; }
-.dart-again:hover { background: #000; }
-.dart-again:focus-visible { outline: 2px solid #1f5fd1; outline-offset: 2px; }
+.dart-back { background: none; font: inherit; cursor: pointer; }
+.dart-back:focus-visible { outline: 2px solid #1f5fd1; outline-offset: 2px; }
 .dart-hud__row > *, .dart-hud > .dart-fire { pointer-events: auto; }
 .dart-hud__row { display: flex; align-items: center; justify-content: center; gap: 6px; max-width: 100%; }
 .dart-hud__random { display: none; flex: 0 0 auto; height: 26px; padding: 0 11px; border: 1px solid #1f5fd1; border-radius: 13px; background: #fff; color: #1f5fd1; font: inherit; font-size: 12px; font-weight: 600; cursor: pointer; }

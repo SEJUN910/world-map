@@ -1,5 +1,11 @@
 # Work Log
 
+## 2026-12-06 - Darts: no "다시 던지기" button; a real dart
+
+- User: "다시던지기가 필요한가?" → chose "← 버튼으로 돌아가기". The result view has no "다시 던지기" button; the top bar's ← goes back to aiming there (the phone's back button and Space/Enter too), and leaves the page while aiming. Focus moves to it after a throw.
+- User: "처음에 던지기할때 화살좀 디자인 다시". The dart (launcher, flight, landing) is now a steel point, a knurled barrel, a shaft and blue kite flights with a spine; the launcher keeps only its ground shadow.
+- Verified locally: 131 unit tests, build; headless Chrome on Pixel 7 (launcher idle and pulled, a throw, ← back to aiming). No page errors.
+
 ## 2026-12-05 - Darts: "다시 던지기" below the map
 
 - User: "저 던지기 버튼이 맘에 안들어" → chose "지도 밖 아래로". The result view no longer has the big black button over the map: "↺ 다시 던지기" sits beside "링크 복사" in the result's summary row (focus goes there after a throw; Space/Enter still return to aiming). The result zoom no longer leaves room at the bottom for it. The floating "던지기" button remains only with reduced motion.

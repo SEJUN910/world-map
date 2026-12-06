@@ -31,12 +31,13 @@ const SHOWN = 12;
 const LEVEL_LABELS: Record<Level, string> = { easy: "쉬움", normal: "보통", hard: "어려움" };
 const INK = "#222222", BLUE = "#1f5fd1";
 const still = () => window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-// The dart, pointing up (static markup, no user data). White flights with an ink edge, so it
-// does not read as the blue "my location" arrow of map apps.
-const DART_SVG = `<svg viewBox="0 0 24 60" width="24" height="60" aria-hidden="true"><path d="M12 0 14.6 14H9.4z" fill="${INK}"/><rect x="10.4" y="12" width="3.2" height="28" rx="1.6" fill="${INK}"/><path d="M12 37 20.5 53 12 48.5 3.5 53z" fill="#fff" stroke="${INK}" stroke-width="1.8" stroke-linejoin="round"/></svg>`;
+// The dart, pointing up (static markup, no user data): a steel point, a knurled barrel, a
+// shaft and kite flights with the third flight seen edge-on as a spine.
+const DART_SVG = `<svg viewBox="0 0 24 60" width="24" height="60" aria-hidden="true"><path d="M12 0 12.9 11.5H11.1z" fill="#6b7280"/><rect x="8.8" y="10.5" width="6.4" height="14.5" rx="2.4" fill="${INK}"/><path d="M9.4 14.2h5.2M9.4 17.2h5.2M9.4 20.2h5.2" stroke="#fff" stroke-opacity=".4" stroke-width=".9"/><rect x="10.9" y="24.5" width="2.2" height="15" rx="1.1" fill="#4b5563"/><path d="M12 36 20.6 47.5 20 58.5 12 55 4 58.5 3.4 47.5z" fill="${BLUE}" stroke="#fff" stroke-width="1.3" stroke-linejoin="round"/><path d="M12 37v17.5" stroke="#0b3a8a" stroke-width="1.7" stroke-linecap="round"/></svg>`;
+const BACK_ICON = <svg viewBox="0 0 24 24" width="20" height="20" fill="none" aria-hidden="true"><path d="m14 6-6 6 6 6M8 12h11" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" /></svg>;
 // The launcher: a base and the dart on a pivot; pulling draws the dart back along its axis.
 // 120×120 with the pivot in the middle, so the marker's centre is the launch point.
-const LAUNCHER_MARKUP = `<svg class="dart-launcher__base" viewBox="0 0 120 120" width="120" height="120" aria-hidden="true"><ellipse cx="60" cy="62" rx="15" ry="6" fill="${INK}" fill-opacity=".2"/><circle cx="60" cy="60" r="4.5" fill="${INK}"/></svg><span class="dart-launcher__dart">${DART_SVG}</span>`;
+const LAUNCHER_MARKUP = `<svg class="dart-launcher__base" viewBox="0 0 120 120" width="120" height="120" aria-hidden="true"><ellipse cx="60" cy="62" rx="15" ry="6" fill="${INK}" fill-opacity=".2"/></svg><span class="dart-launcher__dart">${DART_SVG}</span>`;
 const clamp = (value: number, low: number, high: number) => Math.min(high, Math.max(low, value));
 // Korea's aim view: the mainland, Jeju and Ulleungdo (not the far bounds around Dokdo), so the
 // country fills more of a phone's map.
@@ -106,7 +107,7 @@ export function DartGame({ country, points, regions, initial, backHref }: {
   const stuck = useRef<HTMLDivElement | null>(null);
   const dust = useRef<HTMLDivElement | null>(null);
   const fireButton = useRef<HTMLButtonElement | null>(null);
-  // "다시 던지기": in the result's summary row, below the map (not over it).
+  // On a result, the top bar's ← goes back to aiming (and keeps focus after a throw).
   const againButton = useRef<HTMLButtonElement | null>(null);
   const phaseRef = useRef<Phase>(phase);
   const mark = useCallback((next: Phase) => { phaseRef.current = next; setPhase(next); }, []);
@@ -580,7 +581,7 @@ export function DartGame({ country, points, regions, initial, backHref }: {
       }
       if (event.key !== " " && event.key !== "Enter") return;
       const control = (event.target as HTMLElement | null)?.closest("button, a, summary");
-      if (control && !(control === clicked.current && control.tagName === "BUTTON") && !control.matches(".dart-fire, .dart-again")) return;
+      if (control && !(control === clicked.current && control.tagName === "BUTTON") && !control.matches(".dart-fire, .dart-back")) return;
       event.preventDefault();
       if (event.repeat) return;
       state.wobble = 0;
@@ -637,9 +638,9 @@ export function DartGame({ country, points, regions, initial, backHref }: {
     <section className="split-panel" aria-label={t("지도 다트 던지기")}>
       <div className="split-panel__top">
         <header className="home-masthead">
-          <Link className="home-back" href={localizedPath(backHref, locale)} aria-label={t("루크맵으로 돌아가기")} title={t("뒤로가기")}>
-            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" aria-hidden="true"><path d="m14 6-6 6 6 6M8 12h11" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" /></svg>
-          </Link>
+          {view === "result"
+            ? <button ref={againButton} type="button" className="home-back dart-back" onClick={backToAim} aria-label={t("조준 화면으로 돌아가기")} title={t("조준 화면으로 돌아가기")}>{BACK_ICON}</button>
+            : <Link className="home-back" href={localizedPath(backHref, locale)} aria-label={t("루크맵으로 돌아가기")} title={t("뒤로가기")}>{BACK_ICON}</Link>}
           <Link className="home-wordmark" href={localizedPath("/", locale)} aria-label={t("루크맵 홈")}>LukeMap<span className="home-brand-mark" aria-hidden="true">✳</span></Link>
         </header>
         <div className="dart-intro">
@@ -681,13 +682,7 @@ export function DartGame({ country, points, regions, initial, backHref }: {
 
       {showing ? <div className="split-panel__summary is-selection">
         <span aria-live="polite"><strong>{placeOf(current.spot, result)}</strong> · {headline(result)}</span>
-        <div className="dart-summary-actions">
-          <button ref={againButton} type="button" className="list-view__chip dart-again" onClick={() => press()}>
-            <svg viewBox="0 0 24 24" width="14" height="14" fill="none" aria-hidden="true"><path d="M4.5 12a7.5 7.5 0 1 0 2.2-5.3M4.5 4.5v3.8h3.8" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" /></svg>
-            {t("다시 던지기")}
-          </button>
-          <button type="button" className="list-view__chip" onClick={() => void copyLink()}>{t(copied ? "링크를 복사했어요." : "링크 복사")}</button>
-        </div>
+        <button type="button" className="list-view__chip" onClick={() => void copyLink()}>{t(copied ? "링크를 복사했어요." : "링크 복사")}</button>
       </div> : <div className="split-panel__summary">
         <span aria-live="polite">{t("행사 {count}개가 기다려요", { count: waiting.toLocaleString(locale) })}</span>
         {!calm && <button type="button" className="list-view__chip" disabled={phase !== "ready"} onClick={() => void throwRandom()}>{t("랜덤으로 던지기")}</button>}
