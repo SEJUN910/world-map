@@ -69,9 +69,8 @@ test("shared spots parse only inside the box", () => {
 
 test("aimed throws: launcher below the box, every part of Korea within reach", async () => {
   const box = [124, 33, 132, 39];
-  const { launch, swingDeg, reachKm } = launchSetup(box);
+  const { launch, reachKm } = launchSetup(box);
   assert.ok(launch.latitude < 33 && launch.longitude === 128);
-  assert.ok(swingDeg >= 30 && swingDeg <= 70);
   const north = aimSpot(launch, 0, 100);
   assert.ok(Math.abs((north.latitude - launch.latitude) * 111.32 - 100) < 0.01 && north.longitude === launch.longitude);
   const east = aimSpot(launch, 90, 100);
@@ -80,7 +79,7 @@ test("aimed throws: launcher below the box, every part of Korea within reach", a
   const geometry = await outline("korea");
   for (const [lat, lng] of [[37.57, 126.98], [35.18, 129.08], [33.5, 126.53], [37.75, 128.88]]) {
     let best = Infinity;
-    for (let b = -swingDeg; b <= swingDeg; b += 0.5) for (let p = 0; p <= 1; p += 0.01) {
+    for (let b = -90; b <= 90; b += 0.5) for (let p = 0; p <= 1; p += 0.01) {
       const s = aimSpot(launch, b, reachAt(p, reachKm));
       best = Math.min(best, Math.hypot((s.latitude - lat) * 111.32, (s.longitude - lng) * 90));
     }

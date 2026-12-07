@@ -87,16 +87,14 @@ export function formatSpot(spot: LatLng) {
   return `${spot.latitude.toFixed(4)},${spot.longitude.toFixed(4)}`;
 }
 
-// ---- Aimed throws: a swinging direction and a power gauge (press, hold, release).
-/** Where darts are launched from (below the box's bottom centre), how far the direction swings and the reach at full power. */
-export function launchSetup(box: Box): { launch: LatLng; swingDeg: number; reachKm: number } {
+// ---- Aimed throws: pull back and release (a slingshot), landing somewhere in a circle.
+/** Where darts are launched from (below the box's bottom centre) and the reach at full power (the box's top corners). */
+export function launchSetup(box: Box): { launch: LatLng; reachKm: number } {
   const [west, south, east, north] = box;
   const heightKm = (north - south) * KM_PER_DEGREE;
   const halfWidthKm = ((east - west) / 2) * KM_PER_DEGREE * Math.cos(((south + north) / 2) * Math.PI / 180);
   const gapKm = heightKm * 0.14;
-  // The swing reaches the middle of the box's sides; full power reaches its top corners.
-  const swingDeg = Math.max(30, Math.min(70, Math.atan2(halfWidthKm, heightKm / 2 + gapKm) * 180 / Math.PI));
-  return { launch: { latitude: south - gapKm / KM_PER_DEGREE, longitude: (west + east) / 2 }, swingDeg, reachKm: Math.hypot(halfWidthKm, heightKm + gapKm) * 1.03 };
+  return { launch: { latitude: south - gapKm / KM_PER_DEGREE, longitude: (west + east) / 2 }, reachKm: Math.hypot(halfWidthKm, heightKm + gapKm) * 1.03 };
 }
 /** The spot `km` away from `from`, `bearingDeg` clockwise from north (flat-map approximation, fine at country size). */
 export function aimSpot(from: LatLng, bearingDeg: number, km: number): LatLng {
@@ -140,10 +138,6 @@ export function scatter(center: LatLng, radiusKm: number, random: () => number =
 export function reachAt(power: number, reachKm: number): number {
   return (0.06 + 0.94 * Math.max(0, Math.min(1, power))) * reachKm;
 }
-/**
- * The closest spot on land to `spot`: the nearest point of the outline's edge, moved a little
- * inland. `outline` is a GeoJSON Polygon or MultiPolygon; null when no such spot is found.
- */
 type Outline = { type: string; coordinates?: unknown } | null;
 /**
  * The closest points of the outline's edges to `spot` (up to `keep`, nearest first), as flat
@@ -195,6 +189,10 @@ export function settleInland(spot: LatLng, onLand: (point: LatLng) => boolean, o
   return spot;
 }
 
+/**
+ * The closest spot on land to `spot`: the nearest point of the outline's edge, moved a little
+ * inland. `outline` is a GeoJSON Polygon or MultiPolygon; null when no such spot is found.
+ */
 export function nearestLand(spot: LatLng, onLand: (point: LatLng) => boolean, outline: Outline): LatLng | null {
   if (onLand(spot)) return spot;
   const { best, scale } = nearestEdges(spot, outline, 6);

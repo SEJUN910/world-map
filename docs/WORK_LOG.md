@@ -1,5 +1,17 @@
 # Work Log
 
+## 2026-12-07 - Darts: review fixes for the pull-and-release version
+
+- The four dart commits from the other computer (branch `ccr-b2256ca5-h71wci`, adf51ca..7a812f5) were fast-forwarded onto main after tsc, 131 tests, build and a headless Chrome run; user: "코드 검토도 돌려봐".
+- Review (code-reviewer): no HIGH; fixed all MEDIUM and LOW:
+  - A pinch on the aim map fired a shot (the second finger was ignored): a second pointer cancels the pull; only the primary pointer starts one.
+  - A double tap on ← went back, then hit the "back to LukeMap" link in its place (or went back twice): the view changes at once, `pushed` is cleared before `history.back()`, and that link ignores clicks for 0.5 s after leaving a result.
+  - Focus after a throw waited one frame, which can come before React's commit: it now moves to ← in an effect once the result view is in place; leaving a result focuses the map when focus fell to the page.
+  - The dots and the URL were rewritten on every press and release: the dots follow `mapReady`, and an unchanged URL is not replaced.
+  - Forward onto a result entry while aiming (or back after changing choices on a result) left a stale `?at=` or old choices in the URL: popstate replaces it with the URL of what is shown.
+  - The press that closes the phone choices panel no longer starts a pull; arrow keys wrap instead of snapping to ±120° and leave the list alone; no context menu (Android long press) while aiming; one hidden live region for the result (the phone hides the summary row), none on the hint; "링크를 복사했어요." resets when an older throw is opened; random throws settled inland once; unused `fireButton`, `swingDeg` and old comments removed.
+- Verified locally: tsc, 131 unit tests, build; headless Chrome 17/17 (pinch does not shoot, one-finger pull after a pinch, panel close press, Space throw and focus on ←, one history entry, double click on ← stays aiming without `at`, forward, Space twice, Taiwan in English with the live region, reduced motion, no page errors) and phone holds of 0.1–1.5 s before release all shoot.
+
 ## 2026-12-06 - Darts: no "다시 던지기" button; a real dart
 
 - User: "다시던지기가 필요한가?" → chose "← 버튼으로 돌아가기". The result view has no "다시 던지기" button; the top bar's ← goes back to aiming there (the phone's back button and Space/Enter too), and leaves the page while aiming. Focus moves to it after a throw.
