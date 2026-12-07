@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { churchFamily, churchAddress, churchRow, churchRows, churchSql, overpassQuery } from "./church-osm-lib.mjs";
+import { churchFamily, churchAddress, churchRow, churchRows, churchSql, geoAddress, overpassQuery } from "./church-osm-lib.mjs";
 
 const place = (tags, extra = {}) => ({ type: "node", id: extra.id ?? 1, lat: 37.5, lon: 127, tags: { amenity: "place_of_worship", religion: "christian", ...tags }, ...extra });
 
@@ -95,5 +95,27 @@ test("overpass query and SQL", () => {
   // The hide refuses to take more than a quarter of the country at once.
   assert.match(sql[1], /^do \$\$/);
   assert.match(sql[1], /if gone > total \* 0\.25 then raise exception/);
+  assert.match(sql[0], /geo_address = case when abs\(public\.churches\.latitude - excluded\.latitude\) > 0\.0005/);
   assert.equal(churchSql(Array.from({ length: 1700 }, () => rows[0]), "kr").length, 4);
+});
+
+test("addresses from reverse geocoding, in each country's order", () => {
+  // Real Geoapify answers (trimmed).
+  // Korea: the church's region, then Geoapify's road and number (its 시·도/구 are not used).
+  assert.equal(geoAddress({ housenumber: "15", street: "문정로", district: "수지구", city: "용인시", county: "경기도", state: "경기도", distance: 2.7 }, "kr", "경기도"), "경기도 문정로 15");
+  assert.equal(geoAddress({ housenumber: "43", street: "부일로763번길", county: "용산구", state: "서울", distance: 3 }, "kr", "경기도"), "경기도 부일로763번길 43");
+  assert.equal(geoAddress({ housenumber: "주공아파트 520동 27", street: "송파대로", distance: 3 }, "kr", "서울특별시"), "서울특별시 송파대로");
+  assert.equal(geoAddress({ housenumber: "11", street: "군청길", distance: 30 }, "kr", null), "군청길 11");
+  assert.equal(geoAddress({ housenumber: "5", street: "Main Street", distance: 3 }, "kr", "경기도"), null);
+  assert.equal(geoAddress({ housenumber: "1", street: "湯德章大道", suburb: "中西區", district: "永華里", city: "臺南市", state: "臺南市", distance: 0.6 }, "tw"), "臺南市中西區湯德章大道1號");
+  assert.equal(geoAddress({ housenumber: "7號", street: "民生東路一段70巷", suburb: "中山區", city: "臺北市", distance: 0 }, "tw"), "臺北市中山區民生東路一段70巷7號");
+  assert.equal(geoAddress({ housenumber: "8", street: "中山路", suburb: "彰化市", county: "彰化縣", state: "臺灣省", distance: 5 }, "tw"), "彰化縣彰化市中山路8號");
+  assert.equal(geoAddress({ housenumber: "１３５號", street: "南校街", city: "彰化市", county: "彰化縣", state: "台湾", distance: 24 }, "tw"), "彰化縣彰化市南校街135號");
+  assert.equal(geoAddress({ housenumber: "5", street: "中正路", state: "台湾", distance: 5 }, "tw"), "中正路5號");
+  assert.equal(geoAddress({ housenumber: "3", street: "科學路", suburb: "科學園區", city: "新竹市", distance: 5 }, "tw"), "新竹市科學路3號");
+  assert.equal(geoAddress({ housenumber: "13", street: "Rue Notre Dame", city: "Lusignan", postcode: "86600", distance: 19 }, "fr"), "13 Rue Notre Dame, 86600 Lusignan");
+  // Too far, or no street: not used.
+  assert.equal(geoAddress({ housenumber: "59", street: "누리로", city: "세종특별자치시", distance: 123 }, "kr", "세종특별자치시"), null);
+  assert.equal(geoAddress({ city: "용인시", distance: 3 }, "kr"), null);
+  assert.equal(geoAddress(undefined, "kr"), null);
 });

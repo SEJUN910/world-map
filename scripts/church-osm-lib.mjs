@@ -75,6 +75,38 @@ export function churchAddress(tags, country) {
   return clean(parts.filter(Boolean).join(country === "fr" ? ", " : " "), 300);
 }
 
+/** Farther than this from the church, a reverse-geocoded address is not used. */
+export const GEO_MAX_METERS = 50;
+/**
+ * An address in the country's own order from a Geoapify reverse-geocoding result
+ * (scripts/fill-church-addresses.mjs), or null when the result is too far or has no street.
+ * Korea: only the road and number come from Geoapify; its 시·도/구 are often wrong (a church in
+ * 부천 came back as "서울 용산구"), so the place is the church's own region (from OSM).
+ */
+export function geoAddress(result, country, region = null) {
+  if (!result || !(result.distance <= GEO_MAX_METERS) || !clean(result.street, 200)) return null;
+  // Full-width digits (１３５號) as plain ones, like the addresses from OSM.
+  const street = clean(result.street?.normalize("NFKC"), 200), number = clean(result.housenumber?.normalize("NFKC"), 20);
+  if (country === "fr") return clean([[number, street].filter(Boolean).join(" "), [result.postcode, result.city].filter(Boolean).join(" ")].filter(Boolean).join(", "), 300);
+  if (country === "tw") {
+    // A county (縣) comes first when Geoapify gives one; never the province (省).
+    const county = [result.county, result.state].find((value) => /縣$/.test(value || "")) ?? null;
+    const city = [result.city, result.state].find((value) => /[市縣]$/.test(value || "")) ?? null;
+    const place = [county, city, /(?<!園)(區|鄉|鎮|市)$/.test(result.suburb || "") ? result.suburb : null];
+    const house = number ? (/號$/.test(number) ? number : `${number}號`) : "";
+    const parts = [];
+    for (const part of place) if (part && !parts.some((seen) => seen.includes(part) || part.includes(seen))) parts.push(part);
+    return clean(`${parts.join("")}${street}${house}`, 300);
+  }
+  return koreanRoadAddress(region, street, number);
+}
+
+/** "경기도 부일로763번길 43": region, a Korean road name (…로/…길) and a plain building number. */
+export function koreanRoadAddress(region, street, number) {
+  if (!/^[가-힣0-9·.-]+(로|길)$/.test(street || "")) return null;
+  return clean([region, street, /^\d+(-\d+)?$/.test(number || "") ? number : null].filter(Boolean).join(" "), 300);
+}
+
 const website = (value) => {
   const text = clean(value, 500);
   if (!text) return null;
@@ -169,7 +201,10 @@ export function churchSql(rows, country, chunk = 800) {
     statements.push(`insert into public.churches (${COLUMNS.join(", ")}) values\n${values}
 on conflict (source, source_id) where source_id is not null do update set
 ${COLUMNS.filter((key) => !["source", "source_id", "country_code"].includes(key)).map((key) => `  ${key} = excluded.${key}`).join(",\n")},
-  status = 'published', updated_at = now()
+  status = 'published', updated_at = now(),
+  -- A church that moved more than about 50 m gets its looked-up address again.
+  geo_address = case when abs(public.churches.latitude - excluded.latitude) > 0.0005 or abs(public.churches.longitude - excluded.longitude) > 0.0005
+    then null else public.churches.geo_address end
 where public.churches.verified_at is null;`);
   }
   // The hide stops (and rolls back) when it would take more than a quarter of the country's
