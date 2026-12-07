@@ -1,0 +1,31 @@
+import { NextResponse } from "next/server";
+import { unstable_cache } from "next/cache";
+import { publicClient } from "@/lib/event-repository";
+import { CHURCH_COUNTRIES, isDenomination, type ChurchCountry, type ChurchRow } from "@/lib/churches";
+
+// Every published church of a country (a few thousand), compact, for the church map.
+// Changes come weekly (import) or on an admin's approval, so an hour of caching is fine.
+const load = unstable_cache(async (country: ChurchCountry): Promise<ChurchRow[]> => {
+  const rows: ChurchRow[] = [];
+  const client = publicClient();
+  for (let offset = 0; ; offset += 1000) {
+    const { data, error } = await client.from("churches")
+      .select("id,name,denomination,latitude,longitude,address,region,website,phone,service_times")
+      .eq("country_code", country).eq("status", "published").order("id").range(offset, offset + 999);
+    if (error) throw new Error("churches");
+    for (const row of data || []) rows.push([row.id, row.name, isDenomination(row.denomination) ? row.denomination : null, row.latitude, row.longitude, row.address, row.region, row.website, row.phone, row.service_times]);
+    if (!data || data.length < 1000) return rows;
+  }
+}, ["churches-by-country"], { revalidate: 3600, tags: ["churches"] });
+
+export async function GET(request: Request) {
+  const country = new URL(request.url).searchParams.get("country");
+  if (!CHURCH_COUNTRIES.includes(country as ChurchCountry)) return NextResponse.json({ error: "country" }, { status: 400 });
+  try {
+    const rows = await load(country as ChurchCountry);
+    return NextResponse.json(rows, { headers: { "Cache-Control": "public, max-age=60, s-maxage=600, stale-while-revalidate=3600" } });
+  } catch (error) {
+    console.error(error);
+    return NextResponse.json({ error: "unavailable" }, { status: 503 });
+  }
+}

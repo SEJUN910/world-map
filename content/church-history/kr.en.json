@@ -1,0 +1,165 @@
+{
+  "country": "kr",
+  "locale": "en",
+  "status": "draft",
+  "updated": "2026-12-07",
+  "title": "History of Protestantism in South Korea",
+  "summary": "Korean Protestant history: Bible translation in Manchuria, the 1885 missionaries, the 1907 revival, colonial rule, war, rapid growth and today's challenges.",
+  "overview": [
+    "Korean Protestantism took root through Koreans themselves even before Western missionaries arrived. In the 1870s and 1880s the Scottish missionary John Ross and Korean helpers translated the Bible into Korean in Manchuria, and Seo Sang-ryun, who had become a Christian there, gathered a community of believers at Sorae in Hwanghae Province. Catholicism had arrived earlier, in the late eighteenth century, through Korean scholars' own interest.",
+    "With the medical missionary Horace Allen in 1884 and Horace Underwood and Henry Appenzeller in 1885, mission work grew around hospitals, schools and churches. The Great Revival of 1907 in Pyongyang helped the church settle under Korean leadership, and 16 of the 33 national representatives who signed the 1919 March First Declaration of Independence were Christians. In the late 1930s, under pressure to worship at Shinto shrines, the church was divided between official compliance and individual resistance.",
+    "Through liberation, national division and the Korean War, many believers from the north moved south, and from the 1960s to the 1990s the church grew quickly, symbolised by mass evangelistic rallies and very large congregations. Over the same period the Presbyterian church and other denominations split over theology and church politics. From the 1980s Korean churches also became known for sending large numbers of missionaries abroad.",
+    "The 2015 census counted about 9.68 million Protestants (19.7%), making Protestantism the country's largest religion. Recent surveys, however, also point to young people leaving religion, falling public trust in churches and an ageing missionary force."
+  ],
+  "timeline": [
+    {
+      "year": "1877–1887",
+      "title": "Korean Bible translation begins in Manchuria",
+      "text": "Scottish missionaries John Ross and John McIntyre began translating the Bible with Koreans such as Yi Eung-chan in Mukden (today's Shenyang). Individual books appeared from 1882, starting with Luke, and the complete New Testament was published in 1887.",
+      "sources": [1]
+    },
+    {
+      "year": "1883",
+      "title": "Seo Sang-ryun and the Sorae community",
+      "text": "Seo Sang-ryun, who became a Christian in Yingkou, Manchuria, settled with his brother Seo Gyeong-jo at Sorae (Songcheon) in Hwanghae Province and gathered a community of believers. It is regarded as the first Protestant church founded by Koreans, though sources give 1883 or later years for its founding.",
+      "sources": [2, 3]
+    },
+    {
+      "year": "1884",
+      "title": "Allen arrives; the first Western hospital",
+      "text": "Horace Allen, a medical missionary of the American Northern Presbyterian Church, arrived in September 1884. After he treated Min Yeong-ik, badly wounded in the Gapsin Coup that December, the Western-style hospital Gwanghyewon opened in April 1885 and was soon renamed Jejungwon.",
+      "sources": [4]
+    },
+    {
+      "year": "1885",
+      "title": "Underwood and Appenzeller arrive",
+      "text": "On Easter Sunday, 5 April 1885, Presbyterian missionary Horace Underwood and Methodist missionary Henry Appenzeller arrived on the same ship. Churches, schools and Bible translation followed; the translation work Underwood took part in completed the New Testament in 1900 and the Old Testament in 1910.",
+      "sources": [5, 6]
+    },
+    {
+      "year": "1903–1907",
+      "title": "From Wonsan to the Pyongyang Great Revival",
+      "text": "A revival that began in Wonsan in 1903, when missionary Robert Hardie publicly confessed his failings, spread widely at a joint Bible class at Jangdaehyeon Church in Pyongyang in January 1907. Gil Seon-ju's confession was a turning point, and Presbyterian and Methodist churches became more firmly organised afterwards.",
+      "sources": [7]
+    },
+    {
+      "year": "1919",
+      "title": "The March First Movement",
+      "text": "All 33 national representatives who signed the Declaration of Independence were religious leaders; 16 of them were Christian (Protestant) leaders, alongside 15 from Cheondogyo and 2 Buddhists.",
+      "sources": [8]
+    },
+    {
+      "year": "1938",
+      "title": "Presbyterian assembly approves shrine worship",
+      "text": "Under Japanese pressure, the 27th General Assembly of the Presbyterian Church of Korea, meeting in Pyongyang in September 1938, passed a resolution approving Shinto shrine worship. Leaders expected to oppose it had been arrested beforehand, and police were stationed in and around the hall.",
+      "sources": [9, 10]
+    },
+    {
+      "year": "1938–1945",
+      "title": "Refusal and imprisonment",
+      "text": "Pastors and believers who refused shrine worship organised resistance even after the resolution, and many were arrested from around 1940. Pastor Ju Gi-cheol died in prison in 1944.",
+      "sources": [9, 10]
+    },
+    {
+      "year": "1950–1953",
+      "title": "Korean War and division",
+      "text": "With the division of the peninsula after liberation and the Korean War, many Christians from the northern half moved south.",
+      "sources": [2, 11]
+    },
+    {
+      "year": "1952–1959",
+      "title": "Presbyterian divisions",
+      "text": "Disagreements over the shrine-worship legacy, theology and membership of the World Council of Churches split the Presbyterian church several times. The Kosin group organised a separate body in 1952 (some sources date the break to 1951), the Presbyterian Church in the Republic of Korea separated in 1953, and in 1959 the remaining church divided into Tonghap and Hapdong.",
+      "sources": [12, 13]
+    },
+    {
+      "year": "1958",
+      "title": "Yoido Full Gospel Church begins",
+      "text": "A Pentecostal congregation started in 1958 by David Yonggi Cho and Choi Ja-shil grew rapidly after moving to Yeouido in 1973. In 1993, with 700,000 members, it was listed by Guinness World Records as the world's largest congregation.",
+      "sources": [14]
+    },
+    {
+      "year": "1973",
+      "title": "Billy Graham Seoul Crusade",
+      "text": "On 3 June, the last day of the five-day crusade, local officials estimated that more than 1.1 million people gathered on Yeouido Plaza. Total attendance over the crusade was put at more than 3 million.",
+      "sources": [15]
+    },
+    {
+      "year": "1974",
+      "title": "EXPLO '74",
+      "text": "Led by Kim Jun-gon, founder of Korea Campus Crusade for Christ, the congress was held on Yeouido Plaza from 13 to 18 August and drew about 313,000 participants, including 3,407 from 84 countries. Evening prayer gatherings were reported to draw more than a million people.",
+      "sources": [16]
+    },
+    {
+      "year": "1980–2000",
+      "title": "A missionary-sending church",
+      "text": "The number of missionaries sent abroad by Korean Protestants rose from 93 in 1980 to 10,646 in 156 countries in 2000.",
+      "sources": [2]
+    },
+    {
+      "year": "2015",
+      "title": "Census religion figures",
+      "text": "The census counted about 9.68 million Protestants (19.7%), ahead of Buddhists (15.5%) for the first time, while 56.1% reported no religion. Because the census switched largely to administrative records, the results were interpreted differently inside and outside the churches.",
+      "sources": [17, 18]
+    }
+  ],
+  "issues": [
+    {
+      "title": "How many Protestants? Surveys differ",
+      "asOf": "2025",
+      "text": "The 2015 census put Protestants at 19.7% of the population. In Gallup Korea's 2025 survey of 4,606 adults, 40% said they had a religion: 18% Protestant, 16% Buddhist and 6% Catholic. The share of religious adults peaked at 54% in 2004, fell to 37% in 2022 and recovered somewhat in 2025.",
+      "sources": [17, 19]
+    },
+    {
+      "title": "Young people leaving religion",
+      "asOf": "2025",
+      "text": "In the same Gallup Korea survey only 24% of people in their twenties had a religion, down from 45% in 2004. The most common reason they gave for having no religion was lack of interest (58%), while 9% cited distrust of or disappointment with religion. People aged 60 and over made up 34% of Protestants.",
+      "sources": [19]
+    },
+    {
+      "title": "Public trust in churches",
+      "asOf": "2026",
+      "text": "In a January 2026 survey of 1,000 adults for the Christian Ethics Movement of Korea, 19.0% said they trusted Korean churches and 75.4% said they did not. Trust had fallen from 31.8% in January 2020, just before COVID-19, to 21% in 2023, and has since declined further. The attitude most often named as needing change among Protestants was 'thinking only I am right' (29.9%).",
+      "sources": [20, 21]
+    },
+    {
+      "title": "Missionaries: many, but ageing",
+      "asOf": "2023",
+      "text": "According to the Korea World Missions Association, there were 21,917 Korean long-term missionaries in 174 countries at the end of 2023. The number has fallen for three straight years from 22,259 in 2020, and the average age rose to 53.7. In 2024 statistics, people in their twenties and thirties made up only about 6.5% of long-term missionaries, while more than 87% of short-term (under one year) participants were 39 or younger.",
+      "sources": [22, 23]
+    },
+    {
+      "title": "Religious freedom and North Korea",
+      "asOf": "2026",
+      "text": "South Korea is not among the 50 countries on Open Doors' 2026 World Watch List. North Korea, by contrast, ranks first on the same list as the most dangerous country for Christians. The situation of believers in the divided north remains a lasting concern for South Korean churches.",
+      "sources": [24, 25]
+    }
+  ],
+  "sources": [
+    { "id": 1, "title": "성서번역 역사: 존 로스와 첫 한글 성경 (History of Bible translation: John Ross and the first Korean Bible)", "publisher": "Korean Bible Society", "url": "https://www.bskorea.or.kr/bbs/content.php?co_id=subpage2_2_2_1", "accessed": "2026-12-07" },
+    { "id": 2, "title": "Christianity in Korea", "publisher": "Wikipedia (English)", "url": "https://en.wikipedia.org/wiki/Christianity_in_Korea", "accessed": "2026-12-07" },
+    { "id": 3, "title": "Sorae Church", "publisher": "Wikipedia (English)", "url": "https://en.wikipedia.org/wiki/Sorae_Church", "accessed": "2026-12-07" },
+    { "id": 4, "title": "Horace Newton Allen", "publisher": "Wikipedia (English)", "url": "https://en.wikipedia.org/wiki/Horace_Newton_Allen", "accessed": "2026-12-07" },
+    { "id": 5, "title": "Henry Appenzeller", "publisher": "Wikipedia (English)", "url": "https://en.wikipedia.org/wiki/Henry_Appenzeller", "accessed": "2026-12-07" },
+    { "id": 6, "title": "Horace Grant Underwood", "publisher": "Wikipedia (English)", "url": "https://en.wikipedia.org/wiki/Horace_Grant_Underwood", "accessed": "2026-12-07" },
+    { "id": 7, "title": "1907년 대부흥운동 (The Great Revival of 1907)", "publisher": "Encyclopedia of Korean Culture (Academy of Korean Studies)", "url": "https://encykorea.aks.ac.kr/Article/E0076237", "accessed": "2026-12-07" },
+    { "id": 8, "title": "종교계, 일제히 한마음으로 기린다 '3·1운동 100주년 3·1절'", "publisher": "Newsis (2019-03-01)", "url": "https://www.newsis.com/view/NISX20190228_0000572406", "accessed": "2026-12-07" },
+    { "id": 9, "title": "신사참배 거부운동 (Shrine worship refusal movement)", "publisher": "Encyclopedia of Korean Culture (Academy of Korean Studies)", "url": "https://encykorea.aks.ac.kr/Article/E0033042", "accessed": "2026-12-07" },
+    { "id": 10, "title": "한국 개신교의 운명이 바뀐 날", "publisher": "OhmyNews (2026-09-07)", "url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003263509", "accessed": "2026-12-07" },
+    { "id": 11, "title": "한국의 개신교 (Protestantism in Korea)", "publisher": "Wikipedia (Korean)", "url": "https://ko.wikipedia.org/wiki/%ED%95%9C%EA%B5%AD%EC%9D%98_%EA%B0%9C%EC%8B%A0%EA%B5%90", "accessed": "2026-12-07" },
+    { "id": 12, "title": "대한예수교장로회(고신) (Presbyterian Church in Korea, Kosin)", "publisher": "Encyclopedia of Korean Culture (Academy of Korean Studies)", "url": "https://encykorea.aks.ac.kr/Article/E0015149", "accessed": "2026-12-07" },
+    { "id": 13, "title": "Presbyterian Church of Korea (TongHap)", "publisher": "Wikipedia (English)", "url": "https://en.wikipedia.org/wiki/Presbyterian_Church_of_Korea_(TongHap)", "accessed": "2026-12-07" },
+    { "id": 14, "title": "Yoido Full Gospel Church", "publisher": "Wikipedia (English)", "url": "https://en.wikipedia.org/wiki/Yoido_Full_Gospel_Church", "accessed": "2026-12-07" },
+    { "id": 15, "title": "June 3, 1973: Billy Graham Preaches to 1.1 Million in Korea", "publisher": "Billy Graham Library", "url": "https://billygrahamlibrary.org/june-3-1973-billy-graham-preaches-to-1-1-million-in-korea/", "accessed": "2026-12-07" },
+    { "id": 16, "title": "Korean church leaders seek UNESCO recognition for 1974 EXPLO evangelism event", "publisher": "The Christian Daily (2026-01-09)", "url": "https://www.christiandaily.com/news/korean-church-leaders-seeks-unesco-recognition-for-1974-explo-evangelism-event", "accessed": "2026-12-07" },
+    { "id": 17, "title": "More Koreans now non-believers, census shows", "publisher": "The Korea Times (2017-01-10)", "url": "https://www.koreatimes.co.kr/lifestyle/others/20170110/more-koreans-now-non-believers-census-shows", "accessed": "2026-12-07" },
+    { "id": 18, "title": "개신교 종교인구 1위의 진실", "publisher": "CBS NoCut News (2016-12-20)", "url": "https://www.nocutnews.co.kr/news/4704403", "accessed": "2026-12-07" },
+    { "id": 19, "title": "20대 4명 중 3명이 '무교'…'종교에 관심, 여유 없어' (report on Gallup Korea, 'Religion of Koreans 1983–2025')", "publisher": "Kyunghyang Shinmun (2026-05-03)", "url": "https://www.khan.co.kr/article/202605031433001", "accessed": "2026-12-07" },
+    { "id": 20, "title": "국민 5명 중 4명 '한국교회 신뢰 못해'…신뢰도 19%", "publisher": "Newsis (2026-03-05)", "url": "https://www.newsis.com/view/NISX20260305_0003535757", "accessed": "2026-12-07" },
+    { "id": 21, "title": "한국교회 신뢰도 또 하락…4명 중 3명 '신뢰하지 않는다'", "publisher": "CBS NoCut News (2023-02-16)", "url": "https://www.nocutnews.co.kr/news/5896740", "accessed": "2026-12-07" },
+    { "id": 22, "title": "韓国、2023年は174カ国に2万1917人の宣教師派遣 高齢化の課題も", "publisher": "Christian Today Japan (2024-03-11)", "url": "https://www.christiantoday.co.jp/articles/33381/20240311/korean-missionaries-in-2023.htm", "accessed": "2026-12-07" },
+    { "id": 23, "title": "청년 선교 동원, '보내는 선교'에서 '함께 세우는 선교'로", "publisher": "CBS NoCut News (2026-11-11)", "url": "https://www.nocutnews.co.kr/news/6605514", "accessed": "2026-12-07" },
+    { "id": 24, "title": "World Watch List 2026", "publisher": "Open Doors Australia", "url": "https://opendoors.org.au/worldwatchlist/", "accessed": "2026-12-07" },
+    { "id": 25, "title": "North Korea tops 2026 'World Watch List'", "publisher": "Evangelicals Now (2026-01-14)", "url": "https://www.e-n.org.uk/world-news/north-korea-tops-2026-world-watch-list/", "accessed": "2026-12-07" }
+  ]
+}

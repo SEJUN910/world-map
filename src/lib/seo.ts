@@ -28,14 +28,16 @@ export function sitemapEntry(path: string, values: Record<string, string | numbe
 // The service name: Korean on Korean pages, "LukeMap" elsewhere (formerly festiva).
 export function brandName(locale: Locale) { return locale === "ko" ? "루크맵" : "LukeMap"; }
 // The brand is added to titles unless it is already there.
-const HAS_BRAND = /루크맵|lukemap/i;
-export function pageMetadata({ title, description, path, locale, values = {}, noindex = false, image = "/og", imageSize }: {
+const HAS_BRAND = /루크맵|lukemap|路克地圖/i;
+export function pageMetadata({ title, description, path, locale, values = {}, noindex = false, image = "/og", imageSize, brand = brandName(locale) }: {
   title: string; description: string; path: string; locale: Locale; values?: Record<string, string | number | undefined>; noindex?: boolean; image?: string; imageSize?: { width: number; height: number };
+  /** The site name in OG tags: LukeMap Church pages pass their own. */
+  brand?: string;
 }): Metadata {
   const url = absoluteUrl(localizedPath(path, locale, values));
   return { title: HAS_BRAND.test(title) ? { absolute: title } : title, description, alternates: { canonical: url, languages: localeAlternates(path, values) },
     robots: { index: searchIndexingEnabled && !noindex, follow: true, googleBot: { index: searchIndexingEnabled && !noindex, follow: true, "max-image-preview": "large" } },
-    openGraph: { title: HAS_BRAND.test(title) ? title : `${title} | ${brandName(locale)}`, description, url, siteName: brandName(locale), type: "website", locale: locale === "ko" ? "ko_KR" : locale === "en" ? "en_US" : "zh_TW", images: [{ url: absoluteUrl(image), alt: title, ...imageSize }] },
+    openGraph: { title: HAS_BRAND.test(title) ? title : `${title} | ${brand}`, description, url, siteName: brand, type: "website", locale: locale === "ko" ? "ko_KR" : locale === "en" ? "en_US" : "zh_TW", images: [{ url: absoluteUrl(image), alt: title, ...imageSize }] },
     twitter: { card: "summary_large_image", title, description, images: [absoluteUrl(image)] },
   };
 }

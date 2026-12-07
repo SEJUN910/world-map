@@ -3080,3 +3080,146 @@ body:has(.site-header) .site-tools { top: auto; bottom: 16px; }
   .dart-hud { bottom: 30px; }
   .dart-hud__hint { white-space: normal; }
 }
+
+/* ---- LukeMap Church (.omc/plans/christian-map.md). Same ink #222 and blue #1f5fd1 as the site. */
+/* The wordmark menu: 루크맵 / 루크맵 처치. */
+.brand-switch { position: relative; display: inline-flex; min-width: 0; }
+.brand-switch__button { padding: 0; border: 0; background: none; cursor: pointer; text-align: left; }
+.brand-switch__button:focus-visible { outline: 2px solid #1f5fd1; outline-offset: 3px; border-radius: 4px; }
+.brand-switch__church { margin-left: .22em; color: #1f5fd1; font-weight: 700; letter-spacing: -0.02em; }
+.brand-switch__caret { flex: 0 0 auto; width: .5em; height: .5em; min-width: 12px; min-height: 12px; margin-left: -2px; color: #8a8a8a; }
+.brand-switch__menu { position: absolute; z-index: 30; top: calc(100% + 8px); left: 0; display: grid; gap: 2px; width: 260px; margin: 0; padding: 6px; border: 1px solid #e3e3e3; border-radius: 10px; background: #fff; box-shadow: 0 8px 24px #0000001f; list-style: none; font-family: "Noto Sans KR", Arial, sans-serif; letter-spacing: normal; }
+.brand-switch__menu a { position: relative; display: grid; gap: 2px; padding: 9px 34px 9px 12px; border-radius: 7px; color: #222; text-decoration: none; }
+.brand-switch__menu a:hover, .brand-switch__menu a:focus-visible { background: #f3f6fd; outline: none; }
+.brand-switch__menu strong { font-size: 14px; font-weight: 700; }
+.brand-switch__menu span { color: #666; font-size: 12px; }
+.brand-switch__menu svg { position: absolute; top: 50%; right: 12px; transform: translateY(-50%); color: #1f5fd1; }
+.minimal-home .brand-switch__menu, .country-page--atlas > .home-masthead .brand-switch__menu { left: 50%; transform: translateX(-50%); }
+
+/* Country page: list panel + map, like a LukeMap country page. */
+.church-page.country-page.country-page--split { position: fixed; inset: 0; height: auto; font-family: "Noto Sans KR", Arial, sans-serif; }
+.church-page .split-panel .home-wordmark { font-size: 22px; }
+:where(.church-page) .select-chip { height: 32px; border-color: #d6d6d6; color: #333; font-size: 13px; font-weight: 600; }
+.church-intro { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.church-intro h1 { margin: 0; color: #111; font-size: 18px; font-weight: 700; letter-spacing: -0.02em; }
+.church-tabs { display: flex; border-bottom: 1px solid #ebebeb; margin: 0 -16px -12px; padding: 0 16px; }
+.church-tabs button { flex: 1; height: 40px; padding: 0; border: 0; border-bottom: 2px solid transparent; background: none; color: #666; font: inherit; font-size: 14px; font-weight: 600; cursor: pointer; }
+.church-tabs button[aria-selected="true"] { border-bottom-color: #222; color: #111; }
+.church-tabs button:focus-visible { outline: 2px solid #1f5fd1; outline-offset: -2px; }
+.church-filters { display: grid; gap: 8px; margin-top: 12px; }
+.church-search { display: flex; align-items: center; gap: 8px; height: 42px; padding: 0 12px; border: 2px solid #1f5fd1; border-radius: 8px; background: #fff; color: #1f5fd1; }
+.church-search:focus-within { box-shadow: 0 0 0 3px #1f5fd126; }
+.church-search input { flex: 1; min-width: 0; height: 100%; border: 0; background: none; color: #111; font: inherit; font-size: 15px; outline: none; }
+.church-chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.church-page .split-panel__summary > span:first-child { flex: 1; }
+.church-list { margin: 0; padding: 0; list-style: none; }
+.church-row { border-bottom: 1px solid #efefef; }
+.church-row.is-open { background: #f6f8fd; }
+.church-row__head { display: grid; gap: 3px; width: 100%; padding: 12px 16px; border: 0; background: none; color: inherit; font: inherit; text-align: left; cursor: pointer; }
+.church-row__head:hover { background: #fafafa; }
+.church-row.is-open .church-row__head:hover { background: none; }
+.church-row__head:focus-visible { outline: 2px solid #1f5fd1; outline-offset: -2px; }
+.church-row__head strong { color: #1f5fd1; font-size: 15px; font-weight: 700; }
+.church-row__meta { color: #555; font-size: 12.5px; }
+.church-row__address { color: #777; font-size: 12.5px; }
+.church-row__more { display: grid; gap: 10px; padding: 0 16px 14px; font-size: 13px; color: #333; }
+.church-row__more p { margin: 0; white-space: pre-line; }
+.church-row__more b { margin-right: 6px; color: #222; }
+.church-row__links { display: flex; flex-wrap: wrap; gap: 6px; }
+.church-row__links a { display: inline-flex; align-items: center; text-decoration: none; }
+.church-row__fix { justify-self: start; padding: 0; border: 0; background: none; color: #666; font: inherit; font-size: 12.5px; text-decoration: underline; cursor: pointer; }
+.church-more { display: flex; justify-content: center; padding: 14px 0 4px; }
+.church-credit { margin: 14px 16px 20px; color: #888; font-size: 11.5px; line-height: 1.5; }
+/* Two classes so this beats MapLibre's own .maplibregl-map { position: relative }. */
+.split-map .church-map { position: absolute; inset: 0; }
+.church-map__failed { position: absolute; inset: 0; z-index: 2; place-content: center; background: #fff; }
+
+/* History tab. */
+.church-history { padding: 16px 16px 28px; color: #333; font-size: 14px; line-height: 1.7; }
+.church-history h2 { margin: 0 0 10px; color: #111; font-size: 17px; font-weight: 700; }
+.church-history h3 { margin: 26px 0 10px; padding-top: 14px; border-top: 1px solid #ececec; color: #111; font-size: 15px; font-weight: 700; }
+.church-history p { margin: 0 0 10px; }
+.church-history__draft { padding: 8px 12px; border: 1px solid #f1d28a; border-radius: 8px; background: #fff8e6; color: #6b4e00; font-size: 12.5px; }
+.church-history__cite { margin-left: 2px; color: #1f5fd1; font-size: 11px; text-decoration: none; vertical-align: super; }
+.church-timeline { display: grid; gap: 12px; margin: 0; padding: 0; list-style: none; }
+.church-timeline li { display: grid; grid-template-columns: 74px 1fr; gap: 10px; }
+.church-timeline__year { color: #1f5fd1; font-size: 13px; font-weight: 700; font-variant-numeric: tabular-nums; }
+.church-timeline strong { color: #111; }
+.church-issues { display: grid; gap: 14px; margin: 0; padding: 0; list-style: none; }
+.church-issues strong { color: #111; }
+.church-issues__as-of { margin-left: 4px; padding: 1px 7px; border-radius: 9px; background: #f0f0f0; color: #666; font-size: 11.5px; }
+.church-issues p { margin: 4px 0 0; }
+.church-sources { margin: 0; padding-left: 22px; color: #555; font-size: 12.5px; line-height: 1.55; }
+.church-sources li { margin-bottom: 5px; }
+.church-sources a { color: #1f5fd1; }
+.church-sources li:target { background: #fff3c4; }
+.church-history__updated { margin-top: 18px; color: #888; font-size: 12px; }
+
+/* 등록·수정 요청. */
+.church-dialog { width: min(520px, calc(100vw - 24px)); max-height: calc(100dvh - 24px); padding: 0; border: 1px solid #e3e3e3; border-radius: 14px; color: #222; background: #fff; font-family: "Noto Sans KR", Arial, sans-serif; }
+.church-dialog::backdrop { background: #0000004d; }
+.church-dialog__panel { position: relative; display: grid; gap: 14px; padding: 24px 22px 22px; }
+.church-dialog h2 { margin: 0; padding-right: 32px; font-size: 18px; font-weight: 700; }
+.church-dialog__close { position: absolute; top: 14px; right: 14px; display: grid; place-items: center; width: 34px; height: 34px; padding: 0; border: 0; border-radius: 50%; background: none; color: #444; cursor: pointer; }
+.church-dialog__close:hover { background: #f2f2f2; }
+.church-form { display: grid; gap: 12px; }
+.church-form__intro, .church-form__privacy { margin: 0; color: #666; font-size: 13px; }
+.church-form label, .church-form__field { display: grid; gap: 5px; color: #333; font-size: 13px; font-weight: 600; }
+.church-form :is(input, select, textarea) { width: 100%; min-height: 40px; padding: 8px 10px; border: 1px solid #d6d6d6; border-radius: 8px; background: #fff; color: #111; font: inherit; font-size: 15px; font-weight: 400; }
+.church-form textarea { resize: vertical; }
+.church-form :is(input, select, textarea):focus { border-color: #1f5fd1; outline: 2px solid #1f5fd133; }
+.church-form__row { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.church-form__required { color: #c0392b; }
+.church-form__error { margin: 0; color: #b42318; font-size: 13px; }
+.church-form .event-map--picker { height: 220px; border-radius: 8px; }
+.church-dialog__submit { height: 44px; border: 0; border-radius: 8px; background: #222; color: #fff; font: inherit; font-size: 15px; font-weight: 700; cursor: pointer; }
+.church-dialog__submit:hover:not(:disabled) { background: #000; }
+.church-dialog__submit:disabled { opacity: .6; cursor: default; }
+.church-dialog__done { display: grid; gap: 10px; }
+.church-dialog__done p { margin: 0; color: #444; font-size: 14px; }
+
+/* /church home. */
+.church-home { max-width: 960px; min-height: 100dvh; margin: 0 auto; padding: 28px 24px 60px; color: #222; font-family: "Noto Sans KR", Arial, sans-serif; }
+.church-home__masthead .home-wordmark { font-size: 30px; letter-spacing: -1.5px; color: #111; }
+.church-home__intro { margin: 48px 0 28px; }
+.church-home__intro h1 { margin: 0 0 8px; color: #111; font-size: clamp(24px, 4vw, 32px); font-weight: 800; letter-spacing: -0.03em; }
+.church-home__intro p { max-width: 620px; margin: 0; color: #555; font-size: 15px; line-height: 1.6; }
+.church-home__countries { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 14px; margin: 0; padding: 0; list-style: none; }
+.church-card { display: grid; align-content: start; gap: 8px; padding: 18px; border: 1px solid #e3e3e3; border-radius: 12px; background: #fff; }
+.church-card h2 { margin: 0; font-size: 19px; font-weight: 700; }
+.church-card h2 a { color: #111; text-decoration: none; }
+.church-card h2 a:hover { color: #1f5fd1; }
+.church-card__summary { margin: 0; color: #555; font-size: 13.5px; line-height: 1.55; }
+.church-card__count { margin: 0; color: #1f5fd1; font-size: 13px; font-weight: 600; }
+.church-card__links { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 4px; }
+.church-card__links a { display: inline-flex; align-items: center; text-decoration: none; }
+.church-home__note { margin: 28px 0 0; color: #777; font-size: 12.5px; line-height: 1.6; }
+
+/* 내 계정 › 교회 요청. */
+.church-requests { display: grid; gap: 10px; margin: 0; padding: 0; list-style: none; }
+.church-request { padding: 14px 16px; border: 1px solid #e3e3e3; border-radius: 10px; background: #fff; }
+.church-request p { margin: 0 0 4px; font-size: 13.5px; }
+.church-request__head span { margin-left: 6px; color: #666; font-size: 12px; }
+.church-request__meta { color: #666; }
+.church-request__status span { margin-left: 6px; color: #999; font-size: 12px; }
+.church-request.is-approved .church-request__status b { color: #0a5c1f; }
+.church-request.is-rejected .church-request__status b { color: #b42318; }
+
+@media (max-width: 700px) {
+  /* Phones: top (masthead, tabs, filters), then the map, then the list. History: no map. */
+  .church-page.country-page.country-page--split { flex-direction: column; }
+  .church-page.country-page--split .split-panel { display: contents; }
+  /* minmax(0, 1fr): long rows must not widen the column past the screen. The site tools sit at the bottom here. */
+  .church-page .split-panel__top { order: 1; grid-template-columns: minmax(0, 1fr); gap: 10px; padding: max(10px, env(safe-area-inset-top)) 12px 10px; border-bottom: 1px solid #ebebeb; background: #fff; }
+  .church-page .home-back { position: static; transform: none; width: 34px; height: 34px; border: 0; color: #222; }
+  .church-page .split-panel .home-wordmark { font-size: 20px; letter-spacing: -1px; }
+  .church-tabs { margin: 0 -12px -10px; padding: 0 12px; }
+  .church-page .split-map { order: 2; flex: 0 0 40dvh; min-height: 0; }
+  .church-page[data-tab="history"] .split-map { display: none; }
+  .church-page .split-panel__summary { order: 3; padding: 8px 12px; }
+  .church-page .split-panel__list { order: 4; flex: 1 1 auto; min-height: 0; padding-bottom: 76px; background: #fff; }
+  .church-search { height: 40px; }
+  .church-form__row { grid-template-columns: 1fr; }
+  .church-home { padding: 20px 16px 48px; }
+  .church-home__intro { margin: 32px 0 22px; }
+}

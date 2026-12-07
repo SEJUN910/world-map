@@ -1,6 +1,7 @@
 import { notFound } from "next/navigation";
 import { requireAdmin } from "@/lib/admin";
-import { adminCommentStatusAction, adminDeleteEventAction, adminResolveReportAction } from "./actions";
+import { adminChurchRequestAction, adminChurchStatusAction, adminCommentStatusAction, adminDeleteEventAction, adminResolveReportAction } from "./actions";
+import { CHURCH_PATHS, DENOMINATION_LABELS, isDenomination, ROLE_LABELS, type ChurchCountry } from "@/lib/churches";
 import Link from "next/link";
 import { countries, isCountryCode } from "@/lib/countries";
 import { countryName } from "@/lib/requestable-countries";
@@ -19,6 +20,11 @@ const RESULTS: Record<string, { text: string; failed: boolean }> = {
   "comment-hidden": { text: "댓글을 숨겼어요.", failed: false },
   "comment-restored": { text: "댓글을 다시 보이게 했어요.", failed: false },
   "comment-failed": { text: "댓글 상태를 바꾸지 못했어요. 이미 지워졌거나 관리자 권한이 없는지 확인해주세요.", failed: true },
+  "church-approved": { text: "교회 요청을 승인했어요. 지도에 곧 보여요.", failed: false },
+  "church-rejected": { text: "교회 요청을 반려했어요.", failed: false },
+  "church-hidden": { text: "교회를 지도에서 숨겼어요.", failed: false },
+  "church-shown": { text: "교회를 다시 보이게 했어요.", failed: false },
+  "church-failed": { text: "교회 요청을 처리하지 못했어요. 이미 처리됐는지 확인해주세요.", failed: true },
 };
 
 type ReportRow = { id: string; reason: string; created_at: string; status: string; events: { id: string; title: string; publication_status: string } | null };
@@ -40,6 +46,21 @@ export default async function AdminPage({ searchParams }: { searchParams: Promis
       .order("created_at", { ascending: false }).limit(50),
     client.rpc("country_request_summary"),
   ]);
+  // LukeMap Church: every pending request (oldest first: the longest waiting), then the latest
+  // 30 decisions; and whether each church is on the map now (an admin may have hidden it).
+  const CHURCH_REQUEST_FIELDS = "id,kind,church_id,country_code,name,denomination,latitude,longitude,address,website,phone,service_times,role,note,status,reject_reason,created_at";
+  const [pendingChurch, decidedChurch] = await Promise.all([
+    client.from("church_requests").select(CHURCH_REQUEST_FIELDS, { count: "exact" }).eq("status", "pending").order("created_at").limit(300),
+    client.from("church_requests").select(CHURCH_REQUEST_FIELDS).neq("status", "pending").order("created_at", { ascending: false }).limit(30),
+  ]);
+  const churchError = pendingChurch.error || decidedChurch.error;
+  const churchRequests = [...(pendingChurch.data ?? []), ...(decidedChurch.data ?? [])];
+  const churchIds = [...new Set(churchRequests.map((r) => r.church_id).filter((id): id is string => !!id))];
+  // Ids go in the URL: batches of 150.
+  const churchStates = await Promise.all(Array.from({ length: Math.ceil(churchIds.length / 150) }, (_, index) =>
+    client.from("churches").select("id,status").in("id", churchIds.slice(index * 150, index * 150 + 150))));
+  const churchStateError = churchStates.find((answer) => answer.error)?.error;
+  const hiddenChurches = new Set(churchStates.flatMap((answer) => answer.data ?? []).filter((c) => c.status === "hidden").map((c) => c.id));
   // Comments: reported first, then the newest (on their own, like the statistics).
   const { data: comments, error: commentsError } = await client.rpc("admin_comments", { p_limit: 50 });
   // Statistics load on their own so a failure (e.g. migration not applied yet) leaves the rest usable.
@@ -67,6 +88,54 @@ export default async function AdminPage({ searchParams }: { searchParams: Promis
       )}
 
       <AnalyticsSection summary={summaryError || !summary ? null : summary as unknown as AnalyticsSummary} failed={!!summaryError} period={period} reqSort={sortRecent ? "30d" : ""} />
+
+      <section style={{ marginTop: "3rem" }}>
+        <h2 style={{ fontSize: "1.1rem", marginBottom: "1rem" }}>교회 등록·수정 요청 ({pendingChurch.count ?? pendingChurch.data?.length ?? 0}개 대기)</h2>
+        {churchStateError && <p role="alert" style={{ color: "#a00" }}>교회가 지도에 보이는지 확인하지 못했어요. 숨기기/다시 보이기 버튼이 맞지 않을 수 있어요.</p>}
+        {churchError ? <p role="alert" style={{ color: "#a00" }}>교회 요청을 불러오지 못했어요.</p>
+          : !churchRequests?.length ? <p style={{ color: "#666" }}>요청 없음</p>
+          : <table style={{ width: "100%", borderCollapse: "collapse", fontSize: "0.875rem" }}>
+            <thead>
+              <tr style={{ borderBottom: "2px solid #eee", textAlign: "left" }}>
+                <th style={{ padding: "0.5rem" }}>요청</th><th style={{ padding: "0.5rem" }}>교회</th><th style={{ padding: "0.5rem" }}>보낸 사람 · 메모</th><th style={{ padding: "0.5rem" }}>처리</th>
+              </tr>
+            </thead>
+            <tbody>
+              {churchRequests.map((r) => {
+                const where = `${CHURCH_PATHS[r.country_code as ChurchCountry] ?? "/church"}?at=${r.latitude.toFixed(5)},${r.longitude.toFixed(5)}`;
+                return <tr key={r.id} style={{ borderBottom: "1px solid #f0f0f0", background: r.status === "pending" ? "#fffbea" : undefined, verticalAlign: "top" }}>
+                  <td style={{ padding: "0.5rem", whiteSpace: "nowrap" }}>{r.kind === "new" ? "새 교회" : "정보 수정"}<br /><span style={{ color: "#888" }}>{r.created_at.slice(0, 16).replace("T", " ")}</span></td>
+                  <td style={{ padding: "0.5rem", maxWidth: "320px" }}>
+                    <strong>{r.name}</strong> {isDenomination(r.denomination) ? `· ${DENOMINATION_LABELS[r.denomination]}` : ""}<br />
+                    {r.address ?? <span style={{ color: "#888" }}>(주소 그대로)</span>} <Link href={where} target="_blank" style={{ color: "#1f5fd1" }}>지도</Link>
+                    {r.website && <><br /><a href={r.website} target="_blank" rel="noopener noreferrer nofollow" style={{ color: "#1f5fd1" }}>{r.website}</a></>}
+                    {(r.phone || r.service_times) && <><br /><span style={{ color: "#555" }}>{[r.phone, r.service_times].filter(Boolean).join(" · ")}</span></>}
+                  </td>
+                  <td style={{ padding: "0.5rem", maxWidth: "200px" }}>{ROLE_LABELS[r.role as keyof typeof ROLE_LABELS] ?? r.role}{r.note && <><br /><span style={{ color: "#555" }}>{r.note}</span></>}</td>
+                  <td style={{ padding: "0.5rem", minWidth: "180px" }}>
+                    {r.status === "pending" ? <>
+                      <form action={adminChurchRequestAction.bind(null, r.id, true)} style={{ marginBottom: "0.4rem" }}>
+                        <button type="submit" style={{ background: "#1f5fd1", color: "#fff", border: "none", borderRadius: "4px", padding: "0.25rem 0.75rem", cursor: "pointer", fontSize: "0.8rem" }}>승인</button>
+                      </form>
+                      <form action={adminChurchRequestAction.bind(null, r.id, false)} style={{ display: "flex", gap: "0.3rem" }}>
+                        <input name="reason" maxLength={300} placeholder="반려 이유 (요청자에게 보여요)" aria-label="반려 이유" style={{ flex: 1, minWidth: 0, fontSize: "0.8rem", padding: "0.2rem 0.4rem" }} />
+                        <button type="submit" style={{ background: "#eee", color: "#222", border: "none", borderRadius: "4px", padding: "0.25rem 0.6rem", cursor: "pointer", fontSize: "0.8rem" }}>반려</button>
+                      </form>
+                    </> : <span style={{ color: r.status === "approved" ? "#0a5c1f" : "#c00" }}>{r.status === "approved" ? "승인됨" : `반려됨${r.reject_reason ? ` · ${r.reject_reason}` : ""}`}</span>}
+                    {r.church_id && r.status !== "rejected" && (hiddenChurches.has(r.church_id)
+                      ? <form action={adminChurchStatusAction.bind(null, r.church_id, "published")} style={{ marginTop: "0.4rem" }}>
+                        <span style={{ color: "#888", fontSize: "0.75rem", marginRight: "0.4rem" }}>지도에서 숨겨짐</span>
+                        <button type="submit" style={{ background: "none", color: "#1f5fd1", border: "1px solid #1f5fd1", borderRadius: "4px", padding: "0.15rem 0.6rem", cursor: "pointer", fontSize: "0.75rem" }}>다시 보이기</button>
+                      </form>
+                      : <form action={adminChurchStatusAction.bind(null, r.church_id, "hidden")} style={{ marginTop: "0.4rem" }}>
+                        <button type="submit" style={{ background: "none", color: "#c00", border: "1px solid #c00", borderRadius: "4px", padding: "0.15rem 0.6rem", cursor: "pointer", fontSize: "0.75rem" }}>지도에서 숨기기</button>
+                      </form>)}
+                  </td>
+                </tr>;
+              })}
+            </tbody>
+          </table>}
+      </section>
 
       <section style={{ marginTop: "3rem" }}>
         <h2 style={{ fontSize: "1.1rem", marginBottom: "1rem" }}>댓글 (신고된 것 먼저, 최근 50개)</h2>

@@ -21,6 +21,7 @@ import { useTranslations } from "./language-provider";
 import { CategoryChips } from "./category-chips";
 import { EventListItem } from "./event-list-item";
 import { SelectChip } from "./select-chip";
+import { BrandSwitch } from "./brand-switch";
 
 type Category = EventCategory | "";
 /** A dart: where it landed. What is around it follows the current choices. */
@@ -667,7 +668,7 @@ export function DartGame({ country, points, regions, initial, backHref }: {
           {view === "result"
             ? <button ref={againButton} type="button" className="home-back dart-back" onClick={backToAim} aria-label={t("조준 화면으로 돌아가기")} title={t("조준 화면으로 돌아가기")}>{BACK_ICON}</button>
             : <Link className="home-back" href={localizedPath(backHref, locale)} onClick={(click) => { if (performance.now() - leftResult.current < 500) click.preventDefault(); }} aria-label={t("루크맵으로 돌아가기")} title={t("뒤로가기")}>{BACK_ICON}</Link>}
-          <Link className="home-wordmark" href={localizedPath("/", locale)} aria-label={t("루크맵 홈")}>LukeMap<span className="home-brand-mark" aria-hidden="true">✳</span></Link>
+          <BrandSwitch current="events" />
         </header>
         <div className="dart-intro">
           <h1>{t("지도 다트 던지기")}</h1>

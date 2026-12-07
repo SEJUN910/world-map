@@ -1,5 +1,5 @@
 "use server";
-import { revalidatePath } from "next/cache";
+import { revalidatePath, updateTag } from "next/cache";
 import { COUNTRY_PATHS } from "@/lib/countries";
 import { redirect } from "next/navigation";
 import { requireAdmin } from "@/lib/admin";
@@ -48,4 +48,35 @@ export async function adminCommentStatusAction(commentId: string, status: "visib
   }
   revalidatePath("/admin");
   redirect(`/admin?result=${status === "hidden" ? "comment-hidden" : "comment-restored"}`);
+}
+
+// LukeMap Church requests (202612070001_churches.sql): approve (the church is created or
+// updated, verified) or reject with a reason the requester sees; hide or show a church.
+export async function adminChurchRequestAction(requestId: string, approve: boolean, form: FormData): Promise<void> {
+  if (!UUID.test(requestId)) redirect("/admin?result=church-failed");
+  const client = await requireAdmin();
+  if (!client) redirect("/admin?result=forbidden");
+  const reason = String(form.get("reason") ?? "").trim().slice(0, 300);
+  const { error } = await client.rpc("admin_review_church_request", { p_request: requestId, p_approve: approve, p_reason: reason || null });
+  if (error) {
+    console.error("[admin] church request failed", error.code);
+    redirect("/admin?result=church-failed");
+  }
+  updateTag("churches");
+  revalidatePath("/admin");
+  redirect(`/admin?result=${approve ? "church-approved" : "church-rejected"}`);
+}
+
+export async function adminChurchStatusAction(churchId: string, status: "published" | "hidden"): Promise<void> {
+  if (!UUID.test(churchId) || (status !== "published" && status !== "hidden")) redirect("/admin?result=church-failed");
+  const client = await requireAdmin();
+  if (!client) redirect("/admin?result=forbidden");
+  const { error } = await client.rpc("admin_set_church_status", { p_church: churchId, p_status: status });
+  if (error) {
+    console.error("[admin] church status failed", error.code);
+    redirect("/admin?result=church-failed");
+  }
+  updateTag("churches");
+  revalidatePath("/admin");
+  redirect(`/admin?result=${status === "hidden" ? "church-hidden" : "church-shown"}`);
 }

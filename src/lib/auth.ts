@@ -2,7 +2,7 @@ export function safeAuthReturn(value: unknown) {
   if (typeof value !== "string" || !value.startsWith("/") || value.startsWith("//") || /[\\\u0000-\u001f]/.test(value)) return "/me/events";
   try {
     const url = new URL(value,"https://festiva.invalid");
-    if (url.origin!=="https://festiva.invalid" || !/^\/(?:$|korea\/?$|taiwan\/?$|regions\/[^/]+\/?$|me\/events(?:\/[^/]+)?\/?$|events\/[^/]+\/edit\/?$)/.test(url.pathname)) return "/me/events";
+    if (url.origin!=="https://festiva.invalid" || !/^\/(?:$|korea\/?$|taiwan\/?$|regions\/[^/]+\/?$|church(?:\/(?:korea|taiwan|france))?\/?$|me\/churches\/?$|me\/events(?:\/[^/]+)?\/?$|events\/[^/]+\/edit\/?$)/.test(url.pathname)) return "/me/events";
     url.searchParams.delete("code"); url.searchParams.delete("error"); url.searchParams.delete("error_description");
     return `${url.pathname}${url.search}`;
   } catch { return "/me/events"; }

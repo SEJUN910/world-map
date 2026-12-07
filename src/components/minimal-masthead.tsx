@@ -2,6 +2,7 @@
 import { useTranslations } from "@/components/language-provider";
 import Link from "next/link";
 import { EventCreateButton } from "./event-create-button";
+import { BrandSwitch } from "./brand-switch";
 
 export function MinimalMasthead({ back = false, actions, after }: { back?: boolean; actions?: React.ReactNode; after?: React.ReactNode }) {
   const { t } = useTranslations();
@@ -14,9 +15,7 @@ export function MinimalMasthead({ back = false, actions, after }: { back?: boole
           </svg>
         </Link>
       )}
-      <Link className="home-wordmark" href="/" aria-label={t("루크맵 홈")}>
-        LukeMap<span className="home-brand-mark" aria-hidden="true">✳</span>
-      </Link>
+      <BrandSwitch current="events" />
       {actions}
       <EventCreateButton openFromQuery className={back ? "home-add" : "home-add home-add--labeled"}>
         <svg viewBox="0 0 24 24" width="20" height="20" fill="none" aria-hidden="true"><path d="M12 5v14M5 12h14" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" /></svg>

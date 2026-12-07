@@ -1,0 +1,48 @@
+name: Church Sync
+
+on:
+  schedule:
+    # Every Tuesday 03:00 UTC: Protestant churches from OpenStreetMap (LukeMap Church)
+    - cron: "0 3 * * 2"
+  workflow_dispatch:
+    inputs:
+      apply:
+        description: "Write to database (omit for dry-run)"
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: church-sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+          cache: "npm"
+
+      - run: npm ci
+
+      # Overpass (OpenStreetMap) needs no key. Scheduled runs always apply; manual runs
+      # apply only when the box is checked.
+      - name: Run church import (dry-run)
+        if: ${{ github.event_name == 'workflow_dispatch' && !inputs.apply }}
+        run: node scripts/import-osm-churches.mjs
+
+      - name: Run church import (apply)
+        if: ${{ github.event_name == 'schedule' || inputs.apply }}
+        env:
+          NEXT_PUBLIC_SUPABASE_URL: ${{ secrets.NEXT_PUBLIC_SUPABASE_URL }}
+          NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY: ${{ secrets.NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY }}
+          SUPABASE_IMPORT_SERVICE_KEY: ${{ secrets.SUPABASE_IMPORT_SERVICE_KEY }}
+          SUPABASE_IMPORT_PROJECT_REF: ${{ secrets.SUPABASE_IMPORT_PROJECT_REF }}
+        run: node scripts/import-osm-churches.mjs --apply

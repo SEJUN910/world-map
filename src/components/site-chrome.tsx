@@ -3,6 +3,7 @@ import { useTranslations } from "@/components/language-provider";
 
 import { usePathname } from "next/navigation";
 import { countryByPath } from "@/lib/countries";
+import { isChurchPath } from "@/lib/churches";
 import { Header } from "@/components/header";
 import { AnalyticsTracker } from "./analytics-tracker";
 import { SiteTools } from "./site-tools";
@@ -13,12 +14,14 @@ export function SiteChrome({ children }: { children: React.ReactNode }) {
   const pathname = usePathname();
   const isAtlas = !!countryByPath(pathname) || pathname.startsWith("/regions/");
   const isGame = pathname === "/dart";
-  const isHome = pathname === "/" || isAtlas || isGame;
+  // LukeMap Church: its own pages (no LukeMap header or footer), with account and language.
+  const isChurch = isChurchPath(pathname);
+  const isHome = pathname === "/" || isAtlas || isGame || isChurch;
   return (
     <>
       <AnalyticsTracker />
       {pathname === "/" && <TrafficCounter />}
-      {!isAtlas && !isGame && <SiteTools language={pathname === "/"} />}
+      {!isAtlas && !isGame && <SiteTools language={pathname === "/" || isChurch} />}
       {!isHome && <Header />}
       {children}
       {!isHome && (

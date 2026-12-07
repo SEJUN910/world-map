@@ -9,6 +9,9 @@ test('OAuth returns allow only internal application pages, removing authorizatio
   for(const unsafe of ['https://evil.test','//evil.test','/\\evil.test','/auth/callback','/api/test','/korea\n','/me/events/../../auth/callback','/%2f%2fevil.test',null]) assert.equal(safeAuthReturn(unsafe),'/me/events');
   assert.equal(safeAuthReturn('/korea?event=abc&lang=en&code=secret&error=x&error_description=secret'),'/korea?event=abc&lang=en');
   assert.equal(safeAuthReturn('/me/events/abc'),'/me/events/abc');
+  assert.equal(safeAuthReturn('/church/korea?tab=churches&lang=en'),'/church/korea?tab=churches&lang=en');
+  assert.equal(safeAuthReturn('/me/churches'),'/me/churches');
+  assert.equal(safeAuthReturn('/church/japan'),'/me/events');
 });
 test('OAuth redirect origins ignore public Host spoofing and permit explicit local development',()=>{
   assert.equal(authOrigin('https://festiva.test','evil.test',true),'https://festiva.test');

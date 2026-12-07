@@ -22,6 +22,21 @@ export type Database = {
         Update: never;
         Relationships: [];
       };
+      // LukeMap Church (supabase/migrations/202612070001_churches.sql): public read of published rows;
+      // written by the OSM import (service key) and the admin functions.
+      churches: {
+        Row: { id: string; country_code: string; name: string; denomination: string | null; latitude: number; longitude: number; address: string | null; region: string | null; website: string | null; phone: string | null; service_times: string | null; source: string; source_id: string | null; status: string; verified_at: string | null; created_at: string; updated_at: string };
+        Insert: never;
+        Update: never;
+        Relationships: [];
+      };
+      // Read own (and admin); written only through submit_church_request.
+      church_requests: {
+        Row: { id: string; user_id: string; church_id: string | null; kind: string; country_code: string; name: string; denomination: string | null; latitude: number; longitude: number; address: string | null; region: string | null; website: string | null; phone: string | null; service_times: string | null; role: string; note: string | null; status: string; reject_reason: string | null; reviewed_at: string | null; created_at: string };
+        Insert: never;
+        Update: never;
+        Relationships: [];
+      };
       event_hearts: {
         Row: { event_id: string; user_id: string; created_at: string };
         Insert: { event_id: string; user_id: string; created_at?: string };
@@ -349,6 +364,9 @@ export type Database = {
       admin_comments: { Args: { p_limit?: number }; Returns: { id: string; event_id: string; event_title: string; author_name: string; body: string; status: string; reports: number; created_at: string }[] };
       admin_set_comment_status: { Args: { p_id: string; p_status: string }; Returns: boolean };
       record_country_request: { Args: { p_key: string; p_visitor: string; p_country: string; p_ip_day: string }; Returns: string };
+      submit_church_request: { Args: { p_kind: string; p_church: string | null; p_country: string; p_name: string; p_denomination: string | null; p_latitude: number; p_longitude: number; p_address: string; p_region: string | null; p_website: string | null; p_phone: string | null; p_service_times: string | null; p_role: string; p_note: string | null }; Returns: string };
+      admin_review_church_request: { Args: { p_request: string; p_approve: boolean; p_reason?: string | null }; Returns: string | null };
+      admin_set_church_status: { Args: { p_church: string; p_status: string }; Returns: undefined };
       country_request_summary: { Args: never; Returns: { country_code: string; total_count: number; recent_count: number; last_requested_at: string }[] };
     };
     Enums: {

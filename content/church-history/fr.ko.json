@@ -1,0 +1,144 @@
+{
+  "country": "fr",
+  "locale": "ko",
+  "status": "draft",
+  "updated": "2026-12-07",
+  "title": "프랑스 개신교 역사",
+  "summary": "칼뱅과 위그노, 성 바르톨로메오 학살과 낭트 칙령, 1905년 정교분리를 거쳐 복음주의 교회가 늘고 있는 오늘까지 프랑스 개신교의 역사와 현재를 정리했습니다.",
+  "overview": [
+    "프랑스는 전통적으로 가톨릭 신자가 다수인 나라이고, 개신교는 16세기 종교개혁 때부터 이어져 온 소수 신앙이다. 프랑스 출신 개혁자 장 칼뱅의 영향을 받은 개혁교회 신자들은 흔히 '위그노'라고 불렸다.",
+    "16세기 후반의 종교전쟁과 1572년 성 바르톨로메오 학살을 겪은 뒤, 개신교인은 1598년 낭트 칙령으로 제한된 신앙의 자유를 얻었다. 그러나 1685년 칙령이 폐지되면서 많은 신자가 외국으로 망명하거나 숨어서 신앙을 지켜야 했다. 1787년 관용 칙령과 프랑스 혁명을 거치며 개신교인은 다시 시민으로서의 권리를 되찾았다.",
+    "1905년 교회와 국가를 분리하는 법이 만들어진 해에, 여러 개신교 교회가 프랑스 개신교연맹(FPF)을 세웠다. 20세기 후반부터는 오순절·침례교 등 복음주의 교회가 빠르게 늘었고, 2010년에는 복음주의 교단 연합체인 프랑스 복음주의 전국협의회(CNEF)가 출범했다.",
+    "오늘날 개신교인은 인구의 약 2~3%로 추정되며, 전통적인 루터교·개혁교회보다 복음주의 계열의 비중이 커지는 흐름이 뚜렷하다."
+  ],
+  "timeline": [
+    {
+      "year": "1534–1536",
+      "title": "칼뱅과 『기독교 강요』",
+      "text": "1534년 이른바 '벽보 사건' 뒤 탄압이 거세지자, 노용 출신의 장 칼뱅은 프랑스를 떠나 스위스 바젤로 피신했다. 그는 1536년 라틴어로 『기독교 강요』를 펴냈고, 1541년 프랑스어판을 낸 뒤 제네바에 정착해 프랑스 개혁교회에 목회자를 보냈다.",
+      "sources": [1]
+    },
+    {
+      "year": "1559",
+      "title": "첫 전국 대회",
+      "text": "프랑스 개혁교회 대표들이 파리에서 첫 전국 대회(시노드)를 열었다. 칼뱅은 이 대회를 위해 신앙고백과 교회 규율의 초안을 보냈다.",
+      "sources": [1]
+    },
+    {
+      "year": "1562–1598",
+      "title": "종교전쟁",
+      "text": "가톨릭과 개신교 세력 사이의 내전이 30년 넘게 되풀이됐다.",
+      "sources": [2]
+    },
+    {
+      "year": "1572",
+      "title": "성 바르톨로메오 학살",
+      "text": "8월 18일 개신교도인 나바르의 앙리와 마르그리트 드 발루아의 결혼식이 열린 직후, 8월 24일 파리에서 콜리니 제독을 비롯한 개신교도 학살이 시작돼 지방으로 번졌다. 전체 희생자 추정치는 7천 명에서 2만 1천 명까지 자료마다 차이가 크다.",
+      "sources": [3]
+    },
+    {
+      "year": "1598",
+      "title": "낭트 칙령",
+      "text": "앙리 4세가 1598년 4월 낭트 칙령으로 종교전쟁을 끝냈다. 개신교도에게 양심의 자유, 정해진 장소에서의 예배, 가톨릭 신자와의 시민적 평등을 인정했지만 궁정과 파리 일대에서는 개신교 예배를 금했다.",
+      "sources": [4]
+    },
+    {
+      "year": "1685",
+      "title": "낭트 칙령 폐지와 망명",
+      "text": "루이 14세가 10월 퐁텐블로 칙령으로 낭트 칙령을 폐지했다. 당시 약 80만 명으로 추정되는 개신교인 가운데 16만~20만 명이 스위스, 네덜란드, 영국, 독일 등지로 망명했고, 목회자의 80%가 나라를 떠났다.",
+      "sources": [5]
+    },
+    {
+      "year": "1787",
+      "title": "관용 칙령",
+      "text": "루이 16세가 11월 서명한 칙령으로 개신교인은 시민적 지위를 얻어 종교를 이유로 한 차별 없이 왕국에 살 권리를 보장받았다. 다만 가톨릭은 여전히 국교였고 개신교인은 공직과 교직에서 배제됐다. 칙령은 1788년 1월 파리 고등법원에 등록됐다.",
+      "sources": [6]
+    },
+    {
+      "year": "1789",
+      "title": "인권 선언과 시민권 회복",
+      "text": "프랑스 혁명기의 '인간과 시민의 권리 선언'으로 개신교인은 온전한 시민적 권리를 갖게 됐다.",
+      "sources": [2]
+    },
+    {
+      "year": "1905",
+      "title": "정교분리법",
+      "text": "12월 9일 제정된 법으로 국가는 어떤 종교도 공인하거나 재정 지원하지 않게 됐고, 1801년 정교협약과 1802년 조직 조항 체제가 끝났다. 개신교 교회들은 1906년부터 예배 협회(associations cultuelles)를 만들어 예배당을 맡았으며, 당시 독일령이던 알자스·모젤에는 이 법이 적용되지 않았다.",
+      "sources": [7]
+    },
+    {
+      "year": "1905",
+      "title": "프랑스 개신교연맹 창립",
+      "text": "개신교 안의 분열과 정교분리라는 변화 속에서 여러 교회가 연합 기구를 만들기로 하고 1905년 10월 25일 원칙을 채택했다. 연맹은 정부와 공공 기관에 대해 프랑스 개신교를 대표하는 창구 역할을 한다.",
+      "sources": [8, 9]
+    },
+    {
+      "year": "2010",
+      "title": "CNEF 출범",
+      "text": "복음주의 교단들의 연합체인 프랑스 복음주의 전국협의회(CNEF)가 2010년 6월 출범했다. 일부 회원 교단은 개신교연맹에도 함께 속해 있다.",
+      "sources": [10, 16]
+    },
+    {
+      "year": "2013",
+      "title": "프랑스 연합개신교회",
+      "text": "개혁교회와 루터교회의 상당 부분이 하나로 합쳐 프랑스 연합개신교회(EPUdF)를 이뤘다.",
+      "sources": [2]
+    },
+    {
+      "year": "2021",
+      "title": "'공화국 원칙 존중 강화법'",
+      "text": "8월 24일 제정된 법으로 예배 협회에 대한 외국 자금 통제와 행정 확인 절차 등이 강화됐다. 개신교연맹은 입법 과정에서 전국 약 5천 개 예배 협회 가운데 4분의 3이 개신교 단체라며, 제약이 정당하고 비례적이어야 한다고 요구했다.",
+      "sources": [11, 9]
+    }
+  ],
+  "issues": [
+    {
+      "title": "개신교인은 얼마나 되나",
+      "asOf": "2025",
+      "text": "프랑스 개신교연맹은 2025년 소개 자료에서 개신교인을 137만 명, 인구의 2%로 제시했다. 프랑스 개신교 박물관(Musée protestant)은 스스로 개신교인이라고 말하는 사람을 200만 명 가까이(약 3%)로 소개하는 등 추정치는 2~3% 사이에서 차이가 난다. 개신교연맹에는 26개 교단 연합과 70여 개 단체가 속해 있다.",
+      "sources": [9, 8]
+    },
+    {
+      "title": "복음주의 교회의 성장",
+      "asOf": "2025",
+      "text": "CNEF에 따르면 정기적으로 교회에 나가는 복음주의 신자는 약 74만 5천 명으로, 1950년의 약 5만 명에서 15배가량 늘었다. 가정 모임을 빼고도 복음주의 예배 처소는 2,700곳이 넘는 것으로 집계됐으며, 이 가운데 CNEF 회원 교회는 2,530곳이다.",
+      "sources": [12, 10]
+    },
+    {
+      "title": "개신교 안의 지형 변화",
+      "asOf": "2024",
+      "text": "여론조사기관 IFOP가 2024년 개신교인 700명을 조사한 결과, 루터교·개혁교회에 속한다는 응답은 2010년 56%에서 38%로 줄었고, 오순절·침례교 등을 포함한 넓은 의미의 복음주의 계열은 58%였다. 매주 예배에 참석한다는 응답은 38%에서 28%로 낮아졌지만, 35세 미만은 49%가 한 달에 한 번 이상 예배에 참석해 35세 이상(27%)보다 높았다. 다른 배경에서 개신교로 온 사람 가운데 가톨릭 출신의 비율은 59%에서 72%로 늘었다.",
+      "sources": [13]
+    },
+    {
+      "title": "세속화된 가톨릭 다수 사회",
+      "asOf": "2020",
+      "text": "국립통계경제연구소(INSEE)의 2019~2020년 조사(18~59세, 프랑스 본토)에서 종교가 없다는 응답은 51%, 가톨릭 29%, 이슬람 10%였다. 18~49세만 비교하면 가톨릭은 2008~2009년 43%에서 25%로 줄었다. 이 조사는 개신교를 따로 구분해 집계하지 않는다.",
+      "sources": [14]
+    },
+    {
+      "title": "종교 자유와 정교분리",
+      "asOf": "2026",
+      "text": "프랑스는 오픈도어선교회의 2026년 세계 기독교 박해 순위(상위 50개국)에 들어 있지 않다. 다만 2021년 법으로 예배 협회의 의무가 늘어나면서, 개신교연맹은 각 도(département)마다 담당자를 두어 교회들의 대응을 돕고 있다.",
+      "sources": [15, 9]
+    }
+  ],
+  "sources": [
+    { "id": 1, "title": "Jean Calvin (1509-1564)", "publisher": "Musée protestant", "url": "https://museeprotestant.org/en/notice/jean-calvin-1509-1564/", "accessed": "2026-12-07" },
+    { "id": 2, "title": "Protestantism in France", "publisher": "Wikipedia (English)", "url": "https://en.wikipedia.org/wiki/Protestantism_in_France", "accessed": "2026-12-07" },
+    { "id": 3, "title": "Fourth war of Religion and Saint Bartholomew (1572-1573)", "publisher": "Musée protestant", "url": "https://museeprotestant.org/en/notice/quatrieme-guerre-de-religion-et-la-saint-barthelemy-1572-1573/", "accessed": "2026-12-07" },
+    { "id": 4, "title": "The Edict of Nantes (1598)", "publisher": "Musée protestant", "url": "https://www.museeprotestant.org/en/notice/the-edict-of-nantes-1598/", "accessed": "2026-12-07" },
+    { "id": 5, "title": "The Huguenot Refuge", "publisher": "Musée protestant", "url": "https://museeprotestant.org/en/notice/le-refuge-huguenot/", "accessed": "2026-12-07" },
+    { "id": 6, "title": "The Edict of Toleration (November 29th, 1787)", "publisher": "Musée protestant", "url": "https://museeprotestant.org/en/notice/the-edict-of-toleration-november-29th-1787/", "accessed": "2026-12-07" },
+    { "id": 7, "title": "The Law of 1905", "publisher": "Musée protestant", "url": "https://museeprotestant.org/en/notice/the-law-of-1905/", "accessed": "2026-12-07" },
+    { "id": 8, "title": "The French Protestant Federation (FPF)", "publisher": "Musée protestant", "url": "https://museeprotestant.org/en/notice/la-federation-protestante-de-france/", "accessed": "2026-12-07" },
+    { "id": 9, "title": "Présentation de la Fédération protestante de France", "publisher": "Fédération protestante de France (2025-07-15)", "url": "https://www.protestants.org/wp-content/uploads/2025/07/Presentation-FPF.pdf", "accessed": "2026-12-07" },
+    { "id": 10, "title": "National Council of Evangelicals in France", "publisher": "Wikipedia (English)", "url": "https://en.wikipedia.org/wiki/National_Council_of_Evangelicals_in_France", "accessed": "2026-12-07" },
+    { "id": 11, "title": "Projet de loi séparatisme : la Fédération protestante « n'aurait jamais imaginé »", "publisher": "Public Sénat (2021-01-28)", "url": "https://www.publicsenat.fr/actualites/politique/projet-de-loi-separatisme-la-federation-protestante-n-aurait-jamais-imagine", "accessed": "2026-12-07" },
+    { "id": 12, "title": "There are 745,000 evangelical Christians in France", "publisher": "Evangelical Focus (2022-12-15)", "url": "https://evangelicalfocus.com/europe/19864/there-are-745000-evangelical-christians-in-france", "accessed": "2026-12-07" },
+    { "id": 13, "title": "New data in France shows that evangelicals are now the majority of Protestants", "publisher": "Evangelical Focus (2025-03-21)", "url": "https://evangelicalfocus.com/europe/30534/new-data-in-france-shows-that-evangelicals-are-now-the-majority-of-protestants", "accessed": "2026-12-07" },
+    { "id": 14, "title": "La diversité religieuse en France : transmissions intergénérationnelles et pratiques selon les origines", "publisher": "Insee Références, Immigrés et descendants d'immigrés, édition 2023", "url": "https://www.insee.fr/fr/statistiques/6793308", "accessed": "2026-12-07" },
+    { "id": 15, "title": "World Watch List 2026", "publisher": "Open Doors Australia", "url": "https://opendoors.org.au/worldwatchlist/", "accessed": "2026-12-07" },
+    { "id": 16, "title": "Creation of the National Council of Evangelicals of France (CNEF)", "publisher": "Musée protestant", "url": "https://museeprotestant.org/en/?p=14774", "accessed": "2026-12-07" }
+  ]
+}
