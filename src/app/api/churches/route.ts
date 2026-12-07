@@ -17,7 +17,7 @@ const load = unstable_cache(async (country: ChurchCountry): Promise<ChurchRow[]>
     for (const row of data || []) rows.push([row.id, row.name, isDenomination(row.denomination) ? row.denomination : null, row.latitude, row.longitude, row.address || row.geo_address || null, row.region, row.website, row.phone, row.service_times]);
     if (!data || data.length < 1000) return rows;
   }
-}, ["churches-by-country-v2"], { revalidate: 3600, tags: ["churches"] });
+}, ["churches-by-country-v3"], { revalidate: 3600, tags: ["churches"] });
 
 export async function GET(request: Request) {
   const country = new URL(request.url).searchParams.get("country");

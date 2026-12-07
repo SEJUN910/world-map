@@ -57,7 +57,7 @@ test("church address in each country's order", () => {
 
 test("church row: name, position, website and ids", () => {
   const row = churchRow(place({ name: "Church", "name:ko": "새교회", denomination: "baptist", website: "example.org/church", phone: "02-1234-5678" }, { id: 42 }), "kr", "서울특별시");
-  assert.deepEqual(row, { country_code: "kr", name: "새교회", denomination: "baptist", latitude: 37.5, longitude: 127, address: null, region: "서울특별시", website: "https://example.org/church", phone: "02-1234-5678", service_times: null, source: "osm", source_id: "node/42" });
+  assert.deepEqual(row, { country_code: "kr", name: "새교회", denomination: "baptist", latitude: 37.5, longitude: 127, address: null, region: "서울특별시", district: null, website: "https://example.org/church", phone: "02-1234-5678", service_times: null, source: "osm", source_id: "node/42" });
   assert.equal(churchRow(place({}), "kr"), null, "no name");
   assert.equal(churchRow(place({ name: "삼구유통광장마트;대성당" }), "kr"), null, "joined names");
   assert.equal(churchRow({ type: "way", id: 7, center: { lat: 25, lon: 121.5 }, tags: { religion: "christian", name: "靈糧堂" } }, "tw").source_id, "way/7");
@@ -81,9 +81,37 @@ test("church rows: regions from the area sections, duplicates merged", () => {
   assert.deepEqual(rows.map((row) => [row.name, row.region, row.source_id]), [["새문안 교회", "서울특별시", "way/2"], ["해운대교회", "부산광역시", "node/3"], ["독도교회", null, "node/5"]]);
 });
 
+test("church rows: Korean districts from admin_level 6 and 7 areas", () => {
+  const elements = [
+    place({ name: "소사교회" }, { id: 1, lat: 37.48, lon: 126.79 }),
+    place({ name: "종로교회" }, { id: 2, lat: 37.57, lon: 126.98 }),
+    place({ name: "포항교회" }, { id: 3, lat: 36.01, lon: 129.34 }),
+    place({ name: "울릉교회" }, { id: 4, lat: 37.48, lon: 130.9 }),
+    place({ name: "경계교회" }, { id: 5, lat: 37.49, lon: 126.82 }),
+    { type: "area", id: 1, tags: { name: "경기도", admin_level: "4" } }, { type: "node", id: 1 },
+    { type: "area", id: 2, tags: { name: "서울특별시", admin_level: "4" } }, { type: "node", id: 2 },
+    { type: "area", id: 3, tags: { name: "부천시", admin_level: "6" } }, { type: "node", id: 1 },
+    { type: "area", id: 4, tags: { name: "종로구", admin_level: "6" } }, { type: "node", id: 2 },
+    { type: "area", id: 5, tags: { name: "소사구", admin_level: "7" } }, { type: "node", id: 1 },
+    // A 일반구 without its city is not used ("남구" alone is in several cities).
+    { type: "area", id: 6, tags: { name: "남구", admin_level: "7" } }, { type: "node", id: 3 },
+    // On a border: the first area listed wins.
+    { type: "area", id: 7, tags: { name: "중구", admin_level: "6" } }, { type: "node", id: 2 },
+    // In two cities: the first city, and no 일반구 (it could be the other city's).
+    { type: "area", id: 8, tags: { name: "구로구", admin_level: "6" } }, { type: "node", id: 5 },
+    { type: "area", id: 9, tags: { name: "부천시", admin_level: "6" } }, { type: "node", id: 5 },
+    { type: "area", id: 10, tags: { name: "소사구", admin_level: "7" } }, { type: "node", id: 5 },
+  ];
+  assert.deepEqual(churchRows(elements, "kr").map((row) => [row.name, row.region, row.district]), [
+    ["소사교회", "경기도", "부천시 소사구"], ["종로교회", "서울특별시", "종로구"], ["포항교회", null, null], ["울릉교회", null, null], ["경계교회", null, "구로구"],
+  ]);
+});
+
 test("overpass query and SQL", () => {
   assert.match(overpassQuery("kr"), /"ISO3166-1"="KR"/);
   assert.doesNotMatch(overpassQuery("kr"), /denomination/);
+  assert.match(overpassQuery("kr"), /\["admin_level"~"\^\(6\|7\)\$"\]/);
+  assert.doesNotMatch(overpassQuery("tw"), /admin_level"~/);
   assert.match(overpassQuery("fr"), /\["denomination"~"\^\(protestant\|/);
   const rows = [churchRow(place({ name: "O'Neil Church", denomination: "baptist" }, { id: 9 }), "kr", null)];
   const sql = churchSql(rows, "kr");
@@ -95,6 +123,9 @@ test("overpass query and SQL", () => {
   // The hide refuses to take more than a quarter of the country at once.
   assert.match(sql[1], /^do \$\$/);
   assert.match(sql[1], /if gone > total \* 0\.25 then raise exception/);
+  assert.match(sql[0], /\(country_code, name, denomination, latitude, longitude, address, region, district, website/);
+  assert.match(sql[0], /  district = excluded\.district,/);
+  assert.match(sql[0], /or \(public\.churches\.district is not null and public\.churches\.district is distinct from excluded\.district\)/);
   assert.match(sql[0], /geo_address = case when abs\(public\.churches\.latitude - excluded\.latitude\) > 0\.0005/);
   assert.equal(churchSql(Array.from({ length: 1700 }, () => rows[0]), "kr").length, 4);
 });
@@ -104,6 +135,8 @@ test("addresses from reverse geocoding, in each country's order", () => {
   // Korea: the church's region, then Geoapify's road and number (its 시·도/구 are not used).
   assert.equal(geoAddress({ housenumber: "15", street: "문정로", district: "수지구", city: "용인시", county: "경기도", state: "경기도", distance: 2.7 }, "kr", "경기도"), "경기도 문정로 15");
   assert.equal(geoAddress({ housenumber: "43", street: "부일로763번길", county: "용산구", state: "서울", distance: 3 }, "kr", "경기도"), "경기도 부일로763번길 43");
+  assert.equal(geoAddress({ housenumber: "43", street: "부일로763번길", county: "용산구", state: "서울", distance: 3 }, "kr", "경기도", "부천시 소사구"), "경기도 부천시 소사구 부일로763번길 43");
+  assert.equal(geoAddress({ housenumber: "5", street: "Main Street", distance: 3 }, "kr", "경기도", "부천시"), null);
   assert.equal(geoAddress({ housenumber: "주공아파트 520동 27", street: "송파대로", distance: 3 }, "kr", "서울특별시"), "서울특별시 송파대로");
   assert.equal(geoAddress({ housenumber: "11", street: "군청길", distance: 30 }, "kr", null), "군청길 11");
   assert.equal(geoAddress({ housenumber: "5", street: "Main Street", distance: 3 }, "kr", "경기도"), null);

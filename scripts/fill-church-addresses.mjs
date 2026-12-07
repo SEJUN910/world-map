@@ -34,10 +34,12 @@ async function candidates() {
   const found = [];
   for (const country of countries) {
     for (let offset = 0; found.length < limit; offset += 1000) {
-      const { data, error } = await reader.from("churches").select("id,latitude,longitude,region").eq("country_code", country).eq("status", "published")
+      const { data, error } = await reader.from("churches").select("id,latitude,longitude,region,district,verified_at").eq("country_code", country).eq("status", "published")
         .is("address", null).is("geo_address", null).order("id").range(offset, offset + 999);
       if (error) throw new Error(`could not read churches (${error.code})`);
-      for (const row of data) if (found.length < limit) found.push({ ...row, country });
+      // The district comes from the import, which skips rows an admin changed: after an approved
+      // move it may be another one, so it is not used for those.
+      for (const row of data) if (found.length < limit) found.push({ ...row, district: row.verified_at ? null : row.district, country });
       if (data.length < 1000) break;
     }
   }
@@ -51,7 +53,7 @@ async function lookUp(church) {
   if (response.status === 429 || response.status === 401 || response.status === 403) throw new Error(`Geoapify refused (${response.status}); stopping`);
   if (!response.ok) return null;
   const payload = await response.json();
-  return geoAddress(payload.results?.[0], church.country, church.region) ?? "";
+  return geoAddress(payload.results?.[0], church.country, church.region, church.district) ?? "";
 }
 
 const literal = (value) => `'${String(value).replace(/'/g, "''")}'`;

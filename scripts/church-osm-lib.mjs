@@ -3,7 +3,8 @@
 // Catholic, Orthodox or another tradition. Unit-tested in scripts/church-osm.test.mjs.
 
 export const CHURCH_COUNTRIES = {
-  kr: { iso: "KR" },
+  // Korea also asks for 시·군·구 (admin_level 6) and the 일반구 inside some cities (7).
+  kr: { iso: "KR", districts: true },
   tw: { iso: "TW" },
   // France has tens of thousands of (mostly Catholic) churches: only tagged Protestant ones are asked for.
   fr: { iso: "FR", denominationsOnly: true },
@@ -81,9 +82,9 @@ export const GEO_MAX_METERS = 50;
  * An address in the country's own order from a Geoapify reverse-geocoding result
  * (scripts/fill-church-addresses.mjs), or null when the result is too far or has no street.
  * Korea: only the road and number come from Geoapify; its 시·도/구 are often wrong (a church in
- * 부천 came back as "서울 용산구"), so the place is the church's own region (from OSM).
+ * 부천 came back as "서울 용산구"), so the place is the church's own region and district (from OSM).
  */
-export function geoAddress(result, country, region = null) {
+export function geoAddress(result, country, region = null, district = null) {
   if (!result || !(result.distance <= GEO_MAX_METERS) || !clean(result.street, 200)) return null;
   // Full-width digits (１３５號) as plain ones, like the addresses from OSM.
   const street = clean(result.street?.normalize("NFKC"), 200), number = clean(result.housenumber?.normalize("NFKC"), 20);
@@ -98,13 +99,13 @@ export function geoAddress(result, country, region = null) {
     for (const part of place) if (part && !parts.some((seen) => seen.includes(part) || part.includes(seen))) parts.push(part);
     return clean(`${parts.join("")}${street}${house}`, 300);
   }
-  return koreanRoadAddress(region, street, number);
+  return koreanRoadAddress(region, district, street, number);
 }
 
-/** "경기도 부일로763번길 43": region, a Korean road name (…로/…길) and a plain building number. */
-export function koreanRoadAddress(region, street, number) {
+/** "경기도 부천시 소사구 부일로763번길 43": region, district, a Korean road name (…로/…길) and a plain building number. */
+export function koreanRoadAddress(region, district, street, number) {
   if (!/^[가-힣0-9·.-]+(로|길)$/.test(street || "")) return null;
-  return clean([region, street, /^\d+(-\d+)?$/.test(number || "") ? number : null].filter(Boolean).join(" "), 300);
+  return clean([region, district, street, /^\d+(-\d+)?$/.test(number || "") ? number : null].filter(Boolean).join(" "), 300);
 }
 
 const website = (value) => {
@@ -115,7 +116,7 @@ const website = (value) => {
 };
 
 /** A churches row for an Overpass element, or null (no name, no position, not Protestant). */
-export function churchRow(element, country, region = null) {
+export function churchRow(element, country, region = null, district = null) {
   const tags = element?.tags || {};
   const family = churchFamily(tags);
   if (family === false) return null;
@@ -126,33 +127,49 @@ export function churchRow(element, country, region = null) {
   if (!Number.isFinite(latitude) || !Number.isFinite(longitude)) return null;
   return {
     country_code: country, name, denomination: family, latitude: Math.round(latitude * 1e6) / 1e6, longitude: Math.round(longitude * 1e6) / 1e6,
-    address: churchAddress(tags, country), region: clean(region, 60), website: website(tags.website || tags["contact:website"] || tags.url),
+    address: churchAddress(tags, country), region: clean(region, 60), district: clean(district, 60), website: website(tags.website || tags["contact:website"] || tags.url),
     phone: clean(tags.phone || tags["contact:phone"], 40), service_times: clean(tags.service_times, 500),
     source: "osm", source_id: `${element.type}/${element.id}`,
   };
 }
 
 /**
- * Rows from an Overpass answer laid out as: every place with tags, then for each region the
- * region's area followed by the ids of its places. Places in no region keep region null.
+ * Rows from an Overpass answer laid out as: every place with tags, then for each area the
+ * area followed by the ids of its places. An area is a region (시·도), or in Korea a 시·군·구
+ * (admin_level 6) or a 일반구 inside a city (7): the district is "부천시 소사구" or "종로구".
+ * Places in no region keep region null; a place on a border keeps the first area listed, and
+ * one in two cities gets no 일반구 (it could be the other city's).
  * The same church mapped twice (a point and its building, same name within 150 m) is kept once.
  */
 export function churchRows(elements, country) {
-  const regionOf = new Map();
+  const found = { region: new Map(), city: new Map(), ward: new Map() };
+  const cities = new Map(); // key → how many cities list it
   const places = [];
-  let region = null, listing = true;
+  let area = null, kind = null, listing = true;
   for (const element of elements || []) {
-    if (element.type === "area") { listing = false; region = element.tags?.name || null; continue; }
+    if (element.type === "area") {
+      listing = false;
+      area = element.tags?.name || null;
+      kind = { 6: "city", 7: "ward" }[element.tags?.admin_level] ?? "region";
+      continue;
+    }
+    const key = `${element.type}/${element.id}`;
     if (listing) places.push(element);
-    else if (region && !regionOf.has(`${element.type}/${element.id}`)) regionOf.set(`${element.type}/${element.id}`, region);
+    else if (area) {
+      if (kind === "city") cities.set(key, (cities.get(key) || 0) + 1);
+      if (!found[kind].has(key)) found[kind].set(key, area);
+    }
   }
   const rows = [];
   for (const element of places) {
-    const row = churchRow(element, country, regionOf.get(`${element.type}/${element.id}`) ?? null);
+    const key = `${element.type}/${element.id}`, city = found.city.get(key);
+    // A 일반구 is only named with its city ("남구" alone is in several cities).
+    const district = city ? [city, cities.get(key) === 1 ? found.ward.get(key) : null].filter(Boolean).join(" ") : null;
+    const row = churchRow(element, country, found.region.get(key) ?? null, district);
     if (row) rows.push(row);
   }
   const kept = [];
-  const filled = (row) => ["address", "website", "phone", "service_times", "denomination", "region"].filter((key) => row[key]).length;
+  const filled = (row) => ["address", "website", "phone", "service_times", "denomination", "region", "district"].filter((key) => row[key]).length;
   const byName = new Map();
   for (const row of rows) {
     const key = row.name.replace(/\s+/g, "");
@@ -170,7 +187,7 @@ function kmBetween(a, b) {
   return Math.hypot(x, y);
 }
 
-/** The Overpass query for a country: places with tags, then each first-level region with its place ids. */
+/** The Overpass query for a country: places with tags, then each first-level region (and Korean district) with its place ids. */
 export function overpassQuery(country) {
   const setup = CHURCH_COUNTRIES[country];
   const families = Object.keys(PROTESTANT).join("|");
@@ -185,11 +202,18 @@ foreach.regions->.r(
   .r out tags;
   nwr.all(area.r);
   out ids;
-);`;
+);${setup.districts ? `
+rel(area.c)["boundary"="administrative"]["admin_level"~"^(6|7)$"];
+map_to_area->.districts;
+foreach.districts->.d(
+  .d out tags;
+  nwr.all(area.d);
+  out ids;
+);` : ""}`;
 }
 
 const literal = (value) => value === null || value === undefined ? "null" : typeof value === "number" ? String(value) : `'${String(value).replace(/'/g, "''")}'`;
-const COLUMNS = ["country_code", "name", "denomination", "latitude", "longitude", "address", "region", "website", "phone", "service_times", "source", "source_id"];
+const COLUMNS = ["country_code", "name", "denomination", "latitude", "longitude", "address", "region", "district", "website", "phone", "service_times", "source", "source_id"];
 /**
  * SQL for the database Management API: upserts in chunks, then the country's import rows
  * that left OSM hidden. Rows an admin or a member request touched (verified) are left alone.
@@ -202,8 +226,9 @@ export function churchSql(rows, country, chunk = 800) {
 on conflict (source, source_id) where source_id is not null do update set
 ${COLUMNS.filter((key) => !["source", "source_id", "country_code"].includes(key)).map((key) => `  ${key} = excluded.${key}`).join(",\n")},
   status = 'published', updated_at = now(),
-  -- A church that moved more than about 50 m gets its looked-up address again.
+  -- A church that moved more than about 50 m, or whose 시·군·구 changed, gets its looked-up address again.
   geo_address = case when abs(public.churches.latitude - excluded.latitude) > 0.0005 or abs(public.churches.longitude - excluded.longitude) > 0.0005
+    or (public.churches.district is not null and public.churches.district is distinct from excluded.district)
     then null else public.churches.geo_address end
 where public.churches.verified_at is null;`);
   }

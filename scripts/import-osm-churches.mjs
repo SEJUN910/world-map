@@ -86,7 +86,7 @@ async function main() {
 async function write(client, publicClient, country, rows) {
   const existing = new Map();
   for (let offset = 0; ; offset += 1000) {
-    const { data, error } = await client.from("churches").select("id,source_id,status,verified_at,latitude,longitude").eq("source", "osm").eq("country_code", country).order("id").range(offset, offset + 999);
+    const { data, error } = await client.from("churches").select("id,source_id,status,verified_at,latitude,longitude,district").eq("source", "osm").eq("country_code", country).order("id").range(offset, offset + 999);
     if (error) throw new Error(`could not read existing rows (${error.code})`);
     for (const row of data) existing.set(row.source_id, row);
     if (data.length < 1000) break;
@@ -110,11 +110,12 @@ async function write(client, publicClient, country, rows) {
     const open = new Set(fresh.map((row) => row.id));
     const batch = slice.filter((row) => open.has(existing.get(row.source_id).id)).map((row) => ({ ...row, id: existing.get(row.source_id).id, status: "published", updated_at: now }));
     if (!batch.length) continue;
-    // A church that moved more than about 50 m gets its looked-up address (geo_address) again.
+    // A church that moved more than about 50 m, or whose 시·군·구 changed, gets its looked-up address (geo_address) again.
     // Cleared before the new position is written, so a failed run cannot hide the move.
     const moved = batch.filter((row) => {
       const before = existing.get(row.source_id);
-      return Math.abs(before.latitude - row.latitude) > 0.0005 || Math.abs(before.longitude - row.longitude) > 0.0005;
+      return Math.abs(before.latitude - row.latitude) > 0.0005 || Math.abs(before.longitude - row.longitude) > 0.0005
+        || (before.district !== null && before.district !== row.district);
     }).map((row) => row.id);
     if (moved.length) {
       const { error: resetError } = await client.from("churches").update({ geo_address: null }).in("id", moved).is("verified_at", null);

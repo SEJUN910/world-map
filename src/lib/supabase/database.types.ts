@@ -25,7 +25,7 @@ export type Database = {
       // LukeMap Church (supabase/migrations/202612070001_churches.sql): public read of published rows;
       // written by the OSM import (service key) and the admin functions.
       churches: {
-        Row: { id: string; country_code: string; name: string; denomination: string | null; latitude: number; longitude: number; address: string | null; geo_address: string | null; region: string | null; website: string | null; phone: string | null; service_times: string | null; source: string; source_id: string | null; status: string; verified_at: string | null; created_at: string; updated_at: string };
+        Row: { id: string; country_code: string; name: string; denomination: string | null; latitude: number; longitude: number; address: string | null; geo_address: string | null; region: string | null; district: string | null; website: string | null; phone: string | null; service_times: string | null; source: string; source_id: string | null; status: string; verified_at: string | null; created_at: string; updated_at: string };
         Insert: never;
         Update: never;
         Relationships: [];
