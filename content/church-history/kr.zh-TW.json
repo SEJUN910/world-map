@@ -87,8 +87,8 @@
     {
       "year": "1974",
       "title": "EXPLO '74",
-      "text": "由韓國學園傳道會（CCC）創辦人金俊坤牧師主導的大會，於8月13日至18日在汝矣島廣場舉行，參加者約31萬3千人，其中包括來自84國的3,407人。據報導，晚間禱告會的人數超過100萬。",
-      "sources": [16]
+      "text": "由韓國學園傳道會（CCC）創辦人金俊坤牧師主導的大會，於8月13日至18日在汝矣島廣場舉行，共有323,419人報名，在現場住宿六天接受培訓，其中包括來自84國的約3,400人。據報導，晚間禱告會的人數超過100萬。",
+      "sources": [16, 26]
     },
     {
       "year": "1980–2000",
@@ -160,6 +160,7 @@
     { "id": 22, "title": "韓国、2023年は174カ国に2万1917人の宣教師派遣 高齢化の課題も", "publisher": "Christian Today Japan（2024-03-11）", "url": "https://www.christiantoday.co.jp/articles/33381/20240311/korean-missionaries-in-2023.htm", "accessed": "2026-12-07" },
     { "id": 23, "title": "청년 선교 동원, '보내는 선교'에서 '함께 세우는 선교'로", "publisher": "CBS NoCut News（2026-11-11）", "url": "https://www.nocutnews.co.kr/news/6605514", "accessed": "2026-12-07" },
     { "id": 24, "title": "World Watch List 2026", "publisher": "Open Doors Australia", "url": "https://opendoors.org.au/worldwatchlist/", "accessed": "2026-12-07" },
-    { "id": 25, "title": "North Korea tops 2026 'World Watch List'", "publisher": "Evangelicals Now（2026-01-14）", "url": "https://www.e-n.org.uk/world-news/north-korea-tops-2026-world-watch-list/", "accessed": "2026-12-07" }
+    { "id": 25, "title": "North Korea tops 2026 'World Watch List'", "publisher": "Evangelicals Now（2026-01-14）", "url": "https://www.e-n.org.uk/world-news/north-korea-tops-2026-world-watch-list/", "accessed": "2026-12-07" },
+    { "id": 26, "title": "［EXPLO '74 四十週年］32萬人帳篷培訓（韓文）", "publisher": "國民日報（2014）", "url": "https://www.kmib.co.kr/article/view.asp?arcid=0007896185", "accessed": "2026-12-07" }
   ]
 }
