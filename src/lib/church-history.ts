@@ -1,51 +1,89 @@
-// Church history pages (content/church-history/<country>.<locale>.json). Drafts are written
-// from public sources and published by the operator (status "published"); a draft shows
-// only with ?preview=1 (noindex).
+// Protestant history by country (.omc/plans/church-history-world.md). One file per country,
+// content/church-history/<iso>.json, every language inside (shape: content/church-history/README.md);
+// scripts/church-history-check.mjs checks them and lists the ones that pass in church-history-files.ts.
+import COUNTRY_LIST from "../../content/church-history/countries.json";
+import { HISTORY_FILES } from "./church-history-files";
+import { CHURCH_COUNTRIES, type ChurchCountry } from "./churches";
 import type { Locale } from "./i18n";
-import type { ChurchCountry } from "./churches";
-import krKo from "../../content/church-history/kr.ko.json";
-import krEn from "../../content/church-history/kr.en.json";
-import krZh from "../../content/church-history/kr.zh-TW.json";
-import twKo from "../../content/church-history/tw.ko.json";
-import twEn from "../../content/church-history/tw.en.json";
-import twZh from "../../content/church-history/tw.zh-TW.json";
-import frKo from "../../content/church-history/fr.ko.json";
-import frEn from "../../content/church-history/fr.en.json";
-import frZh from "../../content/church-history/fr.zh-TW.json";
+import { isContinent, isHistoryTag, type ChurchHistory, type Continent, type HistoryEvent } from "./church-history-meta";
+export * from "./church-history-meta";
 
-export type HistorySource = { id: number; title: string; publisher: string; url: string; accessed: string };
-export type ChurchHistory = {
-  country: ChurchCountry; locale: Locale; status: "draft" | "published"; updated: string;
-  title: string; summary: string; overview: string[];
-  timeline: { year: string; title: string; text: string; sources: number[] }[];
-  issues: { title: string; asOf: string; text: string; sources: number[] }[];
-  sources: HistorySource[];
+export type HistoryCountry = { iso: string; continent: Continent; slug: string };
+const COUNTRIES = (COUNTRY_LIST as HistoryCountry[]).filter((country) => isContinent(country.continent));
+const BY_ISO = new Map(COUNTRIES.map((country) => [country.iso, country]));
+const BY_SLUG = new Map(COUNTRIES.map((country) => [country.slug, country]));
+export function historyCountryBySlug(slug: string) { return BY_SLUG.get(slug) ?? null; }
+export function historyCountry(iso: string) { return BY_ISO.get(iso) ?? null; }
+/** The page of a country: /church/korea, /church/united-states. */
+export function churchCountryPath(iso: string) { return `/church/${BY_ISO.get(iso)?.slug ?? iso}`; }
+export function hasChurchMap(iso: string): iso is ChurchCountry { return (CHURCH_COUNTRIES as readonly string[]).includes(iso); }
+
+const NAME_OVERRIDES: Record<string, Record<Locale, string>> = {
+  kr: { ko: "한국", en: "South Korea", "zh-TW": "韓國" },
+  tw: { ko: "대만", en: "Taiwan", "zh-TW": "臺灣" },
 };
-
-const FILES: Record<ChurchCountry, Record<Locale, unknown>> = {
-  kr: { ko: krKo, en: krEn, "zh-TW": krZh },
-  tw: { ko: twKo, en: twEn, "zh-TW": twZh },
-  fr: { ko: frKo, en: frEn, "zh-TW": frZh },
-};
-
-/** Only https links from the file are kept (the page renders them as links). */
-function clean(value: unknown): ChurchHistory | null {
-  const file = value as ChurchHistory | null;
-  if (!file || typeof file.title !== "string" || !Array.isArray(file.timeline) || !Array.isArray(file.sources)) return null;
-  return { ...file, status: file.status === "published" ? "published" : "draft", sources: file.sources.filter((source) => /^https?:\/\//.test(source.url)) };
+const displayNames = new Map<Locale, Intl.DisplayNames>();
+/** A country's name in the reader's language. */
+export function countryName(iso: string, locale: Locale) {
+  if (NAME_OVERRIDES[iso]) return NAME_OVERRIDES[iso][locale];
+  let names = displayNames.get(locale);
+  if (!names) { names = new Intl.DisplayNames([locale], { type: "region" }); displayNames.set(locale, names); }
+  return names.of(iso.toUpperCase()) ?? iso.toUpperCase();
 }
 
-/**
- * The history for a country in the reader's language (Korean only when that language's file
- * is missing or broken). Drafts only with `preview`.
- */
-export function churchHistory(country: ChurchCountry, locale: Locale, preview = false): ChurchHistory | null {
-  const file = clean(FILES[country][locale]) ?? clean(FILES[country].ko);
-  if (!file) return null;
-  if (file.status !== "published" && !preview) return null;
-  return file;
+type Localized<T> = Record<Locale, T>;
+type RawImage = { file: string; alt: Localized<string>; src?: string; page?: string; author?: string; license?: string; licenseUrl?: string; width?: number; height?: number };
+type RawFile = {
+  country: string; status: string; updated: string; firstYear: number | null;
+  title: Localized<string>; summary: Localized<string>; overview: Localized<string[]>;
+  events: { year: string; from: number; to?: number; tags: string[]; title: Localized<string>; text: Localized<string>; sources: number[]; image?: RawImage }[];
+  issues: { asOf: string; tags: string[]; title: Localized<string>; text: Localized<string>; sources: number[] }[];
+  sources: { id: number; title: string | Localized<string>; publisher: string | Localized<string>; url: string; accessed: string }[];
+};
+
+// Photo links go to the file's page on Commons and an https license page only.
+const COMMONS_PAGE = /^https:\/\/commons\.wikimedia\.org\/wiki\/File:/;
+const pick = <T,>(value: Localized<T> | T, locale: Locale): T =>
+  value && typeof value === "object" && !Array.isArray(value) && "ko" in (value as object) ? ((value as Localized<T>)[locale] ?? (value as Localized<T>).ko) : (value as T);
+const tags = (list: string[]) => list.filter(isHistoryTag);
+
+function localize(file: RawFile, locale: Locale): ChurchHistory {
+  return {
+    country: file.country, locale, status: file.status === "published" ? "published" : "draft", updated: file.updated, firstYear: file.firstYear ?? null,
+    title: pick(file.title, locale), summary: pick(file.summary, locale), overview: pick(file.overview, locale),
+    events: file.events.map((event) => ({
+      year: event.year, from: event.from, to: event.to ?? null, tags: tags(event.tags), title: pick(event.title, locale), text: pick(event.text, locale), sources: event.sources,
+      // Only credited Commons photos are shown.
+      image: event.image?.src && event.image.page && event.image.author && event.image.license && /^https:\/\/(upload|thumb)\.wikimedia\.org\//.test(event.image.src) && COMMONS_PAGE.test(event.image.page)
+        ? { src: event.image.src, page: event.image.page, author: event.image.author, license: event.image.license, licenseUrl: event.image.licenseUrl && /^https:\/\//.test(event.image.licenseUrl) ? event.image.licenseUrl : null, alt: pick(event.image.alt, locale), width: event.image.width ?? null, height: event.image.height ?? null }
+        : null,
+    })),
+    issues: file.issues.map((issue) => ({ asOf: issue.asOf, tags: tags(issue.tags), title: pick(issue.title, locale), text: pick(issue.text, locale), sources: issue.sources })),
+    // Only https links (the page renders them as links).
+    sources: file.sources.filter((source) => /^https:\/\//.test(source.url)).map((source) => ({ id: source.id, title: pick(source.title, locale), publisher: pick(source.publisher, locale), url: source.url, accessed: source.accessed })),
+  };
 }
-/** Every language published: only then is the page listed in the sitemap (its language alternates all exist). */
-export function historyPublished(country: ChurchCountry) {
-  return Object.values(FILES[country]).every((file) => clean(file)?.status === "published");
+
+const raw = (iso: string) => {
+  const file = HISTORY_FILES[iso] as RawFile | undefined;
+  return file && file.country === iso && Array.isArray(file.events) ? file : null;
+};
+
+/** A country's history in the reader's language; drafts only with `preview`. */
+export function churchHistory(iso: string, locale: Locale, preview = false): ChurchHistory | null {
+  const file = raw(iso);
+  if (!file || (file.status !== "published" && !preview)) return null;
+  return localize(file, locale);
+}
+/** Published: shown, and listed in the sitemap. */
+export function historyPublished(iso: string) { return raw(iso)?.status === "published"; }
+
+/** Countries with a published history, in list order. */
+export function historyIsos() { return COUNTRIES.map((country) => country.iso).filter(historyPublished); }
+
+export type WorldEvent = HistoryEvent & { country: string };
+/** Every published event in the reader's language, oldest first. */
+export function worldEvents(locale: Locale): WorldEvent[] {
+  return historyIsos().flatMap((iso) => churchHistory(iso, locale)!.events.map((event) => ({ ...event, country: iso })))
+    .sort((a, b) => a.from - b.from || (a.to ?? a.from) - (b.to ?? b.from) || a.country.localeCompare(b.country));
 }

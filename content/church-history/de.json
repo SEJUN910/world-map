@@ -1,0 +1,725 @@
+{
+  "country": "de",
+  "status": "published",
+  "updated": "2026-12-08",
+  "firstYear": 1517,
+  "title": {
+    "ko": "독일 개신교 역사",
+    "en": "History of Protestantism in Germany",
+    "zh-TW": "德國基督新教歷史"
+  },
+  "summary": {
+    "ko": "1517년 루터의 95개조 논제와 루터 성경, 종교 평화와 30년 전쟁, 경건주의와 헤른후트, 나치 시대의 교회 투쟁과 바르멘 선언, 동독 교회와 1989년, 그리고 오늘의 교인 감소까지 독일 개신교의 흐름을 정리했습니다.",
+    "en": "German Protestant history from Luther's 95 theses and Bible, the religious peaces and the Thirty Years' War, Pietism and Herrnhut, the church struggle under Nazism, East Germany's churches and 1989, to today's falling membership.",
+    "zh-TW": "從1517年路德的九十五條論綱與德文聖經、宗教和約與三十年戰爭、敬虔主義與赫恩胡特，到納粹時期的教會鬥爭與巴門宣言、東德教會與1989年，以及今日的信徒減少，整理德國基督新教的發展。"
+  },
+  "overview": {
+    "ko": [
+      "독일은 종교개혁이 시작된 나라다. 1517년 비텐베르크의 신학 교수 마르틴 루터가 면벌부 판매를 비판한 일을 계기로 루터파 교회가 생겨났고, 루터가 옮긴 독일어 성경은 신앙생활과 독일어 모두에 깊은 흔적을 남겼다. 1555년 아우크스부르크 종교화의와 1648년 베스트팔렌 조약을 거치며 독일 땅은 영주의 선택에 따라 루터파·개혁파·가톨릭 지역으로 나뉘었다.",
+      "17~18세기에는 할레의 경건주의와 헤른후트 형제단이 개인의 경건과 교육, 해외 선교를 일으켰고, 19세기에는 프로이센의 루터파·개혁파 연합과 비헤른의 '내적 선교' 같은 사회봉사 운동이 이어졌다. 1919년 국가교회 제도가 끝난 뒤, 나치 시대에는 정권에 협력한 '독일 그리스도인'과 바르멘 선언을 내건 고백교회가 맞서는 교회 투쟁이 벌어졌다.",
+      "1945년 지역교회(란데스키르헤)들의 연합체로 독일개신교회(EKD)가 세워졌다. 동독 교회는 1969년 따로 연맹을 만들었다가 1989년 평화혁명에서 중요한 역할을 한 뒤 1991년 다시 합쳤다. 2025년 말 EKD 교인은 약 1,739만 명으로 인구(약 8,347만 명)의 약 5분의 1이며, 가톨릭 등을 포함한 기독교인 전체도 인구의 49.5%로 절반 아래로 내려갔다. 사망과 교회 탈퇴로 교인 수는 해마다 줄고 있다."
+    ],
+    "en": [
+      "Germany is where the Reformation began. In 1517 Martin Luther, a theology professor in Wittenberg, criticised the sale of indulgences, and the Lutheran church grew out of the conflict that followed; his German Bible left a deep mark on both faith and the German language. Through the Peace of Augsburg in 1555 and the Peace of Westphalia in 1648, the German lands were divided into Lutheran, Reformed and Catholic territories according to the choice of their rulers.",
+      "In the seventeenth and eighteenth centuries Pietism in Halle and the Moravian community of Herrnhut promoted personal devotion, education and overseas missions. The nineteenth century brought the union of Lutheran and Reformed churches in Prussia and social movements such as Wichern's 'Inner Mission'. The state church system ended in 1919; under National Socialism a 'church struggle' set the pro-Nazi German Christians against the Confessing Church and its Barmen Declaration.",
+      "In 1945 the regional churches (Landeskirchen) formed the Evangelical Church in Germany (EKD). The East German churches formed their own federation in 1969, played an important part in the Peaceful Revolution of 1989 and rejoined the EKD in 1991. At the end of 2025 the EKD had about 17.39 million members, roughly one in five of Germany's 83.47 million people, and Christians of all churches together had fallen below half of the population (49.5%). Deaths and people leaving the church reduce membership every year."
+    ],
+    "zh-TW": [
+      "德國是宗教改革的發源地。1517年，威登堡的神學教授馬丁·路德批評贖罪券的販售，路德宗教會由此誕生；他翻譯的德文聖經對信仰生活與德語都留下深遠影響。經過1555年的奧格斯堡宗教和約與1648年的西發里亞和約，德意志各地依統治者的選擇分成路德宗、改革宗與天主教地區。",
+      "17至18世紀，哈勒的敬虔主義與赫恩胡特的摩拉維亞弟兄會帶動了個人敬虔、教育與海外宣教；19世紀則有普魯士路德宗與改革宗的聯合，以及威歇恩的「內在宣教」等社會服務運動。1919年國家教會制度結束；納粹時期，與政權合作的「德意志基督徒」和高舉巴門宣言的認信教會之間爆發了教會鬥爭。",
+      "1945年，各地區教會（Landeskirchen）組成了德國福音教會（EKD）。東德教會於1969年另組聯盟，在1989年和平革命中扮演重要角色後，於1991年重新合一。2025年底，EKD信徒約1,739萬人，約占總人口8,347萬的五分之一；連同天主教等在內的基督徒總數也降至人口的49.5%，跌破一半。由於死亡與退出教會，信徒人數逐年減少。"
+    ]
+  },
+  "events": [
+    {
+      "year": "1517",
+      "from": 1517,
+      "tags": [
+        "reformation"
+      ],
+      "title": {
+        "ko": "루터의 95개조 논제",
+        "en": "Luther's Ninety-five Theses",
+        "zh-TW": "路德的《九十五條論綱》"
+      },
+      "text": {
+        "ko": "1517년 10월 31일 비텐베르크의 수도사이자 신학 교수 마르틴 루터가 면벌부 판매를 비판하는 95개조 논제를 내놓고, 같은 날 관할 대주교에게 편지를 보내 면벌부 판매의 폐해를 알렸다. 논제는 인문주의자들을 통해 빠르게 퍼졌다. 성 교회 문에 논제를 붙였다는 이야기는 루터가 죽은 뒤 멜란히톤이 처음 전한 것으로, 실제로 있었는지는 학자들 사이에 의견이 갈린다.",
+        "en": "On 31 October 1517 Martin Luther, a monk and theology professor in Wittenberg, put forward 95 theses criticising the sale of indulgences, and on the same day wrote to his archbishop about the abuses. Humanists spread the theses quickly. The story that he posted them on the door of the Castle Church was first told by Melanchthon after Luther's death, and historians still disagree on whether it happened.",
+        "zh-TW": "1517年10月31日，威登堡的修士兼神學教授馬丁·路德提出批評贖罪券販售的九十五條論綱，並在同一天寫信給所屬的總主教，指出贖罪券販售的弊端。論綱經人文主義者之手迅速流傳。至於他把論綱貼在城堡教堂大門上的說法，最早是路德死後由墨蘭頓傳出，是否確有其事，學者至今看法不一。"
+      },
+      "sources": [
+        1,
+        2
+      ],
+      "image": {
+        "file": "File:Lucas Cranach d.Ä. - Martin Luther, 1528 (Veste Coburg).jpg",
+        "alt": {
+          "ko": "루카스 크라나흐(아버지)가 1528년에 그린 마르틴 루터 초상화",
+          "en": "Portrait of Martin Luther painted by Lucas Cranach the Elder in 1528",
+          "zh-TW": "老盧卡斯·克拉納赫於1528年繪製的馬丁·路德肖像"
+        },
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Lucas_Cranach_d.%C3%84._-_Martin_Luther%2C_1528_%28Veste_Coburg%29.jpg/960px-Lucas_Cranach_d.%C3%84._-_Martin_Luther%2C_1528_%28Veste_Coburg%29.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Lucas_Cranach_d.%C3%84._-_Martin_Luther,_1528_(Veste_Coburg).jpg",
+        "width": 640,
+        "height": 1013,
+        "author": "Lucas Cranach the Elder",
+        "license": "Public domain"
+      }
+    },
+    {
+      "year": "1521",
+      "from": 1521,
+      "tags": [
+        "reformation",
+        "politics"
+      ],
+      "title": {
+        "ko": "보름스 제국의회와 보름스 칙령",
+        "en": "The Diet of Worms and the Edict of Worms",
+        "zh-TW": "沃木斯帝國議會與《沃木斯敕令》"
+      },
+      "text": {
+        "ko": "1521년 1월 교황이 루터를 파문했고, 4월 보름스 제국의회에서 황제 카를 5세 앞에 선 루터는 양심이 하나님의 말씀에 매여 있다며 자기 저서를 철회하지 않겠다고 했다. 5월 보름스 칙령은 루터를 제국에서 추방(법익 박탈)하고 그의 책을 읽거나 퍼뜨리는 것을 금지했다. 흔히 인용되는 '내가 여기 섰나이다'라는 말은 나중에 인쇄본에 덧붙여진 것으로 본다.",
+        "en": "In January 1521 the pope excommunicated Luther. In April, at the Diet of Worms, Luther stood before Emperor Charles V and refused to recant his writings, saying his conscience was bound by the Word of God. In May the Edict of Worms placed him under the imperial ban and forbade reading or spreading his works. The famous words 'Here I stand' are thought to have been added later in a printed version of his speech.",
+        "zh-TW": "1521年1月，教宗將路德逐出教會。同年4月，路德在沃木斯帝國議會上站在皇帝查理五世面前，表示自己的良心受上帝話語約束，拒絕收回著作。5月的《沃木斯敕令》宣布路德受帝國放逐，並禁止閱讀與散布他的著作。常被引用的「這是我的立場」一語，一般認為是後來印刷本加上的。"
+      },
+      "sources": [
+        2,
+        3
+      ]
+    },
+    {
+      "year": "1522–1534",
+      "from": 1522,
+      "to": 1534,
+      "tags": [
+        "bible"
+      ],
+      "title": {
+        "ko": "루터 성경: 9월 성경에서 전체 성경까지",
+        "en": "The Luther Bible: from the September Testament to the full Bible",
+        "zh-TW": "路德聖經：從《九月聖經》到全本聖經"
+      },
+      "text": {
+        "ko": "바르트부르크성에 피신해 있던 루터는 1521년 12월부터 약 11주 만에 신약성경을 독일어로 옮겼고, 1522년 9월 3,000부가 나온 '9월 성경'은 몇 주 만에 다 팔렸다. 1534년에는 비텐베르크에서 한스 루프트가 인쇄한 첫 루터 성경 전권이 나왔다. 루터가 죽은 1546년까지 해적판을 포함해 약 430종의 부분·전체판이 나왔고, 이 번역은 근대 독일어의 형성에도 큰 영향을 주었다.",
+        "en": "While hiding at the Wartburg, Luther translated the New Testament into German in about eleven weeks from December 1521. The 'September Testament' of 1522, printed in 3,000 copies, sold out within weeks. In 1534 the first complete Luther Bible appeared in Wittenberg, printed by Hans Lufft. By Luther's death in 1546 about 430 partial and complete editions, including pirated ones, had appeared, and the translation helped shape modern German.",
+        "zh-TW": "避居瓦特堡的路德自1521年12月起，約用十一週把新約譯成德文；1522年9月出版的《九月聖經》印了3,000本，數週內便售罄。1534年，由漢斯·盧夫特在威登堡印刷的第一部路德全本聖經問世。到路德於1546年去世時，連同盜印本在內，已出版約430種部分或全本版本，這部譯本也深刻影響了現代德語的形成。"
+      },
+      "sources": [
+        4,
+        5
+      ],
+      "image": {
+        "file": "File:Lutherbibel.jpg",
+        "alt": {
+          "ko": "1534년판 루터 성경",
+          "en": "A 1534 Luther Bible",
+          "zh-TW": "1534年版路德聖經"
+        },
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Lutherbibel.jpg/960px-Lutherbibel.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Lutherbibel.jpg",
+        "width": 640,
+        "height": 486,
+        "author": "Torsten Schleese",
+        "license": "Public domain"
+      }
+    },
+    {
+      "year": "1529–1530",
+      "from": 1529,
+      "to": 1530,
+      "tags": [
+        "reformation",
+        "founding"
+      ],
+      "title": {
+        "ko": "슈파이어의 항의와 아우크스부르크 신앙고백",
+        "en": "The Speyer protest and the Augsburg Confession",
+        "zh-TW": "施派爾的抗議與《奧格斯堡信條》"
+      },
+      "text": {
+        "ko": "1529년 4월 슈파이어 제국의회에서 종교개혁 편에 선 제후들이 보름스 칙령을 계속 시행하려는 결정에 공식 항의했고, '프로테스탄트(항의하는 사람)'라는 이름이 여기서 나왔다. 1530년 6월 25일 아우크스부르크 제국의회에서는 루터파 제후와 도시들이 필리프 멜란히톤이 쓴 28개 조항의 신앙고백을 황제 카를 5세에게 제출했다. 이 '아우크스부르크 신앙고백'은 지금도 루터교회의 기본 신앙고백이다.",
+        "en": "In April 1529, at the Diet of Speyer, princes who supported the Reformation formally protested against upholding the Edict of Worms, giving rise to the name 'Protestant'. On 25 June 1530, at the Diet of Augsburg, Lutheran princes and cities presented Emperor Charles V with a confession of faith in 28 articles written by Philipp Melanchthon. This Augsburg Confession remains a basic confession of the Lutheran churches.",
+        "zh-TW": "1529年4月，支持宗教改革的諸侯在施派爾帝國議會上正式抗議繼續執行《沃木斯敕令》，「抗議者（Protestant）」之名由此而來。1530年6月25日，路德宗諸侯與城市在奧格斯堡帝國議會上，向皇帝查理五世呈交由墨蘭頓撰寫、共28條的信仰告白。這份《奧格斯堡信條》至今仍是路德宗教會的基本信條。"
+      },
+      "sources": [
+        2,
+        6
+      ]
+    },
+    {
+      "year": "1555",
+      "from": 1555,
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "아우크스부르크 종교화의",
+        "en": "The Peace of Augsburg",
+        "zh-TW": "奧格斯堡宗教和約"
+      },
+      "text": {
+        "ko": "황제와 개신교 제후 동맹 사이의 슈말칼덴 전쟁(1546~1547)과 제후들의 봉기를 거친 뒤, 1555년 9월 아우크스부르크 종교화의로 루터파가 제국법상 인정을 받았다. 영주가 신민의 종파를 정하는 원칙(cuius regio, eius religio)이 세워졌지만, 칼뱅파(개혁파)는 이때 아직 보호 대상이 아니었다.",
+        "en": "After the Schmalkaldic War (1546–1547) between the emperor and the Protestant princes' league, and a later princes' revolt, the Peace of Augsburg in September 1555 gave Lutheranism legal recognition in the empire. It set the principle that each ruler decided the faith of his subjects (cuius regio, eius religio), but Calvinism (the Reformed faith) was not yet protected.",
+        "zh-TW": "經過皇帝與新教諸侯同盟之間的施馬加登戰爭（1546–1547）及其後的諸侯起事，1555年9月的奧格斯堡宗教和約使路德宗在帝國法律上獲得承認。和約確立了由統治者決定臣民宗派的原則（cuius regio, eius religio），但喀爾文派（改革宗）當時尚未受到保護。"
+      },
+      "sources": [
+        2,
+        7
+      ]
+    },
+    {
+      "year": "1618–1648",
+      "from": 1618,
+      "to": 1648,
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "30년 전쟁과 베스트팔렌 조약",
+        "en": "The Thirty Years' War and the Peace of Westphalia",
+        "zh-TW": "三十年戰爭與西發里亞和約"
+      },
+      "text": {
+        "ko": "1618년 시작된 30년 전쟁은 신성로마제국을 무대로 종파와 권력이 얽힌 전쟁이었다. 전쟁 전 1,600만~1,700만 명으로 추정되던 인구는 1648년 약 1,000만 명으로 줄었다. 1648년 베스트팔렌 조약은 '두 번째 종교 평화'로서 칼뱅파도 제국법의 보호를 받게 했고, 1624년 1월 1일을 기준으로 종파별 교회 재산을 나눴다.",
+        "en": "The Thirty Years' War, which began in 1618, was fought across the Holy Roman Empire over both religion and power. The population, estimated at 16–17 million before the war, had fallen to about 10 million by 1648. The Peace of Westphalia of 1648, a 'second religious peace', extended imperial legal protection to Calvinism and divided church property between the confessions according to the situation on 1 January 1624.",
+        "zh-TW": "1618年爆發的三十年戰爭以神聖羅馬帝國為戰場，宗派與權力之爭交織其中。戰前估計約1,600萬至1,700萬的人口，到1648年只剩約1,000萬。1648年的西發里亞和約作為「第二次宗教和約」，讓喀爾文派也受到帝國法律保護，並以1624年1月1日的狀況為準劃分各宗派的教會財產。"
+      },
+      "sources": [
+        2,
+        7
+      ]
+    },
+    {
+      "year": "1670–1727",
+      "from": 1670,
+      "to": 1727,
+      "tags": [
+        "revival",
+        "social"
+      ],
+      "title": {
+        "ko": "경건주의: 슈페너와 할레의 프랑케",
+        "en": "Pietism: Spener and Francke in Halle",
+        "zh-TW": "敬虔主義：施本爾與哈勒的法蘭克"
+      },
+      "text": {
+        "ko": "프랑크푸르트의 목사 필리프 야코프 슈페너는 1670년 평신도도 참여하는 성경 공부 모임을 열었고, 1675년 교회 개혁안 『경건한 소원(Pia Desideria)』을 펴내 경건주의 운동의 길을 열었다. 1694년 세워진 할레 대학에는 그의 뜻을 따르는 교수들이 모였고, 그중 아우구스트 헤르만 프랑케는 1695년 고아 교육을 시작해 1698년 프랑케 재단의 초석을 놓았다. 재단은 학교와 작업장, 약국, 어린이 병원을 갖춘 작은 도시로 커졌다.",
+        "en": "In 1670 Philipp Jakob Spener, a pastor in Frankfurt, began Bible-study meetings open to lay people, and in 1675 he published his reform programme Pia Desideria, which set the course of Pietism. Professors sharing his views gathered at the new University of Halle, founded in 1694. One of them, August Hermann Francke, began teaching orphans in 1695 and laid the foundation stone of the Francke Foundations in 1698; they grew into a small town of schools, workshops, a pharmacy and a children's hospital.",
+        "zh-TW": "法蘭克福牧師施本爾（Philipp Jakob Spener）於1670年開始舉辦平信徒也可參加的查經聚會，1675年出版教會改革方案《敬虔的願望》（Pia Desideria），開啟了敬虔主義運動。1694年創立的哈勒大學聚集了認同他的教授，其中法蘭克（August Hermann Francke）於1695年開始教育孤兒，1698年為法蘭克基金會奠基；基金會後來發展成擁有學校、工坊、藥房和兒童醫院的小城。"
+      },
+      "sources": [
+        8,
+        9,
+        10
+      ]
+    },
+    {
+      "year": "1722–1732",
+      "from": 1722,
+      "to": 1732,
+      "tags": [
+        "founding",
+        "mission"
+      ],
+      "title": {
+        "ko": "헤른후트 형제단과 첫 해외 선교",
+        "en": "The Herrnhut Moravians and their first mission",
+        "zh-TW": "赫恩胡特弟兄會與首次海外宣教"
+      },
+      "text": {
+        "ko": "1722년 모라비아에서 반종교개혁을 피해 작센으로 온 개신교 난민들이 니콜라우스 루트비히 폰 친첸도르프 백작의 영지에 헤른후트 마을을 세웠다. 이들이 이룬 헤른후트 형제단(모라비안 교회)은 1732년 카리브해로 첫 선교사를 보냈고, 지금은 40여 개국에 120만 명 넘는 교인이 있다. 헤른후트는 2024년 다른 나라의 모라비안 정착지들과 함께 유네스코 세계유산에 올랐다.",
+        "en": "In 1722 Protestant refugees who had fled the Counter-Reformation in Moravia founded the village of Herrnhut on the Saxon estate of Count Nikolaus Ludwig von Zinzendorf. Their community, the Moravian Church (Herrnhuter Brüdergemeine), sent its first missionaries to the Caribbean in 1732 and today has more than 1.2 million members in over 40 countries. In 2024 Herrnhut was added to the UNESCO World Heritage List together with Moravian settlements abroad.",
+        "zh-TW": "1722年，為躲避摩拉維亞反宗教改革而逃到薩克森的新教難民，在欽岑多夫伯爵（Nikolaus Ludwig von Zinzendorf）的領地上建立了赫恩胡特村。他們組成的摩拉維亞弟兄會於1732年首次差派宣教士前往加勒比海，如今在40多個國家擁有超過120萬名信徒。2024年，赫恩胡特與其他國家的摩拉維亞聚落一同列入聯合國教科文組織世界遺產。"
+      },
+      "sources": [
+        11
+      ],
+      "image": {
+        "file": "File:Kirchensaal Herrnhut.jpg",
+        "alt": {
+          "ko": "헤른후트 형제단의 예배당(키르헨잘)",
+          "en": "The Kirchensaal (church hall) of the Moravian community in Herrnhut",
+          "zh-TW": "赫恩胡特弟兄會的禮拜堂（Kirchensaal）"
+        },
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Kirchensaal_Herrnhut.jpg/960px-Kirchensaal_Herrnhut.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Kirchensaal_Herrnhut.jpg",
+        "width": 640,
+        "height": 480,
+        "author": "Konrad Fischer",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    },
+    {
+      "year": "1817",
+      "from": 1817,
+      "tags": [
+        "split_union",
+        "politics"
+      ],
+      "title": {
+        "ko": "프로이센 교회 연합과 옛 루터파",
+        "en": "The Prussian Union and the Old Lutherans",
+        "zh-TW": "普魯士聯合教會與舊路德宗"
+      },
+      "text": {
+        "ko": "종교개혁 300주년을 맞아 프로이센 왕 프리드리히 빌헬름 3세가 1817년 9월 27일 루터파와 개혁파 교회의 연합을 선포했다. 1822년 왕이 정한 공동 예식서를 쓰도록 하자 이를 거부한 '옛 루터파'가 생겼고, 저항한 목사들은 정직되거나 투옥됐다. 이들 가운데 일부는 1838~1839년 신앙의 자유를 찾아 오스트레일리아와 미국으로 이주했다.",
+        "en": "For the 300th anniversary of the Reformation, King Frederick William III of Prussia announced on 27 September 1817 a union of Lutheran and Reformed congregations. When congregations were directed in 1822 to use a common liturgy issued by the king, 'Old Lutherans' refused, and resisting pastors were suspended or imprisoned. Some of them emigrated to Australia and the United States in 1838–1839 in search of religious freedom.",
+        "zh-TW": "為紀念宗教改革300週年，普魯士國王腓特烈·威廉三世於1817年9月27日宣布路德宗與改革宗會眾聯合。1822年國王下令各會眾使用統一的禮儀書後，拒絕接受的「舊路德宗」由此產生，抵抗的牧師遭停職或監禁。其中一部分人於1838至1839年為尋求信仰自由移民到澳洲和美國。"
+      },
+      "sources": [
+        12,
+        13
+      ]
+    },
+    {
+      "year": "1848",
+      "from": 1848,
+      "tags": [
+        "social"
+      ],
+      "title": {
+        "ko": "비헤른과 '내적 선교'",
+        "en": "Wichern and the 'Inner Mission'",
+        "zh-TW": "威歇恩與「內在宣教」"
+      },
+      "text": {
+        "ko": "1833년 함부르크에 어려운 아이들을 돌보는 '라우에스 하우스'를 세운 요한 힌리히 비헤른이 1848년 9월 비텐베르크 교회의 날(Kirchentag)에서 즉흥 연설로 흩어진 사회봉사 활동을 '내적 선교'로 묶자고 호소했다. 이후 생긴 내적 선교 중앙위원회는 1950년대 말 전후 구호단체와 합쳐져 오늘날 개신교 사회복지기관 디아코니의 뿌리가 됐다.",
+        "en": "Johann Hinrich Wichern, who had founded the Rauhe Haus for endangered children in Hamburg in 1833, gave a spontaneous speech at the Wittenberg Kirchentag in September 1848 calling for scattered charitable efforts to be joined in an 'Inner Mission'. The central committee for the Inner Mission that followed merged with the post-war church relief agency in the late 1950s, forming the roots of today's Protestant welfare organisation, the Diakonie.",
+        "zh-TW": "1833年在漢堡創立照顧弱勢兒童的「粗屋」（Rauhes Haus）的威歇恩（Johann Hinrich Wichern），於1848年9月在威登堡教會大會（Kirchentag）上即席演講，呼籲把分散的社會服務工作整合為「內在宣教」。其後成立的內在宣教中央委員會在1950年代末與戰後救濟機構合併，成為今日新教社會福利機構「Diakonie」的根源。"
+      },
+      "sources": [
+        14
+      ]
+    },
+    {
+      "year": "1933–1934",
+      "from": 1933,
+      "to": 1934,
+      "tags": [
+        "politics",
+        "split_union"
+      ],
+      "title": {
+        "ko": "교회 투쟁과 바르멘 신학 선언",
+        "en": "The church struggle and the Barmen Declaration",
+        "zh-TW": "教會鬥爭與巴門神學宣言"
+      },
+      "text": {
+        "ko": "나치당의 도움으로 생긴 '독일 그리스도인' 운동이 1933년 7월 교회 선거에서 약 70%를 얻었고, 9월 루트비히 뮐러가 제국주교가 됐다. 이에 맞서 마르틴 니묄러가 세운 목사긴급동맹에는 1934년 1월까지 7,000명 넘는 목사(약 37%)가 가입했다. 1934년 5월 29~31일 부퍼탈-바르멘의 게마르케 교회에서 루터파·개혁파·연합교회 대표 138명이 모여 카를 바르트가 기초한 바르멘 신학 선언을 채택했고, 이는 고백교회의 기초 문서가 됐다.",
+        "en": "The 'German Christians', a church party set up with Nazi party help, won about 70 percent in the church elections of July 1933, and in September Ludwig Müller became Reich Bishop. In response Martin Niemöller founded the Pastors' Emergency League, which had over 7,000 members, about 37 percent of German pastors, by January 1934. On 29–31 May 1934, 138 delegates from Lutheran, Reformed and United churches met in the Gemarke Church in Wuppertal-Barmen and adopted the Barmen Theological Declaration, based on a draft by Karl Barth; it became the founding document of the Confessing Church.",
+        "zh-TW": "在納粹黨協助下成立的「德意志基督徒」運動，在1933年7月的教會選舉中贏得約七成選票，同年9月路德維希·穆勒成為帝國主教。為此，尼莫拉（Martin Niemöller）創立牧師緊急聯盟，到1934年1月已有超過7,000名牧師（約37%）加入。1934年5月29至31日，來自路德宗、改革宗與聯合教會的138名代表在烏帕塔-巴門的格馬克教堂集會，通過以卡爾·巴特草稿為基礎的巴門神學宣言，成為認信教會的奠基文件。"
+      },
+      "sources": [
+        15
+      ],
+      "image": {
+        "file": "File:Gemarker Kirche Wuppertal-Barmen.jpg",
+        "alt": {
+          "ko": "1934년 바르멘 총회가 열린 부퍼탈-바르멘의 게마르케 교회",
+          "en": "The Gemarke Church in Wuppertal-Barmen, where the Barmen synod met in 1934",
+          "zh-TW": "1934年巴門會議舉行地點：烏帕塔-巴門的格馬克教堂"
+        },
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Gemarker_Kirche_Wuppertal-Barmen.jpg/960px-Gemarker_Kirche_Wuppertal-Barmen.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Gemarker_Kirche_Wuppertal-Barmen.jpg",
+        "width": 640,
+        "height": 427,
+        "author": "Scribo",
+        "license": "Public domain"
+      }
+    },
+    {
+      "year": "1937–1945",
+      "from": 1937,
+      "to": 1945,
+      "tags": [
+        "persecution"
+      ],
+      "title": {
+        "ko": "고백교회 지도자들의 투옥과 본회퍼의 죽음",
+        "en": "Confessing Church leaders imprisoned; Bonhoeffer executed",
+        "zh-TW": "認信教會領袖入獄與潘霍華殉道"
+      },
+      "text": {
+        "ko": "고백교회는 교인 다수의 지지를 얻지 못했고 스스로를 정치적 저항 단체로 보지도 않았지만, 1937년부터 지도자들이 잇달아 체포됐다. 니묄러는 1937년 7월 1일 체포돼 작센하우젠과 다하우 강제수용소에 갇혔다. 고백교회 목사로 포메른에서 목회자 양성소를 이끌던 디트리히 본회퍼는 1943년 4월 5일 체포됐고, 1945년 4월 9일 플로센뷔르크 강제수용소에서 처형됐다.",
+        "en": "The Confessing Church never had the support of most church members and did not see itself mainly as political opposition, but from 1937 its leaders were increasingly arrested. Niemöller was arrested on 1 July 1937 and held in the Sachsenhausen and Dachau concentration camps. Dietrich Bonhoeffer, a Confessing Church pastor who had led a seminary in Pomerania, was arrested on 5 April 1943 and hanged at Flossenbürg concentration camp on 9 April 1945.",
+        "zh-TW": "認信教會始終未獲多數信徒支持，也不以政治反抗團體自居，但自1937年起其領袖陸續被捕。尼莫拉於1937年7月1日被捕，先後被關押在薩克森豪森與達豪集中營。曾在波美拉尼亞主持傳道人培訓所的認信教會牧師潘霍華（Dietrich Bonhoeffer）於1943年4月5日被捕，1945年4月9日在弗洛森堡集中營遭處決。"
+      },
+      "sources": [
+        16,
+        17,
+        18
+      ]
+    },
+    {
+      "year": "1945–1948",
+      "from": 1945,
+      "to": 1948,
+      "tags": [
+        "founding",
+        "split_union"
+      ],
+      "title": {
+        "ko": "독일개신교회(EKD) 창립과 슈투트가르트 죄책 고백",
+        "en": "The EKD is founded; the Stuttgart Declaration of Guilt",
+        "zh-TW": "德國福音教會（EKD）成立與斯圖加特認罪宣言"
+      },
+      "text": {
+        "ko": "1945년 8월 27~31일 헤센주 트라이자에 28개 지역교회 대표 약 120명이 모여 독일개신교회(EKD)를 세우고 테오필 부름을 초대 의장으로 뽑았다. 10월 19일 EKD 협의회는 '우리를 통해 많은 민족과 나라에 끝없는 고통이 닥쳤다'는 슈투트가르트 죄책 고백을 발표했지만, 전쟁과 유대인 학살에서 교회의 몫을 분명히 말하지 않았다는 비판도 받는다. 1948년 아이제나흐에서 EKD 기본 규정(Grundordnung)이 채택됐다.",
+        "en": "On 27–31 August 1945 about 120 representatives of 28 regional churches met in Treysa, Hesse, founded the Evangelical Church in Germany (EKD) and elected Theophil Wurm as its first council chairman. On 19 October the EKD council issued the Stuttgart Declaration of Guilt, saying 'through us endless suffering has been brought to many peoples and countries', though it has been criticised for not naming the church's part in the war and the Holocaust. The EKD's Basic Order (Grundordnung) was adopted in Eisenach in 1948.",
+        "zh-TW": "1945年8月27至31日，28個地區教會約120名代表在黑森邦特賴薩集會，成立德國福音教會（EKD），並選出沃姆（Theophil Wurm）為首任理事會主席。10月19日，EKD理事會發表《斯圖加特認罪宣言》，承認「經由我們，無盡的苦難臨到許多民族和國家」，但也被批評未明確指出教會在戰爭與猶太人大屠殺中的責任。1948年，EKD在埃森納赫通過《基本章程》（Grundordnung）。"
+      },
+      "sources": [
+        16,
+        19
+      ]
+    },
+    {
+      "year": "1969–1991",
+      "from": 1969,
+      "to": 1991,
+      "tags": [
+        "politics",
+        "split_union"
+      ],
+      "title": {
+        "ko": "동독의 교회와 1989년 평화혁명",
+        "en": "The East German churches and the 1989 Peaceful Revolution",
+        "zh-TW": "東德教會與1989年和平革命"
+      },
+      "text": {
+        "ko": "동독 집권당(SED)의 압박 속에 1969년 6월 동독의 8개 지역교회가 EKD에서 떨어져 '동독 개신교회 연맹'을 만들고 '사회주의 안의 교회'를 표방했다. 교회는 인권·환경·평화 단체들이 모이는 공간이 됐고, 1982년부터 평화 기도회를 열어 온 라이프치히 니콜라이 교회에서는 1989년 10월 9일 기도회 뒤 7만 명이 개혁을 요구하며 시내를 행진했다. 통일 뒤 1991년 6월 동서의 교회가 다시 하나의 EKD가 됐다.",
+        "en": "Under pressure from the ruling SED party, the eight East German regional churches left the EKD in June 1969 to form the Federation of Evangelical Churches in the GDR, describing themselves as a 'church in socialism'. Congregations became a refuge for human-rights, environmental and peace groups. At St Nicholas Church in Leipzig, which had held prayers for peace since 1982, 70,000 people marched through the city calling for reform after the prayer service on 9 October 1989. After reunification, the eastern and western churches were united again in the EKD in June 1991.",
+        "zh-TW": "在東德執政黨（SED）的壓力下，東德8個地區教會於1969年6月脫離EKD，另組「東德福音教會聯盟」，自稱為「社會主義中的教會」。教會成為人權、環保與和平團體聚集的空間；自1982年起舉行和平祈禱會的萊比錫聖尼古拉教堂，在1989年10月9日的祈禱會後，有7萬人上街遊行要求改革。兩德統一後，東西兩邊的教會於1991年6月重新合一為EKD。"
+      },
+      "sources": [
+        20,
+        21,
+        22
+      ]
+    },
+    {
+      "year": "1991–2025",
+      "from": 1991,
+      "to": 2025,
+      "tags": [
+        "statistics"
+      ],
+      "title": {
+        "ko": "통일 이후 교인 수 감소",
+        "en": "Falling membership since reunification",
+        "zh-TW": "兩德統一後的信徒減少"
+      },
+      "text": {
+        "ko": "통일 직후 EKD 교인은 2,920만 명이었으나 2017년 2,150만 명, 2025년 말 약 1,739만 명으로 줄었다. 사망과 교회 탈퇴가 세례와 입교보다 훨씬 많기 때문이다. 같은 기간 지역교회는 동독 지역의 합병을 거쳐 24곳에서 20곳이 됐다.",
+        "en": "At reunification the EKD had 29.2 million members; by 2017 it had 21.5 million and at the end of 2025 about 17.39 million, as deaths and people leaving the church far outnumbered baptisms and new admissions. Over the same period mergers in the east reduced the number of regional churches from 24 to 20.",
+        "zh-TW": "兩德統一時，EKD信徒有2,920萬人，2017年減為2,150萬人，2025年底約為1,739萬人，原因是死亡與退出教會的人數遠多於受洗和加入的人數。同一期間，東部地區教會合併，地區教會從24個減為20個。"
+      },
+      "sources": [
+        22,
+        23,
+        24
+      ]
+    }
+  ],
+  "issues": [
+    {
+      "asOf": "2025",
+      "tags": [
+        "statistics"
+      ],
+      "title": {
+        "ko": "해마다 계속되는 교인 감소와 탈퇴",
+        "en": "Continuing losses and church exits",
+        "zh-TW": "每年持續的信徒流失與退出教會"
+      },
+      "text": {
+        "ko": "EKD 교인은 2025년 말 1,739만 2,072명으로 1년 새 3.2% 줄었다. 2025년 교회 탈퇴는 약 35만 명, 사망은 약 33만 명이었던 반면 세례는 약 10만 5,000명, 입교는 약 1만 6,000명이었다. 가톨릭(약 1,922만 명)과 합친 두 큰 교회의 교인은 약 3,660만 명으로, 1년 동안 약 120만 명이 줄었다.",
+        "en": "The EKD had 17,392,072 members at the end of 2025, 3.2 percent fewer than a year earlier. In 2025 about 350,000 people left the church and about 330,000 members died, against about 105,000 baptisms and about 16,000 admissions. Together with the Catholic Church (about 19.22 million), the two large churches had about 36.6 million members, about 1.2 million fewer than a year before.",
+        "zh-TW": "2025年底，EKD信徒為17,392,072人，一年內減少3.2%。2025年約有35萬人退出教會、約33萬名信徒過世，而受洗約10萬5,000人、加入約1萬6,000人。連同天主教（約1,922萬人），兩大教會的信徒合計約3,660萬人，一年內減少約120萬人。"
+      },
+      "sources": [
+        23,
+        24
+      ]
+    },
+    {
+      "asOf": "2025",
+      "tags": [
+        "statistics"
+      ],
+      "title": {
+        "ko": "기독교인, 인구의 절반 아래로",
+        "en": "Christians now below half the population",
+        "zh-TW": "基督徒跌破人口一半"
+      },
+      "text": {
+        "ko": "EKD 통계에 따르면 2025년 말 독일 인구 8,346만 7,000명 가운데 모든 교파의 기독교인은 4,134만 3,000명(49.5%)으로 절반에 못 미쳤다. 2019년 프라이부르크 대학 연구진의 전망은 출생·세례·탈퇴 추세가 이어지면 EKD 교인이 2017년 2,150만 명에서 2060년 1,050만 명으로 줄고 교회세 수입도 절반가량이 될 것으로 내다봤으며, 감소의 절반 이상은 인구 변화가 아닌 세례·탈퇴 행동 때문이라고 분석했다.",
+        "en": "According to EKD statistics, at the end of 2025 Christians of all churches numbered 41,343,000, or 49.5 percent of Germany's 83,467,000 people, less than half. A 2019 projection by researchers at the University of Freiburg estimated that, if trends continue, EKD membership would fall from 21.5 million in 2017 to 10.5 million in 2060, with church-tax income roughly halving, and found that baptism and exit behaviour mattered more than demographic change.",
+        "zh-TW": "根據EKD統計，2025年底德國8,346萬7,000人口中，各宗派基督徒合計4,134萬3,000人（49.5%），已不到一半。弗萊堡大學研究團隊在2019年的推估指出，若趨勢持續，EKD信徒將從2017年的2,150萬人減至2060年的1,050萬人，教會稅收入也將減少約一半；而且受洗與退出教會的行為比人口結構變化影響更大。"
+      },
+      "sources": [
+        23,
+        25
+      ]
+    },
+    {
+      "asOf": "2024",
+      "tags": [
+        "social"
+      ],
+      "title": {
+        "ko": "교회 안 성폭력 조사(ForuM 연구)",
+        "en": "Sexual abuse in the church: the ForuM study",
+        "zh-TW": "教會內性侵調查（ForuM研究）"
+      },
+      "text": {
+        "ko": "EKD가 2020년 의뢰해 2024년 1월 25일 발표된 ForuM 연구는 지난 수십 년 동안 개신교회와 디아코니에서 최소 2,225명의 피해자와 1,259명의 가해 혐의자를 확인했다. 연구진은 추정 방식에 따라 가해 혐의자가 3,497명에 이를 수 있다고 했고, 이번 결과가 '빙산의 일각의 일각'에 불과하다고 밝혔다. 지역교회들의 자료 제출이 늦고 부실했다는 비판도 나왔다.",
+        "en": "The ForuM study, commissioned by the EKD in 2020 and published on 25 January 2024, documented at least 2,225 people abused and 1,259 accused in Protestant churches and the Diakonie over past decades. Using their method, the researchers estimated the number of accused at 3,497 and called the findings only 'the tip of the tip of the iceberg'. They also criticised the regional churches for slow and poor-quality delivery of data.",
+        "zh-TW": "EKD於2020年委託、2024年1月25日發表的ForuM研究，確認過去數十年間新教教會與Diakonie中至少有2,225名受害者及1,259名加害嫌疑人。研究團隊依推估方法認為嫌疑人可能達3,497人，並表示這些結果只是「冰山一角中的一角」；他們也批評各地區教會提交資料緩慢且品質不足。"
+      },
+      "sources": [
+        26
+      ]
+    },
+    {
+      "asOf": "2023",
+      "tags": [
+        "statistics"
+      ],
+      "title": {
+        "ko": "약해지는 종교성",
+        "en": "Declining religiosity",
+        "zh-TW": "宗教性日漸減弱"
+      },
+      "text": {
+        "ko": "EKD가 1972년부터 10년마다 실시해 온 교인 실태 조사의 여섯 번째 결과(2023년 말 첫 발표)에서 자신을 매우 종교적이라고 여기는 사람은 인구의 13%였고, 그 대부분은 교회 교인이었다. 교인들 사이에서도 '종교적이지 않은' 유형이 가장 많아, 교회와의 결속과 신앙 자체가 함께 약해지고 있음을 보여 줬다.",
+        "en": "In the sixth church membership survey, which the EKD has run every ten years since 1972 (first results presented at the end of 2023), 13 percent of the population described themselves as highly religious, most of them church members. Even among church members the largest group was non-religious, showing that both church ties and personal faith are weakening.",
+        "zh-TW": "EKD自1972年起每十年進行一次信徒調查，第六次調查（2023年底首次發表）顯示，自認非常虔誠的人只占人口的13%，而且大多是教會成員；即使在教會成員中，「不具宗教性」的類型也是最多的，顯示與教會的連結和信仰本身都在減弱。"
+      },
+      "sources": [
+        27
+      ]
+    },
+    {
+      "asOf": "2026",
+      "tags": [
+        "statistics",
+        "split_union"
+      ],
+      "title": {
+        "ko": "EKD 밖의 개신교: 자유교회",
+        "en": "Protestants outside the EKD: the free churches",
+        "zh-TW": "EKD以外的新教：自由教會"
+      },
+      "text": {
+        "ko": "국가와 연결된 지역교회와 따로 서 있는 자유교회들은 1926년 '독일 복음주의 자유교회 연합(VEF)'을 만들었고, 2026년 창립 100주년을 맞았다. 침례교, 메노나이트, 오순절교회, 재림교회, 구세군, 연합감리교회 등 15개 교단에 약 27만 명이 속해 있다. 헤른후트 형제단도 독일에 16개 교회, 약 6,000명의 교인이 있다.",
+        "en": "Germany's free churches, independent of the regional church system, formed the Association of Evangelical Free Churches (VEF) in 1926 and marked its 100th anniversary in 2026. Its 15 member churches, including Baptists, Mennonites, Pentecostals, Adventists, the Salvation Army and the United Methodist Church, have about 270,000 members. The Moravian Church has about 6,000 members in 16 congregations in Germany.",
+        "zh-TW": "獨立於地區教會體制之外的德國自由教會，於1926年成立「福音派自由教會聯合會」（VEF），2026年迎來創立100週年。其15個成員教會包括浸信會、門諾會、五旬節教會、復臨教會、救世軍與衛理公會等，共約27萬名信徒。摩拉維亞弟兄會在德國則有16個會眾、約6,000名信徒。"
+      },
+      "sources": [
+        28,
+        11
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "Schlaglicht 1517: der sogenannte Thesenanschlag",
+      "publisher": "Bundeszentrale für politische Bildung (bpb), Axel Gotthard (2017-01-18)",
+      "url": "https://www.bpb.de/themen/zeit-kulturgeschichte/reformation/234689/schlaglicht-1517-der-sogenannte-thesenanschlag/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 2,
+      "title": "Zeittafel (Informationen zur politischen Bildung: Wirkungen der Reformation in Europa)",
+      "publisher": "Bundeszentrale für politische Bildung (bpb)",
+      "url": "https://www.bpb.de/shop/zeitschriften/izpb/info-aktuell/253824/zeittafel/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 3,
+      "title": "Schlaglicht 1521: Luther und Karl V. in Worms",
+      "publisher": "Bundeszentrale für politische Bildung (bpb), Axel Gotthard (2017-01-18)",
+      "url": "https://www.bpb.de/themen/zeit-kulturgeschichte/reformation/235570/schlaglicht-1521-luther-und-karl-v-in-worms/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 4,
+      "title": "Ein Wurf für Jahrhunderte",
+      "publisher": "evangelisch.de (epd, 2015-09-14)",
+      "url": "https://www.evangelisch.de/inhalte/124790/14-09-2015/ein-wurf-fuer-jahrhunderte",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 5,
+      "title": "Die Lutherbibel (1534)",
+      "publisher": "German History in Documents and Images (Deutsches Historisches Institut Washington)",
+      "url": "https://germanhistorydocs.org/de/von-den-reformationen-bis-zum-dreissigjaehrigen-krieg-1500-1648/the-luther-bible-1534",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 6,
+      "title": "So prägt uns das Augsburger Bekenntnis bis heute",
+      "publisher": "evangelisch.de (2018-06-25)",
+      "url": "https://www.evangelisch.de/inhalte/150630/25-06-2018/so-praegt-uns-das-augsburger-bekenntnis-bis-heute",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 7,
+      "title": "Deutschlands großer Konfessionskrieg",
+      "publisher": "Bundeszentrale für politische Bildung (bpb), Axel Gotthard (2017-01-18)",
+      "url": "https://www.bpb.de/themen/zeit-kulturgeschichte/reformation/235721/deutschlands-grosser-konfessionskrieg/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 8,
+      "title": "Spener, Philipp Jakob",
+      "publisher": "Neue Deutsche Biographie 24 (2010), Deutsche Biographie",
+      "url": "https://www.deutsche-biographie.de/sfz34620.html",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 9,
+      "title": "Ein streitbarer Visionär: August Hermann Francke",
+      "publisher": "evangelisch.de (epd, 2013-03-22)",
+      "url": "https://www.evangelisch.de/inhalte/80411/22-03-2013",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 10,
+      "title": "Francke Foundations",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Francke_Foundations",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 11,
+      "title": "Herrnhuter Brüdergemeine wird Welterbe",
+      "publisher": "evangelisch.de (2024-07-26)",
+      "url": "https://www.evangelisch.de/inhalte/232200/26-07-2024/unesco-hat-entschieden-herrnhuter-bruedergemeine-wird-welterbe",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 12,
+      "title": "Prussian Union of Churches",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Prussian_Union_of_Churches",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 13,
+      "title": "Old Lutherans",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Old_Lutherans",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 14,
+      "title": "Die Macht der Nächstenliebe (Ausstellung)",
+      "publisher": "Deutsches Historisches Museum",
+      "url": "https://www.dhm.de/archiv/ausstellungen/diakonie/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 15,
+      "title": "Verabschiedung der Barmer Theologischen Erklärung",
+      "publisher": "Konrad-Adenauer-Stiftung (Geschichte der CDU)",
+      "url": "https://www.kas.de/de/web/geschichte-der-cdu/kalender/kalender-detail/-/content/verabschiedung-der-barmer-theologischen-erklaerung",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 16,
+      "title": "Vor 75 Jahren: \"Stuttgarter Schuldbekenntnis\" der Evangelischen Kirche",
+      "publisher": "Bundeszentrale für politische Bildung (bpb, 2020-10-16)",
+      "url": "https://www.bpb.de/kurz-knapp/hintergrund-aktuell/317215/vor-75-jahren-stuttgarter-schuldbekenntnis-der-evangelischen-kirche/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 17,
+      "title": "Martin Niemöller",
+      "publisher": "Gedenkstätte Deutscher Widerstand",
+      "url": "https://www.gdw-berlin.de/en/recess/biographies/index_of_persons/biographie/view-bio/martin-niemoeller/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 18,
+      "title": "Ermordung Dietrich Bonhoeffers im Konzentrationslager Flossenbürg",
+      "publisher": "Konrad-Adenauer-Stiftung (Geschichte der CDU)",
+      "url": "https://www.kas.de/de/web/geschichte-der-cdu/kalender/kalender-detail/-/content/ermordung-dietrich-bonhoeffers-im-konzentrationslager-flossenbuerg",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 19,
+      "title": "Pfefferminztee und hitzige Debatten bei EKD-Gründung",
+      "publisher": "evangelisch.de (epd, 2020-08-31)",
+      "url": "https://www.evangelisch.de/inhalte/173518/31-08-2020/vor-75-jahren-wurde-treysa-die-evangelische-kirche-deutschland-ekd-gegruendet",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 20,
+      "title": "10. Juni 1969 (Deutschland-Chronik bis 2000)",
+      "publisher": "Bundeszentrale für politische Bildung (bpb)",
+      "url": "https://www.bpb.de/themen/zeit-kulturgeschichte/deutschland-chronik/131552/10-juni-1969/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 21,
+      "title": "Prayer for Peace at St. Nicholas Church in Leipzig (October 9, 1989)",
+      "publisher": "German History in Documents and Images (German Historical Institute Washington)",
+      "url": "https://germanhistorydocs.org/en/a-new-germany-1990-2023/ghdi:image-3050",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 22,
+      "title": "Evangelische Kirche in Deutschland seit 25 Jahren wieder vereint",
+      "publisher": "evangelisch.de (epd, 2016-06-19)",
+      "url": "https://www.evangelisch.de/inhalte/135627/19-06-2016/evangelische-kirche-deutschland-seit-25-jahren-wieder-vereint",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 23,
+      "title": "EKD-Statistik: Kirchenmitglieder",
+      "publisher": "Evangelische Kirche in Deutschland (EKD)",
+      "url": "https://www.ekd.de/kirchenmitglieder",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 24,
+      "title": "Kirchen verlieren rund 1,2 Millionen Mitglieder",
+      "publisher": "evangelisch.de (epd, 2026-03-16)",
+      "url": "https://www.evangelisch.de/inhalte/253705/16-03-2026/kirchen-verlieren-rund-12-millionen-mitglieder",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 25,
+      "title": "Warum Kirche sich neu finden muss",
+      "publisher": "evangelisch.de (2019-05-02)",
+      "url": "https://www.evangelisch.de/inhalte/156072/02-05-2019/projektion-2060-warum-kirche-sich-neu-finden-muss",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 26,
+      "title": "Evangelische Kirche: Bericht erfasst Tausende Missbrauchsfälle",
+      "publisher": "Deutsches Ärzteblatt (2024-01-25)",
+      "url": "https://www.aerzteblatt.de/nachrichten/148877/Evangelische-Kirche-Bericht-erfasst-Tausende-Missbrauchsfaelle",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 27,
+      "title": "Analyse: Religiosität in Deutschland nimmt weiter ab",
+      "publisher": "evangelisch.de (epd, 2024-12-10)",
+      "url": "https://www.evangelisch.de/inhalte/237051/10-12-2024/analyse-religiositaet-deutschland-nimmt-weiter-ab",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 28,
+      "title": "Vereinigung Evangelischer Freikirchen feiert 100. Geburtstag",
+      "publisher": "evangelisch.de (2026-04-21)",
+      "url": "https://www.evangelisch.de/inhalte/254800/21-04-2026/vereinigung-evangelischer-freikirchen-feiert-100-geburtstag",
+      "accessed": "2026-12-08"
+    }
+  ]
+}

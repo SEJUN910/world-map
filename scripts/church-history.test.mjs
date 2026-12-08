@@ -1,0 +1,93 @@
+import test from "node:test";
+import assert from "node:assert/strict";
+import { readdirSync, readFileSync } from "node:fs";
+import { CONTINENTS, TAGS, freeLicense, historyProblems, uncreditedImages } from "./church-history-lib.mjs";
+
+const text = (value) => ({ ko: value, en: value, "zh-TW": value });
+const file = (change = {}) => ({
+  country: "us", status: "published", updated: "2026-12-08", firstYear: 1607,
+  title: text("t"), summary: text("s"), overview: { ko: ["p"], en: ["p"], "zh-TW": ["p"] },
+  events: [
+    { year: "1607", from: 1607, tags: ["founding"], title: text("Jamestown"), text: text("…"), sources: [1] },
+    { year: "1734–1743", from: 1734, to: 1743, tags: ["revival"], title: text("Great Awakening"), text: text("…"), sources: [1, 2] },
+  ],
+  issues: [{ asOf: "2024", tags: ["statistics"], title: text("Numbers"), text: text("…"), sources: [2] }],
+  sources: [
+    { id: 1, title: "A", publisher: "B", url: "https://example.org/a", accessed: "2026-12-08" },
+    { id: 2, title: text("C"), publisher: "D", url: "https://example.org/c", accessed: "2026-12-08" },
+  ],
+  ...change,
+});
+
+test("church history: a complete file passes", () => {
+  assert.deepEqual(historyProblems(file(), "us"), []);
+});
+
+test("church history: missing languages, unknown tags, broken citations and years are caught", () => {
+  const broken = file({
+    title: { ko: "t", en: "t" },
+    events: [
+      { year: "1734–1743", from: 1734, to: 1740, tags: ["awakening"], title: text("x"), text: text("x"), sources: [9] },
+      { year: "1607", from: 1607, tags: ["founding"], title: text("x"), text: text("x"), sources: [] },
+    ],
+    sources: [{ id: 1, title: "A", publisher: "B", url: "http://example.org", accessed: "2026-12-08" }, { id: 2, title: "C", publisher: "D", url: "https://x.org", accessed: "2026" }],
+  });
+  // A range shown without its end year.
+  assert.match(historyProblems(file({ events: [{ ...file().events[0], year: "1607–1620" }, file().events[1]] }), "us").join(), /"1607–1620" does not match/);
+  const problems = historyProblems(broken, "kr").join("\n");
+  for (const expected of [/country: should be "kr"/, /title\.zh-TW: missing/, /events\[0\]\.year: "1734–1743" does not match/, /events\[0\]\.tags/, /events\[0\]\.sources: no source 9/,
+    /events\[1\]\.sources: at least one/, /events\[1\]: out of year order/, /sources\[0\]\.url: https only/, /sources\[1\]\.accessed/, /source 1 is never cited/]) {
+    assert.match(problems, expected);
+  }
+});
+
+test("church history: photos must be free and come from Commons", () => {
+  assert.ok(freeLicense("Public domain") && freeLicense("CC BY-SA 4.0") && freeLicense("CC BY 2.0") && freeLicense("CC0") && freeLicense("PD-US"));
+  assert.ok(!freeLicense("CC BY-NC-SA 4.0") && !freeLicense("CC BY-ND 3.0") && !freeLicense("Fair use") && !freeLicense("All rights reserved") && !freeLicense(""));
+  const image = { file: "File:Jamestown.jpg", alt: text("church") };
+  const withImage = (extra) => file({ events: [{ ...file().events[0], image: { ...image, ...extra } }, file().events[1]] });
+  assert.deepEqual(historyProblems(withImage({}), "us"), []);
+  assert.deepEqual(uncreditedImages(withImage({})), ["File:Jamestown.jpg"]);
+  const credited = { src: "https://upload.wikimedia.org/a.jpg", page: "https://commons.wikimedia.org/wiki/File:Jamestown.jpg", author: "X", license: "Public domain" };
+  assert.deepEqual(uncreditedImages(withImage(credited)), []);
+  assert.deepEqual(historyProblems(withImage({ ...credited, src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/x.jpg/960px-x.jpg" }), "us"), []);
+  assert.match(historyProblems(withImage({ ...credited, license: "CC BY-NC 2.0" }), "us").join(), /not allowed/);
+  assert.match(historyProblems(withImage({ ...credited, src: "https://example.org/a.jpg" }), "us").join(), /upload or thumb\.wikimedia\.org only/);
+  assert.match(historyProblems(withImage({ file: "Jamestown.jpg" }), "us").join(), /image\.file/);
+  assert.match(historyProblems(withImage({ ...credited, page: "https://example.org/x" }), "us").join(), /Commons file page/);
+  assert.match(historyProblems(withImage({ ...credited, licenseUrl: "http://creativecommons.org/x" }), "us").join(), /licenseUrl: https only/);
+});
+
+test("church history: every country file in the repository passes", () => {
+  const dir = new URL("../content/church-history/", import.meta.url);
+  const known = new Set(JSON.parse(readFileSync(new URL("countries.json", dir), "utf8")).map((country) => country.iso));
+  const names = readdirSync(dir).filter((name) => /^[a-z]{2}\.json$/.test(name));
+  assert.ok(names.length >= 3);
+  for (const name of names) {
+    const iso = name.slice(0, 2);
+    assert.ok(known.has(iso), `${iso} is not in countries.json`);
+    const data = JSON.parse(readFileSync(new URL(name, dir), "utf8"));
+    assert.deepEqual([...historyProblems(data, iso), ...uncreditedImages(data)], [], name);
+  }
+});
+
+test("church history: the checker and the site share one tag and continent list", () => {
+  const meta = readFileSync(new URL("../src/lib/church-history-meta.ts", import.meta.url), "utf8");
+  const list = (name) => JSON.parse(meta.match(new RegExp(`${name} = (\\[[^\\]]*\\])`))[1]);
+  assert.deepEqual(list("HISTORY_TAGS"), TAGS);
+  assert.deepEqual(list("CONTINENTS"), CONTINENTS);
+});
+
+test("church history: the country list has unique codes and page names", () => {
+  const list = JSON.parse(readFileSync(new URL("../content/church-history/countries.json", import.meta.url), "utf8"));
+  assert.ok(list.length >= 195);
+  assert.equal(new Set(list.map((country) => country.iso)).size, list.length);
+  assert.equal(new Set(list.map((country) => country.slug)).size, list.length);
+  for (const country of list) {
+    assert.match(country.slug, /^[a-z0-9]+(-[a-z0-9]+)*$/);
+    assert.ok(CONTINENTS.includes(country.continent), `${country.iso}: ${country.continent}`);
+  }
+  // The church-map countries keep their addresses.
+  assert.deepEqual(["kr", "tw", "fr"].map((iso) => list.find((country) => country.iso === iso).slug), ["korea", "taiwan", "france"]);
+  assert.ok(!list.some((country) => country.slug === "history"), "/church/history is the world timeline");
+});

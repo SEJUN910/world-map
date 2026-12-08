@@ -1,0 +1,768 @@
+{
+  "country": "kr",
+  "status": "published",
+  "updated": "2026-12-07",
+  "firstYear": 1884,
+  "title": {
+    "ko": "한국 개신교 역사",
+    "en": "History of Protestantism in South Korea",
+    "zh-TW": "韓國基督新教歷史"
+  },
+  "summary": {
+    "ko": "만주에서 시작된 한글 성경 번역과 1885년 선교사 입국부터 평양 대부흥, 일제강점기와 분단, 급성장과 최근의 정체까지 한국 개신교의 흐름과 지금의 이슈를 정리했습니다.",
+    "en": "Korean Protestant history: Bible translation in Manchuria, the 1885 missionaries, the 1907 revival, colonial rule, war, rapid growth and today's challenges.",
+    "zh-TW": "從滿洲的韓文聖經翻譯、1885年宣教士抵達，到平壤大復興、日治時期與南北分裂、快速成長與近年停滯，整理韓國基督新教的發展與當前議題。"
+  },
+  "overview": {
+    "ko": [
+      "한국 개신교는 서양 선교사가 들어오기 전부터 한국인의 손으로 싹이 텄다. 1870~80년대 만주에서 스코틀랜드 선교사 존 로스와 한국인 조력자들이 한글 성경을 번역했고, 이 무렵 만주에서 신앙을 갖게 된 서상륜이 황해도 소래에서 신앙 공동체를 일궜다. 천주교는 이보다 앞선 18세기 말에 한국인 스스로의 학문적 관심을 통해 먼저 들어와 있었다.",
+      "1884년 의료선교사 알렌, 1885년 언더우드와 아펜젤러가 들어오면서 병원과 학교, 교회를 중심으로 선교가 본격화됐다. 1907년 평양 대부흥을 거치며 교회는 한국인 지도자를 중심으로 자리를 잡았고, 1919년 3·1운동 때는 민족대표 33인 가운데 16명이 기독교인이었다. 1930년대 후반에는 신사참배 강요 속에서 교단의 굴복과 개인들의 저항이 엇갈리는 시련을 겪었다.",
+      "해방과 분단, 한국전쟁을 지나며 북쪽의 많은 신자가 남쪽으로 내려왔고, 1960~90년대에는 대형 전도집회와 대형 교회로 상징되는 빠른 성장이 이어졌다. 그사이 장로교를 비롯한 여러 교단이 신학과 노선 차이로 나뉘기도 했다. 1980년대 이후 한국 교회는 해외에 선교사를 많이 보내는 교회로 알려지게 됐다.",
+      "2015년 인구주택총조사에서 개신교인은 약 968만 명(19.7%)으로 국내 최대 종교로 집계됐다. 그러나 최근 조사들은 젊은 세대의 종교 이탈, 교회에 대한 사회적 신뢰 하락, 선교사 고령화 같은 과제를 함께 보여 준다."
+    ],
+    "en": [
+      "Korean Protestantism took root through Koreans themselves even before Western missionaries arrived. In the 1870s and 1880s the Scottish missionary John Ross and Korean helpers translated the Bible into Korean in Manchuria, and Seo Sang-ryun, who had become a Christian there, gathered a community of believers at Sorae in Hwanghae Province. Catholicism had arrived earlier, in the late eighteenth century, through Korean scholars' own interest.",
+      "With the medical missionary Horace Allen in 1884 and Horace Underwood and Henry Appenzeller in 1885, mission work grew around hospitals, schools and churches. The Great Revival of 1907 in Pyongyang helped the church settle under Korean leadership, and 16 of the 33 national representatives who signed the 1919 March First Declaration of Independence were Christians. In the late 1930s, under pressure to worship at Shinto shrines, the church was divided between official compliance and individual resistance.",
+      "Through liberation, national division and the Korean War, many believers from the north moved south, and from the 1960s to the 1990s the church grew quickly, symbolised by mass evangelistic rallies and very large congregations. Over the same period the Presbyterian church and other denominations split over theology and church politics. From the 1980s Korean churches also became known for sending large numbers of missionaries abroad.",
+      "The 2015 census counted about 9.68 million Protestants (19.7%), making Protestantism the country's largest religion. Recent surveys, however, also point to young people leaving religion, falling public trust in churches and an ageing missionary force."
+    ],
+    "zh-TW": [
+      "早在西方宣教士進入之前，韓國基督新教就已由韓國人自己播下種子。1870至80年代，蘇格蘭宣教士羅約翰（John Ross）與韓國助手在滿洲翻譯韓文聖經；在當地信主的徐相崙則回到黃海道松川（소래），聚集了一群信徒。天主教更早，在18世紀末便因韓國學者自發的興趣而傳入。",
+      "1884年醫療宣教士安連（Horace N. Allen）、1885年安德伍（Horace G. Underwood）與亞扁薛羅（Henry G. Appenzeller）相繼抵達，宣教工作以醫院、學校和教會為中心全面展開。1907年平壤大復興之後，教會逐漸以韓國本地領袖為核心；1919年三一運動的33位民族代表中，有16位是基督徒。1930年代後期，在強迫參拜神社的壓力下，教會出現了宗派屈從與個人抵抗的分歧。",
+      "經過光復、南北分裂與韓戰，許多北方信徒南遷；1960至90年代，教會以大型佈道會和超大型教會為象徵快速成長。同一時期，長老會等宗派也因神學與路線差異而分裂。1980年代以後，韓國教會更以大量差派海外宣教士而聞名。",
+      "2015年人口住宅普查中，基督新教徒約968萬人（19.7%），是韓國人數最多的宗教。不過，近年的調查也顯示年輕世代離開宗教、社會對教會的信任下降、宣教士高齡化等課題。"
+    ]
+  },
+  "events": [
+    {
+      "year": "1877–1887",
+      "from": 1877,
+      "to": 1887,
+      "tags": [
+        "bible",
+        "mission"
+      ],
+      "title": {
+        "ko": "만주에서 시작된 한글 성경 번역",
+        "en": "Korean Bible translation begins in Manchuria",
+        "zh-TW": "在滿洲展開韓文聖經翻譯"
+      },
+      "text": {
+        "ko": "스코틀랜드 선교사 존 로스와 존 매킨타이어가 만주 봉천(지금의 선양)에서 이응찬 등 한국인들과 함께 성경 번역을 시작했다. 1882년 누가복음을 시작으로 낱권이 나왔고, 1887년 신약 전체를 담은 『예수셩교젼셔』가 간행됐다.",
+        "en": "Scottish missionaries John Ross and John McIntyre began translating the Bible with Koreans such as Yi Eung-chan in Mukden (today's Shenyang). Individual books appeared from 1882, starting with Luke, and the complete New Testament was published in 1887.",
+        "zh-TW": "蘇格蘭宣教士羅約翰與麥金泰爾（John McIntyre）在滿洲奉天（今瀋陽）與李應贊等韓國人一同翻譯聖經。1882年起以路加福音為首陸續出版單卷，1887年出版完整的新約《예수셩교젼셔》。"
+      },
+      "sources": [
+        1
+      ]
+    },
+    {
+      "year": "1883",
+      "from": 1883,
+      "tags": [
+        "founding"
+      ],
+      "title": {
+        "ko": "서상륜과 소래 신앙 공동체",
+        "en": "Seo Sang-ryun and the Sorae community",
+        "zh-TW": "徐相崙與松川信仰群體"
+      },
+      "text": {
+        "ko": "만주 잉커우에서 신앙을 갖게 된 서상륜이 동생 서경조와 함께 황해도 장연 소래(송천)에 정착해 전도하며 신앙 공동체를 이뤘다. 한국인이 세운 첫 개신교회로 꼽히지만, 설립 연도는 자료에 따라 1883년 또는 그 이후로 다르게 적힌다.",
+        "en": "Seo Sang-ryun, who became a Christian in Yingkou, Manchuria, settled with his brother Seo Gyeong-jo at Sorae (Songcheon) in Hwanghae Province and gathered a community of believers. It is regarded as the first Protestant church founded by Koreans, though sources give 1883 or later years for its founding.",
+        "zh-TW": "在滿洲營口信主的徐相崙，與弟弟徐景祚定居黃海道長淵松川（소래）傳福音，形成信仰群體。這被視為韓國人自己建立的第一間基督新教教會，但各資料記載的設立年份不一，有1883年及之後的說法。"
+      },
+      "sources": [
+        2,
+        3
+      ]
+    },
+    {
+      "year": "1884",
+      "from": 1884,
+      "tags": [
+        "mission",
+        "social"
+      ],
+      "title": {
+        "ko": "알렌 입국과 첫 서양식 병원",
+        "en": "Allen arrives; the first Western hospital",
+        "zh-TW": "安連抵達與第一家西式醫院"
+      },
+      "text": {
+        "ko": "미국 북장로회 의료선교사 호러스 알렌이 1884년 9월 조선에 들어왔다. 그해 12월 갑신정변 때 크게 다친 민영익을 치료한 일을 계기로 1885년 4월 서양식 병원 광혜원이 문을 열었고, 곧 제중원으로 이름이 바뀌었다.",
+        "en": "Horace Allen, a medical missionary of the American Northern Presbyterian Church, arrived in September 1884. After he treated Min Yeong-ik, badly wounded in the Gapsin Coup that December, the Western-style hospital Gwanghyewon opened in April 1885 and was soon renamed Jejungwon.",
+        "zh-TW": "美國北長老會醫療宣教士安連於1884年9月抵達朝鮮。同年12月甲申政變中，他救治了重傷的閔泳翊；之後西式醫院廣惠院於1885年4月開辦，不久改名濟眾院。"
+      },
+      "sources": [
+        4
+      ]
+    },
+    {
+      "year": "1885",
+      "from": 1885,
+      "tags": [
+        "mission"
+      ],
+      "title": {
+        "ko": "언더우드와 아펜젤러 입국",
+        "en": "Underwood and Appenzeller arrive",
+        "zh-TW": "安德伍與亞扁薛羅抵達"
+      },
+      "text": {
+        "ko": "1885년 4월 5일 부활절에 장로교 선교사 언더우드와 감리교 선교사 아펜젤러가 같은 배로 도착했다. 이후 교회와 학교 설립, 성경 번역이 이어졌고, 언더우드가 참여한 번역 작업은 1900년 신약, 1910년 구약 완역으로 결실을 맺었다.",
+        "en": "On Easter Sunday, 5 April 1885, Presbyterian missionary Horace Underwood and Methodist missionary Henry Appenzeller arrived on the same ship. Churches, schools and Bible translation followed; the translation work Underwood took part in completed the New Testament in 1900 and the Old Testament in 1910.",
+        "zh-TW": "1885年4月5日復活節，長老會宣教士安德伍與衛理公會宣教士亞扁薛羅搭乘同一艘船抵達。此後陸續設立教會、學校並翻譯聖經；安德伍參與的翻譯工作於1900年完成新約、1910年完成舊約。"
+      },
+      "sources": [
+        5,
+        6
+      ]
+    },
+    {
+      "year": "1903–1907",
+      "from": 1903,
+      "to": 1907,
+      "tags": [
+        "revival"
+      ],
+      "title": {
+        "ko": "원산 부흥에서 평양 대부흥으로",
+        "en": "From Wonsan to the Pyongyang Great Revival",
+        "zh-TW": "從元山復興到平壤大復興"
+      },
+      "text": {
+        "ko": "1903년 원산에서 선교사 하디의 공개적인 회개로 시작된 부흥 움직임이 1907년 1월 평양 장대현교회 연합사경회에서 크게 번졌다. 길선주의 회개가 계기가 되었고, 이후 장로교와 감리교 교회의 조직이 한층 체계화됐다.",
+        "en": "A revival that began in Wonsan in 1903, when missionary Robert Hardie publicly confessed his failings, spread widely at a joint Bible class at Jangdaehyeon Church in Pyongyang in January 1907. Gil Seon-ju's confession was a turning point, and Presbyterian and Methodist churches became more firmly organised afterwards.",
+        "zh-TW": "1903年宣教士哈迪（Robert A. Hardie）在元山公開認罪，引發復興運動；1907年1月在平壤章臺峴教會的聯合查經會中大規模擴展。吉善宙的公開悔改成為關鍵，此後長老會與衛理公會的組織更加健全。"
+      },
+      "sources": [
+        7
+      ]
+    },
+    {
+      "year": "1919",
+      "from": 1919,
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "3·1운동과 기독교인",
+        "en": "The March First Movement",
+        "zh-TW": "三一運動與基督徒"
+      },
+      "text": {
+        "ko": "3·1 독립선언에 서명한 민족대표 33인은 모두 종교 지도자였는데, 그중 16명이 기독교(개신교) 지도자였다. 나머지는 천도교 15명, 불교 2명이었다.",
+        "en": "All 33 national representatives who signed the Declaration of Independence were religious leaders; 16 of them were Christian (Protestant) leaders, alongside 15 from Cheondogyo and 2 Buddhists.",
+        "zh-TW": "簽署獨立宣言的33位民族代表全是宗教領袖，其中16位是基督教（新教）領袖，另有天道教15位、佛教2位。"
+      },
+      "sources": [
+        8
+      ]
+    },
+    {
+      "year": "1938",
+      "from": 1938,
+      "tags": [
+        "persecution",
+        "politics"
+      ],
+      "title": {
+        "ko": "장로회 총회의 신사참배 결의",
+        "en": "Presbyterian assembly approves shrine worship",
+        "zh-TW": "長老會總會通過參拜神社決議"
+      },
+      "text": {
+        "ko": "일제의 압박 속에 1938년 9월 평양에서 열린 조선예수교장로회 제27회 총회가 신사참배를 결의했다. 반대가 예상되던 지도자들은 미리 체포됐고, 회의장 안팎에는 경찰이 배치되어 있었다.",
+        "en": "Under Japanese pressure, the 27th General Assembly of the Presbyterian Church of Korea, meeting in Pyongyang in September 1938, passed a resolution approving Shinto shrine worship. Leaders expected to oppose it had been arrested beforehand, and police were stationed in and around the hall.",
+        "zh-TW": "在日本殖民當局施壓下，1938年9月於平壤召開的朝鮮耶穌教長老會第27屆總會通過參拜神社的決議。預料會反對的領袖事先遭到逮捕，會場內外也有警察部署。"
+      },
+      "sources": [
+        9,
+        10
+      ]
+    },
+    {
+      "year": "1938–1945",
+      "from": 1938,
+      "to": 1945,
+      "tags": [
+        "persecution"
+      ],
+      "title": {
+        "ko": "신사참배 거부와 투옥",
+        "en": "Refusal and imprisonment",
+        "zh-TW": "拒絕參拜與入獄"
+      },
+      "text": {
+        "ko": "교단의 결의 뒤에도 신사참배를 거부한 목회자와 신자들은 서로 연대해 저항했고, 1940년 무렵부터 대거 체포됐다. 주기철 목사는 옥중에서 1944년 세상을 떠났다.",
+        "en": "Pastors and believers who refused shrine worship organised resistance even after the resolution, and many were arrested from around 1940. Pastor Ju Gi-cheol died in prison in 1944.",
+        "zh-TW": "決議之後，仍有拒絕參拜神社的牧者與信徒彼此聯繫、持續抵抗，約自1940年起大批被捕。朱基徹牧師於1944年死於獄中。"
+      },
+      "sources": [
+        9,
+        10
+      ]
+    },
+    {
+      "year": "1950–1953",
+      "from": 1950,
+      "to": 1953,
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "한국전쟁과 분단",
+        "en": "Korean War and division",
+        "zh-TW": "韓戰與南北分裂"
+      },
+      "text": {
+        "ko": "해방 뒤 남북 분단과 한국전쟁을 거치면서 북한 지역의 많은 기독교인이 남쪽으로 내려왔다.",
+        "en": "With the division of the peninsula after liberation and the Korean War, many Christians from the northern half moved south.",
+        "zh-TW": "光復後南北分裂，加上韓戰爆發，許多北方地區的基督徒南遷。"
+      },
+      "sources": [
+        2,
+        11
+      ]
+    },
+    {
+      "year": "1952–1959",
+      "from": 1952,
+      "to": 1959,
+      "tags": [
+        "split_union"
+      ],
+      "title": {
+        "ko": "장로교의 잇따른 분열",
+        "en": "Presbyterian divisions",
+        "zh-TW": "長老會接連分裂"
+      },
+      "text": {
+        "ko": "신사참배 문제에 대한 입장, 신학 노선, 세계교회협의회(WCC) 가입 문제 등을 두고 장로교가 잇따라 나뉘었다. 1952년 고신 측이 별도 총노회를 조직했고(1951년부터로 보는 자료도 있음), 1953년 기독교장로회가 분립했으며, 1959년에는 통합과 합동으로 갈라졌다.",
+        "en": "Disagreements over the shrine-worship legacy, theology and membership of the World Council of Churches split the Presbyterian church several times. The Kosin group organised a separate body in 1952 (some sources date the break to 1951), the Presbyterian Church in the Republic of Korea separated in 1953, and in 1959 the remaining church divided into Tonghap and Hapdong.",
+        "zh-TW": "因對神社參拜問題的立場、神學路線，以及是否加入普世教會協會（WCC）等爭議，長老會接連分裂。高神派於1952年另組總老會（亦有資料認為始於1951年），1953年基督教長老會分立，1959年再分為統合與合同兩派。"
+      },
+      "sources": [
+        12,
+        13
+      ]
+    },
+    {
+      "year": "1958",
+      "from": 1958,
+      "tags": [
+        "founding",
+        "revival"
+      ],
+      "title": {
+        "ko": "여의도순복음교회의 시작",
+        "en": "Yoido Full Gospel Church begins",
+        "zh-TW": "汝矣島純福音教會的開始"
+      },
+      "text": {
+        "ko": "조용기·최자실 목사가 1958년 시작한 오순절 계열 교회가 1973년 여의도로 옮긴 뒤 빠르게 커졌다. 1993년에는 교인 70만 명으로 기네스북에 세계 최대 단일 교회로 올랐다.",
+        "en": "A Pentecostal congregation started in 1958 by David Yonggi Cho and Choi Ja-shil grew rapidly after moving to Yeouido in 1973. In 1993, with 700,000 members, it was listed by Guinness World Records as the world's largest congregation.",
+        "zh-TW": "趙鏞基與崔子實兩位牧師於1958年創立的五旬節派教會，1973年遷至汝矣島後迅速成長。1993年以70萬名會友被金氏世界紀錄列為全球最大的單一教會。"
+      },
+      "sources": [
+        14
+      ]
+    },
+    {
+      "year": "1973",
+      "from": 1973,
+      "tags": [
+        "revival"
+      ],
+      "title": {
+        "ko": "빌리 그레이엄 서울 전도대회",
+        "en": "Billy Graham Seoul Crusade",
+        "zh-TW": "葛理翰首爾佈道大會"
+      },
+      "text": {
+        "ko": "닷새 동안 열린 집회의 마지막 날인 6월 3일, 여의도 광장에 현지 당국 추산 110만 명이 넘는 인파가 모였다. 대회 기간 전체 참석자는 300만 명이 넘은 것으로 집계된다.",
+        "en": "On 3 June, the last day of the five-day crusade, local officials estimated that more than 1.1 million people gathered on Yeouido Plaza. Total attendance over the crusade was put at more than 3 million.",
+        "zh-TW": "為期五天的佈道會最後一天（6月3日），據當地官方估計有超過110萬人聚集在汝矣島廣場。整個大會期間的總出席人數超過300萬人次。"
+      },
+      "sources": [
+        15
+      ]
+    },
+    {
+      "year": "1974",
+      "from": 1974,
+      "tags": [
+        "revival"
+      ],
+      "title": {
+        "ko": "엑스플로 74",
+        "en": "EXPLO '74",
+        "zh-TW": "EXPLO '74"
+      },
+      "text": {
+        "ko": "한국대학생선교회(CCC) 설립자 김준곤 목사가 이끈 대회가 8월 13~18일 여의도 광장에서 열려 해외 84개국 3,400여 명을 포함해 32만 3,419명이 등록해 5박 6일 동안 합숙하며 훈련을 받았다. 저녁 기도 집회에는 100만 명이 넘는 인파가 모였다고 전해진다.",
+        "en": "Led by Kim Jun-gon, founder of Korea Campus Crusade for Christ, the congress was held on Yeouido Plaza from 13 to 18 August; 323,419 people, including about 3,400 from 84 countries, registered and lived on site for six days of training. Evening prayer gatherings were reported to draw more than a million people.",
+        "zh-TW": "由韓國學園傳道會（CCC）創辦人金俊坤牧師主導的大會，於8月13日至18日在汝矣島廣場舉行，共有323,419人報名，在現場住宿六天接受培訓，其中包括來自84國的約3,400人。據報導，晚間禱告會的人數超過100萬。"
+      },
+      "sources": [
+        16,
+        26
+      ]
+    },
+    {
+      "year": "1980–2000",
+      "from": 1980,
+      "to": 2000,
+      "tags": [
+        "mission",
+        "statistics"
+      ],
+      "title": {
+        "ko": "선교사를 보내는 교회로",
+        "en": "A missionary-sending church",
+        "zh-TW": "成為差派宣教士的教會"
+      },
+      "text": {
+        "ko": "한국 개신교가 해외에 보낸 선교사는 1980년 93명에서 2000년 156개국 1만 646명으로 크게 늘었다.",
+        "en": "The number of missionaries sent abroad by Korean Protestants rose from 93 in 1980 to 10,646 in 156 countries in 2000.",
+        "zh-TW": "韓國基督新教差派到海外的宣教士，從1980年的93人增加到2000年的10,646人，分布在156個國家。"
+      },
+      "sources": [
+        2
+      ]
+    },
+    {
+      "year": "2015",
+      "from": 2015,
+      "tags": [
+        "statistics"
+      ],
+      "title": {
+        "ko": "인구주택총조사의 종교 통계",
+        "en": "Census religion figures",
+        "zh-TW": "人口住宅普查的宗教統計"
+      },
+      "text": {
+        "ko": "개신교인이 약 968만 명(19.7%)으로 집계돼 처음으로 불교(15.5%)를 앞섰고, 종교가 없다는 사람은 56.1%였다. 다만 조사 방식이 행정자료 중심으로 바뀌어 교계 안팎에서 해석이 엇갈렸다.",
+        "en": "The census counted about 9.68 million Protestants (19.7%), ahead of Buddhists (15.5%) for the first time, while 56.1% reported no religion. Because the census switched largely to administrative records, the results were interpreted differently inside and outside the churches.",
+        "zh-TW": "基督新教徒約968萬人（19.7%），首度超過佛教（15.5%），無宗教者占56.1%。不過，這次普查改以行政資料為主，教會內外對結果的解讀不一。"
+      },
+      "sources": [
+        17,
+        18
+      ]
+    }
+  ],
+  "issues": [
+    {
+      "asOf": "2025",
+      "tags": [
+        "statistics"
+      ],
+      "title": {
+        "ko": "신자 규모: 조사마다 다른 숫자",
+        "en": "How many Protestants? Surveys differ",
+        "zh-TW": "信徒規模：各調查數字不同"
+      },
+      "text": {
+        "ko": "2015년 인구주택총조사에서 개신교인은 인구의 19.7%였다. 한국갤럽이 2025년 성인 4,606명을 조사한 결과에서는 종교가 있다는 응답이 40%였고, 개신교 18%, 불교 16%, 천주교 6%였다. 종교 인구 비율은 2004년 54%로 정점을 찍은 뒤 2022년 37%까지 낮아졌다가 2025년에 다소 반등했다.",
+        "en": "The 2015 census put Protestants at 19.7% of the population. In Gallup Korea's 2025 survey of 4,606 adults, 40% said they had a religion: 18% Protestant, 16% Buddhist and 6% Catholic. The share of religious adults peaked at 54% in 2004, fell to 37% in 2022 and recovered somewhat in 2025.",
+        "zh-TW": "2015年普查中，基督新教徒占人口19.7%。韓國蓋洛普2025年調查4,606名成人，有宗教信仰者占40%，其中基督新教18%、佛教16%、天主教6%。有宗教者的比例在2004年達到54%的高峰，2022年降至37%，2025年略有回升。"
+      },
+      "sources": [
+        17,
+        19
+      ]
+    },
+    {
+      "asOf": "2025",
+      "tags": [
+        "statistics"
+      ],
+      "title": {
+        "ko": "젊은 세대의 종교 이탈",
+        "en": "Young people leaving religion",
+        "zh-TW": "年輕世代離開宗教"
+      },
+      "text": {
+        "ko": "같은 한국갤럽 조사에서 종교가 있다는 20대는 24%로, 2004년 45%에서 크게 줄었다. 20대가 종교를 갖지 않는 이유로는 '관심이 없어서'(58%)가 가장 많았고 '종교에 대한 불신과 실망'은 9%였다. 개신교인 가운데 60세 이상의 비중은 34%였다.",
+        "en": "In the same Gallup Korea survey only 24% of people in their twenties had a religion, down from 45% in 2004. The most common reason they gave for having no religion was lack of interest (58%), while 9% cited distrust of or disappointment with religion. People aged 60 and over made up 34% of Protestants.",
+        "zh-TW": "同一調查中，20多歲有宗教信仰的比例只有24%，遠低於2004年的45%。20多歲者沒有宗教的主要原因是「沒有興趣」（58%），因「對宗教不信任或失望」者占9%。基督新教徒中60歲以上者占34%。"
+      },
+      "sources": [
+        19
+      ]
+    },
+    {
+      "asOf": "2026",
+      "tags": [
+        "social"
+      ],
+      "title": {
+        "ko": "교회에 대한 사회적 신뢰",
+        "en": "Public trust in churches",
+        "zh-TW": "社會對教會的信任"
+      },
+      "text": {
+        "ko": "기독교윤리실천운동이 2026년 1월 성인 1,000명을 조사한 결과, 한국 교회를 신뢰한다는 응답은 19.0%, 신뢰하지 않는다는 응답은 75.4%였다. 신뢰도는 코로나19 직전인 2020년 31.8%에서 2023년 21%로 떨어진 뒤 다시 낮아졌다. 개신교인이 고쳐야 할 점으로는 '나만 옳다는 태도'(29.9%)가 가장 많이 꼽혔다.",
+        "en": "In a January 2026 survey of 1,000 adults for the Christian Ethics Movement of Korea, 19.0% said they trusted Korean churches and 75.4% said they did not. Trust had fallen from 31.8% in January 2020, just before COVID-19, to 21% in 2023, and has since declined further. The attitude most often named as needing change among Protestants was 'thinking only I am right' (29.9%).",
+        "zh-TW": "基督教倫理實踐運動於2026年1月調查1,000名成人，表示信任韓國教會的僅19.0%，不信任的達75.4%。信任度從新冠疫情前（2020年1月）的31.8%降到2023年的21%，之後又再下滑。受訪者認為基督新教徒最需要改進的是「只有自己對的態度」（29.9%）。"
+      },
+      "sources": [
+        20,
+        21
+      ]
+    },
+    {
+      "asOf": "2023",
+      "tags": [
+        "mission",
+        "statistics"
+      ],
+      "title": {
+        "ko": "선교사 파송과 고령화",
+        "en": "Missionaries: many, but ageing",
+        "zh-TW": "宣教士差派與高齡化"
+      },
+      "text": {
+        "ko": "한국세계선교협의회(KWMA) 집계로 2023년 말 한국인 장기 선교사는 174개국 2만 1,917명이었다. 선교사 수는 2020년 2만 2,259명에서 3년 연속 줄었고 평균 연령은 53.7세로 높아졌다. 2024년 통계에서는 장기 선교사 중 20~30대가 약 6.5%에 그친 반면, 1년 미만 단기선교 참가자는 87% 이상이 30대 이하였다.",
+        "en": "According to the Korea World Missions Association, there were 21,917 Korean long-term missionaries in 174 countries at the end of 2023. The number has fallen for three straight years from 22,259 in 2020, and the average age rose to 53.7. In 2024 statistics, people in their twenties and thirties made up only about 6.5% of long-term missionaries, while more than 87% of short-term (under one year) participants were 39 or younger.",
+        "zh-TW": "根據韓國世界宣教協會（KWMA）統計，2023年底韓國長期宣教士共21,917人，分布於174國。人數自2020年的22,259人起連續三年減少，平均年齡升至53.7歲。2024年統計中，長期宣教士裡20至30多歲者只占約6.5%，但不到一年的短期宣教參與者有87%以上是30多歲以下。"
+      },
+      "sources": [
+        22,
+        23
+      ]
+    },
+    {
+      "asOf": "2026",
+      "tags": [
+        "persecution",
+        "politics"
+      ],
+      "title": {
+        "ko": "종교 자유와 북한",
+        "en": "Religious freedom and North Korea",
+        "zh-TW": "宗教自由與北韓"
+      },
+      "text": {
+        "ko": "한국은 오픈도어선교회가 발표한 2026년 세계 기독교 박해 순위(상위 50개국)에 들어 있지 않다. 반면 북한은 같은 순위에서 1위로, 기독교인이 가장 심한 박해를 받는 나라로 평가됐다. 분단된 북쪽의 신앙 상황은 한국 교회가 꾸준히 관심을 두는 주제다.",
+        "en": "South Korea is not among the 50 countries on Open Doors' 2026 World Watch List. North Korea, by contrast, ranks first on the same list as the most dangerous country for Christians. The situation of believers in the divided north remains a lasting concern for South Korean churches.",
+        "zh-TW": "韓國不在敞開的門（Open Doors）2026年「世界守望名單」的50個國家之內。相對地，北韓在同一名單中排名第一，被評為基督徒受迫害最嚴重的國家。分裂後北方信徒的處境，一直是韓國教會關注的議題。"
+      },
+      "sources": [
+        24,
+        25
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": {
+        "ko": "성서번역 역사: 존 로스와 첫 한글 성경",
+        "en": "성서번역 역사: 존 로스와 첫 한글 성경 (History of Bible translation: John Ross and the first Korean Bible)",
+        "zh-TW": "성서번역 역사: 존 로스와 첫 한글 성경（聖經翻譯史：羅約翰與第一部韓文聖經）"
+      },
+      "publisher": {
+        "ko": "대한성서공회",
+        "en": "Korean Bible Society",
+        "zh-TW": "大韓聖書公會"
+      },
+      "url": "https://www.bskorea.or.kr/bbs/content.php?co_id=subpage2_2_2_1",
+      "accessed": "2026-12-07"
+    },
+    {
+      "id": 2,
+      "title": "Christianity in Korea",
+      "publisher": {
+        "ko": "Wikipedia (English)",
+        "en": "Wikipedia (English)",
+        "zh-TW": "Wikipedia（英文）"
+      },
+      "url": "https://en.wikipedia.org/wiki/Christianity_in_Korea",
+      "accessed": "2026-12-07"
+    },
+    {
+      "id": 3,
+      "title": "Sorae Church",
+      "publisher": {
+        "ko": "Wikipedia (English)",
+        "en": "Wikipedia (English)",
+        "zh-TW": "Wikipedia（英文）"
+      },
+      "url": "https://en.wikipedia.org/wiki/Sorae_Church",
+      "accessed": "2026-12-07"
+    },
+    {
+      "id": 4,
+      "title": "Horace Newton Allen",
+      "publisher": {
+        "ko": "Wikipedia (English)",
+        "en": "Wikipedia (English)",
+        "zh-TW": "Wikipedia（英文）"
+      },
+      "url": "https://en.wikipedia.org/wiki/Horace_Newton_Allen",
+      "accessed": "2026-12-07"
+    },
+    {
+      "id": 5,
+      "title": "Henry Appenzeller",
+      "publisher": {
+        "ko": "Wikipedia (English)",
+        "en": "Wikipedia (English)",
+        "zh-TW": "Wikipedia（英文）"
+      },
+      "url": "https://en.wikipedia.org/wiki/Henry_Appenzeller",
+      "accessed": "2026-12-07"
+    },
+    {
+      "id": 6,
+      "title": "Horace Grant Underwood",
+      "publisher": {
+        "ko": "Wikipedia (English)",
+        "en": "Wikipedia (English)",
+        "zh-TW": "Wikipedia（英文）"
+      },
+      "url": "https://en.wikipedia.org/wiki/Horace_Grant_Underwood",
+      "accessed": "2026-12-07"
+    },
+    {
+      "id": 7,
+      "title": {
+        "ko": "1907년 대부흥운동",
+        "en": "1907년 대부흥운동 (The Great Revival of 1907)",
+        "zh-TW": "1907년 대부흥운동（1907年大復興運動）"
+      },
+      "publisher": {
+        "ko": "한국민족문화대백과사전 (한국학중앙연구원)",
+        "en": "Encyclopedia of Korean Culture (Academy of Korean Studies)",
+        "zh-TW": "韓國民族文化大百科事典（韓國學中央研究院）"
+      },
+      "url": "https://encykorea.aks.ac.kr/Article/E0076237",
+      "accessed": "2026-12-07"
+    },
+    {
+      "id": 8,
+      "title": "종교계, 일제히 한마음으로 기린다 '3·1운동 100주년 3·1절'",
+      "publisher": {
+        "ko": "뉴시스 (2019-03-01)",
+        "en": "Newsis (2019-03-01)",
+        "zh-TW": "Newsis（2019-03-01）"
+      },
+      "url": "https://www.newsis.com/view/NISX20190228_0000572406",
+      "accessed": "2026-12-07"
+    },
+    {
+      "id": 9,
+      "title": {
+        "ko": "신사참배 거부운동",
+        "en": "신사참배 거부운동 (Shrine worship refusal movement)",
+        "zh-TW": "신사참배 거부운동（拒絕參拜神社運動）"
+      },
+      "publisher": {
+        "ko": "한국민족문화대백과사전 (한국학중앙연구원)",
+        "en": "Encyclopedia of Korean Culture (Academy of Korean Studies)",
+        "zh-TW": "韓國民族文化大百科事典（韓國學中央研究院）"
+      },
+      "url": "https://encykorea.aks.ac.kr/Article/E0033042",
+      "accessed": "2026-12-07"
+    },
+    {
+      "id": 10,
+      "title": "한국 개신교의 운명이 바뀐 날",
+      "publisher": {
+        "ko": "오마이뉴스 (2026-09-07)",
+        "en": "OhmyNews (2026-09-07)",
+        "zh-TW": "OhmyNews（2026-09-07）"
+      },
+      "url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003263509",
+      "accessed": "2026-12-07"
+    },
+    {
+      "id": 11,
+      "title": {
+        "ko": "한국의 개신교",
+        "en": "한국의 개신교 (Protestantism in Korea)",
+        "zh-TW": "한국의 개신교（韓國的基督新教）"
+      },
+      "publisher": {
+        "ko": "위키백과 (한국어)",
+        "en": "Wikipedia (Korean)",
+        "zh-TW": "Wikipedia（韓文）"
+      },
+      "url": "https://ko.wikipedia.org/wiki/%ED%95%9C%EA%B5%AD%EC%9D%98_%EA%B0%9C%EC%8B%A0%EA%B5%90",
+      "accessed": "2026-12-07"
+    },
+    {
+      "id": 12,
+      "title": {
+        "ko": "대한예수교장로회(고신)",
+        "en": "대한예수교장로회(고신) (Presbyterian Church in Korea, Kosin)",
+        "zh-TW": "대한예수교장로회(고신)（大韓耶穌教長老會・高神）"
+      },
+      "publisher": {
+        "ko": "한국민족문화대백과사전 (한국학중앙연구원)",
+        "en": "Encyclopedia of Korean Culture (Academy of Korean Studies)",
+        "zh-TW": "韓國民族文化大百科事典（韓國學中央研究院）"
+      },
+      "url": "https://encykorea.aks.ac.kr/Article/E0015149",
+      "accessed": "2026-12-07"
+    },
+    {
+      "id": 13,
+      "title": "Presbyterian Church of Korea (TongHap)",
+      "publisher": {
+        "ko": "Wikipedia (English)",
+        "en": "Wikipedia (English)",
+        "zh-TW": "Wikipedia（英文）"
+      },
+      "url": "https://en.wikipedia.org/wiki/Presbyterian_Church_of_Korea_(TongHap)",
+      "accessed": "2026-12-07"
+    },
+    {
+      "id": 14,
+      "title": "Yoido Full Gospel Church",
+      "publisher": {
+        "ko": "Wikipedia (English)",
+        "en": "Wikipedia (English)",
+        "zh-TW": "Wikipedia（英文）"
+      },
+      "url": "https://en.wikipedia.org/wiki/Yoido_Full_Gospel_Church",
+      "accessed": "2026-12-07"
+    },
+    {
+      "id": 15,
+      "title": "June 3, 1973: Billy Graham Preaches to 1.1 Million in Korea",
+      "publisher": "Billy Graham Library",
+      "url": "https://billygrahamlibrary.org/june-3-1973-billy-graham-preaches-to-1-1-million-in-korea/",
+      "accessed": "2026-12-07"
+    },
+    {
+      "id": 16,
+      "title": "Korean church leaders seek UNESCO recognition for 1974 EXPLO evangelism event",
+      "publisher": {
+        "ko": "The Christian Daily (2026-01-09)",
+        "en": "The Christian Daily (2026-01-09)",
+        "zh-TW": "The Christian Daily（2026-01-09）"
+      },
+      "url": "https://www.christiandaily.com/news/korean-church-leaders-seeks-unesco-recognition-for-1974-explo-evangelism-event",
+      "accessed": "2026-12-07"
+    },
+    {
+      "id": 17,
+      "title": "More Koreans now non-believers, census shows",
+      "publisher": {
+        "ko": "The Korea Times (2017-01-10)",
+        "en": "The Korea Times (2017-01-10)",
+        "zh-TW": "The Korea Times（2017-01-10）"
+      },
+      "url": "https://www.koreatimes.co.kr/lifestyle/others/20170110/more-koreans-now-non-believers-census-shows",
+      "accessed": "2026-12-07"
+    },
+    {
+      "id": 18,
+      "title": "개신교 종교인구 1위의 진실",
+      "publisher": {
+        "ko": "CBS노컷뉴스 (2016-12-20)",
+        "en": "CBS NoCut News (2016-12-20)",
+        "zh-TW": "CBS NoCut News（2016-12-20）"
+      },
+      "url": "https://www.nocutnews.co.kr/news/4704403",
+      "accessed": "2026-12-07"
+    },
+    {
+      "id": 19,
+      "title": {
+        "ko": "20대 4명 중 3명이 '무교'…'종교에 관심, 여유 없어' (한국갤럽 '한국인의 종교 1983~2025' 보도)",
+        "en": "20대 4명 중 3명이 '무교'…'종교에 관심, 여유 없어' (report on Gallup Korea, 'Religion of Koreans 1983–2025')",
+        "zh-TW": "20대 4명 중 3명이 '무교'…'종교에 관심, 여유 없어'（報導韓國蓋洛普〈韓國人的宗教 1983–2025〉）"
+      },
+      "publisher": {
+        "ko": "경향신문 (2026-05-03)",
+        "en": "Kyunghyang Shinmun (2026-05-03)",
+        "zh-TW": "京鄉新聞（2026-05-03）"
+      },
+      "url": "https://www.khan.co.kr/article/202605031433001",
+      "accessed": "2026-12-07"
+    },
+    {
+      "id": 20,
+      "title": "국민 5명 중 4명 '한국교회 신뢰 못해'…신뢰도 19%",
+      "publisher": {
+        "ko": "뉴시스 (2026-03-05)",
+        "en": "Newsis (2026-03-05)",
+        "zh-TW": "Newsis（2026-03-05）"
+      },
+      "url": "https://www.newsis.com/view/NISX20260305_0003535757",
+      "accessed": "2026-12-07"
+    },
+    {
+      "id": 21,
+      "title": "한국교회 신뢰도 또 하락…4명 중 3명 '신뢰하지 않는다'",
+      "publisher": {
+        "ko": "CBS노컷뉴스 (2023-02-16)",
+        "en": "CBS NoCut News (2023-02-16)",
+        "zh-TW": "CBS NoCut News（2023-02-16）"
+      },
+      "url": "https://www.nocutnews.co.kr/news/5896740",
+      "accessed": "2026-12-07"
+    },
+    {
+      "id": 22,
+      "title": "韓国、2023年は174カ国に2万1917人の宣教師派遣 高齢化の課題も",
+      "publisher": {
+        "ko": "クリスチャントゥデイ (2024-03-11)",
+        "en": "Christian Today Japan (2024-03-11)",
+        "zh-TW": "Christian Today Japan（2024-03-11）"
+      },
+      "url": "https://www.christiantoday.co.jp/articles/33381/20240311/korean-missionaries-in-2023.htm",
+      "accessed": "2026-12-07"
+    },
+    {
+      "id": 23,
+      "title": "청년 선교 동원, '보내는 선교'에서 '함께 세우는 선교'로",
+      "publisher": {
+        "ko": "CBS노컷뉴스 (2026-11-11)",
+        "en": "CBS NoCut News (2026-11-11)",
+        "zh-TW": "CBS NoCut News（2026-11-11）"
+      },
+      "url": "https://www.nocutnews.co.kr/news/6605514",
+      "accessed": "2026-12-07"
+    },
+    {
+      "id": 24,
+      "title": "World Watch List 2026",
+      "publisher": "Open Doors Australia",
+      "url": "https://opendoors.org.au/worldwatchlist/",
+      "accessed": "2026-12-07"
+    },
+    {
+      "id": 25,
+      "title": "North Korea tops 2026 'World Watch List'",
+      "publisher": {
+        "ko": "Evangelicals Now (2026-01-14)",
+        "en": "Evangelicals Now (2026-01-14)",
+        "zh-TW": "Evangelicals Now（2026-01-14）"
+      },
+      "url": "https://www.e-n.org.uk/world-news/north-korea-tops-2026-world-watch-list/",
+      "accessed": "2026-12-07"
+    },
+    {
+      "id": 26,
+      "title": {
+        "ko": "[‘엑스플로 74’ 40주년] 32만명 천막훈련… 한국교회에 ‘성령의 불’ 지폈다",
+        "en": "[EXPLO '74 at 40] 320,000 trained in tents (in Korean)",
+        "zh-TW": "［EXPLO '74 四十週年］32萬人帳篷培訓（韓文）"
+      },
+      "publisher": {
+        "ko": "국민일보 (2014)",
+        "en": "Kukmin Ilbo (2014)",
+        "zh-TW": "國民日報（2014）"
+      },
+      "url": "https://www.kmib.co.kr/article/view.asp?arcid=0007896185",
+      "accessed": "2026-12-07"
+    }
+  ]
+}

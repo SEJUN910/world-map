@@ -9,7 +9,7 @@ import type { GeoJSONSource, Map as MapLibreMap } from "maplibre-gl";
 import type { FeatureCollection, Geometry } from "geojson";
 import { countries } from "@/lib/countries";
 import { CHURCH_COUNTRIES, CHURCH_HOME, CHURCH_PATHS, DENOMINATIONS, DENOMINATION_LABELS, churchBrand, churchFromRow, kmBetween, type Church, type ChurchCountry, type ChurchRow, type Denomination } from "@/lib/churches";
-import type { ChurchHistory } from "@/lib/church-history";
+import type { ChurchHistory } from "@/lib/church-history-meta";
 import { directionsLinks } from "@/lib/event-actions";
 import { BASEMAP_BACKGROUND, BASEMAP_GLYPHS, BASEMAP_SOURCE, LOCAL_IDEOGRAPH_FONTS, basemapLayers, basemapSource, fadeOut } from "@/lib/map-style";
 import { localizedPath } from "@/lib/seo";
@@ -294,7 +294,7 @@ export function ChurchExplorer({ country, history, initialTab, at }: { country: 
       </div>}
 
       <div ref={list} className="split-panel__list" id="church-tabpanel" role="tabpanel" aria-labelledby={tab === "history" ? "church-tab-history" : "church-tab-churches"} tabIndex={-1}>
-        {tab === "history" ? (history ? <ChurchHistoryView history={history} />
+        {tab === "history" ? (history ? <ChurchHistoryView history={history} worldLink={localizedPath("/church/history", locale)} />
           : <div className="split-panel__notice"><p>{t("이 나라의 교회 역사를 정리하고 있어요. 곧 공개할게요.")}</p><button type="button" className="list-view__chip" onClick={() => pickTab("churches")}>{t("교회 찾기")}</button></div>)
           : churches === "failed" ? <div className="split-panel__notice" role="alert"><p>{t("교회를 불러오지 못했어요.")}</p><button type="button" className="list-view__chip" onClick={() => window.location.reload()}>{t("다시 시도")}</button></div>
           : churches === null ? <p className="split-panel__notice" role="status">{t("불러오는 중…")}</p>

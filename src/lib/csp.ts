@@ -11,6 +11,8 @@ const OSM_TILES = ["https://tile.openstreetmap.org", "https://*.tile.openstreetm
 const OPENFREEMAP = "https://tiles.openfreemap.org";
 // Public poster sources allowed by events.source_image_url (see 202611100003_taiwan_events.sql); reduced local copies under /assets/posters/ are covered by 'self'.
 const PUBLIC_POSTER_SOURCES = ["https://tong.visitkorea.or.kr", "https://*.gov.tw", "https://*.taiwan.net.tw", "https://kinmen.travel", "https://hualien.travel", "https://newtaipei.travel", "https://www.twtainan.net", "https://www.ali-nsa.net", "https://cdn.paris.fr", "https://www.culture.go.kr"];
+// LukeMap Church history photos: Wikimedia Commons' own sized copies (scripts/church-history-images.mjs).
+const WIKIMEDIA_UPLOADS = ["https://upload.wikimedia.org", "https://thumb.wikimedia.org"];
 const SUPABASE_FALLBACK = ["https://*.supabase.co", "https://*.supabase.in"];
 
 export type CspEnv = { supabaseUrl?: string; mapTileUrl?: string };
@@ -37,7 +39,7 @@ export function buildCsp({ supabaseUrl, mapTileUrl }: CspEnv = {}): string {
   const supabaseSources = supabase ? [supabase] : SUPABASE_FALLBACK;
   // map-config only accepts https tile URLs; ignore anything else here too.
   const tileOrigin = mapTileUrl?.trim().toLowerCase().startsWith("https://") ? originOf(mapTileUrl) : null;
-  const imgSrc = unique(["'self'", "data:", "blob:", ...OSM_TILES, tileOrigin, ...supabaseSources, ...PUBLIC_POSTER_SOURCES]);
+  const imgSrc = unique(["'self'", "data:", "blob:", ...OSM_TILES, tileOrigin, ...supabaseSources, ...PUBLIC_POSTER_SOURCES, ...WIKIMEDIA_UPLOADS]);
   const connectSrc = unique(["'self'", ...supabaseSources, ...OSM_TILES, OPENFREEMAP, tileOrigin]);
   return [
     "default-src 'self'",

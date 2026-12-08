@@ -1,0 +1,705 @@
+{
+  "country": "ng",
+  "status": "published",
+  "updated": "2026-12-08",
+  "firstYear": 1842,
+  "title": {
+    "ko": "나이지리아 개신교 역사",
+    "en": "History of Protestantism in Nigeria",
+    "zh-TW": "奈及利亞基督新教歷史"
+  },
+  "summary": {
+    "ko": "1842년 바다그리에 들어온 감리교·성공회 선교와 크라우더의 요루바어 성경, 알라두라 교회와 오순절 교회의 급성장, 내전과 북부의 종교 폭력까지 나이지리아 개신교의 흐름과 지금의 이슈를 정리했습니다.",
+    "en": "Nigerian Protestant history: the 1842 missions at Badagry, Crowther and the Yoruba Bible, the Aladura churches, Pentecostal growth, civil war and religious violence in the north.",
+    "zh-TW": "從1842年衛理公會與聖公會在巴達格里展開宣教、克勞瑟與約魯巴語聖經，到阿拉杜拉教會、五旬節教會的快速成長、內戰與北部的宗教暴力，整理奈及利亞基督新教的發展與當前議題。"
+  },
+  "overview": {
+    "ko": [
+      "나이지리아 개신교는 1842년 해안 도시 바다그리에서 시작됐다. 시에라리온에서 돌아온 해방 노예 출신 신자들의 요청으로 영국 웨슬리 감리교 선교사 토머스 버치 프리먼이 그해 9월 도착했고, 곧이어 영국 성공회 교회선교회(CMS)가 들어와 아베오쿠타를 거점으로 요루바 지역에 선교를 넓혔다. 1846년에는 스코틀랜드와 자메이카 선교사들의 장로교 선교가 동남부 칼라바르에, 1850년에는 미국 남침례교 선교가 서부에 들어왔다.",
+      "요루바 출신 해방 노예였던 새뮤얼 아자이 크라우더는 요루바어 성경 번역을 이끌고 1864년 성공회 첫 아프리카인 주교가 됐다. 20세기 초에는 기도와 신유를 강조하는 아프리카 자생 교회인 알라두라 교회들이 생겨났고, 북부에서는 수단내지선교회(SIM) 같은 선교회가 일한 결과 복음주의 교단이 자리 잡았다. 1960년 독립 무렵 선교 교회들은 차례로 자치 교회가 됐고, 1967~1970년 내전 중에는 교회 단체들이 비아프라 구호 공수에 나섰다.",
+      "1970년대 이후 대학생 부흥과 함께 구속받은그리스도의하나님교회(RCCG), 디퍼라이프, 위너스 채플 같은 오순절·은사주의 교회가 급성장했다. 퓨리서치센터는 2020년 나이지리아 인구의 43.4%를 기독교인으로 추산하며, 무슬림이 많은 북부와 기독교인이 많은 남부 사이의 긴장, 보코하람 등 무장세력과 농목 분쟁으로 인한 폭력은 교회의 큰 과제로 남아 있다."
+    ],
+    "en": [
+      "Protestant Christianity in Nigeria began in 1842 in the coastal town of Badagry. At the request of believers who had returned as freed slaves from Sierra Leone, the British Wesleyan Methodist missionary Thomas Birch Freeman arrived that September, and the Anglican Church Missionary Society (CMS) soon followed, spreading through Yorubaland from Abeokuta. In 1846 Scottish and Jamaican missionaries began a Presbyterian mission at Calabar in the south-east, and in 1850 the American Southern Baptists arrived in the west.",
+      "Samuel Ajayi Crowther, a Yoruba former slave, led the translation of the Yoruba Bible and in 1864 became the first African Anglican bishop. In the early twentieth century African-initiated Aladura churches, stressing prayer and healing, emerged, while in the north missions such as the Sudan Interior Mission (SIM) gave rise to evangelical denominations. Around independence in 1960 the mission churches became self-governing, and during the 1967–1970 civil war church agencies ran a relief airlift into Biafra.",
+      "From the 1970s, alongside student revivals, Pentecostal and charismatic churches such as the Redeemed Christian Church of God (RCCG), Deeper Life and Winners' Chapel grew rapidly. Pew Research Center estimates that 43.4% of Nigerians were Christian in 2020. Tension between the largely Muslim north and the largely Christian south, and violence by armed groups such as Boko Haram and in farmer–herder conflicts, remain major challenges for the churches."
+    ],
+    "zh-TW": [
+      "奈及利亞的基督新教始於1842年的沿海城鎮巴達格里。應從獅子山返鄉的獲釋奴隸信徒請求，英國衛斯理宗衛理公會宣教士托馬斯·伯奇·弗里曼於當年9月抵達；英國聖公會差會（CMS）隨後跟進，以阿貝奧庫塔為據點向約魯巴地區擴展。1846年，蘇格蘭與牙買加宣教士在東南部的卡拉巴爾展開長老會宣教；1850年，美國南方浸信會也來到西部。",
+      "出身約魯巴族、曾為奴隸的撒母耳·阿賈伊·克勞瑟主導約魯巴語聖經的翻譯，並於1864年成為聖公會第一位非洲籍主教。20世紀初，強調禱告與醫治的非洲自立教會「阿拉杜拉」教會興起；在北部，蘇丹內地會（SIM）等差會的工作則形成了福音派宗派。1960年前後獨立之際，各宣教教會陸續自治；1967至1970年內戰期間，教會組織向比亞法拉進行空運救援。",
+      "1970年代以後，隨著大學生復興，救贖基督徒上帝教會（RCCG）、深層生命教會、得勝者禮拜堂等五旬節派與靈恩派教會快速成長。皮尤研究中心估計，2020年奈及利亞人口中有43.4%為基督徒。以穆斯林為主的北部與以基督徒為主的南部之間的張力，以及博科聖地等武裝團體與農牧衝突造成的暴力，仍是教會面臨的重大課題。"
+    ]
+  },
+  "events": [
+    {
+      "year": "1842",
+      "from": 1842,
+      "tags": [
+        "mission",
+        "founding"
+      ],
+      "title": {
+        "ko": "감리교 선교사 프리먼, 바다그리에 도착",
+        "en": "Methodist missionary Freeman lands at Badagry",
+        "zh-TW": "衛理公會宣教士弗里曼抵達巴達格里"
+      },
+      "text": {
+        "ko": "웨슬리 감리교 선교사 토머스 버치 프리먼이 1842년 9월 24일 윌리엄 드그래프트 부부와 함께 바다그리에 도착했다. 시에라리온에서 돌아온 해방 노예들의 요청에 응한 것으로, 그해 11월 말까지 선교관과 예배당이 지어졌다. 프리먼은 이어 에그바족 통치자의 초청으로 아베오쿠타를 방문했고, 바다그리와 아베오쿠타가 나이지리아 감리교회의 첫 선교 거점이 됐다.",
+        "en": "The Wesleyan Methodist missionary Thomas Birch Freeman landed at Badagry on 24 September 1842 with William de Graft and his wife, answering requests from freed slaves who had returned from Sierra Leone. A mission house and chapel were finished by the end of November. Freeman then visited Abeokuta at the invitation of its Egba ruler, and Badagry and Abeokuta became the first stations of Methodism in Nigeria.",
+        "zh-TW": "衛斯理宗衛理公會宣教士托馬斯·伯奇·弗里曼於1842年9月24日與威廉·德格拉夫特夫婦抵達巴達格里，回應從獅子山返鄉的獲釋奴隸的請求；同年11月底前建好了宣教會館與禮拜堂。弗里曼隨後應埃格巴族統治者之邀前往阿貝奧庫塔，巴達格里與阿貝奧庫塔成為奈及利亞衛理公會最早的宣教據點。"
+      },
+      "sources": [
+        1,
+        2
+      ]
+    },
+    {
+      "year": "1842–1846",
+      "from": 1842,
+      "to": 1846,
+      "tags": [
+        "mission",
+        "founding"
+      ],
+      "title": {
+        "ko": "영국 성공회 교회선교회(CMS)의 요루바 선교",
+        "en": "The Anglican Church Missionary Society enters Yorubaland",
+        "zh-TW": "英國聖公會差會進入約魯巴地區"
+      },
+      "text": {
+        "ko": "CMS 선교사 헨리 타운센드가 1842년 11월 프리타운을 떠나 바다그리로 왔고, 1843년 1월 아베오쿠타를 처음 방문했다. 1845년 1월 타운센드는 크라우더, 찰스 골머와 함께 바다그리에 자리 잡았고, 1846년 7월 말 타운센드와 크라우더가 아베오쿠타에 들어가 선교를 시작했다. 이 선교가 오늘날 나이지리아 성공회(Church of Nigeria)의 뿌리다.",
+        "en": "The CMS missionary Henry Townsend left Freetown for Badagry in November 1842 and first visited Abeokuta in January 1843. In January 1845 he settled at Badagry with Samuel Crowther and Charles Gollmer, and at the end of July 1846 Townsend and Crowther entered Abeokuta to begin the mission there. This mission is the root of today's Church of Nigeria (Anglican Communion).",
+        "zh-TW": "英國聖公會差會（CMS）宣教士亨利·湯森於1842年11月從自由城前往巴達格里，1843年1月首次造訪阿貝奧庫塔。1845年1月，他與克勞瑟、查爾斯·戈爾默在巴達格里落腳；1846年7月底，湯森與克勞瑟進入阿貝奧庫塔展開宣教。這項宣教正是今日奈及利亞聖公會（Church of Nigeria）的根源。"
+      },
+      "sources": [
+        3,
+        4
+      ],
+      "image": {
+        "file": "File:The First Storey Building in Nigeria 01.jpg",
+        "alt": {
+          "ko": "바다그리의 '나이지리아 최초의 2층 건물'. 1840년대 CMS 선교사들이 지은 선교관이다.",
+          "en": "The \"First Storey Building in Nigeria\" at Badagry, a mission house built by CMS missionaries in the 1840s.",
+          "zh-TW": "巴達格里的「奈及利亞第一棟樓房」，是1840年代英國聖公會差會宣教士興建的宣教會館。"
+        },
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/The_First_Storey_Building_in_Nigeria_01.jpg/960px-The_First_Storey_Building_in_Nigeria_01.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:The_First_Storey_Building_in_Nigeria_01.jpg",
+        "width": 640,
+        "height": 640,
+        "author": "Ridzaina",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    },
+    {
+      "year": "1843–1884",
+      "from": 1843,
+      "to": 1884,
+      "tags": [
+        "bible"
+      ],
+      "title": {
+        "ko": "요루바어 성경 번역",
+        "en": "Translating the Yoruba Bible",
+        "zh-TW": "約魯巴語聖經翻譯"
+      },
+      "text": {
+        "ko": "크라우더는 1843년 요루바어 문법서와 어휘집을 펴냈고, 1852년 신약 네 권을 번역해 출간했다. 조력자 토머스 킹과 함께 번역을 이어 가 1884년 요루바어 성경 전체가 출간됐다. 아프리카 언어 화자가 직접 모국어로 옮긴 첫 성경 번역으로 꼽히며, 크라우더는 요루바어의 성조를 표기에 반영할 것을 고집했다.",
+        "en": "Crowther published a Yoruba grammar and vocabulary in 1843 and a translation of four New Testament books in 1852. Working on with his assistant Thomas King, the whole Yoruba Bible was published in 1884. It is regarded as the first Bible translation made by a native speaker of an African language, and Crowther insisted that the spelling show Yoruba's tones.",
+        "zh-TW": "克勞瑟於1843年出版約魯巴語文法與詞彙，1852年出版四卷新約譯本。他與助手托馬斯·金持續翻譯，1884年約魯巴語全本聖經問世。這被視為第一部由非洲語言母語者親自翻譯的聖經，克勞瑟並堅持在文字中標示約魯巴語的聲調。"
+      },
+      "sources": [
+        5,
+        6
+      ]
+    },
+    {
+      "year": "1846",
+      "from": 1846,
+      "tags": [
+        "mission",
+        "founding"
+      ],
+      "title": {
+        "ko": "칼라바르에 장로교 선교 시작",
+        "en": "Presbyterian mission begins at Calabar",
+        "zh-TW": "長老會在卡拉巴爾展開宣教"
+      },
+      "text": {
+        "ko": "자메이카에 살던 아프리카계 해방 노예들의 뜻에 따라 자메이카 노회가 선교 요청을 받아들였고, 스코틀랜드인과 자메이카인 선교사들을 이끈 호프 매스터턴 워델이 1846년 4월 10일 동남부 칼라바르에 도착했다. 이 선교는 1858년 비아프라만 노회, 1921년 비아프라 대회, 1952년 동나이지리아 장로교회를 거쳐 1960년 6월 16일 나이지리아 장로교회가 됐다.",
+        "en": "Inspired by freed slaves of African descent in Jamaica, the Jamaican Presbytery took up the call, and a party of Scottish and Jamaican missionaries led by Hope Masterton Waddell landed at Calabar in the south-east on 10 April 1846. The mission became the Presbytery of the Bight of Biafra in 1858, the Synod of Biafra in 1921 and the Presbyterian Church of Eastern Nigeria in 1952, and on 16 June 1960 the Presbyterian Church of Nigeria.",
+        "zh-TW": "受牙買加非洲裔獲釋奴隸的感召，牙買加中會接下宣教呼召；由霍普·馬斯特頓·沃德爾帶領的蘇格蘭與牙買加宣教士於1846年4月10日抵達東南部的卡拉巴爾。這項宣教於1858年成為比亞法拉灣中會，1921年成為比亞法拉大會，1952年改名東奈及利亞長老會，1960年6月16日成為奈及利亞長老會。"
+      },
+      "sources": [
+        7
+      ]
+    },
+    {
+      "year": "1850",
+      "from": 1850,
+      "tags": [
+        "mission",
+        "founding"
+      ],
+      "title": {
+        "ko": "침례교 선교와 나이지리아 침례교총회",
+        "en": "Baptist mission and the Nigerian Baptist Convention",
+        "zh-TW": "浸信會宣教與奈及利亞浸信會聯會"
+      },
+      "text": {
+        "ko": "미국 남침례교가 파송한 토머스 제퍼슨 보웬이 1850년 8월 5일 바다그리 지역에 도착했다. 각지의 침례교회는 1914년 3월 전국 조직인 나이지리아 침례교총회로 묶였다. 본부는 이바단에 있으며 아프리카에서 가장 큰 침례교단으로 꼽힌다.",
+        "en": "Thomas Jefferson Bowen, sent by the Southern Baptist Convention of the United States, arrived in the Badagry area on 5 August 1850. In March 1914 Baptist churches formed a national body, the Nigerian Baptist Convention. Based in Ibadan, it is described as the largest Baptist denomination in Africa.",
+        "zh-TW": "美國南方浸信會差派的托馬斯·傑佛遜·鮑恩於1850年8月5日抵達巴達格里地區。1914年3月，各地浸信會組成全國性的奈及利亞浸信會聯會，總部設於伊巴丹，被視為非洲最大的浸信會宗派。"
+      },
+      "sources": [
+        8,
+        9
+      ]
+    },
+    {
+      "year": "1864",
+      "from": 1864,
+      "tags": [
+        "founding",
+        "mission"
+      ],
+      "title": {
+        "ko": "크라우더, 성공회 첫 아프리카인 주교",
+        "en": "Crowther becomes the first African Anglican bishop",
+        "zh-TW": "克勞瑟成為聖公會首位非洲籍主教"
+      },
+      "text": {
+        "ko": "요루바 출신으로 소년 시절 노예로 팔렸다가 영국 해군에 구출된 크라우더는 1843년 서품을 받았고, 1857년 아프리카인으로만 구성된 니제르 선교를 맡았다. 1864년 '여왕의 영토 밖 서아프리카 지역'의 주교로 축성됐으나, 1880년대 유럽 선교사들이 그의 사역자들을 비판하며 선교를 장악했다. 크라우더는 1890년 사임했고 1891년 12월 31일 세상을 떠났다.",
+        "en": "Crowther, a Yoruba who had been enslaved as a boy and freed by the British navy, was ordained in 1843 and in 1857 was put in charge of a Niger mission with an all-African staff. In 1864 he was consecrated bishop of \"the countries of Western Africa beyond the limits of the Queen's dominions\", but in the 1880s European missionaries criticised his staff and took over the mission. Crowther resigned in 1890 and died on 31 December 1891.",
+        "zh-TW": "克勞瑟出身約魯巴族，少年時被賣為奴，後被英國海軍救出。他於1843年按立，1857年負責一個全由非洲人組成的尼日河宣教團。1864年他被祝聖為「英國領土以外西非」的主教，但1880年代歐洲宣教士批評他的同工並接管了宣教團。克勞瑟於1890年辭職，1891年12月31日逝世。"
+      },
+      "sources": [
+        10,
+        6,
+        5
+      ],
+      "image": {
+        "file": "File:Bishop Samuel Ajayi Crowther 1867.png",
+        "alt": {
+          "ko": "1867년 무렵의 새뮤얼 아자이 크라우더 주교",
+          "en": "Bishop Samuel Ajayi Crowther, around 1867",
+          "zh-TW": "約1867年的撒母耳·阿賈伊·克勞瑟主教"
+        },
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Bishop_Samuel_Ajayi_Crowther_1867.png/960px-Bishop_Samuel_Ajayi_Crowther_1867.png",
+        "page": "https://commons.wikimedia.org/wiki/File:Bishop_Samuel_Ajayi_Crowther_1867.png",
+        "width": 640,
+        "height": 1130,
+        "author": "Unknown author",
+        "license": "Public domain"
+      }
+    },
+    {
+      "year": "1876",
+      "from": 1876,
+      "tags": [
+        "mission",
+        "social"
+      ],
+      "title": {
+        "ko": "메리 슬레서와 칼라바르 선교",
+        "en": "Mary Slessor in Calabar",
+        "zh-TW": "瑪麗·斯萊瑟與卡拉巴爾宣教"
+      },
+      "text": {
+        "ko": "스코틀랜드 던디의 방직공장 노동자 출신 메리 슬레서가 연합장로교회 선교사로 1876년 9월 칼라바르에 도착했다. 1888년 내륙의 오코용으로 옮겨 살았고, 1892년 이 지역 부영사로 임명돼 마을 재판을 맡았다. 쌍둥이를 불길하게 여겨 버리던 관습 속에서 버려진 쌍둥이와 고아를 거둬 길렀으며, 1915년 1월 13일 나이지리아에서 세상을 떠났다.",
+        "en": "Mary Slessor, a former mill worker from Dundee, Scotland, arrived in Calabar in September 1876 as a missionary of the United Presbyterian Church. In 1888 she moved inland to Okoyong, and in 1892 she was made vice-consul there, hearing cases in the local court. Where twins were believed to be ill-omened and were abandoned, she took in and raised twins and orphans. She died in Nigeria on 13 January 1915.",
+        "zh-TW": "出身蘇格蘭丹地紡織廠女工的瑪麗·斯萊瑟，於1876年9月以聯合長老會宣教士身分抵達卡拉巴爾。1888年她移居內陸的奧科永，1892年獲任命為當地副領事，主持村落法庭。在雙胞胎被視為不祥而遭遺棄的習俗下，她收養撫育被棄的雙胞胎與孤兒。1915年1月13日她在奈及利亞逝世。"
+      },
+      "sources": [
+        11,
+        12
+      ],
+      "image": {
+        "file": "File:Mary Slessor and Four Children, Old Calabar, late 19th century (imp-cswc-GB-237-CSWC47-LS2-036).jpg",
+        "alt": {
+          "ko": "19세기 후반 칼라바르에서 아이 넷과 함께 있는 메리 슬레서",
+          "en": "Mary Slessor with four children in Calabar, late 19th century",
+          "zh-TW": "19世紀末在卡拉巴爾與四個孩子合影的瑪麗·斯萊瑟"
+        },
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Mary_Slessor_and_Four_Children%2C_Old_Calabar%2C_late_19th_century_%28imp-cswc-GB-237-CSWC47-LS2-036%29.jpg/960px-Mary_Slessor_and_Four_Children%2C_Old_Calabar%2C_late_19th_century_%28imp-cswc-GB-237-CSWC47-LS2-036%29.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Mary_Slessor_and_Four_Children,_Old_Calabar,_late_19th_century_(imp-cswc-GB-237-CSWC47-LS2-036).jpg",
+        "width": 640,
+        "height": 641,
+        "author": "Unknown author",
+        "license": "Public domain"
+      }
+    },
+    {
+      "year": "1893–1954",
+      "from": 1893,
+      "to": 1954,
+      "tags": [
+        "mission",
+        "founding"
+      ],
+      "title": {
+        "ko": "북부 선교와 서아프리카복음교회(ECWA)",
+        "en": "Missions to the north and the birth of ECWA",
+        "zh-TW": "北部宣教與西非福音教會（ECWA）"
+      },
+      "text": {
+        "ko": "월터 고언스, 토머스 켄트, 롤런드 빙엄이 1893년 12월 4일 바다그리에 도착해 내륙 '수단' 지역 선교에 나섰다. 고언스와 켄트는 1894년 병으로 숨졌지만, 이 노력에서 수단내지선교회(SIM)가 생겨났고 1901~1910년 파티기, 비다 등에 선교 거점이 세워졌다. 1954년 이 교회들은 서아프리카복음교회(ECWA, 지금의 이름은 '모두를 얻는 복음교회')로 조직됐다.",
+        "en": "Walter Gowans, Thomas Kent and Rowland Bingham landed at Badagry on 4 December 1893 to reach the inland \"Sudan\". Gowans and Kent died of illness in 1894, but the effort produced the Sudan Interior Mission (SIM), which opened stations such as Patigi and Bida between 1901 and 1910. In 1954 these churches were organised as the Evangelical Church of West Africa (ECWA, now the Evangelical Church Winning All).",
+        "zh-TW": "華特·高恩斯、托馬斯·肯特與羅蘭·賓漢於1893年12月4日抵達巴達格里，要向內陸的「蘇丹」地區宣教。高恩斯與肯特於1894年病逝，但這番努力催生了蘇丹內地會（SIM），並在1901至1910年間於帕蒂吉、比達等地設立宣教站。1954年，這些教會組成西非福音教會（ECWA，今名「贏得萬人福音教會」）。"
+      },
+      "sources": [
+        13
+      ]
+    },
+    {
+      "year": "1918–1941",
+      "from": 1918,
+      "to": 1941,
+      "tags": [
+        "founding",
+        "revival"
+      ],
+      "title": {
+        "ko": "알라두라 교회의 등장",
+        "en": "The rise of the Aladura churches",
+        "zh-TW": "阿拉杜拉教會興起"
+      },
+      "text": {
+        "ko": "1918년 무렵 독감 유행 뒤 한 성공회 신자가 병자를 위해 기도하는 '귀한 돌(다이아몬드) 모임'을 만들었고, 1925년 그룹과 스랍(C&S), 1930년 주님의 교회(알라두라)가 세워졌다. '알라두라'는 요루바어로 '기도하는 사람들'이라는 뜻이다. 1930년대 조지프 바발롤라가 이끈 부흥으로 수천 명이 신자가 됐고, 그는 1941년 독립 교단인 그리스도사도교회(CAC)를 세웠다.",
+        "en": "After the influenza epidemic of about 1918, an Anglican formed the Precious Stone (Diamond) Society to pray for the sick; the Cherubim and Seraphim followed in 1925 and the Church of the Lord (Aladura) in 1930. Aladura is Yoruba for \"praying people\". A revival led by Joseph Babalola in the 1930s converted thousands, and in 1941 he founded the independent Christ Apostolic Church.",
+        "zh-TW": "約1918年流感疫情之後，一位聖公會信徒成立為病人禱告的「寶石（鑽石）會」；1925年基路伯與撒拉弗會、1930年主的教會（阿拉杜拉）相繼成立。「阿拉杜拉」在約魯巴語中意為「禱告的人」。1930年代約瑟·巴巴羅拉帶領的復興使數千人歸信，他並於1941年創立獨立的基督使徒教會。"
+      },
+      "sources": [
+        14
+      ]
+    },
+    {
+      "year": "1952–2004",
+      "from": 1952,
+      "to": 2004,
+      "tags": [
+        "revival",
+        "founding"
+      ],
+      "title": {
+        "ko": "오순절·은사주의 교회의 급성장",
+        "en": "Pentecostal and charismatic churches grow rapidly",
+        "zh-TW": "五旬節派與靈恩派教會快速成長"
+      },
+      "text": {
+        "ko": "그룹과 스랍 출신 조사이어 아킨다요미가 1952년 라고스 에부테메타에서 교인 9명의 가정 모임으로 구속받은그리스도의하나님교회(RCCG)를 시작했다. 1972년 벤슨 이다호사의 하나님의교회선교회, 1975년 디퍼라이프 성경교회, 1986년 데이비드 오예데포의 위너스 채플이 이어졌다. RCCG는 이녹 아데보예가 이끈 1980~2004년 사이 회중 약 42개에서 약 7,000개로 늘었다.",
+        "en": "Josiah Akindayomi, a former member of the Cherubim and Seraphim, began the Redeemed Christian Church of God (RCCG) in 1952 as a house fellowship of nine people in Ebute-Metta, Lagos. Benson Idahosa's Church of God Mission International (1972), Deeper Life Bible Church (1975) and David Oyedepo's Winners' Chapel (1986) followed. Under Enoch Adeboye the RCCG grew from about 42 congregations in 1980 to around 7,000 in 2004.",
+        "zh-TW": "曾屬基路伯與撒拉弗會的約西亞·阿金達約米，於1952年在拉哥斯埃布特梅塔以9人的家庭聚會開始了救贖基督徒上帝教會（RCCG）。之後有1972年本森·伊達霍薩的上帝教會國際宣教會、1975年深層生命聖經教會、1986年大衛·奧耶德波的得勝者禮拜堂。在以諾·阿德博耶帶領下，RCCG的會眾從1980年約42個增至2004年約7,000個。"
+      },
+      "sources": [
+        14,
+        15
+      ]
+    },
+    {
+      "year": "1960–1970",
+      "from": 1960,
+      "to": 1970,
+      "tags": [
+        "politics",
+        "social"
+      ],
+      "title": {
+        "ko": "독립, 자치 교회, 그리고 내전",
+        "en": "Independence, self-governing churches and civil war",
+        "zh-TW": "獨立、教會自治與內戰"
+      },
+      "text": {
+        "ko": "나이지리아는 1960년 10월 1일 독립했고, 같은 시기 선교 교회들도 자치 교회가 됐다. 1960년 나이지리아 장로교회가 출범했고 감리교는 1962년 전국 연회를 이룬 뒤 1969년 영국 감리교회에서 자치했다. 1967년 기독교인이 많은 동부가 비아프라 독립을 선언하면서 1970년 1월까지 내전이 벌어졌고, 가톨릭과 개신교 단체가 함께 만든 '공동교회구호(JCA)'는 약 5,300회 비행으로 6만 톤가량의 구호품을 비아프라에 날랐다.",
+        "en": "Nigeria became independent on 1 October 1960, and the mission churches became self-governing around the same time: the Presbyterian Church of Nigeria took its name in 1960, and the Methodists formed a national conference in 1962 and became autonomous from British Methodism in 1969. From 1967, when the largely Christian east declared itself Biafra, civil war lasted until January 1970; Joint Church Aid, formed by Catholic and Protestant agencies, flew some 5,300 missions carrying about 60,000 tons of relief into Biafra.",
+        "zh-TW": "奈及利亞於1960年10月1日獨立，各宣教教會也在同一時期走向自治：奈及利亞長老會於1960年定名，衛理公會於1962年組成全國年議會，1969年脫離英國衛理公會而自治。1967年基督徒居多的東部宣布成立比亞法拉，內戰持續到1970年1月；由天主教與基督新教機構組成的「聯合教會救援」（JCA）共飛行約5,300架次，向比亞法拉運送約6萬噸救援物資。"
+      },
+      "sources": [
+        16,
+        7,
+        2,
+        17,
+        18
+      ]
+    },
+    {
+      "year": "1976",
+      "from": 1976,
+      "tags": [
+        "split_union",
+        "politics"
+      ],
+      "title": {
+        "ko": "나이지리아기독교협회(CAN) 결성",
+        "en": "The Christian Association of Nigeria is formed",
+        "zh-TW": "奈及利亞基督教協會（CAN）成立"
+      },
+      "text": {
+        "ko": "군사정부가 교회 지도자들을 라고스 도단 병영으로 불러 학교에서 낭송할 '국가 서약'을 논의한 뒤, 지도자들이 1976년 8월 27일 라고스의 가톨릭 사무국에 모여 나이지리아기독교협회를 만들었다. 처음에는 가톨릭과 성공회·감리교·침례교·장로교 등 주류 개신교만 참여했으나, 1988년까지 오순절 교회들도 들어왔다. 이후 CAN은 정부를 상대로 기독교인의 입장을 대변하는 대표 기구가 됐다.",
+        "en": "After the military government called church leaders to Dodan Barracks in Lagos to consult them on a national pledge for schools, the leaders met at the Catholic Secretariat in Lagos on 27 August 1976 and formed the Christian Association of Nigeria. At first only the Catholic Church and mainline Protestant churches such as the Anglicans, Methodists, Baptists and Presbyterians took part; by 1988 Pentecostal churches had joined. CAN became the main voice of Christians in dealings with the state.",
+        "zh-TW": "軍政府召集教會領袖到拉哥斯的多丹軍營，商討學校誦讀的「國家誓詞」後，領袖們於1976年8月27日在拉哥斯的天主教秘書處聚會，成立奈及利亞基督教協會。起初只有天主教與聖公會、衛理公會、浸信會、長老會等主流新教教會參加，到1988年五旬節派教會也已加入。此後CAN成為基督徒面對政府時的主要代表機構。"
+      },
+      "sources": [
+        19,
+        14
+      ]
+    },
+    {
+      "year": "2000",
+      "from": 2000,
+      "tags": [
+        "politics",
+        "persecution"
+      ],
+      "title": {
+        "ko": "북부의 샤리아 확대와 카두나 유혈 충돌",
+        "en": "Sharia in the north and the Kaduna violence",
+        "zh-TW": "北部擴大實施伊斯蘭教法與卡杜納流血衝突"
+      },
+      "text": {
+        "ko": "1999년부터 북부 주들이 이슬람법(샤리아) 법원의 관할을 형사법까지 넓혀 모두 12개 주가 이를 도입했다. 카두나주에서 도입 논의가 일자 많은 기독교인이 반대했다. CAN 카두나 지부가 2000년 2월 21일 벌인 항의 시위는 양측의 대규모 유혈 충돌로 번졌다. 휴먼라이츠워치는 2월과 5월 두 차례 충돌로 최소 2,000명이 숨졌다고 집계했다(주 정부 조사위원회는 2월에만 최소 1,295명).",
+        "en": "From 1999 northern states extended the jurisdiction of sharia courts to criminal law, and twelve states eventually did so. When it was proposed in Kaduna State, many Christians opposed it; the Kaduna branch of CAN held a protest on 21 February 2000 that turned into massive violence on both sides. Human Rights Watch counts at least 2,000 dead in the February and May clashes; a state judicial commission found at least 1,295 killed in February alone.",
+        "zh-TW": "自1999年起，北部各州把伊斯蘭教法（沙里亞）法院的管轄擴及刑法，最終共有12個州實施。卡杜納州討論引進時，許多基督徒表示反對，CAN卡杜納分會於2000年2月21日發起抗議，隨即演變為雙方大規模流血衝突。人權觀察統計2月與5月兩波衝突至少2,000人死亡；州司法調查委員會則認定僅2月就至少1,295人喪生。"
+      },
+      "sources": [
+        20,
+        21
+      ]
+    },
+    {
+      "year": "2009–2025",
+      "from": 2009,
+      "to": 2025,
+      "tags": [
+        "persecution"
+      ],
+      "title": {
+        "ko": "보코하람 반란과 교회 공격",
+        "en": "The Boko Haram insurgency and attacks on churches",
+        "zh-TW": "博科聖地叛亂與教會遇襲"
+      },
+      "text": {
+        "ko": "2009년 7월 보코하람의 봉기로 북부 4개 주에서 800명 이상이 숨진 뒤, 이 단체는 교회와 기독교인을 거듭 공격했다. 2011년 성탄절 마달라의 성 테레사 가톨릭 성당 폭탄 공격으로 43명이 숨졌고, 보코하람은 정부에 협력한다고 본 무슬림 성직자와 지도자들도 공격했다. 퓨리서치센터는 보코하람과 ISWAP가 교회와 모스크를 불태웠으며, 중부 벨트에서는 주로 기독교인 농민과 주로 무슬림 목축민 사이의 땅과 자원 분쟁이 폭력으로 번졌다고 정리했다.",
+        "en": "After Boko Haram's uprising in July 2009 left more than 800 dead in four northern states, the group repeatedly attacked churches and Christians; the Christmas Day 2011 bombing of St Theresa's Catholic Church in Madalla killed 43. It also attacked Muslim clerics and leaders it saw as siding with the government. Pew Research Center notes that Boko Haram and ISWAP have burned churches and mosques, and that in the Middle Belt disputes over land between mainly Christian farmers and mainly Muslim herders have turned violent.",
+        "zh-TW": "2009年7月博科聖地起事，在北部4個州造成800多人死亡；此後該組織一再攻擊教會與基督徒，2011年聖誕節馬達拉聖德蘭天主堂爆炸案造成43人死亡。它也攻擊被認為與政府合作的穆斯林教士和領袖。皮尤研究中心指出，博科聖地與「伊斯蘭國西非省」（ISWAP）曾焚燒教堂與清真寺；在中部地帶，以基督徒為主的農民與以穆斯林為主的牧民之間的土地與資源糾紛也演變成暴力。"
+      },
+      "sources": [
+        22,
+        23
+      ]
+    }
+  ],
+  "issues": [
+    {
+      "asOf": "2020",
+      "tags": [
+        "statistics"
+      ],
+      "title": {
+        "ko": "기독교인은 얼마나 될까: 인구조사 없는 추정치",
+        "en": "How many Christians? Estimates without a census",
+        "zh-TW": "基督徒有多少：沒有普查的估計"
+      },
+      "text": {
+        "ko": "나이지리아는 1963년 이후 종교별 인구조사 결과를 공개하지 않아(1973년 조사는 발표되지 않음) 추정치에 기댄다. 퓨리서치센터는 인구보건조사 자료를 바탕으로 2020년 무슬림 56.1%, 기독교인 43.4%로 추산했고, 기독교인은 2010~2020년 25% 늘어 약 9,300만 명이 됐다. 2006년 퓨 조사에서는 나이지리아 개신교인 열 명 중 약 여섯 명이 오순절·은사주의 신자였다.",
+        "en": "Nigeria has published no census data on religion since 1963 (the 1973 results were never released), so figures are estimates. Using Demographic and Health Survey data, Pew Research Center estimates that in 2020 Muslims were 56.1% and Christians 43.4% of the population; the Christian population grew 25% between 2010 and 2020 to about 93 million. In Pew's 2006 survey, about six in ten Nigerian Protestants were Pentecostal or charismatic.",
+        "zh-TW": "奈及利亞自1963年後就沒有公布宗教別的普查資料（1973年的結果從未發表），因此只能依靠估計。皮尤研究中心根據人口與健康調查資料估計，2020年穆斯林占56.1%、基督徒占43.4%；基督徒人口在2010至2020年間成長25%，約達9,300萬人。在皮尤2006年的調查中，奈及利亞基督新教徒約每十人有六人屬五旬節派或靈恩派。"
+      },
+      "sources": [
+        23,
+        14
+      ]
+    },
+    {
+      "asOf": "2026",
+      "tags": [
+        "persecution",
+        "statistics"
+      ],
+      "title": {
+        "ko": "기독교인 피해와 엇갈리는 통계",
+        "en": "Violence against Christians and disputed figures",
+        "zh-TW": "基督徒受害與分歧的統計"
+      },
+      "text": {
+        "ko": "오픈도어선교회의 2026년 세계 기독교 박해 순위에서 나이지리아는 7위였고, 조사 기간에 신앙과 관련해 숨진 기독교인 4,849명 가운데 3,490명이 나이지리아에서 나왔다고 집계했다. 반면 분쟁자료단체 ACLED 자료를 분석한 BBC 보도에 따르면 2009년 이후 표적 정치 폭력으로 숨진 민간인 약 5만 3,000명에는 무슬림과 기독교인이 모두 포함되며, 2020년부터 2025년 9월까지 기독교인을 특정해 노린 사건은 384건, 사망자는 317명이었다. 나이지리아 정부는 테러 조직이 종교와 상관없이 공격한다는 입장이다.",
+        "en": "Open Doors' 2026 World Watch List ranks Nigeria 7th and counts 3,490 of the 4,849 Christians killed for faith-related reasons worldwide in its study period as Nigerian. A BBC analysis of ACLED conflict data, by contrast, found that the roughly 53,000 civilians killed in targeted political violence since 2009 include both Muslims and Christians, and that 384 incidents from 2020 to September 2025 specifically targeted Christians, with 317 deaths. The Nigerian government says terrorists attack Muslims, Christians and people of no faith alike.",
+        "zh-TW": "敞開的門2026年「世界守望名單」將奈及利亞列為第7名，並統計調查期間全球因信仰相關原因遇害的4,849名基督徒中，有3,490人在奈及利亞。相對地，BBC分析武裝衝突資料庫ACLED的資料指出，2009年以來在針對性政治暴力中喪生的約5萬3,000名平民包括穆斯林與基督徒；2020年至2025年9月專門針對基督徒的事件有384起，死亡317人。奈及利亞政府則表示，恐怖分子不分穆斯林、基督徒或無信仰者一律攻擊。"
+      },
+      "sources": [
+        24,
+        25,
+        26
+      ]
+    },
+    {
+      "asOf": "2025",
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "미국의 '특별우려국' 지정",
+        "en": "US designation as a \"Country of Particular Concern\"",
+        "zh-TW": "美國將奈及利亞列為「特別關注國」"
+      },
+      "text": {
+        "ko": "도널드 트럼프 미국 대통령은 2025년 10월 31일 기독교인이 위협받고 있다며 나이지리아를 종교 자유 '특별우려국'에 올리겠다고 발표했다. 알자지라는 전문가들이 이런 구도를 대체로 부정확하다고 본다고 전했고, 나이지리아 정부는 현실을 크게 왜곡한 주장이라면서도 치명적인 폭력이 있다는 사실은 부정하지 않았다. 퓨리서치센터는 2022년 기준 나이지리아를 종교 관련 사회적 적대가 '매우 높은' 7개국 가운데 하나로 분류했다.",
+        "en": "On 31 October 2025 US President Donald Trump announced that Nigeria would be placed on the State Department's list of \"Countries of Particular Concern\" for religious freedom, citing a threat to Christians. Al Jazeera reported that experts consider this framing largely inaccurate, and Nigeria's government called the claims a gross misrepresentation while not denying deadly violence. Pew Research Center rated Nigeria, as of 2022, one of seven countries with \"very high\" social hostilities involving religion.",
+        "zh-TW": "美國總統川普於2025年10月31日宣布，以基督徒受到威脅為由，將奈及利亞列入國務院的宗教自由「特別關注國」名單。半島電視台報導，專家認為這種說法大致不準確；奈及利亞政府稱相關說法嚴重扭曲現實，但並未否認致命暴力的存在。皮尤研究中心則將奈及利亞列為2022年宗教相關社會敵對程度「非常高」的7個國家之一。"
+      },
+      "sources": [
+        27,
+        24,
+        23
+      ]
+    },
+    {
+      "asOf": "2025",
+      "tags": [
+        "statistics"
+      ],
+      "title": {
+        "ko": "교단 규모: 교회 발표와 조사의 차이",
+        "en": "Denomination sizes: church claims and surveys",
+        "zh-TW": "宗派規模：教會說法與調查的落差"
+      },
+      "text": {
+        "ko": "나이지리아 성공회는 2016년 교인이 1,800만 명이 넘는다고 밝혔지만, 대표성 있는 조사 네 개를 분석한 2020년 연구는 스스로 성공회 신자라고 답하는 사람이 800만 명이 안 될 것으로 추정했다. 나이지리아 침례교총회는 약 900만 명(2022년 교단 자료, 1만 104개 교회)에서 1,100만 명까지 숫자가 엇갈리고, 감리교회는 약 200만 명·4,260개 교회, ECWA는 약 1,000만 명의 예배자를 내세운다. 대부분 교단이 직접 밝힌 수치여서 서로 비교하기 어렵다.",
+        "en": "The Church of Nigeria said in 2016 that it had over 18 million members, but a 2020 study of four representative surveys estimated that fewer than 8 million Nigerians identify as Anglican. Figures for the Nigerian Baptist Convention range from about 9 million (church data for 2022, 10,104 churches) to 11 million; Methodist Church Nigeria reports about 2 million members in 4,260 churches, and ECWA about 10 million worshippers. Most are the churches' own figures and are hard to compare.",
+        "zh-TW": "奈及利亞聖公會在2016年表示會友超過1,800萬人，但2020年一項分析四份具代表性調查的研究估計，自認為聖公會信徒的奈及利亞人不到800萬。奈及利亞浸信會聯會的數字從約900萬人（2022年教會資料，10,104間教會）到1,100萬人不等；奈及利亞衛理公會約有200萬會友、4,260間教會，ECWA則稱約有1,000萬名禮拜者。這些多半是教會自行公布的數字，難以互相比較。"
+      },
+      "sources": [
+        4,
+        28,
+        9,
+        2,
+        13
+      ]
+    },
+    {
+      "asOf": "2025",
+      "tags": [
+        "split_union"
+      ],
+      "title": {
+        "ko": "나이지리아 성공회와 캔터베리의 결별",
+        "en": "The Church of Nigeria breaks with Canterbury",
+        "zh-TW": "奈及利亞聖公會與坎特伯里決裂"
+      },
+      "text": {
+        "ko": "2025년 10월 동성혼을 지지해 온 세라 멀랠리가 첫 여성 캔터베리 대주교로 지명되자, 나이지리아 성공회는 잉글랜드 성공회 지도부와 캔터베리 대주교를 공식적으로 인정하지 않겠다고 밝혔다. 헨리 은두쿠바 대주교는 이 임명을 '참담하다'고 했고, 교회는 보수 성공회 연대인 GAFCON에 대한 지지를 재확인했다. 같은 해 나이지리아 성공회는 웨일스 성공회와도 관계를 끊었다.",
+        "en": "When Sarah Mullally, who has supported same-sex marriage, was named the first woman Archbishop of Canterbury in October 2025, the Church of Nigeria formally rejected the leadership of the Church of England and the Archbishop of Canterbury. Primate Henry Ndukuba called the appointment \"devastating\", and the church reaffirmed its commitment to the conservative GAFCON movement. The same year it also cut ties with the Church in Wales.",
+        "zh-TW": "2025年10月，曾支持同性婚姻的莎拉·穆拉利獲任命為首位女性坎特伯里大主教後，奈及利亞聖公會正式表示不承認英格蘭教會的領導與坎特伯里大主教。大主教亨利·恩杜庫巴稱這項任命「令人痛心」，教會並重申支持保守派聯盟GAFCON。同年，奈及利亞聖公會也與威爾斯聖公會斷絕關係。"
+      },
+      "sources": [
+        29,
+        4
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "Freeman, Thomas Birch (A)",
+      "publisher": "Dictionary of African Christian Biography",
+      "url": "https://dacb.org/stories/ghana/freeman-t/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 2,
+      "title": "Nigeria",
+      "publisher": "The Methodist Church in Britain",
+      "url": "https://www.methodist.org.uk/for-churches/global-relationships/partner-churches-and-organisations/africa/nigeria/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 3,
+      "title": "Townsend, Henry",
+      "publisher": "Dictionary of African Christian Biography",
+      "url": "https://dacb.org/stories/nigeria/townsend-henry/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 4,
+      "title": "Church of Nigeria",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Church_of_Nigeria",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 5,
+      "title": "Samuel Ajayi Crowther",
+      "publisher": "Wycliffe Bible Translators (UK)",
+      "url": "https://wycliffe.org.uk/story/samuel-crowther",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 6,
+      "title": "Crowther, Samuel Ajayi (A) (Andrew F. Walls)",
+      "publisher": "Dictionary of African Christian Biography",
+      "url": "https://dacb.org/stories/nigeria/legacy-crowther/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 7,
+      "title": "History",
+      "publisher": "Presbyterian Church of Nigeria",
+      "url": "https://pcnonline.ng/?p=2020",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 8,
+      "title": "Nigerian Baptist Convention",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Nigerian_Baptist_Convention",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 9,
+      "title": "Changes in the Role and Status of Women in the Nigerian Baptist Convention, 1914–2021",
+      "publisher": "Religions 15(9), MDPI (2024)",
+      "url": "https://www.mdpi.com/2077-1444/15/9/1079/html",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 10,
+      "title": "Crowther, Samuel Adjai [or Ajayi] (c. 1807-1891)",
+      "publisher": "Boston University School of Theology, History of Missiology",
+      "url": "https://www.bu.edu/missiology/missionary-biography/c-d/crowther-samuel-adjai-or-ajayi-c-1807-1891",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 11,
+      "title": "Slessor, Mary (A)",
+      "publisher": "Dictionary of African Christian Biography",
+      "url": "https://dacb.org/stories/nigeria/slessor-mary/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 12,
+      "title": "Mary Slessor",
+      "publisher": "EBSCO Research Starters",
+      "url": "https://ebsco.com/research-starters/womens-studies-and-feminism/mary-slessor",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 13,
+      "title": "Our History",
+      "publisher": "Evangelical Church Winning All (ECWA)",
+      "url": "https://ecwaglobal.org/our-history/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 14,
+      "title": "Historical Overview of Pentecostalism in Nigeria",
+      "publisher": "Pew Research Center (2006-10-05)",
+      "url": "https://www.pewresearch.org/religion/2006/10/05/historical-overview-of-pentecostalism-in-nigeria/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 15,
+      "title": "Our History",
+      "publisher": "The Redeemed Christian Church of God",
+      "url": "https://www.rccg.org/?p=3284",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 16,
+      "title": "Nigerian Civil War",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Nigerian_Civil_War",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 17,
+      "title": "Joint Church Aid (JCA) Forms",
+      "publisher": "Remembering Biafra, The George Washington University (2022)",
+      "url": "https://blogs.gwu.edu/elliott-biafra/?p=737",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 18,
+      "title": "Biafran airlift",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Biafran_airlift",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 19,
+      "title": "Chapter Three. Origins of the Christian Association of Nigeria (CAN), in Iheanyi M. Enwerem, A Dangerous Awakening: The Politicization of Religion in Nigeria",
+      "publisher": "IFRA-Nigeria (1995), OpenEdition Books",
+      "url": "https://books.openedition.org/ifra/415",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 20,
+      "title": "Nigeria: The \"Miss World Riots\": Continued Impunity for Killings in Kaduna (II. Background)",
+      "publisher": "Human Rights Watch (2003)",
+      "url": "https://www.hrw.org/reports/2003/nigeria0703/2.htm",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 21,
+      "title": "Nigeria: Under Islamic Law, Rights Still Unprotected",
+      "publisher": "Human Rights Watch (2004-09-21)",
+      "url": "https://www.hrw.org/news/2004/09/21/nigeria-under-islamic-law-rights-still-unprotected",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 22,
+      "title": "Spiraling Violence: Boko Haram Attacks and Security Force Abuses in Nigeria",
+      "publisher": "Human Rights Watch (2012-10-11)",
+      "url": "https://www.hrw.org/node/256371",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 23,
+      "title": "5 facts about religion in Nigeria",
+      "publisher": "Pew Research Center (2025-11-11)",
+      "url": "https://www.pewresearch.org/short-reads/2025/11/11/5-facts-about-religion-in-nigeria/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 24,
+      "title": "Are Christians being persecuted in Nigeria as Trump claims?",
+      "publisher": "BBC News, republished by The Star (Kenya) (2025-11-06)",
+      "url": "https://www.the-star.co.ke/news/africa/2025-11-06-are-christians-being-persecuted-in-nigeria-as-trump-claims",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 25,
+      "title": "Violence Against Christians Reaches All-Time High In 15 Nations",
+      "publisher": "Religion Unplugged (2026-01-15)",
+      "url": "https://religionunplugged.com/news/2026/1/15/violence-against-christians-reaches-all-time-high-in-15-nations",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 26,
+      "title": "Nigeria Accounts for 72% of Christian Killings Worldwide, New Report Finds",
+      "publisher": "National Catholic Register / CNA (2026-01-16)",
+      "url": "https://www.ncregister.com/cna/nigeria-accounts-for-72-of-christian-killings-worldwide-new-report-finds",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 27,
+      "title": "Trump places Nigeria on watch list over claims of anti-Christian violence",
+      "publisher": "Al Jazeera (2025-10-31)",
+      "url": "https://www.aljazeera.com/news/2025/10/31/trump-places-nigeria-on-watch-list-over-claims-of-anti-christian-violence",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 28,
+      "title": "Demography of Anglicans in Sub-Saharan Africa: Estimating the Population of Anglicans in Kenya, Nigeria, South Africa, Tanzania and Uganda (Andrew McKinnon)",
+      "publisher": "Journal of Anglican Studies 18(1), Cambridge University Press (2020)",
+      "url": "https://www.cambridge.org/core/journals/journal-of-anglican-studies/article/abs/demography-of-anglicans-in-subsaharan-africa-estimating-the-population-of-anglicans-in-kenya-nigeria-south-africa-tanzania-and-uganda/833CD17ACFB3823B2F43DBA4FCBE1B1F",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 29,
+      "title": "New Archbishop Of Canterbury Sparks African Anglican Divide",
+      "publisher": "Religion Unplugged (2025-10-17)",
+      "url": "https://religionunplugged.com/news/female-archbishop-of-canterbury-sparks-african-anglican-divide",
+      "accessed": "2026-12-08"
+    }
+  ]
+}

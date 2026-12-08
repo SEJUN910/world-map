@@ -1,0 +1,716 @@
+{
+  "country": "cn",
+  "status": "published",
+  "updated": "2026-12-08",
+  "firstYear": 1807,
+  "title": {
+    "ko": "중국 개신교 역사",
+    "en": "History of Protestantism in China",
+    "zh-TW": "中國基督新教歷史"
+  },
+  "summary": {
+    "ko": "1807년 로버트 모리슨의 도착과 성경 번역부터 내지선교, 의화단 사건, 1949년 이후 삼자애국운동과 문화대혁명, 1979년 재개와 가정교회, 최근의 규제까지 중국 개신교의 흐름과 지금의 이슈를 정리했습니다.",
+    "en": "Chinese Protestant history: Robert Morrison in 1807, inland missions, the Boxer Uprising, the Three-Self Movement and Cultural Revolution, the reopening of 1979, house churches and today's regulation.",
+    "zh-TW": "從1807年馬禮遜來華與聖經翻譯、內地宣教、義和團事件，到1949年後的三自愛國運動與文化大革命、1979年恢復聚會與家庭教會，以及近年的宗教管理，整理中國基督新教的發展與當前議題。"
+  },
+  "overview": {
+    "ko": [
+      "중국 개신교는 1807년 런던선교회의 로버트 모리슨이 광저우에 오면서 시작됐다. 외국인의 거주와 전도가 엄격히 제한되던 시기라 모리슨은 동인도회사 통역관으로 머물며 성경을 번역했고, 1823년 윌리엄 밀른과 함께 옮긴 첫 중국어 성경 전서가 나왔다. 아편전쟁 뒤의 조약들로 개항장과 내륙 여행이 열리면서 선교가 넓어졌고, 1865년 허드슨 테일러가 세운 중국내지선교회는 내륙 깊숙이 선교사를 보냈다. 조약에 기댄 확장은 기독교를 외세와 연결 짓는 시선도 낳았고, 1900년 의화단 사건 때 많은 선교사와 중국인 신자가 목숨을 잃었다.",
+      "20세기 전반에는 1919년 『화합본(和合本)』 성경이 나와 지금까지 중국어권 개신교의 표준 성경으로 쓰이고, 예수가정, 부흥사 쑹상제(존 성), 왕밍다오처럼 중국인이 이끄는 교회와 부흥 운동이 자랐다. 1949년 중화인민공화국이 세워진 뒤 외국 선교사는 1953년까지 모두 떠났고, 개신교회는 국가와 연결된 삼자애국운동 아래로 묶였다. 이에 참여하지 않은 지도자들은 투옥됐고, 1966~1976년 문화대혁명 동안에는 모든 교회가 문을 닫았다.",
+      "1979년 예배가 다시 허용되면서 공인 교회(삼자교회·중국기독교협회)와 등록하지 않은 가정교회가 함께 빠르게 늘었다. 그러나 2014~2016년 저장성의 십자가 철거, 2018년 개정 종교사무조례 시행, 2025년 시온교회 지도자 구금처럼 통제는 다시 강해졌다. 신자 수는 조사 방법에 따라 약 1,800만 명에서 1억 명 이상까지 추정치가 크게 엇갈린다."
+    ],
+    "en": [
+      "Protestantism in China began in 1807, when Robert Morrison of the London Missionary Society arrived in Canton (Guangzhou). Foreigners' residence and preaching were tightly restricted, so Morrison stayed on as a translator for the East India Company while he translated the Bible; the first complete Chinese Bible he made with William Milne appeared in 1823. Treaties after the Opium Wars opened treaty ports and then inland travel, and the China Inland Mission, founded by Hudson Taylor in 1865, sent missionaries deep into the interior. Expansion under the treaties also led many to link Christianity with foreign power, and in the Boxer Uprising of 1900 many missionaries and Chinese Christians were killed.",
+      "In the early twentieth century the Chinese Union Version of 1919 became the standard Bible of Chinese-speaking Protestants, as it still is, and Chinese-led churches and revivals grew, among them the Jesus Family, the evangelist John Sung and Wang Mingdao's congregation in Beijing. After the People's Republic was founded in 1949, all foreign missionaries had left by 1953 and the Protestant churches were brought under the state-linked Three-Self Patriotic Movement. Leaders who refused to join were imprisoned, and during the Cultural Revolution of 1966–1976 every church was closed.",
+      "When worship was allowed again in 1979, both the officially recognised churches (the Three-Self Movement and the China Christian Council) and unregistered house churches grew quickly. Control has tightened again since, with the removal of church crosses in Zhejiang in 2014–2016, the revised Regulations on Religious Affairs in 2018 and the detention of Zion Church leaders in 2025. Estimates of the number of Protestants differ greatly by method, from about 18 million to more than 100 million."
+    ],
+    "zh-TW": [
+      "中國基督新教始於1807年倫敦傳道會的馬禮遜（Robert Morrison）抵達廣州。當時外國人的居留與傳教受到嚴格限制，馬禮遜以東印度公司翻譯員的身分留下並翻譯聖經；他與米憐（William Milne）合譯的第一部中文聖經全書於1823年出版。鴉片戰爭後的條約開放通商口岸，之後又允許外國人進入內地，1865年戴德生（Hudson Taylor）創立的內地會更把宣教士送往內陸各省。依靠條約擴展，也使不少人把基督教與外國勢力連在一起；1900年義和團事件中，許多宣教士與中國信徒遇害。",
+      "20世紀上半葉，1919年出版的《和合本》聖經成為華人基督新教的標準譯本，沿用至今；耶穌家庭、奮興佈道家宋尚節、王明道等由中國人帶領的教會與復興運動也逐漸成長。1949年中華人民共和國成立後，外國宣教士在1953年前全部離開，基督新教教會被納入與國家相連的三自愛國運動。拒絕參加的領袖遭到監禁，1966至1976年文化大革命期間所有教堂都被關閉。",
+      "1979年恢復宗教聚會後，官方承認的教會（三自愛國運動與中國基督教協會）和未登記的家庭教會都快速增長。但此後管控再度收緊：2014至2016年浙江拆除教堂十字架、2018年修訂的《宗教事務條例》施行、2025年錫安教會領袖被拘押。至於信徒人數，因調查方法不同，估計從約1,800萬到超過1億人，差距極大。"
+    ]
+  },
+  "events": [
+    {
+      "year": "1807",
+      "from": 1807,
+      "tags": [
+        "mission"
+      ],
+      "title": {
+        "ko": "로버트 모리슨의 도착",
+        "en": "Robert Morrison arrives",
+        "zh-TW": "馬禮遜來華"
+      },
+      "text": {
+        "ko": "런던선교회가 보낸 로버트 모리슨이 1807년 9월 마카오를 거쳐 광저우에 도착했다. 외국인 선교가 허용되지 않아 1809년부터 동인도회사 통역관으로 일하며 체류 자격을 얻었고, 1813년 신약 번역을 마쳐 이듬해 출간했다. 1814년 5월 첫 중국인 개신교 신자(차이가오로 알려짐)에게 세례를 주었고, 1834년 광저우에서 세상을 떠날 때까지 세례를 준 중국인은 10명이었다.",
+        "en": "Robert Morrison, sent by the London Missionary Society, reached Macau and then Canton in September 1807. Because missionary work by foreigners was not permitted, he took a post as translator for the East India Company in 1809, which gave him a legal basis to stay; he finished translating the New Testament in 1813 and published it the next year. In May 1814 he baptised the first Chinese Protestant, probably named Cai Gao, and by his death in Canton in 1834 he had baptised ten Chinese believers.",
+        "zh-TW": "倫敦傳道會差派的馬禮遜於1807年9月經澳門抵達廣州。由於當時不准外國人傳教，他自1809年起擔任東印度公司翻譯員以取得居留身分，並在1813年譯完新約、次年出版。1814年5月，他為第一位中國基督新教信徒（一般認為名叫蔡高）施洗；到1834年在廣州去世為止，共為10位中國信徒施洗。"
+      },
+      "sources": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "year": "1823",
+      "from": 1823,
+      "tags": [
+        "bible"
+      ],
+      "title": {
+        "ko": "첫 중국어 성경 전서 『신천성서』",
+        "en": "The first complete Chinese Bible",
+        "zh-TW": "第一部中文聖經全書《神天聖書》"
+      },
+      "text": {
+        "ko": "모리슨과 윌리엄 밀른은 1819년 11월 구약과 신약 번역을 모두 마쳤고, 이 성경은 1823년 말라카의 영화서원(英華書院)에서 목판으로 찍어 21책의 『신천성서(神天聖書)』로 나왔다. 세람포르의 마시먼과 라사르가 1822년에 조금 먼저 성경 전서를 냈지만, 선교사들 사이에서는 모리슨·밀른 역이 더 널리 쓰였다.",
+        "en": "Morrison and William Milne finished translating the whole Bible in November 1819, and it was printed from woodblocks at the Anglo-Chinese College in Malacca in 1823 as the Shentian Shengshu, in 21 volumes. Joshua Marshman and Joannes Lassar had published a complete Bible at Serampore slightly earlier, in 1822, but the Morrison–Milne version was the more widely used among missionaries.",
+        "zh-TW": "馬禮遜與米憐在1819年11月譯完新舊約全書，1823年由麻六甲英華書院以木版印行，題為《神天聖書》，共21冊。印度塞蘭坡的馬士曼（Joshua Marshman）與拉沙（Joannes Lassar）在1822年稍早出版了聖經全書，但在宣教士之間流通較廣的是馬禮遜與米憐的譯本。"
+      },
+      "sources": [
+        3,
+        4,
+        5
+      ],
+      "image": {
+        "file": "File:Morrison translating the Bible.png",
+        "alt": {
+          "ko": "중국인 조력자들과 함께 성경을 번역하는 로버트 모리슨 (조지 치너리의 1828년경 그림을 바탕으로 한 판화)",
+          "en": "Robert Morrison translating the Bible with Chinese assistants, an engraving after a painting by George Chinnery of about 1828",
+          "zh-TW": "馬禮遜與中國助手一同翻譯聖經（依據錢納利約1828年畫作的版畫）"
+        },
+        "src": "https://upload.wikimedia.org/wikipedia/commons/7/76/Morrison_translating_the_Bible.png",
+        "page": "https://commons.wikimedia.org/wiki/File:Morrison_translating_the_Bible.png",
+        "width": 640,
+        "height": 418,
+        "author": "George Chinnery",
+        "license": "Public domain"
+      }
+    },
+    {
+      "year": "1842–1860",
+      "from": 1842,
+      "to": 1860,
+      "tags": [
+        "politics",
+        "mission"
+      ],
+      "title": {
+        "ko": "조약으로 열린 개항장과 내륙",
+        "en": "Treaty ports and the opening of the interior",
+        "zh-TW": "條約開放口岸與內地"
+      },
+      "text": {
+        "ko": "제1차 아편전쟁을 끝낸 1842년 난징조약으로 다섯 항구가 열리고 홍콩이 영국에 넘어갔다. 1858~1860년의 톈진조약과 베이징조약은 외국인에게 내륙 여행을 비롯한 더 많은 권리를 주었고, 선교사들도 이 불평등 조약을 바탕으로 활동 범위를 넓혔다.",
+        "en": "The Treaty of Nanking, which ended the First Opium War in 1842, opened five treaty ports and ceded Hong Kong to Britain. The treaties of Tianjin and Beijing in 1858–1860 gave foreigners further rights, including travel anywhere inland, and missionaries widened their work under these unequal treaties.",
+        "zh-TW": "1842年結束第一次鴉片戰爭的《南京條約》開放五個通商口岸，並將香港割讓給英國。1858至1860年的《天津條約》與《北京條約》給予外國人更多權利，包括進入內地旅行；宣教士也藉這些不平等條約擴大了工作範圍。"
+      },
+      "sources": [
+        6,
+        7
+      ]
+    },
+    {
+      "year": "1851–1864",
+      "from": 1851,
+      "to": 1864,
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "태평천국",
+        "en": "The Taiping Heavenly Kingdom",
+        "zh-TW": "太平天國"
+      },
+      "text": {
+        "ko": "모리슨의 동역자였던 량파가 쓴 전도 책자 『권세양언(勸世良言)』을 1836년에 받은 훙슈취안은 자신을 하나님의 아들이자 예수의 동생으로 여기게 됐다. 1847년 광저우에서 침례교 선교사 이사카 로버츠에게 성경을 배웠지만 세례는 거절당했고, 1851년 1월 광시에서 태평천국을 선포해 1853년 난징을 수도로 삼았다. 기독교와 중국 전통 사상이 섞인 이 운동은 1864년 무너졌으며, 전쟁 사망자는 흔히 2,000만~3,000만 명으로 추산된다.",
+        "en": "Hong Xiuquan, who in 1836 received Good Words to Exhort the Age, the tracts of Liang Fa, an early convert of the Morrison–Milne mission, came to believe he was God's son and Jesus's younger brother. He studied the Bible in Canton in 1847 with the Baptist missionary Issachar Roberts, who declined to baptise him, proclaimed the Taiping Heavenly Kingdom in Guangxi in January 1851 and made Nanjing his capital in 1853. The movement, which mixed Christian ideas with Chinese traditions, collapsed in 1864; the war's dead are most often estimated at 20–30 million.",
+        "zh-TW": "洪秀全在1836年得到馬禮遜、米憐宣教團的早期信徒梁發所寫的《勸世良言》，後來相信自己是上帝之子、耶穌之弟。1847年他在廣州隨浸信會宣教士羅孝全（Issachar Roberts）學習聖經，但未獲施洗；1851年1月在廣西建號太平天國，1853年定都南京。這個混合基督教觀念與中國傳統思想的運動在1864年覆滅，戰爭死亡人數一般估計為2,000萬至3,000萬人。"
+      },
+      "sources": [
+        8,
+        9,
+        1
+      ]
+    },
+    {
+      "year": "1865",
+      "from": 1865,
+      "tags": [
+        "mission",
+        "founding"
+      ],
+      "title": {
+        "ko": "허드슨 테일러와 중국내지선교회",
+        "en": "Hudson Taylor and the China Inland Mission",
+        "zh-TW": "戴德生與內地會"
+      },
+      "text": {
+        "ko": "1865년 6월 영국 브라이턴에서 허드슨 테일러가 개항장이 아닌 내륙의 미전도 지역을 위한 중국내지선교회(CIM)를 세우기로 했다. 1866년 5월 새 선교사 16명과 함께 래머뮤어호를 타고 중국으로 떠났고, 회원들은 중국 옷을 입고 현지인처럼 살았다. 테일러가 세상을 떠난 1905년에 CIM은 회원 825명, 선교 거점 300여 곳, 중국인 신자 약 2만 5,000명을 둔 중국 최대의 선교 단체였다.",
+        "en": "In June 1865 at Brighton, England, Hudson Taylor resolved to found the China Inland Mission (CIM) to reach the inland provinces rather than the treaty ports. In May 1866 he sailed for China on the Lammermuir with sixteen new workers, and CIM members wore Chinese dress and lived as their neighbours did. When Taylor died in 1905 the CIM was the largest mission in China, with 825 members, more than 300 stations and about 25,000 Chinese converts.",
+        "zh-TW": "1865年6月，戴德生在英國布萊頓決定成立內地會（CIM），以通商口岸以外、尚未聽聞福音的內陸各省為對象。1866年5月，他帶著16位新宣教士搭乘蘭茂密爾號前往中國；內地會成員穿中國服裝，像當地人一樣生活。1905年戴德生去世時，內地會已是在華最大的宣教機構，有成員825人、宣教站300多處、中國信徒約2萬5,000人。"
+      },
+      "sources": [
+        10,
+        6
+      ],
+      "image": {
+        "file": "File:J Hudson Taylor 1865.jpg",
+        "alt": {
+          "ko": "중국내지선교회를 세운 1865년 무렵의 허드슨 테일러",
+          "en": "J. Hudson Taylor in 1865, the year he founded the China Inland Mission",
+          "zh-TW": "1865年創立內地會時的戴德生"
+        },
+        "src": "https://upload.wikimedia.org/wikipedia/commons/d/db/J_Hudson_Taylor_1865.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:J_Hudson_Taylor_1865.jpg",
+        "width": 640,
+        "height": 960,
+        "author": "Unknown",
+        "license": "Public domain"
+      }
+    },
+    {
+      "year": "1900",
+      "from": 1900,
+      "tags": [
+        "persecution"
+      ],
+      "title": {
+        "ko": "의화단 사건",
+        "en": "The Boxer Uprising",
+        "zh-TW": "義和團事件"
+      },
+      "text": {
+        "ko": "1900년 외국인과 기독교를 배척한 의화단이 화북 지역에서 기독교인을 공격했다. 개신교 선교사는 성인 135명 이상과 어린이 53명이 숨졌고, 그중 중국내지선교회가 성인 58명과 어린이 21명을 잃었다. 가톨릭과 개신교를 합한 중국인 기독교인 희생자는 약 3만 명으로 집계된다.",
+        "en": "In 1900 the Boxers, hostile to foreigners and to Christianity, attacked Christians across north China. More than 135 adult Protestant missionaries and 53 children were killed, among them 58 adults and 21 children of the China Inland Mission. About 30,000 Chinese Christians, Catholic and Protestant together, are counted among the dead.",
+        "zh-TW": "1900年，排斥外國人與基督教的義和團在華北各地攻擊基督徒。基督新教宣教士有135名以上成人與53名兒童遇害，其中內地會失去成人58名、兒童21名。天主教與基督新教合計的中國信徒死難者約3萬人。"
+      },
+      "sources": [
+        11,
+        6,
+        12
+      ]
+    },
+    {
+      "year": "1919",
+      "from": 1919,
+      "tags": [
+        "bible",
+        "split_union"
+      ],
+      "title": {
+        "ko": "『화합본』 성경 출간",
+        "en": "The Chinese Union Version",
+        "zh-TW": "《和合本》聖經出版"
+      },
+      "text": {
+        "ko": "1890년 상하이 개신교 선교사 대회가 여러 번역본을 하나로 모으는 '화합본(和合本)'을 함께 만들기로 했고, 처음에는 문리(文理, 문어체) 두 종과 관화(官話, 구어) 한 종이 계획됐다. 1919년 완성된 관화 화합본은 그 뒤 중국어권 개신교에서 가장 널리 쓰이는 성경이 됐다.",
+        "en": "The 1890 General Conference of Protestant missionaries in Shanghai decided to produce a joint Union Version of the Chinese Bible, planned at first as two literary (wenli) versions and one in vernacular Mandarin. The Mandarin Union Version, completed in 1919, has been by far the most widely used Bible among Chinese Protestants ever since.",
+        "zh-TW": "1890年在上海舉行的基督新教宣教士大會決定合作翻譯一部統一的「和合本」中文聖經，原本計畫出版兩種文理本與一種官話本。1919年完成的官話和合本，此後一直是華人基督新教最普遍使用的聖經譯本。"
+      },
+      "sources": [
+        5,
+        13
+      ],
+      "image": {
+        "file": "File:Bible revision China.jpg",
+        "alt": {
+          "ko": "1906년 화합본 관화 개역 위원회의 선교사들과 중국인 조력자들",
+          "en": "Missionary translators of the Mandarin Union Version with their Chinese assistants, 1906",
+          "zh-TW": "1906年官話和合本翻譯委員會的宣教士與中國助手"
+        },
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Bible_revision_China.jpg/960px-Bible_revision_China.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Bible_revision_China.jpg",
+        "width": 640,
+        "height": 383,
+        "author": "from China and the Gospel, Annual Report of the China Inland Mission , 1906 p. 47.",
+        "license": "Public domain"
+      }
+    },
+    {
+      "year": "1926–1937",
+      "from": 1926,
+      "to": 1937,
+      "tags": [
+        "revival",
+        "founding"
+      ],
+      "title": {
+        "ko": "중국인이 이끈 교회와 부흥",
+        "en": "Chinese-led churches and revivals",
+        "zh-TW": "華人自立教會與復興運動"
+      },
+      "text": {
+        "ko": "1926년 징뎬잉이 산둥에서 훗날 예수가정이라 불린 공동체를 시작했고, 1927년 미국에서 돌아온 쑹상제(존 성)는 1931년 베델 전도단을 결성해 중국과 동남아에서 부흥 집회를 이끌었다. 1936년까지 그를 통해 회심한 사람이 10만 명이 넘는다고 알려졌다. 베이징의 왕밍다오는 가정 모임에서 시작한 교회를 키워 1937년 기독도회당 건물을 세웠다. 같은 시기 참예수교회(1917)와 워치만 니의 소군(1928)도 생겼지만, 이 사이트에서는 개신교로 세지 않는다.",
+        "en": "In 1926 Jing Dianying began the community in Shandong that became known as the Jesus Family, and John Sung (Song Shangjie), who returned from the United States in 1927, formed the Bethel Worldwide Evangelistic Band in 1931 and led revivals across China and Southeast Asia; by 1936 more than 100,000 people were believed to have been converted through his preaching. In Beijing, Wang Mingdao's congregation, which began as a household meeting, completed its Christian Tabernacle in 1937. The True Jesus Church (1917) and Watchman Nee's Little Flock (1928) also arose in these years but are not counted as Protestant on this site.",
+        "zh-TW": "1926年，敬奠瀛在山東開始了後來稱為耶穌家庭的團體；1927年自美國返國的宋尚節，於1931年組成伯特利佈道團，在中國與東南亞各地帶領奮興會，據信到1936年已有超過10萬人因他的佈道而信主。在北京，王明道從家庭聚會發展起來的教會於1937年建成基督徒會堂。真耶穌教會（1917）與倪柝聲的「小群」（1928）也在這段時期興起，但本站不將其計為基督新教。"
+      },
+      "sources": [
+        12,
+        14,
+        15
+      ]
+    },
+    {
+      "year": "1949–1953",
+      "from": 1949,
+      "to": 1953,
+      "tags": [
+        "politics",
+        "mission"
+      ],
+      "title": {
+        "ko": "중화인민공화국 수립과 선교사 철수",
+        "en": "The People's Republic and the missionaries' departure",
+        "zh-TW": "中華人民共和國成立與宣教士撤離"
+      },
+      "text": {
+        "ko": "1949년 중화인민공화국이 세워질 때 개신교인은 중국 정부 추산 약 70만 명, 다른 추산으로 약 100만 명(인구의 0.2%)이었다. 1951~1952년 외국 선교사들이 대거 철수했고, 중국내지선교회의 마지막 선교사는 1953년 7월 20일 중국을 떠났다.",
+        "en": "When the People's Republic was founded in 1949, there were about 700,000 Protestants by Chinese government estimates, or about one million (0.2% of the population) by other counts. Foreign missionaries left en masse in 1951–1952, and the last China Inland Mission missionary left on 20 July 1953.",
+        "zh-TW": "1949年中華人民共和國成立時，基督新教徒依中國政府估計約70萬人，另有估計約100萬人（占人口0.2%）。外國宣教士在1951至1952年大批撤離，內地會最後一位宣教士於1953年7月20日離開中國。"
+      },
+      "sources": [
+        16,
+        7,
+        6,
+        12
+      ]
+    },
+    {
+      "year": "1950–1954",
+      "from": 1950,
+      "to": 1954,
+      "tags": [
+        "politics",
+        "split_union"
+      ],
+      "title": {
+        "ko": "삼자애국운동의 출범",
+        "en": "The Three-Self Patriotic Movement",
+        "zh-TW": "三自愛國運動成立"
+      },
+      "text": {
+        "ko": "우야오쭝 등 개신교 지도자들이 저우언라이 총리와 협의해 1950년 7월 이른바 '기독교 선언'을 발표했다. 선언은 기독교가 제국주의에 이용되어 왔다고 비판하며 자치·자양·자전의 교회를 요구했고, 약 40만 명이 서명했다. 1954년 삼자애국운동이 공식 조직으로 세워져 국가와 개신교회를 잇는 기구가 됐지만, 왕밍다오처럼 참여를 거부한 지도자들도 있었다.",
+        "en": "Y. T. Wu and other Protestant leaders, in consultation with Premier Zhou Enlai, issued the so-called Christian Manifesto in July 1950. It argued that Christianity had been used as a tool of imperialism and called for self-governing, self-supporting and self-propagating churches, and about 400,000 people signed it. In 1954 the Three-Self Patriotic Movement was formally established as the link between the state and the Protestant churches, though some leaders, such as Wang Mingdao, refused to join.",
+        "zh-TW": "吳耀宗等基督新教領袖與周恩來總理商議後，於1950年7月發表通稱「三自宣言」的文件，批評基督教曾被帝國主義利用，呼籲建立自治、自養、自傳的教會，約有40萬人簽名。1954年三自愛國運動正式成立，成為國家與基督新教教會之間的機構，但也有王明道等領袖拒絕參加。"
+      },
+      "sources": [
+        17,
+        18,
+        19
+      ]
+    },
+    {
+      "year": "1955–1958",
+      "from": 1955,
+      "to": 1958,
+      "tags": [
+        "persecution",
+        "split_union"
+      ],
+      "title": {
+        "ko": "지도자 체포와 연합예배",
+        "en": "Arrests and union worship",
+        "zh-TW": "領袖被捕與聯合禮拜"
+      },
+      "text": {
+        "ko": "1955년 8월 마지막 설교를 한 왕밍다오가 체포됐고 1958년 다시 투옥되어 1979년 말에야 풀려났다. 1955년에는 많은 교회가 문을 닫았고, 1958년 삼자애국운동이 교단 구분 없는 연합예배를 강제하면서 더 많은 교회가 닫혔다.",
+        "en": "Wang Mingdao was arrested in 1955, shortly after his last sermon that August; he was imprisoned again in 1958 and released only at the end of 1979. Many churches closed in 1955, and in 1958 the Three-Self Movement enforced united, non-denominational worship, which closed still more churches.",
+        "zh-TW": "王明道在1955年8月最後一次講道後不久被捕，1958年再度入獄，直到1979年底才獲釋。1955年許多教會關閉；1958年三自愛國運動強制推行不分宗派的聯合禮拜，又有更多教會關門。"
+      },
+      "sources": [
+        14,
+        12,
+        7
+      ]
+    },
+    {
+      "year": "1966–1976",
+      "from": 1966,
+      "to": 1976,
+      "tags": [
+        "persecution"
+      ],
+      "title": {
+        "ko": "문화대혁명",
+        "en": "The Cultural Revolution",
+        "zh-TW": "文化大革命"
+      },
+      "text": {
+        "ko": "문화대혁명 기간 동안 모든 교회가 문을 닫았고 삼자애국운동 조직도 활동을 멈췄다. 공개적인 신앙생활은 사라졌지만 신자들은 가정에서 몰래 작은 모임을 이어 갔다. 1973년에는 묘족 목사 왕즈밍이 공개 처형됐다.",
+        "en": "During the Cultural Revolution every church was closed and even the Three-Self organisation ceased to function. Open religious life disappeared, but believers kept meeting secretly in small groups in homes. In 1973 the Miao pastor Wang Zhiming was publicly executed.",
+        "zh-TW": "文化大革命期間，所有教堂關閉，連三自愛國運動組織也停止運作。公開的信仰生活消失，但信徒仍在家中秘密進行小型聚會。1973年，苗族牧師王志明被公開處決。"
+      },
+      "sources": [
+        12,
+        17,
+        18,
+        7
+      ]
+    },
+    {
+      "year": "1979–1980",
+      "from": 1979,
+      "to": 1980,
+      "tags": [
+        "revival",
+        "founding"
+      ],
+      "title": {
+        "ko": "예배 재개와 가정교회",
+        "en": "Churches reopen and house churches grow",
+        "zh-TW": "教會重開與家庭教會成長"
+      },
+      "text": {
+        "ko": "1978년 정책 전환 뒤 1979년 봄 주일예배가 다시 시작됐고 그해 삼자애국운동이 복원됐다. 1980년 중국기독교협회가 세워져 딩광쉰이 두 기구를 함께 이끌었으며, 1982년 '19호 문건'이 종교 정책의 틀을 정했다. 등록하지 않은 가정교회도 크게 늘었고, 정부 집계로 공인 교회의 개신교인은 1982년 300만 명에서 1997년 1,000만 명이 됐다.",
+        "en": "After the policy change of 1978, Sunday services resumed in the spring of 1979 and the Three-Self Movement was restored that year. The China Christian Council was formed in 1980, with K. H. Ting leading both bodies, and Document 19 of 1982 set out the framework of religious policy. Unregistered house churches also flourished, and by government figures the number of Protestants in registered churches rose from 3 million in 1982 to 10 million in 1997.",
+        "zh-TW": "1978年政策轉向後，1979年春天恢復主日崇拜，三自愛國運動也在同年恢復。1980年成立中國基督教協會，由丁光訓同時領導兩個機構；1982年的「十九號文件」訂定了宗教政策框架。未登記的家庭教會也蓬勃發展；依政府統計，登記教會的基督新教徒從1982年的300萬人增加到1997年的1,000萬人。"
+      },
+      "sources": [
+        20,
+        18,
+        12,
+        16
+      ]
+    },
+    {
+      "year": "2014–2016",
+      "from": 2014,
+      "to": 2016,
+      "tags": [
+        "persecution",
+        "politics"
+      ],
+      "title": {
+        "ko": "저장성 십자가 철거",
+        "en": "Cross removals in Zhejiang",
+        "zh-TW": "浙江拆除十字架"
+      },
+      "text": {
+        "ko": "저장성 정부의 '삼개일탁(三改一拆)' 도시 정비 운동 속에서 2014년 2월부터 교회 십자가 철거가 시작됐고, 4월 28일에는 원저우 융자현의 공인 교회인 싼장교회가 철거됐다. 당국은 이를 도시 정비의 일환으로 설명하며 안전 문제를 이유로 들었다. 2015년 8월까지 철거된 십자가는 1,200개가 넘었고, 1,500개 이상으로 보는 추산도 있다.",
+        "en": "Under the Zhejiang provincial government's “Three Rectifications and One Demolition” urban campaign, removals of church crosses began in February 2014, and on 28 April the registered Sanjiang Church in Yongjia County, Wenzhou, was demolished. Officials presented the removals as part of urban rectification and cited safety. By August 2015 more than 1,200 crosses had been removed, and some estimates put the number above 1,500.",
+        "zh-TW": "在浙江省政府「三改一拆」城鄉整治運動中，2014年2月起開始拆除教堂十字架，4月28日溫州永嘉縣的登記教會三江教堂被拆除。官方將此說明為城鄉整治的一部分，並以安全為理由。到2015年8月，被拆除的十字架已超過1,200個，也有估計認為超過1,500個。"
+      },
+      "sources": [
+        21,
+        22,
+        23
+      ]
+    },
+    {
+      "year": "2018",
+      "from": 2018,
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "개정 종교사무조례 시행",
+        "en": "Revised Regulations on Religious Affairs",
+        "zh-TW": "修訂《宗教事務條例》施行"
+      },
+      "text": {
+        "ko": "2017년 8월 공포된 개정 종교사무조례(국무원령 제686호, 77조)가 2018년 2월 1일 시행됐다. 등록된 종교 단체·장소 밖의 종교 활동과 헌금을 금지하고 위반 시 위법 소득의 1~3배 벌금, 장소를 제공한 사람에게 2만~20만 위안의 벌금을 정했으며, 학교 안 종교 활동 금지와 인터넷 종교 정보 서비스 허가제도 담았다. 같은 해 4월에는 주요 온라인 쇼핑몰이 성경 판매를 멈췄고, 그해 베이징 시온교회 예배당도 당국에 의해 폐쇄됐다.",
+        "en": "The revised Regulations on Religious Affairs (State Council Order No. 686, 77 articles), issued in August 2017, took effect on 1 February 2018. They bar religious activities and donations outside registered religious bodies and venues, with fines of one to three times any illegal income and of 20,000–200,000 yuan for those who provide premises, ban religious activity in schools and require approval for online religious information services. In April that year major online retailers stopped selling Bibles, and later that year the authorities shut down Zion Church's meeting place in Beijing.",
+        "zh-TW": "2017年8月公布的修訂《宗教事務條例》（國務院令第686號，共77條）於2018年2月1日施行。條例禁止在登記的宗教團體與場所以外舉行宗教活動和接受宗教性捐贈，違者處違法所得1至3倍罰款，為其提供場所者處2萬至20萬元罰款；並禁止在學校內傳教與舉行宗教活動，互聯網宗教資訊服務須經審批。同年4月主要網路商城停售聖經；同一年，北京錫安教會的聚會場所也被當局關閉。"
+      },
+      "sources": [
+        24,
+        25,
+        5,
+        26
+      ]
+    }
+  ],
+  "issues": [
+    {
+      "asOf": "2023",
+      "tags": [
+        "statistics"
+      ],
+      "title": {
+        "ko": "신자 규모: 1,800만에서 1억 명 이상까지",
+        "en": "How many Protestants? From 18 million to over 100 million",
+        "zh-TW": "信徒人數：從1,800萬到超過1億"
+      },
+      "text": {
+        "ko": "퓨리서치센터(2023)가 정리한 숫자는 크게 엇갈린다. 2018년 중국종합사회조사(CGSS)에서 자신의 종교를 기독교라고 답한 성인은 약 2%(약 2,000만 명)였고 그중 약 90%(약 1,800만 명)가 개신교인이었다. 중국 정부는 같은 해 개신교인을 3,800만 명으로 발표했다. 반면 선교 단체 아시아하비스트는 2020년 개신교인을 1억 970만 명으로 추산했고, 학자 양펑강은 약 1억 명으로 보았다. 등록하지 않은 가정교회 신자는 세기 어렵고, 조사에서 신앙을 밝히지 않는 사람도 있다.",
+        "en": "The figures gathered by the Pew Research Center (2023) differ widely. In the 2018 Chinese General Social Survey about 2% of adults (some 20 million) named Christianity as their religion, about 90% of them (some 18 million) Protestant. The government reported 38 million Protestants that year. The mission organisation Asia Harvest estimated 109.7 million Protestants in 2020, and the scholar Fenggang Yang about 100 million. Members of unregistered house churches are hard to count, and some believers do not disclose their faith to surveys.",
+        "zh-TW": "皮尤研究中心（2023）整理的數字差距很大。2018年中國綜合社會調查（CGSS）中，自認宗教為基督教的成年人約占2%（約2,000萬人），其中約90%（約1,800萬人）為基督新教徒；中國政府同年公布的基督新教徒人數為3,800萬。另一方面，宣教機構Asia Harvest估計2020年基督新教徒有1億970萬人，學者楊鳳崗估計約1億人。未登記的家庭教會信徒難以統計，也有人在調查中不表明信仰。"
+      },
+      "sources": [
+        16,
+        7
+      ]
+    },
+    {
+      "asOf": "2023",
+      "tags": [
+        "statistics"
+      ],
+      "title": {
+        "ko": "성장은 멈췄는가",
+        "en": "Has growth stopped?",
+        "zh-TW": "增長停止了嗎"
+      },
+      "text": {
+        "ko": "퓨리서치센터는 1980~90년대에 빠르게 늘던 중국 기독교인 비율이 2010~2018년 성인의 약 2%로 제자리였다고 분석했다. 기독교인은 노년층에 몰려 있고 젊은 층에는 적으며, 2012년의 기독교인 가운데 약 4분의 1은 2016년에 더 이상 기독교인이라고 답하지 않았다. 퓨는 종교 활동 감시, 미성년자 종교 교육 금지 같은 정책이 영향을 주었을 수 있다고 보았다.",
+        "en": "The Pew Research Center found that the Christian share of China's adults, after rising quickly in the 1980s and 1990s, held at about 2% between 2010 and 2018. Christians are concentrated among older adults and relatively scarce among the young, and about a quarter of those who were Christian in 2012 no longer identified as Christian in 2016. Pew suggests policies such as the monitoring of religious activity and the ban on religious education for children may have played a part.",
+        "zh-TW": "皮尤研究中心分析指出，中國基督徒在1980、90年代快速增加後，2010至2018年間占成年人的比例一直維持在約2%。基督徒多為年長者，年輕人較少；2012年自認基督徒者中，約四分之一到2016年已不再如此認同。皮尤認為，監控宗教活動、禁止對未成年人進行宗教教育等政策可能有所影響。"
+      },
+      "sources": [
+        27,
+        16
+      ]
+    },
+    {
+      "asOf": "2025",
+      "tags": [
+        "politics",
+        "persecution"
+      ],
+      "title": {
+        "ko": "공인 교회와 가정교회",
+        "en": "Registered churches and house churches",
+        "zh-TW": "登記教會與家庭教會"
+      },
+      "text": {
+        "ko": "정부 발표로 2018년 합법 개신교 예배 장소는 약 6만 곳, 성직자는 약 3만 6,000명이었다. 등록하지 않은 가정교회에 대한 압박은 계속되어, 2025년 10월 10~11일 베이징·상하이·저장 등 7개 도시에서 시온교회 목회자와 교인 30명 가까이가 구금됐다. 11월에는 담임목사 진밍르(에즈라 진)를 포함한 지도자 18명이 '정보 네트워크 불법 이용' 혐의(최고 징역 3년)로 정식 체포됐다. 2025년 9월에는 허가받지 않은 종교 내용을 온라인에 올리지 못하게 하는 성직자 온라인 행동 규범도 나왔다.",
+        "en": "By government figures there were about 60,000 legal Protestant venues and about 36,000 clergy in 2018. Pressure on unregistered house churches has continued: on 10–11 October 2025 nearly 30 pastors and members of Zion Church were detained in seven cities including Beijing, Shanghai and Zhejiang, and in November 18 leaders, including senior pastor Jin Mingri (Ezra Jin), were formally arrested on charges of “illegal use of information networks”, which carries up to three years in prison. In September 2025 an online code of conduct for religious professionals banned circulating unauthorised religious content online.",
+        "zh-TW": "依政府數據，2018年合法的基督新教活動場所約6萬處，教牧人員約3萬6,000人。未登記家庭教會承受的壓力持續：2025年10月10至11日，錫安教會近30名牧者與信徒在北京、上海、浙江等七個城市被拘押；11月，包括主任牧師金明日在內的18名領袖以「非法利用信息網絡罪」（最高刑期3年）被正式逮捕。2025年9月公布的宗教教職人員網路行為規範，也禁止在網上傳播未經許可的宗教內容。"
+      },
+      "sources": [
+        16,
+        26,
+        28
+      ]
+    },
+    {
+      "asOf": "2026",
+      "tags": [
+        "persecution",
+        "politics"
+      ],
+      "title": {
+        "ko": "종교 자유에 대한 엇갈린 평가",
+        "en": "Differing views of religious freedom",
+        "zh-TW": "對宗教自由的不同評價"
+      },
+      "text": {
+        "ko": "기독교 단체 오픈도어가 발표한 2026년 세계 기독교 박해 순위에서 중국은 17위였다. 중국 정부는 종교사무조례에서 공민에게 종교 신앙의 자유가 있고 국가가 '정상적인 종교 활동'을 보호한다고 밝히는 한편, '합법은 보호하고 불법은 제지한다'는 원칙과 종교가 사회주의 사회에 적응하도록 이끈다는 방침을 내세운다.",
+        "en": "On the Christian organisation Open Doors' World Watch List 2026, China ranked 17th among countries where Christians face the most persecution. The government's Regulations on Religious Affairs state that citizens enjoy freedom of religious belief and that the state protects “normal religious activities”, while setting the principle of “protecting the legal and stopping the illegal” and the aim of guiding religion to adapt to socialist society.",
+        "zh-TW": "在基督教組織敞開的門（Open Doors）公布的2026年逼迫守望名單中，中國名列第17。中國政府在《宗教事務條例》中表明公民有宗教信仰自由、國家依法保護正常的宗教活動，同時提出「保護合法、制止非法」的原則，以及積極引導宗教與社會主義社會相適應的方針。"
+      },
+      "sources": [
+        29,
+        24
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "Robert Morrison (missionary)",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Robert_Morrison_(missionary)",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 2,
+      "title": "Morrison, Robert (1782-1834)",
+      "publisher": "History of Missiology, Boston University School of Theology (from Biographical Dictionary of Christian Missions, 1998)",
+      "url": "https://www.bu.edu/missiology/missionary-biography/l-m/morrison-robert-1782-1834",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 3,
+      "title": "Morrison-Milne Version (CMNMMV)",
+      "publisher": "Find a Bible (find.bible)",
+      "url": "https://find.bible/bibles/CMNMMV/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 4,
+      "title": "The Holy Bible in Chinese / Robert Morrison and William Milne from the London Missionary Society (神天聖書本)",
+      "publisher": "Eton College Collections catalogue",
+      "url": "https://catalogue.etoncollege.com/B53370",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 5,
+      "title": "Commemorating the 100th Anniversary of the Chinese Union Version: History, Reception, and Future (Joseph K. Ma)",
+      "publisher": "Journal of the Evangelical Theological Society 62.3 (2019)",
+      "url": "https://etsjets.org/wp-content/uploads/2019/09/files_JETS-PDFs_62_62-3_JETS_62.3_453-462_Ma.pdf",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 6,
+      "title": "Christian History Timeline: Hudson Taylor and Missions to China",
+      "publisher": "Christian History Institute (Christian History, issue 52)",
+      "url": "https://christianhistoryinstitute.org/magazine/article/hudson-taylor-timeline",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 7,
+      "title": "Protestantism in China",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Protestantism_in_China",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 8,
+      "title": "Hong Xiuquan",
+      "publisher": "Biographical Dictionary of Chinese Christianity (BDCC)",
+      "url": "https://www.bdcconline.net/en/stories/hong-xiuquan/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 9,
+      "title": "Taiping Rebellion",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Taiping_Rebellion",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 10,
+      "title": "Taylor, James Hudson",
+      "publisher": "Biographical Dictionary of Chinese Christianity (BDCC)",
+      "url": "https://www.bdcconline.net/en/stories/taylor-james-hudson",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 11,
+      "title": "The Centennial of the Boxer Rebellion",
+      "publisher": "Yale Divinity School Library",
+      "url": "https://divinity-adhoc.library.yale.edu/Exhibits/boxers.htm",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 12,
+      "title": "Christian History Timeline: China in the 20th Century",
+      "publisher": "Christian History Institute (Christian History, issue 98)",
+      "url": "https://christianhistoryinstitute.org/magazine/article/timeline-china-in-the-20th-century",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 13,
+      "title": "Chinese Union Version",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Chinese_Union_Version",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 14,
+      "title": "Wang Mingdao (Revised and Updated)",
+      "publisher": "Biographical Dictionary of Chinese Christianity (BDCC)",
+      "url": "https://bdcconline.net/en/stories/wang-mingdao",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 15,
+      "title": "John Sung",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/John_Sung",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 16,
+      "title": "4. Christianity (Measuring Religion in China)",
+      "publisher": "Pew Research Center (2023-08-30)",
+      "url": "https://www.pewresearch.org/religion/2023/08/30/christianity/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 17,
+      "title": "Worshiping Under the Communist Eye (Ryan Dunch)",
+      "publisher": "Christian History Institute (Christian History, issue 98)",
+      "url": "https://christianhistoryinstitute.org/magazine/article/worshiping-under-the-communist-eye",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 18,
+      "title": "Three-Self Patriotic Movement",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Three-Self_Patriotic_Movement",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 19,
+      "title": "Wu, Y.T. [Wu Yao-tsung] (1895-1979)",
+      "publisher": "History of Missiology, Boston University School of Theology (from Biographical Dictionary of Christian Missions, 1998)",
+      "url": "https://www.bu.edu/missiology/wu-y-t",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 20,
+      "title": "Beijing CC&TSPM",
+      "publisher": "China Christian Council & National TSPM (ccctspm.org)",
+      "url": "https://en.ccctspm.org/churchinfo/349",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 21,
+      "title": "Zhejiang Government Launches Demolition Campaign, Targets Christian Churches",
+      "publisher": "Congressional-Executive Commission on China (2014-06-06)",
+      "url": "https://www.cecc.gov/publications/commission-analysis/zhejiang-government-launches-demolition-campaign-targets-christian",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 22,
+      "title": "Religious Regulation and Churches' Responses—A Case Study on the Anti-Demolition Actions of Christians in Wenzhou (Jianzhong Zhu)",
+      "publisher": "Religions 9(11), MDPI (2018)",
+      "url": "https://www.mdpi.com/2077-1444/9/11/344",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 23,
+      "title": "Zhejiang Official Says Cross Removals Will Continue",
+      "publisher": "China Digital Times (2015-08-12)",
+      "url": "https://chinadigitaltimes.net/2015/08/zhejiang-official-says-cross-removals-will-continue/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 24,
+      "title": "宗教事务条例（国务院令第686号）",
+      "publisher": "中华人民共和国中央人民政府 (gov.cn)",
+      "url": "https://www.gov.cn/zhengce/content/2017-09/07/content_5223282.htm",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 25,
+      "title": "Chinese Christian churches face new threats as state religious code is revised",
+      "publisher": "America Magazine (2018-01-25)",
+      "url": "https://www.americamagazine.org/politics-society/2018/01/25/chinese-christian-churches-face-new-threats-state-religious-code",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 26,
+      "title": "China: Nationwide Crackdown on Major Underground Church",
+      "publisher": "Human Rights Watch (2025-10-14)",
+      "url": "https://www.hrw.org/news/2025/10/14/china-nationwide-crackdown-on-major-underground-church",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 27,
+      "title": "China's Christian population appears to have stopped growing after rising rapidly in the 1980s and '90s",
+      "publisher": "Pew Research Center (2023-12-12)",
+      "url": "https://www.pewresearch.org/short-reads/2023/12/12/chinas-christian-population-appears-to-have-stopped-growing-after-rising-rapidly-in-the-1980s-and-90s/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 28,
+      "title": "Christians from 45 Countries Call for Zion Church Pastor's Release",
+      "publisher": "Christianity Today (2025-11-14, updated 2025-11-19)",
+      "url": "https://www.christianitytoday.com/2025/11/zion-church-china-pastor-jin-global-persecution/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 29,
+      "title": "World Watch List - Most Dangerous Places For Christians",
+      "publisher": "Open Doors Australia",
+      "url": "https://opendoors.org.au/worldwatchlist/",
+      "accessed": "2026-12-08"
+    }
+  ]
+}

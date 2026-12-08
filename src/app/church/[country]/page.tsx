@@ -1,13 +1,17 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { notFound } from "next/navigation";
+import { BrandSwitch } from "@/components/brand-switch";
 import { ChurchExplorer, type ChurchTab } from "@/components/church-explorer";
-import { churchHistory } from "@/lib/church-history";
-import { CHURCH_PATHS, churchBrand, churchCountryBySlug } from "@/lib/churches";
-import { countries } from "@/lib/countries";
+import { ChurchHistoryView } from "@/components/church-history-view";
+import { churchCountryPath, churchHistory, countryName, hasChurchMap, historyCountryBySlug } from "@/lib/church-history";
+import { CHURCH_HOME, churchBrand } from "@/lib/churches";
 import { getLocale, getTranslations } from "@/lib/i18n/server";
-import { pageMetadata } from "@/lib/seo";
+import { localizedPath, pageMetadata } from "@/lib/seo";
 
-// LukeMap Church country page (.omc/plans/christian-map.md): history and the church map.
+// LukeMap Church country page: Korea, Taiwan and France have history and the church map
+// (.omc/plans/christian-map.md); every other country with a history file has its history
+// (.omc/plans/church-history-world.md).
 export const dynamic = "force-dynamic";
 type Props = { params: Promise<{ country: string }>; searchParams: Promise<{ tab?: string; preview?: string; at?: string }> };
 
@@ -19,16 +23,18 @@ function spot(value: unknown) {
 }
 
 export async function generateMetadata({ params, searchParams }: Props): Promise<Metadata> {
-  const country = churchCountryBySlug((await params).country);
+  const country = historyCountryBySlug((await params).country);
   if (!country) return {};
   const search = await searchParams;
   const [t, locale] = await Promise.all([getTranslations(), getLocale()]);
-  const history = churchHistory(country, locale, search.preview === "1");
-  const name = t(countries[country].name);
+  const history = churchHistory(country.iso, locale, search.preview === "1");
+  const name = countryName(country.iso, locale);
+  const map = hasChurchMap(country.iso);
+  if (!map && !history) return {};
   return pageMetadata({
-    title: `${t("{country} 교회 역사와 교회 지도", { country: name })} | ${churchBrand(locale)}`,
+    title: `${t(map ? "{country} 교회 역사와 교회 지도" : "{country} 개신교 역사", { country: name })} | ${churchBrand(locale)}`,
     description: history?.summary || t("{country}의 개신교 역사와 지금의 이슈, 지도에서 찾는 교회.", { country: name }),
-    path: CHURCH_PATHS[country], locale, values: search.tab === "churches" ? { tab: "churches" } : {},
+    path: churchCountryPath(country.iso), locale, values: search.tab === "churches" ? { tab: "churches" } : {},
     // Drafts (?preview=1), shared spots and the map tab stay out of search; the history page is the one to index.
     noindex: search.preview === "1" || !!search.at || search.tab === "churches" || !history,
     brand: churchBrand(locale),
@@ -36,12 +42,24 @@ export async function generateMetadata({ params, searchParams }: Props): Promise
 }
 
 export default async function ChurchCountryPage({ params, searchParams }: Props) {
-  const country = churchCountryBySlug((await params).country);
+  const country = historyCountryBySlug((await params).country);
   if (!country) notFound();
   const search = await searchParams;
-  const locale = await getLocale();
-  const history = churchHistory(country, locale, search.preview === "1");
-  const at = spot(search.at);
-  const tab: ChurchTab = search.tab === "churches" || at || !history ? "churches" : "history";
-  return <main id="main"><ChurchExplorer key={country} country={country} history={history} initialTab={tab} at={at} /></main>;
+  const [t, locale] = await Promise.all([getTranslations(), getLocale()]);
+  const history = churchHistory(country.iso, locale, search.preview === "1");
+  if (hasChurchMap(country.iso)) {
+    const at = spot(search.at);
+    const tab: ChurchTab = search.tab === "churches" || at || !history ? "churches" : "history";
+    return <main id="main"><ChurchExplorer key={country.iso} country={country.iso} history={history} initialTab={tab} at={at} /></main>;
+  }
+  if (!history) notFound();
+  return <main id="main" className="church-home church-country">
+    <header className="home-masthead church-home__masthead"><BrandSwitch current="church" /></header>
+    <nav className="church-crumbs" aria-label={t("위치")}>
+      <Link href={localizedPath(CHURCH_HOME, locale)}>{churchBrand(locale)}</Link> ›{" "}
+      <Link href={localizedPath("/church/history", locale)}>{t("세계 개신교 연표")}</Link> ›{" "}
+      <span aria-current="page">{countryName(country.iso, locale)}</span>
+    </nav>
+    <ChurchHistoryView history={history} headingLevel={1} worldLink={localizedPath("/church/history", locale, { continent: country.continent })} />
+  </main>;
 }

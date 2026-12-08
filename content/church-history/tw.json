@@ -1,0 +1,610 @@
+{
+  "country": "tw",
+  "status": "published",
+  "updated": "2026-12-07",
+  "firstYear": 1865,
+  "title": {
+    "ko": "대만 개신교 역사",
+    "en": "History of Protestantism in Taiwan",
+    "zh-TW": "台灣基督新教歷史"
+  },
+  "summary": {
+    "ko": "1865년 남부, 1872년 북부에서 시작된 장로교 선교로 뿌리내린 대만 개신교의 역사와 원주민 교회, 계엄 시기 교회의 사회적 발언, 최근 교세 통계를 정리했습니다.",
+    "en": "Taiwan's Protestant story: Presbyterian missions from 1865 (south) and 1872 (north), indigenous churches, the church's voice under martial law, and recent figures.",
+    "zh-TW": "從1865年南部、1872年北部的長老教會宣教談起，整理台灣基督新教的發展、原住民教會、戒嚴時期教會的公共發聲，以及近年的教勢統計。"
+  },
+  "overview": {
+    "ko": [
+      "대만에서 개신교는 인구의 작은 부분을 차지하지만 150년이 넘는 역사를 지니고 있다. 17세기 네덜란드 통치기에 개혁교회 선교가 있었으나 네덜란드가 물러나면서 끊겼고, 오늘날 교회의 직접적인 뿌리는 19세기 후반 영국과 캐나다 장로교회의 선교에 있다.",
+      "1865년 남부 타이난에서 영국 장로교회의 의사 선교사 제임스 맥스웰이, 1872년 북부 단수이에서 캐나다 장로교회의 조지 레슬리 매케이가 활동을 시작했다. 병원과 학교, 로마자로 표기한 대만어 신문이 교회와 함께 자랐다. 일본 통치기(1895–1945)에는 새 선교 단체가 들어올 수 없었지만, 원주민 사이에서는 원주민 전도자들을 통해 신앙이 조용히 퍼지기 시작했다.",
+      "1949년 국민당 정부가 대만으로 옮겨 오고 중국 대륙의 선교사들이 떠나오면서 침례교, 감리교, 루터교 등 여러 교단이 대만에서 활동을 시작하거나 넓혔다. 대만기독장로교회(PCT)는 1970년대 계엄령 아래에서 대만의 장래와 인권에 관한 성명을 잇달아 발표해 사회적으로 주목받았다.",
+      "최근 교계 조사에 따르면 교회 수는 조금씩 늘고 있지만 주일 출석과 청소년 참여는 줄고 있고, 출석 100명 이하의 작은 교회가 크게 늘었다. 원주민 사회에서는 기독교 신앙을 가진 사람의 비율이 여전히 높은 편이다."
+    ],
+    "en": [
+      "Protestants are a small share of Taiwan's population, but their history spans more than 150 years. A Dutch Reformed mission existed during Dutch rule in the seventeenth century but ended when the Dutch left; today's churches trace their roots to British and Canadian Presbyterian missions of the late nineteenth century.",
+      "In 1865 the English Presbyterian medical missionary James Laidlaw Maxwell began work in Tainan in the south, and in 1872 the Canadian Presbyterian George Leslie Mackay began in Tamsui in the north. Hospitals, schools and a newspaper in romanised Taiwanese grew up alongside the churches. Under Japanese rule (1895–1945) no new missions could enter, but faith began to spread quietly among indigenous peoples through indigenous evangelists.",
+      "After the Nationalist government moved to Taiwan in 1949 and missionaries left mainland China, Baptist, Methodist, Lutheran and other denominations began or expanded work in Taiwan. In the 1970s, under martial law, the Presbyterian Church in Taiwan (PCT) drew attention with a series of statements on Taiwan's future and on human rights.",
+      "Recent church surveys show the number of congregations still rising slowly, while Sunday attendance and youth participation are falling and small churches of under 100 attenders have become far more common. Among indigenous peoples, the share of Christians remains comparatively high."
+    ],
+    "zh-TW": [
+      "基督新教在台灣人口中只占少數，卻已有超過150年的歷史。17世紀荷蘭統治時期曾有改革宗宣教，但隨荷蘭人撤離而中斷；今日教會的直接根源，是19世紀後半英國與加拿大長老教會的宣教。",
+      "1865年英國長老教會的醫療宣教師馬雅各（James Laidlaw Maxwell）在南部台南開始工作，1872年加拿大長老教會的馬偕（George Leslie Mackay）在北部淡水展開宣教。醫院、學校和白話字（羅馬字台語）報紙與教會一同成長。日治時期（1895–1945）新的差會無法進入，但福音透過原住民傳道者在原住民之間悄悄傳開。",
+      "1949年國民政府遷台、宣教士撤離中國大陸後，浸信會、衛理公會、信義會等宗派陸續在台灣開始或擴展事工。1970年代戒嚴時期，台灣基督長老教會接連就台灣前途與人權發表聲明，受到社會關注。",
+      "近年的教會普查顯示，堂會數量仍緩慢增加，但主日聚會人數與青少年參與在減少，百人以下的小型教會明顯增多。在原住民族中，基督徒比例仍相對較高。"
+    ]
+  },
+  "events": [
+    {
+      "year": "1624–1662",
+      "from": 1624,
+      "to": 1662,
+      "tags": [
+        "mission"
+      ],
+      "title": {
+        "ko": "네덜란드 통치기의 개혁교회 선교",
+        "en": "Dutch Reformed mission",
+        "zh-TW": "荷蘭時期的改革宗宣教"
+      },
+      "text": {
+        "ko": "네덜란드 동인도회사가 대만 남부를 다스리던 시기에 네덜란드 개혁교회의 선교와 원주민 언어 교육이 이뤄졌다. 1662년 정성공 세력에게 패해 네덜란드가 물러나면서 이 선교는 이어지지 못했다.",
+        "en": "While the Dutch East India Company ruled southern Taiwan, Dutch Reformed missionaries evangelised and ran schools teaching indigenous languages in romanised script. The mission did not continue after Koxinga's forces defeated the Dutch in 1662.",
+        "zh-TW": "荷蘭東印度公司統治南台灣期間，荷蘭改革宗教會進行宣教，並以羅馬字教導原住民語言。1662年荷蘭人被鄭成功軍隊擊敗撤離，這段宣教隨之中斷。"
+      },
+      "sources": [
+        1,
+        2
+      ]
+    },
+    {
+      "year": "1865",
+      "from": 1865,
+      "tags": [
+        "mission"
+      ],
+      "title": {
+        "ko": "맥스웰과 남부 선교의 시작",
+        "en": "Maxwell and the southern mission",
+        "zh-TW": "馬雅各與南部宣教"
+      },
+      "text": {
+        "ko": "영국 장로교회가 파송한 의사 제임스 레이들로 맥스웰이 당시 행정 중심지 타이완부(지금의 타이난)에서 선교를 시작했다. 1865년 6월 16일이 대만 첫 장로교회의 설립일로 기록되어 있다.",
+        "en": "James Laidlaw Maxwell, a physician sent by the Presbyterian Church of England, began mission work in Taiwan-fu (today's Tainan), then the capital. The first Presbyterian church in Taiwan is recorded as founded on 16 June 1865.",
+        "zh-TW": "英國長老教會差派的醫師馬雅各，在當時的首府台灣府（今台南）開始宣教。台灣第一間長老教會的設立日期記為1865年6月16日。"
+      },
+      "sources": [
+        3
+      ]
+    },
+    {
+      "year": "1872",
+      "from": 1872,
+      "tags": [
+        "mission"
+      ],
+      "title": {
+        "ko": "매케이와 북부 선교",
+        "en": "Mackay and the northern mission",
+        "zh-TW": "馬偕與北部宣教"
+      },
+      "text": {
+        "ko": "캐나다 장로교회 선교사 조지 레슬리 매케이가 1872년 3월 9일 북부 단수이에 도착했다. 그는 치과 진료를 비롯한 의료와 교육을 함께하며 전도했고, 1901년 세상을 떠날 때까지 60개 교회를 세웠다.",
+        "en": "George Leslie Mackay of the Canadian Presbyterian Mission arrived in Tamsui on 9 March 1872. He combined dentistry and other medical care with teaching and evangelism, and founded 60 churches before his death in 1901.",
+        "zh-TW": "加拿大長老教會宣教師馬偕於1872年3月9日抵達淡水。他結合拔牙等醫療、教育與傳道，到1901年過世前共設立了60間教會。"
+      },
+      "sources": [
+        4,
+        5
+      ]
+    },
+    {
+      "year": "1880–1882",
+      "from": 1880,
+      "to": 1882,
+      "tags": [
+        "social"
+      ],
+      "title": {
+        "ko": "단수이의 병원과 학교",
+        "en": "Hospital and college in Tamsui",
+        "zh-TW": "淡水的醫館與學堂"
+      },
+      "text": {
+        "ko": "매케이는 1880년 단수이에 병원(지금의 마케이 기념병원의 전신)을, 1882년 옥스퍼드 학당(理學堂大書院)을 세웠다.",
+        "en": "Mackay founded a hospital in Tamsui in 1880, the forerunner of today's Mackay Memorial Hospital, and Oxford College in 1882.",
+        "zh-TW": "馬偕於1880年在淡水設立醫館（今馬偕紀念醫院的前身），1882年創辦理學堂大書院（牛津學堂）。"
+      },
+      "sources": [
+        2,
+        5
+      ]
+    },
+    {
+      "year": "1885",
+      "from": 1885,
+      "tags": [
+        "social"
+      ],
+      "title": {
+        "ko": "대만 최초의 인쇄 신문",
+        "en": "Taiwan's first printed newspaper",
+        "zh-TW": "台灣第一份印刷報紙"
+      },
+      "text": {
+        "ko": "영국 장로교회 선교사 토머스 바클레이가 로마자 표기 대만어(백화자)로 된 교회 신문을 1885년 7월 12일 창간했다. 대만에서 처음 인쇄된 신문으로 꼽히며, 오늘날의 『대만교회공보(台灣教會公報)』로 이어진다.",
+        "en": "English Presbyterian missionary Thomas Barclay launched a church newspaper in romanised Taiwanese (Pe̍h-ōe-jī) on 12 July 1885. It is regarded as the first newspaper printed in Taiwan and continues today as the Taiwan Church News.",
+        "zh-TW": "英國長老教會宣教師巴克禮於1885年7月12日以白話字創辦教會報，被視為台灣第一份印刷報紙，延續至今成為《台灣教會公報》。"
+      },
+      "sources": [
+        6
+      ]
+    },
+    {
+      "year": "1895–1945",
+      "from": 1895,
+      "to": 1945,
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "일본 통치기",
+        "en": "Japanese rule",
+        "zh-TW": "日治時期"
+      },
+      "text": {
+        "ko": "청일전쟁 뒤 대만은 일본에 넘어갔다. 이 시기에는 새로운 선교 단체의 진입이 허용되지 않아 장로교와 천주교가 주된 기독교 교파로 남았다.",
+        "en": "After the First Sino-Japanese War, Taiwan passed to Japan. No new missions were allowed in this period, so Presbyterians and Catholics remained the main Christian bodies.",
+        "zh-TW": "甲午戰爭後台灣割讓給日本。這段期間不允許新的差會進入，長老教會與天主教仍是主要的基督宗教團體。"
+      },
+      "sources": [
+        2,
+        7
+      ]
+    },
+    {
+      "year": "1912",
+      "from": 1912,
+      "tags": [
+        "split_union"
+      ],
+      "title": {
+        "ko": "남북 장로교의 연합",
+        "en": "Northern and southern Presbyterians unite",
+        "zh-TW": "南北長老教會聯合"
+      },
+      "text": {
+        "ko": "남부와 북부의 장로교회가 연합 조직을 이뤄, 하나의 대만 장로교회로 가는 첫걸음을 내디뎠다.",
+        "en": "The southern and northern Presbyterian churches formed a joint body, a first step towards a single Presbyterian church in Taiwan.",
+        "zh-TW": "南部與北部的長老教會組成聯合組織，邁出合為單一台灣長老教會的第一步。"
+      },
+      "sources": [
+        2
+      ]
+    },
+    {
+      "year": "1930",
+      "from": 1930,
+      "tags": [
+        "mission"
+      ],
+      "title": {
+        "ko": "치왕 이왈의 원주민 전도",
+        "en": "Ciwang Iwal's mission among indigenous peoples",
+        "zh-TW": "芝苑（姬望）在原住民中傳福音"
+      },
+      "text": {
+        "ko": "1924년 세례를 받은 타이루거족 여성 치왕 이왈(Ciwang Iwal, 芝苑·姬望)이 단수이에서 성경 교육을 받은 뒤 1930년부터 화롄 일대에서 전도했다. 일본 당국이 산지 전도를 금지해 모임은 동굴이나 들판에서 비밀리에 열렸고, 그는 '대만 원주민 선교의 어머니'로 불린다.",
+        "en": "Ciwang Iwal, a Truku woman baptised in 1924, studied the Bible in Tamsui and from 1930 evangelised around Hualien. Because Japanese authorities banned mission work in the mountains, believers met secretly in caves and fields; she is remembered as the 'mother of mission among Taiwan's indigenous peoples'.",
+        "zh-TW": "1924年受洗的太魯閣族女性芝苑（Ciwang Iwal，姬望），在淡水婦學堂受訓後，自1930年起在花蓮一帶傳道。由於日本當局禁止在山地傳教，信徒只能在山洞或野地秘密聚會；她被稱為「台灣原住民宣教之母」。"
+      },
+      "sources": [
+        8
+      ]
+    },
+    {
+      "year": "1949",
+      "from": 1949,
+      "tags": [
+        "founding"
+      ],
+      "title": {
+        "ko": "대륙 교단들의 유입",
+        "en": "Mainland denominations arrive",
+        "zh-TW": "大陸宗派來台"
+      },
+      "text": {
+        "ko": "국민당 정부의 대만 이전과 중국 대륙에서의 선교사 철수 이후 침례교, 감리교, 성공회, 루터교 등 여러 교단이 대만에서 활동을 시작하거나 넓혔다.",
+        "en": "After the Nationalist government's move to Taiwan and the withdrawal of missionaries from mainland China, Baptists, Methodists, Episcopalians, Lutherans and others began or expanded work in Taiwan.",
+        "zh-TW": "國民政府遷台、宣教士撤出中國大陸後，浸信會、衛理公會、聖公會、信義會等宗派陸續在台灣開始或擴展事工。"
+      },
+      "sources": [
+        2
+      ]
+    },
+    {
+      "year": "1955–1965",
+      "from": 1955,
+      "to": 1965,
+      "tags": [
+        "revival"
+      ],
+      "title": {
+        "ko": "교회 배가 운동",
+        "en": "The Double Church Movement",
+        "zh-TW": "倍加運動"
+      },
+      "text": {
+        "ko": "대만기독장로교회가 교회 수를 두 배로 늘리자는 '배가 운동'을 펼쳤고, 이 기간에 교인 수가 두 배로 늘어 교회 성장이 가장 빨랐던 시기로 꼽힌다.",
+        "en": "The Presbyterian Church in Taiwan ran a campaign to double its number of churches. Membership doubled during this decade, the church's period of fastest growth.",
+        "zh-TW": "台灣基督長老教會推動教會數目倍增的「倍加運動」，這十年間會友人數倍增，是教會成長最快的時期。"
+      },
+      "sources": [
+        2,
+        7
+      ]
+    },
+    {
+      "year": "1971",
+      "from": 1971,
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "'국시에 관한 성명과 건의'",
+        "en": "Statement on Our National Fate",
+        "zh-TW": "《對國是的聲明與建議》"
+      },
+      "text": {
+        "ko": "1970년 정부의 압력으로 세계교회협의회(WCC)에서 탈퇴했던 대만기독장로교회는 1971년 12월 29일 성명을 내고, 대만 주민이 스스로 장래를 결정할 권리와 민주적 개혁을 요구했다.",
+        "en": "Having withdrawn from the World Council of Churches under government pressure in 1970, the PCT issued a statement on 29 December 1971 affirming the right of Taiwan's people to decide their own future and calling for democratic reform.",
+        "zh-TW": "1970年在政府壓力下退出普世教會協會（WCC）的台灣基督長老教會，於1971年12月29日發表聲明，主張台灣住民有權決定自己的前途，並呼籲民主改革。"
+      },
+      "sources": [
+        7,
+        9
+      ]
+    },
+    {
+      "year": "1975",
+      "from": 1975,
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "'우리의 호소'",
+        "en": "Our Appeal",
+        "zh-TW": "《我們的呼籲》"
+      },
+      "text": {
+        "ko": "정부가 교회가 로마자 대만어로 번역한 성경 2천여 권을 압수한 뒤, 장로교회는 1975년 11월 18일 '우리의 호소'를 발표해 종교 자유를 강조하고 정부와 교회 사이의 신뢰 회복을 요청했다.",
+        "en": "After the government confiscated more than 2,000 copies of the church's Bible in romanised Taiwanese, the PCT issued 'Our Appeal' on 18 November 1975, stressing religious freedom and asking for mutual trust between government and church.",
+        "zh-TW": "政府沒收教會兩千多本白話字台語聖經後，長老教會於1975年11月18日發表《我們的呼籲》，強調宗教自由，並盼政府與教會建立互信。"
+      },
+      "sources": [
+        7,
+        9
+      ]
+    },
+    {
+      "year": "1977",
+      "from": 1977,
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "'인권 선언'",
+        "en": "Declaration on Human Rights",
+        "zh-TW": "《人權宣言》"
+      },
+      "text": {
+        "ko": "1977년 8월 16일 장로교회는 '인권 선언'을 발표하고 대만을 '새롭고 독립된 국가'로 만들 것을 정부에 촉구했다. 계엄령 아래에서 공개적으로 밝힌 이례적인 입장이었다.",
+        "en": "On 16 August 1977 the PCT issued a 'Declaration on Human Rights' urging the government to make Taiwan a 'new and independent country', an unusually open position to take under martial law.",
+        "zh-TW": "1977年8月16日長老教會發表《人權宣言》，呼籲政府使台灣成為「新而獨立的國家」，在戒嚴時期是罕見的公開立場。"
+      },
+      "sources": [
+        7,
+        9
+      ]
+    },
+    {
+      "year": "1987",
+      "from": 1987,
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "계엄 해제",
+        "en": "Martial law ends",
+        "zh-TW": "解除戒嚴"
+      },
+      "text": {
+        "ko": "38년간 이어진 계엄령이 해제됐다. 장로교회는 1990년과 1991년에도 국가 정체성과 민주화에 관한 성명을 이어 갔다.",
+        "en": "Martial law, in force for 38 years, was lifted. The PCT continued to issue statements on national identity and democratisation in 1990 and 1991.",
+        "zh-TW": "實施38年的戒嚴令解除。長老教會在1990年與1991年持續就國家認同與民主化發表聲明。"
+      },
+      "sources": [
+        7
+      ]
+    },
+    {
+      "year": "2024",
+      "from": 2024,
+      "tags": [
+        "statistics"
+      ],
+      "title": {
+        "ko": "전국 교회 실태 조사",
+        "en": "National church census",
+        "zh-TW": "全台教會普查"
+      },
+      "text": {
+        "ko": "중화기독교복음협진회 교회발전센터의 조사에서 개신교 교회(堂會)는 4,810곳, 주일 출석 인원(온라인·어린이 포함, 참예수교회 제외)은 44만 2,106명으로 집계됐다.",
+        "en": "A survey by the Church Development Center of the Chinese Christian Evangelical Association counted 4,810 Protestant congregations and Sunday attendance of 442,106 (including online and children, excluding the True Jesus Church).",
+        "zh-TW": "中華基督教福音協進會教會發展中心的普查顯示，全台基督新教堂會共4,810間，主日聚會人數（含線上與兒童，不含真耶穌教會）為442,106人。"
+      },
+      "sources": [
+        10
+      ]
+    }
+  ],
+  "issues": [
+    {
+      "asOf": "2024",
+      "tags": [
+        "statistics"
+      ],
+      "title": {
+        "ko": "신자 규모: 인구의 몇 퍼센트인가",
+        "en": "How many Christians?",
+        "zh-TW": "信徒人數占多少比例"
+      },
+      "text": {
+        "ko": "2024년 교계 조사는 천주교와 참예수교회를 포함한 넓은 의미의 기독교인을 약 85만 9천~99만 4천 명, 인구의 3.67~4.25%로 추정했다. 이 가운데 천주교 교적 인구(약 22만 7천 명)를 빼면 참예수교회를 포함한 개신교 계열은 약 63만~77만 명이다(이 지도는 참예수교회를 싣지 않는다). 퓨리서치센터의 2023년 조사에서는 성인 가운데 기독교인이 약 5%였고, 기독교 가정에서 자란 사람의 63%가 지금도 기독교인이라고 답해 조사 방식에 따라 수치에 차이가 있다.",
+        "en": "The 2024 church census estimated Christians in the broad sense, including Catholics and the True Jesus Church, at about 859,000 to 994,000, or 3.67–4.25% of the population. Excluding registered Catholics (about 227,000), Protestant-related churches, the True Jesus Church included, account for roughly 630,000 to 770,000 (this map does not list the True Jesus Church). A 2023 Pew Research Center survey found about 5% of adults were Christian, and 63% of those raised Christian still identified as Christian, so figures vary with method.",
+        "zh-TW": "2024年教會普查估計，含天主教與真耶穌教會的泛基督徒約85.9萬至99.4萬人，占總人口3.67%至4.25%。扣除天主教教友（約22.7萬人）後，含真耶穌教會在內的基督新教相關教會約63萬至77萬人（本地圖未收錄真耶穌教會）。皮尤研究中心2023年的調查則顯示成人中約5%為基督徒，而在基督教家庭長大的人有63%仍是基督徒；數字會因調查方法而異。"
+      },
+      "sources": [
+        10,
+        11,
+        12
+      ]
+    },
+    {
+      "asOf": "2024",
+      "tags": [
+        "statistics"
+      ],
+      "title": {
+        "ko": "줄어드는 주일 출석과 청소년",
+        "en": "Falling attendance and fewer young people",
+        "zh-TW": "主日聚會人數與青少年減少"
+      },
+      "text": {
+        "ko": "같은 조사에서 전체 주일 출석은 2017년 69만 7,765명에서 2022년 44만 5,727명, 2024년 44만 2,106명으로 줄었다. 청소년 출석은 2022~2024년 사이 약 10.4% 줄었고, 타이베이시에서는 감소율이 23%에 가까웠다. 조사에 응한 교회의 19.45%는 정기적인 어린이 주일학교가 없었다.",
+        "en": "The same census found total Sunday attendance fell from 697,765 in 2017 to 445,727 in 2022 and 442,106 in 2024. Youth attendance dropped by about 10.4% between 2022 and 2024, and by nearly 23% in Taipei City. Of the congregations surveyed, 19.45% had no regular children's Sunday school.",
+        "zh-TW": "同一普查中，全台主日聚會總人數從2017年的697,765人，降至2022年的445,727人與2024年的442,106人。2022至2024年間青少年聚會人數減少約10.4%，台北市的降幅接近23%。受訪教會中有19.45%沒有固定的兒童主日學。"
+      },
+      "sources": [
+        10
+      ]
+    },
+    {
+      "asOf": "2024",
+      "tags": [
+        "founding",
+        "statistics"
+      ],
+      "title": {
+        "ko": "작아지는 교회, 지방에서 이어지는 개척",
+        "en": "Smaller churches, new plants outside the big cities",
+        "zh-TW": "教會小型化，非都會區持續植堂"
+      },
+      "text": {
+        "ko": "출석 100명 이하 교회의 비중은 2017년 58.5%에서 2024년 77.5%로 커졌고, 500명 이상 교회는 4.7%에서 2.0%로 줄었다. 교회 수는 2022년 4,714곳에서 2024년 4,810곳으로 늘었지만 증가 속도는 느려졌다. 팬데믹 이후 새 교회는 6대 직할시보다 그 밖의 지역에서 더 많이 세워졌다.",
+        "en": "Congregations with 100 or fewer attenders rose from 58.5% of all churches in 2017 to 77.5% in 2024, while those with 500 or more fell from 4.7% to 2.0%. The number of congregations grew from 4,714 in 2022 to 4,810 in 2024, though more slowly than before. Since the pandemic, more new churches have been started outside the six special municipalities than within them.",
+        "zh-TW": "聚會人數百人以下的堂會比例，從2017年的58.5%升至2024年的77.5%；五百人以上的堂會則由4.7%降至2.0%。堂會數從2022年的4,714間增至2024年的4,810間，但增速趨緩。疫情後新設立的堂會，多數出現在六都以外的地區。"
+      },
+      "sources": [
+        10
+      ]
+    },
+    {
+      "asOf": "2015",
+      "tags": [
+        "statistics"
+      ],
+      "title": {
+        "ko": "원주민 교회",
+        "en": "Indigenous churches",
+        "zh-TW": "原住民教會"
+      },
+      "text": {
+        "ko": "원주민 사회는 기독교 신앙 비율이 높은 편으로, 원주민 교회 잡지 『원교계(原教界)』는 2015년 원주민 가운데 기독교(천주교 포함) 신자의 비율을 70% 이상으로 추정했다. 원주민 지역에서는 장로교회가 가장 많은 교회를 두고 있고, 여러 교회가 부족 언어로 설교한다.",
+        "en": "Christianity is comparatively strong among Taiwan's indigenous peoples: in 2015 the indigenous church magazine Aboriginal Education World estimated that more than 70% of indigenous people were Christian (Catholic and Protestant). The Presbyterian church has the most congregations in indigenous areas, and many preach in indigenous languages.",
+        "zh-TW": "原住民族中基督徒比例相對較高；《原教界》2015年估計，原住民信仰基督宗教（含天主教）的比例已超過七成。原住民地區以長老教會的堂會最多，許多教會以族語講道。"
+      },
+      "sources": [
+        13
+      ]
+    },
+    {
+      "asOf": "2026",
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "종교 자유",
+        "en": "Religious freedom",
+        "zh-TW": "宗教自由"
+      },
+      "text": {
+        "ko": "대만은 오픈도어선교회의 2026년 세계 기독교 박해 순위(상위 50개국)에 들어 있지 않다.",
+        "en": "Taiwan is not among the 50 countries on Open Doors' 2026 World Watch List.",
+        "zh-TW": "台灣不在敞開的門（Open Doors）2026年「世界守望名單」的50個國家之內。"
+      },
+      "sources": [
+        14
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "Dutch Formosa",
+      "publisher": {
+        "ko": "Wikipedia (English)",
+        "en": "Wikipedia (English)",
+        "zh-TW": "Wikipedia（英文）"
+      },
+      "url": "https://en.wikipedia.org/wiki/Dutch_Formosa",
+      "accessed": "2026-12-07"
+    },
+    {
+      "id": 2,
+      "title": "Christianity in Taiwan",
+      "publisher": {
+        "ko": "Wikipedia (English)",
+        "en": "Wikipedia (English)",
+        "zh-TW": "Wikipedia（英文）"
+      },
+      "url": "https://en.wikipedia.org/wiki/Christianity_in_Taiwan",
+      "accessed": "2026-12-07"
+    },
+    {
+      "id": 3,
+      "title": "James Laidlaw Maxwell",
+      "publisher": {
+        "ko": "Wikipedia (English)",
+        "en": "Wikipedia (English)",
+        "zh-TW": "Wikipedia（英文）"
+      },
+      "url": "https://en.wikipedia.org/wiki/James_Laidlaw_Maxwell",
+      "accessed": "2026-12-07"
+    },
+    {
+      "id": 4,
+      "title": "感念馬偕來台150週年 淡水教會感恩禮拜緬懷貢獻",
+      "publisher": {
+        "ko": "中央通訊社 (2022-03-09)",
+        "en": "Central News Agency (2022-03-09)",
+        "zh-TW": "中央通訊社（2022-03-09）"
+      },
+      "url": "https://www.cna.com.tw/news/aloc/202203090373.aspx",
+      "accessed": "2026-12-07"
+    },
+    {
+      "id": 5,
+      "title": "George Leslie Mackay",
+      "publisher": {
+        "ko": "Wikipedia (English)",
+        "en": "Wikipedia (English)",
+        "zh-TW": "Wikipedia（英文）"
+      },
+      "url": "https://en.wikipedia.org/wiki/George_Leslie_Mackay",
+      "accessed": "2026-12-07"
+    },
+    {
+      "id": 6,
+      "title": "Taiwan Church News",
+      "publisher": {
+        "ko": "Wikipedia (English)",
+        "en": "Wikipedia (English)",
+        "zh-TW": "Wikipedia（英文）"
+      },
+      "url": "https://en.wikipedia.org/wiki/Taiwan_Church_News",
+      "accessed": "2026-12-07"
+    },
+    {
+      "id": 7,
+      "title": "Presbyterian Church in Taiwan",
+      "publisher": {
+        "ko": "Wikipedia (English)",
+        "en": "Wikipedia (English)",
+        "zh-TW": "Wikipedia（英文）"
+      },
+      "url": "https://en.wikipedia.org/wiki/Presbyterian_Church_in_Taiwan",
+      "accessed": "2026-12-07"
+    },
+    {
+      "id": 8,
+      "title": "台灣原住民宣教之母——Ciwang Iwal 姬望",
+      "publisher": {
+        "ko": "新使者雜誌 (Suning Siwa, 玉山神學院)",
+        "en": "New Messenger magazine (Suning Siwa, Yushan Theological College)",
+        "zh-TW": "新使者雜誌（甦寧．希瓦，玉山神學院）"
+      },
+      "url": "https://newm.app/blog/ciwang-iwal",
+      "accessed": "2026-12-07"
+    },
+    {
+      "id": 9,
+      "title": "FEATURE: Church played catalyst role on road to reforms",
+      "publisher": {
+        "ko": "Taipei Times (2007-08-13)",
+        "en": "Taipei Times (2007-08-13)",
+        "zh-TW": "Taipei Times（2007-08-13）"
+      },
+      "url": "https://www.taipeitimes.com/News/taiwan/archives/2007/08/13/2003373915",
+      "accessed": "2026-12-07"
+    },
+    {
+      "id": 10,
+      "title": {
+        "ko": "2024 台灣基督教會普查報告",
+        "en": "2024 台灣基督教會普查報告 (2024 Taiwan Church Census Report)",
+        "zh-TW": "2024 台灣基督教會普查報告"
+      },
+      "publisher": {
+        "ko": "社團法人中華基督教福音協進會 教會發展中心",
+        "en": "Church Development Center, Chinese Christian Evangelical Association",
+        "zh-TW": "社團法人中華基督教福音協進會 教會發展中心"
+      },
+      "url": "https://trends.ccea.org.tw/article/2024%e5%8f%b0%e7%81%a3%e6%95%99%e6%9c%83%e6%99%ae%e6%9f%a5%e5%a0%b1%e5%91%8a%e9%9b%bb%e5%ad%90%e7%89%8820260128.pdf",
+      "accessed": "2026-12-07"
+    },
+    {
+      "id": 11,
+      "title": "4 facts about religion and diversity in Taiwan",
+      "publisher": {
+        "ko": "Pew Research Center (2024-07-29)",
+        "en": "Pew Research Center (2024-07-29)",
+        "zh-TW": "皮尤研究中心 Pew Research Center（2024-07-29）"
+      },
+      "url": "https://www.pewresearch.org/short-reads/2024/07/29/4-facts-about-religion-and-diversity-in-taiwan/",
+      "accessed": "2026-12-07"
+    },
+    {
+      "id": 12,
+      "title": "Religious landscape and change in East Asia",
+      "publisher": {
+        "ko": "Pew Research Center (2024-06-17)",
+        "en": "Pew Research Center (2024-06-17)",
+        "zh-TW": "皮尤研究中心 Pew Research Center（2024-06-17）"
+      },
+      "url": "https://www.pewresearch.org/religion/2024/06/17/religious-landscape-and-change-in-east-asia/",
+      "accessed": "2026-12-07"
+    },
+    {
+      "id": 13,
+      "title": {
+        "ko": "原住民族部落教會的改名 (The Name Change of Churches in Aboriginal Communities in Taiwan)",
+        "en": "原住民族部落教會的改名 (The Name Change of Churches in Aboriginal Communities in Taiwan)",
+        "zh-TW": "原住民族部落教會的改名"
+      },
+      "publisher": {
+        "ko": "原教界 第61期 (2015-02)",
+        "en": "Aboriginal Education World (原教界), no. 61 (2015-02)",
+        "zh-TW": "原教界 第61期（2015-02）"
+      },
+      "url": "https://web.alcd.center/aew/69/chapter/1818",
+      "accessed": "2026-12-07"
+    },
+    {
+      "id": 14,
+      "title": "World Watch List 2026",
+      "publisher": "Open Doors Australia",
+      "url": "https://opendoors.org.au/worldwatchlist/",
+      "accessed": "2026-12-07"
+    }
+  ]
+}

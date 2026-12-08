@@ -1,0 +1,785 @@
+{
+  "country": "id",
+  "status": "published",
+  "updated": "2026-12-08",
+  "firstYear": 1605,
+  "title": {
+    "ko": "인도네시아 개신교 역사",
+    "en": "History of Protestantism in Indonesia",
+    "zh-TW": "印尼基督新教歷史"
+  },
+  "summary": {
+    "ko": "1605년 암본의 첫 개신교 예배부터 말레이어 성경, 바탁·미나하사·파푸아 선교, 1965년 이후의 개종 물결, 말루쿠 분쟁과 교회 건축 허가 문제까지 인도네시아 개신교의 흐름과 지금의 이슈를 정리했습니다.",
+    "en": "Indonesian Protestant history: the first service in Ambon in 1605, the Malay Bible, missions to the Batak, Minahasa and Papua, the post-1965 conversions, the Maluku conflict and today's church permit disputes.",
+    "zh-TW": "從1605年安汶的第一場新教禮拜、馬來文聖經、巴塔克與米納哈薩及巴布亞的宣教，到1965年後的改宗潮、馬魯古衝突與教會建築許可問題，整理印尼基督新教的發展與當前議題。"
+  },
+  "overview": {
+    "ko": [
+      "인도네시아 개신교는 네덜란드 동인도회사(VOC)와 함께 들어왔다. 1605년 VOC가 포르투갈로부터 말루쿠의 암본 요새를 넘겨받은 뒤 그곳에서 첫 개신교 예배가 드려졌고, VOC가 개혁교회만 인정하면서 가톨릭 마을들이 개신교 마을로 바뀌었다. 1733년에는 레이데커르가 번역한 말레이어 성경이 인쇄되어 오랫동안 표준 성경으로 쓰였다. 1817년 네덜란드 정부는 여러 개신교 교파를 묶어 '인디셰 케르크(네덜란드령 동인도 개신교회)'를 세웠다.",
+      "19세기에는 유럽 선교회들이 군도 곳곳으로 들어갔다. 1831년 북술라웨시 미나하사, 1855년 파푸아 만시남 섬, 1861~1862년 북수마트라 바탁 지역에서 선교가 시작됐고, 이 지역들은 오늘날 개신교인이 많이 사는 곳이 됐다. 1930년대에는 지역 교회들이 자립하기 시작했고, 독립 뒤인 1950년에는 여러 교회가 모여 인도네시아 교회협의회(DGI, 지금의 PGI)를 세웠다. 1945년 건국 원칙 판차실라의 첫째 항목은 특정 종교가 아닌 '유일하신 신에 대한 믿음'으로 정해졌다.",
+      "1965년 9·30 사건 이후 공산주의자나 무신론자로 몰릴 것을 두려워한 많은 사람이 교회로 들어와 교인 수가 크게 늘었다. 한편 1969년부터 예배 처소 건축에 허가를 요구하는 규정이 생기면서 교회 건축 허가는 지금까지 이어지는 갈등의 씨앗이 됐다. 1999~2002년에는 말루쿠에서 기독교인과 무슬림 사이의 유혈 분쟁이 벌어졌다. 2024년 정부 자료로 개신교인은 약 2,091만 명(7.40%)이다."
+    ],
+    "en": [
+      "Protestantism came to Indonesia with the Dutch East India Company (VOC). After the VOC took over the fort of Ambon in Maluku from the Portuguese in 1605, the first Protestant service was held there, and because the VOC recognised only the Reformed Church, Catholic villages became Protestant ones. In 1733 Leydekker's Malay Bible was printed, and it served as the standard Bible for a long time. In 1817 the Dutch government united several Protestant denominations as the Indische Kerk (Protestant Church in the Netherlands Indies).",
+      "In the nineteenth century European mission societies spread across the archipelago. Missions began in Minahasa in North Sulawesi in 1831, on Mansinam Island in Papua in 1855 and among the Batak of North Sumatra in 1861–1862, and these regions now have large Protestant populations. Regional churches began to become autonomous in the 1930s, and in 1950, after independence, churches came together to form the Council of Churches in Indonesia (DGI, today's PGI). In 1945 the first principle of the state ideology, Pancasila, was set as belief in the one and only God rather than in any single religion.",
+      "After the 30 September Movement of 1965, many people who feared being labelled communists or atheists joined churches, and membership grew sharply. From 1969, rules requiring permits to build houses of worship made church building permits a lasting source of conflict. In 1999–2002 a deadly conflict between Christians and Muslims took place in Maluku. Government data for 2024 count about 20.91 million Protestants (7.40%)."
+    ],
+    "zh-TW": [
+      "基督新教隨荷蘭東印度公司（VOC）傳入印尼。1605年VOC從葡萄牙人手中接管馬魯古的安汶要塞後，在那裡舉行了第一場新教禮拜；由於VOC只承認改革宗教會，天主教村落隨之改為新教村落。1733年萊德克（Leydekker）翻譯的馬來文聖經付印，長期作為標準譯本。1817年荷蘭政府將多個新教宗派合併為「荷屬東印度新教會」（Indische Kerk）。",
+      "19世紀，歐洲宣教會進入群島各地。1831年在北蘇拉威西的米納哈薩、1855年在巴布亞的曼西南島（Mansinam）、1861至1862年在北蘇門答臘的巴塔克地區相繼展開宣教，這些地區如今都是新教徒聚居之地。1930年代起各地教會開始自立，獨立後的1950年，各教會共同成立印尼教會協會（DGI，即今日的PGI）。1945年，建國五原則（Pancasila）的第一條定為「信仰獨一真神」，而非特定宗教。",
+      "1965年九三〇事件後，許多擔心被貼上共產黨或無神論者標籤的人進入教會，信徒人數大幅增加。另一方面，1969年起興建禮拜場所須經許可的規定，使教會建築許可成為延續至今的衝突根源。1999至2002年，馬魯古爆發基督徒與穆斯林之間的流血衝突。依2024年政府資料，新教徒約2,091萬人（7.40%）。"
+    ]
+  },
+  "events": [
+    {
+      "year": "1605",
+      "from": 1605,
+      "tags": [
+        "mission",
+        "founding"
+      ],
+      "title": {
+        "ko": "VOC의 암본 점령과 첫 개신교 예배",
+        "en": "The VOC takes Ambon and holds the first Protestant service",
+        "zh-TW": "VOC接管安汶與第一場新教禮拜"
+      },
+      "text": {
+        "ko": "1605년 2월 포르투갈 측이 중부 말루쿠의 암본 요새를 네덜란드 동인도회사(VOC) 함대에 넘겼다. 같은 달 27일 이곳에서 VOC 직원들을 위한 첫 개신교 예배가 드려졌고, 말루쿠 개신교회(GPM)는 이 날을 교회의 시작으로 본다. VOC가 개혁교회만 인정하면서 말루쿠와 북술라웨시의 가톨릭 마을들은 개신교 마을로 바뀌었다.",
+        "en": "In February 1605 the Portuguese handed over the fort of Ambon in central Maluku to a fleet of the Dutch East India Company (VOC). On 27 February the first Protestant service was held there for VOC employees, a date the Protestant Church of Maluku (GPM) regards as its beginning. Because the VOC recognised only the Reformed Church, Catholic villages in Maluku and North Sulawesi became Protestant villages.",
+        "zh-TW": "1605年2月，葡萄牙方面將馬魯古中部的安汶要塞交給荷蘭東印度公司（VOC）艦隊。同月27日，這裡為VOC職員舉行了第一場新教禮拜，馬魯古新教會（GPM）將這一天視為教會的開端。由於VOC只承認改革宗教會，馬魯古與北蘇拉威西的天主教村落都改為新教村落。"
+      },
+      "sources": [
+        1,
+        2
+      ],
+      "image": {
+        "file": "File:De nieuwe Hollandsche kerk in Ambon, KITLV 37C173.tiff",
+        "alt": {
+          "ko": "암본의 '새 네덜란드 교회'를 그린 18세기 초 판화(발렌테인, 『옛 동인도와 새 동인도』)",
+          "en": "Early eighteenth-century engraving of the 'new Dutch church' in Ambon, from Valentyn's Oud en nieuw Oost-Indiën",
+          "zh-TW": "18世紀初描繪安汶「新荷蘭教堂」的版畫（出自瓦倫丁《新舊東印度誌》）"
+        },
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/De_nieuwe_Hollandsche_kerk_in_Ambon%2C_KITLV_37C173.tiff/lossy-page1-960px-De_nieuwe_Hollandsche_kerk_in_Ambon%2C_KITLV_37C173.tiff.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:De_nieuwe_Hollandsche_kerk_in_Ambon,_KITLV_37C173.tiff",
+        "width": 640,
+        "height": 516,
+        "author": "Anonymous",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+      }
+    },
+    {
+      "year": "1733",
+      "from": 1733,
+      "tags": [
+        "bible"
+      ],
+      "title": {
+        "ko": "레이데커르의 말레이어 성경 인쇄",
+        "en": "Leydekker's Malay Bible is printed",
+        "zh-TW": "萊德克馬來文聖經付印"
+      },
+      "text": {
+        "ko": "바타비아 교회 당국의 요청으로 멜히오르 레이데커르가 말레이어 성경 번역을 맡았고, VOC는 1691년부터 이 작업을 공식 후원했다. 1701년 그가 세상을 떠난 뒤 페터르 판 데르 포름 등이 마무리해 1733년 암스테르담에서 로마자 성경이 인쇄됐다. 1758년에는 아랍 문자(자위)판이 나왔고, 이 번역은 1916년까지 네덜란드령 동인도의 표준 성경으로 쓰였다.",
+        "en": "At the request of the church authorities in Batavia, Melchior Leydekker translated the Bible into Malay, and from 1691 the VOC officially sponsored the work. After his death in 1701 Pieter van der Vorm and others completed it, and it was printed in Roman script in Amsterdam in 1733. A Jawi (Arabic-script) edition followed in 1758, and the translation remained the standard Bible of the Dutch East Indies until 1916.",
+        "zh-TW": "應巴達維亞教會當局之請，萊德克（Melchior Leydekker）著手將聖經譯成馬來文，VOC自1691年起正式資助。他於1701年去世後，由范德沃姆（Pieter van der Vorm）等人完成，1733年在阿姆斯特丹以羅馬字母印行。1758年又出版阿拉伯字母（爪夷文）版，這部譯本直到1916年都是荷屬東印度的標準聖經。"
+      },
+      "sources": [
+        3,
+        4
+      ],
+      "image": {
+        "file": "File:Leydekker Psalms.jpg",
+        "alt": {
+          "ko": "시편 첫 페이지가 펼쳐진 레이데커르의 말레이어 성경",
+          "en": "Leydekker's Malay Bible open at the first page of the Psalms",
+          "zh-TW": "翻開在詩篇第一頁的萊德克馬來文聖經"
+        },
+        "src": "https://upload.wikimedia.org/wikipedia/commons/8/86/Leydekker_Psalms.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Leydekker_Psalms.jpg",
+        "width": 640,
+        "height": 453,
+        "author": "Bob Kee",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    },
+    {
+      "year": "1817",
+      "from": 1817,
+      "tags": [
+        "founding",
+        "politics"
+      ],
+      "title": {
+        "ko": "인디셰 케르크(네덜란드령 동인도 개신교회) 설립",
+        "en": "The Indische Kerk is established",
+        "zh-TW": "荷屬東印度新教會（Indische Kerk）成立"
+      },
+      "text": {
+        "ko": "VOC 시대 개신교회의 중심은 1619년 회사 본부를 따라 바타비아(지금의 자카르타)로 옮겨졌고, VOC는 선교 활동을 자기 이익에 맞게 통제하며 주로 군도 동부로 제한했다. 1817년 네덜란드 정부는 개혁교회, 루터교회, 침례교회, 아르미니우스파, 메노나이트를 묶어 '네덜란드령 동인도 개신교회(인디셰 케르크)'를 세웠다. 이 교회가 오늘날 인도네시아 개신교회(GPI)의 전신이다.",
+        "en": "In the VOC era the centre of the Protestant church moved to Batavia (today's Jakarta) in 1619 with the company's headquarters, and the VOC regulated mission work to suit its own interests, restricting it mainly to the eastern archipelago. In 1817 the Dutch government united Reformed, Lutheran, Baptist, Arminian and Mennonite congregations as the Protestant Church in the Netherlands Indies (Indische Kerk). This church is the forerunner of today's Protestant Church in Indonesia (GPI).",
+        "zh-TW": "VOC時代，新教教會的中心於1619年隨公司總部遷往巴達維亞（今雅加達）；VOC依自身利益管控宣教活動，並主要限於群島東部。1817年荷蘭政府將改革宗、路德宗、浸信會、亞米念派與門諾會合併為「荷屬東印度新教會」（Indische Kerk），即今日印尼新教會（GPI）的前身。"
+      },
+      "sources": [
+        5,
+        6
+      ]
+    },
+    {
+      "year": "1831",
+      "from": 1831,
+      "tags": [
+        "mission",
+        "revival"
+      ],
+      "title": {
+        "ko": "리델과 슈바르츠의 미나하사 선교",
+        "en": "Riedel and Schwarz begin the Minahasa mission",
+        "zh-TW": "里德爾與施瓦茨在米納哈薩宣教"
+      },
+      "text": {
+        "ko": "네덜란드 선교회(NZG)가 파송한 독일인 선교사 요한 프리드리히 리델과 요한 고틀리프 슈바르츠가 1831년 6월 북술라웨시 마나도에 도착했다. 리델은 그해 10월 톤다노에 선교 거점을 세우고 1860년 세상을 떠날 때까지 학교와 교회 설립에 힘썼다. 이후 미나하사 주민 대다수가 기독교인이 됐고, 미나하사 복음주의 기독교회(GMIM)는 두 사람을 이 지역 기독교의 개척자로 기린다.",
+        "en": "Johann Friedrich Riedel and Johann Gottlieb Schwarz, German missionaries sent by the Netherlands Missionary Society (NZG), arrived in Manado in North Sulawesi in June 1831. Riedel founded his mission at Tondano that October and helped start schools and churches until his death in 1860. Most of the Minahasa population later became Christian, and the Christian Evangelical Church in Minahasa (GMIM) honours the two men as the pioneers of Christianity in the region.",
+        "zh-TW": "荷蘭宣教會（NZG）差派的德籍宣教士里德爾（Johann Friedrich Riedel）與施瓦茨（Johann Gottlieb Schwarz）於1831年6月抵達北蘇拉威西的萬鴉老（Manado）。里德爾同年10月在通達諾（Tondano）建立宣教據點，直到1860年去世都致力於興辦學校與教會。此後米納哈薩居民大多成為基督徒，米納哈薩福音基督教會（GMIM）尊兩人為當地基督教的開拓者。"
+      },
+      "sources": [
+        7,
+        8
+      ]
+    },
+    {
+      "year": "1855",
+      "from": 1855,
+      "tags": [
+        "mission"
+      ],
+      "title": {
+        "ko": "오토와 가이슬러, 파푸아 만시남 섬에 상륙",
+        "en": "Ottow and Geissler land on Mansinam in Papua",
+        "zh-TW": "奧托與蓋斯勒登陸巴布亞曼西南島"
+      },
+      "text": {
+        "ko": "독일 출신 선교사 카를 빌헬름 오토와 요한 고틀로프 가이슬러가 1855년 2월 5일 파푸아 북부 만시남 섬에 상륙했다. 두 사람을 태운 배는 한 무슬림 술탄이 마련해 주었다. 파푸아에서는 매년 2월 5일을 '파푸아 복음 전래 기념일'로 지키며, 2025년에는 마노콰리 앞 만시남 섬에서 170주년 행사가 열렸다.",
+        "en": "The German missionaries Carl Wilhelm Ottow and Johann Gottlob Geissler landed on Mansinam Island in northern Papua on 5 February 1855; the ship that brought them was provided by a Muslim sultan. Papua marks 5 February every year as the day the Gospel came to the land, and the 170th anniversary was celebrated on Mansinam, off Manokwari, in 2025.",
+        "zh-TW": "德籍宣教士奧托（Carl Wilhelm Ottow）與蓋斯勒（Johann Gottlob Geissler）於1855年2月5日登陸巴布亞北部的曼西南島，載送他們的船隻由一位穆斯林蘇丹提供。巴布亞每年以2月5日為「福音傳入巴布亞紀念日」，2025年在馬諾夸里（Manokwari）外海的曼西南島舉行了170週年慶典。"
+      },
+      "sources": [
+        9,
+        10
+      ],
+      "image": {
+        "file": "File:Manokwari. Een man staat bij een gedenksteen met de titel Soli deo Gloria, va, Bestanddeelnr 8058.jpg",
+        "alt": {
+          "ko": "1855년 만시남 섬 선교 거점을 기념하는 마노콰리의 '솔리 데오 글로리아' 기념비 곁에 선 남성(1947년 사진)",
+          "en": "A man beside the 'Soli Deo Gloria' memorial stone at Manokwari commemorating the 1855 mission post on Mansinam (photo, 1947)",
+          "zh-TW": "一名男子站在馬諾夸里紀念1855年曼西南島宣教站的「唯獨神的榮耀」紀念碑旁（1947年攝）"
+        },
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Manokwari._Een_man_staat_bij_een_gedenksteen_met_de_titel_Soli_deo_Gloria%2C_va%2C_Bestanddeelnr_8058.jpg/960px-Manokwari._Een_man_staat_bij_een_gedenksteen_met_de_titel_Soli_deo_Gloria%2C_va%2C_Bestanddeelnr_8058.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Manokwari._Een_man_staat_bij_een_gedenksteen_met_de_titel_Soli_deo_Gloria,_va,_Bestanddeelnr_8058.jpg",
+        "width": 640,
+        "height": 645,
+        "author": "Nationaal Archief",
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+      }
+    },
+    {
+      "year": "1861–1862",
+      "from": 1861,
+      "to": 1862,
+      "tags": [
+        "mission",
+        "founding"
+      ],
+      "title": {
+        "ko": "바탁 개신교회(HKBP)와 놈멘센",
+        "en": "The Batak church (HKBP) and Nommensen",
+        "zh-TW": "巴塔克基督新教會（HKBP）與諾門森"
+      },
+      "text": {
+        "ko": "독일 라인선교회 선교사들이 1861년 10월 7일 북수마트라 시피록에서 첫 회의를 열었고, 바탁 개신교회(HKBP)는 이 날을 창립일로 삼는다. 1862년 수마트라에 온 루트비히 잉버 놈멘센은 1864년 타루퉁 부근에 '후타 다메(평화의 마을)'를 세우고, 1878년 토바 바탁어 신약을 완성했으며, 1881년 바탁 교회의 첫 에포루스(감독)가 됐다. HKBP는 1952년 루터교세계연맹에 가입했다.",
+        "en": "Missionaries of the German Rhenish Missionary Society held their first conference at Sipirok in North Sumatra on 7 October 1861, the date the Batak Christian Protestant Church (HKBP) counts as its founding. Ludwig Ingwer Nommensen, who reached Sumatra in 1862, founded Huta Dame ('Village of Peace') near Tarutung in 1864, completed the New Testament in Toba Batak in 1878 and became the first ephorus (bishop) of the Batak church in 1881. The HKBP joined the Lutheran World Federation in 1952.",
+        "zh-TW": "德國萊茵宣教會的宣教士於1861年10月7日在北蘇門答臘的西皮羅克（Sipirok）召開第一次會議，巴塔克基督新教會（HKBP）以這一天為創立日。1862年抵達蘇門答臘的諾門森（Ludwig Ingwer Nommensen）於1864年在塔魯通附近建立「平安村」（Huta Dame），1878年完成多巴巴塔克語新約，1881年成為巴塔克教會首任總監督（ephorus）。HKBP於1952年加入信義宗世界聯會。"
+      },
+      "sources": [
+        11,
+        12,
+        13,
+        14
+      ],
+      "image": {
+        "file": "File:Ludwig Ingwer Nommensen (c. 1880s–1890s).jpg",
+        "alt": {
+          "ko": "바탁 선교사 루트비히 잉버 놈멘센의 초상(1880~1890년경)",
+          "en": "Portrait of the Batak missionary Ludwig Ingwer Nommensen, around 1880–1890",
+          "zh-TW": "巴塔克宣教士諾門森肖像（約1880至1890年）"
+        },
+        "src": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Ludwig_Ingwer_Nommensen_%28c._1880s%E2%80%931890s%29.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Ludwig_Ingwer_Nommensen_(c._1880s%E2%80%931890s).jpg",
+        "width": 640,
+        "height": 939,
+        "author": "Unknown author",
+        "license": "Public domain"
+      }
+    },
+    {
+      "year": "1934–1935",
+      "from": 1934,
+      "to": 1935,
+      "tags": [
+        "founding",
+        "split_union"
+      ],
+      "title": {
+        "ko": "미나하사·말루쿠 교회의 자립",
+        "en": "The Minahasa and Maluku churches become autonomous",
+        "zh-TW": "米納哈薩與馬魯古教會自立"
+      },
+      "text": {
+        "ko": "1930년대에 인디셰 케르크 안의 지역 교회들이 자립하기 시작했다. 1934년 토모혼에서 열린 첫 총회에서 미나하사 복음주의 기독교회(GMIM)가 자립을 선언하고 지금의 이름을 정했으며, 1935년 9월 6일에는 말루쿠 개신교회(GPM)가 재정·예전·교리에서 독립했다. 이후 티모르 복음주의 기독교회(GMIT, 1947년)와 서부 인도네시아 개신교회(GPIB, 1948년)도 세워졌고, 이들은 모두 인도네시아 개신교회(GPI)의 회원 교회다.",
+        "en": "In the 1930s regional churches within the Indische Kerk began to become autonomous. At its first synod in Tomohon in 1934 the Christian Evangelical Church in Minahasa (GMIM) was proclaimed autonomous and took its present name, and on 6 September 1935 the Protestant Church of Maluku (GPM) gained independence in finance, liturgy and doctrine. The Evangelical Christian Church in Timor (GMIT, 1947) and the Protestant Church in Western Indonesia (GPIB, 1948) followed; all are member churches of the Protestant Church in Indonesia (GPI).",
+        "zh-TW": "1930年代，荷屬東印度新教會內的地區教會開始自立。1934年米納哈薩福音基督教會（GMIM）在托莫洪（Tomohon）召開首屆總會，宣布自立並定下現名；1935年9月6日，馬魯古新教會（GPM）在財務、禮儀與教義上獨立。其後帝汶福音基督教會（GMIT，1947年）與西印尼新教會（GPIB，1948年）相繼成立，它們都是印尼新教會（GPI）的成員教會。"
+      },
+      "sources": [
+        8,
+        31,
+        2,
+        6
+      ]
+    },
+    {
+      "year": "1945",
+      "from": 1945,
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "판차실라와 자카르타 헌장의 '일곱 단어'",
+        "en": "Pancasila and the 'seven words' of the Jakarta Charter",
+        "zh-TW": "建國五原則與《雅加達憲章》的「七個字」"
+      },
+      "text": {
+        "ko": "독립 직전 작성된 헌법 전문 초안(자카르타 헌장)에는 '무슬림에게 이슬람 율법(샤리아)을 지킬 의무를 지운다'는 일곱 단어가 들어 있었다. 동부 인도네시아의 기독교 민족주의자들이 차별이라며 반대하자 1945년 8월 헌법을 채택하면서 이 문구를 뺐고, 판차실라의 첫째 원칙은 '유일하신 신에 대한 믿음'으로 정리됐다. 개신교는 이후 국가가 공인하는 여섯 종교 가운데 하나가 됐다.",
+        "en": "The draft preamble to the constitution written just before independence (the Jakarta Charter) contained seven words obliging Muslims to follow Islamic law (sharia). After Christian nationalists from eastern Indonesia objected that this was discriminatory, the words were dropped when the constitution was adopted in August 1945, and the first principle of Pancasila became belief in the one and only God. Protestantism later became one of the six religions officially recognised by the state.",
+        "zh-TW": "獨立前夕起草的憲法序言草案（《雅加達憲章》）載有「穆斯林有遵守伊斯蘭教法（沙里亞）之義務」的七個字。東印尼的基督徒民族主義者認為這是歧視而表示反對，1945年8月通過憲法時刪去這段文字，建國五原則的第一條定為「信仰獨一真神」。基督新教其後成為國家正式承認的六大宗教之一。"
+      },
+      "sources": [
+        15,
+        16
+      ]
+    },
+    {
+      "year": "1950",
+      "from": 1950,
+      "tags": [
+        "split_union",
+        "founding"
+      ],
+      "title": {
+        "ko": "인도네시아 교회협의회(DGI, 지금의 PGI) 창립",
+        "en": "The Council of Churches in Indonesia (DGI, now PGI) is founded",
+        "zh-TW": "印尼教會協會（DGI，今PGI）成立"
+      },
+      "text": {
+        "ko": "1950년 5월 21~28일 자카르타 신학대학에서 열린 창립 회의에서 5월 25일 규약이 승인되어 인도네시아 교회협의회(DGI)가 출범했다. '하나의 인도네시아 기독교회'를 이루는 것을 목표로 내건 이 기구는 1984년 암본에서 열린 제10차 총회에서 인도네시아 교회연합(PGI)으로 이름을 바꿨다.",
+        "en": "At a founding conference held at the theological college in Jakarta on 21–28 May 1950, the articles of the Council of Churches in Indonesia (DGI) were approved on 25 May, its founding date. With the aim of realising one united Christian church in Indonesia, it was renamed the Communion of Churches in Indonesia (PGI) at its tenth general assembly in Ambon in 1984.",
+        "zh-TW": "1950年5月21日至28日在雅加達神學院召開的成立大會上，5月25日通過章程，印尼教會協會（DGI）正式成立。該機構以實現「合一的印尼基督教會」為目標，1984年在安汶舉行的第十屆大會上更名為印尼教會聯合會（PGI）。"
+      },
+      "sources": [
+        17,
+        18
+      ]
+    },
+    {
+      "year": "1965–1971",
+      "from": 1965,
+      "to": 1971,
+      "tags": [
+        "revival",
+        "politics",
+        "statistics"
+      ],
+      "title": {
+        "ko": "9·30 사건 이후의 개종 물결",
+        "en": "Conversions after the events of 1965",
+        "zh-TW": "九三〇事件後的改宗潮"
+      },
+      "text": {
+        "ko": "1965년 9·30 사건 뒤 공산당(PKI)이 금지되고, 공산주의자나 무신론자로 몰릴 것을 두려워한 많은 사람이 국가가 인정하는 종교를 택했다. 특히 자와의 아방안(명목상 무슬림)과 공산당 지지자 가운데 상당수가 개신교·가톨릭·힌두교로 옮겨 갔다. 북수마트라 카로 바탁 개신교회(GBKP)의 교인은 1950년 5,000명에서 1971년 94,085명으로 늘었고, 1971년 인구조사에서 기독교인은 인구의 7.4%였다. 연구자들은 이런 개종이 정부의 종교 보유 요구만으로 설명되지는 않는다고 본다.",
+        "en": "After the 30 September Movement of 1965 the Communist Party (PKI) was banned, and many people who feared being labelled communists or atheists adopted a state-recognised religion. Many abangan (nominal Muslim) Javanese and PKI sympathisers in particular turned to Protestantism, Catholicism or Hinduism. Membership of the Karo Batak Protestant Church (GBKP) in North Sumatra grew from 5,000 in 1950 to 94,085 in 1971, and Christians made up 7.4% of the population in the 1971 census. Researchers argue that these conversions cannot be explained only by the government's requirement to have a religion.",
+        "zh-TW": "1965年九三〇事件後，印尼共產黨（PKI）遭禁，許多擔心被貼上共產黨或無神論者標籤的人選擇了國家承認的宗教。尤其是爪哇的阿邦安（名義穆斯林）與共產黨支持者中，有不少人轉向基督新教、天主教或印度教。北蘇門答臘卡羅巴塔克新教會（GBKP）的信徒從1950年的5,000人增至1971年的94,085人；1971年普查中，基督徒占人口7.4%。研究者認為，這波改宗不能只用政府要求人人須有宗教來解釋。"
+      },
+      "sources": [
+        19,
+        20,
+        21
+      ]
+    },
+    {
+      "year": "1969–2006",
+      "from": 1969,
+      "to": 2006,
+      "tags": [
+        "politics",
+        "persecution"
+      ],
+      "title": {
+        "ko": "예배 처소 건축 허가 규정: 1969년 공동 결정에서 2006년 공동 규정까지",
+        "en": "Permits for houses of worship: from the 1969 decree to the 2006 regulation",
+        "zh-TW": "禮拜場所建築許可：從1969年聯合決定到2006年聯合規定"
+      },
+      "text": {
+        "ko": "1969년 종교부·내무부 공동 결정(SKB 1969)으로 예배 처소를 지으려면 지방 정부 수장의 사전 허가를 받아야 했다. 규정은 모든 종교에 적용됐지만 실제로는 주로 교회 건축에 영향을 주어 허가(IMB) 없이 지은 교회가 많아졌고, 1990년대에는 허가 없는 교회가 강경 무슬림 단체에 의해 폐쇄되는 일이 잦았다. 2006년 이를 대신한 공동 규정은 사용자 90명의 명단, 주민 60명의 지지 서명, 지역 종교화합포럼(FKUB)의 추천을 요구했다.",
+        "en": "A 1969 joint decree of the ministers of religious affairs and home affairs (SKB 1969) required prior permission from the regional head to build a house of worship. It applied to all religions but in practice mostly affected church building, so many churches were built without a building permit (IMB), and in the 1990s many unpermitted churches were closed down by hard-line Muslim groups. The 2006 joint regulation that replaced it requires a list of 90 users, support letters from 60 local residents and a recommendation from the local Religious Harmony Forum (FKUB).",
+        "zh-TW": "1969年宗教部與內政部的聯合決定（SKB 1969）規定，興建禮拜場所須事先取得地方首長許可。規定適用於所有宗教，實際上卻主要影響教會建築，許多教會在沒有建築許可（IMB）的情況下興建；1990年代，不少未獲許可的教會遭強硬派穆斯林團體關閉。2006年取而代之的聯合規定，要求提出90名使用者名單、60名當地居民的支持簽名，以及地方宗教和諧論壇（FKUB）的推薦。"
+      },
+      "sources": [
+        19,
+        22
+      ]
+    },
+    {
+      "year": "1999–2002",
+      "from": 1999,
+      "to": 2002,
+      "tags": [
+        "persecution",
+        "politics"
+      ],
+      "title": {
+        "ko": "말루쿠 분쟁과 말리노 II 협정",
+        "en": "The Maluku conflict and the Malino II agreement",
+        "zh-TW": "馬魯古衝突與《馬利諾第二協議》"
+      },
+      "text": {
+        "ko": "1999년 1월 암본에서 재산과 종족 문제로 시작된 충돌이 곧 기독교인과 무슬림 사이의 분쟁으로 번져 말루쿠 전역으로 퍼졌다. 수천 명이 숨지고(국제위기그룹 추정 최소 5,000명) 50만 명 넘게 집을 떠났으며, 교회와 모스크가 모두 불탔다. 2002년 2월 남술라웨시 말리노에서 양측 지도자들이 무기 반납, 민병대 금지, 피란민 귀환을 담은 '말리노 II' 협정에 서명했다.",
+        "en": "Clashes that broke out in Ambon in January 1999 over property and ethnic disputes soon came to be defined by religion and spread across Maluku as a conflict between Christians and Muslims. Thousands were killed (at least 5,000 by an International Crisis Group estimate), more than half a million people fled their homes, and both churches and mosques were burned. In February 2002 Christian and Muslim leaders signed the Malino II agreement in Malino, South Sulawesi, providing for both sides to lay down weapons, a ban on militias and the return of displaced people.",
+        "zh-TW": "1999年1月在安汶因財產與族群糾紛爆發的衝突，很快演變為基督徒與穆斯林之間的對立，並擴及整個馬魯古。數千人喪生（國際危機組織估計至少5,000人），逾50萬人流離失所，教堂與清真寺都遭焚毀。2002年2月，雙方領袖在南蘇拉威西的馬利諾簽署《馬利諾第二協議》，內容包括雙方放下武器、禁止民兵與流離者返鄉。"
+      },
+      "sources": [
+        23,
+        24,
+        25
+      ]
+    }
+  ],
+  "issues": [
+    {
+      "asOf": "2024",
+      "tags": [
+        "statistics"
+      ],
+      "title": {
+        "ko": "신자와 교회 수",
+        "en": "Numbers of believers and churches",
+        "zh-TW": "信徒與教會數量"
+      },
+      "text": {
+        "ko": "내무부 인구·민원등록총국(Dukcapil) 자료로 2024년 상반기 인구 2억 8,248만 명 가운데 개신교인('Kristen')은 2,091만 명(7.40%), 가톨릭은 867만 명(3.07%)이었다. 종교부 자료를 정리한 집계로는 2023년 개신교 예배당이 62,816곳, 가톨릭 성당이 13,599곳이었고, 교회가 가장 많은 주는 북수마트라(14,655곳)였다. 기독교인 전체 비율은 1971년 7.4%에서 2000년 9%, 2010년 10%로 늘었다.",
+        "en": "Data from the Directorate General of Population and Civil Registration (Dukcapil) for the first half of 2024 count 20.91 million Protestants ('Kristen', 7.40%) and 8.67 million Catholics (3.07%) in a population of 282.48 million. A compilation of Ministry of Religious Affairs data lists 62,816 Protestant and 13,599 Catholic church buildings in 2023, with the most in North Sumatra (14,655). The Christian share of the population rose from 7.4% in 1971 to 9% in 2000 and 10% in 2010.",
+        "zh-TW": "依內政部人口及民事登記總局（Dukcapil）2024年上半年資料，在2億8,248萬人口中，基督新教徒（Kristen）2,091萬人（7.40%），天主教徒867萬人（3.07%）。根據宗教部資料整理的統計，2023年新教教堂有62,816座、天主教堂13,599座，教堂最多的是北蘇門答臘省（14,655座）。基督徒占人口比例從1971年的7.4%增至2000年的9%、2010年的10%。"
+      },
+      "sources": [
+        26,
+        27,
+        20
+      ]
+    },
+    {
+      "asOf": "2025",
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "교회 건축 허가 문제",
+        "en": "Church building permits",
+        "zh-TW": "教會建築許可問題"
+      },
+      "text": {
+        "ko": "2006년 공동 규정의 '90명·60명' 요건은 지금도 교회 건축의 걸림돌로 꼽힌다. 휴먼라이츠워치는 2013년 보고서에서 보고르의 GKI 야스민과 브카시의 HKBP 필라델피아처럼 대법원 판결이 나온 뒤에도 교회 건축과 예배가 막힌 사례를 들었다. 국가인권위원회(Komnas HAM)는 2025년 12월 일부 지역이 요건을 과도하게 해석하고, 지방 정부가 임시 예배 장소를 마련하지 않거나 확정 판결을 이행하지 않는 사례가 있다고 지적하며, FKUB가 허가 절차에 직접 관여하지 않는 독립적인 중재 기구가 돼야 한다고 권고했다.",
+        "en": "The '90 users and 60 residents' requirement of the 2006 joint regulation is still seen as an obstacle to building churches. Human Rights Watch's 2013 report cited GKI Yasmin in Bogor and HKBP Filadelfia in Bekasi as congregations kept from building or worshipping even after Supreme Court rulings. In December 2025 the National Commission on Human Rights (Komnas HAM) said some regions interpret the requirements excessively and some local governments neither provide temporary places of worship nor carry out final court rulings, and it recommended that the FKUB become an independent mediator not directly involved in permit decisions.",
+        "zh-TW": "2006年聯合規定的「90名使用者、60名居民」要求，至今仍被視為興建教會的障礙。人權觀察2013年的報告舉出茂物的GKI Yasmin與勿加泗的HKBP Filadelfia，指出這些會眾即使在最高法院判決後仍無法建堂或聚會。國家人權委員會（Komnas HAM）2025年12月指出，部分地區過度解釋規定，也有地方政府既未提供臨時禮拜場所、也未執行確定判決，並建議FKUB應成為不直接介入許可程序的獨立調解機構。"
+      },
+      "sources": [
+        22,
+        28
+      ]
+    },
+    {
+      "asOf": "2024",
+      "tags": [
+        "persecution",
+        "statistics"
+      ],
+      "title": {
+        "ko": "예배 처소를 둘러싼 갈등",
+        "en": "Disputes over places of worship",
+        "zh-TW": "圍繞禮拜場所的衝突"
+      },
+      "text": {
+        "ko": "인권단체 세타라 연구소(SETARA Institute)는 2023년 예배 처소의 설립·운영을 방해한 사건 65건을 기록했고, 그중 40건이 교회와 관련됐다. 2024년에는 이런 사건이 42건으로 줄었지만, 종교·신념의 자유 침해 전체는 2023년 217건에서 2024년 260건(행위 402건)으로 늘었다. 앞서 인도네시아 교회연합(PGI)은 2005년 1월부터 2010년 12월 사이 430개 교회가 문을 닫아야 했다고 집계했다.",
+        "en": "The SETARA Institute recorded 65 cases of interference with the establishment or operation of places of worship in 2023, 40 of them involving churches. Such cases fell to 42 in 2024, while overall violations of freedom of religion or belief rose from 217 incidents in 2023 to 260 (402 acts) in 2024. Earlier, the Communion of Churches in Indonesia (PGI) counted 430 churches forced to close between January 2005 and December 2010.",
+        "zh-TW": "人權團體SETARA研究所記錄，2023年妨礙禮拜場所設立或運作的事件有65起，其中40起與教會有關。2024年此類事件降至42起，但侵害宗教與信仰自由的事件總數從2023年的217起增至2024年的260起（行為402件）。更早之前，印尼教會聯合會（PGI）統計，2005年1月至2010年12月間有430間教會被迫關閉。"
+      },
+      "sources": [
+        29,
+        30,
+        22
+      ]
+    },
+    {
+      "asOf": "2024",
+      "tags": [
+        "statistics"
+      ],
+      "title": {
+        "ko": "지역·종족 교회의 비중",
+        "en": "The weight of regional and ethnic churches",
+        "zh-TW": "地區與族群教會的份量"
+      },
+      "text": {
+        "ko": "인도네시아 개신교에서는 지역과 종족을 기반으로 한 교회가 큰 비중을 차지한다. 바탁 개신교회(HKBP)는 국내 최대 개신교단으로, 루터교세계연맹은 교인을 633만 3천 명으로 적고 2024년 기준 650만 명 이상이라는 집계도 있다. 미나하사 복음주의 기독교회(GMIM)는 세계교회협의회 자료로 73만 명, 2023년 1월 집계로 약 83만 명이다.",
+        "en": "Churches rooted in particular regions and ethnic groups make up a large part of Indonesian Protestantism. The Batak Christian Protestant Church (HKBP) is the largest Protestant denomination: the Lutheran World Federation lists 6,333,000 members, and another count gives more than 6.5 million as of 2024. The Christian Evangelical Church in Minahasa (GMIM) has 730,000 members according to the World Council of Churches, or about 830,000 by a January 2023 count.",
+        "zh-TW": "以特定地區與族群為基礎的教會，在印尼基督新教中占很大比重。巴塔克基督新教會（HKBP）是印尼最大的新教宗派，信義宗世界聯會列其信徒為633萬3千人，另有統計稱2024年已逾650萬人。米納哈薩福音基督教會（GMIM）依普世教會協會資料有73萬人，依2023年1月統計約83萬人。"
+      },
+      "sources": [
+        14,
+        12,
+        8,
+        31
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "The Story of Slaves in Batavia Participating in Catechesis",
+      "publisher": {
+        "ko": "인도네시아 성서공회(Lembaga Alkitab Indonesia)",
+        "en": "Indonesian Bible Society (Lembaga Alkitab Indonesia)",
+        "zh-TW": "印尼聖經公會（Lembaga Alkitab Indonesia）"
+      },
+      "url": "https://alkitab.or.id/en/artikel/2211-the-story-of-slaves-in-batavia-participating-in-catechesis",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 2,
+      "title": "Protestant Church of Maluku",
+      "publisher": {
+        "ko": "Wikipedia (English)",
+        "en": "Wikipedia (English)",
+        "zh-TW": "Wikipedia（英文）"
+      },
+      "url": "https://en.wikipedia.org/wiki/Protestant_Church_of_Maluku",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 3,
+      "title": "Biblia Sacra - Edition: 1733.OT.zlm.RW.a ('Elkitab … tersalin kapada bahasa Malajuw)",
+      "publisher": "Biblia Sacra (bibliasacra.nl)",
+      "url": "https://bibliasacra.nl/edition/1733.OT.zlm.RW.a/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 4,
+      "title": "Bible translations into Malay",
+      "publisher": {
+        "ko": "Wikipedia (English)",
+        "en": "Wikipedia (English)",
+        "zh-TW": "Wikipedia（英文）"
+      },
+      "url": "https://en.wikipedia.org/wiki/Bible_translations_into_Malay",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 5,
+      "title": "Protestantism in Indonesia",
+      "publisher": {
+        "ko": "Wikipedia (English)",
+        "en": "Wikipedia (English)",
+        "zh-TW": "Wikipedia（英文）"
+      },
+      "url": "https://en.wikipedia.org/wiki/Protestantism_in_Indonesia",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 6,
+      "title": "Protestant Church in Indonesia",
+      "publisher": {
+        "ko": "Wikipedia (English)",
+        "en": "Wikipedia (English)",
+        "zh-TW": "Wikipedia（英文）"
+      },
+      "url": "https://en.wikipedia.org/wiki/Protestant_Church_in_Indonesia",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 7,
+      "title": "Johann Friedrich Riedel",
+      "publisher": {
+        "ko": "Wikipedia (English)",
+        "en": "Wikipedia (English)",
+        "zh-TW": "Wikipedia（英文）"
+      },
+      "url": "https://en.wikipedia.org/wiki/Johann_Friedrich_Riedel",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 8,
+      "title": "Christian Evangelical Church in Minahasa | World Council of Churches",
+      "publisher": {
+        "ko": "세계교회협의회(WCC)",
+        "en": "World Council of Churches",
+        "zh-TW": "普世教會協會（WCC）"
+      },
+      "url": "https://www.oikoumene.org/member-churches/christian-evangelical-church-in-minahasa",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 9,
+      "title": "They brought us the light",
+      "publisher": {
+        "ko": "연합복음선교회(UEM)",
+        "en": "United Evangelical Mission (UEM)",
+        "zh-TW": "聯合福音宣教會（UEM）"
+      },
+      "url": "https://www.vemission.org/en/details/they-brought-us-the-light",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 10,
+      "title": "Hari Pakabaran Injil di tanah papua jadi libur fakultatif",
+      "publisher": {
+        "ko": "ANTARA 통신 북술라웨시",
+        "en": "ANTARA News North Sulawesi",
+        "zh-TW": "安塔拉通訊社北蘇拉威西"
+      },
+      "url": "https://manado.antaranews.com/berita/274085/hari-pakabaran-injil-di-tanah-papua-jadi-libur-fakultatif",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 11,
+      "title": "Sambutan Presiden RI pada Peringatan 150 Tahun Jubileum HKBP, Jakarta, 4 Desember 2011",
+      "publisher": {
+        "ko": "인도네시아 국가사무처(Kementerian Sekretariat Negara)",
+        "en": "Ministry of State Secretariat of the Republic of Indonesia",
+        "zh-TW": "印尼國務秘書部"
+      },
+      "url": "https://www.setneg.go.id/baca/index/sambutan_presiden_ri_pada_peringatan_150_tahun_jubileum_hkbp_jakarta_4_desember_2011",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 12,
+      "title": "Batak Christian Protestant Church",
+      "publisher": {
+        "ko": "Wikipedia (English)",
+        "en": "Wikipedia (English)",
+        "zh-TW": "Wikipedia（英文）"
+      },
+      "url": "https://en.wikipedia.org/wiki/Batak_Christian_Protestant_Church",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 13,
+      "title": "Ludwig Ingwer Nommensen",
+      "publisher": {
+        "ko": "Wikipedia (English)",
+        "en": "Wikipedia (English)",
+        "zh-TW": "Wikipedia（英文）"
+      },
+      "url": "https://en.wikipedia.org/wiki/Ludwig_Ingwer_Nommensen",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 14,
+      "title": "Protestant Christian Batak Church (HKBP)",
+      "publisher": {
+        "ko": "루터교세계연맹(LWF)",
+        "en": "The Lutheran World Federation",
+        "zh-TW": "信義宗世界聯會（LWF）"
+      },
+      "url": "https://lutheranworld.org/node/434",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 15,
+      "title": "Jakarta Charter",
+      "publisher": {
+        "ko": "Wikipedia (English)",
+        "en": "Wikipedia (English)",
+        "zh-TW": "Wikipedia（英文）"
+      },
+      "url": "https://en.wikipedia.org/wiki/Jakarta_Charter",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 16,
+      "title": "Religion in Indonesia",
+      "publisher": {
+        "ko": "Wikipedia (English)",
+        "en": "Wikipedia (English)",
+        "zh-TW": "Wikipedia（英文）"
+      },
+      "url": "https://en.wikipedia.org/wiki/Religion_in_Indonesia",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 17,
+      "title": "Communion of Churches in Indonesia",
+      "publisher": {
+        "ko": "Wikipedia (English)",
+        "en": "Wikipedia (English)",
+        "zh-TW": "Wikipedia（英文）"
+      },
+      "url": "https://en.wikipedia.org/wiki/Communion_of_Churches_in_Indonesia",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 18,
+      "title": "Communion of Churches in Indonesia | World Council of Churches",
+      "publisher": {
+        "ko": "세계교회협의회(WCC)",
+        "en": "World Council of Churches",
+        "zh-TW": "普世教會協會（WCC）"
+      },
+      "url": "https://www.oikoumene.org/organization/communion-of-churches-in-indonesia",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 19,
+      "title": "Impacts of the Religious Policies Enacted from 1965 to 1980 on Christianity in Indonesia (Sukamto, Nina Herlina, Kunto Sofianto, Yusak Soleiman; Mission Studies 36, 2019)",
+      "publisher": {
+        "ko": "Brill (자카르타 신학대학 STFT 저장소)",
+        "en": "Brill (Jakarta Theological Seminary repository)",
+        "zh-TW": "Brill（雅加達神學院典藏庫）"
+      },
+      "url": "https://repository.stftjakarta.ac.id/wp-content/uploads/2023/04/Jurnal-Mission-Studies-Vol.-36-No.-2-2019-Artikel-1.pdf",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 20,
+      "title": "Seminar on Christianity in an Era of Religious 'Conservative Turn' in Indonesia: Is Religious Multiculturalism Possible?",
+      "publisher": "ISEAS – Yusof Ishak Institute",
+      "url": "https://iseas.edu.sg/?p=4647",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 21,
+      "title": "The 1965–1966 Violence, Religious Conversions and the Changing Relationship Between the Left and Indonesia's Churches (Vannessa Hearman, 2018)",
+      "publisher": {
+        "ko": "Palgrave Macmillan (도서관 서지 기록)",
+        "en": "Palgrave Macmillan (library catalogue record)",
+        "zh-TW": "Palgrave Macmillan（圖書館書目紀錄）"
+      },
+      "url": "https://cendekia.unisza.edu.my/neuaxis-e/Record/curtin-20.500.11937-86900/Description",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 22,
+      "title": "In Religion's Name: Abuses against Religious Minorities in Indonesia",
+      "publisher": {
+        "ko": "휴먼라이츠워치(HRW)",
+        "en": "Human Rights Watch",
+        "zh-TW": "人權觀察（HRW）"
+      },
+      "url": "https://www.hrw.org/report/2013/02/28/religions-name/abuses-against-religious-minorities-indonesia",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 23,
+      "title": "War-Torn Indonesian Province Reaches Peace Agreement - 2002-02-12",
+      "publisher": {
+        "ko": "미국의소리(VOA)",
+        "en": "Voice of America",
+        "zh-TW": "美國之音（VOA）"
+      },
+      "url": "https://www.voanews.com/a/a-13-a-2002-02-12-13-war-torn-67557107/388024.html",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 24,
+      "title": "Maluku sectarian conflict",
+      "publisher": {
+        "ko": "Wikipedia (English)",
+        "en": "Wikipedia (English)",
+        "zh-TW": "Wikipedia（英文）"
+      },
+      "url": "https://en.wikipedia.org/wiki/Maluku_sectarian_conflict",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 25,
+      "title": "Ending The Armed Conflict In Indonesia (Maluku)",
+      "publisher": {
+        "ko": "조지메이슨대학교 카터 평화·분쟁해결 대학원 Better Evidence Project",
+        "en": "Better Evidence Project, Carter School for Peace and Conflict Resolution, George Mason University",
+        "zh-TW": "喬治梅森大學卡特和平與衝突解決學院 Better Evidence Project"
+      },
+      "url": "https://bep.carterschool.gmu.edu/ending-the-armed-conflict-in-indonesia-maluku/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 26,
+      "title": "Mayoritas Penduduk Indonesia Beragama Islam pada Semester I 2024",
+      "publisher": {
+        "ko": "Databoks (Katadata), 내무부 Dukcapil 자료",
+        "en": "Databoks (Katadata), citing Dukcapil, Ministry of Home Affairs",
+        "zh-TW": "Databoks（Katadata），引用內政部Dukcapil資料"
+      },
+      "url": "https://databoks.katadata.co.id/datapublish/2024/08/08/mayoritas-penduduk-indonesia-beragama-islam-pada-semester-i-2024",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 27,
+      "title": "10 Provinsi dengan Gereja Terbanyak 2023",
+      "publisher": {
+        "ko": "GoodStats, 종교부(Kemenag) 자료",
+        "en": "GoodStats, citing the Ministry of Religious Affairs (Kemenag)",
+        "zh-TW": "GoodStats，引用宗教部（Kemenag）資料"
+      },
+      "url": "https://data.goodstats.id/statistic/10-provinsi-dengan-gereja-terbanyak-2023-8t3vt",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 28,
+      "title": "Hampir Dua Dekade, Implementasi PBM 2006 tentang Pendirian Rumah Ibadah Masih Terhambat",
+      "publisher": "Hukumonline",
+      "url": "https://www.hukumonline.com/berita/a/hampir-dua-dekade--implementasi-pbm-2006-tentang-pendirian-rumah-ibadah-masih-terhambat-lt692eeb9b15a8d",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 29,
+      "title": "Setara records significant rise in violations against freedom of religion in 2023",
+      "publisher": {
+        "ko": "Indoleft (CNN Indonesia 기사 번역)",
+        "en": "Indoleft (translated from CNN Indonesia)",
+        "zh-TW": "Indoleft（譯自CNN Indonesia）"
+      },
+      "url": "https://indoleft.org/news/2024-06-23/setara-records-significant-rise-in-violations-against-freedom-of-religion-in-2023.html",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 30,
+      "title": "Setara institute records spike in violations against religious freedom in 2024",
+      "publisher": {
+        "ko": "Indoleft (CNN Indonesia 기사 번역)",
+        "en": "Indoleft (translated from CNN Indonesia)",
+        "zh-TW": "Indoleft（譯自CNN Indonesia）"
+      },
+      "url": "https://www.indoleft.org/news/2025-05-26/setara-institute-records-spike-in-violations-against-religious-freedom-in-2024.html",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 31,
+      "title": "Christian Evangelical Church in Minahasa",
+      "publisher": {
+        "ko": "Wikipedia (English)",
+        "en": "Wikipedia (English)",
+        "zh-TW": "Wikipedia（英文）"
+      },
+      "url": "https://en.wikipedia.org/wiki/Christian_Evangelical_Church_in_Minahasa",
+      "accessed": "2026-12-08"
+    }
+  ]
+}

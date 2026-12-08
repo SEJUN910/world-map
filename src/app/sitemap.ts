@@ -6,8 +6,8 @@ import { todayInCountry } from "@/lib/events";
 import { COUNTRY_CODES, COUNTRY_PATHS, countries, isCountryCode } from "@/lib/countries";
 import { regionPath, sitemapEntry, sitemapTopics, topicFilters, TOPIC_MIN_EVENTS, type PageTopic } from "@/lib/seo";
 import type { CountryCode } from "@/lib/countries";
-import { CHURCH_COUNTRIES, CHURCH_HOME, CHURCH_PATHS } from "@/lib/churches";
-import { historyPublished } from "@/lib/church-history";
+import { CHURCH_HOME } from "@/lib/churches";
+import { churchCountryPath, historyIsos } from "@/lib/church-history";
 // topic null = the plain district page; counted the same way as the page itself.
 type TopicTarget = { country: CountryCode; region: string; district?: string; path: string; topic: PageTopic | null };
 // One failed count leaves only that page out (-1), not every topic page.
@@ -29,8 +29,8 @@ const topicCounts = unstable_cache(async (targets: TopicTarget[]) => {
 }, ["sitemap-topic-counts"], { revalidate: 3600 });
 export const dynamic = "force-dynamic";
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
-  // LukeMap Church: its home, and each country once its history is published (the indexed page).
-  const churchPages = [CHURCH_HOME, ...CHURCH_COUNTRIES.filter(historyPublished).map((country) => CHURCH_PATHS[country])];
+  // LukeMap Church: its home, the world timeline, and each country with a published history (the indexed page).
+  const churchPages = [CHURCH_HOME, "/church/history", ...historyIsos().map(churchCountryPath)];
   const entries: MetadataRoute.Sitemap = ["/", ...COUNTRY_PATHS, "/dart", ...churchPages].map((path) => sitemapEntry(path));
   const client = publicClient();
   const regions = new Map<string,string>();

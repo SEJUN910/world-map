@@ -1,0 +1,782 @@
+{
+  "country": "gb",
+  "status": "published",
+  "updated": "2026-12-08",
+  "firstYear": 1534,
+  "title": {
+    "ko": "영국 개신교 역사",
+    "en": "History of Protestantism in the United Kingdom",
+    "zh-TW": "英國基督新教歷史"
+  },
+  "summary": {
+    "ko": "틴들의 영어 성경과 잉글랜드·스코틀랜드 종교개혁, 흠정역 성경과 청교도, 웨슬리의 감리교 부흥과 노예제 폐지, 세계 선교와 웨일스 부흥, 그리고 오늘날의 교회 감소와 논쟁까지 영국 개신교의 흐름을 정리했습니다.",
+    "en": "British Protestant history: Tyndale's Bible, the English and Scottish Reformations, the King James Bible, Puritans, Methodism, abolition, world missions, the Welsh revival and today's decline and debates.",
+    "zh-TW": "從丁道爾的英文聖經、英格蘭與蘇格蘭宗教改革、欽定本聖經與清教徒，到衛斯理的循道運動、廢奴運動、海外宣教、威爾斯大復興，以及今日的教會衰退與爭議，整理英國基督新教的發展。"
+  },
+  "overview": {
+    "ko": [
+      "영국의 개신교는 잉글랜드·스코틀랜드·웨일스가 서로 다른 길을 걸으며 형성됐다. 1520년대 윌리엄 틴들의 영어 신약성경이 몰래 들어왔고, 1534년 헨리 8세가 의회를 통해 로마 교황과의 관계를 끊으면서 잉글랜드 국교회(성공회)가 시작됐다. 에드워드 6세 때의 개신교 개혁과 메리 1세 때의 가톨릭 복귀를 거쳐, 엘리자베스 1세 때 개혁주의 교리와 주교 제도를 함께 갖춘 국교회가 자리 잡았다. 스코틀랜드는 1560년 존 녹스가 이끈 종교개혁으로 장로교 국교회인 스코틀랜드 교회를 세웠다.",
+      "17세기에는 1611년 흠정역 성경이 나왔고, 청교도와 국교회의 갈등은 내전과 웨스트민스터 신앙고백, 1662년 대추방, 1689년 관용법으로 이어지며 장로교·회중교회·침례교 같은 비국교회 전통을 낳았다. 18세기 웨슬리 형제의 감리교 운동과 복음주의 부흥은 노예무역 폐지 운동과 1790년대 이후 잇따른 해외 선교회 설립으로 이어졌고, 영국은 19세기 개신교 세계 선교의 중심지 가운데 하나가 됐다.",
+      "20세기에는 1904~1905년 웨일스 부흥 같은 움직임도 있었지만, 장기적으로는 교회 출석과 소속이 크게 줄었다. 2021년 인구조사에서 잉글랜드와 웨일스의 기독교인 비율은 처음으로 절반 아래(46.2%)로 내려갔고, 2022년 스코틀랜드 인구조사에서는 종교가 없다는 응답이 51.1%로 과반이 됐다. 최근에는 잉글랜드 국교회 출석의 느린 회복, '조용한 부흥' 논쟁, 첫 여성 캔터베리 대주교 취임 등이 관심을 모으고 있다."
+    ],
+    "en": [
+      "Protestantism in the United Kingdom took shape as England, Scotland and Wales followed different paths. William Tyndale's English New Testament was smuggled in during the 1520s, and in 1534 Henry VIII broke with the pope through Parliament, beginning the Church of England. After Protestant reforms under Edward VI and a Catholic restoration under Mary I, the church settled under Elizabeth I as Reformed in doctrine but governed by bishops. Scotland's Reformation of 1560, led by John Knox, created a Presbyterian national church, the Church of Scotland.",
+      "In the seventeenth century the King James Bible appeared in 1611, and conflict between Puritans and the established church ran through the Civil War, the Westminster Confession, the Great Ejection of 1662 and the Toleration Act of 1689, producing the Nonconformist traditions of Presbyterians, Congregationalists and Baptists. In the eighteenth century the Methodist movement of John and Charles Wesley and the wider evangelical revival fed the campaign against the slave trade and the missionary societies founded from the 1790s, making Britain one of the centres of nineteenth-century Protestant world mission.",
+      "The twentieth century saw movements such as the Welsh revival of 1904–1905, but over the long run church attendance and affiliation fell sharply. In the 2021 census the share of Christians in England and Wales dropped below half (46.2%) for the first time, and in Scotland's 2022 census 51.1% said they had no religion. Recent topics include the slow recovery of Church of England attendance, the 'Quiet Revival' debate and the installation of the first woman Archbishop of Canterbury."
+    ],
+    "zh-TW": [
+      "英國的基督新教是在英格蘭、蘇格蘭與威爾斯各自不同的道路上形成的。1520年代，丁道爾（William Tyndale）的英文新約被偷運入境；1534年亨利八世透過國會與羅馬教宗決裂，英格蘭國教會（聖公會）由此開始。經過愛德華六世時期的新教改革與瑪麗一世時期的天主教復辟，國教會在伊莉莎白一世時定型，教義屬改革宗，同時保留主教制。蘇格蘭則在1560年由諾克斯（John Knox）領導宗教改革，建立長老制的國家教會——蘇格蘭教會。",
+      "17世紀，1611年欽定本聖經問世；清教徒與國教會的衝突貫穿內戰、《西敏信條》、1662年大逐出與1689年《寬容法》，孕育出長老會、公理會、浸信會等不從國教的傳統。18世紀，衛斯理兄弟的循道運動與福音派復興，帶動了廢除奴隸貿易運動和1790年代起陸續成立的海外差會，使英國成為19世紀基督新教世界宣教的中心之一。",
+      "20世紀雖有1904至1905年威爾斯大復興等運動，但長期而言，上教會與歸屬教會的人數大幅減少。2021年人口普查中，英格蘭與威爾斯的基督徒比例首次低於一半（46.2%）；2022年蘇格蘭人口普查中，自稱無宗教者達51.1%，首度過半。近年受關注的議題包括英格蘭國教會出席人數的緩慢回升、「安靜的復興」爭議，以及首位女性坎特伯里大主教就任。"
+    ]
+  },
+  "events": [
+    {
+      "year": "1526–1536",
+      "from": 1526,
+      "to": 1536,
+      "tags": [
+        "bible",
+        "persecution"
+      ],
+      "title": {
+        "ko": "틴들의 영어 신약성경",
+        "en": "Tyndale's English New Testament",
+        "zh-TW": "丁道爾的英文新約"
+      },
+      "text": {
+        "ko": "영어 성경 번역이 금지돼 있던 시절, 윌리엄 틴들은 1524년 잉글랜드를 떠나 1526년 독일 보름스에서 영어 신약성경 인쇄를 마쳤다. 잉글랜드로 몰래 들여온 책은 압수돼 불태워졌고 지금은 3부만 남아 있다. 틴들은 1535년 안트베르펜에서 체포돼 이듬해 이단으로 처형됐으며, 그의 번역은 이후 영어 성경들의 토대가 됐다.",
+        "en": "At a time when translating the Bible into English was illegal, William Tyndale left England in 1524 and finished printing his English New Testament at Worms, Germany, in 1526. Copies smuggled into England were seized and burnt, and only three survive. Tyndale was arrested in Antwerp in 1535 and executed for heresy the following year; his translation became the basis of later English Bibles.",
+        "zh-TW": "在英文翻譯聖經仍屬違法的年代，丁道爾於1524年離開英格蘭，1526年在德國沃姆斯印成英文新約。偷運進英格蘭的書遭查扣焚毀，如今只存三本。丁道爾1535年在安特衛普被捕，翌年以異端罪名處死；他的譯本成為後來英文聖經的基礎。"
+      },
+      "sources": [
+        1,
+        2,
+        8
+      ]
+    },
+    {
+      "year": "1534–1559",
+      "from": 1534,
+      "to": 1559,
+      "tags": [
+        "reformation",
+        "politics"
+      ],
+      "title": {
+        "ko": "수장령과 잉글랜드 종교개혁",
+        "en": "The Act of Supremacy and the English Reformation",
+        "zh-TW": "《至尊法案》與英格蘭宗教改革"
+      },
+      "text": {
+        "ko": "교황이 헨리 8세의 혼인 무효를 인정하지 않자, 의회는 1534년 11월 수장령을 의결해 왕을 잉글랜드 교회의 최고 수장으로 선언했다. 에드워드 6세 때 크랜머 대주교가 1549년 영어 공동기도서를 펴내며 개신교 개혁을 이끌었고, 메리 1세 때 가톨릭이 회복됐다가 엘리자베스 1세 때인 1559년 종교 정착으로 국교회가 다시 세워졌다. 이 교회는 교리에서는 개혁주의를 따르면서도 주교 제도 등 옛 구조를 유지했다.",
+        "en": "When the pope would not grant Henry VIII an annulment, Parliament passed the Act of Supremacy in November 1534, declaring the king supreme head of the Church in England. Under Edward VI, Archbishop Thomas Cranmer led Protestant reforms, including the English Book of Common Prayer of 1549; Catholicism was restored under Mary I, and the Elizabethan Settlement of 1559 re-established the Church of England, Reformed in doctrine but keeping bishops and other older structures.",
+        "zh-TW": "教宗不准亨利八世宣告婚姻無效，國會遂於1534年11月通過《至尊法案》，宣布國王為英格蘭教會的最高元首。愛德華六世時，克蘭麥（Thomas Cranmer）大主教推動新教改革，於1549年頒行英文《公禱書》；瑪麗一世恢復天主教後，伊莉莎白一世於1559年的宗教和解中重建國教會。這個教會在教義上屬改革宗，卻保留主教制等舊有架構。"
+      },
+      "sources": [
+        3,
+        2
+      ]
+    },
+    {
+      "year": "1559–1560",
+      "from": 1559,
+      "to": 1560,
+      "tags": [
+        "reformation",
+        "founding"
+      ],
+      "title": {
+        "ko": "존 녹스와 스코틀랜드 종교개혁",
+        "en": "John Knox and the Scottish Reformation",
+        "zh-TW": "諾克斯與蘇格蘭宗教改革"
+      },
+      "text": {
+        "ko": "제네바에서 칼뱅의 영향을 받은 존 녹스가 1559년 5월 스코틀랜드로 돌아와 개혁 운동을 이끌었다. 1560년 8월 에든버러에서 열린 종교개혁 의회는 스코틀랜드 신앙고백을 승인하고 교황의 관할권을 폐지했으며 미사를 금지했다. 가톨릭 신자였던 메리 여왕은 이 법들을 재가하지 않았고, 스코틀랜드 교회(커크)의 장로교 체제는 이후 수십 년에 걸쳐 갖춰졌다.",
+        "en": "John Knox, influenced by Calvin in Geneva, returned to Scotland in May 1559 and led the reform movement. In August 1560 the Reformation Parliament in Edinburgh approved the Scots Confession, abolished papal jurisdiction and outlawed the Mass. Queen Mary, a Catholic, did not endorse these acts, and the Presbyterian government of the Church of Scotland (the Kirk) took shape over the following decades.",
+        "zh-TW": "曾在日內瓦受加爾文影響的諾克斯於1559年5月回到蘇格蘭，領導改革運動。1560年8月，愛丁堡的宗教改革國會通過《蘇格蘭信條》，廢除教宗在蘇格蘭的管轄權並禁止彌撒。信奉天主教的瑪麗女王並未批准這些法案，蘇格蘭教會的長老制則在此後數十年間逐步成形。"
+      },
+      "sources": [
+        4,
+        5
+      ]
+    },
+    {
+      "year": "1604–1611",
+      "from": 1604,
+      "to": 1611,
+      "tags": [
+        "bible"
+      ],
+      "title": {
+        "ko": "흠정역(킹제임스) 성경 간행",
+        "en": "The King James Bible",
+        "zh-TW": "欽定本聖經出版"
+      },
+      "text": {
+        "ko": "1603년 잉글랜드 왕위에 오른 스코틀랜드의 제임스 6세(잉글랜드의 제임스 1세)는 1604년 초 햄프턴 궁정 회의를 열었고, 여기서 청교도 측이 낸 새 번역 제안만이 결실을 맺었다. 옥스퍼드·케임브리지·웨스트민스터에 나뉜 번역 위원회가 틴들 등 이전 번역을 바탕으로 작업했고, 1611년 국왕 인쇄업자 로버트 바커가 첫판을 펴냈다. 처음에는 제네바 성경이 더 많이 읽혔지만, 흠정역은 점차 가장 널리 쓰이는 영어 성경이 됐다.",
+        "en": "James VI of Scotland, who became King of England in 1603, held a conference at Hampton Court in early 1604, where a Puritan proposal for a new translation was the only request that bore fruit. Companies of translators at Oxford, Cambridge and Westminster built on earlier versions such as Tyndale's, and the King's Printer Robert Barker published the first edition in 1611. Readers at first preferred the Geneva Bible, but the King James Version gradually became the most widely used English Bible.",
+        "zh-TW": "1603年入主英格蘭的蘇格蘭國王詹姆士六世（即英格蘭的詹姆士一世）於1604年初召開漢普頓宮會議，清教徒提出的重譯聖經建議是唯一獲得成果的請求。分設於牛津、劍橋與西敏的翻譯小組以丁道爾等前人譯本為基礎，1611年由御用印刷商巴克（Robert Barker）出版首版。起初讀者較喜愛日內瓦聖經，但欽定本逐漸成為最通行的英文聖經。"
+      },
+      "sources": [
+        6,
+        7,
+        8
+      ],
+      "image": {
+        "file": "File:King-James-Version-Bible-first-edition-title-page-1611.png",
+        "alt": {
+          "ko": "1611년 흠정역 성경 초판의 속표지",
+          "en": "Title page of the first edition of the King James Bible, 1611",
+          "zh-TW": "1611年欽定本聖經初版扉頁"
+        },
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/King-James-Version-Bible-first-edition-title-page-1611.png/960px-King-James-Version-Bible-first-edition-title-page-1611.png",
+        "page": "https://commons.wikimedia.org/wiki/File:King-James-Version-Bible-first-edition-title-page-1611.png",
+        "width": 640,
+        "height": 1000,
+        "author": "Church of England",
+        "license": "Public domain"
+      }
+    },
+    {
+      "year": "1643–1648",
+      "from": 1643,
+      "to": 1648,
+      "tags": [
+        "politics",
+        "split_union"
+      ],
+      "title": {
+        "ko": "내전과 웨스트민스터 신앙고백",
+        "en": "The Civil War and the Westminster Confession",
+        "zh-TW": "內戰與《西敏信條》"
+      },
+      "text": {
+        "ko": "국왕과 의회가 맞선 잉글랜드 내전 중이던 1643년, 의회는 교회 개혁을 위해 웨스트민스터 총회를 소집하고 스코틀랜드와 엄숙동맹을 맺었다. 1645년 공동기도서를 대신할 예배 모범이 의회를 통과했고, 1646년 작성된 웨스트민스터 신앙고백은 1647년 스코틀랜드 교회가 채택하고 1648년 잉글랜드 의회가 수정해 승인했다. 이 신앙고백은 스코틀랜드 교회를 비롯한 여러 장로교회의 신앙 기준이 됐다.",
+        "en": "In 1643, during the English Civil War between king and Parliament, Parliament called the Westminster Assembly to reform the church and made the Solemn League and Covenant with Scotland. A Directory for Public Worship replacing the Book of Common Prayer passed Parliament in 1645, and the Westminster Confession, drafted in 1646, was adopted by the Church of Scotland in 1647 and approved with changes by the English Parliament in 1648. It became the doctrinal standard of the Church of Scotland and many other Presbyterian churches.",
+        "zh-TW": "1643年英格蘭內戰（國王與國會之爭）期間，國會召開西敏會議以改革教會，並與蘇格蘭締結《莊嚴聯盟與盟約》。1645年國會通過取代《公禱書》的《公共敬拜指南》；1646年擬成的《西敏信條》於1647年獲蘇格蘭教會採納，1648年經英格蘭國會修訂後通過，成為蘇格蘭教會及許多長老會的信仰準則。"
+      },
+      "sources": [
+        9
+      ]
+    },
+    {
+      "year": "1662–1689",
+      "from": 1662,
+      "to": 1689,
+      "tags": [
+        "persecution",
+        "politics"
+      ],
+      "title": {
+        "ko": "대추방과 관용법",
+        "en": "The Great Ejection and the Toleration Act",
+        "zh-TW": "大逐出與《寬容法》"
+      },
+      "text": {
+        "ko": "왕정복고 뒤 1662년 통일령은 성직자들에게 새 공동기도서를 따르도록 요구했고, 이를 거부한 목회자 약 2,000명(당대에는 2,500명이라는 추산도 있었다)이 8월 24일까지 교구에서 쫓겨났다. 이후 비국교도 집회를 막는 법들이 이어졌지만, 1689년 관용법으로 충성 서약을 한 개신교 비국교도는 등록한 예배 처소에서 공개 예배를 드릴 수 있게 됐다. 가톨릭 신자와 삼위일체를 부정하는 이들은 제외됐고, 공직 제한도 그대로 남았다.",
+        "en": "After the Restoration, the Act of Uniformity of 1662 required clergy to accept the new Book of Common Prayer, and about 2,000 ministers who refused (one contemporary estimate said 2,500) were ejected from their parishes by 24 August. Further laws restricted dissenting meetings, but the Toleration Act of 1689 allowed Protestant dissenters who took the oaths to worship publicly in registered meeting places. Catholics and those who denied the Trinity were excluded, and the bars on public office remained.",
+        "zh-TW": "王政復辟後，1662年《劃一法》要求聖職人員接受新版《公禱書》，拒絕的約2,000名牧師（當時亦有2,500人的估計）在8月24日前被逐出教區。此後又有多項法律限制不從國教者聚會，直到1689年《寬容法》才讓宣誓效忠的新教不從國教者在登記的聚會所公開敬拜。天主教徒與否認三位一體者不在此列，擔任公職的限制也依然存在。"
+      },
+      "sources": [
+        10,
+        11,
+        12,
+        13
+      ]
+    },
+    {
+      "year": "1738–1791",
+      "from": 1738,
+      "to": 1791,
+      "tags": [
+        "revival",
+        "founding"
+      ],
+      "title": {
+        "ko": "웨슬리와 감리교 운동",
+        "en": "John Wesley and the Methodist movement",
+        "zh-TW": "衛斯理與循道運動"
+      },
+      "text": {
+        "ko": "옥스퍼드의 '홀리 클럽'에서 '메서디스트'라는 별명을 얻은 존 웨슬리는 1738년 5월 24일 런던 올더스게이트 거리의 모임에서 믿음으로 구원받았다는 확신을 얻었다. 1739년 조지 휫필드의 초청으로 브리스틀에서 야외 설교를 시작해 50년 동안 약 40만 km를 다니며 설교했고, 동생 찰스는 많은 찬송가를 지었다. 웨슬리는 1791년 국교회 사람으로 세상을 떠났지만, 감리교는 그 무렵 이미 국교회와 멀어져 있었다.",
+        "en": "John Wesley, whose Oxford 'Holy Club' earned the nickname 'Methodists', gained assurance of salvation by faith at a meeting in Aldersgate Street, London, on 24 May 1738. Invited by George Whitefield, he began open-air preaching in Bristol in 1739 and travelled some 250,000 miles in 50 years, while his brother Charles wrote many hymns. Wesley died in 1791 still claiming to be a member of the Church of England, but by then Methodism had grown apart from it.",
+        "zh-TW": "約翰·衛斯理在牛津「聖社」時被戲稱為「循道者」（Methodist），1738年5月24日在倫敦奧德斯門街的聚會中確信自己因信得救。1739年他應懷特腓（George Whitefield）之邀在布里斯托開始露天講道，50年間行程約40萬公里；弟弟查理·衛斯理則寫下大量詩歌。衛斯理1791年去世時仍自認是國教會成員，但循道運動此時已與國教會漸行漸遠。"
+      },
+      "sources": [
+        14,
+        15
+      ],
+      "image": {
+        "file": "File:John Wesley by George Romney.jpg",
+        "alt": {
+          "ko": "존 웨슬리 초상화(조지 롬니의 그림을 바탕으로 한 작품)",
+          "en": "Portrait of John Wesley, after George Romney",
+          "zh-TW": "約翰·衛斯理肖像（仿羅姆尼原作）"
+        },
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/John_Wesley_by_George_Romney.jpg/960px-John_Wesley_by_George_Romney.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:John_Wesley_by_George_Romney.jpg",
+        "width": 640,
+        "height": 781,
+        "author": "After George Romney",
+        "license": "Public domain"
+      }
+    },
+    {
+      "year": "1787–1833",
+      "from": 1787,
+      "to": 1833,
+      "tags": [
+        "social",
+        "politics"
+      ],
+      "title": {
+        "ko": "윌버포스와 노예제 폐지",
+        "en": "Wilberforce and the abolition of slavery",
+        "zh-TW": "威伯福斯與廢除奴隸制"
+      },
+      "text": {
+        "ko": "1785년 복음주의 신앙을 받아들인 하원의원 윌리엄 윌버포스는 1787년 의회에서 노예무역 폐지 운동을 이끌기로 했다. 그와 '클래펌파'로 불린 복음주의자들, 퀘이커교도들의 오랜 운동 끝에 1807년 노예무역법이 통과됐고, 1833년에는 영국 제국 대부분에서 노예제를 폐지하는 법이 제정됐다. 윌버포스는 이 법의 통과가 확실해진 직후인 1833년 7월 세상을 떠났다.",
+        "en": "William Wilberforce, an MP who embraced evangelical faith in 1785, agreed in 1787 to lead the parliamentary campaign against the slave trade. After a long campaign by him, the evangelicals known as the Clapham Sect and the Quakers, the Slave Trade Act passed in 1807, and in 1833 an act abolished slavery in most of the British Empire. Wilberforce died in July 1833, just after its passage was assured.",
+        "zh-TW": "1785年接受福音派信仰的下議院議員威伯福斯（William Wilberforce），於1787年答應在國會領導廢除奴隸貿易運動。經過他與被稱為「克拉朋聯盟」的福音派人士以及貴格會信徒的長期努力，1807年通過《奴隸貿易法》，1833年再立法廢除大英帝國大部分地區的奴隸制。威伯福斯在法案確定通過後不久，於1833年7月去世。"
+      },
+      "sources": [
+        16,
+        17,
+        18
+      ]
+    },
+    {
+      "year": "1792–1807",
+      "from": 1792,
+      "to": 1807,
+      "tags": [
+        "mission"
+      ],
+      "title": {
+        "ko": "윌리엄 캐리와 해외 선교회의 시작",
+        "en": "William Carey and the first missionary societies",
+        "zh-TW": "威廉·克理與海外差會的興起"
+      },
+      "text": {
+        "ko": "침례교 목사 윌리엄 캐리가 1792년 『이교도 개종을 위한 수단을 써야 할 그리스도인의 의무에 관한 연구』를 펴낸 뒤, 같은 해 10월 2일 노샘프턴셔의 목회자들이 침례교선교회(BMS)를 세웠다. 캐리는 1793년 11월 인도 캘커타에 도착해 세람포르에서 성경 번역과 인쇄에 힘썼다. 1795년에는 교파를 넘어선 선교회(1818년부터 런던선교회)가 세워져 1797년 타히티에 첫 선교사들을 보냈고, 1807년에는 로버트 모리슨을 중국 광저우에 파송했다.",
+        "en": "After the Baptist minister William Carey published An Enquiry into the Obligations of Christians to Use Means for the Conversion of the Heathens in 1792, ministers in Northamptonshire founded the Baptist Missionary Society on 2 October that year. Carey reached Calcutta in November 1793 and worked on Bible translation and printing at Serampore. In 1795 an interdenominational Missionary Society (the London Missionary Society from 1818) was founded; its first missionaries landed in Tahiti in 1797, and in 1807 it sent Robert Morrison to Guangzhou, China.",
+        "zh-TW": "浸信會牧師威廉·克理（William Carey）於1792年出版《基督徒有責任設法使異教徒歸主之探討》，同年10月2日北安普敦郡的牧師們成立浸信會差會（BMS）。克理於1793年11月抵達印度加爾各答，並在塞蘭坡從事聖經翻譯與印刷。1795年成立跨宗派的差會（1818年起稱倫敦傳道會），1797年首批宣教士抵達大溪地，1807年差派馬禮遜（Robert Morrison）前往中國廣州。"
+      },
+      "sources": [
+        19,
+        20,
+        21
+      ]
+    },
+    {
+      "year": "1843",
+      "from": 1843,
+      "tags": [
+        "split_union"
+      ],
+      "title": {
+        "ko": "스코틀랜드 교회 대분열",
+        "en": "The Disruption in the Church of Scotland",
+        "zh-TW": "蘇格蘭教會大分裂"
+      },
+      "text": {
+        "ko": "목사 임명권을 교회와 국가 가운데 누가 갖느냐를 두고 오랜 갈등이 이어진 끝에, 1843년 5월 18일 에든버러 총회에서 약 1,200명의 목회자 가운데 약 450~474명이 스코틀랜드 교회를 떠났다. 이들은 토머스 찰머스를 첫 총회장으로 하여 스코틀랜드 자유교회를 세웠다. 빈민 구호의 상당 부분이 교회 헌금으로 운영되던 때라 이 분열은 사회 복지에도 큰 영향을 미쳤다.",
+        "en": "After a long dispute over whether church or state controlled the appointment of ministers, some 450 to 474 of the Church of Scotland's roughly 1,200 ministers walked out of its General Assembly in Edinburgh on 18 May 1843. They formed the Free Church of Scotland, with Thomas Chalmers as its first Moderator. Because much poor relief was funded by church collections, the split also had major effects on social welfare.",
+        "zh-TW": "教會與國家誰有權任命牧師的爭議延續多年後，1843年5月18日，蘇格蘭教會約1,200名牧師中有約450至474人退出在愛丁堡舉行的總會，以查麥士（Thomas Chalmers）為首任議長成立蘇格蘭自由教會。由於當時許多濟貧經費來自教會奉獻，這次分裂也大大衝擊了社會救助。"
+      },
+      "sources": [
+        22,
+        23
+      ]
+    },
+    {
+      "year": "1865–1866",
+      "from": 1865,
+      "to": 1866,
+      "tags": [
+        "mission"
+      ],
+      "title": {
+        "ko": "허드슨 테일러와 중국내지선교회",
+        "en": "Hudson Taylor and the China Inland Mission",
+        "zh-TW": "戴德生與中國內地會"
+      },
+      "text": {
+        "ko": "1854년부터 중국에서 사역한 허드슨 테일러는 1865년 6월 25일 중국 내륙 선교를 목표로 중국내지선교회(CIM)를 세웠다. 1866년 그는 가족과 선교사 16명을 이끌고 래머뮤어호를 타고 중국으로 떠났으며, 선교사들은 중국 옷을 입고 생활했다. 이 선교회는 1964년 해외선교회(OMF)로 이름을 바꿔 지금도 활동하고 있다.",
+        "en": "Hudson Taylor, who had worked in China since 1854, founded the China Inland Mission on 25 June 1865 to reach the interior of China. In 1866 he sailed for China on the Lammermuir with his family and 16 missionaries, and the mission's workers wore Chinese dress. It was renamed the Overseas Missionary Fellowship in 1964 and continues today as OMF International.",
+        "zh-TW": "自1854年起在中國服事的戴德生（Hudson Taylor），於1865年6月25日創立以中國內地為目標的中國內地會。1866年他帶著家人和16名宣教士搭乘「蘭茂爾號」前往中國，宣教士們都穿著中國服裝生活。該會於1964年改名為海外基督使團（OMF），至今仍在運作。"
+      },
+      "sources": [
+        24,
+        25
+      ],
+      "image": {
+        "file": "File:Lammermuirparty.jpg",
+        "alt": {
+          "ko": "1866년 래머뮤어호로 중국에 간 선교사 일행의 단체 사진",
+          "en": "Group photograph of the Lammermuir Party, the missionaries who sailed to China in 1866",
+          "zh-TW": "1866年搭乘蘭茂爾號前往中國的宣教士團合照"
+        },
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Lammermuirparty.jpg/960px-Lammermuirparty.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Lammermuirparty.jpg",
+        "width": 640,
+        "height": 392,
+        "author": "Unknown author",
+        "license": "Public domain"
+      }
+    },
+    {
+      "year": "1904–1905",
+      "from": 1904,
+      "to": 1905,
+      "tags": [
+        "revival"
+      ],
+      "title": {
+        "ko": "웨일스 부흥",
+        "en": "The Welsh revival",
+        "zh-TW": "威爾斯大復興"
+      },
+      "text": {
+        "ko": "1904년 9월 블라이나너크 집회에서 깊은 영적 체험을 한 26세의 전직 광부 에번 로버츠가 그해 10월 말 고향 러허에서 집회를 열면서 부흥이 시작됐다. 부흥은 1904년 11월부터 1906년 1월까지 웨일스 전역과 영국 다른 지역으로 번졌고, 약 10만 명이 새로 교회에 들어온 것으로 추산된다. 소식은 미국 로스앤젤레스에도 전해져 1906년 오순절 운동의 태동에 영향을 줬다.",
+        "en": "Evan Roberts, a 26-year-old former miner, had a profound spiritual experience at a conference in Blaenannerch in September 1904 and began meetings in his home town of Loughor at the end of October. The revival spread across Wales and to other parts of Britain between November 1904 and January 1906, and an estimated 100,000 new converts joined the churches. Reports reached Los Angeles and contributed to the birth of Pentecostalism in 1906.",
+        "zh-TW": "26歲的前礦工伊凡·羅伯斯（Evan Roberts）於1904年9月在布萊納納克的聚會中有深刻的屬靈經歷，同年10月底在家鄉勞赫開始舉行聚會，復興由此展開。復興在1904年11月至1906年1月間擴及威爾斯全境和英國其他地區，估計約有10萬名新信徒加入教會。消息傳到美國洛杉磯，對1906年五旬節運動的誕生產生了影響。"
+      },
+      "sources": [
+        26,
+        27
+      ],
+      "image": {
+        "file": "File:Evan Roberts, Loughor (5294035).jpg",
+        "alt": {
+          "ko": "1904년 러허에서 찍은 에번 로버츠의 사진",
+          "en": "Evan Roberts at Loughor, 1904",
+          "zh-TW": "1904年攝於勞赫的伊凡·羅伯斯"
+        },
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Evan_Roberts%2C_Loughor_%285294035%29.jpg/960px-Evan_Roberts%2C_Loughor_%285294035%29.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Evan_Roberts,_Loughor_(5294035).jpg",
+        "width": 640,
+        "height": 902,
+        "author": "anonymous",
+        "license": "Public domain"
+      }
+    },
+    {
+      "year": "1920",
+      "from": 1920,
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "웨일스 국교회 폐지",
+        "en": "Disestablishment of the Church in Wales",
+        "zh-TW": "威爾斯廢除國教"
+      },
+      "text": {
+        "ko": "19세기 동안 웨일스 기독교인 다수는 비국교회 신자가 됐고, 이들은 오랫동안 국교회 폐지를 요구했다. 1914년 9월 18일 웨일스 교회법이 국왕의 재가를 받았으나 제1차 세계대전으로 시행이 미뤄졌고, 1920년 3월 31일 웨일스의 잉글랜드 국교회 대부분이 국가와 분리된 웨일스 성공회(Church in Wales)가 됐다. 처음에는 4개 교구였고 웨일스 대주교가 이끌었다.",
+        "en": "During the nineteenth century most Welsh Christians became Nonconformists, and they had long campaigned for disestablishment. The Welsh Church Act received royal assent on 18 September 1914 but was suspended during the First World War; on 31 March 1920 most of the Church of England in Wales became the disestablished Church in Wales, at first with four dioceses led by the Archbishop of Wales.",
+        "zh-TW": "19世紀時，威爾斯多數基督徒成為不從國教者，他們長期要求廢除國教地位。《威爾斯教會法》於1914年9月18日獲御准，但因第一次世界大戰而暫緩施行；1920年3月31日，英格蘭國教會在威爾斯的大部分教區脫離國家，成為威爾斯聖公會，最初有四個教區，由威爾斯大主教帶領。"
+      },
+      "sources": [
+        28,
+        29
+      ]
+    },
+    {
+      "year": "1929–1932",
+      "from": 1929,
+      "to": 1932,
+      "tags": [
+        "split_union"
+      ],
+      "title": {
+        "ko": "장로교와 감리교의 재통합",
+        "en": "Presbyterian and Methodist reunions",
+        "zh-TW": "長老會與循道會重新合一"
+      },
+      "text": {
+        "ko": "1843년 분열 이후 갈라져 있던 스코틀랜드 장로교는 1921년 스코틀랜드 교회법으로 길이 열리면서, 1929년 스코틀랜드 교회와 연합자유교회가 다시 하나가 됐다. 웨슬리 사후 여러 갈래로 나뉘었던 영국 감리교도 1932년 웨슬리안 감리교회, 원시 감리교회, 연합 감리교회가 합쳐 하나의 감리교회를 이뤘다.",
+        "en": "Scottish Presbyterianism, divided since 1843, largely came back together in 1929 when the Church of Scotland and the United Free Church reunited, a step made possible by the Church of Scotland Act 1921. In 1932 the Wesleyan, Primitive and United Methodist churches, which had divided after Wesley's death, joined to form a single Methodist Church.",
+        "zh-TW": "1843年後分裂的蘇格蘭長老會，因1921年《蘇格蘭教會法》而得以重新合一，1929年蘇格蘭教會與聯合自由教會合併。1932年，衛斯理去世後分成數支的英國循道會，也由衛斯理宗循道會、原始循道會與聯合循道會合併為一個循道公會。"
+      },
+      "sources": [
+        30,
+        14
+      ]
+    },
+    {
+      "year": "2021–2022",
+      "from": 2021,
+      "to": 2022,
+      "tags": [
+        "statistics"
+      ],
+      "title": {
+        "ko": "인구조사로 본 기독교인의 감소",
+        "en": "Censuses show Christians in decline",
+        "zh-TW": "人口普查顯示基督徒減少"
+      },
+      "text": {
+        "ko": "2021년 인구조사에서 잉글랜드와 웨일스의 기독교인은 2,750만 명(46.2%)으로 2011년 59.3%에서 13.1%포인트 줄어 처음으로 인구의 절반 아래로 내려갔고, 종교가 없다는 응답은 37.2%였다. 2022년 스코틀랜드 인구조사에서는 종교가 없다는 응답이 51.1%로 처음 과반이 됐고, 스코틀랜드 교회라고 답한 사람은 2011년 32.4%에서 20.4%로 줄었다. 두 조사의 '기독교인'에는 가톨릭을 포함한 모든 교파가 들어 있다.",
+        "en": "The 2021 census counted 27.5 million Christians in England and Wales (46.2%), down 13.1 percentage points from 59.3% in 2011 and below half the population for the first time, while 37.2% said they had no religion. In Scotland's 2022 census 51.1% said they had no religion, a majority for the first time, and the share answering 'Church of Scotland' fell from 32.4% in 2011 to 20.4%. Both censuses count all denominations, including Catholics, as Christian.",
+        "zh-TW": "2021年人口普查中，英格蘭與威爾斯的基督徒為2,750萬人（46.2%），比2011年的59.3%減少13.1個百分點，首次低於總人口的一半；無宗教者佔37.2%。2022年蘇格蘭人口普查中，無宗教者達51.1%，首度過半；自認屬蘇格蘭教會者從2011年的32.4%降至20.4%。兩項普查的「基督徒」都包含天主教在內的所有宗派。"
+      },
+      "sources": [
+        31,
+        32
+      ]
+    }
+  ],
+  "issues": [
+    {
+      "asOf": "2025",
+      "tags": [
+        "statistics"
+      ],
+      "title": {
+        "ko": "잉글랜드 국교회 출석: 느린 회복",
+        "en": "Church of England attendance: a slow recovery",
+        "zh-TW": "英格蘭國教會出席人數：緩慢回升"
+      },
+      "text": {
+        "ko": "잉글랜드 국교회의 2025년 잠정 통계에서 정기 예배 공동체는 약 102만 3,000명, 주간 평균 출석은 약 70만 7,000명(전년 대비 0.7% 증가), 주일 평균 출석은 59만 명이었다. 팬데믹 이후 꾸준히 늘었지만 2019년(주간 85만 4,000명, 주일 69만 명)에는 아직 미치지 못한다. 2025년 가을 영국 사회태도조사에서는 성인의 5%만 매주 예배에 참석했고, 35세 미만 가운데 기독교인이라고 답한 비율은 25%로 55세 이상(52%)의 절반 수준이었다.",
+        "en": "Preliminary Church of England figures for 2025 put its worshipping community at about 1,023,000, average weekly attendance at about 707,000 (up 0.7% on the previous year) and average Sunday attendance at 590,000. Attendance has kept rising since the pandemic but is still below 2019 levels (854,000 weekly, 690,000 on Sundays). In the British Social Attitudes survey of autumn 2025, only 5% of adults attended a service weekly, and 25% of under-35s identified as Christian, compared with 52% of those aged 55 and over.",
+        "zh-TW": "英格蘭國教會2025年初步統計顯示，固定敬拜群體約102萬3千人，每週平均出席約70萬7千人（比前一年增加0.7%），主日平均出席59萬人。疫情後人數持續回升，但仍低於2019年（每週85萬4千人、主日69萬人）。2025年秋季的英國社會態度調查中，只有5%的成年人每週參加禮拜；35歲以下自認基督徒的比例為25%，約為55歲以上（52%）的一半。"
+      },
+      "sources": [
+        33,
+        34
+      ]
+    },
+    {
+      "asOf": "2026",
+      "tags": [
+        "statistics",
+        "revival"
+      ],
+      "title": {
+        "ko": "'조용한 부흥' 논쟁",
+        "en": "The 'Quiet Revival' debate",
+        "zh-TW": "「安靜的復興」爭議"
+      },
+      "text": {
+        "ko": "영국성서공회는 2025년 4월 유고브(YouGov) 조사를 근거로, 잉글랜드·웨일스에서 매달 교회에 가는 성인이 2018년 8%에서 2024년 12%로, 18~24세에서는 4%에서 16%로 늘었다는 '조용한 부흥' 보고서를 냈다. 무작위 표본을 쓰는 영국 사회태도조사 등은 이런 증가를 보여 주지 않아 학계의 반론이 이어졌고, 2026년 3월 유고브는 2024년 표본에 부정 응답자가 섞여 있었다며 자료를 철회하고 조사를 다시 하기로 했다. 성서공회는 받은 자료를 정확히 보고했다면서도 오류에 깊이 실망했다고 밝혔다.",
+        "en": "In April 2025 the Bible Society published 'The Quiet Revival', which used YouGov polls to claim that the share of adults in England and Wales attending church monthly rose from 8% in 2018 to 12% in 2024, and from 4% to 16% among 18–24-year-olds. Researchers objected that random-sample surveys such as British Social Attitudes showed no such rise, and in March 2026 YouGov withdrew the 2024 data, saying the sample included fraudulent respondents, and agreed to repeat the survey. The Bible Society said it had reported the data accurately and was deeply disappointed by the error.",
+        "zh-TW": "英國聖經公會於2025年4月發表《安靜的復興》報告，依據YouGov民調指出，英格蘭與威爾斯每月上教會的成年人比例從2018年的8%升至2024年的12%，18至24歲族群則從4%升至16%。學者指出英國社會態度調查等隨機抽樣調查並未出現這種增長；2026年3月，YouGov表示2024年樣本混入了虛假受訪者，撤回該資料並同意重新調查。聖經公會表示自己如實報告了收到的資料，並對這項錯誤深感失望。"
+      },
+      "sources": [
+        35,
+        36,
+        34
+      ]
+    },
+    {
+      "asOf": "2025",
+      "tags": [
+        "statistics"
+      ],
+      "title": {
+        "ko": "스코틀랜드 교회의 교인 감소",
+        "en": "Falling membership in the Church of Scotland",
+        "zh-TW": "蘇格蘭教會會友減少"
+      },
+      "text": {
+        "ko": "스코틀랜드 교회의 교인은 2025년 말 22만 9,000명으로 1년 사이 5% 줄었고, 교회는 사망을 주된 원인으로 꼽았다. 한편 공개적으로 신앙을 고백한 사람은 2025년 820명으로 2021년(428명)의 두 배 가까이 됐고, 전체 회중의 27%가 새 교인을 맞았다. 2022년 인구조사에서 스코틀랜드 교회라고 답한 주민은 20.4%였다.",
+        "en": "Church of Scotland membership stood at 229,000 at the end of 2025, down 5% in a year; the church named death as the main cause. Public professions of faith, however, reached 820 in 2025, nearly double the 428 of 2021, and 27% of congregations welcomed new members. In the 2022 census 20.4% of people in Scotland gave Church of Scotland as their religion.",
+        "zh-TW": "蘇格蘭教會會友在2025年底為22萬9千人，一年內減少5%，教會表示主因是會友過世。不過，2025年公開表白信仰者有820人，接近2021年（428人）的兩倍，27%的堂會迎來了新會友。在2022年人口普查中，20.4%的蘇格蘭居民自認屬蘇格蘭教會。"
+      },
+      "sources": [
+        37,
+        32
+      ]
+    },
+    {
+      "asOf": "2026",
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "첫 여성 캔터베리 대주교",
+        "en": "The first woman Archbishop of Canterbury",
+        "zh-TW": "首位女性坎特伯里大主教"
+      },
+      "text": {
+        "ko": "저스틴 웰비 대주교가 2024년 아동 학대 사건 대응 실패로 사임한 뒤, 세라 멀랠리가 2026년 1월 법적으로 직무를 시작하고 3월 25일 캔터베리 대성당에서 취임해 잉글랜드 국교회의 첫 여성 수장이 됐다. 잉글랜드 국교회는 1994년 첫 여성 사제를, 2015년 첫 여성 주교를 세웠다. 아프리카·아시아 교회가 중심인 보수 성향의 세계성공회미래회의(GAFCON)는 이 임명을 강하게 비판했고, 약 8,500만 명 규모의 세계 성공회 안에서 갈등이 이어지고 있다.",
+        "en": "After Archbishop Justin Welby resigned in 2024 over a safeguarding failure in a child abuse case, Sarah Mullally legally took office in January 2026 and was installed at Canterbury Cathedral on 25 March 2026, the first woman to lead the Church of England. The church ordained its first women priests in 1994 and its first woman bishop in 2015. The conservative Global Anglican Future Conference (GAFCON), made up largely of churches in Africa and Asia, sharply criticised the appointment, a sign of continuing divisions in the Anglican Communion of about 85 million members.",
+        "zh-TW": "韋爾比（Justin Welby）大主教於2024年因兒童受虐案處理失當而辭職後，穆拉莉（Sarah Mullally）於2026年1月依法就任，3月25日在坎特伯里座堂舉行就職禮，成為英格蘭國教會首位女性領袖。英格蘭國教會在1994年按立首批女性牧師，2015年祝聖首位女主教。以非洲和亞洲教會為主的保守派「全球聖公宗未來會議」（GAFCON）強烈批評此項任命，顯示約8,500萬人的普世聖公宗內部仍有分歧。"
+      },
+      "sources": [
+        38
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "The Bible in English (Great and Manifold Blessings: The Making of the King James Bible)",
+      "publisher": "Cambridge University Library",
+      "url": "https://wwwe.lib.cam.ac.uk/CUL/exhibitions/KJV/bibleinen.html",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 2,
+      "title": "English Reformation",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/English_Reformation",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 3,
+      "title": "Act of Supremacy",
+      "publisher": "EBSCO Research Starters",
+      "url": "https://www.ebsco.com/research-starters/history/act-supremacy",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 4,
+      "title": "Scottish Reformation",
+      "publisher": "EBSCO Research Starters",
+      "url": "https://ebsco.com/research-starters/history/scottish-reformation",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 5,
+      "title": "Scottish Reformation",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Scottish_Reformation",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 6,
+      "title": "Hampton Court (Great and Manifold Blessings: The Making of the King James Bible)",
+      "publisher": "Cambridge University Library",
+      "url": "https://wwwe.lib.cam.ac.uk/CUL/exhibitions/KJV/hamptoncourt.html",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 7,
+      "title": "Towards 1611 (Great and Manifold Blessings: The Making of the King James Bible)",
+      "publisher": "Cambridge University Library",
+      "url": "https://wwwe.lib.cam.ac.uk/CUL/exhibitions/KJV/1611.html",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 8,
+      "title": "King James Version",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/King_James_Version",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 9,
+      "title": "Westminster Assembly",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Westminster_Assembly",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 10,
+      "title": "August 24: The Great Ejection (1662)",
+      "publisher": "This Day in Presbyterian History",
+      "url": "https://thisday.pcahistory.org/2019/08/august-24-5/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 11,
+      "title": "Great Ejection",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Great_Ejection",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 12,
+      "title": "Legislation",
+      "publisher": "The Queen Mary Centre for Religion and Literature in English, Queen Mary University of London",
+      "url": "https://www.qmul.ac.uk/arts/religionandliterature/dissenting-academies/historical-information/legislation/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 13,
+      "title": "Toleration Act 1688",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Toleration_Act_1688",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 14,
+      "title": "History of Methodism",
+      "publisher": "Methodist Heritage",
+      "url": "https://methodistheritage.org.uk/methodist-history/history-of-methodism",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 15,
+      "title": "John Wesley",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/John_Wesley",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 16,
+      "title": "5.1 Leading the fight against slavery (Wilberforce)",
+      "publisher": "OpenLearn, The Open University",
+      "url": "https://www.open.edu/openlearn/history-the-arts/history-art/wilberforce/content-section-5.1",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 17,
+      "title": "The Abolition of Slavery In Britain",
+      "publisher": "Historic UK",
+      "url": "https://www.historic-uk.com/HistoryUK/HistoryofBritain/Abolition-Of-Slavery/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 18,
+      "title": "William Wilberforce",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/William_Wilberforce",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 19,
+      "title": "Origins",
+      "publisher": "BMS World Mission",
+      "url": "https://bmsworldmission.org/origins",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 20,
+      "title": "Carey, William (1761-1834)",
+      "publisher": "History of Missiology, Boston University School of Theology",
+      "url": "https://www.bu.edu/missiology/missionary-biography/c-d/carey-william-1761-1834",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 21,
+      "title": "History",
+      "publisher": "Council for World Mission",
+      "url": "https://www.cwmission.org/about/history/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 22,
+      "title": "Disruption of the Church of Scotland",
+      "publisher": "SW100, University of Edinburgh",
+      "url": "https://sw100.ed.ac.uk/node/130",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 23,
+      "title": "Disruption of 1843",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Disruption_of_1843",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 24,
+      "title": "About OMF",
+      "publisher": "OMF United Kingdom",
+      "url": "https://omf.org/uk/about-us/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 25,
+      "title": "Hudson Taylor",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Hudson_Taylor",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 26,
+      "title": "ROBERTS, EVAN JOHN (1878 - 1951), 'Y Diwygiwr' (the Revivalist) revivalist preacher",
+      "publisher": "Dictionary of Welsh Biography (National Library of Wales)",
+      "url": "https://biography.wales/article/s2-ROBE-JOH-1878",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 27,
+      "title": "The spark that lit the Welsh revival",
+      "publisher": "Christianity Today (Christian History, issue 83)",
+      "url": "https://www.christianitytoday.com/history/issues/issue-83/eyewitness.html",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 28,
+      "title": "Welsh Church Act 1914",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Welsh_Church_Act_1914",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 29,
+      "title": "Church in Wales",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Church_in_Wales",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 30,
+      "title": "Church of Scotland",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Church_of_Scotland",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 31,
+      "title": "Religion, England and Wales: Census 2021",
+      "publisher": "Office for National Statistics",
+      "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/culturalidentity/religion/bulletins/religionenglandandwales/census2021",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 32,
+      "title": "Scotland's Census – religion, ethnic group, language and national identity results",
+      "publisher": "National Records of Scotland (2024-05-21)",
+      "url": "https://www.scotlandscensus.gov.uk/news-and-events/scotland-s-census-religion-ethnic-group-language-and-national-identity-results",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 33,
+      "title": "Church of England celebrates continued post-pandemic growth",
+      "publisher": "Christian Today (2026-05-13)",
+      "url": "https://www.christiantoday.com/news/church-of-england-celebrates-continued-post-pandemic-growth",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 34,
+      "title": "No revival in sight: Church attendance in Britain remains below pre-pandemic levels, new BSA data confirms",
+      "publisher": "National Centre for Social Research (NatCen) (2026-05-18)",
+      "url": "https://natcen.ac.uk/news/no-revival-sight-church-attendance-britain-remains-below-pre-pandemic-levels-new-bsa-data",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 35,
+      "title": "YouGov to repeat 'Quiet Revival' study amid scrutiny from experts",
+      "publisher": "The Christian Post (2026-03-03)",
+      "url": "https://www.christianpost.com/news/yougov-to-repeat-quiet-revival-study-amid-scrutiny.html",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 36,
+      "title": "Claims of church revival debunked as YouGov withdraws 'fraudulent' poll",
+      "publisher": "The Independent, via AOL (2026-03-26)",
+      "url": "https://www.aol.com/articles/claims-church-revival-debunked-yougov-160816610.html",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 37,
+      "title": "Church of Scotland sees some signs of growth despite fall in membership",
+      "publisher": "Christian Today (2026-05-15)",
+      "url": "https://christiantoday.com/news/church-of-scotland-sees-some-signs-of-growth-despite-fall-in-membership",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 38,
+      "title": "Sarah Mullally enthroned as first female archbishop of Canterbury",
+      "publisher": "Al Jazeera (2026-03-26)",
+      "url": "https://www.aljazeera.com/news/2026/3/26/sarah-mullally-enthroned-as-first-female-archbishop-of-canterbury",
+      "accessed": "2026-12-08"
+    }
+  ]
+}

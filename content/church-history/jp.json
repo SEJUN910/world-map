@@ -1,0 +1,608 @@
+{
+  "country": "jp",
+  "status": "published",
+  "updated": "2026-12-08",
+  "firstYear": 1859,
+  "title": {
+    "ko": "일본 개신교 역사",
+    "en": "History of Protestantism in Japan",
+    "zh-TW": "日本基督新教歷史"
+  },
+  "summary": {
+    "ko": "1859년 첫 선교사 입국과 1872년 요코하마의 첫 교회부터 전시 일본기독교단과 전쟁 책임 고백, 인구 1% 안팎의 작은 교회가 마주한 오늘의 과제까지 일본 개신교의 흐름을 정리했습니다.",
+    "en": "Japanese Protestant history: the 1859 missionaries, the first church in Yokohama in 1872, the wartime Kyodan and its 1967 confession, and today's small, ageing church.",
+    "zh-TW": "從1859年首批宣教士抵達、1872年橫濱第一間教會，到戰時的日本基督教團與戰爭責任告白，以及信徒約占人口1%的教會今日面對的課題，整理日本基督新教的發展。"
+  },
+  "overview": {
+    "ko": [
+      "일본의 개신교는 1859년 개항과 함께 들어온 미국 선교사들에게서 시작됐다. 16세기에 전해진 가톨릭(기리시탄)은 에도 막부 아래에서 오랫동안 금지되어 있었고, 이 금령은 메이지 정부 초기까지 이어졌다. 선교사들은 처음 10여 년 동안 공개 전도 대신 성경 번역과 사전 편찬, 영어 교육에 힘을 쏟았고, 1872년 요코하마에서 첫 개신교회가 세워졌다. 이듬해 기독교 금지 고찰이 철거되면서 전도와 학교 설립이 본격화됐다.",
+      "메이지 시대에는 도시샤, 메이지가쿠인, 릿쿄 같은 기독교 학교가 잇따라 세워졌고, 무교회주의를 연 우치무라 간조, 빈민 구제와 노동·협동조합 운동에 나선 가가와 도요히코처럼 사회에 큰 영향을 끼친 신자들이 나왔다. 그러나 1930년대 이후 국가는 신사 참배를 국민의 의무로 요구했고, 1941년 정부의 압력 속에 개신교 교파들이 일본기독교단으로 합동했다. 교단은 전쟁에 협력했고, 신사 참배를 거부한 홀리니스 계열 목회자들은 검거됐다.",
+      "패전 뒤 신교의 자유가 보장되자 여러 교파가 교단을 떠나 다시 섰고, 외국 선교사도 많이 들어왔다. 일본기독교단은 1967년 전쟁 협력을 공식적으로 고백했다. 오늘날 기독교인은 인구의 1% 안팎으로 추산되며, 개신교는 그 가운데 0.5% 정도다. 교인 감소와 고령화, 목회자 부족이 과제로 꼽히지만, 선교 시대에 세워진 기독교 학교들은 여전히 교육계에서 큰 자리를 차지한다."
+    ],
+    "en": [
+      "Protestantism in Japan began with the American missionaries who arrived when the country opened its ports in 1859. Catholicism, brought in the sixteenth century, had long been banned under the Tokugawa shogunate, and the ban carried over into the first years of the Meiji government. For more than a decade the missionaries worked on Bible translation, dictionaries and English teaching rather than open preaching; the first Protestant church was formed in Yokohama in 1872, and after the notice boards banning Christianity came down the following year, evangelism and school founding gathered pace.",
+      "The Meiji era saw Christian schools such as Doshisha, Meiji Gakuin and Rikkyo founded one after another, and Christians who left a mark on wider society, among them Uchimura Kanzō, who started the Non-Church movement, and Kagawa Toyohiko, who worked among the urban poor and in the labour and co-operative movements. From the 1930s, however, the state demanded shrine worship as a patriotic duty, and in 1941 the Protestant denominations were merged under government pressure into the United Church of Christ in Japan (Kyodan). The Kyodan cooperated with the war effort, while Holiness pastors who had refused shrine worship were arrested.",
+      "After the defeat, religious freedom allowed many denominations to leave the Kyodan and re-form, and large numbers of foreign missionaries arrived. In 1967 the Kyodan formally confessed its wartime cooperation. Christians today are estimated at around 1% of the population, with Protestants at about 0.5%. Shrinking and ageing congregations and a shortage of pastors are pressing concerns, while the Christian schools founded in the mission era still hold a large place in Japanese education."
+    ],
+    "zh-TW": [
+      "日本的基督新教始於1859年開港時抵達的美國宣教士。16世紀傳入的天主教（切支丹）在江戶幕府時期長期遭禁，禁令一直延續到明治政府初年。最初十多年，宣教士們並未公開傳道，而是專注於翻譯聖經、編纂辭典和教授英語；1872年，第一間基督新教教會在橫濱成立。次年禁止基督教的高札被撤除後，傳道與辦學才全面展開。",
+      "明治時期，同志社、明治學院、立教等基督教學校相繼創立，也出現了對社會影響深遠的信徒，例如開創無教會主義的內村鑑三，以及投身貧民救濟、勞工與合作社運動的賀川豐彥。然而1930年代以後，國家要求國民把參拜神社當作愛國義務；1941年，各基督新教宗派在政府壓力下合併為日本基督教團。教團配合戰爭，拒絕參拜神社的聖潔會（Holiness）牧師則遭到逮捕。",
+      "戰敗後信仰自由獲得保障，許多宗派脫離教團、重新成立，外國宣教士也大量來日。日本基督教團在1967年正式告白戰時的協力責任。今天日本的基督徒估計約占人口的1%，其中基督新教約占0.5%。信徒減少與高齡化、牧師不足是主要課題，但宣教時代創立的基督教學校至今仍在教育界占有重要地位。"
+    ]
+  },
+  "events": [
+    {
+      "year": "1859",
+      "from": 1859,
+      "tags": [
+        "mission"
+      ],
+      "title": {
+        "ko": "첫 개신교 선교사들의 입국",
+        "en": "The first Protestant missionaries arrive",
+        "zh-TW": "首批基督新教宣教士抵達"
+      },
+      "text": {
+        "ko": "미일수호통상조약에 따라 요코하마(가나가와)·나가사키·하코다테가 열린 1859년, 미국 성공회의 리긴스와 윌리엄스, 미국 장로교 의료선교사 헵번, 미국 네덜란드개혁교회의 브라운·시먼스·페르벡 등 선교사 6명이 일본에 들어왔다. 기독교 금지 고찰이 아직 서 있어 이들은 성경 번역과 사전 편찬에 힘을 쏟았다. 이보다 앞서 1846년부터 8년 동안 류큐(오키나와)에서 활동한 영국 선교사 베텔하임을 첫 개신교 전도자로 보는 시각도 있다.",
+        "en": "When Yokohama (Kanagawa), Nagasaki and Hakodate opened under the US–Japan commercial treaty in 1859, six missionaries arrived: John Liggins and Channing Moore Williams of the American Episcopal Church, the Presbyterian medical missionary James Curtis Hepburn, and Samuel Robbins Brown, Simmons and Guido Verbeck of the Reformed Church in America. With the ban on Christianity still posted, they concentrated on Bible translation and dictionaries. Some point to Bernard Bettelheim, an English missionary who worked in the Ryukyus (Okinawa) for eight years from 1846, as the first Protestant evangelist in Japan.",
+        "zh-TW": "1859年，橫濱（神奈川）、長崎、函館依《日美修好通商條約》開港，美國聖公會的利金斯（John Liggins）與威廉斯（Channing Moore Williams）、美國長老會醫療宣教士平文（James Curtis Hepburn），以及美國歸正教會的鮑留雲（Samuel Robbins Brown）、西蒙斯（Simmons）、維貝克（Guido Verbeck）等六位宣教士抵達日本。由於禁教高札仍在，他們把力量放在翻譯聖經和編纂辭典上。也有人認為，更早自1846年起在琉球（沖繩）工作八年的英國宣教士伯德令（Bernard Bettelheim）才是在日本傳揚基督新教的第一人。"
+      },
+      "sources": [
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "year": "1872",
+      "from": 1872,
+      "tags": [
+        "founding"
+      ],
+      "title": {
+        "ko": "요코하마에 세워진 첫 개신교회",
+        "en": "Japan's first Protestant church in Yokohama",
+        "zh-TW": "橫濱成立第一間基督新教教會"
+      },
+      "text": {
+        "ko": "1872년 3월 10일(음력 2월 2일) 요코하마에서 일본 최초의 개신교회인 일본기독공회가 세워졌다. 미국 네덜란드개혁교회 선교사 J. H. 발라와 그에게 세례를 받은 일본인 11명이 세웠으며(일본기독교단 자료는 그해 세례를 받은 청년 9명을 기초로 든다), 어느 외국 교파에도 속하지 않은 교회로 출발했다. 1875년 새 예배당을 지으면서 지금의 요코하마 해안교회로 이름을 바꿨다.",
+        "en": "On 10 March 1872 (the 2nd day of the 2nd month in the old calendar), Japan's first Protestant church, the Nihon Kirisuto Kōkai, was formed in Yokohama. It was founded by the Reformed Church missionary James H. Ballagh and eleven Japanese he had baptised (the Kyodan's account speaks of nine young men baptised that year), and it belonged to no foreign denomination. In 1875 it built a new sanctuary and took its present name, Yokohama Kaigan Church.",
+        "zh-TW": "1872年3月10日（舊曆2月2日），日本第一間基督新教教會「日本基督公會」在橫濱成立。創立者是美國歸正教會宣教士巴拉（James H. Ballagh）和受他施洗的11位日本人（日本基督教團的資料則提到當年受洗的9位青年），教會不隸屬任何外國宗派。1875年建造新禮拜堂時，改名為今天的橫濱海岸教會。"
+      },
+      "sources": [
+        1,
+        5,
+        2
+      ],
+      "image": {
+        "file": "File:Yokohama Kaigan Church.jpg",
+        "alt": {
+          "ko": "1875년에 지은 요코하마 해안교회의 옛 예배당 (1922년 사진)",
+          "en": "The old sanctuary of Yokohama Kaigan Church, built in 1875 (photo from 1922)",
+          "zh-TW": "橫濱海岸教會1875年建成的舊禮拜堂（1922年照片）"
+        },
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Yokohama_Kaigan_Church.jpg/960px-Yokohama_Kaigan_Church.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Yokohama_Kaigan_Church.jpg",
+        "width": 640,
+        "height": 441,
+        "author": "日本基督教会",
+        "license": "Public domain"
+      }
+    },
+    {
+      "year": "1873",
+      "from": 1873,
+      "tags": [
+        "politics",
+        "persecution"
+      ],
+      "title": {
+        "ko": "기독교 금지 고찰 철거",
+        "en": "The notice boards banning Christianity come down",
+        "zh-TW": "撤除禁止基督教的高札"
+      },
+      "text": {
+        "ko": "1873년 2월 24일 메이지 정부는 태정관 포고 제68호로 기독교 금지를 알리던 고찰(高札)을 철거했다. 이와쿠라 사절단이 찾은 서양 각국이 나가사키 우라카미 신자들에 대한 탄압을 강하게 비판한 것이 배경이었고, 3월 14일에는 유배됐던 우라카미 신자들의 귀환이 명령되어 약 1,930명이 돌아왔다. 이후 개신교 선교사들의 전도도 본격화됐다.",
+        "en": "On 24 February 1873 the Meiji government removed the public notice boards banning Christianity by Proclamation No. 68 of the Council of State. Western governments visited by the Iwakura Mission had sharply criticised the persecution of the Urakami Christians near Nagasaki; on 14 March the exiled Urakami believers were ordered home, and about 1,930 returned. Protestant missionaries were then able to preach openly.",
+        "zh-TW": "1873年2月24日，明治政府以太政官布告第68號撤除公告禁止基督教的高札。背景是岩倉使節團出訪的西方各國強烈批評日本迫害長崎浦上的信徒；同年3月14日，政府下令讓被流放的浦上信徒返鄉，約1,930人得以回家。此後基督新教宣教士的傳道工作也全面展開。"
+      },
+      "sources": [
+        6,
+        2
+      ]
+    },
+    {
+      "year": "1875",
+      "from": 1875,
+      "tags": [
+        "social"
+      ],
+      "title": {
+        "ko": "니지마 조와 도시샤 영학교",
+        "en": "Niijima Jō founds the Doshisha English School",
+        "zh-TW": "新島襄創立同志社英學校"
+      },
+      "text": {
+        "ko": "1864년 국법을 어기고 밀출국해 미국과 유럽에서 약 10년 동안 공부하며 세례를 받은 니지마 조가 귀국 뒤 1875년 11월 29일 교토에 도시샤 영학교를 세웠다. 지금의 도시샤대학의 뿌리다. 이 무렵 윌리엄스가 1874년 도쿄 쓰키지에 세운 릿쿄학교, 헵번이 창립에 참여한 메이지가쿠인 등 선교와 함께 시작된 학교들이 잇따라 생겨났다.",
+        "en": "Niijima Jō, who had left Japan illegally in 1864 and spent about ten years studying in America and Europe, where he was baptised, founded the Doshisha English School in Kyoto on 29 November 1875; it is the root of today's Doshisha University. Around the same time other mission-born schools appeared, such as the Rikkyo School that Williams opened in Tsukiji, Tokyo, in 1874 and Meiji Gakuin, which Hepburn helped to found.",
+        "zh-TW": "1864年違反國禁偷渡出境、在美國與歐洲求學約十年並受洗的新島襄，回國後於1875年11月29日在京都創立同志社英學校，即今日同志社大學的前身。同一時期，威廉斯1874年在東京築地創辦的立教學校、平文參與創立的明治學院等，隨著宣教而誕生的學校陸續出現。"
+      },
+      "sources": [
+        7,
+        3,
+        8
+      ],
+      "image": {
+        "file": "File:Niijima Jo.jpg",
+        "alt": {
+          "ko": "도시샤를 세운 니지마 조의 초상 사진",
+          "en": "Portrait photograph of Niijima Jō, founder of Doshisha",
+          "zh-TW": "同志社創辦人新島襄的肖像照片"
+        },
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Niijima_Jo.jpg/960px-Niijima_Jo.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Niijima_Jo.jpg",
+        "width": 640,
+        "height": 828,
+        "author": "Unknown author",
+        "license": "Public domain"
+      }
+    },
+    {
+      "year": "1880–1887",
+      "from": 1880,
+      "to": 1887,
+      "tags": [
+        "bible"
+      ],
+      "title": {
+        "ko": "헵번 등의 일본어 성경 완역",
+        "en": "Hepburn and colleagues complete the Japanese Bible",
+        "zh-TW": "平文等人完成日文聖經翻譯"
+      },
+      "text": {
+        "ko": "헵번은 브라운 등 동료 선교사, 일본인 조력자들과 함께 성경을 번역해 1880년 신약, 1887년 구약을 완성했다. 그는 이에 앞서 1867년 영어 사용자를 위한 일영사전 『화영어림집성』을 펴냈고, 이 사전 제3판에 쓴 로마자 표기는 오늘날 헵번식으로 불린다.",
+        "en": "Working with fellow missionaries such as Samuel Robbins Brown and with Japanese helpers, Hepburn completed the Japanese New Testament in 1880 and the Old Testament in 1887. Earlier, in 1867, he had published A Japanese and English Dictionary; the romanisation used in its third edition is still known as the Hepburn system.",
+        "zh-TW": "平文與鮑留雲等宣教士同工及日本助手合作翻譯聖經，1880年完成新約，1887年完成舊約。在此之前，他於1867年出版了供英語使用者使用的《和英語林集成》，該辭典第三版採用的羅馬字拼寫法至今仍稱為「平文式（黑本式）」。"
+      },
+      "sources": [
+        8
+      ],
+      "image": {
+        "file": "File:James Curtis Hepburn.jpg",
+        "alt": {
+          "ko": "의료선교사이자 성경 번역자 제임스 커티스 헵번의 초상 사진",
+          "en": "Portrait photograph of James Curtis Hepburn, medical missionary and Bible translator",
+          "zh-TW": "醫療宣教士、聖經翻譯者平文（James Curtis Hepburn）的肖像照片"
+        },
+        "src": "https://upload.wikimedia.org/wikipedia/commons/0/04/James_Curtis_Hepburn.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:James_Curtis_Hepburn.jpg",
+        "width": 640,
+        "height": 800,
+        "author": "明治学院",
+        "license": "Public domain"
+      }
+    },
+    {
+      "year": "1887",
+      "from": 1887,
+      "tags": [
+        "founding"
+      ],
+      "title": {
+        "ko": "일본성공회 조직",
+        "en": "The Nippon Sei Ko Kai is formed",
+        "zh-TW": "日本聖公會成立"
+      },
+      "text": {
+        "ko": "1887년 미국 성공회와 영국 성공회의 선교 활동이 하나로 합쳐 일본성공회가 조직됐다. 1859년 나가사키에 들어왔던 윌리엄스가 초대 주교가 됐다.",
+        "en": "In 1887 the missions of the American Episcopal Church and the Church of England combined to form the Nippon Sei Ko Kai, the Anglican Church in Japan. Channing Moore Williams, who had landed at Nagasaki in 1859, became its first bishop.",
+        "zh-TW": "1887年，美國聖公會與英國聖公會的宣教工作合而為一，成立日本聖公會。1859年從長崎入境的威廉斯成為首任主教。"
+      },
+      "sources": [
+        3
+      ]
+    },
+    {
+      "year": "1891–1903",
+      "from": 1891,
+      "to": 1903,
+      "tags": [
+        "politics",
+        "founding"
+      ],
+      "title": {
+        "ko": "우치무라 간조의 불경 사건과 무교회주의",
+        "en": "Uchimura Kanzō: the lèse-majesté incident and the Non-Church movement",
+        "zh-TW": "內村鑑三的不敬事件與無教會主義"
+      },
+      "text": {
+        "ko": "삿포로농학교 출신의 우치무라 간조는 1891년 제일고등중학교 촉탁 교원으로 있을 때 교육칙어 봉독식에서 충분한 경례를 하지 않았다는 이유로 학교를 떠나야 했다. 그는 1900년 잡지 『성서지연구』를 창간하고 교회 제도보다 성경 연구를 중시하는 무교회주의를 이끌었으며, 1903년에는 러일전쟁에 반대하는 비전론을 펴다 『요로즈초호』를 떠났다.",
+        "en": "Uchimura Kanzō, a graduate of the Sapporo Agricultural School, lost his teaching post at the First Higher Middle School in 1891 after failing to bow sufficiently to the Imperial Rescript on Education at a school ceremony. In 1900 he founded the magazine Seisho no Kenkyū (Biblical Study) and led the Non-Church (Mukyōkai) movement, which put Bible study before church institutions; in 1903 he argued against war with Russia on Christian grounds and left the newspaper Yorozu Chōhō.",
+        "zh-TW": "札幌農學校出身的內村鑑三，1891年在第一高等中學校任兼任教師時，因在《教育敕語》奉讀儀式上未充分敬禮而被迫離職。他在1900年創辦雜誌《聖書之研究》，倡導重視研讀聖經、不依附教會制度的無教會主義；1903年他基於信仰反對日俄開戰，並因此離開《萬朝報》。"
+      },
+      "sources": [
+        9
+      ],
+      "image": {
+        "file": "File:Uchimura Kanzo.jpg",
+        "alt": {
+          "ko": "무교회주의를 이끈 우치무라 간조 (1925년 사진)",
+          "en": "Uchimura Kanzō, leader of the Non-Church movement (photo from 1925)",
+          "zh-TW": "無教會主義的倡導者內村鑑三（1925年照片）"
+        },
+        "src": "https://upload.wikimedia.org/wikipedia/commons/4/47/Uchimura_Kanzo.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Uchimura_Kanzo.jpg",
+        "width": 640,
+        "height": 930,
+        "author": "益本重雄, 藤沢音吉",
+        "license": "Public domain"
+      }
+    },
+    {
+      "year": "1909–1921",
+      "from": 1909,
+      "to": 1921,
+      "tags": [
+        "social"
+      ],
+      "title": {
+        "ko": "가가와 도요히코의 빈민가 사역과 사회운동",
+        "en": "Kagawa Toyohiko in the slums and the social movements",
+        "zh-TW": "賀川豐彥的貧民窟服事與社會運動"
+      },
+      "text": {
+        "ko": "가가와 도요히코는 1909년 고베의 빈민가에 들어가 살며 전도와 구제 활동을 했다. 1920년 펴낸 자전적 소설 『사선을 넘어서』는 전쟁 전까지 약 400만 부가 팔렸고, 1921년에는 약 2만 6,000명이 참여한 가와사키·미쓰비시 조선소 쟁의에서 노동자 측 교섭을 맡았다가 투옥되는 한편 고베에 소비협동조합을 세웠다. 1947·1948년에는 일본인 처음으로 노벨 문학상 후보에 올랐고, 평화상 후보로도 거론됐다.",
+        "en": "In 1909 Kagawa Toyohiko moved into a Kobe slum to preach and relieve the poor. His autobiographical novel Shisen o Koete (Across the Death Line), published in 1920, sold about four million copies before the war; in 1921 he negotiated for some 26,000 striking workers at the Kawasaki and Mitsubishi shipyards and was jailed, and he founded consumer co-operatives in Kobe. In 1947 and 1948 he became the first Japanese nominated for the Nobel Prize in Literature, and he was also nominated for the Peace Prize.",
+        "zh-TW": "賀川豐彥在1909年搬進神戶的貧民窟，在那裡傳道並救濟窮人。他1920年出版的自傳體小說《越過死亡線》在戰前銷售約400萬冊；1921年，他代表約2萬6,000名罷工工人與川崎、三菱造船廠交涉而入獄，同時在神戶創辦消費合作社。1947與1948年，他成為第一位獲諾貝爾文學獎提名的日本人，也曾獲諾貝爾和平獎提名。"
+      },
+      "sources": [
+        10,
+        11,
+        12
+      ]
+    },
+    {
+      "year": "1939–1941",
+      "from": 1939,
+      "to": 1941,
+      "tags": [
+        "split_union",
+        "politics"
+      ],
+      "title": {
+        "ko": "종교단체법과 일본기독교단 성립",
+        "en": "The Religious Organizations Law and the founding of the Kyodan",
+        "zh-TW": "宗教團體法與日本基督教團成立"
+      },
+      "text": {
+        "ko": "1939년 4월 국회를 통과해 1940년 4월 시행된 종교단체법은 기독교 각 교파에 정부 인가를 받는 종교단체를 조직하도록 요구했다. 이 압력 속에 1941년 6월 24일 개신교 33개 교파(34개로 세는 연구도 있다)가 합동해 일본기독교단이 세워졌고, 초대 통리자는 도미타 미쓰루였다.",
+        "en": "The Religious Organizations Law, passed in April 1939 and in force from April 1940, required the Christian denominations to organise themselves into government-approved religious bodies. Under this pressure, 33 Protestant denominations (34 in one study) united on 24 June 1941 to form the United Church of Christ in Japan (Nihon Kirisuto Kyōdan), with Tomita Mitsuru as its first leader.",
+        "zh-TW": "1939年4月通過、1940年4月施行的《宗教團體法》，要求基督教各宗派組成經政府認可的宗教團體。在此壓力下，33個基督新教宗派（也有研究算作34個）於1941年6月24日合併成立日本基督教團，首任統理者為富田滿。"
+      },
+      "sources": [
+        1,
+        13,
+        14
+      ]
+    },
+    {
+      "year": "1942–1945",
+      "from": 1942,
+      "to": 1945,
+      "tags": [
+        "persecution",
+        "politics"
+      ],
+      "title": {
+        "ko": "전시의 신사 참배 문제와 홀리니스 탄압",
+        "en": "The wartime shrine issue and the Holiness persecution",
+        "zh-TW": "戰時的神社參拜問題與聖潔會受迫害"
+      },
+      "text": {
+        "ko": "국가는 신사를 종교가 아니라고 규정하고 참배를 국민의 애국적 의무로 요구했으며, 주요 교회들은 대체로 이에 순응했다. 일본기독교단 대표들은 1942년 1월 11일 이세 신궁을 찾아 교단 설립을 보고했고, 1943년에는 군용기 헌납 모금도 벌였다. 반면 신사 참배를 거부해 온 홀리니스 계열 목회자들은 1942년 6월 26일 일제히 검거되기 시작해 모두 131명이 치안유지법 위반으로 검거됐고(1942년 검거자는 97명), 교회 275곳이 문을 닫았다.",
+        "en": "The state declared shrines to be non-religious and demanded worship there as every subject's patriotic duty, and the main churches largely complied. Kyodan representatives visited Ise Shrine on 11 January 1942 to report the church's founding, and in 1943 the Kyodan raised funds for a military aircraft. Holiness pastors, who had refused shrine worship, were rounded up from 26 June 1942: 131 clergy in all were arrested under the Peace Preservation Law (97 of them in 1942), and 275 churches were closed.",
+        "zh-TW": "國家宣稱神社不是宗教，要求國民把參拜神社當作愛國義務，主要教會大多順從。日本基督教團代表於1942年1月11日前往伊勢神宮報告教團成立，1943年更發起捐獻軍機的募款。反之，一向拒絕參拜神社的聖潔會牧師自1942年6月26日起遭到大規模逮捕，前後共有131名牧師以違反《治安維持法》被捕（其中1942年有97名），275間教會被關閉。"
+      },
+      "sources": [
+        14,
+        13,
+        15
+      ]
+    },
+    {
+      "year": "1945–1950",
+      "from": 1945,
+      "to": 1950,
+      "tags": [
+        "mission",
+        "split_union"
+      ],
+      "title": {
+        "ko": "패전 뒤의 재편과 선교사 유입",
+        "en": "Postwar reorganisation and the return of missionaries",
+        "zh-TW": "戰後的重組與宣教士湧入"
+      },
+      "text": {
+        "ko": "패전 뒤 신교의 자유가 보장되자 일본성공회, 일본루터교회, 일본침례교연맹, 일본홀리니스교회, 일본하나님의성회 등이 교단을 떠나 옛 교파를 되살렸다. 점령군 사령관 맥아더는 세계 교회에 선교사 1만 명과 성경 1,000만 권을 요청했고, 실제로는 수백 명의 선교사가 들어왔다. 개신교회는 1909년 약 600곳에서 1950년 2,120곳으로 늘었다.",
+        "en": "Once religious freedom was secured after the defeat, the Anglican Church in Japan, the Japan Lutheran Church, the Japan Baptist Convention, the Japan Holiness Church, the Japan Assemblies of God and others left the Kyodan and restored their own denominations. General MacArthur asked the world's churches for 10,000 missionaries and 10 million Bibles; hundreds of missionaries came. Protestant churches, about 600 in 1909, numbered 2,120 by 1950.",
+        "zh-TW": "戰敗後信仰自由獲得保障，日本聖公會、日本路德教會、日本浸信會聯盟、日本聖潔教會、日本神召會等相繼脫離教團，恢復原有宗派。佔領軍總司令麥克阿瑟向世界教會請求派來1萬名宣教士和1,000萬本聖經，實際來到的宣教士有數百人。基督新教教會從1909年約600間，增加到1950年的2,120間。"
+      },
+      "sources": [
+        16,
+        17
+      ]
+    },
+    {
+      "year": "1967",
+      "from": 1967,
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "일본기독교단의 전쟁 책임 고백",
+        "en": "The Kyodan's confession of war responsibility",
+        "zh-TW": "日本基督教團的戰爭責任告白"
+      },
+      "text": {
+        "ko": "1967년 3월 26일 부활절, 일본기독교단은 스즈키 마사히사 총회의장 이름으로 「제2차 대전하 일본기독교단의 책임에 대한 고백」을 발표했다. 교단의 이름으로 전쟁을 시인·지지하고 승리를 위해 기도했음을 인정하며, 아시아의 교회와 세계, 일본 국민에게 용서를 구했다.",
+        "en": "On Easter Sunday, 26 March 1967, the Kyodan issued the Confession on the Responsibility of the United Church of Christ in Japan during World War II in the name of its moderator, Suzuki Masahisa. It admitted that the church had approved and supported the war and prayed for victory in its own name, and asked forgiveness of the churches of Asia, of the world and of the Japanese people.",
+        "zh-TW": "1967年3月26日復活節，日本基督教團以總會議長鈴木正久的名義發表〈第二次大戰下日本基督教團責任告白〉，承認教團曾以教團名義認可、支持戰爭並為勝利祈禱，並向亞洲教會、世界與日本國民請求饒恕。"
+      },
+      "sources": [
+        18
+      ]
+    }
+  ],
+  "issues": [
+    {
+      "asOf": "2023",
+      "tags": [
+        "statistics"
+      ],
+      "title": {
+        "ko": "인구 1% 안팎의 기독교인",
+        "en": "Christians: around 1% of the population",
+        "zh-TW": "基督徒約占人口1%"
+      },
+      "text": {
+        "ko": "문화청 종교통계조사에서 2023년 말 '기독교계' 종교단체가 보고한 신자 수는 124만 6,742명으로, 2021년 말의 196만 7,584명보다 적었다. 이 분류에는 가톨릭과 말일성도예수그리스도교회처럼 개신교가 아닌 단체도 들어 있고, 단체별 보고를 합친 수치라 전체 종교 신자 수(약 1억 7,223만 명)가 인구보다 많다. 일본선교리서치(JMR)는 2017년도 기독교인을 약 105만 명(인구의 0.83%), 그중 개신교(성공회 포함)를 약 60만 명(0.47%), 교회 약 8,000곳으로 추산했다.",
+        "en": "In the Agency for Cultural Affairs' religious statistics survey, religious bodies classed as 'Christian' reported 1,246,742 believers at the end of 2023, down from 1,967,584 at the end of 2021. The category also includes non-Protestant bodies such as the Catholic Church and the Latter-day Saints, and because it adds up each body's own report, the total for all religions (about 172.23 million) exceeds Japan's population. Japan Mission Research estimated about 1.05 million Christians in fiscal 2017 (0.83% of the population), of whom about 600,000 (0.47%) were Protestant or Anglican, in some 8,000 churches.",
+        "zh-TW": "在日本文化廳的宗教統計調查中，歸類為「基督教系」的宗教團體於2023年底申報的信徒數為124萬6,742人，少於2021年底的196萬7,584人。此分類也包括天主教、耶穌基督後期聖徒教會等非基督新教團體，而且是各團體自行申報的加總，因此全部宗教的信徒總數（約1億7,223萬人）超過日本人口。日本宣教研究（JMR）估計，2017年度日本基督徒約105萬人（占人口0.83%），其中基督新教（含聖公會）約60萬人（0.47%），教會約8,000間。"
+      },
+      "sources": [
+        19,
+        20,
+        21
+      ]
+    },
+    {
+      "asOf": "2023",
+      "tags": [
+        "statistics"
+      ],
+      "title": {
+        "ko": "최대 교단 일본기독교단의 감소",
+        "en": "Decline in the Kyodan, the largest Protestant body",
+        "zh-TW": "最大宗派日本基督教團的衰退"
+      },
+      "text": {
+        "ko": "일본기독교단의 2022년도(2023년 3월 말 기준) 신도 총수는 15만 7,174명으로 27년 연속 줄었고, 1995년도 정점(20만 6,406명)보다 23.8% 적었다. 교회(전도소 포함)는 1,654곳, 주일 예배 출석은 3만 7,930명으로 교회당 평균 약 24명이었다. 교회학교 출석은 7,770명으로 1994년도 정점의 3분의 1에도 못 미쳤다.",
+        "en": "The Kyodan's total membership in fiscal 2022 (as of 31 March 2023) was 157,174, its 27th straight year of decline and 23.8% below the fiscal 1995 peak of 206,406. It had 1,654 churches and preaching stations, with Sunday attendance of 37,930, about 24 per church. Sunday school attendance was 7,770, less than a third of its fiscal 1994 peak.",
+        "zh-TW": "日本基督教團2022年度（截至2023年3月底）的信徒總數為15萬7,174人，連續27年減少，比1995年度的高峰（20萬6,406人）少了23.8%。教會（含佈道所）共1,654間，主日禮拜出席人數3萬7,930人，平均每間教會約24人。教會學校出席人數為7,770人，不到1994年度高峰的三分之一。"
+      },
+      "sources": [
+        22
+      ]
+    },
+    {
+      "asOf": "2023",
+      "tags": [
+        "statistics"
+      ],
+      "title": {
+        "ko": "목회자 부족과 목회자 없는 교회",
+        "en": "Pastor shortage and churches without pastors",
+        "zh-TW": "牧師不足與無牧教會"
+      },
+      "text": {
+        "ko": "일본기독교단의 현직 교사(목사·전도사)는 2022년도 1,887명으로 2003년도 정점(2,189명)보다 줄었다. 2014년도 자료로는 전국 개신교회 약 7,900곳 가운데 담임 목회자가 없는 교회가 약 300곳, 겸임 목회를 포함해 전임 목회자가 없는 교회가 1,000곳 이상(약 13%)이었다. 목회자가 없는 교회와 부임지를 찾는 목회자를 잇는 사역도 생겨났다.",
+        "en": "The Kyodan had 1,887 active pastors and evangelists in fiscal 2022, down from a peak of 2,189 in fiscal 2003. Data for fiscal 2014 showed that of about 7,900 Protestant churches nationwide, about 300 had no pastor and more than 1,000 (about 13%) had no full-time pastor of their own, counting those sharing a pastor. Ministries have appeared to match pastorless churches with pastors seeking a post.",
+        "zh-TW": "日本基督教團的現任教師（牧師與傳道師）在2022年度為1,887人，少於2003年度高峰的2,189人。依2014年度的資料，全國約7,900間基督新教教會中，約300間沒有牧師；若連同兼牧的教會，沒有專任牧師的教會超過1,000間（約13%）。也有事工開始為無牧教會與尋找任所的牧師牽線。"
+      },
+      "sources": [
+        22,
+        23
+      ]
+    },
+    {
+      "asOf": "2025",
+      "tags": [
+        "social"
+      ],
+      "title": {
+        "ko": "작은 교회, 큰 기독교 학교",
+        "en": "A small church with large Christian schools",
+        "zh-TW": "教會雖小，基督教學校影響大"
+      },
+      "text": {
+        "ko": "신자는 인구의 1% 안팎이지만, 선교 시대에 세워진 기독교 학교들은 지금도 교육계에서 큰 자리를 차지한다. 1910년에 시작된 기독교학교교육동맹에는 2025년 4월 1일 현재 102개 학교법인이 가입해 있으며, 도시샤·메이지가쿠인·릿쿄·아오야마가쿠인·페리스 등이 여기에 속한다.",
+        "en": "Although Christians are only around 1% of the population, the Christian schools founded in the mission era still hold a large place in Japanese education. The Association of Christian Schools in Japan, which dates from 1910, had 102 member school corporations as of 1 April 2025, among them Doshisha, Meiji Gakuin, Rikkyo, Aoyama Gakuin and Ferris.",
+        "zh-TW": "雖然基督徒只占人口約1%，宣教時代創立的基督教學校至今仍在日本教育界占有重要地位。始於1910年的基督教學校教育同盟，截至2025年4月1日共有102個學校法人加盟，同志社、明治學院、立教、青山學院、菲利斯（Ferris）等都在其中。"
+      },
+      "sources": [
+        24,
+        7
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "沿革",
+      "publisher": "日本基督教団",
+      "url": "https://uccj.org/history",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 2,
+      "title": "Commemorating 150 Years of Protestant Evangelism in Japan",
+      "publisher": "United Church of Christ in Japan (Kyodan News, 2009-10-05)",
+      "url": "https://uccj.org/?p=4335",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 3,
+      "title": "立教大学の学生ら、創立者ウィリアムズ主教の墓訪問　米バージニア州",
+      "publisher": "クリスチャントゥデイ (2020-03-13)",
+      "url": "https://www.christiantoday.co.jp/articles/27812/20200313/students-of-rikkyo-university-visited-bishop-williams-tomb.htm",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 4,
+      "title": "Protestantism in Japan",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Protestantism_in_Japan",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 5,
+      "title": "日本最初のプロテスタント教会「横浜海岸教会」、８２年ぶりの大改修　新たに月１回の礼拝堂一般公開も",
+      "publisher": "クリスチャントゥデイ (2015-06-08)",
+      "url": "https://christiantoday.co.jp/articles/16243/20150608/yokohama-kaigan-church-renovation.htm",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 6,
+      "title": "The Lifting of the Ban on Christianity: Towards Religious Freedom",
+      "publisher": "Japan Tourism Agency (multilingual explanation database)",
+      "url": "https://www.mlit.go.jp/tagengo-db/en/R1-00791.html",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 7,
+      "title": "建学の精神と新島襄",
+      "publisher": "同志社大学",
+      "url": "https://www.doshisha.ac.jp/information/neesima/index.html",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 8,
+      "title": "Meiji Gakuin Co-founder James Curtis Hepburn— Believing in the Lord's Promise",
+      "publisher": "United Church of Christ in Japan (Kyodan Newsletter No. 385, December 2015)",
+      "url": "https://uccj.org/?p=23239",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 9,
+      "title": "内村鑑三",
+      "publisher": "コトバンク (日本大百科全書・世界大百科事典ほか)",
+      "url": "https://kotobank.jp/word/%E5%86%85%E6%9D%91%E9%91%91%E4%B8%89-17236",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 10,
+      "title": "賀川豊彦、日本人初のノーベル文学賞候補と判明",
+      "publisher": "クリスチャントゥデイ (2009-09-15)",
+      "url": "https://www.christiantoday.co.jp/articles/4074/20090915/news.htm",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 11,
+      "title": "社会的弱者の友として―賀川豊彦の生涯（９）死線を越えて",
+      "publisher": "クリスチャントゥデイ (2016-05-06)",
+      "url": "https://www.christiantoday.co.jp/articles/20751/20160506/kagawa-toyohiko-9.htm",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 12,
+      "title": "Toyohiko Kagawa",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Toyohiko_Kagawa",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 13,
+      "title": "Church Union Movement and the Establishment of the 'United Church of Christ in Japan' (Ziming Wang)",
+      "publisher": "Religions 15(11), 1377, MDPI (2024)",
+      "url": "https://www.mdpi.com/2077-1444/15/11/1377",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 14,
+      "title": "Ideology and Utopianism in Wartime Japan: An Essay on the Subversiveness of Christian Eschatology (Mark R. Mullins)",
+      "publisher": "Japanese Journal of Religious Studies 21/2-3, Nanzan Institute for Religion and Culture (1994)",
+      "url": "https://nirc.nanzan-u.ac.jp/journal/6/article/879/pdf/download",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 15,
+      "title": "関田寛雄氏「汝、われを愛するか」　ホーリネス弾圧記念聖会",
+      "publisher": "クリスチャントゥデイ (2008-06-25)",
+      "url": "https://www.christiantoday.co.jp/articles/2340/20080625/news.htm",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 16,
+      "title": "United Church of Christ in Japan",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/United_Church_of_Christ_in_Japan",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 17,
+      "title": "In the Shadow of the Rising Sun (Siegfried Buss, Shin Funaki)",
+      "publisher": "Christianity Today (1991-04-08)",
+      "url": "https://www.christianitytoday.com/ct/1991/april-8/in-shadow-of-rising-sun-in-1946-general-macarthur-called.html",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 18,
+      "title": "第二次大戦下における日本基督教団の責任についての告白",
+      "publisher": "日本基督教団",
+      "url": "https://uccj.org/confession",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 19,
+      "title": "宗教統計調査 第2表 全国社寺教会等宗教団体・教師・信者数 （1）系統別（2023年12月31日現在）",
+      "publisher": "文化庁 (政府統計の総合窓口 e-Stat)",
+      "url": "https://www.e-stat.go.jp/stat-search/files?page=1&layout=datalist&toukei=00401101&tstat=000001018471&cycle=0&tclass1=000001224160&tclass2val=0",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 20,
+      "title": "「キリスト教系」信者数が５・２万人増、２年連続の増加　２０２２年版『宗教年鑑』",
+      "publisher": "クリスチャントゥデイ (2023-02-16)",
+      "url": "https://www.christiantoday.co.jp/articles/32008/20230216/2022-japan-religion-yearbook.htm",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 21,
+      "title": "日本のキリスト教信者は１０５万人、人口比０・８３％　日本宣教リサーチ",
+      "publisher": "クリスチャントゥデイ (2019-05-10)",
+      "url": "https://www.christiantoday.co.jp/articles/26824/20190510/japan-mission-research-report-2018.htm",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 22,
+      "title": "日本基督教団、信徒総数２７年連続減少　受洗者数・教会学校出席数は３分の１以下に",
+      "publisher": "クリスチャントゥデイ (2023-12-16)",
+      "url": "https://www.christiantoday.co.jp/articles/33068/20231216/uccj-yearbook-2024.htm",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 23,
+      "title": "無牧教会と赴任先を探す牧師の橋渡し役に　「無牧ミニストリーズ」が始動",
+      "publisher": "クリスチャントゥデイ (2018-09-02)",
+      "url": "https://www.christiantoday.co.jp/articles/25986/20180902/muboku-ministries.htm",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 24,
+      "title": "キリスト教学校教育 第782号（加盟学校法人一覧〈102法人〉2025.4.1現在）",
+      "publisher": "キリスト教学校教育同盟 (2025-04-15)",
+      "url": "https://k-doumei.or.jp/wp-content/themes/k-doumei/images/publications/backnumber/np2025-4.pdf",
+      "accessed": "2026-12-08"
+    }
+  ]
+}

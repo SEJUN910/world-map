@@ -1,0 +1,681 @@
+{
+  "country": "us",
+  "status": "published",
+  "updated": "2026-12-08",
+  "firstYear": 1607,
+  "title": {
+    "ko": "미국 개신교 역사",
+    "en": "History of Protestantism in the United States",
+    "zh-TW": "美國基督新教歷史"
+  },
+  "summary": {
+    "ko": "1607년 제임스타운의 영국국교회 예배부터 대각성 운동과 여러 교단의 성장, 흑인 교회와 노예제를 둘러싼 분열, 오순절 운동과 복음주의, 최근의 감소까지 미국 개신교의 흐름과 지금의 이슈를 정리했습니다.",
+    "en": "American Protestant history from Anglican worship at Jamestown in 1607 through the Great Awakenings, new denominations, the Black church, splits over slavery, Pentecostalism and evangelicalism to today's decline.",
+    "zh-TW": "從1607年詹姆斯敦的英國國教會禮拜，到大覺醒運動與各宗派的成長、黑人教會與奴隸制引發的分裂、五旬節運動與福音派，再到近年的衰退，整理美國基督新教的發展與當前議題。"
+  },
+  "overview": {
+    "ko": [
+      "미국 개신교는 17세기 영국 식민지와 함께 시작됐다. 1607년 버지니아 제임스타운에서 영국국교회 사제 로버트 헌트가 예배를 인도했고, 1620년에는 국교회에서 완전히 분리해 나온 필그림이, 1630년에는 국교회를 안에서 개혁하려던 청교도가 뉴잉글랜드에 정착했다. 남부에서는 영국국교회가, 뉴잉글랜드에서는 회중교회가 공인 교회의 지위를 누렸고, 매사추세츠에서 추방된 로저 윌리엄스가 세운 프로비던스에서는 1638년 첫 침례교회가 생겼다. 같은 시기 남서부에서는 스페인 프란치스코회가 푸에블로 원주민 사이에서 가톨릭 선교를 펼치고 있었다.",
+      "18세기 대각성 운동과 19세기 초 제2차 대각성 운동을 거치며 부흥 집회와 복음주의가 미국 종교의 큰 흐름이 됐고, 감리교와 침례교가 빠르게 자랐다. 독립 뒤에는 수정헌법 제1조(1791)와 각 주의 정교분리로 국가가 지원하는 교회가 차례로 사라졌다. 1816년 리처드 앨런이 아프리카감리교감독교회(AME)를 세우는 등 흑인들은 스스로 교회를 꾸렸지만, 1840년대에는 감리교와 침례교가, 1857년과 1861년에는 장로교가 노예제 문제로 남북으로 갈라졌다. 19세기에는 해외 선교가 본격화되어 미국은 많은 선교사를 보내는 나라가 됐다.",
+      "20세기에는 1906년 로스앤젤레스 아주사 거리 부흥에서 오순절 운동이 세계로 퍼져 나갔고, 1920년대 근본주의와 현대주의의 대립을 거쳐 1940년대에는 전국복음주의협회(NAE)와 빌리 그레이엄으로 대표되는 복음주의가 자리를 잡았다. 흑인 교회는 1950~60년대 민권운동에서 중요한 역할을 했다. 퓨리서치센터의 2023~24년 조사에서 개신교인은 성인의 40%로 2007년 51%에서 줄었지만, 2019년 이후로는 40~42%에 머물러 감소세가 주춤한 모습을 보였다."
+    ],
+    "en": [
+      "American Protestantism began with the English colonies of the seventeenth century. In 1607 the Anglican clergyman Robert Hunt led worship at Jamestown, Virginia; in 1620 the Pilgrims, who had separated from the Church of England, and in 1630 the Puritans, who hoped to reform it from within, settled in New England. The Church of England was the established church in the South and Congregationalism in New England, while in Providence, founded by Roger Williams after his banishment from Massachusetts, the first Baptist church was gathered in 1638. In the same period Spanish Franciscans were carrying out Catholic missions among the Pueblo peoples of the Southwest.",
+      "Through the Great Awakening of the eighteenth century and the Second Great Awakening of the early nineteenth, revivals and evangelicalism became a dominant current in American religion, and Methodists and Baptists grew quickly. After independence, the First Amendment (1791) and disestablishment in the states ended government-supported churches one by one. Black Americans built their own churches, as when Richard Allen founded the African Methodist Episcopal (AME) Church in 1816, but in the 1840s Methodists and Baptists, and in 1857 and 1861 Presbyterians, split along North–South lines over slavery. In the nineteenth century foreign missions took off, and the United States became a major missionary-sending country.",
+      "In the twentieth century Pentecostalism spread around the world from the 1906 Azusa Street revival in Los Angeles. After the fundamentalist–modernist conflict of the 1920s, an evangelical movement represented by the National Association of Evangelicals and Billy Graham took shape in the 1940s, and Black churches played an important part in the civil rights movement of the 1950s and 1960s. In Pew Research Center's 2023–24 survey, Protestants made up 40% of adults, down from 51% in 2007, though the share has held at 40–42% since 2019."
+    ],
+    "zh-TW": [
+      "美國基督新教隨著17世紀的英國殖民地而開始。1607年，英國國教會牧師羅伯特・亨特（Robert Hunt）在維吉尼亞的詹姆斯敦帶領禮拜；1620年，與英國國教會完全分離的「天路客」（Pilgrims），以及1630年希望從內部改革國教會的清教徒，先後在新英格蘭定居。南方以英國國教會、新英格蘭以公理會為官方教會；被逐出麻薩諸塞的羅傑・威廉斯（Roger Williams）所建立的普羅維登斯，則在1638年出現了第一間浸信會。同一時期，西班牙方濟會正在西南部的普韋布洛原住民中進行天主教宣教。",
+      "經過18世紀的大覺醒運動與19世紀初的第二次大覺醒，奮興聚會與福音派成為美國宗教的主流之一，衛理公會與浸信會迅速成長。獨立之後，憲法第一修正案（1791）與各州的政教分離，使由政府支持的教會逐一消失。黑人信徒也建立自己的教會，例如理查・艾倫（Richard Allen）於1816年創立非洲衛理聖公會（AME）；然而1840年代衛理公會與浸信會、1857年與1861年長老會，都因奴隸制問題分裂為南北兩派。19世紀海外宣教全面展開，美國成為差派大量宣教士的國家。",
+      "20世紀，五旬節運動從1906年洛杉磯阿蘇薩街（Azusa Street）復興擴展到全世界；經過1920年代基要派與現代派的對立，1940年代以全國福音派協會（NAE）和葛理翰（Billy Graham）為代表的福音派逐漸成形。黑人教會在1950至60年代的民權運動中扮演重要角色。皮尤研究中心2023–24年的調查顯示，基督新教徒占成年人的40%，低於2007年的51%，但自2019年以來維持在40–42%，下降趨勢趨緩。"
+    ]
+  },
+  "events": [
+    {
+      "year": "1607",
+      "from": 1607,
+      "tags": [
+        "founding"
+      ],
+      "title": {
+        "ko": "제임스타운의 영국국교회 예배",
+        "en": "Anglican worship at Jamestown",
+        "zh-TW": "詹姆斯敦的英國國教會禮拜"
+      },
+      "text": {
+        "ko": "1607년 버지니아 제임스타운을 세운 원정대에는 영국국교회 사제 로버트 헌트가 동행했다. 그는 그해 4월 29일 케이프헨리에 십자가를 세울 때 첫 공개 기도를 드렸고, 6월 21일 성찬을 집례했다. 헌트는 1608년 봄 세상을 떠났지만, 미국 국립공원관리청은 그를 버지니아 영국국교회의 첫 불씨를 밝힌 인물로 소개한다.",
+        "en": "The expedition that founded Jamestown, Virginia, in 1607 included the Church of England clergyman Robert Hunt. He offered the first recorded public prayer when the settlers planted a cross at Cape Henry on 29 April and celebrated the Lord's Supper on 21 June. Hunt died in the spring of 1608, but the National Park Service describes him as having lit the candle for the Anglican Church in Virginia.",
+        "zh-TW": "1607年建立維吉尼亞詹姆斯敦的遠征隊中，有英國國教會牧師羅伯特・亨特同行。他在當年4月29日於亨利角（Cape Henry）豎立十字架時作了第一次公開禱告，並於6月21日主持聖餐。亨特於1608年春天去世，美國國家公園管理局稱他點燃了維吉尼亞英國國教會的第一盞燭火。"
+      },
+      "sources": [
+        1
+      ]
+    },
+    {
+      "year": "1620–1630",
+      "from": 1620,
+      "to": 1630,
+      "tags": [
+        "founding"
+      ],
+      "title": {
+        "ko": "필그림과 청교도의 뉴잉글랜드 정착",
+        "en": "Pilgrims and Puritans settle New England",
+        "zh-TW": "天路客與清教徒定居新英格蘭"
+      },
+      "text": {
+        "ko": "영국국교회가 개혁할 수 없을 만큼 타락했다고 본 분리주의자들(필그림)이 1620년 메이플라워호를 타고 와 플리머스에 정착했는데, 승객 가운데 필그림은 44명이었다. 1630년에는 국교회를 안에서 개혁하려던 청교도들이 존 윈스럽을 따라 보스턴을 중심으로 매사추세츠만 식민지를 세웠고, 이후 10년 동안 수만 명이 건너왔다. 이들이 세운 회중교회는 매사추세츠·코네티컷·뉴햄프셔의 공인 교회가 됐다.",
+        "en": "Separatists who believed the Church of England was too corrupt to reform, the Pilgrims, sailed on the Mayflower in 1620 and settled at Plymouth; only 44 of the passengers were Pilgrims. In 1630 Puritans who wanted to reform the church from within founded the Massachusetts Bay Colony around Boston under John Winthrop, and tens of thousands followed over the next decade. The Congregational churches they founded became the established churches of Massachusetts, Connecticut and New Hampshire.",
+        "zh-TW": "認為英國國教會已腐敗到無法改革的分離派「天路客」，於1620年搭乘五月花號來到普利茅斯定居，船上乘客中天路客只有44人。1630年，希望從內部改革國教會的清教徒跟隨約翰・溫斯羅普（John Winthrop），以波士頓為中心建立麻薩諸塞灣殖民地，此後十年間有數萬人移入。他們建立的公理會成為麻薩諸塞、康乃狄克與新罕布夏的官方教會。"
+      },
+      "sources": [
+        2,
+        3,
+        6
+      ]
+    },
+    {
+      "year": "1638",
+      "from": 1638,
+      "tags": [
+        "founding"
+      ],
+      "title": {
+        "ko": "프로비던스의 첫 침례교회",
+        "en": "The First Baptist Church in Providence",
+        "zh-TW": "普羅維登斯的第一間浸信會"
+      },
+      "text": {
+        "ko": "식민지 당국의 권위에 이의를 제기했다가 매사추세츠만 식민지에서 추방된 로저 윌리엄스는 프로비던스에서 1년 가까이 작은 무리와 예배를 드리다가 1638년 이 모임을 침례교회로 바꿨다. 이 교회는 ‘미국 최초의 침례교회’로 불리며, 윌리엄스가 곧 교회를 떠난 뒤에도 이어져 약 60년 동안 여러 곳을 옮겨 다니다가 예배당을 지었다.",
+        "en": "Roger Williams, banished from the Massachusetts Bay Colony after questioning its legal authority, led worship with a small group in Providence for about a year and in 1638 turned the congregation into a Baptist church. Known as the First Baptist Church in America, it continued after Williams soon left, meeting in various places for some sixty years before building a meeting house.",
+        "zh-TW": "因質疑殖民地當局的權威而被逐出麻薩諸塞灣殖民地的羅傑・威廉斯，在普羅維登斯與一小群信徒聚會近一年後，於1638年將這個會眾改為浸信會。這間教會被稱為「美國第一浸信會」，威廉斯不久便離開，但會眾持續存在，在各處聚會約六十年後才建造會堂。"
+      },
+      "sources": [
+        3,
+        4
+      ]
+    },
+    {
+      "year": "1730–1770",
+      "from": 1730,
+      "to": 1770,
+      "tags": [
+        "revival",
+        "split_union"
+      ],
+      "title": {
+        "ko": "제1차 대각성 운동",
+        "en": "The First Great Awakening",
+        "zh-TW": "第一次大覺醒運動"
+      },
+      "text": {
+        "ko": "1730년대 펜실베이니아와 뉴저지의 장로교인들 사이에서 시작된 부흥이 1770년대까지 식민지 전역으로 번졌다. 뉴잉글랜드에서는 조너선 에드워즈가 설교로 이름을 떨쳤고, 영국 설교자 조지 휫필드는 1739년 이후 여러 차례 대서양을 건너와 주로 야외에서 설교했다. 회중교회와 장로교는 부흥을 지지하는 ‘신파(New Lights)’와 반대하는 ‘구파(Old Lights)’로 갈라졌고, 침례교는 열성 신자들을 크게 얻었다.",
+        "en": "A revival that began among Presbyterians in Pennsylvania and New Jersey in the 1730s spread through the colonies until the 1770s. Jonathan Edwards became its best-known preacher in New England, and the English preacher George Whitefield crossed the Atlantic several times after 1739, often preaching outdoors. Congregationalists and Presbyterians split between supporters of the revival (New Lights) and opponents (Old Lights), while Baptists gained many fervent converts.",
+        "zh-TW": "1730年代在賓夕法尼亞與紐澤西長老會信徒中開始的復興，到1770年代擴及各殖民地。愛德華茲（Jonathan Edwards）是新英格蘭最著名的講道者，英國傳道人懷特腓（George Whitefield）則在1739年後多次橫渡大西洋，常在戶外講道。公理會與長老會分裂為支持復興的「新光派」和反對的「舊光派」，浸信會則得到大批熱心的信徒。"
+      },
+      "sources": [
+        5
+      ],
+      "image": {
+        "file": "File:Jonathan Edwards engraving.jpg",
+        "alt": {
+          "ko": "제1차 대각성 운동의 설교자 조너선 에드워즈의 초상 판화",
+          "en": "Engraved portrait of Jonathan Edwards, a leading preacher of the First Great Awakening",
+          "zh-TW": "第一次大覺醒運動講道者愛德華茲的肖像版畫"
+        },
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Jonathan_Edwards_engraving.jpg/960px-Jonathan_Edwards_engraving.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Jonathan_Edwards_engraving.jpg",
+        "width": 640,
+        "height": 802,
+        "author": "Engraved by R Babson & J Andrews; Print. by Wilson & Daniels",
+        "license": "Public domain"
+      }
+    },
+    {
+      "year": "1784",
+      "from": 1784,
+      "tags": [
+        "founding"
+      ],
+      "title": {
+        "ko": "볼티모어 크리스마스 총회와 감리교감독교회",
+        "en": "The Christmas Conference and the Methodist Episcopal Church",
+        "zh-TW": "巴爾的摩聖誕節會議與美以美會"
+      },
+      "text": {
+        "ko": "1784년 12월 볼티모어 러블리레인 예배당에 60명이 넘는 설교자가 모여 새 교단인 감리교감독교회(Methodist Episcopal Church)를 조직했다. 이들은 토머스 코크와 프랜시스 애즈버리를 감독(superintendent)으로 뽑고 12명을 장로로 선출했으며, 존 웨슬리가 영국국교회 기도서를 줄여 만든 예배서를 채택했다.",
+        "en": "In December 1784 more than sixty preachers met at Lovely Lane Chapel in Baltimore and organised a new denomination, the Methodist Episcopal Church. They elected Thomas Coke and Francis Asbury as superintendents, elected twelve preachers as elders and adopted The Sunday Service, John Wesley's abridgement of the Book of Common Prayer.",
+        "zh-TW": "1784年12月，六十多位傳道人聚集在巴爾的摩的可愛巷（Lovely Lane）禮拜堂，組成新宗派「美以美會」（Methodist Episcopal Church）。他們選出柯克（Thomas Coke）與亞斯理（Francis Asbury）為監督，選出12位長老，並採用衛斯理（John Wesley）刪節英國國教會《公禱書》而成的禮儀書。"
+      },
+      "sources": [
+        7
+      ]
+    },
+    {
+      "year": "1786–1833",
+      "from": 1786,
+      "to": 1833,
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "정교분리와 공인 교회의 폐지",
+        "en": "Disestablishment and the First Amendment",
+        "zh-TW": "政教分離與官方教會的廢除"
+      },
+      "text": {
+        "ko": "1786년 버지니아가 종교자유법을 채택했고, 1791년 비준된 수정헌법 제1조는 연방 차원의 국교 수립을 금지했다. 다만 이 조항은 주의 공인 교회까지 막지는 않아 뉴햄프셔(1817)와 코네티컷(1818)에 이어 매사추세츠가 1833년 마지막으로 회중교회에 대한 주의 지원을 끝냈다. 대각성 운동의 부흥은 이런 정교분리 운동에 힘을 보탰다.",
+        "en": "Virginia adopted its Statute for Religious Freedom in 1786, and the First Amendment, ratified in 1791, barred a national church. It did not end state establishments, however: New Hampshire (1817) and Connecticut (1818) ended theirs, and Massachusetts was the last, ending state support for Congregationalism in 1833. The revivals of the Great Awakening had fuelled campaigns for disestablishment.",
+        "zh-TW": "1786年維吉尼亞通過《宗教自由法》，1791年批准的憲法第一修正案禁止設立全國性的國教。不過此條款並未禁止州設立官方教會，新罕布夏（1817）與康乃狄克（1818）相繼廢除後，麻薩諸塞於1833年最後一個終止州政府對公理會的支持。大覺醒運動的復興也推動了這些政教分離運動。"
+      },
+      "sources": [
+        5,
+        6
+      ]
+    },
+    {
+      "year": "1801",
+      "from": 1801,
+      "tags": [
+        "revival",
+        "social"
+      ],
+      "title": {
+        "ko": "케인리지 집회와 제2차 대각성 운동",
+        "en": "Cane Ridge and the Second Great Awakening",
+        "zh-TW": "肯恩嶺聚會與第二次大覺醒"
+      },
+      "text": {
+        "ko": "1801년 켄터키주 케인리지에서 열린 야영 집회(캠프 미팅)에는 수백에서 수천 명이 나흘에서 일주일 동안 모였다. 감리교와 침례교 등이 연 변경 지역 집회, 그리고 찰스 피니 같은 부흥 설교자로 대표되는 ‘제2차 대각성 운동’을 거치며 복음주의는 1820년대에 미국 문화에서 가장 역동적인 힘 가운데 하나가 됐고, 많은 신자가 사회 개혁 운동에 나섰다.",
+        "en": "The camp meeting at Cane Ridge, Kentucky, in 1801 drew hundreds and at times thousands of people for four days to a week. Through such frontier meetings held by Methodists, Baptists and others, and revivalists such as Charles Finney, the Second Great Awakening made evangelicalism one of the most dynamic forces in American culture by the 1820s, and many believers joined campaigns to reform society.",
+        "zh-TW": "1801年肯塔基州肯恩嶺（Cane Ridge）的露營聚會，吸引數百甚至數千人聚集四天到一週。透過衛理公會、浸信會等在邊疆舉行的聚會，以及芬尼（Charles Finney）等奮興佈道家，「第二次大覺醒」使福音派在1820年代成為美國文化中最具活力的力量之一，許多信徒也投入社會改革運動。"
+      },
+      "sources": [
+        8
+      ]
+    },
+    {
+      "year": "1810–1812",
+      "from": 1810,
+      "to": 1812,
+      "tags": [
+        "mission"
+      ],
+      "title": {
+        "ko": "미국해외선교위원회와 첫 해외 선교사",
+        "en": "The American Board and the first missionaries abroad",
+        "zh-TW": "美部會與首批海外宣教士"
+      },
+      "text": {
+        "ko": "1806년 윌리엄스 칼리지 학생 다섯 명이 ‘건초더미 기도회’를 가진 지 4년 뒤인 1810년 미국해외선교위원회(ABCFM)가 세워졌다. 1812년 아도니람 저드슨, 새뮤얼 노트, 새뮤얼 뉴얼, 루서 라이스, 고든 홀 다섯 선교사가 인도를 향해 떠났고, 그중 세 사람은 아내와 함께였다.",
+        "en": "In 1810, four years after five Williams College students met for the Haystack Prayer Meeting of 1806, the American Board of Commissioners for Foreign Missions (ABCFM) was founded. In 1812 five of its missionaries, Adoniram Judson, Samuel Nott, Samuel Newell, Luther Rice and Gordon Hall, set sail for India, three of them with their wives.",
+        "zh-TW": "1806年威廉斯學院五名學生舉行「草堆禱告會」，四年後的1810年，美部會（ABCFM，美國海外宣教理事會）成立。1812年，耶德遜（Adoniram Judson）、諾特、紐爾、賴斯與霍爾五位宣教士啟程前往印度，其中三人攜妻同行。"
+      },
+      "sources": [
+        9
+      ]
+    },
+    {
+      "year": "1816",
+      "from": 1816,
+      "tags": [
+        "founding",
+        "social"
+      ],
+      "title": {
+        "ko": "아프리카감리교감독교회(AME) 창립",
+        "en": "The African Methodist Episcopal Church is founded",
+        "zh-TW": "非洲衛理聖公會（AME）成立"
+      },
+      "text": {
+        "ko": "필라델피아 세인트조지 감리교회에서 인종 차별을 겪은 리처드 앨런은 40여 명과 함께 교회를 떠나 1793년 베델 교회를 세웠다. 1816년 앨런은 필라델피아 일대의 흑인 감리교 회중들을 모아 미국 흑인의 첫 개신교 교단인 아프리카감리교감독교회(AME)를 세우고 감독으로 뽑혔다. AME 교인은 남북전쟁 전 약 2만 명에서 1884년 40만 명으로 늘었다.",
+        "en": "Facing segregation at St. George's Methodist Church in Philadelphia, Richard Allen left with more than forty others and built Bethel Church in 1793. In 1816 he united several African Methodist congregations to form the African Methodist Episcopal (AME) Church, the first Black Protestant denomination, and was elected its bishop. AME membership grew from about 20,000 before the Civil War to 400,000 in 1884.",
+        "zh-TW": "在費城聖喬治衛理公會遭受種族隔離的理查・艾倫，與四十多人一同離開，於1793年建立伯特利教會。1816年，他聯合數個黑人衛理公會會眾，成立美國第一個黑人基督新教宗派「非洲衛理聖公會」（AME），並被選為監督。AME信徒從南北戰爭前約2萬人增加到1884年的40萬人。"
+      },
+      "sources": [
+        10,
+        11
+      ],
+      "image": {
+        "file": "File:Bishops of the A.M.E. Church LCCN98501269.jpg",
+        "alt": {
+          "ko": "아프리카감리교감독교회(AME)의 감독들을 그린 1876년 석판화",
+          "en": "1876 lithograph of the bishops of the African Methodist Episcopal Church",
+          "zh-TW": "描繪非洲衛理聖公會（AME）歷任監督的1876年石版畫"
+        },
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Bishops_of_the_A.M.E._Church_LCCN98501269.jpg/960px-Bishops_of_the_A.M.E._Church_LCCN98501269.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Bishops_of_the_A.M.E._Church_LCCN98501269.jpg",
+        "width": 640,
+        "height": 545,
+        "author": "Popular Graphic Arts",
+        "license": "Public domain"
+      }
+    },
+    {
+      "year": "1844–1845",
+      "from": 1844,
+      "to": 1845,
+      "tags": [
+        "split_union",
+        "politics"
+      ],
+      "title": {
+        "ko": "노예제를 둘러싼 교단 분열",
+        "en": "Denominations split over slavery",
+        "zh-TW": "奴隸制引發的宗派分裂"
+      },
+      "text": {
+        "ko": "1844년 감리교 총회가 노예를 소유한 조지아의 제임스 앤드루 감독에게 직무에서 물러나야 한다고 결의하자, 남부 교회들은 1845년 남감리교감독교회를 세웠다. 같은 해 5월 남부 침례교인들은 북부가 주도하는 선교부가 노예 소유자의 선교사 임명을 거부한 데 반발해 조지아주 오거스타에서 남침례회(SBC)를 결성했다. 장로교도 1857년과 1861년에 남북으로 나뉘었다.",
+        "en": "When the Methodist General Conference of 1844 resolved that Bishop James O. Andrew, a Georgia slaveholder, must step down, Southern churches formed the Methodist Episcopal Church, South, in 1845. In May of that year Southern Baptists, objecting to the refusal of a northern-controlled mission board to appoint a slaveholder as a missionary, organised the Southern Baptist Convention at Augusta, Georgia. Presbyterians also divided along sectional lines in 1857 and 1861.",
+        "zh-TW": "1844年衛理公會總議會決議，擁有奴隸的喬治亞州監督安德魯（James O. Andrew）必須卸任，南方教會遂於1845年成立「南美以美會」。同年5月，南方浸信會信徒不滿由北方主導的宣教部拒絕任命奴隸主為宣教士，在喬治亞州奧古斯塔成立美南浸信會（SBC）。長老會也在1857年與1861年分裂為南北兩派。"
+      },
+      "sources": [
+        12,
+        13
+      ]
+    },
+    {
+      "year": "1886",
+      "from": 1886,
+      "tags": [
+        "mission"
+      ],
+      "title": {
+        "ko": "학생자원운동(SVM)",
+        "en": "The Student Volunteer Movement",
+        "zh-TW": "學生志願運動（SVM）"
+      },
+      "text": {
+        "ko": "1886년 여름 매사추세츠주 마운트허먼에서 드와이트 무디가 이끈 집회에 대학생 251명이 모였고, 그중 100명이 해외 선교사가 되기로 서약했다. 1888년 존 모트를 대표로 ‘해외선교 학생자원운동’이 조직되어 ‘이 세대 안에 세계 복음화’를 표어로 삼았고, 1886~1920년 미국에서 선교사 8,742명을 모집했다.",
+        "en": "In the summer of 1886, 251 college students gathered at Mount Hermon, Massachusetts, for a conference led by Dwight L. Moody, and 100 of them pledged to become foreign missionaries. Organised in 1888 under John R. Mott, the Student Volunteer Movement for Foreign Missions took the watchword “the evangelization of the world in this generation” and recruited 8,742 missionaries in the United States between 1886 and 1920.",
+        "zh-TW": "1886年夏天，251名大學生聚集在麻薩諸塞州黑門山（Mount Hermon），參加慕迪（Dwight L. Moody）主持的聚會，其中100人立志成為海外宣教士。1888年以穆德（John R. Mott）為首組成「海外宣教學生志願運動」，以「在這一代將福音傳遍世界」為口號，1886至1920年間在美國招募了8,742名宣教士。"
+      },
+      "sources": [
+        14
+      ]
+    },
+    {
+      "year": "1906",
+      "from": 1906,
+      "tags": [
+        "revival",
+        "founding"
+      ],
+      "title": {
+        "ko": "아주사 거리 부흥과 오순절 운동",
+        "en": "The Azusa Street revival and Pentecostalism",
+        "zh-TW": "阿蘇薩街復興與五旬節運動"
+      },
+      "text": {
+        "ko": "1906년 4월 흑인 설교자 윌리엄 J. 시모어가 이끄는 작은 모임에서 부흥이 일어났고, 1주일 만에 300명 넘게 모이자 집회는 로스앤젤레스 아주사 거리 312번지로 옮겨갔다. 여러 인종이 함께한 이 집회와 신문 『사도적 신앙(The Apostolic Faith)』, 해외로 떠난 선교사들을 통해 오순절 운동이 미국과 세계로 퍼졌다. 퓨리서치센터의 2006년 행사에서 전문가들은 전 세계 오순절·은사주의 신자를 2억 5천만~5억 명으로 추산했다.",
+        "en": "In April 1906 a revival broke out in a small group led by the Black preacher William J. Seymour; within a week more than 300 people were attending, and the meetings moved to 312 Azusa Street in Los Angeles. Through this interracial revival, its newspaper The Apostolic Faith and the missionaries it sent abroad, Pentecostalism spread across the United States and the world. At a 2006 Pew Research Center event, experts estimated the world's Pentecostal and charismatic Christians at 250 to 500 million.",
+        "zh-TW": "1906年4月，黑人傳道人西摩（William J. Seymour）帶領的小聚會中發生復興，一週內聚集超過300人，聚會遂遷往洛杉磯阿蘇薩街312號。透過這場跨種族的聚會、《使徒信心報》（The Apostolic Faith）以及差往海外的宣教士，五旬節運動傳遍美國與全世界。在皮尤研究中心2006年的座談中，專家估計全球五旬節派與靈恩派信徒有2.5億至5億人。"
+      },
+      "sources": [
+        11,
+        15
+      ],
+      "image": {
+        "file": "File:AFM on azusa street.jpg",
+        "alt": {
+          "ko": "1907년 로스앤젤레스 아주사 거리의 사도적 신앙 선교회 건물",
+          "en": "The Apostolic Faith Mission on Azusa Street, Los Angeles, in 1907",
+          "zh-TW": "1907年洛杉磯阿蘇薩街的使徒信心會會所"
+        },
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/AFM_on_azusa_street.jpg/960px-AFM_on_azusa_street.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:AFM_on_azusa_street.jpg",
+        "width": 640,
+        "height": 454,
+        "author": "Unknown author",
+        "license": "Public domain"
+      }
+    },
+    {
+      "year": "1910–1925",
+      "from": 1910,
+      "to": 1925,
+      "tags": [
+        "split_union"
+      ],
+      "title": {
+        "ko": "근본주의와 현대주의의 대립",
+        "en": "Fundamentalists and modernists",
+        "zh-TW": "基要派與現代派的對立"
+      },
+      "text": {
+        "ko": "성경과 신앙을 현대 과학과 사회 이론에 맞추려는 현대주의가 신학교에 퍼지자, 1910~1915년 라이먼·밀턴 스튜어트 형제의 후원으로 보수 신학자들의 글 90편을 담은 12권짜리 『근본 원리(The Fundamentals)』가 나와 300만 부 넘게 무료로 배포됐다. 1925년 7월에는 테네시주 데이턴에서 교사 존 스코프스가 진화론 교육을 금지한 법을 어겼다는 이유로 재판을 받았는데, 윌리엄 제닝스 브라이언이 검찰 측에, 클래런스 대로가 변호인 측에 섰다. 스코프스는 벌금 100달러를 선고받았지만 1927년 주 대법원이 절차상 이유로 판결을 무효로 했다.",
+        "en": "As modernism, which sought to align Protestant belief with modern science and social theory, spread through the seminaries, The Fundamentals, 12 volumes of 90 essays by conservative writers funded by Lyman and Milton Stewart, appeared in 1910–1915, and more than 3 million copies were given away. In July 1925 the teacher John Scopes was tried in Dayton, Tennessee, for breaking a law against teaching evolution, with William Jennings Bryan for the prosecution and Clarence Darrow for the defence. Scopes was fined $100, but in 1927 the state supreme court voided the conviction on a technicality.",
+        "zh-TW": "主張讓信仰配合現代科學與社會理論的現代派在神學院中擴散之際，1910至1915年間，在史都華兄弟（Lyman與Milton Stewart）資助下，收錄保守派作者90篇文章的12冊《基要真理》（The Fundamentals）出版，免費發送超過300萬冊。1925年7月，教師斯科普斯（John Scopes）在田納西州代頓因違反禁止教授演化論的法律受審，布萊恩（William Jennings Bryan）代表檢方、丹諾（Clarence Darrow）擔任辯護。斯科普斯被判罰款100美元，但州最高法院於1927年以程序理由撤銷判決。"
+      },
+      "sources": [
+        16,
+        17
+      ]
+    },
+    {
+      "year": "1942–1949",
+      "from": 1942,
+      "to": 1949,
+      "tags": [
+        "founding",
+        "revival"
+      ],
+      "title": {
+        "ko": "전국복음주의협회와 빌리 그레이엄",
+        "en": "The National Association of Evangelicals and Billy Graham",
+        "zh-TW": "全國福音派協會與葛理翰"
+      },
+      "text": {
+        "ko": "1942년 4월 세인트루이스 회의에 이어 1943년 5월 시카고에서 1,000명 넘는 참석자가 모여 전국복음주의협회(NAE)를 결성하고 해럴드 오켄가를 회장으로 세웠다. NAE는 침례교·회중교회·장로교 중심이던 근본주의 운동과 달리 오순절·성결·재세례파 전통까지 아울렀다. 1949년 9~11월 빌리 그레이엄의 로스앤젤레스 천막 집회는 3주 예정에서 8주로 늘어나 35만 명 넘게 모였다.",
+        "en": "After a conference in St. Louis in April 1942, more than 1,000 people met in Chicago in May 1943 to form the National Association of Evangelicals (NAE), with Harold Ockenga as president. Unlike the fundamentalist movement, made up largely of Baptists, Congregationalists and Presbyterians, the NAE also embraced Pentecostal, Holiness and Anabaptist traditions. Billy Graham's Los Angeles tent crusade of September–November 1949, planned for three weeks, ran for eight and drew more than 350,000 people.",
+        "zh-TW": "繼1942年4月的聖路易會議之後，1943年5月有一千多人在芝加哥聚集，成立全國福音派協會（NAE），由歐根加（Harold Ockenga）擔任會長。與以浸信會、公理會、長老會為主的基要派運動不同，NAE也接納五旬節、聖潔與重洗派傳統。1949年9至11月，葛理翰在洛杉磯的帳篷佈道會原定三週，最後延長為八週，聚集超過35萬人。"
+      },
+      "sources": [
+        18,
+        19
+      ],
+      "image": {
+        "file": "File:Billy Graham bw photo, April 11, 1966.jpg",
+        "alt": {
+          "ko": "1966년의 복음전도자 빌리 그레이엄",
+          "en": "The evangelist Billy Graham in 1966",
+          "zh-TW": "1966年的佈道家葛理翰"
+        },
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Billy_Graham_bw_photo%2C_April_11%2C_1966.jpg/960px-Billy_Graham_bw_photo%2C_April_11%2C_1966.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Billy_Graham_bw_photo,_April_11,_1966.jpg",
+        "width": 640,
+        "height": 881,
+        "author": "Warren K. Leffler",
+        "license": "Public domain"
+      }
+    },
+    {
+      "year": "1955–1963",
+      "from": 1955,
+      "to": 1963,
+      "tags": [
+        "social",
+        "politics"
+      ],
+      "title": {
+        "ko": "민권운동과 흑인 교회",
+        "en": "The civil rights movement and the Black church",
+        "zh-TW": "民權運動與黑人教會"
+      },
+      "text": {
+        "ko": "1955년 앨라배마주 몽고메리 버스 보이콧을 이끈 마틴 루서 킹 주니어 목사는 1957년 비폭력 시위를 조직하기 위해 결성된 남부기독교지도자회의(SCLC)의 회장이 됐고, 1963년 8월 28일 워싱턴 행진에서 연설했다. 퓨리서치센터는 흑인 교회와 교인, 목회자가 민권운동의 성과에 결정적이었지만, 운동에 직접 참여한 이는 흑인 신자 가운데 소수였고 킹의 방식에 동의하지 않은 목회자도 많았다고 설명한다.",
+        "en": "The Rev. Martin Luther King Jr., who led the 1955 bus boycott in Montgomery, Alabama, became president of the Southern Christian Leadership Conference (SCLC), formed in 1957 to coordinate nonviolent protest, and spoke at the March on Washington on 28 August 1963. Pew Research Center notes that Black churches, their members and ministers were crucial to what the movement achieved, but that it never involved more than a small minority of Black religious people and many clergy did not support King's approach.",
+        "zh-TW": "1955年領導阿拉巴馬州蒙哥馬利公車抵制運動的馬丁・路德・金恩牧師，成為1957年為協調非暴力抗議而成立的南方基督教領袖會議（SCLC）主席，並於1963年8月28日在華盛頓大遊行中演講。皮尤研究中心指出，黑人教會、信徒與牧師對民權運動的成果至關重要，但實際參與的始終只是少數黑人信徒，也有許多牧師不贊同金恩的方式。"
+      },
+      "sources": [
+        11
+      ]
+    }
+  ],
+  "issues": [
+    {
+      "asOf": "2024",
+      "tags": [
+        "statistics"
+      ],
+      "title": {
+        "ko": "개신교인 40%, 감소세는 주춤",
+        "en": "Protestants at 40%, decline levelling off",
+        "zh-TW": "基督新教徒占40%，下降趨緩"
+      },
+      "text": {
+        "ko": "퓨리서치센터가 2023년 7월~2024년 3월 성인 36,908명을 조사한 ‘종교 지형 조사’에서 기독교인은 62%(2007년 78%), 개신교인은 40%(2007년 51%)였다. 개신교 안에서는 복음주의 23%(2007년 26%), 주류 개신교 11%(18%), 역사적 흑인 개신교 5%(7%)로 모두 줄었지만, 초교파(독립) 개신교는 2014년 6.2%에서 7.1%로 늘었다. 무종교는 29%였다. 기독교인 비율은 2019년 이후 60~64%, 개신교인은 40~42%에 머물러, 퓨리서치센터는 감소가 둔화하고 멈췄을 수도 있다고 분석했다.",
+        "en": "In Pew Research Center's Religious Landscape Study of 36,908 adults (July 2023–March 2024), 62% were Christian (78% in 2007) and 40% Protestant (51% in 2007). Within Protestantism, evangelicals fell to 23% (from 26%), mainline Protestants to 11% (from 18%) and historically Black Protestants to 5% (from 7%), while nondenominational Protestants rose from 6.2% in 2014 to 7.1%. 29% were religiously unaffiliated. Since 2019 the Christian share has held at 60–64% and the Protestant share at 40–42%, and Pew concluded that the decline has slowed and may have levelled off.",
+        "zh-TW": "皮尤研究中心於2023年7月至2024年3月訪問36,908名成年人的「宗教版圖調查」顯示，基督徒占62%（2007年為78%），基督新教徒占40%（2007年為51%）。新教內部，福音派降至23%（原26%）、主流新教降至11%（原18%）、歷史性黑人新教降至5%（原7%），唯獨無宗派新教從2014年的6.2%增至7.1%。無宗教者占29%。自2019年以來，基督徒比例維持在60–64%、新教徒在40–42%，皮尤認為下降已趨緩，甚至可能止跌。"
+      },
+      "sources": [
+        20,
+        21
+      ]
+    },
+    {
+      "asOf": "2024",
+      "tags": [
+        "statistics"
+      ],
+      "title": {
+        "ko": "젊은 세대와 교회 소속",
+        "en": "Young adults and church membership",
+        "zh-TW": "年輕世代與教會歸屬"
+      },
+      "text": {
+        "ko": "같은 퓨리서치센터 조사에서 18~24세는 46%만 기독교인이라고 답해 74세 이상(80%)과 큰 차이를 보였고, 이 연령대의 무종교 비율은 43%였다. 갤럽 조사에서는 교회·회당·모스크에 소속된 미국인이 1937년 73%에서 2020년 47%로 처음 절반 아래로 내려갔고, 개신교인의 교회 소속 비율도 1998~2000년 73%에서 2018~2020년 64%로 낮아졌다.",
+        "en": "In the same Pew Research Center study only 46% of 18-to-24-year-olds identified as Christian, compared with 80% of those aged 74 and older, and 43% of the younger group were religiously unaffiliated. Gallup found that the share of Americans belonging to a church, synagogue or mosque fell from 73% in 1937 to 47% in 2020, below half for the first time, and membership among Protestants fell from 73% in 1998–2000 to 64% in 2018–2020.",
+        "zh-TW": "在同一份皮尤調查中，18至24歲者只有46%自認為基督徒，遠低於74歲以上的80%，這個年齡層的無宗教比例為43%。蓋洛普的調查則顯示，隸屬於教會、猶太會堂或清真寺的美國人從1937年的73%降至2020年的47%，首次低於一半；新教徒的教會歸屬比例也從1998–2000年的73%降至2018–2020年的64%。"
+      },
+      "sources": [
+        21,
+        22
+      ]
+    },
+    {
+      "asOf": "2024",
+      "tags": [
+        "split_union"
+      ],
+      "title": {
+        "ko": "연합감리교회의 분열",
+        "en": "The United Methodist split",
+        "zh-TW": "聯合衛理公會的分裂"
+      },
+      "text": {
+        "ko": "동성애자 목회자 안수와 동성 결혼 금지 규정을 둘러싼 갈등 끝에, 연합감리교회는 2019년부터 4년 동안 미국 교회들이 교단을 떠날 수 있는 길을 열었다. AP 통신은 2023년 7월까지 6,182개 교회(미국 전체의 약 5분의 1)가 떠났다고 보도했고, 최종 탈퇴 교회는 약 7,600개(약 25%)로 집계됐다. 보수 측은 2022년 글로벌감리교회를 세웠으며, 2024년 5월 총회는 1984년부터 이어진 동성애자 목회자 안수 금지 조항을 폐지했다.",
+        "en": "After years of conflict over church rules banning the ordination of gay clergy and same-sex marriage, the United Methodist Church opened a four-year window from 2019 for U.S. congregations to leave. The Associated Press reported that 6,182 churches, about a fifth of the U.S. total, had left by July 2023, and the final count was put at some 7,600 churches, about 25%. Conservatives formed the Global Methodist Church in 2022, and in May 2024 the General Conference struck the ban on ordaining gay clergy that dated from 1984.",
+        "zh-TW": "在禁止按立同性戀神職人員與同性婚姻的教規長期爭議之後，聯合衛理公會自2019年起開放四年期限，讓美國教會可以退出宗派。美聯社報導，到2023年7月已有6,182間教會（約占美國總數的五分之一）退出，最終統計約有7,600間（約25%）。保守派於2022年成立全球衛理公會，2024年5月總議會則廢除了自1984年起禁止按立同性戀神職人員的條文。"
+      },
+      "sources": [
+        23,
+        24
+      ]
+    },
+    {
+      "asOf": "2025",
+      "tags": [
+        "statistics"
+      ],
+      "title": {
+        "ko": "남침례회: 교인은 줄고 출석·세례는 늘고",
+        "en": "Southern Baptists: fewer members, more attendance and baptisms",
+        "zh-TW": "美南浸信會：會友減少，出席與受洗增加"
+      },
+      "text": {
+        "ko": "미국 최대 개신교 교단인 남침례회의 2025년 교인 수는 1,233만 1,954명으로 전년보다 3% 넘게 줄어 19년 연속 감소했고, 1973년 이후 가장 적었다. 소속 교회도 268곳 줄어 4만 6,608곳이 됐다. 반면 주간 평균 출석은 446만 910명으로 3.63%, 침례(세례)는 26만 3,075명으로 4.96% 늘었다.",
+        "en": "Membership of the Southern Baptist Convention, the largest Protestant denomination in the United States, fell by more than 3% in 2025 to 12,331,954, its 19th consecutive year of decline and the lowest level since 1973. The number of affiliated churches fell by 268 to 46,608. Average weekly attendance, however, rose 3.63% to 4,460,910, and baptisms rose 4.96% to 263,075.",
+        "zh-TW": "美國最大的基督新教宗派美南浸信會，2025年會友人數為12,331,954人，比前一年減少超過3%，連續第19年下降，是1973年以來最低。所屬教會減少268間，為46,608間。不過每週平均聚會人數增加3.63%，達4,460,910人；受洗人數增加4.96%，達263,075人。"
+      },
+      "sources": [
+        25,
+        26
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "The Reverend Robert Hunt: The First Chaplain at Jamestown",
+      "publisher": "National Park Service (Historic Jamestowne)",
+      "url": "https://home.nps.gov/jame/learn/historyculture/the-reverend-robert-hunt-the-first-chaplain-at-jamestown.htm",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 2,
+      "title": "People and Ideas: Early American Groups",
+      "publisher": "PBS American Experience (God in America)",
+      "url": "https://www.pbs.org/wgbh/americanexperience/features/godinamerica-early-american-groups/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 3,
+      "title": "The Puritans",
+      "publisher": "National Park Service",
+      "url": "https://www.nps.gov/articles/puritans.htm",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 4,
+      "title": "First Baptist Church in America",
+      "publisher": "Brown University (Brown 250)",
+      "url": "https://250.brown.edu/timeline/272.html",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 5,
+      "title": "The First Great Awakening (Christine Leigh Heyrman)",
+      "publisher": "National Humanities Center, TeacherServe",
+      "url": "https://nationalhumanitiescenter.org/tserve/eighteen/ekeyinfo/grawaken.htm",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 6,
+      "title": "Established Churches in Early America (John R. Vile)",
+      "publisher": "The First Amendment Encyclopedia, Middle Tennessee State University",
+      "url": "https://firstamendment.mtsu.edu/article/established-churches-in-early-america/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 7,
+      "title": "Lovely Lane Meetinghouse Site",
+      "publisher": "General Commission on Archives & History, The United Methodist Church",
+      "url": "https://gcah.org/landmarks/lovely-lane-meetinghouse-site/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 8,
+      "title": "Evangelicalism, Revivalism, and the Second Great Awakening (Donald Scott)",
+      "publisher": "National Humanities Center, TeacherServe",
+      "url": "https://nationalhumanitiescenter.org/tserve/nineteen/nkeyinfo/nevanrev.htm",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 9,
+      "title": "A new model for missions (David W. Kling)",
+      "publisher": "Christian History Institute, Christian History #153 (2024)",
+      "url": "https://christianhistoryinstitute.org/magazine/article/ch153-new-mission-model",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 10,
+      "title": "Richard Allen and the Origins of the AME Church",
+      "publisher": "U.S. National Archives, Rediscovering Black History (2021-06-09)",
+      "url": "https://rediscovering-black-history.blogs.archives.gov/2021/06/09/richard-allen",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 11,
+      "title": "A brief overview of Black religious history in the U.S.",
+      "publisher": "Pew Research Center (2021-02-16)",
+      "url": "https://www.pewresearch.org/religious-landscape-study/2021/02/16/a-brief-overview-of-black-religious-history-in-the-u-s/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 12,
+      "title": "Broken Churches, Broken Nation",
+      "publisher": "Christian History Institute, Christian History #33",
+      "url": "https://christianhistoryinstitute.org/magazine/article/broken-churches-broken-nation",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 13,
+      "title": "Southern Baptists (Darren Grem)",
+      "publisher": "New Georgia Encyclopedia",
+      "url": "https://www.georgiaencyclopedia.org/articles/arts-culture/southern-baptists/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 14,
+      "title": "Mobilizing a Generation for Missions (Michael Parker)",
+      "publisher": "Christianity Today (2009-08-06)",
+      "url": "https://www.christianitytoday.com/2009/08/mobilizing-generation-for-missions/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 15,
+      "title": "Moved by the Spirit: Pentecostal Power & Politics after 100 Years",
+      "publisher": "Pew Research Center (2006-04-24)",
+      "url": "https://www.pewresearch.org/religion/2006/04/24/moved-by-the-spirit-pentecostal-power-and-politics-after-100-years2/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 16,
+      "title": "The Untold Story of The Fundamentals (Paul Rood)",
+      "publisher": "Biola Magazine, Biola University (2014-09-02)",
+      "url": "https://www.biola.edu/blogs/biola-magazine/2014/the-untold-story-of-the-fundamentals",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 17,
+      "title": "Scopes Trial (Betsey B. Creekmore)",
+      "publisher": "Volopedia, University of Tennessee Libraries",
+      "url": "https://volopedia.lib.utk.edu/entries/scopes-trial/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 18,
+      "title": "NAE's Beginning",
+      "publisher": "National Association of Evangelicals",
+      "url": "https://www.nae.org/naes-beginning/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 19,
+      "title": "The 1949 Los Angeles Crusade",
+      "publisher": "Billy Graham Library",
+      "url": "https://billygrahamlibrary.org/the-1949-los-angeles-crusade/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 20,
+      "title": "2023-24 Religious Landscape Study: Executive summary",
+      "publisher": "Pew Research Center (2025-02-26)",
+      "url": "https://www.pewresearch.org/religion/2025/02/26/religious-landscape-study-executive-summary/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 21,
+      "title": "Decline of Christianity in the U.S. Has Slowed, May Have Leveled Off",
+      "publisher": "Pew Research Center (2025-02-26)",
+      "url": "https://www.pewresearch.org/religion/2025/02/26/decline-of-christianity-in-the-us-has-slowed-may-have-leveled-off/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 22,
+      "title": "U.S. Church Membership Falls Below Majority for First Time (Jeffrey M. Jones)",
+      "publisher": "Gallup (2021-03-29)",
+      "url": "https://news.gallup.com/poll/341963/church-membership-falls-below-majority-first-time.aspx",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 23,
+      "title": "United Methodists lose one-fifth of U.S. churches in schism over LGBTQ rights",
+      "publisher": "PBS NewsHour / Associated Press (2023-07-06)",
+      "url": "https://www.pbs.org/newshour/nation/united-methodists-lose-one-fifth-of-u-s-churches-in-schism-over-lgbtq-rights",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 24,
+      "title": "United Methodists Strike Ban on LGBTQ Clergy",
+      "publisher": "Christianity Today / Religion News Service (2024-05-01)",
+      "url": "https://www.christianitytoday.com/2024/05/united-methodist-church-umc-general-conference-lgbtq-repeal/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 25,
+      "title": "Southern Baptists see attendance and baptism gains amid membership declines",
+      "publisher": "Lifeway Research (2026-05-05)",
+      "url": "https://news.lifeway.com/2026/05/05/southern-baptists-see-attendance-and-baptism-gains-amid-membership-declines/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 26,
+      "title": "Southern Baptist Convention continues membership slide but grows in attendance and baptisms",
+      "publisher": "WTOP / Associated Press (2026-05-05)",
+      "url": "https://wtop.com/national/2026/05/southern-baptist-convention-continues-membership-slide-but-grows-in-attendance-baptisms/",
+      "accessed": "2026-12-08"
+    }
+  ]
+}

@@ -1,0 +1,750 @@
+{
+  "country": "ke",
+  "status": "published",
+  "updated": "2026-12-08",
+  "firstYear": 1844,
+  "title": {
+    "ko": "케냐 개신교 역사",
+    "en": "History of Protestantism in Kenya",
+    "zh-TW": "肯亞基督新教歷史"
+  },
+  "summary": {
+    "ko": "1844년 크라프의 몸바사 도착과 스와힐리어 성경 번역부터 내륙 선교, 할례 논쟁과 독립교회, 동아프리카 부흥과 마우마우 시기, 1990년대 교회의 정치적 목소리, 오순절 계열의 성장과 샤카홀라 사건 이후의 교회 규제 논의까지 케냐 개신교의 흐름을 정리했습니다.",
+    "en": "Kenyan Protestant history from Krapf's arrival at Mombasa in 1844 and the Swahili Bible to inland missions, the circumcision crisis and independent churches, the East African Revival, the Mau Mau years, the churches' political voice in the 1990s, Pentecostal growth and the debate on regulating churches after Shakahola.",
+    "zh-TW": "從1844年克拉普夫抵達蒙巴薩與斯瓦希里語聖經翻譯，到內陸宣教、割禮爭議與獨立教會、東非復興運動與茅茅時期、1990年代教會的政治發聲、五旬節派的成長，以及沙卡霍拉事件後的教會規範爭議，整理肯亞基督新教的發展。"
+  },
+  "overview": {
+    "ko": [
+      "케냐의 개신교는 1844년 영국 성공회 선교단체인 교회선교회(CMS)의 독일인 선교사 요한 루트비히 크라프가 몸바사에 도착하면서 시작됐다. 크라프와 1846년 합류한 요하네스 레브만은 해안의 라바이에 선교 거점을 세우고 스와힐리어와 해안 지역 언어로 성경 번역을 시작했다. 19세기 말부터는 CMS에 이어 스코틀랜드 교회 선교회, 미국계 아프리카내지선교회(AIM) 등이 철도와 식민 통치를 따라 내륙으로 들어가 학교와 병원을 세웠다.",
+      "20세기 전반 교회는 학교 교육과 함께 빠르게 퍼졌지만, 1929년 여성 할례를 둘러싼 논쟁으로 많은 키쿠유인 신자가 선교회를 떠나 독립교회와 독립학교를 세웠다. 1937년 르완다·우간다에서 시작된 동아프리카 부흥운동이 케냐에 들어와 성공회 등 주류 교회에 깊은 영향을 남겼고, 1950년대 마우마우 봉기 때는 맹세를 거부한 부흥운동 신자들이 살해되는 한편 식민 정부가 독립교회와 학교를 폐쇄하는 등 교회도 격동을 겪었다.",
+      "1963년 독립을 전후해 장로교·성공회 등은 아프리카인 지도부를 갖춘 독립 교단이 됐고, 1980~90년대에는 성직자들이 일당제에 맞서 복수정당제 회복을 요구하는 목소리를 냈다. 같은 시기 오순절·은사주의 교회가 크게 늘었다. 2019년 인구조사에서 기독교인은 인구의 85.5%였고, 개신교·복음주의·아프리카 독립교회를 합하면 약 61%였다. 2023년 샤카홀라 숲 집단 아사 사건 이후에는 종교단체를 어떻게 규제할지가 사회적 쟁점이 됐다."
+    ],
+    "en": [
+      "Protestantism in Kenya began in 1844, when Johann Ludwig Krapf, a German missionary of the Anglican Church Missionary Society (CMS), arrived at Mombasa. Krapf and Johannes Rebmann, who joined him in 1846, set up a mission at Rabai near the coast and began translating the Bible into Swahili and coastal languages. From the late nineteenth century the CMS, the Church of Scotland Mission, the American-based Africa Inland Mission (AIM) and others followed the railway and colonial rule inland, opening schools and hospitals.",
+      "In the first half of the twentieth century the churches spread quickly together with schooling, but in 1929 a dispute over female circumcision led many Kikuyu Christians to leave the missions and found independent churches and schools. The East African Revival, which began in Rwanda and Uganda, reached Kenya in 1937 and left a deep mark on the Anglican and other mainline churches. During the Mau Mau uprising of the 1950s, revivalists who refused the oath were killed, while the colonial government closed independent churches and schools.",
+      "Around independence in 1963 the Presbyterian, Anglican and other churches became autonomous bodies under African leadership, and in the 1980s and 1990s clergy spoke out against one-party rule and for a return to multiparty politics. Pentecostal and charismatic churches grew strongly over the same period. The 2019 census counted 85.5% of Kenyans as Christian, with Protestant, evangelical and African Instituted Churches together making up about 61%. Since the 2023 Shakahola starvation deaths, how to regulate religious organisations has become a national debate."
+    ],
+    "zh-TW": [
+      "肯亞的基督新教始於1844年，聖公會差傳組織「英國聖公會差會」（CMS）的德國宣教士克拉普夫（Johann Ludwig Krapf）抵達蒙巴薩。克拉普夫與1846年加入的雷布曼（Johannes Rebmann）在海岸附近的拉拜建立宣教站，開始將聖經譯成斯瓦希里語和沿海語言。19世紀末起，CMS、蘇格蘭教會差會、美國背景的非洲內地會（AIM）等隨著鐵路與殖民統治進入內陸，設立學校和醫院。",
+      "20世紀上半葉，教會隨著學校教育迅速擴展；但1929年因女性割禮引發的爭議，使許多基庫尤族信徒離開差會，自行成立獨立教會和獨立學校。起源於盧安達與烏干達的東非復興運動於1937年傳入肯亞，對聖公會等主流教會影響深遠。1950年代茅茅起義期間，拒絕宣誓的復興運動信徒遭到殺害，殖民政府也關閉了獨立教會與學校。",
+      "1963年獨立前後，長老會、聖公會等成為由非洲人領導的自治教會；1980至90年代，神職人員發聲反對一黨專政、要求恢復多黨政治。同一時期，五旬節派與靈恩派教會大幅成長。2019年人口普查中，基督徒占總人口85.5%，新教、福音派與非洲獨立教會合計約61%。2023年沙卡霍拉森林集體餓死事件後，如何規範宗教團體成為全國性的爭議。"
+    ]
+  },
+  "events": [
+    {
+      "year": "1844–1853",
+      "from": 1844,
+      "to": 1853,
+      "tags": [
+        "mission",
+        "founding"
+      ],
+      "title": {
+        "ko": "크라프의 몸바사 도착과 라바이 선교 거점",
+        "en": "Krapf reaches Mombasa and settles at Rabai",
+        "zh-TW": "克拉普夫抵達蒙巴薩並在拉拜設站"
+      },
+      "text": {
+        "ko": "교회선교회(CMS) 선교사 요한 루트비히 크라프가 1844년 몸바사에 도착했고, 곧 아내와 갓난 딸을 말라리아로 잃은 뒤 내륙의 고지대 라바이로 거점을 옮겼다. 1846년 요하네스 레브만이 합류했고, 두 사람은 내륙을 답사해 킬리만자로산과 케냐산을 본 첫 유럽인이 됐다. 1853년 첫 성공회 개종자 므링게가 세례를 받았고, 크라프는 같은 해 건강 악화로 유럽으로 돌아갔다.",
+        "en": "Johann Ludwig Krapf of the Church Missionary Society (CMS) arrived at Mombasa in 1844; after his wife and infant daughter died of malaria he moved to the higher ground of Rabai. Johannes Rebmann joined him in 1846, and their journeys inland made them the first Europeans to see Mount Kilimanjaro and Mount Kenya. Mringe, the first Anglican convert, was baptised in 1853, the year Krapf returned to Europe in poor health.",
+        "zh-TW": "英國聖公會差會（CMS）宣教士克拉普夫於1844年抵達蒙巴薩，妻子與新生女兒不久便死於瘧疾，他隨後遷往地勢較高的拉拜。1846年雷布曼加入，兩人深入內陸考察，成為最早看見吉力馬札羅山和肯亞山的歐洲人。1853年第一位聖公會歸信者姆林格（Mringe）受洗，同年克拉普夫因健康惡化返回歐洲。"
+      },
+      "sources": [
+        1,
+        2,
+        3
+      ],
+      "image": {
+        "file": "File:Johann Ludwig Krapf.jpg",
+        "alt": {
+          "ko": "선교사 요한 루트비히 크라프의 초상",
+          "en": "Portrait of the missionary Johann Ludwig Krapf",
+          "zh-TW": "宣教士克拉普夫的肖像"
+        },
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Johann_Ludwig_Krapf.jpg/960px-Johann_Ludwig_Krapf.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Johann_Ludwig_Krapf.jpg",
+        "width": 640,
+        "height": 795,
+        "author": "Unknown author",
+        "license": "Public domain"
+      }
+    },
+    {
+      "year": "1847–1952",
+      "from": 1847,
+      "to": 1952,
+      "tags": [
+        "bible"
+      ],
+      "title": {
+        "ko": "스와힐리어 성경 번역",
+        "en": "Translating the Bible into Swahili",
+        "zh-TW": "斯瓦希里語聖經的翻譯"
+      },
+      "text": {
+        "ko": "크라프는 1847년 창세기 1~3장을 스와힐리어로 옮겼고, 스와힐리어 문법서와 사전을 처음으로 펴냈으며, 1848~1850년에는 누가복음을 니카(라바이)어로, 마가복음을 캄바어로 번역했다. 성공회 기록에 따르면 몸바사에서 스와힐리어 신약은 1909년, 성경 전체는 1914년에 완성됐고 1952년 연합 스와힐리어 성경이 나왔다. 스와힐리어 성경 전체 번역이 1890년에 처음 나왔다고 적는 자료도 있고, 연합 번역본을 1950년으로 적는 자료도 있다.",
+        "en": "In 1847 Krapf translated Genesis 1–3 into Swahili; he also wrote the first Swahili grammar and dictionary, and in 1848–1850 translated Luke into Nyika (Rabai) and Mark into Kamba. According to the Anglican Church of Kenya, the Swahili New Testament was completed in Mombasa in 1909 and the whole Bible in 1914, and the Union Swahili Bible appeared in 1952. Other sources date the first complete Swahili Bible to 1890 and the Union translation to 1950.",
+        "zh-TW": "克拉普夫於1847年將創世記1至3章譯成斯瓦希里語，並編寫了第一部斯瓦希里語文法與詞典；1848至1850年又把路加福音譯成尼卡（拉拜）語、馬可福音譯成坎巴語。據肯亞聖公會記載，斯瓦希里語新約於1909年、全本聖經於1914年在蒙巴薩完成，1952年出版斯瓦希里語聯合譯本。也有資料記載第一部斯瓦希里語全本聖經出現於1890年，聯合譯本則為1950年。"
+      },
+      "sources": [
+        1,
+        3,
+        4
+      ],
+      "image": {
+        "file": "File:Krapf Gen1 1844 a.jpg",
+        "alt": {
+          "ko": "1849년 학술지에 실린 크라프의 스와힐리어 창세기 1장 번역 첫 쪽",
+          "en": "First page of Krapf's Swahili translation of Genesis 1, as printed in an 1849 journal",
+          "zh-TW": "1849年期刊所刊載克拉普夫斯瓦希里語創世記第1章譯文的第一頁"
+        },
+        "src": "https://upload.wikimedia.org/wikipedia/commons/9/95/Krapf_Gen1_1844_a.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Krapf_Gen1_1844_a.jpg",
+        "width": 640,
+        "height": 884,
+        "author": "Johann Ludwig Krapf",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    },
+    {
+      "year": "1884–1916",
+      "from": 1884,
+      "to": 1916,
+      "tags": [
+        "mission",
+        "founding"
+      ],
+      "title": {
+        "ko": "CMS의 확장과 첫 아프리카인 성직자",
+        "en": "CMS growth and the first African clergy",
+        "zh-TW": "CMS的擴展與首批非洲籍神職人員"
+      },
+      "text": {
+        "ko": "1884년 제임스 해닝턴을 첫 주교로 하는 동적도아프리카 교구가 세워졌고, 1885년 해방 노예 출신인 이슈마엘 셈러와 윌리엄 존스가 아프리카인으로는 처음 성공회 사제 서품을 받았다. CMS는 몸바사의 해방 노예 정착촌 프레어타운을 거점으로 삼았고, 1900년 키쿠유 지역의 카베테로 들어갔으며 1910년에는 서부의 마세노에서 첫 세례가 있었다. 1916년 무렵부터 냔자와 중부 지역에서 교회로 들어오는 사람들이 크게 늘었다.",
+        "en": "In 1884 the Diocese of Eastern Equatorial Africa was created with James Hannington as its first bishop, and in 1885 Ishmael Semler and William Jones, both former slaves, became the first Africans ordained in the Anglican ministry. The CMS worked from Frere Town, a settlement for freed slaves at Mombasa, moved inland to Kabete in Kikuyu country in 1900, and held its first baptisms in western Kenya at Maseno in 1910. From about 1916 large numbers of people in Nyanza and Central Kenya began joining the churches.",
+        "zh-TW": "1884年成立東赤道非洲教區，由漢寧頓（James Hannington）出任首任主教；1885年，出身獲釋奴隸的塞姆勒（Ishmael Semler）與瓊斯（William Jones）成為最早按立的非洲籍聖公會牧師。CMS以蒙巴薩的獲釋奴隸聚落弗里爾敦為基地，1900年進入基庫尤地區的卡貝特，1910年在西部的馬塞諾舉行首次洗禮。約自1916年起，尼安薩與中部地區有大批民眾加入教會。"
+      },
+      "sources": [
+        1
+      ]
+    },
+    {
+      "year": "1891–1926",
+      "from": 1891,
+      "to": 1926,
+      "tags": [
+        "mission",
+        "social",
+        "founding"
+      ],
+      "title": {
+        "ko": "스코틀랜드 교회 선교회와 키쿠유",
+        "en": "The Church of Scotland Mission at Kikuyu",
+        "zh-TW": "蘇格蘭教會差會與基庫尤"
+      },
+      "text": {
+        "ko": "1891년 10월 스코틀랜드인 선교사들이 키브웨지에 동아프리카 스코틀랜드 선교회를 세웠고, 말라리아로 사망자가 잇따르자 1898년 키쿠유 지역으로 옮겨 스코틀랜드 교회 선교회라는 이름을 썼다. 1901년 남녀 아이를 함께 가르치는 학교가 문을 열어 1920년까지 3,000명 넘게 가르쳤고, 병원도 세웠다. 1926년 무사 기타우 등 첫 아프리카인 목사 세 명이 안수를 받았다.",
+        "en": "In October 1891 Scottish missionaries founded the East African Scottish Mission at Kibwezi; after repeated deaths from malaria they moved to the Kikuyu area in 1898 under the name Church of Scotland Mission. A school for boys and girls opened in 1901 and had taught more than 3,000 pupils by 1920, and a hospital followed. In 1926 the first three African ministers, among them Musa Gitau, were ordained.",
+        "zh-TW": "1891年10月，蘇格蘭宣教士在基布韋齊創立東非蘇格蘭差會；因瘧疾接連造成死亡，1898年遷往基庫尤地區，改稱蘇格蘭教會差會。1901年開辦男女兼收的學校，到1920年已教過3,000多名學生，也設立了醫院。1926年，包括穆薩・基陶（Musa Gitau）在內的首批三位非洲籍牧師受按立。"
+      },
+      "sources": [
+        5,
+        6
+      ],
+      "image": {
+        "file": "File:Church Class, Kikuyu, Kenya, ca.1905-ca.1940 (imp-cswc-GB-237-CSWC47-LS7-052).jpg",
+        "alt": {
+          "ko": "20세기 전반 키쿠유 선교 거점에서 열린 교회 학습반",
+          "en": "A church class at the Kikuyu mission station, early twentieth century",
+          "zh-TW": "20世紀上半葉基庫尤宣教站的教會課程"
+        },
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Church_Class%2C_Kikuyu%2C_Kenya%2C_ca.1905-ca.1940_%28imp-cswc-GB-237-CSWC47-LS7-052%29.jpg/960px-Church_Class%2C_Kikuyu%2C_Kenya%2C_ca.1905-ca.1940_%28imp-cswc-GB-237-CSWC47-LS7-052%29.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Church_Class,_Kikuyu,_Kenya,_ca.1905-ca.1940_(imp-cswc-GB-237-CSWC47-LS7-052).jpg",
+        "width": 640,
+        "height": 641,
+        "author": "Unknown author",
+        "license": "Public domain"
+      }
+    },
+    {
+      "year": "1895–1903",
+      "from": 1895,
+      "to": 1903,
+      "tags": [
+        "mission"
+      ],
+      "title": {
+        "ko": "아프리카내지선교회(AIM)의 도착",
+        "en": "The Africa Inland Mission arrives",
+        "zh-TW": "非洲內地會抵達"
+      },
+      "text": {
+        "ko": "스코틀랜드계 미국인 피터 캐머런 스콧이 이끈 초교파 복음주의 선교단이 1895년 8월 미국을 떠나 10월 동아프리카 해안에 닿았고, 1년 남짓 만에 은자우이 등 네 곳에 선교 거점을 세웠다. 스콧은 1896년 12월 흑수열로 세상을 떠났고 선교회는 해체 직전까지 갔지만, 1903년 키자베에 본부를 두고 다시 자리를 잡았다. 이 선교회가 세운 교회들은 뒷날 아프리카내지교회(AIC)로 독립했다.",
+        "en": "A non-denominational evangelical party led by the Scottish-American Peter Cameron Scott left the United States in August 1895 and reached the East African coast in October, opening four stations, including Nzaui, within little more than a year. Scott died of blackwater fever in December 1896 and the mission nearly broke up, but it recovered and set up its headquarters at Kijabe in 1903. The churches it founded later became the independent Africa Inland Church (AIC).",
+        "zh-TW": "由蘇格蘭裔美國人史考特（Peter Cameron Scott）率領的跨宗派福音派宣教隊，於1895年8月自美國出發，10月抵達東非海岸，一年多內就在恩紮烏伊等四處設立宣教站。史考特於1896年12月死於黑水熱，差會一度瀕臨解散，後於1903年在基賈貝設立總部而重新站穩。差會建立的教會後來成為獨立的非洲內地教會（AIC）。"
+      },
+      "sources": [
+        7,
+        8
+      ]
+    },
+    {
+      "year": "1912–1986",
+      "from": 1912,
+      "to": 1986,
+      "tags": [
+        "founding",
+        "revival"
+      ],
+      "title": {
+        "ko": "오순절 교회의 시작과 성장",
+        "en": "Pentecostal beginnings and growth",
+        "zh-TW": "五旬節派的開端與成長"
+      },
+      "text": {
+        "ko": "1912년 핀란드에서 첫 오순절 선교사가 왔고, 1918년 북미 선교사들이 세운 선교회는 캐나다 오순절교회와 연계됐다가 1965년 오순절하나님의성회(PAG)로 독립했다. 1967년 케냐 하나님의성회, 1970년 조 카요가 세운 케냐 구원교회(Deliverance Church) 같은 교회가 이어졌고, 1976년 케냐복음주의협의회가 결성됐다. 나이로비의 오순절 교회 수는 1972년부터 1986년 사이 두 배로 늘었다.",
+        "en": "The first Pentecostal missionary arrived from Finland in 1912, and a mission founded by North American missionaries in 1918 became linked to the Pentecostal Assemblies of Canada before its churches became independent in 1965 as the Pentecostal Assemblies of God. The Kenya Assemblies of God (1967) and Joe Kayo's Deliverance Church (1970) followed, and the Evangelical Fellowship of Kenya was formed in 1976. The number of Pentecostal churches in Nairobi doubled between 1972 and 1986.",
+        "zh-TW": "1912年第一位五旬節派宣教士從芬蘭來到肯亞；1918年北美宣教士建立的差會後來與加拿大五旬節會相連，其教會於1965年獨立為五旬節神召會（PAG）。之後有1967年的肯亞神召會、1970年由卡約（Joe Kayo）創立的肯亞拯救教會（Deliverance Church）等，1976年成立肯亞福音派團契。1972至1986年間，奈洛比的五旬節派教會數目增加了一倍。"
+      },
+      "sources": [
+        9
+      ]
+    },
+    {
+      "year": "1913",
+      "from": 1913,
+      "tags": [
+        "split_union",
+        "founding"
+      ],
+      "title": {
+        "ko": "키쿠유 선교사 대회와 교회협의회의 기원",
+        "en": "The Kikuyu missionary conference and the origins of the NCCK",
+        "zh-TW": "基庫尤宣教會議與肯亞教會協會的起源"
+      },
+      "text": {
+        "ko": "1913년 6월 키쿠유 지역 토고토에서 열린 연합선교사대회에서 여러 선교단체 대표들이 선교회연맹을 결성했다. 이 기구는 개신교선교연합(1918), 케냐선교협의회(1924)를 거쳐 1943년 아프리카 독립교회도 참여할 수 있는 케냐기독교협의회가 됐고, 1966년 케냐전국기독교협의회, 1984년 지금의 케냐교회협의회(NCCK)로 이름을 바꿨다.",
+        "en": "In June 1913 representatives of several missions at the United Missionary Conference at Thogoto, in the Kikuyu area, formed a Federation of Missions. It became the Alliance of Protestant Missions (1918) and the Kenya Missionary Council (1924), then in 1943 the Christian Council of Kenya, which African Instituted Churches could also join; it was renamed the National Christian Council of Kenya in 1966 and the National Council of Churches of Kenya (NCCK) in 1984.",
+        "zh-TW": "1913年6月，在基庫尤地區托戈托舉行的聯合宣教士會議上，多個差會代表組成了差會聯盟。此機構先後改為新教差會聯盟（1918年）、肯亞宣教協會（1924年），1943年成為允許非洲獨立教會加入的肯亞基督教協會，1966年改名肯亞全國基督教協會，1984年再改為今日的肯亞全國教會協會（NCCK）。"
+      },
+      "sources": [
+        10
+      ]
+    },
+    {
+      "year": "1929–1932",
+      "from": 1929,
+      "to": 1932,
+      "tags": [
+        "split_union",
+        "social",
+        "founding"
+      ],
+      "title": {
+        "ko": "여성 할례 논쟁과 독립교회·독립학교",
+        "en": "The female circumcision controversy and independent churches",
+        "zh-TW": "女性割禮爭議與獨立教會、獨立學校"
+      },
+      "text": {
+        "ko": "스코틀랜드 교회 선교회는 1906년 무렵부터 존 아서를 중심으로 여성 할례에 반대했고, 1928~1929년 교인들에게 반대 서약을 요구하며 따르지 않는 이를 치리하기로 하자 키쿠유중앙협회(KCA)가 이를 전통에 대한 공격으로 보고 크게 맞섰다. 몇몇 지역에서는 교회와 학교 출석이 절반으로 줄었고, 선교회를 떠난 신자들이 카링가 학교 같은 독립학교와 독립교회를 세웠다. 이 흐름에서 뒷날 아프리카독립오순절교회(AIPCA)가 나왔다.",
+        "en": "The Church of Scotland Mission, led by John Arthur, had opposed female circumcision since about 1906; when missions in 1928–1929 required members to pledge opposition and moved to discipline those who refused, the Kikuyu Central Association treated it as an attack on Kikuyu custom. Church and school attendance fell by half in some areas, and Christians who left the missions founded independent schools, such as the Karing'a schools, and independent churches, from which the African Independent Pentecostal Church of Africa (AIPCA) later grew.",
+        "zh-TW": "蘇格蘭教會差會自約1906年起，在亞瑟（John Arthur）主導下反對女性割禮；1928至1929年各差會要求信徒宣誓反對、並懲戒不從者，基庫尤中央協會（KCA）則視之為對傳統的攻擊而強烈反彈。部分地區的教會與學校出席人數減少一半，離開差會的信徒成立了卡林加學校等獨立學校與獨立教會，後來的非洲獨立五旬節教會（AIPCA）即由此而來。"
+      },
+      "sources": [
+        11,
+        12
+      ]
+    },
+    {
+      "year": "1937",
+      "from": 1937,
+      "tags": [
+        "revival"
+      ],
+      "title": {
+        "ko": "동아프리카 부흥운동의 전래",
+        "en": "The East African Revival reaches Kenya",
+        "zh-TW": "東非復興運動傳入肯亞"
+      },
+      "text": {
+        "ko": "우간다와 르완다에서 시작된 동아프리카 부흥운동이 1937년 나이로비 근교 카베테에 온 르완다 선교팀을 통해 케냐에 들어왔다. ‘구원받은 사람들’(스와힐리어 와코부, 루간다어 발로콜레)로 불린 평신도 중심의 이 운동은 죄의 공개 고백과 인종을 넘어선 화해를 강조했고, 1947년 카후히아에서는 아프리카인이 처음으로 직접 조직한 부흥 대회가 열렸다. 부흥운동은 1940~70년대 성공회의 성장에 큰 영향을 주었다.",
+        "en": "The East African Revival, which began in Uganda and Rwanda, came to Kenya in 1937 with a team from the Ruanda Mission at Kabete near Nairobi. Led largely by lay people known as the ‘saved ones’ (Wokovu in Swahili, Balokole in Luganda), it stressed public confession of sin and reconciliation across racial lines, and in 1947 the first African-organised revival convention was held at Kahuhia. The revival contributed greatly to Anglican growth from the 1940s to the 1970s.",
+        "zh-TW": "起源於烏干達與盧安達的東非復興運動，於1937年隨盧安達差會團隊來到奈洛比近郊的卡貝特而傳入肯亞。這個以平信徒為主、被稱為「得救的人」（斯瓦希里語Wokovu，盧干達語Balokole）的運動，強調公開認罪與跨越種族的和好；1947年在卡胡希亞舉行了第一場由非洲人自行籌辦的復興大會。復興運動大大推動了聖公會在1940至70年代的成長。"
+      },
+      "sources": [
+        13,
+        14,
+        1
+      ]
+    },
+    {
+      "year": "1952–1956",
+      "from": 1952,
+      "to": 1956,
+      "tags": [
+        "persecution",
+        "politics"
+      ],
+      "title": {
+        "ko": "마우마우 봉기와 교회",
+        "en": "The churches in the Mau Mau uprising",
+        "zh-TW": "茅茅起義中的教會"
+      },
+      "text": {
+        "ko": "1952년 비상사태가 선포되자 식민 정부는 무장투쟁을 지지한 아프리카독립오순절교회(AIPCA)의 교회와 학교를 폐쇄했고, 이들은 1963년 독립 때까지 다시 문을 열지 못했다. 신앙을 이유로 마우마우 맹세를 거부한 이들은 주로 부흥운동 신자였는데, 포트홀 지역 성공회 교인은 1952년 10월 약 1만 2,000명에서 1954년 3월 약 1,000명으로 줄었고, 1953년 10월부터 1954년 3월 사이 이 지역에서 성공회 교사 6명과 교회 장로 8명이 마우마우에 처형됐다. 한 연구는 맹세 거부로 목숨을 잃은 민간인을 200~230명으로 추산한다.",
+        "en": "When a state of emergency was declared in 1952, the colonial government closed the churches and schools of the African Independent Pentecostal Church of Africa, which had supported the armed struggle; they did not reopen until independence in 1963. Revivalists were the main Christian objectors to the Mau Mau oath: Anglican membership in Fort Hall fell from about 12,000 in October 1952 to about 1,000 in March 1954, and between October 1953 and March 1954 Mau Mau executed six Anglican teachers and eight church elders there. One study estimates that 200 to 230 civilians were killed for refusing the oath.",
+        "zh-TW": "1952年宣布緊急狀態後，殖民政府關閉了支持武裝鬥爭的非洲獨立五旬節教會（AIPCA）的教會與學校，直到1963年獨立才重新開放。基於信仰拒絕茅茅誓言的主要是復興運動信徒：福特霍爾地區的聖公會信徒由1952年10月約1萬2,000人降至1954年3月約1,000人，1953年10月至1954年3月間，當地有6名聖公會教師和8名教會長老遭茅茅處決。一項研究估計，因拒絕宣誓而遇害的平民約200至230人。"
+      },
+      "sources": [
+        9,
+        15
+      ]
+    },
+    {
+      "year": "1956–1970",
+      "from": 1956,
+      "to": 1970,
+      "tags": [
+        "founding",
+        "politics"
+      ],
+      "title": {
+        "ko": "독립 전후 교회의 자립",
+        "en": "Churches become autonomous around independence",
+        "zh-TW": "獨立前後教會的自主"
+      },
+      "text": {
+        "ko": "1956년 스코틀랜드 교회 선교회의 교회들이 동아프리카장로교회(PCEA)로 하나가 됐고, 1960년 케냐와 탕가니카를 아우르는 성공회 동아프리카 관구가 세워졌다. 1965년 오순절 선교회의 교회들이 오순절하나님의성회로 독립했고, 1970년 페스토 올랑가 케냐 성공회의 첫 아프리카인 대주교로 선출됐다.",
+        "en": "In 1956 the churches of the Church of Scotland Mission were united as the Presbyterian Church of East Africa (PCEA), and in 1960 the Anglican Province of East Africa, covering Kenya and Tanganyika, was formed. In 1965 the Pentecostal mission's churches became independent as the Pentecostal Assemblies of God, and in 1970 Festo Olang' was elected the first African archbishop of the Anglican Church in Kenya.",
+        "zh-TW": "1956年，蘇格蘭教會差會所建立的教會合一為東非長老會（PCEA）；1960年成立涵蓋肯亞與坦干伊喀的聖公會東非教省。1965年五旬節差會的教會獨立為五旬節神召會，1970年奧朗（Festo Olang'）當選為肯亞聖公會第一位非洲籍大主教。"
+      },
+      "sources": [
+        5,
+        6,
+        1,
+        9
+      ]
+    },
+    {
+      "year": "1986–1991",
+      "from": 1986,
+      "to": 1991,
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "일당제에 맞선 교회의 목소리",
+        "en": "Church voices against one-party rule",
+        "zh-TW": "教會對一黨專政的發聲"
+      },
+      "text": {
+        "ko": "성공회의 데이비드 기타리·알렉산더 무게·헨리 오쿨루 주교와 장로교의 티머시 응조야 목사 등은 설교를 통해 줄서기 투표제(믈롤롱고)와 일당제를 비판하며 복수정당제 회복을 요구했다. 무게 주교는 1990년 8월 14일, 노동장관에게서 살해 위협을 받은 지 이틀 만에 교통사고로 숨졌고, 그의 죽음은 정부 비판의 계기가 됐다. 1991년 헌법의 일당제 조항(제2A조)이 폐지됐다.",
+        "en": "Anglican bishops David Gitari, Alexander Muge and Henry Okullu and the Presbyterian minister Timothy Njoya used the pulpit to criticise queue voting (mlolongo) and one-party rule and to call for multiparty politics. Bishop Muge was killed in a road crash on 14 August 1990, two days after the labour minister had threatened him with death, and his death became a rallying point for critics of the government. The one-party clause of the constitution, Section 2A, was repealed in 1991.",
+        "zh-TW": "聖公會的基塔里（David Gitari）、穆格（Alexander Muge）、奧庫盧（Henry Okullu）主教與長老會的恩喬亞（Timothy Njoya）牧師等人，藉講道批評排隊投票制（mlolongo）與一黨專政，呼籲恢復多黨政治。穆格主教在遭勞工部長死亡威脅兩天後，於1990年8月14日死於車禍，他的死成為批評政府的焦點。1991年，憲法中的一黨制條款（第2A條）被廢除。"
+      },
+      "sources": [
+        16,
+        17,
+        18
+      ]
+    },
+    {
+      "year": "2019",
+      "from": 2019,
+      "tags": [
+        "statistics"
+      ],
+      "title": {
+        "ko": "2019년 인구조사의 종교 통계",
+        "en": "Religion in the 2019 census",
+        "zh-TW": "2019年人口普查的宗教統計"
+      },
+      "text": {
+        "ko": "케냐 국가통계청(KNBS)의 2019년 인구조사에서 기독교인은 85.5%였다. 개신교 1,577만 7,473명(33.4%), 복음주의 교회 964만 8,690명(20.4%), 아프리카 독립교회 329만 2,573명(7.0%)으로 이 셋을 합하면 약 61%였고, 가톨릭은 972만 6,169명(20.6%), 이슬람은 10.9%, 종교가 없다는 응답은 1.6%였다.",
+        "en": "The Kenya National Bureau of Statistics' 2019 census counted 85.5% of the population as Christian. Protestants numbered 15,777,473 (33.4%), Evangelical churches 9,648,690 (20.4%) and African Instituted Churches 3,292,573 (7.0%), together about 61%; Catholics numbered 9,726,169 (20.6%), Muslims made up 10.9% and 1.6% reported no religion.",
+        "zh-TW": "肯亞國家統計局（KNBS）2019年人口普查中，基督徒占85.5%。新教徒15,777,473人（33.4%）、福音派教會9,648,690人（20.4%）、非洲獨立教會3,292,573人（7.0%），三者合計約61%；天主教徒9,726,169人（20.6%），穆斯林占10.9%，無宗教者占1.6%。"
+      },
+      "sources": [
+        19,
+        20,
+        21
+      ]
+    }
+  ],
+  "issues": [
+    {
+      "asOf": "2026",
+      "tags": [
+        "social",
+        "politics"
+      ],
+      "title": {
+        "ko": "샤카홀라 사건과 재판",
+        "en": "The Shakahola deaths and the trial",
+        "zh-TW": "沙卡霍拉事件與審判"
+      },
+      "text": {
+        "ko": "2023년 킬리피 카운티 샤카홀라 숲에서 폴 매켄지가 이끈 굿뉴스인터내셔널교회 신도들이 금식하다 숨진 사실이 드러났고, 케냐 당국 집계로 사망자는 400명이 넘었다. 몸바사 고등법원은 2026년 10월 매켄지와 공범 28명에게 191건의 살인(어린이 190명, 성인 1명)에 대해 유죄를 선고했고, 11월 6일 매켄지에게 징역 200년을 선고했다. 사건 뒤 윌리엄 루토 대통령은 2023년 5월 전 케냐교회협의회 총무 무타바 무심이를 위원장으로 하는 태스크포스를 꾸렸고, 이 위원회는 11개 권고안을 냈다.",
+        "en": "In 2023 it emerged that followers of Paul Mackenzie's Good News International Church had died from starvation in the Shakahola forest in Kilifi County; Kenyan authorities put the toll at more than 400. In October 2026 the Mombasa High Court convicted Mackenzie and 28 co-accused on 191 counts of murder (190 children and one adult), and on 6 November sentenced Mackenzie to 200 years. After the deaths, President William Ruto set up a task force in May 2023 chaired by Mutava Musyimi, a former NCCK general secretary, which made 11 recommendations.",
+        "zh-TW": "2023年，基利菲郡沙卡霍拉森林中由麥肯齊（Paul Mackenzie）帶領的好消息國際教會信徒禁食致死一事曝光，肯亞當局統計死亡人數超過400人。2026年10月，蒙巴薩高等法院判決麥肯齊與28名共犯191項謀殺罪（190名兒童、1名成人）成立，11月6日判處麥肯齊200年徒刑。事件後，總統魯托於2023年5月成立特別小組，由前肯亞全國教會協會總幹事穆西米（Mutava Musyimi）擔任主席，提出11項建議。"
+      },
+      "sources": [
+        22,
+        23
+      ]
+    },
+    {
+      "asOf": "2026",
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "종교단체 규제 법안 논란",
+        "en": "The debate over a law to regulate churches",
+        "zh-TW": "宗教團體規範法案的爭議"
+      },
+      "text": {
+        "ko": "2024년 9월 상원에 제출된 종교단체법안은 정부 위원회 설치, 교회 등록과 재정 보고, 성직자의 신학 학위 요건, 강단에서의 정치 활동 처벌 등을 담았고 최고 1,000만 실링의 벌금이나 5년 이하 징역을 규정했다. 지지하는 쪽은 또 다른 참사를 막는 데 필요하다고 보지만, 가톨릭과 개신교 단체, 케냐복음주의연맹, 오순절 지도자들은 종교 자유를 침해한다며 철회를 요구했다. 2025년 12월 법안 추진이 보류됐다는 보도가 나왔고, 2026년 5월에도 시민단체와 종교계가 법안 폐기를 촉구했다.",
+        "en": "The Religious Organisations Bill, presented in the Senate in September 2024, would create a government commission, require churches to register and file financial reports, require clergy to hold theological qualifications and penalise political activity from the pulpit, with fines of up to 10 million shillings or up to five years in prison. Supporters say such rules are needed to prevent another tragedy, while Catholic and Protestant groups, the Evangelical Alliance of Kenya and Pentecostal leaders have called for its withdrawal as a threat to religious freedom. The bill was reported to be on hold in December 2025, and in May 2026 civil society and religious groups were still urging that it be shelved.",
+        "zh-TW": "2024年9月提交參議院的《宗教團體法案》規定設立政府委員會、教會須登記並提交財務報告、神職人員須具備神學學歷，並處罰在講台上從事政治活動，最高可罰1,000萬先令或處5年以下徒刑。支持者認為這是防止再度發生悲劇所必需；天主教與新教團體、肯亞福音聯盟及五旬節派領袖則認為法案侵害宗教自由，要求撤回。2025年12月有報導指法案已暫緩推動，2026年5月公民團體與宗教界仍呼籲擱置。"
+      },
+      "sources": [
+        24,
+        25,
+        26
+      ]
+    },
+    {
+      "asOf": "2024",
+      "tags": [
+        "politics",
+        "social"
+      ],
+      "title": {
+        "ko": "2024년 청년 시위와 교회",
+        "en": "The 2024 youth protests and the churches",
+        "zh-TW": "2024年青年抗議與教會"
+      },
+      "text": {
+        "ko": "2024년 6월 25일 증세에 반대하는 Z세대 중심의 시위가 시작돼 적어도 39명이 숨졌다. 시위대는 교회가 정부 편에 섰다고 비판하며 정치인의 거액 헌금과 강단 정치를 문제 삼았고, 일부는 나이로비의 성가족 대성당 미사에서 구호를 외쳤다. 케냐교회협의회 총무는 협의회가 법안에 ‘너무 조용히’ 반대했다고 인정했고, 루토 대통령은 공직자의 공개 기부를 금지하고 강단에서 정치를 해서는 안 된다는 데 동의한다고 밝혔다.",
+        "en": "Youth-led protests against tax rises began on 25 June 2024, and at least 39 people were killed. Protesters accused churches of siding with the government, objecting to large cash gifts from politicians and to politics from the pulpit; some chanted during Mass at Holy Family Basilica in Nairobi. The NCCK's general secretary admitted the council had opposed the tax bill ‘too quietly’, and President Ruto banned public servants from public charitable donations and said he agreed that politics should not be pursued from the pulpit.",
+        "zh-TW": "2024年6月25日，以Z世代為主、反對加稅的抗議爆發，至少39人死亡。抗議者批評教會站在政府一邊，質疑政治人物的大額奉獻與講台上的政治活動，部分人在奈洛比聖家大教堂的彌撒中高喊口號。肯亞全國教會協會總幹事承認協會對該法案的反對「太過安靜」；總統魯托則禁止公職人員公開捐款，並表示同意不應在講台上從事政治。"
+      },
+      "sources": [
+        27,
+        28
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "OUR HISTORY",
+      "publisher": {
+        "ko": "케냐 성공회 (ACK)",
+        "en": "Anglican Church of Kenya",
+        "zh-TW": "肯亞聖公會"
+      },
+      "url": "https://www.ackenya.org/?p=3498",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 2,
+      "title": "Krapf, Johann Ludwig (C)",
+      "publisher": {
+        "ko": "아프리카 기독교 인물 사전 (DACB)",
+        "en": "Dictionary of African Christian Biography",
+        "zh-TW": "非洲基督教人物辭典（DACB）"
+      },
+      "url": "https://dacb.org/stories/ethiopia/krapf-johannlu1/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 3,
+      "title": "Johann Ludwig Krapf",
+      "publisher": {
+        "ko": "Wikipedia (English)",
+        "en": "Wikipedia (English)",
+        "zh-TW": "Wikipedia（英文）"
+      },
+      "url": "https://en.wikipedia.org/wiki/Johann_Ludwig_Krapf",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 4,
+      "title": "Bible translations into the languages of Africa",
+      "publisher": {
+        "ko": "Wikipedia (English)",
+        "en": "Wikipedia (English)",
+        "zh-TW": "Wikipedia（英文）"
+      },
+      "url": "https://en.wikipedia.org/wiki/Bible_translations_into_the_languages_of_Africa",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 5,
+      "title": "History of Kikuyu Town as ‘cradle of education’",
+      "publisher": {
+        "ko": "The Star (케냐, 2022-07-13)",
+        "en": "The Star, Kenya (2022-07-13)",
+        "zh-TW": "The Star（肯亞，2022-07-13）"
+      },
+      "url": "https://www.the-star.co.ke/sasa/lifestyle/2022-07-22-history-of-kikuyu-town-as-cradle-of-education/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 6,
+      "title": "Presbyterian Church of East Africa",
+      "publisher": {
+        "ko": "Wikipedia (English)",
+        "en": "Wikipedia (English)",
+        "zh-TW": "Wikipedia（英文）"
+      },
+      "url": "https://en.wikipedia.org/wiki/Presbyterian_Church_of_East_Africa",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 7,
+      "title": "Heritage",
+      "publisher": {
+        "ko": "아프리카내지선교회 캐나다 (AIM Canada)",
+        "en": "Africa Inland Mission Canada",
+        "zh-TW": "非洲內地會加拿大分會（AIM Canada）"
+      },
+      "url": "https://aimint.org/ca/about/heritage/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 8,
+      "title": "Scott, Peter Cameron",
+      "publisher": {
+        "ko": "아프리카 기독교 인물 사전 (DACB)",
+        "en": "Dictionary of African Christian Biography",
+        "zh-TW": "非洲基督教人物辭典（DACB）"
+      },
+      "url": "https://dacb.org/stories/kenya/scott-petercameron/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 9,
+      "title": "Historical Overview of Pentecostalism in Kenya",
+      "publisher": {
+        "ko": "퓨 리서치 센터 (2006-10-05)",
+        "en": "Pew Research Center (2006-10-05)",
+        "zh-TW": "皮尤研究中心（2006-10-05）"
+      },
+      "url": "https://www.pewresearch.org/religion/2006/10/05/historical-overview-of-pentecostalism-in-kenya/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 10,
+      "title": "Who We Are",
+      "publisher": {
+        "ko": "케냐교회협의회 (NCCK)",
+        "en": "National Council of Churches of Kenya",
+        "zh-TW": "肯亞全國教會協會（NCCK）"
+      },
+      "url": "https://ncck.org/who-we-are/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 11,
+      "title": "Campaign against female genital mutilation in colonial Kenya",
+      "publisher": {
+        "ko": "Wikipedia (English)",
+        "en": "Wikipedia (English)",
+        "zh-TW": "Wikipedia（英文）"
+      },
+      "url": "https://en.wikipedia.org/wiki/Campaign_against_female_genital_mutilation_in_colonial_Kenya",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 12,
+      "title": "When Christianity came face-to-face with traditions",
+      "publisher": {
+        "ko": "The Standard (케냐, 2013-06-02)",
+        "en": "The Standard, Kenya (2013-06-02)",
+        "zh-TW": "The Standard（肯亞，2013-06-02）"
+      },
+      "url": "https://standardmedia.co.ke/amp/article/2000084989/when-christianity-came-face-to-face-with-traditions",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 13,
+      "title": "“Your clan is Salvation”",
+      "publisher": {
+        "ko": "Christian History 153호 (Christian History Institute, 2024)",
+        "en": "Christian History issue 153 (Christian History Institute, 2024)",
+        "zh-TW": "Christian History 第153期（Christian History Institute，2024）"
+      },
+      "url": "https://christianhistoryinstitute.org/magazine/article/ch153-east-africa",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 14,
+      "title": "East African Revival",
+      "publisher": {
+        "ko": "Wikipedia (English)",
+        "en": "Wikipedia (English)",
+        "zh-TW": "Wikipedia（英文）"
+      },
+      "url": "https://en.wikipedia.org/wiki/East_African_Revival",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 15,
+      "title": "Who Deserves to Die? The Moral Logic of Mau Mau Killings in Colonial Kenya, 1952–56",
+      "publisher": {
+        "ko": "The Journal of African History 65권 3호 (케임브리지대학교 출판부, 2024)",
+        "en": "The Journal of African History 65(3) (Cambridge University Press, 2024)",
+        "zh-TW": "The Journal of African History 第65卷第3期（劍橋大學出版社，2024）"
+      },
+      "url": "https://www.cambridge.org/core/product/2F0F9B4AE40B77115365760EE1F526A6/core-reader",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 16,
+      "title": "Bishop’s Death Prompts Calls for Democracy",
+      "publisher": {
+        "ko": "Christianity Today (1990-10-22)",
+        "en": "Christianity Today (1990-10-22)",
+        "zh-TW": "Christianity Today（1990-10-22）"
+      },
+      "url": "https://www.christianitytoday.com/1990/10/kenya-bishops-death-prompts-calls-for-democracy/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 17,
+      "title": "“Pulpit power” and the unrelenting voice of Archbishop David Gitari in the democratisation of Kenya, 1986 to 1991",
+      "publisher": {
+        "ko": "Historia 61권 2호 (2016)",
+        "en": "Historia 61(2) (2016)",
+        "zh-TW": "Historia 第61卷第2期（2016）"
+      },
+      "url": "https://upjournals.up.ac.za/index.php/historia/article/view/681",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 18,
+      "title": "How outspoken clerics checked the Executive and shaped politics",
+      "publisher": {
+        "ko": "The Standard (케냐, 2025-11-14)",
+        "en": "The Standard, Kenya (2025-11-14)",
+        "zh-TW": "The Standard（肯亞，2025-11-14）"
+      },
+      "url": "https://www.standardmedia.co.ke/counties/article/2001534161/how-outspoken-clerics-checked-the-executive-and-shaped-politics",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 19,
+      "title": "Religion in Kenya: Worship and Worldviews",
+      "publisher": {
+        "ko": "Cultural Atlas (KNBS 2019년 인구조사 제4권 인용)",
+        "en": "Cultural Atlas (citing KNBS 2019 census, Volume IV)",
+        "zh-TW": "Cultural Atlas（引用KNBS 2019年人口普查第4卷）"
+      },
+      "url": "https://theculturalatlas.org/kenyan-culture/kenyan-culture-religion",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 20,
+      "title": "There are 700,000 atheists in Kenya - Census reports shows",
+      "publisher": {
+        "ko": "Pulse Kenya (2020-02-21)",
+        "en": "Pulse Kenya (2020-02-21)",
+        "zh-TW": "Pulse Kenya（2020-02-21）"
+      },
+      "url": "https://www.pulse.co.ke/news/2019-census-report-shows-christianity-dominant-religion-in-kenya-reveals-how-kenyans/e49l1h4",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 21,
+      "title": "Religion in Kenya",
+      "publisher": {
+        "ko": "Wikipedia (English)",
+        "en": "Wikipedia (English)",
+        "zh-TW": "Wikipedia（英文）"
+      },
+      "url": "https://en.wikipedia.org/wiki/Religion_in_Kenya",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 22,
+      "title": "Kenyan court sentences starvation cult leader to 200 years",
+      "publisher": {
+        "ko": "알자지라 (2026-11-06)",
+        "en": "Al Jazeera (2026-11-06)",
+        "zh-TW": "半島電視台（2026-11-06）"
+      },
+      "url": "https://aljazeera.com/news/2026/11/6/kenyan-court-sentences-starvation-cult-leader-to-200-years",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 23,
+      "title": "After Pastor Led 400 to Starve, Some Kenyan Christians Open to Church Restrictions",
+      "publisher": {
+        "ko": "Christianity Today (2024-08-15)",
+        "en": "Christianity Today (2024-08-15)",
+        "zh-TW": "Christianity Today（2024-08-15）"
+      },
+      "url": "https://www.christianitytoday.com/2024/08/kenya-shakahola-regulations-church-religious-taskforce/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 24,
+      "title": "Kenyan Clergy Oppose Bill Aimed at Regulating Churches",
+      "publisher": {
+        "ko": "Christianity Today (2025-11-14)",
+        "en": "Christianity Today (2025-11-14)",
+        "zh-TW": "Christianity Today（2025-11-14）"
+      },
+      "url": "https://www.christianitytoday.com/2025/11/kenya-clergy-oppose-bill-aimed-at-regulating-churches",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 25,
+      "title": "Controversial Bill seeking to regulate churches put on hold",
+      "publisher": {
+        "ko": "The Standard (케냐, 2025-12-14)",
+        "en": "The Standard, Kenya (2025-12-14)",
+        "zh-TW": "The Standard（肯亞，2025-12-14）"
+      },
+      "url": "https://www.standardmedia.co.ke/business/amp/national/article/2001536465/controversial-bill-seeking-to-regulate-churches-put-on-hold",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 26,
+      "title": "Pressure mounts to shelve religious organisations bill amid exclusion fears",
+      "publisher": {
+        "ko": "The Standard (케냐, 2026-05-27)",
+        "en": "The Standard, Kenya (2026-05-27)",
+        "zh-TW": "The Standard（肯亞，2026-05-27）"
+      },
+      "url": "https://www.standardmedia.co.ke/national/article/2001548842/pressure-mounts-to-shelve-religious-organisations-bill-amid-exclusion-fears",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 27,
+      "title": "‘We are the Church’: Kenyan tax protesters take on Christian leaders",
+      "publisher": {
+        "ko": "BBC (MyJoyOnline 전재, 2024-07-14)",
+        "en": "BBC, republished by MyJoyOnline (2024-07-14)",
+        "zh-TW": "BBC（MyJoyOnline轉載，2024-07-14）"
+      },
+      "url": "https://www.myjoyonline.com/we-are-the-church-kenyan-tax-protesters-take-on-christian-leaders",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 28,
+      "title": "Why Gen Z Have Turned On Churches In Kenya During Anti-Government Protests",
+      "publisher": {
+        "ko": "Religion Unplugged (2024)",
+        "en": "Religion Unplugged (2024)",
+        "zh-TW": "Religion Unplugged（2024）"
+      },
+      "url": "https://religionunplugged.com/news/2024/7/9/why-kenyas-genz-have-turned-to-churches-while-demanding-political-accountability",
+      "accessed": "2026-12-08"
+    }
+  ]
+}

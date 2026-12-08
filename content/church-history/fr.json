@@ -1,0 +1,546 @@
+{
+  "country": "fr",
+  "status": "published",
+  "updated": "2026-12-07",
+  "firstYear": 1534,
+  "title": {
+    "ko": "프랑스 개신교 역사",
+    "en": "History of Protestantism in France",
+    "zh-TW": "法國基督新教歷史"
+  },
+  "summary": {
+    "ko": "칼뱅과 위그노, 성 바르톨로메오 학살과 낭트 칙령, 1905년 정교분리를 거쳐 복음주의 교회가 늘고 있는 오늘까지 프랑스 개신교의 역사와 현재를 정리했습니다.",
+    "en": "French Protestantism from Calvin, the Huguenots and the Edict of Nantes, through the 1905 separation of church and state to today's evangelical growth.",
+    "zh-TW": "從加爾文與胡格諾派、聖巴托羅繆大屠殺與南特詔令，到1905年政教分離，再到福音派教會持續增長的今天，整理法國基督新教的歷史與現況。"
+  },
+  "overview": {
+    "ko": [
+      "프랑스는 전통적으로 가톨릭 신자가 다수인 나라이고, 개신교는 16세기 종교개혁 때부터 이어져 온 소수 신앙이다. 프랑스 출신 개혁자 장 칼뱅의 영향을 받은 개혁교회 신자들은 흔히 '위그노'라고 불렸다.",
+      "16세기 후반의 종교전쟁과 1572년 성 바르톨로메오 학살을 겪은 뒤, 개신교인은 1598년 낭트 칙령으로 제한된 신앙의 자유를 얻었다. 그러나 1685년 칙령이 폐지되면서 많은 신자가 외국으로 망명하거나 숨어서 신앙을 지켜야 했다. 1787년 관용 칙령과 프랑스 혁명을 거치며 개신교인은 다시 시민으로서의 권리를 되찾았다.",
+      "1905년 교회와 국가를 분리하는 법이 만들어진 해에, 여러 개신교 교회가 프랑스 개신교연맹(FPF)을 세웠다. 20세기 후반부터는 오순절·침례교 등 복음주의 교회가 빠르게 늘었고, 2010년에는 복음주의 교단 연합체인 프랑스 복음주의 전국협의회(CNEF)가 출범했다.",
+      "오늘날 개신교인은 인구의 약 2~3%로 추정되며, 전통적인 루터교·개혁교회보다 복음주의 계열의 비중이 커지는 흐름이 뚜렷하다."
+    ],
+    "en": [
+      "France has traditionally had a Catholic majority, and Protestantism has been a minority faith there since the sixteenth-century Reformation. Reformed Protestants influenced by the French-born reformer John Calvin became widely known as Huguenots.",
+      "After the Wars of Religion in the late sixteenth century and the St Bartholomew's Day massacre of 1572, Protestants gained limited freedom of worship under the Edict of Nantes in 1598. When the edict was revoked in 1685, many fled abroad or kept their faith in secret. Through the Edict of Tolerance of 1787 and the French Revolution, Protestants regained their rights as citizens.",
+      "In 1905, the year of the law separating churches and state, several Protestant churches founded the Protestant Federation of France (FPF). From the late twentieth century evangelical churches such as Pentecostal and Baptist congregations grew quickly, and in 2010 the National Council of Evangelicals in France (CNEF) was formed.",
+      "Today Protestants are estimated at about 2–3% of the population, and the balance within Protestantism is clearly shifting from the historic Lutheran and Reformed churches towards evangelical churches."
+    ],
+    "zh-TW": [
+      "法國傳統上以天主教徒為多數，基督新教則是自16世紀宗教改革延續至今的少數信仰。受法國出身的改教家加爾文影響的改革宗信徒，常被稱為「胡格諾派」。",
+      "經歷16世紀後期的宗教戰爭與1572年聖巴托羅繆大屠殺之後，新教徒在1598年透過南特詔令獲得有限的信仰自由。然而1685年詔令被廢除，許多信徒流亡海外，或只能隱密地持守信仰。經過1787年寬容詔令與法國大革命，新教徒才重新取得公民權利。",
+      "1905年政教分離法通過的同一年，多個新教教會成立了法國基督新教聯合會（FPF）。20世紀後期起，五旬節派、浸信會等福音派教會快速成長，2010年福音派宗派聯合組織「法國福音派全國委員會」（CNEF）成立。",
+      "今日新教徒估計約占人口的2%至3%，而新教內部的重心正明顯從傳統的信義宗與改革宗，轉向福音派教會。"
+    ]
+  },
+  "events": [
+    {
+      "year": "1534–1536",
+      "from": 1534,
+      "to": 1536,
+      "tags": [
+        "reformation"
+      ],
+      "title": {
+        "ko": "칼뱅과 『기독교 강요』",
+        "en": "Calvin and the Institutes",
+        "zh-TW": "加爾文與《基督教要義》"
+      },
+      "text": {
+        "ko": "1534년 이른바 '벽보 사건' 뒤 탄압이 거세지자, 노용 출신의 장 칼뱅은 프랑스를 떠나 스위스 바젤로 피신했다. 그는 1536년 라틴어로 『기독교 강요』를 펴냈고, 1541년 프랑스어판을 낸 뒤 제네바에 정착해 프랑스 개혁교회에 목회자를 보냈다.",
+        "en": "As repression intensified after the 1534 Affair of the Placards, John Calvin, a native of Noyon, left France for Basel. He published the Institutes of the Christian Religion in Latin in 1536 and a French edition in 1541, then settled in Geneva and sent pastors to the French Reformed churches.",
+        "zh-TW": "1534年「標語事件」後迫害加劇，出身努瓦永的加爾文離開法國避居巴塞爾。他於1536年以拉丁文出版《基督教要義》，1541年推出法文版，之後定居日內瓦，並差派牧者到法國的改革宗教會。"
+      },
+      "sources": [
+        1
+      ]
+    },
+    {
+      "year": "1559",
+      "from": 1559,
+      "tags": [
+        "reformation",
+        "founding"
+      ],
+      "title": {
+        "ko": "첫 전국 대회",
+        "en": "First national synod",
+        "zh-TW": "第一次全國總會"
+      },
+      "text": {
+        "ko": "프랑스 개혁교회 대표들이 파리에서 첫 전국 대회(시노드)를 열었다. 칼뱅은 이 대회를 위해 신앙고백과 교회 규율의 초안을 보냈다.",
+        "en": "Representatives of the French Reformed churches held their first national synod in Paris. Calvin sent them a draft confession of faith and church discipline for the occasion.",
+        "zh-TW": "法國改革宗教會代表在巴黎召開第一次全國總會。加爾文為此送來信仰告白與教會規章的草案。"
+      },
+      "sources": [
+        1
+      ]
+    },
+    {
+      "year": "1562–1598",
+      "from": 1562,
+      "to": 1598,
+      "tags": [
+        "persecution",
+        "politics"
+      ],
+      "title": {
+        "ko": "종교전쟁",
+        "en": "Wars of Religion",
+        "zh-TW": "宗教戰爭"
+      },
+      "text": {
+        "ko": "가톨릭과 개신교 세력 사이의 내전이 30년 넘게 되풀이됐다.",
+        "en": "Civil wars between Catholic and Protestant parties recurred for more than thirty years.",
+        "zh-TW": "天主教與新教陣營之間的內戰反覆爆發，持續三十多年。"
+      },
+      "sources": [
+        2
+      ]
+    },
+    {
+      "year": "1572",
+      "from": 1572,
+      "tags": [
+        "persecution"
+      ],
+      "title": {
+        "ko": "성 바르톨로메오 학살",
+        "en": "St Bartholomew's Day massacre",
+        "zh-TW": "聖巴托羅繆大屠殺"
+      },
+      "text": {
+        "ko": "8월 18일 개신교도인 나바르의 앙리와 마르그리트 드 발루아의 결혼식이 열린 직후, 8월 24일 파리에서 콜리니 제독을 비롯한 개신교도 학살이 시작돼 지방으로 번졌다. 전체 희생자 추정치는 7천 명에서 2만 1천 명까지 자료마다 차이가 크다.",
+        "en": "Shortly after the 18 August wedding of the Protestant Henri of Navarre and Marguerite de Valois, the killing of Protestants, including Admiral Coligny, began in Paris on 24 August and spread to the provinces. Estimates of the total death toll vary widely, from about 7,000 to 21,000.",
+        "zh-TW": "8月18日新教徒納瓦拉的亨利與瑪格麗特・德・瓦盧瓦成婚後不久，8月24日巴黎開始屠殺包括科利尼將軍在內的新教徒，並蔓延到各地。罹難總人數的估計從約7,000人到21,000人不等，差距很大。"
+      },
+      "sources": [
+        3
+      ]
+    },
+    {
+      "year": "1598",
+      "from": 1598,
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "낭트 칙령",
+        "en": "Edict of Nantes",
+        "zh-TW": "南特詔令"
+      },
+      "text": {
+        "ko": "앙리 4세가 1598년 4월 낭트 칙령으로 종교전쟁을 끝냈다. 개신교도에게 양심의 자유, 정해진 장소에서의 예배, 가톨릭 신자와의 시민적 평등을 인정했지만 궁정과 파리 일대에서는 개신교 예배를 금했다.",
+        "en": "In April 1598 Henri IV ended the Wars of Religion with the Edict of Nantes. It granted Protestants freedom of conscience, worship in specified places and civil equality with Catholics, but banned Protestant worship at court and in and around Paris.",
+        "zh-TW": "亨利四世於1598年4月頒布南特詔令，結束宗教戰爭。詔令承認新教徒的良心自由、在指定地點禮拜的權利，以及與天主教徒的公民平等，但禁止在宮廷和巴黎一帶舉行新教禮拜。"
+      },
+      "sources": [
+        4
+      ]
+    },
+    {
+      "year": "1685",
+      "from": 1685,
+      "tags": [
+        "persecution"
+      ],
+      "title": {
+        "ko": "낭트 칙령 폐지와 망명",
+        "en": "Revocation and exile",
+        "zh-TW": "廢除南特詔令與流亡"
+      },
+      "text": {
+        "ko": "루이 14세가 10월 퐁텐블로 칙령으로 낭트 칙령을 폐지했다. 당시 약 80만 명으로 추정되는 개신교인 가운데 16만~20만 명이 스위스, 네덜란드, 영국, 독일 등지로 망명했고, 목회자의 80%가 나라를 떠났다.",
+        "en": "In October Louis XIV revoked the Edict of Nantes by the Edict of Fontainebleau. Of an estimated 800,000 Protestants, 160,000 to 200,000 went into exile in Switzerland, the Dutch Republic, England, Germany and elsewhere, and 80% of pastors left the country.",
+        "zh-TW": "路易十四於10月以楓丹白露詔令廢除南特詔令。當時估計約80萬名新教徒中，有16萬至20萬人流亡到瑞士、荷蘭、英格蘭、德意志等地，八成牧者離開法國。"
+      },
+      "sources": [
+        5
+      ]
+    },
+    {
+      "year": "1787",
+      "from": 1787,
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "관용 칙령",
+        "en": "Edict of Tolerance",
+        "zh-TW": "寬容詔令"
+      },
+      "text": {
+        "ko": "루이 16세가 11월 서명한 칙령으로 개신교인은 시민적 지위를 얻어 종교를 이유로 한 차별 없이 왕국에 살 권리를 보장받았다. 다만 가톨릭은 여전히 국교였고 개신교인은 공직과 교직에서 배제됐다. 칙령은 1788년 1월 파리 고등법원에 등록됐다.",
+        "en": "An edict signed by Louis XVI in November gave Protestants civil status and the right to live in the kingdom without religious discrimination. Catholicism remained the state religion, however, and Protestants were still barred from public office and teaching. The edict was registered by the Parlement in January 1788.",
+        "zh-TW": "路易十六於11月簽署詔令，使新教徒取得公民身分，可在王國內生活而不因宗教受歧視。不過天主教仍是國教，新教徒仍不得擔任公職與教職。詔令於1788年1月由巴黎高等法院登錄。"
+      },
+      "sources": [
+        6
+      ]
+    },
+    {
+      "year": "1789",
+      "from": 1789,
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "인권 선언과 시민권 회복",
+        "en": "Declaration of the Rights of Man",
+        "zh-TW": "人權宣言"
+      },
+      "text": {
+        "ko": "프랑스 혁명기의 '인간과 시민의 권리 선언'으로 개신교인은 온전한 시민적 권리를 갖게 됐다.",
+        "en": "With the Declaration of the Rights of Man and of the Citizen during the Revolution, Protestants gained full civil rights.",
+        "zh-TW": "法國大革命時期的《人權和公民權宣言》使新教徒獲得完整的公民權利。"
+      },
+      "sources": [
+        2
+      ]
+    },
+    {
+      "year": "1905",
+      "from": 1905,
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "정교분리법",
+        "en": "Law separating churches and state",
+        "zh-TW": "政教分離法"
+      },
+      "text": {
+        "ko": "12월 9일 제정된 법으로 국가는 어떤 종교도 공인하거나 재정 지원하지 않게 됐고, 1801년 정교협약과 1802년 조직 조항 체제가 끝났다. 개신교 교회들은 1906년부터 예배 협회(associations cultuelles)를 만들어 예배당을 맡았으며, 당시 독일령이던 알자스·모젤에는 이 법이 적용되지 않았다.",
+        "en": "Under the law of 9 December 1905 the state ceased to recognise or fund any religion, ending the system of the 1801 Concordat and the 1802 Organic Articles. From 1906 Protestant churches formed worship associations (associations cultuelles) to hold their places of worship; the law did not apply in Alsace-Moselle, then under German rule.",
+        "zh-TW": "1905年12月9日通過的法律規定國家不承認、也不資助任何宗教，結束了1801年政教協定與1802年組織條款的體制。新教教會自1906年起成立宗教社團（associations cultuelles）管理禮拜堂；當時屬德國統治的阿爾薩斯－摩澤爾不適用此法。"
+      },
+      "sources": [
+        7
+      ]
+    },
+    {
+      "year": "1905",
+      "from": 1905,
+      "tags": [
+        "split_union",
+        "founding"
+      ],
+      "title": {
+        "ko": "프랑스 개신교연맹 창립",
+        "en": "Protestant Federation of France founded",
+        "zh-TW": "法國基督新教聯合會成立"
+      },
+      "text": {
+        "ko": "개신교 안의 분열과 정교분리라는 변화 속에서 여러 교회가 연합 기구를 만들기로 하고 1905년 10월 25일 원칙을 채택했다. 연맹은 정부와 공공 기관에 대해 프랑스 개신교를 대표하는 창구 역할을 한다.",
+        "en": "Facing internal divisions and the coming separation of church and state, several churches agreed to form a federation, adopting its principles on 25 October 1905. The federation represents French Protestantism to the public authorities.",
+        "zh-TW": "面對新教內部的分歧與政教分離的變局，多個教會決定組成聯合組織，於1905年10月25日通過章程原則。聯合會是法國新教面對政府與公共機構的代表窗口。"
+      },
+      "sources": [
+        8,
+        9
+      ]
+    },
+    {
+      "year": "2010",
+      "from": 2010,
+      "tags": [
+        "split_union",
+        "founding"
+      ],
+      "title": {
+        "ko": "CNEF 출범",
+        "en": "CNEF formed",
+        "zh-TW": "CNEF成立"
+      },
+      "text": {
+        "ko": "복음주의 교단들의 연합체인 프랑스 복음주의 전국협의회(CNEF)가 2010년 6월 출범했다. 일부 회원 교단은 개신교연맹에도 함께 속해 있다.",
+        "en": "The National Council of Evangelicals in France (CNEF), a federation of evangelical church unions, was founded in June 2010. Some of its member unions also belong to the Protestant Federation.",
+        "zh-TW": "福音派宗派聯合組織「法國福音派全國委員會」（CNEF）於2010年6月成立。部分成員宗派同時也屬於法國基督新教聯合會。"
+      },
+      "sources": [
+        10,
+        16
+      ]
+    },
+    {
+      "year": "2013",
+      "from": 2013,
+      "tags": [
+        "split_union"
+      ],
+      "title": {
+        "ko": "프랑스 연합개신교회",
+        "en": "United Protestant Church of France",
+        "zh-TW": "法國聯合基督新教會"
+      },
+      "text": {
+        "ko": "개혁교회와 루터교회의 상당 부분이 하나로 합쳐 프랑스 연합개신교회(EPUdF)를 이뤘다.",
+        "en": "Large parts of the Reformed and Lutheran churches merged to form the United Protestant Church of France (EPUdF).",
+        "zh-TW": "改革宗與信義宗教會的大部分合併，成立法國聯合基督新教會（EPUdF）。"
+      },
+      "sources": [
+        2
+      ]
+    },
+    {
+      "year": "2021",
+      "from": 2021,
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "'공화국 원칙 존중 강화법'",
+        "en": "Law reinforcing respect for the principles of the Republic",
+        "zh-TW": "《加強尊重共和原則法》"
+      },
+      "text": {
+        "ko": "8월 24일 제정된 법으로 예배 협회에 대한 외국 자금 통제와 행정 확인 절차 등이 강화됐다. 개신교연맹은 입법 과정에서 전국 약 5천 개 예배 협회 가운데 4분의 3이 개신교 단체라며, 제약이 정당하고 비례적이어야 한다고 요구했다.",
+        "en": "A law passed on 24 August tightened controls on foreign funding of worship associations and on administrative checks. During the debate the Protestant Federation pointed out that about three-quarters of France's roughly 5,000 worship associations are Protestant and asked that new constraints be justified and proportionate.",
+        "zh-TW": "8月24日通過的法律加強了對宗教社團境外資金的管制與行政審查程序。立法過程中，法國基督新教聯合會指出全國約5,000個宗教社團中有四分之三屬於新教，並要求新的限制必須正當且合乎比例。"
+      },
+      "sources": [
+        11,
+        9
+      ]
+    }
+  ],
+  "issues": [
+    {
+      "asOf": "2025",
+      "tags": [
+        "statistics"
+      ],
+      "title": {
+        "ko": "개신교인은 얼마나 되나",
+        "en": "How many Protestants?",
+        "zh-TW": "新教徒有多少"
+      },
+      "text": {
+        "ko": "프랑스 개신교연맹은 2025년 소개 자료에서 개신교인을 137만 명, 인구의 2%로 제시했다. 프랑스 개신교 박물관(Musée protestant)은 스스로 개신교인이라고 말하는 사람을 200만 명 가까이(약 3%)로 소개하는 등 추정치는 2~3% 사이에서 차이가 난다. 개신교연맹에는 26개 교단 연합과 70여 개 단체가 속해 있다.",
+        "en": "In its 2025 presentation the Protestant Federation of France put the number of Protestants at 1.37 million, or 2% of the population. The Musée protestant cites nearly 2 million people (about 3%) who call themselves Protestant, so estimates range between 2% and 3%. The federation brings together 26 church unions and more than 70 associations.",
+        "zh-TW": "法國基督新教聯合會在2025年的介紹資料中，指出新教徒有137萬人，占人口2%。法國新教博物館（Musée protestant）則稱自認為新教徒者近200萬人（約3%），估計值落在2%到3%之間。聯合會目前涵蓋26個教會聯盟與70多個團體。"
+      },
+      "sources": [
+        9,
+        8
+      ]
+    },
+    {
+      "asOf": "2025",
+      "tags": [
+        "revival",
+        "statistics"
+      ],
+      "title": {
+        "ko": "복음주의 교회의 성장",
+        "en": "Growth of evangelical churches",
+        "zh-TW": "福音派教會的成長"
+      },
+      "text": {
+        "ko": "CNEF에 따르면 정기적으로 교회에 나가는 복음주의 신자는 약 74만 5천 명으로, 1950년의 약 5만 명에서 15배가량 늘었다. 가정 모임을 빼고도 복음주의 예배 처소는 2,700곳이 넘는 것으로 집계됐으며, 이 가운데 CNEF 회원 교회는 2,530곳이다.",
+        "en": "According to the CNEF, about 745,000 evangelicals attend church regularly, roughly fifteen times the estimated 50,000 of 1950. More than 2,700 evangelical places of worship have been counted, not including home groups; 2,530 churches belong to CNEF member bodies.",
+        "zh-TW": "根據CNEF的資料，定期參加教會聚會的福音派信徒約74.5萬人，約為1950年（約5萬人）的15倍。不計家庭聚會，福音派禮拜場所超過2,700處，其中屬於CNEF成員的教會有2,530間。"
+      },
+      "sources": [
+        12,
+        10
+      ]
+    },
+    {
+      "asOf": "2024",
+      "tags": [
+        "statistics"
+      ],
+      "title": {
+        "ko": "개신교 안의 지형 변화",
+        "en": "A changing Protestant landscape",
+        "zh-TW": "新教內部版圖的變化"
+      },
+      "text": {
+        "ko": "여론조사기관 IFOP가 2024년 개신교인 700명을 조사한 결과, 루터교·개혁교회에 속한다는 응답은 2010년 56%에서 38%로 줄었고, 오순절·침례교 등을 포함한 넓은 의미의 복음주의 계열은 58%였다. 매주 예배에 참석한다는 응답은 38%에서 28%로 낮아졌지만, 35세 미만은 49%가 한 달에 한 번 이상 예배에 참석해 35세 이상(27%)보다 높았다. 다른 배경에서 개신교로 온 사람 가운데 가톨릭 출신의 비율은 59%에서 72%로 늘었다.",
+        "en": "In an IFOP survey of 700 Protestants in 2024, those identifying with the Lutheran or Reformed churches fell from 56% in 2010 to 38%, while a broad evangelical pole including Pentecostals and Baptists reached 58%. Weekly worship attendance fell from 38% to 28%, but 49% of under-35s attend at least monthly, compared with 27% of those 35 and older. Among converts to Protestantism, the share with a Catholic background rose from 59% to 72%.",
+        "zh-TW": "民調機構IFOP於2024年調查700名新教徒，自認屬於信義宗或改革宗者從2010年的56%降至38%，而包含五旬節派、浸信會在內的廣義福音派達58%。每週參加禮拜的比例從38%降至28%，但35歲以下者有49%每月至少參加一次，高於35歲以上的27%。由其他背景轉入新教者之中，天主教背景的比例從59%升至72%。"
+      },
+      "sources": [
+        13
+      ]
+    },
+    {
+      "asOf": "2020",
+      "tags": [
+        "statistics"
+      ],
+      "title": {
+        "ko": "세속화된 가톨릭 다수 사회",
+        "en": "A secular, historically Catholic society",
+        "zh-TW": "世俗化的天主教傳統社會"
+      },
+      "text": {
+        "ko": "국립통계경제연구소(INSEE)의 2019~2020년 조사(18~59세, 프랑스 본토)에서 종교가 없다는 응답은 51%, 가톨릭 29%, 이슬람 10%였다. 18~49세만 비교하면 가톨릭은 2008~2009년 43%에서 25%로 줄었다. 이 조사는 개신교를 따로 구분해 집계하지 않는다.",
+        "en": "In INSEE's 2019–2020 survey of people aged 18–59 in metropolitan France, 51% reported no religion, 29% were Catholic and 10% Muslim. Among 18–49-year-olds, the Catholic share fell from 43% in 2008–2009 to 25%. The survey does not report Protestants separately.",
+        "zh-TW": "法國國家統計與經濟研究所（INSEE）2019至2020年的調查（法國本土18至59歲）顯示，無宗教者占51%，天主教29%，伊斯蘭教10%。若只比較18至49歲，天主教徒比例從2008至2009年的43%降至25%。這項調查沒有單獨統計新教徒。"
+      },
+      "sources": [
+        14
+      ]
+    },
+    {
+      "asOf": "2026",
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "종교 자유와 정교분리",
+        "en": "Religious freedom and laïcité",
+        "zh-TW": "宗教自由與世俗原則"
+      },
+      "text": {
+        "ko": "프랑스는 오픈도어선교회의 2026년 세계 기독교 박해 순위(상위 50개국)에 들어 있지 않다. 다만 2021년 법으로 예배 협회의 의무가 늘어나면서, 개신교연맹은 각 도(département)마다 담당자를 두어 교회들의 대응을 돕고 있다.",
+        "en": "France is not among the 50 countries on Open Doors' 2026 World Watch List. Since the 2021 law added new obligations for worship associations, the Protestant Federation has appointed a contact person in each département to help churches respond.",
+        "zh-TW": "法國不在敞開的門（Open Doors）2026年「世界守望名單」的50個國家之內。由於2021年的法律為宗教社團增加了新的義務，法國基督新教聯合會在每個省（département）設置聯絡人，協助教會因應。"
+      },
+      "sources": [
+        15,
+        9
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "Jean Calvin (1509-1564)",
+      "publisher": "Musée protestant",
+      "url": "https://museeprotestant.org/en/notice/jean-calvin-1509-1564/",
+      "accessed": "2026-12-07"
+    },
+    {
+      "id": 2,
+      "title": "Protestantism in France",
+      "publisher": {
+        "ko": "Wikipedia (English)",
+        "en": "Wikipedia (English)",
+        "zh-TW": "Wikipedia（英文）"
+      },
+      "url": "https://en.wikipedia.org/wiki/Protestantism_in_France",
+      "accessed": "2026-12-07"
+    },
+    {
+      "id": 3,
+      "title": "Fourth war of Religion and Saint Bartholomew (1572-1573)",
+      "publisher": "Musée protestant",
+      "url": "https://museeprotestant.org/en/notice/quatrieme-guerre-de-religion-et-la-saint-barthelemy-1572-1573/",
+      "accessed": "2026-12-07"
+    },
+    {
+      "id": 4,
+      "title": "The Edict of Nantes (1598)",
+      "publisher": "Musée protestant",
+      "url": "https://www.museeprotestant.org/en/notice/the-edict-of-nantes-1598/",
+      "accessed": "2026-12-07"
+    },
+    {
+      "id": 5,
+      "title": "The Huguenot Refuge",
+      "publisher": "Musée protestant",
+      "url": "https://museeprotestant.org/en/notice/le-refuge-huguenot/",
+      "accessed": "2026-12-07"
+    },
+    {
+      "id": 6,
+      "title": "The Edict of Toleration (November 29th, 1787)",
+      "publisher": "Musée protestant",
+      "url": "https://museeprotestant.org/en/notice/the-edict-of-toleration-november-29th-1787/",
+      "accessed": "2026-12-07"
+    },
+    {
+      "id": 7,
+      "title": "The Law of 1905",
+      "publisher": "Musée protestant",
+      "url": "https://museeprotestant.org/en/notice/the-law-of-1905/",
+      "accessed": "2026-12-07"
+    },
+    {
+      "id": 8,
+      "title": "The French Protestant Federation (FPF)",
+      "publisher": "Musée protestant",
+      "url": "https://museeprotestant.org/en/notice/la-federation-protestante-de-france/",
+      "accessed": "2026-12-07"
+    },
+    {
+      "id": 9,
+      "title": "Présentation de la Fédération protestante de France",
+      "publisher": {
+        "ko": "Fédération protestante de France (2025-07-15)",
+        "en": "Fédération protestante de France (2025-07-15)",
+        "zh-TW": "Fédération protestante de France（2025-07-15）"
+      },
+      "url": "https://www.protestants.org/wp-content/uploads/2025/07/Presentation-FPF.pdf",
+      "accessed": "2026-12-07"
+    },
+    {
+      "id": 10,
+      "title": "National Council of Evangelicals in France",
+      "publisher": {
+        "ko": "Wikipedia (English)",
+        "en": "Wikipedia (English)",
+        "zh-TW": "Wikipedia（英文）"
+      },
+      "url": "https://en.wikipedia.org/wiki/National_Council_of_Evangelicals_in_France",
+      "accessed": "2026-12-07"
+    },
+    {
+      "id": 11,
+      "title": "Projet de loi séparatisme : la Fédération protestante « n'aurait jamais imaginé »",
+      "publisher": {
+        "ko": "Public Sénat (2021-01-28)",
+        "en": "Public Sénat (2021-01-28)",
+        "zh-TW": "Public Sénat（2021-01-28）"
+      },
+      "url": "https://www.publicsenat.fr/actualites/politique/projet-de-loi-separatisme-la-federation-protestante-n-aurait-jamais-imagine",
+      "accessed": "2026-12-07"
+    },
+    {
+      "id": 12,
+      "title": "There are 745,000 evangelical Christians in France",
+      "publisher": {
+        "ko": "Evangelical Focus (2022-12-15)",
+        "en": "Evangelical Focus (2022-12-15)",
+        "zh-TW": "Evangelical Focus（2022-12-15）"
+      },
+      "url": "https://evangelicalfocus.com/europe/19864/there-are-745000-evangelical-christians-in-france",
+      "accessed": "2026-12-07"
+    },
+    {
+      "id": 13,
+      "title": "New data in France shows that evangelicals are now the majority of Protestants",
+      "publisher": {
+        "ko": "Evangelical Focus (2025-03-21)",
+        "en": "Evangelical Focus (2025-03-21)",
+        "zh-TW": "Evangelical Focus（2025-03-21）"
+      },
+      "url": "https://evangelicalfocus.com/europe/30534/new-data-in-france-shows-that-evangelicals-are-now-the-majority-of-protestants",
+      "accessed": "2026-12-07"
+    },
+    {
+      "id": 14,
+      "title": "La diversité religieuse en France : transmissions intergénérationnelles et pratiques selon les origines",
+      "publisher": "Insee Références, Immigrés et descendants d'immigrés, édition 2023",
+      "url": "https://www.insee.fr/fr/statistiques/6793308",
+      "accessed": "2026-12-07"
+    },
+    {
+      "id": 15,
+      "title": "World Watch List 2026",
+      "publisher": "Open Doors Australia",
+      "url": "https://opendoors.org.au/worldwatchlist/",
+      "accessed": "2026-12-07"
+    },
+    {
+      "id": 16,
+      "title": "Creation of the National Council of Evangelicals of France (CNEF)",
+      "publisher": "Musée protestant",
+      "url": "https://museeprotestant.org/en/?p=14774",
+      "accessed": "2026-12-07"
+    }
+  ]
+}

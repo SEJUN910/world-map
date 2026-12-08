@@ -1,0 +1,658 @@
+{
+  "country": "ph",
+  "status": "published",
+  "updated": "2026-12-08",
+  "firstYear": 1899,
+  "title": {
+    "ko": "필리핀 개신교 역사",
+    "en": "History of Protestantism in the Philippines",
+    "zh-TW": "菲律賓基督新教歷史"
+  },
+  "summary": {
+    "ko": "1898년 미국 통치와 함께 시작된 개신교 선교부터 교계 분담 협정, 실리만 대학교와 UCCP·NCCP 설립, 계엄령과 피플파워, 복음주의·은사주의 교회의 성장과 지금의 이슈까지 필리핀 개신교의 흐름을 정리했습니다.",
+    "en": "Philippine Protestant history: the missions that came with US rule in 1898, the comity agreement, Silliman, the UCCP and NCCP, martial law and People Power, evangelical growth and today's issues.",
+    "zh-TW": "從1898年隨美國統治而來的宣教、教派分區協議，到西利曼大學、菲律賓基督聯合教會與全國教會協會的成立、戒嚴與人民力量革命、福音派與靈恩教會的成長及當前議題，整理菲律賓基督新教的發展。"
+  },
+  "overview": {
+    "ko": [
+      "필리핀은 16세기부터 300년 넘게 스페인의 지배를 받으며 아시아에서 가장 큰 가톨릭 국가가 됐다. 개신교가 자리를 잡은 것은 1898년 미국-스페인 전쟁으로 필리핀이 미국의 통치 아래 들어간 뒤였다. 1899년 감리교와 장로교 선교사가 들어왔고, 침례교·연합형제교회·그리스도의 제자교회·회중교회·기독교선교연맹이 뒤따랐다. 1901년 선교부들은 복음주의 연합을 만들고 지역을 나눠 맡았으며, 학교와 병원, 타갈로그어를 비롯한 필리핀 언어 성경 번역에 힘을 쏟았다.",
+      "필리핀인의 손으로 세운 교회도 일찍 나타났다. 1909년 니콜라스 사모라가 감리교에서 나와 IEMELIF를 세웠고, 가톨릭에서 갈라져 나온 필리핀 독립교회(1902년)는 개신교는 아니지만 뒤에 미국 성공회와 손을 잡았다. 1948년에는 여러 교단이 합쳐 필리핀 그리스도연합교회(UCCP)를 세웠고, 1963년 필리핀 교회협의회(NCCP), 1965년 필리핀 복음주의교회협의회(PCEC)가 생겼다. 1972~1986년 계엄령 시기에는 교회 안에서 인권 운동과 저항이 일었고, 1992년에는 UCCP 교인 피델 라모스가 첫 개신교인 대통령이 됐다.",
+      "1970년대 말부터는 예수는주님교회(JIL) 같은 오순절·은사주의 교회가 빠르게 자랐다. 2020년 인구주택총조사에서 로마가톨릭은 78.8%였고, 퓨리서치센터의 2026년 조사에서는 성인의 12%가 개신교인이라고 답했다. 필리핀 토착 교회인 이글레시아 니 크리스토(2020년 2.6%)는 이 글에서 개신교로 세지 않는다."
+    ],
+    "en": [
+      "Ruled by Spain for more than 300 years from the sixteenth century, the Philippines became Asia's largest Catholic country. Protestantism took root only after the Spanish–American War of 1898 placed the islands under US rule. Methodist and Presbyterian missionaries arrived in 1899, followed by Baptists, United Brethren, Disciples of Christ, Congregationalists and the Christian and Missionary Alliance. In 1901 the missions formed an Evangelical Union and divided the country among themselves, and they put their energy into schools, hospitals and Bible translation into Tagalog and other Philippine languages.",
+      "Filipino-led churches appeared early. In 1909 Nicolas Zamora left the Methodists to found the IEMELIF, and the Philippine Independent Church (1902), which broke away from Rome and is not counted as Protestant, later joined in communion with the US Episcopal Church. In 1948 several denominations merged into the United Church of Christ in the Philippines (UCCP); the National Council of Churches in the Philippines (NCCP) followed in 1963 and the Philippine Council of Evangelical Churches (PCEC) in 1965. Under martial law (1972–1986) human-rights work and resistance grew inside the churches, and in 1992 Fidel Ramos, a UCCP member, became the first Protestant president.",
+      "From the late 1970s Pentecostal and charismatic churches such as the Jesus Is Lord Church (JIL) grew quickly. The 2020 census counted 78.8% of the population as Roman Catholic, while 12% of adults told a 2026 Pew Research Center survey that they are Protestant. The Iglesia ni Cristo, an indigenous Filipino church (2.6% in 2020), is not counted as Protestant here."
+    ],
+    "zh-TW": [
+      "菲律賓自16世紀起受西班牙統治三百多年，成為亞洲最大的天主教國家。基督新教要到1898年美西戰爭後菲律賓轉由美國統治，才真正扎根。1899年衛理公會與長老會宣教士抵達，浸信會、聯合弟兄會、基督門徒會、公理會及宣道會隨後跟進。1901年各差會組成福音聯盟並劃分宣教區域，致力於學校、醫院，以及他加祿語等菲律賓語言的聖經翻譯。",
+      "由菲律賓人自己建立的教會也很早出現。1909年尼古拉斯·薩莫拉（Nicolas Zamora）脫離衛理公會，創立IEMELIF；1902年脫離羅馬天主教的菲律賓獨立教會雖不屬基督新教，後來與美國聖公會建立共融關係。1948年多個宗派合併為菲律賓基督聯合教會（UCCP），1963年成立菲律賓全國教會協會（NCCP），1965年成立菲律賓福音派教會聯會（PCEC）。1972至1986年戒嚴期間，教會內部興起人權運動與抵抗；1992年，UCCP信徒羅慕斯（Fidel Ramos）成為第一位基督新教徒總統。",
+      "1970年代末起，耶穌是主教會（JIL）等五旬節派與靈恩派教會快速成長。2020年人口普查中羅馬天主教徒占78.8%，皮尤研究中心2026年的調查則有12%的成年人自認是基督新教徒。菲律賓本土的基督教會（Iglesia ni Cristo，2020年占2.6%）在本文中不計入基督新教。"
+    ]
+  },
+  "events": [
+    {
+      "year": "1898",
+      "from": 1898,
+      "tags": [
+        "politics",
+        "mission"
+      ],
+      "title": {
+        "ko": "미국 통치와 첫 개신교 예배",
+        "en": "US rule and the first Protestant service",
+        "zh-TW": "美國統治與第一場基督新教禮拜"
+      },
+      "text": {
+        "ko": "1898년 미국-스페인 전쟁으로 필리핀이 미국의 통치 아래 들어가면서 300년 넘게 이어진 스페인 통치가 끝났다. 그해 8월 28일 감리교 군목 조지 스털이 카비테의 한 지하 감옥에서 주로 미군 병사들을 대상으로 필리핀 최초의 개신교 예배를 인도했다.",
+        "en": "The Spanish–American War of 1898 brought the Philippines under US rule and ended more than 300 years of Spanish rule. On 28 August 1898 the Methodist chaplain George Stull led the first Protestant service in the islands, held in a dungeon in Cavite for a congregation made up mostly of American soldiers.",
+        "zh-TW": "1898年美西戰爭後，菲律賓轉由美國統治，西班牙三百多年的統治隨之結束。同年8月28日，衛理公會隨軍牧師史塔爾（George Stull）在甲米地（Cavite）一處地牢中主持菲律賓第一場基督新教禮拜，會眾多為美軍士兵。"
+      },
+      "sources": [
+        1,
+        5
+      ]
+    },
+    {
+      "year": "1899",
+      "from": 1899,
+      "tags": [
+        "mission",
+        "founding"
+      ],
+      "title": {
+        "ko": "감리교와 장로교 선교 시작",
+        "en": "Methodist and Presbyterian missions begin",
+        "zh-TW": "衛理公會與長老會開始宣教"
+      },
+      "text": {
+        "ko": "감리교 감독 제임스 소번이 1899년 초 마닐라에 와서 3월 5일 테아트로 필리피노에서 기록상 첫 개신교 설교를 했고, 필리핀 국가역사위원회(NHCP)는 이날을 오늘날 센트럴 연합감리교회의 시작으로 본다. 장로교 선교사들도 1899년 4월 무렵부터 들어와 개척 선교사 제임스 B. 로저스가 마닐라에 가정교회를 세웠고, 1900년 1월 첫 필리핀인 교회를 조직했다.",
+        "en": "Methodist Bishop James M. Thoburn came to Manila in early 1899 and on 5 March gave the first recorded Protestant sermon at the Teatro Filipino; the National Historical Commission of the Philippines counts that day as the founding of today's Central United Methodist Church. Presbyterian missionaries began arriving by April 1899, the pioneer James B. Rodgers gathered house churches in Manila, and a first Filipino congregation was organised by January 1900.",
+        "zh-TW": "衛理公會會督托本（James M. Thoburn）於1899年初抵達馬尼拉，3月5日在菲律賓劇院（Teatro Filipino）講了有紀錄的第一篇基督新教講道；菲律賓國家歷史委員會（NHCP）將這一天視為今日中央聯合衛理公會的創立日。長老會宣教士也自1899年4月起陸續抵達，先驅宣教士羅傑斯（James B. Rodgers）在馬尼拉建立家庭教會，並於1900年1月組成第一個菲律賓人教會。"
+      },
+      "sources": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "image": {
+        "file": "File:The Central United Methodist Church (Manila) 05.jpg",
+        "alt": {
+          "ko": "마닐라의 센트럴 연합감리교회 건물(2023년)",
+          "en": "Central United Methodist Church in Manila (2023)",
+          "zh-TW": "馬尼拉的中央聯合衛理公會教堂（2023年）"
+        },
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/The_Central_United_Methodist_Church_%28Manila%29_05.jpg/960px-The_Central_United_Methodist_Church_%28Manila%29_05.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:The_Central_United_Methodist_Church_(Manila)_05.jpg",
+        "width": 640,
+        "height": 480,
+        "author": "Gdfrdymldo1999",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    },
+    {
+      "year": "1899–1905",
+      "from": 1899,
+      "to": 1905,
+      "tags": [
+        "bible"
+      ],
+      "title": {
+        "ko": "성경 보급과 첫 타갈로그어 완역 성경",
+        "en": "Bible distribution and the first complete Tagalog Bible",
+        "zh-TW": "聖經發行與第一部他加祿語全本聖經"
+      },
+      "text": {
+        "ko": "미국성서공회가 마닐라 대리인으로 보낸 제이 굿리치가 1899년 11월 26일 도착해 나흘 뒤 첫 성경 보급소를 열었고, 이를 필리핀성서공회 활동의 공식 출발로 본다. 미국성서공회와 영국성서공회가 함께 번역한 타갈로그어 신약(1903년)과 구약(1905년)은 필리핀 언어로 된 첫 완역 성경 『앙 비블리아』가 됐고, 뒤이어 세부아노어·일로카노어·힐리가이논어 성경도 나왔다.",
+        "en": "Jay Goodrich, sent by the American Bible Society as its Manila agent, arrived on 26 November 1899 and opened the first Bible depot four days later, which is counted as the formal start of Bible Society work in the Philippines. The Tagalog New Testament (1903) and Old Testament (1905), translated jointly by the American and the British and Foreign Bible Societies, formed Ang Biblia, the first complete Bible in a Philippine language; Cebuano, Ilocano and Hiligaynon Bibles followed.",
+        "zh-TW": "美國聖經公會派駐馬尼拉的代表古德里奇（Jay Goodrich）於1899年11月26日抵達，四天後開設第一個聖經發行處，被視為菲律賓聖經公會工作的正式開端。美國聖經公會與英國聖經公會合譯的他加祿語新約（1903年）與舊約（1905年），合成第一部菲律賓語言全本聖經《Ang Biblia》，其後宿霧語、伊洛卡諾語、希利蓋農語聖經也相繼出版。"
+      },
+      "sources": [
+        5,
+        6
+      ]
+    },
+    {
+      "year": "1900–1909",
+      "from": 1900,
+      "to": 1909,
+      "tags": [
+        "founding",
+        "split_union"
+      ],
+      "title": {
+        "ko": "니콜라스 사모라와 첫 필리핀인 개신교단",
+        "en": "Nicolas Zamora and the first Filipino Protestant church",
+        "zh-TW": "薩莫拉與第一個菲律賓人基督新教宗派"
+      },
+      "text": {
+        "ko": "1899년 7월 마닐라의 감리교 예배에서 통역이 오지 않자 니콜라스 사모라가 대신 설교했고, 그는 1900년 3월 10일 소번 감독에게 집사 안수를 받아 필리핀인 첫 개신교 목사가 됐다. 필리핀인 사역자가 선교부 의결권을 갖지 못하는 등의 차별에 반발한 그는 1909년 2월 21일 감리교를 떠나 '필리핀 제도 복음주의 감리교회(IEMELIF)'를 세웠고, 이 일로 교계 분담 협정은 크게 흔들렸다.",
+        "en": "When the interpreter failed to appear at a Methodist service in Manila in July 1899, Nicolas Zamora preached instead, and on 10 March 1900 Bishop Thoburn ordained him a deacon, the first Filipino ordained as a Protestant minister. Objecting to the second-class position of Filipino workers, who could not vote in the mission's councils, he left the Methodists on 21 February 1909 and founded the Iglesia Evangelica Metodista en las Islas Filipinas (IEMELIF), a break that shook the comity agreement.",
+        "zh-TW": "1899年7月馬尼拉一場衛理公會禮拜的翻譯缺席，薩莫拉（Nicolas Zamora）臨時代為講道；1900年3月10日他由托本會督按立為會吏，成為第一位受按立的菲律賓人基督新教牧師。他不滿菲律賓同工在差會中沒有表決權等次等待遇，1909年2月21日脫離衛理公會，創立菲律賓群島福音衛理公會（IEMELIF），也動搖了教派分區協議。"
+      },
+      "sources": [
+        7,
+        8
+      ],
+      "image": {
+        "file": "File:Bishop Nicolas Zamora in 1904 newspaper cropped.jpg",
+        "alt": {
+          "ko": "1904년 미국 신문에 실린 니콜라스 사모라",
+          "en": "Nicolas Zamora in a 1904 American newspaper",
+          "zh-TW": "1904年美國報紙上的薩莫拉"
+        },
+        "src": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Bishop_Nicolas_Zamora_in_1904_newspaper_cropped.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Bishop_Nicolas_Zamora_in_1904_newspaper_cropped.jpg",
+        "width": 640,
+        "height": 983,
+        "author": "Unknown author",
+        "license": "Public domain"
+      }
+    },
+    {
+      "year": "1901",
+      "from": 1901,
+      "tags": [
+        "split_union",
+        "mission"
+      ],
+      "title": {
+        "ko": "복음주의 연합과 교계 분담 협정",
+        "en": "The Evangelical Union and the comity agreement",
+        "zh-TW": "福音聯盟與教派分區協議"
+      },
+      "text": {
+        "ko": "1901년 마닐라에 모인 개신교 선교부들은 '필리핀 제도 복음주의 연합'을 만들고, 교단끼리 경쟁하지 않도록 선교 지역을 나눴다. 대체로 감리교는 마닐라 북쪽 루손 평야, 장로교는 비콜·남부 타갈로그와 비사야 일부, 침례교는 서부 비사야, 회중교회는 민다나오를 맡았다. 성공회와 재림교회는 전국에서 일하기를 원해 협정에 들어가지 않았다.",
+        "en": "Meeting in Manila in 1901, the Protestant missions formed the Evangelical Union of the Philippine Islands and divided the country so that denominations would not compete. Broadly, the Methodists took lowland Luzon north of Manila, the Presbyterians Bicol, the southern Tagalog region and parts of the Visayas, the Baptists the western Visayas and the Congregationalists Mindanao. The Episcopalians and Seventh-day Adventists stayed out, wanting to work throughout the islands.",
+        "zh-TW": "1901年各基督新教差會在馬尼拉集會，成立菲律賓群島福音聯盟，並劃分宣教區域以免宗派互相競爭。大致上，衛理公會負責馬尼拉以北的呂宋平原，長老會負責比科爾、南他加祿地區及部分米沙鄢，浸信會負責西米沙鄢，公理會負責民答那峨。聖公會與基督復臨安息日會希望在全國工作，沒有加入協議。"
+      },
+      "sources": [
+        3,
+        8
+      ]
+    },
+    {
+      "year": "1901",
+      "from": 1901,
+      "tags": [
+        "social"
+      ],
+      "title": {
+        "ko": "실리만 학교 개교",
+        "en": "Silliman Institute opens",
+        "zh-TW": "西利曼學院開學"
+      },
+      "text": {
+        "ko": "1901년 8월 28일 장로교 선교사 데이비드 히바드와 로라 히바드 부부가 네그로스섬 두마게테에서 실리만 학교의 수업을 시작했다. 미국 사업가 호러스 B. 실리먼의 후원으로 세워졌고 첫날 학생은 남학생 15명이었다. 필리핀 최초의 개신교 학교로 꼽히는 이 학교는 지금 학생 약 1만 100명의 실리만 대학교가 됐다.",
+        "en": "On 28 August 1901 the Presbyterian missionaries David and Laura Hibbard began classes at Silliman Institute in Dumaguete on the island of Negros. Funded through the businessman Horace B. Silliman, it opened with 15 boys. Described as the first Protestant school in the Philippines, it is now Silliman University, with about 10,100 students.",
+        "zh-TW": "1901年8月28日，長老會宣教士希巴德夫婦（David and Laura Hibbard）在內格羅斯島杜馬蓋地（Dumaguete）的西利曼學院開始上課。學校由美國商人西利曼（Horace B. Silliman）捐助設立，開學第一天有15名男學生。這所被稱為菲律賓第一所基督新教學校的學院，如今已成為約有10,100名學生的西利曼大學。"
+      },
+      "sources": [
+        9,
+        3
+      ],
+      "image": {
+        "file": "File:Silliman Hall from the southwest.jpg",
+        "alt": {
+          "ko": "두마게테 실리만 대학교의 실리만 홀",
+          "en": "Silliman Hall at Silliman University, Dumaguete",
+          "zh-TW": "杜馬蓋地西利曼大學的西利曼樓"
+        },
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Silliman_Hall_from_the_southwest.jpg/960px-Silliman_Hall_from_the_southwest.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Silliman_Hall_from_the_southwest.jpg",
+        "width": 640,
+        "height": 427,
+        "author": "National Historical Commission of the Philippines",
+        "license": "Public domain"
+      }
+    },
+    {
+      "year": "1902",
+      "from": 1902,
+      "tags": [
+        "founding"
+      ],
+      "title": {
+        "ko": "필리핀 독립교회 출범 (배경)",
+        "en": "The Philippine Independent Church (context)",
+        "zh-TW": "菲律賓獨立教會成立（背景）"
+      },
+      "text": {
+        "ko": "1902년 8월 3일 이사벨로 데 로스 레예스가 로마가톨릭에서 독립한 필리핀 독립교회의 설립을 선포했고, 가톨릭 사제였던 그레고리오 아글리파이가 첫 최고 주교가 됐다. 개신교 교회는 아니지만 1904년 무렵에는 필리핀 그리스도인의 4분의 1에서 3분의 1이 이 교회를 따랐다. 1948년 미국 성공회가 이 교회의 주교 3명을 서품했고, 1961년부터 두 교회는 완전한 친교 관계에 있다.",
+        "en": "On 3 August 1902 Isabelo de los Reyes proclaimed the Philippine Independent Church, independent of Rome, with the Catholic priest Gregorio Aglipay as its first supreme bishop. Though not a Protestant church, by about 1904 it claimed the loyalty of a quarter to a third of Filipino Christians. US Episcopalians consecrated three of its bishops in 1948, and the two churches have been in full communion since 1961.",
+        "zh-TW": "1902年8月3日，德洛斯雷耶斯（Isabelo de los Reyes）宣布成立脫離羅馬的菲律賓獨立教會，天主教神父阿格里派（Gregorio Aglipay）出任首任最高主教。它雖不屬基督新教，但在1904年前後獲得菲律賓四分之一到三分之一基督徒的支持。1948年美國聖公會為該教會祝聖三位主教，1961年起兩會維持完全共融關係。"
+      },
+      "sources": [
+        10
+      ]
+    },
+    {
+      "year": "1948",
+      "from": 1948,
+      "tags": [
+        "split_union",
+        "founding"
+      ],
+      "title": {
+        "ko": "필리핀 그리스도연합교회(UCCP) 출범",
+        "en": "The United Church of Christ in the Philippines is formed",
+        "zh-TW": "菲律賓基督聯合教會成立"
+      },
+      "text": {
+        "ko": "1948년 5월 25일 마닐라 엘린우드 말라테 교회에서 열린 창립 총회에서 연합복음교회(1929년 장로교·회중교회·연합형제교회가 합친 교회), 필리핀 감리교회, 필리핀 복음교회 등이 합쳐 필리핀 그리스도연합교회(UCCP)를 세웠다. 세계교회협의회(WCC)에 따르면 교인은 약 150만 명, 교회는 2,564곳이다.",
+        "en": "On 25 May 1948, at a founding assembly in Ellinwood Malate Church in Manila, the United Evangelical Church (a 1929 union of Presbyterian, Congregational and United Brethren churches), the Philippine Methodist Church, the Evangelical Church in the Philippines and others merged to form the United Church of Christ in the Philippines (UCCP). The World Council of Churches lists about 1.5 million members in 2,564 congregations.",
+        "zh-TW": "1948年5月25日，在馬尼拉埃林伍德馬拉特教會（Ellinwood Malate Church）舉行的成立大會上，聯合福音教會（1929年由長老會、公理會與聯合弟兄會合併而成）、菲律賓衛理公會、菲律賓福音教會等合併為菲律賓基督聯合教會（UCCP）。根據普世教會協會（WCC）資料，該會約有150萬信徒、2,564間教會。"
+      },
+      "sources": [
+        11,
+        4,
+        12,
+        13
+      ],
+      "image": {
+        "file": "File:Ellinwood Malate Church.jpg",
+        "alt": {
+          "ko": "UCCP 창립 총회가 열린 마닐라 엘린우드 말라테 교회",
+          "en": "Ellinwood Malate Church in Manila, where the UCCP was founded",
+          "zh-TW": "UCCP成立大會所在的馬尼拉埃林伍德馬拉特教會"
+        },
+        "src": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Ellinwood_Malate_Church.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Ellinwood_Malate_Church.jpg",
+        "width": 640,
+        "height": 1131,
+        "author": "Historical Marker Hunter Pilipinas",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    },
+    {
+      "year": "1963",
+      "from": 1963,
+      "tags": [
+        "split_union",
+        "founding"
+      ],
+      "title": {
+        "ko": "필리핀 교회협의회(NCCP) 결성",
+        "en": "The National Council of Churches in the Philippines",
+        "zh-TW": "菲律賓全國教會協會成立"
+      },
+      "text": {
+        "ko": "1963년 로마가톨릭이 아닌 교단들의 에큐메니컬 협의체로 필리핀 교회협의회(NCCP)가 세워졌다. 1901년 복음주의 연합, 1929년 전국기독교협의회, 1949년 필리핀 기독교회연맹으로 이어진 교단 협력을 이은 것으로, UCCP, 필리핀 성공회, 필리핀 침례교회 연합회, 필리핀 루터교회 등이 회원이다.",
+        "en": "The National Council of Churches in the Philippines (NCCP) was founded in 1963 as an ecumenical fellowship of non-Roman Catholic denominations. It continued a line of cooperation running through the Evangelical Union (1901), the National Christian Council (1929) and the Philippine Federation of Christian Churches (1949); its members include the UCCP, the Episcopal Church in the Philippines, the Convention of Philippine Baptist Churches and the Lutheran Church in the Philippines.",
+        "zh-TW": "1963年，菲律賓全國教會協會（NCCP）作為非羅馬天主教宗派的普世合一團契成立。它延續了1901年福音聯盟、1929年全國基督教協會、1949年菲律賓基督教會聯合會一路以來的宗派合作，會員包括UCCP、菲律賓聖公會、菲律賓浸信會聯會與菲律賓信義會等。"
+      },
+      "sources": [
+        14,
+        15,
+        25,
+        26
+      ]
+    },
+    {
+      "year": "1965",
+      "from": 1965,
+      "tags": [
+        "founding",
+        "split_union"
+      ],
+      "title": {
+        "ko": "오순절 교회와 필리핀 복음주의교회협의회(PCEC)",
+        "en": "Pentecostals and the Philippine Council of Evangelical Churches",
+        "zh-TW": "五旬節教會與菲律賓福音派教會聯會"
+      },
+      "text": {
+        "ko": "1921년 연합자유복음교회 선교사, 1926년 미국 하나님의성회 선교사가 들어오면서 오순절 운동이 시작됐다. 1965년 하나님의성회, 포스퀘어 복음교회, 하나님의교회 등 복음주의 교단들이 필리핀 복음주의교회협의회(PCEC)를 만들었다(1964년으로 적는 자료도 있다). PCEC는 지금 회원 교회가 5만 5,000곳이라고 밝힌다.",
+        "en": "Pentecostalism began with missionaries of the United Free Gospel Church in 1921 and an American Assemblies of God missionary in 1926. In 1965 evangelical denominations including the Assemblies of God, the Church of the Foursquare Gospel and the Church of God formed what became the Philippine Council of Evangelical Churches (PCEC); some sources give 1964. The PCEC now describes itself as a network of 55,000 member churches.",
+        "zh-TW": "1921年聯合自由福音會宣教士、1926年美國神召會宣教士抵達，五旬節運動由此開始。1965年，神召會、四方福音會、上帝教會等福音派宗派組成後來的菲律賓福音派教會聯會（PCEC）（也有資料記為1964年）。PCEC目前自稱擁有55,000間會員教會。"
+      },
+      "sources": [
+        16,
+        25,
+        27
+      ]
+    },
+    {
+      "year": "1972–1986",
+      "from": 1972,
+      "to": 1986,
+      "tags": [
+        "politics",
+        "persecution"
+      ],
+      "title": {
+        "ko": "계엄령 시대와 1986년 피플파워",
+        "en": "Martial law and the 1986 People Power revolution",
+        "zh-TW": "戒嚴時期與1986年人民力量革命"
+      },
+      "text": {
+        "ko": "1972년 마르코스가 계엄령을 선포한 뒤 UCCP와 연합감리교회 안에서 반대 운동이 일었고, 1973~1987년 NCCP 총무를 지낸 라 베른 메르카도 감독은 인권 옹호에 힘썼다. 감리교 청년 지도자 로메오 크리스모는 1980년 실종됐다. 1986년 2월 에드사(EDSA) 시위 때 PCEC는 기도회를 호소하고 바리케이드의 복음주의 단체들에 물자를 보냈으며, 나흘 만에 마르코스가 물러나고 코라손 아키노가 대통령이 됐다.",
+        "en": "After Ferdinand Marcos declared martial law in 1972, opposition movements grew within the UCCP and the United Methodist Church, and Bishop La Verne Mercado, NCCP general secretary from 1973 to 1987, worked for human rights. The Methodist youth leader Romeo Crismo disappeared in 1980. During the EDSA protests of February 1986 the PCEC called for prayer meetings and sent supplies to evangelical groups at the barricades; after four days Marcos stepped down and Corazon Aquino became president.",
+        "zh-TW": "1972年馬可仕宣布戒嚴後，UCCP與聯合衛理公會內部出現反對運動；1973至1987年擔任NCCP總幹事的梅卡多會督（La Verne Mercado）致力於人權倡議。衛理公會青年領袖克里斯莫（Romeo Crismo）於1980年失蹤。1986年2月乙沙（EDSA）示威期間，PCEC呼籲舉行禱告會，並向街壘旁的福音派團體運送物資；四天後馬可仕下台，柯拉蓉·艾奎諾就任總統。"
+      },
+      "sources": [
+        17,
+        16
+      ]
+    },
+    {
+      "year": "1978",
+      "from": 1978,
+      "tags": [
+        "revival",
+        "founding"
+      ],
+      "title": {
+        "ko": "예수는주님교회와 은사주의의 성장",
+        "en": "Jesus Is Lord Church and charismatic growth",
+        "zh-TW": "耶穌是主教會與靈恩運動的成長"
+      },
+      "text": {
+        "ko": "1978년 필리핀 폴리테크닉 대학교에서 가르치던 에디 비야누에바가 학생 15명과 함께 예수는주님교회(JIL)를 시작했고, 이 교회는 지금 70개국에 있다. 1980년대 초에는 가톨릭 은사주의 운동인 엘 샤다이가 마이크 벨라르데의 라디오 방송에서 생겨나 2000년까지 신도 700만 명을 주장했다. 2006년 퓨리서치센터 조사에서 개신교인 10명 중 7명 가까이가 오순절파이거나 은사주의자였다.",
+        "en": "In 1978 Eddie Villanueva, then teaching at the Polytechnic University of the Philippines, started the Jesus Is Lord Church (JIL) with 15 students; it is now present in 70 countries. In the early 1980s the Catholic charismatic movement El Shaddai grew out of Mike Velarde's radio programme and claimed 7 million members by 2000. In a 2006 Pew Research Center survey nearly seven in ten Filipino Protestants were Pentecostal or charismatic.",
+        "zh-TW": "1978年，在菲律賓理工大學任教的維拉紐瓦（Eddie Villanueva）帶著15名學生創立耶穌是主教會（JIL），如今已遍及70個國家。1980年代初，天主教靈恩運動「El Shaddai」由維拉爾德（Mike Velarde）的廣播節目發展而來，到2000年自稱有700萬成員。皮尤研究中心2006年的調查顯示，近七成菲律賓基督新教徒屬於五旬節派或靈恩派。"
+      },
+      "sources": [
+        18,
+        16
+      ]
+    },
+    {
+      "year": "1992",
+      "from": 1992,
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "첫 개신교인 대통령 피델 라모스",
+        "en": "Fidel Ramos, the first Protestant president",
+        "zh-TW": "第一位基督新教徒總統羅慕斯"
+      },
+      "text": {
+        "ko": "1986년 마르코스 정권과 결별해 피플파워에 힘을 보탰던 피델 라모스가 1992년 대통령 선거에서 23%가 안 되는 득표로 당선됐다. 가톨릭이 압도적인 나라에서 처음 당선된 개신교인 대통령으로, UCCP 교인이었다.",
+        "en": "Fidel Ramos, whose break with the Marcos government in 1986 helped the People Power uprising, won the 1992 presidential election with less than 23% of the vote. A member of the UCCP, he was the first Protestant elected president of the overwhelmingly Catholic country.",
+        "zh-TW": "1986年與馬可仕政權決裂、助成人民力量革命的羅慕斯（Fidel Ramos），在1992年總統大選中以不到23%的得票當選。他是UCCP信徒，也是這個天主教徒占絕大多數的國家第一位當選的基督新教徒總統。"
+      },
+      "sources": [
+        19,
+        20
+      ]
+    }
+  ],
+  "issues": [
+    {
+      "asOf": "2026",
+      "tags": [
+        "statistics"
+      ],
+      "title": {
+        "ko": "개신교인 규모: 인구조사와 여론조사",
+        "en": "How many Protestants: census and surveys",
+        "zh-TW": "基督新教徒有多少：普查與民調"
+      },
+      "text": {
+        "ko": "2020년 인구주택총조사에서 1억 800만여 명 가운데 로마가톨릭은 78.8%였고, 개신교는 교단별로 따로 집계돼 재림교회 0.8%, 성경침례교회 0.5%, UCCP 0.4% 등으로 나뉘었다. 이글레시아 니 크리스토는 2.6%였다. 퓨리서치센터 조사에서 스스로 개신교인이라고 답한 성인은 2015년 6%, 2018년 13%, 2024년 11%, 2026년 봄 12%로 오르내렸고, 가톨릭은 2026년 76%였다.",
+        "en": "Of more than 108 million people counted in the 2020 census, 78.8% were Roman Catholic; Protestants were counted denomination by denomination, for example Seventh-day Adventists 0.8%, the Bible Baptist Church 0.5% and the UCCP 0.4%. The Iglesia ni Cristo was 2.6%. In Pew Research Center surveys the share of adults calling themselves Protestant moved between 6% (2015), 13% (2018), 11% (2024) and 12% (spring 2026), while Catholics were 76% in 2026.",
+        "zh-TW": "2020年人口普查的1億800多萬人中，羅馬天主教徒占78.8%；基督新教按宗派分別統計，例如基督復臨安息日會0.8%、聖經浸信會0.5%、UCCP 0.4%。Iglesia ni Cristo占2.6%。皮尤研究中心的調查中，自認為基督新教徒的成年人比例在2015年6%、2018年13%、2024年11%、2026年春季12%之間起伏，天主教徒在2026年為76%。"
+      },
+      "sources": [
+        21,
+        22
+      ]
+    },
+    {
+      "asOf": "2023",
+      "tags": [
+        "politics",
+        "persecution"
+      ],
+      "title": {
+        "ko": "교회를 겨냥한 '레드 태깅'",
+        "en": "'Red-tagging' of churches",
+        "zh-TW": "針對教會的「赤色標籤」"
+      },
+      "text": {
+        "ko": "2019년 11월 5일 국방부가 의회 브리핑에서 NCCP를 공산 반군의 '전위 조직' 명단에 올렸고, 세계교회협의회는 이런 '레드 태깅'이 공격에 청신호를 주는 것이라고 반발했다. 2022년 11월에는 UCCP 목사 에드윈 에가르가 70여 명과 함께 테러 지원 혐의로 체포됐다(당사자들은 부인). 미국 국무부의 2023년 종교자유 보고서에 따르면 가톨릭 주교회의와 NCCP는 교회 지도자에 대한 레드 태깅이 정치적 동기에 따른 것이라고 밝혔다.",
+        "en": "On 5 November 2019 the Department of National Defense put the NCCP on a list of 'front organizations' of communist rebels presented to Congress, and the World Council of Churches said such 'red-tagging' gives a green light to attacks. In November 2022 the UCCP pastor Edwin Egar was arrested with more than 70 others on terrorism-support charges, which they deny. The US State Department's 2023 religious freedom report records the Catholic bishops' conference and the NCCP saying that red-tagging of church leaders was politically motivated.",
+        "zh-TW": "2019年11月5日，國防部在國會簡報中將NCCP列入共產叛軍「外圍組織」名單，普世教會協會回應說，這種「赤色標籤」等於為攻擊開綠燈。2022年11月，UCCP牧師埃加（Edwin Egar）與70多人一同以資助恐怖主義罪名被捕，當事人否認指控。美國國務院2023年宗教自由報告記載，天主教主教團與NCCP表示，對教會領袖貼上赤色標籤具有政治動機。"
+      },
+      "sources": [
+        15,
+        23,
+        24
+      ]
+    },
+    {
+      "asOf": "2023",
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "복음주의 교회와 정치",
+        "en": "Evangelical churches in politics",
+        "zh-TW": "福音派教會與政治"
+      },
+      "text": {
+        "ko": "JIL 창립자 에디 비야누에바는 2004년 '국가 도덕 갱신'을 내걸고 대통령 선거에 나섰으나 최하위에 그쳤다. 그는 지금 정당명부 CIBAC 소속 하원의원이며, 2023년 10월 마닐라 리살 공원에서 열린 JIL 창립 45주년 집회에는 경찰 추산 2만 5,000명이 모였다.",
+        "en": "The JIL founder Eddie Villanueva ran for president in 2004 on a platform of 'national moral renewal' and finished last. He now sits in Congress for the CIBAC party-list, and the JIL's 45th-anniversary rally in Manila's Rizal Park in October 2023 drew 25,000 people by a police estimate.",
+        "zh-TW": "JIL創辦人維拉紐瓦於2004年以「國家道德更新」為訴求參選總統，結果敬陪末座。他目前是政黨名單CIBAC的眾議員；2023年10月在馬尼拉黎剎公園舉行的JIL創立45週年集會，警方估計有2萬5,000人參加。"
+      },
+      "sources": [
+        16,
+        18
+      ]
+    },
+    {
+      "asOf": "2024",
+      "tags": [
+        "statistics"
+      ],
+      "title": {
+        "ko": "신앙생활과 공적 영역",
+        "en": "Religious practice and public life",
+        "zh-TW": "信仰生活與公共領域"
+      },
+      "text": {
+        "ko": "퓨리서치센터의 2024년 조사에서 개신교인의 88%가 매일 기도한다고 답해 가톨릭(77%)보다 높았다. 성경과 국민의 뜻이 충돌할 때 성경이 더 큰 영향을 가져야 한다는 응답은 개신교인 63%, 가톨릭 31%였고, 조상의 영이 사람을 돕거나 해칠 수 있다고 믿는 비율은 개신교인 26%, 가톨릭 56%였다.",
+        "en": "In Pew Research Center surveys from 2024, 88% of Filipino Protestants said they pray daily, compared with 77% of Catholics. When the Bible and the will of the people conflict, 63% of Protestants but 31% of Catholics said the Bible should have more influence, and 26% of Protestants, against 56% of Catholics, believed ancestors' spirits can help or hurt them.",
+        "zh-TW": "皮尤研究中心2024年的調查中，88%的菲律賓基督新教徒表示每天禱告，高於天主教徒的77%。當聖經與民意衝突時，63%的基督新教徒認為應以聖經為重，天主教徒則為31%；相信祖先之靈能幫助或傷害人的比例，基督新教徒為26%，天主教徒為56%。"
+      },
+      "sources": [
+        22
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "Philippines' oldest Protestant church marks 125th anniversary",
+      "publisher": "Daily Tribune (2025-09-01)",
+      "url": "https://tribune.net.ph/2025/08/31/philippines-oldest-protestant-church-marks-125th-anniversary",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 2,
+      "title": "Thoburn, James Mills (1836-1922)",
+      "publisher": "History of Missiology, Boston University School of Theology",
+      "url": "https://www.bu.edu/missiology/missionary-biography/t-u-v/thoburn-james-mills-1836-1922",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 3,
+      "title": "United Presbyterian Church in the U.S.A. Commission on Ecumenical Mission and Relations Secretaries' Files: Philippine Mission (RG 85)",
+      "publisher": "Presbyterian Historical Society",
+      "url": "https://pcusa.org/historical-society/collections/research-tools/guides-archival-collections/rg-85",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 4,
+      "title": "ELLINWOOD MALATE CHURCH AT 100: A Century Of God's Faithfulness",
+      "publisher": "The Philippine Star (2007-10-21)",
+      "url": "https://www.philstar.com/starweek-magazine/2007/10/21/22534/ellinwood-malate-church-100-century-godrsquos-faithfulness",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 5,
+      "title": "No Boundaries: Philippine Bible Society Celebrates 125 Years of Bible Ministry",
+      "publisher": "United Bible Societies (2024-12-12)",
+      "url": "https://unitedbiblesocieties.org/no-boundaries-philippine-bible-society-celebrates-125-years-of-bible-ministry/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 6,
+      "title": "About the Philippine Bible Society",
+      "publisher": "Philippine Bible Society",
+      "url": "https://bible.org.ph/pbs/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 7,
+      "title": "Zamora, Nicolas",
+      "publisher": "History of Missiology, Boston University School of Theology",
+      "url": "https://www.bu.edu/missiology/2020/02/28/zamora-nicolas/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 8,
+      "title": "Comity Agreement",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Comity_Agreement",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 9,
+      "title": "Honoring the Hibbards",
+      "publisher": "Silliman University",
+      "url": "https://su.edu.ph/reflections/honoring-the-hibbards/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 10,
+      "title": "Philippine Independent Church",
+      "publisher": "New Catholic Encyclopedia (Encyclopedia.com)",
+      "url": "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/philippine-independent-church",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 11,
+      "title": "United Church of Christ in the Philippines",
+      "publisher": "World Council of Churches",
+      "url": "https://www.oikoumene.org/member-churches/united-church-of-christ-in-the-philippines",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 12,
+      "title": "United Church of Christ in the Philippines",
+      "publisher": "Global Ministries",
+      "url": "https://www.globalministries.org/?p=20403",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 13,
+      "title": "United Church of Christ in the Philippines",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/United_Church_of_Christ_in_the_Philippines",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 14,
+      "title": "About Us",
+      "publisher": "National Council of Churches in the Philippines",
+      "url": "https://nccphilippines.org/about-us/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 15,
+      "title": "Philippines says National Council of Churches is a terrorist group",
+      "publisher": "Evangelical Focus (2019-11-22)",
+      "url": "https://evangelicalfocus.com/world/4916/Philippines-says-National-Council-of-Churches-is-a-terrorist-group",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 16,
+      "title": "Historical Overview of Pentecostalism in Philippines",
+      "publisher": "Pew Research Center (2006-10-05)",
+      "url": "https://www.pewresearch.org/religion/2006/10/05/historical-overview-of-pentecostalism-in-philippines/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 17,
+      "title": "Religious sector resistance against the Marcos dictatorship",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Religious_sector_resistance_against_the_Marcos_dictatorship",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 18,
+      "title": "JIL celebrates 45th anniversary",
+      "publisher": "The Philippine Star (2023-10-15)",
+      "url": "https://www.philstar.com/headlines/2023/10/15/2303837/jil-celebrates-45th-anniversary",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 19,
+      "title": "Philippine ex-President Fidel Ramos dies at 94",
+      "publisher": "Al Jazeera (2022-07-31)",
+      "url": "https://www.aljazeera.com/news/2022/7/31/philippine-ex-president-fidel-ramos-dies-at-94",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 20,
+      "title": "NCCP: FVR gave lasting legacy for peace",
+      "publisher": "BusinessMirror (2022-08-08)",
+      "url": "https://businessmirror.com.ph/2022/08/08/nccp-fvr-gave-lasting-legacy-for-peace/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 21,
+      "title": "Philippines still overwhelmingly Catholic",
+      "publisher": "The Philippine Star (2023-02-22)",
+      "url": "https://www.philstar.com/headlines/2023/02/22/2246855/philippines-still-overwhelmingly-catholic",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 22,
+      "title": "5 facts about religion in the Philippines",
+      "publisher": "Pew Research Center (2026-06-30)",
+      "url": "https://www.pewresearch.org/short-reads/2026/06/30/5-facts-about-religion-in-the-philippines/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 23,
+      "title": "Missionaries in Philippines experience ongoing persecution",
+      "publisher": "Vatican News (2023-07-04)",
+      "url": "https://www.vaticannews.va/en/church/news/2023-07/philippines-missionaries-wcc-persecution-red-tagging.html",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 24,
+      "title": "2023 Report on International Religious Freedom: Philippines",
+      "publisher": "U.S. Department of State (via ecoi.net)",
+      "url": "https://www.ecoi.net/de/dokument/2111941.html",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 25,
+      "title": "Protestantism in the Philippines",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Protestantism_in_the_Philippines",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 26,
+      "title": "National Council of Churches in the Philippines",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/National_Council_of_Churches_in_the_Philippines",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 27,
+      "title": "Philippine Council of Evangelical Churches",
+      "publisher": "Philippine Council of Evangelical Churches",
+      "url": "https://pcec.org.ph/",
+      "accessed": "2026-12-08"
+    }
+  ]
+}

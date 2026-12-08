@@ -1,0 +1,140 @@
+import type { Metadata } from "next";
+import Link from "next/link";
+import { BrandSwitch } from "@/components/brand-switch";
+import { HistoryPhoto } from "@/components/church-history-view";
+import {
+  CONTINENT_LABELS, CONTINENTS, HISTORY_TAG_LABELS, HISTORY_TAGS, churchCountryPath, countryName, historyCountry, historyIsos,
+  isContinent, isHistoryTag, worldEvents,
+} from "@/lib/church-history";
+import { CHURCH_HOME, churchBrand } from "@/lib/churches";
+import { getLocale, getTranslations } from "@/lib/i18n/server";
+import { localizedPath, pageMetadata } from "@/lib/seo";
+
+// The world timeline of Protestant history (.omc/plans/church-history-world.md): every country's
+// events in one list, narrowed by century, tag, continent and words. Plain links and a GET form,
+// so each view has its own address and works without JavaScript.
+export const dynamic = "force-dynamic";
+const PAGE = 80;
+type Value = string | string[] | undefined;
+type Props = { searchParams: Promise<Record<string, Value>> };
+
+const centuryOf = (year: number) => Math.floor((year - 1) / 100) + 1;
+/** A repeated parameter (?q=a&q=b) counts once. */
+const one = (value: Value) => (Array.isArray(value) ? value[0] : value) ?? "";
+function readSearch(search: Record<string, Value>) {
+  const tag = one(search.tag), continent = one(search.continent), century = one(search.century);
+  return {
+    tag: isHistoryTag(tag) ? tag : null,
+    continent: isContinent(continent) ? continent : null,
+    century: /^[1-9]\d?$/.test(century) ? Number(century) : null,
+    words: one(search.q).trim().slice(0, 60),
+    page: Math.max(1, Math.min(1000, Number.parseInt(one(search.page), 10) || 1)),
+  };
+}
+const ordinal = (n: number) => `${n}${n % 100 >= 11 && n % 100 <= 13 ? "th" : ["th", "st", "nd", "rd"][n % 10] ?? "th"}`;
+
+export async function generateMetadata({ searchParams }: Props): Promise<Metadata> {
+  const [t, locale, search] = await Promise.all([getTranslations(), getLocale(), searchParams]);
+  // ?lang= is on every link (localizedPath): only real filters and later pages count.
+  const { tag, continent, century, words, page } = readSearch(search);
+  const filtered = !!(tag || continent || century || words || page > 1);
+  return pageMetadata({
+    title: `${t("세계 개신교 연표")} | ${churchBrand(locale)}`,
+    description: t("나라별 개신교 역사를 연도·주제·대륙으로 모아 봐요. 종교개혁부터 오늘까지, 선교와 부흥, 박해와 성경 번역의 기록."),
+    path: "/church/history", locale,
+    // Filtered views stay out of search: the plain timeline is the one to index.
+    noindex: filtered, brand: churchBrand(locale),
+  });
+}
+
+export default async function WorldHistoryPage({ searchParams }: Props) {
+  const [t, locale, search] = await Promise.all([getTranslations(), getLocale(), searchParams]);
+  const { tag, continent, century, words, page: asked } = readSearch(search);
+
+  const all = worldEvents(locale);
+  // Every century an event reaches (1847–1952 is in the 19th and the 20th).
+  const centuries = [...new Set(all.flatMap((event) => {
+    const list: number[] = [];
+    for (let value = centuryOf(event.from); value <= centuryOf(event.to ?? event.from); value++) list.push(value);
+    return list;
+  }))].sort((a, b) => a - b);
+  const needle = words.toLocaleLowerCase(locale);
+  const matches = all.filter((event) => (!tag || event.tags.includes(tag))
+    && (!continent || historyCountry(event.country)?.continent === continent)
+    && (!century || centuryOf(event.from) <= century && centuryOf(event.to ?? event.from) >= century)
+    && (!needle || `${event.title} ${event.text} ${countryName(event.country, locale)}`.toLocaleLowerCase(locale).includes(needle)));
+  const pages = Math.max(1, Math.ceil(matches.length / PAGE));
+  const page = Math.min(asked, pages);
+  const shown = matches.slice((page - 1) * PAGE, page * PAGE);
+
+  const current = { tag: tag ?? undefined, continent: continent ?? undefined, century: century ?? undefined, q: words || undefined };
+  const link = (change: Partial<Record<keyof typeof current | "page", string | number | undefined>>) => localizedPath("/church/history", locale, { ...current, page: undefined, ...change });
+  const centuryLabel = (value: number) => t("{n}세기", { n: locale === "en" ? ordinal(value) : value });
+  const countries = historyIsos().filter((iso) => !continent || historyCountry(iso)?.continent === continent)
+    .sort((a, b) => countryName(a, locale).localeCompare(countryName(b, locale), locale));
+
+  let lastCentury = 0;
+  return <main id="main" className="church-home church-world">
+    <header className="home-masthead church-home__masthead"><BrandSwitch current="church" /></header>
+    <nav className="church-crumbs" aria-label={t("위치")}>
+      <Link href={localizedPath(CHURCH_HOME, locale)}>{churchBrand(locale)}</Link> › <span aria-current="page">{t("세계 개신교 연표")}</span>
+    </nav>
+    <section className="church-home__intro">
+      <h1>{t("세계 개신교 연표")}</h1>
+      <p>{t("{countries}개 나라의 개신교 역사 {events}건을 연도순으로 모았어요. 세기·주제·대륙으로 골라 보세요.", { countries: historyIsos().length, events: all.length })}</p>
+    </section>
+
+    <form className="church-world__search" action="/church/history" method="get" role="search">
+      {tag && <input type="hidden" name="tag" value={tag} />}
+      {continent && <input type="hidden" name="continent" value={continent} />}
+      {century && <input type="hidden" name="century" value={century} />}
+      <input type="hidden" name="lang" value={locale} />
+      <input type="search" name="q" defaultValue={words} maxLength={60} placeholder={t("나라, 인물, 사건으로 찾기")} aria-label={t("나라, 인물, 사건으로 찾기")} />
+      <button type="submit" className="list-view__chip">{t("찾기")}</button>
+    </form>
+
+    <div className="church-world__filters">
+      <FilterRow label={t("세기")} items={[[t("전체"), link({ century: undefined }), !century], ...centuries.map((value) => [centuryLabel(value), link({ century: value }), century === value] as const)]} />
+      <FilterRow label={t("주제")} items={[[t("전체"), link({ tag: undefined }), !tag], ...HISTORY_TAGS.map((name) => [t(HISTORY_TAG_LABELS[name]), link({ tag: name }), tag === name] as const)]} />
+      <FilterRow label={t("대륙")} items={[[t("전체"), link({ continent: undefined }), !continent], ...CONTINENTS.map((name) => [t(CONTINENT_LABELS[name]), link({ continent: name }), continent === name] as const)]} />
+    </div>
+
+    <p className="church-world__count" role="status">{t("{count}건", { count: matches.length.toLocaleString(locale) })}</p>
+    {matches.length === 0 ? <p className="church-world__empty">{t("조건에 맞는 기록이 없어요.")}</p> : <ol className="church-world__list">
+      {shown.map((event) => {
+        // With a century chosen, everything listed belongs under it (an event may start earlier).
+        const eventCentury = century ?? centuryOf(event.from);
+        const heading = eventCentury !== lastCentury;
+        lastCentury = eventCentury;
+        return <li key={`${event.country}-${event.from}-${event.title}`} className={heading ? "church-world__item church-world__item--first" : "church-world__item"}>
+          {heading && <h2 className="church-world__century">{centuryLabel(eventCentury)}</h2>}
+          <div className="church-world__head">
+            <span className="church-timeline__year">{event.year}</span>
+            <Link className="church-world__country" href={localizedPath(churchCountryPath(event.country), locale)}>{countryName(event.country, locale)}</Link>
+          </div>
+          <strong>{event.title}</strong> <span>{event.text}</span>
+          <span className="church-timeline__tags">{event.tags.map((name) => <Link key={name} href={link({ tag: name })}>#{t(HISTORY_TAG_LABELS[name])}</Link>)}</span>
+          {event.image && <HistoryPhoto image={event.image} />}
+        </li>;
+      })}
+    </ol>}
+    {pages > 1 && <nav className="church-world__pages" aria-label={t("페이지")}>
+      {page > 1 && <Link className="list-view__chip" href={link({ page: page - 1 })}>← {t("이전")}</Link>}
+      <span>{page} / {pages}</span>
+      {page < pages && <Link className="list-view__chip" href={link({ page: page + 1 })}>{t("다음")} →</Link>}
+    </nav>}
+
+    <section className="church-world__countries">
+      <h2>{continent ? t("{continent}의 나라별 역사", { continent: t(CONTINENT_LABELS[continent]) }) : t("나라별 역사")}</h2>
+      <ul>{countries.map((iso) => <li key={iso}><Link href={localizedPath(churchCountryPath(iso), locale)}>{countryName(iso, locale)}</Link></li>)}</ul>
+    </section>
+    <p className="church-home__note">{t("각 나라의 기록은 공개된 자료를 바탕으로 정리했고, 기록마다 출처를 달았어요. 사진은 위키미디어 공용의 자유 이용 사진이에요.")}</p>
+  </main>;
+}
+
+function FilterRow({ label, items }: { label: string; items: (readonly [string, string, boolean])[] }) {
+  return <div className="church-world__filter" role="group" aria-label={label}>
+    <span className="church-world__filter-label">{label}</span>
+    {items.map(([text, href, active]) => <Link key={href} className="church-tag" href={href} aria-current={active ? "true" : undefined}>{text}</Link>)}
+  </div>;
+}

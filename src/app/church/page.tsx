@@ -2,14 +2,14 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { unstable_cache } from "next/cache";
 import { BrandSwitch } from "@/components/brand-switch";
-import { churchHistory } from "@/lib/church-history";
+import { CONTINENT_LABELS, CONTINENTS, churchCountryPath, churchHistory, countryName, historyCountry, historyIsos } from "@/lib/church-history";
 import { CHURCH_COUNTRIES, CHURCH_HOME, CHURCH_PATHS, churchBrand, type ChurchCountry } from "@/lib/churches";
-import { countries } from "@/lib/countries";
 import { publicClient } from "@/lib/event-repository";
 import { getLocale, getTranslations } from "@/lib/i18n/server";
 import { localizedPath, pageMetadata } from "@/lib/seo";
 
-// LukeMap Church home (.omc/plans/christian-map.md): one card per country.
+// LukeMap Church home (.omc/plans/christian-map.md): a card per church-map country, the world
+// timeline and every country's history by continent (.omc/plans/church-history-world.md).
 export const dynamic = "force-dynamic";
 
 // Church counts change weekly (import) or on an approval: an hour is fine.
@@ -26,7 +26,7 @@ export async function generateMetadata(): Promise<Metadata> {
   const [t, locale] = await Promise.all([getTranslations(), getLocale()]);
   return pageMetadata({
     title: `${churchBrand(locale)} — ${t("나라별 교회 역사와 교회 지도")}`,
-    description: t("한국, 대만, 프랑스의 개신교 역사와 지금의 이슈를 읽고, 지도에서 교회를 찾아보세요."),
+    description: t("세계 여러 나라의 개신교 역사와 지금의 이슈를 읽고, 한국·대만·프랑스는 지도에서 교회를 찾아보세요."),
     path: CHURCH_HOME, locale, brand: churchBrand(locale),
   });
 }
@@ -34,6 +34,7 @@ export async function generateMetadata(): Promise<Metadata> {
 export default async function ChurchHome() {
   const [t, locale] = await Promise.all([getTranslations(), getLocale()]);
   const counts = await churchCounts().catch(() => null);
+  const histories = historyIsos();
   return <main id="main" className="church-home">
     <header className="home-masthead church-home__masthead"><BrandSwitch current="church" /></header>
     <section className="church-home__intro">
@@ -45,7 +46,7 @@ export default async function ChurchHome() {
         const history = churchHistory(country, locale);
         const count = counts?.[country];
         return <li key={country} className="church-card">
-          <h2><Link href={localizedPath(CHURCH_PATHS[country], locale)}>{t(countries[country].name)}</Link></h2>
+          <h2><Link href={localizedPath(CHURCH_PATHS[country], locale)}>{countryName(country, locale)}</Link></h2>
           <p className="church-card__summary">{history?.summary ?? t("교회 역사를 정리하고 있어요.")}</p>
           {typeof count === "number" && <p className="church-card__count">{t("지도에 교회 {count}곳", { count: count.toLocaleString(locale) })}</p>}
           <div className="church-card__links">
@@ -55,6 +56,25 @@ export default async function ChurchHome() {
         </li>;
       })}
     </ul>
+    <section className="church-home__world">
+      <h2>{t("세계 개신교 연표")}</h2>
+      <p>{t("{countries}개 나라의 개신교 역사를 연도·주제·대륙으로 모아 봐요.", { countries: histories.length })}</p>
+      <Link className="list-view__chip" href={localizedPath("/church/history", locale)}>{t("연표 보기")} →</Link>
+    </section>
+    <section className="church-world__countries church-home__index">
+      <h2>{t("나라별 역사")}</h2>
+      {CONTINENTS.map((continent) => {
+        const list = histories.filter((iso) => historyCountry(iso)?.continent === continent).sort((a, b) => countryName(a, locale).localeCompare(countryName(b, locale), locale));
+        if (!list.length) return null;
+        return <div key={continent}>
+          <h3>{t(CONTINENT_LABELS[continent])}</h3>
+          <ul>{list.map((iso) => {
+            const first = churchHistory(iso, locale)?.firstYear;
+            return <li key={iso}><Link href={localizedPath(churchCountryPath(iso), locale)}>{countryName(iso, locale)}</Link>{first ? <span>{` ${first}~`}</span> : null}</li>;
+          })}</ul>
+        </div>;
+      })}
+    </section>
     <p className="church-home__note">{t("교회 정보는 OpenStreetMap과 교회가 직접 보내준 정보로 만들어요. 우리 교회가 없다면 나라 페이지의 \"교회 찾기\"에서 등록해 주세요.")}</p>
   </main>;
 }

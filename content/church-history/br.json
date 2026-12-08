@@ -1,0 +1,670 @@
+{
+  "country": "br",
+  "status": "published",
+  "updated": "2026-12-08",
+  "firstYear": 1824,
+  "title": {
+    "ko": "브라질 개신교 역사",
+    "en": "History of Protestantism in Brazil",
+    "zh-TW": "巴西基督新教歷史"
+  },
+  "summary": {
+    "ko": "1557년 과나바라만의 위그노와 네덜란드령 브라질의 개혁교회에서 1824년 독일 루터교 이민, 19세기 장로교·감리교·침례교 선교, 1910~1911년 오순절 교회의 시작을 거쳐 인구의 4분의 1을 넘어선 지금까지 브라질 개신교의 흐름을 정리했다.",
+    "en": "Brazilian Protestant history from the Huguenots at Guanabara Bay in 1557 and the Reformed church of Dutch Brazil to German Lutheran immigrants, nineteenth-century missions, the Pentecostal beginnings of 1910–1911 and growth to over a quarter of the population.",
+    "zh-TW": "從1557年瓜納巴拉灣的胡格諾派與荷屬巴西的改革宗教會，到1824年德國路德宗移民、19世紀長老會・衛理公會・浸信會宣教、1910至1911年五旬節教會興起，直到信徒超過人口四分之一，整理巴西基督新教的發展。"
+  },
+  "overview": {
+    "ko": [
+      "브라질에서 처음 개신교 예배가 드려진 것은 1557년이다. 프랑스가 리우데자네이루의 과나바라만에 세운 식민지에 제네바에서 보낸 칼뱅파 신자들이 도착했지만, 1년도 안 되어 쫓겨나거나 처형됐다. 1630~1654년 네덜란드가 북동부를 점령한 동안에는 개혁교회가 세워져 원주민 선교까지 했으나, 포르투갈이 땅을 되찾으면서 함께 사라졌다. 식민지 시대 내내 브라질은 가톨릭만 허용된 땅이었다.",
+      "오래 이어진 개신교 공동체는 19세기에 생겼다. 1824년 제국 헌법은 가톨릭을 국교로 두면서 다른 종교에는 성당처럼 보이지 않는 건물에서의 예배만 허락했고, 같은 해 독일 이민자들이 오늘날 브라질 복음주의 루터교회(IECLB)의 첫 공동체를 이뤘다. 1855년 스코틀랜드 의사 로버트 칼리가 포르투갈어로 예배하는 교회의 기초를 놓았고, 이어 미국 장로교(1859)·감리교(1867 이후)·침례교(1881~1882) 선교사들이 교회와 학교를 세웠다. 1890년 공화국 정부가 정교분리를 선언하면서 모든 종교가 같은 권리를 얻었다.",
+      "1910~1911년 이탈리아계 미국인 프란체스콘이 시작한 브라질 기독교회중과 스웨덴 출신 빙그렌·베리가 세운 하나님의성회는 오순절 운동이 브라질 개신교의 중심이 되는 출발점이 됐다. 1977년 세워진 하나님나라 보편교회 같은 신오순절 교회들은 방송과 정치로 영향력을 넓혔다. 브라질에서 '에방젤리쿠(복음주의자)'는 루터교부터 오순절 교회까지 개신교 전체를 가리키는데, 인구조사에서 이들의 비율은 1991년 9.0%에서 2010년 22.2%, 2022년 26.9%(10세 이상 인구 기준, 4,740만 명)로 늘었고 이들의 표는 선거의 큰 변수가 됐다."
+    ],
+    "en": [
+      "The first Protestant worship in Brazil took place in 1557, when Calvinists sent from Geneva joined the French colony on Guanabara Bay at Rio de Janeiro; within a year they had been expelled or executed. During the Dutch occupation of the Northeast (1630–1654) a Reformed church was organised and even ran missions among Indigenous people, but it vanished when Portugal retook the land. For the rest of the colonial period only Catholicism was allowed.",
+      "Lasting Protestant communities began in the nineteenth century. The Imperial Constitution of 1824 kept Catholicism as the state religion and allowed other faiths to worship only in buildings that did not look like churches; that same year German immigrants formed the first congregations of today's Evangelical Church of the Lutheran Confession in Brazil (IECLB). From 1855 the Scottish physician Robert Kalley laid the foundations of a Portuguese-speaking church, followed by American Presbyterian (1859), Methodist (from 1867) and Baptist (1881–1882) missionaries who founded churches and schools. In 1890 the new republic separated church and state and gave all religions equal rights.",
+      "In 1910–1911 the Christian Congregation in Brazil, begun by the Italian-American Louis Francescon, and the Assemblies of God, founded by the Swedes Gunnar Vingren and Daniel Berg, launched the Pentecostal movement that came to dominate Brazilian Protestantism. Neo-Pentecostal churches such as the Universal Church of the Kingdom of God (1977) extended their reach through broadcasting and politics. In Brazil ‘evangélico’ covers all Protestants, from Lutherans to Pentecostals; their share in the census rose from 9.0% in 1991 to 22.2% in 2010 and 26.9% in 2022 (population aged 10 and over, 47.4 million), and their vote has become a major factor in elections."
+    ],
+    "zh-TW": [
+      "巴西最早的新教禮拜出現在1557年：日內瓦派出的加爾文派信徒來到法國在里約熱內盧瓜納巴拉灣建立的殖民地，但不到一年就遭驅逐或處死。荷蘭占領東北部期間（1630至1654年）曾設立改革宗教會，甚至向原住民宣教，但隨著葡萄牙收復失地而消失。整個殖民時期，巴西只允許天主教存在。",
+      "持續存在的新教群體始於19世紀。1824年帝國憲法以天主教為國教，其他宗教只能在外觀不像教堂的建築裡禮拜；同年德國移民建立了今日巴西信義宗福音教會（IECLB）最早的會眾。1855年起，蘇格蘭醫師凱利（Robert Kalley）奠定以葡萄牙語禮拜的教會，美國長老會（1859年）、衛理公會（1867年起）與浸信會（1881至1882年）宣教士隨後設立教會與學校。1890年共和國政府實行政教分離，各宗教享有平等權利。",
+      "1910至1911年，義大利裔美國人弗朗切斯孔（Louis Francescon）開創的巴西基督徒會眾，以及瑞典人溫格倫（Gunnar Vingren）與貝里（Daniel Berg）建立的神召會，開啟了日後主導巴西新教的五旬節運動。1977年成立的上帝國度普世教會等新五旬節教會，則透過廣播電視與政治擴大影響力。在巴西，「evangélico」泛指從路德宗到五旬節派的所有新教徒；人口普查中其比例從1991年的9.0%升至2010年的22.2%，2022年再升至26.9%（10歲以上人口，4,740萬人），他們的選票已成為選舉的重要變數。"
+    ]
+  },
+  "events": [
+    {
+      "year": "1557–1558",
+      "from": 1557,
+      "to": 1558,
+      "tags": [
+        "mission",
+        "persecution"
+      ],
+      "title": {
+        "ko": "과나바라만의 위그노",
+        "en": "Huguenots at Guanabara Bay",
+        "zh-TW": "瓜納巴拉灣的胡格諾派"
+      },
+      "text": {
+        "ko": "1557년 3월 제네바에서 보낸 목사 피에르 리시에와 기욤 샤르티에, 장 드 레리 등 칼뱅파 신자들이 빌가뇽이 세운 프랑스 식민지 '프랑스 앙타르크티크'에 도착해 설교와 성찬을 거행했다. 성찬 교리를 둘러싼 갈등 끝에 빌가뇽은 이들을 섬에서 내쫓았고(1557년 10월 또는 1558년 1월로 자료마다 다름), 1558년 2월 다시 돌아온 세 사람에게 신앙을 글로 고백하게 한 뒤 처형했다. 이때 쓰인 17개 조항의 '과나바라 신앙고백'은 브라질에서 쓰인 최초의 개신교 문서로 꼽힌다.",
+        "en": "In March 1557 Calvinists sent from Geneva, including the pastors Pierre Richier and Guillaume Chartier and Jean de Léry, reached Villegagnon's French colony, France Antarctique, and held preaching services and the Lord's Supper. After a dispute over the Eucharist Villegagnon expelled them from the island (in October 1557 or January 1558, depending on the source), and in February 1558 he had three who had come back executed after making them write out their faith. Their 17-article Guanabara Confession is regarded as the first Protestant text written in Brazil.",
+        "zh-TW": "1557年3月，日內瓦派出的牧師里希耶（Pierre Richier）、夏爾蒂耶（Guillaume Chartier）與萊里（Jean de Léry）等加爾文派信徒，抵達維勒蓋尼翁建立的法國殖民地「南極法蘭西」，舉行講道與聖餐。因聖餐教義起衝突，維勒蓋尼翁將他們逐出島外（各資料記為1557年10月或1558年1月），1558年2月又處死三名返回者，事前迫使他們以書面陳明信仰。這份共17條的〈瓜納巴拉信仰告白〉被視為在巴西寫成的第一份新教文獻。"
+      },
+      "sources": [
+        1,
+        2,
+        3
+      ],
+      "image": {
+        "file": "File:Jean de Lery Histoire d'un voyage 1578 tp.jpg",
+        "alt": {
+          "ko": "장 드 레리의 『브라질 땅 여행기』 1578년 초판 표지",
+          "en": "Title page of the first edition (1578) of Jean de Léry's History of a Voyage to the Land of Brazil",
+          "zh-TW": "萊里《巴西行紀》1578年初版扉頁"
+        },
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Jean_de_Lery_Histoire_d%27un_voyage_1578_tp.jpg/960px-Jean_de_Lery_Histoire_d%27un_voyage_1578_tp.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Jean_de_Lery_Histoire_d%27un_voyage_1578_tp.jpg",
+        "width": 640,
+        "height": 1238,
+        "author": "Jean de Léry",
+        "license": "Public domain"
+      }
+    },
+    {
+      "year": "1630–1654",
+      "from": 1630,
+      "to": 1654,
+      "tags": [
+        "mission",
+        "founding"
+      ],
+      "title": {
+        "ko": "네덜란드령 브라질의 개혁교회",
+        "en": "The Reformed church in Dutch Brazil",
+        "zh-TW": "荷屬巴西的改革宗教會"
+      },
+      "text": {
+        "ko": "네덜란드가 1624~1625년 바이아를 잠시 차지한 데 이어 1630년부터 북동부를 점령하자 네덜란드 개혁교회가 함께 들어왔다. 한때 22개 개혁교회가 있었고, 노회(클라시스)에 이어 몇 해 동안은 페르남부쿠·파라이바 두 노회를 둔 대회까지 조직됐으며, 원주민 마을에서는 네덜란드어·포르투갈어·투피어로 된 교리문답을 만들어 선교했다. 1654년 네덜란드가 항복하자 교회도 함께 사라졌다.",
+        "en": "After a brief hold on Bahia in 1624–1625, the Dutch occupied the Northeast from 1630, and the Dutch Reformed Church came with them. At one time there were 22 Reformed churches, a classis and, for some years, a synod with two presbyteries (Pernambuco and Paraíba), and in Indigenous villages missionaries prepared a catechism in Dutch, Portuguese and Tupi. The church disappeared when the Dutch surrendered in 1654.",
+        "zh-TW": "荷蘭在1624至1625年短暫占領巴伊亞後，1630年起占領東北部，荷蘭改革宗教會隨之進入。全盛時有22間改革宗教會，設有區會，數年間更有下轄伯南布哥與帕拉伊巴兩區會的總會；宣教士在原住民村落編寫荷蘭語、葡萄牙語、圖皮語三語要理問答。1654年荷蘭投降，教會也隨之消失。"
+      },
+      "sources": [
+        4
+      ]
+    },
+    {
+      "year": "1824",
+      "from": 1824,
+      "tags": [
+        "founding",
+        "politics"
+      ],
+      "title": {
+        "ko": "제국 헌법과 첫 루터교 공동체",
+        "en": "The Imperial Constitution and the first Lutheran congregations",
+        "zh-TW": "帝國憲法與最早的路德宗會眾"
+      },
+      "text": {
+        "ko": "1824년 3월 제정된 제국 헌법은 가톨릭을 국교로 정하고, 다른 종교에는 겉모습이 성당처럼 보이지 않는 건물에서의 가정·사적 예배만 허용했다. 같은 해 5월 3일 리우데자네이루주 노바프리부르구, 7월 25일 히우그란지두술주 상레오폴두에 독일 개신교 이민자들이 도착해 오늘날 브라질 복음주의 루터교회(IECLB)에 속한 첫 공동체들을 이뤘다. 1886년 첫 상설 교회 조직인 히우그란지 대회가 생겼고, 1968년 IECLB라는 이름이 확정됐다.",
+        "en": "The Imperial Constitution of March 1824 kept Catholicism as the state religion and allowed other religions only domestic or private worship in buildings without the outward form of a church. That year German Protestant immigrants arrived at Nova Friburgo (Rio de Janeiro) on 3 May and São Leopoldo (Rio Grande do Sul) on 25 July, forming the first congregations of today's Evangelical Church of the Lutheran Confession in Brazil (IECLB). The first lasting church body, the Rio-Grandense Synod, followed in 1886, and the name IECLB was adopted in 1968.",
+        "zh-TW": "1824年3月的帝國憲法以天主教為國教，其他宗教只能在外觀不像教堂的建築裡舉行家庭或私人禮拜。同年5月3日與7月25日，德國新教移民分別抵達里約熱內盧州的新弗里堡與南大河州的聖萊奧波爾多，形成今日巴西信義宗福音教會（IECLB）最早的會眾。1886年成立第一個常設教會組織「南大河區會」，1968年定名為IECLB。"
+      },
+      "sources": [
+        5,
+        6
+      ]
+    },
+    {
+      "year": "1855–1858",
+      "from": 1855,
+      "to": 1858,
+      "tags": [
+        "mission",
+        "founding"
+      ],
+      "title": {
+        "ko": "로버트 칼리와 포르투갈어 교회",
+        "en": "Robert Kalley and the first Portuguese-speaking church",
+        "zh-TW": "凱利與第一間葡語教會"
+      },
+      "text": {
+        "ko": "마데이라섬에서 박해를 받고 떠난 스코틀랜드 의사이자 목사 로버트 리드 칼리와 아내 세라 칼리가 1855년 페트로폴리스에서 브라질 최초의 상설 주일학교를 시작했다. 1858년 6월 11일 리우데자네이루에 세운 회중교회 '플루미넨시 복음교회'는 포르투갈어로 예배한 브라질 최초의 개신교 공동체로 꼽힌다. 창립 당시 교인은 브라질인 1명, 포르투갈인 8명, 영국인 5명이었다.",
+        "en": "The Scottish physician and minister Robert Reid Kalley, who had been forced out of Madeira, and his wife Sarah Kalley began what is considered Brazil's first lasting Sunday school at Petrópolis in 1855. The Igreja Evangélica Fluminense, a Congregational church he founded in Rio de Janeiro on 11 June 1858, is regarded as the first Protestant community in Brazil to worship in Portuguese. Its first members were one Brazilian, eight Portuguese and five Britons.",
+        "zh-TW": "曾在馬德拉島受迫害而離開的蘇格蘭醫師兼牧師凱利（Robert Reid Kalley）與妻子莎拉，1855年在彼得羅波利斯開辦被視為巴西第一所長期經營的主日學。1858年6月11日他在里約熱內盧創立公理宗的「弗盧米嫩塞福音教會」，被認為是巴西第一個以葡萄牙語禮拜的新教群體。創立時的會友有巴西人1名、葡萄牙人8名、英國人5名。"
+      },
+      "sources": [
+        7,
+        8
+      ],
+      "image": {
+        "file": "File:Kalley.jpg",
+        "alt": {
+          "ko": "로버트 리드 칼리의 초상(1840년대)",
+          "en": "Portrait of Robert Reid Kalley, 1840s",
+          "zh-TW": "凱利肖像（1840年代）"
+        },
+        "src": "https://upload.wikimedia.org/wikipedia/commons/d/da/Kalley.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Kalley.jpg",
+        "width": 640,
+        "height": 883,
+        "author": "Unknown author",
+        "license": "Public domain"
+      }
+    },
+    {
+      "year": "1859–1867",
+      "from": 1859,
+      "to": 1867,
+      "tags": [
+        "mission",
+        "founding"
+      ],
+      "title": {
+        "ko": "시먼턴과 장로교회",
+        "en": "Simonton and the Presbyterian Church",
+        "zh-TW": "西蒙頓與長老會"
+      },
+      "text": {
+        "ko": "미국 북장로회 선교사 애시벨 그린 시먼턴이 1859년 8월 12일 리우데자네이루에 도착했다. 그는 1862년 1월 리우데자네이루에 브라질 첫 장로교회(오늘날의 리우데자네이루 장로교 대성당)를 조직했고, 이어 1864년 신문 『임프렌사 에방젤리카』, 1865년 노회, 1867년 신학교를 세웠다. 1867년 12월 9일 상파울루에서 황열병으로 34세에 세상을 떠났다.",
+        "en": "Ashbel Green Simonton, a missionary of the Presbyterian Church in the U.S.A., landed in Rio de Janeiro on 12 August 1859. In January 1862 he organised Brazil's first Presbyterian church in Rio (today the Presbyterian Cathedral of Rio de Janeiro), then founded the newspaper Imprensa Evangélica (1864), a presbytery (1865) and a seminary (1867). He died of yellow fever in São Paulo on 9 December 1867, aged 34.",
+        "zh-TW": "美國北長老會宣教士西蒙頓（Ashbel Green Simonton）於1859年8月12日抵達里約熱內盧。1862年1月他在里約組成巴西第一間長老會（即今日的里約熱內盧長老會主教座堂），其後創辦《福音報》（Imprensa Evangélica，1864年），並設立區會（1865年）與神學院（1867年）。1867年12月9日他在聖保羅死於黃熱病，年僅34歲。"
+      },
+      "sources": [
+        9,
+        10,
+        11
+      ]
+    },
+    {
+      "year": "1867–1881",
+      "from": 1867,
+      "to": 1881,
+      "tags": [
+        "mission",
+        "social"
+      ],
+      "title": {
+        "ko": "감리교 선교와 피라시카바누 학교",
+        "en": "Methodist missions and the Colégio Piracicabano",
+        "zh-TW": "衛理公會宣教與皮拉西卡巴學校"
+      },
+      "text": {
+        "ko": "1835~1841년 미국 감리교 선교사 피츠·스폴딩·키더가 활동했지만 오래가지 못했고, 1867년 미국 남부 이주민들과 함께 온 주니어스 뉴먼 목사가 감리교회를 세울 임무를 띠고 들어왔다. 1876년 도착한 존 제임스 랜섬이 1879년 리우데자네이루에 첫 감리교회와 주일학교를 세웠고, 1881년 9월 13일 마사 와츠가 피라시카바에 브라질 첫 감리교 학교인 피라시카바누 학교를 열었다. 브라질 감리교회는 1930년 9월 2일 미국 교회로부터 자치를 선언했고, 당시 교인은 1만 5,560명이었다.",
+        "en": "American Methodist missionaries (Pitts, Spaulding and Kidder) worked in Brazil from 1835 to 1841 without lasting results; in 1867 the Rev. Junius Newman arrived with a group of immigrants from the American South, commissioned to establish a Methodist church. John James Ransom, who arrived in 1876, founded the first Methodist church and Sunday school in Rio de Janeiro in 1879, and on 13 September 1881 Martha Watts opened the Colégio Piracicabano in Piracicaba, Brazil's first Methodist school. The Methodist Church of Brazil declared its autonomy from the American church on 2 September 1930, when it had 15,560 members.",
+        "zh-TW": "1835至1841年美國衛理公會宣教士皮茨、斯伯丁、基德曾在巴西工作，但未能延續；1867年紐曼牧師（Junius Newman）隨美國南方移民前來，奉派建立衛理公會。1876年抵達的蘭森（John James Ransom）於1879年在里約熱內盧建立第一間衛理公會教會與主日學；1881年9月13日，瓦茨（Martha Watts）在皮拉西卡巴創辦巴西第一所衛理公會學校「皮拉西卡巴學校」。1930年9月2日巴西衛理公會宣布脫離美國教會自治，當時有會友15,560人。"
+      },
+      "sources": [
+        12
+      ]
+    },
+    {
+      "year": "1882",
+      "from": 1882,
+      "tags": [
+        "mission",
+        "founding"
+      ],
+      "title": {
+        "ko": "살바도르의 첫 침례교회",
+        "en": "The first Baptist church in Salvador",
+        "zh-TW": "薩爾瓦多的第一間浸信會"
+      },
+      "text": {
+        "ko": "1881년 도착한 미국 남침례회 선교사 윌리엄·앤 배그비 부부와 재커리·케이트 테일러 부부가 1882년 10월 바이아주 살바도르에서 개종한 전 가톨릭 사제 테이셰이라를 포함한 다섯 명으로 브라질인을 위한 첫 침례교회를 조직했다. 이보다 앞선 1871년 상파울루주 산타바르바라두에스치에는 미국 남부 이주민을 위한 침례교회가 있었다. 1907년 브라질 침례교 총회가 결성됐고, 침례교는 1930년대에 브라질에서 가장 큰 개신교 교파가 됐다.",
+        "en": "Southern Baptist missionaries William and Anne Bagby, who had arrived in 1881, and Zachary and Kate Taylor organised the first Baptist church for Brazilians in Salvador, Bahia, in October 1882, with five members including Teixeira, a converted former Catholic priest. A Baptist church for immigrants from the American South had already opened at Santa Bárbara d'Oeste (São Paulo) in 1871. The Brazilian Baptist Convention was formed in 1907, and by the 1930s Baptists were the largest Protestant denomination in Brazil.",
+        "zh-TW": "1881年抵達的美國南浸信會宣教士巴格比夫婦（William、Anne Bagby）與泰勒夫婦（Zachary、Kate Taylor），於1882年10月在巴伊亞州薩爾瓦多，連同改宗的前天主教神父特謝拉共五人，組成第一間為巴西人設立的浸信會。在此之前，1871年聖保羅州聖巴巴拉德奧斯特已有一間為美國南方移民設立的浸信會。1907年巴西浸信會聯會成立，到1930年代浸信會已成為巴西最大的新教宗派。"
+      },
+      "sources": [
+        13,
+        14,
+        15
+      ]
+    },
+    {
+      "year": "1890",
+      "from": 1890,
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "정교분리와 종교의 자유",
+        "en": "Separation of church and state",
+        "zh-TW": "政教分離與宗教自由"
+      },
+      "text": {
+        "ko": "공화국 선포 직후인 1890년 1월 7일 임시정부 법령 119-A호는 국가가 어떤 종교도 세우거나 금지할 수 없게 하고, 모든 종교 단체에 공적·사적 예배의 동등한 자유를 보장했으며, 국가가 가톨릭 교회를 관할하던 '파드로아두' 제도를 폐지했다. 이후 개신교회도 교회 모양의 건물을 지을 수 있게 되어, 플루미넨시 복음교회는 1914년 첫 정식 예배당을 봉헌했다.",
+        "en": "Shortly after the proclamation of the republic, Decree 119-A of 7 January 1890 barred the state from establishing or prohibiting any religion, guaranteed all religious groups equal freedom of public and private worship, and abolished the padroado, the system of state patronage over the Catholic Church. Protestant churches could now build recognisable church buildings; the Igreja Evangélica Fluminense dedicated its first purpose-built church in 1914.",
+        "zh-TW": "共和國成立後不久，1890年1月7日臨時政府第119-A號法令規定國家不得設立或禁止任何宗教，保障所有宗教團體同等的公開與私人禮拜自由，並廢除國家管轄天主教會的「聖職保護權」（padroado）制度。新教會從此可以興建具教堂外觀的建築，弗盧米嫩塞福音教會於1914年奉獻第一座正式禮拜堂。"
+      },
+      "sources": [
+        16,
+        7
+      ]
+    },
+    {
+      "year": "1910",
+      "from": 1910,
+      "tags": [
+        "founding",
+        "revival"
+      ],
+      "title": {
+        "ko": "브라질 기독교회중(CCB)의 시작",
+        "en": "Beginnings of the Christian Congregation in Brazil",
+        "zh-TW": "巴西基督徒會眾的開端"
+      },
+      "text": {
+        "ko": "시카고에서 온 이탈리아계 미국인 선교사 루이지(루이스) 프란체스콘이 1910년 상파울루를 거쳐 파라나주 산투안토니우다플라치나에서 집회를 시작했다(4월 20일~6월 20일 사이). 이 모임이 오순절 교단인 '브라질 기독교회중(콘그레가상 크리스탕 누 브라질)'의 출발점으로 꼽히며, 1911년의 하나님의성회와 함께 브라질 오순절 운동의 기점으로 여겨진다.",
+        "en": "Luigi (Louis) Francescon, an Italian-American missionary from Chicago, came to Brazil in 1910 and, after passing through São Paulo, began meetings at Santo Antônio da Platina in Paraná sometime between 20 April and 20 June. This work is counted as the start of the Christian Congregation in Brazil (Congregação Cristã no Brasil), which together with the Assemblies of God marks the beginning of Brazilian Pentecostalism.",
+        "zh-TW": "來自芝加哥的義大利裔美國宣教士弗朗切斯孔（Luigi/Louis Francescon）於1910年經聖保羅來到巴拉那州的聖安東尼奧-達普拉蒂納，在4月20日至6月20日之間開始聚會。這被視為五旬節宗派「巴西基督徒會眾」（Congregação Cristã no Brasil）的起點，與神召會同為巴西五旬節運動的開端。"
+      },
+      "sources": [
+        17,
+        18,
+        19
+      ]
+    },
+    {
+      "year": "1911",
+      "from": 1911,
+      "tags": [
+        "founding",
+        "revival",
+        "mission"
+      ],
+      "title": {
+        "ko": "벨렝에서 시작된 하나님의성회",
+        "en": "The Assemblies of God begin in Belém",
+        "zh-TW": "神召會在貝倫創立"
+      },
+      "text": {
+        "ko": "스웨덴 출신 오순절 선교사 군나르 빙그렌과 다니엘 베리가 1910년 11월 19일 파라주 벨렝에 도착해 한 침례교회에서 활동하다가 방언을 둘러싼 의견 차이로 그 교회를 떠났다. 1911년 6월 18일 셀리나 알부케르키의 집에서 '사도적 신앙 선교회'를 세웠고, 이 교회는 1918년 하나님의성회(아세임블레이아 지 데우스)로 이름을 바꿨다. 일부 자료는 선교사들이 도착한 1910년을 시작으로 본다.",
+        "en": "The Swedish Pentecostal missionaries Gunnar Vingren and Daniel Berg reached Belém, Pará, on 19 November 1910 and worked in a Baptist church until a disagreement over speaking in tongues led them to leave. On 18 June 1911, in the home of Celina Albuquerque, they founded the Apostolic Faith Mission, which took the name Assembleia de Deus (Assembly of God) in 1918. Some sources date the start to 1910, the year of the missionaries' arrival.",
+        "zh-TW": "瑞典五旬節宣教士溫格倫（Gunnar Vingren）與貝里（Daniel Berg）於1910年11月19日抵達帕拉州貝倫，起初在一間浸信會服事，後因方言問題意見分歧而離開。1911年6月18日，他們在塞莉娜・阿爾布開克家中成立「使徒信心宣教會」，1918年改名為神召會（Assembleia de Deus）。也有資料以宣教士抵達的1910年為起點。"
+      },
+      "sources": [
+        20,
+        17
+      ]
+    },
+    {
+      "year": "1977",
+      "from": 1977,
+      "tags": [
+        "founding"
+      ],
+      "title": {
+        "ko": "하나님나라 보편교회와 신오순절 운동",
+        "en": "The Universal Church of the Kingdom of God and neo-Pentecostalism",
+        "zh-TW": "上帝國度普世教會與新五旬節運動"
+      },
+      "text": {
+        "ko": "1977년 에지르 마세두가 리우데자네이루에서 하나님나라 보편교회(IURD)를 세웠다. 신오순절(네오펜테코스탈) 교회로 분류되며, 1989년(1990년으로 적은 자료도 있음) 방송사 헤코르(Record)를 인수해 대중매체에서 영향력을 키웠다. 2014년 7월 31일 상파울루 브라스 지구에 최대 1만 명을 수용하는 솔로몬 성전을 봉헌했고, 봉헌식에는 지우마 호세프 대통령도 참석했다.",
+        "en": "Edir Macedo founded the Universal Church of the Kingdom of God (IURD) in Rio de Janeiro in 1977. Classed as neo-Pentecostal, it bought the Record television network in 1989 (1990 in some sources) and built a strong media presence. On 31 July 2014 it opened the Temple of Solomon in São Paulo's Brás district, with room for up to 10,000 people; President Dilma Rousseff attended the inauguration.",
+        "zh-TW": "1977年馬塞多（Edir Macedo）在里約熱內盧創立上帝國度普世教會（IURD）。該會被歸為新五旬節派，1989年（也有資料記為1990年）收購Record電視台，在大眾媒體上擴大影響力。2014年7月31日，該會在聖保羅布拉斯區啟用可容納1萬人的「所羅門聖殿」，總統羅賽芙也出席了啟用典禮。"
+      },
+      "sources": [
+        21,
+        22
+      ],
+      "image": {
+        "file": "File:Temple-salomon-de-sao-paulo.jpg",
+        "alt": {
+          "ko": "상파울루 브라스 지구의 솔로몬 성전",
+          "en": "The Temple of Solomon in São Paulo",
+          "zh-TW": "聖保羅的所羅門聖殿"
+        },
+        "src": "https://upload.wikimedia.org/wikipedia/commons/7/72/Temple-salomon-de-sao-paulo.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Temple-salomon-de-sao-paulo.jpg",
+        "width": 640,
+        "height": 463,
+        "author": "Ferf10",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    },
+    {
+      "year": "2010",
+      "from": 2010,
+      "tags": [
+        "statistics",
+        "revival"
+      ],
+      "title": {
+        "ko": "2010년 인구조사: 오순절 교회가 다수로",
+        "en": "2010 census: Pentecostals become the majority",
+        "zh-TW": "2010年人口普查：五旬節派成為多數"
+      },
+      "text": {
+        "ko": "2010년 인구조사에서 에방젤리쿠(개신교인)는 4,230만 명(22.2%)으로 2000년 15.4%에서 크게 늘었고, 같은 기간 가톨릭은 73.6%에서 64.6%로 줄었다. 에방젤리쿠의 60.0%가 오순절 계열이었으며, 하나님의성회 신자는 840만 명에서 1,230만 명으로 늘어난 반면 하나님나라 보편교회는 210만 명에서 187만 명으로 줄었다.",
+        "en": "The 2010 census counted 42.3 million evangélicos (22.2%), up from 15.4% in 2000, while Catholics fell from 73.6% to 64.6%. Of the evangélicos 60.0% were Pentecostal; the Assemblies of God grew from 8.4 million to 12.3 million members, while the Universal Church of the Kingdom of God fell from 2.1 million to 1.87 million.",
+        "zh-TW": "2010年人口普查統計新教徒（evangélicos）為4,230萬人（22.2%），較2000年的15.4%大幅成長；同期天主教徒由73.6%降至64.6%。新教徒中60.0%屬五旬節派；神召會信徒由840萬人增至1,230萬人，上帝國度普世教會則由210萬人降至187萬人。"
+      },
+      "sources": [
+        23,
+        24,
+        25
+      ]
+    }
+  ],
+  "issues": [
+    {
+      "asOf": "2022",
+      "tags": [
+        "statistics"
+      ],
+      "title": {
+        "ko": "2022년 인구조사: 국민 4명 중 1명 이상",
+        "en": "2022 census: more than one in four",
+        "zh-TW": "2022年人口普查：超過四分之一"
+      },
+      "text": {
+        "ko": "2022년 인구조사(10세 이상 인구 기준)에서 에방젤리쿠는 4,740만 명(26.9%)으로 2010년 21.6%보다 늘었고, 가톨릭은 56.7%(1억 20만 명)로 줄었다. 비율은 북부(36.8%)와 중서부(31.4%)에서 높았고 주별로는 아크리주(44.4%)가 가장 높고 피아우이주(15.6%)가 가장 낮았으며, 10~14세는 31.6%, 80세 이상은 19.0%로 젊은 층일수록 높았다. 2010년 발표 당시의 22.2%는 전체 인구 기준이어서 이번 비교치(21.6%)와 조금 다르다. 1991년 9.0%와 비교하면 30여 년 만에 세 배 가까이 됐다.",
+        "en": "In the 2022 census (population aged 10 and over) evangélicos numbered 47.4 million (26.9%), up from 21.6% in 2010, while Catholics fell to 56.7% (100.2 million). The share was highest in the North (36.8%) and Centre-West (31.4%), highest of all in Acre (44.4%) and lowest in Piauí (15.6%), and higher among the young: 31.6% of 10–14-year-olds against 19.0% of those aged 80 and over. The 22.2% published for 2010 referred to the whole population, which is why the comparison figure (21.6%) differs slightly. Compared with 9.0% in 1991, the share has nearly tripled in about 30 years.",
+        "zh-TW": "2022年人口普查（10歲以上人口）中，新教徒為4,740萬人（26.9%），高於2010年的21.6%；天主教徒降至56.7%（1億20萬人）。北部（36.8%）與中西部（31.4%）比例較高，各州中阿克里州（44.4%）最高、皮奧伊州（15.6%）最低；年齡越輕比例越高，10至14歲為31.6%，80歲以上為19.0%。2010年公布的22.2%是以全體人口計算，因此與這次的比較值（21.6%）略有不同。與1991年的9.0%相比，三十多年間增加了近三倍。"
+      },
+      "sources": [
+        26,
+        27
+      ]
+    },
+    {
+      "asOf": "2022",
+      "tags": [
+        "statistics"
+      ],
+      "title": {
+        "ko": "성장 둔화와 지역별 차이",
+        "en": "Slower growth and regional differences",
+        "zh-TW": "成長放緩與地區差異"
+      },
+      "text": {
+        "ko": "에방젤리쿠의 증가 폭은 2000~2010년 6.5%포인트에서 2010~2022년 5.2%포인트로 줄어, 1960년 이후 처음으로 성장세가 둔화됐다. 반면 가톨릭 비율은 1872년 조사 시작 이래 가장 낮았고, 244개 기초자치단체에서는 에방젤리쿠가 가장 큰 종교 집단이었는데 남부·남동부의 독일·포메라니아계 이민 도시가 많았다. 연구자 크리스치나 비탈은 대도시 주변부에서는 에방젤리쿠, 특히 오순절 신자가 우세하다고 분석했다.",
+        "en": "Evangélico growth slowed for the first time since 1960: the share rose by 5.2 percentage points in 2010–2022 against 6.5 points in 2000–2010. The Catholic share was the lowest since the first census in 1872, and evangélicos were the largest religious group in 244 municipalities, many of them towns of German and Pomeranian heritage in the South and Southeast. The researcher Christina Vital notes that in the urban peripheries evangélicos, especially Pentecostals, predominate.",
+        "zh-TW": "新教徒的成長自1960年以來首次放緩：2010至2022年增加5.2個百分點，低於2000至2010年的6.5個百分點。天主教徒比例則為1872年首次普查以來最低；在244個市鎮中新教徒是最大的宗教群體，其中許多是南部與東南部具德國及波美拉尼亞移民背景的城鎮。研究者克里斯蒂娜・維塔爾指出，在大城市周邊地區以新教徒、尤其是五旬節派信徒居多。"
+      },
+      "sources": [
+        28,
+        29
+      ]
+    },
+    {
+      "asOf": "2026",
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "에방젤리쿠와 정치",
+        "en": "Evangelicals and politics",
+        "zh-TW": "新教徒與政治"
+      },
+      "text": {
+        "ko": "의회의 복음주의 의원 모임인 '복음주의 의원전선(Frente Parlamentar Evangélica)'에는 2025년 2월 기준 하원의원 219명과 상원의원 26명이 이름을 올렸다. 2026년 대선 결선을 앞둔 10월 데이터폴랴 조사에서 에방젤리쿠 유권자의 69%는 플라비우 보우소나루를, 25%는 룰라를 지지했고, 가톨릭 유권자는 룰라 53%, 보우소나루 41%였다. 10월 25일 결선에서는 룰라가 유효표 51.79%를 얻어 재선됐다.",
+        "en": "The Evangelical Parliamentary Front, the cross-party caucus of evangelical lawmakers, listed 219 deputies and 26 senators in February 2025. In a Datafolha poll in October 2026, before the presidential run-off, 69% of evangélico voters backed Flávio Bolsonaro and 25% Luiz Inácio Lula da Silva, while Catholics favoured Lula 53% to 41%. Lula won the run-off on 25 October with 51.79% of valid votes.",
+        "zh-TW": "國會中跨黨派的「福音派議員陣線」（Frente Parlamentar Evangélica）在2025年2月登記有眾議員219人、參議員26人。2026年總統大選決選前，Datafolha於10月的民調顯示，新教徒選民有69%支持弗拉維歐・波索納洛、25%支持魯拉；天主教徒選民則是魯拉53%、波索納洛41%。10月25日決選中，魯拉以51.79%的有效票連任。"
+      },
+      "sources": [
+        30,
+        31,
+        32
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "O Brasil na correspondência de Calvino (Frans Leonard Schalkwijk)",
+      "publisher": "Fides Reformata IX, n. 1 (2004), Centro Presbiteriano de Pós-Graduação Andrew Jumper (Mackenzie)",
+      "url": "https://cpaj.mackenzie.br/fileadmin/user_upload/5-O-Brasil-na-correspond%C3%AAncia-de-Calvino-Frans-Leonard-Schalkwijk.pdf",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 2,
+      "title": "Short stay, long legacy",
+      "publisher": "Pesquisa FAPESP (issue 311, January 2022)",
+      "url": "https://revistapesquisa.fapesp.br/en/short-stay-long-legacy/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 3,
+      "title": "France Antarctique",
+      "publisher": {
+        "ko": "Wikipedia (English)",
+        "en": "Wikipedia (English)",
+        "zh-TW": "Wikipedia（英文）"
+      },
+      "url": "https://en.wikipedia.org/wiki/France_Antarctique",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 4,
+      "title": "Índios evangélicos no Brasil holandês (Francisco Leonardo Schalkwijk)",
+      "publisher": "Fides Reformata 2/1 (1997), Centro Presbiteriano de Pós-Graduação Andrew Jumper (Mackenzie)",
+      "url": "https://cpaj.mackenzie.br/fileadmin/user_upload/3_Indios_Evangelicos_no_Brasil_Holandes_Frans_Schalkwijk.pdf",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 5,
+      "title": "História – Base Confessional – Compromissos",
+      "publisher": "Igreja Evangélica de Confissão Luterana no Brasil (IECLB)",
+      "url": "https://www.luterano.org.br/historia-base-confessional-compromissos",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 6,
+      "title": "Constituição Politica do Imperio do Brazil (de 25 de março de 1824)",
+      "publisher": "Presidência da República (Planalto)",
+      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao24.htm",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 7,
+      "title": "Espaços que educam: marcas físicas e simbólicas da fé protestante no Edifício Modelo da Igreja Evangélica Fluminense (Priscila de Araujo Garcez)",
+      "publisher": "Revista Teias v. 27, n. 85 (2026), Universidade do Estado do Rio de Janeiro (UERJ)",
+      "url": "https://www.e-publicacoes.uerj.br/revistateias/article/download/98278/58253/385962",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 8,
+      "title": "Robert Reid Kalley",
+      "publisher": {
+        "ko": "Wikipedia (English)",
+        "en": "Wikipedia (English)",
+        "zh-TW": "Wikipedia（英文）"
+      },
+      "url": "https://en.wikipedia.org/wiki/Robert_Reid_Kalley",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 9,
+      "title": "Simonton Risked MALARIA to Win Brazil for Christ",
+      "publisher": "Christian History Institute",
+      "url": "https://christianhistoryinstitute.org/dailystory/permalink/simonton-risked-malaria-to-win-brazil-for-christ",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 10,
+      "title": "Ashbel Green Simonton",
+      "publisher": {
+        "ko": "Wikipedia (English)",
+        "en": "Wikipedia (English)",
+        "zh-TW": "Wikipedia（英文）"
+      },
+      "url": "https://en.wikipedia.org/wiki/Ashbel_Green_Simonton",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 11,
+      "title": "Presbyterian Cathedral of Rio de Janeiro",
+      "publisher": {
+        "ko": "Wikipedia (English)",
+        "en": "Wikipedia (English)",
+        "zh-TW": "Wikipedia（英文）"
+      },
+      "url": "https://en.wikipedia.org/wiki/Presbyterian_Cathedral_of_Rio_de_Janeiro",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 12,
+      "title": "Linha do tempo – 150 anos de metodismo permanente no Brasil",
+      "publisher": "Igreja Metodista",
+      "url": "https://150anos.metodista.org.br/userfiles/files/timeline.pdf",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 13,
+      "title": "“Cincoenta milhões de almas, todas pedindo a salvação, a agua da vida”: William B. Bagby e o discurso de convencimento das lideranças batistas para a expansão missionária em direção ao Brasil Central (1926) (Paulo Julião da Silva)",
+      "publisher": "História Revista v. 24, n. 3 (2019), Universidade Federal de Goiás",
+      "url": "https://revistas.ufg.br/historia/article/download/46496/35135/289038",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 14,
+      "title": "Anne Luther Bagby",
+      "publisher": {
+        "ko": "Wikipedia (English)",
+        "en": "Wikipedia (English)",
+        "zh-TW": "Wikipedia（英文）"
+      },
+      "url": "https://en.wikipedia.org/wiki/Anne_Luther_Bagby",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 15,
+      "title": "Brazilian Baptist Convention",
+      "publisher": {
+        "ko": "Wikipedia (English)",
+        "en": "Wikipedia (English)",
+        "zh-TW": "Wikipedia（英文）"
+      },
+      "url": "https://en.wikipedia.org/wiki/Brazilian_Baptist_Convention",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 16,
+      "title": "Decreto nº 119-A, de 7 de janeiro de 1890",
+      "publisher": "Presidência da República (Planalto)",
+      "url": "https://www.planalto.gov.br/ccivil_03/decreto/1851-1899/d119-a.htm",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 17,
+      "title": "Missionários capuchinhos no Paraná: da pregação antiprotestante à mudança de paradigmas (João Henrique Santana)",
+      "publisher": "Caminhos de Diálogo, Pontifícia Universidade Católica do Paraná (PUCPR)",
+      "url": "https://periodicos.pucpr.br/caminhosdedialogo/article/download/24588/23095/45588",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 18,
+      "title": "Francescon. Carta de Sto Antonio da Platina a Rosina Francescon. 1910 (ed. Leonardo Marcondes Alves)",
+      "publisher": "Zenodo (2021)",
+      "url": "https://zenodo.org/record/5102715",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 19,
+      "title": "Christian Congregation in Brazil",
+      "publisher": {
+        "ko": "Wikipedia (English)",
+        "en": "Wikipedia (English)",
+        "zh-TW": "Wikipedia（英文）"
+      },
+      "url": "https://en.wikipedia.org/wiki/Christian_Congregation_in_Brazil",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 20,
+      "title": "Igreja Assembleia de Deus foi fundada há 113 anos. Em Goiás há 88 anos. Confira sua história",
+      "publisher": "Jornal Opção (2024-06-30)",
+      "url": "https://jornalopcao.com.br/reportagens/igreja-assembleia-de-deus-foi-fundada-ha-113-anos-em-goias-ha-88-anos-confira-sua-historia-616806/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 21,
+      "title": "Templo de Salomão é inaugurado em meio a denúncias de irregularidades",
+      "publisher": "Agência Brasil (2014-07-31)",
+      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2014-07/templo-de-salomao-e-inaugurado-em-meio-a-denuncias-de-irregularidades",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 22,
+      "title": "Universal Church of the Kingdom of God",
+      "publisher": {
+        "ko": "Wikipedia (English)",
+        "en": "Wikipedia (English)",
+        "zh-TW": "Wikipedia（英文）"
+      },
+      "url": "https://en.wikipedia.org/wiki/Universal_Church_of_the_Kingdom_of_God",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 23,
+      "title": "Censo 2010: cai número de católicos e aumenta o de evangélicos e espíritas",
+      "publisher": "Jornal do Brasil (2012-06-29)",
+      "url": "https://www.jb.com.br/pais/noticias/2012/06/29/amp/censo-2010-cai-numero-de-catolicos-e-aumenta-o-de-evangelicos-e-espiritas.html",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 24,
+      "title": "Embora maioria da população seja cristã, país tem pluralidade religiosa formada por grupos minoritários",
+      "publisher": "Instituto Humanitas Unisinos (IHU), from Agência Brasil (2012-06-30)",
+      "url": "https://www.ihu.unisinos.br/511026",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 25,
+      "title": "Igreja católica tem queda recorde de fiéis no Brasil",
+      "publisher": "Gazeta do Povo / Agência Estado (2012-06-29)",
+      "url": "https://www.gazetadopovo.com.br/vida-e-cidadania/igreja-catolica-tem-queda-recorde-de-fieis-no-brasil-3ih8nqo3tg2r61m2gwlk26ez2",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 26,
+      "title": "Censo 2022: evangélicos e sem religião crescem no País; católicos em queda",
+      "publisher": "Agência Gov, with IBGE data (2025-06-06)",
+      "url": "https://agenciagov.ebc.com.br/noticias/202506/censo-2022-catolicos-seguem-em-queda-evangelicos-e-sem-religiao-crescem-no-pais",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 27,
+      "title": "Proporção de evangélicos triplica em 30 anos no Brasil, diz Censo",
+      "publisher": "Gazeta do Povo (2025-06-06)",
+      "url": "https://www.gazetadopovo.com.br/vida-e-cidadania/numero-de-evangelicos-triplica-em-30-anos-no-brasil-diz-censo/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 28,
+      "title": "A fé brasileira está mais diversa, aponta IBGE",
+      "publisher": "Correio Braziliense (2025-06-07)",
+      "url": "https://www.correiobraziliense.com.br/brasil/2025/06/7167264-a-fe-brasileira-esta-mais-diversa-aponta-ibge.html",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 29,
+      "title": "O que os números do Censo não revelam sobre os evangélicos brasileiros?",
+      "publisher": "Agência Pública (2025-07-27)",
+      "url": "https://apublica.org/2025/07/o-que-o-censo-nao-diz-sobre-os-evangelicos-brasileiros/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 30,
+      "title": "Gilberto Nascimento é eleito presidente da Frente Parlamentar Evangélica",
+      "publisher": "Agência Câmara de Notícias (2025-02-25)",
+      "url": "https://www.camara.leg.br/noticias/1136508-gilberto-nascimento-e-eleito-presidente-da-frente-parlamentar-evangelica/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 31,
+      "title": "Flávio tem 52% dos votos válidos no 2º turno contra 48% de Lula, diz Datafolha",
+      "publisher": "Correio da Manhã (2026-10-08)",
+      "url": "https://www.correiodamanha.com.br/politica/2026/10/325874-flavio-tem-52-dos-votos-validos-no-2-turno-contra-48-de-lula-diz-datafolha.html",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 32,
+      "title": "Confira os números do 2º turno, com 100% da apuração concluída",
+      "publisher": "Revista Oeste (2026-10-26)",
+      "url": "https://revistaoeste.com/politica/confira-os-numeros-do-2o-turno-com-100-da-apuracao-concluida/",
+      "accessed": "2026-12-08"
+    }
+  ]
+}
