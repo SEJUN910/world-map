@@ -1,0 +1,537 @@
+{
+  "country": "la",
+  "status": "published",
+  "updated": "2026-12-08",
+  "firstYear": 1902,
+  "title": {
+    "ko": "라오스 개신교 역사",
+    "en": "History of Protestantism in Laos",
+    "zh-TW": "寮國基督新教歷史"
+  },
+  "summary": {
+    "ko": "1902년 남부의 스위스 형제단 선교와 1928년 북부의 C&MA 선교, 1932년 라오어 성경, 라오복음교회의 설립부터 1975년 이후의 고립과 법령 92호·315호 아래의 오늘까지 라오스 개신교의 흐름을 정리했습니다.",
+    "en": "Protestantism in Laos: the Swiss Brethren in the south from 1902, the C&MA in the north from 1928, the 1932 Lao Bible, the Lao Evangelical Church, isolation after 1975, and life under Decrees 92 and 315.",
+    "zh-TW": "從1902年南部的瑞士弟兄會宣教、1928年北部的宣道會宣教、1932年的寮文聖經與寮國福音教會成立，到1975年後的封閉，以及第92號與第315號法令下的今日，整理寮國基督新教的發展。"
+  },
+  "overview": {
+    "ko": [
+      "라오스의 개신교는 1902년 스위스 형제단 선교사들이 남부에 들어오면서 자리를 잡기 시작했다. 그보다 앞서 태국 북부에서 활동하던 미국 장로교 선교사 대니얼 맥길버리가 1872~1898년 사이 여러 차례 라오스 지역을 찾아 크무족 가운데 첫 개종자를 얻었다. 스위스 형제단은 라오어 성경 번역을 시작해 1932년 신구약 성경을 완성했고, 1928년에는 기독교선교연맹(C&MA)이 북부에서 선교를 시작했다. 불교도인 저지대 라오족 사이에서는 성장이 더뎠지만, 1950년 시엥쾅에서 몽족 사이에 집단 개종이 일어나 몇 년 만에 수천 명의 신자가 생겼다.",
+      "남부와 북부의 선교가 하나로 모여 1956~1957년 라오복음교회(LEC)가 세워졌고, 1960년 왕국 정부에서 법인 지위를 받았다. 그러나 1975년 파테트라오가 권력을 잡자 외국 선교사가 모두 떠나야 했고, 많은 목회자와 몽족 신자가 나라를 떠났으며, 남은 교회는 1990년까지 바깥 세계와 연락이 끊겼다. 1990년대 개방과 1991년 헌법의 종교 자유 조항 이후 크무족·몽족 등 소수민족 사이에서 교회가 다시 빠르게 늘었다.",
+      "국가는 2002년 법령 92호, 2016년 법령 315호로 종교 활동을 허가제로 관리한다. 정부가 인정한 개신교 단체는 라오복음교회와 제칠일안식일예수재림교회뿐이며, 다른 개신교 단체들은 대개 라오복음교회의 우산 아래에서 활동한다. 2015년 인구조사에서 기독교인은 1.7%였으나 다른 추산은 3% 가까이로 보며, 농촌에서는 개종자 추방과 목회자 구금, 살해 사건이 계속 보고되고 있다."
+    ],
+    "en": [
+      "Protestantism took root in Laos when Swiss Brethren missionaries arrived in the south in 1902. Earlier, the American Presbyterian Daniel McGilvary, based in northern Siam, had made visits between 1872 and 1898 that produced the first converts, among the Khmu. The Swiss Brethren began translating the Bible into Lao and completed it in 1932, and in 1928 the Christian and Missionary Alliance (C&MA) began work in the north. Growth among the Buddhist lowland Lao was slow, but in 1950 a people movement among the Hmong of Xieng Khouang brought thousands of believers within a few years.",
+      "The southern and northern missions came together to form the Lao Evangelical Church (LEC) in 1956–1957, which received corporate status from the Royal Lao Government in 1960. When the Pathet Lao took power in 1975, all foreign missionaries had to leave, many pastors and Hmong Christians fled the country, and the church that remained had no contact with the outside world until 1990. After the opening of the 1990s and the 1991 constitution's guarantee of religious freedom, churches grew quickly again, especially among the Khmu, Hmong and other minorities.",
+      "The state regulates religion through Decree 92 of 2002 and Decree 315 of 2016, under which most religious activities need official approval. The only recognised Protestant bodies are the LEC and the Seventh-day Adventist Church, and most other Protestant groups work under the LEC's umbrella. Christians were 1.7% of the population in the 2015 census, though other estimates are close to 3%, and expulsions of converts, detentions and killings of pastors continue to be reported from rural areas."
+    ],
+    "zh-TW": [
+      "寮國的基督新教始於1902年瑞士弟兄會宣教士進入南部。在此之前，駐在暹羅北部的美國長老會宣教士麥吉爾瓦里（Daniel McGilvary）曾於1872至1898年間多次到訪寮國一帶，在克木族中得到最早的信徒。瑞士弟兄會開始把聖經譯成寮文，並在1932年完成全本聖經；1928年，宣道會（C&MA）也在北部展開宣教。信奉佛教的低地寮族歸信者不多，但1950年川壙的赫蒙族（Hmong）出現集體歸信運動，幾年內就有數千名信徒。",
+      "南北兩地的宣教工作在1956至1957年合而成立寮國福音教會（LEC），1960年獲得王國政府授予法人地位。1975年巴特寮掌權後，所有外國宣教士都必須離開，許多牧師和赫蒙族信徒出走海外，留下的教會直到1990年都與外界斷絕聯繫。1990年代國家開放、1991年憲法保障宗教自由之後，教會再度快速成長，尤其是在克木族、赫蒙族等少數民族之中。",
+      "國家以2002年的第92號法令和2016年的第315號法令管理宗教，大部分宗教活動都須經政府核准。政府承認的基督新教團體只有寮國福音教會與基督復臨安息日會，其他新教團體大多在寮國福音教會的名義下活動。2015年人口普查中基督徒占1.7%，其他估計則接近3%；農村地區仍不斷傳出驅逐歸信者、拘留甚至殺害牧師的事件。"
+    ]
+  },
+  "events": [
+    {
+      "year": "1872–1898",
+      "from": 1872,
+      "to": 1898,
+      "tags": [
+        "mission"
+      ],
+      "title": {
+        "ko": "맥길버리의 방문과 크무족 첫 개종자",
+        "en": "McGilvary's visits and the first Khmu converts",
+        "zh-TW": "麥吉爾瓦里的到訪與最早的克木族信徒"
+      },
+      "text": {
+        "ko": "태국 북부 치앙마이를 거점으로 한 미국 장로교 선교사 대니얼 맥길버리가 1872년부터 1898년까지 여러 차례 오늘날의 라오스 지역을 찾았다. 그 결과 크무족 가운데서 라오스의 첫 개신교 개종자가 나왔지만, 지속적인 선교 기지는 세워지지 않았다.",
+        "en": "Daniel McGilvary, an American Presbyterian missionary based in Chiang Mai in northern Siam, visited what is now Laos several times between 1872 and 1898. The first Protestant converts in the country came from the Khmu minority, though no lasting mission station was set up.",
+        "zh-TW": "以暹羅北部清邁為據點的美國長老會宣教士麥吉爾瓦里，在1872至1898年間多次到訪今日的寮國地區。寮國最早的基督新教信徒因此出自克木族，但當時並未建立長期的宣教站。"
+      },
+      "sources": [
+        1
+      ],
+      "image": {
+        "file": "File:Map of Siam, Laos, Cambodia, and Shan States (1884).jpg",
+        "alt": {
+          "ko": "미국 장로교 선교 서적에 실린 1884년 시암·라오스·캄보디아·샨주 지도",
+          "en": "1884 map of Siam, Laos, Cambodia and the Shan States from an American Presbyterian mission book",
+          "zh-TW": "美國長老會宣教書籍中的1884年暹羅、寮國、柬埔寨與撣邦地圖"
+        },
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Map_of_Siam%2C_Laos%2C_Cambodia%2C_and_Shan_States_%281884%29.jpg/960px-Map_of_Siam%2C_Laos%2C_Cambodia%2C_and_Shan_States_%281884%29.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Map_of_Siam,_Laos,_Cambodia,_and_Shan_States_(1884).jpg",
+        "width": 640,
+        "height": 1120,
+        "author": "Marion A. Cheek",
+        "license": "Public domain"
+      }
+    },
+    {
+      "year": "1902",
+      "from": 1902,
+      "tags": [
+        "mission"
+      ],
+      "title": {
+        "ko": "스위스 형제단의 남부 선교 시작",
+        "en": "The Swiss Brethren begin work in the south",
+        "zh-TW": "瑞士弟兄會在南部開始宣教"
+      },
+      "text": {
+        "ko": "1902년 스위스 형제단의 가브리엘 콩테스와 모리스 윌리가 프랑스령 라오스 남부에 들어왔고, 라오스 교회는 이 해를 실질적인 시작으로 본다(일부 자료는 남부 선교의 시작을 1903년으로 적는다). 같은 해 영국성서공회의 지부인 인도차이나성서공회도 라오스에서 성경 사업을 시작했다. 세계교회협의회는 1890년 스웨덴 개신교 선교사들의 활동도 라오복음교회의 뿌리로 꼽는다.",
+        "en": "In 1902 Gabriel Contesse and Maurice Willy of the Swiss Brethren arrived in the south of French Laos, the year the Lao church counts as its real beginning (some sources date the first Protestant work in the south to 1903). The same year the Bible Society of Indochina, a branch of the British and Foreign Bible Society, began Bible work in Laos. The World Council of Churches also names Swedish Protestant missionaries of 1890 among the roots of the Lao Evangelical Church.",
+        "zh-TW": "1902年，瑞士弟兄會的孔泰斯（Gabriel Contesse）與維利（Maurice Willy）進入法屬寮國南部，寮國教會把這一年視為真正的開端（也有資料把南部宣教的起點記為1903年）。同年，英國聖經公會的分支印度支那聖經公會也開始在寮國推動聖經事工。世界基督教協進會另將1890年瑞典新教宣教士的工作列為寮國福音教會的源頭之一。"
+      },
+      "sources": [
+        1,
+        7,
+        8,
+        2
+      ]
+    },
+    {
+      "year": "1908–1932",
+      "from": 1908,
+      "to": 1932,
+      "tags": [
+        "bible"
+      ],
+      "title": {
+        "ko": "라오어 성경의 완성",
+        "en": "The Lao Bible completed",
+        "zh-TW": "寮文聖經完成"
+      },
+      "text": {
+        "ko": "스위스 형제단 선교사들은 1902년 라오어 성경 번역을 시작해 1908년 복음서 세 권을 내고, 1932년 신구약 전체를 완성했다. 이 성경은 오랫동안 라오어 성경으로 쓰였고, 2012년에야 빠진 구절과 옛 말투를 바로잡은 개정판이 나왔다.",
+        "en": "The Swiss Brethren missionaries began translating the Bible into Lao in 1902, produced three Gospels in 1908 and completed the whole Bible in 1932. It remained the Lao Bible for decades; a revision correcting missing verses and dated language was published only in 2012.",
+        "zh-TW": "瑞士弟兄會宣教士在1902年開始把聖經譯成寮文，1908年出版三卷福音書，1932年完成新舊約全書。這部譯本沿用了數十年，直到2012年才出版補足缺漏經文、更新舊式用語的修訂本。"
+      },
+      "sources": [
+        6,
+        1
+      ]
+    },
+    {
+      "year": "1928",
+      "from": 1928,
+      "tags": [
+        "mission"
+      ],
+      "title": {
+        "ko": "기독교선교연맹(C&MA)의 북부 선교",
+        "en": "The Christian and Missionary Alliance enters the north",
+        "zh-TW": "宣道會進入北部"
+      },
+      "text": {
+        "ko": "1928년 기독교선교연맹(C&MA) 선교사들이 라오스 북부에서 선교를 시작했다(1929년으로 적는 자료도 있다). 이로써 남부는 스위스 형제단, 북부는 C&MA가 맡는 구도가 생겼다. 복음은 주로 라오족이 아닌 소수민족과 사회 주변부 사람들에게 받아들여졌고, 이것이 오히려 다수 라오족의 개종을 막는 벽이 되었다는 평가도 있다.",
+        "en": "In 1928 missionaries of the Christian and Missionary Alliance (C&MA) began work in northern Laos (some sources give 1929), leaving the south to the Swiss Brethren and the north to the C&MA. The message was taken up mainly by non-Lao minorities and people on the margins of Lao society, which some observers say became a barrier for the Lao majority.",
+        "zh-TW": "1928年，宣道會（C&MA）宣教士開始在寮國北部工作（也有資料記為1929年），形成南部由瑞士弟兄會、北部由宣道會負責的格局。福音主要被非寮族的少數民族和社會邊緣人群接受，也有評論認為這反而成了多數寮族人歸信的障礙。"
+      },
+      "sources": [
+        2,
+        1,
+        8
+      ]
+    },
+    {
+      "year": "1950–1955",
+      "from": 1950,
+      "to": 1955,
+      "tags": [
+        "revival"
+      ],
+      "title": {
+        "ko": "시엥쾅 몽족의 집단 개종",
+        "en": "The Hmong people movement in Xieng Khouang",
+        "zh-TW": "川壙赫蒙族的集體歸信"
+      },
+      "text": {
+        "ko": "1947~1948년 시엥쾅에 파송된 C&MA 선교사 테드 안드리아노프는 1950년 봄 처음으로 몽족 개종자를 얻었다. 영향력 있던 무당 부아 야 타오가 개종해 무리를 이끌면서 개종이 퍼졌고, 1951년 3월 약 2,300명, 1955년 무렵 약 5,000명의 몽족이 신자가 되었다. 초기 개종자는 대부분 크무족과 푸른 몽족이었다.",
+        "en": "Ted Andrianoff, a C&MA missionary sent to Xieng Khouang in 1947–1948, won his first Hmong convert in the spring of 1950. When Boua Ya Thao, a respected shaman, converted and led others with him, the movement spread: about 2,300 Hmong had become Christians by March 1951 and about 5,000 by around 1955. Most early converts spoke Khmu or Green Hmong.",
+        "zh-TW": "1947至1948年間被派往川壙的宣道會宣教士安德里亞諾夫（Ted Andrianoff），在1950年春天帶領了第一位赫蒙族人歸信。受人敬重的巫師布阿雅陶（Boua Ya Thao）歸信並帶領族人跟隨後，運動迅速擴展：到1951年3月約有2,300名赫蒙族人成為基督徒，1955年前後增至約5,000人。早期歸信者多半說克木語或綠赫蒙語。"
+      },
+      "sources": [
+        4,
+        9
+      ]
+    },
+    {
+      "year": "1956–1957",
+      "from": 1956,
+      "to": 1957,
+      "tags": [
+        "founding"
+      ],
+      "title": {
+        "ko": "라오복음교회의 설립",
+        "en": "The Lao Evangelical Church is founded",
+        "zh-TW": "寮國福音教會成立"
+      },
+      "text": {
+        "ko": "세 지역에서 일하던 선교사들이 1956년 헌장을 채택해 라오복음교회(LEC)를 세웠고(교회 측 역사는 1953년으로 적는다), 1957년 3월 총회에서 교회가 정식으로 조직되어 전직 승려 출신의 살리 쿤타파냐가 초대 총회장이 되었다. 같은 해 1월 시엥쾅에 라오성경학교가 문을 열었다. 1960년 라오 왕국 정부는 라오복음교회에 법인 지위를 주었다.",
+        "en": "Missionaries working in three regions adopted a constitution establishing the Lao Evangelical Church (LEC) in 1956 (the church's own history gives 1953), and at an assembly in March 1957 the church was formally constituted, with Saly Kounthapanya, a former Buddhist monk, as its first president. A Lao Bible Institute opened in Xieng Khouang in January 1957. In 1960 the Royal Lao Government granted the LEC corporate status.",
+        "zh-TW": "在三個地區工作的宣教士於1956年通過章程，成立寮國福音教會（LEC）（教會自己的史料記為1953年）；1957年3月的大會上教會正式組成，曾出家為僧的沙利·坤塔帕尼亞（Saly Kounthapanya）當選首任會長。同年1月，寮國聖經學院在川壙開辦。1960年，寮國王國政府授予寮國福音教會法人地位。"
+      },
+      "sources": [
+        2,
+        5,
+        4
+      ],
+      "image": {
+        "file": "File:Naxai Church.jpg",
+        "alt": {
+          "ko": "라오스 비엔티안의 나사이 교회 건물",
+          "en": "Naxai Church in Vientiane, Laos",
+          "zh-TW": "寮國永珍的納賽教會"
+        },
+        "src": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Naxai_Church.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Naxai_Church.jpg",
+        "width": 640,
+        "height": 1136,
+        "author": "Spencer",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    },
+    {
+      "year": "1957–1967",
+      "from": 1957,
+      "to": 1967,
+      "tags": [
+        "mission",
+        "social",
+        "split_union"
+      ],
+      "title": {
+        "ko": "OMF의 합류와 성경학교·라디오·나환자 사역",
+        "en": "OMF joins; Bible schools, radio and leprosy work",
+        "zh-TW": "海外基督使團加入；聖經學校、廣播與痲瘋病事工"
+      },
+      "text": {
+        "ko": "1957년 OMF(옛 중국내지선교회)가 스위스 형제단의 초청으로 남부와 동부 산악 소수민족 선교를 시작해 1958년 아타프 등에 전진 기지를 세웠다. 선교사들은 남부와 북부에 성경학교를 세우고, 마닐라의 극동방송(FEBC)으로 라디오 방송을 내보냈으며, 나환자 치료와 의료 사역도 했다. 라오복음교회는 1967년 동아시아기독교협의회(현 아시아기독교협의회, CCA)에 가입했다.",
+        "en": "In 1957 OMF (formerly the China Inland Mission), invited by the Swiss Brethren, began work among the hill peoples of the south and east, setting up forward bases such as Attapeu in 1958. Missionaries opened Bible schools in the north and south, produced radio programmes broadcast by FEBC from Manila, and ran leprosy and medical work. In 1967 the LEC joined the East Asia Christian Conference, today's Christian Conference of Asia (CCA).",
+        "zh-TW": "1957年，海外基督使團（OMF，前身為中國內地會）應瑞士弟兄會邀請，開始在南部與東部山地民族中工作，並於1958年在阿速坡等地設立前進據點。宣教士在南北兩地開辦聖經學校，製作由馬尼拉遠東廣播公司（FEBC）播出的廣播節目，也投入痲瘋病與醫療事工。1967年，寮國福音教會加入東亞基督教會議（今亞洲基督教會議，CCA）。"
+      },
+      "sources": [
+        1,
+        17,
+        5
+      ]
+    },
+    {
+      "year": "1975",
+      "from": 1975,
+      "tags": [
+        "persecution",
+        "politics"
+      ],
+      "title": {
+        "ko": "공산화와 선교사 철수, 교회의 고립",
+        "en": "Communist takeover: missionaries leave, the church is isolated",
+        "zh-TW": "共產政權建立：宣教士撤離，教會陷入孤立"
+      },
+      "text": {
+        "ko": "1975년 파테트라오가 권력을 잡자 외국인 선교사는 모두 떠나야 했고, 그 뒤로 외국인 선교사의 활동은 허용되지 않았다. 초대 총회장 살리 쿤타파냐를 비롯한 많은 지도자와 수천 명의 몽족 신자가 나라를 떠났고, 남은 목회자 일부는 구금되었다. 훗날 총회장이 된 캄폰 쿤타파냐는 6년 동안 재교육 수용소에 있었다. 교회 재산은 몰수되었고, 라오복음교회는 1990년까지 바깥 세계와 연락이 끊겼다.",
+        "en": "When the Pathet Lao took power in 1975 all foreign missionaries had to leave, and none have been allowed to work in Laos since. Many leaders, including the first LEC president Saly Kounthapanya, and thousands of Hmong Christians left the country, while some pastors who stayed were detained; Khamphone Kounthapanya, later the church's president, spent six years in a re-education camp. Church property was seized, and the LEC had no contact with the outside world until 1990.",
+        "zh-TW": "1975年巴特寮掌權後，所有外國宣教士都必須離開，此後再也不准外國宣教士在寮國工作。包括首任會長沙利·坤塔帕尼亞在內的許多領袖，以及數千名赫蒙族信徒離開了寮國，留下的部分牧師遭到拘押；後來成為會長的坎蓬·坤塔帕尼亞（Khamphone Kounthapanya）在再教育營中度過六年。教會財產被沒收，寮國福音教會直到1990年都與外界斷絕聯繫。"
+      },
+      "sources": [
+        1,
+        2,
+        5,
+        9,
+        11
+      ]
+    },
+    {
+      "year": "1990–1999",
+      "from": 1990,
+      "to": 1999,
+      "tags": [
+        "revival",
+        "politics"
+      ],
+      "title": {
+        "ko": "개방 이후의 성장과 새로운 단속",
+        "en": "Growth after the opening, and new crackdowns",
+        "zh-TW": "開放後的成長與新的取締"
+      },
+      "text": {
+        "ko": "1990년 나라가 문을 열고 1991년 헌법이 종교 자유를 규정한 뒤 라오복음교회 교인이 늘었고, 특히 크무족과 몽족 사이에서 개신교가 빠르게 퍼졌다. 1995년 인구조사의 기독교인은 약 6만 명이었으나, 1999년 라오스 공공기관의 미발표 조사는 약 15만 명(인구의 약 3%)으로 보고 그 절반가량을 개신교인으로 추산했다. 이 무렵 당국은 집회 장소 60곳을 폐쇄했고, 1999년에는 전도한 개신교인 두 명이 반역죄로 12년과 15년 형을 받았다.",
+        "en": "After the country opened in 1990 and the 1991 constitution provided for freedom of religion, LEC membership grew, and Protestantism spread quickly among the Khmu and Hmong in particular. The 1995 census counted about 60,000 Christians, while an unpublished 1999 study by a Lao official body estimated about 150,000 (some 3% of the population), roughly half of them Protestant. Around this time the authorities closed 60 meeting places, and in 1999 two Protestants were sentenced to 12 and 15 years for treason, apparently for evangelising.",
+        "zh-TW": "1990年國家開放、1991年憲法明定宗教自由後，寮國福音教會的信徒增加，基督新教尤其在克木族和赫蒙族中快速傳開。1995年人口普查只記錄約6萬名基督徒，但寮國官方機構1999年一份未公開的研究估計約有15萬人（約占人口3%），其中約一半是基督新教徒。約在此時，當局關閉了60處聚會場所；1999年，兩名基督新教徒顯然因傳教被以叛國罪分別判處12年和15年徒刑。"
+      },
+      "sources": [
+        2,
+        10,
+        11
+      ]
+    },
+    {
+      "year": "2002–2004",
+      "from": 2002,
+      "to": 2004,
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "법령 92호와 라오복음교회 가입 명령",
+        "en": "Decree 92 and the order to join the LEC",
+        "zh-TW": "第92號法令與加入寮國福音教會的命令"
+      },
+      "text": {
+        "ko": "2002년 총리령인 '종교 활동의 관리와 보호에 관한 법령'(법령 92호)이 공포되어, 라오건국전선(LFNC)이 전도, 종교 출판, 예배당 건축, 해외 단체와의 접촉을 허가하게 되었다. 2004년 3월 라오건국전선 명령 1호는 개신교 단체들에게 라오복음교회나 제칠일안식일예수재림교회에 가입하도록 요구하고 새 단체의 등록을 막았다.",
+        "en": "In 2002 the Prime Minister's decree on the management and protection of religious activities (Decree 92) gave the Lao Front for National Construction (LFNC) the power to approve evangelism, religious publishing, the building of places of worship and contacts with groups abroad. In March 2004 LFNC Order No. 1 required Protestant groups to join either the LEC or the Seventh-day Adventist Church and blocked new registrations.",
+        "zh-TW": "2002年，總理頒布〈宗教活動管理與保護法令〉（第92號法令），由寮國建國陣線（LFNC）審批傳教、宗教出版、興建禮拜場所以及與海外團體的往來。2004年3月，建國陣線第1號命令要求基督新教團體加入寮國福音教會或基督復臨安息日會，並停止受理新團體的登記。"
+      },
+      "sources": [
+        11,
+        10,
+        15
+      ]
+    },
+    {
+      "year": "2008",
+      "from": 2008,
+      "tags": [
+        "split_union"
+      ],
+      "title": {
+        "ko": "라오복음교회의 세계교회협의회 가입",
+        "en": "The LEC joins the World Council of Churches",
+        "zh-TW": "寮國福音教會加入世界基督教協進會"
+      },
+      "text": {
+        "ko": "라오복음교회는 1990년 이후 아시아기독교협의회와 다시 관계를 맺었고, 총회장 캄폰 쿤타파냐는 2005년 CCA 회장 가운데 한 명으로 선출되었다. 2003년 가입을 신청한 라오복음교회는 2008년 2월 라오스 교회로는 처음으로 세계교회협의회(WCC) 회원이 되었다. 당시 교인은 약 10만 명이었다.",
+        "en": "After 1990 the LEC renewed its ties with the Christian Conference of Asia, and its president Khamphone Kounthapanya was elected one of the CCA's presidents in 2005. Having applied in 2003, the LEC became the first church from Laos to join the World Council of Churches in February 2008, with about 100,000 members at the time.",
+        "zh-TW": "1990年後，寮國福音教會恢復與亞洲基督教會議的關係，會長坎蓬·坤塔帕尼亞在2005年當選CCA的主席之一。寮國福音教會於2003年申請加入，並在2008年2月成為第一個加入世界基督教協進會（WCC）的寮國教會，當時信徒約10萬人。"
+      },
+      "sources": [
+        3,
+        5
+      ],
+      "image": {
+        "file": "File:Laos1 606.jpg",
+        "alt": {
+          "ko": "비엔티안 하이퐁 거리의 라오복음교회 건물",
+          "en": "A Lao Evangelical Church building on Rue de Haiphong, Vientiane",
+          "zh-TW": "永珍海防路上的寮國福音教會建築"
+        },
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Laos1_606.jpg/960px-Laos1_606.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Laos1_606.jpg",
+        "width": 640,
+        "height": 480,
+        "author": "Torbenbrinker",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
+    },
+    {
+      "year": "2016",
+      "from": 2016,
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "법령 315호",
+        "en": "Decree 315",
+        "zh-TW": "第315號法令"
+      },
+      "text": {
+        "ko": "2016년 8월 총리령 315호가 법령 92호를 대신했다. 종교 업무는 라오건국전선에서 내무부로 넘어갔고, 모든 종교 단체는 내무부에 등록해야 하며, 예배·성직자 이동·예배당 건축(부지 5,000㎡ 이상) 등 대부분의 활동에 허가를 받아야 한다. 정부는 이 법령이 신자와 비신자의 종교 권리와 자유를 존중한다고 밝혔지만, CSW 등은 모호한 조항과 지역 지도자에 따라 달라지는 집행을 지적했다.",
+        "en": "In August 2016 Prime Ministerial Decree 315 replaced Decree 92. Oversight moved from the LFNC to the Ministry of Home Affairs; all religious groups must register with the ministry and need permission for most activities, including services, clergy travel and building places of worship (on at least 5,000 square metres of land). The government said the decree upholds respect for the religious rights and freedom of believers and non-believers, while CSW and others pointed to vague wording and enforcement that depends on local leaders.",
+        "zh-TW": "2016年8月，總理第315號法令取代第92號法令。宗教事務改由內政部而非建國陣線主管；所有宗教團體都必須向內政部登記，舉行禮拜、神職人員出行、興建禮拜場所（土地須達5,000平方公尺）等大部分活動都需許可。政府表示該法令尊重信徒與非信徒的宗教權利和自由，CSW等團體則指出條文含糊，執行寬嚴取決於地方領導人。"
+      },
+      "sources": [
+        15,
+        12,
+        13,
+        14
+      ]
+    }
+  ],
+  "issues": [
+    {
+      "asOf": "2023",
+      "tags": [
+        "statistics"
+      ],
+      "title": {
+        "ko": "인구조사 1.7%, 다른 추산은 3% 가까이",
+        "en": "1.7% in the census, close to 3% in other estimates",
+        "zh-TW": "普查1.7%，其他估計接近3%"
+      },
+      "text": {
+        "ko": "2015년 인구조사에서 기독교인은 1.7%(불교 64.7%, 무종교·정령신앙 31.4%)였다. 미국 국무부 2023년 보고서는 고통받는교회돕기(ACN)의 추산으로 기독교인을 2.8%로 적고, 교단 추산으로 라오복음교회 25만 명 이상, 감리교회 4,700명, 제칠일안식일예수재림교회 3,226명, 가톨릭 약 10만 명을 들었다. 세계교회협의회 회원 정보에는 라오복음교회 교인이 10만 명, 교회 300곳으로 적혀 있어 수치 차이가 크다. 2018년 라오복음교회는 공식 교회 약 600곳 외에 가정에서 모이는 '비공식' 교회가 1,000곳이 넘는다고 밝혔다.",
+        "en": "In the 2015 census Christians were 1.7% of the population (Buddhists 64.7%, no religion including animists 31.4%). The US State Department's 2023 report cites an Aid to the Church in Need estimate of 2.8% Christian and, from the groups themselves, more than 250,000 LEC members, 4,700 Methodists, 3,226 Seventh-day Adventists and about 100,000 Catholics. The World Council of Churches' member page gives the LEC 100,000 members and 300 congregations, so the figures vary widely. In 2018 the LEC reported about 600 churches plus more than 1,000 'unofficial' churches meeting in homes.",
+        "zh-TW": "2015年人口普查中，基督徒占人口1.7%（佛教64.7%，無宗教〔含泛靈信仰〕31.4%）。美國國務院2023年報告引用援助受苦教會（ACN）的估計，基督徒占2.8%；各團體自報的人數為寮國福音教會超過25萬人、衛理公會4,700人、基督復臨安息日會3,226人、天主教約10萬人。世界基督教協進會的會員資料則列寮國福音教會有信徒10萬人、教會300間，數字差距很大。2018年寮國福音教會表示，除了約600間正式教會外，還有1,000多間在家中聚會的「非正式」教會。"
+      },
+      "sources": [
+        12,
+        2,
+        13
+      ]
+    },
+    {
+      "asOf": "2024",
+      "tags": [
+        "persecution"
+      ],
+      "title": {
+        "ko": "농촌 신자 추방과 목회자 살해",
+        "en": "Expulsions of rural believers and killings of pastors",
+        "zh-TW": "農村信徒遭驅逐與牧師遇害"
+      },
+      "text": {
+        "ko": "미국 국무부에 따르면 2023년 루앙남타, 살라완, 세콩 등에서 기독교인 가정이 집을 잃거나 마을에서 쫓겨났고, 캄무안주에서는 79가구가 신앙 포기 문서에 서명하라는 압력을 받았다. 2022년 10월 캄무안주에서 전도자 시 셍마니가 납치·살해되었다. 영국 단체 CSW에 따르면 2024년 6월 캄무안주에서 목사와 교인 5명이 미등록 가정 예배를 이유로 한 달 넘게 구금되었고, 같은 해 7월 우돔사이주에서 크무족 출신의 라오복음교회 지방 책임자 통캄 필라완 목사가 총격으로 숨졌다.",
+        "en": "According to the US State Department, in 2023 Christian families in Luang Namtha, Salavan, Sekong and other provinces lost their homes or were driven from their villages, and 79 families in Khammouane were pressed to sign documents renouncing their faith. In October 2022 the preacher Sy Sengmanee was abducted and killed in Khammouane. The UK group CSW reports that in June 2024 a pastor and five church members in Khammouane were held for over a month for an unregistered house service, and that in July 2024 Pastor Thongkham Philavanh, an ethnic Khmu and the LEC's provincial head, was shot dead in Oudomxay.",
+        "zh-TW": "據美國國務院報告，2023年琅南塔、沙拉灣、色貢等省的基督徒家庭失去房屋或被逐出村莊，甘蒙省則有79戶被迫簽署放棄信仰的文件。2022年10月，傳道人西·森瑪尼（Sy Sengmanee）在甘蒙省遭綁架殺害。據英國團體CSW報告，2024年6月甘蒙省一名牧師和五名信徒因舉行未登記的家庭禮拜被拘押一個多月；同年7月，克木族出身、擔任寮國福音教會省級負責人的通坎·披拉萬（Thongkham Philavanh）牧師在烏多姆賽省遭槍殺身亡。"
+      },
+      "sources": [
+        12,
+        15
+      ]
+    },
+    {
+      "asOf": "2026",
+      "tags": [
+        "persecution",
+        "statistics"
+      ],
+      "title": {
+        "ko": "오픈도어 박해국가 28위",
+        "en": "28th on the Open Doors World Watch List",
+        "zh-TW": "敞開的門逼迫指數第28名"
+      },
+      "text": {
+        "ko": "오픈도어는 라오스를 박해 감시 목록 28위에 올리고, 기독교인을 21만 9,000명(인구의 2.7%)으로 추산한다. 폭력 사건이 줄어 순위는 여섯 계단 내려갔지만, 경찰의 성경과 기독교 문서 단속과 압수는 늘었다고 한다. 공인 교회는 셋뿐이고, 회중의 약 75%가 고정된 예배당이 없으며, 신자들이 마을 묘지에 묻히지 못하는 일도 잦다고 오픈도어는 전한다.",
+        "en": "Open Doors ranks Laos 28th on its World Watch List and estimates 219,000 Christians (2.7% of the population). It says Laos fell six places mainly because of fewer violent incidents, while police scrutiny and confiscation of Bibles and Christian literature increased. According to Open Doors only three churches are recognised, about 75% of congregations have no permanent building, and believers are often refused burial in village cemeteries.",
+        "zh-TW": "敞開的門（Open Doors）把寮國列為逼迫監察名單第28名，估計基督徒有21萬9,000人（占人口2.7%）。該組織表示，由於暴力事件減少，寮國排名下降六位，但警方對聖經和基督教書刊的檢查與沒收卻增加了。據敞開的門指出，獲承認的教會只有三個，約75%的會眾沒有固定的禮拜場所，信徒也常被拒絕葬在村中墓地。"
+      },
+      "sources": [
+        16
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "Missionary Spotlight: Laos (Sophie Credall)",
+      "publisher": "Evangelical Times (2004-06-01)",
+      "url": "https://www.evangelical-times.org/missionary-spotlight-15",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 2,
+      "title": "Lao Evangelical Church (member church profile)",
+      "publisher": "World Council of Churches",
+      "url": "https://www.oikoumene.org/member-churches/lao-evangelical-church",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 3,
+      "title": "Welcoming the Lao Evangelical Church",
+      "publisher": "World Council of Churches (2008-02-18)",
+      "url": "https://www.oikoumene.org/news/welcoming-the-lao-evangelical-church",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 4,
+      "title": "LEC History",
+      "publisher": "Lao Evangelical Church (USA)",
+      "url": "https://laoevangelicalchurch.com/lec-history",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 5,
+      "title": "Homage to a charismatic church and ecumenical leader of Lao PDR: Rev. Dr Khamphone Kounthapanya (Mathews George Chunakara)",
+      "publisher": "Christian Conference of Asia (2022-01-18)",
+      "url": "https://www.cca.org.hk/news/homage-charismatic-church-and-ecumenical-leader-lao-pdr-rev-dr-khamphone-kounthapanya",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 6,
+      "title": "Bible translations into Lao",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Bible_translations_into_Lao",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 7,
+      "title": "About Us",
+      "publisher": "Laos Partnership (United Bible Societies)",
+      "url": "https://biblelaos.org/about-us",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 8,
+      "title": "Protestantism in Laos",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Protestantism_in_Laos",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 9,
+      "title": "Hmong churches",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Hmong_churches",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 10,
+      "title": "Laos : évolution de la situation religieuse",
+      "publisher": "Religioscope (2003-02-14)",
+      "url": "https://www.religion.info/2003/02/14/laos-evolution-de-la-situation-religieuse/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 11,
+      "title": "Freedom of religion in Laos",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Freedom_of_religion_in_Laos",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 12,
+      "title": "2023 Report on International Religious Freedom: Laos",
+      "publisher": "US Department of State (via ecoi.net)",
+      "url": "https://www.ecoi.net/en/document/2111900.html",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 13,
+      "title": "2018 Report on International Religious Freedom: Laos",
+      "publisher": "US Department of State (via ecoi.net)",
+      "url": "https://www.ecoi.net/en/document/2011152.html",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 14,
+      "title": "2017 Report on International Religious Freedom - Laos",
+      "publisher": "US Department of State (via ecoi.net)",
+      "url": "https://www.ecoi.net/en/document/361749",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 15,
+      "title": "General Briefing: Laos",
+      "publisher": "CSW (Christian Solidarity Worldwide) (2025-05-29)",
+      "url": "https://www.csw.org.uk/2025/05/29/report/6508/article.htm",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 16,
+      "title": "Laos (World Watch List country profile)",
+      "publisher": "Open Doors UK & Ireland",
+      "url": "https://www.opendoorsuk.org/countries-watch/laos/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 17,
+      "title": "First Contact with Laos Tribesmen (J. C. Pollock)",
+      "publisher": "Christianity Today (1959-11-23)",
+      "url": "https://www.christianitytoday.com/1959/11/first-contact-with-laos-tribesmen",
+      "accessed": "2026-12-08"
+    }
+  ]
+}

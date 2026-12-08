@@ -1,0 +1,488 @@
+{
+  "country": "mo",
+  "status": "published",
+  "updated": "2026-12-08",
+  "firstYear": 1807,
+  "title": {
+    "ko": "마카오 개신교 역사",
+    "en": "History of Protestantism in Macau",
+    "zh-TW": "澳門基督新教歷史"
+  },
+  "summary": {
+    "ko": "1807년 로버트 모리슨의 도착과 1814년 첫 중국인 개신교인의 세례, 옛 개신교 묘지와 모리슨 채플, 20세기 중국인 교회의 설립부터 신자 약 8,000명의 오늘까지 마카오 개신교의 흐름을 정리했습니다.",
+    "en": "Macau's Protestant history: Robert Morrison's arrival in 1807, the first Chinese Protestant baptism in 1814, the Old Protestant Cemetery, the first Chinese churches and today's community of about 8,000.",
+    "zh-TW": "從1807年馬禮遜抵達、1814年第一位華人基督新教徒受洗，到舊基督教墳場與馬禮遜堂、20世紀華人教會的建立，以及今日約8,000名信徒，整理澳門基督新教的發展。"
+  },
+  "overview": {
+    "ko": [
+      "마카오는 개신교가 중국에 처음 발을 디딘 곳이다. 1807년 런던선교회의 로버트 모리슨이 이곳에 도착했고, 동인도회사 번역관으로 마카오와 광저우를 오가며 성경을 번역하고 영중사전을 펴냈다. 1814년 마카오 바닷가에서 첫 중국인 개신교인 차이가오(蔡高)가 세례를 받았고, 모리슨이 목사로 세운 량파(梁發)는 이곳에서 전도 책자를 찍다가 청 당국의 단속을 피해 몸을 숨기기도 했다. 포르투갈령인 마카오에서 개신교인을 묻을 곳이 없자 1821년 동인도회사가 개신교 묘지를 마련했고, 모리슨도 1834년 이곳에 묻혔다.",
+      "1830년대에는 영국과 미국의 선교사들이 중국 본토에 들어갈 날을 기다리며 마카오에서 병원과 학교, 인쇄소를 열었다. 그러나 1842년 홍콩이 영국령이 되자 선교 기지는 대부분 홍콩과 개항장으로 옮겨 갔고, 마카오의 개신교는 오랫동안 작은 공동체로 남았다. 20세기 초에야 중국인 교회인 마카오침례교회(1904)와 중화기독교회 지도당(1906)이 세워졌다.",
+      "교회는 1950년대 5곳, 1980년대 20곳 남짓에서 1990년대 홍콩과 해외 선교 단체의 개척으로 50곳 넘게 늘었다. 마카오 정부 연감에 따르면 지금은 80여 개 교회, 교역자 150여 명, 거주 신자 약 8,000명이 있으며, 개신교 단체가 학교와 약 60개 사회복지 기관을 운영한다. 기본법과 1998년 종교자유법은 종교의 자유와 정교 분리를 규정하고 있다."
+    ],
+    "en": [
+      "Macau is where Protestantism first set foot in China. Robert Morrison of the London Missionary Society arrived there in 1807 and, working as the East India Company's translator between Macau and Canton, translated the Bible and compiled a Chinese–English dictionary. In 1814 the first Chinese Protestant, Cai Gao, was baptised on the Macau shore, and Liang Fa, whom Morrison made a minister, printed tracts there and later hid there from the Qing authorities. Because Portuguese Macau had nowhere to bury Protestants, the East India Company opened a Protestant cemetery in 1821, where Morrison himself was buried in 1834.",
+      "In the 1830s British and American missionaries waiting to enter mainland China opened hospitals, schools and presses in Macau. After Hong Kong became British in 1842, however, most mission bases moved to Hong Kong and the treaty ports, and Macau's Protestants remained a small community for a long time. Only in the early twentieth century were Chinese congregations founded: the Macau Baptist Church (1904) and the Church of Christ in China's Chi Tou Church (1906).",
+      "Congregations grew from about five in the 1950s and twenty in the 1980s to more than fifty in the 1990s, as Hong Kong and overseas mission groups planted churches. According to the government yearbook there are now more than 80 congregations, over 150 pastoral workers and about 8,000 resident believers, and Protestant bodies run schools and some 60 social service agencies. The Basic Law and the 1998 Religious Freedom Law guarantee religious freedom and the separation of religion and state."
+    ],
+    "zh-TW": [
+      "澳門是基督新教最早踏上中國的地方。1807年，倫敦傳道會的馬禮遜（Robert Morrison）抵達澳門，以東印度公司譯員身分往來澳門與廣州，翻譯聖經並編纂華英字典。1814年，第一位華人基督新教徒蔡高在澳門海邊受洗；馬禮遜按立的梁發曾在此印刷佈道冊子，後來也為躲避清廷追捕藏身澳門。由於葡萄牙治下的澳門沒有安葬基督新教徒的地方，東印度公司在1821年設立基督教墳場，馬禮遜本人也在1834年葬於此地。",
+      "1830年代，等待進入中國內地的英美宣教士在澳門開辦醫院、學校和印刷所。然而1842年香港成為英國屬地後，宣教據點大多遷往香港和各通商口岸，澳門的基督新教長期只是一個小群體。直到20世紀初，才有澳門浸信教會（1904）和中華基督教會志道堂（1906）等華人教會成立。",
+      "教會數目從1950年代約5間、1980年代約20間，到1990年代因香港與海外差會紛紛來澳植堂而增至50多間。依澳門政府年鑑，現在有80多間堂會、逾150名教牧人員、居澳信徒約8,000人，基督教團體也開辦學校和約60間社會服務機構。《基本法》與1998年的《宗教自由》法律保障宗教自由及政教分離。"
+    ]
+  },
+  "events": [
+    {
+      "year": "1807",
+      "from": 1807,
+      "tags": [
+        "mission"
+      ],
+      "title": {
+        "ko": "로버트 모리슨의 마카오 도착",
+        "en": "Robert Morrison arrives in Macau",
+        "zh-TW": "馬禮遜抵達澳門"
+      },
+      "text": {
+        "ko": "런던선교회가 보낸 로버트 모리슨은 113일의 항해 끝에 1807년 9월 4일 마카오에 도착했다. 가톨릭 당국 때문에 사흘 만에 광저우로 떠나야 했지만, 1809년 2월 20일 마카오에서 메리 모턴과 결혼하고 같은 날 동인도회사 번역관이 되면서 두 도시를 오가며 머물 법적 근거를 얻었다. 마카오 정부 연감은 그가 마카오와 광저우에서 27년 동안 일했다고 적고 있다.",
+        "en": "Sent by the London Missionary Society, Robert Morrison reached Macau on 4 September 1807 after 113 days at sea. The Catholic authorities obliged him to leave for Canton within days, but on 20 February 1809 he married Mary Morton in Macau and on the same day became translator to the East India Company, which gave him a legal basis to live in both cities. The Macao government yearbook says he worked in Macau and Canton for 27 years.",
+        "zh-TW": "倫敦傳道會差派的馬禮遜經過113天航行，於1807年9月4日抵達澳門。他因天主教當局而在幾天後轉往廣州，但1809年2月20日在澳門與瑪麗・摩頓（Mary Morton）結婚，同日受聘為東印度公司譯員，從此有了在兩地居留的合法身分。澳門年鑑記載他在澳門和廣州工作了27年。"
+      },
+      "sources": [
+        5,
+        1
+      ],
+      "image": {
+        "file": "File:Gravestone of Robert Morrison, Old Protestant Cemetery, Macau.jpg",
+        "alt": {
+          "ko": "마카오 옛 개신교 묘지에 있는 로버트 모리슨(1782~1834)의 묘비",
+          "en": "Robert Morrison's (1782–1834) gravestone in the Old Protestant Cemetery, Macau",
+          "zh-TW": "澳門舊基督教墳場內的馬禮遜（1782–1834）墓碑"
+        },
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Gravestone_of_Robert_Morrison%2C_Old_Protestant_Cemetery%2C_Macau.jpg/960px-Gravestone_of_Robert_Morrison%2C_Old_Protestant_Cemetery%2C_Macau.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Gravestone_of_Robert_Morrison,_Old_Protestant_Cemetery,_Macau.jpg",
+        "width": 640,
+        "height": 804,
+        "author": "Glio .",
+        "license": "Public domain"
+      }
+    },
+    {
+      "year": "1814",
+      "from": 1814,
+      "tags": [
+        "founding"
+      ],
+      "title": {
+        "ko": "첫 중국인 개신교인 차이가오의 세례",
+        "en": "Cai Gao, the first Chinese Protestant, is baptised",
+        "zh-TW": "第一位華人基督新教徒蔡高受洗"
+      },
+      "text": {
+        "ko": "1814년 7월 16일 모리슨은 마카오 바닷가의 인적이 드문 곳에서 차이가오(蔡高)에게 세례를 주었다. 차이가오는 1812년 11월 처음 비밀 세례를 청했지만 모리슨은 그의 이해가 아직 부족하다고 보았고, 1814년 그가 다시 글로 신앙을 고백하자 세례를 베풀었다. 차이가오는 1818년 10월 서른 살 남짓의 나이에 폐병으로 세상을 떠났다.",
+        "en": "On 16 July 1814 Morrison baptised Cai Gao at a secluded spot on the Macau shore. Cai had first asked for a secret baptism in November 1812, but Morrison judged his understanding still limited; when Cai renewed the request in writing in 1814, Morrison baptised him. Cai died of a lung disease in October 1818, not yet 31.",
+        "zh-TW": "1814年7月16日，馬禮遜在澳門海邊一處人跡罕至的地方為蔡高施洗。蔡高在1812年11月首次請求秘密受洗，馬禮遜認為他的認識仍然有限；1814年蔡高以書面再次表明信仰後，馬禮遜才為他施洗。蔡高於1818年10月因肺病去世，年未滿31歲。"
+      },
+      "sources": [
+        8,
+        1
+      ]
+    },
+    {
+      "year": "1815–1823",
+      "from": 1815,
+      "to": 1823,
+      "tags": [
+        "bible"
+      ],
+      "title": {
+        "ko": "마카오에서 인쇄된 모리슨의 영중사전",
+        "en": "Morrison's dictionary printed in Macau",
+        "zh-TW": "馬禮遜字典在澳門印刷"
+      },
+      "text": {
+        "ko": "모리슨은 1813년 말 신약 번역과 인쇄를 마쳤다. 그가 중국어 활자를 몰래 새기게 한 일이 관에 알려져 각공이 판목을 불태운 뒤, 성경과 전도 책자 인쇄는 1814년부터 말라카로 옮겨 갔다. 한편 그의 『중국어 사전(A Dictionary of the Chinese Language)』은 1815~1823년 마카오의 동인도회사 인쇄소에서 P. P. 톰스가 여러 권으로 찍어 냈다.",
+        "en": "Morrison had his New Testament translated and printed by the end of 1813. After officials learned that he had Chinese type cut in secret and the carvers burned their work, printing of the Bible and tracts moved to Malacca from 1814. His Dictionary of the Chinese Language, however, was printed in several volumes in 1815–1823 by P. P. Thoms at the East India Company's press in Macau.",
+        "zh-TW": "馬禮遜在1813年底完成新約的翻譯與印刷。他雇人秘密鐫刻中文字模一事被官府察覺，刻工把字模付之一炬，此後聖經與佈道冊子的印刷自1814年起移往馬六甲。至於他的《華英字典》（A Dictionary of the Chinese Language），則於1815至1823年間由湯姆斯（P. P. Thoms）在澳門的東印度公司印刷所分冊印行。"
+      },
+      "sources": [
+        5,
+        4
+      ],
+      "image": {
+        "file": "File:1815 Morrison Pt I (Vol. 1) Chinese-English Dictionary (Radical) - p.442.jpg",
+        "alt": {
+          "ko": "1815년 마카오에서 인쇄된 모리슨 『중국어 사전』 제1부 제1권의 한 면",
+          "en": "A page from Part I, Volume 1 of Morrison's Dictionary of the Chinese Language, printed in Macau in 1815",
+          "zh-TW": "1815年在澳門印行的馬禮遜《華英字典》第一部第一卷內頁"
+        },
+        "src": "https://upload.wikimedia.org/wikipedia/commons/3/3c/1815_Morrison_Pt_I_%28Vol._1%29_Chinese-English_Dictionary_%28Radical%29_-_p.442.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:1815_Morrison_Pt_I_(Vol._1)_Chinese-English_Dictionary_(Radical)_-_p.442.jpg",
+        "width": 640,
+        "height": 848,
+        "author": "Robert Morrison",
+        "license": "Public domain"
+      }
+    },
+    {
+      "year": "1820–1843",
+      "from": 1820,
+      "to": 1843,
+      "tags": [
+        "social"
+      ],
+      "title": {
+        "ko": "마카오의 선교 병원",
+        "en": "Mission medicine in Macau",
+        "zh-TW": "澳門的教會醫療"
+      },
+      "text": {
+        "ko": "모리슨은 1820년 동인도회사 외과의 J. 리빙스턴과 함께 마카오에 진료소를 열었고, 1827년에는 동인도회사 의사 토머스 콜리지가 무료 안과 병원을 열었다(1832년 광저우로 이전). 1838년 7월 5일 미국 최초의 의료 선교사 피터 파커가 마카오에 안과 병원을 열었고, 이어 윌리엄 록하트와 벤저민 홉슨이 맡아 1842년 7월까지 환자 5,265명을 진료한 뒤 1843년 초 홍콩으로 옮겼다.",
+        "en": "In 1820 Morrison opened a dispensary in Macau with the East India Company surgeon J. Livingstone, and in 1827 the Company surgeon Thomas Colledge opened a free eye hospital, which moved to Canton in 1832. On 5 July 1838 Peter Parker, the first American medical missionary, opened an eye hospital in Macau; William Lockhart and Benjamin Hobson later ran it, treating 5,265 patients by July 1842 before it moved to Hong Kong early in 1843.",
+        "zh-TW": "1820年，馬禮遜與東印度公司外科醫生李文斯頓（J. Livingstone）在澳門開設贈醫所；1827年，東印度公司醫生郭雷樞（Thomas Colledge）開設免費眼科醫院，1832年遷往廣州。1838年7月5日，美國第一位醫療宣教士伯駕（Peter Parker）在澳門開設眼科醫院，後由雒魏林（William Lockhart）和合信（Benjamin Hobson）主持，到1842年7月共診治5,265人，1843年初遷往香港。"
+      },
+      "sources": [
+        4,
+        5
+      ]
+    },
+    {
+      "year": "1821",
+      "from": 1821,
+      "tags": [
+        "founding"
+      ],
+      "title": {
+        "ko": "옛 개신교 묘지와 모리슨 채플",
+        "en": "The Old Protestant Cemetery and Morrison Chapel",
+        "zh-TW": "舊基督教墳場與馬禮遜堂"
+      },
+      "text": {
+        "ko": "가톨릭 도시 마카오에는 개신교인을 묻을 곳이 없어, 1821년 6월 10일 모리슨의 아내 메리가 콜레라로 숨지자 동인도회사가 땅을 사서 개신교 묘지를 만들었다. 모리슨은 1834년 8월 1일 광저우에서 숨져(마카오에서 숨졌다는 기록도 있다) 8월 5일 이곳 아내 곁에 묻혔고, 화가 조지 치너리와 동인도회사 직원, 영미 개신교인들도 이곳에 잠들었다. 묘지는 1858년 새 묘지가 생기며 닫혔고, 옆의 예배당(모리슨 채플)은 1821년에 처음 지어졌으며 지금 건물은 1922년의 것이다. 2005년 '마카오 역사지구'의 일부로 유네스코 세계유산이 됐다.",
+        "en": "Catholic Macau had nowhere to bury Protestants, so when Morrison's wife Mary died of cholera on 10 June 1821 the East India Company bought land for a Protestant cemetery. Morrison died on 1 August 1834 in Canton (some accounts say Macau) and was buried beside her on 5 August; the painter George Chinnery, Company officials and British and American Protestants also lie there. The cemetery closed in 1858 when a new one opened; the adjoining chapel, now called Morrison Chapel, was first built in 1821, and the present building dates from 1922. In 2005 it became part of the Historic Centre of Macao World Heritage Site.",
+        "zh-TW": "天主教的澳門沒有安葬基督新教徒之處，1821年6月10日馬禮遜的妻子瑪麗死於霍亂後，東印度公司購地設立基督教墳場。馬禮遜於1834年8月1日在廣州逝世（也有記載說在澳門），8月5日葬於妻子身旁；畫家錢納利（George Chinnery）、東印度公司職員及英美基督新教徒也安葬於此。墳場在1858年另闢新墳場後停用；旁邊的禮拜堂（今稱馬禮遜堂）始建於1821年，現有建築是1922年的。2005年，墳場成為「澳門歷史城區」世界遺產的一部分。"
+      },
+      "sources": [
+        6,
+        7,
+        5,
+        4
+      ],
+      "image": {
+        "file": "File:Macau Protestant Chapel - 20060127.jpg",
+        "alt": {
+          "ko": "마카오 옛 개신교 묘지 안의 개신교 예배당(모리슨 채플), 2006년",
+          "en": "The Protestant Chapel (Morrison Chapel) in the Old Protestant Cemetery, Macau, 2006",
+          "zh-TW": "澳門舊基督教墳場內的基督教禮拜堂（馬禮遜堂），2006年"
+        },
+        "src": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Macau_Protestant_Chapel_-_20060127.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Macau_Protestant_Chapel_-_20060127.jpg",
+        "width": 640,
+        "height": 427,
+        "author": "Bubbha at English Wikipedia .",
+        "license": "Public domain"
+      }
+    },
+    {
+      "year": "1823–1836",
+      "from": 1823,
+      "to": 1836,
+      "tags": [
+        "mission",
+        "persecution"
+      ],
+      "title": {
+        "ko": "량파와 마카오의 전도 책자 인쇄",
+        "en": "Liang Fa and tract printing in Macau",
+        "zh-TW": "梁發與澳門的佈道書刊印刷"
+      },
+      "text": {
+        "ko": "1816년 말라카에서 밀른에게 세례를 받은 인쇄공 량파(梁發)는 1823년 12월 런던선교회 전도인이 됐고, 1827년 모리슨에게 중국인 첫 개신교 목사로 안수를 받았다(1823년을 안수 해로 드는 자료도 있다). 1832년부터 그는 굴아앙(屈亞昂) 부자와 함께 모리슨에게 고용되어 마카오에서 성경과 전도 책자를 찍었고, 1833년 마카오에서 『기도문찬신시』를 냈다. 1834년 광저우 과거장에서 책자를 나눠 주다 단속을 받자 마카오로 피했고, 1836년 광둥 관리들이 마카오에서 책자 여덟 종을 압수하고 인쇄공을 붙잡았을 때 량파는 이미 싱가포르로 떠난 뒤였다.",
+        "en": "Liang Fa, a printer baptised by Milne in Malacca in 1816, became a London Missionary Society evangelist in December 1823 and was ordained by Morrison in 1827 as the first Chinese Protestant minister (some sources give 1823). From 1832 he and the printer Qu Ya'ang were employed by Morrison to print Scripture and tracts in Macau, where Liang's Prayers and Hymns appeared in 1833. Pursued after distributing tracts at the Canton examinations in 1834, he fled to Macau; when Guangdong officials seized eight kinds of tracts and arrested a printer in Macau in 1836, Liang had already left for Singapore.",
+        "zh-TW": "1816年在馬六甲由米憐施洗的印刷工梁發，1823年12月成為倫敦傳道會的傳道人，1827年由馬禮遜按立為第一位華人基督新教牧師（也有資料作1823年）。自1832年起，他與屈亞昂父子受馬禮遜僱用，在澳門刊印聖經和佈道書刊，1833年並在澳門著有《祈禱文讚神詩》。1834年他在廣州考場派發書冊遭到追捕，逃往澳門；1836年廣東官員在澳門查獲八種佈道印刷品並拘捕印刷工人時，梁發已經避往新加坡。"
+      },
+      "sources": [
+        10,
+        9,
+        4
+      ]
+    },
+    {
+      "year": "1835–1842",
+      "from": 1835,
+      "to": 1842,
+      "tags": [
+        "social",
+        "mission"
+      ],
+      "title": {
+        "ko": "선교 학교와 미국 선교회들",
+        "en": "Mission schools and the American missions",
+        "zh-TW": "教會學校與美國差會"
+      },
+      "text": {
+        "ko": "1834년 마카오에 온 귀츨라프의 부인은 1835년 9월 30일 기숙 학교인 마카오 여학교를 열었고(남학생도 받았다), 뒤에 미국 유학생 1호가 된 용굉(容閎)이 일곱 살에 이곳에 들어갔다. 1839년 11월 4일 미국 선교사 S. R. 브라운이 모리슨교육회의 모리슨 학교를 열어 1842년 11월 홍콩으로 옮겼으며, 용굉과 첫 영국 유학생으로 서양 의학을 배운 황관(黃寬)이 이 학교 출신이다. 같은 시기 미국 침례교의 J. L. 셔크 부부(1835), 미국 장로교 선교사들이 마카오에 왔고, 1839년 E. C. 브리지먼의 『차이니스 리포지터리』가 마카오에서 발행됐다. 1842년 홍콩이 영국령이 되자 선교사 대부분이 홍콩으로 옮겨 갔다.",
+        "en": "Mrs Gützlaff, who came to Macau with her husband in 1834, opened a boarding school for girls, which also took boys, on 30 September 1835; the seven-year-old Yung Wing, later the first Chinese student in the United States, attended it. On 4 November 1839 the American missionary S. R. Brown opened the Morrison Education Society's school, which moved to Hong Kong in November 1842; Yung Wing and Wong Fun, the first Chinese student in Britain and a pioneer of Western medicine in China were among its pupils. American Baptists (J. L. Shuck and his wife, 1835) and Presbyterians also came, and E. C. Bridgman's Chinese Repository was published in Macau from 1839. After Hong Kong became British in 1842, most missionaries moved there.",
+        "zh-TW": "1834年隨夫來到澳門的郭士立夫人，於1835年9月30日開辦寄宿的「澳門女塾」並兼收男生，後來成為第一位留美學生的容閎七歲時入讀。1839年11月4日，美國宣教士鮑留雲（S. R. Brown）開辦馬禮遜教育會的馬禮遜學堂，1842年11月遷往香港；容閎和第一位留英學生、西醫先驅黃寬都出身該校。同一時期，美國浸信會的叔未士（J. L. Shuck）夫婦（1835）和美國長老會宣教士也來到澳門，裨治文（E. C. Bridgman）的《中國叢報》自1839年起在澳門出版。1842年香港成為英國屬地後，宣教士大多遷往香港。"
+      },
+      "sources": [
+        4,
+        11
+      ]
+    },
+    {
+      "year": "1904–1938",
+      "from": 1904,
+      "to": 1938,
+      "tags": [
+        "founding"
+      ],
+      "title": {
+        "ko": "첫 중국인 교회들의 설립",
+        "en": "The first Chinese churches",
+        "zh-TW": "第一批華人教會成立"
+      },
+      "text": {
+        "ko": "선교사들과 돌아온 중국인 신자 지도자들의 노력으로 1904년 마카오침례교회가 세워졌고, 1906년 중화기독교회 지도당(志道堂)이 설립됐다(정부 등록을 1905년으로 적는 자료도 있다). 지도당은 1917년 10월 마대신가(馬大臣街)에 예배당을 짓고 초등학교를 열었는데, 이 학교는 첫 개신교인의 이름을 딴 차이가오기념학교(蔡高紀念學校)로 커졌다. 1938년에는 성공회가 마카오에서 사역을 시작했다.",
+        "en": "Through the work of missionaries and returning Chinese lay leaders, the Macau Baptist Church was founded in 1904 and the Church of Christ in China's Chi Tou Church in 1906 (one source dates its government registration to 1905). Chi Tou Church completed a building on Rua do Marquês in October 1917 with a primary school, which grew into the Choi Kou memorial school, named after Cai Gao. The Anglican Church began work in Macau in 1938.",
+        "zh-TW": "在宣教士和回流華人信徒領袖的努力下，澳門浸信教會於1904年創立，中華基督教會志道堂於1906年建堂（也有資料說它在1905年向政府登記）。志道堂於1917年10月在馬大臣街建成禮拜堂並附設小學，後來發展為以第一位華人信徒命名的蔡高紀念學校。1938年，聖公會開始在澳門工作。"
+      },
+      "sources": [
+        1,
+        11,
+        4
+      ]
+    },
+    {
+      "year": "1941–1944",
+      "from": 1941,
+      "to": 1944,
+      "tags": [
+        "social",
+        "politics"
+      ],
+      "title": {
+        "ko": "전쟁 피난민과 리팀오이",
+        "en": "War refugees and Li Tim-Oi",
+        "zh-TW": "戰爭難民與李添嬡"
+      },
+      "text": {
+        "ko": "중일전쟁 중 홍콩 빅토리아 교구의 로널드 홀 주교는 리팀오이(李添嬡)를 마카오 개신교 예배당으로 보내 피난민을 돕게 했고, 그는 1941년 5월 22일 여집사로 안수받았다. 일본 점령으로 중립 지역 마카오에 성공회 사제가 들어올 수 없게 되자 홀 주교는 그에게 성찬 집례를 허락했고, 1944년 1월 25일 중국 본토 자오칭에서 그를 사제로 안수했다. 그는 성공회 최초의 여성 사제로 기록된다.",
+        "en": "During the Sino-Japanese War, Bishop Ronald Hall of Victoria (Hong Kong) sent Li Tim-Oi to help refugees at the Macau Protestant Chapel, and she was ordained deaconess on 22 May 1941. When the Japanese occupation kept Anglican priests from reaching neutral Macau, Hall allowed her to celebrate Holy Communion and on 25 January 1944 ordained her priest at Shaoqing (Zhaoqing) on the mainland, the first woman priest in the Anglican Communion.",
+        "zh-TW": "中日戰爭期間，香港維多利亞教區的何明華會督（Ronald Hall）派李添嬡到澳門的基督教禮拜堂協助難民，她於1941年5月22日被按立為女執事。日軍佔領使聖公會牧師無法前往中立的澳門，何明華准許她主持聖餐，並於1944年1月25日在內地肇慶按立她為會長（牧師），成為普世聖公宗第一位女性牧師。"
+      },
+      "sources": [
+        12
+      ]
+    },
+    {
+      "year": "1950s–1990s",
+      "from": 1950,
+      "to": 1990,
+      "tags": [
+        "revival",
+        "split_union"
+      ],
+      "title": {
+        "ko": "교회의 증가와 마카오기독교연합회",
+        "en": "Church growth and the Macau Christian Council",
+        "zh-TW": "教會增長與澳門基督教聯會"
+      },
+      "text": {
+        "ko": "마카오 정부 연감에 따르면 교회는 1950년대 약 5곳에서 1980년대 20곳으로 늘었고(1985년에 33곳이었다는 연구도 있다), 1990년대에는 홍콩과 해외 선교 단체가 앞다투어 교회를 개척해 50곳을 넘었다. 1990년에는 마카오의 교회와 기관을 회원으로 하는 마카오기독교연합회(澳門基督教聯會)가 세워져 교회 간 협력과 지역 전도 사업을 맡았다.",
+        "en": "According to the Macao government yearbook, congregations grew from about five in the 1950s to twenty in the 1980s (one study counts 33 in 1985), and to more than fifty in the 1990s as Hong Kong and overseas mission groups planted churches. In 1990 the Macau Christian Council, an umbrella body of local churches and organisations, was founded to link them and to organise joint evangelistic work.",
+        "zh-TW": "依澳門年鑑，教會從1950年代約5間增至1980年代的20間（也有研究指1985年已有33間），1990年代香港與海外傳教團體紛紛來澳植堂，教會增至50多間。1990年，以澳門基督教教會及機構為成員的澳門基督教聯會成立，促進各團體聯繫並籌辦本地福音事工。"
+      },
+      "sources": [
+        1,
+        4,
+        11
+      ]
+    },
+    {
+      "year": "1998–1999",
+      "from": 1998,
+      "to": 1999,
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "종교자유법과 중국 반환",
+        "en": "The Religious Freedom Law and the handover",
+        "zh-TW": "宗教自由法與回歸"
+      },
+      "text": {
+        "ko": "1998년 제정된 종교자유법(법률 제5/98/M호)은 마카오가 어떤 종교도 국교로 정하지 않으며 종교와의 관계는 분리와 중립 원칙에 따르고 모든 교파가 법 앞에 평등하다고 규정했다. 1999년 중국 반환 뒤 기본법은 종교의 자유와 공개 전도의 자유를 보장하고 정부가 종교 단체의 내부 일에 간섭하지 않는다고 정했다.",
+        "en": "The 1998 Religious Freedom Law (Law 5/98/M) states that Macau has no state religion, that its relations with religious denominations rest on separation and neutrality, and that all denominations are equal before the law. After the 1999 handover to China, the Basic Law guaranteed freedom of religious belief and of public preaching and barred the government from interfering in religious bodies' internal affairs.",
+        "zh-TW": "1998年的《宗教自由》法律（第5/98/M號法律）規定澳門不指定信奉任何宗教，與各宗教教派的關係以分離及中立原則為基礎，所有教派在法律面前平等。1999年回歸後，《基本法》保障宗教信仰自由及公開傳教的自由，並規定政府不干預宗教組織的內部事務。"
+      },
+      "sources": [
+        1,
+        2
+      ]
+    }
+  ],
+  "issues": [
+    {
+      "asOf": "2025",
+      "tags": [
+        "statistics"
+      ],
+      "title": {
+        "ko": "약 8,000명의 개신교인과 80여 개 교회",
+        "en": "About 8,000 Protestants in some 80 congregations",
+        "zh-TW": "約8,000名信徒、80多間堂會"
+      },
+      "text": {
+        "ko": "2025년 마카오 정부 연감은 개신교 교회가 80여 곳, 교역자가 150명 넘게 있고 마카오에 사는 신자는 약 8,000명이라고 적고 있다(2019년판은 정기 예배 참석자를 약 4,400명으로 들었다). 미국 국무부 2022년 보고서는 이를 인구의 1.2%로 계산했고, 종교자료협회(ARDA)는 1.6%로 추정했다. 퓨 리서치 센터는 2020년 가톨릭을 포함한 기독교인을 인구의 10.1%(약 7만 명)로 추정했다. 주요 교파는 중화기독교회, 침례교, 성공회, 크리스천 앤드 미셔너리 얼라이언스(선도회), 하나님의성회 등이다.",
+        "en": "The 2025 Macao government yearbook counts more than 80 Protestant congregations, over 150 pastoral workers and about 8,000 believers living in Macau (the 2019 edition put regular worship attendance at about 4,400). The US State Department's 2022 report put this at 1.2% of the population, against an Association of Religion Data Archives estimate of 1.6%. Pew Research Center estimated Christians of all kinds, Catholics included, at 10.1% (about 70,000) in 2020. The main denominations include the Church of Christ in China, Baptists, Anglicans, the Christian and Missionary Alliance and the Assemblies of God.",
+        "zh-TW": "2025年《澳門年鑑》記載，澳門有80多間基督教堂會、逾150名教牧人員，居澳信徒約8,000人（2019年版另指經常參加崇拜者約4,400人）。美國國務院2022年報告據此估算為人口的1.2%，宗教資料協會（ARDA）則估計為1.6%。皮尤研究中心估計2020年包括天主教在內的基督徒占人口10.1%（約7萬人）。主要宗派包括中華基督教會、浸信會、聖公會、宣道堂、宣道會、神召會等。"
+      },
+      "sources": [
+        2,
+        3,
+        14,
+        13
+      ]
+    },
+    {
+      "asOf": "2025",
+      "tags": [
+        "social"
+      ],
+      "title": {
+        "ko": "학교와 사회복지 기관",
+        "en": "Schools and social services",
+        "zh-TW": "學校與社會服務"
+      },
+      "text": {
+        "ko": "정부 연감에 따르면 개신교 단체는 초등학교·유치원을 함께 둔 중학교 4곳, 유치원을 둔 초등학교 3곳, 특수학교 1곳, 성경학원 1곳과 기독교 서점 2곳을 운영한다. 빈곤 구제, 청소년, 가정, 노동, 상담 등을 맡은 사회복지 기관은 약 60곳으로, 교도소, 의료, 약물 중독, 노숙인 사역도 한다.",
+        "en": "According to the government yearbook, Protestant bodies run four secondary schools with attached primary schools and kindergartens, three primary schools with kindergartens, a special school, a Bible college and two Christian bookshops. About 60 Protestant social service agencies work in poverty relief, youth, family, labour and counselling, and serve prisons, hospitals, drug users and the homeless.",
+        "zh-TW": "依澳門年鑑，基督教團體開辦4間附設小學和幼稚園的中學、3間附設幼稚園的小學、1間特殊教育學校、1所聖經學院及2間基督教書店。基督教的社會服務機構約60間，涵蓋扶貧、青少年、家庭、勞工、輔導等服務，並為監獄、醫療、戒毒及露宿者提供服務。"
+      },
+      "sources": [
+        2,
+        1
+      ]
+    },
+    {
+      "asOf": "2022",
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "종교의 자유와 국가안보",
+        "en": "Religious freedom and national security",
+        "zh-TW": "宗教自由與國家安全"
+      },
+      "text": {
+        "ko": "기본법은 종교의 자유와 공개 전도의 자유를 보장하며, 종교 단체는 등록하지 않고도 활동할 수 있다(등록하면 면세와 정부 보조를 받는다). 미국 국무부 2022년 보고서는 마카오에서 개신교 단체와 관련된 사건을 보고하지 않았지만, 국가안보법 시행 규정에 따라 사법경찰국의 국가안보 부서가 종교 단체와 종교인에 대한 수사 권한을 갖고 있으며, 대부분의 종교 단체가 중국 정부와 가까운 관계를 유지한다고 적었다.",
+        "en": "The Basic Law guarantees freedom of religion and of public preaching, and religious groups may operate without registering (registration brings tax exemptions and government aid). The US State Department's 2022 report recorded no incidents involving Protestant groups in Macau, but noted that under the national security law's bylaws the Judiciary Police's national security units have investigative powers over religious groups and personnel, and that most religious groups maintained close ties with the PRC government.",
+        "zh-TW": "《基本法》保障宗教信仰及公開傳教的自由，宗教團體不必登記也可活動（登記後可享免稅和政府資助）。美國國務院2022年報告未記錄涉及基督新教團體的事件，但指出依國家安全法的施行規定，司法警察局的國家安全部門對宗教團體及宗教人士有調查權，並說大多數宗教團體與中國政府保持密切關係。"
+      },
+      "sources": [
+        14,
+        1
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "宗教和風俗",
+      "publisher": "澳門特別行政區政府新聞局《2022澳門年鑑》",
+      "url": "https://yearbook.gcs.gov.mo/yearbook_pdf/2022/myb2022cPA01CH23.pdf",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 2,
+      "title": "宗教和風俗",
+      "publisher": "澳門特別行政區政府新聞局《2025澳門年鑑》",
+      "url": "https://yearbook.gcs.gov.mo/yearbook_pdf/2025/myb2025cPA01CH23.pdf",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 3,
+      "title": "宗教和風俗",
+      "publisher": "澳門特別行政區政府新聞局《2019澳門年鑑》",
+      "url": "https://yearbook.gcs.gov.mo/yearbook_pdf/2019/myb2019cPA01CH21.pdf",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 4,
+      "title": "1980年來中國內地期刊收錄的澳門基督教史研究綜述（顏小華）",
+      "publisher": "《澳門研究》2018年第3期（總第90期）",
+      "url": "https://cms.um.edu.mo/wp-content/uploads/2022/07/2018_90-1980年來中國內地期刊收錄的澳門基督教史研究綜述_顏小華-1.pdf",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 5,
+      "title": "Robert Morrison (missionary)",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Robert_Morrison_(missionary)",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 6,
+      "title": "Old Protestant Cemetery in Macau",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Old_Protestant_Cemetery_in_Macau",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 7,
+      "title": "Protestant Cemetery",
+      "publisher": "Cultural Affairs Bureau of the Macao SAR Government (Macao World Heritage)",
+      "url": "https://www.wh.mo/en/site/detail/24",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 8,
+      "title": "Cai Gao",
+      "publisher": "Biographical Dictionary of Chinese Christianity",
+      "url": "https://bdcconline.net/en/stories/cai-gao",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 9,
+      "title": "Liang Fa",
+      "publisher": "Biographical Dictionary of Chinese Christianity",
+      "url": "https://bdcconline.net/en/stories/liang-fa",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 10,
+      "title": "Liang Fa",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Liang_Fa",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 11,
+      "title": "Religion in Macau",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Christianity_in_Macau",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 12,
+      "title": "Li Tim-Oi",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Li_Tim-Oi",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 13,
+      "title": "Religious Composition of Macao",
+      "publisher": "Pew Research Center (Future of World Religions)",
+      "url": "https://www.pewresearch.org/future-of-world-religions/country/macao/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 14,
+      "title": "2022 Report on International Religious Freedom: China—Macau",
+      "publisher": "US Department of State (via ecoi.net)",
+      "url": "https://www.ecoi.net/en/document/2091867.html",
+      "accessed": "2026-12-08"
+    }
+  ]
+}

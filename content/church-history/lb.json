@@ -1,0 +1,617 @@
+{
+  "country": "lb",
+  "status": "published",
+  "updated": "2026-12-08",
+  "firstYear": 1823,
+  "title": {
+    "ko": "레바논 개신교 역사",
+    "en": "History of Protestantism in Lebanon",
+    "zh-TW": "黎巴嫩基督新教歷史"
+  },
+  "summary": {
+    "ko": "1823년 베이루트에 자리 잡은 미국 선교부와 1865년 아랍어 성경, 시리아 개신교 대학(지금의 AUB)부터 종파 제도 속 '복음주의 공동체', 내전과 2020년 항구 폭발, 오늘의 작은 교회까지 레바논 개신교의 흐름을 정리했습니다.",
+    "en": "Lebanese Protestant history: the 1823 American mission in Beirut, the 1865 Arabic Bible, the Syrian Protestant College (now AUB), the evangelical community in the confessional system, civil war, the 2020 port blast and today's small church.",
+    "zh-TW": "從1823年美國宣教部在貝魯特立足、1865年阿拉伯文聖經、敘利亞基督新教學院（今貝魯特美國大學），到教派體制中的「福音派社群」、內戰與2020年港口大爆炸，以及今日規模不大的教會，整理黎巴嫩基督新教的發展。"
+  },
+  "overview": {
+    "ko": [
+      "레바논의 개신교는 1823년 미국해외선교회(ABCFM)가 베이루트에 상설 선교 거점을 세우면서 시작됐다. 레바논은 마론파 가톨릭과 정교회, 이슬람·드루즈 공동체가 오래 공존해 온 곳이어서, 개종자는 가족과 기존 교회의 강한 반대에 부딪혔다. 선교사들은 학교와 인쇄소를 세워 교육과 출판에 힘을 쏟았고, 오스만 제국이 1847~1850년 개신교도를 별도의 공동체(밀레트)로 인정하자 1848년 베이루트에 첫 복음주의 교회가 세워졌다.",
+      "19세기 베이루트는 아랍 세계 개신교 선교의 중심이 됐다. 엘리 스미스와 부트루스 알부스타니, 코닐리어스 반다이크가 번역한 아랍어 성경이 1865년 완간되어 지금도 많은 중동 기독교인이 귀하게 여기며, 1866년 문을 연 시리아 개신교 대학은 뒷날 베이루트 아메리칸 대학교(AUB)가 됐다. 20세기에는 아랍계 장로교회가 시리아·레바논 복음주의 대회로, 아르메니아인 학살 뒤 정착한 아르메니아 복음주의 교회들이 연합회로 조직됐고, 1937년 여러 교단이 '복음주의 공동체 최고위원회'를 만들어 국가 앞에서 개신교를 대표하게 됐다.",
+      "레바논의 종파 제도에서 '복음주의(개신교) 공동체'는 공인된 18개 종파 가운데 하나로, 혼인 같은 신분 문제를 자체적으로 다루고 의회에 한 석을 배정받는다. 1975~1990년 내전으로 베이루트의 첫 교회가 무너지고 많은 교인이 해외로 떠났으며, 2020년 베이루트 항구 폭발 때도 여러 교회가 부서졌다. 개신교인은 인구의 1% 안팎 또는 그 이하로 추정되지만, 여러 학교와 대학, 신학교를 운영한다. 2011년 이후 시리아 난민을 돌본 일부 복음주의 교회는 교인이 크게 늘었다."
+    ],
+    "en": [
+      "Protestantism in Lebanon began in 1823, when the American Board of Commissioners for Foreign Missions (ABCFM) set up a permanent mission station in Beirut. Lebanon had long been home to Maronite Catholics, Orthodox Christians, Muslims and Druze, and converts met strong opposition from their families and their former churches. The missionaries put their energy into schools and printing, and after the Ottoman Empire recognised Protestants as a separate community (millet) between 1847 and 1850, the first evangelical church was organised in Beirut in 1848.",
+      "In the nineteenth century Beirut became the hub of Protestant mission in the Arab world. The Arabic Bible translated by Eli Smith, Butrus al-Bustani and Cornelius Van Dyck was completed in 1865 and is still revered by many Middle Eastern Christians, and the Syrian Protestant College, opened in 1866, later became the American University of Beirut (AUB). In the twentieth century the Arabic-speaking Presbyterian churches were organised as the National Evangelical Synod of Syria and Lebanon, the Armenian evangelical churches of the post-genocide refugees formed their own union, and in 1937 the denominations created the Supreme Council of the Evangelical Community to represent Protestants before the state.",
+      "In Lebanon's confessional system the Evangelical (Protestant) community is one of 18 recognised sects: it handles personal status matters such as marriage for its members and holds one seat in parliament. The 1975–1990 civil war destroyed Beirut's first church and scattered many members abroad, and several churches were damaged again in the 2020 Beirut port explosion. Protestants are estimated at around 1% of the population or less, but they run a number of schools, universities and seminaries. Since 2011 some evangelical churches that cared for Syrian refugees have grown considerably."
+    ],
+    "zh-TW": [
+      "黎巴嫩的基督新教始於1823年，美國海外宣教委員會（ABCFM）在貝魯特設立常設宣教站。黎巴嫩長久以來是馬龍派天主教、東正教、伊斯蘭教與德魯茲派共存之地，改宗者往往遭到家人和原屬教會的強烈反對。宣教士把力量放在辦學與印刷上；鄂圖曼帝國於1847至1850年間承認基督新教徒為獨立的宗教社群（米勒特）後，1848年貝魯特成立了第一間福音派教會。",
+      "19世紀的貝魯特成為阿拉伯世界基督新教宣教的中心。由史密斯（Eli Smith）、布斯塔尼（Butrus al-Bustani）和范戴克（Cornelius Van Dyck）翻譯的阿拉伯文聖經於1865年全部完成，至今仍受許多中東基督徒珍視；1866年開辦的敘利亞基督新教學院，後來成為貝魯特美國大學（AUB）。20世紀，說阿拉伯語的長老會教會組成敘利亞與黎巴嫩國家福音總會，亞美尼亞大屠殺後定居當地的亞美尼亞福音派教會也成立了聯會；1937年各宗派又成立「福音派社群最高委員會」，在國家面前代表基督新教。",
+      "在黎巴嫩的教派體制中，「福音派（基督新教）社群」是官方承認的18個教派之一，自行處理婚姻等身分事務，並在國會擁有一個席位。1975至1990年的內戰摧毀了貝魯特第一間教會，許多信徒移居海外；2020年貝魯特港口大爆炸又使多間教會受損。基督新教徒估計約占人口1%或更少，但經營多所學校、大學與神學院。2011年以後，一些照顧敘利亞難民的福音派教會人數大幅增加。"
+    ]
+  },
+  "events": [
+    {
+      "year": "1823",
+      "from": 1823,
+      "tags": [
+        "mission"
+      ],
+      "title": {
+        "ko": "미국해외선교회의 베이루트 선교 시작",
+        "en": "The American Board opens its Beirut mission",
+        "zh-TW": "美國海外宣教委員會開始貝魯特宣教"
+      },
+      "text": {
+        "ko": "미국해외선교회(ABCFM)는 1819년 플리니 피스크와 리바이 파슨스를 레반트에 보냈고, 1823년 아이작 버드와 윌리엄 구델이 베이루트에 들어와 첫 상설 선교 거점을 세웠다. 장로교 선교부 자료는 1827년에 이미 13개 학교에서 학생 600명(여학생 120명)이 배웠다고 적는다.",
+        "en": "The American Board of Commissioners for Foreign Missions (ABCFM) sent Pliny Fisk and Levi Parsons to the Levant in 1819, and in 1823 Isaac Bird and William Goodell arrived in Beirut and established the first permanent mission station. According to the Presbyterian mission history, by 1827 the mission's 13 schools already had 600 pupils, 120 of them girls.",
+        "zh-TW": "美國海外宣教委員會（ABCFM）於1819年差派菲斯克（Pliny Fisk）與帕森斯（Levi Parsons）前往黎凡特；1823年，伯德（Isaac Bird）與古德爾（William Goodell）抵達貝魯特，設立第一個常設宣教站。根據長老會的宣教史資料，到1827年宣教部已有13所學校、600名學生，其中女生120名。"
+      },
+      "sources": [
+        1,
+        2
+      ]
+    },
+    {
+      "year": "1826–1830",
+      "from": 1826,
+      "to": 1830,
+      "tags": [
+        "persecution"
+      ],
+      "title": {
+        "ko": "첫 레바논인 개종자 아사드 알시디야크",
+        "en": "As'ad al-Shidyaq, the first Lebanese convert",
+        "zh-TW": "第一位黎巴嫩改宗者希迪亞克"
+      },
+      "text": {
+        "ko": "마론파 학자 아사드 알시디야크는 선교사 조나스 킹과 교류한 뒤 개신교 신앙을 받아들였다. 그는 1826년 초부터 마론파 수도원에 갇혔고 1830년 그곳에서 숨졌다. 그는 레바논의 첫 개신교 개종자로 꼽힌다.",
+        "en": "As'ad al-Shidyaq, a Maronite scholar, embraced Protestant faith after contact with the missionary Jonas King. From early 1826 he was confined in Maronite monasteries, where he died in 1830. He is counted as the first Lebanese convert to Protestantism.",
+        "zh-TW": "馬龍派學者希迪亞克（As'ad al-Shidyaq）與宣教士金約拿（Jonas King）往來後接受了基督新教信仰。他自1826年初起被囚禁於馬龍派修道院，1830年死於當地。他被視為黎巴嫩第一位改信基督新教的人。"
+      },
+      "sources": [
+        1
+      ]
+    },
+    {
+      "year": "1834–1835",
+      "from": 1834,
+      "to": 1835,
+      "tags": [
+        "social"
+      ],
+      "title": {
+        "ko": "아랍어 인쇄소와 첫 여학교",
+        "en": "An Arabic press and the first girls' school",
+        "zh-TW": "阿拉伯文印刷所與第一所女子學校"
+      },
+      "text": {
+        "ko": "장로교 선교사들은 1834년 시리아 지역에 처음으로 아랍 문자 인쇄기를 들여왔다. 1835년에는 베이루트 복음주의 여학교가 세워졌는데, 장로교 선교부는 이를 오스만 제국 최초의 여학교로 소개한다.",
+        "en": "In 1834 the Presbyterian missionaries brought the first Arabic-script printing press to Syria. In 1835 the Beirut Evangelical School for Girls was founded, which the Presbyterian mission describes as the first girls' school in the Ottoman Empire.",
+        "zh-TW": "1834年，長老會宣教士把第一台阿拉伯文字印刷機引進敘利亞地區。1835年成立貝魯特福音女子學校，長老會宣教部稱之為鄂圖曼帝國第一所女子學校。"
+      },
+      "sources": [
+        2
+      ]
+    },
+    {
+      "year": "1847–1850",
+      "from": 1847,
+      "to": 1850,
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "오스만 제국, 개신교를 별도 공동체로 인정",
+        "en": "The Ottoman Empire recognises Protestants as a community",
+        "zh-TW": "鄂圖曼帝國承認基督新教為獨立社群"
+      },
+      "text": {
+        "ko": "오스만 제국에서 개신교도는 1847년 독립된 공동체(밀레트)를 이룰 허가를 받았고, 1850년 11월 술탄 압뒬메지드 1세의 칙령으로 이슬람·유대교·가톨릭·정교회와 구별되는 공동체로 공식 인정받았다. 개신교도는 스스로 대표를 뽑아 출생과 사망을 등록할 수 있게 됐다. 시리아·레바논 복음주의 대회는 인정 시점을 1848년으로 적는다.",
+        "en": "Protestants in the Ottoman Empire were authorised in 1847 to form a separate community (millet), and a decree of Sultan Abdülmecid I in November 1850 formally recognised them as distinct from the Muslim, Jewish, Catholic and Orthodox communities, with an elected 'Agent of the Protestants' who registered births and deaths. The National Evangelical Synod of Syria and Lebanon dates the recognition to 1848.",
+        "zh-TW": "鄂圖曼帝國的基督新教徒於1847年獲准組成獨立社群（米勒特）；1850年11月，蘇丹阿卜杜勒邁吉德一世頒布敕令，正式承認他們是有別於穆斯林、猶太教、天主教與東正教的社群，可自選「基督新教代表」登記出生與死亡。敘利亞與黎巴嫩國家福音總會則把承認的時間記為1848年。"
+      },
+      "sources": [
+        4,
+        3,
+        1
+      ]
+    },
+    {
+      "year": "1848",
+      "from": 1848,
+      "tags": [
+        "founding"
+      ],
+      "title": {
+        "ko": "베이루트에 세워진 첫 복음주의 교회",
+        "en": "The first evangelical church in Beirut",
+        "zh-TW": "貝魯特第一間福音派教會"
+      },
+      "text": {
+        "ko": "1848년 미국 회중교회·장로교 선교사들의 사역으로 베이루트에 복음주의 교회가 조직됐다. 지금의 베이루트 국립복음주의교회로, 중동에서 가장 오래된 아랍어 개신교 회중으로 꼽힌다. 이어 하스바야(1852년), 트리폴리, 시돈, 자흘레에도 교회가 생겼고, 첫 예배당은 1869년(교회 측 설명) 또는 1870년에 완공됐다. 장로교 선교부 자료는 1848년의 첫 교회를 남부 레바논에 세운 것으로 적는다.",
+        "en": "In 1848, through the work of American Congregational and Presbyterian missionaries, an evangelical church was organised in Beirut: today's National Evangelical Church of Beirut, counted as the oldest Arabic-speaking Protestant congregation in the Middle East. Churches followed in Hasbaya (1852), Tripoli, Sidon and Zahlé, and the first sanctuary was completed in 1869 (the church's account) or 1870. A Presbyterian mission history places the first church of 1848 in southern Lebanon.",
+        "zh-TW": "1848年，在美國公理會與長老會宣教士的工作下，貝魯特成立了一間福音派教會，即今天的貝魯特國家福音教會，被視為中東最古老的阿拉伯語基督新教會眾。其後哈斯巴亞（1852年）、的黎波里、西頓、扎赫勒也陸續建立教會；第一座禮拜堂於1869年（教會的說法）或1870年落成。長老會的一份宣教史資料則說，1848年的第一間教會是在黎巴嫩南部成立的。"
+      },
+      "sources": [
+        3,
+        5,
+        6,
+        2
+      ],
+      "image": {
+        "file": "File:Beirut Church and Girls’ School.jpg",
+        "alt": {
+          "ko": "베이루트 선교부 교회와 여학교 (1872년 책에 실린 그림)",
+          "en": "The Beirut mission church and girls' school (illustration from an 1872 book)",
+          "zh-TW": "貝魯特宣教部的教堂與女子學校（1872年書中的插圖）"
+        },
+        "src": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Beirut_Church_and_Girls%E2%80%99_School.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Beirut_Church_and_Girls%E2%80%99_School.jpg",
+        "width": 640,
+        "height": 452,
+        "author": "From James S. Dennis's \"A Sketch of the Syria Mission\", 1872. Inside front cover.",
+        "license": "Public domain"
+      }
+    },
+    {
+      "year": "1848–1865",
+      "from": 1848,
+      "to": 1865,
+      "tags": [
+        "bible"
+      ],
+      "title": {
+        "ko": "스미스·반다이크 아랍어 성경 완간",
+        "en": "The Smith–Van Dyck Arabic Bible",
+        "zh-TW": "史密斯–范戴克阿拉伯文聖經"
+      },
+      "text": {
+        "ko": "엘리 스미스는 1848년 부트루스 알부스타니, 나시프 알야지지와 함께 새 아랍어 성경 번역을 시작했다. 1857년 스미스가 숨진 뒤 의료선교사 코닐리어스 반다이크가 일을 이어 1860년 신약을, 1864년 구약 번역을 마쳤고, 1865년 베이루트 미국선교부 인쇄소에서 성경 전체가 나왔다. 흔히 '반다이크 성경'으로 불리며, 지금도 중동의 많은 기독교인이 귀하게 여긴다.",
+        "en": "In 1848 Eli Smith began a new Arabic Bible translation with Butrus al-Bustani and Nasif al-Yaziji. After Smith died in 1857, the medical missionary Cornelius Van Dyck took over, finishing the New Testament in 1860 and the Old Testament in 1864, and the complete Bible came off the American Mission Press in Beirut in 1865. Commonly called the 'Van Dyck Bible', it is still revered by many Middle Eastern Christians.",
+        "zh-TW": "1848年，史密斯（Eli Smith）與布斯塔尼（Butrus al-Bustani）、亞齊吉（Nasif al-Yaziji）開始翻譯新的阿拉伯文聖經。1857年史密斯去世後，醫療宣教士范戴克（Cornelius Van Dyck）接手，1860年完成新約、1864年完成舊約翻譯，1865年全本聖經由貝魯特美國宣教印刷所出版。這部譯本通稱「范戴克聖經」，至今仍受許多中東基督徒珍視。"
+      },
+      "sources": [
+        7,
+        2,
+        8,
+        1
+      ],
+      "image": {
+        "file": "File:Cornelius Van Alen Van Dyck (died 1895).jpg",
+        "alt": {
+          "ko": "아랍어 성경 번역을 완성한 코닐리어스 반다이크의 초상",
+          "en": "Portrait of Cornelius Van Dyck, who completed the Arabic Bible translation",
+          "zh-TW": "完成阿拉伯文聖經翻譯的范戴克肖像"
+        },
+        "src": "https://upload.wikimedia.org/wikipedia/commons/9/93/Cornelius_Van_Alen_Van_Dyck_%28died_1895%29.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Cornelius_Van_Alen_Van_Dyck_(died_1895).jpg",
+        "width": 640,
+        "height": 734,
+        "author": "Unknown author",
+        "license": "Public domain"
+      }
+    },
+    {
+      "year": "1866",
+      "from": 1866,
+      "tags": [
+        "social"
+      ],
+      "title": {
+        "ko": "시리아 개신교 대학(지금의 AUB) 개교",
+        "en": "The Syrian Protestant College (today's AUB) opens",
+        "zh-TW": "敘利亞基督新教學院（今貝魯特美國大學）開學"
+      },
+      "text": {
+        "ko": "1863년 4월 24일 미국 뉴욕주에서 '시리아 개신교 대학' 설립 인가를 받았고, 선교사 대니얼 블리스를 초대 학장으로 1866년 12월 3일 학생 16명으로 문을 열었다. 반다이크도 의학부 교수로 가르쳤다. 학교는 1920년 베이루트 아메리칸 대학교(AUB)로 이름을 바꿨다.",
+        "en": "Chartered by the State of New York on 24 April 1863 as the Syrian Protestant College, the school opened on 3 December 1866 with 16 students under the missionary Daniel Bliss as its first president; Van Dyck taught in its medical school. In 1920 it was renamed the American University of Beirut (AUB).",
+        "zh-TW": "1863年4月24日，美國紐約州以「敘利亞基督新教學院」之名核發設校許可；1866年12月3日，學院在宣教士布利斯（Daniel Bliss）擔任首任校長下以16名學生開學，范戴克也在醫學院任教。1920年改名為貝魯特美國大學（AUB）。"
+      },
+      "sources": [
+        9,
+        8
+      ],
+      "image": {
+        "file": "File:American University. Beirut, (A.U.B.). College Hall LOC matpc.02836.jpg",
+        "alt": {
+          "ko": "베이루트 아메리칸 대학교의 칼리지 홀 (1920년 사진)",
+          "en": "College Hall of the American University of Beirut (photo from 1920)",
+          "zh-TW": "貝魯特美國大學的學院樓（1920年照片）"
+        },
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/American_University._Beirut%2C_%28A.U.B.%29._College_Hall_LOC_matpc.02836.jpg/960px-American_University._Beirut%2C_%28A.U.B.%29._College_Hall_LOC_matpc.02836.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:American_University._Beirut,_(A.U.B.)._College_Hall_LOC_matpc.02836.jpg",
+        "width": 640,
+        "height": 457,
+        "author": "Matson Collection",
+        "license": "Public domain"
+      }
+    },
+    {
+      "year": "1920–1959",
+      "from": 1920,
+      "to": 1959,
+      "tags": [
+        "founding",
+        "split_union"
+      ],
+      "title": {
+        "ko": "복음주의 대회와 아르메니아 복음주의 연합회",
+        "en": "The Evangelical Synod and the Armenian Evangelical Union",
+        "zh-TW": "國家福音總會與亞美尼亞福音派聯會"
+      },
+      "text": {
+        "ko": "1920년 미국 장로교의 후원 아래 시리아와 레바논의 복음주의 교회들이 하나의 대회로 재조직됐고, 이것이 오늘의 시리아·레바논 복음주의 대회가 됐다. 제1차 세계대전 뒤 지금의 튀르키예에서 추방되어 온 아르메니아인들의 복음주의 교회들은 1924년 근동 아르메니아 복음주의 교회 연합회를 세웠다. 1959년 미국 장로교 해외선교부는 교육·의료·전도 사업의 책임을 모두 대회에 넘겼다.",
+        "en": "In 1920 the evangelical churches of Syria and Lebanon were reorganised into a single synod under the auspices of the Presbyterian Church in the USA, today's National Evangelical Synod of Syria and Lebanon. The evangelical churches of Armenians deported from what is now Turkey after the First World War formed the Union of the Armenian Evangelical Churches in the Near East in 1924. In 1959 the Presbyterian Board of Foreign Missions transferred full responsibility for its educational, medical and evangelistic work to the synod.",
+        "zh-TW": "1920年，在美國長老會的支持下，敘利亞與黎巴嫩的福音派教會重組為單一總會，即今天的敘利亞與黎巴嫩國家福音總會。第一次世界大戰後，從今日土耳其被驅逐而來的亞美尼亞人所建立的福音派教會，於1924年成立近東亞美尼亞福音派教會聯會。1959年，美國長老會海外宣教部把教育、醫療與傳道事工的全部責任移交給總會。"
+      },
+      "sources": [
+        3,
+        2,
+        11,
+        10
+      ]
+    },
+    {
+      "year": "1932–1960",
+      "from": 1932,
+      "to": 1960,
+      "tags": [
+        "social",
+        "founding"
+      ],
+      "title": {
+        "ko": "신학교와 개신교 대학들의 설립",
+        "en": "Seminaries and Protestant colleges founded",
+        "zh-TW": "神學院與基督新教大學相繼成立"
+      },
+      "text": {
+        "ko": "1932년 베이루트에 근동신학교(NEST)가 세워졌고, 1955년 10월 17일 아르메니아 복음주의 연합회와 미국 아르메니아 선교협회가 교사와 목회자 양성을 위해 하이가지안 대학(지금의 하이가지안 대학교)을 열었다. 레바논 침례교는 1893년 미국에서 세례받은 사이드 주레이디니에서 시작됐으며, 1948년 들어온 선교사 핀레이·줄리아 그레이엄 부부가 1960년 베이루트 침례교 학교와 아랍 침례신학교(ABTS)를 세웠다.",
+        "en": "The Near East School of Theology (NEST) was founded in Beirut in 1932, and on 17 October 1955 the Armenian Evangelical Union and the Armenian Missionary Association of America opened Haigazian College (now Haigazian University) to train teachers and pastors. Lebanese Baptist work began with Sa'eed Jureidini, baptised in the United States in 1893; the missionaries Finlay and Julia Graham, who arrived in 1948, founded the Beirut Baptist School and the Arab Baptist Theological Seminary (ABTS) in 1960.",
+        "zh-TW": "1932年，近東神學院（NEST）在貝魯特成立；1955年10月17日，亞美尼亞福音派聯會與美國亞美尼亞宣教協會為培育教師與牧師，開辦海加齊安學院（今海加齊安大學）。黎巴嫩的浸信會始於1893年在美國受洗的朱雷迪尼（Sa'eed Jureidini）；1948年來到黎巴嫩的宣教士格雷厄姆夫婦（Finlay and Julia Graham）於1960年創辦貝魯特浸信會學校與阿拉伯浸信會神學院（ABTS）。"
+      },
+      "sources": [
+        2,
+        13,
+        14
+      ]
+    },
+    {
+      "year": "1937",
+      "from": 1937,
+      "tags": [
+        "founding",
+        "politics"
+      ],
+      "title": {
+        "ko": "복음주의 공동체 최고위원회 결성",
+        "en": "The Supreme Council of the Evangelical Community",
+        "zh-TW": "福音派社群最高委員會成立"
+      },
+      "text": {
+        "ko": "1937년 시리아·레바논의 여러 개신교 교단이 '시리아·레바논 복음주의 공동체 최고위원회'를 세웠다. 복음주의 대회가 공동 설립한 이 기구는 국가 앞에서 개신교회들을 대표하며, 중동교회협의회(MECC)는 2025년 이 위원회에 17개 교회가 속해 있다고 소개했다.",
+        "en": "In 1937 Protestant denominations in Syria and Lebanon founded the Supreme Council of the Evangelical Community in Syria and Lebanon. Co-founded by the National Evangelical Synod, it represents the evangelical churches before the civil authorities; in 2025 the Middle East Council of Churches described it as uniting 17 churches.",
+        "zh-TW": "1937年，敘利亞與黎巴嫩的多個基督新教宗派成立「敘利亞與黎巴嫩福音派社群最高委員會」。這個由國家福音總會參與創立的機構在政府面前代表各福音派教會；中東教會協會（MECC）於2025年介紹說，委員會共聯合17間教會。"
+      },
+      "sources": [
+        12,
+        10
+      ]
+    },
+    {
+      "year": "1975–1990",
+      "from": 1975,
+      "to": 1990,
+      "tags": [
+        "politics",
+        "persecution"
+      ],
+      "title": {
+        "ko": "내전과 교회의 파괴, 교인들의 이민",
+        "en": "Civil war, destroyed churches and emigration",
+        "zh-TW": "內戰、教堂被毀與信徒外移"
+      },
+      "text": {
+        "ko": "1975~1990년 내전 중 베이루트 국립복음주의교회는 종탑만 남기고 무너졌고, 이 교회와 레바논의 연계 회중 8곳의 교인은 약 900가구에서 약 300가구로 줄었다. 1985년 보도에 따르면 외국 선교사는 10년 사이 100명이 넘던 데서 30명 아래로 줄었고, 1984년에는 장로교 선교사 벤저민 위어가 납치되어 이듬해 풀려났다. 교회 건물은 1998년 다시 지어졌다.",
+        "en": "During the 1975–1990 civil war the National Evangelical Church of Beirut was destroyed except for its bell tower, and the church and its eight affiliated Lebanese congregations fell from about 900 to about 300 families. A 1985 report said the foreign missionary force had shrunk in a decade from more than 100 to fewer than 30; the Presbyterian missionary Benjamin Weir was abducted in 1984 and released in 1985. The church was rebuilt in 1998.",
+        "zh-TW": "1975至1990年內戰期間，貝魯特國家福音教會除鐘樓外全毀，該教會與其在黎巴嫩的8個附屬會眾從約900戶減少到約300戶。1985年的報導指出，外國宣教士在十年間從100多人減至不到30人；長老會宣教士韋爾（Benjamin Weir）於1984年遭綁架，次年獲釋。教堂於1998年重建。"
+      },
+      "sources": [
+        6,
+        15,
+        2,
+        5
+      ],
+      "image": {
+        "file": "File:National Evangelical Church of Beirut.jpg",
+        "alt": {
+          "ko": "1998년 다시 지은 베이루트 국립복음주의교회 (2008년 사진)",
+          "en": "The National Evangelical Church of Beirut, rebuilt in 1998 (photo from 2008)",
+          "zh-TW": "1998年重建的貝魯特國家福音教會（2008年照片）"
+        },
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/National_Evangelical_Church_of_Beirut.jpg/960px-National_Evangelical_Church_of_Beirut.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:National_Evangelical_Church_of_Beirut.jpg",
+        "width": 640,
+        "height": 853,
+        "author": "Elie plus",
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+      }
+    },
+    {
+      "year": "2011–2020",
+      "from": 2011,
+      "to": 2020,
+      "tags": [
+        "revival",
+        "social"
+      ],
+      "title": {
+        "ko": "시리아 난민 사역과 복음주의 교회의 성장",
+        "en": "Syrian refugees and evangelical church growth",
+        "zh-TW": "敘利亞難民事工與福音派教會成長"
+      },
+      "text": {
+        "ko": "2011년 시리아 내전 이후 레바논에 난민이 몰려들자 여러 복음주의 교회가 구호와 방문 사역에 나섰다. 2021년 국제선교연구지(IBMR)에 실린 스콧 구스타프슨의 연구를 소개한 베일러 대학교 자료에 따르면, 베이루트 부활교회는 출석 70명에서 1,300명으로 늘었고 최근 몇 년 사이 교회에 더해진 개종자는 약 3만 8,000명으로 보고됐다. 같은 연구는 물질적 도움을 바라고 오는 경우를 경계해야 한다고도 지적했다.",
+        "en": "When refugees poured into Lebanon after the Syrian war began in 2011, a number of evangelical churches took up relief and home-visiting work. According to a Baylor University summary of Scott Gustafson's 2021 study in the International Bulletin of Mission Research, Resurrection Church in Beirut grew from 70 to 1,300 attenders, and some 38,000 converts were reported to have joined churches in recent years. The study also warned against people joining for material gain.",
+        "zh-TW": "2011年敘利亞內戰爆發後，大量難民湧入黎巴嫩，多間福音派教會投入救援與家訪事工。根據貝勒大學對古斯塔夫森（Scott Gustafson）2021年發表於《國際宣教研究期刊》（IBMR）研究的介紹，貝魯特復活教會的聚會人數從70人增加到1,300人，據報近幾年加入教會的改宗者約有3萬8,000人。該研究也提醒，需防範為物質援助而加入的情形。"
+      },
+      "sources": [
+        16
+      ]
+    },
+    {
+      "year": "2020",
+      "from": 2020,
+      "tags": [
+        "social"
+      ],
+      "title": {
+        "ko": "베이루트 항구 폭발과 교회 피해",
+        "en": "The Beirut port explosion damages churches",
+        "zh-TW": "貝魯特港口大爆炸與教會受損"
+      },
+      "text": {
+        "ko": "2020년 8월 4일 베이루트 항구에 쌓여 있던 질산암모늄 약 2,750톤이 폭발해 수십 명이 숨지고 30만 명 이상이 집을 잃었다(사고 다음 날 보도). 카란티나의 '세상의 빛 예수' 교회와 시내의 성공회 모든성인교회, 국립복음주의교회가 크게 부서졌다. 국립복음주의교회는 창문 8개 가운데 7개(다른 보도는 스테인드글라스 전부)가 날아갔고, 하비브 바드르 목사는 피해를 최소 20만 달러로 추산했다.",
+        "en": "On 4 August 2020 about 2,750 tonnes of ammonium nitrate stored at Beirut's port exploded; reports the next day spoke of dozens dead and more than 300,000 displaced from their homes. Among the badly damaged churches were Jesus Light of the World in Qarantina, the Anglican All Saints Church downtown and the National Evangelical Church, which lost seven of its eight windows (another report says all its stained glass); pastor Habib Badr put the damage at no less than $200,000.",
+        "zh-TW": "2020年8月4日，存放在貝魯特港的約2,750噸硝酸銨爆炸，次日的報導指出數十人死亡、30多萬人無家可歸。嚴重受損的教會包括卡蘭蒂納的「耶穌世界之光」教會、市中心的聖公會諸聖堂，以及國家福音教會；國家福音教會8扇窗戶中有7扇被炸毀（另一篇報導說是全部彩繪玻璃），巴德爾（Habib Badr）牧師估計損失至少20萬美元。"
+      },
+      "sources": [
+        23,
+        6,
+        5
+      ]
+    }
+  ],
+  "issues": [
+    {
+      "asOf": "2025",
+      "tags": [
+        "statistics"
+      ],
+      "title": {
+        "ko": "인구의 1% 안팎 또는 그 이하로 추정되는 개신교인",
+        "en": "Protestants: estimated at around 1% of the population or less",
+        "zh-TW": "基督新教徒估計約占人口1%或更少"
+      },
+      "text": {
+        "ko": "레바논은 1932년 이후 공식 인구조사를 하지 않아 수치는 모두 추정이다. 미국 국무부 2023년 보고서는 인구를 약 530만 명, 시민 가운데 기독교인을 30.5%(민간 기관 Statistics Lebanon 추정)로 적었다. 세계종교데이터베이스(WRD) 2025년 자료는 기독교인 34.65%, 개신교 0.47%, 독립교회 0.38%로 보는 반면, 위키백과가 인용한 2020년 수치는 개신교 1.2%(약 4만 8,000명), 2006년 Evangelical Times 기사는 약 2만 명이다. 시리아·레바논 복음주의 대회는 두 나라를 합쳐 교회 38곳, 입교인 4,000명 이상, 교인 공동체 1만 2,000~1만 5,000명이라고 밝힌다.",
+        "en": "Lebanon has held no official census since 1932, so all figures are estimates. The US State Department's 2023 report puts the population at about 5.3 million and Christians at 30.5% of citizens (an estimate by the private firm Statistics Lebanon). The World Religion Database (2025) gives 34.65% Christian, with Protestants at 0.47% and independents at 0.38%, while a 2020 figure cited by Wikipedia gives 1.2% Protestant (about 48,000) and a 2006 Evangelical Times article about 20,000. The National Evangelical Synod reports 38 churches, more than 4,000 communicant members and a wider community of 12,000–15,000 across Syria and Lebanon.",
+        "zh-TW": "黎巴嫩自1932年以來沒有進行官方人口普查，所有數字都是估計。美國國務院2023年報告估計人口約530萬，公民中基督徒占30.5%（民間機構Statistics Lebanon的估計）。世界宗教資料庫（WRD）2025年的數據為基督徒34.65%、基督新教0.47%、獨立教會0.38%；維基百科引用的2020年數字則為基督新教1.2%（約4萬8,000人），2006年《Evangelical Times》的文章估計約2萬人。敘利亞與黎巴嫩國家福音總會表示，兩國合計有38間教會、4,000多名領聖餐會友，以及1萬2,000至1萬5,000人的信徒群體。"
+      },
+      "sources": [
+        17,
+        18,
+        1,
+        19,
+        3
+      ]
+    },
+    {
+      "asOf": "2023",
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "종파 제도 속의 '복음주의 공동체'",
+        "en": "The Evangelical community in the confessional system",
+        "zh-TW": "教派體制中的「福音派社群」"
+      },
+      "text": {
+        "ko": "미국 국무부 2023년 보고서에 따르면 레바논은 18개 종파(이슬람 5, 기독교 12, 유대교)를 공인하며 '복음주의 개신교'가 그 하나다. 정부는 개신교회가 복음주의 공동체 최고위원회에 등록하도록 요구하고, 혼인 같은 신분 문제는 종파별 법정이 다룬다. 공인되지 않은 일부 개신교 단체의 신자들은 혼인 서류의 효력을 위해 공인 종파 소속으로 등록한다. 이스마일파와 유대교를 뺀 공인 종파에는 의회 의석이 최소 1석씩 배정되며, 복음주의 공동체 몫은 베이루트 제2선거구의 1석이다.",
+        "en": "According to the US State Department's 2023 report, Lebanon recognises 18 sects (five Muslim, twelve Christian and the Jewish community), one of which is the evangelical Protestant community. The government requires Protestant churches to register with the Supreme Council of the Evangelical Community, and personal status matters such as marriage are handled by sectarian courts. Members of some unrecognised Protestant groups register under a recognised sect so that their marriage documents remain valid. Every recognised sect except the Ismailis and the Jews is allotted at least one seat in parliament; the Evangelical seat is one seat in Beirut II.",
+        "zh-TW": "根據美國國務院2023年報告，黎巴嫩官方承認18個教派（伊斯蘭5個、基督教12個及猶太教），「福音派基督新教」是其中之一。政府要求基督新教教會向福音派社群最高委員會登記，婚姻等身分事務由各教派法庭處理。部分未獲承認的基督新教團體成員，為使婚姻文件有效，會登記在已獲承認的教派名下。除伊斯瑪儀派與猶太教外，每個獲承認的教派在國會至少有1席，福音派社群的席位是貝魯特第二選區的1席。"
+      },
+      "sources": [
+        17,
+        12,
+        20,
+        1
+      ]
+    },
+    {
+      "asOf": "2026",
+      "tags": [
+        "social",
+        "politics"
+      ],
+      "title": {
+        "ko": "전쟁 피란민을 맞아들인 교회와 신학교",
+        "en": "Churches and a seminary shelter the displaced",
+        "zh-TW": "教會與神學院收容戰爭流離者"
+      },
+      "text": {
+        "ko": "2024년 9월부터 이스라엘과 헤즈볼라의 전쟁이 격화하자 베이루트 근교의 아랍 침례신학교는 많을 때 피란민 약 250명을 받아들였고, 그 3분의 1가량이 기독교인이었다. 2026년 3월 2일 전투가 다시 벌어진 뒤에도 신학교는 베이루트 남부 교외와 베카, 남부에서 온 약 180명(4분의 1가량이 어린이)에게 숙소와 식사를 제공했다. 남부의 기독교 마을 데이르 미마스는 한때 주민이 약 4,600명이었으나 2006년 전쟁 뒤 기독교인 약 1,000명, 전투가 다시 벌어진 뒤에는 350명만 남았다.",
+        "en": "As the Israel–Hezbollah war escalated from September 2024, the Arab Baptist Theological Seminary near Beirut housed up to about 250 displaced people, roughly a third of them Christians. After fighting resumed on 2 March 2026, the seminary again gave shelter and meals to about 180 people (around a quarter of them children) from Beirut's southern suburbs, the Bekaa and the south. The southern Christian village of Deir Mimas, once home to about 4,600 people, had about 1,000 Christians left after the 2006 war and only 350 once hostilities resumed.",
+        "zh-TW": "2024年9月起以色列與真主黨的戰事升級，貝魯特近郊的阿拉伯浸信會神學院最多收容約250名流離失所者，其中約三分之一是基督徒。2026年3月2日戰火再起後，神學院再度為來自貝魯特南郊、貝卡谷地與南部的約180人（約四分之一是兒童）提供住宿與餐食。南部基督徒村莊代爾米馬斯曾有約4,600名居民，2006年戰爭後剩下約1,000名基督徒，戰事再起後只剩350人。"
+      },
+      "sources": [
+        21,
+        22
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "Protestantism in Lebanon",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Protestantism_in_Lebanon",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 2,
+      "title": "PC(USA) Mission History: Lebanon and Syria",
+      "publisher": "Presbyterian Mission Agency, Presbyterian Church (U.S.A.)",
+      "url": "https://pma.pcusa.org/ministries/global/pcusa-mission-history-lebanon-and-syria/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 3,
+      "title": "History",
+      "publisher": "National Evangelical Synod of Syria and Lebanon",
+      "url": "https://synod-sl.org/history/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 4,
+      "title": "Ottoman Decree Regarding Protestants (1850)",
+      "publisher": "World History Commons (Roy Rosenzweig Center for History and New Media, George Mason University)",
+      "url": "https://worldhistorycommons.org/ottoman-decree-regarding-protestants-1850",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 5,
+      "title": "National Evangelical Church of Beirut",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/National_Evangelical_Church_of_Beirut",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 6,
+      "title": "A Beacon of Hope in a Broken Beirut",
+      "publisher": "Christianity Today (Jayson Casper, 2020-08-20)",
+      "url": "https://www.christianitytoday.com/news/2020/august/beirut-explosion-national-evangelical-church-lebanon.html",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 7,
+      "title": "The Arabic Bible, its Translation and the Translators (1848–1865)",
+      "publisher": "ArabicBible.com (from Fifty-Three Years in Syria)",
+      "url": "https://www.arabicbible.com/for-christians/the-bible/148-fifty-three-years-in-syria/1449-the-arabic-bible-its-translation-and-the-translators-1848-1865.html",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 8,
+      "title": "Cornelius Van Alen Van Dyck",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Cornelius_Van_Alen_Van_Dyck",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 9,
+      "title": "History",
+      "publisher": "American University of Beirut",
+      "url": "https://www.aub.edu.lb/AboutUs/Pages/history.aspx",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 10,
+      "title": "National Evangelical Synod of Syria and Lebanon",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/National_Evangelical_Synod_of_Syria_and_Lebanon",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 11,
+      "title": "Union of the Armenian Evangelical Churches in the Near East",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Union_of_the_Armenian_Evangelical_Churches_in_the_Near_East",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 12,
+      "title": "What is the Supreme Council of the Evangelical Community in Syria and Lebanon?",
+      "publisher": "Middle East Council of Churches (2025-06-06)",
+      "url": "https://www.mecc.org/news-en/2025/6/6/what-is-the-supreme-council-of-the-evangelical-community-in-syria-and-lebanon",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 13,
+      "title": "Our History & Heritage",
+      "publisher": "Haigazian University",
+      "url": "https://www.haigazian.edu.lb/about-haigazian/our-history-heritage/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 14,
+      "title": "Baptists aid Syrian refugees pouring into Lebanon",
+      "publisher": "Baptist News Global (Associated Baptist Press)",
+      "url": "https://baptistnews.com/article/baptists-aid-syrian-refugees-pouring-into-lebanon/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 15,
+      "title": "Lebanon's Evangelical Church Survives Ten Years of Violence",
+      "publisher": "Christianity Today (Sharon E. Mumper, 1985-08-09)",
+      "url": "https://www.christianitytoday.com/1985/08/lebanons-evangelical-church-survives-ten-years-of-violence",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 16,
+      "title": "Lebanese evangelical churches' openness to refugees reaps harvest of converts",
+      "publisher": "Religion Watch, Baylor University Institute for Studies of Religion (2021-02-04)",
+      "url": "https://religionwatch.web.baylor.edu/news/story/2021/lebanese-evangelical-churches-openness-refugees-reaps-harvest-converts",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 17,
+      "title": "2023 Report on International Religious Freedom: Lebanon",
+      "publisher": "U.S. Department of State (via ecoi.net)",
+      "url": "https://www.ecoi.net/en/document/2111903.html",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 18,
+      "title": "Lebanon: National Profile (World Religion Database, 2025)",
+      "publisher": "Association of Religion Data Archives (ARDA)",
+      "url": "https://www.thearda.com/world-religion/national-profiles?u=129c",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 19,
+      "title": "Evangelicals in Lebanon",
+      "publisher": "Evangelical Times (Antoine Haddad, 2006-09)",
+      "url": "https://evangelical-times.org/evangelicals-in-lebanon",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 20,
+      "title": "Beirut II",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Beirut_II",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 21,
+      "title": "A Shiite and a Catholic Find Refuge—and Friendship—at Baptist Seminary Shelter",
+      "publisher": "Christianity Today (Jayson Casper, 2024-12-20)",
+      "url": "https://www.christianitytoday.com/2024/12/lebanon-israel-hezbollah-abts-displacement-friendship",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 22,
+      "title": "Despite the bombing of Beirut, the Arab Baptist Seminary provides shelter and food for 180 people",
+      "publisher": "Evangelical Focus (2026-03-13)",
+      "url": "https://evangelicalfocus.com/world/34078/despite-the-bombing-of-beirut-the-arab-baptist-seminary-provides-shelter-and-food-for-180-people",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 23,
+      "title": "Lebanon Was Already in Turmoil. Then Came the Blast.",
+      "publisher": "Christianity Today (Jayson Casper, 2020-08-05)",
+      "url": "https://www.christianitytoday.com/news/2020/august/lebanon-explosion-beirut-christians-ammonium-nitrate.html",
+      "accessed": "2026-12-08"
+    }
+  ]
+}

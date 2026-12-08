@@ -1,5 +1,12 @@
 # Work Log
 
+## 2026-12-08 - LukeMap Church: Asia history, batch 2 (12 countries)
+
+- User: "할수있는국가는 전부 다해봐" (every country that can be done). Batches of 10–12 researchers in parallel; shared brief `.omc/research/church-history-brief.md` (Manmin Central Church added to the excluded groups); progress in `.omc/research/church-history-progress.md`.
+- New: Sri Lanka (1642~, 15 events), Nepal (1952~, 12, no free photos on Commons), Pakistan (1849~, 15), Bangladesh (1796~, 13), Laos (1902~, 12), Macau (1807~, 11), Timor-Leste (1930~, 8), Türkiye (1820~, 12), Israel (1833~, 13; Jerusalem sites without taking a side), Lebanon (1823~, 13), Georgia (1817~, 11), Armenia (1823~, 11; the Basel mission at Shusha, now in Azerbaijan). 3–4 issues each, 34 photos credited. 35 countries now have a history.
+- Uncertainties per country in `.omc/research/church-history-asia/<iso>.md`. Excluded-group scan: Jehovah's Witnesses only as context (Georgia mob attacks, Armenia alternative service).
+- Verified: check script (only committed + this batch listed for the site, since the next batch was being written at the same time), 145 unit tests, build, headless Chrome (12 pages, photos, no CSP blocks or page errors, globe and picker count 35, timeline 452 entries). Data only.
+
 ## 2026-12-08 - LukeMap Church: Asia history, first batch (10 countries)
 
 - User: "다음작업?" → chose "아시아 역사 채우기". Same process as the pilot (`.omc/plans/church-history-world.md`): one researcher per country in parallel, writing to `content/church-history/README.md`; photo credits from Commons and the check script run once at the end.

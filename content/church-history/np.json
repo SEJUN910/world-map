@@ -1,0 +1,521 @@
+{
+  "country": "np",
+  "status": "published",
+  "updated": "2026-12-08",
+  "firstYear": 1952,
+  "title": {
+    "ko": "네팔 개신교 역사",
+    "en": "History of Protestantism in Nepal",
+    "zh-TW": "尼泊爾基督新教歷史"
+  },
+  "summary": {
+    "ko": "국경 밖에서 만들어진 네팔어 성경과 1951년 개방, 1952년 포카라의 첫 교회와 네팔연합선교회, 개종 처벌과 투옥, 1990년 민주화 뒤의 급성장, 2015년 헌법과 2017년 형법의 개종 금지, 2021년 인구조사 수치까지 네팔 개신교의 흐름을 정리했습니다.",
+    "en": "Nepali Protestant history: a Bible made outside the closed kingdom, the 1951 opening, the first church in Pokhara in 1952 and the United Mission to Nepal, jail for baptisms, rapid growth after 1990, the conversion bans of 2015 and 2017, and the 2021 census.",
+    "zh-TW": "從在國境外完成的尼泊爾文聖經、1951年開放、1952年博卡拉的第一間教會與聯合尼泊爾宣教會，到因洗禮入獄、1990年民主化後的快速成長、2015年憲法與2017年刑法的改教禁令，以及2021年人口普查數字，整理尼泊爾基督新教的發展。"
+  },
+  "overview": {
+    "ko": [
+      "네팔에 처음 들어온 기독교인은 18세기 카트만두 분지에서 활동한 가톨릭 카푸친회 선교사들이었다. 그러나 1769년 프리트비 나라얀 샤가 카트만두 분지를 정복하면서 선교사들은 추방됐고, 네팔인 신자들은 인도 베티아로 옮겨 갔다. 그 뒤 약 200년 동안 네팔은 기독교인에게 닫혀 있었다. 이 기간에 개신교는 국경 밖에서 준비됐다. 1821년 인도 세람포르에서 첫 네팔어 신약이 나왔고, 다르질링 등 인도의 네팔계 교회에서 강가 프라사드 프라단 같은 지도자가 자라 1914년까지 네팔어 성경 전체를 번역했다.",
+      "1951년 혁명 뒤 나라가 열리자 네팔복음선교단(뒤의 INF)과 1954년 결성된 네팔연합선교회(UMN)가 병원과 학교를 세웠다. 이들은 전도하지 않는다는 조건으로 들어왔고, 첫 교회들은 인도에서 온 네팔계 신자들이 세웠다. 1952년 포카라의 람가트 교회가 흔히 첫 교회로 꼽힌다. 그러나 법은 개종과 개종 권유를 처벌했고, 1960년대부터 세례를 받거나 베푼 신자들이 감옥에 갔다. 프렘 프라단 목사는 모두 14번 투옥됐다.",
+      "1990년 민주화로 종교 사범이 사면되고 개인의 개종이 처벌 대상에서 빠지자 교회는 빠르게 성장했다. 2008년 왕정이 끝나고 네팔은 세속 공화국이 됐지만, 2015년 헌법과 2017년 형법은 다른 사람을 개종시키거나 권유하는 행위를 여전히 금지한다. 2021년 인구조사에서 기독교인은 51만 2,313명(1.76%)이었으나, 교계와 오픈도어선교회는 이보다 훨씬 많은 수를 추산한다. 교회 등록과 묘지 문제, 개종 금지법 적용이 오늘의 과제로 꼽힌다."
+    ],
+    "en": [
+      "The first Christians to work in Nepal were Catholic Capuchin missionaries in the Kathmandu Valley in the eighteenth century. When Prithvi Narayan Shah conquered the valley in 1769 they were expelled, and the Nepali believers moved to Bettiah in India. For about two hundred years afterwards Nepal stayed closed to Christians. In those years Protestantism was prepared outside its borders: the first Nepali New Testament came out at Serampore in India in 1821, and Nepali-speaking churches in Darjeeling and elsewhere in India produced leaders such as Ganga Prasad Pradhan, who had the whole Bible translated into Nepali by 1914.",
+      "After the revolution of 1951 opened the country, the Nepal Evangelistic Band (later INF) and the United Mission to Nepal (UMN), formed in 1954, set up hospitals and schools on condition that they would not evangelize. The first churches were founded by Nepali-speaking Christians from India; Ramghat Church in Pokhara, from 1952, is generally counted the first. The law, however, punished conversion and proselytism, and from the 1960s believers who were baptized or who baptized others went to prison; Pastor Prem Pradhan was jailed fourteen times.",
+      "Democracy in 1990 brought an amnesty for religious offenders and ended penalties for changing one's own religion, and the church grew quickly. The monarchy ended in 2008 and Nepal became a secular republic, but the 2015 constitution and the 2017 criminal code still ban converting others or encouraging conversion. The 2021 census counted 512,313 Christians (1.76%), while churches and Open Doors estimate far more. Church registration, burial land and the enforcement of the conversion ban are today's main concerns."
+    ],
+    "zh-TW": [
+      "最早在尼泊爾工作的基督徒，是18世紀在加德滿都谷地活動的天主教嘉布遣會宣教士。1769年普里特維·納拉揚·沙阿征服谷地後，宣教士遭驅逐，尼泊爾信徒遷往印度貝蒂亞。此後約200年，尼泊爾一直對基督徒關閉。這段期間，基督新教在國境外預備：1821年，第一部尼泊爾文新約在印度塞蘭坡出版；大吉嶺等地的印度尼泊爾語教會培養出甘加·普拉薩德·普拉丹等領袖，到1914年完成了整本尼泊爾文聖經。",
+      "1951年革命後國家開放，尼泊爾福音隊（後來的國際尼泊爾團契INF）與1954年成立的聯合尼泊爾宣教會（UMN）以不傳教為條件，開設醫院與學校。最早的教會由來自印度的尼泊爾語信徒建立，1952年博卡拉的蘭加特教會一般被視為第一間教會。然而法律處罰改教與勸人改教，自1960年代起，受洗或施洗的信徒陸續入獄；普雷姆·普拉丹牧師前後入獄14次。",
+      "1990年民主化後，宗教犯獲得特赦，個人改變宗教不再受罰，教會隨之快速成長。2008年君主制結束，尼泊爾成為世俗共和國，但2015年憲法與2017年刑法仍禁止使他人改教或勸人改教。2021年人口普查記錄基督徒512,313人（1.76%），教會與敞開的門則估計人數遠高於此。教會登記、墓地問題與改教禁令的執行，是今日的主要課題。"
+    ]
+  },
+  "events": [
+    {
+      "year": "1812–1821",
+      "from": 1812,
+      "to": 1821,
+      "tags": [
+        "bible",
+        "mission"
+      ],
+      "title": {
+        "ko": "세람포르에서 나온 첫 네팔어 신약",
+        "en": "The first Nepali New Testament, printed at Serampore",
+        "zh-TW": "在塞蘭坡出版的第一部尼泊爾文新約"
+      },
+      "text": {
+        "ko": "인도 세람포르의 윌리엄 캐리 선교부는 1812년 네팔어 신약 번역을 시작해 1821년 데바나가리 문자로 펴냈다. 표제는 구약과 신약을 모두 담은 성경이었지만 실제로는 신약만 인쇄됐다. 1822년 1월 카트만두에서 온 관리 두 사람이 이 번역을 살펴보고 카트만두에서 쓰는 말이라고 평가했다고 전한다. 네팔은 기독교인에게 닫혀 있었기 때문에 이 성경은 국경 밖에서 만들어졌다.",
+        "en": "William Carey's mission at Serampore in India began a Nepali New Testament in 1812 and printed it in Devanagari script in 1821. The title page announced a complete Bible, but only the New Testament was printed. In January 1822 two officials from Kathmandu are said to have examined it and declared it the language spoken in Kathmandu. Because Nepal was closed to Christians, this Bible was made outside its borders.",
+        "zh-TW": "印度塞蘭坡的威廉·克理宣教團於1812年開始翻譯尼泊爾文新約，1821年以天城文字出版。扉頁標示為包含新舊約的全本聖經，但實際上只印了新約。據記載，1822年1月兩名來自加德滿都的官員審閱譯文，認為這正是加德滿都通行的語言。由於尼泊爾對基督徒關閉，這部聖經是在國境外完成的。"
+      },
+      "sources": [
+        2,
+        3,
+        17
+      ]
+    },
+    {
+      "year": "1894–1914",
+      "from": 1894,
+      "to": 1914,
+      "tags": [
+        "bible"
+      ],
+      "title": {
+        "ko": "강가 프라사드 프라단과 네팔어 성경 완역",
+        "en": "Ganga Prasad Pradhan and the complete Nepali Bible",
+        "zh-TW": "甘加·普拉薩德·普拉丹與尼泊爾文聖經全譯本"
+      },
+      "text": {
+        "ko": "카트만두에서 태어나 다르질링에서 자란 강가 프라사드 프라단(1851~1932, 1853년생이라는 기록도 있다)은 네팔인 최초의 안수받은 목사로 알려져 있다. 1894년 영국성서공회의 공식 네팔어 번역자가 된 그는 캘커타 보조성서공회가 1902년 펴낸 신약과 1914년 펴낸 구약의 주 번역자로 일했고, 이로써 네팔어 성경 전체가 처음 갖춰졌다. 1914년 그는 40명가량과 함께 카트만두로 돌아가려 했으나 네팔에는 기독교인이 있을 자리가 없다는 말을 듣고 인도로 돌아가야 했다.",
+        "en": "Ganga Prasad Pradhan (1851–1932; some records give 1853), born in Kathmandu and raised in Darjeeling, is known as the first ordained Nepali pastor. Appointed the British and Foreign Bible Society's official Nepali translator in 1894, he was the main translator of the New Testament published by the Calcutta Auxiliary Bible Society in 1902 and of its Old Testament of 1914, which made the whole Bible available in Nepali for the first time. In 1914 he tried to return to Kathmandu with about forty people but was told there was no room for Christians in Nepal, and had to go back to India.",
+        "zh-TW": "生於加德滿都、在大吉嶺長大的甘加·普拉薩德·普拉丹（1851–1932，也有記錄作1853年生），被視為第一位按立的尼泊爾人牧師。他在1894年成為英國聖經公會的正式尼泊爾文譯者，是加爾各答輔助聖經公會1902年出版的新約與1914年出版的舊約的主要譯者，尼泊爾文聖經全書由此首次齊備。1914年他帶著約40人想返回加德滿都，卻被告知尼泊爾沒有基督徒容身之地，只得回到印度。"
+      },
+      "sources": [
+        2,
+        4,
+        1,
+        17
+      ]
+    },
+    {
+      "year": "1943–1957",
+      "from": 1943,
+      "to": 1957,
+      "tags": [
+        "mission",
+        "social"
+      ],
+      "title": {
+        "ko": "네팔복음선교단(INF)과 포카라의 병원",
+        "en": "The Nepal Evangelistic Band (INF) and its hospitals in Pokhara",
+        "zh-TW": "尼泊爾福音隊（INF）與博卡拉的醫院"
+      },
+      "text": {
+        "ko": "릴리 오핸런 박사가 이끈 네팔복음선교단(뒤의 국제네팔협회, INF)은 1943년 2월 22일 인도 러크나우에서 등록했다. 1950년 이 단체에는 외국인 10명과 네팔인 자원봉사자 19명이 있었다. 1952년 11월 포카라 의료 활동 허가를 받은 팀이 걸어서 포카라에 들어갔고, 1953년 4월 샤이닝 병원을, 1957년 한센병 환자를 위한 그린 패스처스 병원을 열었다.",
+        "en": "The Nepal Evangelistic Band (later International Nepal Fellowship, INF), led by Dr Lily O'Hanlon, was registered at Lucknow in India on 22 February 1943. In 1950 it had ten expatriates and nineteen Nepali volunteers. In November 1952 a team with permission for medical work trekked into Pokhara, opened Shining Hospital in April 1953 and in 1957 Green Pastures Hospital for leprosy patients.",
+        "zh-TW": "由歐漢倫醫師（Lily O'Hanlon）帶領的尼泊爾福音隊（後來的國際尼泊爾團契，INF）於1943年2月22日在印度勒克瑙登記。1950年該團體有10名外籍人員與19名尼泊爾志工。1952年11月，獲准在博卡拉行醫的團隊徒步進入博卡拉，1953年4月開設閃耀醫院（Shining Hospital），1957年又為痲瘋病患開設綠色草原醫院。"
+      },
+      "sources": [
+        5,
+        6,
+        1
+      ]
+    },
+    {
+      "year": "1951",
+      "from": 1951,
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "닫힌 왕국의 개방",
+        "en": "The closed kingdom opens",
+        "zh-TW": "封閉的王國開放"
+      },
+      "text": {
+        "ko": "1951년 혁명 뒤 트리부반 국왕이 국경을 열면서, 1769년 카푸친회 추방 이래 약 200년 만에 기독교인이 네팔에 머물 수 있게 됐다. 1950년대 첫 근대 인구조사 무렵 네팔 안에 사는 네팔인 기독교인은 30명이 채 안 됐다고 한다. 외국 선교단체는 병원과 학교를 운영하되 전도하지 않는다는 조건으로 입국 허가를 받았다.",
+        "en": "After the revolution of 1951 King Tribhuvan opened the borders, and for the first time in about two hundred years, since the Capuchins were expelled in 1769, Christians could live in Nepal. At the first modern census in the 1950s there were said to be fewer than thirty Nepali Christians in the country. Foreign missions were admitted to run hospitals and schools on condition that they did not evangelize.",
+        "zh-TW": "1951年革命後，特里布萬國王開放國境；這是自1769年嘉布遣會被逐以來約200年間，基督徒首次能在尼泊爾居住。據說1950年代首次近代人口普查時，國內的尼泊爾人基督徒不到30人。外國宣教團體獲准入境的條件，是只經營醫院與學校、不傳教。"
+      },
+      "sources": [
+        1,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "year": "1952–1957",
+      "from": 1952,
+      "to": 1957,
+      "tags": [
+        "founding"
+      ],
+      "title": {
+        "ko": "람가트 교회와 첫 네팔 교회들",
+        "en": "Ramghat Church and the first Nepali churches",
+        "zh-TW": "蘭加特教會與最早的尼泊爾教會"
+      },
+      "text": {
+        "ko": "1952년 다르질링 출신 데이비드 무키아와 아내 프레미가 포카라에서 람가트 교회를 세웠고, 이 교회가 흔히 네팔 최초의 교회로 꼽힌다. 1953년 4월 8일에는 카트만두 푸탈리사다크에서 카트만두 분지의 첫 교회(뒤의 베트샬롬 푸탈리사다크 교회)가 시작됐고, 1957년 8월에는 칼림퐁에서 온 신자들이 갸네슈와르 교회(네팔 이사이 만달리)를 세웠다. 이 교회들은 외국 선교부가 아니라 인도에서 온 네팔계 신자들이 이끌었다.",
+        "en": "In 1952 David Mukhia from Darjeeling and his wife Premi founded Ramghat Church in Pokhara, generally counted as Nepal's first church. On 8 April 1953 the first church in the Kathmandu Valley began at Putalisadak in Kathmandu (later Bethshalom Putalisadak Church), and in August 1957 believers from Kalimpong founded Gyaneshwor Church (Nepal Isai Mandali). These churches were led not by foreign missions but by Nepali-speaking Christians from India.",
+        "zh-TW": "1952年，來自大吉嶺的戴維·穆基亞（David Mukhia）與妻子普雷米在博卡拉建立蘭加特教會，一般被視為尼泊爾第一間教會。1953年4月8日，加德滿都谷地第一間教會在加德滿都普塔利薩達克開始聚會（後來的伯沙龍普塔利薩達克教會）；1957年8月，來自噶倫堡的信徒建立吉亞內什沃爾教會（尼泊爾基督教會 Nepal Isai Mandali）。這些教會不是由外國差會，而是由來自印度的尼泊爾語信徒帶領。"
+      },
+      "sources": [
+        7,
+        6,
+        1
+      ]
+    },
+    {
+      "year": "1954",
+      "from": 1954,
+      "tags": [
+        "mission",
+        "social",
+        "split_union"
+      ],
+      "title": {
+        "ko": "네팔연합선교회(UMN) 결성",
+        "en": "The United Mission to Nepal is formed",
+        "zh-TW": "聯合尼泊爾宣教會（UMN）成立"
+      },
+      "text": {
+        "ko": "1954년 3월 5일 인도에서 일하던 8개 개신교 선교단체가 초교파 연합 기구인 네팔연합선교회(UMN)를 만들었다. 이에 앞서 1월 7일 박타푸르에 첫 모자 진료소를 열었고, 9월에는 탄센에서 의료 활동을 시작했다. UMN은 학교(1957년), 간호학교(1959년), 부트왈 전력회사(1966년)와 농촌 개발로 일을 넓혔고, 회원 단체는 16개국 39개로 늘었다. 2002년 이후에는 사업을 네팔 단체들에 넘기고 협력 방식으로 바꿨다.",
+        "en": "On 5 March 1954 eight Protestant mission agencies working in India formed the United Mission to Nepal (UMN), an interdenominational body. Its first maternity clinic had already opened at Bhaktapur on 7 January, and medical work began at Tansen in September. UMN went on to schools (1957), a nursing school (1959), the Butwal Power Company (1966) and rural development, and grew to 39 member agencies from 16 countries. From 2002 it handed its projects over to Nepali organisations and moved to working through partners.",
+        "zh-TW": "1954年3月5日，在印度工作的八個基督新教差會組成跨宗派的聯合尼泊爾宣教會（UMN）。在此之前，第一間母嬰診所已於1月7日在巴克塔普爾開設，9月又在坦森展開醫療工作。UMN其後擴展到學校（1957年）、護理學校（1959年）、布特瓦爾電力公司（1966年）與農村發展，成員團體增加到來自16國的39個。2002年起，UMN把各項事業移交給尼泊爾機構，改以夥伴合作的方式工作。"
+      },
+      "sources": [
+        5,
+        8,
+        1
+      ]
+    },
+    {
+      "year": "1960",
+      "from": 1960,
+      "tags": [
+        "founding",
+        "split_union"
+      ],
+      "title": {
+        "ko": "네팔기독교친교회(NCF)의 첫 대회",
+        "en": "The first conference of the Nepal Christian Fellowship",
+        "zh-TW": "尼泊爾基督徒團契（NCF）首屆大會"
+      },
+      "text": {
+        "ko": "1960년 박타푸르에서 네팔기독교친교회(Nepal Christian Fellowship, NCF)의 첫 대회가 열렸다. NCF는 흩어진 교회와 신자들을 잇는 우산 조직이 됐고, 대회는 1961년 박타푸르, 1964년 고르카의 암필필, 1965년 탄센 등으로 이어졌다. 1967년에는 첫 전국 목회자 대회가 열렸다.",
+        "en": "The first conference of the Nepal Christian Fellowship (NCF) met at Bhaktapur in 1960. The NCF became an umbrella body linking scattered churches and believers, and its conferences continued at Bhaktapur in 1961, Amp Pipal in Gorkha in 1964 and Tansen in 1965. The first All-Nepal Pastors' Conference followed in 1967.",
+        "zh-TW": "1960年，尼泊爾基督徒團契（NCF）首屆大會在巴克塔普爾舉行。NCF成為聯繫各地分散教會與信徒的聯合組織，其後於1961年在巴克塔普爾、1964年在廓爾喀的安皮帕爾、1965年在坦森續辦大會。1967年舉行了第一屆全尼泊爾牧師大會。"
+      },
+      "sources": [
+        9,
+        6,
+        1
+      ]
+    },
+    {
+      "year": "1960–1975",
+      "from": 1960,
+      "to": 1975,
+      "tags": [
+        "persecution"
+      ],
+      "title": {
+        "ko": "세례와 투옥: 프렘 프라단과 탄센 감옥",
+        "en": "Baptism and prison: Prem Pradhan and Tansen jail",
+        "zh-TW": "洗禮與入獄：普雷姆·普拉丹與坦森監獄"
+      },
+      "text": {
+        "ko": "당시 법은 개종과 개종 권유를 처벌했다. 1960년 탄센에서 세례 문제로 기독교인 9명이 감옥에 갇혔는데, 세례를 준 목회자는 6년, 남성 개종자는 1년, 여성 개종자는 6개월형을 받았다고 전한다. 이들 가운데 프렘 프라단 목사는 1962년 카트만두 쪽 감옥으로 옮겨졌다가 1965년 6월 국왕의 사면으로 풀려났다(석방일은 6월 11일 또는 20일로 전한다). 그는 모두 14번, 합쳐서 약 10년을 감옥에서 보냈다.",
+        "en": "The law of the time punished conversion and proselytism. In 1960 nine Christians were jailed at Tansen over baptisms; pastors who baptized are reported to have received six years, male converts one year and women six months. One of them, Pastor Prem Pradhan, was moved towards Kathmandu in 1962 and released by royal pardon in June 1965 (on 11 or 20 June, by different accounts). Altogether he was imprisoned fourteen times, for about ten years.",
+        "zh-TW": "當時法律處罰改教與勸人改教。1960年，9名基督徒因洗禮之事在坦森入獄；據記載，施洗的牧師被判6年，男性改教者1年，女性6個月。其中普雷姆·普拉丹牧師於1962年被移往加德滿都一帶的監獄，1965年6月獲國王特赦出獄（出獄日期有6月11日與20日兩種說法）。他前後入獄14次，合計約10年。"
+      },
+      "sources": [
+        10,
+        11,
+        1
+      ]
+    },
+    {
+      "year": "1976–1997",
+      "from": 1976,
+      "to": 1997,
+      "tags": [
+        "bible"
+      ],
+      "title": {
+        "ko": "네팔 안에서 펴낸 성경",
+        "en": "Bibles published inside Nepal",
+        "zh-TW": "在尼泊爾國內出版的聖經"
+      },
+      "text": {
+        "ko": "1976년 네팔성서공회가 세워졌고, 1980년 공동번역 신약이 나와 처음으로 네팔 안에서 네팔어 성경이 출간됐다. 1997년에는 네팔성서공회가 신개정역 성경 전체를 펴냈다. 그 뒤 2004년과 2008년의 쉬운 번역, 2024년 완간된 비블리카의 네팔어 현대역 등 여러 번역이 나왔다.",
+        "en": "The Nepal Bible Society was founded in 1976, and in 1980 its Common Language New Testament became the first Nepali Scripture published inside Nepal. In 1997 the society published the complete Nepali New Revised Version. Several other translations followed, among them easy-to-read versions in 2004 and 2008 and Biblica's Nepali Contemporary Version, completed in 2024.",
+        "zh-TW": "尼泊爾聖經公會成立於1976年；1980年出版的現代語新約，是第一部在尼泊爾國內出版的尼泊爾文經卷。1997年，聖經公會出版了完整的尼泊爾文新修訂本。其後又有多種譯本問世，包括2004年與2008年的淺易譯本，以及2024年完成的Biblica尼泊爾文當代譯本。"
+      },
+      "sources": [
+        6,
+        2
+      ]
+    },
+    {
+      "year": "1990",
+      "from": 1990,
+      "tags": [
+        "politics",
+        "revival"
+      ],
+      "title": {
+        "ko": "민주화와 사면, 그리고 교회의 급성장",
+        "en": "Democracy, amnesty and rapid church growth",
+        "zh-TW": "民主化、特赦與教會的快速成長"
+      },
+      "text": {
+        "ko": "크리스채너티 투데이에 따르면 1990년 4월 민주화 운동 때 적어도 144명의 기독교인이 불법 전도와 개종 권유 혐의로 기소돼 있었고, 21명이 경찰에 구금, 10명이 수감 중이었다. 1990년 6월 비렌드라 국왕이 종교 사범을 모두 사면했고, 그해 11월 새 헌법 아래에서 개인이 종교를 바꾸는 일은 처벌 대상에서 빠졌지만 남에게 개종을 권하는 일은 여전히 금지됐다. 이후 교회는 빠르게 성장해, 노르마 케어버그의 집계로 세례 교인이 1998년 30만 명에 이르렀다.",
+        "en": "According to Christianity Today, during the democracy movement of April 1990 at least 144 Christians faced charges of unlawful preaching and proselytism, 21 were in police custody and 10 were in prison. In June 1990 King Birendra granted an amnesty to all religious offenders, and under the new constitution of November 1990 changing one's own religion was no longer punished, though encouraging others to convert remained banned. The church then grew quickly: Norma Kehrberg counts 300,000 baptized Christians by 1998.",
+        "zh-TW": "據《今日基督教》報導，1990年4月民主運動期間，至少有144名基督徒因非法傳教與勸人改教遭起訴，21人被警方拘押，10人在獄中。1990年6月，比蘭德拉國王特赦所有宗教犯；同年11月的新憲法下，個人改變宗教不再受罰，但勸他人改教仍屬違法。此後教會快速成長，據凱爾伯格（Norma Kehrberg）統計，到1998年受洗基督徒已達30萬人。"
+      },
+      "sources": [
+        12,
+        5,
+        1,
+        7
+      ]
+    },
+    {
+      "year": "2007–2008",
+      "from": 2007,
+      "to": 2008,
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "힌두 왕국에서 세속 공화국으로",
+        "en": "From Hindu kingdom to secular republic",
+        "zh-TW": "從印度教王國到世俗共和國"
+      },
+      "text": {
+        "ko": "1996~2006년 마오주의 반군과의 내전이 끝난 뒤 2007년 임시 헌법이 네팔을 세속 국가로 선언했고, 2008년 5월 왕정이 폐지되며 네팔은 연방 민주 공화국이 됐다. 연구자들은 나라의 개방, 민주화, 내전, 왕정 종식과 세속 공화국으로의 전환을 기독교 성장의 배경으로 꼽는다.",
+        "en": "After the civil war with Maoist insurgents (1996–2006) ended, the interim constitution of 2007 declared Nepal a secular state, and in May 2008 the monarchy was abolished and Nepal became a federal democratic republic. Researchers point to the country's opening, democracy, the civil war, the end of the monarchy and the move to a secular republic as the background to Christian growth.",
+        "zh-TW": "1996至2006年與毛派叛軍的內戰結束後，2007年的臨時憲法宣布尼泊爾為世俗國家；2008年5月君主制廢除，尼泊爾成為聯邦民主共和國。研究者認為，國家開放、民主化、內戰、君主制終結與轉型為世俗共和國，是基督教成長的背景。"
+      },
+      "sources": [
+        1,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "year": "2015–2017",
+      "from": 2015,
+      "to": 2017,
+      "tags": [
+        "politics",
+        "persecution"
+      ],
+      "title": {
+        "ko": "2015년 헌법과 2017년 형법의 개종 금지",
+        "en": "The conversion bans of the 2015 constitution and the 2017 criminal code",
+        "zh-TW": "2015年憲法與2017年刑法的改教禁令"
+      },
+      "text": {
+        "ko": "2015년 새 헌법은 세속주의를 유지하면서도 제26조에서 누구도 다른 사람을 한 종교에서 다른 종교로 바꾸게 하거나 그렇게 하려 해서는 안 된다고 규정했다. 2017년 8월 의회는 개종 권유와 종교 감정을 해치는 행위를 처벌하는 새 형법을 통과시켰고, 같은 해 10월 비디아 데비 반다리 대통령이 서명했다. 다른 사람을 개종시키거나 개종을 부추기면 최대 5년 징역과 5만 루피 벌금에 처하고, 외국인은 형기를 마친 뒤 추방된다.",
+        "en": "The 2015 constitution kept secularism but stated in Article 26 that no one shall attempt to change or convert someone from one religion to another. In August 2017 parliament passed a new criminal code penalizing proselytism and the hurting of religious sentiment, and President Bidhya Devi Bhandari signed it that October. Converting someone or encouraging conversion carries up to five years in prison and a fine of 50,000 rupees, and foreigners are deported after serving their sentence.",
+        "zh-TW": "2015年新憲法保留世俗主義，但第26條規定任何人不得試圖使他人從一種宗教改信另一種宗教。2017年8月，國會通過處罰勸人改教與傷害宗教感情的新刑法，同年10月由比迪婭·德維·班達里總統簽署。使他人改教或鼓動改教者，最高可處5年徒刑及5萬盧比罰金，外國人服刑後驅逐出境。"
+      },
+      "sources": [
+        13,
+        14,
+        7
+      ]
+    }
+  ],
+  "issues": [
+    {
+      "asOf": "2021",
+      "tags": [
+        "statistics"
+      ],
+      "title": {
+        "ko": "인구조사 속 기독교인: 51만 명, 1.76%",
+        "en": "Christians in the census: 512,000, or 1.76%",
+        "zh-TW": "人口普查中的基督徒：51萬人，1.76%"
+      },
+      "text": {
+        "ko": "국가통계청이 2023년 6월 발표한 2021년 인구조사 결과, 전체 2,916만 명 가운데 기독교인은 51만 2,313명(1.76%)으로 2011년의 37만 5,699명(1.4%)보다 늘었다. 2001년 조사에서는 10만 4,180명이었다. 인구조사는 개신교와 가톨릭을 나누지 않는다. 미국 국무부 보고서에 따르면 일부 기독교 단체는 기독교인을 인구의 3~5%로 추산한다.",
+        "en": "In the 2021 census, released by the National Statistics Office in June 2023, Christians numbered 512,313 (1.76%) of 29.17 million people, up from 375,699 (1.4%) in 2011 and 104,180 in 2001. The census does not separate Protestants from Catholics. According to the US State Department, some Christian groups estimate Christians at 3–5% of the population.",
+        "zh-TW": "國家統計局於2023年6月公布的2021年人口普查顯示，全國2,916萬人中基督徒為512,313人（1.76%），高於2011年的375,699人（1.4%）；2001年普查則為104,180人。普查未區分基督新教與天主教。據美國國務院報告，部分基督教團體估計基督徒占人口的3%至5%。"
+      },
+      "sources": [
+        15,
+        14,
+        1,
+        6
+      ]
+    },
+    {
+      "asOf": "2023",
+      "tags": [
+        "politics",
+        "persecution"
+      ],
+      "title": {
+        "ko": "개종 금지법 적용과 교회 등록",
+        "en": "Enforcing the conversion ban, and church registration",
+        "zh-TW": "改教禁令的執行與教會登記"
+      },
+      "text": {
+        "ko": "미국 국무부의 2023년 보고서에 따르면, 대법원은 2023년 10월 전도 혐의로 기소된 케샤브 라지 아차리아에게 고등법원이 내린 징역 1년과 벌금 1만 루피를 확정했다. 같은 해 치트완 지방법원은 부디 랄 체팡 목사에게 소 도살 혐의로 징역 6개월을 선고했다. 불교 사원을 뺀 종교 단체는 땅을 갖거나 합법적으로 활동하려면 비정부단체로 등록하고 해마다 감사 보고서와 함께 갱신해야 하며, 교계는 이 절차가 지연되고 불투명하다고 호소한다.",
+        "en": "According to the US State Department's 2023 report, in October 2023 the Supreme Court upheld a high court's sentence of one year in prison and a 10,000-rupee fine on Keshav Raj Acharya for proselytizing, and that year Chitwan District Court sentenced Pastor Buddhi Lal Chepang to six months for cow slaughter. Religious groups other than Buddhist monasteries must register as NGOs or non-profits to own land or operate legally and renew each year with audits; church groups report delays and a lack of transparency.",
+        "zh-TW": "據美國國務院2023年報告，最高法院於2023年10月維持高等法院對凱沙夫·拉吉·阿查里雅（Keshav Raj Acharya）因傳教所判的1年徒刑與1萬盧比罰金；同年奇特旺地方法院以宰牛罪判處布迪·拉爾·切邦牧師6個月徒刑。除佛教寺院外，宗教團體須登記為非政府組織或非營利機構才能擁有土地與合法運作，並須每年附帶審計報告更新；教會團體反映程序延宕且不透明。"
+      },
+      "sources": [
+        14
+      ]
+    },
+    {
+      "asOf": "2023",
+      "tags": [
+        "social"
+      ],
+      "title": {
+        "ko": "카트만두 분지의 기독교인 묘지 문제",
+        "en": "Christian burial land in the Kathmandu Valley",
+        "zh-TW": "加德滿都谷地的基督徒墓地問題"
+      },
+      "text": {
+        "ko": "카트만두 분지의 개신교회들은 오래전 교인 명의로 사 둔 묘지 땅을 지역 주민의 반대로 쓰기 어렵다고 보고했다. 네팔기독교협회 사무총장 딜리 람 파우델은 장례 때마다 경찰 보호가 필요하다고 말했다. 정부는 2011년 분지 안에 기독교인 묘지용 공공 토지를 제공하겠다고 약속했지만 2023년까지 지키지 않았다. 분지 밖에서는 묘지 땅을 사거나 공공 토지를 쓸 수 있다고 한다.",
+        "en": "Protestant churches in the Kathmandu Valley reported difficulty using burial land bought years earlier in members' names, because local residents object to burials by outsiders. Dilli Ram Paudel, general secretary of the Nepal Christian Society, said each burial needed police protection. The government had not, by 2023, kept a 2011 commitment to provide public land for Christian burials in the valley; outside the valley, Christians report being able to buy land or use public land.",
+        "zh-TW": "加德滿都谷地的基督新教教會反映，多年前以會友名義購買的墓地因當地居民反對外人下葬而難以使用。尼泊爾基督教協會總幹事迪利·拉姆·保德爾表示，每次下葬都需要警察保護。政府在2011年承諾在谷地內提供基督徒墓地用的公有地，到2023年仍未兌現；谷地以外的基督徒則表示可以購地或使用公有地。"
+      },
+      "sources": [
+        14
+      ]
+    },
+    {
+      "asOf": "2026",
+      "tags": [
+        "persecution",
+        "statistics"
+      ],
+      "title": {
+        "ko": "오픈도어 박해국 순위 46위",
+        "en": "Open Doors World Watch List: No. 46",
+        "zh-TW": "敞開的門逼迫國家名單第46名"
+      },
+      "text": {
+        "ko": "오픈도어선교회는 기독교 박해국 순위(World Watch List)에서 네팔을 46위로 꼽았고, 네팔 기독교인을 140만 명(4.6%)으로 추산한다. 이는 인구조사 수치의 두 배가 넘는다. 오픈도어는 박해의 주된 원인으로 힌두 극단주의와 가족·지방 정부의 압력을 들고, 2025년 총리 사임으로 이어진 대규모 시위 뒤의 혼란도 언급한다.",
+        "en": "Open Doors ranks Nepal No. 46 on its World Watch List and estimates its Christians at 1.4 million (4.6%), more than twice the census figure. Open Doors names Hindu extremism and pressure from families and local government as the main sources of persecution, and points to the unrest after the mass demonstrations of 2025 that led to the prime minister's resignation.",
+        "zh-TW": "敞開的門（Open Doors）在逼迫基督徒國家名單（World Watch List）中將尼泊爾列為第46名，並估計尼泊爾基督徒有140萬人（4.6%），是普查數字的兩倍以上。敞開的門認為逼迫主要來自印度教極端主義以及家庭與地方政府的壓力，也提到2025年導致總理辭職的大規模示威後的動盪。"
+      },
+      "sources": [
+        16
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "Christianity in Nepal",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Christianity_in_Nepal",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 2,
+      "title": "Bible translations into Nepali",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Bible_translations_into_Nepali",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 3,
+      "title": "First Naipali New Testament",
+      "publisher": "Bridwell Library Special Collections, Southern Methodist University",
+      "url": "https://bridwell.omeka.net/exhibits/show/prothrobible/missionary/naipali",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 4,
+      "title": "Ganga Prasad Pradhan",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Ganga_Prasad_Pradhan",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 5,
+      "title": "Christianity in Nepal: Documentation from the Day Missions Collection",
+      "publisher": "Yale University Divinity School Library",
+      "url": "https://divinity-adhoc.library.yale.edu/Exhibits/Nepal_exhibit/Nepal2.htm",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 6,
+      "title": "National Report: Nepal (Ram Prasad Shrestha)",
+      "publisher": "Asia Missions Association",
+      "url": "https://asiamissions.net/national-report-nepal",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 7,
+      "title": "Restructuring Spiritualism in New Life: Conversion to Christianity in Pokhara, Nepal (Prakash Upadhyay, 2020)",
+      "publisher": "Janapriya Journal of Interdisciplinary Studies (NepJOL)",
+      "url": "https://nepjol.info/index.php/JJIS/article/view/35283/27618",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 8,
+      "title": "Our History",
+      "publisher": "United Mission to Nepal",
+      "url": "https://www.umn.org.np/page/history",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 9,
+      "title": "Nepal Church History Project Records, RG 215: Nepal Christian Fellowship (NCF), photograph list",
+      "publisher": "Yale University Divinity School Library",
+      "url": "https://divinity-adhoc.library.yale.edu/RG215-NepalCHP/Word%20Documents/RG215-NepalChristianFellowship.docx",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 10,
+      "title": "Nepal Church History Project Records, RG 215: Persecution, photograph list",
+      "publisher": "Yale University Divinity School Library",
+      "url": "https://divinity-adhoc.library.yale.edu/RG215-NepalCHP/RG215-Persecution.pdf",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 11,
+      "title": "Prem Pradhan Released from Prison",
+      "publisher": "Christian History Institute",
+      "url": "https://christianhistoryinstitute.org/dailystory/permalink/prem-pradhan-released-from-prison",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 12,
+      "title": "Christians Imprisoned for Proselytism in Nepal (Elisabeth Farrell, 2 October 1995)",
+      "publisher": "Christianity Today",
+      "url": "https://www.christianitytoday.com/ct/1995/october2/5tb08b.html",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 13,
+      "title": "Nepal Criminalizes Christian Conversion and Evangelism (Kate Shellnutt, 25 October 2017)",
+      "publisher": "Christianity Today",
+      "url": "https://www.christianitytoday.com/news/2017/october/nepal-criminalizes-conversion-christianity-evangelism-hindu.html",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 14,
+      "title": "2023 Report on International Religious Freedom: Nepal",
+      "publisher": "U.S. Department of State (via ecoi.net)",
+      "url": "https://www.ecoi.net/de/dokument/2111928.html",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 15,
+      "title": "National Population Census: 81 per cent population is Hindu despite declining numbers (5 June 2023)",
+      "publisher": "Onlinekhabar English",
+      "url": "https://english.onlinekhabar.com/national-population-census-religion.html",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 16,
+      "title": "Nepal: World Watch List",
+      "publisher": "Open Doors UK & Ireland",
+      "url": "https://www.opendoorsuk.org/persecution/world-watch-list/nepal/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 17,
+      "title": "Nepal Church History Project Records, RG 215: Bible Translation, photograph list",
+      "publisher": "Yale University Divinity School Library",
+      "url": "https://divinity-adhoc.library.yale.edu/RG215-NepalCHP/Word%20Documents/RG215-BibleTranslation.docx",
+      "accessed": "2026-12-08"
+    }
+  ]
+}

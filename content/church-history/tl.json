@@ -1,0 +1,418 @@
+{
+  "country": "tl",
+  "status": "published",
+  "updated": "2026-12-08",
+  "firstYear": 1930,
+  "title": {
+    "ko": "동티모르 개신교 역사",
+    "en": "Protestant history of Timor-Leste",
+    "zh-TW": "東帝汶基督新教歷史"
+  },
+  "summary": {
+    "ko": "아타우루섬과 바우카우의 작은 신자 모임부터 인도네시아 점령기의 동티모르 기독교회(GKTT), 1999년 폭력 속의 붕괴, 독립 뒤의 IPTL과 오순절 교회의 성장, 인구의 2%인 오늘의 개신교까지 동티모르 개신교의 흐름을 정리했습니다.",
+    "en": "Protestant history of Timor-Leste: small groups on Atauro and in Baucau, the GKTT of the Indonesian years, its collapse in the 1999 violence, the IPTL and Pentecostal growth after independence, and a 2% minority today.",
+    "zh-TW": "從阿陶羅島和包考的小型信徒聚會、印尼佔領時期的東帝汶基督教會（GKTT）、1999年暴力中的崩解，到獨立後的IPTL與五旬節教會成長，以及占人口2%的今日基督新教，整理東帝汶基督新教的發展。"
+  },
+  "overview": {
+    "ko": [
+      "동티모르는 국민의 97% 이상이 가톨릭 신자인 나라다. 수백 년 동안 이어진 포르투갈 통치 아래에서 가톨릭교회는 유일하게 공인된 종교였고, 개신교는 1930년대 아타우루섬의 선교사와 제2차 세계대전 뒤 알로르섬에서 온 신자 부부, 1940년대 중반 바우카우에서 성경을 얻은 몇몇 가정의 모임 같은 작은 흔적으로만 남았다.",
+      "1975년 인도네시아가 동티모르를 점령하자 인도네시아인 공무원과 군인, 새 신자들로 개신교 모임이 늘어났고, 이들은 1979년 협의체를 거쳐 1988년 동티모르 기독교회(GKTT) 총회를 세우고 인도네시아 교회협의회에 가입했다. 교인은 1990년대 말 3만 5천 명 안팎에 이르렀지만, 교회는 통합 지지 세력과 가깝다는 인식을 받았다. 1999년 독립 투표 뒤의 폭력으로 교회 건물이 거의 모두 파괴되고 목사와 교인 다수가 인도네시아로 떠났다.",
+      "2000년 교회는 동티모르 개신교회(IPTL)로 이름을 바꾸고 인도네시아 교회협의회를 떠났으며, 2002년 독립과 함께 종교의 자유와 정교분리를 규정한 헌법이 시행됐다. 그 뒤에는 하나님의성회 같은 오순절·복음주의 교회가 빠르게 늘었다. 2022년 인구조사에서 개신교·복음주의 신자는 2만 5,511명(2.0%)으로, 아타우루섬에 가장 많이 모여 있다."
+    ],
+    "en": [
+      "Timor-Leste is more than 97% Catholic. Under centuries of Portuguese rule the Catholic Church was the only officially recognised religion, and Protestantism left only small traces: a missionary on Atauro in 1930, a Christian couple from Alor who settled there after the Second World War, and a few families in Baucau who obtained Bibles in the mid-1940s.",
+      "After Indonesia occupied the territory in 1975, Protestant groups grew with Indonesian civil servants and soldiers and new converts. They formed a coordinating body in 1979 and in 1988 a synod, the Christian Church in East Timor (GKTT), which joined the Communion of Churches in Indonesia. Membership reached about 35,000 by the late 1990s, but the church was seen as close to the pro-integration side, and in the violence after the 1999 independence vote almost all its buildings were destroyed and most of its pastors and many members left for Indonesia.",
+      "In 2000 the church became the Protestant Church in Timor Lorosa'e (IPTL) and left the Indonesian council, and the constitution adopted at independence in 2002 guarantees religious freedom and separates religion from the state. Pentecostal and evangelical churches such as the Assemblies of God have grown fastest since then. The 2022 census counted 25,511 Protestants and evangelicals (2.0%), with the largest concentration on Atauro."
+    ],
+    "zh-TW": [
+      "東帝汶超過97%的人口是天主教徒。在數百年的葡萄牙統治下，天主教會是唯一獲得官方承認的宗教，基督新教只留下零星的痕跡：1930年阿陶羅島上的一位宣教士、二戰後從阿洛島來定居的一對基督徒夫婦，以及1940年代中期在包考得到聖經的幾個家庭。",
+      "1975年印尼佔領東帝汶後，隨著印尼公務員、軍人和新信徒增加，基督新教聚會逐漸擴展。他們在1979年成立協調機構，1988年成立東帝汶基督教會（GKTT）大會，並加入印尼教會聯合會。到1990年代末信徒約達3萬5千人，但教會被視為親近支持併入印尼的一方；1999年獨立公投後的暴力中，教會建築幾乎全毀，多數牧師和許多信徒離開前往印尼。",
+      "2000年教會更名為東帝汶基督新教會（IPTL），退出印尼教會聯合會；2002年獨立時施行的憲法保障宗教自由並規定政教分離。此後神召會等五旬節與福音派教會成長最快。2022年人口普查中，基督新教／福音派信徒為25,511人（2.0%），以阿陶羅島最為集中。"
+    ]
+  },
+  "events": [
+    {
+      "year": "1930–1960s",
+      "from": 1930,
+      "to": 1960,
+      "tags": [
+        "mission"
+      ],
+      "title": {
+        "ko": "아타우루섬의 첫 개신교 공동체",
+        "en": "The first Protestant community on Atauro",
+        "zh-TW": "阿陶羅島最早的基督新教群體"
+      },
+      "text": {
+        "ko": "딜리 앞바다의 아타우루섬에서는 1930년에 이미 마틴이라는 선교사가 활동했는데, 그가 침례교 소속이었는지 루터교 소속이었는지는 자료마다 다르다. 제2차 세계대전 뒤에는 인도네시아 알로르섬 출신의 기독교인 부부 율리아나와 프란츠 브라스가 섬에 정착했고, 1960년대에 이들이 이끈 공동체는 1,350명으로 섬 인구의 40% 가까이에 이르렀다. 같은 시기 가톨릭 신자는 400명 정도였으며, 포르투갈 당국은 이 공동체를 빌라 마우메타 가까이로 강제로 옮기게 했다.",
+        "en": "On Atauro, the island off Dili, a missionary named Martin was already active in 1930; sources disagree on whether he was Baptist or Lutheran. After the Second World War a Christian couple from Alor, Juliana and Franz Braz, settled on the island, and by the 1960s the community they led numbered 1,350 people, almost 40% of Atauro's population, against about 400 Catholics. The Portuguese authorities forced the community to move closer to Vila Maumeta.",
+        "zh-TW": "在帝力外海的阿陶羅島（Atauro），1930年已有一位名叫馬丁（Martin）的宣教士活動，至於他屬於浸信會還是路德會，各方說法不一。第二次世界大戰後，來自印尼阿洛島（Alor）的基督徒夫婦尤莉安娜與法蘭茲·布拉斯（Juliana and Franz Braz）在島上定居；到1960年代，他們帶領的群體達1,350人，約占全島人口的四成，同期天主教徒約400人。葡萄牙當局後來強制這個群體遷到維拉毛梅塔（Vila Maumeta）附近。"
+      },
+      "sources": [
+        1
+      ],
+      "image": {
+        "file": "File:VilaMaumetaIgrProt1.jpg",
+        "alt": {
+          "ko": "아타우루섬 빌라 마우메타의 개신교회 (2016년)",
+          "en": "Protestant church in Vila Maumeta, Atauro Island (2016)",
+          "zh-TW": "阿陶羅島維拉毛梅塔的基督新教教堂（2016年）"
+        },
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/VilaMaumetaIgrProt1.jpg/960px-VilaMaumetaIgrProt1.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:VilaMaumetaIgrProt1.jpg",
+        "width": 640,
+        "height": 342,
+        "author": "Torbenbrinker",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    },
+    {
+      "year": "1940s",
+      "from": 1940,
+      "tags": [
+        "mission",
+        "bible"
+      ],
+      "title": {
+        "ko": "바우카우의 성경 읽기 모임",
+        "en": "Bible-reading families in Baucau",
+        "zh-TW": "包考的讀經家庭"
+      },
+      "text": {
+        "ko": "본토의 개신교는 1940년대 중반 딜리 동쪽 바우카우 지역의 몇몇 가정이 외국인 방문객에게서 성경 몇 권을 받으면서 시작됐다. 이 가정들은 정기적으로 모여 성경을 읽고 기도했고, 차츰 사람들이 더해졌다. 포르투갈 통치 아래에서는 가톨릭교회가 유일하게 공인된 종교였다.",
+        "en": "On the main island, Protestant history began in the mid-1940s, when a few families in the Baucau district east of Dili received copies of the Bible from foreign visitors. The families met regularly to read the Bible and pray, and others gradually joined them. Under Portuguese rule the Catholic Church was the only officially recognised religion.",
+        "zh-TW": "在本島，基督新教的歷史始於1940年代中期：帝力以東包考（Baucau）地區的幾個家庭從外國訪客手中得到幾本聖經，開始定期聚集讀經禱告，之後陸續有人加入。葡萄牙統治時期，天主教會是唯一獲得官方承認的宗教。"
+      },
+      "sources": [
+        2,
+        3,
+        7
+      ]
+    },
+    {
+      "year": "1975–1979",
+      "from": 1975,
+      "to": 1979,
+      "tags": [
+        "politics",
+        "founding"
+      ],
+      "title": {
+        "ko": "인도네시아 점령과 1979년 개신교 협의체",
+        "en": "Indonesian occupation and the 1979 coordinating body",
+        "zh-TW": "印尼佔領與1979年的基督新教協調機構"
+      },
+      "text": {
+        "ko": "1975년 12월 인도네시아가 동티모르를 침공해 이듬해 27번째 주로 병합하자, 딜리 등지에서 개신교인들이 작은 모임을 이루며 각지로 퍼졌다. 이 모임들의 지도자들은 함께 사역하려고 1979년 '동티모르 개신교회'라는 협의체를 세웠다. 세계교회협의회는 이 교회가 이전 선교 활동과 직접 연결되지 않은, 현지 신자들이 세운 교회라고 소개한다.",
+        "en": "After Indonesia invaded East Timor in December 1975 and annexed it as its 27th province the following year, Protestants formed small groups in Dili and elsewhere that spread across the territory. In 1979 their leaders founded a coordinating body, the Protestant Church in East Timor, as a forerunner of a synod. The World Council of Churches describes it as a church formed by local believers, with no direct link to earlier missionary work.",
+        "zh-TW": "1975年12月印尼入侵東帝汶，次年將其併為第27個省。此後基督新教信徒在帝力等地組成小型聚會，逐漸遍及各地。1979年，這些聚會的領袖成立名為「東帝汶基督新教會」的協調機構，作為大會（synod）的雛形。普世教會協會形容這間教會由當地信徒建立，與早期宣教工作沒有直接關係。"
+      },
+      "sources": [
+        4,
+        5,
+        3
+      ]
+    },
+    {
+      "year": "1988–1996",
+      "from": 1988,
+      "to": 1996,
+      "tags": [
+        "founding",
+        "split_union",
+        "statistics"
+      ],
+      "title": {
+        "ko": "동티모르 기독교회(GKTT) 총회 설립",
+        "en": "The Christian Church in East Timor (GKTT) synod",
+        "zh-TW": "東帝汶基督教會（GKTT）大會成立"
+      },
+      "text": {
+        "ko": "1988년 총회가 세워졌고, 교회는 같은 해 7월 9일 인도네시아 교회협의회(PGI)에 가입하며 동티모르 기독교회(GKTT)라는 이름을 썼다. PGI 가입 때문에 '통합 지지 교회'로 여겨지자 아를린두 마르사우 목사 등은 독자적인 목소리를 내려 했고, 교회는 1991년 세계교회협의회(WCC)에 가입하고 세계개혁교회연맹과 아시아기독교협의회에도 들어갔다. 1996년 프란시스쿠 드 바스콘셀루스가 첫 동티모르인 총무가 됐으며, 1999년 이전 교인은 약 3만 5천 명, 목사 38명, 회중 66곳이었다(교인을 약 2만 5천 명으로 적은 자료도 있다).",
+        "en": "A synod was established in 1988, and on 9 July that year the church joined the Communion of Churches in Indonesia (PGI) under the name Christian Church in East Timor (GKTT). Membership of the PGI led many to see it as a pro-integration church; Rev. Arlindo Marçal and others sought an independent voice, and the church joined the World Council of Churches in 1991 as well as the World Alliance of Reformed Churches and the Christian Conference of Asia. In 1996 Francisco de Vasconcelos became its first Timorese general secretary; before 1999 it had about 35,000 members, 38 pastors and 66 congregations (another account gives about 25,000 members).",
+        "zh-TW": "1988年大會正式成立，同年7月9日教會加入印尼教會聯合會（PGI），名稱為東帝汶基督教會（GKTT）。由於加入PGI，許多人把它視為「支持併入印尼的教會」；馬薩爾（Arlindo Marçal）牧師等人尋求獨立的聲音，教會於1991年加入普世教會協會（WCC），也加入世界改革宗教會聯盟和亞洲基督教協會。1996年，德巴斯孔塞洛斯（Francisco de Vasconcelos）成為首位東帝汶籍總幹事；1999年以前，教會約有3萬5千名信徒、38位牧師和66個會眾（另有資料記為約2萬5千人）。"
+      },
+      "sources": [
+        7,
+        4,
+        6,
+        2
+      ]
+    },
+    {
+      "year": "1999",
+      "from": 1999,
+      "tags": [
+        "persecution",
+        "politics"
+      ],
+      "title": {
+        "ko": "독립 투표 뒤의 폭력과 교회의 붕괴",
+        "en": "Violence after the independence vote",
+        "zh-TW": "獨立公投後的暴力與教會崩解"
+      },
+      "text": {
+        "ko": "1999년 8월 유엔 주관 주민투표에서 다수가 독립을 택하자 친인도네시아 민병대와 인도네시아군이 적어도 1,000명을 죽였고 인구 80만 명 가운데 30만 명 가까이가 피란했다. GKTT 건물 60여 동은 거의 모두 파괴됐고, 목사 40명 가운데 남아 사역한 이는 4명뿐이었으며, 교인은 1만 5천~1만 7천 명으로 줄었다. 교인 상당수는 인도네시아인 공무원과 군인이었고, 일부 친인도네시아 교인과 목사도 약탈에 가담했다. 바스콘셀루스 총무는 투표 전 가톨릭 벨루 주교 등과 함께 유엔 사무총장에게 평화유지군 파견을 요청하는 서한에 서명했고, 폭력 때 딜리 교회에 피신한 약 200명과 산으로 피했다.",
+        "en": "After most voters chose independence in the UN-run referendum of August 1999, pro-Jakarta militias and Indonesian soldiers killed at least 1,000 people, and nearly 300,000 of some 800,000 inhabitants fled. Virtually all of the GKTT's 60 buildings were destroyed, only 4 of its 40 ministers remained at work, and membership fell to between 15,000 and 17,000; many members had been Indonesian civil servants and soldiers, and some pro-Jakarta members and pastors took part in the looting. Before the vote general secretary de Vasconcelos had co-signed, with Catholic Bishop Belo, a letter asking the UN Secretary-General for peacekeepers; during the violence he fled to the mountains with about 200 people who had sheltered in his Dili church.",
+        "zh-TW": "1999年8月由聯合國主持的公投中多數人選擇獨立後，親印尼民兵與印尼軍隊殺害至少1,000人，約80萬人口中近30萬人逃離。GKTT的60棟建築幾乎全毀，40位牧師中只剩4位仍在服事，信徒減至1萬5千至1萬7千人；許多信徒原是印尼公務員和軍人，部分親印尼的信徒和牧師也參與了劫掠。公投前，總幹事德巴斯孔塞洛斯曾與天主教貝洛主教等人聯名致函聯合國秘書長，請求派遣維和部隊；暴力發生時，他帶著在帝力教會避難的約200人逃往山區。"
+      },
+      "sources": [
+        2,
+        6,
+        7
+      ]
+    },
+    {
+      "year": "2000",
+      "from": 2000,
+      "tags": [
+        "founding",
+        "split_union",
+        "persecution"
+      ],
+      "title": {
+        "ko": "동티모르 개신교회(IPTL)로 개명",
+        "en": "Renamed the Protestant Church in Timor Lorosa'e (IPTL)",
+        "zh-TW": "更名為東帝汶基督新教會（IPTL）"
+      },
+      "text": {
+        "ko": "2000년 GKTT는 이름을 '이그레자 프로테스탄트 이하 티모르 로로사에'(IPTL, 동티모르 개신교회)로 바꾸고 인도네시아 교회협의회를 탈퇴했으며, 같은 해 아시아기독교협의회 총회에서 회원 교회로 받아들여졌다. 통합 지지 세력과 가깝게 여겨진 개신교회들은 이 무렵 이따금 공격을 받았는데, 2000년 아이레우에서는 개신교회 세 곳이 불탔고 가톨릭 지도자들이 사과하고 재건을 도왔다.",
+        "en": "In 2000 the GKTT changed its name to Igreja Protestante iha Timor Lorosa'e (IPTL, Protestant Church in Timor Lorosa'e), left the Communion of Churches in Indonesia and was admitted to the Christian Conference of Asia at its general assembly that year. Protestant churches, seen as close to the pro-integration cause, were occasionally attacked; in 2000 three Protestant churches were burned in Aileu, and Catholic leaders apologised and helped to rebuild them.",
+        "zh-TW": "2000年，GKTT更名為「Igreja Protestante iha Timor Lorosa'e」（IPTL，東帝汶基督新教會），退出印尼教會聯合會，並在當年的亞洲基督教協會大會上成為會員教會。被視為與親印尼陣營關係密切的基督新教教會，這段時期偶有遭到攻擊；2000年艾萊烏（Aileu）有三間基督新教教堂被焚毀，天主教領袖隨後道歉並協助重建。"
+      },
+      "sources": [
+        4,
+        6,
+        8,
+        3
+      ]
+    },
+    {
+      "year": "2002",
+      "from": 2002,
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "독립과 종교 자유를 보장한 헌법",
+        "en": "Independence and a constitution guaranteeing religious freedom",
+        "zh-TW": "獨立與保障宗教自由的憲法"
+      },
+      "text": {
+        "ko": "동티모르는 2002년 5월 20일 독립했다. 헌법은 양심·종교·예배의 자유를 보장하고 종교 단체와 국가의 분리를 규정하며 국교를 두지 않지만, 해방 투쟁에서 가톨릭교회가 한 역할을 기린다. 1990년대 초 교회를 이끈 아를린두 마르사우 목사는 기독민주당 사무총장을 거쳐 독립 동티모르의 첫 주인도네시아 대사가 됐다.",
+        "en": "Timor-Leste became independent on 20 May 2002. Its constitution guarantees freedom of conscience, religion and worship, separates religious denominations from the state and has no state religion, while commending the Catholic Church for its part in the liberation struggle. Rev. Arlindo Marçal, who led the church in the early 1990s, became general secretary of the Christian Democratic Party and then the country's first ambassador to Indonesia.",
+        "zh-TW": "東帝汶於2002年5月20日獨立。憲法保障良心、宗教與禮拜自由，規定宗教團體與國家分離，不設國教，同時肯定天主教會在解放鬥爭中的角色。1990年代初領導教會的馬薩爾牧師後來擔任基督教民主黨秘書長，並成為獨立後東帝汶首任駐印尼大使。"
+      },
+      "sources": [
+        3,
+        9,
+        2
+      ],
+      "image": {
+        "file": "File:Lospalos Kirche Immanuel klein.jpg",
+        "alt": {
+          "ko": "로스팔로스의 임마누엘 개신교회 (2002년 6월)",
+          "en": "Immanuel Protestant church in Lospalos (June 2002)",
+          "zh-TW": "洛斯帕洛斯的以馬內利基督新教教堂（2002年6月）"
+        },
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Lospalos_Kirche_Immanuel_klein.jpg/960px-Lospalos_Kirche_Immanuel_klein.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Lospalos_Kirche_Immanuel_klein.jpg",
+        "width": 640,
+        "height": 943,
+        "author": "J. Patrick Fischer",
+        "license": "CC BY 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.5"
+      }
+    },
+    {
+      "year": "2004",
+      "from": 2004,
+      "tags": [
+        "revival",
+        "split_union"
+      ],
+      "title": {
+        "ko": "오순절·복음주의 교회의 성장과 IPTL의 내홍",
+        "en": "Pentecostal growth and strife in the IPTL",
+        "zh-TW": "五旬節與福音派教會成長，IPTL內部紛爭"
+      },
+      "text": {
+        "ko": "독립 뒤에는 하나님의성회, 베델 공동체 같은 오순절·복음주의 교회들이 가장 빠르게 성장해 2004년까지 딜리에만 적어도 10개의 새 회중이 생겼다. 반면 IPTL은 교인이 독립 전보다 3분의 1가량 줄어 약 1만 7천 명이 됐고, 2003년 대회는 프란시스쿠 드 바스콘셀루스 시메네스 목사가 다니엘 마르사우 목사를 폭행한 혐의로 수감되는 일로 끝났는데, 2004년 7월 총회는 그를 의장으로 뽑았다.",
+        "en": "After independence, Pentecostal and evangelical churches such as the Assemblies of God and the Bethel Community grew fastest, with at least 10 new congregations in Dili alone by 2004. The IPTL, by contrast, had lost about a third of its pre-independence membership and stood at about 17,000; a synod meeting in 2003 ended with Rev. Francisco de Vasconcelos Ximenes jailed for assaulting Rev. Daniel Marçal, and in July 2004 the General Assembly elected him moderator.",
+        "zh-TW": "獨立後，神召會（Assemblies of God）、伯特利團契等五旬節與福音派教會成長最快，到2004年單在帝力就至少新增10個會眾。相較之下，IPTL的信徒比獨立前減少約三分之一，約為1萬7千人；2003年的大會以德巴斯孔塞洛斯·希梅內斯（Francisco de Vasconcelos Ximenes）牧師因毆打馬薩爾（Daniel Marçal）牧師入獄收場，而2004年7月總會選他為議長。"
+      },
+      "sources": [
+        2,
+        3
+      ]
+    }
+  ],
+  "issues": [
+    {
+      "asOf": "2022",
+      "tags": [
+        "statistics"
+      ],
+      "title": {
+        "ko": "2022년 인구조사: 개신교·복음주의 2.0%",
+        "en": "2022 census: 2.0% Protestant or evangelical",
+        "zh-TW": "2022年普查：基督新教／福音派占2.0%"
+      },
+      "text": {
+        "ko": "동티모르 통계청(INETL)의 2022년 인구조사에서 3세 이상 인구 124만 8,705명 가운데 가톨릭은 121만 7,157명(97.5%), 개신교·복음주의는 2만 5,511명(2.0%)이었다. 이슬람은 3,202명이었고 불교·힌두교·토착 종교 등은 모두 합쳐 0.5%에 못 미쳤다. 통계청은 가톨릭이 97.6%였던 2015년 인구조사와 비교해 종교 분포가 눈에 띄게 달라지지 않았다고 밝혔다.",
+        "en": "In the 2022 census of the National Statistics Institute (INETL), of 1,248,705 people aged three and over, 1,217,157 (97.5%) were Catholic and 25,511 (2.0%) Protestant or evangelical. Muslims numbered 3,202, and Buddhist, Hindu, indigenous and other religions together made up less than half a percent. The institute said the distribution had not changed noticeably since the 2015 census, when 97.6% were Catholic.",
+        "zh-TW": "東帝汶國家統計局（INETL）2022年人口普查中，3歲以上人口1,248,705人，其中天主教1,217,157人（97.5%），基督新教／福音派25,511人（2.0%）。伊斯蘭教3,202人，佛教、印度教、原住民宗教等合計不到0.5%。統計局指出，與天主教占97.6%的2015年普查相比，宗教分布沒有明顯變化。"
+      },
+      "sources": [
+        10,
+        9
+      ]
+    },
+    {
+      "asOf": "2023",
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "종교 예산과 비가톨릭 증명서 문제",
+        "en": "State funding and recognition of non-Catholic certificates",
+        "zh-TW": "宗教經費與非天主教證書問題"
+      },
+      "text": {
+        "ko": "미국 국무부 2023년 보고서에 따르면 정부는 바티칸과의 정교협약에 따라 가톨릭 주교회의에 1,500만 달러를 배정했고, 비가톨릭 단체는 200만 달러 기금에 신청해야 했다. 그해 개신교 공동체 세 곳이 교회 건축 보조금(오에쿠시 4만, 에르메라 3만 2천, 바우카우 1만 달러)을 받았다. 개신교 등 소수 종교 지도자들은 예산 배분이 불평등하다고 했고, 공증인이 비가톨릭 단체가 발급한 혼인·출생 증명서를 때때로 거부하며 가족과 공동체로부터 가톨릭에 남으라는 압력이 크다고 전했다.",
+        "en": "According to the US State Department's 2023 report, the government allocated $15 million to the Catholic Episcopal Conference under the concordat with the Holy See, while non-Catholic groups had to apply to a separate $2 million fund; that year three Protestant communities received church-building grants ($40,000 in Oecusse, $32,000 in Ermera and $10,000 in Baucau). Protestant and other minority leaders called the allocation unequal, said notaries sometimes rejected marriage and birth certificates issued by non-Catholic bodies, and reported strong family and community pressure to remain Catholic.",
+        "zh-TW": "根據美國國務院2023年報告，政府依與教廷的政教協定撥給天主教主教團1,500萬美元，非天主教團體則須向另設的200萬美元基金申請；當年有三個基督新教群體獲得教堂建築補助（歐庫西4萬、埃爾梅拉3萬2千、包考1萬美元）。基督新教等少數宗教領袖表示經費分配不平等，公證人有時拒絕非天主教團體開立的婚姻與出生證明，而且來自家庭和社區要求留在天主教會的壓力很大。"
+      },
+      "sources": [
+        9
+      ]
+    },
+    {
+      "asOf": "2024",
+      "tags": [
+        "statistics",
+        "bible"
+      ],
+      "title": {
+        "ko": "IPTL의 현황과 테툼어 성경",
+        "en": "The IPTL today and the Tetum Bible",
+        "zh-TW": "IPTL現況與德頓語聖經"
+      },
+      "text": {
+        "ko": "인도네시아 성서공회가 2024년 9월 방문 때 집계한 IPTL은 회중 76곳, 교인 1만 2,809명, 목사 45명이며 2021년 신학훈련원을 세웠다. 교회들은 아직 인도네시아어나 포르투갈어 성경을 쓰고 예배 중에 구두로 통역하며, 성서공회는 교회 지도자들과 테툼어 성경 번역을 논의했다. 테툼어(딜리 방언) 신약은 '비블리아 바 에마 호투'가 2021년에 펴냈다.",
+        "en": "When the Indonesian Bible Society visited in September 2024, the IPTL reported 76 congregations, 12,809 members and 45 pastors, and a theological training centre founded in 2021. Its congregations still use Indonesian or Portuguese Bibles translated orally during worship, and the Bible Society discussed a Tetum translation with church leaders. A New Testament in Tetun Dili was published by Biblia ba Ema Hotu in 2021.",
+        "zh-TW": "印尼聖經公會2024年9月到訪時，IPTL共有76個會眾、12,809名信徒和45位牧師，並於2021年設立神學訓練中心。各教會仍使用印尼文或葡萄牙文聖經，在禮拜中口譯；聖經公會也與教會領袖討論德頓語（Tetum）聖經翻譯。德頓語（帝力方言）新約由「Biblia ba Ema Hotu」於2021年出版。"
+      },
+      "sources": [
+        11,
+        12
+      ]
+    },
+    {
+      "asOf": "2024",
+      "tags": [
+        "statistics"
+      ],
+      "title": {
+        "ko": "개신교인이 가장 많은 아타우루섬",
+        "en": "Atauro, the most Protestant part of the country",
+        "zh-TW": "基督新教徒最多的阿陶羅島"
+      },
+      "text": {
+        "ko": "아타우루섬은 비율로나 절대 수로나 동티모르에서 개신교인이 가장 많은 곳이며, 주된 교단은 하나님의성회(Igreja Assembleia de Deus)다. 빌라 마우메타 행정사무소 자료로는 마카다데 마을 주민의 약 55%가 개신교인이다. 2024년 연구에 따르면 하나님의성회는 섬의 여러 지명을 '예루살렘', '다마스쿠스' 같은 성경 지명으로 바꿨고, 토착 신앙 관습과의 공존이 과제로 남아 있다.",
+        "en": "Atauro has the country's largest Protestant population in both relative and absolute terms, and its main church is the Assembly of God (Igreja Assembleia de Deus); figures from the Vila Maumeta administration put the Makadade suco at about 55% Protestant. A 2024 study notes that the Assembly of God has given many places on the island biblical names such as Jerusalem and Damascus, and describes its coexistence with local customary practice as a continuing challenge.",
+        "zh-TW": "阿陶羅島無論比例或人數都是東帝汶基督新教徒最多的地方，主要教會是神召會（Igreja Assembleia de Deus）；根據維拉毛梅塔行政辦公室的資料，馬卡達德（Makadade）村約55%居民是基督新教徒。2024年的一項研究指出，神召會把島上許多地名改為「耶路撒冷」、「大馬士革」等聖經地名，與在地傳統習俗的共存仍是課題。"
+      },
+      "sources": [
+        1
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "Protestant Christianity and Local Knowledge in Atauro: A Challenging Coexistence (Kelly Silva)",
+      "publisher": "Archipel 108 (2024), OpenEdition Journals",
+      "url": "https://journals.openedition.org/archipel/4447",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 2,
+      "title": "Church on the rocks (John Filiatreau)",
+      "publisher": "Presbyterian News Service, PCUSA (2004-07-16), via Worldwide Faith News",
+      "url": "https://archive.wfn.org/2004/07/msg00159.html",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 3,
+      "title": "Missions Atlas Project: East Timor",
+      "publisher": "Missions Atlas Project (worldmap.org)",
+      "url": "https://www.worldmap.org/uploads/9/3/4/4/9344303/easttimor.pdf",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 4,
+      "title": "Protestant Church in Timor Lorosa'e",
+      "publisher": "World Council of Churches",
+      "url": "https://www.oikoumene.org/member-churches/protestant-church-in-timor-lorosae",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 5,
+      "title": "Protestant Church in East Timor (IPTL)",
+      "publisher": "Global Ministries (Christian Church (Disciples of Christ) and United Church of Christ)",
+      "url": "https://globalministries.org/?p=20571",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 6,
+      "title": "\"We Start From Zero\": East Timor's Protestant Church Seeks to Rebuild (Stephen Brown, ENI)",
+      "publisher": "Christianity Today (2000-06-09)",
+      "url": "https://christianitytoday.com/ct/2000/juneweb-only/56.0.html",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 7,
+      "title": "Observations From East Timor (Rev. Max Surjadinata, April–May 2000)",
+      "publisher": "East Timor and Indonesia Action Network (ETAN)",
+      "url": "https://etan.org/etreligious/religious2/rev-max.htm",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 8,
+      "title": "State Department Human Rights Report on East Timor 2000",
+      "publisher": "U.S. Department of State, Washington File (2001-02-26)",
+      "url": "https://usinfo.org/wf-archive/2001/010226/epf114.htm",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 9,
+      "title": "2023 Report on International Religious Freedom: Timor-Leste",
+      "publisher": "U.S. Department of State (via ecoi.net)",
+      "url": "https://www.ecoi.net/en/document/2111972.html",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 10,
+      "title": "Timor-Leste Population and Housing Census 2022: Main Report",
+      "publisher": "Instituto Nacional de Estatística Timor-Leste (INETL), 2023",
+      "url": "https://inetl-ip.gov.tl/wp-content/uploads/2023/05/Final-Main-Report_TLPHC-Census_18052023.pdf",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 11,
+      "title": "The Word of God Rises from the East: Christ's Love Reaches East Timor",
+      "publisher": "Lembaga Alkitab Indonesia (Indonesian Bible Society), 2025-10-14",
+      "url": "https://alkitab.or.id/en/berita/2205-the-word-of-god-rises-from-the-east-christs-love-reaches-east-timor",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 12,
+      "title": "Testamentu Foun ba Ema Hotu (New Testament in Tetun Dili)",
+      "publisher": "eBible.org",
+      "url": "https://ebible.org/study/content/texts/tdt/about.html",
+      "accessed": "2026-12-08"
+    }
+  ]
+}

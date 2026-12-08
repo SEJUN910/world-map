@@ -1,0 +1,643 @@
+{
+  "country": "il",
+  "status": "published",
+  "updated": "2026-12-08",
+  "firstYear": 1833,
+  "title": {
+    "ko": "이스라엘 개신교 역사",
+    "en": "History of Protestantism in Israel",
+    "zh-TW": "以色列基督新教歷史"
+  },
+  "summary": {
+    "ko": "1833년 예루살렘에 자리 잡은 첫 개신교 선교사와 1841년 영국·프로이센 공동 주교구부터 나사렛의 아랍 개신교회, 메시아닉 유대인 공동체, 아직 국가 인정을 받지 못한 복음주의 교회들의 오늘까지 이스라엘 개신교의 흐름을 정리했습니다.",
+    "en": "Protestant history in Israel: the first resident missionary in Jerusalem in 1833, the Anglo-Prussian bishopric of 1841, Arab Protestant churches in Galilee, Messianic Jewish congregations, and evangelical churches still seeking state recognition.",
+    "zh-TW": "從1833年首位定居耶路撒冷的基督新教宣教士、1841年英國與普魯士合設的主教區，到加利利的阿拉伯基督新教教會、彌賽亞猶太人群體，以及至今仍未獲國家承認的福音派教會，整理以色列基督新教的發展。"
+  },
+  "overview": {
+    "ko": [
+      "오늘날 이스라엘 땅의 기독교는 대부분 정교회와 가톨릭 같은 오래된 교회들이 이어 왔고, 개신교는 19세기에 들어왔다. 영국 성공회의 런던유대인선교회(LJS)가 보낸 덴마크 출신 선교사 니콜라이슨이 1833년 예루살렘에 정착했고, 1841년 영국과 프로이센이 함께 예루살렘에 개신교 주교구를 세웠다. 1849년 예루살렘 자파 문 안쪽에 그리스도 교회가 봉헌됐으며, 독일 루터교의 고아원·교회와 스코틀랜드 의료선교회의 나사렛 병원, 성공회와 침례교의 아랍인 교회와 학교가 뒤를 이었다.",
+      "1948년 이스라엘 건국 뒤 개신교인은 아랍 기독교인 가운데 작은 무리와 외국인 교회, 유대인 출신 신자들로 이뤄졌다. 혼인·이혼 같은 신분 문제는 국가가 인정한 종교 공동체의 법원이 맡는데, 개신교 가운데서는 1970년 성공회(복음주의 감독교회)만 인정을 받았다. 다른 개신교 교단들은 1956년 연합 협의회를 만들었고, 2005년에는 아랍 복음주의 교회들이 이스라엘복음주의교회연합회(CECI)를 세워 국가 인정을 요구해 왔다.",
+      "이스라엘 중앙통계청에 따르면 2025년 기독교인은 약 18만 4,200명으로 인구의 1.9%이며 약 80%가 아랍인이다. 통계청은 교파별 수를 따로 내지 않는다. 예수를 메시아로 믿는 유대인 공동체(메시아닉 유대인)는 최근 수십 년 사이 늘어, 2018~2021년 조사에서 약 280개 모임에 1만 5천여 명이 참석하는 것으로 집계됐다. 미성년자 전도와 금품 제공을 통한 개종 권유를 금지하는 법, 일부 극단주의자들의 괴롭힘, 법적 지위 문제가 오늘의 과제로 꼽힌다."
+    ],
+    "en": [
+      "Most of the Christian presence in what is now Israel goes back to the ancient Orthodox and Catholic churches; Protestantism arrived in the nineteenth century. John Nicolayson, a Dane sent by the Anglican London Jews Society (LJS), settled in Jerusalem in 1833, and in 1841 Britain and Prussia jointly founded a Protestant bishopric there. Christ Church inside Jaffa Gate was consecrated in 1849, followed by German Lutheran orphanages and churches, the Scottish medical mission's hospital in Nazareth, and Anglican and Baptist churches and schools among Arabs.",
+      "After the State of Israel was founded in 1948, Protestants were a small group among Arab Christians, together with expatriate churches and believers of Jewish background. Personal status matters such as marriage and divorce belong to the courts of state-recognised religious communities, and among Protestants only the Anglican (Evangelical Episcopal) Church was recognised, in 1970. Other Protestant bodies formed a joint council in 1956, and in 2005 Arab evangelical churches founded the Convention of Evangelical Churches in Israel (CECI), which has sought state recognition.",
+      "According to Israel's Central Bureau of Statistics, about 184,200 Christians lived in Israel in 2025, 1.9% of the population, roughly 80% of them Arabs; the bureau does not count denominations separately. Congregations of Jews who believe in Jesus as the Messiah (Messianic Jews) have grown in recent decades, and a 2018–2021 survey counted some 280 fellowships attended by over 15,000 people. A law banning proselytising of minors and material inducements to convert, harassment by some extremists, and legal status are among today's issues."
+    ],
+    "zh-TW": [
+      "今日以色列地區的基督教，大多由正教會與天主教等古老教會延續下來，基督新教則在19世紀才傳入。英國聖公會倫敦猶太人協會（LJS）差派的丹麥宣教士尼古拉松（John Nicolayson）於1833年定居耶路撒冷；1841年，英國與普魯士在當地合設基督新教主教區。1849年，雅法門內的基督堂祝聖啟用，其後又有德國路德會的孤兒院與教堂、蘇格蘭醫療宣教會在拿撒勒的醫院，以及聖公會與浸信會在阿拉伯人當中設立的教會和學校。",
+      "1948年以色列建國後，基督新教信徒是阿拉伯基督徒中的一小群，另有外籍人士教會和猶太背景的信徒。婚姻、離婚等身分事務由國家承認的宗教群體法院處理，而基督新教中只有聖公會（福音派主教制教會）在1970年獲得承認。其他基督新教團體於1956年組成聯合協會；2005年，阿拉伯福音派教會成立以色列福音派教會聯會（CECI），持續爭取國家承認。",
+      "根據以色列中央統計局，2025年以色列約有18萬4,200名基督徒，占人口1.9%，其中約八成是阿拉伯人；統計局並未分列各宗派人數。相信耶穌是彌賽亞的猶太人群體（彌賽亞猶太人）近數十年來有所增長，2018至2021年的調查統計約有280個聚會、一萬五千多人參加。禁止向未成年人傳教及以物質利益誘使改宗的法律、部分極端分子的騷擾，以及法律地位問題，是今日的主要課題。"
+    ]
+  },
+  "events": [
+    {
+      "year": "1818–1833",
+      "from": 1818,
+      "to": 1833,
+      "tags": [
+        "mission",
+        "bible"
+      ],
+      "title": {
+        "ko": "성경 배포인과 예루살렘의 첫 상주 선교사",
+        "en": "Bible distributors and the first resident missionary in Jerusalem",
+        "zh-TW": "聖經推廣者與首位常駐耶路撒冷的宣教士"
+      },
+      "text": {
+        "ko": "영국성서공회의 크리스토프 부르크하르트가 1818년 예루살렘을 찾아 성경을 팔고 나눠 주었고, 1822년에는 조지프 울프가 성경을 실은 낙타 20마리와 함께 왔다. 런던유대인선교회(LJS)의 덴마크 출신 선교사 존 니콜라이슨은 1826년 1월 처음 예루살렘에 왔다가, 1833년 10월 가족과 함께 정착해 예루살렘에 상주한 첫 개신교인이 됐다.",
+        "en": "Christoph Burckhardt of the British and Foreign Bible Society visited Jerusalem in 1818 to sell and distribute Bibles, and in 1822 Joseph Wolff arrived with twenty camels loaded with Bibles. John Nicolayson, a Danish missionary of the London Jews Society (LJS), first came to Jerusalem in January 1826 and settled there with his family in October 1833, the first Protestants to live in the city permanently.",
+        "zh-TW": "英國與海外聖經公會的布克哈特（Christoph Burckhardt）於1818年到耶路撒冷販售和分發聖經；1822年，沃爾夫（Joseph Wolff）帶著20頭駱駝滿載的聖經來到。倫敦猶太人協會（LJS）的丹麥宣教士尼古拉松於1826年1月首次到耶路撒冷，1833年10月攜家眷定居，成為首批長住該城的基督新教徒。"
+      },
+      "sources": [
+        12,
+        1,
+        2
+      ]
+    },
+    {
+      "year": "1841",
+      "from": 1841,
+      "tags": [
+        "politics",
+        "founding"
+      ],
+      "title": {
+        "ko": "영국·프로이센 공동 예루살렘 주교구",
+        "en": "The Anglo-Prussian bishopric in Jerusalem",
+        "zh-TW": "英國與普魯士合設的耶路撒冷主教區"
+      },
+      "text": {
+        "ko": "1841년 영국과 프로이센 정부, 잉글랜드 국교회와 프로이센 복음주의교회가 협약을 맺어 예루살렘에 개신교 주교구를 세웠고, 그해 10월 5일 예루살렘 주교구법이 영국 국왕의 재가를 받았다. 첫 주교는 랍비 출신으로 1825년 개종한 마이클 솔로몬 알렉산더로, 1841년 12월 7일 램버스 궁에서 서품을 받고 1842년 1월 예루살렘에 왔다. 1846~1879년 재임한 사무엘 고바트 주교는 학교 42곳을 열었다. 두 나라의 협력은 1881년 끝났고, 1887년부터 주교구는 성공회 단독으로 운영됐다.",
+        "en": "In 1841 the British and Prussian governments, the Church of England and the Evangelical Church in Prussia agreed to found a Protestant bishopric in Jerusalem, and the Jerusalem Bishopric Act received royal assent on 5 October. The first bishop, Michael Solomon Alexander, a former rabbi who had converted in 1825, was consecrated at Lambeth Palace on 7 December 1841 and reached Jerusalem in January 1842. Samuel Gobat, bishop from 1846 to 1879, opened 42 schools. The Anglo-Prussian union ended in 1881, and from 1887 the bishopric continued under Anglican auspices alone.",
+        "zh-TW": "1841年，英國與普魯士政府、英格蘭教會和普魯士福音教會達成協議，在耶路撒冷設立基督新教主教區；同年10月5日，《耶路撒冷主教區法》獲英王御准。首任主教亞歷山大（Michael Solomon Alexander）原為拉比，1825年改信基督教，1841年12月7日在蘭貝斯宮受祝聖，1842年1月抵達耶路撒冷。1846至1879年在任的戈巴特（Samuel Gobat）主教開辦了42所學校。兩國的合作於1881年結束，1887年起主教區改由聖公會單獨經營。"
+      },
+      "sources": [
+        3,
+        4
+      ]
+    },
+    {
+      "year": "1849",
+      "from": 1849,
+      "tags": [
+        "founding"
+      ],
+      "title": {
+        "ko": "예루살렘 그리스도 교회 봉헌",
+        "en": "Christ Church, Jerusalem, is consecrated",
+        "zh-TW": "耶路撒冷基督堂祝聖啟用"
+      },
+      "text": {
+        "ko": "런던유대인선교회가 니콜라이슨이 살던 자파 문 안쪽 자리에 지은 그리스도 교회가 1849년 1월 21일 고바트 주교의 집례로 봉헌됐다. 중동에 남아 있는 가장 오래된 개신교 예배당으로 소개되며, 1898~1899년 성 조지 대성당이 세워질 때까지 예루살렘 주교좌 교회였다. 오늘날에도 영어·아랍어·히브리어 회중이 모이는 성공회 교회다.",
+        "en": "Christ Church, built by the London Jews Society on the site inside Jaffa Gate where Nicolayson had lived, was consecrated by Bishop Gobat on 21 January 1849. Described as the oldest Protestant church building in the Middle East, it was the seat of the Anglican bishop in Jerusalem until St George's Cathedral was built in 1898–1899. It remains an Anglican church with English-, Arabic- and Hebrew-speaking congregations.",
+        "zh-TW": "倫敦猶太人協會在雅法門內尼古拉松故居原址興建的基督堂，於1849年1月21日由戈巴特主教祝聖。它被稱為中東現存最古老的基督新教教堂建築，在1898至1899年聖喬治座堂建成之前，一直是耶路撒冷聖公會主教的座堂。今天它仍是聖公會教會，有英語、阿拉伯語和希伯來語會眾聚會。"
+      },
+      "sources": [
+        5,
+        1
+      ],
+      "image": {
+        "file": "File:Christ Church, Jerusalem, 2019 (01).jpg",
+        "alt": {
+          "ko": "예루살렘 자파 문 안쪽의 그리스도 교회 (2019년)",
+          "en": "Christ Church inside Jaffa Gate, Jerusalem (2019)",
+          "zh-TW": "耶路撒冷雅法門內的基督堂（2019年）"
+        },
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Christ_Church%2C_Jerusalem%2C_2019_%2801%29.jpg/960px-Christ_Church%2C_Jerusalem%2C_2019_%2801%29.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Christ_Church,_Jerusalem,_2019_(01).jpg",
+        "width": 640,
+        "height": 512,
+        "author": "Bahnfrend",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    },
+    {
+      "year": "1860–1904",
+      "from": 1860,
+      "to": 1904,
+      "tags": [
+        "social",
+        "founding"
+      ],
+      "title": {
+        "ko": "독일 루터교의 고아원과 교회들",
+        "en": "German Lutheran orphanages and churches",
+        "zh-TW": "德國路德會的孤兒院與教堂"
+      },
+      "text": {
+        "ko": "독일 루터교 선교사 요한 루트비히 슈넬러는 1860년 10월 베이루트에서 고아 소년 9명을 데려와 예루살렘 성 밖 자기 집에서 '시리아 고아원'을 열었고, 1898년 무렵 학생은 약 200명이 됐다. 1898년 10월 31일에는 독일 황제 빌헬름 2세가 예루살렘 구시가지의 구속주 교회를 봉헌했고, 1904년 6월 6일 야파의 독일 개신교 공동체가 임마누엘 교회를 봉헌했다. 고아원은 1940년 영국에 몰수돼 2008년까지 군 기지로 쓰였고, 임마누엘 교회는 1955년 루터교세계연맹이 노르웨이 교회의 이스라엘 선교부에 맡겼다.",
+        "en": "The German Lutheran missionary Johann Ludwig Schneller brought nine orphaned boys from Beirut in October 1860 and opened the Syrian Orphanage in his home outside Jerusalem's walls; it had about 200 pupils by 1898. On 31 October 1898 Emperor Wilhelm II dedicated the Lutheran Church of the Redeemer in the Old City, and on 6 June 1904 the German Evangelical community of Jaffa dedicated Immanuel Church. The British confiscated the orphanage in 1940 and it served as a military base until 2008; in 1955 the Lutheran World Federation handed Immanuel Church to the Norwegian Church Ministry to Israel.",
+        "zh-TW": "德國路德會宣教士施奈勒（Johann Ludwig Schneller）於1860年10月從貝魯特帶來9名孤兒，在耶路撒冷城牆外的自宅開辦「敘利亞孤兒院」，到1898年前後已有約200名學生。1898年10月31日，德皇威廉二世為舊城的救贖主堂（路德會）主持奉獻禮；1904年6月6日，雅法的德國福音派群體為以馬內利教堂舉行奉獻禮。孤兒院於1940年被英國沒收，直到2008年都作為軍營使用；以馬內利教堂則在1955年由路德會世界聯會交給挪威教會的以色列事工。"
+      },
+      "sources": [
+        6,
+        7,
+        8
+      ],
+      "image": {
+        "file": "File:SchnellerOrphanage2.jpg",
+        "alt": {
+          "ko": "예루살렘 말케이 이스라엘 거리의 옛 슈넬러 고아원 본관 (2011년)",
+          "en": "The main building of the former Schneller (Syrian) Orphanage on Malkhei Yisrael Street, Jerusalem (2011)",
+          "zh-TW": "耶路撒冷馬爾凱以色列街上的前施奈勒（敘利亞）孤兒院主樓（2011年）"
+        },
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/SchnellerOrphanage2.jpg/960px-SchnellerOrphanage2.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:SchnellerOrphanage2.jpg",
+        "width": 640,
+        "height": 480,
+        "author": "Yoninah",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
+    },
+    {
+      "year": "1861",
+      "from": 1861,
+      "tags": [
+        "social"
+      ],
+      "title": {
+        "ko": "나사렛의 스코틀랜드 의료선교 병원",
+        "en": "The Scottish mission hospital in Nazareth",
+        "zh-TW": "拿撒勒的蘇格蘭醫療宣教醫院"
+      },
+      "text": {
+        "ko": "1861년 의사 칼루스트 바르탄과 에든버러 의료선교회(EMMS)가 나사렛에서 의료 선교를 시작했고, 에든버러 의료선교회는 1866년 이 병원 사업을 공식적으로 맡았다. 이 병원은 1981년 나사렛 지역의 공식 지역병원이 됐으며, 지금은 병상 147개에 직원 500명 이상을 둔 기독교 병원이다.",
+        "en": "In 1861 Dr Kaloost Vartan and the Edinburgh Medical Missionary Society (EMMS) began a medical mission in Nazareth, and in 1866 the EMMS formally adopted the hospital. In 1981 it became the official district hospital for the Nazareth area; today it is a Christian hospital with 147 beds and more than 500 staff.",
+        "zh-TW": "1861年，醫師瓦爾坦（Kaloost Vartan）與愛丁堡醫療宣教會（EMMS）在拿撒勒展開醫療宣教，愛丁堡醫療宣教會於1866年正式接辦這家醫院。1981年它成為拿撒勒地區的官方區域醫院，今天是一家擁有147張病床、500多名員工的基督教醫院。"
+      },
+      "sources": [
+        9
+      ],
+      "image": {
+        "file": "File:A.Edinburg-Nazareth.a.jpg",
+        "alt": {
+          "ko": "나사렛의 에든버러 의료선교회 병원 (카리메 아부드 그림, 1925년경)",
+          "en": "The Edinburgh Medical Mission Hospital in Nazareth, painted by Karimeh Abbud (c. 1925)",
+          "zh-TW": "拿撒勒的愛丁堡醫療宣教會醫院（卡里梅·阿布德繪，約1925年）"
+        },
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/A.Edinburg-Nazareth.a.jpg/960px-A.Edinburg-Nazareth.a.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:A.Edinburg-Nazareth.a.jpg",
+        "width": 640,
+        "height": 410,
+        "author": "karimeh abbud",
+        "license": "Public domain"
+      }
+    },
+    {
+      "year": "1871–1905",
+      "from": 1871,
+      "to": 1905,
+      "tags": [
+        "founding"
+      ],
+      "title": {
+        "ko": "아랍 성공회 교회의 성장",
+        "en": "The growth of an Arab Anglican church",
+        "zh-TW": "阿拉伯聖公會教會的成長"
+      },
+      "text": {
+        "ko": "영국 교회선교회(CMS) 선교사들이 활동한 나사렛에서 1871년 10월 1일 그리스도 교회가 봉헌됐고, 이 교회는 주변 마을로 나가는 선교 거점이 됐다. 1905년에는 현지 아랍인 신자들이 교회 운영에 더 많이 참여하도록 '팔레스타인 원주민 교회 협의회'가 만들어졌다. 나사렛 그리스도 교회는 지금도 아랍어로 예배하는 성공회 교회다.",
+        "en": "In Nazareth, where missionaries of the Church Mission Society (CMS) worked, Christ Church was consecrated on 1 October 1871 and became a base for mission to nearby villages. In 1905 the Palestine Native Church Council was set up to give local Arab members more say in running the church. Christ Church, Nazareth, still holds Anglican services in Arabic.",
+        "zh-TW": "在英國聖公會差會（CMS）宣教士工作的拿撒勒，基督堂於1871年10月1日祝聖，成為向周邊村莊宣教的據點。1905年，為讓當地阿拉伯信徒在教會治理上有更多發言權，成立了「巴勒斯坦本地教會議會」。拿撒勒基督堂至今仍以阿拉伯語舉行聖公會崇拜。"
+      },
+      "sources": [
+        10,
+        3
+      ],
+      "image": {
+        "file": "File:Christ Church, Nazareth, 2019 (05).jpg",
+        "alt": {
+          "ko": "나사렛의 그리스도 교회 (2019년)",
+          "en": "Christ Church, Nazareth (2019)",
+          "zh-TW": "拿撒勒基督堂（2019年）"
+        },
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Christ_Church%2C_Nazareth%2C_2019_%2805%29.jpg/960px-Christ_Church%2C_Nazareth%2C_2019_%2805%29.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Christ_Church,_Nazareth,_2019_(05).jpg",
+        "width": 640,
+        "height": 512,
+        "author": "Bahnfrend",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    },
+    {
+      "year": "1911–1936",
+      "from": 1911,
+      "to": 1936,
+      "tags": [
+        "mission",
+        "founding",
+        "social"
+      ],
+      "title": {
+        "ko": "나사렛의 침례교회와 침례교 학교",
+        "en": "Baptist churches and a Baptist school in Nazareth",
+        "zh-TW": "拿撒勒的浸信會教會與學校"
+      },
+      "text": {
+        "ko": "시리아 출신 슈크리 모사가 1911년 나사렛에 첫 침례교회를 세웠고, 1923년부터는 미국 남침례회 해외선교부(IMB)가 다른 교회들을 세웠다. 1936년에는 나사렛 침례교 학교가 문을 열었다.",
+        "en": "Shukri Mosa, from Syria, founded the first Baptist church in Nazareth in 1911, and from 1923 a mission of the (US Southern Baptist) International Mission Board founded further churches. The Nazareth Baptist School opened in 1936.",
+        "zh-TW": "敘利亞人舒克里·摩薩（Shukri Mosa）於1911年在拿撒勒建立第一間浸信會教會；1923年起，美國南方浸信會國際宣教部（IMB）又設立了其他教會。1936年，拿撒勒浸信會學校開辦。"
+      },
+      "sources": [
+        11
+      ]
+    },
+    {
+      "year": "1948–1953",
+      "from": 1948,
+      "to": 1953,
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "건국 이후 인정받지 못한 개신교 공동체",
+        "en": "After independence: Protestants without community status",
+        "zh-TW": "建國後未獲承認的基督新教群體"
+      },
+      "text": {
+        "ko": "1948년 전쟁 중 예루살렘의 성서공회 건물이 폭탄에 부서져 성서공회는 하이파로 옮겼고, 1949년 '이스라엘국 성서공회'가 세워졌다. 1953년 랍비법원관할법은 혼인·이혼 같은 신분 문제를 인정된 종교 공동체의 법원에 맡겼는데, 오스만·영국·이스라엘 정부 아래에서 한 번도 공동체 지위를 얻지 못한 개신교인들은 결혼이 매우 어렵고 이혼은 할 수 없게 됐다고 1964년 크리스채너티 투데이는 전했다. 당시 이스라엘의 기독교인은 약 5만 2천 명으로 대부분 아랍인이었다.",
+        "en": "In the 1948 war a bomb damaged the Bible Society's house in Jerusalem, and the society moved to Haifa; the Bible Society of the State of Israel was founded in 1949. The Rabbinical Courts Jurisdiction Law of 1953 left personal status matters such as marriage and divorce to the courts of recognised communities. Protestants, never recognised as a community under Ottoman, British or Israeli rule, found it very hard to marry and could not divorce, Christianity Today reported in 1964, when Israel had about 52,000 Christians, most of them Arabs.",
+        "zh-TW": "1948年戰爭期間，耶路撒冷的聖經公會大樓被炸彈損毀，聖經公會遷往海法；1949年成立「以色列國聖經公會」。1953年的《拉比法院管轄法》把婚姻、離婚等身分事務交給受承認宗教群體的法院處理。據《今日基督教》1964年報導，在鄂圖曼、英國和以色列政府下都從未取得群體地位的基督新教徒，因此結婚極為困難，也無法離婚；當時以色列約有5萬2千名基督徒，大多是阿拉伯人。"
+      },
+      "sources": [
+        12,
+        14
+      ]
+    },
+    {
+      "year": "1956–1965",
+      "from": 1956,
+      "to": 1965,
+      "tags": [
+        "split_union",
+        "founding"
+      ],
+      "title": {
+        "ko": "이스라엘 기독교 연합 협의회와 침례교회 협회",
+        "en": "The United Christian Council and the Baptist association",
+        "zh-TW": "以色列基督教聯合協會與浸信會聯會"
+      },
+      "text": {
+        "ko": "1956년 개신교 교회와 단체들의 협의회가 세워졌다. 1964년 '이스라엘 기독교 연합 협의회(UCCI)'에는 개신교 18개 교단이 속해 정부에 공동체 지위를 요청할지 논의했으며, 이 기구는 이름을 바꿔 오늘날 33개 교회·단체가 속한 이스라엘 복음주의 연맹이 됐다. 1965년에는 이스라엘의 아랍 침례교회들이 이스라엘 침례교회 협회를 세웠다.",
+        "en": "A council of Protestant churches and agencies was founded in 1956. In 1964 the United Christian Council in Israel (UCCI) had 18 Protestant denominations and was debating whether to ask the government for community status; under a later name, the Evangelical Alliance Israel, it counted 33 churches and ministries in 2019. In 1965 Arab Baptist churches founded the Association of Baptist Churches in Israel.",
+        "zh-TW": "1956年，基督新教教會與機構組成了一個協會。1964年，「以色列基督教聯合協會」（UCCI）有18個基督新教宗派，正在討論是否向政府申請群體地位；它後來改名為以色列福音派聯盟，2019年有33個教會與事工機構。1965年，以色列的阿拉伯浸信會教會成立以色列浸信會教會聯會。"
+      },
+      "sources": [
+        14,
+        15,
+        11
+      ]
+    },
+    {
+      "year": "1970",
+      "from": 1970,
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "성공회(복음주의 감독교회)의 공동체 인정",
+        "en": "The Evangelical Episcopal Church is recognised",
+        "zh-TW": "聖公會（福音派主教制教會）獲承認"
+      },
+      "text": {
+        "ko": "이스라엘 정부는 영국 위임통치 시대부터 이어진 종교 공동체들에 더해 1957년 드루즈, 1970년 복음주의 감독교회(성공회)를 공동체로 인정했다. 이로써 성공회는 개신교 가운데 유일하게 법적으로 인정된 공동체가 됐다.",
+        "en": "In addition to the religious communities carried over from the British Mandate, the Israeli government recognised the Druze in 1957 and the Evangelical Episcopal (Anglican) Church in 1970, which became the only Protestant body with legal recognition as a community.",
+        "zh-TW": "以色列政府在英國託管時期延續下來的宗教群體之外，於1957年承認德魯茲派，1970年承認福音派主教制教會（聖公會）。聖公會因此成為基督新教中唯一在法律上獲承認的群體。"
+      },
+      "sources": [
+        16,
+        21
+      ]
+    },
+    {
+      "year": "1970–1977",
+      "from": 1970,
+      "to": 1977,
+      "tags": [
+        "bible"
+      ],
+      "title": {
+        "ko": "현대 히브리어 신약성경",
+        "en": "The New Testament in modern Hebrew",
+        "zh-TW": "現代希伯來語新約聖經"
+      },
+      "text": {
+        "ko": "그동안 히브리어 신약으로는 1877년 프란츠 델리치의 번역이 표준으로 쓰였으나 문체가 구약에 가까웠다. 하이파에 있던 이스라엘 성서공회는 사무총장 마그네 솔하임의 주도로 1970년 현대 히브리어 신약 번역을 시작했고, 1977년 예루살렘에서 첫 신약을 인쇄했다(1976년으로 적은 자료도 있다). 이 번역은 여러 차례 고쳐졌으며 최근 개정은 2010년이다. 성서공회는 1979년 예루살렘으로 돌아갔다.",
+        "en": "Franz Delitzsch's 1877 translation had long been the standard Hebrew New Testament, but its style is close to the Old Testament. The Bible Society in Israel, then in Haifa, began a modern Hebrew New Testament in 1970 on the initiative of its executive secretary Magne Solheim and printed the first copies in Jerusalem in 1977 (some sources say 1976). The translation has been revised several times, most recently in 2010; the society returned to Jerusalem in 1979.",
+        "zh-TW": "長期以來，德里慈（Franz Delitzsch）1877年的譯本是標準的希伯來語新約，但文體接近舊約。當時設在海法的以色列聖經公會在總幹事索爾海姆（Magne Solheim）主導下，於1970年開始翻譯現代希伯來語新約，1977年在耶路撒冷印出第一批（也有資料記為1976年）。此譯本經過多次修訂，最近一次在2010年；聖經公會於1979年遷回耶路撒冷。"
+      },
+      "sources": [
+        12,
+        13
+      ]
+    },
+    {
+      "year": "1989–2008",
+      "from": 1989,
+      "to": 2008,
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "메시아닉 유대인과 귀환법 판결",
+        "en": "Court rulings on Messianic Jews and the Law of Return",
+        "zh-TW": "關於彌賽亞猶太人與《回歸法》的判決"
+      },
+      "text": {
+        "ko": "이스라엘 대법원은 1989년 메시아닉 유대교를 '다른 종교'로 보아, 예수를 믿는 유대인은 유대인 이민을 보장하는 귀환법의 혜택을 받을 수 없다고 판결했다. 2008년 4월 16일 대법원은 아버지나 조부모만 유대인이어서 유대교 율법상 유대인이 아닌 사람은, 메시아닉 신자라는 이유로 귀환법 자격을 거부당할 수 없다고 판결했다.",
+        "en": "In 1989 Israel's Supreme Court held that Messianic Judaism was 'another religion', so that Jews who believe in Jesus could not benefit from the Law of Return, which grants Jews the right to immigrate. On 16 April 2008 the court ruled that people eligible through a Jewish father or grandparent, who are not Jewish under religious law, could not be refused for being Messianic believers.",
+        "zh-TW": "以色列最高法院於1989年判定彌賽亞猶太教屬於「另一種宗教」，因此相信耶穌的猶太人不能享有保障猶太人移民權利的《回歸法》。2008年4月16日，法院裁定只有父親或祖父母是猶太人、按猶太律法不算猶太人的人，不得因身為彌賽亞信徒而被拒絕適用《回歸法》。"
+      },
+      "sources": [
+        19,
+        16
+      ]
+    },
+    {
+      "year": "2005",
+      "from": 2005,
+      "tags": [
+        "split_union",
+        "founding"
+      ],
+      "title": {
+        "ko": "이스라엘복음주의교회연합회(CECI) 창립",
+        "en": "The Convention of Evangelical Churches in Israel",
+        "zh-TW": "以色列福音派教會聯會成立"
+      },
+      "text": {
+        "ko": "2005년 4월 16일 갈릴리의 셰파암르 근처에서 이스라엘 아랍 복음주의자들의 첫 대회가 열려 협의회를 구성했다. 크리스채너티 투데이는 51개 교회·단체에서 약 500명이, HCEF는 27개 교회와 10개 단체 대표가 모였다고 전했다. 침례교를 비롯한 5개 복음주의 교단이 속한 이 연합회(CECI)의 주된 목표는 정부의 공동체 인정이었으나, 2019년 보도에 따르면 신청은 거부됐다.",
+        "en": "On 16 April 2005 Arab evangelicals in Israel held their first convention near Shefa-Amr in Galilee and elected a council: about 500 people from 51 churches and organisations according to Christianity Today, or representatives of 27 churches and 10 agencies according to HCEF. The convention (CECI), made up of five evangelical denominations including the Baptists, aimed above all at government recognition; according to a 2019 report its application was refused.",
+        "zh-TW": "2005年4月16日，以色列的阿拉伯福音派信徒在加利利舍法阿姆爾附近舉行首屆大會並選出議會；《今日基督教》報導有來自51個教會和機構的約500人參加，HCEF則說是27個教會和10個機構的代表。這個由浸信會等五個福音派宗派組成的聯會（CECI）首要目標是取得政府承認，但據2019年報導，其申請遭到拒絕。"
+      },
+      "sources": [
+        17,
+        18,
+        15,
+        11
+      ]
+    }
+  ],
+  "issues": [
+    {
+      "asOf": "2025",
+      "tags": [
+        "statistics"
+      ],
+      "title": {
+        "ko": "기독교인 약 18만 4천 명, 개신교는 소수",
+        "en": "About 184,000 Christians, few of them Protestant",
+        "zh-TW": "基督徒約18萬4千人，基督新教只占少數"
+      },
+      "text": {
+        "ko": "이스라엘 중앙통계청이 2025년 성탄절 무렵 발표한 자료에 따르면 기독교인은 약 18만 4,200명으로 인구의 1.9%였고, 2023~2024년 0.7% 늘었다. 기독교인의 약 80%는 아랍인이며, 아랍 기독교인이 가장 많은 도시는 나사렛(1만 8,900명)과 하이파(1만 8,800명)다. 통계청은 교파별 수를 내지 않는다. 2005년 오퍼레이션 월드는 복음주의자를 약 1만 1천 명(그중 약 3천 명은 러시아 출신으로 대부분 메시아닉 신자)으로, HCEF는 아랍 복음주의자를 약 3천 명으로 추산했다.",
+        "en": "Figures released by Israel's Central Bureau of Statistics around Christmas 2025 put the number of Christians at about 184,200, 1.9% of the population, after 0.7% growth between 2023 and 2024. Nearly 80% are Arabs; the largest Arab Christian populations are in Nazareth (18,900) and Haifa (18,800). The bureau does not count denominations. In 2005 Operation World estimated about 11,000 evangelicals (about 3,000 of them from Russia, mostly Messianic believers), and HCEF put Arab evangelicals at about 3,000.",
+        "zh-TW": "以色列中央統計局在2025年聖誕節前後公布的資料顯示，基督徒約18萬4,200人，占人口1.9%，2023至2024年間增加0.7%。約八成基督徒是阿拉伯人，阿拉伯基督徒最多的城市是拿撒勒（1萬8,900人）和海法（1萬8,800人）。統計局不分列宗派人數。2005年《普世宣教手冊》（Operation World）估計福音派約1萬1千人（其中約3千人來自俄羅斯，多為彌賽亞信徒），HCEF則估計阿拉伯福音派約3千人。"
+      },
+      "sources": [
+        23,
+        22,
+        17,
+        18
+      ]
+    },
+    {
+      "asOf": "2021",
+      "tags": [
+        "statistics",
+        "revival"
+      ],
+      "title": {
+        "ko": "메시아닉 유대인 공동체의 규모",
+        "en": "How many Messianic Jews?",
+        "zh-TW": "彌賽亞猶太人群體的規模"
+      },
+      "text": {
+        "ko": "예루살렘 카스파리 센터가 2018~2021년 조사해 2022년 펴낸 책에 따르면 이스라엘에는 예수를 믿는 모임이 약 280개 있고, 응답한 273곳에 1만 5,323명이 참석하며 그중 18세 이상 신자는 8,125명이었다. 교인의 42%가 히브리어를 쓰고 55%가 유대인이거나 유대인 조부모를 두었다. 이 책은 1999년 조사를 새로 고친 것이다. 3만 명으로 보는 추정도 있어 수치는 기관마다 다르다. 미 국무부는 2008년 약 1만 명으로 적었다.",
+        "en": "A Caspari Center (Jerusalem) survey carried out in 2018–2021 and published in 2022 found about 280 fellowships of Jesus-believers in Israel; the 273 that responded were attended by 15,323 people, including 8,125 adult believers. 42% of members spoke Hebrew and 55% were Jewish or had a Jewish grandparent. The book updates an earlier 1999 survey. Estimates vary: others put the number at around 30,000, and the US State Department gave about 10,000 in 2008.",
+        "zh-TW": "耶路撒冷卡斯帕里中心（Caspari Center）於2018至2021年調查、2022年出版的書指出，以色列約有280個信耶穌的聚會；回應的273個聚會共有15,323人參加，其中18歲以上信徒8,125人。成員中42%說希伯來語，55%是猶太人或有猶太祖父母。此書是1999年調查的更新版。各方估計不一：也有人估計約3萬人，美國國務院2008年的報告則記為約1萬人。"
+      },
+      "sources": [
+        20,
+        19,
+        16
+      ]
+    },
+    {
+      "asOf": "2023",
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "인정받지 못한 개신교 교단들",
+        "en": "Unrecognised Protestant denominations",
+        "zh-TW": "未獲承認的基督新教宗派"
+      },
+      "text": {
+        "ko": "미 국무부 2023년 종교자유 보고서에 따르면 이스라엘이 인정한 기독교 공동체 가운데 개신교는 복음주의 감독교회(성공회)뿐이며, 정부는 '주요 개신교 교단을 포함한' 다른 종교 공동체를 인정하지 않고 새 인정 신청도 받지 않았다. 복음주의 기독교인은 공식 인정을 얻지 못했고, 루터교회는 정부의 '인지'만 받았다. 이 때문에 혼인 같은 신분 문제에서 불편을 겪는다. 이스라엘복음주의교회연합회(CECI)는 신청이 거부된 뒤 성공회와의 협력을 모색했다.",
+        "en": "According to the US State Department's 2023 religious freedom report, the Evangelical Episcopal (Anglican) Church is the only Protestant body among Israel's recognised Christian communities; the government does not recognise other communities, 'including major Protestant denominations', and was not accepting new applications. Evangelical Christians could not obtain recognition, and the Evangelical Lutheran Church is only 'acknowledged'. This affects personal status matters such as marriage. After its application was refused, CECI explored cooperation with the recognised Anglican church.",
+        "zh-TW": "根據美國國務院2023年宗教自由報告，在以色列承認的基督教群體中，基督新教只有福音派主教制教會（聖公會）；政府不承認「包括主要基督新教宗派在內」的其他群體，也不受理新的承認申請。福音派基督徒無法取得正式承認，路德會只獲政府「知悉」。這使婚姻等身分事務受到影響。以色列福音派教會聯會（CECI）的申請被拒後，轉而探索與已獲承認的聖公會合作。"
+      },
+      "sources": [
+        21,
+        15
+      ]
+    },
+    {
+      "asOf": "2023",
+      "tags": [
+        "politics",
+        "persecution"
+      ],
+      "title": {
+        "ko": "전도 금지 법안과 기독교인 괴롭힘",
+        "en": "An anti-proselytising bill and harassment of Christians",
+        "zh-TW": "禁止傳教法案與對基督徒的騷擾"
+      },
+      "text": {
+        "ko": "이스라엘에서 전도 자체는 합법이지만, 1977년 법은 개종을 위한 물질적 혜택 제공을 금지하고, 부모 동의 없이 18세 미만에게 전도하는 것도 불법이다. 2023년 1월 9일 초정통파 정당의 모셰 가프니·야코브 아셰르 의원이 성인 전도에 징역 1년, 미성년자 전도에 2년을 매기는 법안을 냈으나, 네타냐후 총리는 3월 22일 '기독교 공동체에 반하는 어떤 법도 추진하지 않겠다'고 밝혔다. 같은 해 미 국무부는 성직자와 순례자들이 초정통파 유대인에게 침 뱉기 등 괴롭힘을 당했다고 보고했고, 경찰은 10월 용의자 5명을 붙잡고 전담 수사팀을 꾸렸다.",
+        "en": "Proselytising itself is legal in Israel, but a 1977 law bans offering material benefits as an inducement to convert, and proselytising anyone under 18 without parental consent is illegal. On 9 January 2023 MKs Moshe Gafni and Yaakov Asher of United Torah Judaism tabled a bill setting one year in prison for soliciting an adult to convert and two years for a minor; on 22 March Prime Minister Netanyahu said, 'We will not advance any law against the Christian community.' The State Department reported that year that clergy and pilgrims were harassed and spat upon by ultra-Orthodox Jews; in October police detained five suspects and set up a special investigation team.",
+        "zh-TW": "在以色列，傳教本身合法，但1977年的法律禁止以物質利益誘使人改宗，未經父母同意向未滿18歲者傳教也屬違法。2023年1月9日，聯合托拉猶太教黨議員加夫尼（Moshe Gafni）與阿舍（Yaakov Asher）提出法案，擬對勸誘成人改宗者判處一年徒刑、對象為未成年人則判兩年；3月22日，總理內坦雅胡表示「我們不會推動任何針對基督教群體的法律」。美國國務院報告同年神職人員與朝聖者遭極端正統派猶太人吐口水等騷擾；10月警方拘捕5名嫌犯，並成立專案調查小組。"
+      },
+      "sources": [
+        24,
+        21,
+        16
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "The first permanent protestant resident of Jerusalem: A history of Messianic Jews in Israel, Part 5",
+      "publisher": "Kehila News Israel (Tuvia Pollack, 2022-02-10)",
+      "url": "https://kehila.org/the-first-permanent-protestant-resident-of-jerusalem-a-history-of-messianic-jews-in-israel-part-5/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 2,
+      "title": "Hans Nicolajsen",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Hans_Nicolajsen",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 3,
+      "title": "Episcopal Diocese of Jerusalem",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Episcopal_Diocese_of_Jerusalem",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 4,
+      "title": "Michael Solomon Alexander",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Michael_Solomon_Alexander",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 5,
+      "title": "Christ Church, Jerusalem",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Christ_Church,_Jerusalem",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 6,
+      "title": "Syrian Orphanage",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Syrian_Orphanage",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 7,
+      "title": "Church of the Redeemer, Jerusalem",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Church_of_the_Redeemer,_Jerusalem",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 8,
+      "title": "Immanuel Church (Tel Aviv-Yafo)",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Immanuel_Church_(Tel_Aviv-Yafo)",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 9,
+      "title": "EMMS Nazareth Hospital",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/EMMS_Nazareth_Hospital",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 10,
+      "title": "Christ Church, Nazareth",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Christ_Church,_Nazareth",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 11,
+      "title": "Association of Baptist Churches in Israel",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Association_of_Baptist_Churches_in_Israel",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 12,
+      "title": "Our History",
+      "publisher": "The Bible Society in Israel",
+      "url": "https://biblesocietyinisrael.com/our-history",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 13,
+      "title": "The story behind the Modern Hebrew New Testament",
+      "publisher": "The Bible Society in Israel",
+      "url": "https://biblesocietyinisrael.com/the-story-behind-the-modern-nt",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 14,
+      "title": "Protestant Footing in Israel",
+      "publisher": "Christianity Today (1964-03-27)",
+      "url": "https://christianitytoday.com/ct/1964/march-27/protestant-footing-in-israel.html",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 15,
+      "title": "Palestinian Evangelicals Gain Official Recognition",
+      "publisher": "Christianity Today (Jayson Casper, 2019-11-27)",
+      "url": "https://www.christianitytoday.com/news/2019/november/palestinian-evangelicals-gain-official-recognition.html",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 16,
+      "title": "Reports on Religious Freedom: Israel 2008 (US State Department International Religious Freedom Report)",
+      "publisher": "Jewish Virtual Library",
+      "url": "https://jewishvirtuallibrary.org/jsource/anti-semitism/relisrael08.html",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 17,
+      "title": "Evangelical Collective: New association seeks more rights in Israel",
+      "publisher": "Christianity Today (June 2005)",
+      "url": "https://www.christianitytoday.com/2005/05/evangelical-collective",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 18,
+      "title": "Evangelical Christian Convention established in Israel",
+      "publisher": "Holy Land Christian Ecumenical Foundation (HCEF, 2005-04-18)",
+      "url": "https://hcef.org/?p=1410",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 19,
+      "title": "Messianic Judaism",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Messianic_Judaism",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 20,
+      "title": "How many Israeli Jews believe in Jesus? New book sheds light",
+      "publisher": "The Jerusalem Post (2022-02-19)",
+      "url": "https://www.jpost.com/christianworld/article-696980",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 21,
+      "title": "2023 Report on International Religious Freedom: Israel, West Bank and Gaza: Israel",
+      "publisher": "US Department of State (via ecoi.net)",
+      "url": "https://www.ecoi.net/en/document/2111884.html",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 22,
+      "title": "Israel's Christian population approaches 185,000",
+      "publisher": "JNS (2025-12-24)",
+      "url": "https://www.jns.org/israels-christian-population-approaches-185000/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 23,
+      "title": "Environ 184 000 chrétiens vivent en Israël, et leur nombre continue de croître",
+      "publisher": "The Times of Israel (édition française, 2025-12-25)",
+      "url": "https://fr.timesofisrael.com/environ-184-000-chretiens-vivent-en-israel-et-leur-nombre-continue-de-croitre/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 24,
+      "title": "Despite PM's assurances, Christian Zionists bedeviled by anti-missionary bill",
+      "publisher": "The Times of Israel (Lazar Berman, 2023-03-22)",
+      "url": "https://www.timesofisrael.com/despite-pms-assurances-christian-zionists-bedeviled-by-anti-missionary-bill/",
+      "accessed": "2026-12-08"
+    }
+  ]
+}

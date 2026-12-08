@@ -1,0 +1,573 @@
+{
+  "country": "ge",
+  "status": "published",
+  "updated": "2026-12-08",
+  "firstYear": 1817,
+  "title": {
+    "ko": "조지아 개신교 역사",
+    "en": "History of Protestantism in Georgia",
+    "zh-TW": "喬治亞基督新教歷史"
+  },
+  "summary": {
+    "ko": "1817년 독일 루터교 이주민과 1867년 트빌리시의 첫 침례교 세례에서 시작해, 소련 시대의 탄압과 추방, 정교회 전통을 받아들인 조지아 복음침례교회, 인구 0.1% 안팎의 소수 교회가 마주한 오늘의 법적 과제까지 조지아 개신교의 흐름을 정리했습니다.",
+    "en": "Georgian Protestant history: the German Lutheran settlers of 1817, the first Baptist baptism in Tbilisi in 1867, Soviet repression and deportation, an Evangelical Baptist Church that took on Orthodox forms, and the legal pressures on today's tiny minority.",
+    "zh-TW": "從1817年德國路德宗移民與1867年提比里斯的第一次浸信會受浸，到蘇聯時期的迫害與流放、吸收東正教傳統的喬治亞福音浸信會，以及人口約0.1%的少數教會今日面對的法律課題，整理喬治亞基督新教的發展。"
+  },
+  "overview": {
+    "ko": [
+      "조지아는 4세기에 기독교를 받아들인 정교회 국가로, 개신교는 19세기 러시아 제국 시대에 들어왔다. 1817년 독일 뷔르템베르크의 슈바벤 사람들이 트빌리시 주변과 지금의 볼니시 등에 마을을 세우면서 루터교회가 자리 잡았고, 1867년에는 몰로칸 출신 니키타 보로닌이 트빌리시의 쿠라강에서 침례를 받아 러시아 침례교 운동의 출발점이 됐다. 처음 침례교 예배는 러시아어로만 드려졌고, 1919년에야 조지아어 교회가 세워졌다.",
+      "소련 정부는 1929년 교회 재산을 국유화했고, 1933년 트빌리시 루터교회를 닫고 목사를 총살했다. 1941년 독일계 주민 2만 3,580명이 중앙아시아로 강제 이주되면서 루터교 공동체는 사실상 사라졌다. 침례교회는 1944년 복음주의 그리스도인과 합쳐 명맥을 이었다. 1991년 독립 뒤 루터교회는 1990년대 후반 트빌리시에 화해교회를 세우며 되살아났고, 조지아 복음침례교회는 말하즈 송굴라시빌리 대주교 아래에서 감독제와 정교회식 예배, 여성 성직을 받아들였다.",
+      "1999~2002년에는 파면된 정교회 신부가 이끄는 무리가 침례교·오순절·복음주의 교회를 잇달아 공격했다. 2014년 인구조사에서 개신교인은 약 2,500명(0.1%)에 그쳤고, 조지아 정교회가 헌법 협약으로 특권을 누리는 가운데 소수 교회들은 등록·재산·보상 문제를 제기해 왔다. 2024년 이후 해외 자금을 규제하는 법들이 잇달아 만들어지면서, 해외 지원에 기대 온 교회들의 활동도 영향을 받고 있다."
+    ],
+    "en": [
+      "Georgia has been an Orthodox Christian country since the fourth century; Protestantism arrived in the nineteenth century, when Georgia was part of the Russian Empire. In 1817 Swabians from Württemberg founded villages around Tbilisi and at today's Bolnisi, bringing the Lutheran church with them, and in 1867 Nikita Voronin, a Molokan, was baptised in the Kura River at Tbilisi, the starting point of the Russian Baptist movement. Baptist worship was at first held only in Russian; a Georgian-language church was founded in 1919.",
+      "The Soviet state took over all church property in 1929, closed Tbilisi's Lutheran church in 1933 and shot its pastor. In 1941, 23,580 people of German descent were deported to Central Asia, and the Lutheran community all but vanished. The Baptists survived, joined in 1944 by the Evangelical Christians. After independence in 1991 the Lutheran church revived and built the Church of Reconciliation in Tbilisi in the late 1990s, while the Evangelical Baptist Church of Georgia, under Archbishop Malkhaz Songulashvili, adopted bishops, Orthodox-style worship and women's ordination.",
+      "From 1999 to 2002 mobs led by a defrocked Orthodox priest attacked Baptist, Pentecostal and evangelical churches. The 2014 census counted about 2,500 Protestants (0.1%). The Georgian Orthodox Church holds privileges under a constitutional agreement, and smaller churches have raised registration, property and compensation issues. Since 2024 a series of laws restricting foreign funding has also affected churches that rely on support from abroad."
+    ],
+    "zh-TW": [
+      "喬治亞自4世紀起就是東正教國家，基督新教則是在19世紀俄羅斯帝國統治時期傳入。1817年，來自德國符騰堡的施瓦本人在提比里斯周邊和今日的博爾尼西等地建立村落，路德宗教會隨之扎根；1867年，出身莫洛坎派的沃羅寧（Nikita Voronin）在提比里斯的庫拉河受浸，成為俄羅斯浸信會運動的起點。浸信會最初只用俄語禮拜，直到1919年才成立喬治亞語教會。",
+      "蘇聯政府在1929年將教會財產收歸國有，1933年關閉提比里斯的路德宗教堂並槍決牧師。1941年，23,580名德裔居民被強制遷往中亞，路德宗群體幾乎消失。浸信會則在1944年與「福音派基督徒」合併後延續下來。1991年獨立後，路德宗在1990年代後期於提比里斯興建和解教堂而重新復興；喬治亞福音浸信會則在宋古拉什維利（Malkhaz Songulashvili）大主教帶領下，採行主教制、東正教式禮儀與女性聖職。",
+      "1999至2002年間，一名遭革職的東正教神父率領群眾接連攻擊浸信會、五旬節派與福音派教會。2014年人口普查中，基督新教徒約2,500人（0.1%）。喬治亞東正教會依憲法協議享有特權，少數教會則持續提出登記、財產與補償等問題。2024年以來，限制境外資金的法律陸續通過，也影響到倚賴海外支持的教會。"
+    ]
+  },
+  "events": [
+    {
+      "year": "1817–1819",
+      "from": 1817,
+      "to": 1819,
+      "tags": [
+        "mission",
+        "founding"
+      ],
+      "title": {
+        "ko": "슈바벤 루터교 이주민의 정착",
+        "en": "Swabian Lutheran settlers arrive",
+        "zh-TW": "施瓦本路德宗移民定居"
+      },
+      "text": {
+        "ko": "독일 뷔르템베르크에서 정치·종교·경제적 압박을 피해 떠난 슈바벤 사람들이 러시아 제국의 허가를 받아 캅카스로 이주했다. 조지아 블루실드 위원회 자료에 따르면 181명이 1817년 9월 21일 트빌리시에 도착해 남캅카스 최초의 독일인 마을 마리엔펠트를 세웠고, 이어 엘리자베트탈(지금의 아수레티), 카타리넨펠트(지금의 볼니시), 노이티플리스, 알렉산더도르프 등이 생겼다. 조지아 백과사전은 1818년 말까지 6곳, 다른 자료는 1819년까지 8곳의 마을이 세워졌다고 적는다.",
+        "en": "Swabians leaving political, religious and economic pressure in Württemberg moved to the Caucasus with the Russian Empire's permission. According to Blue Shield Georgia, 181 of them reached Tbilisi on 21 September 1817 and founded Marienfeld, the first German village in the South Caucasus, followed by Elisabethtal (today's Asureti), Katharinenfeld (today's Bolnisi), Neu-Tiflis, Alexanderdorf and others. The Georgian Encyclopedia counts six colonies by the end of 1818; another source counts eight by 1819.",
+        "zh-TW": "為躲避政治、宗教與經濟壓力而離開德國符騰堡的施瓦本人，經俄羅斯帝國許可遷往高加索。根據喬治亞藍盾委員會的資料，其中181人於1817年9月21日抵達提比里斯，建立南高加索第一個德國村落馬林費爾德（Marienfeld），接著又有伊莉莎白塔爾（今阿蘇雷提）、卡塔琳嫩費爾德（今博爾尼西）、新提弗利斯、亞歷山大村等村落。《喬治亞百科全書》記載到1818年底共有6個殖民村，另有資料稱1819年前已有8個。"
+      },
+      "sources": [
+        1,
+        2,
+        3
+      ],
+      "image": {
+        "file": "File:Kirche von Katharinenfeld.jpg",
+        "alt": {
+          "ko": "옛 카타리넨펠트(지금의 볼니시) 루터교회 건물, 지금은 체육관으로 쓰인다 (2010년 사진)",
+          "en": "The old Lutheran church of Katharinenfeld (today's Bolnisi), now a sports hall (2010 photo)",
+          "zh-TW": "卡塔琳嫩費爾德（今博爾尼西）的舊路德宗教堂，現為體育館（2010年照片）"
+        },
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Kirche_von_Katharinenfeld.jpg/960px-Kirche_von_Katharinenfeld.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Kirche_von_Katharinenfeld.jpg",
+        "width": 640,
+        "height": 471,
+        "author": "Traubenberger",
+        "license": "Public domain"
+      }
+    },
+    {
+      "year": "1867",
+      "from": 1867,
+      "tags": [
+        "mission",
+        "founding"
+      ],
+      "title": {
+        "ko": "트빌리시 쿠라강의 첫 러시아인 침례",
+        "en": "The first Russian Baptist baptism in Tbilisi's Kura River",
+        "zh-TW": "提比里斯庫拉河的第一位俄羅斯人受浸"
+      },
+      "text": {
+        "ko": "1867년 8월 몰로칸 출신의 니키타 보로닌이 티플리스(지금의 트빌리시) 근처 쿠라강에서 발트 지방 출신의 독일인 침례교도 마르틴 칼바이트에게 침례를 받았다. 스스로 침례교인이라 부른 첫 러시아인인 보로닌은 몇 년 안에 티플리스에서 첫 러시아어 침례교회를 이루었고, 1871년 합류한 바실리 파블로프와 바실리 이바노프는 러시아 침례교 운동의 개척자가 됐다. 조지아 복음침례교회는 1867년 8월 20일(조지아 백과사전)을 교회의 시작으로 삼으며, 1919년에는 조지아어로 예배하는 교회가 따로 세워졌다.",
+        "en": "In August 1867 Nikita Voronin, from the Molokan sect, was baptised in the Kura River near Tiflis (today's Tbilisi) by Martin Kalweit, a German Baptist from the Baltic provinces. Voronin, the first Russian to call himself a Baptist, formed the first Russian Baptist congregation in Tiflis within a few years, and Vasily Pavlov and Vasily Ivanov, who joined in 1871, became pioneers of the Russian Baptist movement. The Evangelical Baptist Church of Georgia dates its beginning to 20 August 1867 (Georgian Encyclopedia); a Georgian-language church followed in 1919.",
+        "zh-TW": "1867年8月，出身莫洛坎派的沃羅寧在提弗利斯（今提比里斯）附近的庫拉河，由來自波羅的海省份的德國浸信會信徒卡爾魏特（Martin Kalweit）施浸。沃羅寧是第一位自稱浸信會信徒的俄羅斯人，幾年內就在提弗利斯建立第一間俄語浸信會；1871年加入的帕夫洛夫（Vasily Pavlov）與伊凡諾夫（Vasily Ivanov）後來成為俄羅斯浸信會運動的開拓者。喬治亞福音浸信會以1867年8月20日（據《喬治亞百科全書》）為教會的起點，1919年另外成立以喬治亞語禮拜的教會。"
+      },
+      "sources": [
+        4,
+        5
+      ]
+    },
+    {
+      "year": "1894–1897",
+      "from": 1894,
+      "to": 1897,
+      "tags": [
+        "founding"
+      ],
+      "title": {
+        "ko": "트빌리시 성 베드로·바울 루터교회",
+        "en": "St Peter and Paul Lutheran Church in Tbilisi",
+        "zh-TW": "提比里斯聖彼得與保羅路德宗教堂"
+      },
+      "text": {
+        "ko": "1827년 요하네스 잘테트가 수석 목사로 임명되어 이주민들의 서로 다른 신앙 전통을 루터교회로 묶었고, 1834년 노이티플리스에 첫 교회가 세워졌다. 1894년 독일인 공동체의 돈으로 노이티플리스에 성 베드로·바울 교회 건축이 시작되어 1897년 문을 열었고, 리하르트 마이어가 목사가 됐다. O. J. 시몬손이 설계한 이 네오고딕 교회는 지금의 마르자니시빌리 광장 근처에 섰다.",
+        "en": "In 1827 Johannes Saltet was appointed chief pastor and brought the settlers' differing traditions together in the Lutheran church; the first church in Neu-Tiflis was built in 1834. Construction of the St Peter and Paul church, paid for by the German community, began in Neu-Tiflis in 1894, and it opened in 1897 with Richard Mayer as pastor. Designed by O. J. Simonson, the neo-Gothic church stood near today's Marjanishvili Square.",
+        "zh-TW": "1827年薩爾泰特（Johannes Saltet）被任命為首席牧師，將移民們不同的信仰傳統整合為路德宗教會；1834年在新提弗利斯建立第一座教堂。1894年，由德國社群出資的聖彼得與保羅教堂在新提弗利斯動工，1897年啟用，由邁爾（Richard Mayer）擔任牧師。這座由西蒙松（O. J. Simonson）設計的新哥德式教堂位於今日的馬爾賈尼什維利廣場附近。"
+      },
+      "sources": [
+        1,
+        2,
+        3
+      ],
+      "image": {
+        "file": "File:Deutsche kirche.jpg",
+        "alt": {
+          "ko": "1900년대 초 트빌리시의 독일 루터교회(성 베드로·바울 교회)",
+          "en": "The German Lutheran church (St Peter and Paul) in Tbilisi in the early 1900s",
+          "zh-TW": "1900年代初提比里斯的德國路德宗教堂（聖彼得與保羅教堂）"
+        },
+        "src": "https://upload.wikimedia.org/wikipedia/commons/7/76/Deutsche_kirche.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Deutsche_kirche.jpg",
+        "width": 640,
+        "height": 865,
+        "author": "Unknown author Uploaded to Fliker by Paata Vardanashvili from Tbilisi , Georgia",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+      }
+    },
+    {
+      "year": "1929–1945",
+      "from": 1929,
+      "to": 1945,
+      "tags": [
+        "persecution",
+        "politics"
+      ],
+      "title": {
+        "ko": "소련의 교회 몰수와 독일계 주민 추방",
+        "en": "Soviet confiscation and the deportation of the Germans",
+        "zh-TW": "蘇聯沒收教產與驅逐德裔居民"
+      },
+      "text": {
+        "ko": "1929년 모든 교회 재산이 국가 소유로 넘어갔다. 1933년 트빌리시의 성 베드로·바울 교회가 문을 닫았고 마이어 목사는 총살됐다. 독소전쟁이 시작된 뒤 1941년 10월 15일부터 11월 12일까지 독일계 주민 2만 3,580명이 중앙아시아로 강제 이주되면서 루터교 공동체는 사실상 사라졌고, 1945년 독일인 전쟁포로들이 교회 건물을 헐었다.",
+        "en": "In 1929 all church property passed to the state. Tbilisi's St Peter and Paul church was closed in 1933 and Pastor Mayer was shot. After the German invasion of the Soviet Union, 23,580 people of German descent were deported from Georgia to Central Asia between 15 October and 12 November 1941, which all but ended the Lutheran community, and in 1945 German prisoners of war were made to demolish the church.",
+        "zh-TW": "1929年，所有教會財產收歸國有。1933年，提比里斯的聖彼得與保羅教堂被關閉，邁爾牧師遭槍決。德蘇戰爭爆發後，1941年10月15日至11月12日間，23,580名德裔居民被強制遷往中亞，路德宗群體幾乎消失；1945年，德國戰俘被迫拆除這座教堂。"
+      },
+      "sources": [
+        2,
+        1,
+        3
+      ]
+    },
+    {
+      "year": "1944",
+      "from": 1944,
+      "tags": [
+        "split_union"
+      ],
+      "title": {
+        "ko": "복음주의 그리스도인과 침례교의 합류",
+        "en": "Evangelical Christians join the Baptists",
+        "zh-TW": "福音派基督徒與浸信會合併"
+      },
+      "text": {
+        "ko": "1944년 '복음주의 그리스도인'이 트빌리시 침례교 공동체에 합류했다. 이렇게 합쳐진 교회가 오늘날 조지아 복음침례교회의 뿌리가 됐다. 처음에는 조지아인 침례교인이 적어 러시아어로만 설교했고, 이후 오세티야인과 아르메니아인 침례교 공동체도 생겼다.",
+        "en": "In 1944 the 'Evangelical Christians' joined the Tbilisi Baptist community, and the united body is the root of today's Evangelical Baptist Church of Georgia. Because few Georgians were Baptists, preaching had at first been only in Russian; Ossetian and Armenian Baptist communities were also formed.",
+        "zh-TW": "1944年，「福音派基督徒」加入提比里斯浸信會群體，合併後的教會成為今日喬治亞福音浸信會的根源。由於早期喬治亞人浸信會信徒很少，講道最初只用俄語，後來也出現了奧塞提亞人和亞美尼亞人的浸信會群體。"
+      },
+      "sources": [
+        5
+      ]
+    },
+    {
+      "year": "1991–1997",
+      "from": 1991,
+      "to": 1997,
+      "tags": [
+        "founding",
+        "social"
+      ],
+      "title": {
+        "ko": "루터교회의 재건과 화해교회",
+        "en": "The Lutheran church revives: the Church of Reconciliation",
+        "zh-TW": "路德宗重建與和解教堂"
+      },
+      "text": {
+        "ko": "1991년 조지아에 남아 있던 독일계 주민들이 다시 자유롭게 모일 수 있게 되면서 루터교 공동체가 되살아났다. 1995~1997년 트빌리시 그라넬리 거리의 옛 독일인 묘지 자리에 화해교회가 세워졌는데, 조지아의 첫 복음주의 루터교 주교 게르트 훔멜이 건축을 주도하고 비용을 마련했다(블루실드 자료는 1999년으로 적는다). 교회는 트빌리시·루스타비·보르조미 등의 교구를 묶은 조지아 복음주의 루터교회로 자랐고, 1999년 세운 디아코니아 협회는 양로원과 무료 급식소, 무료 진료를 운영한다.",
+        "en": "From 1991 the Germans who remained in Georgia could meet freely again, and the Lutheran community revived. In 1995–1997 the Church of Reconciliation was built on the site of the old German cemetery on Graneli Street in Tbilisi, organised and funded by Gert Hummel, the first Evangelical Lutheran bishop of Georgia (Blue Shield Georgia dates it to 1999). The church grew into the Evangelical Lutheran Church in Georgia, uniting parishes in Tbilisi, Rustavi, Borjomi and elsewhere, and its diaconal society, founded in 1999, runs a nursing home, free canteens and free medical consultations.",
+        "zh-TW": "1991年起，留在喬治亞的德裔居民可以再次自由聚會，路德宗群體因而復興。1995至1997年，在提比里斯格拉內利街的舊德國人墓地原址建起和解教堂，由喬治亞第一任福音路德宗主教胡默爾（Gert Hummel）主導並籌措經費（喬治亞藍盾委員會的資料記為1999年）。教會發展為聯合提比里斯、魯斯塔維、博爾若米等堂區的喬治亞福音路德會，1999年成立的執事協會經營養老院、免費供餐與免費醫療諮詢。"
+      },
+      "sources": [
+        2,
+        3,
+        1
+      ],
+      "image": {
+        "file": "File:Ansicht lutherische Versöhnungskirche 1.jpg",
+        "alt": {
+          "ko": "트빌리시의 루터교 화해교회 (2018년 사진)",
+          "en": "The Lutheran Church of Reconciliation in Tbilisi (2018 photo)",
+          "zh-TW": "提比里斯的路德宗和解教堂（2018年照片）"
+        },
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Ansicht_lutherische_Vers%C3%B6hnungskirche_1.jpg/960px-Ansicht_lutherische_Vers%C3%B6hnungskirche_1.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Ansicht_lutherische_Vers%C3%B6hnungskirche_1.jpg",
+        "width": 640,
+        "height": 853,
+        "author": "Giftzwerg 88",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
+    },
+    {
+      "year": "1994–2005",
+      "from": 1994,
+      "to": 2005,
+      "tags": [
+        "founding",
+        "split_union"
+      ],
+      "title": {
+        "ko": "정교회 전통을 받아들인 복음침례교회",
+        "en": "A Baptist church takes on Orthodox forms",
+        "zh-TW": "吸收東正教傳統的福音浸信會"
+      },
+      "text": {
+        "ko": "1994년 서품을 받은 말하즈 송굴라시빌리가 2013년까지 조지아 복음침례교회를 이끌었다. 교회는 대주교와 주교를 두는 감독제를 받아들이고 향과 이콘, 수도회, 행렬과 순례 같은 정교회 전통을 예배에 들였으며, 1990년대 초 무렵부터 여성 성직자를 세웠다. 송굴라시빌리는 본인 이력서에 따르면 2005년 10월 15일(크리스채너티 투데이는 2006년) 대주교에 올랐다. 정교회식 예배와 여성 안수를 둘러싸고 일부는 교회를 떠나 독립 침례교회를 세우거나 오순절교회로 옮겼다.",
+        "en": "Malkhaz Songulashvili, ordained in 1994, led the Evangelical Baptist Church of Georgia until 2013. The church adopted an episcopal structure with an archbishop and bishops, brought Orthodox traditions such as incense, icons, a monastic order, processions and pilgrimages into its worship, and from around the early 1990s ordained women. According to his CV, Songulashvili was installed as archbishop on 15 October 2005 (Christianity Today gives 2006). The Orthodox-style liturgy and women's ordination led some members to leave and form independent Baptist churches or join Pentecostals.",
+        "zh-TW": "1994年受按立的宋古拉什維利帶領喬治亞福音浸信會直到2013年。教會採行設有大主教與主教的主教制，把焚香、聖像、修會、遊行與朝聖等東正教傳統帶入禮拜，並約自1990年代初開始按立女性聖職。根據他本人的履歷，宋古拉什維利於2005年10月15日就任大主教（《今日基督教》記為2006年）。東正教式禮儀與女性按立使部分信徒離開，另立獨立浸信會或轉入五旬節教會。"
+      },
+      "sources": [
+        6,
+        8,
+        9,
+        13
+      ]
+    },
+    {
+      "year": "1999–2002",
+      "from": 1999,
+      "to": 2002,
+      "tags": [
+        "persecution"
+      ],
+      "title": {
+        "ko": "므칼라비시빌리 무리의 소수 교회 공격",
+        "en": "Mob attacks led by Basil Mkalavishvili",
+        "zh-TW": "姆卡拉維什維利率眾攻擊少數教會"
+      },
+      "text": {
+        "ko": "1999년 무렵부터 정교회에서 파면된 바실 므칼라비시빌리 신부가 이끄는 무리가 여호와의 증인과 오순절·복음주의 교회, 침례교 연합을 잇달아 공격했고, 미국 의회 헬싱키위원회에 따르면 경찰은 대부분 막지 않았다. 2001년에는 오순절교회 성가대 연습을 습격해 신자 12명이 크게 다쳤고, 2002년 2월에는 약 150명이 버스 세 대로 몰려와 침례교 창고의 성경과 신앙 서적을 불태웠다(크리스채너티 투데이는 침례교 성경 1만 7,000권으로 적었다). 므칼라비시빌리는 뒤에 징역 6년을 선고받았다.",
+        "en": "From about 1999 mobs led by Basil Mkalavishvili, a defrocked Orthodox priest, attacked Jehovah's Witnesses, Pentecostal and evangelical churches and the Baptist Union, and according to the US Helsinki Commission the police largely failed to stop them. In 2001 a raid on a Pentecostal choir practice seriously injured twelve members, and in February 2002 about 150 of his followers arrived in three buses and burned Bibles and Christian literature from a Baptist warehouse (17,000 Baptist Bibles, according to Christianity Today). Mkalavishvili was later sentenced to six years in prison.",
+        "zh-TW": "約自1999年起，遭東正教會革職的神父姆卡拉維什維利（Basil Mkalavishvili）率眾接連攻擊耶和華見證人、五旬節派與福音派教會及浸信會聯會；據美國國會赫爾辛基委員會，警方大多未加制止。2001年，他們襲擊五旬節教會的詩班練習，造成12名信徒重傷；2002年2月，約150人搭三輛巴士前來，焚燒浸信會倉庫中的聖經與信仰書籍（《今日基督教》稱有1萬7,000本浸信會聖經）。姆卡拉維什維利後來被判刑6年。"
+      },
+      "sources": [
+        10,
+        8
+      ]
+    },
+    {
+      "year": "2001",
+      "from": 2001,
+      "tags": [
+        "bible"
+      ],
+      "title": {
+        "ko": "세계성서공회연합의 새 조지아어 성경",
+        "en": "The United Bible Societies' New Georgian Bible",
+        "zh-TW": "聖經公會聯合會的新喬治亞語聖經"
+      },
+      "text": {
+        "ko": "말하즈 송굴라시빌리는 1986~1989년 조지아 정교회의 현대 조지아어 성경 번역에 참여했고, 1996~2001년에는 세계성서공회연합(UBS) 조지아 대표부의 번역자로 일하며 2001년 UBS판 '새 조지아어 성경'을 공동 번역해 펴냈다. 2018년에는 그가 옮긴 해설 붙은 신약 의미 중심 번역이 UBS 조지아 사무소에서 나왔다.",
+        "en": "Malkhaz Songulashvili worked on the Georgian Orthodox Church's modern Georgian Bible translation in 1986–1989 and, as translator for the United Bible Societies' representation in Georgia in 1996–2001, co-translated the UBS edition of the New Georgian Bible published in 2001. In 2018 the UBS office in Georgia published his meaning-based New Testament translation with commentary.",
+        "zh-TW": "宋古拉什維利曾於1986至1989年參與喬治亞東正教會的現代喬治亞語聖經翻譯；1996至2001年擔任聖經公會聯合會（UBS）喬治亞代表處的譯者，共同翻譯了2001年出版的UBS版《新喬治亞語聖經》。2018年，UBS喬治亞辦公室出版了他以意義為本、附有註解的新約譯本。"
+      },
+      "sources": [
+        6,
+        7
+      ]
+    },
+    {
+      "year": "2008",
+      "from": 2008,
+      "tags": [
+        "social"
+      ],
+      "title": {
+        "ko": "여성 주교 루수단 고치리제",
+        "en": "Rusudan Gotsiridze becomes a bishop",
+        "zh-TW": "女性主教戈齊里澤"
+      },
+      "text": {
+        "ko": "2008년 루수단 고치리제가 조지아 복음침례교회의 주교로 서임됐다. 위키백과는 그를 조지아 최초의 여성 침례교 주교로 소개한다. 그는 2000~2005년 교회 여성부를 이끌었고, 종교적 소수자와 여성 인권 활동으로 2014년 미국 국무부의 '용기 있는 국제 여성상'을 받았다.",
+        "en": "In 2008 Rusudan Gotsiridze was ordained a bishop of the Evangelical Baptist Church of Georgia; Wikipedia describes her as the first female Baptist bishop in Georgia. She had led the church's women's department in 2000–2005, and her work on religious minorities and women's rights earned her the US State Department's International Women of Courage Award in 2014.",
+        "zh-TW": "2008年，戈齊里澤（Rusudan Gotsiridze）受按立為喬治亞福音浸信會主教；維基百科稱她為喬治亞第一位女性浸信會主教。她曾於2000至2005年帶領教會婦女部，並因投身宗教少數群體與女性權益工作，於2014年獲美國國務院頒發「國際婦女勇氣獎」。"
+      },
+      "sources": [
+        11,
+        12,
+        9
+      ],
+      "image": {
+        "file": "File:Rusudan Gotsiridze, Bishop of the Evangelical Baptist Church of Georgia - 2014 IWOC Awardee.png",
+        "alt": {
+          "ko": "2014년 '용기 있는 국제 여성상' 수상자 루수단 고치리제 주교 (미국 국무부 사진)",
+          "en": "Bishop Rusudan Gotsiridze, 2014 International Women of Courage awardee (US State Department photo)",
+          "zh-TW": "2014年「國際婦女勇氣獎」得主戈齊里澤主教（美國國務院照片）"
+        },
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Rusudan_Gotsiridze%2C_Bishop_of_the_Evangelical_Baptist_Church_of_Georgia_-_2014_IWOC_Awardee.png/960px-Rusudan_Gotsiridze%2C_Bishop_of_the_Evangelical_Baptist_Church_of_Georgia_-_2014_IWOC_Awardee.png",
+        "page": "https://commons.wikimedia.org/wiki/File:Rusudan_Gotsiridze,_Bishop_of_the_Evangelical_Baptist_Church_of_Georgia_-_2014_IWOC_Awardee.png",
+        "width": 640,
+        "height": 743,
+        "author": "U.S. Government (Department of State)",
+        "license": "Public domain"
+      }
+    },
+    {
+      "year": "2012–2013",
+      "from": 2012,
+      "to": 2013,
+      "tags": [
+        "split_union"
+      ],
+      "title": {
+        "ko": "분리와 대주교의 사임",
+        "en": "A breakaway association and the archbishop's resignation",
+        "zh-TW": "分裂與大主教辭任"
+      },
+      "text": {
+        "ko": "크리스채너티 투데이에 따르면 2012년 10월 조지아 복음침례교회를 떠난 목회자 6명과 교회 30곳, 성인 교인 약 800명이 '조지아 복음침례교 협회'를 공식 출범시켰고, 모스크바에 본부를 둔 유로-아시아 침례교 연맹이 이들을 받아들였다. 송굴라시빌리는 2013년 12월 20일 대주교직에서 물러나 트빌리시 수도주교 겸 평화대성당 담임목사가 됐다. 트빌리시 제1침례교회에서 출발한 평화대성당에는 그리스도교·유대교·이슬람 공동체가 함께 모인다.",
+        "en": "According to Christianity Today, in October 2012 six pastors, 30 churches and about 800 adult members who had left the Evangelical Baptist Church of Georgia formally launched the Evangelical Baptist Association of Georgia, which the Moscow-based Euro-Asian Federation admitted. On 20 December 2013 Songulashvili resigned as archbishop and became Metropolitan Bishop of Tbilisi and senior pastor of Peace Cathedral, the former First Baptist Church, which is home to Christian, Jewish and Muslim congregations.",
+        "zh-TW": "據《今日基督教》報導，2012年10月，離開喬治亞福音浸信會的6位牧師、30間教會和約800名成年信徒正式成立「喬治亞福音浸信會協會」，並獲總部設在莫斯科的歐亞浸信會聯盟接納。2013年12月20日，宋古拉什維利辭去大主教職務，改任提比里斯都主教兼和平大教堂主任牧師；由第一浸信會發展而來的和平大教堂，是基督教、猶太教與伊斯蘭教群體共同聚會的地方。"
+      },
+      "sources": [
+        8,
+        6,
+        19
+      ]
+    }
+  ],
+  "issues": [
+    {
+      "asOf": "2024",
+      "tags": [
+        "statistics"
+      ],
+      "title": {
+        "ko": "인구 0.1% 안팎의 개신교인",
+        "en": "Protestants: about 0.1% of the population",
+        "zh-TW": "基督新教徒約占人口0.1%"
+      },
+      "text": {
+        "ko": "2014년 인구조사(압하지야·남오세티야 점령지 제외)에서 개신교인이라고 답한 사람은 약 2,500명으로 인구 371만 3,800명의 0.1%였다. 정교회는 83.4%, 무슬림 10.7%, 아르메니아 사도교회 2.9%였다. 2026년 6월 발표된 2024년 인구조사 주요 결과는 정교회 82.0%(322만 3,206명), 무슬림 11.1%(43만 7,458명)를 밝혔지만 개신교를 따로 나누지 않았다. 미국 국무부는 침례교와 오순절교회 같은 '비전통' 집단이 나머지 3% 안에서 늘고 있다고 적었다.",
+        "en": "In the 2014 census (which could not cover the occupied territories of Abkhazia and South Ossetia), about 2,500 people, 0.1% of a population of 3,713,800, said they were Protestant; 83.4% were Orthodox, 10.7% Muslim and 2.9% Armenian Apostolic. The main results of the 2024 census, published in June 2026, give 82.0% Orthodox (3,223,206) and 11.1% Muslim (437,458) but do not list Protestants separately. The US State Department notes growing numbers of 'nontraditional' groups such as Baptists and Pentecostals within the remaining 3%.",
+        "zh-TW": "2014年人口普查（無法涵蓋被占領的阿布哈茲與南奧塞提亞）中，自稱基督新教徒者約2,500人，占總人口371萬3,800人的0.1%；東正教徒占83.4%，穆斯林10.7%，亞美尼亞使徒教會2.9%。2026年6月公布的2024年人口普查主要結果顯示，東正教徒占82.0%（322萬3,206人）、穆斯林占11.1%（43萬7,458人），但未單獨列出基督新教。美國國務院指出，在其餘3%之中，浸信會與五旬節派等「非傳統」群體人數正在增加。"
+      },
+      "sources": [
+        15,
+        16,
+        17
+      ]
+    },
+    {
+      "asOf": "2019",
+      "tags": [
+        "statistics",
+        "split_union"
+      ],
+      "title": {
+        "ko": "엇갈리는 교인 수와 침례교회의 갈등",
+        "en": "Disputed membership figures and Baptist divisions",
+        "zh-TW": "說法不一的信徒人數與浸信會內部衝突"
+      },
+      "text": {
+        "ko": "조지아 복음침례교회 교인 수는 자료마다 다르다. 조지아 백과사전은 2008년 5,000명 넘게, 유라시아넷은 2012년 약 4,000명으로 적었다. 크리스채너티 투데이(2013)는 송굴라시빌리가 공동체를 1만 7,000명으로 말한 반면, 오퍼레이션 월드(2010)는 교인 5,796명(관계자 포함 약 1만 5,600명), 한 선교사는 성인 교인 약 2,000명으로 추산했다고 전했다. 유럽침례교연맹(EBF)은 교회 안 갈등이 깊어지고 지도부 결정과 교회들의 법적 지위가 불분명하다며 2019년 10월 이 교회의 회원 자격을 1년간 정지했다.",
+        "en": "Figures for the Evangelical Baptist Church of Georgia vary. The Georgian Encyclopedia gave over 5,000 members in 2008 and Eurasianet about 4,000 in 2012. Christianity Today (2013) reported Songulashvili's claim of a community of 17,000, against Operation World's 2010 figure of 5,796 members (about 15,600 including affiliates) and a missionary's estimate of about 2,000 adult members. In October 2019 the European Baptist Federation suspended the church's membership for a year, citing escalating conflict among its churches, disputed leadership decisions and the uncertain legal status of most congregations.",
+        "zh-TW": "喬治亞福音浸信會的信徒人數說法不一。《喬治亞百科全書》記載2008年逾5,000人，Eurasianet則稱2012年約4,000人。《今日基督教》（2013）報導，宋古拉什維利稱群體有1萬7,000人，而《宣教世界》（Operation World）2010年的數字為會友5,796人（含相關者約1萬5,600人），一位宣教士則估計成年會友約2,000人。2019年10月，歐洲浸信會聯盟（EBF）以教會內部衝突升高、領導層決定有爭議及多數教會法律地位不明為由，暫停該教會會籍一年。"
+      },
+      "sources": [
+        5,
+        9,
+        8,
+        14
+      ]
+    },
+    {
+      "asOf": "2023",
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "정교회의 특권과 소수 교회의 법적 지위",
+        "en": "Orthodox privileges and the legal standing of minority churches",
+        "zh-TW": "東正教特權與少數教會的法律地位"
+      },
+      "text": {
+        "ko": "2002년 헌법 협약은 조지아 정교회에만 세금 면제와 국가 보조금, 국유 재산 직접 매입 같은 특권을 준다. 2011년 민법 개정으로 소수 종교도 공법인으로 등록할 수 있게 됐지만(당시 수백 명이 반대 시위를 했다), 공법인 등록에는 조지아와의 역사적 연고나 유럽평의회 회원국의 인정이 필요하다. 미국 국무부 2023년 보고서에 따르면 소련 시대 피해 보상은 무슬림·가톨릭·아르메니아 사도교회·유대교 네 집단에만 주어져 루터교회 제외가 비판받았고, 조지아 복음침례교회 일부 교인은 포괄적 종교법 초안이 종교 간 위계를 만들 수 있다며 반대했다.",
+        "en": "The 2002 constitutional agreement gives the Georgian Orthodox Church alone privileges such as tax exemptions, state subsidies and direct purchase of state property. A 2011 civil code amendment let minority religions register as public-law entities (hundreds protested at the time), but that status requires a historic link to Georgia or recognition in Council of Europe member states. According to the State Department's 2023 report, Soviet-era compensation goes only to the Muslim, Catholic, Armenian Apostolic and Jewish communities, and the exclusion of the Evangelical Lutheran Church was criticised; some members of the Evangelical Baptist Church opposed a draft general law on religion, saying it would create a hierarchy of religious groups.",
+        "zh-TW": "2002年的憲法協議只賦予喬治亞東正教會免稅、國家補助及直接購買國有財產等特權。2011年民法修正後，少數宗教也能登記為公法法人（當時有數百人抗議），但登記須證明與喬治亞的歷史連結或獲歐洲理事會成員國承認。根據美國國務院2023年報告，蘇聯時期的損害補償只發給穆斯林、天主教、亞美尼亞使徒教會與猶太教四個群體，福音路德會被排除在外而受批評；部分喬治亞福音浸信會成員則反對宗教法草案，認為它會在宗教團體之間形成位階。"
+      },
+      "sources": [
+        9,
+        17
+      ]
+    },
+    {
+      "asOf": "2026",
+      "tags": [
+        "politics",
+        "persecution"
+      ],
+      "title": {
+        "ko": "해외 자금 규제법과 교회",
+        "en": "Foreign-funding laws and the churches",
+        "zh-TW": "境外資金管制法與教會"
+      },
+      "text": {
+        "ko": "2024년 5월 의회는 수입의 20% 넘게 해외에서 받는 단체를 '외국 세력의 이익을 대변하는 단체'로 등록하게 하는 법을 통과시켰고(6월 3일 시행), 2025년 4월에는 외국 대리인 등록법과 해외 보조금 정부 사전 승인제를 도입했다. 휴먼라이츠워치에 따르면 2026년 3월 개정으로 승인 없는 해외 자금 수령에 최대 6년의 형사처벌이 더해졌다. 포럼 18은 루수단 고치리제 주교, 미등록 조지아 복음교회의 자알 트케셸라시빌리 목사, 미국 성공회 트빌리시 회중 등이 이 법의 적용을 우려했다고 전했고, 침례교 매체 BNG는 난민과 빈민 사역에 해외 자금을 쓰는 평화대성당도 영향을 받을 것이라고 보도했다.",
+        "en": "In May 2024 parliament passed a law requiring groups that receive more than 20% of their income from abroad to register as 'serving the interests of a foreign power' (in force from 3 June), and in April 2025 it added a Foreign Agents Registration Act and prior government approval for foreign grants. According to Human Rights Watch, March 2026 amendments added criminal penalties of up to six years for taking unapproved foreign funding. Forum 18 reported concern about the law from Bishop Rusudan Gotsiridze, Pastor Zaal Tkeshelashvili of the unregistered Evangelical Church of Georgia and the Episcopal congregation in Tbilisi, and Baptist News Global reported that Peace Cathedral, which relies on foreign money for its work with refugees and the poor, expected to be affected.",
+        "zh-TW": "2024年5月，國會通過法律，要求境外收入超過20%的團體登記為「代表外國勢力利益的組織」（6月3日生效）；2025年4月又通過《外國代理人登記法》並規定境外捐助須事先獲政府批准。據人權觀察，2026年3月的修正對未經批准收受境外資金者增訂最高6年的刑罰。Forum 18報導，戈齊里澤主教、未登記的喬治亞福音教會牧師特克謝拉什維利（Zaal Tkeshelashvili）以及提比里斯的美國聖公會會眾都對此法表示憂慮；浸信會媒體BNG則報導，倚賴境外資金服事難民與貧民的和平大教堂預期也將受到影響。"
+      },
+      "sources": [
+        18,
+        19,
+        20
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "German Villages Lost in Tbilisi",
+      "publisher": "Blue Shield Georgia (2016-06-13)",
+      "url": "https://blueshield.ge/?p=6472",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 2,
+      "title": "Evangelical Lutheran Church in Georgia",
+      "publisher": "Georgian Encyclopedia",
+      "url": "https://georgianencyclopedia.ge/en/form_eng/718",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 3,
+      "title": "Tbilisi Evangelical-Lutheran Church",
+      "publisher": "Georgia.to",
+      "url": "https://georgia.to/places-to-go/tbilisi/evangelical-lutheran-church/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 4,
+      "title": "Baptist Beginnings in Russia and Ukraine (Heather J. Coleman)",
+      "publisher": "Baptist History & Heritage Society (Baptist History & Heritage, vol. 47 no. 1, 2007)",
+      "url": "https://thebhhs.org/?p=2550",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 5,
+      "title": "Evangelical Baptist Church in Georgia",
+      "publisher": "Georgian Encyclopedia",
+      "url": "https://georgianencyclopedia.ge/en/form_eng/716",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 6,
+      "title": "The Most Rev'd Dr Malkhaz Songulashvili: Curriculum Vitae",
+      "publisher": "Ilia State University",
+      "url": "https://faculty.iliauni.edu.ge/wp-content/uploads/2018/02/Songulashvili-Malkhaz.pdf",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 7,
+      "title": "Malkhaz Songhulashvli",
+      "publisher": "Ilia State University, Faculty of Arts and Sciences",
+      "url": "https://faculty.iliauni.edu.ge/arts/malkhaz-songulashvli/?lang=en",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 8,
+      "title": "The Baptist Bearing Robes and Incense (William E. Yoder)",
+      "publisher": "Christianity Today (June 2013)",
+      "url": "https://christianitytoday.com/2013/06/georgia-baptist-bearing-robes-and-incense",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 9,
+      "title": "Georgia: Female Bishop Offers Model For Religious Tolerance (Giorgi Lomsadze)",
+      "publisher": "Eurasianet, via Eurasia Review (2012-03-15)",
+      "url": "https://www.eurasiareview.com/15032012-georgia-female-bishop-offers-model-for-religious-tolerance/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 10,
+      "title": "Georgian Government Complicity in Mob Violence against Minority Religious Groups (H. Knox Thames)",
+      "publisher": "Commission on Security and Cooperation in Europe (US Helsinki Commission), 2002-05-03",
+      "url": "https://www.csce.gov/articles/georgian-government-complicity-in-mob-violence-against-minority-religious-groups",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 11,
+      "title": "Rusudan Gotsiridze",
+      "publisher": "Heinrich-Böll-Stiftung, Feminism and Gender Democracy (2014-10-22)",
+      "url": "https://feminism-boell.org/en/2014/10/22/rusudan-gotsiridze",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 12,
+      "title": "Rusudan Gotsiridze",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Rusudan_Gotsiridze",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 13,
+      "title": "A Response to Songulashvili from Georgian Evangelicals",
+      "publisher": "East-West Church Report, vol. 25 no. 1",
+      "url": "https://eastwestreport.org/recent/578-a-response-to-songulashvili-from-georgian-evangelicals",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 14,
+      "title": "EBF Suspends Membership of the Evangelical Baptist Church of Georgia",
+      "publisher": "European Baptist Federation (2019-10-02)",
+      "url": "https://www.ebf.org/post/ebf-suspends-membership-of-the-evangelical-baptist-church-of-georgia",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 15,
+      "title": "2014 General Population Census: Main Results",
+      "publisher": "National Statistics Office of Georgia (Geostat), 2016-04-28",
+      "url": "https://geostat.ge/media/22759/Census_release_ENG_2016.pdf",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 16,
+      "title": "Main Results of the 2024 Population and Agricultural Census",
+      "publisher": "National Statistics Office of Georgia (Geostat), 2026-06-22",
+      "url": "https://geostat.ge/media/80541/Main-Results-of-the-2024-Population-and-Agricultural-Census.pdf",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 17,
+      "title": "2023 Report on International Religious Freedom: Georgia",
+      "publisher": "U.S. Department of State (2024-06-26), via ecoi.net",
+      "url": "https://www.ecoi.net/de/dokument/2111868.html",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 18,
+      "title": "Georgia: Government's \"real purpose\" not to ensure public transparency \"but to exert control\" (Felix Corley)",
+      "publisher": "Forum 18 (2024-06-11), via ecoi.net",
+      "url": "https://www.ecoi.net/en/document/2111259.html",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 19,
+      "title": "Call to prayer issued for minority religions in Republic of Georgia (Jeff Brumley)",
+      "publisher": "Baptist News Global (2024-07-02)",
+      "url": "https://baptistnews.com/article/call-to-prayer-issued-for-minority-religions-in-republic-of-georgia/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 20,
+      "title": "Georgia: New Laws Devastate Independent Civic Groups",
+      "publisher": "Human Rights Watch (2026-07-09)",
+      "url": "https://www.hrw.org/news/2026/07/08/georgia-new-laws-devastate-independent-civic-groups",
+      "accessed": "2026-12-08"
+    }
+  ]
+}
