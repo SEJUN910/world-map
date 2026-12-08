@@ -1,0 +1,706 @@
+{
+  "country": "kp",
+  "status": "published",
+  "updated": "2026-12-08",
+  "firstYear": 1884,
+  "title": {
+    "ko": "북한 개신교 역사",
+    "en": "History of Protestantism in North Korea",
+    "zh-TW": "北韓基督新教歷史"
+  },
+  "summary": {
+    "ko": "소래와 평양에서 자라난 초기 교회, 해방 뒤 신자들의 남하와 교회의 소멸, 국가가 관리하는 조선그리스도교련맹과 평양의 교회들, 지하 신자와 억류 선교사 문제까지 북한 개신교의 흐름을 정리했습니다.",
+    "en": "Protestant history in North Korea: the early churches of Sorae and Pyongyang, the flight south and the disappearance of churches after 1945, the state-run Korean Christian Federation, and today's hidden believers and detained missionaries.",
+    "zh-TW": "從松川與平壤的早期教會、1945年後信徒南遷與教會消失，到國家管理的朝鮮基督教聯盟與平壤的教會，以及地下信徒與被扣押宣教士的問題，整理北韓基督新教的發展。"
+  },
+  "overview": {
+    "ko": [
+      "지금의 북한 지역은 한때 한국 개신교의 중심이었다. 1880년대 황해도 소래에 한국인 스스로 세운 신앙 공동체가 생겼고, 1893년 선교사 마펫이 정착한 평양은 장대현교회와 숭실학교를 중심으로 성장했다. 1907년 평양 대부흥을 거치며 평양은 '동방의 예루살렘'으로 불렸고, 1942년 전국 2,000여 교회 가운데 다수가 북쪽에 있었다.",
+      "1945년 분단 뒤 북쪽에 들어선 정권은 1946년 토지개혁을 실시하고, 같은 해 국가의 관리를 받는 북조선기독교연맹(지금의 조선그리스도교련맹)을 세웠다. 많은 개신교인이 1946~1953년 사이 남쪽으로 내려갔고, 한국전쟁 뒤 1950년대 중반에는 공개적으로 문을 연 교회가 하나도 남지 않았다고 연구자들은 본다. 1980년대 들어 연맹이 성경과 찬송가를 펴내고 평양에 봉수교회(1988)와 칠골교회(1989)를 세웠지만, 이 교회들의 성격을 두고는 평가가 엇갈린다.",
+      "유엔 북한인권조사위원회(2014)는 국가가 통제하는 교회 밖의 기독교인이 박해받는다고 결론지었고, 2020년 반동사상문화배격법 제정 뒤 처벌이 무거워졌다는 보고가 이어진다. 기독교인 수는 북한 측이 밝힌 1만여 명부터 외부 단체가 추정한 40만 명까지 크게 엇갈리며, 2013~2014년 억류된 한국인 선교사 3명의 생사는 확인되지 않고 있다."
+    ],
+    "en": [
+      "The territory of today's North Korea was once the heartland of Korean Protestantism. In the 1880s Koreans themselves founded a community of believers at Sorae in Hwanghae Province, and Pyongyang, where the missionary Samuel Moffett settled in 1893, grew around Jangdaehyeon Church and the Sungsil school. After the Great Revival of 1907 Pyongyang was called the 'Jerusalem of the East', and in 1942 most of the country's 2,000-plus churches were in the north.",
+      "After the division of 1945, the regime in the north carried out land reform in 1946 and in the same year set up the state-supervised North Korean Christian Federation, today's Korean Christian Federation. Many Protestants moved south between 1946 and 1953, and researchers say that by the mid-1950s, after the Korean War, not a single church was left openly functioning. In the 1980s the Federation published a Bible and hymnal and built Bongsu Church (1988) and Chilgol Church (1989) in Pyongyang, though views differ on what these churches represent.",
+      "The UN Commission of Inquiry (2014) concluded that Christians outside the state-controlled churches are persecuted, and reports since the 2020 Reactionary Ideology and Culture Rejection Act describe heavier punishments. Estimates of the number of Christians range from about 10,000, as North Korea states, to 400,000, as outside groups estimate, and the fate of three South Korean missionaries detained in 2013–2014 remains unknown."
+    ],
+    "zh-TW": [
+      "今日北韓所在的地區，曾是韓國基督新教的中心。1880年代，韓國人自己在黃海道松川（소래）建立了信仰群體；1893年宣教士馬布三悅（Samuel Moffett）定居平壤後，平壤以章臺峴教會和崇實學校為中心發展。經過1907年平壤大復興，平壤被稱為「東方的耶路撒冷」；1942年全國2,000多間教會中，多數位於北部。",
+      "1945年南北分裂後，北方政權於1946年實施土地改革，同年成立受國家管理的北朝鮮基督教聯盟（即今日的朝鮮基督教聯盟）。1946至1953年間，許多新教徒南遷；研究者認為，韓戰之後到1950年代中期，已沒有任何一間教會公開運作。1980年代，該聯盟出版聖經與詩歌，並在平壤興建鳳岫教會（1988）與七谷教會（1989），但外界對這些教會的性質看法分歧。",
+      "聯合國北韓人權調查委員會（2014）認定，在國家控制的教會之外，基督徒遭到迫害；2020年《反動思想文化排斥法》通過後，也陸續有處罰加重的報告。對基督徒人數的估計差距很大，從北韓方面所稱的約1萬人到外部團體估計的40萬人不等；2013至2014年被扣押的三名韓國宣教士至今生死未明。"
+    ]
+  },
+  "events": [
+    {
+      "year": "1884",
+      "from": 1884,
+      "tags": [
+        "founding"
+      ],
+      "title": {
+        "ko": "소래: 북녘 땅의 첫 신앙 공동체",
+        "en": "Sorae: the first community in the north",
+        "zh-TW": "松川：北方的第一個信仰群體"
+      },
+      "text": {
+        "ko": "만주에서 신앙을 갖게 된 서상륜이 동생 서경조와 함께 지금은 북한 땅인 황해도 장연 소래(송천)에 교회를 세웠다. 한국인이 세운 첫 개신교회로 꼽히며, 설립 연도는 한국민족문화대백과사전이 1884년으로 적지만 자료에 따라 1883년이나 1885년으로도 본다. 초기 한국 교회 전체의 흐름은 한국 페이지에 정리했다.",
+        "en": "Seo Sang-ryun, who had become a Christian in Manchuria, founded a church with his brother Seo Gyeong-jo at Sorae (Songcheon) in Jangyeon, Hwanghae Province, now in North Korea. It is regarded as the first Protestant church founded by Koreans; the Encyclopedia of Korean Culture dates it to 1884, while other sources give 1883 or 1885. The wider early history is on the South Korea page.",
+        "zh-TW": "在滿洲信主的徐相崙與弟弟徐景祚，在今屬北韓的黃海道長淵松川（소래）建立教會。這被視為韓國人自己建立的第一間基督新教教會；《韓國民族文化大百科事典》記為1884年，其他資料則有1883年或1885年的說法。早期韓國教會的整體發展，請見韓國頁面。"
+      },
+      "sources": [
+        1,
+        2
+      ],
+      "image": {
+        "file": "File:Sorae korea church 1895.jpeg",
+        "alt": {
+          "ko": "1895년 한국인 신자들이 황해도 소래에 지은 예배당",
+          "en": "The church Korean believers built at Sorae, Hwanghae Province, in 1895",
+          "zh-TW": "1895年韓國信徒在黃海道松川興建的禮拜堂"
+        },
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Sorae_korea_church_1895.jpeg/960px-Sorae_korea_church_1895.jpeg",
+        "page": "https://commons.wikimedia.org/wiki/File:Sorae_korea_church_1895.jpeg",
+        "width": 640,
+        "height": 505,
+        "author": "Lillias H. Underwood",
+        "license": "Public domain"
+      }
+    },
+    {
+      "year": "1893–1897",
+      "from": 1893,
+      "to": 1897,
+      "tags": [
+        "mission",
+        "founding",
+        "social"
+      ],
+      "title": {
+        "ko": "평양 선교의 시작: 장대현교회와 숭실학교",
+        "en": "Mission in Pyongyang: Jangdaehyeon Church and Sungsil",
+        "zh-TW": "平壤宣教的開始：章臺峴教會與崇實學校"
+      },
+      "text": {
+        "ko": "1893년 미국 북장로회 선교사 마펫(마포삼열)이 평양에 정착해 한석진을 조사로 삼아 널다리(판동)에 예배 처소를 열었고, 이 교회는 1899년 장대현교회로 이름을 바꿨다. 1897년에는 선교사 베어드가 평양에 숭실학교를 세웠고, 1906년 대학부를 열었다.",
+        "en": "In 1893 Samuel Moffett, a missionary of the American Northern Presbyterian Church, settled in Pyongyang and, with Han Seok-jin as his helper, opened a meeting place at Neoldari (Pandong); in 1899 the church was renamed Jangdaehyeon Church. In 1897 missionary William Baird founded the Sungsil school in Pyongyang, which opened a college department in 1906.",
+        "zh-TW": "1893年，美國北長老會宣教士馬布三悅定居平壤，以韓錫晉為助手，在板洞（널다리）開設聚會所，這間教會於1899年改名為章臺峴教會。1897年，宣教士裴緯良（William Baird）在平壤創辦崇實學校，1906年開設大學部。"
+      },
+      "sources": [
+        3,
+        4
+      ]
+    },
+    {
+      "year": "1907–1945",
+      "from": 1907,
+      "to": 1945,
+      "tags": [
+        "revival",
+        "statistics"
+      ],
+      "title": {
+        "ko": "'동방의 예루살렘' 평양",
+        "en": "Pyongyang, 'Jerusalem of the East'",
+        "zh-TW": "「東方的耶路撒冷」平壤"
+      },
+      "text": {
+        "ko": "1907년 1월 장대현교회 연합사경회에서 시작된 평양 대부흥(자세한 내용은 한국 페이지)을 거치며 평양은 '동방의 예루살렘'으로 불렸다. 1942년 전국의 2,000여 교회는 대부분 장로교였고 다수가 북쪽에 있었으며, 평양은 성인 인구의 25~30%가 교회에 다녔다는 추산도 있다. 숭실학교는 신사참배 문제 등으로 1938년 문을 닫았다.",
+        "en": "After the Great Revival that began at a joint Bible class at Jangdaehyeon Church in January 1907 (see the South Korea page), Pyongyang came to be called the 'Jerusalem of the East'. In 1942 the country's more than 2,000 churches were mostly Presbyterian and mostly in the north, and one estimate puts church-going Christians at 25–30% of Pyongyang's adults. The Sungsil school closed in 1938 over the shrine-worship issue and colonial school rules.",
+        "zh-TW": "1907年1月章臺峴教會聯合查經會引發平壤大復興（詳見韓國頁面）之後，平壤被稱為「東方的耶路撒冷」。1942年全國2,000多間教會大多屬長老會，且多數在北部；也有估計指出，平壤成年人口中有25至30%上教會。崇實學校因神社參拜問題與殖民地學校法令，於1938年停辦。"
+      },
+      "sources": [
+        5,
+        6,
+        7,
+        4
+      ]
+    },
+    {
+      "year": "1946",
+      "from": 1946,
+      "tags": [
+        "founding",
+        "politics"
+      ],
+      "title": {
+        "ko": "토지개혁과 북조선기독교연맹 결성",
+        "en": "Land reform and the Christian Federation",
+        "zh-TW": "土地改革與北朝鮮基督教聯盟成立"
+      },
+      "text": {
+        "ko": "1946년 토지개혁으로 교회와 신자들의 재산 기반이 무너졌고, 그해 3월 평양 장대현교회 신자들은 3·1절 기념예배를 둘러싸고 당국과 충돌해 큰 피해를 입었다. 11월 28일에는 김일성의 지시로 강양욱 목사가 준비한 북조선기독교연맹이 결성됐다. 이 단체는 1974년 조선기독교연맹, 1999년 무렵 조선그리스도교련맹으로 이름을 바꾸며 국가가 관리하는 개신교 기구로 이어졌다.",
+        "en": "The land reform of 1946 stripped churches and believers of their property base, and in March that year members of Jangdaehyeon Church in Pyongyang clashed with the authorities over a March First commemoration service and suffered heavily. On 28 November the North Korean Christian Federation was formed, prepared by Pastor Kang Ryang-uk on Kim Il Sung's instructions. Renamed the Korean Christian Federation in 1974 and, around 1999, given its present Korean name, it has continued as the state-supervised Protestant body.",
+        "zh-TW": "1946年的土地改革使教會與信徒失去財產基礎；同年3月，平壤章臺峴教會信徒因三一節紀念禮拜與當局衝突，受到重大損失。11月28日，依金日成指示由康良煜牧師籌備的北朝鮮基督教聯盟成立。此團體於1974年改名朝鮮基督教聯盟，約1999年再改為現名（조선그리스도교련맹），延續為國家管理的新教機構。"
+      },
+      "sources": [
+        8,
+        3,
+        6,
+        7
+      ]
+    },
+    {
+      "year": "1946–1953",
+      "from": 1946,
+      "to": 1953,
+      "tags": [
+        "politics",
+        "persecution"
+      ],
+      "title": {
+        "ko": "남쪽으로 내려간 신자들과 한국전쟁",
+        "en": "Believers go south; the Korean War",
+        "zh-TW": "南遷的信徒與韓戰"
+      },
+      "text": {
+        "ko": "1946~1950년 개신교인은 남쪽으로 내려간 피란민의 주요 집단 가운데 하나였다. 1949년 말에는 종교 모임 참석자 체포와 가택 수색이 있었다고 전해지며, 한국전쟁 중 목숨을 잃은 기독교인은 수만 명으로 추정되지만 정확한 기록은 없다. 전쟁 중에도 수만 명이 남쪽으로 피해 영락교회 같은 교회를 세웠다.",
+        "en": "Between 1946 and 1950 Protestants were one of the main groups of refugees who moved south. Arrests of people attending religious meetings and searches of Christian homes are reported from late 1949, and the number of Christians killed during the Korean War is estimated at tens of thousands, though no records exist. Tens of thousands more fled south during the war and founded churches there, such as Young Nak Church.",
+        "zh-TW": "1946至1950年間，新教徒是南遷難民的主要群體之一。據記載，1949年底當局逮捕參加宗教聚會的人並搜查信徒住家；韓戰期間喪生的基督徒估計達數萬人，但沒有確切紀錄。戰爭期間又有數萬人逃往南方，並在當地建立永樂教會等教會。"
+      },
+      "sources": [
+        6,
+        7
+      ]
+    },
+    {
+      "year": "1950–1969",
+      "from": 1950,
+      "to": 1969,
+      "tags": [
+        "persecution",
+        "statistics"
+      ],
+      "title": {
+        "ko": "교회가 사라진 시기",
+        "en": "Churches disappear",
+        "zh-TW": "教會消失的年代"
+      },
+      "text": {
+        "ko": "북한 정부 수치를 바탕으로 한 유엔 북한인권조사위원회(COI)의 정리에 따르면 종교인 비율은 1950년 약 24%에서 2002년 0.016%로 줄었다. 연구자들은 1950년대 중반에 이미 문을 연 교회가 하나도 남지 않았다고 본다. 유엔 특별보고관은 2021년 보고서에서 기독교인이 출신성분 제도에서 '적대 계층'으로 분류된다고 밝혔다.",
+        "en": "According to the UN Commission of Inquiry, using North Korean government figures, the share of religious adherents fell from close to 24% in 1950 to 0.016% in 2002. Researchers say that by the mid-1950s not a single church was left functioning. A 2021 report of the UN Special Rapporteur stated that Christians are categorised as a 'hostile class' in the songbun system of social classification.",
+        "zh-TW": "根據聯合國北韓人權調查委員會（COI）依北韓政府數字所作的整理，宗教信徒比例從1950年的約24%降至2002年的0.016%。研究者認為，到1950年代中期已沒有任何一間教會在運作。聯合國特別報告員在2021年的報告中指出，基督徒在「出身成分」制度中被列為「敵對階層」。"
+      },
+      "sources": [
+        10,
+        6
+      ]
+    },
+    {
+      "year": "1983–1984",
+      "from": 1983,
+      "to": 1984,
+      "tags": [
+        "bible"
+      ],
+      "title": {
+        "ko": "연맹이 펴낸 성경과 찬송가",
+        "en": "The Federation prints a Bible and hymnal",
+        "zh-TW": "聯盟出版聖經與詩歌"
+      },
+      "text": {
+        "ko": "1970년대 초 종교 정책이 다소 누그러진 뒤, 조선기독교연맹은 1983년 신약성서와 찬송가를, 1984년 구약성서를 펴냈다. 북한에서 자체적으로 번역·출간한 성경이다.",
+        "en": "After religious policy softened somewhat in the early 1970s, the Korean Christian Federation published the New Testament and a hymnal in 1983 and the Old Testament in 1984, a Bible translated and printed in North Korea itself.",
+        "zh-TW": "1970年代初宗教政策略為放寬之後，朝鮮基督教聯盟於1983年出版新約聖經與詩歌，1984年出版舊約聖經，這是北韓自行翻譯出版的聖經。"
+      },
+      "sources": [
+        8,
+        9,
+        6
+      ]
+    },
+    {
+      "year": "1988",
+      "from": 1988,
+      "tags": [
+        "founding"
+      ],
+      "title": {
+        "ko": "평양 봉수교회 건립",
+        "en": "Bongsu Church opens in Pyongyang",
+        "zh-TW": "平壤鳳岫教會建立"
+      },
+      "text": {
+        "ko": "1988년 9월 평양에 봉수교회가 세워졌다. 한국전쟁 뒤 북한에 처음 지어진 교회로, 1989년 평양 세계청년학생축전을 앞두고 문을 열었고, 조선그리스도교련맹 본부와 평양신학원이 이곳에 있다. 2008년 무렵 한국 장로교회의 지원으로 다시 지어졌다. 방문자들 사이에서는 실제 신앙 공동체인지 대외 선전용인지를 두고 평가가 엇갈린다.",
+        "en": "Bongsu Church was built in Pyongyang in September 1988, the first church built in North Korea after the Korean War. It opened ahead of the 1989 World Festival of Youth and Students and houses the Korean Christian Federation's headquarters and the Pyongyang Theological Seminary. It was rebuilt around 2008 with funding from South Korean Presbyterians. Visitors disagree on whether it serves a real congregation or mainly a showcase for outsiders.",
+        "zh-TW": "1988年9月，鳳岫教會在平壤落成，是韓戰後北韓興建的第一間教會。它在1989年平壤世界青年學生節前啟用，朝鮮基督教聯盟總部與平壤神學院也設於此。約2008年在韓國長老會資助下重建。訪客對它究竟是真正的信仰群體，還是主要用於對外宣傳，看法不一。"
+      },
+      "sources": [
+        11,
+        8,
+        6,
+        10
+      ],
+      "image": {
+        "file": "File:Bongsu Church (15549074452).jpg",
+        "alt": {
+          "ko": "평양 봉수교회 건물 (2010년)",
+          "en": "Bongsu Church building in Pyongyang (2010)",
+          "zh-TW": "平壤鳳岫教會建築（2010年）"
+        },
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Bongsu_Church_%2815549074452%29.jpg/960px-Bongsu_Church_%2815549074452%29.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Bongsu_Church_(15549074452).jpg",
+        "width": 640,
+        "height": 480,
+        "author": "Uri Tours",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+      }
+    },
+    {
+      "year": "1989",
+      "from": 1989,
+      "tags": [
+        "founding"
+      ],
+      "title": {
+        "ko": "칠골교회 재건",
+        "en": "Chilgol Church rebuilt",
+        "zh-TW": "七谷教會重建"
+      },
+      "text": {
+        "ko": "김일성의 어머니로 장로교 집사였던 강반석이 다녔던 평양 칠골교회가 1989년 옛 모습대로 다시 지어졌다. 북한은 원래 건물이 1950년 미군 폭격으로 무너졌다고 설명한다. 반석교회라고도 불리며, 봉수교회·제일교회와 함께 평양의 개신교회 세 곳 가운데 하나다.",
+        "en": "Chilgol Church in Pyongyang, attended by Kim Il Sung's mother Kang Pan-sok, a Presbyterian deaconess, was rebuilt in its original style in 1989. North Korea says the original building was destroyed by American bombing in 1950. Also called Bansok Church, it is one of three Protestant churches in Pyongyang, with Bongsu and Jeil churches.",
+        "zh-TW": "金日成的母親、長老會女執事康盤石曾經參加的平壤七谷教會，於1989年按原貌重建。北韓表示原建築在1950年被美軍轟炸摧毀。這間教會又稱盤石教會，與鳳岫教會、第一教會同為平壤的三間新教教會之一。"
+      },
+      "sources": [
+        12,
+        8,
+        10
+      ],
+      "image": {
+        "file": "File:Chilgol Church (14927462984).jpg",
+        "alt": {
+          "ko": "평양 칠골교회 입구 (2014년)",
+          "en": "Entrance of Chilgol Church in Pyongyang (2014)",
+          "zh-TW": "平壤七谷教會入口（2014年）"
+        },
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Chilgol_Church_%2814927462984%29.jpg/960px-Chilgol_Church_%2814927462984%29.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Chilgol_Church_(14927462984).jpg",
+        "width": 640,
+        "height": 360,
+        "author": "Uri Tours",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+      }
+    },
+    {
+      "year": "2013–2015",
+      "from": 2013,
+      "to": 2015,
+      "tags": [
+        "persecution",
+        "mission"
+      ],
+      "title": {
+        "ko": "한국인 선교사 3명 억류",
+        "en": "Three South Korean missionaries detained",
+        "zh-TW": "三名韓國宣教士遭扣押"
+      },
+      "text": {
+        "ko": "북중 접경 지역에서 선교와 대북 지원 활동을 하던 김정욱 선교사가 2013년 10월 체포돼 2014년 국가전복음모 등의 혐의로 무기노동교화형을 받았다. 김국기·최춘길 선교사도 2014년 억류돼 2015년 무기형을 선고받았다. 북한은 세 사람에게 간첩 혐의를 씌웠다.",
+        "en": "Missionary Kim Jung-wook, who had worked in mission and aid near the North Korea–China border, was arrested in October 2013 and in 2014 sentenced to life with hard labour on charges including plotting to overthrow the state. Missionaries Kim Kuk-gi and Choi Chun-gil were detained in 2014 and sentenced to life in 2015. North Korea accused all three of espionage.",
+        "zh-TW": "在北韓與中國邊境一帶從事宣教與援助工作的金正旭（Kim Jung-wook）宣教士，於2013年10月被捕，2014年以陰謀顛覆國家等罪名被判無期勞動教化。金國基（Kim Kuk-gi）與崔春吉（Choi Chun-gil）兩位宣教士也於2014年遭扣押，2015年被判無期徒刑。北韓指控三人從事間諜活動。"
+      },
+      "sources": [
+        13,
+        10,
+        15
+      ]
+    },
+    {
+      "year": "2014",
+      "from": 2014,
+      "tags": [
+        "persecution",
+        "politics"
+      ],
+      "title": {
+        "ko": "유엔 북한인권조사위원회 보고서",
+        "en": "UN Commission of Inquiry report",
+        "zh-TW": "聯合國北韓人權調查委員會報告"
+      },
+      "text": {
+        "ko": "유엔 북한인권조사위원회(COI)는 2014년 보고서에서 북한이 기독교 확산을 '특히 심각한 위협'으로 여기며, 국가가 통제하는 소수 교회 밖에서는 기독교인이 신앙생활을 금지당하고 박해받는다고 밝혔다. 중국에서 강제송환된 사람 가운데 교회와 접촉한 이들은 정치범수용소로 보내지거나 처형될 수 있다고 했고, 기독교인을 반인도범죄에 해당하는 체계적 공격의 주요 대상으로 꼽았다.",
+        "en": "In its 2014 report the UN Commission of Inquiry found that the state considers the spread of Christianity 'a particularly serious threat' and that, apart from a few state-controlled churches, Christians are prohibited from practising their religion and are persecuted. It said people repatriated from China who had contact with churches may be sent to political prison camps or executed, and named Christians among the primary targets of a systematic attack amounting to crimes against humanity.",
+        "zh-TW": "聯合國北韓人權調查委員會（COI）在2014年的報告中指出，北韓將基督教的傳播視為「特別嚴重的威脅」；除了少數國家控制的教會外，基督徒被禁止實踐信仰並遭到迫害。報告也指出，從中國被遣返者若曾與教會接觸，可能被送往政治犯收容所或遭處決，並將基督徒列為構成危害人類罪之系統性攻擊的主要對象之一。"
+      },
+      "sources": [
+        16
+      ]
+    },
+    {
+      "year": "2020",
+      "from": 2020,
+      "tags": [
+        "politics",
+        "persecution"
+      ],
+      "title": {
+        "ko": "반동사상문화배격법 제정",
+        "en": "Reactionary Ideology and Culture Rejection Act",
+        "zh-TW": "《反動思想文化排斥法》制定"
+      },
+      "text": {
+        "ko": "2020년 12월 4일 최고인민회의 상임위원회가 반동사상문화배격법을 채택했고, 2022년 8월 개정했다. 이 법은 '미신적' 내용물을 보거나 가지면 5~10년, 들여오거나 퍼뜨리면 무기 노동교화형, 대량 유포나 집단 시청은 사형까지 정했다. 오픈도어는 이 법으로 기독교인이 되는 일이나 성경을 가지는 일이 범죄가 됐다고 본다.",
+        "en": "The Presidium of the Supreme People's Assembly adopted the Reactionary Ideology and Culture Rejection Act on 4 December 2020 and amended it in August 2022. It sets 5–10 years of reform through labour for viewing or keeping 'superstitious' content, life for bringing it in or spreading it, and up to death for large-scale distribution or group viewing. Open Doors says the law makes being a Christian or owning a Bible a crime.",
+        "zh-TW": "最高人民會議常任委員會於2020年12月4日通過《反動思想文化排斥法》，2022年8月修訂。該法規定，觀看或持有「迷信」內容處5至10年勞動教化，輸入或散布者處無期勞動教化，大量散布或組織集體觀看者最重可處死刑。敞開的門（Open Doors）認為，這項法律使成為基督徒或擁有聖經都構成犯罪。"
+      },
+      "sources": [
+        17,
+        18
+      ]
+    }
+  ],
+  "issues": [
+    {
+      "asOf": "2026",
+      "tags": [
+        "statistics"
+      ],
+      "title": {
+        "ko": "기독교인은 몇 명인가: 크게 엇갈리는 추정",
+        "en": "How many Christians? Estimates differ widely",
+        "zh-TW": "基督徒有多少：估計差距極大"
+      },
+      "text": {
+        "ko": "북한 정부는 2002년 유엔에 개신교인이 1만 2,000명이라고 보고했고, 조선그리스도교련맹은 신자가 1만여 명이라고 내세운다. 반면 미국 국무부 2023년 종교자유 보고서가 인용한 유엔 추정치는 기독교인 20만~40만 명(인구의 1~2%), 세계기독교연구센터(CSGC) 추정치는 10만 명이다. 오픈도어는 2026년 기독교인을 약 40만 명(1.5%)으로 본다. 가장 작은 수치와 가장 큰 수치는 40배 차이가 난다.",
+        "en": "North Korea told the UN in 2002 that it had 12,000 Protestants, and the Korean Christian Federation claims about 10,000 members. By contrast, UN estimates cited in the US State Department's 2023 religious freedom report put Christians at 200,000–400,000 (1–2% of the population), and the Center for the Study of Global Christianity at 100,000. Open Doors puts the number at about 400,000 (1.5%) in 2026. The lowest and highest figures differ by a factor of 40.",
+        "zh-TW": "北韓政府於2002年向聯合國報告新教徒有1萬2,000人，朝鮮基督教聯盟則宣稱信徒約1萬人。相對地，美國國務院2023年宗教自由報告引述的聯合國估計為基督徒20萬至40萬人（占人口1至2%），全球基督教研究中心（CSGC）估計為10萬人。敞開的門估計2026年約有40萬名基督徒（1.5%）。最低與最高的數字相差40倍。"
+      },
+      "sources": [
+        10,
+        8,
+        18
+      ]
+    },
+    {
+      "asOf": "2024",
+      "tags": [
+        "persecution",
+        "statistics"
+      ],
+      "title": {
+        "ko": "탈북민이 전하는 신앙생활",
+        "en": "Religious life as defectors describe it",
+        "zh-TW": "脫北者描述的信仰生活"
+      },
+      "text": {
+        "ko": "북한인권정보센터(NKDB)의 '2024 북한 종교자유 백서'에서 탈북민 1만 4,000여 명 가운데 99.6%가 북한에서 자유로운 종교 활동이 불가능하다고 답했다. 북한에서 성경을 본 적이 있다는 응답은 4.0%(580명, 그중 564명이 2000년 이후 탈북)였고, 몰래 종교 활동에 참여해 봤다는 응답은 1.1%, 남의 비밀 종교 활동을 목격했다는 응답은 4.7%였다. 적발 시 처벌로는 정치범수용소행(46.4%)이 가장 많이 꼽혔다. 통일연구원(KINU) 북한인권백서도 북한 주민이 종교를 갖는 것은 '사실상 불가능하다'고 적었다.",
+        "en": "In the Database Center for North Korean Human Rights' (NKDB) 2024 white paper on religious freedom, 99.6% of some 14,000 defectors said free religious activity was impossible in North Korea. 4.0% (580 people, 564 of whom left after 2000) said they had seen a Bible there, 1.1% had secretly taken part in religious activity and 4.7% had seen others do so. Being sent to a political prison camp (46.4%) was the most often named punishment for those caught. A white paper of the Korea Institute for National Unification (KINU) likewise states that it is 'practically impossible' for North Koreans to practise religion.",
+        "zh-TW": "北韓人權資訊中心（NKDB）《2024北韓宗教自由白皮書》中，約1萬4,000名脫北者有99.6%表示在北韓無法自由從事宗教活動。表示曾在北韓看過聖經者占4.0%（580人，其中564人於2000年後脫北），曾秘密參與宗教活動者占1.1%，目擊他人秘密宗教活動者占4.7%。被查獲時的處罰，以送往政治犯收容所（46.4%）最常被提及。韓國統一研究院（KINU）的北韓人權白皮書也寫道，北韓居民信仰宗教「實際上不可能」。"
+      },
+      "sources": [
+        19,
+        10
+      ]
+    },
+    {
+      "asOf": "2026",
+      "tags": [
+        "persecution"
+      ],
+      "title": {
+        "ko": "수감과 처형: 보고된 규모",
+        "en": "Imprisonment and executions: reported scale",
+        "zh-TW": "監禁與處決：已報告的規模"
+      },
+      "text": {
+        "ko": "미국 국무부 2023년 보고서에 따르면 오픈도어는 기독교인이라는 이유로 수감된 사람을 5만~7만 명으로 추산한다. 한국 통일부가 2023년 처음 공개한 북한인권보고서(탈북민 508명 증언)에는 2019년 평양의 지하교회 지도자 5명이 공개 처형됐다는 증언이 실렸다. 전환기정의워킹그룹(TJWG)은 2026년 4월 보고서에서 문화·종교(성경 소지 포함)·미신 관련 사형 선고가 2020년 1월 이전 같은 기간의 7건에서 그 뒤 5년간 38건으로 늘었다고 집계했다. 모두 탈북민 증언과 민간단체 조사에 바탕을 둔 수치다.",
+        "en": "According to the US State Department's 2023 report, Open Doors estimates that 50,000–70,000 people are imprisoned for being Christians. South Korea's Unification Ministry, in its first public North Korean human rights report in 2023 (based on 508 defectors), included testimony that five leaders of an underground church in Pyongyang were publicly executed in 2019. In an April 2026 report the Transitional Justice Working Group (TJWG) counted 38 death sentences related to culture, religion (including owning a Bible) and 'superstition' in the five years from January 2020, up from 7 in the preceding period. All these figures rest on defector testimony and NGO research.",
+        "zh-TW": "根據美國國務院2023年報告，敞開的門估計因身為基督徒而被監禁者有5萬至7萬人。韓國統一部2023年首次公開的北韓人權報告（依據508名脫北者證詞）收錄了2019年平壤5名地下教會領袖被公開處決的證詞。轉型正義工作小組（TJWG）在2026年4月的報告中統計，與文化、宗教（包括持有聖經）及「迷信」有關的死刑判決，從2020年1月以前同期的7件增加到之後五年的38件。這些數字都來自脫北者證詞與民間團體調查。"
+      },
+      "sources": [
+        10,
+        20,
+        21
+      ]
+    },
+    {
+      "asOf": "2026",
+      "tags": [
+        "persecution",
+        "politics"
+      ],
+      "title": {
+        "ko": "생사를 알 수 없는 억류 선교사들",
+        "en": "Detained missionaries: no word of their fate",
+        "zh-TW": "生死未明的被扣押宣教士"
+      },
+      "text": {
+        "ko": "김정욱·김국기·최춘길 선교사는 10년 넘게 북한에 억류돼 있고, 북한이 영사 조력을 허용하지 않아 가족들은 생사조차 알지 못한다. 유엔 자의적구금실무그룹은 2025년 3월 세 사람의 체포와 구금이 불법적이고 자의적이라고 판단하며 석방과 보상을 촉구했다. 2026년 5월 서울에서는 북한억류국민가족회 등이 이들의 송환을 촉구하는 국제회의를 열었다.",
+        "en": "Missionaries Kim Jung-wook, Kim Kuk-gi and Choi Chun-gil have been held in North Korea for more than ten years; North Korea allows no consular access, and their families do not know whether they are alive. In March 2025 the UN Working Group on Arbitrary Detention found their arrest and detention illegal and arbitrary and called for their release and compensation. In May 2026 a families' association and other groups held an international conference in Seoul calling for their return.",
+        "zh-TW": "金正旭、金國基、崔春吉三位宣教士已被北韓扣押超過十年；北韓不允許領事協助，家屬連他們是否在世都無從得知。聯合國任意拘留問題工作小組於2025年3月認定，三人遭逮捕與拘禁屬非法且任意，並呼籲釋放與賠償。2026年5月，被北韓扣押國民家屬會等團體在首爾舉行國際會議，呼籲讓他們回家。"
+      },
+      "sources": [
+        14,
+        15
+      ]
+    },
+    {
+      "asOf": "2026",
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "헌법의 신앙 자유와 현실",
+        "en": "Constitutional freedom and practice",
+        "zh-TW": "憲法的信仰自由與現實"
+      },
+      "text": {
+        "ko": "북한 헌법은 공민에게 신앙의 자유가 있으며 이는 종교 건물을 짓고 종교 의식을 하는 것을 허용함으로써 보장된다고 하면서도, 종교를 외세를 끌어들이거나 국가·사회 질서를 해치는 데 이용할 수 없다는 단서를 둔다. 유엔 북한인권조사위원회는 2014년 북한에서 사상·양심·종교의 자유가 거의 완전히 부정되고 있다고 평가했다. 미국은 2023년 12월 북한을 종교자유 특별우려국으로 다시 지정했고, 오픈도어는 2026년 기독교 박해 순위에서 북한을 1위로 올렸다.",
+        "en": "North Korea's constitution says citizens have freedom of religious belief, guaranteed by permitting the construction of religious buildings and religious ceremonies, but adds that religion must not be used to draw in foreign forces or harm the state and social order. The UN Commission of Inquiry found in 2014 an almost complete denial of freedom of thought, conscience and religion. The United States redesignated North Korea a Country of Particular Concern for religious freedom in December 2023, and Open Doors ranked it first on its 2026 World Watch List.",
+        "zh-TW": "北韓憲法規定公民享有信仰自由，並以允許興建宗教建築與舉行宗教儀式來保障，但也附帶條件：不得利用宗教引進外國勢力或危害國家與社會秩序。聯合國北韓人權調查委員會在2014年認定，北韓幾乎完全否定思想、良心與宗教自由。美國於2023年12月再次將北韓列為宗教自由「特別關注國」，敞開的門則在2026年世界守望名單中將北韓列為第一。"
+      },
+      "sources": [
+        10,
+        16,
+        18
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": {
+        "ko": "장연교회",
+        "en": "장연교회 (Jangyeon Church, i.e. Sorae Church)",
+        "zh-TW": "장연교회（長淵教會，即松川教會）"
+      },
+      "publisher": {
+        "ko": "한국민족문화대백과사전 (한국학중앙연구원)",
+        "en": "Encyclopedia of Korean Culture (Academy of Korean Studies)",
+        "zh-TW": "韓國民族文化大百科事典（韓國學中央研究院）"
+      },
+      "url": "https://encykorea.aks.ac.kr/Article/E0048681",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 2,
+      "title": "Sorae Church",
+      "publisher": {
+        "ko": "Wikipedia (English)",
+        "en": "Wikipedia (English)",
+        "zh-TW": "Wikipedia（英文）"
+      },
+      "url": "https://en.wikipedia.org/wiki/Sorae_Church",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 3,
+      "title": {
+        "ko": "장대현교회",
+        "en": "장대현교회 (Jangdaehyeon Church)",
+        "zh-TW": "장대현교회（章臺峴教會）"
+      },
+      "publisher": {
+        "ko": "한국민족문화대백과사전 (한국학중앙연구원)",
+        "en": "Encyclopedia of Korean Culture (Academy of Korean Studies)",
+        "zh-TW": "韓國民族文化大百科事典（韓國學中央研究院）"
+      },
+      "url": "https://encykorea.aks.ac.kr/Article/E0048370",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 4,
+      "title": {
+        "ko": "숭실학교",
+        "en": "숭실학교 (Sungsil School)",
+        "zh-TW": "숭실학교（崇實學校）"
+      },
+      "publisher": {
+        "ko": "한국민족문화대백과사전 (한국학중앙연구원)",
+        "en": "Encyclopedia of Korean Culture (Academy of Korean Studies)",
+        "zh-TW": "韓國民族文化大百科事典（韓國學中央研究院）"
+      },
+      "url": "https://encykorea.aks.ac.kr/Article/E0032079",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 5,
+      "title": {
+        "ko": "1907년 대부흥운동",
+        "en": "1907년 대부흥운동 (The Great Revival of 1907)",
+        "zh-TW": "1907년 대부흥운동（1907年大復興運動）"
+      },
+      "publisher": {
+        "ko": "한국민족문화대백과사전 (한국학중앙연구원)",
+        "en": "Encyclopedia of Korean Culture (Academy of Korean Studies)",
+        "zh-TW": "韓國民族文化大百科事典（韓國學中央研究院）"
+      },
+      "url": "https://encykorea.aks.ac.kr/Article/E0076237",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 6,
+      "title": "Andrei Lankov: North Korea's Missionary Position",
+      "publisher": {
+        "ko": "History News Network (Asia Times 기사 전재, 2005-03-16)",
+        "en": "History News Network (reprinted from Asia Times, 2005-03-16)",
+        "zh-TW": "History News Network（轉載自 Asia Times，2005-03-16）"
+      },
+      "url": "https://www.hnn.us/article/14693",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 7,
+      "title": "The Jerusalem of the East",
+      "publisher": {
+        "ko": "Christian History Institute (Christian History 109호, 2014)",
+        "en": "Christian History Institute (Christian History, issue 109, 2014)",
+        "zh-TW": "Christian History Institute（Christian History 第109期，2014）"
+      },
+      "url": "https://christianhistoryinstitute.org/magazine/article/the-jerusalem-of-the-east",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 8,
+      "title": {
+        "ko": "조선그리스도교연맹",
+        "en": "조선그리스도교연맹 (Korean Christian Federation)",
+        "zh-TW": "조선그리스도교연맹（朝鮮基督教聯盟）"
+      },
+      "publisher": {
+        "ko": "한국민족문화대백과사전 (한국학중앙연구원)",
+        "en": "Encyclopedia of Korean Culture (Academy of Korean Studies)",
+        "zh-TW": "韓國民族文化大百科事典（韓國學中央研究院）"
+      },
+      "url": "https://encykorea.aks.ac.kr/Article/E0066464",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 9,
+      "title": "Korean Christian Federation",
+      "publisher": {
+        "ko": "Wikipedia (English)",
+        "en": "Wikipedia (English)",
+        "zh-TW": "Wikipedia（英文）"
+      },
+      "url": "https://en.wikipedia.org/wiki/Korean_Christian_Federation",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 10,
+      "title": "2023 Report on International Religious Freedom: North Korea",
+      "publisher": {
+        "ko": "미국 국무부 (ecoi.net 게재, 2024-06-26)",
+        "en": "U.S. Department of State (via ecoi.net, 2024-06-26)",
+        "zh-TW": "美國國務院（ecoi.net 轉載，2024-06-26）"
+      },
+      "url": "https://www.ecoi.net/en/document/2111933.html",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 11,
+      "title": "Bongsu Church",
+      "publisher": {
+        "ko": "Wikipedia (English)",
+        "en": "Wikipedia (English)",
+        "zh-TW": "Wikipedia（英文）"
+      },
+      "url": "https://en.wikipedia.org/wiki/Bongsu_Church",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 12,
+      "title": "Chilgol Church",
+      "publisher": {
+        "ko": "Wikipedia (English)",
+        "en": "Wikipedia (English)",
+        "zh-TW": "Wikipedia（英文）"
+      },
+      "url": "https://en.wikipedia.org/wiki/Chilgol_Church",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 13,
+      "title": "한국 김정욱 선교사 북 억류 4천일…“북, 생사확인·송환해야”",
+      "publisher": {
+        "ko": "자유아시아방송 (2024-09-19)",
+        "en": "Radio Free Asia, Korean service (2024-09-19)",
+        "zh-TW": "自由亞洲電台韓語部（2024-09-19）"
+      },
+      "url": "https://www.rfa.org/korean/in_focus/human_rights_defector/nk_detention_missionary-09192024092220.html",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 14,
+      "title": "‘북 억류 한국 선교사 3인을 집으로’ 국제회의 개최",
+      "publisher": {
+        "ko": "자유아시아방송 (2026-05-22)",
+        "en": "Radio Free Asia, Korean service (2026-05-22)",
+        "zh-TW": "自由亞洲電台韓語部（2026-05-22）"
+      },
+      "url": "https://rfa.org/korean/in-focus/2026/05/22/north-korea-missionary-detainees-family/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 15,
+      "title": "South Korea calls for immediate release of three missionaries detained in North Korea following UN report",
+      "publisher": {
+        "ko": "The Star (연합뉴스 기사, 2025-03-14)",
+        "en": "The Star (Yonhap report, 2025-03-14)",
+        "zh-TW": "The Star（韓聯社報導，2025-03-14）"
+      },
+      "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2025/03/14/south-korea-calls-for-immediate-release-of-three-missionaries-detained-in-north-korea-following-un-report",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 16,
+      "title": "Report of the commission of inquiry on human rights in the Democratic People's Republic of Korea (A/HRC/25/63)",
+      "publisher": {
+        "ko": "유엔 인권이사회 (2014-02-07)",
+        "en": "UN Human Rights Council (2014-02-07)",
+        "zh-TW": "聯合國人權理事會（2014-02-07）"
+      },
+      "url": "https://documents.un.org/doc/undoc/gen/g14/108/66/pdf/g1410866.pdf",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 17,
+      "title": "North Korea's law on rejecting reactionary ideology and culture: a comprehensive backgrounder",
+      "publisher": "Daily NK",
+      "url": "https://www.dailynk.com/english/reactionary-culture-law-explained/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 18,
+      "title": "North Korea (World Watch List)",
+      "publisher": "Open Doors UK & Ireland",
+      "url": "https://www.opendoorsuk.org/persecution/world-watch-list/north-korea/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 19,
+      "title": "NKDB “북한서 자유로운 종교활동 불가능”",
+      "publisher": {
+        "ko": "자유아시아방송 (2025-01-23)",
+        "en": "Radio Free Asia, Korean service (2025-01-23)",
+        "zh-TW": "自由亞洲電台韓語部（2025-01-23）"
+      },
+      "url": "https://rfa.org/korean/in_focus/human_rights_defector/north-korea-religious-freedom-human-rights-bible-political-prison-01232025091827.html",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 20,
+      "title": "North executes people for wide range of offenses: Report",
+      "publisher": {
+        "ko": "코리아중앙데일리 (다음 뉴스, 2023-03-30)",
+        "en": "Korea JoongAng Daily (via Daum News, 2023-03-30)",
+        "zh-TW": "Korea JoongAng Daily（Daum 新聞，2023-03-30）"
+      },
+      "url": "https://v.daum.net/v/20230330171333134",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 21,
+      "title": "North Korea: Severe punishment for watching foreign films or material related to foreign culture and religion",
+      "publisher": {
+        "ko": "CIVICUS Monitor (2026-05-14)",
+        "en": "CIVICUS Monitor (2026-05-14)",
+        "zh-TW": "CIVICUS Monitor（2026-05-14）"
+      },
+      "url": "https://monitor.civicus.org/explore/north-korea-severe-punishment-for-watching-foreign-films-or-material-related-to-foreign-culture-and-religion/",
+      "accessed": "2026-12-08"
+    }
+  ]
+}

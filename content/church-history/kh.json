@@ -1,0 +1,535 @@
+{
+  "country": "kh",
+  "status": "published",
+  "updated": "2026-12-08",
+  "firstYear": 1923,
+  "title": {
+    "ko": "캄보디아 개신교 역사",
+    "en": "History of Protestantism in Cambodia",
+    "zh-TW": "柬埔寨基督新教歷史"
+  },
+  "summary": {
+    "ko": "1923년 C&MA 선교사들의 입국과 1954년 크메르어 성경부터 크메르 루주 시기의 교회 소멸, 태국 국경 난민캠프, 1990년 합법화 이후의 성장과 한인 선교, 인구조사와 교회 추산이 크게 엇갈리는 오늘의 통계까지 캄보디아 개신교의 흐름을 정리했습니다.",
+    "en": "Cambodian Protestant history: the 1923 C&MA mission, the 1954 Khmer Bible, the near-destruction of the church under the Khmer Rouge, the Thai border camps, growth since legalisation in 1990, and today's widely differing numbers.",
+    "zh-TW": "從1923年宣道會宣教士抵達、1954年高棉語聖經，到赤柬時期教會幾乎覆滅、泰國邊境難民營、1990年合法化後的成長與韓國宣教，以及人口普查和教會估計差距懸殊的今日統計，整理柬埔寨基督新教的發展。"
+  },
+  "overview": {
+    "ko": [
+      "캄보디아의 개신교는 1923년 미국 기독교선교연합회(C&MA)의 아서 해먼드와 데이비드 엘리슨 가족이 베트남에서 건너오면서 시작됐다. 그전에는 프랑스 식민 당국이 개신교 선교사의 입국을 막았다. 해먼드는 성경 번역을 맡아 1954년 첫 크메르어 성경을 펴냈고, 바탐방의 성경학교에서 지도자가 길러졌다. 1957년 C&MA에서 자라난 교회는 크메르복음교회(KEC)라는 이름을 얻었다.",
+      "교회는 오랫동안 작았다. 1965년 선교사들이 추방될 무렵 세례교인은 약 600명이었지만, 1970년 공화국 수립 뒤 교인이 1만 명 안팎으로 빠르게 늘었다. 1975년 정권을 잡은 크메르 루주는 모든 종교를 금지했고, 150만~200만 명이 죽은 4년 동안 그리스도인의 약 80%와 대부분의 목회자가 목숨을 잃었다. 살아남은 이들과 태국 국경 난민캠프에서 새로 믿게 된 사람들이 교회를 다시 일으켰다.",
+      "정부는 1990년 기독교를 다시 합법화했고, 1993년 유엔 과도통치기구(UNTAC) 아래 총선 이후 종교 활동이 넓게 허용됐다. 크메르복음교회가 다시 등록되고 캄보디아복음연맹(EFC)이 교회들을 묶었으며, 한국·서구·필리핀 등에서 많은 선교사가 들어왔다. 2023년에는 개신교 선교 100주년을 기념했다. 다만 2019년 인구조사에서 기독교인은 인구의 0.3%로 집계된 반면 교회와 연구기관의 추산은 2~3%여서 그 규모를 두고 숫자가 크게 엇갈린다."
+    ],
+    "en": [
+      "Protestantism in Cambodia began in 1923, when the families of Arthur Hammond and David Ellison of the American-based Christian and Missionary Alliance (C&MA) came over from Vietnam; the French colonial authorities had until then kept Protestant missionaries out. Hammond took on Bible translation and produced the first Khmer Bible in 1954, while a Bible school in Battambang trained leaders. In 1957 the church that had grown out of the C&MA mission took the name Khmer Evangelical Church (KEC).",
+      "The church stayed small for decades: it had about 600 baptised members when the missionaries were expelled in 1965, but grew quickly to around 10,000 believers after the republic was declared in 1970. The Khmer Rouge, who seized power in 1975, banned all religion, and in four years in which 1.5 to 2 million Cambodians died, about 80% of the Christians and most of the pastors perished. Survivors, and people who became Christians in the refugee camps on the Thai border, rebuilt the church.",
+      "The government legalised Christianity again in 1990, and religious activity opened up widely after the UN-run (UNTAC) elections of 1993. The Khmer Evangelical Church was re-registered, the Evangelical Fellowship of Cambodia (EFC) drew the churches together, and many missionaries arrived from South Korea, the West, the Philippines and elsewhere. The centenary of Protestant mission was celebrated in 2023. Yet the numbers differ widely: the 2019 census counted Christians at 0.3% of the population, while church and research estimates put them at 2–3%."
+    ],
+    "zh-TW": [
+      "柬埔寨的基督新教始於1923年，美國基督教宣道會（C&MA）的漢蒙德（Arthur Hammond）與艾利森（David Ellison）兩個家庭從越南來到柬埔寨；在此之前，法國殖民當局一直不讓基督新教宣教士入境。漢蒙德負責翻譯聖經，1954年出版第一部高棉語聖經，馬德望的聖經學校則培育教會領袖。1957年，從宣道會宣教工作成長起來的教會定名為高棉福音教會（KEC）。",
+      "教會長期規模很小：1965年宣教士被驅逐時，受洗信徒約600人；但1970年改制為共和國後，信徒迅速增加到1萬人左右。1975年掌權的赤柬禁止一切宗教，在150萬至200萬人喪生的四年間，約80%的基督徒和大多數牧者失去性命。倖存者，以及在泰國邊境難民營信主的人們，重新建立了教會。",
+      "政府在1990年重新讓基督教合法化，1993年聯合國柬埔寨過渡時期權力機構（UNTAC）主持大選後，宗教活動得到更廣泛的開放。高棉福音教會重新登記，柬埔寨福音聯會（EFC）把各教會連結起來，來自韓國、西方、菲律賓等地的宣教士也大量進入。2023年，柬埔寨慶祝基督新教宣教100週年。不過數字差距很大：2019年人口普查中基督徒只占人口0.3%，教會與研究機構的估計則是2%至3%。"
+    ]
+  },
+  "events": [
+    {
+      "year": "1923",
+      "from": 1923,
+      "tags": [
+        "mission"
+      ],
+      "title": {
+        "ko": "C&MA 선교사 해먼드와 엘리슨의 입국",
+        "en": "C&MA missionaries Hammond and Ellison arrive",
+        "zh-TW": "宣道會宣教士漢蒙德與艾利森抵達"
+      },
+      "text": {
+        "ko": "프랑스 식민 당국이 개신교 선교사의 입국을 막아 오다가, 1923년 C&MA의 아서 해먼드와 데이비드 엘리슨 두 가족이 캄보디아에 들어와 첫 장기 개신교 선교사가 됐다. 해먼드는 그전 2년 동안 베트남 사이공에서 일했으며, 캄보디아에서 성경 번역을 맡았다. 1925년 바탐방에 성경학교가 문을 열었고, 첫 개신교 신자들은 바탐방의 농민들 가운데서 나왔다.",
+        "en": "French colonial authorities had kept Protestant missionaries out, but in 1923 the families of Arthur Hammond and David Ellison of the C&MA entered Cambodia as its first long-term Protestant missionaries. Hammond, who had spent the previous two years in Saigon, Vietnam, was assigned to translate the Bible. A Bible school opened in Battambang in 1925, and the first Protestant believers came from among Battambang's rice farmers.",
+        "zh-TW": "法國殖民當局原本不讓基督新教宣教士入境，1923年，宣道會的漢蒙德（Arthur Hammond）與艾利森（David Ellison）兩個家庭進入柬埔寨，成為第一批長期駐留的基督新教宣教士。漢蒙德此前在越南西貢工作兩年，來到柬埔寨後負責翻譯聖經。1925年馬德望的聖經學校開學，最早的基督新教信徒來自馬德望的稻農。"
+      },
+      "sources": [
+        1,
+        12,
+        3,
+        8,
+        10,
+        19
+      ]
+    },
+    {
+      "year": "1925–1954",
+      "from": 1925,
+      "to": 1954,
+      "tags": [
+        "bible"
+      ],
+      "title": {
+        "ko": "해먼드의 크메르어 성경",
+        "en": "Hammond's Khmer Bible",
+        "zh-TW": "漢蒙德的高棉語聖經"
+      },
+      "text": {
+        "ko": "앞서 영국성서공회가 1899년 누가복음을 크메르어로 펴냈지만 번역은 더 나아가지 못했다. 해먼드는 1925년 번역을 시작해 1934년 신약을 냈고(1933년으로 적은 자료도 있다), 성경 전체 번역은 1952년에 마쳤다(1940년에 끝냈다는 자료도 있다). 첫 크메르어 성경은 1954년 영국성서공회가 영국에서 인쇄했고, 1962년 조금 고친 제2판이 나왔다. 이 번역은 지금도 '크메르 구역(해먼드역)'으로 쓰인다.",
+        "en": "The British and Foreign Bible Society had published the Gospel of Luke in Khmer in 1899, but the work went no further. Hammond began translating in 1925 and published the New Testament in 1934 (1933 in some accounts); the whole Bible was finished in 1952 (one source says 1940). The first Khmer Bible was printed in England by the Bible Society in 1954, with a slightly revised second edition in 1962. The translation is still used as the Khmer Old Version (Hammond version).",
+        "zh-TW": "英國聖經公會早在1899年就出版了高棉語路加福音，但翻譯沒有繼續下去。漢蒙德在1925年開始翻譯，1934年出版新約（也有資料記為1933年），1952年完成全本聖經翻譯（也有資料說是1940年）。第一部高棉語聖經在1954年由聖經公會於英國印行，1962年出版稍作修訂的第二版。這個譯本至今仍以「高棉語舊譯本（漢蒙德譯本）」通行。"
+      },
+      "sources": [
+        9,
+        1,
+        10
+      ]
+    },
+    {
+      "year": "1954–1957",
+      "from": 1954,
+      "to": 1957,
+      "tags": [
+        "founding"
+      ],
+      "title": {
+        "ko": "자립 교회와 크메르복음교회라는 이름",
+        "en": "A self-governing church: the Khmer Evangelical Church",
+        "zh-TW": "自立教會與高棉福音教會的名稱"
+      },
+      "text": {
+        "ko": "1948년 바탐방에 첫 서양식 예배당이 세워졌다. 1954년 '캄보디아 기독교연맹'이 C&MA 선교부에서 독립했는데, 당시 스스로 다스리는 지역 교회는 6곳이었다. 1957년 이 전국 교회는 크메르복음교회(KEC)로 이름을 바꿨다.",
+        "en": "The first Western-style church building went up in Battambang in 1948. In 1954 the Cambodian Christian Alliance became independent of the C&MA mission, with six self-governing local churches, and in 1957 the national church changed its name to the Khmer Evangelical Church (KEC).",
+        "zh-TW": "1948年，馬德望建起第一座西式禮拜堂。1954年，「柬埔寨基督教聯會」脫離宣道會差會而獨立，當時有6間自治的地方教會。1957年，這個全國性教會改名為高棉福音教會（KEC）。"
+      },
+      "sources": [
+        1,
+        12
+      ]
+    },
+    {
+      "year": "1965–1975",
+      "from": 1965,
+      "to": 1975,
+      "tags": [
+        "revival",
+        "politics"
+      ],
+      "title": {
+        "ko": "선교사 추방과 1970년대 전반의 급성장",
+        "en": "Missionaries expelled, then rapid growth in the early 1970s",
+        "zh-TW": "宣教士被逐與1970年代前期的快速成長"
+      },
+      "text": {
+        "ko": "반서구 분위기 속에 1965년 북미 개신교 선교사들이 모두 추방됐고, 이때 세례교인은 약 600명이었다. 1970년 공화국이 들어서며 예배와 선교사 귀환이 다시 허용됐고, 전쟁 속에서 신자는 1,000명 안팎에서 1만 명가량으로 늘었다. 1972년 프놈펜 전도집회에서는 사흘 동안 약 2,000명이 응답했다. C&MA 자료로는 1975년 4월 직전 39개 교회에 약 4,800명이 모였다.",
+        "en": "Amid anti-Western feeling, all North American Protestant missionaries were expelled in 1965, when the church had about 600 baptised members. After the republic was declared in 1970, services and the missionaries' return were allowed again, and during the war years believers grew from around 1,000 to some 10,000. At a 1972 campaign in Phnom Penh about 2,000 people responded in three days. C&MA figures show about 4,800 people meeting in 39 Alliance churches just before April 1975.",
+        "zh-TW": "在反西方的氣氛中，北美基督新教宣教士於1965年全部被驅逐，當時受洗信徒約600人。1970年改制為共和國後，聚會與宣教士返回再度獲准，戰爭期間信徒從1,000人左右增加到約1萬人。1972年金邊的佈道會中，三天內約有2,000人回應。依宣道會資料，1975年4月前夕約有4,800人在39間宣道會教會聚會。"
+      },
+      "sources": [
+        1,
+        3,
+        4,
+        7,
+        5
+      ]
+    },
+    {
+      "year": "1975–1979",
+      "from": 1975,
+      "to": 1979,
+      "tags": [
+        "persecution"
+      ],
+      "title": {
+        "ko": "크메르 루주 시기 교회의 소멸",
+        "en": "The church nearly destroyed under the Khmer Rouge",
+        "zh-TW": "赤柬時期教會幾近覆滅"
+      },
+      "text": {
+        "ko": "1975년 4월 17일 프놈펜을 점령한 크메르 루주는 모든 종교를 금지했고, 1979년 1월 쫓겨날 때까지 150만~200만 명이 죽었다. 캄보디아 그리스도인의 약 80%가 목숨을 잃었고(거의 모두라고 적은 자료도 있다), 1975년에 있던 C&MA 계열 설교자·목사 44명 가운데 1979년 살아 있는 것이 확인된 사람은 13명이었다. 1979년 말 나라 안에 남은 그리스도인은 200명 안팎으로 여겨졌다.",
+        "en": "The Khmer Rouge, who took Phnom Penh on 17 April 1975, banned all religion, and 1.5 to 2 million people died before they were driven out in January 1979. About 80% of Cambodia's Christians died (some accounts say almost all), and of the 44 Alliance preachers and ordained pastors of 1975, only 13 were found alive in 1979. By the end of 1979 perhaps 200 Christians were thought to remain in the country.",
+        "zh-TW": "赤柬於1975年4月17日攻占金邊，禁止一切宗教，到1979年1月被推翻為止，共有150萬至200萬人死亡。柬埔寨約80%的基督徒喪生（也有資料說幾乎全數），1975年宣道會體系的44位傳道人與按立牧師中，1979年確認仍在世的只有13位。1979年底，國內剩下的基督徒據信約200人。"
+      },
+      "sources": [
+        1,
+        4,
+        7,
+        3,
+        6
+      ]
+    },
+    {
+      "year": "1979–1993",
+      "from": 1979,
+      "to": 1993,
+      "tags": [
+        "revival",
+        "mission"
+      ],
+      "title": {
+        "ko": "태국 국경 난민캠프의 교회",
+        "en": "Churches in the Thai border refugee camps",
+        "zh-TW": "泰國邊境難民營中的教會"
+      },
+      "text": {
+        "ko": "크메르 루주가 물러난 뒤 수많은 캄보디아인이 태국 국경의 난민캠프로 피했고, 그곳에서 그리스도인이 된 사람이 많았다. 1980년에는 태국 캠프에 등록된 크메르인 그리스도인이 1970년 이전 캄보디아 전체보다 많았다는 보고가 있으며, 어떤 캠프에서는 매주 1만 명이 예배했다고 한다. 반면 캄보디아 안에서는 1980년 6월 경찰의 압박으로 프놈펜의 개신교 예배가 주 5회에서 1회로 줄었고, 1987년 그리스도인은 수천 명 정도로 추산됐다. 카오이당 캠프는 1993년 문을 닫았다.",
+        "en": "After the Khmer Rouge fell, huge numbers of Cambodians fled to refugee camps on the Thai border, where many became Christians. Observers reported that in 1980 there were more registered Khmer Christians in the camps in Thailand than in all of Cambodia before 1970, and some camps had 10,000 worshippers a week. Inside Cambodia, police harassment cut Protestant services in Phnom Penh from five a week to one in June 1980, and by 1987 the Christian community was estimated at only a few thousand. The Khao-I-Dang camp closed in 1993.",
+        "zh-TW": "赤柬倒台後，大批柬埔寨人逃往泰國邊境的難民營，其中許多人在那裡成為基督徒。據觀察者報告，1980年泰國難民營中登記的高棉基督徒，比1970年以前全柬埔寨的基督徒還多；有些難民營每週有1萬人聚會。在柬埔寨國內，金邊的基督新教聚會因警方騷擾，於1980年6月從每週五場減為一場；到1987年，基督徒估計只剩數千人。考依當（Khao-I-Dang）難民營於1993年關閉。"
+      },
+      "sources": [
+        8,
+        4,
+        5,
+        1
+      ],
+      "image": {
+        "file": "File:Khao I Dang gate.JPG",
+        "alt": {
+          "ko": "태국 국경의 카오이당 난민캠프 입구 (1984년 사진)",
+          "en": "Entrance to the Khao-I-Dang refugee camp on the Thai border (photo from 1984)",
+          "zh-TW": "泰國邊境考依當難民營的入口（1984年照片）"
+        },
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Khao_I_Dang_gate.JPG/960px-Khao_I_Dang_gate.JPG",
+        "page": "https://commons.wikimedia.org/wiki/File:Khao_I_Dang_gate.JPG",
+        "width": 640,
+        "height": 432,
+        "author": "Cameron Macauley / Cmacauley at en.wikipedia",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
+    },
+    {
+      "year": "1990",
+      "from": 1990,
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "기독교의 재합법화",
+        "en": "Christianity legalised again",
+        "zh-TW": "基督教重新合法化"
+      },
+      "text": {
+        "ko": "1989년까지 정부는 불교와 이슬람만 인정하고 기독교는 인정하지 않았으며, 그해 개신교 지도자들은 훈 센 총리에게 프놈펜 교회를 다시 열게 해 달라고 청원했다. 1990년 정부는 기독교를 합법화해 프놈펜의 그리스도인들이 1975년 이후 처음으로 공개 예배를 드릴 수 있게 됐다. 당시 프놈펜에서는 9개 교회에 400명 넘게 모였지만, 지방의 가정교회 약 30곳은 아직 인정받지 못했다.",
+        "en": "Until 1989 the government recognised Buddhism and Islam but not Christianity, and that year Protestant leaders petitioned Prime Minister Hun Sen to let churches reopen in Phnom Penh. In 1990 the government legalised Christianity, allowing Christians in Phnom Penh to worship openly for the first time since 1975. More than 400 believers then attended nine churches in the city, while about 30 house churches in the countryside were not yet recognised.",
+        "zh-TW": "直到1989年，政府只承認佛教和伊斯蘭教，不承認基督教；同年，基督新教領袖向洪森總理請願，要求讓金邊的教會重新開放。1990年政府讓基督教合法化，金邊的基督徒得以在1975年後首次公開聚會。當時金邊有9間教會、400多名信徒，但鄉間約30個家庭教會尚未獲得承認。"
+      },
+      "sources": [
+        5,
+        6,
+        11
+      ]
+    },
+    {
+      "year": "1993",
+      "from": 1993,
+      "tags": [
+        "founding",
+        "politics"
+      ],
+      "title": {
+        "ko": "UNTAC 총선과 크메르복음교회의 재건",
+        "en": "The UNTAC elections and the re-founding of the Khmer Evangelical Church",
+        "zh-TW": "UNTAC大選與高棉福音教會重建"
+      },
+      "text": {
+        "ko": "1990년 이후에도 공개적인 신앙 표현은 제한됐으나, 1993년 유엔 과도통치기구(UNTAC) 아래 민주화가 진행되면서 종교 활동이 넓게 열렸다. 1991년 C&MA 선교부가 돌아왔고, 1993년 4월 크메르복음교회가 15개 교회로 다시 법적 등록을 하고 영 소트(Yourng Soth)를 총회장으로 뽑았다.",
+        "en": "Public expression of faith remained restricted after 1990, but religious life opened up widely as the country moved towards democracy under the UN Transitional Authority (UNTAC) in 1993. The C&MA mission had returned in 1991, and in April 1993 the Khmer Evangelical Church was legally re-established with 15 churches and elected Yourng Soth as its president.",
+        "zh-TW": "1990年後公開表達信仰仍受限制，但1993年在聯合國柬埔寨過渡時期權力機構（UNTAC）主導下走向民主化，宗教活動隨之廣泛開放。宣道會差會已於1991年重返柬埔寨；1993年4月，高棉福音教會以15間教會重新取得合法登記，並選出Yourng Soth為會長。"
+      },
+      "sources": [
+        11,
+        1,
+        2
+      ]
+    },
+    {
+      "year": "1993–1999",
+      "from": 1993,
+      "to": 1999,
+      "tags": [
+        "mission",
+        "founding"
+      ],
+      "title": {
+        "ko": "한인 선교사들의 장기 사역 시작",
+        "en": "Korean missionaries begin long-term work",
+        "zh-TW": "韓國宣教士開始長期事工"
+      },
+      "text": {
+        "ko": "태국에서 일하던 최찬영 선교사가 1958년과 1975년 캄보디아를 방문해 전도한 적이 있지만, 한인 선교사의 장기 거주는 1993년 1월 강창윤 선교사 부부에게서 시작됐다. 같은 해 한국 장로교 선교사들과 싱가포르 장로교회가 캄보디아장로교회를 세웠고, 1996년 4월 주캄한인선교사회(KMAC)가 조직됐으며, 1999년 송진섭 선교사를 중심으로 캄보디아감리교회가 세워졌다. 2010년 무렵 캄보디아의 한인 선교사는 400명이 넘었다.",
+        "en": "Choi Chan-young, a Korean missionary based in Thailand, had visited Cambodian cities to preach in 1958 and 1975, but long-term Korean residence began with missionary Kang Chang-yun and his wife in January 1993. That year Korean Presbyterian missionaries and the Presbyterian Church in Singapore founded the Presbyterian Church in Cambodia; the association of Korean missionaries in Cambodia (KMAC) was formed in April 1996, and the Methodist Church in Cambodia was founded in 1999 around missionary Song Jin-sup. By around 2010 there were more than 400 Korean missionaries in Cambodia.",
+        "zh-TW": "駐泰國的韓國宣教士崔燦英曾在1958年和1975年到柬埔寨各城市傳福音，但韓國宣教士的長期駐留始於1993年1月的Kang Chang-yun宣教士夫婦。同年，韓國長老會宣教士與新加坡長老會一同創立柬埔寨長老會；1996年4月成立在柬韓人宣教士協會（KMAC）；1999年以Song Jin-sup宣教士為中心成立柬埔寨衛理公會。到2010年前後，在柬埔寨的韓國宣教士已超過400人。"
+      },
+      "sources": [
+        12,
+        14,
+        11
+      ]
+    },
+    {
+      "year": "1994–1996",
+      "from": 1994,
+      "to": 1996,
+      "tags": [
+        "split_union",
+        "founding"
+      ],
+      "title": {
+        "ko": "캄보디아복음연맹(EFC) 결성",
+        "en": "The Evangelical Fellowship of Cambodia is formed",
+        "zh-TW": "柬埔寨福音聯會（EFC）成立"
+      },
+      "text": {
+        "ko": "EFC 지도자 헹 쳉(Heng Cheng)에 따르면 1994년 프놈펜의 그리스도인 약 30명이 캄보디아복음연맹(EFC)을 만들었고, 그는 1996년 대표가 됐다(캄보디아교회사연구원 자료는 창립을 1996년 1월로 적었다). 뒷날 EFC 이사장을 맡은 조 꽁(Joe Kong)이 그 전신 단체를 함께 세웠다. EFC는 교파를 넘어선 연합체로, 2010년 50개 회원 교단을 두고 캄보디아 교인의 80%를 대표한다고 밝혔다(캄보디아교회사연구원은 70% 이상으로 적었다).",
+        "en": "According to EFC leader Heng Cheng, about 30 Christians in Phnom Penh formed the Evangelical Fellowship of Cambodia (EFC) in 1994, and he became its director in 1996 (the Institute for Cambodia Church History dates the founding to January 1996). Joe Kong, later chair of its board, co-founded its precursor. The EFC is an interdenominational network: in 2010 it had 50 member denominations and said it represented 80% of Cambodia's church members (the Institute gives over 70%).",
+        "zh-TW": "據EFC領袖Heng Cheng表示，1994年金邊約30位基督徒組成柬埔寨福音聯會（EFC），他在1996年出任總幹事（柬埔寨教會史研究院的資料則記為1996年1月成立）。後來擔任理事會主席的Joe Kong是其前身組織的共同創辦人。EFC是跨宗派的聯合組織，2010年有50個會員宗派，並表示代表柬埔寨80%的教會信徒（該研究院則記為70%以上）。"
+      },
+      "sources": [
+        11,
+        4,
+        12
+      ]
+    },
+    {
+      "year": "2023",
+      "from": 2023,
+      "tags": [
+        "mission",
+        "politics"
+      ],
+      "title": {
+        "ko": "개신교 선교 100주년",
+        "en": "The centenary of Protestant mission",
+        "zh-TW": "基督新教宣教100週年"
+      },
+      "text": {
+        "ko": "2023년 1월 26~28일 프놈펜에서 선교 100주년 기념행사가 열려 사흘 동안 3만 5,000명 넘게 참석했다. 캄보디아인이 주도한 이 행사의 비용 약 22만 8,000달러 가운데 4분의 3 정도가 캄보디아 안에서 모였다. 정부도 기독교 100주년 기념식을 열었으며, 미국 국무부 보고서는 이 기념식에 그리스도인 3만 명이 참석했다고 적었다.",
+        "en": "Centenary celebrations were held in Phnom Penh on 26–28 January 2023, with more than 35,000 participants over three days. About $228,000 was raised for the Cambodian-led event, roughly three-quarters of it within Cambodia. The government also held a ceremony marking 100 years of Christianity in the kingdom, which the US State Department reported was attended by 30,000 Christians.",
+        "zh-TW": "2023年1月26日至28日，金邊舉行宣教100週年慶祝活動，三天共有3萬5,000多人參加。這場由柬埔寨人主導的活動募得約22萬8,000美元，其中約四分之三來自柬埔寨國內。政府也舉行了基督教傳入100週年的紀念儀式，美國國務院報告記載有3萬名基督徒出席。"
+      },
+      "sources": [
+        1,
+        3,
+        16
+      ]
+    }
+  ],
+  "issues": [
+    {
+      "asOf": "2023",
+      "tags": [
+        "statistics"
+      ],
+      "title": {
+        "ko": "인구조사 0.3%, 교회 추산 2~3%",
+        "en": "0.3% in the census, 2–3% in church estimates",
+        "zh-TW": "普查0.3%，教會估計2%至3%"
+      },
+      "text": {
+        "ko": "캄보디아 국립통계연구소의 2019년 인구조사 자료에서 기독교인은 0.3%(불교 97.1%, 이슬람 2.1%)였다. 반면 미국 국무부 2023년 보고서는 보스턴대의 2020년 추산으로 기독교인을 2.8%, 개신교(복음주의 포함)를 NGO 추산으로 2% 미만, 가톨릭을 0.4%로 적었다. 『세계기독교백과사전』은 2020년 기독교인을 3% 가까이로 봤고, 2017년 C&MA는 30만 명 이상으로 추산했다. 조슈아 프로젝트는 2026년 현재 기독교인 3.3%, 복음주의자 1.4%로 집계한다.",
+        "en": "In the National Institute of Statistics' data from the 2019 census, Christians were 0.3% of the population (Buddhists 97.1%, Muslims 2.1%). The US State Department's 2023 report, by contrast, cites a Boston University estimate of 2.8% Christian for 2020, NGO estimates of under 2% for Protestants including evangelicals, and 0.4% for Catholics. The World Christian Encyclopedia put Christians at almost 3% in 2020, and the C&MA estimated more than 300,000 in 2017. Joshua Project currently lists 3.3% Christian adherents and 1.4% evangelicals.",
+        "zh-TW": "柬埔寨國家統計局2019年人口普查資料中，基督徒占人口0.3%（佛教97.1%、伊斯蘭教2.1%）。相對地，美國國務院2023年報告引用波士頓大學的2020年估計，基督徒占2.8%；非政府組織估計基督新教（含福音派）不到2%；天主教占0.4%。《世界基督教百科全書》估計2020年基督徒接近3%，宣道會在2017年估計超過30萬人。約書亞計畫目前則列出基督徒3.3%、福音派1.4%。"
+      },
+      "sources": [
+        15,
+        16,
+        3,
+        4,
+        17
+      ]
+    },
+    {
+      "asOf": "2024",
+      "tags": [
+        "statistics"
+      ],
+      "title": {
+        "ko": "교회 수와 교단",
+        "en": "Churches and denominations",
+        "zh-TW": "教會數量與宗派"
+      },
+      "text": {
+        "ko": "가장 오래된 교단인 크메르복음교회는 2024년 교인 1만 1,886명, 교회 236곳, 안수 목사 51명을 보고했다. 2010년 EFC 지도자 헹 쳉은 교단이 100개쯤 되고, 정부에 등록된 교회는 약 1,000곳이지만 등록되지 않은 곳을 포함하면 3,000곳이 넘는다고 했다. 2019년 10월 훈 센 총리가 만난 기독교 지도자 3,000여 명은 7,000곳이 넘는 지역 교회를 대표했다고 보도됐다.",
+        "en": "The Khmer Evangelical Church, the oldest Protestant body, reported 11,886 members, 236 churches and 51 ordained ministers in 2024. In 2010 the EFC's Heng Cheng spoke of about 100 denominations and of some 1,000 government-registered churches, or more than 3,000 counting the rest. The more than 3,000 Christian leaders whom Prime Minister Hun Sen addressed in October 2019 were reported to represent over 7,000 local churches.",
+        "zh-TW": "歷史最久的宗派高棉福音教會在2024年報告有信徒1萬1,886人、教會236間、按立牧師51位。2010年EFC的Heng Cheng表示，全國約有100個宗派；向政府登記的教會約1,000間，連同未登記的則超過3,000間。2019年10月洪森總理接見的3,000多位基督教領袖，據報導代表7,000多間地方教會。"
+      },
+      "sources": [
+        2,
+        11,
+        7
+      ]
+    },
+    {
+      "asOf": "2023",
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "불교 국교 아래의 등록과 전도 규정",
+        "en": "Registration and preaching rules under a Buddhist state",
+        "zh-TW": "佛教國教下的登記與傳教規定"
+      },
+      "text": {
+        "ko": "헌법은 불교를 국교로 하면서 신앙의 자유를 보장한다. 모든 종교 단체는 종교부에 등록해야 하며, 예배 처소는 200명 이상 수용하고 교인 100명 이상의 뒷받침이 있어야 하고 서로 2km 이상 떨어져야 한다(교인 25명 이상의 '기도소'는 예외). 비불교 단체의 공개 전도는 금지되고, 종교 문서는 해당 종교 시설 안에서만 나눌 수 있으며, 돈이나 물품으로 개종을 권하는 것도 금지된다. 한편 훈 센 총리는 2019년 기독교 지도자들을 만나 교육·사회 활동에 감사하며 종교 자유를 계속 보장하겠다고 말했다.",
+        "en": "The constitution makes Buddhism the state religion while protecting freedom of belief. All religious groups must register with the Ministry of Cults and Religion; a place of worship must hold at least 200 people, be supported by at least 100 congregants and lie at least 2 km from the next (an 'office of prayer' needs only 25 congregants). Non-Buddhist groups may not proselytise in public, may distribute literature only inside their own institutions, and may not offer money or goods to win converts. In 2019 Prime Minister Hun Sen met Christian leaders, thanked them for their educational and social work and promised that their religious freedom would continue.",
+        "zh-TW": "憲法以佛教為國教，同時保障信仰自由。所有宗教團體都須向宗教部登記；禮拜場所須能容納至少200人、有至少100名會眾支持，且彼此相距至少2公里（只需25名會眾的「禱告所」不受此限）。非佛教團體不得公開傳教，宗教文宣只能在本身的宗教場所內發放，也不得以金錢或物品勸人改宗。另一方面，洪森總理在2019年接見基督教領袖，感謝他們在教育與社會工作上的貢獻，並承諾宗教自由將持續受到保障。"
+      },
+      "sources": [
+        16,
+        7
+      ]
+    },
+    {
+      "asOf": "2020",
+      "tags": [
+        "mission",
+        "social"
+      ],
+      "title": {
+        "ko": "외국 선교사와 재정 의존",
+        "en": "Foreign missionaries and financial dependence",
+        "zh-TW": "外國宣教士與經濟依賴"
+      },
+      "text": {
+        "ko": "1990년대 이후 많은 교회가 외국 선교사의 지원으로 세워졌다. 2010년 EFC는 한인 선교사가 400명 이상, 필리핀 선교사가 200명 이상이라고 밝혔다. 2020년 한 연구에 따르면 한국 감리교 선교사들은 2011년까지 교회 150곳의 개척을 지원하며 매달 1만 6,000달러를 보냈지만 재정적으로 자립한 교회는 없었다. 2026년 한 한인 선교사는 2000~2020년 한인 선교의 60% 이상이 제자훈련과 교회 개척이었다고 돌아봤다.",
+        "en": "Since the 1990s many churches have been founded with the support of foreign missionaries. In 2010 the EFC counted more than 400 Korean and more than 200 Filipino missionaries. A 2020 study reported that Korean Methodist missionaries had supported 150 church plants by 2011, sending $16,000 a month, and that none of those churches was financially self-supporting. In 2026 a Korean missionary said that more than 60% of Korean mission work from 2000 to 2020 had been discipleship training and church planting.",
+        "zh-TW": "1990年代以來，許多教會是在外國宣教士支持下建立的。2010年EFC表示，韓國宣教士超過400人，菲律賓宣教士超過200人。2020年的一項研究指出，韓國衛理公會宣教士到2011年支援了150間植堂，每月匯出1萬6,000美元，但這些教會沒有一間在經濟上自立。2026年一位韓國宣教士回顧說，2000至2020年韓國宣教事工有60%以上是門徒訓練與植堂。"
+      },
+      "sources": [
+        11,
+        13,
+        18
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "A Century of Gospel Proclamation in Cambodia (Jura Yanagihara)",
+      "publisher": "Alliance World Fellowship (2023-02-20)",
+      "url": "https://awf.world/awf-news/a-century-of-gospel-proclamation-in-cambodia/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 2,
+      "title": "Cambodia (country description and statistics 2024)",
+      "publisher": "Alliance World Fellowship",
+      "url": "https://awf.world/country-description/cambodia/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 3,
+      "title": "Born Again and Again: Cambodian Evangelicals Celebrate 100 Years (James Thompson)",
+      "publisher": "Christianity Today (2023-01-25)",
+      "url": "https://www.christianitytoday.com/news/2023/january/cambodia-evangelicals-100-anniversary-protestant-missionary.html",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 4,
+      "title": "Cambodians Usher in a Miraculous Moment for Christianity (Kate Shellnutt)",
+      "publisher": "Christianity Today (June 2017)",
+      "url": "https://www.christianitytoday.com/ct/2017/june/cambodians-usher-in-miraculous-moment-for-christianity.html",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 5,
+      "title": "Southeast Asia: Christians Face Uncertain Future in Cambodia (Miriam Adeney)",
+      "publisher": "Christianity Today (1989-11-03)",
+      "url": "https://www.christianitytoday.com/1989/11/southeast-asia-christians-face-uncertain-future-in-cambodia/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 6,
+      "title": "World Scene: April 09, 1990 (Cambodia: Christianity Legalized)",
+      "publisher": "Christianity Today (1990-04-09)",
+      "url": "https://www.christianitytoday.com/1990/04/world-scene-18",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 7,
+      "title": "Cambodian Christians' Government Endorsement Represents a 'Modern-Day Miracle' (Bob Craft)",
+      "publisher": "Christianity Today (2019-12-10)",
+      "url": "https://www.christianitytoday.com/ct/2019/december-web-only/cambodia-christian-prime-minister-bgea-rally-religious-free.html",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 8,
+      "title": "Cambodia - Christianity",
+      "publisher": "Library of Congress Federal Research Division, Cambodia: A Country Study (1987), via countrystudies.us",
+      "url": "https://countrystudies.us/cambodia/51.htm",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 9,
+      "title": "អំពីសមាគមព្រះគម្ពីរនៅកម្ពុជា (About the Bible Society in Cambodia)",
+      "publisher": "Bible Society in Cambodia",
+      "url": "https://biblecambodia.org/about",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 10,
+      "title": "Arthur L. Hammond",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Arthur_L._Hammond",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 11,
+      "title": "A Discussion with Reverend Heng Cheng, Evangelical Fellowship of Cambodia",
+      "publisher": "Berkley Center for Religion, Peace & World Affairs, Georgetown University (interview, 2010-08-04)",
+      "url": "https://berkleycenter.georgetown.edu/interviews/a-discussion-with-reverend-heng-cheng-evangelical-fellowship-of-cambodia",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 12,
+      "title": "100 Years of Khmer Mission (크메르 복음 100년, 캄보디아교회사연구원 자료)",
+      "publisher": "뉴스브리핑 캄보디아 (2020-03-02)",
+      "url": "https://www.nbcambodia.com/archives/44768",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 13,
+      "title": "Patron-Client Relationship (Gap & Eul) and Effects of Church Growth Movement in Cambodia (Robert Oh)",
+      "publisher": "Asia Missions Association (2020-01-13)",
+      "url": "https://www.asiamissions.net/patron-client-relationship-gap-eul-and-effects-of-church-growth-movement-in-cambodia/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 14,
+      "title": "Presbyterian Church in Cambodia",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Presbyterian_Church_in_Cambodia",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 15,
+      "title": "General Population Census of Cambodia 2019 — P10. Religion (p10_reli)",
+      "publisher": "National Institute of Statistics, Cambodia (microdata catalogue)",
+      "url": "https://microdata.nis.gov.kh/index.php/catalog/39/variable/V150",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 16,
+      "title": "2023 Report on International Religious Freedom: Cambodia",
+      "publisher": "US Department of State (via ecoi.net)",
+      "url": "https://www.ecoi.net/en/document/2111837.html",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 17,
+      "title": "Cambodia",
+      "publisher": "Joshua Project",
+      "url": "https://joshuaproject.net/countries/CB",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 18,
+      "title": "캄보디아 범죄조직 단속 근황과 교육 선교 비전 (최창민)",
+      "publisher": "CBS노컷뉴스 (2026-05-15)",
+      "url": "https://www.nocutnews.co.kr/news/6517811",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 19,
+      "title": "Cambodia 50 years on: Stories from the killing fields (Julia Cameron)",
+      "publisher": "Evangelicals Now (2025-07-21)",
+      "url": "https://www.e-n.org.uk/features/2025-08-cambodia-50-years-on-stories-from-the-killing-fields",
+      "accessed": "2026-12-08"
+    }
+  ]
+}

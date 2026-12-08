@@ -1,0 +1,553 @@
+{
+  "country": "vn",
+  "status": "published",
+  "updated": "2026-12-08",
+  "firstYear": 1911,
+  "title": {
+    "ko": "베트남 개신교 역사",
+    "en": "History of Protestantism in Vietnam",
+    "zh-TW": "越南基督新教歷史"
+  },
+  "summary": {
+    "ko": "1911년 다낭에 들어온 선교사들과 1926년 베트남어 성경, 남북 분단과 1975년 이후의 시련, 몽족과 중부 고원 소수민족 사이의 급성장, 2001년 남부 교회 인정과 신앙·종교법까지 베트남 개신교의 흐름을 정리했습니다.",
+    "en": "Vietnamese Protestant history: the 1911 mission at Da Nang, the 1926 Bible, division and the years after 1975, rapid growth among the Hmong and Central Highlands peoples, and recognition and religion laws since 2001.",
+    "zh-TW": "從1911年宣教士抵達峴港、1926年越南文聖經，到南北分裂與1975年後的考驗、苗族與西原少數民族間的快速增長，以及2001年南方教會獲承認與信仰宗教法，整理越南基督新教的發展。"
+  },
+  "overview": {
+    "ko": [
+      "베트남의 개신교는 1911년 미국의 기독교선교연맹(C&MA) 선교사들이 프랑스령 인도차이나의 투란(지금의 다낭)에 선교 거점을 세우면서 시작됐다. 가톨릭이 이미 수백 년 동안 뿌리를 내린 땅이었고, 프랑스 당국은 개신교 선교를 경계했다. 선교사들은 그레이스 캐드먼 등을 중심으로 성경을 번역해 1923년 신약, 1925~1926년 전체 성경을 펴냈고, 1927년 다낭 총회에서 오늘날 베트남복음교회(Hội Thánh Tin Lành Việt Nam)의 전신이 되는 현지 교회 조직이 세워졌다. 1930년대에는 중부 고원의 소수민족 선교도 시작됐다.",
+      "1954년 나라가 남북으로 나뉘자 북부 신자의 절반가량이 남쪽으로 내려갔다. 북부에서는 1955년 베트남복음교회(북부)가 세워져 1963년 헌장을 갖췄지만 1975년까지 신자 약 2,000명의 작은 교회로 남았다. 반면 남부 교회는 신자 약 16만 명으로 자랐고 침례교·오순절·장로교 등 여러 교파도 들어왔다. 1975년 공산 정부가 남부를 장악한 뒤 많은 교회와 학교가 문을 닫고 목회자들이 투옥됐지만, 중부 고원의 소수민족과 1980년대 후반 라디오 방송을 듣고 개신교로 돌아선 북부 산악의 몽족 사이에서 신자가 크게 늘었다. 1988~1989년 무렵부터는 가정교회와 오순절 계열 교회들도 생겨났다.",
+      "정부는 2001년 남부 베트남복음교회를 공식 인정했고, 2005년 총리 지시 이후 침례교·장로교·메노나이트 등 다른 교단도 차례로 인정하거나 등록했다. 2016년 제정되어 2018년 시행된 신앙·종교법은 등록과 인정 절차를 정했으며, 2026년 4월에는 개정 법이 통과되어 2027년 시행을 앞두고 있다. 개신교인은 2019년 인구조사로 96만여 명(인구의 약 1%), 정부 종교위원회 집계로 2021년 말 120만 명 이상, 교단들의 신고로는 150만 명 가까이로 추산되며, 그 3분의 2가량이 소수민족이다. 등록하지 않은 가정교회와 고원·산악 지대 소수민족 신자들이 받는 압력은 여전히 과제로 꼽힌다."
+    ],
+    "en": [
+      "Protestantism in Vietnam began in 1911, when missionaries of the American-based Christian and Missionary Alliance (C&MA) set up a mission station at Tourane (now Da Nang) in French Indochina. Catholicism had already been rooted there for centuries, and the French authorities were wary of Protestant missions. Led by Grace Cadman, the missionaries translated the Bible, publishing the New Testament in 1923 and the whole Bible in 1925–1926, and in 1927 a general assembly at Da Nang formed the local church body that became today's Evangelical Church of Vietnam (Hội Thánh Tin Lành Việt Nam). Work among the ethnic minorities of the Central Highlands began in the 1930s.",
+      "When the country was divided in 1954, about half of the northern believers moved south. In the North, the Evangelical Church of Vietnam (North) was formed in 1955 and adopted its constitution in 1963, but by 1975 it was still a small church of about 2,000 believers. The southern church grew to about 160,000 followers, and Baptist, Pentecostal, Presbyterian and other denominations arrived. After the communist takeover of the South in 1975, many churches and schools were closed and pastors imprisoned, yet believers multiplied among the minority peoples of the Central Highlands and among the Hmong of the northern mountains, who turned to Protestantism from the late 1980s after hearing Christian radio broadcasts. House churches and Pentecostal groups also appeared from around 1988–1989.",
+      "The government recognised the southern Evangelical Church of Vietnam in 2001, and after a 2005 prime ministerial directive it recognised or registered other bodies such as Baptist, Presbyterian and Mennonite churches. The Law on Belief and Religion, passed in 2016 and in force from 2018, set out registration and recognition procedures, and a revised law passed in April 2026 is due to take effect in 2027. Protestants number about 960,000 in the 2019 census (about 1% of the population), over 1.2 million at the end of 2021 according to the government religious affairs committee, and close to 1.5 million by the churches' own declarations; about two-thirds belong to ethnic minorities. Pressure on unregistered house churches and on minority believers in the highlands remains a concern."
+    ],
+    "zh-TW": [
+      "越南的基督新教始於1911年，總部設在美國的宣道會（C&MA）宣教士在法屬印度支那的土倫（今峴港）建立宣教據點。當時天主教在越南已扎根數百年，法國當局對基督新教宣教心存戒備。宣教士以卡德曼夫人（Grace Cadman）為主翻譯聖經，1923年出版新約，1925至1926年出版全本聖經；1927年在峴港召開的總會成立了今日越南福音教會（Hội Thánh Tin Lành Việt Nam）的前身。1930年代起，宣教工作也擴及西原地區的少數民族。",
+      "1954年國家分裂為南北，北方約一半的信徒南遷。北方於1955年成立越南福音教會（北方），1963年通過章程，但到1975年仍只是約2,000名信徒的小教會。南方教會則成長到約16萬名信徒，浸信會、五旬節派、長老會等宗派也陸續進入。1975年共產政府接管南方後，許多教會與學校被關閉，牧師遭監禁；然而西原地區的少數民族，以及1980年代後期收聽廣播而歸信的北方山區苗族中，信徒仍大幅增加。約自1988至1989年起，家庭教會與五旬節派教會也相繼出現。",
+      "政府在2001年正式承認南方的越南福音教會；2005年總理指示發布後，又陸續承認或登記浸信會、長老會、門諾會等其他宗派。2016年通過、2018年施行的《信仰宗教法》規定了登記與承認程序；2026年4月通過的修正法將於2027年施行。基督新教信徒人數，依2019年人口普查約為96萬人（約占人口1%），依政府宗教委員會統計2021年底超過120萬人，依各教會申報則接近150萬人，其中約三分之二為少數民族。未登記的家庭教會與高地、山區少數民族信徒所受的壓力，至今仍是課題。"
+    ]
+  },
+  "events": [
+    {
+      "year": "1911",
+      "from": 1911,
+      "tags": [
+        "mission"
+      ],
+      "title": {
+        "ko": "기독교선교연맹 선교사들의 다낭 도착",
+        "en": "Christian and Missionary Alliance missionaries arrive at Da Nang",
+        "zh-TW": "宣道會宣教士抵達峴港"
+      },
+      "text": {
+        "ko": "1911년 미국 뉴욕에 본부를 둔 기독교선교연맹(C&MA) 선교사 세 명이 프랑스령 인도차이나의 투란(지금의 다낭)에 와서 땅을 사고 베트남 첫 상설 개신교 선교 거점을 세웠다. 남중국 선교를 이끌던 캐나다 출신 로버트 재프리가 이 일을 주도했다. 프랑스 당국은 개신교 선교를 경계했고, 앞서 1897년에는 성서 반포인들이 체포되고 성경이 불태워지기도 했다. 재프리가 C&MA의 첫 인도차이나 선교 현장을 연 해를 1916년으로 적는 자료도 있다.",
+        "en": "In 1911 three missionaries of the Christian and Missionary Alliance (C&MA), headquartered in New York, came to Tourane (now Da Nang) in French Indochina, bought land and set up the first permanent Protestant mission station in Vietnam. The work was led by the Canadian Robert A. Jaffray, head of the Alliance mission in South China. The French authorities were suspicious of Protestant missions; in 1897 Bible agents had been arrested and their Bibles burned. One reference work dates the opening of the C&MA's first field in Indochina under Jaffray to 1916.",
+        "zh-TW": "1911年，總部設在美國紐約的宣道會（C&MA）三名宣教士來到法屬印度支那的土倫（今峴港），購置土地，建立越南第一個固定的基督新教宣教站。主導此事的是領導華南宣道會工作的加拿大人翟輔民（Robert A. Jaffray）。法國當局對基督新教宣教心存疑慮，早在1897年就曾逮捕聖經推銷員並焚燒聖經。也有工具書把翟輔民為宣道會開闢印度支那第一個宣教工場的年份記為1916年。"
+      },
+      "sources": [
+        3,
+        1,
+        16,
+        4
+      ]
+    },
+    {
+      "year": "1917–1926",
+      "from": 1917,
+      "to": 1926,
+      "tags": [
+        "bible"
+      ],
+      "title": {
+        "ko": "캐드먼 역 베트남어 성경",
+        "en": "The Cadman Vietnamese Bible",
+        "zh-TW": "卡德曼譯本越南文聖經"
+      },
+      "text": {
+        "ko": "1917년 C&MA 선교사 그레이스 캐드먼이 로마자 베트남어(꾸옥응으)로 새 번역을 시작했고, 학자 판코이와 인도차이나대학 학생 쩐반동이 함께 일했다. 선교사 존 올슨 등과 영국성서공회(BFBS)가 협력했으며, 남편 윌리엄 캐드먼은 하노이에서 인쇄를 맡았다. 신약은 1923년 하노이에서, 전체 성경은 1925~1926년 상하이에서 나왔다. ‘캐드먼 역’ 또는 ‘전통 역(Bản Truyền Thống)’으로 불리는 이 성경은 지금도 베트남 개신교회에서 널리 쓰인다.",
+        "en": "In 1917 the C&MA missionary Grace Cadman began a fresh translation into romanised Vietnamese (Quốc Ngữ), working with the scholar Phan Khôi and Trần Văn Đồng, a student at the University of Indochina. Missionaries such as John Olsen and the British and Foreign Bible Society cooperated, and her husband William Cadman ran the printing in Hanoi. The New Testament appeared in Hanoi in 1923 and the whole Bible from Shanghai in 1925–1926. Known as the Cadman Version or Traditional Version (Bản Truyền Thống), it is still widely used in Vietnamese Protestant churches.",
+        "zh-TW": "1917年，宣道會宣教士卡德曼夫人（Grace Cadman）開始以羅馬字越南文（國語字）重新翻譯聖經，學者潘魁與印度支那大學學生陳文同（Trần Văn Đồng）參與其中。奧爾森（John Olsen）等宣教士與大英聖書公會合作，她的丈夫威廉·卡德曼（William Cadman）則在河內負責印刷。新約於1923年在河內出版，全本聖經於1925至1926年在上海出版。這部被稱為「卡德曼譯本」或「傳統譯本」（Bản Truyền Thống）的聖經，至今仍廣泛使用於越南基督新教教會。"
+      },
+      "sources": [
+        5,
+        3
+      ]
+    },
+    {
+      "year": "1927",
+      "from": 1927,
+      "tags": [
+        "founding"
+      ],
+      "title": {
+        "ko": "다낭 총회와 현지 교회 조직의 출범",
+        "en": "The Da Nang assembly forms a national church",
+        "zh-TW": "峴港總會成立本地教會組織"
+      },
+      "text": {
+        "ko": "1921년 다낭에 현지인 목회자와 전도자를 기르는 성경학교가 세워졌고, 선교사들은 1921~1927년 미토, 빈롱, 껀터, 사이공, 나짱, 빈, 타인호아, 하노이, 하이퐁 등에 선교 거점을 열었다. 1927년 다낭에서 열린 총회는 오늘날 베트남복음교회의 전신인 현지 교회 조직을 세웠고, 그해 신자는 4,236명, 지교회는 74곳이었다. 마을과 씨족의 결속이 강하고 조상 제사 금지에 대한 반발이 컸던 북부보다 중부와 남부에서 교회가 더 빨리 자랐다.",
+        "en": "In 1921 a Bible school was opened at Da Nang to train Vietnamese pastors and evangelists, and between 1921 and 1927 the missionaries opened stations in My Tho, Vinh Long, Can Tho, Saigon, Nha Trang, Vinh, Thanh Hoa, Hanoi, Haiphong and elsewhere. In 1927 a general assembly at Da Nang formed the local church body that was the forerunner of today's Evangelical Church of Vietnam; that year it had 4,236 believers and 74 congregations. The church grew faster in the centre and south than in the north, where strong village and clan ties and opposition to the ban on ancestor worship slowed it.",
+        "zh-TW": "1921年，峴港成立培育本地牧師與傳道人的聖經學校；1921至1927年間，宣教士在美萩、永隆、芹苴、西貢、芽莊、榮市、清化、河內、海防等地設立宣教據點。1927年在峴港召開的總會成立了今日越南福音教會的前身——本地教會組織，當年有信徒4,236人、堂會74處。北方村落與宗族的凝聚力強，對禁止祭祖的反彈也大，因此教會在中部和南方成長得比北方快。"
+      },
+      "sources": [
+        1
+      ]
+    },
+    {
+      "year": "1932",
+      "from": 1932,
+      "tags": [
+        "mission"
+      ],
+      "title": {
+        "ko": "중부 고원 소수민족 선교의 시작",
+        "en": "Mission among the Central Highlands peoples begins",
+        "zh-TW": "西原少數民族宣教開始"
+      },
+      "text": {
+        "ko": "C&MA는 1932년 중부 고원(떠이응우옌)의 소수민족 선교를 시작했다(1930년으로 보는 연구도 있다). 1950년대 중반부터는 C&MA와 재림교회, 하계언어학연구소(SIL) 선교사들이 더 들어왔고, C&MA 선교사 로버트 지머는 약 20만 명이 쓰는 에데(라데)어로 신약을 번역했다. 1975년 이전 고원의 소수민족 개신교인은 5만 5,000~6만 명으로 추산되며, 정부 통계로는 고원 4개 성에 5만 2,803명이었다.",
+        "en": "The C&MA began work among the ethnic minorities of the Central Highlands (Tây Nguyên) in 1932 (one study gives 1930). From the mid-1950s more missionaries came from the C&MA, the Seventh-day Adventists and the Summer Institute of Linguistics, and the C&MA missionary Robert Ziemer translated the New Testament into Rhade (Ê Đê), spoken by about 200,000 people. Minority Protestants in the highlands before 1975 are estimated at 55,000–60,000; government statistics give 52,803 in four highland provinces.",
+        "zh-TW": "宣道會於1932年開始在西原地區（Tây Nguyên）向少數民族宣教（也有研究記為1930年）。1950年代中期起，宣道會、基督復臨安息日會和暑期語言學院（SIL）的宣教士陸續到來，宣道會宣教士齊默（Robert Ziemer）把新約譯成約20萬人使用的埃地語（Rhade）。1975年以前，高原少數民族基督新教徒估計有5萬5,000至6萬人；政府統計則為高原四省5萬2,803人。"
+      },
+      "sources": [
+        6,
+        2,
+        3
+      ]
+    },
+    {
+      "year": "1954–1963",
+      "from": 1954,
+      "to": 1963,
+      "tags": [
+        "split_union",
+        "politics"
+      ],
+      "title": {
+        "ko": "남북 분단과 베트남복음교회(북부)",
+        "en": "Partition and the Evangelical Church of Vietnam (North)",
+        "zh-TW": "南北分裂與越南福音教會（北方）"
+      },
+      "text": {
+        "ko": "1954년 무렵 개신교 공동체는 1만 3,000여 명이었다. 제네바 협정으로 나라가 나뉘자 북부 신자의 절반인 1,054명이 남쪽으로 내려가 북부에는 1,000명 남짓이 남았다. 1955년 4월 10~12일 하노이에서 열린 북부 개신교 첫 총회는 베트남복음교회(북부)를 세웠고, 1963년 교회 헌장이 승인됐다. 1963년을 북부 교회가 정부의 공식 인정을 받은 해로 적는 자료도 있다. 1975년까지 이 교회는 지교회 14곳, 신자 약 2,000명이었다.",
+        "en": "Around 1954 the Protestant community numbered just over 13,000. When the Geneva Accords divided the country, 1,054 northern believers, half the total, moved south, leaving about 1,000 in the North. The first general assembly of northern Protestants, held in Hanoi on 10–12 April 1955, formed the Evangelical Church of Vietnam (North), and its constitution was approved in 1963; some sources give 1963 as the year of its official government recognition. Until 1975 it had 14 congregations and about 2,000 believers.",
+        "zh-TW": "1954年前後，基督新教群體約有1萬3,000多人。《日內瓦協定》使國家分裂後，北方一半的信徒、即1,054人南遷，北方只剩約1,000人。1955年4月10至12日在河內舉行的北方基督新教首屆總會成立越南福音教會（北方），1963年通過教會章程；也有資料把1963年記為北方教會獲政府正式承認的年份。到1975年，這個教會有14處堂會、約2,000名信徒。"
+      },
+      "sources": [
+        1,
+        16
+      ],
+      "image": {
+        "file": "File:Nhà thờ Tin Lành Ngõ Trạm, Hà Nội 001.JPG",
+        "alt": {
+          "ko": "베트남복음교회(북부)의 중심 교회인 하노이 응오짬 교회 (2015년 사진)",
+          "en": "Ngõ Trạm Church in Hanoi, the main church of the Evangelical Church of Vietnam (North) (photo from 2015)",
+          "zh-TW": "越南福音教會（北方）的中心教會——河內五站（Ngõ Trạm）教堂（2015年照片）"
+        },
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Nh%C3%A0_th%E1%BB%9D_Tin_L%C3%A0nh_Ng%C3%B5_Tr%E1%BA%A1m%2C_H%C3%A0_N%E1%BB%99i_001.JPG/960px-Nh%C3%A0_th%E1%BB%9D_Tin_L%C3%A0nh_Ng%C3%B5_Tr%E1%BA%A1m%2C_H%C3%A0_N%E1%BB%99i_001.JPG",
+        "page": "https://commons.wikimedia.org/wiki/File:Nh%C3%A0_th%E1%BB%9D_Tin_L%C3%A0nh_Ng%C3%B5_Tr%E1%BA%A1m,_H%C3%A0_N%E1%BB%99i_001.JPG",
+        "width": 640,
+        "height": 853,
+        "author": "Phan Minh Tuấn",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    },
+    {
+      "year": "1954–1975",
+      "from": 1954,
+      "to": 1975,
+      "tags": [
+        "revival",
+        "mission"
+      ],
+      "title": {
+        "ko": "남부 교회의 성장과 여러 교파의 유입",
+        "en": "Growth in the South and new denominations",
+        "zh-TW": "南方教會成長與宗派增加"
+      },
+      "text": {
+        "ko": "분단 뒤 남부의 베트남복음교회는 크게 자랐다. 세례 교인은 1948년 1만 4,000명에서 1967년 4만 4,000명으로 늘었고, 1975년 무렵에는 교역자 500여 명, 신자 약 16만 명, 예배당 386곳을 두었다. 1959년 미국 남침례회 선교로 침례교가 들어왔고 메노나이트, 오순절 교회, 장로교(1968년) 등도 자리를 잡았다. 전쟁의 피해도 컸다. 1968년 구정 공세 때 반메투옷에서 C&MA 선교사 등 6명이 숨지고 2명이 붙잡혀 갔다.",
+        "en": "After partition the Evangelical Church of Vietnam grew strongly in the South. Baptised membership rose from 14,000 in 1948 to 44,000 in 1967, and by about 1975 the church had more than 500 clergy, some 160,000 followers and 386 church buildings. Baptists arrived through the US Southern Baptist mission in 1959, and Mennonite, Pentecostal and Presbyterian (1968) churches also took root. The war took its toll: during the 1968 Tet Offensive six people, including C&MA missionaries, were killed at Ban Me Thuot and two were taken captive.",
+        "zh-TW": "分裂後，南方的越南福音教會大幅成長。受洗信徒從1948年的1萬4,000人增至1967年的4萬4,000人；到1975年前後，教會有教牧人員500多人、信徒約16萬人、禮拜堂386間。1959年浸信會經美南浸信會宣教進入，門諾會、五旬節派、長老會（1968年）等也相繼立足。戰爭也帶來重大損失：1968年春節攻勢期間，邦美蜀有包括宣道會宣教士在內的6人遇害，2人被擄走。"
+      },
+      "sources": [
+        1,
+        3
+      ]
+    },
+    {
+      "year": "1975",
+      "from": 1975,
+      "tags": [
+        "politics",
+        "persecution"
+      ],
+      "title": {
+        "ko": "통일 이후의 교회",
+        "en": "The church after reunification",
+        "zh-TW": "統一後的教會"
+      },
+      "text": {
+        "ko": "1975년 4월 공산 정부가 남부를 장악한 뒤 많은 교회와 종교 학교가 문을 닫았고 소수민족 목회자들이 투옥됐다. 고원 지대에서는 소수민족 교회 수백 곳이 몰수되거나 파괴됐고, 국가는 1975년 이후 오랫동안 개신교 조직을 인정하지 않았다. 남부 복음교회는 1976년 총회 이후 2001년까지 총회를 열지 못했다. 이 무렵 개신교인은 세례 교인 약 18만 명으로 추산된다(남부 신자를 약 16만 명으로 보는 연구도 있다).",
+        "en": "After the communist takeover of the South in April 1975, many churches and religious schools were closed and minority pastors were imprisoned. In the highlands several hundred minority churches were confiscated or destroyed, and for years after 1975 the state did not recognise Protestant organisations. The southern Evangelical Church held no general assembly between 1976 and 2001. Protestants at the time are estimated at about 180,000 baptised members (another study gives about 160,000 followers in the South).",
+        "zh-TW": "1975年4月共產政府接管南方後，許多教會與宗教學校被關閉，少數民族牧師遭監禁。高原地區有數百間少數民族教會被沒收或拆毀；1975年後國家長期不承認基督新教組織。南方福音教會自1976年總會後，直到2001年都無法召開總會。當時基督新教受洗信徒估計約18萬人（也有研究認為南方信徒約16萬人）。"
+      },
+      "sources": [
+        6,
+        7,
+        2,
+        1
+      ]
+    },
+    {
+      "year": "1975–2001",
+      "from": 1975,
+      "to": 2001,
+      "tags": [
+        "revival",
+        "persecution"
+      ],
+      "title": {
+        "ko": "중부 고원 소수민족 교회의 급성장",
+        "en": "Rapid growth of minority churches in the Central Highlands",
+        "zh-TW": "西原少數民族教會快速增長"
+      },
+      "text": {
+        "ko": "제약 속에서도 중부 고원 소수민족의 개신교인은 빠르게 늘었다. 정부 통계로 꼰뚬·닥락·잘라이·럼동 4개 성의 개신교인은 1975년 이전 5만 2,803명에서 1999년 22만 8,618명이 됐고, 에데족 개신교인은 1975년 1만 5,000명에서 2001년 15만 명 이상으로 늘었다는 보도도 있다. 2001년 2월 닥락과 잘라이에서 일어난 소수민족 시위에 개신교인이 많이 참여한 뒤 당국은 고원 교회를 더욱 경계했고, 남부 복음교회는 2001년 4월 5일 서한으로 ‘데가 개신교’와 선을 그었다.",
+        "en": "Despite restrictions, Protestants among the Central Highlands minorities multiplied. Government figures for Kon Tum, Dak Lak, Gia Lai and Lam Dong show 52,803 Protestants before 1975 and 228,618 in 1999, and Ede Protestants were reported to have grown from 15,000 in 1975 to more than 150,000 by 2001. Many Christians took part in the minority demonstrations in Dak Lak and Gia Lai in February 2001, after which the authorities grew more wary of highland congregations; in a letter of 5 April 2001 the southern Evangelical Church distanced itself from ‘Dega Protestantism’.",
+        "zh-TW": "儘管受到限制，西原少數民族中的基督新教徒仍快速增加。依政府統計，崑嵩、多樂、嘉萊、林同四省的基督新教徒從1975年以前的5萬2,803人增至1999年的22萬8,618人；也有報導指出，埃地族基督徒從1975年的1萬5,000人增至2001年的15萬人以上。2001年2月多樂與嘉萊的少數民族示威有許多基督徒參與，此後當局更加提防高原教會；南方福音教會於2001年4月5日發函，與「德加基督新教」劃清界線。"
+      },
+      "sources": [
+        6,
+        7,
+        2
+      ]
+    },
+    {
+      "year": "1987–2002",
+      "from": 1987,
+      "to": 2002,
+      "tags": [
+        "revival",
+        "mission"
+      ],
+      "title": {
+        "ko": "라디오 방송과 몽족의 개신교 수용",
+        "en": "Radio broadcasts and the Hmong turn to Protestantism",
+        "zh-TW": "廣播與苗族歸信基督新教"
+      },
+      "text": {
+        "ko": "1980년대 후반 북부 산악 지대의 몽족(흐몽족)은 필리핀 마닐라의 극동방송(FEBC)이 몽족 말로 내보낸 기독교 방송을 듣고 개신교로 돌아서기 시작했다(1985년에 시작됐다는 연구도 있다). 설교는 미국 캘리포니아에 사는 몽족 목사 존 리(Vam Txoob Lis) 부부가 녹음했다. 당국 자료로 몽족 개신교인은 1998년 8개 성 6만 명에서 2002년 12개 성 10만 5,000명으로 늘었고, 북부에서 유일하게 법적 지위를 가진 베트남복음교회(북부)가 이들을 받아들이며 크게 성장했다.",
+        "en": "In the late 1980s Hmong in the northern mountains began turning to Protestantism after hearing Christian programmes in Hmong broadcast by the Far East Broadcasting Company (FEBC) from Manila (one study dates the start to 1985). The sermons were recorded by a Hmong pastor in California, John Lee (Vam Txoob Lis), and his wife. Official figures show Hmong Protestants rising from 60,000 in eight provinces in 1998 to 105,000 in twelve provinces in 2002, and the Evangelical Church of Vietnam (North), the only legally recognised Protestant body in the North, grew greatly by taking them in.",
+        "zh-TW": "1980年代後期，北方山區的苗族（赫蒙族）收聽遠東廣播公司（FEBC）從菲律賓馬尼拉以苗語播出的基督教節目，開始歸信基督新教（也有研究認為始於1985年）。講道由住在美國加州的苗族牧師約翰·李（Vam Txoob Lis）夫婦錄製。依官方資料，苗族基督新教徒從1998年8個省的6萬人增至2002年12個省的10萬5,000人；北方唯一具合法地位的越南福音教會（北方）接納了他們，因而大幅成長。"
+      },
+      "sources": [
+        8,
+        1,
+        2
+      ]
+    },
+    {
+      "year": "1988–1989",
+      "from": 1988,
+      "to": 1989,
+      "tags": [
+        "revival",
+        "split_union"
+      ],
+      "title": {
+        "ko": "가정교회 운동과 오순절 교회의 등장",
+        "en": "The house church movement and Pentecostal churches",
+        "zh-TW": "家庭教會運動與五旬節派教會興起"
+      },
+      "text": {
+        "ko": "1988~1989년 남부에서 여러 회중이 베트남복음교회(남부)를 떠나면서 가정교회 운동이 시작됐다. 1988년 11월 선교사 롤랑 코스나르의 방문을 계기로 성령의 은사를 강조하는 오순절 운동이 일어나, 하나님의성회, 오순절성결교회, 순복음교회 등 여러 교단이 생겼다. 딘티엔뜨 목사의 그리스도인친교회처럼 큰 교단으로 자란 곳도 있으며, 1990년대에는 이들이 북부로도 전도에 나서 북부 교회 일부가 갈라지기도 했다.",
+        "en": "In 1988–1989 several congregations in the South left the Evangelical Church of Vietnam (South), starting the house church movement. A visit by the missionary Roland Cosnard in November 1988 sparked a Pentecostal movement stressing the gifts of the Spirit, and bodies such as the Assemblies of God, the Pentecostal Holiness Church and the Full Gospel Church emerged. Some, like Pastor Đinh Thiên Tứ's Christian Fellowship Church, became sizeable denominations; in the 1990s they also evangelised in the North, causing divisions in some northern congregations.",
+        "zh-TW": "1988至1989年，南方多個會眾脫離越南福音教會（南方），家庭教會運動由此開始。1988年11月宣教士科斯納爾（Roland Cosnard）來訪後，強調聖靈恩賜的五旬節運動興起，出現神召會、五旬節聖潔會、全備福音教會等宗派。其中丁天賜（Đinh Thiên Tứ）牧師的基督徒團契教會等發展成較大的宗派；1990年代他們也到北方傳道，使北方部分堂會出現分裂。"
+      },
+      "sources": [
+        1,
+        6
+      ]
+    },
+    {
+      "year": "2001",
+      "from": 2001,
+      "tags": [
+        "politics",
+        "founding"
+      ],
+      "title": {
+        "ko": "남부 베트남복음교회의 공식 인정",
+        "en": "Official recognition of the southern Evangelical Church",
+        "zh-TW": "南方越南福音教會獲正式承認"
+      },
+      "text": {
+        "ko": "2001년 2월 7~9일 호찌민시에서 남부 베트남복음교회가 1976년 이후 처음으로 총회를 열었고, 목회자와 대의원 482명이 참석했다. 종교사무국은 2001년 3월 16일 결정으로 이 교회를 공식 인정했다(미국 국무부 보고서 등은 4월로 적는다). 그 전까지 인정받은 개신교 교회는 북부의 15곳 남짓뿐이었다. 당시 교회는 교인을 약 60만 명, 그 4분의 3을 소수민족으로 추산했으나, 고원의 몽타냐르 가정교회들은 이 인정에 포함되지 않았다.",
+        "en": "On 7–9 February 2001 the southern Evangelical Church of Vietnam held its first general assembly since 1976 in Ho Chi Minh City, attended by 482 pastors and delegates. The Bureau of Religious Affairs recognised the church by a decision dated 16 March 2001 (US State Department reports give April). Before then only about fifteen northern Protestant churches had been recognised. The church then estimated its membership at about 600,000, three-quarters of them from minorities, but Montagnard house churches in the highlands were not covered by the recognition.",
+        "zh-TW": "2001年2月7至9日，南方越南福音教會在胡志明市召開1976年以來的首次總會，有牧師與代表482人出席。宗教事務局以2001年3月16日的決定正式承認該教會（美國國務院報告等記為4月）。在此之前，獲承認的基督新教教會只有北方約15間。當時教會估計信徒約60萬人，其中四分之三為少數民族，但高原的山地民族家庭教會並未納入承認範圍。"
+      },
+      "sources": [
+        7,
+        6,
+        16
+      ]
+    },
+    {
+      "year": "2005–2009",
+      "from": 2005,
+      "to": 2009,
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "총리 지시 01호와 교단들의 잇단 인정",
+        "en": "Directive 01 and the recognition of more denominations",
+        "zh-TW": "總理第01號指示與更多宗派獲承認"
+      },
+      "text": {
+        "ko": "2005년 2월 4일 총리 지시 01/2005호는 남북 두 복음교회의 활동을 지원하고, 새로 개신교인이 된 북부 산악 소수민족이 가정이나 등록된 장소에서 신앙 활동을 할 수 있도록 하라고 지시했다. 이후 침례교 두 교단과 메노나이트교회(2007년 10월), 장로교회와 재림교회(2008년 12월 4일), 기독교선교회, 기독교연합교회 등이 인정을 받았고, 오순절성결교회는 2009년 9월 24일 종교 활동 등록증을 받았다.",
+        "en": "Prime Ministerial Directive 01/2005, issued on 4 February 2005, called for support for the activities of the northern and southern Evangelical Churches and for letting newly converted minorities in the northern mountains worship at home or at registered places. Two Baptist bodies and the Mennonite Church (October 2007), the Presbyterian Church and the Seventh-day Adventist Church (4 December 2008), the Christian Mission Church, the Christian Union Church and others were then recognised, and the Pentecostal Holiness Church received a registration certificate on 24 September 2009.",
+        "zh-TW": "2005年2月4日發布的總理第01/2005號指示，要求協助南北兩個福音教會的活動，並讓北方山區新歸信的少數民族可在家中或已登記的場所進行宗教活動。此後兩個浸信會宗派與門諾會（2007年10月）、長老會與基督復臨安息日會（2008年12月4日）、基督教宣教會、基督教聯合教會等陸續獲得承認，五旬節聖潔會則於2009年9月24日取得宗教活動登記證。"
+      },
+      "sources": [
+        1,
+        17
+      ]
+    },
+    {
+      "year": "2016–2018",
+      "from": 2016,
+      "to": 2018,
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "신앙·종교법 제정과 시행",
+        "en": "The Law on Belief and Religion",
+        "zh-TW": "《信仰宗教法》的制定與施行"
+      },
+      "text": {
+        "ko": "국회는 2016년 11월 18일 신앙·종교법(법률 제02/2016/QH14호)을 통과시켰고, 이 법은 2018년 1월 1일 시행됐다. 단체는 먼저 종교 활동 등록증을 받아야 하고, 등록 뒤 5년 이상 안정적으로 활동해야 종교 조직으로 인정받을 수 있다. 2018년 9월 11일 오순절 계열의 베트남순복음교회가 이 법에 따른 첫 종교 활동 등록증을 받았다.",
+        "en": "On 18 November 2016 the National Assembly passed the Law on Belief and Religion (Law No. 02/2016/QH14), which took effect on 1 January 2018. A group must first obtain a certificate of registration for religious activities and operate stably for at least five years after registration before it can be recognised as a religious organisation. On 11 September 2018 the Pentecostal Full Gospel Church of Vietnam became the first body to receive a registration certificate under the law.",
+        "zh-TW": "國會於2016年11月18日通過《信仰宗教法》（第02/2016/QH14號法律），2018年1月1日施行。團體須先取得宗教活動登記證，登記後穩定運作滿五年，才能獲承認為宗教組織。2018年9月11日，五旬節派的越南全備福音教會成為依此法取得宗教活動登記證的第一個團體。"
+      },
+      "sources": [
+        9,
+        1,
+        10
+      ]
+    }
+  ],
+  "issues": [
+    {
+      "asOf": "2023",
+      "tags": [
+        "statistics"
+      ],
+      "title": {
+        "ko": "개신교인은 96만 명에서 150만 명까지",
+        "en": "Protestants: from 960,000 to 1.5 million",
+        "zh-TW": "基督新教徒：96萬至150萬人"
+      },
+      "text": {
+        "ko": "2019년 인구·주택 총조사에서 개신교인은 96만 558명(가톨릭 586만 6,169명)으로 인구의 약 1%였다. 정부 종교위원회는 2021년 12월 기준 개신교인을 120만 명 이상, 종교 인구 가운데 세 번째로 큰 집단으로 집계했다. 호찌민국가정치학원의 연구는 2017년 세례 교인을 135만 명, 교단들의 신고로는 150만 명 가까이로 보았다. 신자 추산에 따르면 개신교인의 3분의 2가 몽족·자오족·타이족(북서부 산악)과 에데족·자라이족·세당족·므농족(중부 고원) 같은 소수민족이며, 73%로 보는 자료도 있다.",
+        "en": "The 2019 Population and Housing Census counted 960,558 Protestants (and 5,866,169 Catholics), about 1% of the population. The government religious affairs committee put Protestants at over 1.2 million as of December 2021, the third-largest religious group. A study from the Ho Chi Minh National Academy of Politics gave 1.35 million baptised Protestants in 2017, and nearly 1.5 million by the churches' own declarations. By adherents' estimates two-thirds of Protestants belong to ethnic minorities such as the Hmong, Dao and Thai of the northwest and the Ede, Jarai, Sedang and Mnong of the Central Highlands; another source gives 73%.",
+        "zh-TW": "2019年人口與住房普查統計基督新教徒為96萬558人（天主教徒586萬6,169人），約占人口1%。政府宗教委員會統計，截至2021年12月基督新教徒超過120萬人，為第三大宗教群體。胡志明國家政治學院的研究指出，2017年受洗信徒為135萬人，依各教會申報則接近150萬人。依信徒估計，基督新教徒中三分之二是少數民族，如西北山區的苗族、瑤族、泰族，以及西原的埃地族、嘉萊族、色當族、墨儂族；也有資料認為占73%。"
+      },
+      "sources": [
+        10,
+        11,
+        12,
+        2,
+        13
+      ]
+    },
+    {
+      "asOf": "2024",
+      "tags": [
+        "politics",
+        "statistics"
+      ],
+      "title": {
+        "ko": "공인 교단과 등록되지 않은 교회",
+        "en": "Recognised denominations and unregistered churches",
+        "zh-TW": "獲承認的宗派與未登記的教會"
+      },
+      "text": {
+        "ko": "정부는 남북 두 복음교회와 침례교회 등 개신교 조직 11곳을 인정하고 있다. 그러나 2017년 활동하던 개신교 조직 88곳 가운데 인정을 받은 곳은 10곳뿐이었다. 베트남복음교회(북부)는 지교회와 모임 장소가 1,350곳이 넘지만 2023년 등록된 곳은 지교회 44곳, 모임 장소 약 800곳이었다. 하나님의성회 등은 등록증만 받았고, 베트남침례교총회와 연합장로교회의 신청은 거부됐다. 2024년 3월 30일 시행된 시행령 95호는 지방 당국의 재량을 줄이는 한편 중앙 정부가 ‘중대한 위반’을 이유로 단체 활동을 정지할 수 있게 했다.",
+        "en": "The government recognises 11 Protestant organisations, including the northern and southern Evangelical Churches and Baptist churches. Yet of 88 Protestant organisations active in 2017, only 10 were recognised. The Evangelical Church of Vietnam (North) reported more than 1,350 congregations and meeting points, of which 44 congregations and about 800 meeting points were registered in 2023. The Assemblies of God and others hold only registration certificates, and applications from the Vietnam Baptist Convention and the United Presbyterian Church were refused. Decree 95, in force from 30 March 2024, narrows local officials' discretion but lets the central government suspend groups for ‘serious infractions’.",
+        "zh-TW": "政府承認的基督新教組織有11個，包括南北兩個福音教會以及浸信會等。然而，2017年運作中的88個基督新教組織中，只有10個獲得承認。越南福音教會（北方）有超過1,350處堂會與聚會點，但2023年已登記的只有堂會44處、聚會點約800處。神召會等只取得登記證，越南浸信會聯會與聯合長老會的申請則遭拒。2024年3月30日施行的第95號議定縮小了地方官員的裁量權，同時允許中央政府以「嚴重違規」為由暫停團體活動。"
+      },
+      "sources": [
+        13,
+        2,
+        12
+      ]
+    },
+    {
+      "asOf": "2025",
+      "tags": [
+        "persecution"
+      ],
+      "title": {
+        "ko": "고원·산악 지대 소수민족 신자에 대한 압력",
+        "en": "Pressure on minority believers in the highlands",
+        "zh-TW": "高原與山區少數民族信徒所受的壓力"
+      },
+      "text": {
+        "ko": "영국 내무부 보고서에 따르면 2024년 12월 현재 구금된 개신교인은 32명이었고, 그 가운데 28명이 몽타냐르(중부 고원 소수민족)로 대부분 정부가 인정하지 않는 데가 개신교회와 관련해 ‘민족 단결 정책 훼손’ 혐의를 받았다. 등록하지 않은 교회의 신자들은 감시, 신앙 포기 압력, 신분증 발급 거부, 예배 방해를 겪는다고 보고됐다. 오픈도어선교회의 2026년 세계 기독교 박해 순위에서 베트남은 전년 44위에서 55위로 11계단 내려갔는데, 보고된 폭력 사건은 줄었지만 다른 생활 영역의 압력은 조금 늘었다고 평가됐다.",
+        "en": "According to a UK Home Office report, 32 Protestants were in detention as of December 2024, 28 of them Montagnards (Central Highlands minorities), most held in connection with the Degar Protestant Church, which the government does not approve, and charged with ‘undermining national unity policy’. Members of unregistered churches report surveillance, pressure to renounce their faith, denial of identity papers and disrupted services. On Open Doors' 2026 World Watch List Vietnam fell 11 places, from 44th to 55th: reported violence declined, while pressure in other areas of life rose slightly.",
+        "zh-TW": "根據英國內政部報告，截至2024年12月有32名基督新教徒遭拘押，其中28人是山地民族（西原少數民族），多數與政府不承認的德加基督新教會有關，被控「破壞民族團結政策」。未登記教會的信徒據報遭到監視、被迫放棄信仰、被拒發身分證件，聚會也受干擾。在敞開的門（Open Doors）2026年《世界守望名單》中，越南從前一年的第44名降至第55名、下降11名；評估指出，通報的暴力事件減少，但其他生活領域的壓力略有增加。"
+      },
+      "sources": [
+        13,
+        14
+      ]
+    },
+    {
+      "asOf": "2026",
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "2026년 개정 신앙·종교법",
+        "en": "The revised Law on Belief and Religion of 2026",
+        "zh-TW": "2026年修正《信仰宗教法》"
+      },
+      "text": {
+        "ko": "국회는 2026년 4월 23일 개정 신앙·종교법을 표결 참여 의원 492명 전원 찬성으로 통과시켰고, 이 법은 2027년 1월 1일 시행된다. 개정법은 8개 권한과 절차를 민족종교부에서 성(省) 인민위원회로 넘기고 절차를 간소화하는 한편, 인터넷 공간의 신앙·종교 활동에 관한 규정을 새로 두어 국가기관과 통신 사업자에게 위법 내용을 차단할 책임을 지웠다.",
+        "en": "On 23 April 2026 the National Assembly passed a revised Law on Belief and Religion, with all 492 deputies voting in favour; it takes effect on 1 January 2027. The revision transfers eight powers and procedures from the Ministry of Ethnic Affairs and Religion to provincial People's Committees and simplifies procedures, while adding rules on belief and religious activity in cyberspace that make state agencies and telecom operators responsible for blocking unlawful content.",
+        "zh-TW": "國會於2026年4月23日以參與表決的492名代表全數贊成，通過修正《信仰宗教法》，2027年1月1日起施行。修正法把8項權限與程序從民族宗教部下放給省級人民委員會並簡化手續，同時新增網路空間信仰宗教活動的規定，要求國家機關與電信業者負責封鎖違法內容。"
+      },
+      "sources": [
+        15
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "Protestantism in the North Vietnam: Establishment and Development Characteristics (Nguyễn Xuân Hùng)",
+      "publisher": "Religious Studies No. 3&4 (2021), Institute for Religious Studies, Vietnam Academy of Social Sciences (VJOL)",
+      "url": "https://vjol.info.vn/index.php/nctg/article/download/86308/73431/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 2,
+      "title": "The development of Protestantism in Vietnam (Nguyen Thanh Xuan)",
+      "publisher": "Political Theory Journal, Ho Chi Minh National Academy of Politics (2020-04-22)",
+      "url": "https://politicaltheory.hcma.vn/print/6042.html",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 3,
+      "title": "The Vulnerable Ones (David E. Kucharsky)",
+      "publisher": "Christianity Today (1968-03-01)",
+      "url": "https://christianitytoday.com/ct/1968/march-1/viet-nam-vulnerable-ones.html",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 4,
+      "title": "Robert Alexander Jaffray (William A. Smalley)",
+      "publisher": "Biographical Dictionary of Chinese Christianity (from Biographical Dictionary of Christian Missions, Macmillan Reference USA, 1998)",
+      "url": "https://www.bdcconline.net/en/stories/jaffray-robert-alexander/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 5,
+      "title": "Vietnamese Old Version (VIEVOV)",
+      "publisher": "Find.Bible",
+      "url": "https://find.bible/bibles/VIEVOV/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 6,
+      "title": "Repression of Montagnards: VII. Repression of Ethnic Minority Protestants",
+      "publisher": "Human Rights Watch (2002)",
+      "url": "https://hrw.org/reports/2002/vietnam/viet0402-08.htm",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 7,
+      "title": "Vietnam Protestants Call Conference ‘Miraculous’ (Compass Direct)",
+      "publisher": "Christianity Today (2001-02-01)",
+      "url": "https://christianitytoday.com/ct/2001/februaryweb-only/36.0a.html",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 8,
+      "title": "The “short-waved” faith: Christian broadcasting and Protestant conversion of the Hmong in Vietnam (Tam Ngo, MMG Working Paper 09-11)",
+      "publisher": "Max Planck Institute for the Study of Religious and Ethnic Diversity (2009)",
+      "url": "https://www.mmg.mpg.de/58605/WP_09-11_Ngo_Short-waved-Faith.pdf",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 9,
+      "title": "Law on Belief and Religion, Law No. 02/2016/QH14",
+      "publisher": "LuatVietnam",
+      "url": "https://english.luatvietnam.vn/law-no-02-2016-qh14-dated-november-18-2016-of-the-national-assembly-on-belief-and-religion-111021-doc1.html",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 10,
+      "title": "Viet Nam: Treatment of Christians, particularly Roman Catholics, by society and authorities; state protection (2020–June 2022) [VNM201069.E]",
+      "publisher": "Immigration and Refugee Board of Canada (via ecoi.net, 2022)",
+      "url": "https://www.ecoi.net/en/document/2077055.html",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 11,
+      "title": "2020 Report on International Religious Freedom: Vietnam",
+      "publisher": "US Department of State (via ecoi.net)",
+      "url": "https://www.ecoi.net/en/document/2051732.html",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 12,
+      "title": "2023 Report on International Religious Freedom: Vietnam",
+      "publisher": "US Department of State (via ecoi.net)",
+      "url": "https://www.ecoi.net/en/document/2111985.html",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 13,
+      "title": "Country policy and information note: ethnic and religious groups, Vietnam, December 2024 (version 4.0)",
+      "publisher": "UK Home Office (GOV.UK, updated 2026-03-12)",
+      "url": "https://gov.uk/government/publications/vietnam-country-policy-and-information-notes/country-policy-and-information-note-ethnic-and-religious-groups-vietnam-february-2022-accessible-version",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 14,
+      "title": "Which countries are outside the World Watch List 2026 top 50?",
+      "publisher": "Open Doors UK & Ireland (2026-01-16)",
+      "url": "https://www.opendoorsuk.org/?p=117890",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 15,
+      "title": "Quốc hội thông qua Luật Tín ngưỡng, tôn giáo (sửa đổi)",
+      "publisher": "Báo Nhân Dân (2026-04-23)",
+      "url": "https://nhandan.vn/quoc-hoi-thong-qua-luat-tin-nguong-ton-giao-sua-doi-post957877.html",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 16,
+      "title": "Christianity in Vietnam",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Christianity_in_Vietnam",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 17,
+      "title": "Protestantism in Vietnam",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Protestantism_in_Vietnam",
+      "accessed": "2026-12-08"
+    }
+  ]
+}

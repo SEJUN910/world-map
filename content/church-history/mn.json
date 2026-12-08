@@ -1,0 +1,604 @@
+{
+  "country": "mn",
+  "status": "published",
+  "updated": "2026-12-08",
+  "firstYear": 1990,
+  "title": {
+    "ko": "몽골 개신교 역사",
+    "en": "History of Protestantism in Mongolia",
+    "zh-TW": "蒙古基督新教歷史"
+  },
+  "summary": {
+    "ko": "1817년 부랴트 몽골인 선교와 몽골어 성경, 제임스 길모어, 교회가 없던 공산 시대를 지나 1990년 민주화 뒤 세워진 교회와 성경 번역, 등록 문제와 신자 통계까지 몽골 개신교의 흐름을 정리했습니다.",
+    "en": "Mongolian Protestant history: the 1817 Buryat mission and its Bible, James Gilmour, the communist decades without a church, and the churches, Bibles, registration rules and numbers since 1990.",
+    "zh-TW": "從1817年在布里亞特蒙古人中的宣教與蒙古文聖經、景雅各，到沒有教會的共產時期，以及1990年民主化後建立的教會、聖經翻譯、登記問題與信徒統計，整理蒙古基督新教的發展。"
+  },
+  "overview": {
+    "ko": [
+      "몽골 사람들에게 기독교가 처음 전해진 것은 7세기 이후 동방교회(네스토리우스파)를 통해서였다. 몽골 제국 시대에는 케레이트 부족 출신 왕비들처럼 궁정에도 동방교회 신자가 있었지만, 14세기 제국이 무너진 뒤 이 신앙은 거의 사라졌다. 개신교 선교는 1817년 런던선교회(LMS)의 에드워드 스탈리브라스와 윌리엄 스완이 러시아 시베리아의 부랴트 몽골인 사이에서 시작했다. 이들은 1840년 몽골어 구약, 1846년 신약을 펴냈지만 선교는 1840년 러시아 당국에 의해 중단됐다. 1870년부터는 제임스 길모어가 베이징을 거점으로 몽골인 사이를 다니며 전도했으나 개종자는 매우 적었다.",
+      "1921년 혁명 뒤 들어선 공산 정권 아래에서 종교는 점차 억압됐고, 1937년 이후의 숙청 때 불교 사원 대부분이 파괴되고 승려 1만 4천 명 정도가 처형된 것으로 추산된다. 약 70년의 공산 시대 동안 몽골에는 공개된 개신교회가 없었다. 1990년 민주화와 함께 몽골어 신약이 출간되고 서구와 한국 등에서 선교사가 들어오면서, 1990년 4명에서 40명 미만으로 전해지던 신자는 1993년 3천 명 정도, 2000년 1만 명 정도로 늘었다.",
+      "2020년 인구조사에서 기독교인은 15세 이상 인구의 약 1.3%였고, 그 대부분이 개신교인이다. 교계와 선교단체는 개신교인을 4만~6만여 명, 교회를 500~600곳으로 추산한다. 몽골복음주의연맹이 교회들의 연합과 정부 상대 창구 역할을 하고, 성경은 몽골연합성서공회(MUBS)본과 BSM본 등 여러 번역이 함께 쓰인다. 종교단체는 지방 의회에서 등록을 자주 갱신해야 하는데, 이것이 교회들의 큰 과제로 꼽힌다. 말일성도예수그리스도교회도 1992년부터 활동해 1만 3천여 명의 교인을 보고하지만, 여기서는 개신교로 세지 않는다."
+    ],
+    "en": [
+      "Christianity first reached the Mongols through the Church of the East (the 'Nestorians') from the seventh century onward. Under the Mongol Empire there were Church of the East believers at court, such as the khans' Kerait wives, but after the empire broke up in the fourteenth century the faith almost disappeared. Protestant mission began in 1817, when Edward Stallybrass and William Swan of the London Missionary Society (LMS) started work among the Buryat Mongols of Russian Siberia. They published a Mongolian Old Testament in 1840 and New Testament in 1846, but the Russian authorities closed the mission in 1840. From 1870 James Gilmour travelled among the Mongols from his base in Peking, with very few converts.",
+      "Under the communist government that came to power after the 1921 revolution, religion was steadily suppressed; in the purges from 1937 almost every Buddhist monastery was destroyed and an estimated 14,000 lamas were executed. For about seventy years of communist rule there was no open Protestant church in Mongolia. With the democratic change of 1990 a Mongolian New Testament appeared and missionaries came from the West, South Korea and elsewhere; believers, reported as four or fewer than forty in 1990, numbered about 3,000 by 1993 and about 10,000 by 2000.",
+      "In the 2020 census about 1.3% of people aged 15 and over were Christians, most of them Protestant. Church bodies and mission agencies estimate 40,000 to 60,000-odd Protestants in 500 to 600 churches. The Mongolian Evangelical Alliance links the churches and speaks for them to the government, and several Bible translations are in use, chiefly the Mongolian Union Bible Society (MUBS) and BSM versions. Religious bodies must renew their registration with local councils at short intervals, which churches name as a major difficulty. The Church of Jesus Christ of Latter-day Saints, active since 1992, reports over 13,000 members, but it is not counted as Protestant here."
+    ],
+    "zh-TW": [
+      "基督教最早是透過東方教會（聶斯脫里派、景教）在7世紀以後傳到蒙古人中間。蒙古帝國時期，宮廷中也有東方教會信徒，例如出身克烈部的可汗后妃；但14世紀帝國瓦解後，這個信仰幾乎消失。基督新教宣教始於1817年，倫敦傳道會（LMS）的斯塔利布拉斯（Edward Stallybrass）與斯旺（William Swan）在俄國西伯利亞的布里亞特蒙古人中展開工作。他們在1840年出版蒙古文舊約、1846年出版新約，但宣教工作在1840年被俄國當局終止。1870年起，景雅各（James Gilmour）以北京為據點往來蒙古人中間傳道，歸信者卻非常少。",
+      "1921年革命後成立的共產政權逐步壓制宗教；1937年起的整肅中，幾乎所有佛教寺院被毀，估計約有1萬4,000名喇嘛遭處決。在大約70年的共產統治期間，蒙古沒有公開的基督新教教會。1990年民主化之後，蒙古文新約出版，來自西方與韓國等地的宣教士陸續進入；1990年據稱只有4人至不到40人的信徒，到1993年約有3,000人，2000年約有1萬人。",
+      "2020年人口普查中，基督徒約占15歲以上人口的1.3%，其中大多數是基督新教徒。教會團體與宣教機構估計基督新教徒約4萬至6萬多人、教會約500至600間。蒙古福音聯盟負責教會之間的聯合以及與政府的溝通；聖經則有蒙古聯合聖經公會（MUBS）版與BSM版等多種譯本並用。宗教團體必須經常向地方議會更新登記，這被教會視為一大難題。耶穌基督後期聖徒教會自1992年起在蒙古活動，報告的教友超過1萬3,000人，但在此不算作基督新教。"
+    ]
+  },
+  "events": [
+    {
+      "year": "1817–1840",
+      "from": 1817,
+      "to": 1840,
+      "tags": [
+        "mission"
+      ],
+      "title": {
+        "ko": "런던선교회의 부랴트 몽골인 선교",
+        "en": "The London Missionary Society's mission to the Buryat Mongols",
+        "zh-TW": "倫敦傳道會在布里亞特蒙古人中的宣教"
+      },
+      "text": {
+        "ko": "1817년 런던선교회 선교사 에드워드 스탈리브라스 부부가 러시아로 떠났고, 1818년 1월 동료 코르넬리우스 람과 함께 썰매로 약 4,000마일 길을 나서 이르쿠츠크로 향했다. 스탈리브라스는 1819년 7월 19일 바이칼호 동쪽 셀렝긴스크에 부랴트 몽골인을 위한 선교 거점을 세웠고, 1820년 2월 윌리엄 스완과 로버트 율 부부가 합류했다. 1828년 선교 거점은 호돈으로 옮겨졌다. 부랴트는 지금은 러시아 땅이지만, 이 선교는 몽골어를 쓰는 사람들을 향한 첫 개신교 선교로 꼽힌다.",
+        "en": "In 1817 the LMS missionary Edward Stallybrass and his wife left for Russia, and in January 1818 he and his colleague Cornelius Rahmn set out on a sledge journey of about 4,000 miles to Irkutsk. On 19 July 1819 Stallybrass opened a mission station for the Buryat Mongols at Selenginsk, east of Lake Baikal, where William Swan and Robert Yuille and his wife joined him in February 1820; in 1828 the mission moved to Khodon. Buryatia is now part of Russia, but this is counted as the first Protestant mission to Mongolian speakers.",
+        "zh-TW": "1817年，倫敦傳道會宣教士斯塔利布拉斯夫婦前往俄國；1818年1月，他與同工拉姆（Cornelius Rahmn）乘雪橇踏上約4,000英里的旅程，前往伊爾庫茨克。1819年7月19日，斯塔利布拉斯在貝加爾湖東邊的色楞格斯克為布里亞特蒙古人設立宣教站；1820年2月，斯旺與尤爾（Robert Yuille）夫婦加入。1828年宣教站遷往霍東（Khodon）。布里亞特今天屬於俄國，但這被視為向說蒙古語的人展開的第一個基督新教宣教工作。"
+      },
+      "sources": [
+        2,
+        3,
+        4
+      ],
+      "image": {
+        "file": "File:Portrait of Edward Stallybrass (4673473).jpg",
+        "alt": {
+          "ko": "부랴트 몽골인 선교를 시작한 에드워드 스탈리브라스의 초상 (1820년경)",
+          "en": "Portrait of Edward Stallybrass, who began the mission to the Buryat Mongols (around 1820)",
+          "zh-TW": "開創布里亞特蒙古人宣教的斯塔利布拉斯肖像（約1820年）"
+        },
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Portrait_of_Edward_Stallybrass_%284673473%29.jpg/960px-Portrait_of_Edward_Stallybrass_%284673473%29.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Portrait_of_Edward_Stallybrass_(4673473).jpg",
+        "width": 640,
+        "height": 1071,
+        "author": "James Andrews",
+        "license": "Public domain"
+      }
+    },
+    {
+      "year": "1840–1846",
+      "from": 1840,
+      "to": 1846,
+      "tags": [
+        "bible",
+        "persecution"
+      ],
+      "title": {
+        "ko": "몽골어 구약·신약 출간과 선교 중단",
+        "en": "The Mongolian Old and New Testaments, and the end of the mission",
+        "zh-TW": "蒙古文舊約、新約出版與宣教中止"
+      },
+      "text": {
+        "ko": "선교사들은 1836년부터 선교지 인쇄소에서 번역에 매달려 1840년 호돈에서 문어 몽골어 구약을 찍어 냈다. 그러나 같은 해 니콜라이 1세 치하에서 러시아 정교회 성무원과 당국이 선교를 금지하고 선교사들을 내보냈고, 스탈리브라스와 스완은 1841년 런던선교회를 떠났다. 두 사람이 1824년 번역을 고친 신약은 1846년 런던에서 영국성서공회를 통해 출간됐다. 이렇게 완성된 문어 몽골어 성경은 1953년 개정판이 나올 만큼 오래 쓰였다.",
+        "en": "From 1836 the missionaries worked on translation at their own press, and in 1840 they printed the Old Testament in literary Mongolian at Khodon. That same year, under Nicholas I, the Holy Synod of the Russian Orthodox Church and the authorities suppressed the mission and sent the missionaries away; Stallybrass and Swan left the LMS in 1841. Their New Testament, a revision of an 1824 translation, was published in London by the British and Foreign Bible Society in 1846. This literary Mongolian Bible stayed in use long enough to be revised again in 1953.",
+        "zh-TW": "宣教士自1836年起在宣教站的印刷所專心翻譯，1840年在霍東印出文言蒙古文舊約。然而同一年，在尼古拉一世治下，俄羅斯正教會至聖主教公會與當局禁止這項宣教並驅逐宣教士；斯塔利布拉斯與斯旺於1841年離開倫敦傳道會。兩人修訂1824年譯本而成的新約，於1846年由英國聖經公會在倫敦出版。這部文言蒙古文聖經使用了很長時間，1953年還曾再次修訂。"
+      },
+      "sources": [
+        2,
+        3,
+        6,
+        8
+      ],
+      "image": {
+        "file": "File:Book of Jeremiah in Mongolian Script, 1840.jpg",
+        "alt": {
+          "ko": "1840년 시베리아 호돈에서 몽골 문자로 찍은 예레미야서",
+          "en": "The Book of Jeremiah in Mongolian script, printed at Khodon in Siberia in 1840",
+          "zh-TW": "1840年在西伯利亞霍東以蒙古文字印刷的《耶利米書》"
+        },
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Book_of_Jeremiah_in_Mongolian_Script%2C_1840.jpg/960px-Book_of_Jeremiah_in_Mongolian_Script%2C_1840.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Book_of_Jeremiah_in_Mongolian_Script,_1840.jpg",
+        "width": 640,
+        "height": 640,
+        "author": "Edward Stallybrass, William Swan and Robert Yuille",
+        "license": "Public domain"
+      }
+    },
+    {
+      "year": "1870–1891",
+      "from": 1870,
+      "to": 1891,
+      "tags": [
+        "mission"
+      ],
+      "title": {
+        "ko": "제임스 길모어의 몽골 선교",
+        "en": "James Gilmour among the Mongols",
+        "zh-TW": "景雅各在蒙古人中的宣教"
+      },
+      "text": {
+        "ko": "런던선교회는 1870년 스코틀랜드 출신 제임스 길모어를 보내 끊겼던 몽골 선교를 다시 열게 했다. 그해 5월 베이징에 도착한 그는 겨울에는 베이징에 온 몽골인을 만나고 여름에는 초원을 돌아다니며 전도했으며, 1885년부터는 차오양 등 동부의 세 거점에서 농경 몽골인 사이에서 일했다. 첫 개종자는 1884년에야 나왔다. 1883년 책 『몽골인 사이에서(Among the Mongols)』로 이름이 알려졌고, 1891년 5월 21일 톈진에서 티푸스로 세상을 떠났다.",
+        "en": "In 1870 the LMS sent the Scot James Gilmour to reopen its Mongolian work. Arriving in Peking that May, he met Mongols who came to the capital in winter and travelled the grasslands in summer, and from 1885 he worked among farming Mongols from three eastern centres, among them Chaoyang. His first convert came only in 1884. He became widely known through his book Among the Mongols (1883), and died of typhus at Tianjin on 21 May 1891.",
+        "zh-TW": "1870年，倫敦傳道會差派蘇格蘭人景雅各（James Gilmour）重新開啟中斷的蒙古宣教。他在同年5月抵達北京，冬天接觸來到北京的蒙古人，夏天則在草原上巡迴傳道；1885年起，他以朝陽等東部三個據點，在農耕蒙古人中工作。第一位歸信者直到1884年才出現。他因1883年出版的《在蒙古人中間》（Among the Mongols）而廣為人知，1891年5月21日因斑疹傷寒在天津去世。"
+      },
+      "sources": [
+        4,
+        5
+      ],
+      "image": {
+        "file": "File:Gilmourjames.jpg",
+        "alt": {
+          "ko": "몽골 선교사 제임스 길모어의 초상",
+          "en": "Portrait of James Gilmour, missionary to the Mongols",
+          "zh-TW": "蒙古宣教士景雅各（James Gilmour）的肖像"
+        },
+        "src": "https://upload.wikimedia.org/wikipedia/commons/0/09/Gilmourjames.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Gilmourjames.jpg",
+        "width": 640,
+        "height": 854,
+        "author": "Unknown",
+        "license": "Public domain"
+      }
+    },
+    {
+      "year": "1921–1990",
+      "from": 1921,
+      "to": 1990,
+      "tags": [
+        "persecution",
+        "politics"
+      ],
+      "title": {
+        "ko": "교회가 없던 공산 시대",
+        "en": "The communist decades without a church",
+        "zh-TW": "沒有教會的共產時期"
+      },
+      "text": {
+        "ko": "1921년 소련 볼셰비키와 가까운 공산 정권이 들어선 뒤 종교는 점차 억압됐다. 1937년 12월 당의 결정 이후 숙청에서 승려 1만 4천 명 정도가 처형된 것으로 추산되고 거의 모든 사원이 파괴됐다. 1920년대 공산 정권의 등장으로 개신교 선교도 끝났고, 1990년 이전 몽골에는 개신교회가 알려져 있지 않았다. 약 70년의 공산 통치가 끝난 1990년, 알려진 기독교인은 4명뿐이었다는 보도도 있다.",
+        "en": "After a communist government close to the Russian Bolsheviks took power in 1921, religion was gradually suppressed. In the purges that followed a party decision in December 1937, an estimated 14,000 lamas were executed and almost every monastery was destroyed. The communist takeover in the 1920s also ended Protestant missions, and no Protestant church was known in Mongolia before 1990. One report says that when some seven decades of communist rule ended in 1990, the country had only four known Christians.",
+        "zh-TW": "1921年與俄國布爾什維克友好的共產政權上台後，宗教逐步受到壓制。1937年12月黨作出決議後的整肅中，估計約1萬4,000名喇嘛遭處決，幾乎所有寺院都被摧毀。1920年代共產政權的出現也使基督新教宣教告終，1990年以前蒙古境內沒有已知的基督新教教會。有報導指出，約70年的共產統治在1990年結束時，全國已知的基督徒只有4人。"
+      },
+      "sources": [
+        7,
+        25,
+        9,
+        8
+      ]
+    },
+    {
+      "year": "1990",
+      "from": 1990,
+      "tags": [
+        "bible",
+        "politics"
+      ],
+      "title": {
+        "ko": "민주화와 몽골어 신약 출간",
+        "en": "Democracy and the Mongolian New Testament",
+        "zh-TW": "民主化與蒙古文新約出版"
+      },
+      "text": {
+        "ko": "1990년 민주화 혁명으로 종교의 자유가 열렸다. 첫 자유선거 13일 뒤인 1990년 8월(위키백과는 8월 11일로 적는다), 세계성서공회연합회가 홍콩에서 현대 몽골어 신약을 펴냈고 이 책은 곧 울란바토르로 들어왔다. 1971년부터 준비된 이 번역은 영국 선교사 존 기븐스가 중심이 된 것으로, 설명을 덧붙여 풀어 쓴 방식이었다. 같은 해 12월 울란바토르에서 몽골성서공회가 시작돼 1991년 초 등록됐다.",
+        "en": "The democratic revolution of 1990 opened the way to religious freedom. In August 1990, thirteen days after the first free election (Wikipedia gives 11 August), the United Bible Societies published a New Testament in modern Mongolian in Hong Kong, and copies soon reached Ulaanbaatar. Prepared since 1971 and led mainly by the British missionary John Gibbens, it was a paraphrase with explanations worked into the text. In December 1990 a Bible Society was started in Ulaanbaatar and registered in early 1991.",
+        "zh-TW": "1990年的民主革命為宗教自由開了路。1990年8月，也就是首次自由選舉後13天（維基百科記為8月11日），聯合聖經公會在香港出版現代蒙古語新約，不久即運到烏蘭巴托。這部譯本自1971年開始準備，主要由英國宣教士紀本斯（John Gibbens）主持，採用在經文中加入解釋的意譯方式。同年12月，蒙古聖經公會在烏蘭巴托成立，並於1991年初完成登記。"
+      },
+      "sources": [
+        11,
+        12,
+        6,
+        13
+      ]
+    },
+    {
+      "year": "1990–1993",
+      "from": 1990,
+      "to": 1993,
+      "tags": [
+        "founding",
+        "revival"
+      ],
+      "title": {
+        "ko": "첫 교회들과 초기 성장",
+        "en": "The first churches and early growth",
+        "zh-TW": "最早的教會與初期成長"
+      },
+      "text": {
+        "ko": "1990년 몽골의 개신교인은 40명이 안 됐고(4명이었다는 보도도 있다), 1991년에도 50명이 안 됐다. 서구와 한국에서 온 선교사들이 울란바토르에 교회를 세우기 시작했으며, 홍콩 선교사들이 1993년 세운 나이드바르('소망')교회처럼 일찍 자리 잡은 교회도 있었다. 1993년에는 인구 약 300만 명 가운데 기독교인이 3천 명 정도(0.1%)로 늘었고, 2003년 울란바토르에는 등록·미등록을 합쳐 약 120개 개신교회가 있었다.",
+        "en": "In 1990 Mongolia had fewer than 40 Protestants (one report says four), and in 1991 still fewer than 50. Missionaries from the West and South Korea began planting churches in Ulaanbaatar, and some churches took root early, such as Naidvar ('Hope') Church, founded in 1993 by missionaries from Hong Kong. By 1993 Christians numbered about 3,000 among some three million people (0.1%), and by 2003 Ulaanbaatar had an estimated 120 registered and unregistered Protestant churches.",
+        "zh-TW": "1990年蒙古的基督新教徒不到40人（也有報導說只有4人），1991年仍不到50人。來自西方與韓國的宣教士開始在烏蘭巴托建立教會，其中也有較早扎根的教會，例如香港宣教士在1993年創立的奈德瓦爾（「盼望」）教會。到1993年，約300萬人口中的基督徒已增加到約3,000人（0.1%）；2003年，烏蘭巴托估計有約120間已登記和未登記的基督新教教會。"
+      },
+      "sources": [
+        14,
+        8,
+        13,
+        12,
+        9,
+        10
+      ]
+    },
+    {
+      "year": "1993",
+      "from": 1993,
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "국가와 종교기관의 관계에 관한 법",
+        "en": "The Law on the Relationship between the State and Religious Institutions",
+        "zh-TW": "《國家與宗教機構關係法》"
+      },
+      "text": {
+        "ko": "1993년 제정된 「국가와 종교기관의 관계에 관한 법」은 대체로 온건하고 단순한 법으로 평가됐다. 외래 종교의 조직적 유입을 금하는 등 제한 조항도 있었지만 실제로는 적용되지 않았다고 하며, 법에는 등록 의무가 없었다. 그러나 지방 당국이 미등록 교회에 벌금을 물리는 일이 있었고, 1997년에는 세관이 성경 1만 권을 억류하기도 했다. 정부는 2018년 이 법의 개정을 추진하다가 같은 해 중단했다.",
+        "en": "The Law on the Relationship between the State and Religious Institutions, passed in 1993, was described as largely benign and straightforward. Its restrictive clauses, such as a ban on the organised introduction of foreign religions, were reportedly not enforced, and it did not make registration compulsory. Even so, local authorities fined some unregistered churches, and in 1997 customs officers held a consignment of 10,000 Bibles. The government began drafting a revised law in 2018 but dropped the effort the same year.",
+        "zh-TW": "1993年制定的《國家與宗教機構關係法》被評為大致溫和而簡明。法中雖有禁止有組織地引進外來宗教等限制條款，但據稱並未執行，也沒有規定必須登記。即便如此，仍有地方當局對未登記的教會處以罰款；1997年海關還曾扣留1萬本聖經。政府在2018年著手修訂此法，但同年即中止。"
+      },
+      "sources": [
+        10,
+        17
+      ]
+    },
+    {
+      "year": "1993–2000",
+      "from": 1993,
+      "to": 2000,
+      "tags": [
+        "bible",
+        "split_union"
+      ],
+      "title": {
+        "ko": "몽골성경번역위원회와 신구약 완역",
+        "en": "The Mongolian Bible Translation Committee and the complete Bible",
+        "zh-TW": "蒙古聖經翻譯委員會與新舊約全譯"
+      },
+      "text": {
+        "ko": "기독교인이 3천 명 남짓하던 1993년, 10여 개 번역 계획이 따로 움직인다는 우려 속에 선교사와 몽골 신자들이 연합 기구인 몽골성경번역위원회를 만들었다(위키백과와 『크리스채너티 투데이』는 작업 시작을 1991년으로 적는다). 위원회는 1996년 신약, 2000년 신구약 전서를 펴냈고, 2000년 8월 봉헌 때 1만 부가 하루 만에 팔렸다. 1995년 세워진 몽골연합성경학교의 수업도 번역 초고 검토에 쓰였다.",
+        "en": "In 1993, when there were only some 3,000 Christians and about ten separate translation projects were said to be under way, missionaries and Mongolian believers formed a joint body, the Mongolian Bible Translation Committee (Wikipedia and Christianity Today date the start of work to 1991). It published the New Testament in 1996 and the whole Bible in 2000; all 10,000 copies were bought within a day of its release in August 2000. Classes at the Union Bible Theological College, founded in 1995, helped review the drafts.",
+        "zh-TW": "1993年，基督徒只有約3,000人，卻傳出有十多個翻譯計畫各自進行；在這種憂慮下，宣教士與蒙古信徒組成聯合機構「蒙古聖經翻譯委員會」（維基百科與《今日基督教》則記載翻譯工作始於1991年）。委員會在1996年出版新約，2000年出版新舊約全書；2000年8月奉獻發行時，1萬本在一天內售罄。1995年成立的蒙古聯合聖經學院的課程也參與了譯稿的審閱。"
+      },
+      "sources": [
+        12,
+        6,
+        13
+      ]
+    },
+    {
+      "year": "1997–2003",
+      "from": 1997,
+      "to": 2003,
+      "tags": [
+        "split_union",
+        "politics"
+      ],
+      "title": {
+        "ko": "몽골복음주의연맹과 교회 등록 문제",
+        "en": "The Mongolian Evangelical Alliance and church registration",
+        "zh-TW": "蒙古福音聯盟與教會登記問題"
+      },
+      "text": {
+        "ko": "2003년 몽골복음주의연맹 회장 조슈아(N. 엥흐바야르)는 전국 약 100개 몽골인 교회 가운데 67곳이 연맹에 속해 있지만 그중 7곳만 등록돼 있으며, 1997년 이후 당국이 몽골인 교회를 등록해 주지 않는다고 말했다. 당시 울란바토르에 등록된 개신교회 37곳 가운데 20곳이 한국인 교회였고, 자기 건물을 가진 곳은 나이드바르교회 하나였다. 지방 21개 아이막에는 등록 교회 약 43곳과 미등록 교회 약 120곳이 있었다.",
+        "en": "In 2003 the president of the Mongolian Evangelical Alliance, Joshua (N. Enkhbayar), said that 67 of the country's roughly 100 indigenous Mongolian churches belonged to the Alliance but only seven were registered, and that since 1997 the authorities had not registered indigenous churches. Of the 37 registered Protestant churches in Ulaanbaatar, 20 were Korean, and only one, Naidvar Church, owned its building. The 21 provinces (aimags) had about 43 registered and 120 unregistered churches.",
+        "zh-TW": "2003年，蒙古福音聯盟會長約書亞（N. Enkhbayar）表示，全國約100間蒙古人教會中有67間加入聯盟，但其中只有7間完成登記，而且自1997年以來當局就不再為蒙古人教會辦理登記。當時烏蘭巴托已登記的37間基督新教教會中，有20間是韓國人教會，擁有自己建築的只有奈德瓦爾教會一間。地方21個省（愛馬克）則有約43間已登記、約120間未登記的教會。"
+      },
+      "sources": [
+        9
+      ]
+    },
+    {
+      "year": "1999–2016",
+      "from": 1999,
+      "to": 2016,
+      "tags": [
+        "bible",
+        "split_union"
+      ],
+      "title": {
+        "ko": "두 성서공회와 두 갈래의 성경",
+        "en": "Two Bible societies, two Bibles",
+        "zh-TW": "兩個聖經公會與兩種聖經"
+      },
+      "text": {
+        "ko": "기븐스가 몽골성서공회를 떠나 'The Bible Society of Mongolia(BSM)'라는 이름으로 따로 활동하자, 세계성서공회연합회는 몽골성서공회를 폐쇄한 뒤 1999년부터 재건에 나섰다. 재건된 공회는 이름을 '몽골연합성서공회(MUBS)'로 썼고, 번역위원회가 판권을 넘긴 2000년 번역본을 자기 역본으로 삼아 2004년과 2013년 개정판을 냈다. BSM은 2015년 7월 신구약 전서를 처음 내놓았고, MUBS는 2016년 4월 세계성서공회연합회 회원이 됐다.",
+        "en": "When Gibbens left the Bible Society and worked separately under the name The Bible Society of Mongolia (BSM), the United Bible Societies closed the original society and set about rebuilding it in 1999. The rebuilt society took the name Mongolian Union Bible Society (MUBS) and adopted the 2000 Bible, whose rights the translation committee handed over, publishing revisions in 2004 and 2013. The BSM released its first complete Bible in July 2015, and MUBS became a member of the United Bible Societies in April 2016.",
+        "zh-TW": "紀本斯離開蒙古聖經公會、以「The Bible Society of Mongolia（BSM）」名義另行運作後，聯合聖經公會關閉了原有的蒙古聖經公會，並自1999年起著手重建。重建後的公會改稱「蒙古聯合聖經公會（MUBS）」，採用翻譯委員會移交版權的2000年譯本作為自己的版本，並在2004年與2013年推出修訂版。BSM於2015年7月首次推出新舊約全書；MUBS則在2016年4月成為聯合聖經公會的會員。"
+      },
+      "sources": [
+        12,
+        11,
+        6
+      ]
+    }
+  ],
+  "issues": [
+    {
+      "asOf": "2020",
+      "tags": [
+        "statistics"
+      ],
+      "title": {
+        "ko": "인구조사 속 기독교인: 약 1.3%",
+        "en": "Christians in the census: about 1.3%",
+        "zh-TW": "人口普查中的基督徒：約1.3%"
+      },
+      "text": {
+        "ko": "2020년 인구주택총조사에서 15세 이상 인구의 59.4%가 종교가 있다고 답했고, 그중 2.2%가 기독교인이었다. 15세 이상 인구 전체로 보면 약 1.3%(약 4만 3천 명)이며, 기독교인의 대부분은 개신교인이다. 2010년 조사에서는 15세 이상 인구의 약 2.1~2.2%(4만 1천여 명, 집계 방식에 따라 6만여 명으로 적은 자료도 있다)였다. 인구조사의 '기독교'에는 가톨릭과 정교회, 말일성도예수그리스도교회 같은 다른 단체도 함께 들어간다.",
+        "en": "In the 2020 Population and Housing Census, 59.4% of people aged 15 and over said they had a religion, and 2.2% of these were Christian: about 1.3% of all those aged 15 and over (some 43,000 people). Most Christians are Protestant. The 2010 census put Christians at about 2.1–2.2% of those aged 15 and over (some 41,000, though one table gives about 60,000). The census category 'Christian' also covers Catholics, the Orthodox and other bodies such as the Latter-day Saints.",
+        "zh-TW": "在2020年人口與住宅普查中，15歲以上人口有59.4%表示有宗教信仰，其中2.2%是基督徒；換算成全體15歲以上人口約為1.3%（約4萬3,000人），基督徒大多是基督新教徒。2010年普查中，基督徒約占15歲以上人口的2.1%至2.2%（4萬1,000多人；也有表格依不同算法記為6萬多人）。普查中的「基督教」也包括天主教、東正教以及耶穌基督後期聖徒教會等其他團體。"
+      },
+      "sources": [
+        17,
+        20,
+        1,
+        21
+      ]
+    },
+    {
+      "asOf": "2025",
+      "tags": [
+        "statistics"
+      ],
+      "title": {
+        "ko": "개신교인 4만~6만여 명, 교회 500~600곳",
+        "en": "40,000 to 60,000-odd Protestants in 500–600 churches",
+        "zh-TW": "基督新教徒約4萬至6萬多人，教會500至600間"
+      },
+      "text": {
+        "ko": "교계와 선교단체의 추산은 인구조사보다 높다. 2013년 보도는 개신교인을 최소 5만 명(인구의 약 2%), 회중을 약 500곳으로 보았고, 몽골복음주의연맹이 그중 60~70%를 묶는다고 했다. 세계기독교데이터베이스는 6만 3,600명(약 2%), 세계종교데이터베이스(2025)는 기독교인 2.00%, 개신교 1.16%(독립교회 0.69%는 별도), 세계성서공회연합회(2025)는 기독교인 약 6만 5천 명, 미션 유라시아는 600개 교회에 약 4만 명으로 추산한다. 330개 군 가운데 절반 가까이에는 교회가 없다. 말일성도예수그리스도교회는 2025년 말 교인 1만 3,250명을 보고했으며 여기에 넣지 않았다.",
+        "en": "Church and mission estimates run higher than the census. A 2013 report counted at least 50,000 Protestants (about 2% of the population) in some 500 congregations, 60–70% of them in the Mongolian Evangelical Alliance. The World Christian Database gives 63,600 Protestants (about 2%); the World Religion Database (2025) gives 2.00% Christian and 1.16% Protestant, with a further 0.69% independents; the United Bible Societies (2025) speak of about 65,000 Christians; and Mission Eurasia of about 40,000 in 600 churches. Almost half of the 330 counties have no church. The Latter-day Saints, who reported 13,250 members at the end of 2025, are not included.",
+        "zh-TW": "教會與宣教機構的估計比人口普查高。2013年的報導估計基督新教徒至少5萬人（約占人口2%）、會眾約500個，其中60%至70%屬於蒙古福音聯盟。世界基督教資料庫的數字是6萬3,600人（約2%）；世界宗教資料庫（2025）為基督徒2.00%、基督新教1.16%（另有獨立教會0.69%）；聯合聖經公會（2025）稱基督徒約6萬5,000人；歐亞宣教會（Mission Eurasia）則估計約4萬人、分屬600間教會。全國330個縣中，將近一半沒有教會。耶穌基督後期聖徒教會在2025年底報告教友1萬3,250人，未計入上述數字。"
+      },
+      "sources": [
+        15,
+        8,
+        24,
+        16,
+        14,
+        23
+      ]
+    },
+    {
+      "asOf": "2023",
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "1~3년마다 갱신해야 하는 종교단체 등록",
+        "en": "Registration that must be renewed every one to three years",
+        "zh-TW": "每一至三年就須更新的宗教團體登記"
+      },
+      "text": {
+        "ko": "종교단체는 국가등록청과 함께 해당 아이막이나 시의 지방 의회에 등록해야 하고, 예배 처소마다 독립된 법인으로 등록·갱신해야 한다. 울란바토르 시의회는 갱신 허가를 1년 단위로 내주고, 다른 지방 의회는 2~3년 단위로 내준다. 등록·갱신 신청자의 다수는 기독교 단체이며, 2022년 기준 최소 59건의 신청이 처리되지 않았다. 외국인 종교 활동가 1명을 고용하려면 몽골인 직원 5명 이상을 두어야 한다. 2020년 다르항올 아이막에서 갱신을 놓친 교회 6곳이 활동 정지됐다가 2021년 다시 갱신됐다.",
+        "en": "Religious groups must register with the General Authority for State Registration and with the provincial or city council, and each place of worship must register and renew as a separate legal entity. The Ulaanbaatar City Council grants renewals for one year, other councils for two or three. Christian groups make up most applicants, and at least 59 applications were pending as of 2022. A group must employ at least five citizens to sponsor one foreign religious worker. In 2020 six churches in Darkhan-Uul Province were suspended for missing their renewal and were renewed in 2021.",
+        "zh-TW": "宗教團體必須向國家登記總局以及所在省、市的地方議會登記，而且每一個聚會場所都要以獨立法人身分登記與更新。烏蘭巴托市議會的更新許可以一年為期，其他地方議會則為兩到三年。申請登記與更新的大多是基督教團體，截至2022年至少有59件申請尚未處理。團體必須僱用至少5名本國員工，才能申請聘用1名外籍宗教工作者。2020年，達爾汗烏勒省有6間教會因未按時更新而被停止活動，2021年才重新獲准。"
+      },
+      "sources": [
+        17,
+        18,
+        19
+      ]
+    },
+    {
+      "asOf": "2019",
+      "tags": [
+        "mission"
+      ],
+      "title": {
+        "ko": "한국 선교사와 한국의 몽골인 교회",
+        "en": "Korean missionaries and Mongolian churches in Korea",
+        "zh-TW": "韓國宣教士與在韓蒙古人教會"
+      },
+      "text": {
+        "ko": "1990년 이후 몽골 교회는 서구와 한국 선교사들의 사역 속에서 자랐다. 2003년 울란바토르의 등록 개신교회 37곳 가운데 20곳이 한국인 교회였고, 한국 장로교 선교사들은 한국선교사협의회를 만들어 연합 사역에 참여했다. 2019년 한 한국계 선교사 부부는 몽골의 개신교회 약 600곳 가운데 300곳이 한국 선교사를 통해 세워졌다고 말했다. 한국에 일하러 온 몽골인이 늘면서 한국 안의 몽골인 교회도 생겨, 2002년에는 대한성서공회가 이들을 위해 몽골어 성경을 찍었다. 한편 몽골 교회는 재정 면에서 외국 선교사에게 크게 기대고 있다는 지적도 나온다.",
+        "en": "Since 1990 the Mongolian church has grown through the work of Western and South Korean missionaries. In 2003, 20 of the 37 registered Protestant churches in Ulaanbaatar were Korean, and Korean Presbyterian missionaries formed a Korean Missionary Fellowship to take part in joint work. In 2019 a Korean missionary couple said that about 300 of Mongolia's roughly 600 Protestant churches had been started through Korean missionaries. As more Mongolians came to work in South Korea, Mongolian churches formed there too, and in 2002 the Korean Bible Society printed the Mongolian Bible for them. Observers also note that the Mongolian church relies heavily on foreign missionaries for money.",
+        "zh-TW": "1990年以後，蒙古教會在西方與韓國宣教士的事工中成長。2003年，烏蘭巴托已登記的37間基督新教教會中有20間是韓國人教會；韓國長老會宣教士也組成韓國宣教士團契，參與聯合事工。2019年，一對韓裔宣教士夫婦表示，蒙古約600間基督新教教會中，約300間是透過韓國宣教士建立的。隨著到韓國工作的蒙古人增加，韓國境內也出現了蒙古人教會；2002年，大韓聖書公會為他們印製了蒙古文聖經。另一方面，也有人指出蒙古教會在財務上相當依賴外國宣教士。"
+      },
+      "sources": [
+        9,
+        15,
+        22,
+        12,
+        8
+      ]
+    },
+    {
+      "asOf": "2025",
+      "tags": [
+        "bible"
+      ],
+      "title": {
+        "ko": "하나님 이름 논쟁과 새 표준역",
+        "en": "The name for God and the new Standard Version",
+        "zh-TW": "神名之爭與新標準譯本"
+      },
+      "text": {
+        "ko": "몽골어 성경은 하나님을 부르는 말이 갈린다. 몽골성경번역위원회본과 이를 이어받은 MUBS본은 '보르항(Бурхан)'을 쓰고, 1990년 신약과 BSM본은 불교나 샤머니즘과 얽히지 않도록 '여르퉁칭 에젠(우주의 주)'을 쓴다. 다만 MUBS본을 쓰는 교회도 사도신경에서는 '여르퉁칭 에젠'을 그대로 쓰는 경우가 많다. MUBS는 2015년 하반기부터 원어에서 직접 옮기는 몽골어 표준역을 번역해 2025년 4월 28일 구약을 내놓았다. 신약은 2025년 완성을 목표로 했으며, 위키백과는 전체 완성 예정을 2026년으로 적는다.",
+        "en": "Mongolian Bibles differ over the word for God. The Translation Committee's Bible and the MUBS version that succeeded it use Burkhan, while the 1990 New Testament and the BSM version use Yertöntsiin Ezen ('Lord of the universe') to avoid terms tied to Buddhism or shamanism; many churches that read the MUBS Bible still say Yertöntsiin Ezen in the Apostles' Creed. Since the second half of 2015 MUBS has been translating a Mongolian Standard Version directly from the original languages; it launched the Old Testament on 28 April 2025 and aimed to finish the New Testament that year (Wikipedia gives 2026 for completion).",
+        "zh-TW": "蒙古文聖經對「神」的譯名意見分歧。蒙古聖經翻譯委員會本及承接它的MUBS本使用「Burkhan（布爾汗）」；1990年新約與BSM本則為了避免與佛教或薩滿信仰相連，使用「Yertöntsiin Ezen（宇宙之主）」。不過，許多使用MUBS本的教會在《使徒信經》中仍沿用「Yertöntsiin Ezen」。MUBS自2015年下半年起從原文直接翻譯《蒙古語標準譯本》，2025年4月28日推出舊約；新約原訂於2025年完成，維基百科則記載全書預定2026年完成。"
+      },
+      "sources": [
+        12,
+        6,
+        16
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "Christianity in Mongolia",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Christianity_in_Mongolia",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 2,
+      "title": "Edward Stallybrass",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Edward_Stallybrass",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 3,
+      "title": "William Swan (missionary)",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/William_Swan_(missionary)",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 4,
+      "title": "Gilmour, James (George A. Hood)",
+      "publisher": "Biographical Dictionary of Chinese Christianity",
+      "url": "https://www.bdcconline.net/en/stories/gilmour-james/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 5,
+      "title": "James Gilmour (missionary)",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/James_Gilmour_(missionary)",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 6,
+      "title": "Bible translations into Mongolian",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Bible_translations_into_Mongolian",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 7,
+      "title": "Buddhism in Mongolia during the Communist Period (Zsuzsa Majer)",
+      "publisher": "Study Buddhism",
+      "url": "https://studybuddhism.com/en/advanced-studies/history-culture/buddhism-in-mongolia/buddhism-in-mongolia-during-the-communist-period",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 8,
+      "title": "As Mongolia Catholics Welcome Francis, Evangelicals Wrestle with Growing Pains (Angela Lu Fulton)",
+      "publisher": "Christianity Today (2023-08-31)",
+      "url": "https://christianitytoday.com/ct/2023/august-web-only/mongolia-pope-francis-visit-christian-church-growth.html",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 9,
+      "title": "MONGOLIA: Religious freedom oasis? (Part 2 of 2) (Geraldine Fagan)",
+      "publisher": "Forum 18 (2003-12-08), via World-Wide Religious News",
+      "url": "https://wwrn.org/articles/12112",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 10,
+      "title": "MONGOLIA: Religious freedom survey, December 2003 (Geraldine Fagan)",
+      "publisher": "Forum 18 (2003-12-15), via World-Wide Religious News",
+      "url": "https://wwrn.org/articles/12106",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 11,
+      "title": "History of the Bible Translation",
+      "publisher": "Bible Society of Mongolia",
+      "url": "https://biblesocietymongolia.org/history-of-the-bible-translation/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 12,
+      "title": "현대 몽골어 성경 번역에 관한 한 소고: <몽골성경번역위원회본>에서 <몽골성서공회본>으로 (안교성)",
+      "publisher": "성경원문연구 42 (2018.4.), 대한성서공회",
+      "url": "https://www.bskorea.or.kr/data/pdf/42-05%20%ED%98%84%EB%8C%80%20%EB%AA%BD%EA%B3%A8%EC%96%B4%20%EC%84%B1%EA%B2%BD%20%EB%B2%88%EC%97%AD%EC%97%90%20%EA%B4%80%ED%95%9C%20%ED%95%9C%20%EC%86%8C%EA%B3%A0(%EC%95%88%EA%B5%90%EC%84%B1).pdf",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 13,
+      "title": "Eager Christians Snatch Up 10,000 Mongolian Bibles (Brittany Jarvis)",
+      "publisher": "Christianity Today (2000-09-01)",
+      "url": "https://www.christianitytoday.com/2000/09/eager-christians-snatch-up-10-000-mongolian-bibles",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 14,
+      "title": "Mongolia",
+      "publisher": "Mission Eurasia",
+      "url": "https://missioneurasia.org/mongolia/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 15,
+      "title": "Has something significant happened in Mongolia? (William Yoder)",
+      "publisher": "Presbyterian News Service, PC(USA) (2013-05-07)",
+      "url": "https://old.pcusa.org/news/2013/5/7/has-something-significant-happened-mongolia/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 16,
+      "title": "Mongolia Launches the Old Testament in New Standard Translation",
+      "publisher": "United Bible Societies (2025-05-28)",
+      "url": "https://unitedbiblesocieties.org/mongolian-standard-version/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 17,
+      "title": "2023 Report on International Religious Freedom: Mongolia",
+      "publisher": "U.S. Department of State (via ecoi.net)",
+      "url": "https://www.ecoi.net/en/document/2111923.html",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 18,
+      "title": "2020 Report on International Religious Freedom: Mongolia",
+      "publisher": "U.S. Department of State (via ecoi.net)",
+      "url": "https://www.ecoi.net/en/document/2051668.html",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 19,
+      "title": "2021 Report on International Religious Freedom: Mongolia",
+      "publisher": "U.S. Department of State (via ecoi.net)",
+      "url": "https://www.ecoi.net/en/document/2074100.html",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 20,
+      "title": "Religion in Mongolia",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Religion_in_Mongolia",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 21,
+      "title": "Population and Housing Census 2010: P20_RELIGION (What is your religion?)",
+      "publisher": "National Statistics Office of Mongolia (NADA microdata catalogue)",
+      "url": "https://nada.nso.mn/en/catalog/38/variable/V159",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 22,
+      "title": "Korean Nazarenes Pioneer Work in Mongolia",
+      "publisher": "Nazarene News (2019-07-10)",
+      "url": "https://nazarene.org/?p=10999",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 23,
+      "title": "Mongolia: Facts and Statistics",
+      "publisher": "The Church of Jesus Christ of Latter-day Saints",
+      "url": "https://www.churchofjesuschrist.org/learn/facts-statistics/mongolia",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 24,
+      "title": "National Profiles: Mongolia (World Religion Database, 2025)",
+      "publisher": "Association of Religion Data Archives (ARDA)",
+      "url": "https://www.thearda.com/world-religion/national-profiles?u=153c",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 25,
+      "title": "Protestantism in Mongolia",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Protestantism_in_Mongolia",
+      "accessed": "2026-12-08"
+    }
+  ]
+}

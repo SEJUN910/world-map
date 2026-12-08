@@ -1,0 +1,868 @@
+{
+  "country": "in",
+  "status": "published",
+  "updated": "2026-12-08",
+  "firstYear": 1706,
+  "title": {
+    "ko": "인도 개신교 역사",
+    "en": "History of Protestantism in India",
+    "zh-TW": "印度基督新教歷史"
+  },
+  "summary": {
+    "ko": "1706년 트랑케바르의 루터교 선교와 첫 타밀어 신약, 캐리의 세람포르 선교, 달리트 대중 운동과 북동부 부족 사회의 개종, 남인도교회·북인도교회의 연합, 개종 금지법과 폭력 사태까지 인도 개신교의 흐름을 정리했습니다.",
+    "en": "Indian Protestant history: the 1706 Tranquebar mission and the first Tamil New Testament, Carey at Serampore, Dalit mass movements and the Christian Northeast, the CSI and CNI unions, and today's anti-conversion laws and violence.",
+    "zh-TW": "從1706年特蘭奎巴的路德會宣教與第一部泰米爾文新約、威廉·克理的塞蘭坡宣教、達利特群體歸信運動與東北部部落的歸信，到南印度教會、北印度教會的合一，以及今日的反改宗法與暴力事件，整理印度基督新教的發展。"
+  },
+  "overview": {
+    "ko": [
+      "인도에는 개신교가 들어오기 오래전부터 남서부 케랄라에 시리아 전통의 교회가 있었고, 16세기 포르투갈 사람들과 함께 가톨릭이 들어왔다. 인도 개신교는 1706년 덴마크 국왕의 후원으로 남인도의 덴마크령 트랑케바르에 도착한 독일 루터교 선교사 지겐발크와 플뤼차우에게서 시작됐다. 지겐발크는 인도 언어로는 처음으로 신약 전체를 타밀어로 번역해 인쇄했고, 1793년 인도에 온 영국 침례교 선교사 윌리엄 캐리와 동료들은 세람포르에서 수십 개 언어로 성경을 번역·인쇄하고 학교와 대학을 세웠다.",
+      "19세기에는 영국·미국·독일 등 여러 교파의 선교회가 학교와 병원을 세웠다. 1860년대 이후 남인도와 펀자브의 달리트(옛 불가촉천민) 공동체가 마을이나 카스트 단위로 대거 교회에 들어오는 이른바 대중 운동이 일어났고, 북동부 산지에서는 웨일스 장로교와 미국 침례교 선교가 카시·나가·미조 사람들 사이에 뿌리내려 나갈랜드·미조람·메갈라야가 기독교인이 다수인 주가 됐다. 독립 직후인 1947년에는 남인도교회(CSI), 1970년에는 북인도교회(CNI)가 여러 교파가 합친 연합 교회로 출범했다.",
+      "2011년 인구조사에서 기독교인은 약 2,780만 명, 인구의 2.3%였다. 인구조사는 교파를 나누지 않아 개신교인만의 공식 수는 없다. 20세기 들어 오순절·은사주의 교회가 빠르게 늘었다. 한편 강제·사기·유인에 의한 개종을 처벌하는 이른바 개종 금지법을 둔 주가 늘고 있고, 2008년 오디샤주 칸다말 폭력과 2023년부터 이어진 마니푸르 분쟁처럼 기독교인이 큰 피해를 입은 사건도 있었다. 달리트 출신 기독교인의 지정카스트 지위 문제는 오랜 법적 쟁점으로 남아 있다."
+    ],
+    "en": [
+      "Long before Protestants arrived, India had Syriac-tradition churches in Kerala in the southwest, and Catholicism came with the Portuguese in the sixteenth century. Indian Protestantism began in 1706, when the German Lutheran missionaries Ziegenbalg and Plütschau, sponsored by the Danish king, landed at the Danish settlement of Tranquebar in South India. Ziegenbalg translated and printed the whole New Testament in Tamil, the first in any Indian language, and from 1793 the English Baptist William Carey and his colleagues at Serampore translated and printed the Bible in dozens of languages and founded schools and a college.",
+      "In the nineteenth century missions of many denominations from Britain, America, Germany and elsewhere opened schools and hospitals. From the 1860s, Dalit (formerly 'untouchable') communities in South India and the Punjab entered the churches in large numbers, often village by village or caste by caste, in what became known as the mass movements. In the northeastern hills, Welsh Presbyterian and American Baptist missions took root among the Khasi, Naga and Mizo peoples, and Nagaland, Mizoram and Meghalaya became Christian-majority states. Shortly after independence the Church of South India was formed in 1947, and the Church of North India in 1970, both as unions of several denominations.",
+      "The 2011 census counted about 27.8 million Christians, 2.3% of the population; it does not divide Christians by denomination, so there is no official count of Protestants. Pentecostal and charismatic churches have grown quickly since the twentieth century. At the same time a growing number of states have so-called anti-conversion laws that punish conversion by force, fraud or inducement, and Christians suffered heavily in episodes such as the 2008 violence in Kandhamal, Odisha, and the conflict in Manipur from 2023. The Scheduled Caste status of Christians of Dalit origin remains a long-running legal question."
+    ],
+    "zh-TW": [
+      "早在基督新教傳入之前，印度西南部的喀拉拉就已有敘利亞傳統的教會，16世紀天主教也隨葡萄牙人傳入。印度的基督新教始於1706年：在丹麥國王資助下，德國路德會宣教士齊根巴格（Ziegenbalg）與普呂紹（Plütschau）抵達南印度的丹麥屬地特蘭奎巴。齊根巴格把整部新約譯成泰米爾文並付印，是第一部印度語言的新約；1793年來到印度的英國浸信會宣教士威廉·克理（William Carey）與同工則在塞蘭坡以數十種語言翻譯、印刷聖經，並創辦學校與學院。",
+      "19世紀，來自英國、美國、德國等地的各宗派差會紛紛設立學校和醫院。1860年代起，南印度與旁遮普的達利特（昔日的「賤民」）群體往往以村落或種姓為單位大批加入教會，史稱「群體歸信運動」。在東北部山區，威爾斯長老會與美國浸信會的宣教在卡西、那加、米佐等民族中紮根，那加蘭、米佐拉姆、梅加拉亞因而成為基督徒占多數的邦。印度獨立後不久，南印度教會（CSI）於1947年、北印度教會（CNI）於1970年相繼成立，兩者都是多個宗派合併而成的聯合教會。",
+      "2011年人口普查中，基督徒約2,780萬人，占總人口2.3%；普查不區分宗派，因此沒有基督新教的官方人數。20世紀以來，五旬節與靈恩派教會快速增長。另一方面，制定所謂「反改宗法」、懲罰以強迫、詐欺或利誘使人改宗的邦越來越多；2008年奧迪薩邦坎達馬爾暴力事件、2023年起的曼尼普爾衝突，也使基督徒蒙受重大損失。達利特出身基督徒的「表列種姓」身分問題，至今仍是懸而未決的法律爭議。"
+    ]
+  },
+  "events": [
+    {
+      "year": "1706",
+      "from": 1706,
+      "tags": [
+        "mission"
+      ],
+      "title": {
+        "ko": "트랑케바르 선교의 시작",
+        "en": "The Tranquebar mission begins",
+        "zh-TW": "特蘭奎巴宣教的開端"
+      },
+      "text": {
+        "ko": "덴마크 국왕 프레데리크 4세가 선교사를 찾아 달라고 요청하자 할레의 경건주의자들이 추천한 독일 루터교 선교사 바르톨로메우스 지겐발크와 하인리히 플뤼차우가 1706년 7월 9일 남인도 동해안의 덴마크 무역 거점 트랑케바르(지금의 타랑감바디)에 도착했다. 지겐발크는 타밀 사람들과 함께 교회를 세우고, 성경과 함께 타밀 윤리·수학·천문·지리를 가르치는 학교를 열었다. 그는 신앙과 예배는 루터교를 따르되 인도의 성격을 지닌 토착 교회를 구상했다.",
+        "en": "At the request of King Frederick IV of Denmark, who wanted missionaries for his colony, the German Lutherans Bartholomäus Ziegenbalg and Heinrich Plütschau, recommended through the Pietists of Halle, landed on 9 July 1706 at Tranquebar (today's Tharangambadi), the Danish trading post on the southeast coast of India. With Tamil partners Ziegenbalg built a church and opened schools where children learned the Bible alongside Tamil ethics, mathematics, astronomy and geography. He envisaged an indigenous church, Lutheran in faith and worship but Indian in character.",
+        "zh-TW": "丹麥國王腓特烈四世希望為殖民地尋找宣教士，經哈勒敬虔派人士推薦的德國路德會宣教士齊根巴格（Bartholomäus Ziegenbalg）與普呂紹（Heinrich Plütschau），於1706年7月9日抵達南印度東南海岸的丹麥貿易據點特蘭奎巴（今塔蘭加姆巴迪）。齊根巴格與泰米爾同工一起建立教會，並開辦學校，讓孩子們在學習聖經之外，也學習泰米爾倫理、數學、天文和地理。他構想的是一個信仰與禮儀屬於路德宗、卻具有印度特色的本土教會。"
+      },
+      "sources": [
+        1,
+        2
+      ],
+      "image": {
+        "file": "File:Portret van Bartholomäus Ziegenbalg, RP-P-1914-1905.jpg",
+        "alt": {
+          "ko": "트랑케바르 선교사 바르톨로메우스 지겐발크의 초상 (18세기 판화)",
+          "en": "Portrait of Bartholomäus Ziegenbalg, missionary at Tranquebar (18th-century engraving)",
+          "zh-TW": "特蘭奎巴宣教士齊根巴格的肖像（18世紀版畫）"
+        },
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Portret_van_Bartholom%C3%A4us_Ziegenbalg%2C_RP-P-1914-1905.jpg/960px-Portret_van_Bartholom%C3%A4us_Ziegenbalg%2C_RP-P-1914-1905.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Portret_van_Bartholom%C3%A4us_Ziegenbalg,_RP-P-1914-1905.jpg",
+        "width": 640,
+        "height": 889,
+        "author": "Rijksmuseum",
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+      }
+    },
+    {
+      "year": "1714–1715",
+      "from": 1714,
+      "to": 1715,
+      "tags": [
+        "bible"
+      ],
+      "title": {
+        "ko": "인도 언어로 된 첫 신약, 타밀어 성경",
+        "en": "The Tamil New Testament, the first in an Indian language",
+        "zh-TW": "泰米爾文新約：第一部印度語言的新約"
+      },
+      "text": {
+        "ko": "지겐발크는 도착한 지 5년 안에 신약 번역을 마쳤고, 할레에서 보내온 인쇄기로 트랑케바르에서 타밀어 신약 전체를 인쇄했다. 인도 언어로 인쇄된 첫 신약으로, 출판 연도는 1714년과 1715년으로 자료마다 다르다. 그가 1719년 세상을 떠날 때 구약은 룻기까지 번역돼 있었고, 나머지는 벤야민 슐체가 완성해 1728년 트랑케바르에서 출판했다.",
+        "en": "Ziegenbalg finished translating the New Testament within five years of his arrival and printed the whole Tamil New Testament at Tranquebar on a press sent from Halle. It was the first New Testament printed in an Indian language; sources give its publication as 1714 or 1715. When he died in 1719 he had translated the Old Testament as far as Ruth, and Benjamin Schultze completed the rest, published at Tranquebar in 1728.",
+        "zh-TW": "齊根巴格在抵達後五年內完成新約翻譯，並用哈勒寄來的印刷機在特蘭奎巴印出整部泰米爾文新約。這是第一部以印度語言印行的新約，出版年份則有1714年與1715年兩種說法。他在1719年去世時，舊約已譯到路得記，其餘部分由舒爾策（Benjamin Schultze）完成，1728年在特蘭奎巴出版。"
+      },
+      "sources": [
+        3,
+        1,
+        2
+      ],
+      "image": {
+        "file": "File:Genesis in a Tamil bible from 1723.jpg",
+        "alt": {
+          "ko": "1723년 트랑케바르에서 인쇄된 타밀어 구약 성경의 창세기 부분 (지겐발크·슐체 번역)",
+          "en": "Genesis in a Tamil Old Testament printed at Tranquebar in 1723 (translated by Ziegenbalg and Schultze)",
+          "zh-TW": "1723年在特蘭奎巴印行的泰米爾文舊約〈創世記〉（齊根巴格與舒爾策翻譯）"
+        },
+        "src": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Genesis_in_a_Tamil_bible_from_1723.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Genesis_in_a_Tamil_bible_from_1723.jpg",
+        "width": 640,
+        "height": 820,
+        "author": "Bartholomäus Ziegenbalg and Benjamin Schultze",
+        "license": "Public domain"
+      }
+    },
+    {
+      "year": "1793–1818",
+      "from": 1793,
+      "to": 1818,
+      "tags": [
+        "mission",
+        "bible",
+        "social"
+      ],
+      "title": {
+        "ko": "윌리엄 캐리와 세람포르 선교",
+        "en": "William Carey and the Serampore mission",
+        "zh-TW": "威廉·克理與塞蘭坡宣教"
+      },
+      "text": {
+        "ko": "영국 침례교 선교사 윌리엄 캐리는 1793년 11월 체류 허가 없이 콜카타에 도착했다. 1800년 1월 10일 그는 콜카타 위쪽의 덴마크령 세람포르에서 조슈아 마시먼, 윌리엄 워드와 함께 선교 기지를 열었고, 이 '세람포르 3인'은 평생 함께 일했다. 이들은 인쇄소를 운영하며 수십 개 언어로 성경을 번역·출판하고 학교를 세웠으며, 1818년 세람포르 대학을 설립했다. 대학은 1827년 덴마크 정부의 후원으로 학위를 줄 수 있는 대학이 됐다.",
+        "en": "The English Baptist missionary William Carey reached Calcutta in November 1793 without a permit to stay. On 10 January 1800 he opened a mission station with Joshua Marshman and William Ward at the Danish settlement of Serampore, up the Hooghly from Calcutta; the 'Serampore Trio' worked together for the rest of their lives. They ran a printing press, translated and published the Bible in dozens of languages, opened schools and in 1818 founded Serampore College, which gained the right to grant degrees under Danish patronage in 1827.",
+        "zh-TW": "英國浸信會宣教士威廉·克理（William Carey）於1793年11月在沒有居留許可的情況下抵達加爾各答。1800年1月10日，他與馬殊曼（Joshua Marshman）、華得（William Ward）在加爾各答上游的丹麥屬地塞蘭坡設立宣教站，這「塞蘭坡三傑」終生同工。他們經營印刷所，以數十種語言翻譯並出版聖經，開辦學校，並在1818年創立塞蘭坡學院；1827年，學院在丹麥政府支持下獲得頒授學位的資格。"
+      },
+      "sources": [
+        4,
+        5
+      ],
+      "image": {
+        "file": "File:Portrait of The Rev.d. W. Carey D. D. and his Brahmin Pundit (4671346).jpg",
+        "alt": {
+          "ko": "윌리엄 캐리와 그를 도운 브라만 학자(판디트)를 그린 초상 (1836년)",
+          "en": "Portrait of William Carey with his Brahmin pundit (1836)",
+          "zh-TW": "威廉·克理與協助他的婆羅門學者（梵學家）肖像（1836年）"
+        },
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Portrait_of_The_Rev.d._W._Carey_D._D._and_his_Brahmin_Pundit_%284671346%29.jpg/960px-Portrait_of_The_Rev.d._W._Carey_D._D._and_his_Brahmin_Pundit_%284671346%29.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Portrait_of_The_Rev.d._W._Carey_D._D._and_his_Brahmin_Pundit_(4671346).jpg",
+        "width": 640,
+        "height": 803,
+        "author": "Joseph John Jenkins",
+        "license": "Public domain"
+      }
+    },
+    {
+      "year": "1841",
+      "from": 1841,
+      "tags": [
+        "mission",
+        "bible"
+      ],
+      "title": {
+        "ko": "카시 언덕의 웨일스 선교",
+        "en": "The Welsh mission in the Khasi Hills",
+        "zh-TW": "卡西山區的威爾斯宣教"
+      },
+      "text": {
+        "ko": "웨일스 칼뱅주의 감리교회(뒤의 웨일스 장로교회)의 첫 카시 언덕 선교사 토머스 존스가 1841년 4월 콜카타에 도착해 그해 중반 체라푼지에 자리 잡았다. 그는 알려진 바로는 처음으로 카시어를 글로 적었고, 교리문답서를 인쇄하고 마태복음을 카시어로 옮겼다. 그가 1849년 세상을 떠난 뒤에도 이어진 이 선교에서 오늘날 메갈라야의 장로교회가 자라났다.",
+        "en": "Thomas Jones, the first missionary of the Welsh Calvinistic Methodists (later the Welsh Presbyterian Church) to the Khasi Hills, reached Calcutta in April 1841 and settled at Cherrapunji in the middle of that year. As far as is known he was the first to put the Khasi language into writing; he printed catechisms and translated the Gospel of Matthew into Khasi. The mission carried on after his death in 1849, and the Presbyterian church of today's Meghalaya grew from it.",
+        "zh-TW": "威爾斯加爾文循道會（後來的威爾斯長老會）派往卡西山區的第一位宣教士湯瑪斯·瓊斯（Thomas Jones），1841年4月抵達加爾各答，同年年中在乞拉朋齊定居。據目前所知，他是第一個把卡西語寫成文字的人，還印行了教理問答，並把馬太福音譯成卡西語。他於1849年去世後，宣教工作持續進行，今日梅加拉亞的長老教會便由此而來。"
+      },
+      "sources": [
+        6,
+        7
+      ]
+    },
+    {
+      "year": "1860–1930",
+      "from": 1860,
+      "to": 1930,
+      "tags": [
+        "revival",
+        "social"
+      ],
+      "title": {
+        "ko": "달리트의 대중 개종 운동",
+        "en": "The Dalit mass movements",
+        "zh-TW": "達利特群體歸信運動"
+      },
+      "text": {
+        "ko": "1860·70년대 남인도의 개신교회에 많은 달리트가 들어왔고, 1880년대부터는 북인도 펀자브에서도 개신교가 성장했다. 마을이나 카스트 단위로 함께 교회에 들어오는 이 '대중 운동'은 텔루구 지역의 말라·마디가 사람들 사이에서도 크게 일어났다. 1920년대 성공회 도르나칼 교구에는 10만 명이 넘는 신자가 있었고, 해마다 수천 명이 강에서 세례를 받았다.",
+        "en": "In the 1860s and 1870s many Dalits joined the Protestant churches of South India, and from the 1880s Protestantism also grew in the Punjab in the north. These 'mass movements', in which people entered the church together by village or caste, were also strong among the Mala and Madiga communities of the Telugu country: by the early 1920s the Anglican diocese of Dornakal had more than 100,000 Christians, with thousands of new converts baptised every year, often in rivers.",
+        "zh-TW": "1860至1870年代，許多達利特人加入南印度的基督新教教會；1880年代起，北印度旁遮普的基督新教也開始成長。這種以村落或種姓為單位集體加入教會的「群體歸信運動」，在泰盧固地區的馬拉人與馬迪加人中同樣興盛：到1920年代初，聖公會多納卡爾教區已有超過10萬名基督徒，每年都有數千名新信徒受洗，常在河中舉行。"
+      },
+      "sources": [
+        8,
+        9
+      ]
+    },
+    {
+      "year": "1872",
+      "from": 1872,
+      "tags": [
+        "mission",
+        "founding"
+      ],
+      "title": {
+        "ko": "나갈랜드 최초의 침례교회",
+        "en": "The first Baptist church in Nagaland",
+        "zh-TW": "那加蘭第一間浸信會教會"
+      },
+      "text": {
+        "ko": "아삼 출신 전도자 고둘라가 1871년 10월 나가 언덕의 몰룽김몽 마을을 찾았고, 1872년 4월 아내 루시와 함께 그곳에 살기 시작했다. 미국 침례교 선교사 E. W. 클라크가 1872년 12월 18일 마을에 도착했고, 12월 22일 15명이 세례를 받으면서 나갈랜드 최초의 침례교회가 섰다. 이후 침례교회는 나가 지역 전체로 퍼졌고, 나갈랜드는 1961년 무렵 기독교인이 다수인 지역이 됐다.",
+        "en": "Godhula, a young Assamese evangelist, went to the village of Molungkimong in the Naga Hills in October 1871 and settled there with his wife Lucy in April 1872. The American Baptist missionary E. W. Clark arrived at the village on 18 December 1872, and on 22 December fifteen converts were baptised, forming the first Baptist church in Nagaland. Baptist churches then spread across the Naga areas, and Nagaland had a Christian majority by 1961.",
+        "zh-TW": "阿薩姆籍青年傳道人戈杜拉（Godhula）於1871年10月前往那加山區的莫隆基蒙村，1872年4月與妻子露西遷居該村。美國浸信會宣教士克拉克（E. W. Clark）於1872年12月18日抵達，12月22日有15人受洗，那加蘭第一間浸信會教會由此成立。此後浸信會教會擴展到整個那加地區，到1961年，那加蘭的基督徒已占多數。"
+      },
+      "sources": [
+        10,
+        8
+      ]
+    },
+    {
+      "year": "1894–1899",
+      "from": 1894,
+      "to": 1899,
+      "tags": [
+        "mission",
+        "bible"
+      ],
+      "title": {
+        "ko": "미조람 선교의 시작",
+        "en": "The beginning of the Mizoram mission",
+        "zh-TW": "米佐拉姆宣教的開端"
+      },
+      "text": {
+        "ko": "영국 선교사 J. H. 로레인과 F. W. 새비지가 1894년 1월 11일 아이자울에 도착했고, 미조람은 이날을 '복음이 들어온 날'로 기념한다. 이들은 로마자로 미조어 문자를 만들고 누가복음·요한복음·사도행전을 번역했다. 1897년 웨일스 칼뱅주의 감리교 선교회의 D. E. 존스가 사역을 이어받아 1899년 7월 25일 첫 미조인 신자 쿠마와 카라에게 세례를 줬다. 1901년 인구조사에서 기독교인은 약 8만 2,000명 가운데 45명이었지만, 미조 사람 대부분은 1901년부터 1960년 사이에 기독교로 개종했다.",
+        "en": "The British missionaries J. H. Lorrain and F. W. Savidge reached Aizawl on 11 January 1894, a date Mizoram marks as the coming of the Gospel. They created a Roman-script alphabet for the Mizo language and translated Luke, John and Acts. D. E. Jones of the Welsh Calvinistic Methodist Mission took over the work in 1897 and baptised the first Mizo converts, Khuma and Khara, on 25 July 1899. The 1901 census found 45 Christians among about 82,000 people, but most Mizos converted between 1901 and 1960.",
+        "zh-TW": "英國宣教士羅蘭（J. H. Lorrain）與薩維奇（F. W. Savidge）於1894年1月11日抵達艾藻爾，米佐拉姆把這一天紀念為「福音傳入日」。他們以羅馬字母為米佐語創制文字，並翻譯路加福音、約翰福音和使徒行傳。1897年，威爾斯加爾文循道會差會的瓊斯（D. E. Jones）接手工作，於1899年7月25日為第一批米佐信徒庫瑪與卡拉施洗。1901年人口普查時，約8萬2,000人中只有45名基督徒，但大多數米佐人在1901年至1960年間歸信基督教。"
+      },
+      "sources": [
+        11,
+        12
+      ]
+    },
+    {
+      "year": "1902–1918",
+      "from": 1902,
+      "to": 1918,
+      "tags": [
+        "social"
+      ],
+      "title": {
+        "ko": "아이다 스커더와 벨로르의 의료 선교",
+        "en": "Ida Scudder and medical mission at Vellore",
+        "zh-TW": "艾達·斯卡德與韋洛爾的醫療宣教"
+      },
+      "text": {
+        "ko": "미국인 의사 아이다 스커더는 남인도 벨로르에서 아버지의 집에서 약 2년 동안 여성 환자를 돌본 뒤 1902년 셸 병원으로 옮겼고, 1906년에는 한 해 약 4만 명을 진료했다. 1909년부터는 주변 마을을 도는 길가 진료소를 열었다. 1918년 그는 17명의 학생으로 여성 의사를 기르는 의학교를 세웠고, 이 학교는 1941년 이후 확충되어 남녀를 모두 받는 기독의과대학(CMC)으로 자랐다.",
+        "en": "The American doctor Ida Scudder treated women patients in her father's bungalow at Vellore in South India for about two years before moving into the Schell Hospital in 1902; by 1906 she was seeing some 40,000 patients a year. From 1909 she ran roadside dispensaries for the surrounding villages. In 1918 she opened a medical school for women with seventeen students, which was enlarged after 1941 and opened to men as well as women, becoming the Christian Medical College.",
+        "zh-TW": "美籍醫師艾達·斯卡德（Ida Scudder）在南印度韋洛爾，先在父親的宅邸為女病人看診約兩年，1902年遷入謝爾醫院，到1906年每年診治約4萬人。1909年起，她開設巡迴附近村莊的路邊診所。1918年，她以17名學生創辦培育女醫師的醫學校；這所學校在1941年後擴建並開始招收男生，發展為今天的基督教醫學院（CMC）。"
+      },
+      "sources": [
+        13
+      ]
+    },
+    {
+      "year": "1905–1906",
+      "from": 1905,
+      "to": 1906,
+      "tags": [
+        "revival"
+      ],
+      "title": {
+        "ko": "카시·미조 부흥과 묵티 부흥",
+        "en": "The Khasi and Mizo revivals and the Mukti revival",
+        "zh-TW": "卡西與米佐復興，以及穆克蒂復興"
+      },
+      "text": {
+        "ko": "1904~1905년 웨일스 부흥 소식이 전해진 카시 언덕의 장로교회에서 1905년 3월 부흥이 시작돼 약 2년 동안 7,000~8,200명이 새로 교회에 들어온 것으로 추산된다. 1906년 3월 마이랑 총회에 참석했던 미조 대표단이 돌아가는 길에 미조람의 1906년 부흥이 시작됐고, 미조람에서는 1913년과 1919년에도 부흥이 이어졌다. 같은 무렵 마하라슈트라의 판디타 라마바이가 운영하던 묵티 선교회에서 방언이 나타나 다른 지역으로 퍼졌는데, 이는 인도 오순절 운동 초기의 사건으로 꼽힌다.",
+        "en": "After news of the 1904–1905 Welsh Revival reached the Presbyterian churches of the Khasi Hills, a revival broke out there in March 1905; some 7,000 to 8,200 Khasis are estimated to have joined the church over about two years. Mizo delegates returning from the Presbyterian assembly at Mairang in March 1906 sparked the 1906 Mizo revival, followed by further revivals in 1913 and 1919. At about the same time speaking in tongues broke out at Pandita Ramabai's Mukti Mission in Maharashtra and spread to other regions, an early event in Indian Pentecostalism.",
+        "zh-TW": "1904至1905年威爾斯大復興的消息傳到卡西山區的長老教會後，當地於1905年3月興起復興，估計約兩年間有7,000至8,200名卡西人加入教會。1906年3月，前往梅朗（Mairang）參加長老會大會的米佐代表在返鄉途中點燃了1906年米佐復興，米佐拉姆在1913年與1919年也再度出現復興。差不多同一時期，馬哈拉施特拉邦拉瑪拜（Pandita Ramabai）主持的穆克蒂差會出現說方言的現象並傳到其他地區，被視為印度五旬節運動早期的重要事件。"
+      },
+      "sources": [
+        7,
+        8,
+        11
+      ]
+    },
+    {
+      "year": "1912",
+      "from": 1912,
+      "tags": [
+        "founding",
+        "mission"
+      ],
+      "title": {
+        "ko": "첫 인도인 성공회 주교 아자리아",
+        "en": "V. S. Azariah, the first Indian Anglican bishop",
+        "zh-TW": "第一位印度籍聖公會主教阿撒利亞"
+      },
+      "text": {
+        "ko": "타밀 출신의 V. S. 아자리아가 1912년 12월 29일 콜카타 세인트폴 대성당에서 도르나칼 교구의 초대 주교로 서품됐다. 성공회에서 처음 주교가 된 인도인이었다. 그는 1905년 인도인이 이끄는 전국선교회(National Missionary Society) 창립 때 초대 총무를 맡았고, 1910년 에든버러 세계선교대회에서 외국 선교사와 인도인 기독교인의 더 깊은 협력을 촉구했다. 1904년 기독교인이 거의 없던 도르나칼 지역의 신자는 그가 세상을 떠난 1945년 무렵 25만 명을 넘었다.",
+        "en": "V. S. Azariah, a Tamil, was consecrated first bishop of the diocese of Dornakal at St Paul's Cathedral, Calcutta, on 29 December 1912, the first Indian to become a bishop of the Anglican Communion. He had been the first general secretary of the Indian-led National Missionary Society, founded in 1905, and at the 1910 Edinburgh Missionary Conference he called for deeper cooperation between foreign missionaries and Indian Christians. Dornakal, with almost no Christians in 1904, had more than 250,000 by his death in 1945.",
+        "zh-TW": "泰米爾人阿撒利亞（V. S. Azariah）於1912年12月29日在加爾各答聖保羅座堂被祝聖為多納卡爾教區首任主教，是聖公宗第一位印度籍主教。他曾任1905年成立、由印度人主導的全國宣教會（National Missionary Society）首任總幹事，並在1910年愛丁堡世界宣教大會上呼籲外國宣教士與印度基督徒更深入合作。1904年時多納卡爾一帶幾乎沒有基督徒，到他1945年去世時已超過25萬人。"
+      },
+      "sources": [
+        14,
+        9
+      ],
+      "image": {
+        "file": "File:Vedanayakam Azariah, évêque de Dornakal (CNews) - btv1b531785204.jpg",
+        "alt": {
+          "ko": "도르나칼 교구 주교 V. S. 아자리아 (1927년 사진)",
+          "en": "V. S. Azariah, Bishop of Dornakal (photo from 1927)",
+          "zh-TW": "多納卡爾教區主教阿撒利亞（1927年照片）"
+        },
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Vedanayakam_Azariah%2C_%C3%A9v%C3%AAque_de_Dornakal_%28CNews%29_-_btv1b531785204.jpg/960px-Vedanayakam_Azariah%2C_%C3%A9v%C3%AAque_de_Dornakal_%28CNews%29_-_btv1b531785204.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Vedanayakam_Azariah,_%C3%A9v%C3%AAque_de_Dornakal_(CNews)_-_btv1b531785204.jpg",
+        "width": 640,
+        "height": 884,
+        "author": "Agence Rol. Agence photographique (commanditaire)",
+        "license": "Public domain"
+      }
+    },
+    {
+      "year": "1947",
+      "from": 1947,
+      "tags": [
+        "split_union",
+        "founding"
+      ],
+      "title": {
+        "ko": "남인도교회(CSI) 출범",
+        "en": "The Church of South India is formed",
+        "zh-TW": "南印度教會（CSI）成立"
+      },
+      "text": {
+        "ko": "1919년 트랑케바르 회의에서 시작된 연합 협상 끝에, 인도 독립 직후인 1947년 9월 27일 마드라스(지금의 첸나이) 세인트조지 대성당에서 남인도교회가 출범했다. 성공회, 웨슬리 감리교회, 그리고 장로교·개혁교회·회중교회 전통과 바젤 선교회 교회가 모인 남인도연합교회가 하나가 됐다. 당시 교인은 150만 명이 넘었고, 출범 예배에는 약 3,000명이 참석했다. 지금도 인도에서 가장 큰 개신교회로 꼽힌다.",
+        "en": "After union talks that began at a conference in Tranquebar in 1919, the Church of South India was inaugurated at St George's Cathedral, Madras (now Chennai), on 27 September 1947, just after independence. It brought together the Anglicans, the Wesleyan Methodists and the South India United Church, which had gathered Presbyterian, Reformed and Congregational traditions and the Basel Mission churches. It had over 1.5 million members at the time, about 3,000 worshippers attended the inauguration, and it is still described as the largest Protestant church in India.",
+        "zh-TW": "自1919年特蘭奎巴會議開始的合一協商，終於在印度獨立後不久的1947年9月27日結出果實：南印度教會在馬德拉斯（今清奈）聖喬治座堂成立。聖公會、衛斯理循道會，以及匯集長老會、歸正會、公理會傳統和巴色差會教會的南印度聯合教會，合而為一。當時會友超過150萬人，成立禮拜約有3,000人參加；今天它仍被視為印度最大的基督新教教會。"
+      },
+      "sources": [
+        15,
+        16
+      ]
+    },
+    {
+      "year": "1950",
+      "from": 1950,
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "헌법의 종교 자유와 지정카스트령",
+        "en": "Religious freedom in the Constitution and the Scheduled Castes Order",
+        "zh-TW": "憲法的宗教自由與《表列種姓令》"
+      },
+      "text": {
+        "ko": "1950년 시행된 인도 헌법 제25조는 모든 사람에게 양심의 자유와 종교를 자유롭게 고백·실천·전파할 권리를 보장했다(공공질서·도덕·보건에 따른 제한이 붙는다). 같은 해 나온 '헌법(지정카스트)령' 제3항은 지정카스트(SC) 지위를 특정 종교 신자에게만 인정해, 현재는 힌두교·시크교·불교 신자만 해당한다. 이 때문에 기독교로 개종한 달리트는 지정카스트에 주어지는 할당과 보호에서 빠지게 됐고, 이 조항의 위헌 여부를 다투는 소송이 2004년부터 대법원에 걸려 있다.",
+        "en": "The Constitution of India, in force from 1950, guarantees in Article 25 freedom of conscience and the right freely to profess, practise and propagate religion, subject to public order, morality and health. Clause 3 of the Constitution (Scheduled Castes) Order of the same year limits Scheduled Caste status to members of certain religions, today Hindus, Sikhs and Buddhists. Dalits who become Christians therefore lose the quotas and protections attached to that status; a challenge to the clause has been pending before the Supreme Court since 2004.",
+        "zh-TW": "1950年施行的印度憲法第25條，保障人人享有良心自由，以及自由信奉、實踐和傳播宗教的權利，但須受公共秩序、道德與衛生的限制。同年頒布的《憲法（表列種姓）令》第3條，只承認特定宗教信徒的表列種姓身分，目前限於印度教、錫克教與佛教信徒。因此，歸信基督教的達利特人便失去這項身分所附帶的保障名額與保護；質疑此條文是否違憲的訴訟，自2004年起一直在最高法院待審。"
+      },
+      "sources": [
+        17,
+        18
+      ]
+    },
+    {
+      "year": "1967–1978",
+      "from": 1967,
+      "to": 1978,
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "첫 개종 금지법들",
+        "en": "The first anti-conversion laws",
+        "zh-TW": "最早的反改宗法"
+      },
+      "text": {
+        "ko": "1967년 오리사(지금의 오디샤)주가 힘·유인·사기로 개종시키는 것을 금지하는 종교자유법을 만들었고, 1968년 마디아프라데시주, 1978년 아루나찰프라데시주가 뒤를 이었다. 마디아프라데시 법은 개종한 사람이 자발적 개종이라는 진술서를 내도록 했다. 오리사 고등법원은 이 법이 주 의회의 권한을 넘는다며 무효로 했으나, 대법원은 이를 뒤집고 마디아프라데시 법을 유지하면서 '다른 사람을 자기 종교로 개종시킬 기본권은 없다'고 판단했다.",
+        "en": "In 1967 Orissa (now Odisha) passed a Freedom of Religion Act banning conversion by force, inducement or fraud; Madhya Pradesh followed in 1968 and Arunachal Pradesh in 1978. The Madhya Pradesh law required converts to file an affidavit that they had converted voluntarily. The Orissa High Court struck its state's law down as beyond the legislature's powers, but the Supreme Court reversed that decision, upheld the Madhya Pradesh law and held that there is no fundamental right to convert another person to one's own religion.",
+        "zh-TW": "1967年，奧里薩邦（今奧迪薩邦）制定《宗教自由法》，禁止以武力、利誘或詐欺使人改宗；1968年中央邦、1978年阿魯納恰爾邦相繼跟進。中央邦的法律要求改宗者提交自願改宗的宣誓書。奧里薩高等法院曾以超出邦議會權限為由宣告該法無效，但最高法院推翻此判決，維持中央邦的法律，並認定「並不存在使他人改信自己宗教的基本權利」。"
+      },
+      "sources": [
+        17,
+        19,
+        20
+      ]
+    },
+    {
+      "year": "1970",
+      "from": 1970,
+      "tags": [
+        "split_union",
+        "founding"
+      ],
+      "title": {
+        "ko": "북인도교회(CNI) 출범",
+        "en": "The Church of North India is formed",
+        "zh-TW": "北印度教會（CNI）成立"
+      },
+      "text": {
+        "ko": "1970년 11월 29일 나그푸르에서 6개 교회가 합쳐 북인도교회가 출범했다. 북인도침례교회협의회, 인도 형제교회, 그리스도의 제자회, 인도 성공회(옛 인도·파키스탄·버마·실론 교회), 영국·오스트랄라시아 연회 소속 감리교회, 북인도연합교회가 참여했다. 북인도교회는 남부 다섯 개 주를 뺀 인도 대부분을 관할하며, 대회(Synod)가 최고 의결 기구다.",
+        "en": "On 29 November 1970 six churches united at Nagpur to form the Church of North India: the Council of Baptist Churches in Northern India, the Church of the Brethren in India, the Disciples of Christ, the Church of India (formerly the Church of India, Pakistan, Burma and Ceylon), the Methodist Church (British and Australasian Conferences) and the United Church of Northern India. It covers most of India except the five southern states, with its Synod as the highest governing body.",
+        "zh-TW": "1970年11月29日，六個教會在那格浦爾合併成立北印度教會：北印度浸信會協會、印度弟兄會、基督門徒會、印度聖公會（前身為印度、巴基斯坦、緬甸與錫蘭教會）、英國與澳大拉西亞年議會所屬的循道會，以及北印度聯合教會。北印度教會的範圍涵蓋南部五個邦以外的印度大部分地區，最高決策機構為總議會（Synod）。"
+      },
+      "sources": [
+        21
+      ]
+    },
+    {
+      "year": "2008",
+      "from": 2008,
+      "tags": [
+        "persecution"
+      ],
+      "title": {
+        "ko": "오디샤주 칸다말 폭력",
+        "en": "The Kandhamal violence in Odisha",
+        "zh-TW": "奧迪薩邦坎達馬爾暴力事件"
+      },
+      "text": {
+        "ko": "2008년 8월 23일 오디샤주 칸다말에서 세계힌두협회(VHP) 지도자 락슈마나난다 사라스와티와 추종자 4명이 살해됐다. 마오주의 반군의 소행으로 널리 여겨졌지만 힌두 단체들이 기독교인을 배후로 지목하면서 기독교인을 겨냥한 폭력이 일어났다. 정부 집계로 38~39명, 인권 단체 추산으로 100명 가까이 숨졌고, 교회 300여 곳과 집 6,000여 채가 공격받거나 불탔으며, 5만~5만 6,000명이 피란했다. 대법원은 2016년 8월 주 정부의 보상이 충분하지 않다며 추가 보상과 일부 사건의 재수사를 명령했다.",
+        "en": "On 23 August 2008 the Vishwa Hindu Parishad leader Laxmanananda Saraswati and four of his followers were killed in Kandhamal, Odisha. The killing was widely attributed to Maoist rebels, but Hindu groups blamed Christians, and violence against Christians followed. The official toll was 38 or 39 dead, while human rights groups put it near 100; over 300 churches and some 6,000 homes were attacked or burned, and 50,000 to 56,000 people fled. In August 2016 the Supreme Court found the state's compensation inadequate and ordered more, along with a review of some acquittals.",
+        "zh-TW": "2008年8月23日，世界印度教徒理事會（VHP）領袖拉克什曼南達·薩拉斯瓦蒂（Laxmanananda Saraswati）與四名追隨者在奧迪薩邦坎達馬爾遇害。外界普遍認為是毛派叛軍所為，但印度教團體指控基督徒為幕後主使，隨後爆發針對基督徒的暴力。官方統計死亡38或39人，人權團體則估計接近100人；300多間教會和約6,000棟房屋遭攻擊或焚毀，5萬至5萬6,000人逃離家園。2016年8月，最高法院認定邦政府的賠償不足，下令追加賠償，並重新審查部分無罪判決的案件。"
+      },
+      "sources": [
+        22,
+        23,
+        24
+      ]
+    }
+  ],
+  "issues": [
+    {
+      "asOf": "2011",
+      "tags": [
+        "statistics"
+      ],
+      "title": {
+        "ko": "2011년 인구조사: 기독교인 2.3%",
+        "en": "The 2011 census: Christians at 2.3%",
+        "zh-TW": "2011年人口普查：基督徒占2.3%"
+      },
+      "text": {
+        "ko": "2015년 8월 발표된 2011년 인구조사 종교 자료에서 기독교인은 약 2,780만 명으로 전체 인구 12억 1,090만 명의 2.3%였다. 1951년 이후 모든 인구조사에서 기독교인 비율은 2~3% 사이였고, 2001~2011년 증가율은 15.7%였다. 인구조사는 '기독교'를 한 범주로만 세어 개신교인만의 수는 나오지 않는다. 주별로는 나갈랜드(87.93%)·미조람(87.16%)·메갈라야(약 75%)가 기독교인 다수 주이고, 마니푸르는 41%, 아루나찰프라데시는 30%였으며, 기독교인이 가장 많은 주는 케랄라(약 600만 명)였다. 2011년 이후 첫 인구조사인 2027년 인구조사는 2026년 4월 가구 조사로 시작됐고, 인구 집계는 2027년 2월(기준일 3월 1일)에 할 예정이다.",
+        "en": "In the 2011 census religion data, released in August 2015, Christians numbered about 27.8 million, 2.3% of a population of 1,210.9 million. Christians have been between 2% and 3% of the population in every census since 1951, and grew by 15.7% between 2001 and 2011. The census counts 'Christian' as a single category, so there is no figure for Protestants alone. Nagaland (87.93%), Mizoram (87.16%) and Meghalaya (about 75%) have Christian majorities; Manipur was 41% and Arunachal Pradesh 30%, and Kerala had the most Christians, about 6 million. The first census since 2011 began with house-listing in April 2026; the population count is due in February 2027, with 1 March 2027 as the reference date.",
+        "zh-TW": "2015年8月公布的2011年人口普查宗教資料顯示，基督徒約2,780萬人，占總人口12億1,090萬人的2.3%。自1951年以來，每次普查的基督徒比例都在2%至3%之間，2001至2011年間成長15.7%。普查只把「基督教」列為單一類別，因此沒有基督新教的單獨數字。各邦中，那加蘭（87.93%）、米佐拉姆（87.16%）與梅加拉亞（約75%）的基督徒占多數，曼尼普爾為41%，阿魯納恰爾為30%；基督徒人數最多的是喀拉拉邦，約600萬人。2011年以來的第一次人口普查已於2026年4月以房屋登記展開，人口清點預定於2027年2月進行，基準日為2027年3月1日。"
+      },
+      "sources": [
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32
+      ]
+    },
+    {
+      "asOf": "2026",
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "늘어나는 개종 금지법",
+        "en": "More states with anti-conversion laws",
+        "zh-TW": "反改宗法擴及更多邦"
+      },
+      "text": {
+        "ko": "힘·사기·유인에 의한 개종을 처벌하는 법을 둔 주는 2026년 3월 기준 12곳이었다(오디샤·마디아프라데시·아루나찰프라데시·차티스가르·구자라트·히마찰프라데시·자르칸드·우타라칸드·우타르프라데시·카르나타카·하리아나·라자스탄). 라자스탄은 2025년 9월 강압·사기·유인에 의한 개종에 최고 종신형과 최대 1,000만 루피 벌금을 정하고, 집단 개종이 일어난 건물의 몰수·철거까지 허용하는 법을 통과시켰다. 마하라슈트라 주의회는 2026년 3월 16일 개종 60일 전 신고 등을 요구하는 종교자유법을 통과시켜 13번째 주가 됐고, 이 법은 대통령 재가를 거쳐 2026년 8월 28일 시행됐다. 기독교·시민 단체들은 종교 자유를 침해한다고 반대하지만, 지지하는 쪽은 사기와 강압을 규제하는 법일 뿐이라고 본다.",
+        "en": "As of March 2026, twelve states had laws punishing conversion by force, fraud or inducement: Odisha, Madhya Pradesh, Arunachal Pradesh, Chhattisgarh, Gujarat, Himachal Pradesh, Jharkhand, Uttarakhand, Uttar Pradesh, Karnataka, Haryana and Rajasthan. Rajasthan's law, passed in September 2025, allows life imprisonment and fines of up to Rs 1 crore (10 million rupees) for conversion by force, fraud, allurement or coercion, and the confiscation or demolition of property where mass conversions take place. Maharashtra's assembly passed a Freedom of Religion Bill on 16 March 2026, requiring 60 days' notice before conversion; it became the 13th such state, and after presidential assent the law took effect on 28 August 2026. Christian and civil society groups oppose these laws as curbs on religious freedom; supporters say they only regulate fraud and coercion.",
+        "zh-TW": "截至2026年3月，共有12個邦制定法律懲罰以武力、詐欺或利誘使人改宗：奧迪薩、中央邦、阿魯納恰爾、恰蒂斯加爾、古吉拉特、喜馬偕爾、賈坎德、北阿坎德、北方邦、卡納塔克、哈里亞納與拉賈斯坦。拉賈斯坦邦於2025年9月通過的法律，對以強迫、詐欺、利誘或脅迫使人改宗者最重可處無期徒刑及最高1,000萬盧比罰款，並可沒收或拆除發生集體改宗的建物。馬哈拉施特拉邦議會於2026年3月16日通過《宗教自由法》，要求改宗前60天申報，成為第13個制定此類法律的邦；該法經總統批准後，於2026年8月28日施行。基督教團體與公民團體批評這些法律侵害宗教自由，支持者則認為它們只是規範詐欺與脅迫。"
+      },
+      "sources": [
+        34,
+        20,
+        33,
+        35,
+        36,
+        37,
+        38
+      ]
+    },
+    {
+      "asOf": "2026",
+      "tags": [
+        "persecution"
+      ],
+      "title": {
+        "ko": "박해 지수와 그에 대한 반론",
+        "en": "Persecution rankings and the debate over them",
+        "zh-TW": "迫害指數及其爭議"
+      },
+      "text": {
+        "ko": "오픈도어선교회의 2026년 세계 기독교 박해 순위(WWL)에서 인도는 12위로, 전년보다 한 계단 내려갔지만 박해 수준은 거의 같다고 평가됐다. 보고 기간 전 세계에서 체포·구금된 기독교인 사례 4,712건 가운데 1,600건 이상이 인도에서 나왔다. 오픈도어는 종교적 민족주의와 개종 금지법을 주요 원인으로 들며, 인도 기독교인을 7,230만 명(4.9%)으로 추산해 인구조사(2.3%)보다 훨씬 많게 본다. 인도의 일부 논평가들은 이 보고서가 서구 복음주의의 시각에 치우쳐 있고, 2,700만 명이 넘는 기독교인이 공개적으로 신앙생활을 하고 있다며 반박한다.",
+        "en": "On Open Doors' 2026 World Watch List India ranked 12th, one place lower than the year before, though the level of persecution was described as largely unchanged. Of 4,712 cases of Christians detained, arrested or imprisoned worldwide in the reporting period, more than 1,600 were in India. Open Doors names religious nationalism and anti-conversion laws as the main drivers, and estimates India's Christians at 72.3 million (4.9%), far above the census figure of 2.3%. Some Indian commentators reject the report as filtered through a Western evangelical lens, pointing out that over 27 million Christians practise their faith openly.",
+        "zh-TW": "在敞開的門（Open Doors）2026年《世界守望名單》中，印度排名第12，比前一年下降一名，但迫害程度被評為大致不變。報告期間全球共有4,712起基督徒遭拘押、逮捕或監禁的案例，其中1,600多起發生在印度。敞開的門認為宗教民族主義與反改宗法是主要原因，並估計印度基督徒有7,230萬人（4.9%），遠高於人口普查的2.3%。部分印度評論者則反駁說，這份報告帶有西方福音派的偏見，而且印度有超過2,700萬名基督徒公開實踐信仰。"
+      },
+      "sources": [
+        39,
+        40,
+        41,
+        38
+      ]
+    },
+    {
+      "asOf": "2026",
+      "tags": [
+        "persecution",
+        "politics"
+      ],
+      "title": {
+        "ko": "마니푸르 분쟁",
+        "en": "The conflict in Manipur",
+        "zh-TW": "曼尼普爾衝突"
+      },
+      "text": {
+        "ko": "2023년 5월 3일 북동부 마니푸르주에서 주로 힌두교도인 메이테이족과 대부분 기독교인인 쿠키-조 부족 사이에 폭력 사태가 시작됐다. 메이테이족 일부가 부족민 지위에 따르는 우대를 요구한 것이 배경으로 꼽힌다. 휴먼라이츠워치는 2025년 3월까지 260명 넘게 숨지고 6만 명 넘게 피란했으며, 주로 쿠키-조 공동체의 집과 마을, 예배 장소가 불탔다고 보고했다. 메이테이족 기독교인 단체도 임팔 계곡에서 메이테이 교회 약 250곳이 불타거나 훼손됐다고 밝혔다. 마니푸르 주 내무장관은 2026년 8월 31일까지 306명이 숨지고 49명이 실종 상태라고 주의회에 보고했다.",
+        "en": "On 3 May 2023 violence broke out in the northeastern state of Manipur between the mainly Hindu Meitei and the largely Christian Kuki-Zo tribal communities; a background factor was some Meiteis' demand for the benefits of tribal status. Human Rights Watch reported that by March 2025 more than 260 people had been killed and over 60,000 displaced, and that homes, villages and places of worship, mostly of the Kuki-Zo, had been burned. A Meitei Christian council said about 250 Meitei churches in the Imphal Valley had been burned or vandalised. Manipur's home minister told the assembly that 306 people had died and 49 were missing as of 31 August 2026.",
+        "zh-TW": "2023年5月3日，東北部曼尼普爾邦以印度教徒為主的梅泰族與多為基督徒的庫基—佐族之間爆發暴力衝突，背景之一是部分梅泰人要求享有部落身分的優惠。人權觀察指出，到2025年3月已有超過260人死亡、6萬多人流離失所，被焚毀的房屋、村莊與宗教場所多屬庫基—佐族。梅泰族基督徒團體也表示，因帕爾谷地約有250間梅泰族教會遭焚燒或破壞。曼尼普爾邦內政部長向邦議會報告，截至2026年8月31日共有306人死亡、49人失蹤。"
+      },
+      "sources": [
+        42,
+        43,
+        44,
+        45
+      ]
+    },
+    {
+      "asOf": "2026",
+      "tags": [
+        "social",
+        "politics"
+      ],
+      "title": {
+        "ko": "달리트 기독교인의 지정카스트 지위",
+        "en": "Scheduled Caste status for Dalit Christians",
+        "zh-TW": "達利特基督徒的表列種姓身分"
+      },
+      "text": {
+        "ko": "2026년 3월 24일 대법원은 마디가 출신으로 기독교로 개종한 목사가 카스트 차별 폭행을 지정카스트·지정부족 잔학행위방지법으로 다투려던 상고를 기각하며, 개종하면 출생 신분과 관계없이 지정카스트 지위를 '즉시, 완전히' 잃는다고 판단했다(지정부족 지위는 자동으로 사라지지 않는다고 함께 밝혔다). 2007년 란가나트 미슈라 위원회는 지정카스트 지위를 종교와 무관하게 하라고 권고했고, 정부가 2022년 세운 K. G. 발라크리슈난 전 대법원장 위원회는 여러 차례 기한을 연장한 끝에 2026년 4월 10일까지 활동 기한이 잡혀 있었다.",
+        "en": "On 24 March 2026 the Supreme Court dismissed an appeal by a pastor of Madiga origin who had become a Christian and sought to pursue a caste-based assault case under the SC/ST (Prevention of Atrocities) Act, holding that conversion causes an 'immediate and complete loss' of Scheduled Caste status regardless of birth; it added that conversion does not automatically end Scheduled Tribe status. The Ranganath Misra Commission recommended in 2007 that SC status be made religion-neutral, and a commission under former Chief Justice K. G. Balakrishnan, set up by the government in 2022, had its mandate extended repeatedly, most recently to 10 April 2026.",
+        "zh-TW": "2026年3月24日，最高法院駁回一位馬迪加出身、歸信基督教的牧師的上訴。他原本希望依《表列種姓與表列部落（防止暴行）法》追究一宗基於種姓的傷害案，法院則認定，無論出身為何，改宗即「立即且完全」喪失表列種姓身分，同時指出改宗不會自動喪失表列部落身分。2007年的蘭加納特·米斯拉委員會曾建議讓表列種姓身分與宗教脫鉤；政府於2022年設立、由前首席大法官巴拉克里希南主持的委員會則一再延長期限，最近一次延至2026年4月10日。"
+      },
+      "sources": [
+        18,
+        46
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "Ziegenbalg, Bartholomäus (1682-1719)",
+      "publisher": "History of Missiology, Boston University School of Theology (Hans-Werner Gensichen, Biographical Dictionary of Christian Missions)",
+      "url": "https://www.bu.edu/missiology/missionary-biography/w-x-y-z/ziegenbalg-bartholomaus-1682-1719/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 2,
+      "title": "The Trailblazer (Daniel Jeyaraj)",
+      "publisher": "Christian History Institute (Christian History No. 87, 2005)",
+      "url": "https://christianhistoryinstitute.org/magazine/article/india-trailblazer",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 3,
+      "title": "Bible translations into Tamil",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Bible_translations_into_Tamil",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 4,
+      "title": "Carey, William (1761-1834)",
+      "publisher": "History of Missiology, Boston University School of Theology (A. Christopher Smith, Biographical Dictionary of Christian Missions)",
+      "url": "https://www.bu.edu/missiology/missionary-biography/c-d/carey-william-1761-1834/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 5,
+      "title": "Serampore Mission (Sunil Kumar Chattopadhyay)",
+      "publisher": "Banglapedia, Asiatic Society of Bangladesh",
+      "url": "https://en.banglapedia.org/index.php/Serampore_Mission",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 6,
+      "title": "JONES, THOMAS (1810 - 1849), the first Calvinistic Methodist missionary on the Khasia Hills (Assam)",
+      "publisher": "Dictionary of Welsh Biography (R. T. Jenkins, 1959)",
+      "url": "https://biography.wales/article/s-JONE-THO-1810",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 7,
+      "title": "1905-1906 Khasi Revival",
+      "publisher": "Revival Library",
+      "url": "https://revival-library.org/histories/1905-1906-khasi-hills-revival/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 8,
+      "title": "Historical Overview of Pentecostalism in India",
+      "publisher": "Pew Research Center (2006-10-05)",
+      "url": "https://www.pewresearch.org/religion/2006/10/05/historical-overview-of-pentecostalism-in-india/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 9,
+      "title": "A History of the Church of England in India (Eyre Chatterton, 1924), chapter 25",
+      "publisher": "Project Canterbury (anglicanhistory.org)",
+      "url": "https://anglicanhistory.org/india/chatterton1924/25.html",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 10,
+      "title": "22nd December 1872: Historical beginnings of the Baptist Church in Nagaland",
+      "publisher": "The Morung Express (2019-12-21)",
+      "url": "https://www.morungexpress.com/22nd-december-1872-historical-beginnings-baptist-church-nagaland",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 11,
+      "title": "History of Christianity in Mizoram",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/History_of_Christianity_in_Mizoram",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 12,
+      "title": "Early 20th century photos from Mizoram show a society afloat in changes (Mridula Chari)",
+      "publisher": "Scroll.in (2014-08-11)",
+      "url": "https://scroll.in/article/673188/scroll_in",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 13,
+      "title": "Scudder, Ida Sophia (1870-1960)",
+      "publisher": "History of Missiology, Boston University School of Theology (Dorothy Clarke Wilson, Biographical Dictionary of Christian Missions)",
+      "url": "https://www.bu.edu/missiology/?p=556",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 14,
+      "title": "Azariah, Vedanayakam Samuel (Graham Houghton)",
+      "publisher": "Encyclopedia.com (Encyclopedia of India)",
+      "url": "https://encyclopedia.com/international/encyclopedias-almanacs-transcripts-and-maps/azariah-vedanayakam-samuel",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 15,
+      "title": "A Church is Born: Church of South India Inauguration",
+      "publisher": "Columbia University Libraries, Burke Library (online exhibition)",
+      "url": "https://online-exhibitions.library.columbia.edu/exhibits/show/church/intro",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 16,
+      "title": "A Church is Born: Inauguration of the Church of South India",
+      "publisher": "Columbia University Libraries, Burke Library (online exhibition)",
+      "url": "https://online-exhibitions.library.columbia.edu/exhibits/show/church/inauguratingchurch",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 17,
+      "title": "Freedom of religion in India",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Freedom_of_religion_in_India",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 18,
+      "title": "Caste identity after religious conversion: Who counts as a Scheduled Caste person? (V. Venkatesan)",
+      "publisher": "Supreme Court Observer (2026-03-25)",
+      "url": "https://www.scobserver.in/journal/caste-identity-after-religious-conversion-who-counts-as-a-schedule-caste-person/amp/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 19,
+      "title": "Anti-Conversion Laws In India Explained: Which States Have Them, What Counts As Forced Conversion, What Punishments Apply (Zubair Amin)",
+      "publisher": "NewsX (2026-06-18)",
+      "url": "https://www.newsx.com/india/anti-conversion-laws-in-india-explained-which-states-have-them-what-counts-as-forced-conversion-what-punishments-apply-236149/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 20,
+      "title": "The Rajasthan Prohibition of Unlawful Conversion of Religion Bill, 2025",
+      "publisher": "PRS Legislative Research (State Legislative Brief)",
+      "url": "https://prsindia.org/bills/state-legislative-briefs/the-rajasthan-prohibition-of-unlawful-conversion-of-religion-bill-2025",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 21,
+      "title": "Member Church feature: Church of North India",
+      "publisher": "Council for World Mission (2017-10-23)",
+      "url": "https://www.cwmission.org/?p=1693",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 22,
+      "title": "In photos: Damaged churches, broken homes are the lingering scars of the 2008 Kandhamal riots",
+      "publisher": "Scroll.in (2018-09-05)",
+      "url": "https://scroll.in/article/892641/scroll_in",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 23,
+      "title": "Indian Supreme Court: State Response to Anti-Christian Mob Violence 'Inadequate'",
+      "publisher": "Christianity Today (2016-08-15, from World Watch Monitor)",
+      "url": "https://www.christianitytoday.com/2016/08/indian-supreme-court-compensation-for-worst-ever-anti-chris/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 24,
+      "title": "SC directs additional Compensation to the Victims of 2008 Kandhamal Violence",
+      "publisher": "LiveLaw (2016-08-03)",
+      "url": "https://www.livelaw.in/amp/sc-directs-additional-compensation-victims-2008-kandhamal-violence",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 25,
+      "title": "Census 2011 data based on religious Population released finally",
+      "publisher": "PTC News (2015-08-25)",
+      "url": "https://www.ptcnews.tv/registrar-general-and-census-commissioner-releases-census-data-on-religion-based-census-indias-population-in-2011-is-121-09-crores-hindu-79-8muslim-14-2christian-2-3sikh-1-7buddhist-0-7jain",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 26,
+      "title": "India census: Hindu population down below 80% for first time ever",
+      "publisher": "The Daily Star (2015-08-26)",
+      "url": "https://www.thedailystar.net/world/south-asia/india-census-hindu-population-down-below-80-first-time-ever-132862",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 27,
+      "title": "1. Population growth and religious composition",
+      "publisher": "Pew Research Center (2021-09-21)",
+      "url": "https://www.pewresearch.org/religion/2021/09/21/population-growth-and-religious-composition/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 28,
+      "title": "3. Religious demography of Indian states and territories",
+      "publisher": "Pew Research Center (2021-09-21)",
+      "url": "https://www.pewresearch.org/religion/2021/09/21/religious-demography-of-indian-states-and-territories/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 29,
+      "title": "C-01: Population by religious community, Nagaland - 2011",
+      "publisher": "Office of the Registrar General & Census Commissioner, India",
+      "url": "https://censusindia.gov.in/nada/index.php/catalog/11386",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 30,
+      "title": "Christianity in Nagaland",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Christianity_in_Nagaland",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 31,
+      "title": "Christianity in Mizoram",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Christianity_in_Mizoram",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 32,
+      "title": "World's largest and first digitally conducted India's Census-2027 begins today",
+      "publisher": "News On AIR, Prasar Bharati (2026-04-01)",
+      "url": "https://www.newsonair.gov.in/worlds-largest-and-first-digitallly-conducted-indias-census-2027-begins-today",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 33,
+      "title": "Rajasthan passes anti-conversion bill with life imprisonment, fines up to Rs 1 crore",
+      "publisher": "Scroll.in (2025-09-10)",
+      "url": "https://scroll.in/latest/1086422/scroll_in",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 34,
+      "title": "Maharashtra State passes anti-conversion bill",
+      "publisher": "Christian Solidarity Worldwide (2026-03-23)",
+      "url": "https://www.csw.org.uk/2026/03/23/press/6765/article.htm",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 35,
+      "title": "Maharashtra Assembly Passes Freedom of Religion Bill 2026 to Curb Forced Conversions",
+      "publisher": "News On AIR, Prasar Bharati (2026-03-17)",
+      "url": "https://www.newsonair.gov.in/maharashtra-assembly-passes-freedom-of-religion-bill-2026-to-curb-forced-conversions",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 36,
+      "title": "President Droupadi Murmu Assents Maharashtra Freedom Of Religion Act, 2026; Anti-Conversion Law Awaits Notification",
+      "publisher": "The Free Press Journal (2026-08-01)",
+      "url": "https://www.freepressjournal.in/mumbai/president-droupadi-murmu-assents-maharashtra-freedom-of-religion-act-2026-anti-conversion-law-awaits-notification",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 37,
+      "title": "Maharashtra Freedom Of Religion Act To Be Implemented From Aug 28",
+      "publisher": "Deccan Chronicle (2026-08-18)",
+      "url": "https://www.deccanchronicle.com/nation/maharashtra-freedom-of-religion-act-to-be-implemented-from-aug-28-1980187",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 38,
+      "title": "World Watch Lists, Western Lenses and the Myth of Persecuted Christianity in India (Savio Rodrigues)",
+      "publisher": "Republic World (2026-01-19)",
+      "url": "https://www.republicworld.com/india/world-watch-lists-western-lenses-and-the-myth-of-persecuted-christianity-in-india",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 39,
+      "title": "India : World Watch List",
+      "publisher": "Open Doors UK & Ireland",
+      "url": "https://www.opendoorsuk.org/persecution/world-watch-list/india/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 40,
+      "title": "Open Doors: Number of Christians persecuted worldwide rises to 388 million",
+      "publisher": "Vatican News (2026-01-15)",
+      "url": "https://www.vaticannews.va/en/church/news/2026-01/open-doors-world-watch-list-2026-report-christians-persecuted.print.html",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 41,
+      "title": "Christian persecution at all-time high, report says",
+      "publisher": "Baptist Standard (2026-01-20)",
+      "url": "https://baptiststandard.com/news/world/christian-persecution-at-all-time-high-report-says",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 42,
+      "title": "Ethnic Violence Spirals in India's Northeastern Manipur State (Meenakshi Ganguly)",
+      "publisher": "Human Rights Watch (2023-06-30)",
+      "url": "https://www.hrw.org/news/2023/06/30/ethnic-violence-spirals-indias-northeastern-manipur-state",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 43,
+      "title": "India: Ethnic Clashes Restart in Manipur",
+      "publisher": "Human Rights Watch (2025-03-27)",
+      "url": "https://www.hrw.org/news/2025/03/27/india-ethnic-clashes-restart-manipur",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 44,
+      "title": "Meitei Christians Caught in Middle of Manipur Violence (Surinder Kaur)",
+      "publisher": "Christianity Today (2023-11-07)",
+      "url": "https://www.christianitytoday.com/news/2023/november/meitei-christians-kuki-manipur-violence-india-persecution.html",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 45,
+      "title": "Manipur violence death toll rises to 306, 49 still missing, govt tells Assembly",
+      "publisher": "The Daily Pioneer (2026-09-03)",
+      "url": "https://dailypioneer.com/india/manipur-violence-death-toll-306-49-missing",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 46,
+      "title": "Only Hindus, Buddhists, Sikhs can claim to be Scheduled Caste, says Supreme Court",
+      "publisher": "Scroll.in (2026-03-24)",
+      "url": "https://scroll.in/latest/1091606/only-hindus-buddhists-sikhs-can-claim-to-be-scheduled-caste-says-supreme-court",
+      "accessed": "2026-12-08"
+    }
+  ]
+}

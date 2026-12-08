@@ -1,0 +1,702 @@
+{
+  "country": "sg",
+  "status": "published",
+  "updated": "2026-12-08",
+  "firstYear": 1819,
+  "title": {
+    "ko": "싱가포르 개신교 역사",
+    "en": "History of Protestantism in Singapore",
+    "zh-TW": "新加坡基督新教歷史"
+  },
+  "summary": {
+    "ko": "1819년 런던선교회 선교사의 도착부터 감리교 학교와 존 성의 부흥집회, 일본 점령기, 종교조화유지법과 대형 교회 시대, 그리고 처음으로 줄어든 기독교인 비율까지 싱가포르 개신교의 흐름을 정리했습니다.",
+    "en": "Protestantism in Singapore from the London Missionary Society's arrival in 1819 through Methodist schools, John Sung's revivals, the Japanese occupation, the religious harmony law and the megachurch era to the first recorded fall in the Christian share.",
+    "zh-TW": "從1819年倫敦傳道會宣教士抵達，到衛理公會學校、宋尚節的奮興佈道、日本佔領時期、《維護宗教和諧法》與超大型教會時代，以及基督徒比例首度下降，整理新加坡基督新教的發展。"
+  },
+  "overview": {
+    "ko": [
+      "싱가포르의 개신교는 1819년 래플스가 무역 거점을 세운 직후 런던선교회 선교사가 들어오면서 시작됐다. 초기 선교사들은 중국 선교를 준비하는 발판으로 이곳에 머물며 영어·말레이어 인쇄, 말레이어 번역, 여학교 운영에 힘을 쏟았다. 런던선교회는 1847년 싱가포르 선교를 공식적으로 닫았지만, 성공회의 세인트앤드루 교회(뒤의 대성당), 1856년의 장로교 회중, 1864년의 형제단 모임, 1885년의 감리교 선교가 차례로 자리를 잡았다. 감리교가 1886년 세운 앵글로차이니스 스쿨(ACS)처럼 선교와 함께 생긴 학교들은 지금도 싱가포르 교육에서 큰 몫을 차지한다.",
+      "1930년대 중국인 부흥사 존 성(宋尙節)의 집회는 화인 교회에 큰 부흥을 가져왔다. 1942~1945년 일본 점령기에는 교회 문은 대체로 열려 있었지만 유럽인 성직자들은 억류됐고, 성공회 주교 레너드 윌슨은 고문을 당했다. 전쟁 뒤 교회들은 1948년 말라야기독교협의회와 트리니티 신학대학을 함께 세웠고, 싱가포르가 독립한 뒤인 1974년 싱가포르 교회협의회(NCCS)를 만들었다. 1970년대 학교를 중심으로 일어난 은사 갱신 운동은 1980년대 이후 대형 독립 교회의 성장으로 이어졌다.",
+      "정부는 종교 간 긴장을 막는 것을 중요하게 여겨, 공격적인 전도와 종교의 정치 개입을 문제 삼은 백서를 거쳐 1990년 종교조화유지법을 만들었다. 2020년 인구센서스에서 15세 이상 주민의 18.9%가 기독교인이었고, 이 가운데 가톨릭이 아닌 '기타 기독교인'(대부분 개신교)이 11.9%였다. 그러나 2025년 일반가구조사에서 기독교인 비율은 17.1%로 처음 줄었고, 무종교 비율이 23.9%로 늘었다."
+    ],
+    "en": [
+      "Protestantism in Singapore began with the London Missionary Society (LMS) missionary who arrived in 1819, soon after Raffles founded the trading post. The early missionaries treated the island partly as a staging post for China and concentrated on printing in English and Malay, Malay translation and schools for girls. The LMS formally closed its Singapore mission in 1847, but the Anglican St Andrew's Church (later the cathedral), a Presbyterian congregation in 1856, the Brethren in 1864 and the Methodist mission in 1885 put down roots one after another. Mission-born schools such as the Methodists' Anglo-Chinese School, founded in 1886, still hold a large place in Singapore education.",
+      "In the 1930s the meetings of the Chinese evangelist John Sung brought revival to the Chinese-speaking churches. During the Japanese occupation of 1942–1945 the churches were largely allowed to stay open, but European clergy were interned and the Anglican bishop, Leonard Wilson, was tortured. After the war the churches jointly founded the Malayan Christian Council and Trinity Theological College in 1948, and after independence they formed the National Council of Churches of Singapore (NCCS) in 1974. A charismatic renewal in the schools in the 1970s led on to the growth of large independent churches from the 1980s.",
+      "The state treats religious harmony as a priority: after a white paper that pointed to aggressive proselytising and religion straying into politics, Parliament passed the Maintenance of Religious Harmony Act in 1990. In the 2020 census, 18.9% of residents aged 15 and over were Christian, 11.9% of them in the 'Other Christians' category (mostly Protestant) rather than Catholic. The 2025 General Household Survey, however, recorded the first fall in the Christian share, to 17.1%, while those with no religion rose to 23.9%."
+    ],
+    "zh-TW": [
+      "新加坡的基督新教始於1819年。萊佛士建立貿易據點後不久，倫敦傳道會的宣教士便來到此地。早期宣教士把新加坡部分當作前往中國宣教的跳板，致力於英文與馬來文印刷、馬來文翻譯以及開辦女子學校。倫敦傳道會於1847年正式結束新加坡的工作，但聖公會的聖安德烈堂（後來的座堂）、1856年的長老會會眾、1864年的弟兄會聚會與1885年的衛理公會宣教相繼扎根。衛理公會在1886年創辦的英華學校等隨宣教而生的學校，至今仍在新加坡教育界占有重要地位。",
+      "1930年代，中國佈道家宋尚節的奮興聚會為華人教會帶來大復興。1942至1945年日本佔領期間，教會大多仍能開門，但歐籍神職人員遭拘禁，聖公會主教威爾遜（Leonard Wilson）更遭到酷刑。戰後各教會在1948年共同成立馬來亞基督教協會與三一神學院；新加坡獨立後，於1974年成立新加坡全國教會協會（NCCS）。1970年代在學校興起的靈恩更新運動，帶動了1980年代以後獨立超大型教會的成長。",
+      "政府把宗教和諧視為要務，在一份指出激進傳教與宗教介入政治等問題的白皮書之後，國會於1990年通過《維護宗教和諧法》。2020年人口普查中，15歲以上居民有18.9%是基督徒，其中非天主教的「其他基督徒」（大多為基督新教）占11.9%。然而2025年一般住戶調查顯示，基督徒比例首度下降至17.1%，無宗教信仰者則增加到23.9%。"
+    ]
+  },
+  "events": [
+    {
+      "year": "1819",
+      "from": 1819,
+      "tags": [
+        "mission"
+      ],
+      "title": {
+        "ko": "런던선교회 선교사의 도착",
+        "en": "The London Missionary Society arrives",
+        "zh-TW": "倫敦傳道會宣教士抵達"
+      },
+      "text": {
+        "ko": "래플스가 무역 거점을 세운 지 몇 달 뒤인 1819년 10월 18일, 런던선교회(LMS)의 새뮤얼 밀턴이 싱가포르에 도착해 브라스바사 로드에 선교관을 열었다. 1822년 말라카에서 옮겨 온 덴마크인 선교사 클로디어스 헨리 톰센이 합류해 영어·말레이어 인쇄소와 활자 주조소를 운영했고, 래플스의 포고문과 신문 『싱가포르 크로니클』(1824~1830)을 찍었다. 톰센은 산상수훈을 말레이어로 옮겼고, 그의 부인은 1823년 말레이 여자아이들을 위한 학교를 열었다.",
+        "en": "On 18 October 1819, a few months after Raffles founded the trading post, Samuel Milton of the London Missionary Society (LMS) arrived and set up a mission house on Bras Basah Road. In 1822 he was joined from Malacca by the Danish missionary Claudius Henry Thomsen, who ran a press and small type foundry printing in English and Malay, including Raffles' proclamations and the Singapore Chronicle (1824–1830). Thomsen translated the Sermon on the Mount into Malay, and his wife opened a school for Malay girls in 1823.",
+        "zh-TW": "萊佛士建立貿易據點數月後，倫敦傳道會（LMS）的米爾頓（Samuel Milton）於1819年10月18日抵達新加坡，在勿拉士峇沙路設立宣教站。1822年，丹麥籍宣教士湯森（Claudius Henry Thomsen）從馬六甲前來會合，經營印刷所與小型鑄字所，以英文和馬來文印製萊佛士的公告以及《新加坡紀事報》（1824–1830）。湯森把〈登山寶訓〉譯成馬來文，他的妻子也在1823年開辦馬來女子學校。"
+      },
+      "sources": [
+        1,
+        2
+      ]
+    },
+    {
+      "year": "1835–1870",
+      "from": 1835,
+      "to": 1870,
+      "tags": [
+        "founding"
+      ],
+      "title": {
+        "ko": "세인트앤드루 교회와 대성당",
+        "en": "St Andrew's Church becomes a cathedral",
+        "zh-TW": "聖安德烈堂與座堂的建立"
+      },
+      "text": {
+        "ko": "1835년 11월 9일 성공회 세인트앤드루 교회의 주춧돌이 놓였고, 조지 콜먼이 설계한 첫 예배당은 1837년 완공됐다. 이 건물이 1845년과 1849년 벼락을 맞아 위험해지자, 인도인 기결수들의 노역으로 신고딕 양식의 새 교회를 지어 1861년 완공했고 1862년 1월 25일 봉헌했다. 1870년 대성당이 됐으며, 1973년 국가기념물로 지정됐다.",
+        "en": "The foundation stone of the Anglican St Andrew's Church was laid on 9 November 1835, and the first building, designed by George D. Coleman, was finished in 1837. After lightning struck it in 1845 and 1849 and it was declared unsafe, a new Neo-Gothic church was built with Indian convict labour, completed in 1861 and consecrated on 25 January 1862. It became a cathedral in 1870 and was gazetted a national monument in 1973.",
+        "zh-TW": "1835年11月9日，聖公會聖安德烈堂奠基，由柯爾曼（George D. Coleman）設計的第一座禮拜堂於1837年完工。該建築在1845年和1849年遭雷擊而被認定不安全，於是由印度籍囚犯勞工興建新哥德式的新教堂，1861年完工，1862年1月25日祝聖。教堂於1870年升格為座堂，1973年被列為國家古蹟。"
+      },
+      "sources": [
+        3,
+        4
+      ],
+      "image": {
+        "file": "File:Singapore. St. Andrew's Cathedral & Raffles Monument LCCN2017657643.jpg",
+        "alt": {
+          "ko": "세인트앤드루 대성당과 래플스 기념상 (1890년 무렵 컬러 인화 사진)",
+          "en": "St Andrew's Cathedral and the Raffles Monument (photochrom print, about 1890)",
+          "zh-TW": "聖安德烈座堂與萊佛士紀念像（約1890年彩色照相版畫）"
+        },
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Singapore._St._Andrew%27s_Cathedral_%26_Raffles_Monument_LCCN2017657643.jpg/960px-Singapore._St._Andrew%27s_Cathedral_%26_Raffles_Monument_LCCN2017657643.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Singapore._St._Andrew%27s_Cathedral_%26_Raffles_Monument_LCCN2017657643.jpg",
+        "width": 640,
+        "height": 513,
+        "author": "Photoglob Co., publisher",
+        "license": "Public domain"
+      }
+    },
+    {
+      "year": "1842–1847",
+      "from": 1842,
+      "to": 1847,
+      "tags": [
+        "social",
+        "founding"
+      ],
+      "title": {
+        "ko": "여학교와 키스베리의 말레이 예배당",
+        "en": "Girls' schools and Keasberry's Malay chapel",
+        "zh-TW": "女子學校與基斯伯里的馬來禮拜堂"
+      },
+      "text": {
+        "ko": "1842년 마리아 다이어가 화인 여자아이들을 위한 학교를 열었고, 이 학교는 뒤에 세인트마거릿 학교가 됐다. 런던선교회 선교사 벤저민 키스베리(도착 연도는 1837년과 1839년 두 가지로 전한다)는 1843년 지금의 프린셉 스트리트에 작은 말레이 예배당을 지었는데, 이 예배당은 1886년 영국장로교 선교회에 넘어가 지금의 프린셉 스트리트 장로교회가 됐다. 런던선교회는 1847년 싱가포르 선교를 공식적으로 닫았지만 키스베리는 1875년 세상을 떠날 때까지 남아 학교와 설교, 말레이어 인쇄를 이어 갔다.",
+        "en": "In 1842 Maria Dyer opened a school for Chinese girls that later became St Margaret's School. The LMS missionary Benjamin Keasberry (whose arrival is dated 1837 in some sources and 1839 in others) built a small Malay chapel in 1843 on what is now Prinsep Street; the English Presbyterian Mission acquired it in 1886, and it is today's Prinsep Street Presbyterian Church. The LMS formally closed its Singapore mission in 1847, but Keasberry stayed on, running his school, preaching and printing in Malay until his death in 1875.",
+        "zh-TW": "1842年，戴爾夫人（Maria Dyer）開辦華人女子學校，即後來的聖瑪格烈學校。倫敦傳道會宣教士基斯伯里（Benjamin Keasberry，抵達年份有1837年與1839年兩種說法）於1843年在今天的布連拾街建了一座小型馬來禮拜堂；1886年英國長老會差會接手，成為今天的布連拾街長老會。倫敦傳道會在1847年正式結束新加坡的工作，基斯伯里則留下繼續辦學、講道與馬來文印刷，直到1875年去世。"
+      },
+      "sources": [
+        1,
+        5,
+        8
+      ]
+    },
+    {
+      "year": "1856–1866",
+      "from": 1856,
+      "to": 1866,
+      "tags": [
+        "founding"
+      ],
+      "title": {
+        "ko": "장로교와 형제단 교회의 시작",
+        "en": "The first Presbyterian and Brethren congregations",
+        "zh-TW": "長老會與弟兄會的開始"
+      },
+      "text": {
+        "ko": "1856년 스코틀랜드인 목사 토머스 매켄지 프레이저가 도착하면서 장로교 회중이 세워졌고, 이 회중은 1878년 오처드 로드 장로교회 건물을 완공했다. 1864년에는 형제단(브레드런)이 벤쿨렌 스트리트에서 첫 모임을 열었고, 1866년 브라스바사 로드에 첫 예배당(지금의 베데스다)을 지었다. 국가유산청 자료는 상인 필립 로빈슨 등을 개척자로 들지만, 화인 교회사 자료는 1864년 화인 전도자 탄시부가 영국장로교 선교회에서 회중을 이끌고 나와 형제단 교회를 세운 일을 함께 전한다.",
+        "en": "A Presbyterian congregation was established in 1856 with the arrival of the Scottish minister Thomas McKenzie Fraser; it completed the Orchard Road Presbyterian Church building in 1878. In 1864 the Brethren held their first meetings in Bencoolen Street, and in 1866 they built their first chapel on Bras Basah Road, today's Bethesda. The National Heritage Board credits the merchant Philip Robinson and others as pioneers, while a history of Chinese Protestantism also records that in 1864 the Chinese preacher Tan See Boo led a congregation out of the English Presbyterian Mission to form a Brethren church.",
+        "zh-TW": "1856年，蘇格蘭牧師費沙（Thomas McKenzie Fraser）抵達，長老會會眾隨之成立，並於1878年建成烏節路長老會的禮拜堂。1864年，弟兄會在明古連街舉行第一次聚會，1866年在勿拉士峇沙路建成第一座聚會所，即今天的畢士大（Bethesda）。國家文物局的資料把商人羅賓森（Philip Robinson）等人列為開拓者；華人基督教史的資料則記載，1864年華人傳道人Tan See Boo帶領一群會眾離開英國長老會差會，成立弟兄會教會。"
+      },
+      "sources": [
+        6,
+        7,
+        2,
+        8
+      ]
+    },
+    {
+      "year": "1885–1886",
+      "from": 1885,
+      "to": 1886,
+      "tags": [
+        "mission",
+        "social"
+      ],
+      "title": {
+        "ko": "감리교 선교와 앵글로차이니스 스쿨",
+        "en": "The Methodist mission and the Anglo-Chinese School",
+        "zh-TW": "衛理公會宣教與英華學校"
+      },
+      "text": {
+        "ko": "1885년 2월 7일 미국 감리교의 제임스 소번과 윌리엄 F. 올덤 일행이 싱가포르에 도착했고, 2월 23일 올덤을 목사로 한 첫 감리교회(지금의 웨슬리 감리교회)가 세워졌다. 올덤은 화인 상인들의 후원을 받아 1886년 3월 1일 아모이 스트리트의 상점 건물에서 학생 13명으로 앵글로차이니스 스쿨(ACS)을 열었다. 이 학교는 싱가포르와 말레이 반도에 퍼진 감리교 학교들의 첫 학교가 됐다.",
+        "en": "On 7 February 1885 the American Methodists James Thoburn and William F. Oldham arrived in Singapore, and on 23 February the first Methodist church, today's Wesley Methodist Church, was formed with Oldham as pastor. With support from Chinese merchants, Oldham opened the Anglo-Chinese School with 13 boys in a shophouse on Amoy Street on 1 March 1886, the first link in a chain of Methodist schools across Singapore and Malaya.",
+        "zh-TW": "1885年2月7日，美國衛理公會的托本（James Thoburn）與奧爾德姆（William F. Oldham）一行抵達新加坡；2月23日，以奧爾德姆為牧師的第一間衛理公會教會（今天的衛斯理衛理公會）成立。奧爾德姆在華人商人的資助下，於1886年3月1日在廈門街的店屋以13名學生開辦英華學校（ACS），成為日後遍布新加坡與馬來亞的衛理公會學校的第一所。"
+      },
+      "sources": [
+        9,
+        10,
+        11
+      ],
+      "image": {
+        "file": "File:1854-1937-ForeverBegin-p5-WilliamMarieOldham.jpg",
+        "alt": {
+          "ko": "싱가포르 감리교를 연 윌리엄 F. 올덤 목사의 초상 사진",
+          "en": "Portrait photograph of the Rev. William F. Oldham, founder of Methodism in Singapore",
+          "zh-TW": "新加坡衛理公會開創者奧爾德姆（William F. Oldham）牧師的肖像照片"
+        },
+        "src": "https://upload.wikimedia.org/wikipedia/commons/9/9f/1854-1937-ForeverBegin-p5-WilliamMarieOldham.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:1854-1937-ForeverBegin-p5-WilliamMarieOldham.jpg",
+        "width": 640,
+        "height": 686,
+        "author": "Unknown; from the Doraisamy Collection.",
+        "license": "Public domain"
+      }
+    },
+    {
+      "year": "1935–1939",
+      "from": 1935,
+      "to": 1939,
+      "tags": [
+        "revival"
+      ],
+      "title": {
+        "ko": "존 성(宋尙節)의 부흥집회",
+        "en": "John Sung's revival meetings",
+        "zh-TW": "宋尚節的奮興佈道"
+      },
+      "text": {
+        "ko": "중국인 부흥사 존 성은 1935년 8월 말(9월이라고 전하는 자료도 있다) 싱가포르에 와서 텔록 아이어 감리교회에서 2주 동안 40여 차례 설교했다. 이 첫 방문에서 1,300명이 넘는 사람이 회심했고 자원 전도대 111개가 조직됐다. 그는 1939년까지 여덟 차례 더 싱가포르를 찾았고, 그가 남긴 전도 운동은 일본 점령 직전까지 싱가포르와 동남아시아 화인 교회에 퍼졌다.",
+        "en": "The Chinese evangelist John Sung came to Singapore in late August 1935 (September in another account) and preached some 40 sermons over two weeks at Telok Ayer Methodist Church. More than 1,300 people were converted during that first visit and 111 voluntary evangelistic bands were formed. He returned eight more times up to 1939, and the movement he started spread through the Chinese churches of Singapore and Southeast Asia until the Japanese occupation.",
+        "zh-TW": "中國佈道家宋尚節於1935年8月底（另有資料作9月）來到新加坡，在直落亞逸衛理公會兩週內講道約40篇。第一次訪問期間有1,300多人歸主，並組成111支自願佈道團。到1939年他又八次訪問新加坡，他所帶起的佈道運動在新加坡與東南亞華人教會中延續，直到日本佔領前夕。"
+      },
+      "sources": [
+        2,
+        8
+      ],
+      "image": {
+        "file": "File:John Sung.jpg",
+        "alt": {
+          "ko": "1935년 첫 싱가포르 방문을 마치고 상하이로 떠나는 존 성",
+          "en": "John Sung after his first visit to Singapore in 1935, about to sail for Shanghai",
+          "zh-TW": "1935年首次訪問新加坡後、準備搭船前往上海的宋尚節"
+        },
+        "src": "https://upload.wikimedia.org/wikipedia/commons/6/68/John_Sung.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:John_Sung.jpg",
+        "width": 640,
+        "height": 814,
+        "author": "The original uploader was Bobk at English Wikipedia .",
+        "license": "Public domain"
+      }
+    },
+    {
+      "year": "1942–1945",
+      "from": 1942,
+      "to": 1945,
+      "tags": [
+        "persecution",
+        "politics"
+      ],
+      "title": {
+        "ko": "일본 점령기의 교회",
+        "en": "The churches under Japanese occupation",
+        "zh-TW": "日本佔領時期的教會"
+      },
+      "text": {
+        "ko": "1942년 2월 싱가포르가 함락되기 직전 세인트앤드루 대성당은 임시 병원으로 쓰였다. 점령 뒤 성공회 신자였던 일본군 장교 오가와 도쿠지가 교회를 계속 열도록 해 싱가포르 교회들은 동남아시아의 다른 지역보다 나은 대우를 받았고, 개신교 주요 교회들은 '기독교회 연합회'를 만들었으나 이 기구는 1943년 3월 당국에 의해 해산됐다. 같은 달 성공회의 레너드 윌슨 주교는 창이에 억류됐고, 1943년 10월 '더블 텐스' 사건 뒤 헌병대 심문에서 300대가 넘는 매질을 당했다.",
+        "en": "Just before Singapore fell in February 1942, St Andrew's Cathedral served as an emergency hospital. After the surrender Lieutenant Andrew Tokuji Ogawa, a Japanese Anglican officer, let the churches stay open, and Singapore's churches were treated more favourably than those elsewhere in Southeast Asia; the main Protestant churches formed a Federation of Christian Churches, which the authorities shut down in March 1943. That month the Anglican bishop, Leonard Wilson, was interned at Changi, and after the Double Tenth incident of October 1943 he was interrogated by the Kempeitai and received more than 300 lashes.",
+        "zh-TW": "1942年2月新加坡淪陷前夕，聖安德烈座堂被用作臨時醫院。佔領後，身為聖公會信徒的日軍軍官小川（Andrew Tokuji Ogawa）讓教會繼續開放，新加坡教會所受的對待比東南亞其他地區寬鬆；主要基督新教教會組成「基督教會聯合會」，但該組織於1943年3月被當局解散。同月，聖公會主教威爾遜（Leonard Wilson）被拘禁於樟宜；1943年10月「雙十事件」後，他遭日本憲兵隊審訊，被鞭打三百多下。"
+      },
+      "sources": [
+        12,
+        13,
+        3
+      ]
+    },
+    {
+      "year": "1948–1951",
+      "from": 1948,
+      "to": 1951,
+      "tags": [
+        "split_union",
+        "social"
+      ],
+      "title": {
+        "ko": "말라야기독교협의회와 신학교 설립",
+        "en": "The Malayan Christian Council and the theological colleges",
+        "zh-TW": "馬來亞基督教協會與神學院的設立"
+      },
+      "text": {
+        "ko": "1948년 1월 감리교(화인·영어 연회), 성공회 싱가포르 교구, 장로교회가 말라야기독교협의회를 세웠고, 같은 해 10월 4일 이 교회들이 함께 트리니티 신학대학을 열었다. 1951년에는 화인 교회 연합 기구인 싱가포르 화인기독교회연합회가 싱가포르 신학원(지금의 싱가포르 성경대학)을 세웠다. 중국 공산화로 남중국 교회와의 연결이 끊기면서 현지에서 사역자를 길러야 했던 사정이 배경이었다.",
+        "en": "In January 1948 the Methodist Church (its Chinese and English conferences), the Anglican Diocese of Singapore and the Presbyterian churches founded the Malayan Christian Council, and on 4 October that year the same churches opened Trinity Theological College together. In 1951 the Singapore Chinese Christian Inter-Church Union founded the Singapore Theological Seminary, now Singapore Bible College. The communist victory in China had cut the churches off from South China and its supply of pastors.",
+        "zh-TW": "1948年1月，衛理公會（華人與英語年議會）、聖公會新加坡教區與長老會共同成立馬來亞基督教協會；同年10月4日，這些教會合辦的三一神學院開學。1951年，新加坡華人基督教聯會創辦新加坡神學院（Singapore Theological Seminary，今新加坡神學院 Singapore Bible College）。背景是中國共產黨掌權後，教會與華南教會的聯繫中斷，必須在本地培養傳道人。"
+      },
+      "sources": [
+        14,
+        8,
+        2
+      ]
+    },
+    {
+      "year": "1970–1978",
+      "from": 1970,
+      "to": 1978,
+      "tags": [
+        "revival"
+      ],
+      "title": {
+        "ko": "학교에서 시작된 은사 갱신 운동",
+        "en": "Charismatic renewal in the schools",
+        "zh-TW": "從學校興起的靈恩更新運動"
+      },
+      "text": {
+        "ko": "1970년대 초 더니언 로드 일대의 선교계·공립 학교 학생들 사이에서 성령 체험을 강조하는 은사 운동이 일어났고, 앵글로차이니스 스쿨의 '시계탑 부흥'을 거쳐 성공회와 감리교로 번졌다. 1970년부터 1978년까지 영어 사용 교회의 교인은 65.9% 늘어 화인 교회(29.1%)보다 훨씬 빠르게 성장했다.",
+        "en": "In the early 1970s a charismatic movement stressing the experience of the Holy Spirit broke out among students in mission and government schools along the Dunearn Road belt; through the 'Clock Tower Revival' at the Anglo-Chinese School it spread into the Anglican and Methodist churches. Between 1970 and 1978 membership of English-speaking churches grew by 65.9%, far faster than the 29.1% of Chinese-speaking churches.",
+        "zh-TW": "1970年代初，強調聖靈經歷的靈恩運動在登路一帶的教會學校與政府學校學生中興起，經過英華學校的「鐘樓復興」，擴展到聖公會與衛理公會。1970至1978年間，英語教會的會友增加65.9%，成長遠快於華語教會的29.1%。"
+      },
+      "sources": [
+        8,
+        2
+      ]
+    },
+    {
+      "year": "1974",
+      "from": 1974,
+      "tags": [
+        "split_union",
+        "founding"
+      ],
+      "title": {
+        "ko": "싱가포르 교회협의회(NCCS) 출범",
+        "en": "The National Council of Churches of Singapore is formed",
+        "zh-TW": "新加坡全國教會協會成立"
+      },
+      "text": {
+        "ko": "말라야기독교협의회는 1961년 말레이시아·싱가포르 교회협의회로 이름을 바꿨으나, 1965년 싱가포르가 말레이시아에서 분리되자 나라마다 따로 협의회를 두자는 의견이 모였다. 이에 따라 1974년 7월 24일 싱가포르 교회협의회(NCCS)가 세워졌다. NCCS는 서로 다른 전통의 교회들을 한데 모으려고 세워졌고, 뒤에는 다른 종교 공동체와도 관계를 넓히며 정부의 인종·종교 화합 전국운영위원회에서 기독교계를 대표하고 있다.",
+        "en": "The Malayan Christian Council was renamed the Council of Churches of Malaysia and Singapore in 1961, but after Singapore separated from Malaysia in 1965 church leaders favoured a separate council for each country. The National Council of Churches of Singapore (NCCS) was constituted on 24 July 1974. Founded to bring together churches of different traditions, it has since also built ties with other faith communities and represents Christians on the National Steering Committee on Racial and Religious Harmony.",
+        "zh-TW": "馬來亞基督教協會於1961年改名為馬來西亞與新加坡基督教協會；1965年新加坡脫離馬來西亞後，教會領袖傾向兩國各設協會。新加坡全國教會協會（NCCS）於1974年7月24日成立，協會原為聚集不同傳統的教會而設，後來也與其他宗教團體建立關係，並在全國種族與宗教和諧指導委員會中代表基督教群體。"
+      },
+      "sources": [
+        14,
+        15
+      ]
+    },
+    {
+      "year": "1983–2012",
+      "from": 1983,
+      "to": 2012,
+      "tags": [
+        "revival",
+        "founding"
+      ],
+      "title": {
+        "ko": "독립 대형 교회의 성장",
+        "en": "The rise of independent megachurches",
+        "zh-TW": "獨立超大型教會的興起"
+      },
+      "text": {
+        "ko": "1983년 조지프 프린스 등이 시작한 뉴크리에이션교회(1984년 등록), 1986년 로런스 콩이 세운 신앙공동체침례교회(FCBC), 1989년 5월 7일 콩히와 아내 호유선(何耀珊)이 세운 시티하베스트교회 같은 은사주의 계열 교회들이 빠르게 성장했다. 2012년 무렵 뉴크리에이션은 교인 2만 4,000명, 시티하베스트는 2만 619명(2011년), FCBC는 1만 명이라고 밝혔다. 뉴크리에이션은 부동산 기업과 함께 9억 7,600만 싱가포르달러 규모의 복합건물을 지어 2012년 12월부터 그 안의 5,000석 공연장에서 예배를 드렸다. 연구자들은 이 교회들이 대중문화의 언어로 새 중산층에게 다가갔다고 분석했다.",
+        "en": "Charismatic churches grew quickly: New Creation Church, started in 1983 by a group including Joseph Prince (registered in 1984); Faith Community Baptist Church, founded by Lawrence Khong in 1986; and City Harvest Church, founded by Kong Hee and his wife Ho Yeow Sun on 7 May 1989. Around 2012 New Creation reported 24,000 members, City Harvest 20,619 (2011) and Faith Community 10,000. New Creation built a S$976 million complex with a property developer and from December 2012 worshipped in its 5,000-seat theatre. Researchers argued these churches reached the new middle class in the language of popular culture.",
+        "zh-TW": "靈恩派教會迅速成長：1983年由平約瑟（Joseph Prince）等人開始的新造教會（1984年登記）、1986年由Lawrence Khong創立的信心社區浸信會（Faith Community Baptist Church，FCBC），以及1989年5月7日由康希與妻子何耀珊創立的城市豐收教會。2012年前後，新造教會自稱有會友2萬4,000人，城市豐收教會2萬619人（2011年），FCBC 1萬人。新造教會與地產商合建9億7,600萬新元的綜合大樓，2012年12月起在其中的5,000座位劇院聚會。研究者認為，這些教會以流行文化的語言吸引了新興中產階級。"
+      },
+      "sources": [
+        16,
+        17,
+        18
+      ]
+    },
+    {
+      "year": "1989–1992",
+      "from": 1989,
+      "to": 1992,
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "종교조화유지법 제정",
+        "en": "The Maintenance of Religious Harmony Act",
+        "zh-TW": "《維護宗教和諧法》的制定"
+      },
+      "text": {
+        "ko": "1986년 내무부 보안국 보고서는 종교 단체들의 지나친 전도를 지적했고, 1987년 5월에는 가톨릭 학생·노동자 단체 관계자 등 16명이 '마르크스주의 음모' 혐의로 체포됐다. 1989년 12월 26일 정부 백서는 일부 복음주의 기독교 단체와 이슬람 다와 운동의 공격적인 전도를 종교 간 긴장의 원인으로 들었다. 1990년 11월 9일 통과돼 1992년 3월 31일 시행된 종교조화유지법은 장관이 종교 지도자의 활동을 막는 제한명령을 내릴 수 있게 하고 대통령 종교조화위원회를 두었다. 2019년 개정으로 종교 단체의 해외 기부·연계 공개 의무가 더해졌다.",
+        "en": "A 1986 Internal Security Department report warned of over-zealous proselytising by religious groups, and in May 1987 sixteen people, among them figures in Catholic student and worker groups, were arrested over an alleged 'Marxist conspiracy'. A White Paper of 26 December 1989 named aggressive proselytising by some Christian evangelical groups, as well as Muslim dakwah activists, as a source of tension. The Maintenance of Religious Harmony Act, passed on 9 November 1990 and in force from 31 March 1992, lets the minister issue restraining orders against religious leaders and established a Presidential Council for Religious Harmony; 2019 amendments added disclosure of foreign donations and affiliations.",
+        "zh-TW": "1986年內部安全局的報告指出宗教團體傳教過於激進；1987年5月，包括天主教學生與工人團體相關人士在內的16人以「馬克思主義陰謀」罪名被捕。1989年12月26日的政府白皮書把部分福音派基督教團體與伊斯蘭宣教（dakwah）運動的激進傳教列為宗教緊張的原因。《維護宗教和諧法》於1990年11月9日通過、1992年3月31日施行，授權部長對宗教領袖發出限制令，並設立總統宗教和諧理事會；2019年修法再加入宗教團體須申報海外捐款與關係的規定。"
+      },
+      "sources": [
+        19,
+        20,
+        21
+      ]
+    },
+    {
+      "year": "2012–2018",
+      "from": 2012,
+      "to": 2018,
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "시티하베스트교회 재판",
+        "en": "The City Harvest Church trial",
+        "zh-TW": "城市豐收教會案"
+      },
+      "text": {
+        "ko": "2012년 시티하베스트교회 담임목사 콩히와 지도자 5명이 교회 자금 5,060만 싱가포르달러를 유용한 혐의로 기소됐다. 검찰은 건축헌금을 위장 채권으로 돌려 콩히의 아내 호유선의 가수 활동('크로스오버 프로젝트')에 썼다고 보았고, 교회는 이를 대중음악을 통한 전도라고 설명했다. 2015년 10월 21일 6명 모두 배임과 회계 조작으로 유죄를 받았고 콩히는 징역 8년을 선고받았으나, 2017년 4월 고등법원이 형량을 3년 6개월로 줄였으며 2018년 2월 1일 대법원(항소법원)은 원래 형량으로 되돌려 달라는 검찰의 요청을 기각했다. 당시 정부는 이 사건이 교회나 기독교인이 아닌 개인에 대한 기소라고 밝혔다.",
+        "en": "In 2012 City Harvest Church's senior pastor Kong Hee and five other leaders were charged with misusing S$50.6 million of church funds. Prosecutors said building-fund money had been routed through sham bonds to finance the pop career of Kong's wife Ho Yeow Sun, the 'Crossover Project', which the church described as evangelism through secular music. On 21 October 2015 all six were convicted of criminal breach of trust or falsifying accounts and Kong was sentenced to eight years; in April 2017 the High Court cut his term to three and a half years, and on 1 February 2018 the Court of Appeal refused the prosecution's bid to restore the original sentences. The government stressed that the charges concerned individuals, not the church or Christians.",
+        "zh-TW": "2012年，城市豐收教會主任牧師康希與另外五名領袖被控挪用教會資金5,060萬新元。檢方指他們把建堂基金透過虛假債券轉去資助康希妻子何耀珊的歌唱事業（「跨越計畫」），教會則表示那是透過流行音樂傳福音。2015年10月21日，六人全部被判背信或作假帳罪成，康希被判入獄8年；2017年4月高等法院把他的刑期減為3年6個月，2018年2月1日上訴庭駁回檢方恢復原判的申請。政府當時強調，這是針對個人的起訴，而非針對教會或基督徒。"
+      },
+      "sources": [
+        16,
+        22,
+        23,
+        24,
+        25
+      ]
+    }
+  ],
+  "issues": [
+    {
+      "asOf": "2020",
+      "tags": [
+        "statistics"
+      ],
+      "title": {
+        "ko": "인구센서스로 본 기독교인 (2010·2020년)",
+        "en": "Christians in the 2010 and 2020 censuses",
+        "zh-TW": "人口普查中的基督徒（2010、2020年）"
+      },
+      "text": {
+        "ko": "2020년 인구센서스에서 15세 이상 주민 345만 9,093명 가운데 기독교인은 65만 4,355명(18.9%)으로, 2010년(18.3%)보다 조금 늘었다. 센서스는 기독교인을 '가톨릭'과 '기타 기독교인'으로만 나누는데, 2020년 가톨릭은 24만 2,681명(7.0%), 대부분 개신교인인 기타 기독교인은 41만 1,674명(11.9%)이었다. 2010년에는 가톨릭 21만 9,133명, 기타 기독교인 35만 111명이었다. 기독교는 불교(31.1%)에 이어 두 번째로 큰 종교였고, 무종교는 17.0%에서 20.0%로 늘었다.",
+        "en": "In the 2020 Census of Population, 654,355 of the 3,459,093 residents aged 15 and over (18.9%) were Christian, slightly up from 18.3% in 2010. The census divides Christians only into 'Catholic' and 'Other Christians': in 2020 there were 242,681 Catholics (7.0%) and 411,674 Other Christians (11.9%), most of them Protestant, compared with 219,133 and 350,111 in 2010. Christianity was the second-largest religion after Buddhism (31.1%), and those with no religion rose from 17.0% to 20.0%.",
+        "zh-TW": "2020年人口普查中，15歲以上居民345萬9,093人裡有65萬4,355人（18.9%）是基督徒，略高於2010年的18.3%。普查只把基督徒分為「天主教」與「其他基督徒」兩類：2020年天主教徒有24萬2,681人（7.0%），大多屬基督新教的其他基督徒有41萬1,674人（11.9%）；2010年則分別為21萬9,133人與35萬111人。基督教是僅次於佛教（31.1%）的第二大宗教，無宗教信仰者則從17.0%增加到20.0%。"
+      },
+      "sources": [
+        26,
+        27
+      ]
+    },
+    {
+      "asOf": "2025",
+      "tags": [
+        "statistics"
+      ],
+      "title": {
+        "ko": "처음으로 줄어든 기독교인 비율 (2025년)",
+        "en": "The Christian share falls for the first time (2025)",
+        "zh-TW": "基督徒比例首度下降（2025年）"
+      },
+      "text": {
+        "ko": "2026년 6월 30일 발표된 2025년 일반가구조사에서 15세 이상 주민 가운데 기독교인은 17.1%로 2020년(18.9%)보다 줄었고, 무종교는 23.9%로 늘었다. 기독교인 비율이 기록상 처음 줄어든 것으로, 대학 졸업자 가운데 기독교인은 28.3%에서 24.9%로 가장 크게 줄었다. 이 조사를 분석한 교계 매체와 신학교 글은 개신교인(기타 기독교인) 비율이 11.9%에서 9.5%로 낮아진 반면 가톨릭은 7.0%에서 7.6%로 높아졌다고 전했고, 한 매체는 개신교인이 약 6만 6,000명(16%) 줄었다고 계산했다.",
+        "en": "In the General Household Survey 2025, released on 30 June 2026, Christians made up 17.1% of residents aged 15 and over, down from 18.9% in 2020, while those with no religion rose to 23.9%. It is the first recorded fall in the Christian share; among university graduates the Christian share fell most, from 28.3% to 24.9%. Analyses by a Christian news site and a theological school report that Protestants ('Other Christians') fell from 11.9% to 9.5% while Catholics rose from 7.0% to 7.6%; the news site calculated a drop of almost 66,000 Protestants (16%).",
+        "zh-TW": "2026年6月30日公布的2025年一般住戶調查顯示，15歲以上居民中基督徒占17.1%，低於2020年的18.9%；無宗教信仰者則增加到23.9%。這是有紀錄以來基督徒比例首度下降，其中大學畢業者中的基督徒比例降幅最大，從28.3%降到24.9%。分析這項調查的基督教媒體與神學院文章指出，基督新教（其他基督徒）比例從11.9%降到9.5%，天主教則從7.0%升到7.6%；該媒體估算基督新教徒減少了近6萬6,000人（16%）。"
+      },
+      "sources": [
+        28,
+        29,
+        30,
+        31
+      ]
+    },
+    {
+      "asOf": "2025",
+      "tags": [
+        "statistics",
+        "revival"
+      ],
+      "title": {
+        "ko": "개종으로 성장해 온 교회",
+        "en": "A church grown by conversion",
+        "zh-TW": "靠改宗成長的教會"
+      },
+      "text": {
+        "ko": "퓨리서치센터의 2025년 종교 이동 보고서에 따르면 싱가포르 성인 가운데 기독교 가정에서 자란 사람은 12%지만 지금 기독교인이라고 답한 사람은 18%였다. 싱가포르 기독교인의 47%는 기독교 밖에서 자랐고, 17%는 불교 가정 출신이었다. 싱가포르는 기독교가 개종으로 잃은 사람보다 얻은 사람이 많은 몇 안 되는 나라로 꼽혔다.",
+        "en": "According to the Pew Research Center's 2025 report on religious switching, 12% of Singaporean adults were raised Christian but 18% now identify as Christian. Some 47% of Singapore's Christians were raised outside Christianity, 17% of them in Buddhist homes, making Singapore one of the few countries where Christianity has gained more people through switching than it has lost.",
+        "zh-TW": "根據皮尤研究中心2025年的宗教改宗報告，新加坡成年人中在基督教家庭長大的占12%，但目前自認為基督徒的有18%。新加坡基督徒有47%並非在基督教環境中長大，其中17%來自佛教家庭，使新加坡成為少數基督教經由改宗得多於失的國家之一。"
+      },
+      "sources": [
+        32
+      ]
+    },
+    {
+      "asOf": "2022",
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "형법 377A조 폐지와 교회의 대응",
+        "en": "The repeal of Section 377A and the churches' response",
+        "zh-TW": "刑法第377A條廢除與教會的回應"
+      },
+      "text": {
+        "ko": "정부는 2022년 8월 남성 간 성관계를 처벌하던 형법 377A조를 폐지하고, 혼인의 정의를 법원 판단으로부터 보호하는 헌법 개정을 하겠다고 발표했다. NCCS는 8월 21일 폐지 결정을 받아들이되 혼인의 정의를 헌법에 명시해 달라고 요청했고, 오순절·은사주의 교회 연합(APCCS)은 폐지에 반대했다. 국회는 11월 29일 377A조를 폐지하고 헌법 제156조를 신설했으며, NCCS는 12월 5일 성명에서 더 강한 보호를 원했지만 제156조를 지지한다고 밝히고 종교 자유가 제한될 가능성을 계속 우려한다고 했다.",
+        "en": "In August 2022 the government announced that it would repeal Section 377A of the Penal Code, which criminalised sex between men, and amend the Constitution to shield the definition of marriage from legal challenge. On 21 August the NCCS accepted the repeal but asked for marriage to be defined in the Constitution, while the Alliance of Pentecostal and Charismatic Churches of Singapore opposed it. Parliament repealed 377A and enacted Article 156 on 29 November; in a 5 December statement the NCCS said it would have preferred a stronger safeguard but supported Article 156, and remained concerned about possible limits on religious freedom.",
+        "zh-TW": "2022年8月，政府宣布廢除將男男性行為入罪的刑法第377A條，並修憲保護婚姻定義免受司法挑戰。新加坡全國教會協會（NCCS）於8月21日表示接受廢除決定，但要求在憲法中明訂婚姻定義；新加坡五旬節與靈恩派教會聯盟（APCCS）則反對廢除。國會於11月29日廢除377A條並新增憲法第156條；NCCS在12月5日的聲明中表示雖然希望有更強的保障，仍支持第156條，並持續關注宗教自由可能受限。"
+      },
+      "sources": [
+        33,
+        34
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "The London Missionary Society in Colonial Singapore",
+      "publisher": "BiblioAsia, National Library Board Singapore",
+      "url": "https://biblioasia.nlb.gov.sg/chapters-of-asia/chapters-on-asia-2014-2017-london-missionary-society-colonial-singapore/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 2,
+      "title": "A short history of Chinese Protestantism in Singapore (Joshua Dao-Wei Sim)",
+      "publisher": "Culturepaedia, Singapore Chinese Cultural Centre",
+      "url": "https://culturepaedia.singaporeccc.org.sg/social-practices/a-short-history-of-chinese-protestantism-in-singapore/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 3,
+      "title": "Saint Andrew's Cathedral",
+      "publisher": "Roots.sg, National Heritage Board",
+      "url": "https://www.roots.gov.sg/places/places-landing/Places/national-monuments/saint-andrews-cathedral",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 4,
+      "title": "St Andrew's Cathedral, Singapore",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/St_Andrew%27s_Cathedral,_Singapore",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 5,
+      "title": "Prinsep Street Presbyterian Church",
+      "publisher": "Roots.sg, National Heritage Board",
+      "url": "https://roots.gov.sg/places/places-landing/Places/national-monuments/prinsep-street-presbyterian-church",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 6,
+      "title": "Orchard Road Presbyterian Church",
+      "publisher": "Roots.sg, National Heritage Board",
+      "url": "https://www.roots.gov.sg/places/places-landing/places/surveyed-sites/orchard-road-presbyterian-church",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 7,
+      "title": "Bethesda Serangoon Church",
+      "publisher": "Roots.sg, National Heritage Board",
+      "url": "https://roots.gov.sg/places/places-landing/Places/surveyed-sites/Bethesda-Serangoon-Church",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 8,
+      "title": "A Bicentennial look-back at the extraordinary history of the Singapore Church",
+      "publisher": "Salt&Light (2019-08-04)",
+      "url": "https://saltandlight.sg/faith/a-bicentennial-look-back-at-the-extraordinary-history-of-the-singapore-church/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 9,
+      "title": "The beginnings of Singapore Methodism (Jonathan Seet)",
+      "publisher": "Methodist Message, The Methodist Church in Singapore (2002-06-27)",
+      "url": "https://methodistmessage.sg/the-beginnings-of-singapore-methodism/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 10,
+      "title": "Anglo-Chinese School",
+      "publisher": "Roots.sg, National Heritage Board",
+      "url": "https://www.roots.gov.sg/places/places-landing/places/historic-sites/anglo-chinese-school",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 11,
+      "title": "Oldham, William Fitzjames (1854-1937)",
+      "publisher": "Boston University School of Theology, History of Missiology",
+      "url": "https://www.bu.edu/missiology/missionary-biography/n-o-p-q/oldham-william-fitzjames-1854-1937/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 12,
+      "title": "Japanese Anglicans in World War Two Singapore (John Bray)",
+      "publisher": "BiblioAsia, National Library Board Singapore (2025)",
+      "url": "https://biblioasia.nlb.gov.sg/vol-20/issue-4/jan-mar-2025/japanese-anglicans-world-war-two-singapore/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 13,
+      "title": "\"God saves me by giving me the spirit to bear it\": A bishop who endured more than 300 lashes during WWII",
+      "publisher": "Salt&Light (2019-11-15)",
+      "url": "https://saltandlight.sg/?p=29250",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 14,
+      "title": "History",
+      "publisher": "National Council of Churches of Singapore",
+      "url": "https://nccs.org.sg/about/history/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 15,
+      "title": "SM Lee Hsien Loong at National Council of Churches of Singapore's 50th Anniversary Thanksgiving Dinner",
+      "publisher": "Prime Minister's Office Singapore (2024-07-24)",
+      "url": "https://www.pmo.gov.sg/Newsroom/SM-Lee-Hsien-Loong-at-NCCS-50th-Anniversary-Thanksgiving-Dinner",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 16,
+      "title": "Singapore Mega-Church Christian Faithful Invest in Malls (Sharon Chen)",
+      "publisher": "Bloomberg (2012-09-04), via Singapore Management University newsroom",
+      "url": "https://news.smu.edu.sg/sites/news.smu.edu.sg/files/newsroom-pdf/Bloomberg_20120904_1.pdf",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 17,
+      "title": "New Creation Church",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/New_Creation_Church",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 18,
+      "title": "City Harvest Church",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/City_Harvest_Church",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 19,
+      "title": "Excluding Religion from Politics and Enforcing Religious Harmony—Singapore-Style (Tsun Hang Tey)",
+      "publisher": "Singapore Journal of Legal Studies [2008] 118–142, National University of Singapore",
+      "url": "https://law.nus.edu.sg/sjls/wp-content/uploads/sites/14/2024/07/1953-2008-sjls-jul-118.pdf",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 20,
+      "title": "Second Reading Speech for the Maintenance of Religious Harmony (Amendment) Bill (K Shanmugam)",
+      "publisher": "Ministry of Home Affairs, Singapore (2019-10-07)",
+      "url": "https://www.mha.gov.sg/media-room/newsroom/second-reading-speech-for-the-maintenance-of-religious-harmony-amendment-bill---speech-by-mr-k-shanmugam-minister-for-home-affairs-and-minister-for-law/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 21,
+      "title": "Maintenance of Religious Harmony Act",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Maintenance_of_Religious_Harmony_Act",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 22,
+      "title": "Singapore church leader found guilty in $35m graft case",
+      "publisher": "Al Jazeera (2015-10-21)",
+      "url": "https://www.aljazeera.com/news/2015/10/21/singapore-church-leader-found-guilty-in-35m-graft-case",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 23,
+      "title": "Singapore Convicts Megachurch Leaders of Fraudulently Funding Evangelism",
+      "publisher": "Christianity Today (2015-10-26)",
+      "url": "https://christianitytoday.com/news/2015/october/singapore-convicts-evangelism-kong-hee-sun-ho-city-harvest.html",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 24,
+      "title": "Kong Hee & remaining City Harvest convicts out of jail between 2018 & 2020",
+      "publisher": "Mothership (2018-02-01)",
+      "url": "https://mothership.sg/2018/02/kong-hee-jail-sentence-duration",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 25,
+      "title": "Apex court upholds jail terms for Harvest six",
+      "publisher": "The Star (2018-02-02)",
+      "url": "https://www.thestar.com.my/news/regional/2018/02/02/apex-court-upholds-jail-terms-for-harvest-six",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 26,
+      "title": "Census of Population 2020 Statistical Release 1: Demographic Characteristics, Education, Language and Religion (Chapter 5 and Table 51–55)",
+      "publisher": "Department of Statistics Singapore",
+      "url": "https://www.singstat.gov.sg/files/467e88fc-0c55-453c-885f-268b89731904.pdf",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 27,
+      "title": "Resident Population Aged 15 Years and Over by Planning Area and Religion (Census of Population 2010)",
+      "publisher": "Department of Statistics Singapore (data.gov.sg)",
+      "url": "https://data.gov.sg/datasets/d_d4be7f8ba23ba93e5d59564d1dfb5eaa/view",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 28,
+      "title": "General Household Survey 2025 (Chapter 4: Religion)",
+      "publisher": "Department of Statistics Singapore (2026-06-30)",
+      "url": "https://www.singstat.gov.sg/files/1559c94a-efc1-4262-84fd-042c9bd96e68.pdf",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 29,
+      "title": "The wake-up call we needed: General Household Survey 2025 findings on religion (Edric Sng)",
+      "publisher": "Salt&Light (2026-06-30)",
+      "url": "https://saltandlight.sg/?p=159436",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 30,
+      "title": "Missiological Implications From The Singapore General Household Survey 2025 (Alvin Tey)",
+      "publisher": "East Asia School of Theology (2026-07-22)",
+      "url": "https://www.east.edu.sg/2026/07/22/dr-alvin-tey-missiological-implications-from-the-singapore-general-household-survey-2025/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 31,
+      "title": "More Singapore residents have no religion in 2025 than in 2020",
+      "publisher": "The Star / The Straits Times (2026-06-30)",
+      "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/06/30/more-singapore-residents-have-no-religion-in-2025-than-in-2020",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 32,
+      "title": "Religious Switching Into and Out of Christianity",
+      "publisher": "Pew Research Center (2025-03-26)",
+      "url": "https://www.pewresearch.org/religion/2025/03/26/religious-switching-into-and-out-of-christianity/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 33,
+      "title": "NCCS Response to the Repeal of Section 377A of the Penal Code and the Enactment of Article 156 of the Constitution",
+      "publisher": "National Council of Churches of Singapore (2022-12-05)",
+      "url": "https://nccs.org.sg/wp-content/uploads/2022/12/NCCS-Statement-20221205.pdf",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 34,
+      "title": "In Singapore, LGBT Perspectives Are Liberalizing. Can the Church Hold Together? (Isabel Ong)",
+      "publisher": "Christianity Today (2022-09-08)",
+      "url": "https://www.christianitytoday.com/news/2022/september/singapore-evangelicals-377a-repeal-marriage.html",
+      "accessed": "2026-12-08"
+    }
+  ]
+}

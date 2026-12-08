@@ -1,5 +1,12 @@
 # Work Log
 
+## 2026-12-08 - LukeMap Church: Asia history, first batch (10 countries)
+
+- User: "다음작업?" → chose "아시아 역사 채우기". Same process as the pilot (`.omc/plans/church-history-world.md`): one researcher per country in parallel, writing to `content/church-history/README.md`; photo credits from Commons and the check script run once at the end.
+- New: India (1706~, 15 events), Vietnam (1911~, 13), Thailand (1828~, 14), Singapore (1819~, 13), Hong Kong (1841~, 12), Myanmar (1813~, 12), Malaysia (1641~, 15), Mongolia (1990~, 10; the 1817 mission was in Buryatia, now Russia), Cambodia (1923~, 11), North Korea (1884~, 12; pre-1945 kept short, kr.json has the rest). 4–5 issues each, 17–46 opened sources each, 31 photos (all credited, none taken out). 23 countries now have a history; the globe colours them.
+- Dropped one Vietnam photo (a 1934 pastor's boat) whose Commons copy came from Facebook with a watermark. Each researcher's uncertainties (unopened census tables, sources that disagree, single-source facts from 2026) are in `.omc/research/church-history-asia/<iso>.md`; the text gives both readings where sources differ. Scanned for the excluded groups: only mentioned as context (Latter-day Saints in Mongolia), never counted; "神召會" in vn/mm is the Assemblies of God.
+- Verified: 23 of 23 files pass the check, 145 unit tests, build, headless Chrome (10 new pages in ko/en/zh-TW, every photo loads, no CSP blocks or page errors, globe and picker count 23, timeline Asia filter). Data only, no code changed.
+
 ## 2026-12-08 - LukeMap Church: a globe on /church
 
 - User: "이거 church는 왜 지도돌아가는게 아니지?" → chose "나라 색칠 + 교회 점". Plan `.omc/plans/church-globe.md`.

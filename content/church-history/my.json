@@ -1,0 +1,825 @@
+{
+  "country": "my",
+  "status": "published",
+  "updated": "2026-12-08",
+  "firstYear": 1641,
+  "title": {
+    "ko": "말레이시아 개신교 역사",
+    "en": "History of Protestantism in Malaysia",
+    "zh-TW": "馬來西亞基督新教歷史"
+  },
+  "summary": {
+    "ko": "네덜란드 시대 말라카의 개혁교회와 페낭·말라카의 런던선교회, 사라왁 성공회와 사바 바젤교회, 감리교와 보르네오복음선교회(SIB)부터 '알라' 단어 소송, 레이먼드 코 목사 실종 사건, 인구 약 9%인 기독교인의 오늘까지 말레이시아 개신교의 흐름을 정리했습니다.",
+    "en": "Malaysian Protestant history: Dutch Malacca, the LMS in Malacca and Penang, Anglicans in Sarawak, the Basel church in Sabah, Methodists and the SIB, the 'Allah' cases, Pastor Raymond Koh's disappearance and today's Christians (about 9%).",
+    "zh-TW": "從荷蘭時期麻六甲的改革宗教會、倫敦傳道會在麻六甲與檳城的工作、砂拉越聖公會與沙巴巴色會、衛理公會與婆羅洲福音教會（SIB），到「阿拉」用詞訴訟、許景輝牧師失蹤案，以及約占人口9%的基督徒現況，整理馬來西亞基督新教的發展。"
+  },
+  "overview": {
+    "ko": [
+      "말레이시아 땅의 개신교는 1641년 네덜란드가 포르투갈에게서 말라카를 빼앗으면서 시작됐다. 네덜란드인들이 1753년 완공한 말라카 그리스도교회는 지금도 예배를 드리는 말레이시아에서 가장 오래된 개신교 교회다. 19세기 초에는 영국이 차지한 해협식민지에 런던선교회(LMS)가 들어와 말라카와 페낭을 중국 선교를 준비하는 기지로 삼았고, 1818년 말라카에 영화서원(英華書院)이 세워졌다. 같은 해 페낭에는 성공회 세인트조지 교회가 완공됐다. 그러나 1842년 중국이 문호를 열자 이 선교사들은 대부분 중국으로 떠났다.",
+      "19세기 후반부터는 이주민과 함께 교회가 자랐다. 1848년 사라왁에 성공회 선교사가 들어왔고, 1882년에는 바젤선교회와 연결된 하카(객가) 기독교인들이 사바 쿠닷에 정착했다. 1885년 시작된 미국 감리교 선교는 학교를 세우며 반도로 퍼졌고, 1901년에는 푸저우(福州) 출신 감리교인들이 사라왁 시부에 정착했다. 1928년 들어온 호주의 보르네오복음선교회는 원주민 교회 시당 인질 보르네오(SIB)로 자랐고, 1973년 바리오 부흥 같은 원주민 사이의 부흥이 이어졌다.",
+      "독립 뒤 이슬람이 연방의 종교로 정해진 나라에서 교회는 여러 법적 쟁점과 마주했다. 10개 주는 무슬림에게 다른 종교를 전하는 일을 제한하는 법을 두고 있고, 말레이어 성경과 '알라'라는 단어를 둘러싼 소송이 2009년부터 2023년까지 이어졌다. 2017년 납치된 레이먼드 코 목사 사건은 아직 법정에서 다투어지고 있다. 2020년 인구조사에서 기독교인은 약 294만 명(9.1%)이었고, 그 약 70%가 사바와 사라왁에 산다."
+    ],
+    "en": [
+      "Protestantism on Malaysian soil began when the Dutch took Malacca from the Portuguese in 1641. Christ Church Malacca, completed by the Dutch in 1753, is the oldest Protestant church in Malaysia still in use. In the early nineteenth century the London Missionary Society (LMS) came to the British Straits Settlements and used Malacca and Penang as bases while waiting to enter China; the Anglo-Chinese College opened in Malacca in 1818, and the Anglican St George's Church in Penang was completed the same year. When China opened after 1842, most of these missionaries moved there.",
+      "From the late nineteenth century churches grew with immigration. Anglican missionaries reached Sarawak in 1848, and in 1882 Hakka Christians linked to the Basel Mission settled at Kudat in Sabah. American Methodist work, begun in 1885, spread through the peninsula with its schools, and in 1901 Methodists from Fuzhou settled at Sibu in Sarawak. The Australian Borneo Evangelical Mission, which arrived in 1928, grew into the indigenous Sidang Injil Borneo (SIB), and revivals such as the 1973 Bario revival followed among indigenous peoples.",
+      "After independence, in a country where Islam is the religion of the Federation, the churches have faced a series of legal questions. Ten states have laws restricting the spread of other religions among Muslims, and lawsuits over Malay-language Bibles and the word 'Allah' ran from 2009 to 2023. The case of Pastor Raymond Koh, abducted in 2017, is still before the courts. The 2020 census counted about 2.94 million Christians (9.1%), about 70% of them in Sabah and Sarawak."
+    ],
+    "zh-TW": [
+      "馬來西亞土地上的基督新教，始於1641年荷蘭人從葡萄牙人手中奪取麻六甲。荷蘭人在1753年完工的麻六甲基督堂，是馬來西亞至今仍在使用的最古老新教教堂。19世紀初，倫敦傳道會（LMS）來到英屬海峽殖民地，把麻六甲和檳城當作等待進入中國的基地；1818年英華書院在麻六甲成立，同年檳城的聖公會聖喬治教堂完工。1842年以後中國門戶開放，這些宣教士大多轉往中國。",
+      "19世紀後期，教會隨著移民成長。1848年聖公會宣教士抵達砂拉越；1882年，與巴色會（Basel Mission）有關的客家基督徒在沙巴古達定居。1885年展開的美國衛理公會宣教以辦學向半島擴展；1901年，福州的衛理公會信徒在砂拉越詩巫落腳。1928年來到的澳洲婆羅洲福音會，發展成原住民教會「婆羅洲福音教會」（SIB），原住民之間也陸續出現1973年巴里奧復興等復興運動。",
+      "獨立後，在以伊斯蘭教為聯邦宗教的國家裡，教會面對一連串法律爭議。10個州訂有限制向穆斯林傳播其他宗教的法律；圍繞馬來文聖經與「阿拉」（Allah）一詞的訴訟從2009年延續到2023年。2017年遭綁架的許景輝（Raymond Koh）牧師案至今仍在法院審理中。2020年人口普查中，基督徒約294萬人（9.1%），其中約70%住在沙巴和砂拉越。"
+    ]
+  },
+  "events": [
+    {
+      "year": "1641–1753",
+      "from": 1641,
+      "to": 1753,
+      "tags": [
+        "founding"
+      ],
+      "title": {
+        "ko": "네덜란드령 말라카와 그리스도교회",
+        "en": "Dutch Malacca and Christ Church",
+        "zh-TW": "荷屬麻六甲與基督堂"
+      },
+      "text": {
+        "ko": "네덜란드는 1641년 1월 포르투갈에게서 말라카를 빼앗고 개혁교회를 들여왔다. 네덜란드 시민 공동체는 낡은 옛 교회를 대신할 새 교회를 1741년 짓기 시작해 1753년 완공했다. 1824년 영국·네덜란드 조약으로 말라카가 영국 땅이 된 뒤 이 교회는 1838년 영국 성공회 예식으로 다시 봉헌되어 그리스도교회가 됐고, 지금도 예배를 드리는 말레이시아에서 가장 오래된 개신교 교회다.",
+        "en": "The Dutch took Malacca from the Portuguese in January 1641 and brought the Reformed Church with them. The Dutch burgher community began a new church in 1741 to replace an ageing older one and completed it in 1753. After the Anglo-Dutch Treaty of 1824 made Malacca British, the church was re-consecrated with Church of England rites in 1838 as Christ Church; it is the oldest functioning Protestant church in Malaysia.",
+        "zh-TW": "荷蘭人在1641年1月從葡萄牙人手中奪取麻六甲，並帶來改革宗教會。荷蘭市民群體於1741年開始興建新教堂，以取代老舊的舊教堂，1753年完工。1824年《英荷條約》使麻六甲歸屬英國後，這座教堂於1838年依英國聖公會禮儀重新祝聖，改稱基督堂（Christ Church），是馬來西亞至今仍在使用的最古老新教教堂。"
+      },
+      "sources": [
+        2,
+        3
+      ],
+      "image": {
+        "file": "File:Malakka Hollandse Kerk.jpg",
+        "alt": {
+          "ko": "네덜란드 시대에 지은 말라카 그리스도교회 (1988년 사진)",
+          "en": "Christ Church Malacca, built in the Dutch period (photo from 1988)",
+          "zh-TW": "荷蘭時期興建的麻六甲基督堂（1988年照片）"
+        },
+        "src": "https://upload.wikimedia.org/wikipedia/commons/0/05/Malakka_Hollandse_Kerk.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Malakka_Hollandse_Kerk.jpg",
+        "width": 640,
+        "height": 955,
+        "author": "Jan Kranendonk ( https://www.jankranendonk.nl )",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    },
+    {
+      "year": "1815–1843",
+      "from": 1815,
+      "to": 1843,
+      "tags": [
+        "mission",
+        "bible",
+        "social"
+      ],
+      "title": {
+        "ko": "런던선교회의 말라카·페낭 선교와 영화서원",
+        "en": "The LMS in Malacca and Penang and the Anglo-Chinese College",
+        "zh-TW": "倫敦傳道會在麻六甲與檳城的工作及英華書院"
+      },
+      "text": {
+        "ko": "중국 입국이 막힌 런던선교회의 윌리엄 밀른은 1815년 봄부터 말라카에 자리 잡았다(1814년에 말라카로 건너갔다는 기록도 있다). 1818년 로버트 모리슨과 밀른은 영어·중국어 교육과 복음 전파를 목적으로 영화서원을 세웠고, 말라카 선교부는 1820년 말까지 중국어 책과 잡지 약 14만 부, 말레이어 인쇄물 2만 부 이상을 펴냈다. 모리슨과 밀른의 중국어 성경 번역은 1823년 완성됐다. 1819년에는 페낭 등에도 기지가 생겼지만, 1842년 이후 중국이 열리자 선교사들은 대부분 중국으로 옮겨 갔다.",
+        "en": "Unable to work in China, William Milne of the London Missionary Society settled in Malacca from the spring of 1815 (one account has him sailing there in 1814). In 1818 Robert Morrison and Milne founded the Anglo-Chinese College to teach English and Chinese 'in order to the spread of the Gospel', and by the end of 1820 the Malacca mission had produced about 140,000 Chinese books and periodicals and over 20,000 Malay items. The Morrison–Milne Chinese Bible was completed in 1823. Stations were added in Penang and elsewhere in 1819, but once China opened after 1842 most of the missionaries moved there.",
+        "zh-TW": "無法進入中國的倫敦傳道會宣教士米憐（William Milne）自1815年春天起定居麻六甲（也有記載說他在1814年就前往麻六甲）。1818年，馬禮遜（Robert Morrison）與米憐創辦英華書院，以教授中英文、傳揚福音為宗旨；到1820年底，麻六甲傳道站共印製約14萬冊中文書刊和2萬多份馬來文印刷品。馬禮遜與米憐合譯的中文聖經於1823年完成。1819年檳城等地也設立了據點，但1842年以後中國門戶開放，宣教士大多轉往中國。"
+      },
+      "sources": [
+        4,
+        5,
+        6,
+        7,
+        1
+      ],
+      "image": {
+        "file": "File:Chinese College Malacca.jpg",
+        "alt": {
+          "ko": "말라카의 영화서원 (1834년 책 『말레이 반도』의 그림)",
+          "en": "The Anglo-Chinese College at Malacca (illustration from Begbie's The Malayan Peninsula, 1834)",
+          "zh-TW": "麻六甲英華書院（取自1834年出版的《馬來半島》一書插圖）"
+        },
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Chinese_College_Malacca.jpg/960px-Chinese_College_Malacca.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Chinese_College_Malacca.jpg",
+        "width": 640,
+        "height": 396,
+        "author": "Unknown",
+        "license": "Public domain"
+      }
+    },
+    {
+      "year": "1816–1819",
+      "from": 1816,
+      "to": 1819,
+      "tags": [
+        "founding"
+      ],
+      "title": {
+        "ko": "페낭 세인트조지 교회",
+        "en": "St George's Church, Penang",
+        "zh-TW": "檳城聖喬治教堂"
+      },
+      "text": {
+        "ko": "영국 동인도회사가 다스리던 페낭(프린스오브웨일스섬)에서 1816년 성공회 세인트조지 교회 공사가 시작되어 1818년 완공됐다. 총독 윌리엄 페트리의 설계를 마드라스 공병대의 로버트 스미스 중위가 고쳤고, 인도인 죄수들의 노동으로 지었다. 1819년 5월 11일 캘커타 주교 토머스 미들턴이 봉헌했으며, 동남아시아에서 처음부터 성공회 교회로 지은 건물 가운데 가장 오래된 것으로 꼽힌다.",
+        "en": "In Penang (Prince of Wales Island), then governed by the East India Company, work on the Anglican St George's Church began in 1816 and was completed in 1818. Plans by Governor William Petrie were modified by Lieutenant Robert N. Smith of the Madras Engineers, and the church was built by Indian convict labour. Bishop Thomas Fanshawe Middleton of Calcutta consecrated it on 11 May 1819; it is described as the oldest purpose-built Anglican church in Southeast Asia.",
+        "zh-TW": "在英國東印度公司統治的檳城（威爾斯親王島），聖公會聖喬治教堂於1816年動工、1818年完工。設計以總督威廉・裴特里（William Petrie）的方案為基礎，由馬德拉斯工兵隊的史密斯（Robert N. Smith）中尉修改，並由印度籍囚犯勞動建成。1819年5月11日由加爾各答主教米德頓（Thomas Fanshawe Middleton）祝聖，被視為東南亞最古老、專為聖公會興建的教堂。"
+      },
+      "sources": [
+        8
+      ],
+      "image": {
+        "file": "File:Saint George's church, Penang.jpg",
+        "alt": {
+          "ko": "1818년에 완공된 페낭 세인트조지 교회 (1997년 사진)",
+          "en": "St George's Church in Penang, completed in 1818 (photo from 1997)",
+          "zh-TW": "1818年完工的檳城聖喬治教堂（1997年照片）"
+        },
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Saint_George%27s_church%2C_Penang.jpg/960px-Saint_George%27s_church%2C_Penang.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Saint_George%27s_church,_Penang.jpg",
+        "width": 640,
+        "height": 960,
+        "author": "Holly Cheng",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
+    },
+    {
+      "year": "1848",
+      "from": 1848,
+      "tags": [
+        "mission",
+        "founding"
+      ],
+      "title": {
+        "ko": "사라왁 성공회 선교와 맥두걸 주교",
+        "en": "Anglican mission in Sarawak and Bishop McDougall",
+        "zh-TW": "砂拉越聖公會宣教與麥道高主教"
+      },
+      "text": {
+        "ko": "사라왁의 백인 왕 제임스 브룩의 요청으로 영국에서 온 의사이자 사제 프랜시스 맥두걸이 1848년 6월 29일 쿠칭에 도착했다(사바 성공회 교구 자료는 도착을 1847년으로 적는다). 1851년 1월 22일 나무로 지은 성 토마스 교회가 봉헌됐고, 맥두걸은 1855년 10월 18일 캘커타에서 라부안 주교로 축성됐다. 지금의 쿠칭 성 토마스 대성당은 1956년에 봉헌됐다. 북보르네오(사바)에서는 1883년 산다칸에 전도인이 파견됐고, 1960년대 초 사바가 별도 교구로 나뉘었다.",
+        "en": "At the request of James Brooke, the Rajah of Sarawak, Francis McDougall, a priest and doctor from England, reached Kuching on 29 June 1848 (the Anglican Diocese of Sabah dates his arrival to 1847). The wooden church of St Thomas was consecrated on 22 January 1851, and McDougall was consecrated in Calcutta on 18 October 1855 as Bishop of Labuan. The present St Thomas's Cathedral in Kuching was consecrated in 1956. In North Borneo (Sabah) a catechist was sent to Sandakan in 1883, and Sabah became a separate diocese in the early 1960s.",
+        "zh-TW": "應砂拉越白人拉者詹姆士・布洛克（James Brooke）之請，來自英國的醫生兼牧師麥道高（Francis McDougall）於1848年6月29日抵達古晉（沙巴聖公會教區的資料則記為1847年）。1851年1月22日，木造的聖多馬教堂祝聖；麥道高於1855年10月18日在加爾各答被祝聖為納閩主教。現今的古晉聖多馬座堂於1956年祝聖。在北婆羅洲（沙巴），1883年有傳道員被派往山打根，1960年代初沙巴分設為獨立教區。"
+      },
+      "sources": [
+        9,
+        10
+      ],
+      "image": {
+        "file": "File:Francis Thomas McDougall.jpg",
+        "alt": {
+          "ko": "라부안·사라왁의 첫 주교 프랜시스 맥두걸 (1861년경 사진)",
+          "en": "Francis McDougall, first Bishop of Labuan and Sarawak (photo c. 1861)",
+          "zh-TW": "納閩與砂拉越首任主教麥道高（約1861年照片）"
+        },
+        "src": "https://upload.wikimedia.org/wikipedia/commons/7/72/Francis_Thomas_McDougall.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Francis_Thomas_McDougall.jpg",
+        "width": 640,
+        "height": 1015,
+        "author": "Unknown photographer",
+        "license": "Public domain"
+      }
+    },
+    {
+      "year": "1882",
+      "from": 1882,
+      "tags": [
+        "mission",
+        "founding"
+      ],
+      "title": {
+        "ko": "사바 쿠닷의 하카 기독교인과 바젤교회",
+        "en": "Hakka Christians at Kudat and the Basel church in Sabah",
+        "zh-TW": "沙巴古達的客家基督徒與巴色會"
+      },
+      "text": {
+        "ko": "1882년 12월 중국 본토에서 온 하카(객가) 기독교인 노동자 약 100명이 북보르네오 북부의 쿠닷에 도착했다. 바젤선교회와 이어진 이들의 교회는 1925년 쿠닷에서 열린 첫 대회(시노드)에서 스스로 다스리고 스스로 운영하며 스스로 전도하는 교회가 되었고, 1963년 사바가 말레이시아에 들어가면서 말레이시아 바젤기독교회(BCCM)로 이름을 바꿨다. 1960년대 말 루터교세계연맹에 가입했고, 1975년부터 카다잔두순, 1978년부터 무룻 등 원주민 선교를 시작했다.",
+        "en": "In December 1882 about 100 Hakka Christian labourers from mainland China reached Kudat in northern North Borneo. Their church, linked to the Basel Mission, became self-governing, self-supporting and self-propagating at its first synod in Kudat in 1925, and when Sabah joined Malaysia in 1963 it took the name Basel Christian Church of Malaysia (BCCM). It joined the Lutheran World Federation in the late 1960s and began work among indigenous peoples, the Kadazandusun from 1975 and the Murut from 1978.",
+        "zh-TW": "1882年12月，約100名來自中國大陸的客家基督徒勞工抵達北婆羅洲北部的古達。這些與巴色會（Basel Mission）有淵源的教會，在1925年於古達召開的第一屆大會中成為自治、自養、自傳的教會；1963年沙巴加入馬來西亞後，改名為馬來西亞巴色基督教會（BCCM）。該會在1960年代末加入信義宗世界聯會，並自1975年起向卡達山杜順族、1978年起向姆律族等原住民宣教。"
+      },
+      "sources": [
+        11,
+        12
+      ]
+    },
+    {
+      "year": "1885",
+      "from": 1885,
+      "tags": [
+        "mission",
+        "social"
+      ],
+      "title": {
+        "ko": "감리교 선교의 시작",
+        "en": "The Methodist mission begins",
+        "zh-TW": "衛理公會宣教的開始"
+      },
+      "text": {
+        "ko": "1884년 인도 남부 연회의 결정에 따라 미국 감리교의 윌리엄 올덤이 1885년 해협식민지의 싱가포르로 파송됐다. 그는 영국령 말라야에 감리교 학교들을 처음 세웠고, 선교는 페낭과 말레이 반도로 퍼져 1894년 페낭과 쿠알라룸푸르에서 타밀어 사역도 시작됐다. 말레이시아·싱가포르 감리교회는 1968년 자치 교회가 되었고, 1976년 싱가포르와 나뉘어 말레이시아 감리교회로 완전히 독립했다.",
+        "en": "Following a decision of the South India Conference in 1884, William Oldham of the American Methodist Episcopal Church was sent in 1885 to Singapore, then part of the Straits Settlements. He founded the first of many Methodist schools in British Malaya, and the work spread to Penang and the Malay peninsula; Tamil work began in Penang and Kuala Lumpur in 1894. The Methodist Church in Malaysia and Singapore became self-governing in 1968, and in 1976 the Malaysian church became fully autonomous, separate from Singapore.",
+        "zh-TW": "依1884年南印度年議會的決定，美國美以美會的奧爾德姆（William Oldham）於1885年被派往當時屬於海峽殖民地的新加坡。他在英屬馬來亞創辦了第一批衛理公會學校，宣教工作隨即擴展到檳城和馬來半島；1894年檳城與吉隆坡也開始了淡米爾語事工。馬來西亞與新加坡衛理公會於1968年成為自治教會，1976年與新加坡分立，馬來西亞衛理公會完全自主。"
+      },
+      "sources": [
+        13,
+        14,
+        15
+      ]
+    },
+    {
+      "year": "1901",
+      "from": 1901,
+      "tags": [
+        "mission",
+        "social"
+      ],
+      "title": {
+        "ko": "사라왁 시부의 푸저우 감리교 이주민",
+        "en": "Fuzhou Methodist settlers in Sibu, Sarawak",
+        "zh-TW": "砂拉越詩巫的福州衛理公會移民"
+      },
+      "text": {
+        "ko": "푸저우의 기독교 학자 웡나이시옹(黃乃裳)은 사라왁의 2대 왕 찰스 브룩과 약정을 맺고 라장강 유역에 농업 정착지를 열었다. 1901년 첫 이주민 72명을 시부로 데려왔고, 이듬해까지 두 무리가 더 와 개척 이주민은 모두 1,118명이 됐다. 처음 세 해의 농사가 쥐와 새, 홍수로 거의 실패해 3년 뒤에는 500명이 안 남았지만, 1903년 부임한 감리교 선교사 제임스 후버 아래에서 정착지는 자랐다. 1926년 후버의 보고로는 인구가 1만 명을 넘고 교회 23곳과 학생 1,000여 명의 학교가 있었다.",
+        "en": "Wong Nai Siong, a Christian scholar from Fuzhou, made an agreement with Charles Brooke, the second Rajah of Sarawak, to open an agricultural settlement on the Rajang River. He brought the first 72 settlers to Sibu in 1901, and two more groups followed, making 1,118 pioneer migrants in all. Rats, birds and floods ruined the first three harvests and fewer than 500 remained after three years, but under the Methodist missionary James Hoover, who came in 1903, the colony grew; Hoover reported in 1926 that it had over 10,000 people, 23 churches and more than 1,000 children in school.",
+        "zh-TW": "福州基督徒學者黃乃裳與砂拉越第二代拉者查爾斯・布洛克（Charles Brooke）訂約，在拉讓江流域開闢農業墾場。他在1901年帶領第一批72名移民到詩巫，之後又有兩批抵達，墾荒移民共1,118人。最初三年的收成因鼠害、鳥害和水災幾乎落空，三年後留下的不到500人；但在1903年到任的衛理公會宣教士富雅各（James Hoover）帶領下，墾場逐漸發展。據富雅各1926年的報告，當地人口已超過1萬人，有23間教會，學童超過1,000人。"
+      },
+      "sources": [
+        16,
+        17
+      ]
+    },
+    {
+      "year": "1928–1959",
+      "from": 1928,
+      "to": 1959,
+      "tags": [
+        "mission",
+        "founding"
+      ],
+      "title": {
+        "ko": "보르네오복음선교회와 시당 인질 보르네오(SIB)",
+        "en": "The Borneo Evangelical Mission and the Sidang Injil Borneo",
+        "zh-TW": "婆羅洲福音會與婆羅洲福音教會（SIB）"
+      },
+      "text": {
+        "ko": "호주의 허드슨 사우스웰, 프랭크 데이비드슨, 캐리 톨리가 1928년 보르네오복음선교회(BEM)를 세웠고, 그해 11월 12일 쿠칭에 도착했다. 사라왁 왕 바이너 브룩은 북동부 림방 지역에서 시작하라고 권했고, 선교는 룬바왕족과 클라빗족, 사바 남부의 원주민 사이로 퍼졌다. 이 사역에서 1959년 원주민 교회 시당 인질 보르네오(SIB, 보르네오복음교회)가 조직됐고, BEM은 1975년 해외선교회(OMF)와 합쳤다. SIB는 말레이시아에서 가장 중요한 원주민 교회이자 가장 큰 개신교 교단 가운데 하나로 꼽힌다.",
+        "en": "The Australians Hudson Southwell, Frank Davidson and Carey Tolley founded the Borneo Evangelical Mission (BEM) in 1928 and landed in Kuching on 12 November that year. Rajah Vyner Brooke advised them to start in the Limbang area to the north-east, and the work spread among the Lun Bawang and Kelabit and among indigenous peoples in southern Sabah. From it the indigenous Sidang Injil Borneo (SIB, Borneo Evangelical Church) was organised in 1959, and the BEM merged with the Overseas Missionary Fellowship in 1975. The SIB is described as the most significant indigenous church in Malaysia and one of its largest Protestant denominations.",
+        "zh-TW": "澳洲人邵士威（Hudson Southwell）、戴維森（Frank Davidson）與托利（Carey Tolley）於1928年創立婆羅洲福音會（BEM），同年11月12日抵達古晉。砂拉越拉者溫納・布洛克建議他們從東北部的林夢地區開始，宣教工作隨後在倫巴旺族、加拉必族以及沙巴南部原住民之間展開。1959年，由這項工作產生的原住民教會「婆羅洲福音教會」（Sidang Injil Borneo，SIB）正式組成；BEM則於1975年併入海外基督使團（OMF）。SIB被視為馬來西亞最重要的原住民教會，也是全國最大的新教宗派之一。"
+      },
+      "sources": [
+        18,
+        19,
+        20,
+        22,
+        23
+      ]
+    },
+    {
+      "year": "1948",
+      "from": 1948,
+      "tags": [
+        "split_union"
+      ],
+      "title": {
+        "ko": "말라야기독교협의회(지금의 말레이시아교회협의회)",
+        "en": "The Malayan Christian Council (today's Council of Churches of Malaysia)",
+        "zh-TW": "馬來亞基督教協會（今馬來西亞基督教協進會）"
+      },
+      "text": {
+        "ko": "말라야의 교회들이 함께 일하는 첫 연합 기구인 말라야기독교협의회(MCC)가 1948년 1월 9일 공식 출범했다. 이 협의회는 말라야 비상사태 시기 선교 단체들의 일을 조정했다. 1967년 말레이시아·싱가포르교회협의회로, 1975년 지금의 말레이시아교회협의회(CCM)로 이름을 바꿨다.",
+        "en": "The Malayan Christian Council (MCC), an early act of ecumenical cooperation among the churches of Malaya, was officially inaugurated on 9 January 1948, and it coordinated mission groups during the Malayan Emergency. It was renamed the Council of Churches of Malaysia and Singapore in 1967 and the Council of Churches of Malaysia (CCM) in 1975.",
+        "zh-TW": "馬來亞各教會早期的合一機構「馬來亞基督教協會」（MCC）於1948年1月9日正式成立，並在馬來亞緊急狀態期間協調各宣教團體的工作。該會在1967年改名為馬來西亞與新加坡基督教協進會，1975年再改為今日的馬來西亞基督教協進會（CCM）。"
+      },
+      "sources": [
+        21,
+        1
+      ]
+    },
+    {
+      "year": "1973",
+      "from": 1973,
+      "tags": [
+        "revival"
+      ],
+      "title": {
+        "ko": "사라왁 바리오 부흥",
+        "en": "The Bario revival in Sarawak",
+        "zh-TW": "砂拉越巴里奧復興"
+      },
+      "text": {
+        "ko": "1973년 10월 사라왁 고원 지대 바리오의 공립 중등학교에서 학교 기독학생회 학생 지도자 십여 명이 모인 자리에서 부흥이 시작됐다. 부흥은 클라빗족 마을들로 퍼졌고, 약 두 달 만에 바켈랄란과 사바의 타기남부르 같은 원주민 마을에서도 일어났다. 1975년, 1979년, 1984년에 다시 부흥의 물결이 이어졌고, 이 운동은 SIB의 성장에 이바지한 것으로 평가된다.",
+        "en": "In October 1973 a revival began at a meeting of about a dozen student leaders of the Inter-School Christian Fellowship at the government secondary school in Bario, in the Sarawak highlands. It spread through Kelabit villages and within about two months reached other indigenous villages such as Ba'kelalan and Taginambur in Sabah. Further waves followed in 1975, 1979 and 1984, and the movement is credited with contributing to the growth of the SIB.",
+        "zh-TW": "1973年10月，在砂拉越高原巴里奧（Bario）的政府中學裡，十幾位校際基督徒團契的學生領袖聚會時開始了復興。復興擴及加拉必族各村落，約兩個月內也傳到巴加拉蘭（Ba'kelalan）和沙巴的塔吉南布爾（Taginambur）等原住民村落。之後在1975、1979、1984年又有新的復興浪潮，這場運動被認為促進了SIB的成長。"
+      },
+      "sources": [
+        22,
+        23
+      ]
+    },
+    {
+      "year": "1985",
+      "from": 1985,
+      "tags": [
+        "split_union"
+      ],
+      "title": {
+        "ko": "말레이시아기독교연합(CFM) 결성",
+        "en": "The Christian Federation of Malaysia is formed",
+        "zh-TW": "馬來西亞基督教協會（CFM）成立"
+      },
+      "text": {
+        "ko": "말레이시아 가톨릭주교회의(CBCM), 말레이시아교회협의회(CCM), 1983년 세워진 전국복음주의기독교협회(NECF)가 모여 1985년 2월 6일 말레이시아기독교연합(CFM)을 결성했고, 1986년 1월 14일 단체 등록을 마쳤다(결성 연도를 1986년으로 적는 자료도 있다). CFM은 말레이시아 기독교인이 공통의 문제에 한목소리를 내는 창구가 됐다.",
+        "en": "The Catholic Bishops' Conference of Malaysia (CBCM), the Council of Churches of Malaysia (CCM) and the National Evangelical Christian Fellowship (NECF), founded in 1983, formed the Christian Federation of Malaysia (CFM) on 6 February 1985; it was registered with the Registrar of Societies on 14 January 1986 (some sources give 1986 as the founding year). The CFM became the means for Malaysian Christians to speak with a common voice on shared concerns.",
+        "zh-TW": "馬來西亞天主教主教團（CBCM）、馬來西亞基督教協進會（CCM）與1983年成立的馬來西亞全國福音團契（NECF），於1985年2月6日共同成立馬來西亞基督教協會（CFM），並在1986年1月14日完成社團註冊（也有資料把成立年份記為1986年）。CFM成為馬來西亞基督徒就共同議題發聲的管道。"
+      },
+      "sources": [
+        24,
+        1
+      ]
+    },
+    {
+      "year": "2009–2014",
+      "from": 2009,
+      "to": 2014,
+      "tags": [
+        "politics",
+        "persecution"
+      ],
+      "title": {
+        "ko": "'알라' 단어 소송과 교회 공격",
+        "en": "The 'Allah' case and attacks on churches",
+        "zh-TW": "「阿拉」用詞訴訟與教會遇襲"
+      },
+      "text": {
+        "ko": "가톨릭 주간지 『헤럴드』의 말레이어판에서 '알라'라는 단어를 쓰지 못하게 한 내무부 조치를 고등법원이 2009년 12월 31일 무효로 판결하자, 2010년 1월 8일부터 며칠 사이 쿠알라룸푸르의 개신교회 메트로 타버나클과 말라카 침례교회를 비롯한 여러 교회가 화염병 등으로 공격을 받았다. 항소법원은 이 판결을 뒤집었고, 연방법원은 2014년 6월 23일 4 대 3으로 교회의 상고 허가 신청을 기각했다. 사바·사라왁의 기독교인들은 오래전부터 원주민 언어로 하나님을 '알라'라고 불러 왔다.",
+        "en": "After the High Court ruled on 31 December 2009 that the Home Ministry's ban on the word 'Allah' in the Malay edition of the Catholic weekly Herald was void, several churches were attacked, most with petrol bombs, over the following days from 8 January 2010, among them the Protestant Metro Tabernacle in Kuala Lumpur and the Malacca Baptist church. The Court of Appeal later set the ruling aside, and on 23 June 2014 the Federal Court, by 4 to 3, refused the church leave to appeal. Christians in Sabah and Sarawak have long used the word 'Allah' for God in their indigenous languages.",
+        "zh-TW": "2009年12月31日，高等法院判決內政部禁止天主教週報《先驅報》馬來文版使用「阿拉」一詞的措施無效；之後自2010年1月8日起的數天內，吉隆坡的新教教會「都市會幕」（Metro Tabernacle）、麻六甲浸信會等多間教會遭到汽油彈等攻擊。上訴庭後來推翻此判決，聯邦法院則於2014年6月23日以4比3駁回教會的上訴許可申請。沙巴與砂拉越的基督徒長久以來在原住民語言中以「阿拉」稱呼上帝。"
+      },
+      "sources": [
+        25,
+        26,
+        27,
+        29
+      ]
+    },
+    {
+      "year": "2011–2014",
+      "from": 2011,
+      "to": 2014,
+      "tags": [
+        "bible",
+        "politics"
+      ],
+      "title": {
+        "ko": "말레이어 성경(알키탑) 억류와 10개항 해법",
+        "en": "Detained Malay Bibles (Alkitab) and the 10-point solution",
+        "zh-TW": "馬來文聖經（Alkitab）遭扣留與「十點方案」"
+      },
+      "text": {
+        "ko": "CFM은 2011년 3월 사라왁 쿠칭항에 말레이어 신약·시편·잠언 3만 부가, 클랑항에 말레이어 성경(알키탑) 5,000부가 2009년 3월부터 묶여 있다고 밝혔다(내무부는 요건을 갖추지 못해 반입을 거부했다고 설명했다). 정부는 2011년 4월 말레이어·인도네시아어·원주민 언어 성경의 배포를 허용하는 '10개항 해법'을 내놓았다. 그러나 2014년 1월 2일 슬랑오르 이슬람종교청(JAIS)이 말레이시아성서공회를 급습해 알키탑 321부와 이반어 성경 10부를 압수하고 공회 대표 등을 연행했다.",
+        "en": "In March 2011 the CFM said that 30,000 copies of a Malay New Testament with Psalms and Proverbs were being held at Kuching port and 5,000 copies of the Malay Bible (Alkitab) at Port Klang, the latter since March 2009 (the Home Ministry said they had been refused for not meeting its requirements). In April 2011 the government announced a '10-point solution' that cleared the distribution of Bibles in Malay, Indonesian and indigenous languages. On 2 January 2014, however, the Selangor Islamic Religious Department (JAIS) raided the Bible Society of Malaysia, seized 321 copies of the Alkitab and 10 Iban Bibles, and took its chairman and office manager in for questioning.",
+        "zh-TW": "CFM在2011年3月表示，3萬本馬來文《新約、詩篇、箴言》被扣在砂拉越古晉港，另有5,000本馬來文聖經（Alkitab）自2009年3月起被扣在巴生港（內政部則說明是因不符規定而拒絕入境）。政府在2011年4月提出「十點方案」，允許分發馬來文、印尼文和原住民語言的聖經。然而2014年1月2日，雪蘭莪州伊斯蘭宗教局（JAIS）突襲馬來西亞聖經公會，沒收321本馬來文聖經和10本伊班文聖經，並帶走公會主席和辦公室經理問話。"
+      },
+      "sources": [
+        28,
+        29,
+        30
+      ]
+    },
+    {
+      "year": "2017–2019",
+      "from": 2017,
+      "to": 2019,
+      "tags": [
+        "persecution"
+      ],
+      "title": {
+        "ko": "레이먼드 코 목사 실종과 SUHAKAM 조사",
+        "en": "The disappearance of Pastor Raymond Koh and the SUHAKAM inquiry",
+        "zh-TW": "許景輝牧師失蹤與人權委員會調查"
+      },
+      "text": {
+        "ko": "레이먼드 코 목사는 2017년 2월 13일 슬랑오르주 페탈링자야에서 차를 몰고 가다 복면을 쓴 남자들에게 납치된 뒤 행방이 알려지지 않았다. 말레이시아 인권위원회(SUHAKAM)는 공개 조사 끝에 2019년 4월 3일, 코 목사와 활동가 암리 체맛의 사건을 '강제 실종'으로 규정하고 경찰 특수부(Special Branch)가 이들의 종교 활동을 이유로 두 사람을 납치했다고 결론지었다. 인권위는 경찰 수사에 지연과 진지함 부족 등 심각한 결함이 있었다며 특별조사단 구성을 권고했다. 정부와 경찰은 이 결론을 다투었다.",
+        "en": "Pastor Raymond Koh was abducted by masked men while driving in Petaling Jaya, Selangor, on 13 February 2017, and his whereabouts remain unknown. After a public inquiry, the Human Rights Commission of Malaysia (SUHAKAM) concluded on 3 April 2019 that his case and that of the activist Amri Che Mat were enforced disappearances, and that the police Special Branch had abducted both men because of their alleged religious activities. It found serious shortcomings, including delays and a lack of seriousness, in the police investigations and recommended a special task force to reinvestigate. The government and police disputed the finding.",
+        "zh-TW": "許景輝（Raymond Koh）牧師於2017年2月13日在雪蘭莪州八打靈再也開車時，遭蒙面男子綁架，至今下落不明。馬來西亞人權委員會（SUHAKAM）經公開調查後，於2019年4月3日認定他與社運人士安利（Amri Che Mat）的案件屬「強迫失蹤」，並認定是警方政治部（Special Branch）因兩人被指稱的宗教活動而將他們綁走。人權委員會指出警方調查有拖延、不夠認真等嚴重缺失，建議成立特別工作小組重新調查。政府與警方對此結論提出異議。"
+      },
+      "sources": [
+        31,
+        32
+      ]
+    },
+    {
+      "year": "2021–2023",
+      "from": 2021,
+      "to": 2023,
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "질 아일랜드 판결과 '알라' 소송의 마무리",
+        "en": "The Jill Ireland ruling and the end of the 'Allah' lawsuits",
+        "zh-TW": "姬爾・愛爾蘭案判決與「阿拉」訴訟落幕"
+      },
+      "text": {
+        "ko": "사라왁의 멜라나우족 기독교인 질 아일랜드 로런스 빌은 2008년 공항 세관에 '알라'라는 단어가 든 CD 8장을 압수당한 뒤 소송을 냈다. 2021년 3월 10일 고등법원은 비무슬림이 '알라', '바이툴라', '카바', '솔라트'를 쓰지 못하게 한 1986년 내무부 지침이 불법이며 위헌이라고 판결했다. 정부는 항소했다가 2023년 4월 18일 항소를 취하했고, SIB도 같은 1986년 금지를 다투던 자체 소송을 4월 25일 거두어들였다. 사바교회협의회는 이로써 기독교인의 '알라' 사용을 둘러싼 소송이 모두 끝났다고 밝혔다.",
+        "en": "Jill Ireland Lawrence Bill, a Melanau Christian from Sarawak, went to court after customs officers at the airport seized eight CDs containing the word 'Allah' from her in 2008. On 10 March 2021 the High Court ruled that a 1986 Home Ministry directive barring non-Muslims from using 'Allah', 'Baitullah', 'Kaabah' and 'solat' was unlawful and unconstitutional. The government appealed but withdrew the appeal on 18 April 2023, and the SIB dropped its own suit against the same 1986 ban on 25 April. The Sabah Council of Churches said this left no outstanding court case on Christians' use of 'Allah'.",
+        "zh-TW": "砂拉越的馬蘭諾族基督徒姬爾・愛爾蘭・羅倫斯・比爾（Jill Ireland Lawrence Bill）於2008年在機場被海關沒收8片含有「阿拉」一詞的光碟後提起訴訟。2021年3月10日，高等法院判決內政部1986年禁止非穆斯林使用「阿拉」、「拜圖拉」、「克爾白」和「禮拜」（solat）等詞的指令違法且違憲。政府提出上訴，後於2023年4月18日撤回；SIB也在4月25日撤回自己針對同一項1986年禁令的訴訟。沙巴基督教協會表示，基督徒使用「阿拉」的相關訴訟至此全部結束。"
+      },
+      "sources": [
+        33,
+        34
+      ]
+    }
+  ],
+  "issues": [
+    {
+      "asOf": "2020",
+      "tags": [
+        "statistics"
+      ],
+      "title": {
+        "ko": "인구 9%의 기독교인, 70%는 사바·사라왁에",
+        "en": "Christians are 9% of the population, 70% of them in Sabah and Sarawak",
+        "zh-TW": "基督徒占人口9%，七成住在沙巴與砂拉越"
+      },
+      "text": {
+        "ko": "2020년 인구조사에서 전체 인구 3,244만 7,385명 가운데 기독교인은 294만 1,049명(9.1%)으로, 이슬람(63.5%)과 불교(18.7%) 다음이었다. 퓨리서치센터는 2020년 기독교인을 약 310만 명(9.2%)으로 추산한다. 사라왁에서는 기독교인이 122만 9,653명으로 주 인구의 50.1%, 사바에서는 84만 3,734명으로 24.7%였고, 두 주에 전국 기독교인의 약 70%가 산다. 인구조사는 개신교와 가톨릭을 나누지 않으며, 교단 통계도 기준이 달라 영국 감리교회 자료는 말레이시아 감리교회 교인을 22만 8,462명으로, 다른 자료는 입교인 11만 4,065명으로 적는다.",
+        "en": "The 2020 census counted 2,941,049 Christians (9.1%) out of a population of 32,447,385, after Islam (63.5%) and Buddhism (18.7%); the Pew Research Center estimates about 3.1 million Christians (9.2%) for 2020. Christians numbered 1,229,653 in Sarawak (50.1% of the state) and 843,734 in Sabah (24.7%), so the two states hold about 70% of the country's Christians. The census does not separate Protestants from Catholics, and church figures are counted differently: the Methodist Church in Britain lists the Methodist Church in Malaysia at 228,462 members, while another source gives 114,065 confirmed members.",
+        "zh-TW": "2020年人口普查中，全國人口3,244萬7,385人，其中基督徒294萬1,049人（9.1%），僅次於伊斯蘭教（63.5%）和佛教（18.7%）；皮尤研究中心估計2020年基督徒約310萬人（9.2%）。砂拉越的基督徒有122萬9,653人，占該州人口50.1%；沙巴有84萬3,734人，占24.7%；兩州合計約占全國基督徒的70%。人口普查並未區分新教與天主教，各宗派的統計口徑也不同：英國循道公會資料列出馬來西亞衛理公會會友22萬8,462人，另有資料則記為受堅信會友11萬4,065人。"
+      },
+      "sources": [
+        35,
+        36,
+        37,
+        38,
+        14,
+        15
+      ]
+    },
+    {
+      "asOf": "2021",
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "무슬림 대상 전도를 제한하는 주법",
+        "en": "State laws restricting propagation to Muslims",
+        "zh-TW": "限制向穆斯林傳教的州法律"
+      },
+      "text": {
+        "ko": "연방헌법 제11조 4항은 주(연방직할구는 연방)가 무슬림에게 다른 종교 교리를 전하는 일을 통제하거나 제한하는 법을 만들 수 있게 한다. 2021년 기준 10개 주가 이런 법을 두고 있으며 일부는 1980년대에 만들어졌다. 페낭, 사바, 사라왁과 쿠알라룸푸르·푸트라자야·라부안 연방직할구에는 이런 법이 없다. 2021년 9월 정부는 연방직할구에 적용할 비무슬림 종교 전파 통제 법안을 추진한다고 밝혔고, 장관은 이 법이 무슬림에게만 적용되어 종교의 자유를 해치지 않는다고 말했다.",
+        "en": "Article 11(4) of the Federal Constitution allows state law (and federal law for the federal territories) to control or restrict the propagation of other religious doctrines among Muslims. As of 2021, ten states had such laws, some dating from the 1980s; Penang, Sabah, Sarawak and the federal territories of Kuala Lumpur, Putrajaya and Labuan did not. In September 2021 the government said it was preparing a bill to control the propagation of non-Muslim religions in the federal territories, and a minister said it would apply only to Muslims and would not affect freedom of religion.",
+        "zh-TW": "聯邦憲法第11條第4款允許州法律（聯邦直轄區則由聯邦法律）管制或限制向穆斯林傳播其他宗教教義。截至2021年，有10個州訂有這類法律，部分始於1980年代；檳城、沙巴、砂拉越以及吉隆坡、布城、納閩三個聯邦直轄區則沒有。2021年9月，政府表示正準備在聯邦直轄區實施管制非穆斯林宗教傳播的法案，部長並稱該法只適用於穆斯林，不會影響宗教自由。"
+      },
+      "sources": [
+        39
+      ]
+    },
+    {
+      "asOf": "2026",
+      "tags": [
+        "persecution",
+        "politics"
+      ],
+      "title": {
+        "ko": "레이먼드 코 목사 사건의 재판",
+        "en": "The Raymond Koh case in court",
+        "zh-TW": "許景輝牧師案的訴訟"
+      },
+      "text": {
+        "ko": "코 목사의 부인 수재나 리우가 낸 소송에서 쿠알라룸푸르 고등법원은 2025년 11월 5일, 전·현직 경찰관 한 명 이상이 명령에 따라 납치에 가담했다고 보고 정부와 경찰의 책임을 인정했다. 배상액은 3,700만 링깃 이상으로 보도됐다(실종일부터 하루 1만 링깃을 포함하며, 3,100만 링깃으로 적은 보도도 있다). 정부는 항소했고 2026년 1월 집행 정지를 얻었으며, 항소법원은 7월 29일 정지를 유지했다. 기밀 보고서 열람 명령에 대한 항소는 4월 1일 취하됐다. 항소법원은 11월 30일 본안 항소 심리를 마치고 판결을 미뤘다.",
+        "en": "In the suit brought by Pastor Koh's wife, Susanna Liew, the Kuala Lumpur High Court held on 5 November 2025 that one or more serving and former police officers had taken part in the abduction under orders, and found the government and police liable. Damages were reported at more than RM37 million (including RM10,000 a day from the day he disappeared; one report gives RM31 million). The government appealed and obtained a stay in January 2026, which the Court of Appeal upheld on 29 July. Its appeal against an order giving the family access to a classified report was withdrawn on 1 April. On 30 November 2026 the Court of Appeal heard the main appeal and reserved its decision.",
+        "zh-TW": "在許景輝牧師的妻子廖麗莉（Susanna Liew）提起的訴訟中，吉隆坡高等法院於2025年11月5日認定一名或多名現任及前任警員奉命參與綁架，判政府與警方須負責任。報導指賠償金額超過3,700萬令吉（含自失蹤之日起每天1萬令吉；也有報導記為3,100萬令吉）。政府提出上訴，並在2026年1月獲准暫緩執行，上訴庭於7月29日維持暫緩。政府針對允許家屬查閱機密報告之命令的上訴已於4月1日撤回。上訴庭在11月30日審理主要上訴後，保留判決。"
+      },
+      "sources": [
+        32,
+        40,
+        41,
+        42
+      ]
+    },
+    {
+      "asOf": "2026",
+      "tags": [
+        "persecution",
+        "statistics"
+      ],
+      "title": {
+        "ko": "오픈도어 박해 순위 51위",
+        "en": "51st on the Open Doors World Watch List",
+        "zh-TW": "敞開的門逼迫排名第51位"
+      },
+      "text": {
+        "ko": "국제 선교단체 오픈도어가 발표한 2026년 세계 기독교 박해 순위(World Watch List)에서 말레이시아는 전년과 같은 51위로, 상위 50개국 바로 밖에 있었다. 오픈도어는 교회 생활 감시와 지도자 훈련·청소년 활동 제약 같은 교회 생활의 압박은 조금 줄었지만, 폭력 점수는 여전히 낮은 편이면서도 지난 한 해 공격받은 교회 수가 늘었다고 밝혔다. 레이먼드 코 목사 사건의 판결도 함께 언급했다.",
+        "en": "On the 2026 World Watch List of the mission organisation Open Doors, Malaysia was ranked 51st, unchanged from the year before and just outside the top 50. Open Doors said pressure on church life, such as monitoring and hindrances to training leaders and to youth activities, eased slightly, and that while the violence score remains relatively low, the number of churches attacked rose over the past year. It also noted the court ruling in Pastor Raymond Koh's case.",
+        "zh-TW": "在國際宣教機構「敞開的門」（Open Doors）公布的2026年《世界守望名單》中，馬來西亞與前一年同樣排名第51位，恰在前50名之外。該機構指出，教會生活所受的壓力（如受到監控、領袖培訓與青少年活動受阻）略有減輕；暴力分數雖仍相對較低，但過去一年遭攻擊的教會數量增加。報告也提到許景輝牧師案的判決。"
+      },
+      "sources": [
+        43
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "Christianity in Malaysia",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Christianity_in_Malaysia",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 2,
+      "title": "Christ Church, Malacca",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Christ_Church,_Malacca",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 3,
+      "title": "Dutch Malacca",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Dutch_Malacca",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 4,
+      "title": "William Milne (missionary)",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/William_Milne_(missionary)",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 5,
+      "title": "Studies in World Christianity 27.3: The Anglo-Chinese College and the Beginnings of Chinese Protestant Christianity (Man Kong Wong, George Kam Wah Mak)",
+      "publisher": "Centre for the Study of World Christianity, University of Edinburgh (2021-10-26)",
+      "url": "https://www.cswc.div.ed.ac.uk/?p=2381",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 6,
+      "title": "The London Missionary Society in Colonial Singapore (Sandra Hudd)",
+      "publisher": "BiblioAsia, National Library Board Singapore (2018-06-30)",
+      "url": "https://biblioasia.nlb.gov.sg/chapters-of-asia/chapters-on-asia-2014-2017-london-missionary-society-colonial-singapore/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 7,
+      "title": "Milne, William (1785-1822) (Daniel H. Bays)",
+      "publisher": "History of Missiology, Boston University School of Theology",
+      "url": "https://www.bu.edu/missiology/missionary-biography/l-m/milne-william-1785-1822",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 8,
+      "title": "St. George's Church, Penang",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/St._George%27s_Church,_Penang",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 9,
+      "title": "Background History & Heritage",
+      "publisher": "St Thomas' Cathedral, Kuching",
+      "url": "https://stthomascathedralkuching.org/background-history-heritage/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 10,
+      "title": "History of the Diocese",
+      "publisher": "Anglican Diocese of Sabah",
+      "url": "https://anglicansabah.org/about/history-of-the-diocese/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 11,
+      "title": "BCCM Mission History",
+      "publisher": "Basel Christian Church of Malaysia",
+      "url": "https://www.bccm.org.my/bccm-mission-history/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 12,
+      "title": "BCCM – Christian Basel Church in Malaysia",
+      "publisher": "Mission 21",
+      "url": "https://www.mission-21.org/en/partner/bccm-christian-basel-church-in-malaysia/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 13,
+      "title": "Oldham, William Fitzjames (1854-1937) (David W. Scott, after Robert A. Hunt)",
+      "publisher": "History of Missiology, Boston University School of Theology",
+      "url": "https://www.bu.edu/missiology/missionary-biography/n-o-p-q/oldham-william-fitzjames-1854-1937/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 14,
+      "title": "Malaysia (partner churches: Methodist Church in Malaysia)",
+      "publisher": "The Methodist Church in Britain",
+      "url": "https://www.methodist.org.uk/for-churches/global-relationships/partner-churches-and-organisations/asia-pacific/malaysia/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 15,
+      "title": "Methodist Church in Malaysia",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Methodist_Church_in_Malaysia",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 16,
+      "title": "An influential and pioneering missionary",
+      "publisher": "The Star (2009-08-15)",
+      "url": "https://www.thestar.com.my/news/community/2009/08/15/an-influential-and-pioneering-missionary",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 17,
+      "title": "Growth of the early Methodist Church in Sarawak: Christian colonisers (James M. Hoover, 1926)",
+      "publisher": "Methodist Message (2002-07-04)",
+      "url": "https://methodistmessage.sg/growth-of-the-early-methodist-church-in-sarawak-christian-colonisers/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 18,
+      "title": "Borneo Evangelical Mission",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Borneo_Evangelical_Mission",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 19,
+      "title": "Borneo Evangelical Church",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Borneo_Evangelical_Church",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 20,
+      "title": "Planting an Indigenous Church: The Case of the Borneo Evangelical Mission (Tan Jin Huat, Regnum Books, 2011)",
+      "publisher": "Seminari Theoloji Malaysia",
+      "url": "https://stm.edu.my/?p=2876",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 21,
+      "title": "History",
+      "publisher": "Council of Churches of Malaysia",
+      "url": "https://ccmalaysia.org/about-us/history",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 22,
+      "title": "A Call to 'Wake Up' 50 Years After Malaysia's Bario Revival (Lillian Bulan-Dorai)",
+      "publisher": "Christianity Today (2024-02-13)",
+      "url": "https://christianitytoday.com/2024/02/malaysia-revival-bario-kelabit-tribe-borneo",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 23,
+      "title": "The Bario Revival: Its Background Context and Beginnings (Jason Law)",
+      "publisher": "Christianity Malaysia (2015-07-17)",
+      "url": "https://christianitymalaysia.com/wp/?p=46392",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 24,
+      "title": "About CFM: Component Bodies & Leadership",
+      "publisher": "Christian Federation of Malaysia",
+      "url": "https://cfmsia.org/about-cfm/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 25,
+      "title": "Federal Court denies The Herald leave to appeal ban on use of 'Allah'",
+      "publisher": "The Star (2014-06-23)",
+      "url": "https://www.thestar.com.my/news/nation/2014/06/23/herald-leave-to-appeal-federal-court",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 26,
+      "title": "Malaysia churches firebombed",
+      "publisher": "Al Jazeera (2010-01-08)",
+      "url": "https://www.aljazeera.com/news/2010/1/8/malaysia-churches-firebombed",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 27,
+      "title": "More Malaysia churches attacked",
+      "publisher": "Al Jazeera (2010-01-11)",
+      "url": "https://www.aljazeera.com/news/2010/1/11/more-malaysia-churches-attacked",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 28,
+      "title": "30,000 Bibles Detained by Malaysian Gov't, Claim Christian Leaders",
+      "publisher": "The Christian Post (2011-03-11)",
+      "url": "https://www.christianpost.com/news/30000-bibles-detained-by-malaysian-govt-claim-christian-leaders-49377/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 29,
+      "title": "Idris: 10-point solution on Alkitab issue most pragmatic",
+      "publisher": "The Star (2014-02-24)",
+      "url": "https://www.thestar.com.my/news/nation/2014/02/24/idris-10point-solution-on-alkitab-issue-most-pragmatic",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 30,
+      "title": "Jais raids Bible Society of Malaysia",
+      "publisher": "The Star (2014-01-02)",
+      "url": "https://www.thestar.com.my/News/Nation/2014/01/02/Jais-raid-Bible-Society",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 31,
+      "title": "Human Rights Watch Letter to Hon. Tun Dr. Mahathir bin Mohamad",
+      "publisher": "Human Rights Watch (2019-05-08)",
+      "url": "https://www.hrw.org/news/2019/05/08/human-rights-watch-letter-hon-tun-dr-mahathir-bin-mohamad",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 32,
+      "title": "Govt, cops ordered to pay RM37mil to Pastor Koh's family",
+      "publisher": "Free Malaysia Today (2025-11-05)",
+      "url": "https://www.freemalaysiatoday.com/category/nation/2025/11/05/govt-cops-ordered-to-pay-rm37mil-to-pastor-kohs-family",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 33,
+      "title": "Government withdraws appeal in 'Allah' use case",
+      "publisher": "The Star (2023-05-15)",
+      "url": "https://thestar.com.my/news/nation/2023/05/15/government-withdraws-appeal-in-039allah039-use-case",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 34,
+      "title": "Matching Putrajaya's move, Sabah churches say dropped 'Allah' court case for sake of national harmony and unity",
+      "publisher": "Malay Mail via Yahoo News Malaysia (2023-05-29)",
+      "url": "https://malaysia.news.yahoo.com/matching-putrajaya-move-sabah-churches-061544482.html",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 35,
+      "title": "Penemuan Utama Banci Penduduk dan Perumahan Malaysia 2020 / Key Findings, Population and Housing Census of Malaysia 2020",
+      "publisher": "Department of Statistics Malaysia (DOSM)",
+      "url": "https://www.dosm.gov.my/uploads/publications/20221020150523.pdf",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 36,
+      "title": "Launching of Report on the Key Findings, Population and Housing Census of Malaysia 2020",
+      "publisher": "Department of Statistics Malaysia (2022-02-14)",
+      "url": "https://www.dosm.gov.my/portal-main/release-content/launching-of-report-on-the-key-findings-population-and-housing-census-of-malaysia-2020-",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 37,
+      "title": "Malaysia's population now stands at 32.4 mil, 63.5 per cent Muslims",
+      "publisher": "Sinar Daily (2022-02-14)",
+      "url": "https://www.sinardaily.my/ampArticle/171461",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 38,
+      "title": "Religious Projections: Malaysia",
+      "publisher": "Pew Research Center",
+      "url": "https://www.pewresearch.org/future-of-world-religions/country/malaysia.md",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 39,
+      "title": "Bill to limit propagation of non-Muslim faiths won't affect freedom of religion, says minister",
+      "publisher": "Free Malaysia Today (2021-09-10)",
+      "url": "https://www.freemalaysiatoday.com/category/nation/2021/09/10/bill-to-limit-propagation-of-non-muslim-faiths-wont-affect-freedom-of-religion-says-minister",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 40,
+      "title": "Appeals Court upholds stay of damages in Raymond Koh, Amri Che Mat cases",
+      "publisher": "The Star (2026-07-29)",
+      "url": "https://www.thestar.com.my/news/nation/2026/07/29/appeals-court-upholds-stay-of-damages-in-raymond-koh-amri-che-mat-cases",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 41,
+      "title": "Koh, Amri disappearances: Court reserves decision on govt appeals over damages",
+      "publisher": "The Star (2026-11-30)",
+      "url": "https://www.thestar.com.my/news/nation/2026/11/30/koh-amri-disappearances-court-reserves-decision-on-govt-appeals-over-damages",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 42,
+      "title": "Govt withdraws appeal over Pastor Koh's classified report",
+      "publisher": "Free Malaysia Today (2026-04-01)",
+      "url": "https://www.freemalaysiatoday.com/category/nation/2026/04/01/govt-withdraws-appeal-over-pastor-kohs-classified-report",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 43,
+      "title": "Which countries are outside the World Watch List 2026 top 50?",
+      "publisher": "Open Doors UK & Ireland (2026-01-16)",
+      "url": "https://www.opendoorsuk.org/?p=117890",
+      "accessed": "2026-12-08"
+    }
+  ]
+}

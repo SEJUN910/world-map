@@ -1,0 +1,692 @@
+{
+  "country": "th",
+  "status": "published",
+  "updated": "2026-12-08",
+  "firstYear": 1828,
+  "title": {
+    "ko": "태국 개신교 역사",
+    "en": "History of Protestantism in Thailand",
+    "zh-TW": "泰國基督新教歷史"
+  },
+  "summary": {
+    "ko": "1828년 방콕에 온 첫 선교사들과 브래들리의 인쇄·의료, 치앙마이의 라오 선교부와 1878년 종교 관용 포고, 1934년 태국그리스도교회 설립과 전시의 시련, 산지 민족 교회의 성장과 인구 1% 안팎인 오늘의 교회까지 태국 개신교의 흐름을 정리했습니다.",
+    "en": "Thai Protestant history: the first missionaries in Bangkok in 1828, Bradley's printing and medicine, the Chiang Mai mission and the 1878 edict of toleration, the Church of Christ in Thailand (1934), the war years, the growth of hill-tribe churches and today's church of about 1%.",
+    "zh-TW": "從1828年抵達曼谷的首批宣教士、布拉德利的印刷與醫療，到清邁的寮人差會與1878年宗教寬容詔令、1934年泰國基督教會成立與戰時的考驗，以及山地民族教會的成長和約占人口1%的今日教會，整理泰國基督新教的發展。"
+  },
+  "overview": {
+    "ko": [
+      "태국 개신교는 1828년 8월 방콕에 들어온 네덜란드선교회의 귀츨라프와 런던선교회의 톰린에게서 시작됐다. 가톨릭 선교사들은 16세기부터 포르투갈인과 함께 들어와 있었지만 주로 외국 출신 신자들을 돌봤다. 이어 미국 침례교(1833), 미국해외선교위원회(ABCFM), 미국 장로교(1840) 선교사들이 왔고, 의사 선교사 댄 비치 브래들리처럼 인쇄와 의료로 궁정과 관계를 맺은 이들도 있었다. 그러나 개종자는 매우 적어서 장로교 선교부가 첫 태국인 신자에게 세례를 준 것은 1859년이었다.",
+      "성장은 북부에서 먼저 일어났다. 1867년 맥길버리가 치앙마이에 연 라오 선교부는 1869년 신자 두 명이 처형되는 박해를 겪었지만, 1878년 국왕의 종교 관용 포고 뒤 교회가 늘어 1895년에는 북부의 세례교인이 방콕 쪽의 여섯 배를 넘었다. 1934년 장로교와 침례교(중국인) 교회들이 태국그리스도교회(CCT)를 세웠다. 1940년대 초 불교 민족주의와 일본군 진주로 선교사들이 모두 떠나고 일부 신자가 신앙을 버렸지만, 태국인 지도자들이 교회를 이끌었다.",
+      "전쟁 뒤에는 카렌·라후·아카 같은 산지 민족 사이에서 교회가 자라 오늘날 개신교인의 절반 가까이를 차지한다. 정부 자료로 기독교인은 인구의 약 1.2%(2021)이고 그 절반 이상이 가톨릭이며, 교회 쪽 추산으로 개신교·복음주의 신자는 인구의 0.5~0.6% 정도다. 선교 시대에 세워진 병원과 학교, 파얍대학교가 지금도 남아 있고, 1956년 시작된 한국 선교는 1,000명이 넘는 선교사가 활동하는 규모가 됐다."
+    ],
+    "en": [
+      "Protestantism in Thailand began with Karl Gützlaff of the Netherlands Missionary Society and Jacob Tomlin of the London Missionary Society, who arrived in Bangkok in August 1828. Catholic missionaries had come with the Portuguese from the sixteenth century, but they mostly served Christians of foreign origin. American Baptists (1833), the American Board of Commissioners for Foreign Missions (ABCFM) and American Presbyterians (1840) followed, and some, like the physician Dan Beach Bradley, built ties with the court through printing and medicine. Converts were very few: the Presbyterian mission baptised its first Thai believer only in 1859.",
+      "Growth came first in the north. The Laos Mission, which Daniel McGilvary opened in Chiang Mai in 1867, suffered the execution of two converts in 1869, but after the king's edict of religious toleration in 1878 its churches grew, and by 1895 it had more than six times as many communicants as the mission in Bangkok. In 1934 the Presbyterian and (Chinese) Baptist churches formed the Church of Christ in Thailand (CCT). In the early 1940s Buddhist nationalism and the arrival of Japanese troops drove all the missionaries out and some Christians gave up their faith, while Thai leaders kept the church going.",
+      "After the war, churches grew among hill peoples such as the Karen, Lahu and Akha, who now make up nearly half of Thailand's Protestants. Government figures put Christians at about 1.2% of the population (2021), more than half of them Catholic; church estimates put Protestants or evangelicals at about 0.5–0.6%. Hospitals, schools and Payap University from the mission era remain, and Korean missions, begun in 1956, have grown to more than 1,000 missionaries."
+    ],
+    "zh-TW": [
+      "泰國的基督新教始於1828年8月抵達曼谷的荷蘭傳道會宣教士郭實臘（Karl Gützlaff）與倫敦傳道會宣教士湯姆林（Jacob Tomlin）。天主教宣教士雖然自16世紀起就隨葡萄牙人來到這裡，但主要牧養外國出身的信徒。之後美國浸信會（1833年）、美部會（ABCFM）和美國長老會（1840年）的宣教士相繼到來，其中像醫療宣教士布拉德利（Dan Beach Bradley）那樣，藉著印刷與醫療和宮廷建立關係。然而歸信者極少，長老會差會直到1859年才為第一位泰國信徒施洗。",
+      "教會成長首先出現在北部。1867年麥吉爾瓦里（Daniel McGilvary）在清邁開設的寮人差會，1869年經歷兩名信徒遭處決的迫害；但在1878年國王頒布宗教寬容詔令後，教會逐漸增長，到1895年北部的領餐信徒已是曼谷一帶的六倍以上。1934年，長老會與浸信會（華人）教會共同成立泰國基督教會（CCT）。1940年代初，佛教民族主義與日軍進駐使宣教士全數離開，部分信徒放棄信仰，泰國本地領袖則撐起了教會。",
+      "戰後，克倫族、拉祜族、阿卡族等山地民族中的教會持續成長，今天約占泰國基督新教徒的一半。依政府資料，基督徒約占人口1.2%（2021年），其中一半以上是天主教徒；教會方面估計基督新教或福音派信徒約占人口0.5～0.6%。宣教時代創立的醫院、學校和帕亞普大學至今仍在，而始於1956年的韓國宣教，已發展到超過1,000名宣教士在當地服事。"
+    ]
+  },
+  "events": [
+    {
+      "year": "1828",
+      "from": 1828,
+      "tags": [
+        "mission",
+        "bible"
+      ],
+      "title": {
+        "ko": "귀츨라프와 톰린, 첫 개신교 선교사로 방콕에 오다",
+        "en": "Gützlaff and Tomlin, the first Protestant missionaries, reach Bangkok",
+        "zh-TW": "郭實臘與湯姆林成為首批抵達曼谷的基督新教宣教士"
+      },
+      "text": {
+        "ko": "1828년 8월 23일 네덜란드선교회 소속 독일인 루터교 선교사 카를 귀츨라프와 런던선교회의 영국인 선교사 제이컵 톰린이 방콕에 도착했다. 태국에 머문 첫 개신교 선교사인 이들은 주로 방콕의 중국인을 대상으로 일했고, 반년 안에 4복음서와 로마서를 중국어에서 태국어로 옮겼다. 귀츨라프는 1831년 6월 중국으로 떠났고 톰린도 1832년 태국을 떠났다.",
+        "en": "On 23 August 1828 Karl Gützlaff, a German Lutheran serving the Netherlands Missionary Society, and Jacob Tomlin, an Englishman of the London Missionary Society, arrived in Bangkok. The first resident Protestant missionaries in Siam, they worked mainly among Bangkok's Chinese, and within six months had translated the four Gospels and Romans from Chinese into Thai. Gützlaff left for China in June 1831 and Tomlin left Siam in 1832.",
+        "zh-TW": "1828年8月23日，隸屬荷蘭傳道會的德國信義宗宣教士郭實臘（Karl Gützlaff）和倫敦傳道會的英國宣教士湯姆林（Jacob Tomlin）抵達曼谷。他們是最早在暹羅定居的基督新教宣教士，主要在曼谷華人中工作，半年內就把四福音書和羅馬書從中文譯成泰文。郭實臘於1831年6月前往中國，湯姆林也在1832年離開暹羅。"
+      },
+      "sources": [
+        1,
+        2
+      ],
+      "image": {
+        "file": "File:Karl F A Gützlaff.jpg",
+        "alt": {
+          "ko": "선교사 카를 귀츨라프의 초상 (1834년경 판화)",
+          "en": "Portrait of the missionary Karl Gützlaff (engraving, about 1834)",
+          "zh-TW": "宣教士郭實臘的肖像（約1834年版畫）"
+        },
+        "src": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Karl_F_A_G%C3%BCtzlaff.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Karl_F_A_G%C3%BCtzlaff.jpg",
+        "width": 640,
+        "height": 861,
+        "author": "S. H. Gimber",
+        "license": "Public domain"
+      }
+    },
+    {
+      "year": "1833–1837",
+      "from": 1833,
+      "to": 1837,
+      "tags": [
+        "mission",
+        "founding"
+      ],
+      "title": {
+        "ko": "미국 침례교 선교와 마이트리칫 교회",
+        "en": "The American Baptist mission and Maitrichit Church",
+        "zh-TW": "美國浸信會宣教與邁特里奇教會"
+      },
+      "text": {
+        "ko": "미국 침례교 해외선교회의 존 테일러 존스 부부가 1833년 3월 22일 방콕에 도착했다. 1835년에 온 윌리엄 딘은 1837년 7월 1일 중국인 침례교회인 마이트리칫 교회를 조직했는데, 이 교회는 극동 최초의 중국인 침례교회로 꼽히며 지금도 방콕에 있다. 역사학자 허버트 스완슨은 이 교회가 1833년부터 사실상 교회로 모였다며 1833년을 시작으로 봐야 한다고 주장했다. 침례교 선교부는 1869년 태국인 대상 사역을 멈췄고 1893년 철수했다가 1951~1952년에 다시 들어왔다.",
+        "en": "John Taylor Jones and his wife, of the American Baptist foreign mission society, arrived in Bangkok on 22 March 1833. William Dean, who came in 1835, organised Maitrichit Church, a Chinese Baptist congregation, on 1 July 1837; it is counted as the first Chinese Baptist church in the Far East and still meets in Bangkok. The historian Herbert Swanson argues that it was already functioning as a church in 1833 and should be dated from then. The Baptist mission stopped its work among the Thai in 1869, withdrew in 1893 and returned in 1951–1952.",
+        "zh-TW": "美國浸信會海外差會的鍾斯夫婦（John Taylor Jones）於1833年3月22日抵達曼谷。1835年到來的粦為仁（William Dean）於1837年7月1日組成華人浸信會「邁特里奇教會」（Maitrichit），被視為遠東第一間華人浸信會，至今仍在曼谷聚會。歷史學者史萬森（Herbert Swanson）認為這間教會在1833年就已實際以教會形式聚會，應以1833年為起點。浸信會差會於1869年停止對泰人的工作，1893年撤離，1951至1952年間才重新進入泰國。"
+      },
+      "sources": [
+        4,
+        1,
+        3
+      ]
+    },
+    {
+      "year": "1835",
+      "from": 1835,
+      "tags": [
+        "mission",
+        "social"
+      ],
+      "title": {
+        "ko": "의사 선교사 댄 비치 브래들리의 인쇄와 의료",
+        "en": "Dan Beach Bradley: printing and medicine",
+        "zh-TW": "醫療宣教士布拉德利的印刷與醫療工作"
+      },
+      "text": {
+        "ko": "미국해외선교위원회(ABCFM)의 의사 선교사 댄 비치 브래들리가 1835년 방콕에 들어와 1873년 세상을 떠날 때까지 38년 동안 일했다. 그는 태국 문자 인쇄기로 전도지와 의학 책자를 찍었고, 1839년 왕실의 요청으로 아편 금지 포고문을 인쇄했으며, 1844~1845년 신문 『방콕 레코더』를 펴냈다. 1838~1839년 방콕에 천연두 접종이 퍼질 때 접종을 가르치고 안내서를 찍어 나눴는데, 역사학자 테르빌은 이 운동을 이끈 것은 브래들리가 아니라 국왕이 보낸 궁정 의사들이었다고 지적했다. 그는 1847년 교리 문제로 ABCFM을 떠나 미국선교협회(AMA)로 옮겼다.",
+        "en": "Dan Beach Bradley, a physician of the ABCFM, came to Bangkok in 1835 and worked there for 38 years until his death in 1873. He printed tracts and medical texts on a Thai-script press, printed a royal edict against opium at the court's request in 1839, and published the newspaper The Bangkok Recorder in 1844–1845. When smallpox inoculation spread through Bangkok in 1838–1839 he taught the method and printed a treatise on it, though the historian B. J. Terwiel shows that the campaign was led not by Bradley but by royal physicians sent by the king. In 1847 he left the ABCFM over doctrine and joined the American Missionary Association.",
+        "zh-TW": "美部會（ABCFM）的醫療宣教士布拉德利（Dan Beach Bradley）於1835年來到曼谷，直到1873年去世，在當地工作了38年。他用泰文字體的印刷機印製福音單張和醫學書冊，1839年應王室要求印刷禁鴉片詔令，1844至1845年發行報紙《曼谷紀錄報》（The Bangkok Recorder）。1838至1839年天花接種在曼谷推廣時，他教授接種方法並印發說明書；不過歷史學者特維爾（B. J. Terwiel）指出，主導這場運動的是國王派出的宮廷醫師，而不是布拉德利。1847年他因教義問題離開美部會，轉入美國宣道會（AMA）。"
+      },
+      "sources": [
+        1,
+        6,
+        5,
+        7
+      ],
+      "image": {
+        "file": "File:Dan Beach Bradley Portrait.png",
+        "alt": {
+          "ko": "의사 선교사 댄 비치 브래들리의 초상 (1865년)",
+          "en": "Portrait of the medical missionary Dan Beach Bradley (1865)",
+          "zh-TW": "醫療宣教士布拉德利的肖像（1865年）"
+        },
+        "src": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Dan_Beach_Bradley_Portrait.png",
+        "page": "https://commons.wikimedia.org/wiki/File:Dan_Beach_Bradley_Portrait.png",
+        "width": 640,
+        "height": 554,
+        "author": "Unknown author",
+        "license": "Public domain"
+      }
+    },
+    {
+      "year": "1843",
+      "from": 1843,
+      "tags": [
+        "bible"
+      ],
+      "title": {
+        "ko": "태국어 신약 완성",
+        "en": "The Thai New Testament is completed",
+        "zh-TW": "泰文新約完成"
+      },
+      "text": {
+        "ko": "1834년 성경 일부가 처음 태국어로 출판됐고, 침례교와 ABCFM 선교사들이 1843년 태국어 신약 번역을 마쳤다. 구약은 장로교 선교부가 1883년 또는 1884년에 완성했다(자료마다 다르다). 최근 연구는 이보다 앞서 1820년대 싱가포르에서 런던선교회 선교사 새뮤얼 밀턴이 창세기 첫 장 등을 태국어로 옮겼다고 밝혔다.",
+        "en": "Parts of the Bible were first published in Thai in 1834, and Baptist and ABCFM missionaries completed the Thai New Testament in 1843. The Presbyterian mission finished the Old Testament in 1883 or 1884 (sources differ). Recent research shows that earlier, in the 1820s, Samuel Milton of the London Missionary Society in Singapore had translated the opening chapter of Genesis and other passages into Thai.",
+        "zh-TW": "1834年，部分聖經首次以泰文出版；浸信會和美部會的宣教士在1843年完成泰文新約翻譯。舊約則由長老會差會在1883年或1884年完成（各資料說法不一）。近年的研究指出，更早在1820年代，倫敦傳道會駐新加坡的宣教士米爾頓（Samuel Milton）已將創世記第一章等經文譯成泰文。"
+      },
+      "sources": [
+        2,
+        10
+      ]
+    },
+    {
+      "year": "1859",
+      "from": 1859,
+      "tags": [
+        "founding",
+        "mission"
+      ],
+      "title": {
+        "ko": "장로교 선교 19년 만의 첫 태국인 신자",
+        "en": "The first Thai convert after 19 years of Presbyterian work",
+        "zh-TW": "長老會宣教19年後的第一位泰國信徒"
+      },
+      "text": {
+        "ko": "미국 장로교는 1840년 첫 선교사를 보냈고, 1849년 8월 31일 방콕에서 선교사들과 중국인 신자 한 명으로 첫 장로교회를 조직했다. 그때까지 어느 선교부에도 태국인 개종자는 없었다. 1859년 8월 의사 선교사 새뮤얼 레이놀즈 하우스가 마흔 살쯤 된 교육받은 태국인 나이 춘에게 세례를 주었는데, 장로교 선교 19년 만의 첫 태국인 신자였다. 세례 날짜를 하우스의 일기는 8월 7일로, 다른 연구는 8월 3일로 적고 있다.",
+        "en": "The American Presbyterians sent their first missionary in 1840 and organised their first church in Bangkok on 31 August 1849 with the missionaries and one Chinese believer; until then no mission had a genuine Thai convert. In August 1859 the medical missionary Samuel Reynolds House baptised Nai Chune, an educated Thai man of about forty, the first Thai convert after nineteen years of Presbyterian work. House's journal dates the baptism 7 August; another study gives 3 August.",
+        "zh-TW": "美國長老會於1840年派出第一位宣教士，1849年8月31日在曼谷由宣教士們和一位華人信徒組成第一間長老會。在此之前，沒有任何差會有真正的泰人歸信者。1859年8月，醫療宣教士豪斯（Samuel Reynolds House）為一位約四十歲、受過教育的泰人乃春（Nai Chune）施洗，這是長老會宣教19年來第一位泰國信徒。豪斯的日記記載施洗日期為8月7日，另有研究記為8月3日。"
+      },
+      "sources": [
+        8,
+        1
+      ]
+    },
+    {
+      "year": "1867",
+      "from": 1867,
+      "tags": [
+        "mission",
+        "founding"
+      ],
+      "title": {
+        "ko": "맥길버리, 치앙마이에 라오 선교부를 열다",
+        "en": "McGilvary opens the Laos Mission in Chiang Mai",
+        "zh-TW": "麥吉爾瓦里在清邁開設寮人差會"
+      },
+      "text": {
+        "ko": "장로교 선교사 대니얼 맥길버리 부부가 1867년 4월 북부 란나의 중심지 치앙마이에 선교지부를 열었다. 당시 북부 사람들을 '라오'라고 불러 이 선교는 라오 선교부로 불렸다. 1868년 세운 치앙마이 교회가 지금의 치앙마이 제일교회이며, 일식을 정확히 예측한 일로 마음을 연 존경받는 인물 난 인타가 1869년 1월 3일 북부의 첫 신자로 세례를 받았고 그해 여러 사람이 뒤따랐다.",
+        "en": "In April 1867 the Presbyterian missionaries Daniel and Sophia McGilvary opened a station in Chiang Mai, the centre of the northern Lanna region; because northerners were then called 'Lao', it became known as the Laos Mission. The Chiang Mai church founded in 1868 is today's First Church, Chiang Mai. Nan Inta, a respected local figure won over when McGilvary correctly predicted an eclipse, was baptised on 3 January 1869 as the north's first convert, and several others followed that year.",
+        "zh-TW": "1867年4月，長老會宣教士麥吉爾瓦里（Daniel McGilvary）夫婦在北部蘭納地區的中心清邁開設宣教站。由於當時稱北部人為「寮人」，這個差會被稱為寮人差會（Laos Mission）。1868年成立的清邁教會就是今天的清邁第一教會。受人敬重的當地人南因塔（Nan Inta）因麥吉爾瓦里準確預測日食而對福音敞開，於1869年1月3日成為北部第一位受洗的信徒，同年還有多人跟進。"
+      },
+      "sources": [
+        1,
+        9
+      ],
+      "image": {
+        "file": "File:Daniel McGilvary.jpg",
+        "alt": {
+          "ko": "라오 선교부를 연 대니얼 맥길버리 (1911년경 사진)",
+          "en": "Daniel McGilvary, founder of the Laos Mission (photo from about 1911)",
+          "zh-TW": "寮人差會的開創者麥吉爾瓦里（約1911年照片）"
+        },
+        "src": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Daniel_McGilvary.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Daniel_McGilvary.jpg",
+        "width": 640,
+        "height": 868,
+        "author": "Daniel McGilvary",
+        "license": "Public domain"
+      }
+    },
+    {
+      "year": "1869–1878",
+      "from": 1869,
+      "to": 1878,
+      "tags": [
+        "persecution",
+        "politics"
+      ],
+      "title": {
+        "ko": "치앙마이의 순교와 1878년 종교 관용 포고",
+        "en": "Martyrdom in Chiang Mai and the 1878 Edict of Toleration",
+        "zh-TW": "清邁的殉道與1878年宗教寬容詔令"
+      },
+      "text": {
+        "ko": "1869년 9월 14일 치앙마이의 통치자 짜오 까윌로롯의 명령으로 개종자 노이 순야와 난 차이가 처형됐고, 남은 신자들은 흩어졌다. 선교부는 1870년대 후반에야 회복했다. 1878년 기독교인의 결혼식에서 정령 제사 비용을 내야 하는지가 문제가 되자 맥길버리가 국왕 쭐랄롱꼰에게 청원했고, 국왕은 1878년 10월 8일 누구든 자기 양심에 따라 종교를 택할 수 있다는 종교 관용 포고를 내렸다.",
+        "en": "On 14 September 1869 the converts Noi Sunya and Nan Chai were executed on the orders of Chiang Mai's ruler, Chao Kawilorot, and the remaining Christians scattered; the mission did not fully recover until the late 1870s. In 1878, when a Christian wedding raised the question of whether the family had to pay the customary fee to the spirits, McGilvary petitioned King Chulalongkorn, who on 8 October 1878 issued an Edict of Toleration declaring that everyone was free to follow their own conscience in religion.",
+        "zh-TW": "1869年9月14日，清邁統治者昭卡威洛洛（Chao Kawilorot）下令處決歸信者諾伊順雅（Noi Sunya）與南猜（Nan Chai），其餘信徒四散，差會直到1870年代後期才恢復。1878年，一場基督徒婚禮引發是否須依習俗繳納祭靈費用的問題，麥吉爾瓦里向朱拉隆功國王請願，國王於1878年10月8日頒布宗教寬容詔令，宣告人人可憑良心自由選擇信仰。"
+      },
+      "sources": [
+        1,
+        9
+      ]
+    },
+    {
+      "year": "1911–1914",
+      "from": 1911,
+      "to": 1914,
+      "tags": [
+        "revival",
+        "statistics"
+      ],
+      "title": {
+        "ko": "북부 교회의 성장과 전염병 시기의 개종",
+        "en": "Growth in the north and conversions during the epidemics",
+        "zh-TW": "北部教會的成長與疫病期間的歸信潮"
+      },
+      "text": {
+        "ko": "라오 선교부는 1895년 12개 교회에 세례교인 1,841명을 두어 방콕 쪽 시암 선교부(7개 교회 292명)보다 훨씬 컸다. 1911년 말부터 북부에 말라리아와 천연두가 돌자 선교부는 신자들을 통해 키니네를 나눠 주었고, 이때 정령 숭배를 버리고 교회에 오는 사람이 크게 늘었다. 1912년 3월 한 달에만 치앙마이의 교회들에서 436명이 세례를 받았고, 교인은 1910년 4,038명에서 1914년 6,934명이 됐다. 1920년 라오 선교부와 시암 선교부는 하나로 합쳤다.",
+        "en": "In 1895 the Laos Mission had 1,841 communicants in 12 churches, far more than the Siam Mission in Bangkok (292 in 7 churches). When malaria and smallpox struck the north from late 1911, the mission employed Christians to distribute quinine, and many people abandoned spirit worship for the church: 436 were baptised in the Chiang Mai churches in March 1912 alone, and membership rose from 4,038 in 1910 to 6,934 in 1914. In 1920 the Laos and Siam missions merged.",
+        "zh-TW": "1895年，寮人差會有12間教會、1,841名領餐信徒，遠多於曼谷一帶的暹羅差會（7間教會、292人）。1911年底起北部爆發瘧疾和天花，差會僱用信徒分發奎寧，許多人因此放棄拜靈、進入教會：光是1912年3月，清邁各教會就有436人受洗；信徒人數從1910年的4,038人增加到1914年的6,934人。1920年，寮人差會與暹羅差會合併。"
+      },
+      "sources": [
+        1,
+        9
+      ],
+      "image": {
+        "file": "File:First Church, Chiang Mai (1912).jpg",
+        "alt": {
+          "ko": "치앙마이 제일교회의 옛 예배당 (1912년 사진)",
+          "en": "The old building of First Church, Chiang Mai (photo from 1912)",
+          "zh-TW": "清邁第一教會的舊禮拜堂（1912年照片）"
+        },
+        "src": "https://upload.wikimedia.org/wikipedia/commons/f/f3/First_Church%2C_Chiang_Mai_%281912%29.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:First_Church,_Chiang_Mai_(1912).jpg",
+        "width": 640,
+        "height": 530,
+        "author": "Unknown author",
+        "license": "Public domain"
+      }
+    },
+    {
+      "year": "1934",
+      "from": 1934,
+      "tags": [
+        "founding",
+        "split_union"
+      ],
+      "title": {
+        "ko": "태국그리스도교회(CCT) 설립",
+        "en": "The Church of Christ in Thailand is founded",
+        "zh-TW": "泰國基督教會（CCT）成立"
+      },
+      "text": {
+        "ko": "1934년 4월 7~11일 방콕에서 첫 총회가 열려 헌법을 채택하고 시암그리스도교회를 세웠다. 장로교 교회들과 미국 침례교 계열 중국인 교회들이 회원이 됐고, 첫 총회장으로 태국인 목사 쁠루앙 숫티캄이 뽑혔다. 교회는 7개 지방회로 나뉘었고, 1934년 세례교인은 9,412명이었다. 1939년 나라 이름이 시암에서 태국으로 바뀌자 1940년 태국그리스도교회(CCT)로 이름을 바꿨다.",
+        "en": "The first General Assembly, held in Bangkok on 7–11 April 1934, adopted a constitution and founded the Church of Christ in Siam. Its members were the Presbyterian churches and the American Baptist (Chinese) churches, and a Thai pastor, Pluang Sudhikam, was elected the first moderator. The church was divided into seven districts and had 9,412 communicant members in 1934. When the country's name changed from Siam to Thailand in 1939, it became the Church of Christ in Thailand (CCT) in 1940.",
+        "zh-TW": "1934年4月7日至11日在曼谷召開的第一屆總會通過憲章，成立暹羅基督教會。成員為各長老會教會以及美國浸信會體系的華人教會，泰籍牧師普朗．蘇提堪（Pluang Sudhikam）當選首任議長。教會分為7個區會，1934年的領餐信徒為9,412人。1939年國名由暹羅改為泰國後，教會於1940年改名為泰國基督教會（CCT）。"
+      },
+      "sources": [
+        1,
+        13,
+        14
+      ]
+    },
+    {
+      "year": "1938–1939",
+      "from": 1938,
+      "to": 1939,
+      "tags": [
+        "revival"
+      ],
+      "title": {
+        "ko": "중국인 전도자 쑹상제(존 쑹)의 부흥 집회",
+        "en": "The revival campaigns of the Chinese evangelist John Sung",
+        "zh-TW": "華人佈道家宋尚節的奮興佈道會"
+      },
+      "text": {
+        "ko": "중국인 전도자 쑹상제(존 쑹)가 1938년 6주, 1939년 두 달 동안 태국 각지의 선교지부를 돌며 집회를 열었다. 이 집회는 태국 개신교에서 가장 큰 부흥 운동으로 평가되며, 1934년 9,412명에서 1937년 8,408명까지 줄었던 CCT 세례교인은 1940년 9,399명으로 다시 늘었다. 불교도의 개종은 많지 않았지만, 이때 신앙이 새로워진 분 막 낏띠산, 숙 퐁사노이 같은 지도자들이 전쟁 기간에 교회를 이끌었다.",
+        "en": "The Chinese evangelist John Sung held meetings at mission stations across Thailand for six weeks in 1938 and two months in 1939. The campaigns are counted as the largest revival in Thai Protestant history: CCT communicant membership, which had fallen from 9,412 in 1934 to 8,408 in 1937, rose again to 9,399 by 1940. Few Buddhists converted, but leaders renewed in these meetings, such as Boon Mark Gittisarn and Sook Pongsanoi, led the church through the war.",
+        "zh-TW": "華人佈道家宋尚節於1938年用六週、1939年用兩個月，走訪泰國各地宣教站舉行聚會。這被視為泰國基督新教史上最大的復興運動：CCT的領餐信徒從1934年的9,412人減少到1937年的8,408人，到1940年又回升至9,399人。歸信的佛教徒不多，但在聚會中被復興的領袖如汶馬．吉迪讪（Boon Mark Gittisarn）、蘇．蓬薩諾伊（Sook Pongsanoi）等人，在戰爭期間帶領了教會。"
+      },
+      "sources": [
+        1
+      ]
+    },
+    {
+      "year": "1940–1946",
+      "from": 1940,
+      "to": 1946,
+      "tags": [
+        "persecution",
+        "politics"
+      ],
+      "title": {
+        "ko": "불교 민족주의와 전쟁 속의 교회",
+        "en": "The church under Buddhist nationalism and war",
+        "zh-TW": "佛教民族主義與戰爭中的教會"
+      },
+      "text": {
+        "ko": "1940~1941년 피분 정부 아래 불교 민족주의가 거세지자 관리들은 애국을 내세워 기독교인들에게 불교로 돌아가라고 압박했다. 프랑스 편으로 의심받은 가톨릭은 더 큰 박해를 받아 1940년 신자 7명이 처형되기도 했다. 1941년 12월 8일 일본군이 들어오고 태국이 일본과 동맹을 맺자 전쟁 전 49명이던 미국 장로교 선교사들은 모두 떠났고, 매코믹 병원은 태국 정부에 넘어갔다. 일부 신자는 신앙을 버렸지만 분 막 낏띠산 등 태국인 지도자들이 흩어진 신자들을 찾아다녔고, 선교사들은 1946년 2월 말에야 돌아왔다.",
+        "en": "As Buddhist nationalism intensified under the Phibun government in 1940–1941, officials pressed Christians to return to Buddhism in the name of patriotism. Catholics, suspected of siding with France, suffered worse: seven were executed in 1940. After Japanese troops entered on 8 December 1941 and Thailand allied with Japan, all 49 American Presbyterian missionaries left and McCormick Hospital was handed to the Thai government. Some Christians renounced their faith, but Thai leaders such as Boon Mark Gittisarn travelled to visit the scattered believers; the first missionaries returned only at the end of February 1946.",
+        "zh-TW": "1940至1941年間，鑾披汶政府下的佛教民族主義高漲，官員以愛國為名施壓基督徒改回佛教。被懷疑親法的天主教受到更嚴重的迫害，1940年有7名信徒遭處決。1941年12月8日日軍進入泰國、泰國與日本結盟後，戰前的49名美國長老會宣教士全數離開，麥考米克醫院也移交給泰國政府。部分信徒放棄信仰，但汶馬．吉迪讪等泰國領袖四處探訪分散的信徒；宣教士直到1946年2月底才陸續返回。"
+      },
+      "sources": [
+        1,
+        11,
+        26
+      ]
+    },
+    {
+      "year": "1951–1955",
+      "from": 1951,
+      "to": 1955,
+      "tags": [
+        "mission",
+        "founding"
+      ],
+      "title": {
+        "ko": "산지 민족 교회: 카렌·라후·아카",
+        "en": "Hill-tribe churches: Karen, Lahu and Akha",
+        "zh-TW": "山地民族教會：克倫、拉祜與阿卡"
+      },
+      "text": {
+        "ko": "19세기 말부터 북부의 장로교 선교사들이 라후·카무·카렌 사람들에게 전도했지만, 산지 민족 교회가 크게 자란 것은 전쟁 뒤였다. 1951년 미국 침례교 선교사들이 돌아와 북부 카렌족 사역을 시작했고, 1955년 태국카렌침례교연맹이 공식 출범했다. 이 연맹(CCT 제10·19지방회)과 태국라후침례교연맹(제18지방회)은 CCT 안에 있고, 아카족 교회들은 태국복음주의협회(EFT) 쪽에 속한다.",
+        "en": "Presbyterian missionaries in the north worked among the Lahu, Khmu and Karen from the late nineteenth century, but hill-tribe churches grew strongly only after the war. American Baptist missionaries returned in 1951 to work among the Karen of the north, and the Thailand Karen Baptist Convention was formally founded in 1955. It (the CCT's 10th and 19th districts) and the Thailand Lahu Baptist Convention (18th district) belong to the CCT, while the Akha churches are under the Evangelical Fellowship of Thailand.",
+        "zh-TW": "自19世紀末起，北部的長老會宣教士就在拉祜族、克木族和克倫族中傳福音，但山地民族教會的大幅成長是在戰後。1951年美國浸信會宣教士返回泰國，開始在北部克倫族中工作，泰國克倫浸信會聯會於1955年正式成立。該聯會（CCT第10與第19區會）和泰國拉祜浸信會聯會（第18區會）屬於CCT，阿卡族教會則隸屬泰國福音派聯會（EFT）。"
+      },
+      "sources": [
+        1,
+        4,
+        16
+      ]
+    },
+    {
+      "year": "1957",
+      "from": 1957,
+      "tags": [
+        "split_union",
+        "founding"
+      ],
+      "title": {
+        "ko": "장로교 선교부 해산과 독립교회·오순절 운동",
+        "en": "The Presbyterian mission dissolves; independent and Pentecostal churches",
+        "zh-TW": "長老會差會解散與獨立教會、五旬節運動"
+      },
+      "text": {
+        "ko": "1957년 8월 16일 미국 장로교 선교부가 해산하고 사업을 모두 CCT에 넘겼다. 1840년 첫 선교사를 보낸 지 117년 만이었다. CCT는 1948년 세계교회협의회(WCC)에 가입했는데, 이에 반대해 교단을 떠난 전 총무 분 막 낏띠산은 핀란드 오순절 선교사들과 함께 일하며 오순절 운동을 알렸고, 1957년 태국의 첫 독립교회로 꼽히는 방콕교회와 독립교회협회를 세웠다.",
+        "en": "On 16 August 1957 the American Presbyterian Mission dissolved and handed all its work to the CCT, 117 years after it sent its first missionary in 1840. The CCT had joined the World Council of Churches in 1948; its former general secretary Boon Mark Gittisarn, who left the church in protest, worked with Finnish Pentecostal missionaries as an early advocate of Pentecostalism and in 1957 founded Bangkok Church, described as Thailand's first independent church, and the Association of Independent Churches in Thailand.",
+        "zh-TW": "1957年8月16日，美國長老會差會解散，將全部事工移交CCT，距1840年派出第一位宣教士已117年。CCT於1948年加入普世教會協會（WCC）；前總幹事汶馬．吉迪讪因反對此事離開教會，與芬蘭五旬節宣教士同工，成為五旬節運動的早期倡導者，並於1957年創立被稱為泰國第一間獨立教會的曼谷教會及泰國獨立教會協會。"
+      },
+      "sources": [
+        1,
+        13,
+        15
+      ]
+    },
+    {
+      "year": "1974",
+      "from": 1974,
+      "tags": [
+        "social"
+      ],
+      "title": {
+        "ko": "매코믹 병원에서 파얍대학교까지",
+        "en": "From McCormick Hospital to Payap University",
+        "zh-TW": "從麥考米克醫院到帕亞普大學"
+      },
+      "text": {
+        "ko": "북부 선교부는 1890년대부터 각 지부에 학교와 병원을 세웠다. 치앙마이 병원은 1924년 간호학교를 열고 1925년 기부자 사이러스 매코믹 부인의 이름을 딴 매코믹 병원이 됐다. 1969년 민간의 고등교육기관 설립을 허용하는 법이 생기자 CCT는 매코믹 간호조산학교와 맥길버리 신학교를 바탕으로 대학을 추진했고, 1974년 3월 21일 파얍 칼리지 인가를 받았다. 파얍은 1984년 7월 25일 대학교로 승격해 태국 첫 사립대학교가 됐다.",
+        "en": "From the 1890s the northern mission set up schools and hospitals at its stations. The Chiang Mai hospital opened a nurses' training school in 1924 and in 1925 became McCormick Hospital, named after its donor, Mrs Cyrus McCormick. After a 1969 law allowed private higher education, the CCT built on the McCormick School of Nursing and Midwifery and McGilvary Theological Seminary, and Payap College was approved on 21 March 1974. On 25 July 1984 Payap became a university, the first private university in Thailand.",
+        "zh-TW": "自1890年代起，北部差會在各宣教站設立學校和醫院。清邁的醫院於1924年開辦護理學校，1925年以捐款人賽勒斯．麥考米克夫人命名為麥考米克醫院。1969年泰國立法允許民間設立高等教育機構後，CCT以麥考米克護理助產學校和麥吉爾瓦里神學院為基礎籌辦大學，帕亞普學院於1974年3月21日獲准成立，並在1984年7月25日升格為大學，成為泰國第一所私立大學。"
+      },
+      "sources": [
+        11,
+        12,
+        9
+      ]
+    }
+  ],
+  "issues": [
+    {
+      "asOf": "2021",
+      "tags": [
+        "statistics"
+      ],
+      "title": {
+        "ko": "인구의 약 1.2%인 기독교인, 그중 개신교는 절반 아래",
+        "en": "Christians about 1.2% of the population, Protestants fewer than half",
+        "zh-TW": "基督徒約占人口1.2%，基督新教不到一半"
+      },
+      "text": {
+        "ko": "태국 종교국 자료(2021년 12월)로 인구의 92.5%가 불교, 5.4%가 이슬람, 1.2%가 기독교인이며, 기독교인의 절반 이상은 가톨릭이다. 국가통계청의 사회·문화 조사에서 13세 이상 기독교인은 2011년 40만 9,110명, 2018년 64만 2,755명이었다. 개신교만 따로 센 정부 통계는 없다. 교회 쪽 추산은 eSTAR 재단이 2011년 말 개신교인을 인구의 0.58%로, Operation World가 기독교인 1.1%·복음주의자 0.5%로 보며, 퓨 리서치 센터는 2020년 기독교인을 약 74만 명(1.0%)으로 추정했다. 200년 가까운 선교에도 신자가 적다는 점은 교회 안에서도 계속 논의되고 있다.",
+        "en": "Department of Religious Affairs figures (December 2021) put the population at 92.5% Buddhist, 5.4% Muslim and 1.2% Christian, and more than half of Christians are Catholic. The National Statistical Office's social and cultural survey counted 409,110 Christians aged 13 and over in 2011 and 642,755 in 2018. There is no government count of Protestants alone. Among church estimates, the eSTAR Foundation put Protestants at 0.58% of the population at the end of 2011, and Operation World gives 1.1% Christian and 0.5% evangelical; the Pew Research Center estimated about 740,000 Christians (1.0%) in 2020. Why so few have joined after nearly 200 years of missions remains a topic of debate among Thai Christians.",
+        "zh-TW": "依泰國宗教事務廳資料（2021年12月），人口中92.5%為佛教徒、5.4%為穆斯林、1.2%為基督徒，而基督徒中一半以上是天主教徒。國家統計局的社會文化調查顯示，13歲以上的基督徒在2011年為40萬9,110人，2018年為64萬2,755人。政府沒有單獨統計基督新教徒。教會方面的估計中，eSTAR基金會認為2011年底基督新教徒占人口0.58%，Operation World則估計基督徒1.1%、福音派0.5%；皮尤研究中心估計2020年基督徒約74萬人（1.0%）。為何經過近200年宣教信徒仍然很少，至今仍是泰國教會內部持續討論的課題。"
+      },
+      "sources": [
+        19,
+        18,
+        21,
+        20,
+        22,
+        23
+      ]
+    },
+    {
+      "asOf": "2023",
+      "tags": [
+        "statistics",
+        "social"
+      ],
+      "title": {
+        "ko": "북부와 산지 민족에 몰린 개신교회",
+        "en": "A Protestant church concentrated in the north and among hill peoples",
+        "zh-TW": "集中在北部與山地民族的基督新教會"
+      },
+      "text": {
+        "ko": "Operation World에 따르면 개신교인의 절반 가까이가 인구의 5%도 안 되는 산지 민족 출신이고, 전국 7,415개 면(땀본) 가운데 6,000곳 이상에 교회가 없다. eSTAR 재단 2011년 자료로 기독교인의 57%가 북부에 살았다. 최대 교단 CCT는 등록 교회 550곳 이상과 대학 2곳, 병원 7곳, 학교 약 30곳을 두고 있으며, 세례교인 약 16만 명 가운데 절반가량이 산지 민족 교회 소속이다. 태국카렌침례교연맹은 2023년 교회 225곳·교인 4만 1,566명을 보고했고, 세계침례교연맹 회원 자료에는 교회 248곳·교인 4만 8,355명으로 올라 있다.",
+        "en": "According to Operation World, nearly half of Thailand's Protestants come from tribal groups that make up less than 5% of the population, and more than 6,000 of the country's 7,415 sub-districts have no church. eSTAR Foundation data for 2011 showed 57% of Christians living in the north. The largest body, the CCT, has more than 550 registered congregations, two universities, seven hospitals and about 30 schools, and about half of its roughly 160,000 communicants belong to tribal churches. The Thailand Karen Baptist Convention reported 225 churches and 41,566 members in 2023; the Baptist World Alliance's member listing gives 248 churches and 48,355 members.",
+        "zh-TW": "根據Operation World，泰國基督新教徒有將近一半來自人口不到5%的山地民族，全國7,415個分區（tambon）中有6,000個以上沒有教會。eSTAR基金會2011年的資料顯示，57%的基督徒住在北部。最大宗派CCT擁有550間以上登記教會、2所大學、7家醫院和約30所學校，約16萬名領餐信徒中約一半屬於山地民族教會。泰國克倫浸信會聯會在2023年報告有225間教會、4萬1,566名會友；世界浸信會聯盟的會員資料則列為248間教會、4萬8,355名會友。"
+      },
+      "sources": [
+        20,
+        21,
+        13,
+        27,
+        16,
+        17
+      ]
+    },
+    {
+      "asOf": "2023",
+      "tags": [
+        "politics",
+        "statistics"
+      ],
+      "title": {
+        "ko": "종교의 자유와 외국인 선교사 쿼터",
+        "en": "Religious freedom and the foreign missionary quota",
+        "zh-TW": "宗教自由與外籍宣教士配額"
+      },
+      "text": {
+        "ko": "태국 법은 불교·이슬람·브라만-힌두·시크·기독교의 다섯 종교 집단을 공인하며, 정부는 기독교에 1,357명의 외국인 선교사 쿼터를 두고 있다. 공인 단체에 속한 선교사는 1년마다 갱신하는 선교 비자를 받을 수 있고, 그렇지 않으면 90일 관광 비자로 들어와야 한다. 2023년 정부가 집계한 외국인 기독교 선교사는 949명이었다. 같은 해 베트남에서 온 몽타냐르 기독교인과 중국 선전에서 온 개혁교회(Shenzhen Holy Reformed Church) 교인 63명이 체류 위반으로 체포됐는데, 미국 국무부는 신앙 때문이라는 보고는 없었다고 적었다. 가톨릭·개신교가 운영하는 초·중등학교는 약 350곳이다.",
+        "en": "Thai law recognises five religious groups (Buddhists, Muslims, Brahmin-Hindus, Sikhs and Christians), and the government sets a quota of 1,357 foreign Christian missionaries. Missionaries of recognised groups may obtain renewable one-year missionary visas; others must use 90-day tourist visas. In 2023 the government counted 949 foreign Christian missionaries. That year Montagnard Christians from Vietnam and 63 members of China's Shenzhen Holy Reformed Church were arrested for immigration violations; the US State Department noted no reports that their faith was the reason. About 350 primary and secondary schools are run by Catholics and Protestants.",
+        "zh-TW": "泰國法律承認佛教、伊斯蘭教、婆羅門－印度教、錫克教和基督教五個宗教團體，政府給基督教的外籍宣教士配額為1,357人。屬於公認團體的宣教士可申請每年續簽的宣教簽證，其他人則須持90天觀光簽證入境。2023年政府統計的外籍基督教宣教士為949人。同年，從越南逃出的山地族（Montagnard）基督徒和來自中國深圳的改革宗教會「Shenzhen Holy Reformed Church」63名信徒因違反居留規定被捕，美國國務院指出沒有報告顯示是因為信仰。由天主教和基督新教經營的中小學約有350所。"
+      },
+      "sources": [
+        19
+      ]
+    },
+    {
+      "asOf": "2025",
+      "tags": [
+        "mission",
+        "statistics"
+      ],
+      "title": {
+        "ko": "70년을 맞은 한국 교회의 태국 선교",
+        "en": "Seventy years of Korean missions in Thailand",
+        "zh-TW": "韓國教會在泰國宣教七十年"
+      },
+      "text": {
+        "ko": "한국 교회의 태국 선교는 1956년 최찬영 선교사가 들어오고 그해 11월 김순일 선교사가 합류하면서 시작됐다. 최찬영은 뒤에 태국성서공회 총무로 일했다. 한국세계선교협의회(KWMA) 집계로 2015년 말 태국의 한국 선교사는 854명으로 나라별 6위였고, 태국신학연구소 김익만 소장의 집계로는 2025년 12월 1,058명(560가정)이다. 이들의 84.2%가 중부(49.1%)와 북부(35.1%)에 몰려 있고, 신규 파송은 2023년 50명에서 2025년 18명으로 줄었다.",
+        "en": "Korean missions in Thailand began in 1956, when Choi Chan-young arrived and was joined that November by Kim Soon-il; Choi later served as general secretary of the Thailand Bible Society. The Korea World Missions Association counted 854 Korean missionaries in Thailand at the end of 2015, the sixth-largest number of any country, and a count by Kim Ik-man of the Thailand Theological Research Institute gives 1,058 (560 households) as of December 2025. Of these, 84.2% live in the central (49.1%) and northern (35.1%) regions, and new arrivals fell from 50 in 2023 to 18 in 2025.",
+        "zh-TW": "韓國教會在泰國的宣教始於1956年：宣教士Choi Chan-young（최찬영）抵達，同年11月宣教士Kim Soon-il（김순일）加入；Choi Chan-young後來擔任泰國聖經公會總幹事。依韓國世界宣教協會（KWMA）統計，2015年底在泰國的韓國宣教士有854人，居各國第六；泰國神學研究所所長Kim Ik-man（김익만）的統計則顯示，2025年12月有1,058人（560個家庭）。其中84.2%集中在中部（49.1%）和北部（35.1%），新派宣教士人數則從2023年的50人減少到2025年的18人。"
+      },
+      "sources": [
+        24,
+        25
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "Christian Revival in the Presbyterian Church of Thailand between 1900 and 1941: An Ecclesiological Analysis and Evaluation (Seung Ho Son, DTh dissertation)",
+      "publisher": "University of Stellenbosch (2003)",
+      "url": "https://scholar.sun.ac.za/server/api/core/bitstreams/cfcb8784-bdc3-47b0-b520-4b4e6f079be1/content",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 2,
+      "title": "\"In the Beginning...\": Samuel Milton's Early Siamese Translations of the Bible (Doug Liao)",
+      "publisher": "Journal of the Siam Society 114(2), December 2026",
+      "url": "https://so06.tci-thaijo.org/index.php/pub_jss/article/download/301744/197773/1421163",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 3,
+      "title": "Revisiting the Dating of the First and Oldest Protestant Church in Siam (Herbert R. Swanson)",
+      "publisher": "Journal of the Siam Society 113(1), 2025",
+      "url": "https://so06.tci-thaijo.org/index.php/pub_jss/article/view/284572",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 4,
+      "title": "History",
+      "publisher": "Thailand Baptist Missionary Fellowship (TBMF)",
+      "url": "https://www.tbmf.org/history",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 5,
+      "title": "Acceptance and Rejection: The First Inoculation and Vaccination Campaigns in Thailand (B. J. Terwiel)",
+      "publisher": "Journal of the Siam Society 76 (1988)",
+      "url": "https://thesiamsociety.org/wp-content/uploads/1988/03/JSS_076_0n_Terwiel_AcceptanceAndRejectionOfInoculationAndVaccination.pdf",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 6,
+      "title": "A foreign footprint in old Siam",
+      "publisher": "The Nation (Thailand), 2025-05-18",
+      "url": "https://www.nationthailand.com/life/art-culture/40050135",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 7,
+      "title": "Dan Beach Bradley",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Dan_Beach_Bradley",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 8,
+      "title": "Samuel Reynolds House of Siam, Pioneer Medical Missionary, 1847–1876 (George Haws Feltus, 1924)",
+      "publisher": "Project Gutenberg",
+      "url": "https://gutenberg.org/cache/epub/68647/pg68647-images.html",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 9,
+      "title": "Laos Mission",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Laos_Mission",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 10,
+      "title": "Protestantism in Thailand",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Protestantism_in_Thailand",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 11,
+      "title": "The Corts: Crossroads of a Changing World (James Jullapong Sintumat)",
+      "publisher": "Presbyterian Historical Society blog (2021-04-13)",
+      "url": "https://pcusa.org/news-storytelling/blogs/historical-society-blog/corts-crossroads-changing-world",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 12,
+      "title": "History of Payap University",
+      "publisher": "Payap University",
+      "url": "https://payap.ac.th/site/?p=14649",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 13,
+      "title": "The Church of Christ in Thailand",
+      "publisher": "Global Ministries (Christian Church (Disciples of Christ) and United Church of Christ)",
+      "url": "https://www.globalministries.org/partner/the_church_of_christ_in_thailand/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 14,
+      "title": "Continental Southeast Asia (J. Herbert Kane)",
+      "publisher": "Christianity Today (1965-07-30)",
+      "url": "https://www.christianitytoday.com/ct/1965/july-30/continental-southeast-asia.html",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 15,
+      "title": "Boon Mark Gittisarn",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Boon_Mark_Gittisarn",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 16,
+      "title": "Thailand Karen Baptist Convention",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Thailand_Karen_Baptist_Convention",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 17,
+      "title": "Thailand Karen Baptist Convention (member body)",
+      "publisher": "Baptist World Alliance",
+      "url": "https://baptistworld.org/?p=244118",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 18,
+      "title": "Statistical Yearbook Thailand 2025, Table 4.3: Religious Activity of Population Aged 13 Years and Over: 2011, 2014 and 2018",
+      "publisher": "National Statistical Office of Thailand",
+      "url": "https://www.nso.go.th/public/e-book/Statistical-Yearbook/SYB-2025/225/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 19,
+      "title": "2023 Report on International Religious Freedom: Thailand",
+      "publisher": "U.S. Department of State (via ecoi.net)",
+      "url": "https://www.ecoi.net/en/document/2111971.html",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 20,
+      "title": "Thailand",
+      "publisher": "Operation World",
+      "url": "https://operationworld.org/locations/thailand/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 21,
+      "title": "2011 Thai Church Statistics and Map (Karl Dahlfred, reporting eSTAR Foundation data)",
+      "publisher": "Gleanings from the Field (2012-03-13)",
+      "url": "https://dahlfred.com/index.php/blogs/gleanings-from-the-field/524-2011-thai-church-statistics-and-map",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 22,
+      "title": "Thailand (Future of World Religions: religious composition projections)",
+      "publisher": "Pew Research Center",
+      "url": "https://www.pewresearch.org/future-of-world-religions/country/thailand.md",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 23,
+      "title": "Missionaries Have Gone to Thailand for 200 Years. Why Aren't There More Christians?",
+      "publisher": "Christianity Today (2024-07-08)",
+      "url": "https://www.christianitytoday.com/ct/2024/june-web-only/thailand-missions-christianity-low-buddhism-challenges.html",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 24,
+      "title": "70년 쌓은 태국 선교, 다음 과제는 지역 쏠림과 돌봄",
+      "publisher": "국민일보 (2026-06-14)",
+      "url": "https://www.kmib.co.kr/article/view.asp?arcid=0029965360&code=61221111&sid1=chr",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 25,
+      "title": "한인 선교사 파송 10년 만에 60% 줄었다",
+      "publisher": "미주중앙일보 (2016-02-01)",
+      "url": "https://www.koreadaily.com/article/4000477",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 26,
+      "title": "Christianity in Thailand",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Christianity_in_Thailand",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 27,
+      "title": "Church of Christ in Thailand",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Church_of_Christ_in_Thailand",
+      "accessed": "2026-12-08"
+    }
+  ]
+}

@@ -1,0 +1,700 @@
+{
+  "country": "hk",
+  "status": "published",
+  "updated": "2026-12-08",
+  "firstYear": 1841,
+  "title": {
+    "ko": "홍콩 개신교 역사",
+    "en": "History of Protestantism in Hong Kong",
+    "zh-TW": "香港基督新教歷史"
+  },
+  "summary": {
+    "ko": "1841년 영국 통치와 함께 시작된 선교와 1844년 유니언 교회, 1849년 성요한 대성당, 화인 자립 교회와 1949년 뒤 피난민 사역, 1997년 반환과 2020년 국가보안법 이후 교회가 마주한 이민·감소의 과제까지 홍콩 개신교의 흐름을 정리했습니다.",
+    "en": "Protestant history in Hong Kong: mission from 1841 under British rule, Union Church and St John's Cathedral, Chinese-led churches, refugee-era schools and social services, the 1997 handover, and emigration and decline after the 2020 security law.",
+    "zh-TW": "從1841年英國管治下開始的宣教、1844年的佑寧堂與1849年的聖約翰座堂、華人自理教會與1949年後的難民服務，到1997年回歸及2020年《國安法》之後教會面對的移民與萎縮課題，整理香港基督新教的發展。"
+  },
+  "overview": {
+    "ko": [
+      "홍콩의 개신교는 1841년 영국이 섬을 점령하면서 시작됐다. 1842년 난징조약으로 홍콩이 영국에 넘어가자 중국 본토 선교를 준비하던 선교사들이 이곳으로 모였다. 런던선교회의 제임스 레그는 1843년 말라카의 영화서원을 홍콩으로 옮기고 이듬해 유니언 교회를 세웠으며, 독일 출신 선교사 귀츨라프는 중국인 전도자 단체인 복한회를 만들어 바젤선교회와 라인선교회를 불러들였다. 1849년에는 성공회 빅토리아 교구가 세워지고 성요한 대성당에서 예배가 시작됐다.",
+      "19세기 말에는 중국인 신자들이 스스로 꾸려 가는 교회가 나타났다. 1888년 런던선교회의 중국인 신자들이 세운 도제회당(지금의 합일당)이 대표적이며, 1915년 중국인 교회들의 연합체인 홍콩화인기독교연회가, 1954년 홍콩기독교협의회가 세워졌다. 1949년 중국 공산화 뒤 본토에서 수많은 이주민과 함께 목회자와 선교 단체가 홍콩으로 옮겨 왔고, 교회는 구호와 학교, 사회복지 사업을 크게 넓혔다. 성공회 홍콩 교구는 1944년과 1971년 여성 사제 서품으로 세계 성공회에서 앞서 나갔다.",
+      "1997년 주권 반환 뒤 기본법은 종교의 자유와 종교 단체의 내부 사무 불간섭을 규정했다. 정부 연감은 개신교인을 약 104만 명, 70여 개 교파의 1,300개 회중으로 집계하며, 개신교계는 수백 개의 학교와 병원·복지 기관을 운영한다. 그러나 2020년 국가보안법 시행 뒤 정치적 발언을 피하는 교회가 생겼다는 평가가 나왔고, 2019년부터 2024년까지 교인 약 4만 6,000명과 유급 목회자 525명이 이민을 떠나 현장 예배 출석이 26% 줄었다. 해외로 옮긴 홍콩 신자들은 영국 등지에서 새 회중을 이루고 있다."
+    ],
+    "en": [
+      "Protestantism in Hong Kong began in 1841, when Britain occupied the island. After the 1842 Treaty of Nanking ceded Hong Kong, missionaries preparing for work in mainland China gathered there. James Legge of the London Missionary Society moved the Anglo-Chinese College from Malacca to Hong Kong in 1843 and founded Union Church the next year, while the German missionary Karl Gützlaff formed the Chinese Union, a society of Chinese evangelists, and drew the Basel and Rhenish missions to the colony. In 1849 the Anglican Diocese of Victoria was created and worship began at St John's Cathedral.",
+      "Late in the nineteenth century churches run by Chinese Christians themselves appeared, notably To Tsai Church (today's Hop Yat Church), built in 1888 by Chinese members of the London Missionary Society. The Hong Kong Chinese Christian Churches Union followed in 1915 and the Hong Kong Christian Council in 1954. After the communist victory of 1949, pastors and mission bodies moved from the mainland along with huge numbers of immigrants, and the churches greatly expanded relief work, schools and social services. The Anglican diocese of Hong Kong also led the Anglican world in ordaining women priests, in 1944 and 1971.",
+      "After the 1997 handover, the Basic Law guaranteed freedom of religion and non-interference in the internal affairs of religious bodies. The government yearbook counts about 1.04 million Protestants in some 1,300 congregations of more than 70 denominations, and Protestant bodies run hundreds of schools as well as hospitals and welfare agencies. Since the 2020 national security law, however, observers report that some churches avoid political sermons, and between 2019 and 2024 about 46,000 church members and 525 paid pastors emigrated, while in-person attendance fell by 26%. Hong Kong Christians abroad are forming new congregations in Britain and elsewhere."
+    ],
+    "zh-TW": [
+      "香港的基督新教始於1841年英國佔領香港島。1842年《南京條約》把香港割讓給英國後，準備進入中國內地的宣教士紛紛聚集於此。倫敦傳道會的理雅各（James Legge）在1843年把英華書院從馬六甲遷到香港，翌年創立佑寧堂；德國宣教士郭士立（Karl Gützlaff）則組織華人傳道者團體「福漢會」，並促成巴色會與禮賢會來港。1849年聖公會維多利亞教區成立，聖約翰座堂開始舉行禮拜。",
+      "19世紀末出現了由華人信徒自行管理的教會，代表例子是1888年由倫敦傳道會華人信徒建成的道濟會堂（今合一堂）。1915年華人教會的聯合組織「香港華人基督教聯會」成立，1954年又成立香港基督教協進會。1949年中共建政後，大批移民湧入香港，內地的牧者與差會也隨之南遷，教會大幅擴展救濟、辦學與社會服務。聖公會香港教區也在1944年和1971年按立女性為牧師，走在普世聖公會之前。",
+      "1997年回歸後，《基本法》規定保障宗教自由，並不干預宗教組織的內部事務。政府年報估計基督新教信徒約104萬人，分屬70多個宗派、約1,300個堂會；基督新教團體開辦數百所學校以及醫院和福利機構。然而有評估指出，2020年《國安法》實施後部分教會避談政治；2019至2024年間約4萬6,000名會友與525名受薪牧者移民，實體崇拜人數減少26%。移居海外的香港信徒則在英國等地建立新的會眾。"
+    ]
+  },
+  "events": [
+    {
+      "year": "1841–1843",
+      "from": 1841,
+      "to": 1843,
+      "tags": [
+        "mission",
+        "bible"
+      ],
+      "title": {
+        "ko": "영국 통치와 첫 개신교 선교사들",
+        "en": "British rule and the first Protestant missionaries",
+        "zh-TW": "英國管治與首批基督新教宣教士"
+      },
+      "text": {
+        "ko": "홍콩 정부는 이 지역 개신교 운동의 시작을 영국 통치가 시작된 1841년으로 본다. 런던선교회의 스코틀랜드인 선교사 제임스 레그는 1843년 말라카에 있던 영화서원을 홍콩으로 옮겨 신학교로 운영하며 1856년까지 원장을 맡았다. 같은 해 8월에는 여러 선교회 선교사들이 홍콩에 모여 새 중국어 성경 번역을 논의했고, 이 작업은 1852년 신약이 나온 이른바 대표자역(委辦譯本) 성경으로 이어졌다.",
+        "en": "The Hong Kong government dates the local Protestant movement to 1841, the start of British rule. In 1843 James Legge, a Scottish missionary of the London Missionary Society, moved the Anglo-Chinese College from Malacca to Hong Kong, where it served as a theological seminary with Legge as principal until 1856. In August of the same year missionaries of several societies met in Hong Kong to discuss a new Chinese Bible translation, the work that became the Delegates' Version, whose New Testament appeared in 1852.",
+        "zh-TW": "香港政府把本地基督新教運動的開端定在英國開始管治的1841年。1843年，倫敦傳道會的蘇格蘭籍宣教士理雅各（James Legge）把設在馬六甲的英華書院遷到香港，改作神學院，並擔任院長至1856年。同年8月，多個差會的宣教士在香港聚會，商討重新翻譯中文聖經，這項工作後來成為「委辦譯本」，其新約於1852年出版。"
+      },
+      "sources": [
+        1,
+        4,
+        5,
+        30
+      ]
+    },
+    {
+      "year": "1844",
+      "from": 1844,
+      "tags": [
+        "founding"
+      ],
+      "title": {
+        "ko": "제임스 레그와 유니언 교회",
+        "en": "James Legge founds Union Church",
+        "zh-TW": "理雅各創立佑寧堂"
+      },
+      "text": {
+        "ko": "레그는 1844년 할리우드 로드에 유니언 채플을 세웠다. 그는 1844~1867년과 1870~1873년 이 교회 목사로 있으면서 영어와 중국어로 설교했고, 중국인 회중의 자립을 도왔으며, 지금의 퀸스 칼리지가 된 관립 학교 설립에도 참여했다. 그는 중국 고전을 일곱 권으로 영역한 『The Chinese Classics』로 이름을 알렸고, 1876년 옥스퍼드대학의 첫 중국학 교수가 됐다. 교회는 1866년 스톤턴 스트리트, 1890년 케네디 로드로 옮겼고, 2023년 같은 자리에 새 건물을 지었다.",
+        "en": "In 1844 Legge founded Union Chapel on Hollywood Road. As its pastor in 1844–1867 and 1870–1873 he preached in English and Chinese, helped an independent Chinese congregation to grow, and founded the government school that became Queen's College. His seven-volume English translation of the Chinese classics made his name, and in 1876 he became Oxford's first professor of Chinese. The church moved to Staunton Street in 1866 and to Kennedy Road in 1890, where it opened a new building in 2023.",
+        "zh-TW": "理雅各在1844年於荷李活道創立佑寧堂（Union Chapel）。他在1844至1867年及1870至1873年擔任該堂牧師，以英語和中文講道，協助華人會眾發展自立，並創辦了後來成為皇仁書院的官立學校。他以七卷本的中國經典英譯（《中國經典》）聞名，1876年成為牛津大學第一位漢學教授。教會於1866年遷往士丹頓街，1890年遷至堅尼地道，2023年在原址啟用新堂。"
+      },
+      "sources": [
+        5,
+        4
+      ],
+      "image": {
+        "file": "File:Hong Kong CDV-The Union Chapel by W.P. Floyd.JPG",
+        "alt": {
+          "ko": "1865~1874년 무렵 스톤턴 스트리트에 있던 유니언 채플 (W. P. 플로이드 사진)",
+          "en": "Union Chapel on Staunton Street, between 1865 and 1874 (photograph by W. P. Floyd)",
+          "zh-TW": "約1865至1874年間位於士丹頓街的佑寧堂（W. P. Floyd攝）"
+        },
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Hong_Kong_CDV-The_Union_Chapel_by_W.P._Floyd.JPG/960px-Hong_Kong_CDV-The_Union_Chapel_by_W.P._Floyd.JPG",
+        "page": "https://commons.wikimedia.org/wiki/File:Hong_Kong_CDV-The_Union_Chapel_by_W.P._Floyd.JPG",
+        "width": 640,
+        "height": 1028,
+        "author": "William Pryor Floyd (1830 - c.1900)",
+        "license": "Public domain"
+      }
+    },
+    {
+      "year": "1844–1847",
+      "from": 1844,
+      "to": 1847,
+      "tags": [
+        "mission"
+      ],
+      "title": {
+        "ko": "귀츨라프의 복한회와 바젤·라인 선교회",
+        "en": "Gützlaff's Chinese Union and the Basel and Rhenish missions",
+        "zh-TW": "郭士立的福漢會與巴色會、禮賢會"
+      },
+      "text": {
+        "ko": "독일 출신 선교사 카를 귀츨라프는 1844년 홍콩에서 중국인 전도자를 본토로 보내 전도하게 하는 복한회(福漢會)를 세웠다. 그의 지도 아래 일하도록 바젤선교회의 함베르크와 레흘러, 라인선교회의 게나르와 쾨스터가 1847년 3월 19일 홍콩에 도착했다(바젤선교회 파송을 1846년으로 적는 자료도 있다). 바젤선교회는 객가(하카)인, 라인선교회는 광둥어 사용자 사이에서 일했다. 복한회는 1855년 이후 해체됐지만, 두 선교회의 교회는 오늘날 기독교 홍콩숭진회와 중화기독교 예현회(禮賢會) 홍콩구회로 이어진다.",
+        "en": "In 1844 the German missionary Karl Gützlaff founded the Chinese Union in Hong Kong, a society that sent Chinese workers to preach in mainland China. To work under his guidance, Theodore Hamberg and Rudolf Lechler of the Basel Mission and Ferdinand Genähr and Heinrich Köster of the Rhenish (Barmen) Mission arrived in Hong Kong on 19 March 1847 (some accounts date the Basel sending to 1846). The Basel missionaries worked among the Hakka and the Rhenish among Cantonese speakers. The Chinese Union broke up after 1855, but the two missions' churches continue today as the Tsung Tsin Mission of Hong Kong and the Chinese Rhenish Church Hong Kong Synod.",
+        "zh-TW": "德國宣教士郭士立（Karl Gützlaff）在1844年於香港創立福漢會，差派華人傳道者進入內地傳福音。為在他的指導下工作，巴色會的韓山明（Theodore Hamberg）、黎力基（Rudolf Lechler）與禮賢會（巴冕會）的葉納清（Ferdinand Genähr）、柯士德（Heinrich Köster）於1847年3月19日抵達香港（也有資料把巴色會差派的年份記為1846年）。巴色會在客家人中工作，禮賢會則在說廣府話的人群中工作。福漢會在1855年以後解散，但兩個差會建立的教會延續至今，即基督教香港崇真會與中華基督教禮賢會香港區會。"
+      },
+      "sources": [
+        6,
+        7,
+        8
+      ],
+      "image": {
+        "file": "File:Karl Gutzlaff.jpg",
+        "alt": {
+          "ko": "푸젠 선원 차림을 한 카를 귀츨라프 (조지 치너리 원작의 목판화)",
+          "en": "Karl Gützlaff in the dress of a Fujian sailor (wood engraving after George Chinnery)",
+          "zh-TW": "身穿福建水手服裝的郭士立（依錢納利原作製作的木刻版畫）"
+        },
+        "src": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Karl_Gutzlaff.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Karl_Gutzlaff.jpg",
+        "width": 640,
+        "height": 1001,
+        "author": "Original by George Chinnery [1]",
+        "license": "Public domain"
+      }
+    },
+    {
+      "year": "1849",
+      "from": 1849,
+      "tags": [
+        "founding"
+      ],
+      "title": {
+        "ko": "성요한 대성당과 빅토리아 교구",
+        "en": "St John's Cathedral and the Diocese of Victoria",
+        "zh-TW": "聖約翰座堂與維多利亞教區"
+      },
+      "text": {
+        "ko": "1847년 착공한 성요한 대성당은 1849년 3월 11일 주일에 첫 예배를 드렸고, 같은 해 세워진 성공회 빅토리아 교구의 모교회가 됐다. 1852년 빅토리아 교구의 조지 스미스 주교가 대성당으로 축성했다. 일본 점령기(1941~1945)에는 일본인용 클럽으로 쓰이며 윌리엄 모리스 공방의 스테인드글라스 등 많은 비품을 잃었다. 홍콩에 남아 있는 가장 오래된 서양식 교회 건물로, 1996년 법정 기념물로 지정됐다.",
+        "en": "Begun in 1847, St John's Cathedral held its first Sunday service on 11 March 1849 and became the mother church of the Anglican Diocese of Victoria, created the same year. Bishop George Smith of Victoria consecrated it as a cathedral in 1852. During the Japanese occupation (1941–1945) it was used as a club for the Japanese, and many original fittings, including stained glass by William Morris's firm, were lost. It is the oldest surviving Western church building in Hong Kong and was declared a monument in 1996.",
+        "zh-TW": "聖約翰座堂於1847年動工，1849年3月11日主日舉行首次禮拜，成為同年成立的聖公會維多利亞教區的母堂。1852年，維多利亞教區主教施美夫（George Smith）將其祝聖為座堂。日佔時期（1941至1945年）座堂被改作日本人的俱樂部，包括威廉・莫里斯（William Morris）公司彩色玻璃在內的許多原有陳設遭到移走。它是香港現存最古老的西式教堂建築，1996年列為法定古蹟。"
+      },
+      "sources": [
+        9,
+        10
+      ],
+      "image": {
+        "file": "File:Hong Kong c1870 by W.P. Floyd 1.jpg",
+        "alt": {
+          "ko": "1870년 무렵의 머리 연병장과 성요한 대성당 (W. P. 플로이드 사진)",
+          "en": "Murray Parade Ground and St John's Cathedral around 1870 (photograph by W. P. Floyd)",
+          "zh-TW": "約1870年的美利操場與聖約翰座堂（W. P. Floyd攝）"
+        },
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Hong_Kong_c1870_by_W.P._Floyd_1.jpg/960px-Hong_Kong_c1870_by_W.P._Floyd_1.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Hong_Kong_c1870_by_W.P._Floyd_1.jpg",
+        "width": 640,
+        "height": 416,
+        "author": "William Pryor Floyd (1830 - c.1900)",
+        "license": "Public domain"
+      }
+    },
+    {
+      "year": "1887–1888",
+      "from": 1887,
+      "to": 1888,
+      "tags": [
+        "founding",
+        "social"
+      ],
+      "title": {
+        "ko": "홍콩서의서원과 중국인 교회 도제회당",
+        "en": "The College of Medicine and To Tsai Church, a Chinese-run church",
+        "zh-TW": "香港華人西醫書院與華人教會道濟會堂"
+      },
+      "text": {
+        "ko": "런던선교회는 1887년 중국인을 위한 홍콩서의서원을 열었고, 이 학교는 1910년 설립된 홍콩대학의 바탕이 됐다. 이듬해인 1888년 런던선교회의 중국인 신자들이 할리우드 로드 75번지에 도제회당(道濟會堂)을 지었다. 중국에서 가장 이른 독립 교회 가운데 하나로 꼽히며, 서의서원에서 공부하던 쑨원도 이곳 예배에 다녔다. 교회는 1920년대 보넘 로드로 옮겨 1926년 새 예배당을 짓고 합일당(合一堂)으로 이름을 바꿨다.",
+        "en": "In 1887 the London Missionary Society opened the Hong Kong College of Medicine for Chinese, which later formed the nucleus of the University of Hong Kong, founded in 1910. In 1888 Chinese members of the LMS built To Tsai Church (Daoji Mission House) at 75 Hollywood Road. It is counted among the earliest independent churches in China, and Sun Yat-sen worshipped there while studying at the College of Medicine. In the 1920s the church moved to Bonham Road, completed a new sanctuary in 1926 and took the name Hop Yat Church.",
+        "zh-TW": "倫敦傳道會在1887年開辦香港華人西醫書院，這所學校後來成為1910年創立的香港大學的基礎。翌年（1888年），倫敦傳道會的華人信徒在荷李活道75號建成道濟會堂。它被視為中國最早的自立教會之一，在西醫書院求學的孫中山也常到這裡聚會。1920年代教會遷往般咸道，1926年新堂落成，改名為合一堂。"
+      },
+      "sources": [
+        3,
+        11,
+        12
+      ],
+      "image": {
+        "file": "File:HopYatChurch-51024.jpg",
+        "alt": {
+          "ko": "보넘 로드에 있는 합일당 예배당 (1926년 완공)",
+          "en": "Hop Yat Church on Bonham Road, completed in 1926",
+          "zh-TW": "位於般咸道的合一堂（1926年落成）"
+        },
+        "src": "https://upload.wikimedia.org/wikipedia/commons/8/8b/HopYatChurch-51024.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:HopYatChurch-51024.jpg",
+        "width": 640,
+        "height": 591,
+        "author": "No machine-readable author provided. HopeTom20~commonswiki assumed (based on copyright claims).",
+        "license": "CC BY-SA 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5"
+      }
+    },
+    {
+      "year": "1915",
+      "from": 1915,
+      "tags": [
+        "split_union"
+      ],
+      "title": {
+        "ko": "홍콩화인기독교연회 결성",
+        "en": "The Hong Kong Chinese Christian Churches Union is formed",
+        "zh-TW": "香港華人基督教聯會成立"
+      },
+      "text": {
+        "ko": "1915년 성공회, 런던선교회, 바젤선교회, 감리회, 라인선교회, 회중교회, 침례교회 계열의 일곱 교회가 홍콩화인기독교연회(香港華人基督教聯會)를 세웠다. 홍콩 개신교의 두 연합 기구 가운데 더 오래된 쪽으로, 1948년 법인으로 등록했고 1964년부터 주간지 『기독교주보』를 펴내고 있다. 1997년 정부 연감은 이 연회에 275개 회중이 속해 있다고 적었다.",
+        "en": "In 1915 seven churches of the Anglican, London Missionary Society, Basel, Methodist, Rhenish, Congregational and Baptist traditions founded the Hong Kong Chinese Christian Churches Union, the older of Hong Kong's two Protestant ecumenical bodies. It was registered as a legal body in 1948 and has published the weekly Christian Weekly since 1964. The 1997 government yearbook recorded 275 member congregations.",
+        "zh-TW": "1915年，屬於聖公會、倫敦傳道會、巴色會、循道會、禮賢會、公理會與浸信會的七間教會成立香港華人基督教聯會，是香港兩個基督新教聯合組織中歷史較久的一個。聯會於1948年註冊為法人團體，自1964年起出版《基督教週報》。1997年的政府年報記載其屬下有275個堂會。"
+      },
+      "sources": [
+        13,
+        2
+      ]
+    },
+    {
+      "year": "1944–1971",
+      "from": 1944,
+      "to": 1971,
+      "tags": [
+        "social"
+      ],
+      "title": {
+        "ko": "세계 성공회 첫 여성 사제 서품",
+        "en": "The first women priests in the Anglican Communion",
+        "zh-TW": "普世聖公會首批女性牧師的按立"
+      },
+      "text": {
+        "ko": "일본군 점령으로 사제가 마카오에 갈 수 없게 되자, 빅토리아(홍콩) 교구의 로널드 홀 주교는 1944년 1월 25일 자오칭에서 리텐아이(李添嬡)를 사제로 서품했다. 세계 성공회 첫 여성 사제였지만 논란 끝에 그는 전후 사제직 면허를 내려놓았다. 1971년 성공회 자문회의가 각 관구가 허락하면 여성 사제 서품에 걸림돌이 없다고 결정하자, 그해 12월 홍콩 교구는 제인 황과 조이스 베넷을 사제로 서품했고 리텐아이도 사제로 공식 인정됐다.",
+        "en": "When the Japanese occupation left Macau without a priest, Bishop Ronald Hall of Victoria (Hong Kong) ordained Florence Li Tim-Oi a priest at Zhaoqing on 25 January 1944, the first woman priest in the Anglican Communion; amid controversy she gave up her licence after the war. In 1971 the Anglican Consultative Council ruled that there was no impediment to ordaining women where a province allowed it, and in December that year the Hong Kong diocese ordained Jane Hwang and Joyce Bennett as priests and officially recognised Li as a priest.",
+        "zh-TW": "日軍佔領使神職人員無法前往澳門，維多利亞（香港）教區主教何明華（Ronald Hall）遂於1944年1月25日在肇慶按立李添嬡為牧師，她是普世聖公會第一位女牧師；但因引起爭議，她在戰後交回牧職執照。1971年聖公會諮詢議會決定，只要各教省許可，按立女性為牧師並無障礙；同年12月，香港教區按立Jane Hwang與Joyce Bennett為牧師，並正式承認李添嬡的牧師身分。"
+      },
+      "sources": [
+        16,
+        17
+      ]
+    },
+    {
+      "year": "1949–1960s",
+      "from": 1949,
+      "to": 1960,
+      "tags": [
+        "social",
+        "revival"
+      ],
+      "title": {
+        "ko": "피난민 유입과 교회의 구호·학교·복지 사업",
+        "en": "The refugee influx and the churches' relief, schools and welfare",
+        "zh-TW": "難民潮與教會的救濟、辦學和福利服務"
+      },
+      "text": {
+        "ko": "1949년 중화인민공화국 수립 뒤 수백만 명이 본토에서 홍콩으로 건너왔다. 본토를 떠나야 했던 외국 선교사와 중국인 목회자 상당수가 홍콩에 남았고, 기독교선교연맹(C&MA)과 복음자유교회처럼 본토에 기반을 두었던 교단도 홍콩으로 중심을 옮겼다. 교회는 기독교 신촌(新村) 같은 이주민 마을, 구호 배급, 재정착 지역의 옥상 학교와 청소년 사업, 학교 설립에 나섰다. 홍콩교회갱신운동 집계로 중국어 예배 교회는 1980년 634곳에서 1989년 872곳, 2004년 1,181곳으로 늘었다.",
+        "en": "After the People's Republic was founded in 1949, millions of people crossed from the mainland into Hong Kong. Many foreign missionaries and Chinese pastors forced out of the mainland stayed in Hong Kong, and denominations once based on the mainland, such as the Christian and Missionary Alliance and the Evangelical Free Church, shifted their centre there. Churches ran 'Christian cottage villages' for newcomers, food relief, rooftop and youth work in the resettlement areas, and new schools. By the Hong Kong Church Renewal Movement's count, Chinese-language churches grew from 634 in 1980 to 872 in 1989 and 1,181 in 2004.",
+        "zh-TW": "1949年中華人民共和國成立後，數以百萬計的人從內地來到香港。許多被迫離開內地的外國宣教士和華人牧者留在香港，原本以內地為基地的宣道會、播道會等宗派也把重心轉移到香港。教會為新移民開設「基督教新村」，發放救濟，在徙置區推行天台及青少年工作，並興辦學校。根據香港教會更新運動的統計，以中文崇拜的教會由1980年的634間增至1989年的872間，2004年達1,181間。"
+      },
+      "sources": [
+        14
+      ]
+    },
+    {
+      "year": "1954",
+      "from": 1954,
+      "tags": [
+        "split_union"
+      ],
+      "title": {
+        "ko": "홍콩기독교협의회 설립",
+        "en": "The Hong Kong Christian Council is founded",
+        "zh-TW": "香港基督教協進會成立"
+      },
+      "text": {
+        "ko": "1954년 홍콩의 주요 교단과 기독교 기관이 홍콩기독교협의회(香港基督教協進會)를 세웠다. 1915년의 화인기독교연회와 함께 홍콩 개신교의 두 연합 기구를 이루며, 교회의 일치된 증언과 사회 전반을 향한 봉사를 내세운다. 홍콩성공회, 홍콩신의회(루터교), 홍콩감리교회, 구세군 등 약 20개 교단·기관이 회원이지만 모든 교회가 속한 것은 아니며, 세계교회협의회(WCC)와 아시아기독교협의회(CCA)에 가입해 있다. 사회봉사 기관으로 홍콩기독교서비스처를 두고 있다.",
+        "en": "In 1954 the main denominations and Christian organisations of Hong Kong founded the Hong Kong Christian Council, which with the 1915 Chinese Christian Churches Union forms one of the city's two Protestant ecumenical bodies. It promotes a united witness and outreach to the whole of society. Its roughly 20 members include Hong Kong Sheng Kung Hui, the Evangelical Lutheran Church of Hong Kong, the Methodist Church, Hong Kong and the Salvation Army, though not every Protestant church belongs; it is a member of the World Council of Churches and the Christian Conference of Asia, and its service arm is Hong Kong Christian Service.",
+        "zh-TW": "1954年，香港的主要宗派與基督教機構成立香港基督教協進會，與1915年成立的華人基督教聯會並列為香港基督新教的兩個聯合組織，以促進教會合一的見證和面向整個社會的服侍為宗旨。香港聖公會、基督教香港信義會、循道衛理聯合教會、救世軍等約20個宗派及機構是其成員，但並非所有教會都加入；協進會是世界基督教協進會（WCC）與亞洲基督教議會（CCA）的成員，並以香港基督教服務處為服務部門。"
+      },
+      "sources": [
+        15,
+        32,
+        1
+      ]
+    },
+    {
+      "year": "1997",
+      "from": 1997,
+      "tags": [
+        "politics",
+        "statistics"
+      ],
+      "title": {
+        "ko": "주권 반환과 기본법의 종교 자유 조항",
+        "en": "The handover and the Basic Law's religious freedom clauses",
+        "zh-TW": "主權移交與《基本法》的宗教自由條文"
+      },
+      "text": {
+        "ko": "1997년 7월 1일 홍콩이 중국에 반환되면서 시행된 기본법 제32조는 신앙의 자유와 공개적으로 전도하고 종교 활동을 할 자유를 보장했다. 제141조는 정부가 종교 단체의 내부 사무에 간섭하지 않는다고 했고, 제148조는 본토 종교 단체와의 관계를 상호 예속하지 않고, 간섭하지 않으며, 존중한다는 원칙으로 정했다. 반환 직전 정부 연감은 개신교인을 약 30만 명, 50여 개 교파의 1,300여 개 회중으로 집계했으며 침례교가 가장 크고 루터교가 뒤를 이었다.",
+        "en": "With the handover to China on 1 July 1997, Article 32 of the Basic Law guaranteed freedom of religious belief and freedom to preach and to conduct religious activities in public. Article 141 bars the government from interfering in the internal affairs of religious organisations, and Article 148 bases their relations with mainland religious bodies on non-subordination, non-interference and mutual respect. The government yearbook of 1997 counted about 300,000 Protestants in more than 1,300 congregations of over 50 denominations, the Baptists being the largest, followed by the Lutherans.",
+        "zh-TW": "1997年7月1日香港回歸中國，同日實施的《基本法》第32條保障宗教信仰自由，以及公開傳教和舉行宗教活動的自由。第141條規定政府不干預宗教組織的內部事務，第148條則規定與內地宗教組織的關係以「互不隸屬、互不干涉和互相尊重」為原則。1997年的政府年報估計基督新教信徒約30萬人，分屬50多個宗派、1,300多個堂會，以浸信會最大，信義會居次。"
+      },
+      "sources": [
+        18,
+        19,
+        2
+      ]
+    },
+    {
+      "year": "1998",
+      "from": 1998,
+      "tags": [
+        "founding"
+      ],
+      "title": {
+        "ko": "홍콩성공회, 독립 관구가 되다",
+        "en": "Hong Kong Sheng Kung Hui becomes a province",
+        "zh-TW": "香港聖公會成為獨立教省"
+      },
+      "text": {
+        "ko": "1843년 식민지 사목으로 시작한 홍콩의 성공회는 1849년 빅토리아 교구가 됐고, 1949년 중국성공회(中華聖公會)가 사실상 해체된 뒤 1951년 홍콩·마카오 교구로 재편됐다. 1991년 12월 교구 회의에서 관구 설립을 결의했고, 반환 이듬해인 1998년 10월 25일 홍콩의 세 교구와 마카오 선교구역으로 이루어진 홍콩성공회(香港聖公會)가 세계 성공회의 독립 관구로 출범했다.",
+        "en": "Anglican work in Hong Kong began with a colonial chaplaincy in 1843 and became the Diocese of Victoria in 1849; after the Chung Hua Sheng Kung Hui, China's Anglican church, was effectively abolished in 1949, it was reorganised as the Diocese of Hong Kong and Macao in 1951. A synod in December 1991 resolved to form a province, and on 25 October 1998, the year after the handover, Hong Kong Sheng Kung Hui was inaugurated as an autonomous province of the Anglican Communion, with three dioceses in Hong Kong and a missionary area covering Macau.",
+        "zh-TW": "香港的聖公會始於1843年的殖民地牧職，1849年成為維多利亞教區；1949年中華聖公會實際上解體後，1951年改組為港澳教區。1991年12月的教區議會決議籌組教省，回歸翌年的1998年10月25日，由香港三個教區和澳門傳道地區組成的香港聖公會，成為普世聖公會中的一個獨立教省。"
+      },
+      "sources": [
+        20,
+        33
+      ]
+    },
+    {
+      "year": "2020",
+      "from": 2020,
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "국가보안법 시행과 한 교회의 계좌 동결",
+        "en": "The national security law and a church's frozen accounts",
+        "zh-TW": "《國安法》實施與一間教會的帳戶被凍結"
+      },
+      "text": {
+        "ko": "2020년 6월 30일 중국 전인대 상무위원회가 국가 분열·정권 전복·테러·외국 세력 결탁을 처벌하는 홍콩 국가보안법을 통과시켜 그날 시행됐다. 그해 12월 경찰은 2019년 시위 때 시위대를 도운 호린서북구교회(好鄰舍北區教會)의 HSBC 계좌 등 5개 계좌의 동결을 지시했다. 교회는 정치 보복이라고 반발했고, 경찰은 이 교회 계좌에 약 2,700만 홍콩달러가 들어왔는데 교회가 밝힌 모금액은 890만 홍콩달러였다며 돈세탁·사기 혐의로 2명을 체포했다. 가족과 영국에 머물던 천카이싱(陳凱興) 목사는 돌아가기가 안전하지 않다고 밝혔고, 경찰은 그와 아내의 체포영장을 냈다.",
+        "en": "On 30 June 2020 China's National People's Congress Standing Committee passed the Hong Kong national security law, which punishes secession, subversion, terrorism and collusion with foreign forces; it took effect the same day. That December police had five accounts frozen, including the HSBC account of Good Neighbour North District Church, which had helped protesters in 2019. The church called it political retaliation; police said the accounts had received about HK$27 million while the church had reported raising HK$8.9 million, and arrested two people for suspected money laundering and fraud. Pastor Roy Chan, in Britain with his family, said it was unsafe to return, and police issued warrants for him and his wife.",
+        "zh-TW": "2020年6月30日，全國人大常委會通過懲治分裂國家、顛覆國家政權、恐怖活動和勾結外國勢力的《香港國安法》，並於當天實施。同年12月，警方下令凍結包括好鄰舍北區教會在匯豐銀行帳戶在內的5個帳戶；該教會曾在2019年支援示威者。教會稱此為政治報復；警方則指相關帳戶收到約2,700萬港元，而教會公布的籌款額只有890萬港元，並以涉嫌洗錢及詐騙拘捕2人。與家人身在英國的陳凱興牧師表示回港並不安全，警方對他和妻子發出拘捕令。"
+      },
+      "sources": [
+        21,
+        22,
+        23
+      ]
+    }
+  ],
+  "issues": [
+    {
+      "asOf": "2025",
+      "tags": [
+        "statistics"
+      ],
+      "title": {
+        "ko": "개신교인 약 104만 명, 1,300개 회중",
+        "en": "About 1.04 million Protestants in 1,300 congregations",
+        "zh-TW": "約104萬基督新教信徒、1,300個堂會"
+      },
+      "text": {
+        "ko": "정부 연감(2025)은 기독교인을 약 140만 명, 그중 개신교인을 약 104만 명으로 보고, 30만 명 이상이 정기적으로 예배에 나오며 70여 개 교파의 중국어 회중이 1,300개라고 적었다(1997년 연감은 약 30만 명으로 집계해 기준이 다르다). 2021년 수치로는 인구의 17.2%가 개신교인이라고 밝힌 것으로 연구에 인용됐고, 퓨리서치센터는 2020년 기독교인(가톨릭 포함)을 인구의 18.7%로 추산했다.",
+        "en": "The 2025 government yearbook puts Christians at about 1.4 million, of whom about 1.04 million are Protestant; more than 300,000 attend services regularly, in 1,300 Chinese-speaking congregations of over 70 denominations (the 1997 yearbook counted about 300,000, on a different basis). A recent study cites 2021 figures in which 17.2% of the population identified as Protestant, and the Pew Research Center estimated Christians, Catholics included, at 18.7% of the population in 2020.",
+        "zh-TW": "2025年政府年報估計基督徒約140萬人，其中基督新教信徒約104萬人，超過30萬人定期參加崇拜，分屬70多個宗派、1,300個以中文聚會的堂會（1997年年報估計約30萬人，計算基準不同）。有研究引用2021年的數字，指17.2%的人口自認為基督新教信徒；皮尤研究中心則估計2020年基督徒（含天主教）占人口18.7%。"
+      },
+      "sources": [
+        1,
+        14,
+        29,
+        2
+      ]
+    },
+    {
+      "asOf": "2024",
+      "tags": [
+        "statistics"
+      ],
+      "title": {
+        "ko": "2024년 교회 조사: 현장 예배 26% 감소",
+        "en": "2024 church census: in-person worship down 26%",
+        "zh-TW": "2024年教會普查：實體崇拜減少26%"
+      },
+      "text": {
+        "ko": "홍콩교회갱신운동이 5년마다 하는 교회 조사의 여덟 번째 결과(2025년 3월 발표)에 따르면, 2024년 현장 예배 출석은 19만 7,935명으로 2019년의 26만 8,822명보다 26.4% 줄었고 2014년(30만 5,147명)보다도 적었다. 조사에는 중국어 교회 1,318곳 가운데 약 60%(778곳)가 응답했다. 온라인 예배 참여는 2만 6,326명이었다. 청년 출석은 4만 7,236명에서 3만 3,634명으로 줄었고, 5년간 세례자는 4만 6,487명으로 2019년 조사(6만 2,400명)보다 적었다. 최근 5년 사이 새 교회를 개척한 교회는 18곳뿐이었다.",
+        "en": "The eighth five-yearly church census by the Hong Kong Church Renewal Movement, released in March 2025, found in-person attendance of 197,935 in 2024, down 26.4% from 268,822 in 2019 and below 305,147 in 2014. About 60% (778) of 1,318 Chinese-speaking churches responded. Online participation was 26,326. Youth attendance fell from 47,236 to 33,634, baptisms over five years totalled 46,487 against 62,400 in the previous census, and only 18 churches planted a new congregation in the five years.",
+        "zh-TW": "香港教會更新運動每五年進行一次教會普查，第八次結果於2025年3月公布：2024年實體崇拜人數為19萬7,935人，比2019年的26萬8,822人減少26.4%，也低於2014年的30萬5,147人。1,318間中文堂會中約六成（778間）回覆。網上崇拜參與者為2萬6,326人。青少年出席人數由4萬7,236人降至3萬3,634人；五年間受洗人數為4萬6,487人，少於上次普查的6萬2,400人；過去五年只有18間教會開拓新堂。"
+      },
+      "sources": [
+        24,
+        25
+      ]
+    },
+    {
+      "asOf": "2026",
+      "tags": [
+        "statistics",
+        "mission"
+      ],
+      "title": {
+        "ko": "교인과 목회자의 이민, 해외의 홍콩인 교회",
+        "en": "Emigrating members and pastors, and Hong Kong churches abroad",
+        "zh-TW": "信徒與牧者移民，以及海外的香港人教會"
+      },
+      "text": {
+        "ko": "2024년 교회 조사에 따르면 지난 5년 동안 교인 4만 5,999명이 실제로 이민을 떠났고(이민 준비 중 6,219명), 이민 간 교인이 있는 교회는 85.1%였다. 이민으로 떠난 유급 목회자는 525명으로, 유급 목회자는 4,252명에서 3,492명으로, 담임 목회자가 없는 교회는 148곳에서 240곳으로 늘었다. 떠난 이들은 영국 등에서 새 회중을 꾸렸다. 영국에서는 2022년 무렵 18개월 사이 중국인 기독교 공동체가 적어도 17곳 새로 생겼고, 2026년 2월 영국 성공회는 홍콩인 신자를 돕는 전국 운영위원회를 만들었다.",
+        "en": "According to the 2024 church census, 45,999 church members emigrated in the previous five years (with 6,219 more preparing to), and 85.1% of churches had members who had left. 525 paid pastors emigrated; paid pastoral staff fell from 4,252 to 3,492, and congregations without a paid lead pastor rose from 148 to 240. Those who left have formed new congregations in Britain and elsewhere: at least 17 Chinese Christian communities were founded in Britain in the 18 months to late 2022, and in February 2026 the Church of England set up a national steering board to support Hong Kong Christians in its parishes.",
+        "zh-TW": "根據2024年教會普查，過去五年有4萬5,999名會友實際移民（另有6,219人準備移民），85.1%的教會有會友移居海外。因移民離港的受薪牧者有525人；受薪牧者由4,252人減至3,492人，沒有受薪主任牧師的堂會由148間增至240間。離港的信徒在英國等地建立新的會眾：截至2022年底前的18個月內，英國至少新成立了17個華人基督徒群體；2026年2月，英格蘭聖公會成立全國督導委員會，協助各堂區接待香港基督徒。"
+      },
+      "sources": [
+        24,
+        25,
+        26,
+        27
+      ]
+    },
+    {
+      "asOf": "2025",
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "국가보안법 이후의 교회와 국가",
+        "en": "Church and state after the national security law",
+        "zh-TW": "《國安法》之後的教會與國家"
+      },
+      "text": {
+        "ko": "정부는 기본법이 종교의 자유를 보장하며 여러 신앙이 공존한다고 밝힌다. 반면 프리덤하우스는 2025년 보고서에서 홍콩의 종교 자유를 4점 만점에 3점으로 평가하며, 일부 교회가 자기검열을 하고 정치적 견해를 가진 목회자나 설교를 피하며, 종교계 학교는 국가보안법 관련 수업을 해야 한다고 지적했다. 2022년 10월에는 개신교 목사 펑문윈(Garry Pang)이 법정에서 민주 운동가 재판 판결을 비판한 언행 등으로 선동 혐의 유죄를 받아 모두 13개월 형을 받았는데, 국가보안법 시행 뒤 선동죄로 수감된 첫 기독교 성직자로 보도됐다.",
+        "en": "The government states that the Basic Law guarantees religious freedom and that many faiths coexist. Freedom House, in its 2025 report, scored Hong Kong's religious freedom 3 out of 4, noting that some churches self-censor and avoid pastors and sermons with political views, and that religious schools must teach national-security lessons. In October 2022 the Protestant pastor Garry Pang Moon-yuen was convicted of sedition, partly for criticising a verdict against a democracy activist in court, and sentenced to 13 months in total; he was reported as the first Christian clergyman jailed for sedition since the security law.",
+        "zh-TW": "政府表示，《基本法》保障宗教自由，多種信仰在香港和諧共存。自由之家2025年的報告則給香港的宗教自由4分中的3分，指出部分教會自我審查，迴避持政治立場的牧者和講道，宗教學校也須教授與《國安法》有關的課程。2022年10月，基督新教牧師彭滿源（Garry Pang）因在法庭批評一宗民主派人士案件的判決等言行被裁定煽動罪成，合共判囚13個月，被報導為《國安法》實施後首位因煽動罪入獄的基督教神職人員。"
+      },
+      "sources": [
+        1,
+        28,
+        31
+      ]
+    },
+    {
+      "asOf": "2025",
+      "tags": [
+        "social"
+      ],
+      "title": {
+        "ko": "학교·병원·복지를 맡은 개신교계",
+        "en": "Protestant schools, hospitals and welfare",
+        "zh-TW": "基督新教辦學、醫療與福利服務"
+      },
+      "text": {
+        "ko": "정부 연감(2025)에 따르면 개신교계는 고등교육기관 5곳과 탁아소 130곳, 유치원 260곳, 초등학교 206곳, 중등학교 180곳을 운영한다. 신학교·성경학교도 30곳이 넘는다. 병원 8곳과 병원 원목실 52곳, 사회복지 기관 160곳이 가족·청소년 센터 130여 곳, 노인 센터·요양원 182곳, 약물 중독자·장애인 재활 센터 약 60곳을 운영한다. 1997년 연감의 중등학교 144곳, 초등학교 192곳보다 늘었다.",
+        "en": "According to the 2025 government yearbook, Protestant bodies run five tertiary institutions, 130 nurseries, 260 kindergartens, 206 primary and 180 secondary schools, as well as more than 30 theological seminaries and Bible schools. They run eight hospitals and 52 hospital chaplaincies, and 160 social welfare organisations operate over 130 family and youth centres, 182 elderly centres and care homes and about 60 rehabilitation centres for drug users and disabled people. In 1997 the yearbook had counted 144 secondary and 192 primary schools.",
+        "zh-TW": "根據2025年政府年報，基督新教團體開辦5所專上院校、130間幼兒園、260間幼稚園、206所小學和180所中學，另有30多間神學院及聖經學院。它們營辦8間醫院和52個醫院院牧事工；160個社會福利機構營運130多個家庭及青少年中心、182間長者中心及安老院，以及約60個戒毒及殘疾人士康復中心。1997年年報所列的中學和小學分別為144所和192所。"
+      },
+      "sources": [
+        1,
+        2
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "Hong Kong Yearbook 2025, Chapter 7: Home and Youth Affairs (Religion)",
+      "publisher": "Government of the Hong Kong SAR, Information Services Department",
+      "url": "https://www.yearbook.gov.hk/2025/en/pdf/E07.pdf",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 2,
+      "title": "Hong Kong 1997, Chapter 21: The Protestant Community",
+      "publisher": "Government of the Hong Kong SAR (Hong Kong Yearbook 1997)",
+      "url": "https://www.yearbook.gov.hk/1997/ch21/e21c.htm",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 3,
+      "title": "Christianity in Hong Kong",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Christianity_in_Hong_Kong",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 4,
+      "title": "Legge, James (1815-1897) (Ralph R. Covell, Biographical Dictionary of Christian Missions)",
+      "publisher": "Boston University School of Theology, History of Missiology",
+      "url": "https://www.bu.edu/missiology/missionary-biography/l-m/legge-james-1815-1897",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 5,
+      "title": "Our Story",
+      "publisher": "Union Church Hong Kong",
+      "url": "https://unionchurchhk.org/about-us/our-story",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 6,
+      "title": "The Chinese Union",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/The_Chinese_Union",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 7,
+      "title": "From Basel Mission to Tsung Tsin Mission: The Unchanged Vision of Evangelism (Grace Zhi)",
+      "publisher": "China Christian Daily (2024-02-06)",
+      "url": "https://chinachristiandaily.com/news/church-ministries/2024-02-06/from-basel-mission-to-tsung-tsin-mission-the-unchanged-vision-of-evangelism-13722",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 8,
+      "title": "Lutheran Church of China",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Lutheran_Church_of_China",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 9,
+      "title": "A Historical Tour",
+      "publisher": "St John's Cathedral, Hong Kong",
+      "url": "https://www.stjohnscathedral.org.hk/Page.aspx?id=294",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 10,
+      "title": "St John's Cathedral (Hong Kong)",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/St_John%27s_Cathedral_(Hong_Kong)",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 11,
+      "title": "Daoji Mission House / To Tsai Church 道濟會堂 - 75 Hollywood Road (quoting the Antiquities and Monuments Office's Sheung Wan trail)",
+      "publisher": "Gwulo: Old Hong Kong",
+      "url": "https://gwulo.com/node/21998",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 12,
+      "title": "Hop Yat Church",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Hop_Yat_Church",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 13,
+      "title": "Hong Kong Chinese Christian Churches Union",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Hong_Kong_Chinese_Christian_Churches_Union",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 14,
+      "title": "Growing with the Exodus, Influencing the Communities: A Social History of the Protestant Churches and the Daily Life of Hong Kong in the Latter Half of the Twentieth Century (Chen Haocheng, PhD thesis)",
+      "publisher": "The Hong Kong Polytechnic University (2025)",
+      "url": "https://theses.lib.polyu.edu.hk/bitstream/200/13733/3/8174.pdf",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 15,
+      "title": "Hong Kong Christian Council",
+      "publisher": "Yale University Library",
+      "url": "https://web.library.yale.edu/print/book/export/html/2648",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 16,
+      "title": "Li Tim-Oi",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Li_Tim-Oi",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 17,
+      "title": "Joyce Bennett (priest)",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Joyce_Bennett_(priest)",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 18,
+      "title": "The Basic Law, Chapter III: Fundamental Rights and Duties of the Residents (Article 32)",
+      "publisher": "Government of the Hong Kong SAR, Constitutional and Mainland Affairs Bureau",
+      "url": "https://www.basiclaw.gov.hk/en/basiclaw/chapter3.html",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 19,
+      "title": "The Basic Law, Chapter VI: Education, Science, Culture, Sports, Religion, Labour and Social Services (Articles 141, 148)",
+      "publisher": "Government of the Hong Kong SAR, Constitutional and Mainland Affairs Bureau",
+      "url": "https://www.basiclaw.gov.hk/en/basiclaw/chapter6.html",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 20,
+      "title": "Hong Kong Sheng Kung Hui",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Hong_Kong_Sheng_Kung_Hui",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 21,
+      "title": "2020 Hong Kong national security law",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/2020_Hong_Kong_national_security_law",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 22,
+      "title": "HK church that helped protestors says its bank account got frozen without justification",
+      "publisher": "The Standard (Hong Kong, 2020-12-08)",
+      "url": "https://www.thestandard.com.hk/news/article/160612/HK-church-that-helped-protestors-says-its-bank-account-got-frozen-without-justification",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 23,
+      "title": "Two held after church raid linked to fraud laundering",
+      "publisher": "The Standard (Hong Kong, 2020-12-09)",
+      "url": "https://www.thestandard.com.hk/news/article/25528/Two-held-after-church-raid-linked-to-fraud-laundering",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 24,
+      "title": "When the Church Stands Low (to Rise Again) (translation of a reflection by Nelson Leung, General Secretary of the Hong Kong Church Renewal Movement)",
+      "publisher": "ChinaSource (2025-05-02)",
+      "url": "https://chsource.org/articles/when-the-church-stands-low-to-rise-again/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 25,
+      "title": "Pastors Press on After 46,000 Churchgoers Leave Hong Kong (Joyce Wu)",
+      "publisher": "Christianity Today (2025-05-21)",
+      "url": "https://www.christianitytoday.com/?p=329626",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 26,
+      "title": "British Chinese survey: Hong Kong churches (Isabel Ong)",
+      "publisher": "Christianity Today (2022-10-08)",
+      "url": "https://www.christianitytoday.com/2022/10/british-chinese-survey-hong-kong-churches",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 27,
+      "title": "National drive to welcome Hong Kong Christians in churches launched",
+      "publisher": "Church of England Diocese of Oxford (2026-02-25)",
+      "url": "https://www.oxford.anglican.org/news/national-drive-to-welcome-hong-kong-christians-in-churches-launched/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 28,
+      "title": "Hong Kong: Freedom in the World 2025 Country Report",
+      "publisher": "Freedom House",
+      "url": "https://freedomhouse.org/country/hong-kong/freedom-world/2025",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 29,
+      "title": "Religious composition of Hong Kong, 2020 and projections",
+      "publisher": "Pew Research Center",
+      "url": "https://www.pewresearch.org/future-of-world-religions/country/hong-kong.md",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 30,
+      "title": "Delegates' Version",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Delegates%27_Version",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 31,
+      "title": "Protestant pastor is first Christian clergy imprisoned on charges of sedition in Hong Kong (Anugrah Kumar)",
+      "publisher": "The Christian Post (2022-10-30)",
+      "url": "https://www.christianpost.com/world/protestant-pastor-imprisoned-on-charges-of-sedition-in-hong-kong.html",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 32,
+      "title": "Hong Kong Christian Council",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Hong_Kong_Christian_Council",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 33,
+      "title": "Diocese of Hong Kong and Macao",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Diocese_of_Hong_Kong_and_Macao",
+      "accessed": "2026-12-08"
+    }
+  ]
+}
