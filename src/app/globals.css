@@ -3268,3 +3268,26 @@ body:has(.site-header) .site-tools { top: auto; bottom: 16px; }
   .church-home { padding: 20px 16px 48px; }
   .church-home__intro { margin: 32px 0 22px; }
 }
+
+/* /church globe (.omc/plans/church-globe.md) */
+.church-globe { position: relative; margin: 0 0 28px; }
+.church-globe__map { height: clamp(380px, 68vh, 620px); border: 1px solid #e3e9f2; border-radius: 16px; background: #fff; overflow: hidden; }
+.church-globe__pick { position: absolute; z-index: 2; top: 14px; left: 14px; display: flex; gap: 6px; max-width: calc(100% - 80px); }
+.church-globe__pick select, .church-globe__pick button { min-height: 38px; border: 1px solid #d5e0ef; border-radius: 10px; background: #fff; color: #12233f; font: inherit; font-size: 14px; box-shadow: 0 2px 10px #182c4c12; }
+.church-globe__pick select { min-width: 0; padding: 0 30px 0 12px; }
+.church-globe__pick button { flex: none; padding: 0 14px; border-color: #2865c5; background: #2865c5; color: #fff; font-weight: 600; cursor: pointer; }
+.church-globe__pick button[aria-disabled="true"] { border-color: #d5e0ef; background: #eef2f8; color: #8193ad; cursor: default; }
+@media (max-width: 700px) { .church-globe__pick { max-width: calc(100% - 28px); } }
+.church-globe__placeholder { position: absolute; inset: 0 0 auto; height: clamp(380px, 68vh, 620px); display: grid; place-items: center; align-content: center; gap: 14px; pointer-events: none; }
+.church-globe__placeholder span { width: min(60%, 52vh, 420px); aspect-ratio: 1; border-radius: 50%; background: radial-gradient(circle at 35% 30%, #f3f7fe, #dde8f8 70%); box-shadow: inset 0 0 0 1px #d2def0; animation: home-globe-pulse 1.6s ease-in-out infinite; }
+.church-globe__placeholder p, .church-globe__failed { margin: 0; color: #6a80a3; font-size: 13px; }
+.church-globe__failed { position: absolute; top: 50%; left: 0; right: 0; text-align: center; }
+.church-globe__legend { display: flex; flex-wrap: wrap; gap: 6px 18px; margin: 10px 2px 0; color: #555; font-size: 13px; }
+.church-globe__legend > span { display: inline-flex; align-items: center; gap: 7px; }
+.church-globe__key { flex: none; width: 12px; height: 12px; border: 1px solid #5d8bd0; border-radius: 3px; background: #8fb3ec; }
+.church-globe__key--church { width: 8px; height: 8px; border: 0; border-radius: 50%; background: #14213d; }
+@media (prefers-reduced-motion: reduce) { .church-globe__placeholder span { animation: none; } }
+@media (max-width: 700px) {
+  .church-globe__map, .church-globe__placeholder { height: clamp(320px, 58vh, 460px); }
+  .church-globe .maplibregl-ctrl-top-right { display: none; }
+}

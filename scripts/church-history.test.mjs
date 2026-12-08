@@ -91,3 +91,20 @@ test("church history: the country list has unique codes and page names", () => {
   assert.deepEqual(["kr", "tw", "fr"].map((iso) => list.find((country) => country.iso === iso).slug), ["korea", "taiwan", "france"]);
   assert.ok(!list.some((country) => country.slug === "history"), "/church/history is the world timeline");
 });
+
+test("church globe: every country has an outline in world.json or a dot (src/lib/church-globe.ts)", () => {
+  const world = JSON.parse(readFileSync(new URL("../public/assets/world.json", import.meta.url), "utf8"));
+  const codes = world.map((shape) => shape.i).filter(Boolean);
+  assert.equal(new Set(codes).size, codes.length, "one outline per code");
+  const globe = readFileSync(new URL("../src/lib/church-globe.ts", import.meta.url), "utf8");
+  const small = JSON.parse(globe.match(/SMALL_COUNTRIES: Record<string, \[number, number\]> = (\{[^}]*\})/)[1]);
+  for (const [iso, [longitude, latitude]] of Object.entries(small)) assert.ok(Math.abs(longitude) <= 180 && Math.abs(latitude) <= 90, iso);
+  const list = JSON.parse(readFileSync(new URL("../content/church-history/countries.json", import.meta.url), "utf8"));
+  assert.deepEqual(list.filter((country) => !codes.includes(country.iso) && !small[country.iso]).map((country) => country.iso), []);
+  // Seoul and Taipei sit inside their own outlines (the codes follow the file's order).
+  const inside = ([x, y], ring) => { let hit = false; for (let i = 0, j = ring.length - 1; i < ring.length; j = i++) { const [xi, yi] = ring[i], [xj, yj] = ring[j]; if ((yi > y) !== (yj > y) && x < (xj - xi) * (y - yi) / (yj - yi) + xi) hit = !hit; } return hit; };
+  for (const [iso, point] of [["kr", [127.0, 37.55]], ["tw", [121.55, 25.05]], ["fr", [2.35, 48.85]], ["us", [-77.05, 38.9]]]) {
+    const shape = world.find((item) => item.i === iso);
+    assert.ok((shape.t === "Polygon" ? [shape.c] : shape.c).some((polygon) => inside(point, polygon[0])), iso);
+  }
+});

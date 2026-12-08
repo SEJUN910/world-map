@@ -14,7 +14,7 @@ import { eventPath, type FestivalEvent } from "@/lib/events";
 import { EventPosterDialog } from "./event-poster-dialog";
 import type { MapBounds } from "@/lib/discovery-filters";
 import { CATEGORY_COLORS, EVENT_CATEGORIES, type EventCategory } from "@/lib/event-categories";
-import { BASEMAP_ATTACH_ZOOM, BASEMAP_BACKGROUND, BASEMAP_FADE, BASEMAP_GLYPHS, BASEMAP_LABEL_LAYERS, BASEMAP_SOURCE, LOCAL_IDEOGRAPH_FONTS, basemapLayers, basemapSource, fadeOut, labelField, BASEMAP_CREDITS } from "@/lib/map-style";
+import { BASEMAP_ATTACH_ZOOM, BASEMAP_BACKGROUND, BASEMAP_FADE, BASEMAP_GLYPHS, BASEMAP_LABEL_LAYERS, BASEMAP_SOURCE, LOCAL_IDEOGRAPH_FONTS, basemapLayers, basemapSource, fadeOut, globeZoom, labelField, BASEMAP_CREDITS } from "@/lib/map-style";
 
 // Changing `nonce` re-centres the map on the coordinates, even for the same event.
 // zoom: exact zoom to fly to (e.g. "near me"); otherwise at least 10.
@@ -30,10 +30,6 @@ const clusterColor = ["case", ...EVENT_CATEGORIES.flatMap((category) => [[">=", 
 const clusterProperties: Record<string, unknown> = Object.fromEntries(EVENT_CATEGORIES.map((category) => [category, ["+", ["case", ["==", ["get", "category"], category], 1, 0]]]));
 type Coordinates = { latitude: number; longitude: number };
 type Props = ({ points: EventMapPoint[]; fitToPoints?: boolean; point?: never; onPick?: never } | { points?: never; fitToPoints?: never; point: Coordinates | null; onPick: (point: Coordinates) => void }) & { country?: CountryCode; overview?: boolean; onReady?: (focusCountry: (country: CountryCode) => void) => void; onCountryFocused?: () => void; onSelectEvents?: (ids: string[]) => void; onSelectGroup?: (ids: string[]) => void; selectedEventId?: string; onViewportChange?: (bounds: MapBounds, userChanged: boolean) => void; onEventHighlight?: (id: string | null) => void; highlightedId?: string | null; onCountryClick?: (country: CountryCode) => void; focusTarget?: MapFocusTarget | null; onLocate?: () => void; locating?: boolean; userLocation?: Position | null; /** Country pages: the day the weather layer shows (it gets a toggle button). */ weatherDay?: string };
-
-function globeZoom(element: HTMLElement) {
-  return Math.log2(Math.min(element.clientWidth * 0.8, element.clientHeight * 0.65, 740) * Math.PI / 512);
-}
 
 function collection(points: EventMapPoint[]): FeatureCollection<Point> {
   return {

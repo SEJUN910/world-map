@@ -7,6 +7,10 @@ import type { Locale } from "./i18n";
 
 export const OPENFREEMAP_ORIGIN = "https://tiles.openfreemap.org";
 export const BASEMAP_SOURCE = "basemap-vector";
+/** The zoom that shows the whole globe in this element, `height` of it tall at most (the home globe and the /church globe). */
+export function globeZoom(element: HTMLElement, height = 0.65) {
+  return Math.log2(Math.min(element.clientWidth * 0.8, element.clientHeight * height, 740) * Math.PI / 512);
+}
 export const BASEMAP_GLYPHS = `${OPENFREEMAP_ORIGIN}/fonts/{fontstack}/{range}.pbf`;
 // Hangul and CJK ideographs are drawn with the device's fonts, so they never
 // depend on remote glyph ranges (which would also be large).

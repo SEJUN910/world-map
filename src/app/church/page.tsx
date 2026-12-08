@@ -2,14 +2,17 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { unstable_cache } from "next/cache";
 import { BrandSwitch } from "@/components/brand-switch";
-import { CONTINENT_LABELS, CONTINENTS, churchCountryPath, churchHistory, countryName, historyCountry, historyIsos } from "@/lib/church-history";
+import { ChurchGlobe } from "@/components/church-globe";
+import type { GlobeCountry } from "@/lib/church-globe";
+import { CONTINENT_LABELS, CONTINENTS, churchCountryPath, churchHistory, countryName, hasChurchMap, historyCountry, historyIsos } from "@/lib/church-history";
 import { CHURCH_COUNTRIES, CHURCH_HOME, CHURCH_PATHS, churchBrand, type ChurchCountry } from "@/lib/churches";
 import { publicClient } from "@/lib/event-repository";
 import { getLocale, getTranslations } from "@/lib/i18n/server";
 import { localizedPath, pageMetadata } from "@/lib/seo";
 
-// LukeMap Church home (.omc/plans/christian-map.md): a card per church-map country, the world
-// timeline and every country's history by continent (.omc/plans/church-history-world.md).
+// LukeMap Church home (.omc/plans/christian-map.md): the globe of countries with a history
+// (.omc/plans/church-globe.md), then a card per church-map country, the world timeline and every
+// country's history by continent (.omc/plans/church-history-world.md).
 export const dynamic = "force-dynamic";
 
 // Church counts change weekly (import) or on an approval: an hour is fine.
@@ -35,12 +38,19 @@ export default async function ChurchHome() {
   const [t, locale] = await Promise.all([getTranslations(), getLocale()]);
   const counts = await churchCounts().catch(() => null);
   const histories = historyIsos();
+  // Sorted here, so the globe's country list is the same on the server and in the browser.
+  const byName = new Intl.Collator(locale).compare;
+  const globe: GlobeCountry[] = [...new Set<string>([...histories, ...CHURCH_COUNTRIES])].map((iso) => ({
+    iso, name: countryName(iso, locale), path: localizedPath(churchCountryPath(iso), locale), history: histories.includes(iso),
+    ...(hasChurchMap(iso) ? { churches: localizedPath(CHURCH_PATHS[iso], locale, { tab: "churches" }) } : {}),
+  })).sort((a, b) => byName(a.name, b.name));
   return <main id="main" className="church-home">
     <header className="home-masthead church-home__masthead"><BrandSwitch current="church" /></header>
     <section className="church-home__intro">
       <h1>{t("나라별 교회 역사와 교회 지도")}</h1>
       <p>{t("그 나라에 복음이 어떻게 들어왔고 지금 교회는 어떤지 읽고, 지도에서 가까운 교회를 찾아보세요.")}</p>
     </section>
+    <ChurchGlobe countries={globe} />
     <ul className="church-home__countries">
       {CHURCH_COUNTRIES.map((country) => {
         const history = churchHistory(country, locale);

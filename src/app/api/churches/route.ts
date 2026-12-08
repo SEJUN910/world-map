@@ -20,11 +20,14 @@ const load = unstable_cache(async (country: ChurchCountry): Promise<ChurchRow[]>
 }, ["churches-by-country-v3"], { revalidate: 3600, tags: ["churches"] });
 
 export async function GET(request: Request) {
-  const country = new URL(request.url).searchParams.get("country");
+  const search = new URL(request.url).searchParams;
+  const country = search.get("country");
   if (!CHURCH_COUNTRIES.includes(country as ChurchCountry)) return NextResponse.json({ error: "country" }, { status: 400 });
   try {
     const rows = await load(country as ChurchCountry);
-    return NextResponse.json(rows, { headers: { "Cache-Control": "public, max-age=60, s-maxage=600, stale-while-revalidate=3600" } });
+    // ?shape=points: only [longitude, latitude] (about 100 m), for the dots on the /church globe.
+    const body = search.get("shape") === "points" ? rows.map((row) => [Math.round(row[4] * 1000) / 1000, Math.round(row[3] * 1000) / 1000]) : rows;
+    return NextResponse.json(body, { headers: { "Cache-Control": "public, max-age=60, s-maxage=600, stale-while-revalidate=3600" } });
   } catch (error) {
     console.error(error);
     return NextResponse.json({ error: "unavailable" }, { status: 503 });
