@@ -1,0 +1,437 @@
+{
+  "country": "bn",
+  "status": "published",
+  "updated": "2026-12-08",
+  "firstYear": 1931,
+  "title": {
+    "ko": "브루나이 개신교 역사",
+    "en": "History of Protestantism in Brunei",
+    "zh-TW": "汶萊基督新教歷史"
+  },
+  "summary": {
+    "ko": "보르네오 성공회 선교의 한 자락으로 시작된 브루나이의 작은 성공회 교회들과 학교, 이슬람 국가 체제와 샤리아 형법 아래에서 등록된 개신교회가 세 곳뿐인 오늘의 상황까지 브루나이 개신교의 흐름을 정리했습니다.",
+    "en": "Brunei's Protestant story: small Anglican churches and a school born of the Borneo Anglican mission, and a community that today has only three registered Protestant churches under an Islamic state and its Syariah Penal Code.",
+    "zh-TW": "從婆羅洲聖公會宣教延伸而來的幾間小型聖公會教會與學校，到伊斯蘭國家體制與伊斯蘭刑法下、全國只有三間登記在案的基督新教教會的今日處境，整理汶萊基督新教的發展。"
+  },
+  "overview": {
+    "ko": [
+      "브루나이의 개신교는 1848년 사라왁에 들어온 영국 성공회 보르네오 선교에서 갈라져 나왔다. 브루나이는 1855년에 생긴 라부안·사라왁 교구에 속했고, 1930년대에 브루나이에도 성공회 교회가 세워졌다. 영국 보호령 시절의 성공회 교회들은 학교와 함께 주로 외국인 공동체를 섬겼다. 이웃 사라왁에서 크게 자란 감리교와 보르네오복음교회(SIB)는 브루나이에서는 법적 지위를 얻지 못했다.",
+      "1959년 헌법은 이슬람을 국교로 정했고, 1984년 독립 때 '말레이 이슬람 군주제(MIB)'가 국가 이념으로 선포됐다. 기독교는 허용되지만 이슬람 외 종교의 전도는 금지되며, 2000~2001년에는 기독교인들이 국내치안법으로 구금되기도 했다. 2014년부터 단계적으로 시행된 샤리아 형법은 2019년 전면 시행되어 무슬림에게 다른 종교를 전하는 일을 처벌 대상으로 삼았다.",
+      "2021년 인구주택총조사에서 기독교인은 인구의 6.7%였고, 연구자들은 개신교인을 인구의 4% 정도로 본다. 정식 등록된 교회는 식민지 시대에 등록한 여섯 곳뿐이며 그 가운데 개신교회 세 곳은 모두 성공회다. 오순절·복음주의 계열의 새 회중은 성공회 교회 건물을 빌리거나 회사·단체 형태로 모인다."
+    ],
+    "en": [
+      "Protestantism in Brunei grew out of the Anglican mission to Borneo that reached Sarawak in 1848. Brunei fell within the diocese of Labuan and Sarawak created in 1855, and by the 1930s Anglican churches had been built in Brunei too. In the era of British administration these churches, together with their schools, served mainly the expatriate community. The Methodist church and the Borneo Evangelical Church (SIB), which grew strongly in neighbouring Sarawak, never gained legal standing in Brunei.",
+      "The 1959 constitution made Islam the state religion, and at independence in 1984 the 'Malay Islamic Monarchy' (MIB) was declared the national philosophy. Christianity is permitted, but propagating any religion other than Islam is not, and in 2000–2001 Christians were detained under the Internal Security Act. The Syariah Penal Code, introduced in phases from 2014 and fully in force from 2019, made it an offence to propagate other religions to Muslims.",
+      "In the 2021 census Christians were 6.7% of the population, and researchers put Protestants at about 4%. Only six churches hold registration, all of it obtained in the colonial era, and the three Protestant ones are all Anglican. Newer evangelical and Pentecostal congregations meet in Anglican church buildings or register as companies or societies."
+    ],
+    "zh-TW": [
+      "汶萊的基督新教源自1848年抵達砂拉越的英國聖公會婆羅洲宣教。汶萊隸屬1855年設立的納閩與砂拉越教區，到了1930年代，汶萊境內也建起了聖公會教堂。在英國管治時期，這些教會連同附設學校主要服務外籍人士社群。在鄰近的砂拉越大幅成長的衛理公會與婆羅洲福音教會（SIB），在汶萊都未取得合法地位。",
+      "1959年憲法將伊斯蘭教定為國教，1984年獨立時又宣布「馬來伊斯蘭君主制」（MIB）為國家理念。基督教雖獲准存在，但禁止傳播伊斯蘭教以外的宗教；2000至2001年間，曾有基督徒依《國內安全法》遭到拘留。2014年起分階段實施的伊斯蘭刑法於2019年全面生效，向穆斯林傳播其他宗教成為刑事罪行。",
+      "在2021年人口普查中，基督徒占人口的6.7%，研究者估計基督新教徒約占人口4%。全國只有六間教會持有登記，都是在殖民時期取得的，其中三間基督新教教會全屬聖公會。較新的福音派與五旬節派會眾則借用聖公會教堂聚會，或以公司、社團名義登記。"
+    ]
+  },
+  "events": [
+    {
+      "year": "1848–1855",
+      "from": 1848,
+      "to": 1855,
+      "tags": [
+        "mission"
+      ],
+      "title": {
+        "ko": "보르네오 성공회 선교와 라부안 교구",
+        "en": "The Anglican mission to Borneo and the diocese of Labuan",
+        "zh-TW": "婆羅洲聖公會宣教與納閩教區"
+      },
+      "text": {
+        "ko": "1846년 영국에서 결성된 보르네오 교회 선교회가 보낸 성공회 선교사들은 사라왁 왕 제임스 브룩의 초청으로 1848년 6월 29일 사라왁에 도착했다. 1855년 라부안·사라왁 교구가 세워지자 브루나이도 그 관할에 들어갔고, 이후 1948년까지 이 교구에 속했다.",
+        "en": "Anglican missionaries sent by the Borneo Church Mission, founded in England in 1846, arrived in Sarawak on 29 June 1848 at the invitation of its Rajah, James Brooke. When the diocese of Labuan and Sarawak was created in 1855, Brunei came within it, and it remained part of that diocese until 1948.",
+        "zh-TW": "1846年在英國成立的婆羅洲教會宣教會所差派的聖公會宣教士，應砂拉越拉惹詹姆斯・布魯克之邀，於1848年6月29日抵達砂拉越。1855年納閩與砂拉越教區設立後，汶萊也納入其轄區，直到1948年都隸屬這個教區。"
+      },
+      "sources": [
+        1,
+        2
+      ]
+    },
+    {
+      "year": "1931–1937",
+      "from": 1931,
+      "to": 1937,
+      "tags": [
+        "founding"
+      ],
+      "title": {
+        "ko": "브루나이에 세워진 성공회 교회",
+        "en": "An Anglican church is built in Brunei",
+        "zh-TW": "汶萊建起聖公會教堂"
+      },
+      "text": {
+        "ko": "1920년대 이웃 사라왁 미리의 유전 개발로 유럽인과 중국인 노동자가 늘자 성공회는 1926년부터 그곳에 사제를 보냈다. 영국 해외복음선교회(SPG)의 공식 역사는 노엘 허드슨 주교 재임기(1931~1937)에 브루나이와 림방, 미리에 교회가 세워졌다고 기록한다. 이 교회들은 영국 보호령 시기 학교와 함께 주로 외국인 공동체를 위해 세워졌다.",
+        "en": "As the oil wells at Miri in neighbouring Sarawak drew European and Chinese workers in the 1920s, the Anglican church posted a priest there from 1926. The official history of the Society for the Propagation of the Gospel records that during Bishop Noel Hudson's episcopate (1931–1937) churches were built at Brunei, Limbang and Miri. Such churches were set up, alongside mission schools, mainly to serve the expatriate community under British administration.",
+        "zh-TW": "1920年代，鄰近砂拉越美里的油田開發吸引了歐洲與華人勞工，聖公會自1926年起派駐牧師。英國海外福音宣教會（SPG）的官方史記載，在諾埃爾・赫德森主教任內（1931–1937），汶萊、林夢和美里都建起了教堂。這些教會與宣教學校一同設立，主要服務英國管治時期的外籍人士社群。"
+      },
+      "sources": [
+        3,
+        1
+      ]
+    },
+    {
+      "year": "1949–1962",
+      "from": 1949,
+      "to": 1962,
+      "tags": [
+        "founding"
+      ],
+      "title": {
+        "ko": "보르네오 교구에서 쿠칭 교구로, 성 앤드루 교회",
+        "en": "From the diocese of Borneo to the diocese of Kuching; St Andrew's Church",
+        "zh-TW": "從婆羅洲教區到古晉教區；聖安德烈堂"
+      },
+      "text": {
+        "ko": "일본 점령기(1941~1945)에 교구의 선교사들이 억류된 뒤, 1949년 12월 교구는 '보르네오 교구'로 이름을 바꿨고 브루나이의 새 유전 지대는 사제를 급히 필요로 하는 곳으로 꼽혔다. 반다르스리브가완의 성 앤드루 교회 현 건물은 세 번째 예배당으로, 1950년 11월 30일 성 앤드루 축일에 봉헌됐다고 한다. 1962년 8월 13일 브루나이는 새로 구성된 쿠칭 교구에 속하게 됐고, 2024년 5월 12일 교구 안에 브루나이 대부제구가 따로 세워졌다.",
+        "en": "After the Japanese occupation (1941–1945), when the diocese's missionaries were interned, the diocese took the name 'Borneo' in December 1949, and Brunei's new oilfields were among the places said to need European priests urgently. The present St Andrew's Church in Bandar Seri Begawan is described as the third church built for the congregation and was consecrated on St Andrew's Day, 30 November 1950. On 13 August 1962 Brunei became part of the newly constituted diocese of Kuching, within which an Archdeaconry of Negara Brunei Darussalam was established on 12 May 2024.",
+        "zh-TW": "日本占領時期（1941–1945）教區宣教士遭到拘禁；1949年12月，教區改稱「婆羅洲教區」，汶萊的新油田被列為急需歐籍牧師的地區之一。斯里巴加灣市聖安德烈堂的現今建築據稱是該會眾的第三座教堂，於1950年11月30日聖安德烈節祝聖。1962年8月13日，汶萊歸入新組成的古晉教區；2024年5月12日，教區內另設汶萊會吏長區。"
+      },
+      "sources": [
+        3,
+        4,
+        2
+      ],
+      "image": {
+        "file": "File:St. Andrew's Church in Brunei.jpg",
+        "alt": {
+          "ko": "반다르스리브가완의 성 앤드루 성공회 교회 (2019년)",
+          "en": "St Andrew's Anglican Church in Bandar Seri Begawan (2019)",
+          "zh-TW": "斯里巴加灣市的聖安德烈堂（聖公會，2019年）"
+        },
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/St._Andrew%27s_Church_in_Brunei.jpg/960px-St._Andrew%27s_Church_in_Brunei.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:St._Andrew%27s_Church_in_Brunei.jpg",
+        "width": 640,
+        "height": 479,
+        "author": "Mx. Granger",
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+      }
+    },
+    {
+      "year": "1956–1964",
+      "from": 1956,
+      "to": 1964,
+      "tags": [
+        "social"
+      ],
+      "title": {
+        "ko": "브루나이 첫 성공회 학교, 성 앤드루 학교",
+        "en": "St Andrew's School, Brunei's first Anglican school",
+        "zh-TW": "汶萊第一所聖公會學校：聖安德烈學校"
+      },
+      "text": {
+        "ko": "폴 청언시옹(Paul Chong En Siong) 참사회 사제가 학생 70명, 교사 3명으로 초등학교를 열었는데, 이것이 브루나이 최초의 성공회 학교다. 개교 연도는 1956년 1월(위키백과)과 1957년 1월(학교 홈페이지)로 자료마다 다르다. 학교는 1964년까지 교회 사제관에서 수업하다가 옹킴키가 기증한 지금의 부지로 옮겼고, 지금도 성공회가 운영한다.",
+        "en": "Canon Paul Chong En Siong opened a primary school with 70 pupils and three teachers, Brunei's first Anglican school. Sources differ on the date: January 1956 (Wikipedia) or January 1957 (the school's own website). The school met in a church vicarage until 1964, when it moved to its present site donated by Ong Kim Kee; it is still run by the Anglican Church.",
+        "zh-TW": "法政牧師 Paul Chong En Siong以70名學生、3名教師創辦一所小學，這是汶萊第一所聖公會學校。創校時間說法不一：維基百科作1956年1月，學校官網作1957年1月。學校在教會牧師住宅上課到1964年，之後遷往 Ong Kim Kee 捐贈的現址，至今仍由聖公會經營。"
+      },
+      "sources": [
+        5,
+        6
+      ],
+      "image": {
+        "file": "File:St. Andrew's School, Brunei.jpg",
+        "alt": {
+          "ko": "반다르스리브가완의 성 앤드루 학교 (2019년)",
+          "en": "St Andrew's School in Bandar Seri Begawan (2019)",
+          "zh-TW": "斯里巴加灣市的聖安德烈學校（2019年）"
+        },
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/St._Andrew%27s_School%2C_Brunei.jpg/960px-St._Andrew%27s_School%2C_Brunei.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:St._Andrew%27s_School,_Brunei.jpg",
+        "width": 640,
+        "height": 479,
+        "author": "Mx. Granger",
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+      }
+    },
+    {
+      "year": "1959–1984",
+      "from": 1959,
+      "to": 1984,
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "이슬람 국교와 '말레이 이슬람 군주제'",
+        "en": "Islam as state religion and the 'Malay Islamic Monarchy'",
+        "zh-TW": "伊斯蘭國教與「馬來伊斯蘭君主制」"
+      },
+      "text": {
+        "ko": "1959년 제정된 브루나이 헌법은 이슬람을 국교로 정하면서도 제3조 1항에서 다른 종교의 평화로운 신앙생활을 허용했다. 1984년 독립 때 '말레이 이슬람 군주제(MIB)'가 국가 이념으로 선포됐고, 술탄은 이슬람의 수장이 됐다. 이슬람 외 종교의 전도는 금지되며, 오늘날 등록된 교회는 모두 식민지 시대에 등록을 받은 곳들이다.",
+        "en": "The 1959 constitution made Islam the state religion while Article 3(1) allowed other religions to be practised in peace. At independence in 1984 the 'Malay Islamic Monarchy' (Melayu Islam Beraja, MIB) was declared the national philosophy, with the Sultan as head of the Islamic faith. Proselytising for religions other than Islam is forbidden, and every church that holds registration today obtained it in the colonial era.",
+        "zh-TW": "1959年制定的汶萊憲法將伊斯蘭教定為國教，同時以第3條第1項允許其他宗教和平地奉行。1984年獨立時，「馬來伊斯蘭君主制」（MIB）被宣布為國家理念，蘇丹為伊斯蘭信仰的領袖。伊斯蘭教以外的宗教不得傳教，今天持有登記的教會都是在殖民時期取得登記的。"
+      },
+      "sources": [
+        1,
+        14
+      ]
+    },
+    {
+      "year": "2000–2001",
+      "from": 2000,
+      "to": 2001,
+      "tags": [
+        "persecution"
+      ],
+      "title": {
+        "ko": "국내치안법에 따른 기독교인 구금",
+        "en": "Christians detained under the Internal Security Act",
+        "zh-TW": "基督徒依《國內安全法》遭拘留"
+      },
+      "text": {
+        "ko": "2000년 12월부터 2001년 1월 사이 기독교인 7명이 '사교 활동' 혐의로 국내치안법에 따라 체포됐다. 이 가운데에는 무슬림에서 기독교로 개종한 2명도 있었고, 경찰은 성경과 기독교 문서를 압수했다. 현지 신문은 이들을 사라왁·사바의 보르네오복음교회(SIB)와 연결지었으나 SIB 지도자들은 이를 오도된 보도라고 반박했다. 5명은 2001년 2월 풀려났고, 1명은 인도네시아어 성경 밀반입 혐의로 징역 2년을 선고받았다.",
+        "en": "Between December 2000 and January 2001 seven Christians were arrested under the Internal Security Act for alleged 'cult' activities; two of them were converts from Islam, and police seized Bibles and Christian literature. A local newspaper linked them to the Borneo Evangelical Church (SIB) of Sabah and Sarawak, which SIB leaders called misleading. Five were released in February 2001, and one was sentenced to two years for smuggling Indonesian Bibles.",
+        "zh-TW": "2000年12月至2001年1月間，7名基督徒以涉嫌「邪教活動」為由依《國內安全法》被捕，其中2人是由伊斯蘭教改信基督教者，警方查扣了聖經與基督教書刊。當地報紙將他們與沙巴、砂拉越的婆羅洲福音教會（SIB）連在一起，SIB領袖則表示報導有誤導之嫌。5人於2001年2月獲釋，1人以走私印尼文聖經罪名被判刑兩年。"
+      },
+      "sources": [
+        7
+      ]
+    },
+    {
+      "year": "2014–2015",
+      "from": 2014,
+      "to": 2015,
+      "tags": [
+        "politics",
+        "persecution"
+      ],
+      "title": {
+        "ko": "샤리아 형법 1단계 시행과 성탄절 공개 행사 제한",
+        "en": "The first phase of the Syariah Penal Code and limits on public Christmas",
+        "zh-TW": "伊斯蘭刑法第一階段實施與限制公開慶祝聖誕"
+      },
+      "text": {
+        "ko": "술탄은 2014년 4월 30일 칙령으로 이튿날인 5월 1일부터 샤리아 형법(2013년 제정) 1단계를 시행한다고 선포했다. 2014년 12월 종교부는 비무슬림이 자기 공동체 안에서는 성탄절을 지킬 수 있으나 무슬림에게 공개적으로 드러내서는 안 된다고 밝혔고, 공공장소의 성탄 트리와 무슬림의 산타 복장을 금지했다. 2015년에도 같은 제한이 이어졌으며, 위반 시 최고 5년 징역에 처할 수 있다고 보도됐다.",
+        "en": "In a decree of 30 April 2014 the Sultan declared that phase one of the Syariah Penal Code (enacted in 2013) would be enforced from the next day, 1 May. In December 2014 the Ministry of Religious Affairs said non-Muslims could celebrate Christmas within their own community but not display it publicly to Muslims, banning Christmas trees in public places and Muslims wearing Santa Claus clothing. The same restrictions were repeated in 2015, with reported penalties of up to five years in prison.",
+        "zh-TW": "蘇丹在2014年4月30日的詔令中宣布，伊斯蘭刑法（2013年制定）第一階段自次日5月1日起施行。2014年12月，宗教事務部表示非穆斯林可以在自己的社群內慶祝聖誕節，但不得公開展示給穆斯林看，並禁止在公共場所擺放聖誕樹、禁止穆斯林穿戴聖誕老人服飾。2015年延續同樣的限制，據報違者最高可處五年徒刑。"
+      },
+      "sources": [
+        8,
+        9,
+        11
+      ]
+    },
+    {
+      "year": "2019",
+      "from": 2019,
+      "tags": [
+        "politics",
+        "persecution"
+      ],
+      "title": {
+        "ko": "샤리아 형법의 전면 시행",
+        "en": "The Syariah Penal Code comes fully into force",
+        "zh-TW": "伊斯蘭刑法全面生效"
+      },
+      "text": {
+        "ko": "샤리아 형법은 2019년 4월 3일 전면 시행됐다. 휴먼라이츠워치에 따르면 이 법은 무슬림이나 무종교인에게 이슬람 외 종교를 전하는 일(제209조), 무슬림 어린이를 다른 종교에 노출시키는 일(제212조), 다른 종교의 출판물을 건네는 일(제214조)을 범죄로 규정했다. 국제적 비판이 일자 술탄은 2019년 5월 5일 사형 집행을 사실상 유예하겠다고 밝혔다.",
+        "en": "The Syariah Penal Code came fully into force on 3 April 2019. According to Human Rights Watch it made it a crime to propagate a religion other than Islam to Muslims or people of no religion (Article 209), to expose Muslim children to other religions (Article 212) and to deliver publications of other religions (Article 214). After international criticism the Sultan announced a de facto moratorium on executions on 5 May 2019.",
+        "zh-TW": "伊斯蘭刑法於2019年4月3日全面生效。根據人權觀察，該法將向穆斯林或無宗教者傳播伊斯蘭教以外的宗教（第209條）、使穆斯林兒童接觸其他宗教（第212條），以及遞交其他宗教的出版品（第214條）列為罪行。在國際批評下，蘇丹於2019年5月5日宣布事實上暫停執行死刑。"
+      },
+      "sources": [
+        10,
+        1
+      ]
+    }
+  ],
+  "issues": [
+    {
+      "asOf": "2021",
+      "tags": [
+        "statistics"
+      ],
+      "title": {
+        "ko": "인구의 6.7%인 기독교인, 개신교는 약 4%",
+        "en": "Christians 6.7% of the population, Protestants about 4%",
+        "zh-TW": "基督徒占人口6.7%，基督新教約4%"
+      },
+      "text": {
+        "ko": "2021년 인구주택총조사에서 브루나이 인구는 44만 715명이었고 그중 무슬림이 82.1%(36만 2,035명), 기독교인이 6.7%(2만 9,462명)였다. 브루나이대학교 연구진은 개신교인을 인구의 약 4%, 가톨릭을 약 3.7%로 들었다(두 수치의 합은 6.7%보다 크다). 세계기독교데이터베이스는 2024년 기독교인을 5만 5,600명(12.2%), 오픈도어선교회는 5만 3,000명으로 추산해 인구조사보다 훨씬 많다.",
+        "en": "The 2021 census counted 440,715 people, of whom 82.1% (362,035) were Muslim and 6.7% (29,462) Christian. Researchers at Universiti Brunei Darussalam put Protestants at about 4% of the population and Catholics at about 3.7% (figures that add up to more than 6.7%). The World Christian Database estimated 55,600 Christians (12.2%) in 2024 and Open Doors gives 53,000, far above the census count.",
+        "zh-TW": "2021年人口普查共計440,715人，其中穆斯林占82.1%（362,035人），基督徒占6.7%（29,462人）。汶萊大學的研究者估計基督新教徒約占人口4%、天主教徒約3.7%（兩者相加超過6.7%）。世界基督教資料庫估計2024年基督徒有55,600人（12.2%），敞開的門則估計為53,000人，遠高於普查數字。"
+      },
+      "sources": [
+        13,
+        12,
+        1,
+        14,
+        15
+      ]
+    },
+    {
+      "asOf": "2024",
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "등록 개신교회는 성공회 세 곳뿐",
+        "en": "Only three registered Protestant churches, all Anglican",
+        "zh-TW": "登記在案的基督新教教會只有三間，全屬聖公會"
+      },
+      "text": {
+        "ko": "오픈도어선교회에 따르면 정식 등록된 교회는 식민지 시대에 등록한 여섯 곳뿐이며 정부는 새 교회의 등록을 허용하지 않는다. 그 가운데 개신교회 세 곳은 모두 성공회로, 쿠칭 교구에 속한 반다르스리브가완의 성 앤드루, 세리아의 성 마거릿, 쿠알라벨라잇의 성 제임스 교회다. 사라왁에서 큰 교단인 SIB는 브루나이에서 법적 지위가 없으며, 오순절·복음주의 계열 회중은 성공회 교회 건물을 함께 쓰거나 회사·단체·가정 센터로 등록해 모인다.",
+        "en": "According to Open Doors, only six churches hold registration, all of it obtained in the colonial era, and the government allows no new churches to register. The three Protestant ones are all Anglican, in the diocese of Kuching: St Andrew's in Bandar Seri Begawan, St Margaret's in Seria and St James's in Kuala Belait. The SIB, a large denomination in Sarawak, has no legal presence in Brunei, and Pentecostal and evangelical congregations share Anglican church premises or register as companies, societies or family centres.",
+        "zh-TW": "根據敞開的門，全國只有六間教會持有殖民時期取得的登記，政府不允許新教會登記。其中三間基督新教教會全屬古晉教區的聖公會：斯里巴加灣市的聖安德烈堂、詩里亞的聖瑪加利大堂和馬來奕的聖雅各堂。在砂拉越規模龐大的SIB在汶萊沒有合法地位，五旬節派與福音派會眾則借用聖公會教堂，或以公司、社團、家庭中心名義登記聚會。"
+      },
+      "sources": [
+        14,
+        1,
+        2,
+        15
+      ]
+    },
+    {
+      "asOf": "2024",
+      "tags": [
+        "persecution"
+      ],
+      "title": {
+        "ko": "샤리아 형법 아래의 일상",
+        "en": "Daily life under the Syariah Penal Code",
+        "zh-TW": "伊斯蘭刑法下的日常"
+      },
+      "text": {
+        "ko": "브루나이대학교 연구진은 2024년 샤리아 형법이 엄격하게 집행되는 일은 드물고, 비무슬림의 사적인 성탄 예배와 모임은 방해받지 않고 이어진다고 썼다. 반면 오픈도어선교회는 2024년 보고서에서 종교 당국이 교회에 십자가 철거를 지시하고 성탄 장식을 한 상점에 벌금을 물린 사례가 보고됐으며, 무슬림 배경의 개종자가 가장 큰 압박을 받는다고 밝혔다.",
+        "en": "Researchers at Universiti Brunei Darussalam wrote in 2024 that strict enforcement of the Syariah Penal Code is rare and that private Christmas celebrations among non-Muslims continue unhindered. Open Doors, in its 2024 report, said religious authorities had told churches to remove crosses and that shops displaying Christmas decorations had been fined, and that converts from a Muslim background face the strongest pressure.",
+        "zh-TW": "汶萊大學的研究者在2024年寫道，伊斯蘭刑法很少被嚴格執行，非穆斯林私下的聖誕慶祝仍不受干擾。敞開的門在2024年的報告中則指出，曾有宗教當局要求教會拆除十字架、陳列聖誕裝飾的商店遭到罰款，而穆斯林背景的歸信者承受的壓力最大。"
+      },
+      "sources": [
+        1,
+        14
+      ]
+    },
+    {
+      "asOf": "2026",
+      "tags": [
+        "persecution"
+      ],
+      "title": {
+        "ko": "오픈도어 박해 순위 50위",
+        "en": "50th on the Open Doors World Watch List",
+        "zh-TW": "敞開的門逼迫守望名單第50名"
+      },
+      "text": {
+        "ko": "오픈도어선교회의 2026년 세계 기독교 박해 순위에서 브루나이는 65점으로 50위였다. 이 단체는 2019년 샤리아 형법의 확대 시행 이후 작은 기독교 공동체에 두려움이 커졌고, 배교는 처벌 대상이라 개종자가 가장 큰 위험에 놓인다고 평가했다.",
+        "en": "On the Open Doors 2026 World Watch List Brunei ranked 50th with a score of 65. The organisation says an atmosphere of fear has gripped the small Christian community since the wider implementation of Sharia in 2019, and that converts face the greatest risk because apostasy is punishable.",
+        "zh-TW": "在敞開的門2026年全球逼迫守望名單中，汶萊以65分排名第50。該組織表示，自2019年擴大實施伊斯蘭法以來，恐懼氣氛籠罩這個小小的基督徒群體；由於叛教會受處罰，歸信者面臨的風險最大。"
+      },
+      "sources": [
+        15,
+        14
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "Minorities in Brunei Darussalam: Intersecting Religion and Ethnicity (ISEAS Perspective 2024/49, Chang-Yau Hoon and Asiyah Kumpoh)",
+      "publisher": "ISEAS – Yusof Ishak Institute",
+      "url": "https://www.iseas.edu.sg/wp-content/uploads/2024/06/ISEAS_Perspective_2024_49.pdf",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 2,
+      "title": "Diocese of Kuching",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Diocese_of_Kuching",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 3,
+      "title": "Into All Lands: The History of the Society for the Propagation of the Gospel in Foreign Parts (H. P. Thompson, 1951), Borneo chapters",
+      "publisher": "Project Canterbury (anglicanhistory.org)",
+      "url": "https://anglicanhistory.org/asia/sea/ial.pdf",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 4,
+      "title": "Bandar Seri Begawan, Brunei",
+      "publisher": "Penang Travel Tips",
+      "url": "https://www.penang-traveltips.com/brunei/bandar-seri-begawan.htm",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 5,
+      "title": "St. Andrew's School, Brunei",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/St._Andrew%27s_School,_Brunei",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 6,
+      "title": "About Us",
+      "publisher": "St. Andrew's School, Brunei",
+      "url": "https://saintandrew.edu.bn/about-us.html",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 7,
+      "title": "Five Christians Released in Brunei (Jeff Taylor, Compass Direct, 1 March 2001)",
+      "publisher": "Christianity Today",
+      "url": "https://christianitytoday.com/ct/2001/marchweb-only/3-5-26.0.html",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 8,
+      "title": "Brunei adopts 'phase one' of Islamic law (30 April 2014)",
+      "publisher": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2014/4/30/brunei-adopts-phase-one-of-islamic-law",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 9,
+      "title": "Is Christmas Really Banned in Brunei? (Mong Palatino, 24 December 2015)",
+      "publisher": "Global Voices",
+      "url": "https://globalvoices.org/2015/12/24/is-christmas-really-banned-in-brunei/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 10,
+      "title": "Brunei's Pernicious New Penal Code (22 May 2019)",
+      "publisher": "Human Rights Watch",
+      "url": "https://www.hrw.org/news/2019/05/22/bruneis-pernicious-new-penal-code",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 11,
+      "title": "Christianity in Brunei",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Christianity_in_Brunei",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 12,
+      "title": "Religion in Brunei",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Religion_in_Brunei",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 13,
+      "title": "Brunei population tops 440,000 (Borneo Bulletin/ANN, 9 November 2022)",
+      "publisher": "The Star",
+      "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2022/11/09/brunei-population-tops-440000",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 14,
+      "title": "Brunei: Persecution Dynamics (World Watch Research, December 2024)",
+      "publisher": "Open Doors International",
+      "url": "https://opendoors.org/persecution/reports/Brunei-Full_Country_Dossier-ODI-2025.pdf",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 15,
+      "title": "Brunei – World Watch List",
+      "publisher": "Open Doors Australia",
+      "url": "https://www.opendoors.org.au/world-watch-list/brunei/",
+      "accessed": "2026-12-08"
+    }
+  ]
+}

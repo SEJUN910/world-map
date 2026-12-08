@@ -1,0 +1,460 @@
+{
+  "country": "af",
+  "status": "published",
+  "updated": "2026-12-08",
+  "firstYear": 1951,
+  "title": {
+    "ko": "아프가니스탄 개신교 역사",
+    "en": "History of Protestantism in Afghanistan",
+    "zh-TW": "阿富汗基督新教歷史"
+  },
+  "summary": {
+    "ko": "국경 밖에서 나온 파슈토어 신약과 1952년 카불의 외국인 교회, 1973년 교회 건물 철거, 국제지원선교회(IAM)의 의료 활동과 2010년 의료팀 피살, 2007년 한국인 피랍 사건, 2021년 탈레반 재집권 뒤 숨어 지내는 개종자 공동체까지 아프가니스탄 개신교의 흐름을 정리했습니다.",
+    "en": "Afghan Protestant history: a Pashto New Testament made outside the country, the foreigners' church in Kabul from 1952 and its demolition in 1973, the medical work of IAM and the 2010 killing of its eye-camp team, the 2007 Korean hostage crisis, and the hidden convert community since the 2021 Taliban takeover.",
+    "zh-TW": "從在國境外完成的普什圖文新約、1952年喀布爾的外國人教會與1973年教堂遭拆毀，到國際援助宣教會（IAM）的醫療工作與2010年醫療隊遇害、2007年南韓人質事件，以及2021年塔利班重新掌權後隱藏的歸信者群體，整理阿富汗基督新教的發展。"
+  },
+  "overview": {
+    "ko": [
+      "아프가니스탄에는 공인된 개신교회가 세워진 적이 없다. 개신교와 이 나라의 첫 접점은 국경 밖에서 만들어진 성경이었다. 1818년 인도 세람포르에서 파슈토어 신약이 처음 인쇄됐고, 19세기 중반에는 영국령 인도의 페샤와르(지금의 파키스탄)에서 일한 선교사들이 파슈토어 번역을 이어 갔다.",
+      "1951년 영어 교사로 초청받아 카불에 온 미국인 J. 크리스티 윌슨 2세는 1952년 외국인을 위한 카불 공동체 기독교회를 세웠다. 1959년 아이젠하워 미국 대통령의 방문을 계기로 외국인 전용이라는 조건 아래 교회 건물을 지을 수 있었으나, 정부는 1973년 윌슨을 내보내고 건물을 허물었다. 1966년 설립된 국제지원선교회(IAM)는 안과 진료를 중심으로 의료·교육 사업을 펼쳤지만, 2010년 바다흐샨주에서 의료팀 10명이 피살됐다. 2006년 개종자 압둘 라흐만 재판과 2007년 한국인 23명 피랍 사건도 국제적으로 알려졌다.",
+      "2021년 8월 탈레반이 다시 집권한 뒤 신자는 대부분 숨거나 나라를 떠났다. 탈레반 측은 아프가니스탄에 기독교인이 없다고 말하며, 이슬람에서 개종하는 것은 배교로 처벌 대상이다. 공식 통계는 없고, 미국 국제종교자유위원회는 2022년 개종자를 1만~1만 2,000명으로, 오픈도어선교회는 '수천 명'으로 추산한다. 오늘날 신자는 3~5명 정도의 작은 비밀 모임으로 신앙을 이어 가는 것으로 전해진다."
+    ],
+    "en": [
+      "No officially recognised Protestant church has ever been founded in Afghanistan. Protestantism first reached the country through Scripture made outside its borders: a Pashto New Testament was first printed at Serampore in India in 1818, and in the mid-nineteenth century missionaries at Peshawar in British India (now Pakistan) carried Pashto translation further.",
+      "J. Christy Wilson Jr., an American invited in 1951 to teach English in Kabul, founded the Community Christian Church of Kabul for foreigners in 1952. After a visit by US President Eisenhower in 1959 the congregation was allowed to put up a church building on condition that it served foreigners only, but in 1973 the government expelled Wilson and demolished the building. The International Assistance Mission (IAM), founded in 1966, ran eye care, medical and education programmes; in 2010 ten members of one of its medical teams were killed in Badakhshan. The 2006 trial of the convert Abdul Rahman and the 2007 kidnapping of 23 South Koreans also drew international attention.",
+      "Since the Taliban returned to power in August 2021, most believers have gone into hiding or left the country. Taliban officials say there are no Christians in Afghanistan, and leaving Islam is punished as apostasy. There are no official figures: the US Commission on International Religious Freedom put the number of converts at 10,000–12,000 in 2022, and Open Doors speaks of 'thousands'. Believers are reported to meet in small secret groups of three to five people."
+    ],
+    "zh-TW": [
+      "阿富汗從未成立過獲得官方承認的基督新教教會。基督新教與這個國家最早的接觸，是在國境外完成的聖經：1818年，普什圖文新約首次在印度塞蘭坡印行；19世紀中葉，在英屬印度白沙瓦（今屬巴基斯坦）工作的宣教士繼續進行普什圖文翻譯。",
+      "1951年受邀到喀布爾教英語的美國人小克里斯蒂·威爾遜（J. Christy Wilson Jr.），於1952年為外國人成立了喀布爾社區基督教會。1959年美國總統艾森豪訪問後，教會在只供外國人使用的條件下獲准興建禮拜堂，但政府在1973年驅逐威爾遜並拆毀了教堂。1966年成立的國際援助宣教會（IAM）以眼科為中心推動醫療與教育工作，2010年其一支醫療隊有10人在巴達赫尚省遇害。2006年改宗者阿卜杜勒·拉赫曼受審，以及2007年23名南韓人遭綁架，也引起國際關注。",
+      "2021年8月塔利班重新掌權後，大多數信徒選擇躲藏或離開國家。塔利班方面表示阿富汗沒有基督徒，而脫離伊斯蘭教會被視為叛教而受到懲處。目前沒有官方統計：美國國際宗教自由委員會在2022年估計歸信者有1萬至1.2萬人，敞開的門則估計為「數千人」。據報導，信徒以三到五人的小型祕密聚會維持信仰。"
+    ]
+  },
+  "events": [
+    {
+      "year": "1818",
+      "from": 1818,
+      "tags": [
+        "bible"
+      ],
+      "title": {
+        "ko": "세람포르에서 나온 첫 파슈토어 신약",
+        "en": "The first Pashto New Testament, printed at Serampore",
+        "zh-TW": "在塞蘭坡出版的第一部普什圖文新約"
+      },
+      "text": {
+        "ko": "아프가니스탄의 주요 언어인 파슈토어로 된 신약이 1818년 인도 세람포르에서 처음 출판됐다. 번역은 그 뒤에도 여러 해에 걸쳐 이어졌고, 성경 전체가 처음 갖춰진 것은 1895년으로 알려져 있다. 아프가니스탄은 선교사에게 닫혀 있었으므로 이 작업은 모두 국경 밖에서 이루어졌다.",
+        "en": "A New Testament in Pashto, one of Afghanistan's main languages, was first published at Serampore in India in 1818. Translation continued over many years, and the first complete Bible is generally dated to 1895. Because Afghanistan was closed to missionaries, all of this work was done outside its borders.",
+        "zh-TW": "以阿富汗主要語言之一普什圖語翻譯的新約，於1818年在印度塞蘭坡首次出版。此後翻譯工作持續多年，一般認為第一部完整聖經於1895年問世。由於阿富汗對宣教士關閉，這些工作全都在國境外完成。"
+      },
+      "sources": [
+        2
+      ]
+    },
+    {
+      "year": "1856–1864",
+      "from": 1856,
+      "to": 1864,
+      "tags": [
+        "bible",
+        "mission"
+      ],
+      "title": {
+        "ko": "페샤와르의 뢰벤탈과 파슈토어 번역",
+        "en": "Isidor Loewenthal and Pashto translation at Peshawar",
+        "zh-TW": "白沙瓦的洛文塔爾與普什圖文翻譯"
+      },
+      "text": {
+        "ko": "프로이센 포젠 출신으로 미국 장로교 선교사가 된 이시도어 뢰벤탈(1826~1864)은 1855년 또는 1856년 인도로 떠나 아프가니스탄 국경 가까운 페샤와르에서 일했다. 그는 파슈토어, 페르시아어, 힌두스타니어를 익혀 신약을 파슈토어로 번역했다. 1864년 4월 27일 그는 페샤와르에서 밤에 강도로 오인한 경비원의 총에 맞아 숨졌고, 만들던 파슈토어 사전은 완성되지 못했다.",
+        "en": "Isidor Loewenthal (1826–1864), born in Posen in Prussia and later a US Presbyterian missionary, left for India in 1855 or 1856 and worked at Peshawar near the Afghan frontier. He learned Pashto, Persian and Hindustani and translated the New Testament into Pashto. On 27 April 1864 he was shot at Peshawar by a night guard who took him for a robber, leaving his Pashto dictionary unfinished.",
+        "zh-TW": "生於普魯士波森、後來成為美國長老會宣教士的伊西多·洛文塔爾（1826–1864），於1855或1856年前往印度，在靠近阿富汗邊境的白沙瓦工作。他學會普什圖語、波斯語和印度斯坦語，並把新約譯成普什圖文。1864年4月27日，他在白沙瓦被誤以為他是強盜的夜間守衛槍殺，編纂中的普什圖語辭典因此未能完成。"
+      },
+      "sources": [
+        3
+      ]
+    },
+    {
+      "year": "1951–1952",
+      "from": 1951,
+      "to": 1952,
+      "tags": [
+        "founding",
+        "mission"
+      ],
+      "title": {
+        "ko": "크리스티 윌슨과 카불 공동체 기독교회",
+        "en": "Christy Wilson and the Community Christian Church of Kabul",
+        "zh-TW": "克里斯蒂·威爾遜與喀布爾社區基督教會"
+      },
+      "text": {
+        "ko": "미국인 J. 크리스티 윌슨 2세 부부는 아프가니스탄 교육부 장관의 초청으로 1951년 여름 카불에 와서 영어를 가르쳤고, 윌슨은 왕세자의 개인 교사도 맡았다. 1952년 말 그는 다른 교사들과 함께 외국인 공동체를 위한 카불 공동체 기독교회(CCCK)를 세우고 첫 목사가 됐다. 교회는 처음에 윌슨의 집에서 모였다.",
+        "en": "The American J. Christy Wilson Jr. and his wife came to Kabul in the summer of 1951 at the invitation of the Afghan minister of education to teach English, and Wilson also tutored the crown prince. In late 1952 he and other teachers founded the Community Christian Church of Kabul (CCCK) for the foreign community, and he became its first pastor. The church first met in the Wilsons' home.",
+        "zh-TW": "美國人小克里斯蒂·威爾遜夫婦應阿富汗教育部長邀請，於1951年夏天來到喀布爾教英語，威爾遜也擔任王儲的私人教師。1952年底，他與其他教師為外國人社群成立了喀布爾社區基督教會（CCCK），並成為首任牧師。教會最初在威爾遜家中聚會。"
+      },
+      "sources": [
+        4
+      ]
+    },
+    {
+      "year": "1959–1970",
+      "from": 1959,
+      "to": 1970,
+      "tags": [
+        "founding",
+        "politics"
+      ],
+      "title": {
+        "ko": "아이젠하워 방문과 카불의 교회 건물",
+        "en": "Eisenhower's visit and a church building in Kabul",
+        "zh-TW": "艾森豪來訪與喀布爾的教堂"
+      },
+      "text": {
+        "ko": "1959년 12월 드와이트 아이젠하워 미국 대통령이 카불을 방문했을 때 개신교회 건물을 지을 수 있게 해 달라고 요청한 것을 계기로, 교회는 외국인만 쓴다는 조건으로 건축 허가를 받았다. 위키백과는 머릿돌 날짜를 1970년 5월 17일로 적고 있으나, 크리스채너티 투데이의 글은 허가가 1971년에 났다고 해 자료마다 연도가 다르다. 이 건물은 아프가니스탄에서 허가된 유일한 개신교 예배 건물이었다.",
+        "en": "When US President Dwight Eisenhower visited Kabul in December 1959 he asked for permission to build a Protestant church, and the congregation was then allowed to build on condition that only foreigners used it. Wikipedia gives the cornerstone date as 17 May 1970, while a Christianity Today piece says permission came in 1971, so sources differ on the year. It was the only Protestant place of worship ever permitted in Afghanistan.",
+        "zh-TW": "1959年12月美國總統艾森豪訪問喀布爾時，請求准許興建一座基督新教教堂；此後教會在只供外國人使用的條件下獲准建堂。維基百科記載奠基石日期為1970年5月17日，《今日基督教》的文章則說許可是在1971年發出，各資料的年份不一。這是阿富汗唯一獲准的基督新教禮拜場所。"
+      },
+      "sources": [
+        1,
+        4,
+        5
+      ],
+      "image": {
+        "file": "File:President Eisenhower in Kabul.jpg",
+        "alt": {
+          "ko": "1959년 카불을 방문한 아이젠하워 대통령의 자동차 행렬",
+          "en": "President Eisenhower's motorcade in Kabul during his 1959 visit",
+          "zh-TW": "1959年艾森豪總統訪問喀布爾時的車隊"
+        },
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/President_Eisenhower_in_Kabul.jpg/960px-President_Eisenhower_in_Kabul.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:President_Eisenhower_in_Kabul.jpg",
+        "width": 640,
+        "height": 435,
+        "author": "Thomas J. O'Halloran",
+        "license": "Public domain"
+      }
+    },
+    {
+      "year": "1966",
+      "from": 1966,
+      "tags": [
+        "social",
+        "mission"
+      ],
+      "title": {
+        "ko": "국제지원선교회(IAM) 설립",
+        "en": "The International Assistance Mission is founded",
+        "zh-TW": "國際援助宣教會（IAM）成立"
+      },
+      "text": {
+        "ko": "아프가니스탄에서 일하려던 교사와 의료인들이 1966년 2월 2일 카불에서 국제아프간선교회를 세웠고, 1978년 이름을 국제지원선교회(IAM)로 바꿨다. 정부의 요청에 따라 안과 진료 사업(NOOR)을 중심으로 의료 지원, 시각장애인 학교, 문맹 퇴치 사업을 시작했다. 알자지라에 따르면 IAM은 스스로를 보건 서비스를 제공하는 기독교 단체로 소개한다.",
+        "en": "Teachers and medical workers who wanted to serve in Afghanistan founded the International Afghan Mission in Kabul on 2 February 1966; in 1978 it was renamed the International Assistance Mission (IAM). At the government's request it began with eye care (NOOR), alongside medical assistance, a school for the visually impaired and literacy work. According to Al Jazeera, IAM describes itself as a Christian organisation providing healthcare.",
+        "zh-TW": "希望在阿富汗服務的教師與醫療人員，於1966年2月2日在喀布爾成立「國際阿富汗宣教會」，1978年更名為國際援助宣教會（IAM）。應政府要求，該會以眼科醫療（NOOR）為核心，同時開展醫療援助、視障學校與識字教育。據半島電視台報導，IAM自稱是提供醫療服務的基督教機構。"
+      },
+      "sources": [
+        6,
+        7
+      ]
+    },
+    {
+      "year": "1973",
+      "from": 1973,
+      "tags": [
+        "persecution",
+        "politics"
+      ],
+      "title": {
+        "ko": "윌슨 추방과 교회 건물 철거",
+        "en": "Wilson expelled and the church demolished",
+        "zh-TW": "威爾遜被逐與教堂遭拆毀"
+      },
+      "text": {
+        "ko": "정부는 크리스티 윌슨을 기피 인물로 지정했고, 윌슨 부부는 1973년 3월 24일 아프가니스탄을 떠났다. 이어 군인들이 교회 건물을 허물기 시작해 1973년 7월 17일 철거를 마쳤는데, 바로 그날 밤 무함마드 다우드 칸의 쿠데타로 자히르 샤 국왕이 물러나고 왕정이 끝났다. 그 뒤 아프가니스탄에서 개신교 예배 장소가 허가된 적은 없다.",
+        "en": "The government declared Christy Wilson persona non grata, and he and his wife left Afghanistan on 24 March 1973. Soldiers then began pulling down the church building and finished on 17 July 1973; that same night King Zahir Shah was overthrown in Mohammed Daoud Khan's coup, ending the monarchy. No Protestant place of worship has been authorised in Afghanistan since.",
+        "zh-TW": "政府宣布克里斯蒂·威爾遜為不受歡迎人物，威爾遜夫婦於1973年3月24日離開阿富汗。隨後軍人開始拆除教堂，並於1973年7月17日完成；當晚穆罕默德·達烏德汗發動政變，查希爾國王被推翻，君主制隨之結束。此後阿富汗再也沒有獲准的基督新教禮拜場所。"
+      },
+      "sources": [
+        4,
+        5,
+        1
+      ]
+    },
+    {
+      "year": "2006",
+      "from": 2006,
+      "tags": [
+        "persecution",
+        "politics"
+      ],
+      "title": {
+        "ko": "개종자 압둘 라흐만 재판",
+        "en": "The trial of the convert Abdul Rahman",
+        "zh-TW": "改宗者阿卜杜勒·拉赫曼案"
+      },
+      "text": {
+        "ko": "파키스탄의 국제 기독교 단체에서 일하던 중 약 16년 전 기독교로 개종한 압둘 라흐만은 2006년 2월 성경을 가지고 있다가 체포돼 사형까지 가능한 배교 혐의로 기소됐다. 국제적인 압력 속에 법원은 3월 증거 부족과 정신 건강 문제를 이유로 사건을 검찰로 돌려보냈고, 석방된 그는 3월 29일 망명을 허가한 이탈리아로 떠났다.",
+        "en": "Abdul Rahman, who had become a Christian about sixteen years earlier while working for an international Christian group in Pakistan, was arrested in February 2006 after police found him with a Bible, and charged with apostasy, which could carry the death penalty. Under heavy international pressure the court sent the case back in March, citing lack of evidence and doubts about his mental health; he was released and on 29 March left for Italy, which had granted him asylum.",
+        "zh-TW": "約16年前在巴基斯坦一個國際基督教團體工作時改信基督教的阿卜杜勒·拉赫曼，於2006年2月因被警方發現持有聖經而遭逮捕，並以可判死刑的叛教罪起訴。在強大的國際壓力下，法院於3月以證據不足及精神狀況存疑為由將案件退回檢方；他獲釋後於3月29日前往給予他庇護的義大利。"
+      },
+      "sources": [
+        11,
+        1
+      ]
+    },
+    {
+      "year": "2007",
+      "from": 2007,
+      "tags": [
+        "persecution",
+        "politics"
+      ],
+      "title": {
+        "ko": "한국인 피랍 사건",
+        "en": "The South Korean hostage crisis",
+        "zh-TW": "南韓人質事件"
+      },
+      "text": {
+        "ko": "의료 봉사를 위해 경기도 분당의 샘물교회가 보낸 23명이 2007년 7월 19일 가즈니주에서 버스로 이동하다 탈레반에게 납치됐다. 배형규 목사와 심성민 씨 등 남성 2명이 살해됐고, 여성 2명이 8월 중순 먼저 풀려났으며, 나머지 19명은 8월 29~30일 석방돼 사건은 43일 만에 끝났다. 합의에서 한국 정부는 연말까지 비전투 부대를 철수한다는 계획을 재확인하고, 한국 교회의 아프가니스탄 선교 활동을 중단시키기로 했다.",
+        "en": "Twenty-three volunteers sent on a medical service trip by Saemmul Church in Bundang, South Korea, were seized by the Taliban on 19 July 2007 while travelling by bus in Ghazni province. Two men, the pastor Bae Hyung-kyu and Shim Sung-min, were killed; two women were freed in mid-August, and the remaining 19 were released on 29–30 August, ending the crisis after 43 days. Under the deal South Korea reaffirmed its plan to withdraw its non-combat troops by the end of 2007 and agreed to stop Korean churches' evangelistic activity in Afghanistan.",
+        "zh-TW": "南韓盆唐的泉水教會（Saemmul Church）派出的23名醫療志工，於2007年7月19日在加茲尼省搭乘巴士途中遭塔利班綁架。牧師裴亨奎與沈晟珉兩名男性遇害，兩名女性於8月中旬先獲釋，其餘19人於8月29日至30日獲釋，事件歷時43天落幕。根據協議，南韓政府重申在年底前撤出非戰鬥部隊，並同意停止韓國教會在阿富汗的宣教活動。"
+      },
+      "sources": [
+        9,
+        10
+      ]
+    },
+    {
+      "year": "2010",
+      "from": 2010,
+      "tags": [
+        "persecution"
+      ],
+      "title": {
+        "ko": "바다흐샨에서 IAM 의료팀 10명 피살",
+        "en": "Ten members of an IAM medical team killed in Badakhshan",
+        "zh-TW": "IAM醫療隊10人在巴達赫尚遇害"
+      },
+      "text": {
+        "ko": "2010년 8월 5일(6일로 적은 자료도 있다) 누리스탄의 안과 진료 캠프를 마치고 카불로 돌아가던 IAM 의료팀이 바다흐샨주 쿠란와문잔 지구에서 습격당해 10명이 숨졌다. 위키백과에 따르면 희생자는 미국인 6명, 아프가니스탄인 2명, 영국인 1명, 독일인 1명이었다. 탈레반과 이슬람당(히즈브 이슬라미)이 처음에 범행을 주장했고 탈레반 대변인은 이들이 기독교를 전도하고 첩보 활동을 했다고 했으나, IAM은 전도 주장을 부인했고 뒤에 누리스탄의 한 탈레반 대표는 이들이 진짜 구호 요원이었다며 살해를 규탄했다.",
+        "en": "On 5 August 2010 (some sources say 6 August), an IAM team returning to Kabul from an eye camp in Nuristan was attacked in the Kuran wa Munjan district of Badakhshan province, and ten people were killed. According to Wikipedia the dead were six Americans, two Afghans, one Briton and one German. The Taliban and Hizb-e Islami first claimed the attack, and a Taliban spokesman accused the team of spying and proselytising; IAM denied proselytising, and a Taliban representative in Nuristan later called the dead genuine aid workers and condemned the killings.",
+        "zh-TW": "2010年8月5日（也有資料作6日），一支在努里斯坦結束眼科義診、返回喀布爾的IAM醫療隊，在巴達赫尚省庫蘭瓦蒙詹縣遭到襲擊，10人遇害。據維基百科記載，死者包括6名美國人、2名阿富汗人、1名英國人和1名德國人。塔利班與伊斯蘭黨最初都聲稱犯案，塔利班發言人指控他們從事間諜與傳教活動；IAM否認傳教，後來努里斯坦一名塔利班代表則表示死者是真正的援助人員，並譴責這起殺戮。"
+      },
+      "sources": [
+        7,
+        8
+      ]
+    },
+    {
+      "year": "2021",
+      "from": 2021,
+      "tags": [
+        "persecution",
+        "politics"
+      ],
+      "title": {
+        "ko": "탈레반 재집권과 지하로 들어간 신자들",
+        "en": "The Taliban return and believers go underground",
+        "zh-TW": "塔利班重新掌權，信徒轉入地下"
+      },
+      "text": {
+        "ko": "2021년 8월 탈레반이 다시 집권해 2004년 헌법을 폐지하고 자신들의 샤리아 해석을 모든 법의 기초로 삼았다. 오픈도어선교회에 따르면 이 뒤로 기독교인은 지하로 숨어들었고, 많은 이가 나라를 떠났다. 2022년 5월 탈레반 대변인은 아프가니스탄에 기독교인이 없다고 말했다. 오픈도어선교회는 2022년 세계 기독교 박해 순위에서 아프가니스탄을 1위에 올렸다.",
+        "en": "In August 2021 the Taliban returned to power, dissolved the 2004 constitution and made their interpretation of Sharia the basis of all law. According to Open Doors, Christians have since gone underground, and many left the country. In May 2022 a Taliban spokesman said there were no Christians in Afghanistan. Open Doors placed Afghanistan first on its 2022 World Watch List.",
+        "zh-TW": "2021年8月塔利班重新掌權，廢除2004年憲法，以其對伊斯蘭法的詮釋作為一切法律的基礎。據敞開的門表示，此後基督徒轉入地下，許多人離開了國家。2022年5月，塔利班發言人表示阿富汗沒有基督徒。敞開的門在2022年的「世界守望名單」中將阿富汗列為第1名。"
+      },
+      "sources": [
+        15,
+        14,
+        13
+      ]
+    }
+  ],
+  "issues": [
+    {
+      "asOf": "2023",
+      "tags": [
+        "statistics"
+      ],
+      "title": {
+        "ko": "기독교인은 몇 명인가: 공식 통계 없음",
+        "en": "How many Christians? No official figures",
+        "zh-TW": "基督徒有多少？沒有官方統計"
+      },
+      "text": {
+        "ko": "아프가니스탄에는 기독교인에 대한 공식 통계가 없고, 미국 국무부의 2023년 종교자유 보고서도 믿을 만한 추정치가 없다고 적었다. 미국 국제종교자유위원회는 2022년 국제기독교연대(ICC)를 인용해 개종자를 1만~1만 2,000명으로 보았고, 오픈도어선교회의 2026년 자료는 '수천 명'이라고만 적는다. 신자는 거의 모두 이슬람에서 개종한 사람들이다.",
+        "en": "There are no official figures for Christians in Afghanistan, and the US State Department's 2023 religious freedom report said reliable estimates were not available. In 2022 the US Commission on International Religious Freedom, citing International Christian Concern, put converts at 10,000–12,000, while Open Doors' 2026 profile says only 'thousands'. Almost all believers are converts from Islam.",
+        "zh-TW": "阿富汗沒有關於基督徒的官方統計，美國國務院2023年宗教自由報告也指出沒有可靠的估計數字。美國國際宗教自由委員會在2022年引用國際基督徒關懷（ICC）的資料，估計歸信者有1萬至1.2萬人；敞開的門2026年的資料則只寫「數千人」。信徒幾乎全是從伊斯蘭教歸信的人。"
+      },
+      "sources": [
+        12,
+        13,
+        14
+      ]
+    },
+    {
+      "asOf": "2025",
+      "tags": [
+        "persecution",
+        "politics"
+      ],
+      "title": {
+        "ko": "배교 처벌과 종교 자유",
+        "en": "Apostasy and religious freedom under the Taliban",
+        "zh-TW": "塔利班治下的叛教懲處與宗教自由"
+      },
+      "text": {
+        "ko": "미국 국무부에 따르면 탈레반이 적용하는 하나피 법학에서 이슬람을 떠나는 것은 배교로, 뉘우치지 않으면 남성은 참수, 여성은 종신형에 처해질 수 있고, 무슬림에게 개종을 권하는 것도 같은 처벌 대상이다. 미국 국제종교자유위원회는 2026년 보고서에서 탈레반이 기독교인을 배교자로 간주한다고 지적하며 아프가니스탄을 특별우려국으로 지정할 것을 다시 권고했다.",
+        "en": "According to the US State Department, under the Hanafi jurisprudence the Taliban apply, leaving Islam is apostasy: unless they repent, men may be beheaded and women imprisoned for life, and urging Muslims to convert carries the same penalty. In its 2026 report the US Commission on International Religious Freedom noted that the Taliban regard Christians as apostates and again recommended designating Afghanistan a Country of Particular Concern.",
+        "zh-TW": "據美國國務院表示，依照塔利班採用的哈乃斐法學，脫離伊斯蘭教屬於叛教，若不悔改，男性可被斬首，女性可被判終身監禁；勸穆斯林改宗也受同樣懲處。美國國際宗教自由委員會在2026年報告中指出，塔利班把基督徒視為叛教者，並再次建議將阿富汗列為特別關注國。"
+      },
+      "sources": [
+        12,
+        15
+      ]
+    },
+    {
+      "asOf": "2026",
+      "tags": [
+        "persecution"
+      ],
+      "title": {
+        "ko": "오픈도어 박해 순위 11위, 보이는 교회는 없다",
+        "en": "11th on the Open Doors list, with no visible church",
+        "zh-TW": "敞開的門名單第11名，沒有可見的教會"
+      },
+      "text": {
+        "ko": "오픈도어선교회의 2026년 세계 기독교 박해 순위에서 아프가니스탄은 100점 만점에 86점으로 11위였다(2022년 1위, 2023년 9위, 2024·2025년 10위). 이 단체에 따르면 눈에 보이는 교회는 없고, 신자들은 가족 식사처럼 꾸민 3~5명의 작은 모임으로 자주 장소를 바꿔 만나며, 성경은 주로 암송이나 숨긴 디지털 파일로 접한다.",
+        "en": "On Open Doors' 2026 World Watch List Afghanistan ranked 11th with 86 points out of 100 (1st in 2022, 9th in 2023, 10th in 2024 and 2025). According to the organisation there is no visible church: believers meet in groups of three to five, disguised as family meals and often changing location, and reach the Bible mainly through memorisation or hidden digital files.",
+        "zh-TW": "在敞開的門2026年「世界守望名單」中，阿富汗以100分中的86分排名第11（2022年第1、2023年第9、2024與2025年第10）。據該組織表示，阿富汗沒有可見的教會，信徒以三到五人的小組聚會，偽裝成家庭聚餐並經常更換地點，主要透過背誦或隱藏的數位檔案接觸聖經。"
+      },
+      "sources": [
+        14
+      ]
+    },
+    {
+      "asOf": "2025",
+      "tags": [
+        "persecution",
+        "social"
+      ],
+      "title": {
+        "ko": "나라 밖의 아프가니스탄 기독교인과 귀환자",
+        "en": "Afghan Christians abroad and returnees",
+        "zh-TW": "海外的阿富汗基督徒與返國者"
+      },
+      "text": {
+        "ko": "오픈도어선교회에 따르면 나라를 떠났거나 난민 생활 중 기독교인이 된 아프가니스탄인은 조금 더 자유롭지만, 특히 파키스탄에서 큰 어려움을 겪는다. 최근 이웃 나라로 피란했던 아프가니스탄인의 귀환이 늘면서, 기독교인으로 돌아온 이들이 신앙을 지키기 매우 어렵다고 이 단체는 전한다.",
+        "en": "According to Open Doors, Afghans who fled the country or became Christians as refugees have slightly more freedom but face serious difficulties, especially in Pakistan. As growing numbers of Afghans who had fled to neighbouring countries return, the organisation reports that those coming back as Christians face intense challenges in keeping their faith.",
+        "zh-TW": "據敞開的門表示，離開國家或在難民生活中成為基督徒的阿富汗人雖然稍有自由，卻面臨嚴峻困難，尤其是在巴基斯坦。該組織指出，隨著逃往鄰國的阿富汗人越來越多返國，以基督徒身分回來的人要保守信仰十分艱難。"
+      },
+      "sources": [
+        14
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "Christianity in Afghanistan",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Christianity_in_Afghanistan",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 2,
+      "title": "Bible translations into Pashto",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Bible_translations_into_Pashto",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 3,
+      "title": "LOEWENTHAL, Isidor",
+      "publisher": "Who Was Who in Indology",
+      "url": "https://whowaswho-indology.info/17124/loewenthal-isidor/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 4,
+      "title": "Life of J. Christy Wilson Jr. (1921-1999) and His Worldwide Discipling Ministry (Ken Wilson, Knowing & Doing, Summer 2017)",
+      "publisher": "C.S. Lewis Institute",
+      "url": "https://www.cslewisinstitute.org/?p=3619",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 5,
+      "title": "Afghan Monarch Who Destroyed Church Overthrown by God (sermon illustration)",
+      "publisher": "Christianity Today",
+      "url": "https://www.christianitytoday.com/pastors/preaching/sermon-illustrations/afghan-monarch-who-destroyed-church-overthrown-by-god/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 6,
+      "title": "Our History",
+      "publisher": "International Assistance Mission (IAM)",
+      "url": "https://iam-afghanistan.org/?p=525",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 7,
+      "title": "Taliban kills foreign aid workers (7 August 2010)",
+      "publisher": "Al Jazeera English",
+      "url": "https://www.aljazeera.com/news/2010/8/7/taliban-kills-foreign-aid-workers",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 8,
+      "title": "2010 Badakhshan massacre",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/2010_Badakhshan_massacre",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 9,
+      "title": "All Hostages Released (31 August 2007)",
+      "publisher": "The Korea Times",
+      "url": "https://www.koreatimes.co.kr/southkorea/20070831/all-hostages-released",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 10,
+      "title": "2007 South Korean hostage crisis in Afghanistan",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/2007_South_Korean_hostage_crisis_in_Afghanistan",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 11,
+      "title": "Afghan convert 'faced certain death' (31 March 2006)",
+      "publisher": "Al Jazeera English",
+      "url": "https://www.aljazeera.com/news/2006/3/31/afghan-convert-faced-certain-death",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 12,
+      "title": "2023 Report on International Religious Freedom: Afghanistan",
+      "publisher": "US Department of State (via ecoi.net)",
+      "url": "https://www.ecoi.net/en/document/2111571.html",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 13,
+      "title": "Taliban Say No Christians Live in Afghanistan; US Groups Concerned (16 May 2022)",
+      "publisher": "Voice of America",
+      "url": "https://www.voanews.com/a/taliban-say-no-christians-live-in-afghanistan-us-groups-concerned/6575680.html",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 14,
+      "title": "World Watch List 2026: Afghanistan – Situation of religious freedom for Christians",
+      "publisher": "Open Doors International",
+      "url": "https://www.opendoors.org.za/wp-content/uploads/2025/12/11-afghanistan-country-dossier-odi-2026.pdf",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 15,
+      "title": "2026 Annual Report: Afghanistan",
+      "publisher": "US Commission on International Religious Freedom (via ecoi.net)",
+      "url": "https://www.ecoi.net/en/file/local/2137765/USCIRF+2026+Annual+Report+Afghanistan.pdf",
+      "accessed": "2026-12-08"
+    }
+  ]
+}

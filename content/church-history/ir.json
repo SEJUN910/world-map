@@ -1,0 +1,616 @@
+{
+  "country": "ir",
+  "status": "published",
+  "updated": "2026-12-08",
+  "firstYear": 1834,
+  "title": {
+    "ko": "이란 개신교 역사",
+    "en": "History of Protestantism in Iran",
+    "zh-TW": "伊朗基督新教歷史"
+  },
+  "summary": {
+    "ko": "헨리 마틴의 페르시아어 신약성경과 1834년 우르미아의 아시리아인 선교부터 이란복음주의교회, 1979년 혁명 뒤 목회자 피살과 페르시아어 교회 폐쇄, 가정교회와 개종자 체포가 이어지는 오늘까지 이란 개신교의 흐름을 정리했습니다.",
+    "en": "Protestantism in Iran: Henry Martyn's Persian New Testament, the 1834 mission to the Assyrians of Urmia, the Evangelical Church of Iran, the killings and church closures after 1979, and today's house churches and arrests of converts.",
+    "zh-TW": "從亨利·馬廷的波斯文新約、1834年在烏爾米亞向亞述人的宣教，到伊朗福音教會，以及1979年革命後牧師遇害、波斯語教會遭關閉，直到今日的家庭教會與皈依者被捕，整理伊朗基督新教的發展。"
+  },
+  "overview": {
+    "ko": [
+      "이란(옛 페르시아)의 개신교는 19세기 선교에서 시작됐다. 1811~1812년 영국 성공회 사제 헨리 마틴이 시라즈에서 신약성경을 페르시아어로 옮겼고, 1834년 미국 해외선교위원회(ABCFM)가 보낸 저스틴 퍼킨스가 북서부 우르미아에서 고대 동방교회에 속한 아시리아인들 사이에 선교를 시작했다. 1871년 미국 장로교가 이 선교를 넘겨받아 테헤란·타브리즈·하마단 등으로 넓혔고, 1869년부터는 영국 교회선교회(CMS)가 이스파한을 중심으로 남부에서 활동했다. 선교부는 학교와 병원을 잇따라 세웠다.",
+      "선교에서 생긴 교회들은 20세기 들어 스스로 섰다. 아시리아인 복음주의 교회는 1870년, 장로교 계열의 이란복음주의교회는 1934년 독립했고, 성공회는 1912년 페르시아 교구를 세운 뒤 1961년 첫 이란인 주교를 맞았다. 제1차 세계대전 때 우르미아의 아시리아인 공동체는 전쟁과 피난으로 큰 피해를 입었고, 1940년 레자 샤 정부는 외국인이 운영하던 선교 학교들을 국가 관리로 넘겼다.",
+      "1979년 이슬람 혁명 뒤 교회 병원과 재산이 몰수되고 목회자들이 살해됐으며, 1990년대 초에는 개종자 출신 목사와 교단 지도자들이 잇따라 목숨을 잃었다. 정부는 아르메니아인과 아시리아인의 기독교만 인정하고 무슬림에서 개종한 사람들은 인정하지 않으며, 2009년 무렵부터 페르시아어로 예배하던 교회들을 차례로 닫았다. 그 결과 개종자들은 주로 가정교회에서 모이고, 체포와 장기 징역형이 이어지고 있다. 공식 통계의 기독교인은 약 11만 7천 명이지만, 기독교 단체들은 개종자를 포함해 50만~100만 명 이상으로 추산한다."
+    ],
+    "en": [
+      "Protestantism in Iran (historically Persia) grew out of nineteenth-century missions. In 1811–1812 the Anglican priest Henry Martyn translated the New Testament into Persian in Shiraz, and in 1834 Justin Perkins of the American Board of Commissioners for Foreign Missions began work among the Assyrian Christians of the ancient Church of the East around Urmia in the north-west. American Presbyterians took over that mission in 1871 and extended it to Tehran, Tabriz, Hamadan and other cities, while from 1869 the Church Missionary Society worked from Isfahan in the south. The missions founded a string of schools and hospitals.",
+      "In the twentieth century the churches born of these missions became self-governing. The Assyrian evangelical church gained independence from the Presbyterian mission in 1870 and the Presbyterian-rooted Evangelical Church of Iran in 1934, while the Anglicans formed the Diocese of Persia in 1912 and received their first Iranian bishop in 1961. During the First World War the Assyrian community of Urmia suffered heavily from war and flight, and in 1940 Reza Shah's government placed the foreign-run mission schools under state control.",
+      "After the 1979 Islamic Revolution church hospitals and property were confiscated and clergy were killed, and in the early 1990s a convert pastor and church leaders were killed one after another. The state recognises the Christianity of Armenians and Assyrians but not of converts from Islam, and from about 2009 it closed, one after another, the churches that held services in Persian. Converts now meet mostly in house churches, and arrests and long prison sentences continue. Official figures count about 117,700 Christians, while Christian groups estimate between 500,000 and more than a million including converts."
+    ],
+    "zh-TW": [
+      "伊朗（舊稱波斯）的基督新教源於19世紀的宣教。1811至1812年，英國聖公會牧師亨利·馬廷在設拉子把新約聖經譯成波斯文；1834年，美國海外宣道會（ABCFM）差派的賈斯汀·珀金斯開始在西北部烏爾米亞一帶、屬於古老東方教會的亞述基督徒中宣教。1871年美國長老會接手這項工作，並擴展到德黑蘭、大不里士、哈馬丹等城市；英國聖公會差會（CMS）則自1869年起以伊斯法罕為中心在南部工作。各差會陸續興辦學校和醫院。",
+      "進入20世紀，這些宣教所生的教會逐步自立。亞述人的福音派教會在1870年脫離長老會差會獨立，源自長老會的伊朗福音教會在1934年獨立；聖公會於1912年成立波斯教區，1961年迎來第一位伊朗籍主教。第一次世界大戰期間，烏爾米亞的亞述人社群因戰爭與逃難而損失慘重；1940年，禮薩·沙阿政府把外國人經營的教會學校收歸國家管理。",
+      "1979年伊斯蘭革命後，教會醫院與財產遭沒收，神職人員遇害；1990年代初，皈依者出身的牧師和教會領袖相繼喪命。政府只承認亞美尼亞人和亞述人的基督教，不承認由伊斯蘭教改信的人；約自2009年起，以波斯語聚會的教會被逐一關閉。皈依者如今主要在家庭教會聚會，逮捕與長期徒刑持續發生。官方統計的基督徒約為11萬7千人，基督教團體則估計連同皈依者在內有50萬至100萬人以上。"
+    ]
+  },
+  "events": [
+    {
+      "year": "1811–1812",
+      "from": 1811,
+      "to": 1812,
+      "tags": [
+        "bible",
+        "mission"
+      ],
+      "title": {
+        "ko": "헨리 마틴의 페르시아어 신약성경",
+        "en": "Henry Martyn's Persian New Testament",
+        "zh-TW": "亨利·馬廷的波斯文新約"
+      },
+      "text": {
+        "ko": "인도에서 활동하던 영국 성공회 사제 헨리 마틴은 1811년 페르시아에 들어와 시라즈에 머물며 미르자 사이드 알리 칸과 함께 신약성경을 페르시아어로 옮겨 1812년에 마쳤다. 그는 번역본을 샤에게 바치려고 타브리즈까지 갔으나 뜻을 이루지 못했고, 영국 대사 고어 오슬리가 원고를 대신 전했다. 마틴은 1812년 10월 16일 귀국길의 토카트에서 숨졌고, 이 신약성경은 1815년에 출판됐다.",
+        "en": "Henry Martyn, an English Anglican priest who had worked in India, came to Persia in 1811 and, staying in Shiraz with Mīrzā Sayyed ʿAlī Khan, completed a Persian translation of the New Testament in 1812. He travelled to Tabriz to present it to the Shah but could not; the British ambassador Sir Gore Ouseley delivered the manuscript instead. Martyn died at Tokat on his way home on 16 October 1812, and the New Testament was published in 1815.",
+        "zh-TW": "曾在印度工作的英國聖公會牧師亨利·馬廷（Henry Martyn）於1811年進入波斯，在設拉子與米爾扎·賽義德·阿里汗合作，1812年完成新約聖經的波斯文翻譯。他前往大不里士想把譯本獻給沙阿，但未能如願，最後由英國大使歐思理（Gore Ouseley）代為轉交手稿。馬廷在1812年10月16日返國途中病逝於托卡特，這部新約於1815年出版。"
+      },
+      "sources": [
+        1,
+        2,
+        3
+      ],
+      "image": {
+        "file": "File:Henry Martyn (missionary).jpg",
+        "alt": {
+          "ko": "헨리 마틴(1781~1812)의 초상화",
+          "en": "Portrait of Henry Martyn (1781–1812)",
+          "zh-TW": "亨利·馬廷（1781–1812）的肖像"
+        },
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Henry_Martyn_%28missionary%29.jpg/960px-Henry_Martyn_%28missionary%29.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Henry_Martyn_(missionary).jpg",
+        "width": 640,
+        "height": 742,
+        "author": "Unknown, Cambridge University",
+        "license": "Public domain"
+      }
+    },
+    {
+      "year": "1834–1835",
+      "from": 1834,
+      "to": 1835,
+      "tags": [
+        "mission"
+      ],
+      "title": {
+        "ko": "우르미아의 아시리아인 선교 시작",
+        "en": "The mission to the Assyrians of Urmia begins",
+        "zh-TW": "烏爾米亞的亞述人宣教開始"
+      },
+      "text": {
+        "ko": "미국 해외선교위원회(ABCFM)는 1829년 일라이 스미스와 H. G. O. 드와이트를 보내 페르시아 북서부를 답사하게 한 뒤, 1834년 저스틴 퍼킨스를 첫 선교사로 보냈다. 퍼킨스는 우르미아에 자리를 잡고 고대 동방교회(네스토리우스파)에 속한 아시리아인들 사이에서 일했으며, 1835년에는 의사 아사헬 그랜트 부부가 합류해 의료 사업을 시작했다. 장로교 자료는 퍼킨스의 도착을 1834년으로, 다른 자료는 우르미아 선교 거점 설립을 1835년으로 적는다.",
+        "en": "After sending Eli Smith and H. G. O. Dwight to survey north-western Persia in 1829, the American Board of Commissioners for Foreign Missions sent Justin Perkins as its first missionary in 1834. Perkins settled at Urmia and worked among the Assyrian Christians of the ancient Church of the East (often called Nestorians); the physician Asahel Grant and his wife joined him in 1835 and began medical work. Presbyterian records date Perkins's arrival to 1834, while other sources date the founding of the Urmia station to 1835.",
+        "zh-TW": "美國海外宣道會（ABCFM）於1829年派史密斯（Eli Smith）與德懷特（H. G. O. Dwight）考察波斯西北部，1834年差派賈斯汀·珀金斯（Justin Perkins）為第一位宣教士。珀金斯在烏爾米亞落腳，在屬於古老東方教會（常稱聶斯托留派）的亞述基督徒中工作；1835年醫師格蘭特（Asahel Grant）夫婦加入，開始醫療事工。長老會資料把珀金斯抵達定在1834年，另有資料則把烏爾米亞宣教站的建立定在1835年。"
+      },
+      "sources": [
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "year": "1846–1852",
+      "from": 1846,
+      "to": 1852,
+      "tags": [
+        "bible"
+      ],
+      "title": {
+        "ko": "현대 시리아어 성경과 페르시아어 성경 전권",
+        "en": "The Bible in modern Syriac and the complete Persian Bible",
+        "zh-TW": "現代敘利亞文聖經與波斯文聖經全書"
+      },
+      "text": {
+        "ko": "우르미아 선교부는 인쇄소를 세우고 아시리아인이 쓰는 현대 시리아어(아람어)로 성경을 옮겨, 1846년 고대 시리아어와 현대 시리아어를 나란히 실은 신약성경을, 1852년 구약성경을 펴냈다. 같은 1846년, 윌리엄 글렌과 미르자 모함마드 자파르가 히브리어에서 옮겨 1845년 에든버러에서 낸 구약에 마틴의 신약을 합친 첫 페르시아어 성경 전권이 나왔다.",
+        "en": "The Urmia mission set up a printing press and translated the Bible into the modern Syriac (Aramaic) spoken by the Assyrians, publishing the New Testament in 1846 with ancient and modern Syriac in parallel columns, and the Old Testament in 1852. In the same year, 1846, the first complete Persian Bible appeared, combining Martyn's New Testament with the Old Testament translated from Hebrew by William Glen and Mīrzā Moḥammad Jaʿfar and published in Edinburgh in 1845.",
+        "zh-TW": "烏爾米亞宣教站設立印刷所，把聖經譯成亞述人所說的現代敘利亞文（亞蘭文），1846年出版古敘利亞文與現代敘利亞文對照的新約，1852年出版舊約。同在1846年，第一部波斯文聖經全書問世，收錄馬廷的新約，以及格倫（William Glen）與米爾扎·穆罕默德·賈法爾從希伯來文翻譯、1845年在愛丁堡出版的舊約。"
+      },
+      "sources": [
+        6,
+        1
+      ]
+    },
+    {
+      "year": "1862–1871",
+      "from": 1862,
+      "to": 1871,
+      "tags": [
+        "founding",
+        "split_union",
+        "mission"
+      ],
+      "title": {
+        "ko": "아시리아인 복음주의 교회의 독립과 장로교 선교로의 이관",
+        "en": "An Assyrian evangelical church and the Presbyterian takeover",
+        "zh-TW": "亞述人福音派教會自立與長老會接手宣教"
+      },
+      "text": {
+        "ko": "선교사들은 처음에 동방교회 안에서 개혁을 꾀했으나, 1862년 첫 노회가 조직되고 1870년 아시리아인 복음주의 교회가 선교부로부터 교회적 독립을 얻으면서 별도의 개신교회가 섰다. 1871년 미국 장로교 해외선교부가 ABCFM으로부터 우르미아 선교를 넘겨받아 페르시아에서 장로교 선교가 공식적으로 시작됐고, 1872년 테헤란, 1873년 타브리즈, 1880년 하마단에 선교 거점이 열렸다.",
+        "en": "The missionaries had first sought reform within the Church of the East, but a separate Protestant church took shape when the first presbytery was organised in 1862 and the Assyrian evangelical church gained ecclesiastical independence from the mission in 1870. In 1871 the Presbyterian Board of Foreign Missions took over the Urmia work from the American Board, formally beginning Presbyterian work in Persia, and stations opened in Tehran in 1872, Tabriz in 1873 and Hamadan in 1880.",
+        "zh-TW": "宣教士起初希望在東方教會內部推動改革，但1862年第一個區會成立，1870年亞述人福音派教會在教會治理上脫離差會獨立，另一個基督新教教會由此形成。1871年美國長老會海外宣道部從ABCFM手中接下烏爾米亞的工作，長老會在波斯的宣教正式開始，並在1872年於德黑蘭、1873年於大不里士、1880年於哈馬丹設立宣教站。"
+      },
+      "sources": [
+        4,
+        7,
+        10
+      ]
+    },
+    {
+      "year": "1869",
+      "from": 1869,
+      "tags": [
+        "mission",
+        "bible",
+        "social"
+      ],
+      "title": {
+        "ko": "영국 교회선교회(CMS)의 이스파한 선교",
+        "en": "The Church Missionary Society in Isfahan",
+        "zh-TW": "英國聖公會差會在伊斯法罕的宣教"
+      },
+      "text": {
+        "ko": "1869년 로버트 브루스 목사가 이스파한의 아르메니아인 지구 줄파에 영국 교회선교회(CMS) 거점을 세웠다. CMS는 1893년 야즈드, 1900년 시라즈로 활동을 넓혔고, 메리 버드는 케르만과 야즈드에 병원을 세웠다. 브루스는 20년 가까이 페르시아어 성경 개정에 매달려 1895년(1896년이라는 기록도 있다) 개정판을 냈고, 이 판은 오랫동안 이란 개신교인의 표준 성경으로 쓰였다.",
+        "en": "In 1869 the Revd Robert Bruce set up a Church Missionary Society station at Julfa, the Armenian quarter of Isfahan. The CMS extended its work to Yazd in 1893 and Shiraz in 1900, and Mary Bird founded hospitals in Kerman and Yazd. Bruce spent some two decades revising the Persian Bible; his revision was published in 1895 (some sources say 1896) and long served as the standard Bible of Iranian Protestants.",
+        "zh-TW": "1869年，布魯斯（Robert Bruce）牧師在伊斯法罕的亞美尼亞人城區朱爾法設立英國聖公會差會（CMS）宣教站。CMS於1893年擴展到亞茲德、1900年擴展到設拉子，柏德（Mary Bird）在克爾曼與亞茲德創辦醫院。布魯斯花了將近二十年修訂波斯文聖經，修訂本於1895年（也有資料記為1896年）出版，長期是伊朗基督新教徒通用的聖經。"
+      },
+      "sources": [
+        3,
+        1
+      ]
+    },
+    {
+      "year": "1873–1913",
+      "from": 1873,
+      "to": 1913,
+      "tags": [
+        "social"
+      ],
+      "title": {
+        "ko": "선교 학교와 병원",
+        "en": "Mission schools and hospitals",
+        "zh-TW": "教會學校與醫院"
+      },
+      "text": {
+        "ko": "미국 장로교 선교사들은 1873년 테헤란에 초등학교를 세웠고, 이 학교는 1899년부터 1940년까지 새뮤얼 조던이 이끌면서 중등·대학 과정을 갖춘 테헤란 미국대학(뒤의 알보르즈)으로 자랐다. 우르미아에서는 존 해스켈 셰드가 신학교와 병원 건립을 이끌었다. 장로교 선교부는 1882년 케르만샤, 1890년 테헤란, 1913년 타브리즈에 병원을 지었고, 이어 마슈하드·하마단·라슈트에도 병원을 세웠다.",
+        "en": "American Presbyterian missionaries opened an elementary school in Tehran in 1873, which grew under Samuel M. Jordan, its head from 1899 to 1940, into the American College of Tehran (later Alborz), with secondary and college courses. In Urmia, John Haskell Shedd oversaw the building of a seminary and a hospital. The Presbyterian mission built hospitals in Kermanshah in 1882, Tehran in 1890 and Tabriz in 1913, followed by hospitals in Mashhad, Hamadan and Rasht.",
+        "zh-TW": "美國長老會宣教士於1873年在德黑蘭開辦一所小學，在1899至1940年擔任校長的喬丹（Samuel M. Jordan）帶領下，發展成設有中學與大學課程的德黑蘭美國學院（後來的阿爾博茲）。在烏爾米亞，謝德（John Haskell Shedd）主持興建神學院和醫院。長老會差會於1882年在克爾曼沙阿、1890年在德黑蘭、1913年在大不里士興建醫院，之後又在馬什哈德、哈馬丹和拉什特設立醫院。"
+      },
+      "sources": [
+        4,
+        8,
+        12,
+        13
+      ],
+      "image": {
+        "file": "File:Joseph Plumb Cochran 1.jpg",
+        "alt": {
+          "ko": "1890년대 우르미아 선교부에서 일하는 의료선교사 조지프 플럼 코크런",
+          "en": "The medical missionary Joseph Plumb Cochran at work at the Urmia mission in the 1890s",
+          "zh-TW": "1890年代在烏爾米亞宣教站工作的醫療宣教士柯克倫（Joseph Plumb Cochran）"
+        },
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Joseph_Plumb_Cochran_1.jpg/960px-Joseph_Plumb_Cochran_1.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Joseph_Plumb_Cochran_1.jpg",
+        "width": 640,
+        "height": 613,
+        "author": "Unknown / Dr Joseph Plumb Cochran",
+        "license": "Public domain"
+      }
+    },
+    {
+      "year": "1912",
+      "from": 1912,
+      "tags": [
+        "founding"
+      ],
+      "title": {
+        "ko": "성공회 페르시아 교구 설립",
+        "en": "The Anglican Diocese of Persia is founded",
+        "zh-TW": "聖公會波斯教區成立"
+      },
+      "text": {
+        "ko": "CMS 선교에서 자란 성공회 공동체는 1912년 페르시아 교구가 되었고, 찰스 스타일먼이 초대 주교가 됐다. 교구는 1957년 예루살렘 대주교구에 편입됐으며, 1961년 하산 데흐가니타프티가 이란인으로는 처음 주교가 됐다. 오늘날 이란 교구는 예루살렘·중동 성공회에 속하고 주교좌성당은 이스파한의 성 누가 교회다.",
+        "en": "The Anglican community that grew from the CMS mission became the Diocese of Persia in 1912, with Charles Stileman as its first bishop. The diocese was brought into the Jerusalem Archbishopric in 1957, and in 1961 Hassan Dehqani-Tafti became its first Iranian bishop. Today the Diocese of Iran belongs to the Episcopal Church in Jerusalem and the Middle East, with St Luke's Church in Isfahan as its cathedral.",
+        "zh-TW": "由CMS宣教發展而成的聖公會群體於1912年成為波斯教區，斯泰爾曼（Charles Stileman）出任首任主教。教區於1957年併入耶路撒冷大主教區；1961年，德赫加尼－塔夫提（Hassan Dehqani-Tafti）成為第一位伊朗籍主教。今日的伊朗教區隸屬耶路撒冷暨中東聖公會，主教座堂是伊斯法罕的聖路加堂。"
+      },
+      "sources": [
+        3
+      ]
+    },
+    {
+      "year": "1915–1918",
+      "from": 1915,
+      "to": 1918,
+      "tags": [
+        "persecution",
+        "social"
+      ],
+      "title": {
+        "ko": "제1차 세계대전과 우르미아 아시리아인의 피난",
+        "en": "The First World War and the flight of Urmia's Assyrians",
+        "zh-TW": "第一次世界大戰與烏爾米亞亞述人的逃難"
+      },
+      "text": {
+        "ko": "제1차 세계대전 중 오스만 제국과의 국경 지대에서 쫓겨난 아시리아인 난민들이 우르미아로 몰려들었고, 장로교 선교사 윌리엄 앰브로즈 셰드는 선교부에 난민을 보호하고 미국에서 구호 기금을 모았다. 1918년 7월 오스만군이 우르미아로 진격하자 아시리아 기독교인들은 영국군이 있던 하마단으로 대규모 피난길에 올랐고, 셰드는 피난 도중인 8월 7일 콜레라로 숨졌다. 1859년부터 이어진 셰드 가문의 우르미아 선교도 이때 끝났다.",
+        "en": "During the First World War Assyrian refugees driven from the Ottoman border regions crowded into Urmia, and the Presbyterian missionary William Ambrose Shedd sheltered refugees at the mission and raised relief funds in America. When the Ottoman army advanced on Urmia in July 1918, the Assyrian Christians fled en masse towards British-held Hamadan; Shedd died of cholera during the flight on 7 August. The Shedd family's work in Urmia, begun in 1859, ended with it.",
+        "zh-TW": "第一次世界大戰期間，被逐出鄂圖曼邊境地區的亞述難民湧入烏爾米亞，長老會宣教士謝德（William Ambrose Shedd）在宣教站收容難民，並在美國募集救濟款。1918年7月鄂圖曼軍隊進逼烏爾米亞，亞述基督徒大舉逃往英軍駐守的哈馬丹；謝德在逃難途中於8月7日死於霍亂。謝德家族自1859年起在烏爾米亞的事工也就此結束。"
+      },
+      "sources": [
+        8,
+        9
+      ],
+      "image": {
+        "file": "File:Assyrian refugees from Tyari and Tkhuma near Urmia in late 1915.jpg",
+        "alt": {
+          "ko": "1915년 말 우르미아 근처 숲에 머물던 티아리·트후마 출신 아시리아인 난민들",
+          "en": "Assyrian refugees from Tyari and Tkhuma camped in a grove near Urmia in late 1915",
+          "zh-TW": "1915年底在烏爾米亞附近樹林中棲身的提亞里與特胡瑪亞述難民"
+        },
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Assyrian_refugees_from_Tyari_and_Tkhuma_near_Urmia_in_late_1915.jpg/960px-Assyrian_refugees_from_Tyari_and_Tkhuma_near_Urmia_in_late_1915.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Assyrian_refugees_from_Tyari_and_Tkhuma_near_Urmia_in_late_1915.jpg",
+        "width": 640,
+        "height": 387,
+        "author": "Unknown author",
+        "license": "Public domain"
+      }
+    },
+    {
+      "year": "1934",
+      "from": 1934,
+      "tags": [
+        "founding"
+      ],
+      "title": {
+        "ko": "이란복음주의교회 총회의 독립",
+        "en": "The Evangelical Church of Iran becomes independent",
+        "zh-TW": "伊朗福音教會總會獨立"
+      },
+      "text": {
+        "ko": "미국 장로교회의 한 대회였던 이란의 장로교 계열 교회는 퍼킨스 파송 100주년인 1934년 이란복음주의교회 총회로 독립했다. 선교부는 1935년 이름을 ‘이란 선교부’로 바꿨고, 교회는 1963년 지금의 이름(이란복음주의장로교회)을 채택했다. 교회는 아르메니아어·아시리아어·페르시아어 노회로 이뤄져 있으며, 미국 장로교는 교인을 약 3,000명, 다른 자료는 약 1,500명·7개 교회로 적는다.",
+        "en": "The Presbyterian churches in Iran, until then a synod of the American Presbyterian Church, became independent in 1934, the centenary of Perkins's commissioning, as the Synod of the Evangelical Church of Iran. The mission renamed itself the Iran Mission in 1935, and the church adopted its present name, the Evangelical Presbyterian Church of Iran, in 1963. It has Armenian, Assyrian and Persian presbyteries; the Presbyterian Church (U.S.A.) puts its membership at about 3,000, while another source gives about 1,500 members in seven congregations.",
+        "zh-TW": "原為美國長老會一個大會的伊朗長老會系統教會，在珀金斯受派一百週年的1934年獨立，成為伊朗福音教會總會。差會於1935年改名為「伊朗差會」，教會則在1963年採用現名「伊朗福音長老教會」。教會設有亞美尼亞語、亞述語和波斯語三個區會；美國長老會估計會友約3,000人，另有資料記為約1,500人、7間堂會。"
+      },
+      "sources": [
+        5,
+        10,
+        4
+      ]
+    },
+    {
+      "year": "1940",
+      "from": 1940,
+      "tags": [
+        "politics",
+        "social"
+      ],
+      "title": {
+        "ko": "레자 샤 정부의 선교 학교 국유화",
+        "en": "Reza Shah's government takes over the mission schools",
+        "zh-TW": "禮薩·沙阿政府將教會學校收歸國有"
+      },
+      "text": {
+        "ko": "이란 정부는 1928년, 1932년, 1939년의 조치로 교육에 대한 통제를 강화했다. 1940년 레자 샤 정부는 외국인이 운영하던 학교들을 국가 관리로 넘겼고, 테헤란 미국대학도 미국인 운영에서 벗어나 교육부 산하의 알보르즈 고등학교가 됐다. 장로교 선교부 기록은 1939~1940년을 ‘교육 위기, 학교 국유화’ 시기로 적고 있다.",
+        "en": "The Iranian state tightened its control over education through measures in 1928, 1932 and 1939. In 1940 Reza Shah's government brought the foreign-run schools under state control, and the American College of Tehran was removed from American management and became Alborz High School under the Ministry of Education. The Presbyterian mission's records file 1939–1940 under ‘educational crisis, nationalization of schools’.",
+        "zh-TW": "伊朗政府透過1928年、1932年和1939年的措施加強對教育的控制。1940年，禮薩·沙阿政府把外國人經營的學校收歸國家管理，德黑蘭美國學院也脫離美國人的經營，成為教育部轄下的阿爾博茲高中。長老會差會的檔案把1939至1940年記為「教育危機、學校國有化」時期。"
+      },
+      "sources": [
+        11,
+        12,
+        13,
+        4
+      ]
+    },
+    {
+      "year": "1979–1980",
+      "from": 1979,
+      "to": 1980,
+      "tags": [
+        "persecution",
+        "politics"
+      ],
+      "title": {
+        "ko": "이슬람 혁명과 성공회에 대한 공격",
+        "en": "The Islamic Revolution and attacks on the Anglican church",
+        "zh-TW": "伊斯蘭革命與聖公會遭受的攻擊"
+      },
+      "text": {
+        "ko": "데흐가니타프티 주교의 기록에 따르면, 혁명 직후인 1979년 2월 19일 파르스 주 교회들을 맡던 아라스투 사야 목사가 시라즈의 사무실에서 살해됐고, 그해 6~7월 100년 넘게 운영된 이스파한과 시라즈의 기독교 병원이 몰수됐다. 10월 26일에는 이스파한 주교관이 습격당해 주교의 아내가 다쳤고, 1980년 5월 6일 주교의 아들 바흐람(24세)이 테헤란에서 살해됐다. 1980년 이란 성서공회 사무실도 폐쇄되고 재고가 압수됐다.",
+        "en": "According to Bishop Dehqani-Tafti's account, on 19 February 1979, shortly after the revolution, the Revd Arastoo Sayyah, who oversaw the churches of Fars province, was murdered in his office in Shiraz, and in June and July the Christian hospitals of Isfahan and Shiraz, the Isfahan one having served for over a century, were confiscated. On 26 October an attempt on the bishop's life at his house in Isfahan wounded his wife, and on 6 May 1980 his 24-year-old son Bahram was killed in Tehran. In 1980 the offices of the Iranian Bible Society were also closed and its stock confiscated.",
+        "zh-TW": "根據德赫加尼－塔夫提主教的記述，革命後不久的1979年2月19日，負責法爾斯省各教會的薩亞（Arastoo Sayyah）牧師在設拉子的辦公室遇害；同年6至7月，伊斯法罕與設拉子的基督教醫院（伊斯法罕那間已服務逾百年）遭沒收。10月26日伊斯法罕主教公署遭襲，主教夫人受傷；1980年5月6日，主教24歲的兒子巴赫拉姆在德黑蘭遇害。1980年，伊朗聖經公會的辦公室也被關閉，存書遭沒收。"
+      },
+      "sources": [
+        14,
+        20
+      ],
+      "image": {
+        "file": "File:Kostel sv. Šimona Horlivce.jpg",
+        "alt": {
+          "ko": "시라즈의 성공회 성 시몬 젤롯 교회(2011년)",
+          "en": "The Anglican Church of St Simon the Zealot in Shiraz (2011)",
+          "zh-TW": "設拉子的聖公會奮銳黨人西門堂（2011年）"
+        },
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Kostel_sv._%C5%A0imona_Horlivce.jpg/960px-Kostel_sv._%C5%A0imona_Horlivce.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Kostel_sv._%C5%A0imona_Horlivce.jpg",
+        "width": 640,
+        "height": 470,
+        "author": "Ondřej Žváček",
+        "license": "CC BY 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.5"
+      }
+    },
+    {
+      "year": "1990–1994",
+      "from": 1990,
+      "to": 1994,
+      "tags": [
+        "persecution"
+      ],
+      "title": {
+        "ko": "개종자 목사 처형과 교회 지도자 피살",
+        "en": "A convert pastor executed and church leaders killed",
+        "zh-TW": "皈依者牧師遭處決與教會領袖遇害"
+      },
+      "text": {
+        "ko": "마슈하드의 자기 집에서 교회를 모으던 하나님의성회 목사 호세인 수드만드는 1990년(1989년 12월이라는 기록도 있다) ‘배교’ 혐의로 교수형을 당했다. 무슬림에서 개종해 약 10년을 복역하고 사형을 선고받았던 메흐디 디바지 목사는 국제적 압력 속에 1994년 1월 풀려났으나, 석방 운동을 이끈 하나님의성회 감독 하익 호브세피안 메르가 며칠 뒤 실종돼 1월 말 주검으로 발견됐다. 7월에는 이란 성서공회 대표를 지낸 타테오스 미카엘리안 목사와 디바지가 잇따라 숨진 채 발견됐다. 정부는 책임을 부인했다.",
+        "en": "The Assemblies of God pastor Hossein Soodmand, who had hosted a church in his Mashhad home, was hanged for ‘apostasy’ in 1990 (some sources say December 1989). The convert pastor Mehdi Dibaj, sentenced to death after about ten years in prison, was released under international pressure in January 1994, but within days Haik Hovsepian Mehr, the Assemblies of God superintendent who had led the campaign for his release, disappeared and was found dead in late January. In early July the body of the Revd Tateos Michaelian, a former head of the Iranian Bible Society, was identified, and Dibaj's body was found in a Tehran park. The government denied responsibility.",
+        "zh-TW": "曾在馬什哈德家中聚會的神召會牧師蘇德曼德（Hossein Soodmand）於1990年（也有資料記為1989年12月）以「叛教」罪名被處絞刑。由伊斯蘭教改信、坐牢約十年並被判死刑的迪巴吉（Mehdi Dibaj）牧師，在國際壓力下於1994年1月獲釋；但幾天後，帶頭爭取他獲釋的神召會總監霍夫塞皮安·梅赫爾（Haik Hovsepian Mehr）失蹤，1月底被發現遇害。7月初，曾任伊朗聖經公會負責人的米凱利安（Tateos Michaelian）牧師遺體被確認，迪巴吉的遺體也在德黑蘭一處公園被發現。政府否認涉案。"
+      },
+      "sources": [
+        15,
+        16,
+        17
+      ]
+    },
+    {
+      "year": "2009–2014",
+      "from": 2009,
+      "to": 2014,
+      "tags": [
+        "persecution"
+      ],
+      "title": {
+        "ko": "페르시아어 예배 교회들의 폐쇄",
+        "en": "Persian-speaking churches are closed",
+        "zh-TW": "波斯語教會相繼被關閉"
+      },
+      "text": {
+        "ko": "Article18에 따르면 2009년 테헤란 샤흐라라의 아시리아인 오순절교회가 폐쇄된 것을 시작으로, 2011년 아흐바즈, 2012년 테헤란 잔나타바드의 교회가 닫혔고, 2013년 5월에는 약 500명이 모이던 이란 최대의 페르시아어 교회인 테헤란 중앙 하나님의성회 교회가 폐쇄되고 담임목사가 체포됐다. 2013년까지 모든 페르시아어 교회에 페르시아어 예배 중단, 교인 신분증 번호 제출, 금요 예배 폐지가 요구됐고, 2014년에는 1876년부터 페르시아어 예배를 드려온 테헤란 성 베드로 복음주의교회도 이를 멈췄다. 하나님의성회는 16개 교회 가운데 13개를 잃었다.",
+        "en": "According to Article18, closures began with the Assyrian Pentecostal church in Shahrara, Tehran, in 2009, followed by churches in Ahvaz in 2011 and Jannat-Abad in western Tehran in 2012; in May 2013 the Central Assemblies of God church in Tehran, Iran's largest Persian-speaking church with some 500 attenders, was closed and its senior pastor arrested. By 2013 all Persian-speaking churches had been ordered to stop Persian services, hand over members' ID numbers and cancel Friday services, and in 2014 St Peter's Evangelical Church in Tehran, which had held Persian services since 1876, had to stop them. The Assemblies of God lost 13 of its 16 churches.",
+        "zh-TW": "根據Article18的記錄，關閉潮始於2009年德黑蘭沙赫拉拉的亞述人五旬節教會，接著是2011年阿瓦士和2012年德黑蘭西部賈納塔巴德的教會；2013年5月，約有500人聚會、伊朗最大的波斯語教會德黑蘭中央神召會被關閉，主任牧師被捕。到2013年，所有波斯語教會都被要求停止波斯語聚會、交出會友身分證號碼並取消星期五聚會；2014年，自1876年起就有波斯語聚會的德黑蘭聖彼得福音教會也被迫停止。神召會的16間教會中有13間被關閉。"
+      },
+      "sources": [
+        16,
+        17
+      ]
+    }
+  ],
+  "issues": [
+    {
+      "asOf": "2026",
+      "tags": [
+        "statistics"
+      ],
+      "title": {
+        "ko": "기독교인은 몇 명인가: 공식 통계와 추산의 차이",
+        "en": "How many Christians? Official figures and estimates",
+        "zh-TW": "基督徒有多少？官方統計與估計的落差"
+      },
+      "text": {
+        "ko": "이란 통계청은 2016년 인구조사에서 공인 교파의 기독교인을 약 11만 7,700명으로 집계했다(유엔 통계는 13만 158명). 개종자는 공식 통계에서 무슬림으로 잡히기 때문에, 기독교 단체의 추산은 훨씬 크다. 미국 국무부(2023년 보고서)는 세계종교데이터베이스 약 57만 9천 명, Article18 50만~80만 명, 오픈도어즈 124만 명을 함께 소개했고, 오픈도어즈 2026년 보고서는 80만 명(인구의 0.9%)으로 적었다. Article18은 이 가운데 72만~75만 명이 개종자라고 본다. 전통 개신교회 교인은 1만 명이 안 된다는 추산도 있다.",
+        "en": "The Statistical Centre of Iran's 2016 census counted about 117,700 Christians of recognised denominations (UN data give 130,158). Converts are recorded as Muslims, so Christian groups' estimates are far higher. The US State Department's 2023 report cited about 579,000 (World Religion Database), 500,000–800,000 (Article18) and 1.24 million (Open Doors); Open Doors' 2026 World Watch List gives 800,000, or 0.9% of the population. Article18 reckons 720,000–750,000 of these are converts. Some estimates put members of the historic Protestant churches below 10,000.",
+        "zh-TW": "伊朗統計中心2016年人口普查統計，獲承認教派的基督徒約11萬7,700人（聯合國資料為13萬158人）。皈依者在官方紀錄中被登記為穆斯林，因此基督教團體的估計高出許多。美國國務院2023年報告並列了世界宗教資料庫的約57萬9千人、Article18的50萬至80萬人和敞開的門的124萬人；敞開的門2026年報告則記為80萬人（占人口0.9%）。Article18認為其中72萬至75萬人是皈依者。另有估計指出，傳統基督新教教會的會友不到1萬人。"
+      },
+      "sources": [
+        17,
+        5
+      ]
+    },
+    {
+      "asOf": "2025",
+      "tags": [
+        "persecution"
+      ],
+      "title": {
+        "ko": "2025년 기독교인 체포 급증",
+        "en": "A surge in arrests of Christians in 2025",
+        "zh-TW": "2025年基督徒被捕人數激增"
+      },
+      "text": {
+        "ko": "Article18 등이 2026년 2월 낸 연례 보고서 「희생양」에 따르면 2025년 신앙과 관련해 체포된 기독교인은 254명으로 2024년(139명)의 두 배 가까이 됐다. 선고된 징역은 모두 280년(2024년 263년)이었고, 10년 이상을 선고받은 사람이 적어도 11명이었다. 보고서는 2025년 6월 이스라엘과의 ‘12일 전쟁’ 뒤 체포가 크게 늘었다고 밝혔고, 이란 정보부는 복음주의 기독교인 53명을 ‘훈련된 요원’이라 부르며 ‘무력화’했다고 발표했다.",
+        "en": "According to ‘Scapegoats’, the annual report published in February 2026 by Article18 and partner groups, 254 Christians were arrested in 2025 on charges linked to their faith, nearly double the 139 of 2024. Prison sentences totalled 280 years (263 in 2024), and at least 11 people received ten years or more. The report says arrests rose sharply after the 12-day war with Israel in June 2025, and Iran's Ministry of Intelligence announced it had ‘neutralised’ 53 evangelical Christians it called ‘trained elements’.",
+        "zh-TW": "根據Article18等團體於2026年2月發表的年度報告《代罪羔羊》，2025年因信仰相關指控被捕的基督徒有254人，接近2024年（139人）的兩倍。判處的刑期合計280年（2024年為263年），至少11人被判十年以上。報告指出，2025年6月與以色列的「12日戰爭」後逮捕明顯增加；伊朗情報部則宣布「瓦解」了53名被其稱為「受訓分子」的福音派基督徒。"
+      },
+      "sources": [
+        18,
+        17
+      ]
+    },
+    {
+      "asOf": "2026",
+      "tags": [
+        "politics",
+        "persecution"
+      ],
+      "title": {
+        "ko": "공인 교회와 가정교회, 강화된 형법",
+        "en": "Recognised churches, house churches and a harsher penal code",
+        "zh-TW": "獲承認的教會、家庭教會與加重的刑法"
+      },
+      "text": {
+        "ko": "헌법 제13조는 기독교인을 공인 소수 종교로 인정하지만, 정부는 아르메니아인·아시리아인과 1979년 이전부터 기독교인 가정이었음을 증명하는 사람만 기독교인으로 인정하고 복음주의 개신교인은 인정하지 않는다. 의회 290석 가운데 2석은 아르메니아인, 1석은 아시리아·칼데아인 기독교인 몫이다. Article18은 2023년 현재 당국이 아는 개신교회가 12곳뿐이며 아르메니아어나 아시리아어로만 예배한다고 밝혔다. 2021년 형법 제499·500조가 개정돼 ‘선전’과 단체 활동의 처벌이 무거워졌고, 개종자들은 이 조항으로 기소되고 있다.",
+        "en": "Article 13 of the Constitution recognises Christians as a religious minority, but the state accepts as Christian only Armenians, Assyrians and those who can show their families were Christian before 1979, and does not recognise evangelical Protestants. Of the 290 seats in parliament, two are reserved for Armenian Christians and one for Assyrian and Chaldean Christians. Article18 said in 2023 that only 12 Protestant churches operate openly, all holding services in Armenian or Assyrian. Amendments in 2021 to Articles 499 and 500 of the penal code raised penalties for ‘propaganda’ and group membership, and converts are prosecuted under them.",
+        "zh-TW": "憲法第13條承認基督徒為宗教少數群體，但政府只承認亞美尼亞人、亞述人，以及能證明家族在1979年以前就是基督徒的人，不承認福音派新教徒。國會290席中，亞美尼亞基督徒有2席，亞述與迦勒底基督徒有1席。Article18在2023年指出，當局知情下運作的基督新教教會只剩12間，且只用亞美尼亞語或亞述語聚會。2021年修訂的刑法第499、500條加重了對「宣傳」和組織活動的刑罰，皈依者常依這些條文被起訴。"
+      },
+      "sources": [
+        17,
+        16
+      ]
+    },
+    {
+      "asOf": "2026",
+      "tags": [
+        "persecution",
+        "statistics"
+      ],
+      "title": {
+        "ko": "오픈도어즈 세계 기독교 박해 순위 10위",
+        "en": "Tenth on the Open Doors World Watch List",
+        "zh-TW": "敞開的門逼迫守望名單第10名"
+      },
+      "text": {
+        "ko": "오픈도어즈는 2026년 세계 기독교 박해 순위(2024년 10월~2025년 9월 조사)에서 이란을 10위에 올렸다. 오픈도어즈는 페르시아인은 자동으로 무슬림으로 여겨지므로 개종자는 이슬람법상 배교자가 되고, 특히 페르시아어로 하는 기독교 활동은 사실상 모두 불법이 된다고 설명했다. 가정교회는 급습과 체포의 표적이 되고 있다고 덧붙였다.",
+        "en": "Open Doors ranked Iran tenth on its 2026 World Watch List, which covers October 2024 to September 2025. It says that ethnic Persians are automatically considered Muslim, so converts are apostates under Islamic law and virtually all Christian activity, especially in Persian, is treated as illegal, and that house churches are targeted by raids and arrests.",
+        "zh-TW": "敞開的門在2026年逼迫守望名單（調查期間為2024年10月至2025年9月）中把伊朗列為第10名。該機構指出，波斯人自動被視為穆斯林，因此皈依者在伊斯蘭法下是叛教者，幾乎所有基督教活動、尤其是用波斯語進行的活動都被視為非法；家庭教會則成為突襲和逮捕的目標。"
+      },
+      "sources": [
+        19,
+        17
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "Bible translations into Persian",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Bible_translations_into_Persian",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 2,
+      "title": "Henry Martyn",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Henry_Martyn",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 3,
+      "title": "Diocese of Iran",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Diocese_of_Iran",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 4,
+      "title": "United Presbyterian Church in the U.S.A. Commission on Ecumenical Mission and Relations Secretaries' Files: Iran Mission (RG 91)",
+      "publisher": "Presbyterian Historical Society",
+      "url": "https://pcusa.org/historical-society/collections/research-tools/guides-archival-collections/rg-91",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 5,
+      "title": "Iran (Where we partner)",
+      "publisher": "Presbyterian Church (U.S.A.)",
+      "url": "https://pcusa.org/about-pcusa/agencies-entities/life-witness/ministry-areas/global-ecumenical-partnerships/where-we-partner/middle-east-and-europe/iran",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 6,
+      "title": "Justin Perkins",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Justin_Perkins",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 7,
+      "title": "Assyrian Evangelical Church",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Assyrian_Evangelical_Church",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 8,
+      "title": "The Shedd Family Papers: Documenting Dedication in Urmia",
+      "publisher": "Presbyterian Historical Society",
+      "url": "https://pcusa.org/news-storytelling/blogs/historical-society-blog/shedd-family-papers-documenting-dedication-urmia",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 9,
+      "title": "William Ambrose Shedd",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/William_Ambrose_Shedd",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 10,
+      "title": "Evangelical Presbyterian Church of Iran",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Evangelical_Presbyterian_Church_of_Iran",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 11,
+      "title": "A Panacea for the Ills of the Country: American Presbyterian Education in Inter-War Iran (Michael P. Zirinsky, Iranian Studies 26, 1993)",
+      "publisher": "Cambridge University Press",
+      "url": "https://www.cambridge.org/core/journals/iranian-studies/article/panacea-for-the-ills-of-the-country-american-presbyterian-education-in-interwar-iran/09DFF034E10C7EC768C15CCA29AFE92B",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 12,
+      "title": "About Dr. Samuel M. Jordan",
+      "publisher": "UC Irvine School of Humanities",
+      "url": "https://humanities.uci.edu/persianstudies/about-dr-samuel-m-jordan",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 13,
+      "title": "Alborz High School",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Alborz_High_School",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 14,
+      "title": "‘Persecution of church members started first week of Revolution’",
+      "publisher": "Article18",
+      "url": "https://articleeighteen.com/?p=14452",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 15,
+      "title": "Prominent Iranian Church Leaders Slain",
+      "publisher": "Christianity Today",
+      "url": "https://www.christianitytoday.com/1994/08/prominent-iranian-church-leaders-slain/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 16,
+      "title": "10 years since forced closure of Iran's largest Persian-speaking church",
+      "publisher": "Article18",
+      "url": "https://articleeighteen.com/news/13225",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 17,
+      "title": "Country Policy and Information Note – Iran: Christians and Christian converts (version 8.0, June 2026)",
+      "publisher": "UK Home Office",
+      "url": "https://assets.publishing.service.gov.uk/media/6a427a463413112faed80dfa/IRN_CPIN_Christians_and_Christian_converts.pdf",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 18,
+      "title": "‘Scapegoating’ of Christians the focus of 2026 annual report",
+      "publisher": "Article18",
+      "url": "https://articleeighteen.com/?p=23529",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 19,
+      "title": "Christian persecution at all-time high, report says",
+      "publisher": "Baptist Standard",
+      "url": "https://baptiststandard.com/news/world/christian-persecution-at-all-time-high-report-says",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 20,
+      "title": "Iranian Assemblies of God Church",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Iranian_Assemblies_of_God_Church",
+      "accessed": "2026-12-08"
+    }
+  ]
+}

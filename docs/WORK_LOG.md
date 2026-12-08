@@ -1,5 +1,12 @@
 # Work Log
 
+## 2026-12-08 - LukeMap Church: Asia history, batch 3 (11 countries)
+
+- Same process as batch 2 (brief `.omc/research/church-history-brief.md`, progress `.omc/research/church-history-progress.md`).
+- New: United Arab Emirates (1951~, 10 events), Afghanistan (1951~, 10), Azerbaijan (1819~, 10), Bahrain (1892~, 9), Brunei (1931~, 8), Bhutan (1965~, 9), Iraq (1850~, 11), Iran (1834~, 13), Jordan (1860~, 11), Kyrgyzstan (1882~, 11, no free photos found), Kuwait (1910~, 10). 3–4 issues each, 22 photos credited. 46 countries now have a history.
+- Uncertainties per country in `.omc/research/church-history-asia/<iso>.md` (e.g. Bhutan's 1960s mission hospitals rest mainly on one source; Christian estimates for Bhutan range from about 19,300 to 30,000). Excluded-group scan: Latter-day Saints only as context (Azerbaijan registrations); every 召會 hit is 神召會 (Assemblies of God).
+- Verified: check script (only committed + this batch listed), 145 unit tests, build, headless Chrome (11 pages, photos, no CSP blocks or page errors, globe and picker count 46, timeline 564 entries). Data only.
+
 ## 2026-12-08 - LukeMap Church: Asia history, batch 2 (12 countries)
 
 - User: "할수있는국가는 전부 다해봐" (every country that can be done). Batches of 10–12 researchers in parallel; shared brief `.omc/research/church-history-brief.md` (Manmin Central Church added to the excluded groups); progress in `.omc/research/church-history-progress.md`.

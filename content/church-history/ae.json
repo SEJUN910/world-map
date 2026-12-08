@@ -1,0 +1,434 @@
+{
+  "country": "ae",
+  "status": "published",
+  "updated": "2026-12-08",
+  "firstYear": 1951,
+  "title": {
+    "ko": "아랍에미리트 개신교 역사",
+    "en": "History of Protestantism in the United Arab Emirates",
+    "zh-TW": "阿拉伯聯合大公國基督新教歷史"
+  },
+  "summary": {
+    "ko": "1951년 샤르자의 선교 산부인과 병원과 1960년 알아인의 오아시스 병원에서 시작해, 통치자들이 내준 땅에 세워진 외국인 교회들과 개종 권유를 금하는 오늘의 법까지 아랍에미리트 개신교의 흐름을 정리했습니다.",
+    "en": "Protestantism in the UAE: mission maternity work in Sharjah from 1951, Oasis Hospital in Al Ain from 1960, expatriate churches on land given by the rulers, and today's ban on proselytising Muslims.",
+    "zh-TW": "從1951年沙迦的宣教婦產醫院、1960年艾因的綠洲醫院，到統治者撥地興建的外籍人士教會，以及今日禁止向穆斯林傳教的法律，整理阿聯基督新教的發展。"
+  },
+  "overview": {
+    "ko": [
+      "지금의 아랍에미리트 땅에는 이슬람 이전 시대의 수도원 유적이 남아 있지만, 개신교와의 접촉은 1890년대 미국 개혁교회(RCA)가 걸프 지역에 세운 아라비아 선교회에서 시작됐다. 이 선교회 의사들은 바레인과 무스카트의 병원을 거점으로 1929년 무렵 트루셜 해안의 토후국들을 찾아 진료했고, 아라비아 선교회 출신 의사 세라 호즈먼은 1951년 샤르자 통치자의 요청으로 산부인과 병원을 열었다. 1960년에는 미국의 복음주의 선교단체 TEAM 소속 케네디 부부가 셰이크 자이드의 초청으로 알아인에 오아시스 병원을 세웠다.",
+      "1958년 석유가 발견되고 1971년 연방이 출범하면서 외국인 노동자가 크게 늘었고, 교회도 그들을 위해 생겨났다. 아부다비의 세인트앤드루 성공회 교회(1968), 두바이의 홀리트리니티 교회(1970)처럼 통치 가문이 내준 땅에 교회 건물이 세워졌고, 1972년에는 아부다비 복음주의 교회와 두바이의 연합 기독교회가 모이기 시작했다. 1976년에는 걸프 지역 성공회를 아우르는 키프로스·걸프 교구가 조직됐다.",
+      "오늘날 기독교인은 인구의 약 13%로 추산되지만 대부분 외국인이고, 그 가운데 다수는 가톨릭이며 개신교는 소수다. 교회는 통치자들이 준 땅이나 정부 허가를 받은 시설에서 자유롭게 예배할 수 있지만, 무슬림에게 전도하는 일은 법으로 금지되어 있다. 2023년 아부다비에 모스크·교회·회당이 한곳에 모인 '아브라함 가족의 집'이 문을 여는 등 정부는 종교 간 관용을 국가 정책으로 내세우고 있다."
+    ],
+    "en": [
+      "The territory of today's UAE holds the remains of pre-Islamic Christian monasteries, but contact with Protestantism began with the Arabian Mission, founded in the Gulf in the 1890s by the Reformed Church in America (RCA). Its doctors, based at hospitals in Bahrain and Muscat, were visiting the Trucial sheikhdoms by 1929, and Sarah Hosmon, a doctor who had come out with the Arabian Mission, opened a maternity hospital in Sharjah at the ruler's request in 1951. In 1960 Pat and Marian Kennedy of The Evangelical Alliance Mission (TEAM) founded Oasis Hospital in Al Ain at the invitation of Sheikh Zayed.",
+      "After oil was found in 1958 and the federation was formed in 1971, the number of foreign workers soared, and churches grew up to serve them. Church buildings rose on land given by the ruling families, among them St Andrew's Anglican Church in Abu Dhabi (1968) and Holy Trinity Church in Dubai (1970), and in 1972 the Evangelical Church in Abu Dhabi and what became the United Christian Church of Dubai began meeting. In 1976 the Anglican Diocese of Cyprus and the Gulf was formed to cover the Gulf congregations.",
+      "Christians today are estimated at about 13% of the population, almost all of them foreign residents; most are Catholic, and Protestants are a minority among them. Churches may worship freely on land granted by the rulers or in licensed premises, but proselytising Muslims is forbidden by law. The government presents religious tolerance as national policy, as with the Abrahamic Family House in Abu Dhabi, which opened in 2023 with a mosque, a church and a synagogue on one site."
+    ],
+    "zh-TW": [
+      "今日阿聯境內留有伊斯蘭以前的基督教修道院遺址，但與基督新教的接觸始於1890年代美國歸正教會（RCA）在波斯灣設立的阿拉伯宣教會。該宣教會的醫生以巴林和馬斯開特的醫院為據點，至遲在1929年已到休戰海岸各酋長國看診；出身阿拉伯宣教會的女醫生霍斯蒙（Sarah Hosmon）於1951年應沙迦統治者之請開設婦產醫院。1960年，美國福音派差會「播道會差會」（TEAM）的甘迺迪夫婦應謝赫扎耶德邀請，在艾因創立綠洲醫院。",
+      "1958年發現石油、1971年聯邦成立後，外籍勞工大增，教會也隨之為他們而生。阿布達比的聖安德烈聖公會教堂（1968）、杜拜的聖三一堂（1970）等教堂都建在統治家族撥出的土地上；1972年，阿布達比福音教會與後來的杜拜聯合基督教會開始聚會。1976年，涵蓋波斯灣各聖公會會眾的塞浦路斯與海灣教區成立。",
+      "今天基督徒估計約占人口的13%，幾乎都是外籍居民，其中多數是天主教徒，基督新教只是少數。教會可以在統治者撥給的土地或獲得許可的場所自由禮拜，但法律禁止向穆斯林傳教。政府把宗教寬容當作國家政策，例如2023年在阿布達比啟用、把清真寺、教堂和猶太會堂設在同一園區的「亞伯拉罕家族之家」。"
+    ]
+  },
+  "events": [
+    {
+      "year": "1929",
+      "from": 1929,
+      "tags": [
+        "mission",
+        "social"
+      ],
+      "title": {
+        "ko": "아라비아 선교회 의사들의 트루셜 해안 순회 진료",
+        "en": "Arabian Mission doctors tour the Trucial Coast",
+        "zh-TW": "阿拉伯宣教會醫生巡迴休戰海岸看診"
+      },
+      "text": {
+        "ko": "1890년 사무엘 즈웨머 등 미국 개혁교회 선교사들이 걸프 지역에서 시작한 아라비아 선교회는 바레인과 무스카트에 병원을 두었다. 영국 주재관의 보고에 따르면 이 선교회의 루이스 데임 박사는 1929년 1월 환자들의 요청으로 아지만, 함리야(샤르자), 두바이를 찾아 수술을 했다. 영국은 1937년 무렵 미국 선교사 의사들의 활동을 바라지 않았고, 이것이 1939년 두바이에 영국이 비용을 댄 첫 진료소가 생긴 배경이 됐다.",
+        "en": "The Arabian Mission, begun in the Gulf in 1890 by Reformed Church in America missionaries including Samuel Zwemer, ran hospitals in Bahrain and Muscat. According to a British resident's report, its Dr Louis Dame visited Ajman, Hamriyah (Sharjah) and Dubai in January 1929 at the request of patients and performed operations. By 1937 the British regarded American missionary doctors on the Trucial Coast as undesirable, one reason they funded Dubai's first clinic in 1939.",
+        "zh-TW": "1890年由茲威默（Samuel Zwemer）等美國歸正教會宣教士在波斯灣開創的阿拉伯宣教會，在巴林和馬斯開特設有醫院。據英國駐紮官的報告，該會的戴姆醫生（Louis Dame）於1929年1月應病人請求前往阿吉曼、哈姆利亞（沙迦）和杜拜，並施行手術。到1937年前後，英國不樂見美國宣教醫生在休戰海岸活動，這也是英國在1939年出資於杜拜開設第一家診所的背景之一。"
+      },
+      "sources": [
+        2,
+        12
+      ]
+    },
+    {
+      "year": "1951",
+      "from": 1951,
+      "tags": [
+        "mission",
+        "social"
+      ],
+      "title": {
+        "ko": "세라 호즈먼의 샤르자 산부인과 병원",
+        "en": "Sarah Hosmon's maternity hospital in Sharjah",
+        "zh-TW": "霍斯蒙在沙迦的婦產醫院"
+      },
+      "text": {
+        "ko": "1911년부터 아라비아 선교회 의사로 바레인과 무스카트에서 일한 장로교인 세라 호즈먼은 1944년부터 영국에 트루셜 해안의 칼바로 옮겨 가게 해 달라고 요청했다. 칼바가 샤르자에 다시 편입된 1951년 허가가 났고, 그는 샤르자 통치자의 요청으로 산부인과 병원을 열었다. 병원에서는 하루 두 번 성경을 읽고 일요일 예배를 드렸으며, 여성 환자들에게 아랍어 신약을 나눠 주었다. 1960년대 두바이와 샤르자의 개신교인들은 이 병원에 모여 예배했다. 호즈먼은 1963년 80세로 세상을 떠났다.",
+        "en": "Sarah Hosmon, a Presbyterian doctor who had worked with the Arabian Mission in Bahrain and Muscat since about 1911, lobbied the British from 1944 to let her move to Kalba on the Trucial Coast. Permission came in 1951, when Kalba was reincorporated into Sharjah, and she opened a maternity hospital at the request of the Ruler of Sharjah. The hospital held Bible readings twice a day and Sunday services and gave Arabic New Testaments to women patients; in the 1960s Protestants from Dubai and Sharjah worshipped there. Hosmon died in 1963, aged 80.",
+        "zh-TW": "長老會信徒霍斯蒙（Sarah Hosmon）約自1911年起以阿拉伯宣教會醫生身分在巴林和馬斯開特工作，1944年起向英國爭取遷往休戰海岸的卡爾巴。1951年卡爾巴重新併入沙迦時獲得許可，她應沙迦統治者之請開設婦產醫院。醫院每天兩次讀經、主日舉行禮拜，並把阿拉伯文新約送給女病人；1960年代杜拜和沙迦的基督新教信徒也在這裡聚會。霍斯蒙於1963年過世，享年80歲。"
+      },
+      "sources": [
+        1,
+        2,
+        12
+      ]
+    },
+    {
+      "year": "1960",
+      "from": 1960,
+      "tags": [
+        "social",
+        "mission"
+      ],
+      "title": {
+        "ko": "알아인의 오아시스 병원 개원",
+        "en": "Oasis Hospital opens in Al Ain",
+        "zh-TW": "艾因綠洲醫院開辦"
+      },
+      "text": {
+        "ko": "바레인과 무스카트의 미국 선교 병원을 본 셰이크 자이드와 형 셰이크 샤크부트의 초청으로, 복음주의 선교단체 TEAM 소속 미국인 의사 팻·메리언 케네디 부부가 1960년 11월 20일 알아인에 와 이틀 뒤 첫 아기를 받았다. 자이드가 내준 흙벽돌 집에서 시작한 오아시스 병원은 1964년 알아인 최초의 시멘트 건물을 지었다. 당시 아기의 절반만 살아남았다고 하나, 병원은 2010년까지 9만 명 넘게, 2019년까지 12만 명 넘게 출산을 도왔다. 2019년 12월 창립자를 기려 '카나드(케네디) 병원'으로 이름을 바꿨다.",
+        "en": "Invited by Sheikh Zayed and his brother Sheikh Shakhbut, who had seen the American mission hospitals in Bahrain and Muscat, the American doctors Pat and Marian Kennedy of The Evangelical Alliance Mission (TEAM) reached Al Ain on 20 November 1960 and delivered their first baby two days later. Oasis Hospital began in a mud-block house given by Zayed and in 1964 put up the first cement building in Al Ain. At the time only half of babies were said to survive; the hospital had overseen more than 90,000 births by 2010 and over 120,000 by 2019. In December 2019 it was renamed Kanad (Kennedy) Hospital in the founders' honour.",
+        "zh-TW": "曾見過巴林和馬斯開特美國宣教醫院的謝赫扎耶德與其兄謝赫沙赫布特發出邀請，美國播道會差會（TEAM）的醫生甘迺迪夫婦（Pat and Marian Kennedy）於1960年11月20日抵達艾因，兩天後接生了第一個嬰兒。綠洲醫院起初設在扎耶德提供的泥磚屋，1964年蓋起艾因第一棟水泥建築。據說當時只有一半嬰兒能存活；到2010年醫院已協助超過9萬次分娩，到2019年超過12萬次。2019年12月醫院改名為「卡納德（甘迺迪）醫院」，以紀念創辦人。"
+      },
+      "sources": [
+        3,
+        4,
+        1,
+        5
+      ]
+    },
+    {
+      "year": "1962",
+      "from": 1962,
+      "tags": [
+        "founding"
+      ],
+      "title": {
+        "ko": "두바이 최초의 복음주의 교회",
+        "en": "Dubai's first evangelical church",
+        "zh-TW": "杜拜第一間福音派教會"
+      },
+      "text": {
+        "ko": "오아시스 병원에서 일하던 북아일랜드 출신 형제단 선교사 해리 영은 전도 방식을 두고 병원 지도자들과 의견이 갈려 1961년 1월 두바이로 옮겼고, 통치자 셰이크 라시드는 그가 전도자라는 말을 듣고도 거주를 허락했다. 1962년 인도인 그리스도인들의 요청으로 부르두바이의 흙집 2층에서 '두바이 기독교 집회'가 시작됐는데, 이것이 두바이 최초의 복음주의 교회로 꼽힌다. 1960년대 출석은 50~80명으로 대부분 인도인이었다.",
+        "en": "Harry Young, a Brethren missionary from Northern Ireland who had worked at Oasis Hospital, fell out with its leaders over how openly to evangelise and moved to Dubai in January 1961; the ruler, Sheikh Rashid, let him live there even after being told he was an evangelist. In 1962, at the request of Indian Christians, the Dubai Christian Assembly began meeting in the upper room of a mud house in Bur Dubai, counted as Dubai's first evangelical church. Attendance in the 1960s was 50–80, almost all Indians.",
+        "zh-TW": "曾在綠洲醫院服事的北愛爾蘭弟兄會宣教士哈利·楊（Harry Young），因傳福音方式與醫院領袖意見不合，於1961年1月遷往杜拜；統治者謝赫拉希德得知他是傳道人後仍准他居留。1962年，應印度籍基督徒之請，「杜拜基督徒聚會」在杜拜河西岸（Bur Dubai）一棟泥屋的二樓開始聚會，被視為杜拜第一間福音派教會。1960年代聚會人數約50至80人，幾乎都是印度人。"
+      },
+      "sources": [
+        1
+      ]
+    },
+    {
+      "year": "1968",
+      "from": 1968,
+      "tags": [
+        "founding",
+        "politics"
+      ],
+      "title": {
+        "ko": "아부다비 세인트앤드루 교회 봉헌",
+        "en": "St Andrew's Church opens in Abu Dhabi",
+        "zh-TW": "阿布達比聖安德烈堂啟用"
+      },
+      "text": {
+        "ko": "1950년대 말 첫 성공회 사제가 이 지역에 왔고, 교구는 세인트앤드루 교회의 역사를 1962년 5월 13일부터 센다. 통치자가 내준 땅에 지은 교회는 1968년 2월 아부다비 해안가(코니시)에서 문을 열었고, 봉헌식에는 셰이크 자이드와 예루살렘 대주교 캠벨 매킨스가 참석했다. 교회는 1980년대 무슈리프 지역으로 옮겼으며(1984년 봉헌), 2018년에는 에티오피아 정교회부터 네팔 복음주의 교회까지 50개가 넘는 회중이 이곳에서 모였다.",
+        "en": "The first Anglican chaplain reached the area in the late 1950s, and the diocese dates St Andrew's history from 13 May 1962. Built on land granted by the ruler, the church opened on Abu Dhabi's Corniche in February 1968; Sheikh Zayed attended the opening with the Archbishop in Jerusalem, Campbell MacInnes. In the 1980s it moved to new land in Mushrif (dedicated in 1984), and by 2018 it hosted more than 50 congregations, from Ethiopian Orthodox to Nepali evangelical.",
+        "zh-TW": "第一位聖公會牧師於1950年代末來到此地，教區把聖安德烈堂的歷史起點定為1962年5月13日。教堂建在統治者撥出的土地上，1968年2月在阿布達比海濱大道（Corniche）啟用，謝赫扎耶德與耶路撒冷大主教麥金尼斯（Campbell MacInnes）出席了啟用禮。1980年代教堂遷到穆什里夫區的新地（1984年奉獻），到2018年已有50多個會眾在此聚會，從衣索比亞正教會到尼泊爾福音派教會都有。"
+      },
+      "sources": [
+        6,
+        7
+      ]
+    },
+    {
+      "year": "1969–1970",
+      "from": 1969,
+      "to": 1970,
+      "tags": [
+        "founding",
+        "politics"
+      ],
+      "title": {
+        "ko": "셰이크 라시드가 내준 땅의 두바이 홀리트리니티 교회",
+        "en": "Holy Trinity Church, Dubai, on land from Sheikh Rashid",
+        "zh-TW": "謝赫拉希德撥地興建的杜拜聖三一堂"
+      },
+      "text": {
+        "ko": "그전까지 두바이의 성공회 예배는 영국 영사관에서 드려졌다. 셰이크 라시드가 내준 땅에 자원봉사자들이 1969년 홀리트리니티 교회를 지었고, 교회는 1970년 4월 5일 문을 열었다(같은 날 '두바이·샤르자 사목구'가 정식으로 세워졌다고 하며, 교회 설립일을 1970년 12월 13일로 적은 자료도 있다). 1971년부터는 서양인 복음주의자들도 이 건물을 빌려 모였다. 오늘날 금요일마다 120개 교단·모임의 약 1만 6,000명이 이곳에서 예배한다고 교구는 밝힌다.",
+        "en": "Until then Anglican services in Dubai had been held at the British consulate. On land given by Sheikh Rashid, volunteers built Holy Trinity Church in 1969, and it opened on 5 April 1970 (the Chaplaincy of Dubai and Sharjah is said to have been instituted the same day; another account dates the church to 13 December 1970). From 1971 western evangelicals also borrowed the building. The diocese says about 16,000 people from 120 denominations and fellowships worship there every Friday.",
+        "zh-TW": "在此之前，杜拜的聖公會禮拜在英國領事館舉行。志工們在謝赫拉希德撥出的土地上於1969年建成聖三一堂，教堂於1970年4月5日啟用（據說「杜拜與沙迦牧區」也在同一天正式成立；另有資料把教堂成立日期記為1970年12月13日）。1971年起，西方福音派信徒也借用這棟建築聚會。教區表示，如今每週五約有來自120個宗派與團契的1萬6,000人在此禮拜。"
+      },
+      "sources": [
+        1,
+        7,
+        8
+      ],
+      "image": {
+        "file": "File:Foundation Stone Holy Trinity Church Dubai.JPG",
+        "alt": {
+          "ko": "두바이 통치자 셰이크 라시드 빈 사이드 알막툼이 놓은 홀리트리니티 교회 머릿돌",
+          "en": "The foundation stone of Holy Trinity Church, laid by Sheikh Rashid bin Saeed Al Maktoum, Ruler of Dubai",
+          "zh-TW": "杜拜統治者謝赫拉希德·本·賽義德·阿勒馬克圖姆所奠的聖三一堂基石"
+        },
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Foundation_Stone_Holy_Trinity_Church_Dubai.JPG/960px-Foundation_Stone_Holy_Trinity_Church_Dubai.JPG",
+        "page": "https://commons.wikimedia.org/wiki/File:Foundation_Stone_Holy_Trinity_Church_Dubai.JPG",
+        "width": 640,
+        "height": 367,
+        "author": "Azor shams",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
+    },
+    {
+      "year": "1972",
+      "from": 1972,
+      "tags": [
+        "founding"
+      ],
+      "title": {
+        "ko": "아부다비 복음주의 교회와 두바이 연합 기독교회의 시작",
+        "en": "The Evangelical Church in Abu Dhabi and the United Christian Church of Dubai begin",
+        "zh-TW": "阿布達比福音教會與杜拜聯合基督教會的開始"
+      },
+      "text": {
+        "ko": "1966년 오아시스 병원을 돕기 위해 미국에서 온 칼·바버라 셔벡 부부가 1972년 아부다비의 집에서 예배를 시작했고, 칼 셔벡이 첫 목사가 됐다. 1974년 셰이크 할리파가 공항로 맞은편에 작은 땅을 내주었고, 1991년 무슈리프에 교회 건축을 허가해 1994년 새 건물이 문을 열었다. 2022년 이 교회에는 80개국 약 1만 명이 다녔다. 같은 1972년 두바이에서는 홀리트리니티 교회를 빌려 모이던 서양인 신자들이 '두바이 복음주의 기독교회'를 세웠는데, 지금의 두바이 연합 기독교회(UCCD)다.",
+        "en": "Carl and Barbara Sherbeck, who had come from the US in 1966 to support Oasis Hospital, began services in their Abu Dhabi home in 1972, with Carl Sherbeck as first pastor. In 1974 Sheikh Khalifa granted a small plot across from Airport Road, and in 1991 he approved a church building in Mushrif, which opened in 1994; by 2022 the church had about 10,000 worshippers from 80 countries. Also in 1972, western believers meeting at Holy Trinity in Dubai formed the Evangelical Christian Church of Dubai, today's United Christian Church of Dubai (UCCD).",
+        "zh-TW": "1966年從美國前來支援綠洲醫院的雪貝克夫婦（Carl and Barbara Sherbeck）於1972年在阿布達比的家中開始聚會，卡爾·雪貝克成為首任牧師。1974年謝赫哈里發撥給機場路對面的一小塊地，1991年又批准在穆什里夫興建教堂，新堂於1994年啟用；到2022年，教會約有來自80個國家的1萬人。同在1972年，借用杜拜聖三一堂聚會的西方信徒成立「杜拜福音基督教會」，也就是今天的杜拜聯合基督教會（UCCD）。"
+      },
+      "sources": [
+        9,
+        1
+      ]
+    },
+    {
+      "year": "1976",
+      "from": 1976,
+      "tags": [
+        "split_union",
+        "founding"
+      ],
+      "title": {
+        "ko": "성공회 키프로스·걸프 교구 조직",
+        "en": "The Anglican Diocese of Cyprus and the Gulf is formed",
+        "zh-TW": "聖公會塞浦路斯與海灣教區成立"
+      },
+      "text": {
+        "ko": "1976년 키프로스와 걸프 지역의 성공회 회중을 묶은 키프로스·걸프 교구가 세워졌고(두 지역은 1980년 하나의 교구로 통합됐다), 예루살렘·중동 성공회 관구에 속했다. 교구는 키프로스, 바레인, 쿠웨이트, 이라크, 카타르, 아랍에미리트, 오만, 예멘을 아우르며, 아랍에미리트에는 아부다비, 두바이, 샤르자, 라스알카이마 등에 교회가 있다. 교구는 2026년 설립 50주년을 맞았다.",
+        "en": "In 1976 the Diocese of Cyprus and the Gulf was created to bring together the Anglican congregations of Cyprus and the Gulf (the two parts were fully unified in 1980), within the Province of Jerusalem and the Middle East. It covers Cyprus, Bahrain, Kuwait, Iraq, Qatar, the UAE, Oman and Yemen; in the UAE it has churches in Abu Dhabi, Dubai, Sharjah and Ras Al Khaimah, among other places. The diocese marked its golden jubilee in 2026.",
+        "zh-TW": "1976年，塞浦路斯與海灣教區成立，把塞浦路斯和波斯灣地區的聖公會會眾組織在一起（兩部分於1980年完全合一），隸屬耶路撒冷與中東聖公會省。教區涵蓋塞浦路斯、巴林、科威特、伊拉克、卡達、阿聯、阿曼和葉門；在阿聯，教區在阿布達比、杜拜、沙迦、哈伊馬角等地設有教堂。教區於2026年慶祝成立50週年。"
+      },
+      "sources": [
+        7
+      ]
+    },
+    {
+      "year": "1998–2003",
+      "from": 1998,
+      "to": 2003,
+      "tags": [
+        "politics",
+        "founding"
+      ],
+      "title": {
+        "ko": "제벨알리의 교회 부지",
+        "en": "Church land at Jebel Ali",
+        "zh-TW": "傑貝阿里的教會用地"
+      },
+      "text": {
+        "ko": "1998년 10월 27일 두바이의 셰이크 함단 빈 라시드 알막툼이 제벨알리의 땅을 두바이 연합 기독교회, 아랍 복음주의 교회 등 복음주의 교회들에 내주었다. 이곳에는 여러 교파의 교회가 모인 교회 단지가 들어섰고, 성공회 크라이스트처치 제벨알리는 2002년 3월 봉헌됐으며, 두바이 연합 기독교회는 2003년부터 이곳에서 모인다.",
+        "en": "On 27 October 1998 Sheikh Hamdan bin Rashid Al Maktoum of Dubai granted land at Jebel Ali to evangelical churches, including the United Christian Church of Dubai and the Arabic Evangelical Church of Dubai. A churches complex of several denominations grew up there: the Anglican Christ Church Jebel Ali was consecrated in March 2002, and the UCCD has met on the site since 2003.",
+        "zh-TW": "1998年10月27日，杜拜的謝赫哈姆丹·本·拉希德·阿勒馬克圖姆把傑貝阿里的土地撥給杜拜聯合基督教會、杜拜阿拉伯福音教會等福音派教會。此地形成多個宗派教會聚集的教堂園區：聖公會的傑貝阿里基督堂於2002年3月祝聖，杜拜聯合基督教會則自2003年起在此聚會。"
+      },
+      "sources": [
+        1,
+        7,
+        8
+      ],
+      "image": {
+        "file": "File:Churches Complex road sign, Jebel Ali Village, Dubai.jpg",
+        "alt": {
+          "ko": "두바이 제벨알리 빌리지의 교회 단지 도로 표지판",
+          "en": "Road sign for the churches complex in Jebel Ali Village, Dubai",
+          "zh-TW": "杜拜傑貝阿里村教堂園區的路標"
+        },
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Churches_Complex_road_sign%2C_Jebel_Ali_Village%2C_Dubai.jpg/960px-Churches_Complex_road_sign%2C_Jebel_Ali_Village%2C_Dubai.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Churches_Complex_road_sign,_Jebel_Ali_Village,_Dubai.jpg",
+        "width": 640,
+        "height": 480,
+        "author": "Jpbowen",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    },
+    {
+      "year": "2019",
+      "from": 2019,
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "아부다비 교회들의 정식 허가",
+        "en": "Abu Dhabi's churches receive legal status",
+        "zh-TW": "阿布達比教會取得正式法律地位"
+      },
+      "text": {
+        "ko": "2019년 9월 아부다비 지역개발부(DCD)는 그때까지 통치자의 편지 등에 기대 비공식적으로 운영되던 비이슬람 예배 장소들에 정식 허가를 내주었다. 기사 제목은 18곳, 사진 설명은 23곳이라고 적었으며, 세인트앤드루 교회의 무사파와 알아인 분소, 아부다비 복음주의 교회 등이 포함됐다. 허가로 교회들은 행사 허가, 토지, 은행 거래 등에서 법적 지위를 얻었다.",
+        "en": "In September 2019 Abu Dhabi's Department of Community Development licensed non-Muslim places of worship that had until then operated informally, some relying on a letter from Sheikh Zayed. The report's headline says 18 sites and a photo caption 23; they included St Andrew's branches in Mussaffah and Al Ain and the Evangelical Community Church. The licences gave the churches legal standing for event permits, land and banking.",
+        "zh-TW": "2019年9月，阿布達比社區發展部（DCD）向此前非正式運作、有的僅憑謝赫扎耶德一封信件辦事的非伊斯蘭禮拜場所發出正式許可。報導標題說是18處，圖片說明則寫23處，其中包括聖安德烈堂在穆薩法和艾因的分堂，以及阿布達比福音社區教會。取得許可後，教會在活動申請、土地和銀行往來等方面有了法律地位。"
+      },
+      "sources": [
+        10
+      ]
+    }
+  ],
+  "issues": [
+    {
+      "asOf": "2024",
+      "tags": [
+        "statistics"
+      ],
+      "title": {
+        "ko": "외국인 중심의 기독교, 그 가운데 작은 개신교",
+        "en": "An expatriate Christianity, with a small Protestant share",
+        "zh-TW": "以外籍人士為主的基督教，基督新教占少數"
+      },
+      "text": {
+        "ko": "오픈도어가 인용한 세계기독교데이터베이스(2024)는 인구 959만 2,000명 가운데 기독교인을 124만 1,000명(12.9%)으로 추산했다. 그중 가톨릭이 약 109만 8,000명(88.5%)이고, 개신교는 약 3만 1,000명, 독립교회는 약 1만 7,600명, 복음주의자는 약 1만 5,300명이다. 미 국무부 보고서는 2005년 인구조사의 기독교인 비율을 9%로 적었다. 시민은 인구의 약 11%에 불과하고, 기독교인은 거의 모두 외국인이다. 교회 건물은 약 40곳이지만, 두바이에서만 150개가 넘는 교회 모임이 이 건물들 밖에서 모이는 것으로 추산된다.",
+        "en": "The World Christian Database (2024), as cited by Open Doors, estimates 1,241,000 Christians (12.9%) in a population of 9,592,000. About 1,098,000 (88.5%) are Catholic; Protestants number about 31,000, Independents about 17,600 and evangelicals about 15,300. The US State Department cites the 2005 census figure of 9% Christian. Citizens are only about 11% of residents, and Christians are almost all foreigners. There are about 40 church buildings, while more than 150 church groups are thought to meet outside them in Dubai alone.",
+        "zh-TW": "開放之門引用的《世界基督教資料庫》（2024）估計，在959萬2,000人口中，基督徒有124萬1,000人（12.9%）。其中天主教約109萬8,000人（88.5%），基督新教約3萬1,000人，獨立教會約1萬7,600人，福音派約1萬5,300人。美國國務院報告引用2005年人口普查的數字：基督徒占9%。公民只占居民約11%，基督徒幾乎都是外國人。全國約有40棟教堂建築，但光是杜拜，估計就有150多個教會團體在這些建築以外聚會。"
+      },
+      "sources": [
+        12,
+        11
+      ]
+    },
+    {
+      "asOf": "2023",
+      "tags": [
+        "politics",
+        "persecution"
+      ],
+      "title": {
+        "ko": "무슬림 전도 금지와 2023년의 새 법",
+        "en": "The ban on proselytising Muslims and the 2023 laws",
+        "zh-TW": "禁止向穆斯林傳教與2023年的新法"
+      },
+      "text": {
+        "ko": "2015년 법을 대신한 2023년 연방법 제34호(차별·증오·극단주의 방지법)는 이슬람을 비방하는 설교나 무슬림에게 전도하는 행위에 최고 징역 5년, 전도를 목적으로 단체를 세우면 최고 징역 10년을 규정한다. 같은 해 예배처소법(연방법 제9호)은 비무슬림 단체의 전도를 금지하고 위반 시 시설 폐쇄와 5,000~100만 디르함의 벌금을 둔다고 미 국무부는 전했다. 오픈도어는 교회들이 개종자를 받아들이는 일에 조심하며 스스로 검열하는 경우가 많다고 했다.",
+        "en": "According to the US State Department, Federal Law 34 of 2023 on combating discrimination, hatred and extremism, which replaced a 2015 law, provides for up to five years in prison for preaching against Islam or proselytising Muslims, and up to ten years for setting up an organisation to proselytise. The Houses of Worship Law of the same year (Federal Law 9) bars proselytising by non-Muslim groups, with closure and fines of AED 5,000–1,000,000. Open Doors says churches are careful about receiving converts and often censor themselves.",
+        "zh-TW": "據美國國務院報告，取代2015年法律的2023年第34號聯邦法（打擊歧視、仇恨與極端主義法）規定，宣講反對伊斯蘭或向穆斯林傳教者最高可處5年徒刑，為傳教成立組織者最高可處10年。同年的《禮拜場所法》（第9號聯邦法）禁止非穆斯林團體傳教，違者可被關閉場所並處5,000至100萬迪拉姆罰款。開放之門指出，教會接納歸信者時十分謹慎，常常自我審查。"
+      },
+      "sources": [
+        11,
+        12
+      ]
+    },
+    {
+      "asOf": "2023",
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "통치자가 준 땅의 교회와 '아브라함 가족의 집'",
+        "en": "Churches on rulers' land and the Abrahamic Family House",
+        "zh-TW": "統治者撥地的教會與「亞伯拉罕家族之家」"
+      },
+      "text": {
+        "ko": "미 국무부에 따르면 아랍에미리트의 교회들은 각 토후국 통치 가문이 내준 땅에 세워졌으며, 아지만과 움알쿠와인에는 교회용 부지가 없다. 아부다비는 2020년 비이슬람 예배 장소에 대한 3단계 허가 제도를 도입했지만, 등록·허가 요건은 여전히 모든 토후국에서 분명하지 않다고 종교 지도자들은 말했다. 2023년 2월 정부가 후원하는 '아브라함 가족의 집'이 아부다비에서 문을 열었는데, 그 안의 교회는 가톨릭 교회가 맡는다.",
+        "en": "According to the US State Department, the UAE's churches stand on land donated by the ruling families of the emirates, and Ajman and Umm al-Quwain have no land set aside for churches. Abu Dhabi introduced a three-tier licensing system for non-Islamic houses of worship in 2020, but religious leaders said registration and licensing rules remained unclear in all the emirates. The government-sponsored Abrahamic Family House opened in Abu Dhabi in February 2023; its church is run by the Catholic Church.",
+        "zh-TW": "據美國國務院報告，阿聯的教堂都建在各酋長國統治家族捐出的土地上，阿吉曼和烏姆蓋萬則沒有劃給教會的土地。阿布達比在2020年為非伊斯蘭禮拜場所引進三級許可制度，但宗教領袖表示，各酋長國的登記與許可要求仍不明確。2023年2月，政府資助的「亞伯拉罕家族之家」在阿布達比啟用，其中的教堂由天主教會負責。"
+      },
+      "sources": [
+        11
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "From Every Nation: Fifty Years of God's Faithfulness, 1972–2022 (John Folmar)",
+      "publisher": "United Christian Church of Dubai (PDF hosted by 9Marks)",
+      "url": "https://www.9marks.org/wp-content/uploads/2025/02/Share_UCCD-History-Book.pdf",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 2,
+      "title": "How superpower rivalry and fears of a pandemic brought the first doctor to the UAE in 1939 (James Langton)",
+      "publisher": "The National (2020-08-21)",
+      "url": "https://www.thenationalnews.com/uae/heritage/how-superpower-rivalry-and-fears-of-a-pandemic-brought-the-first-doctor-to-the-uae-in-1939-1.1066500",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 3,
+      "title": "How missionaries transformed Abu Dhabi healthcare (Tahira Yaqoob)",
+      "publisher": "The National (2010-11-05)",
+      "url": "https://www.thenationalnews.com/uae/health/how-missionaries-transformed-abu-dhabi-healthcare-1.482263",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 4,
+      "title": "Our History",
+      "publisher": "Kanad Hospital (Al Ain)",
+      "url": "https://kanadhospital.org/our-history/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 5,
+      "title": "Kanad Hospital",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Kanad_Hospital",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 6,
+      "title": "St Andrew's Church Abu Dhabi: building bridges for 50 years (John Dennehy)",
+      "publisher": "The National (2018-10-04)",
+      "url": "https://www.thenationalnews.com/uae/heritage/st-andrew-s-church-abu-dhabi-building-bridges-for-50-years-1.776962",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 7,
+      "title": "The Diocese",
+      "publisher": "Anglican Diocese of Cyprus and the Gulf",
+      "url": "https://www.cypgulf.org/the-diocese/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 8,
+      "title": "Chaplaincy of Dubai, Sharjah and the Northern Emirates",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Chaplaincy_of_Dubai,_Sharjah_and_the_Northern_Emirates",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 9,
+      "title": "Joy as Abu Dhabi's Evangelical Church marks 50th anniversary (Shireena Al Nowais)",
+      "publisher": "The National (2022-11-12)",
+      "url": "https://www.thenationalnews.com/uae/heritage/2022/11/12/joy-as-abu-dhabis-evangelical-church-marks-50th-anniversary",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 10,
+      "title": "Abu Dhabi's churches and Hindu temple receive official legal status (Shireena Al Nowais)",
+      "publisher": "The National (2019-09-23)",
+      "url": "https://www.thenationalnews.com/uae/heritage/abu-dhabi-s-churches-and-hindu-temple-receive-official-legal-status-1.913528",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 11,
+      "title": "2023 Report on International Religious Freedom: United Arab Emirates",
+      "publisher": "US Department of State (via ecoi.net)",
+      "url": "https://www.ecoi.net/en/document/2111979.html",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 12,
+      "title": "United Arab Emirates: Background Information (September 2024)",
+      "publisher": "Open Doors International / World Watch Research",
+      "url": "https://www.opendoors.org/research-reports/wwl-background/wwl-background-information-united-arab-emirates-september-2024.pdf",
+      "accessed": "2026-12-08"
+    }
+  ]
+}

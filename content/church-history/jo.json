@@ -1,0 +1,502 @@
+{
+  "country": "jo",
+  "status": "published",
+  "updated": "2026-12-08",
+  "firstYear": 1860,
+  "title": {
+    "ko": "요르단 개신교 역사",
+    "en": "History of Protestantism in Jordan",
+    "zh-TW": "約旦基督新教歷史"
+  },
+  "summary": {
+    "ko": "1860년대 살트에서 시작된 영국 교회선교회(CMS)의 활동과 선교 병원, 1959년 국왕이 인정한 루터교회, 아즐룬의 침례교 병원, 그리고 아직 정식 교단으로 인정받지 못한 복음주의 교회들의 오늘까지 요르단 개신교의 흐름을 정리했습니다.",
+    "en": "Jordanian Protestant history: the Church Missionary Society in Salt from the 1860s, mission hospitals in Salt and Ajloun, the Lutheran church recognised by royal decree in 1959, and evangelical churches still seeking recognition.",
+    "zh-TW": "從1860年代英國聖公會差會（CMS）在薩勒特的工作與宣教醫院、1959年獲國王承認的信義會、阿傑隆的浸信會醫院，到至今仍未獲正式承認的福音派教會，整理約旦基督新教的發展。"
+  },
+  "overview": {
+    "ko": [
+      "요르단의 기독교는 대부분 고대부터 이어진 정교회와 가톨릭에 속하며, 개신교는 19세기 후반에 들어왔다. 1860년대부터 영국 성공회 계열의 교회선교회(CMS)가 요르단강 동쪽 마을에 선교 거점을 세웠고, 그 중심은 당시 이 지역의 큰 도시였던 살트(as-Salt)였다. 1883년 살트에 문을 연 CMS 진료소는 1904년 병원이 되었고, 이 지역 최초의 근대 의료 시설 가운데 하나로 꼽힌다.",
+      "20세기에 들어 성공회 신자들은 암만에 교회를 세웠고, 하나님의성회, 자유복음교회, 나사렛교회, 침례교 같은 복음주의 교단이 차례로 들어왔다. 1951년부터 미국 남침례교 선교사들은 아즐룬의 선교 병원을 맡아 운영했다. 1948년과 1967년 전쟁으로 많은 팔레스타인 기독교인이 요르단으로 옮겨 오면서 교회의 구성도 달라졌다. 1959년 후세인 국왕은 칙령으로 루터교회를 자치 종교 공동체로 인정했다.",
+      "오늘날 기독교인은 인구의 약 2% 안팎으로 추산된다. 정부가 인정한 기독교 교단 11곳에는 성공회, 루터교회, 안식교, 연합오순절교회가 들어 있지만, 침례교와 하나님의성회 등 다섯 복음주의 교단은 2006년 요르단 복음주의 협의회를 만들고도 정식 교단으로 인정받지 못했다. 이 때문에 혼인과 같은 신분 문제, 교회 활동 허가를 둘러싼 어려움이 이어지고 있다."
+    ],
+    "en": [
+      "Most Christians in Jordan belong to the ancient Orthodox and Catholic churches; Protestantism arrived in the second half of the nineteenth century. From the 1860s the Anglican Church Missionary Society (CMS) set up mission posts in villages east of the Jordan, centred on as-Salt, then the main town of the region. The CMS clinic opened in Salt in 1883 became a hospital in 1904 and is counted among the first modern medical facilities in the area.",
+      "In the twentieth century Anglicans built a church in Amman, and evangelical denominations followed: the Assemblies of God, the Free Evangelical Church, the Church of the Nazarene and the Baptists. From 1951 Southern Baptist missionaries ran the mission hospital in Ajloun. The wars of 1948 and 1967 brought many Palestinian Christians to Jordan and changed the make-up of the churches. In 1959 King Hussein recognised the Lutheran church by royal decree as an autonomous religious community.",
+      "Christians today are estimated at around 2% of the population. The eleven officially recognised Christian denominations include the Anglican, Lutheran, Seventh-day Adventist and United Pentecostal churches, but five evangelical denominations, among them the Baptists and the Assemblies of God, have not been recognised as denominations, although they formed the Jordan Evangelical Council in 2006. This leaves them facing difficulties over personal status matters such as marriage and over permits for church activities."
+    ],
+    "zh-TW": [
+      "約旦的基督徒大多屬於自古延續下來的東正教與天主教，基督新教則在19世紀後半傳入。從1860年代起，英國聖公會差會（CMS）在約旦河東岸的村莊設立宣教據點，中心是當時這一地區的大城薩勒特（as-Salt）。CMS於1883年在薩勒特開設的診所在1904年擴建為醫院，被視為當地最早的現代醫療設施之一。",
+      "進入20世紀，聖公會信徒在安曼建立教會，神召會、自由福音教會、拿撒勒人會、浸信會等福音派宗派也陸續進入。1951年起，美國南方浸信會宣教士接手經營阿傑隆的宣教醫院。1948年與1967年的戰爭使許多巴勒斯坦基督徒遷入約旦，也改變了教會的組成。1959年，胡笙國王以敕令承認信義會為自治的宗教團體。",
+      "今天約旦的基督徒估計約占人口2%上下。政府承認的11個基督教宗派包括聖公會、信義會、基督復臨安息日會和聯合五旬節會；但浸信會、神召會等五個福音派宗派雖然在2006年組成約旦福音派協會，仍未獲承認為正式宗派，因此在婚姻等身分事務與教會活動許可上持續面臨困難。"
+    ]
+  },
+  "events": [
+    {
+      "year": "1860s–1879",
+      "from": 1860,
+      "to": 1879,
+      "tags": [
+        "mission",
+        "founding"
+      ],
+      "title": {
+        "ko": "살트에서 시작된 교회선교회(CMS)의 활동",
+        "en": "The Church Missionary Society in Salt",
+        "zh-TW": "英國聖公會差會（CMS）在薩勒特的工作"
+      },
+      "text": {
+        "ko": "1860년대부터 영국 교회선교회(CMS)가 요르단강 동쪽 마을에 선교 거점을 세우기 시작했다. 살트의 성공회 선한목자교회는 그 기원을 1860년대 나블루스 출신 아랍인 곡물상이자 성경 반포인이 시작한 성경 공부 모임에서 찾는다. 1879년 나사렛 출신 교리 교사 칼릴 알자말(Khalil al-Jamal)이 살트에 오면서 이곳 개신교 공동체가 자리를 잡았다.",
+        "en": "From the 1860s the English Church Missionary Society (CMS) began to set up mission posts in villages east of the Jordan. The Anglican Church of the Good Shepherd in Salt traces its origins to Bible studies started in the 1860s by a local Arab grain merchant and colporteur from Nablus. The Protestant community in Salt gained stability after the Nazareth-born catechist Khalil al-Jamal arrived in 1879.",
+        "zh-TW": "從1860年代起，英國聖公會差會（CMS）開始在約旦河東岸的村莊設立宣教據點。薩勒特的聖公會好牧人堂，可追溯到1860年代一位來自納布盧斯的阿拉伯糧商兼聖經推銷員所開始的查經聚會。1879年，生於拿撒勒的傳道員哈利勒·賈馬勒（Khalil al-Jamal）來到薩勒特後，當地的基督新教團體才逐漸穩定。"
+      },
+      "sources": [
+        1,
+        2,
+        3
+      ],
+      "image": {
+        "file": "File:Es-Salt, Jordan LOC matpc.09294.jpg",
+        "alt": {
+          "ko": "20세기 전반 요르단 살트 시가지의 옛 사진(매트슨 컬렉션)",
+          "en": "Early twentieth-century view of the town of Salt, Jordan (Matson Collection)",
+          "zh-TW": "20世紀前半約旦薩勒特城鎮的舊照片（馬森收藏）"
+        },
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Es-Salt%2C_Jordan_LOC_matpc.09294.jpg/960px-Es-Salt%2C_Jordan_LOC_matpc.09294.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Es-Salt,_Jordan_LOC_matpc.09294.jpg",
+        "width": 640,
+        "height": 471,
+        "author": "Matson Collection",
+        "license": "Public domain"
+      }
+    },
+    {
+      "year": "1883–1904",
+      "from": 1883,
+      "to": 1904,
+      "tags": [
+        "social"
+      ],
+      "title": {
+        "ko": "살트의 CMS 진료소와 '영국 병원'",
+        "en": "The CMS clinic and 'English Hospital' in Salt",
+        "zh-TW": "薩勒特的CMS診所與「英國醫院」"
+      },
+      "text": {
+        "ko": "CMS는 1883년 살트에 진료소를 열었고, 1889년 시내 중심에 건물을 지었으며, 1904년 병상 11개의 병원으로 키웠다(1907년 16개). 요르단 대학교 연구자들은 이곳을 요르단 근대 의료의 출발점으로 보며, CMS는 1896년 카라크에도 진료소를 열었다.",
+        "en": "The CMS opened a clinic in Salt in 1883, completed a building in the town centre in 1889, and in 1904 enlarged it into an 11-bed hospital (16 beds from 1907). Researchers at the University of Jordan trace the start of modern health care in Jordan to this clinic; the CMS also opened a clinic in Karak in 1896.",
+        "zh-TW": "CMS於1883年在薩勒特開設診所，1889年在市中心建成院舍，1904年擴建為擁有11張病床的醫院（1907年增至16張）。約旦大學的研究者把這間診所視為約旦現代醫療的起點；CMS也在1896年於卡拉克開設診所。"
+      },
+      "sources": [
+        1,
+        4
+      ]
+    },
+    {
+      "year": "1919–1949",
+      "from": 1919,
+      "to": 1949,
+      "tags": [
+        "founding"
+      ],
+      "title": {
+        "ko": "암만 구속자교회와 아랍 성공회 회중",
+        "en": "The Church of the Redeemer and the Arab Anglican congregation in Amman",
+        "zh-TW": "安曼救主堂與阿拉伯聖公會會眾"
+      },
+      "text": {
+        "ko": "1919년부터 CMS 선교사들이 살트에서 암만으로 와서 가정집에서 모임을 열었고, 1927년 첫 아랍 성공회 회중이 정식으로 조직됐다. 1948년 전쟁 뒤 팔레스타인 기독교인이 암만으로 옮겨 오며 교인이 늘었고, 1949년 예루살렘의 성공회 주교 웨스턴 스튜어트가 지금의 구속자교회 머릿돌을 놓았다. 이 교회는 오늘날 예루살렘 성공회 교구에서 가장 큰 회중으로 꼽힌다.",
+        "en": "From 1919 CMS missionaries came from Salt to hold meetings in private homes in Amman, and in 1927 the first Arab Episcopal congregation was formally constituted. Palestinian Christians who moved to Amman after the 1948 war swelled its membership, and in 1949 Weston Stewart, the Anglican Bishop in Jerusalem, laid the cornerstone of the present Church of the Redeemer. It is described as the parish with the largest congregation in the Anglican Diocese of Jerusalem.",
+        "zh-TW": "從1919年起，CMS宣教士從薩勒特來到安曼，在私人住宅聚會；1927年，第一個阿拉伯聖公會會眾正式成立。1948年戰爭後遷入安曼的巴勒斯坦基督徒使會眾人數增加；1949年，耶路撒冷聖公會主教史都華（Weston Stewart）為現今的救主堂奠基。這間教會被稱為耶路撒冷聖公會教區中會眾最多的堂會。"
+      },
+      "sources": [
+        5,
+        2,
+        3
+      ]
+    },
+    {
+      "year": "1926–1954",
+      "from": 1926,
+      "to": 1954,
+      "tags": [
+        "mission",
+        "founding"
+      ],
+      "title": {
+        "ko": "하나님의성회·자유복음교회·나사렛교회의 시작",
+        "en": "Assemblies of God, Free Evangelical and Nazarene beginnings",
+        "zh-TW": "神召會、自由福音教會與拿撒勒人會的開端"
+      },
+      "text": {
+        "ko": "1926년 살트의 한 집안 분쟁을 계기로 선교 요청이 들어오자 로이 휘트먼(Roy Whitman)이 일을 맡았는데, 이것이 요르단 하나님의성회의 시작으로 여겨진다. 휘트먼은 1941년 형제단 신학의 영향을 받은 독립 교회인 자유복음교회를 세웠다. 나사렛교회는 1948년 암만, 1949년 자르카에서 일을 시작해 1954년 첫 교회를 세웠다.",
+        "en": "In 1926 a family dispute in Salt led to a request for a mission, and Roy Whitman took up the work, regarded as the start of the Assemblies of God in Jordan. In 1941 Whitman founded the Free Evangelical Church, an independent church influenced by Open Brethren theology. The Church of the Nazarene began work in Amman in 1948 and in Zarqa in 1949, and established its first church in 1954.",
+        "zh-TW": "1926年，薩勒特一個家族的糾紛引來宣教請求，惠特曼（Roy Whitman）接手這項工作，被視為約旦神召會的開端。1941年，惠特曼創立了受弟兄會神學影響的獨立教會「自由福音教會」。拿撒勒人會於1948年在安曼、1949年在扎爾卡開始工作，並在1954年建立第一間教會。"
+      },
+      "sources": [
+        2
+      ]
+    },
+    {
+      "year": "1940–1987",
+      "from": 1940,
+      "to": 1987,
+      "tags": [
+        "social",
+        "mission"
+      ],
+      "title": {
+        "ko": "아즐룬의 길르앗 선교 병원과 침례교 병원",
+        "en": "The Gilead Mission Hospital and the Baptist Hospital in Ajloun",
+        "zh-TW": "阿傑隆的基列宣教醫院與浸信會醫院"
+      },
+      "text": {
+        "ko": "살트의 영국 병원에서 일하던 찰스 매클린(Charles McLean) 의사 부부는 1938년 아즐룬에 진료소를 열었고, 1940년 병상 27개의 길르앗 선교 병원을 세웠다. 1951년 미국 남침례교 해외선교부가 운영을 맡아 1952년 이름을 침례교 병원으로 바꾸었고, 같은 해 아즐룬 침례교 학교가 문을 열었으며 1953년 요르단의 첫 침례교회가 세워졌다. 1987년 요르단 정부가 병원을 사들여 알이만 병원으로 이름을 바꾸었다.",
+        "en": "Dr Charles McLean and his wife, who had worked at the English Hospital in Salt, opened a clinic in Ajloun in 1938 and in 1940 the 27-bed Gilead Mission Hospital. In 1951 the Southern Baptist Foreign Mission Board took over its management and in 1952 renamed it the Baptist Hospital; the Ajloun Baptist School opened the same year, and the first Baptist church in Jordan was founded in 1953. In 1987 the Jordanian government bought the hospital and renamed it Al-Iman Hospital.",
+        "zh-TW": "曾在薩勒特英國醫院服務的麥克林（Charles McLean）醫生夫婦，於1938年在阿傑隆開設診所，1940年建立有27張病床的基列宣教醫院。1951年美國南方浸信會海外宣道部接手經營，1952年改名為浸信會醫院；同年阿傑隆浸信會學校開辦，1953年約旦第一間浸信會教會成立。1987年約旦政府買下醫院，改名為伊曼醫院（Al-Iman Hospital）。"
+      },
+      "sources": [
+        1,
+        6,
+        2,
+        7
+      ],
+      "image": {
+        "file": "File:Dr. C. MacLean, Ajlun. Gilead Mission Hospital. Hospital building LOC matpc.00574.jpg",
+        "alt": {
+          "ko": "1940년대 아즐룬의 길르앗 선교 병원 건물",
+          "en": "The Gilead Mission Hospital building in Ajloun, 1940s",
+          "zh-TW": "1940年代阿傑隆的基列宣教醫院建築"
+        },
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Dr._C._MacLean%2C_Ajlun._Gilead_Mission_Hospital._Hospital_building_LOC_matpc.00574.jpg/960px-Dr._C._MacLean%2C_Ajlun._Gilead_Mission_Hospital._Hospital_building_LOC_matpc.00574.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Dr._C._MacLean,_Ajlun._Gilead_Mission_Hospital._Hospital_building_LOC_matpc.00574.jpg",
+        "width": 640,
+        "height": 488,
+        "author": "Matson Collection",
+        "license": "Public domain"
+      }
+    },
+    {
+      "year": "1959",
+      "from": 1959,
+      "tags": [
+        "politics",
+        "founding"
+      ],
+      "title": {
+        "ko": "루터교회, 국왕 칙령으로 자치 공동체 인정",
+        "en": "Royal decree recognises the Lutheran church",
+        "zh-TW": "國王敕令承認信義會為自治團體"
+      },
+      "text": {
+        "ko": "19세기 독일 선교에서 비롯된 성지의 루터교회는 1947년까지 독일 개신교회가 임명한 감독(Propst)이 이끄는 선교 교회였다. 1959년 5월 7일 후세인 국왕은 칙령으로 이 교회를 '자치 종교 공동체'로 인정했고, 교회의 공식 이름은 '요르단 복음주의 루터교회(ELCJ)'가 됐다. 교회는 1974년 루터교세계연맹에 가입했고, 2005년 '요르단과 성지 복음주의 루터교회(ELCJHL)'로 이름을 바꾸었다.",
+        "en": "The Lutheran church in the Holy Land, which grew out of nineteenth-century German missions, was a mission church led by a provost appointed by the Evangelical Church in Germany until 1947. On 7 May 1959 a royal decree of King Hussein recognised it as 'an autonomous religious community', and its official name became the Evangelical Lutheran Church in Jordan (ELCJ). It joined the Lutheran World Federation in 1974 and in 2005 renamed itself the Evangelical Lutheran Church in Jordan and the Holy Land (ELCJHL).",
+        "zh-TW": "源自19世紀德國宣教的聖地信義會，直到1947年都是由德國福音教會任命的監督（Propst）領導的宣教教會。1959年5月7日，胡笙國王以敕令承認它為「自治的宗教團體」，教會正式名稱定為「約旦福音信義會」（ELCJ）。該會於1974年加入信義宗世界聯會，2005年改名為「約旦與聖地福音信義會」（ELCJHL）。"
+      },
+      "sources": [
+        8,
+        9
+      ]
+    },
+    {
+      "year": "1976–1987",
+      "from": 1976,
+      "to": 1987,
+      "tags": [
+        "founding"
+      ],
+      "title": {
+        "ko": "암만 선한목자 루터교회",
+        "en": "The Lutheran Church of the Good Shepherd in Amman",
+        "zh-TW": "安曼好牧人信義會教堂"
+      },
+      "text": {
+        "ko": "1948년과 1967년 전쟁으로 고향을 떠난 팔레스타인 루터교인 가정들이 암만에 회중을 세워 달라고 요청하자, 교회는 1976년 누만 스미르(Numan Smir) 목사를 보내 서암만의 셋집에서 예배를 시작했다. 1985년 움 알숨마크에 땅을 사서 스웨덴·핀란드·독일 교회의 지원으로 교회를 지었고, 1987년 8월 23일 봉헌했다. 이 교회는 ELCJHL의 여섯 회중 가운데 요르단에 있는 유일한 회중이다.",
+        "en": "Palestinian Lutheran families displaced by the wars of 1948 and 1967 asked the church to start a congregation in Amman, and in 1976 it sent the Rev. Numan Smir, who began worship in a rented house in West Amman. Land was bought in Um al-Summaq in 1985, a church was built with help from churches in Sweden, Finland and Germany, and it was dedicated on 23 August 1987. It is the only one of the ELCJHL's six congregations located in Jordan.",
+        "zh-TW": "因1948年與1967年戰爭離開家鄉的巴勒斯坦信義會家庭，請求教會在安曼成立會眾；教會於1976年派斯米爾（Numan Smir）牧師前往，在西安曼租屋開始崇拜。1985年在溫姆蘇馬克購地，在瑞典、芬蘭和德國教會的支持下建堂，並於1987年8月23日奉獻。這是ELCJHL六個會眾中唯一位於約旦的一個。"
+      },
+      "sources": [
+        10,
+        9
+      ]
+    },
+    {
+      "year": "1998–2006",
+      "from": 1998,
+      "to": 2006,
+      "tags": [
+        "split_union"
+      ],
+      "title": {
+        "ko": "요르단 복음주의 협의회 결성",
+        "en": "The Jordan Evangelical Council is formed",
+        "zh-TW": "約旦福音派協會成立"
+      },
+      "text": {
+        "ko": "1998년 다섯 복음주의 교단이 사역을 조정하고 정부 인정을 구하기 위한 협의체를 만들었다. 2006년에는 침례교, 하나님의성회, 자유복음교회, 나사렛교회, 기독교선교연맹(CMA)이 요르단 복음주의 협의회를 세웠다. 크리스채너티 투데이에 따르면 이들은 2019년 당시 교회 57곳, 약 1만 명이었으며, 각 교단이 대표 다섯 명씩을 총회에 보내고 회장은 3년 임기로 뽑는다.",
+        "en": "In 1998 five evangelical denominations formed a convention to coordinate their ministries and seek government recognition. In 2006 the Baptists, the Assemblies of God, the Free Evangelical Church, the Church of the Nazarene and the Christian and Missionary Alliance established the Jordan Evangelical Council. According to Christianity Today, in 2019 they had 57 churches and about 10,000 people; each denomination sends five delegates to the general assembly, which elects a president for a three-year term.",
+        "zh-TW": "1998年，五個福音派宗派組成聯會，以協調事工並爭取政府承認。2006年，浸信會、神召會、自由福音教會、拿撒勒人會和宣道會（CMA）成立約旦福音派協會。根據《今日基督教》，2019年它們共有57間教會、約1萬人；各宗派派五名代表參加大會，會長任期三年。"
+      },
+      "sources": [
+        2,
+        11,
+        12
+      ]
+    },
+    {
+      "year": "2008–2014",
+      "from": 2008,
+      "to": 2014,
+      "tags": [
+        "founding"
+      ],
+      "title": {
+        "ko": "예수 세례 터에 세운 루터교회",
+        "en": "A Lutheran church at the Baptism Site",
+        "zh-TW": "在耶穌受洗處興建的信義會教堂"
+      },
+      "text": {
+        "ko": "2008년 압둘라 2세 국왕이 요르단강 동편의 예수 세례 터(요단강 건너편 베다니)의 땅을 ELCJHL에 기증했다. 2012년 기공식 뒤 공사가 이어졌고, 교회는 2014년 1월 6일 봉헌됐다.",
+        "en": "In 2008 King Abdullah II gave the ELCJHL a tract of land at the Baptism Site on the east bank of the Jordan (Bethany beyond the Jordan). Construction followed a groundbreaking in 2012, and the church was consecrated on 6 January 2014.",
+        "zh-TW": "2008年，阿布杜拉二世國王把約旦河東岸耶穌受洗處（約旦河外的伯大尼）的一塊土地贈予ELCJHL。2012年動工後持續興建，教堂於2014年1月6日祝聖。"
+      },
+      "sources": [
+        13
+      ],
+      "image": {
+        "file": "File:Jordan 2021 P327 Bethabara Lutheran Church.jpg",
+        "alt": {
+          "ko": "요단강 건너편 베다니(세례 터)의 루터교회, 2021년",
+          "en": "The Lutheran church at Bethany beyond the Jordan (the Baptism Site), 2021",
+          "zh-TW": "約旦河外伯大尼（受洗處）的信義會教堂，2021年"
+        },
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Jordan_2021_P327_Bethabara_Lutheran_Church.jpg/960px-Jordan_2021_P327_Bethabara_Lutheran_Church.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Jordan_2021_P327_Bethabara_Lutheran_Church.jpg",
+        "width": 640,
+        "height": 480,
+        "author": "Fallaner",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    },
+    {
+      "year": "2018",
+      "from": 2018,
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "복음주의 다섯 교단, 내무부에 '종교 단체'로 등록",
+        "en": "Five evangelical churches registered with the Interior Ministry",
+        "zh-TW": "五個福音派宗派向內政部登記為宗教團體"
+      },
+      "text": {
+        "ko": "그때까지 법무부에 등록되어 있던 자유복음교회, 나사렛교회, 하나님의성회, 기독교선교연맹, 침례교는 2018년 내무부에서도 '종교 단체'로 인정받았다. 그러나 미국 국무부에 따르면 이는 교단(denomination)으로서의 인정이 아니며, 어느 곳도 자체 교회 법정을 둘 수 없다.",
+        "en": "The Free Evangelical Church, the Church of the Nazarene, the Assemblies of God, the Christian and Missionary Alliance and the Baptist Church, until then registered with the Ministry of Justice, were recognised by the Ministry of Interior as religious entities in 2018. According to the US State Department, this is not recognition as denominations, and none of them may establish an ecclesiastical court.",
+        "zh-TW": "原本在司法部登記的自由福音教會、拿撒勒人會、神召會、宣道會和浸信會，於2018年也獲內政部承認為「宗教團體」。但根據美國國務院，這並不是宗派（denomination）層級的承認，它們都不能設立自己的教會法庭。"
+      },
+      "sources": [
+        14,
+        11
+      ]
+    },
+    {
+      "year": "2021",
+      "from": 2021,
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "정교회 대주교의 서한과 복음주의 교회 혼인 문제",
+        "en": "An Orthodox archbishop's letter and evangelical marriages",
+        "zh-TW": "東正教總主教的信函與福音派婚姻問題"
+      },
+      "text": {
+        "ko": "2021년 1월 26일 그리스 정교회 크리스토포로스 아탈라 대주교는 사법위원회에 서한을 보내 복음주의 교회를 사회에 대한 '위험'이라고 부르며, 이들의 신분 사건을 일반 법원이 아닌 교회지도자협의회로 넘기라고 요구했다. 2월 5일 사법위원회 위원장이 이에 따른 지침을 내리자, 요르단 복음주의 협의회 하베스 니맛 회장은 복음주의 교회가 발급한 혼인 증명서를 가진 수천 가정의 혼인이 무효가 될 수 있다고 우려했다. 법률가들은 이 지침이 2014년 법과 충돌한다고 지적했다.",
+        "en": "On 26 January 2021 Greek Orthodox Archbishop Christophoros Atallah wrote to the Judicial Council calling evangelical churches 'a danger' to society and asking that their members' personal status cases go to the Council of Church Leaders rather than the civil courts. After the head of the Judicial Council issued a memo along these lines on 5 February, Jordan Evangelical Council president Habes Nimat warned that the marriages of thousands of families with evangelical marriage certificates could be declared void; legal scholars said the memo conflicted with a 2014 law.",
+        "zh-TW": "2021年1月26日，希臘正教會總主教阿塔拉（Christophoros Atallah）致函司法委員會，稱福音派教會對社會是「危險」，要求把其信徒的身分事務交由教會領袖委員會而非民事法院處理。2月5日司法委員會主席據此發出備忘錄後，約旦福音派協會會長尼馬特（Habes Nimat）擔心，數千個持福音派教會結婚證書的家庭，其婚姻可能被宣告無效；法律學者則指出該備忘錄與2014年的法律相抵觸。"
+      },
+      "sources": [
+        12
+      ]
+    }
+  ],
+  "issues": [
+    {
+      "asOf": "2023",
+      "tags": [
+        "statistics"
+      ],
+      "title": {
+        "ko": "인구의 2% 안팎인 기독교인, 그 가운데 작은 개신교",
+        "en": "Christians at around 2% of the population, Protestants a small part",
+        "zh-TW": "基督徒約占人口2%，基督新教只占其中一小部分"
+      },
+      "text": {
+        "ko": "미국 국무부 2023년 보고서는 인구 약 1,110만 명 가운데 기독교인을 2.1%로 추산하고, 교회 지도자들의 추산은 1.8~3%라고 적었다. 오픈도어선교회는 기독교인을 17만 명(1.4%)으로 본다. 개신교만 따로 센 공식 통계는 없다. 복음주의 교단 쪽 추산은 약 1만 명(크리스채너티 투데이, 2019·2021년), 회중 약 60곳에 교인·출석자 약 8,000명(아자즈, 2015년)이며, 한 복음주의 지도자는 2023년 이들이 교회 약 57곳을 운영한다고 밝혔다.",
+        "en": "The US State Department's 2023 report estimates Christians at 2.1% of a population of about 11.1 million, and church leaders at 1.8% to 3%. Open Doors puts Christians at 170,000 (1.4%). There is no official count of Protestants alone. Estimates for the evangelical denominations are about 10,000 people (Christianity Today, 2019 and 2021) or about 8,000 members and attendees in some 60 congregations (Ajaj, 2015); in 2023 a senior evangelical leader said they ran about 57 churches.",
+        "zh-TW": "美國國務院2023年報告估計，在約1,110萬人口中基督徒占2.1%，教會領袖的估計則為1.8%至3%。敞開的門估計基督徒為17萬人（1.4%）。目前沒有單獨統計基督新教的官方數字。福音派宗派的估計約為1萬人（《今日基督教》，2019年與2021年），或約60個會眾、會友與聚會者約8,000人（阿賈吉，2015年）；2023年一位福音派領袖表示，他們經營約57間教會。"
+      },
+      "sources": [
+        14,
+        15,
+        11,
+        12,
+        2
+      ]
+    },
+    {
+      "asOf": "2023",
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "인정받은 교단과 인정받지 못한 복음주의 교회",
+        "en": "Recognised churches and unrecognised evangelical churches",
+        "zh-TW": "獲承認的宗派與未獲承認的福音派教會"
+      },
+      "text": {
+        "ko": "정부가 인정한 기독교 교단 11곳 가운데 개신교 계열은 성공회, 루터교회, 안식교, 연합오순절교회이며, 이 교단 대표들이 정부 자문 기구인 교회지도자협의회(CCL)를 이룬다. 미국 국무부에 따르면 복음주의 지도자들은 2023년 CCL에 속하지 않아 행정상 어려움을 겪었다고 말했고, 일부 CCL 지도자가 정부에 복음주의 교회를 인정하지 말라고 압력을 넣는다고 밝혔다. 같은 해 당국은 오랜 거부 끝에 인정받지 못한 한 교회가 자르카에서 출판사와 사립 학교를 운영하도록 허가했다.",
+        "en": "Of the eleven officially recognised Christian denominations, the Protestant ones are the Anglican, Lutheran, Seventh-day Adventist and United Pentecostal churches, whose heads sit on the Council of Church Leaders (CCL), a government advisory body. According to the US State Department, evangelical leaders said in 2023 that not belonging to the CCL brought administrative obstacles and that some CCL leaders pressed the government not to recognise them. In the same year the authorities, after a long refusal, licensed an unrecognised church to run a publishing house and a private school in Zarqa.",
+        "zh-TW": "在政府承認的11個基督教宗派中，屬於基督新教的是聖公會、信義會、基督復臨安息日會和聯合五旬節會，各宗派領袖組成政府的諮詢機構「教會領袖委員會」（CCL）。根據美國國務院，福音派領袖在2023年表示，因為不屬於CCL而遭遇行政障礙，並說部分CCL領袖向政府施壓不要承認他們。同年，當局在長期拒絕後，准許一間未獲承認的教會在扎爾卡經營出版社和私立學校。"
+      },
+      "sources": [
+        14,
+        16
+      ]
+    },
+    {
+      "asOf": "2026",
+      "tags": [
+        "persecution"
+      ],
+      "title": {
+        "ko": "개종자와 종교 자유",
+        "en": "Converts and religious freedom",
+        "zh-TW": "改宗者與宗教自由"
+      },
+      "text": {
+        "ko": "요르단 헌법은 개종에 관해 정하지 않으며, 이슬람에서 개종한 사람은 샤리아 법원에서 새 공동체의 신분법을 인정받지 못한다. 미국 국무부는 2023년 이슬람에서 기독교로 개종한 사람들이 보안 당국의 신앙 관련 질문과 일부 감시를 겪었다고 보고했다. 오픈도어선교회는 2026년 세계 기독교 박해 순위에서 요르단을 49위로 올렸다.",
+        "en": "Jordan's constitution does not address conversion, and sharia courts do not recognise converts from Islam under their new community's personal status law. The US State Department reported that in 2023 converts from Islam to Christianity were questioned by security officials about their beliefs and in some cases kept under surveillance. Open Doors ranked Jordan 49th on its 2026 World Watch List.",
+        "zh-TW": "約旦憲法沒有規範改教問題，伊斯蘭教法法院也不承認從伊斯蘭教改宗者適用新宗教團體的身分法。美國國務院報告，2023年從伊斯蘭教改信基督教的人曾被安全官員詢問信仰，部分人受到監視。敞開的門在2026年《逼迫守望名單》中把約旦列為第49名。"
+      },
+      "sources": [
+        14,
+        15
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "Missionary heritage healthcare buildings in Transjordan, at the end of the Ottoman Empire and during the Emirate period (1880–1946)",
+      "publisher": "Dina Daoud and Jawdat Al-Goussous (University of Jordan), AMIT 3 (36), 2016",
+      "url": "https://marhi.ru/AMIT/2016/3kvart16/daoud/AMIT_36_daoud.pdf",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 2,
+      "title": "Evangelicals in Greater Syria, Jordan and Iraq",
+      "publisher": "Azar Ajaj, Nazareth Evangelical College (from Evangelicals around the World, 2015)",
+      "url": "https://www.nazcol.org/?p=288",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 3,
+      "title": "Episcopal Church in Jerusalem and the Middle East",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Episcopal_Church_in_Jerusalem_and_the_Middle_East",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 4,
+      "title": "Church Missionary Society in the Middle East and North Africa",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Church_Missionary_Society_in_the_Middle_East_and_North_Africa",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 5,
+      "title": "Church of the Redeemer, Amman",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Church_of_the_Redeemer,_Amman",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 6,
+      "title": "A historical overview of the hospital (Al-Iman Hospital, Ajloun)",
+      "publisher": "Ministry of Health, Jordan",
+      "url": "https://moh.gov.jo/en/Subsite/pemanajloun",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 7,
+      "title": "Ajloun Baptist School",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Ajloun_Baptist_School",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 8,
+      "title": "Overview",
+      "publisher": "Evangelical Lutheran Church in Jordan and the Holy Land",
+      "url": "https://elcjhl.org/overview",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 9,
+      "title": "Evangelical Lutheran Church in Jordan and the Holy Land",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Evangelical_Lutheran_Church_in_Jordan_and_the_Holy_Land",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 10,
+      "title": "Church of the Good Shepherd – Amman",
+      "publisher": "Evangelical Lutheran Church in Jordan and the Holy Land",
+      "url": "https://www.elcjhl.org/church-of-the-good-shepherd-amman",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 11,
+      "title": "Jordanian Evangelicals Push for Official Recognition",
+      "publisher": "Christianity Today (Jayson Casper), 10 October 2019",
+      "url": "https://www.christianitytoday.com/2019/10/jordanian-evangelicals-push-for-official-recognition/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 12,
+      "title": "Jordan's Orthodox Archbishop Moves to Deny Evangelicals Full Legal Recognition",
+      "publisher": "Christianity Today / Religion News Service, 17 February 2021",
+      "url": "https://www.christianitytoday.com/news/2021/february/jordan-christians-evangelicals-courts-archbishop-atallah.html",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 13,
+      "title": "Baptismal History",
+      "publisher": "Evangelical Lutheran Church in Jordan and the Holy Land",
+      "url": "https://elcjhl.org/about/history/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 14,
+      "title": "2023 Report on International Religious Freedom: Jordan",
+      "publisher": "US Department of State (via ecoi.net)",
+      "url": "https://www.ecoi.net/en/document/2111894.html",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 15,
+      "title": "Jordan – World Watch List",
+      "publisher": "Open Doors UK & Ireland",
+      "url": "https://www.opendoorsuk.org/persecution/world-watch-list/jordan/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 16,
+      "title": "Christianity in Jordan",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Christianity_in_Jordan",
+      "accessed": "2026-12-08"
+    }
+  ]
+}

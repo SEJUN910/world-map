@@ -1,0 +1,479 @@
+{
+  "country": "bt",
+  "status": "published",
+  "updated": "2026-12-08",
+  "firstYear": 1965,
+  "title": {
+    "ko": "부탄 개신교 역사",
+    "en": "History of Protestantism in Bhutan",
+    "zh-TW": "不丹基督新教歷史"
+  },
+  "summary": {
+    "ko": "1797년 윌리엄 캐리의 방문과 칼림퐁 교회의 부탄 선교부터 1960년대 개방기의 선교 병원과 교사들, 난민이 된 남부의 그리스도인, 등록되지 못한 가정교회와 목회자 처벌, 오늘의 교인 추정치까지 부탄 개신교의 흐름을 정리했습니다.",
+    "en": "Bhutanese Protestant history: Carey's 1797 visit and the Kalimpong church's mission to Bhutan, the mission hospitals and teachers of the 1960s opening, Christians among the 1990s refugees, unregistered house churches, jailed pastors and today's estimates.",
+    "zh-TW": "從1797年威廉·克理的造訪與噶倫堡教會的不丹宣教，到1960年代開放時期的宣教醫院與教師、1990年代成為難民的南部基督徒、無法登記的家庭教會與牧師受罰，以及今日的信徒估計，整理不丹基督新教的發展。"
+  },
+  "overview": {
+    "ko": [
+      "동히말라야의 불교 왕국 부탄은 오랫동안 기독교 선교에 닫혀 있었다. 1626~1627년 포르투갈 예수회 신부들이 지나갔고, 1797년에는 윌리엄 캐리가 부탄을 찾았지만 선교를 시작하지 못했다. 19세기 말 부탄이 1865년 영국령 인도에 넘겨준 칼림퐁에서 일하던 스코틀랜드 교회 선교회는 부탄을 '닫힌 세 나라' 가운데 하나로 꼽았고, 1891년 칼림퐁의 현지 교회가 스스로 전도자를 보내기로 결의했다. 그러나 전도자 몇 사람이 콜레라로 숨졌고, 남쪽 국경 룽가무티의 전도소는 개종자를 거의 얻지 못했다.",
+      "기독교인이 부탄 안에 자리 잡은 것은 나라가 문을 연 1960년대부터다. 나병선교회(The Leprosy Mission)와 노르웨이 산탈 선교회가 병원을 세웠고, 새 학교에는 인도 출신 기독교인 교사들이 왔다. 교회 활동은 1965년 무렵부터 눈에 띄기 시작했는데, 신자는 주로 남부의 네팔계 로참파였다. 국회는 1969년과 1979년 불교와 힌두교 밖의 종교를 공개적으로 믿는 것을 금지했고, 1990년대 10만 명이 넘는 로참파가 난민이 되어 떠날 때 기독교인 가정도 함께 떠났다. 교회는 네팔의 난민촌과 그 뒤 정착한 미국에서 크게 자랐다.",
+      "2008년 헌법은 종교의 자유를 보장하면서도 '강압이나 유인'에 의한 개종을 금지했고, 2011년 형법 개정으로 이를 최고 3년 징역으로 처벌하게 됐다. 2007년 종교단체법 아래에서 등록된 교회는 하나도 없어서 기독교인들은 집에서 모인다. 2010년과 2014년에는 목회자와 신자가 징역형이나 벌금형을 받았다. 세계기독교데이터베이스는 기독교인을 1만 9,300명(2.4%)으로, 현지 목회자들은 2만~3만 명으로 추산하며, 대부분 오순절·복음주의 계열이다."
+    ],
+    "en": [
+      "Bhutan, a Buddhist kingdom in the eastern Himalayas, long stayed closed to Christian mission. Portuguese Jesuits passed through in 1626–1627, and William Carey visited in 1797 without being able to begin a mission. In the late nineteenth century the Church of Scotland mission at Kalimpong, on land Bhutan had ceded to British India in 1865, counted Bhutan among the \"three closed lands\"; in 1891 the Kalimpong church resolved to send its own evangelists, but several of them died of cholera and the post at Rungamutti on the southern frontier won few converts.",
+      "Christians settled inside Bhutan only after the country opened up in the 1960s. The Leprosy Mission and the Norwegian Santal Mission set up hospitals, and Christian teachers from India came to the new schools. Church activity became visible from about 1965, mostly among the Nepali-speaking Lhotshampa of the south. The National Assembly banned the open practice of religions other than Buddhism and Hinduism in 1969 and 1979, and when more than 100,000 Lhotshampa became refugees in the 1990s, Christian families left with them; their churches grew in the camps in Nepal and later in the United States.",
+      "The 2008 constitution guarantees freedom of religion but forbids conversion by \"coercion or inducement\", which a 2011 amendment to the penal code made punishable by up to three years in prison. No church has been registered under the 2007 Religious Organizations Act, so Christians meet in homes, and pastors and believers were jailed or fined in 2010 and 2014. The World Christian Database estimates 19,300 Christians (2.4%) and local pastors 20,000–30,000, most of them Pentecostal or evangelical."
+    ],
+    "zh-TW": [
+      "位於東喜馬拉雅山區的佛教王國不丹，長期對基督教宣教關閉。1626至1627年葡萄牙耶穌會士曾經過此地，1797年威廉·克理也曾造訪，但未能開始宣教。19世紀末，在不丹於1865年割讓給英屬印度的噶倫堡工作的蘇格蘭教會宣教團，把不丹列為「三個封閉之地」之一；1891年，噶倫堡的本地教會決議自行差派傳道人，但數名傳道人死於霍亂，南部邊境倫加穆提的傳道站也幾乎沒有得到歸信者。",
+      "基督徒要到1960年代不丹對外開放後才在國內立足。痲瘋救濟會（The Leprosy Mission）與挪威桑塔爾宣教會設立醫院，新學校也來了印度籍的基督徒教師。教會活動約從1965年起變得明顯，信徒主要是南部說尼泊爾語的洛昌巴人。國民議會在1969年和1979年禁止公開信奉佛教和印度教以外的宗教；1990年代十多萬洛昌巴人淪為難民時，基督徒家庭也隨之離開，他們的教會在尼泊爾難民營以及後來定居的美國大幅成長。",
+      "2008年憲法保障宗教自由，但禁止以「強迫或利誘」使人改教，2011年刑法修正案將此定為最高三年徒刑的罪行。依2007年《宗教組織法》，至今沒有任何教會獲准登記，基督徒只能在家中聚會；2010年和2014年都有牧師與信徒被判徒刑或罰款。世界基督教資料庫估計基督徒為19,300人（2.4%），本地牧師則估計為2萬至3萬人，多數屬五旬節派或福音派。"
+    ]
+  },
+  "events": [
+    {
+      "year": "1797",
+      "from": 1797,
+      "tags": [
+        "mission"
+      ],
+      "title": {
+        "ko": "윌리엄 캐리의 부탄 방문",
+        "en": "William Carey visits Bhutan",
+        "zh-TW": "威廉·克理造訪不丹"
+      },
+      "text": {
+        "ko": "인도 벵골에서 선교를 시작한 지 4년이 채 안 된 1797년 3월, 침례교 선교사 윌리엄 캐리가 동료와 함께 부탄을 찾았다. 현지 관리들은 그를 호의적으로 맞았지만 부탄에 선교부를 세우려던 계획은 이루어지지 않았다. 19세기에서 20세기 초까지 캐리의 '부탄 선교', 스칸디나비아 연합선교회, 스코틀랜드 교회의 동히말라야 선교회가 부탄을 목표로 삼았지만 부탄 안에서 개종자를 얻지 못했다고 전한다.",
+        "en": "In March 1797, less than four years after starting work in Bengal, the Baptist missionary William Carey visited Bhutan with a companion. Local officials received him favourably, but his hope of opening a mission there came to nothing. Carey's \"Bootan Mission\", the Scandinavian Alliance Mission and the Church of Scotland's Eastern Himalayan Mission all aimed at Bhutan in the nineteenth and early twentieth centuries, but are said to have won no converts inside the country.",
+        "zh-TW": "1797年3月，在孟加拉開始宣教不到四年的浸信會宣教士威廉·克理與同伴造訪不丹。當地官員友善接待他，但在不丹設立宣教站的計畫並未實現。據記載，19世紀至20世紀初，克理的「不丹宣教」、斯堪地那維亞聯合宣教會和蘇格蘭教會東喜馬拉雅宣教團都以不丹為目標，但都沒有在不丹境內得到歸信者。"
+      },
+      "sources": [
+        2,
+        1
+      ],
+      "image": {
+        "file": "File:William Carey.jpg",
+        "alt": {
+          "ko": "윌리엄 캐리의 초상",
+          "en": "Portrait of William Carey",
+          "zh-TW": "威廉·克理肖像"
+        },
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/William_Carey.jpg/960px-William_Carey.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:William_Carey.jpg",
+        "width": 640,
+        "height": 959,
+        "author": "Unknown author",
+        "license": "Public domain"
+      }
+    },
+    {
+      "year": "1891–1892",
+      "from": 1891,
+      "to": 1892,
+      "tags": [
+        "mission"
+      ],
+      "title": {
+        "ko": "칼림퐁 교회가 부탄에 보낸 전도자들",
+        "en": "The Kalimpong church sends evangelists to Bhutan",
+        "zh-TW": "噶倫堡教會差派傳道人到不丹"
+      },
+      "text": {
+        "ko": "칼림퐁은 1865년 신출라 조약으로 부탄이 영국령 인도에 넘겨준 땅으로, 스코틀랜드 교회 선교회가 학교를 세우고 일하던 곳이었다. 1891년 2월 4일 칼림퐁의 현지 교회는 자체 헌금으로 '칼림퐁 부탄 선교회'를 세우기로 결의했다. 첫 전도자 수크만은 1892년 7월 출발 직전 콜레라로 숨졌고, 남쪽 국경 룽가무티에 자리 잡은 카르나비르와 지트만 가운데 지트만 부부도 콜레라로 세상을 떠났으며, 세례를 받은 사람은 거의 없었다.",
+        "en": "Kalimpong, ceded by Bhutan to British India under the Treaty of Sinchula in 1865, was a station of the Church of Scotland mission, which ran schools there. On 4 February 1891 the Kalimpong church resolved to found a \"Kalimpong Foreign Mission to Bhutan\" paid for by its own members. Its first evangelist, Sukhman, died of cholera just before setting out in July 1892; Karnabir and Jitman were stationed at Rungamutti on Bhutan's southern frontier, where Jitman and his wife also died of cholera, and there were few baptisms.",
+        "zh-TW": "噶倫堡是不丹在1865年依《辛楚拉條約》割讓給英屬印度的土地，蘇格蘭教會宣教團在此辦學。1891年2月4日，噶倫堡本地教會決議以自己的奉獻成立「噶倫堡不丹宣教會」。第一位傳道人蘇克曼在1892年7月出發前夕死於霍亂；卡爾納比爾和吉特曼駐在不丹南部邊境的倫加穆提，吉特曼夫婦後來也死於霍亂，受洗的人寥寥無幾。"
+      },
+      "sources": [
+        3,
+        4
+      ],
+      "image": {
+        "file": "File:LOUIS(1894) p042 KALIMPONG - MACFARLANE MEMORIAL CHURCH.jpg",
+        "alt": {
+          "ko": "1894년 책에 실린 칼림퐁 맥팔레인 기념교회 그림",
+          "en": "The Macfarlane Memorial Church at Kalimpong, from an 1894 book",
+          "zh-TW": "1894年書中的噶倫堡麥法蘭紀念教堂插圖"
+        },
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/LOUIS%281894%29_p042_KALIMPONG_-_MACFARLANE_MEMORIAL_CHURCH.jpg/960px-LOUIS%281894%29_p042_KALIMPONG_-_MACFARLANE_MEMORIAL_CHURCH.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:LOUIS(1894)_p042_KALIMPONG_-_MACFARLANE_MEMORIAL_CHURCH.jpg",
+        "width": 640,
+        "height": 488,
+        "author": "This file is from the Mechanical Curator collection , a set of over 1 million images scanned from out-of-copyright books and released to Flickr Commons by the British Library in London, England. View ",
+        "license": "Public domain"
+      }
+    },
+    {
+      "year": "1960s–1970s",
+      "from": 1960,
+      "to": 1970,
+      "tags": [
+        "social",
+        "mission"
+      ],
+      "title": {
+        "ko": "개방기의 선교 병원과 인도 출신 교사들",
+        "en": "Mission hospitals and Indian teachers in the years of opening",
+        "zh-TW": "開放時期的宣教醫院與印度籍教師"
+      },
+      "text": {
+        "ko": "부탄이 고립 정책을 끝낸 1960년대에 나병선교회와 노르웨이 산탈 선교회가 초청을 받아 병원을 세웠지만, 두 단체 모두 얼마 뒤 나라를 떠나라는 요청을 받았다. 1963년 가톨릭 예수회 신부 윌리엄 매키가 학교 제도를 세우러 초청된 것을 계기로 인도 출신 교사들이 학교에 들어왔고, 남부의 일부 로참파 가정은 남인도 출신 기독교인 교사들에게서 복음을 듣고 개종했다. 오픈도어선교회 자료는 1965년을 교회 활동이 드러나 자라기 시작한 해로 꼽는다.",
+        "en": "When Bhutan ended its isolation in the 1960s, The Leprosy Mission and the Norwegian Santal Mission were invited to set up hospitals, though both were later asked to leave. After the Catholic Jesuit William Mackey was invited in 1963 to build a school system, teachers from India came into the schools, and some Lhotshampa families in the south became Christians through believers from southern India who taught there. Open Doors names 1965 as the year church activity became visible and began to grow.",
+        "zh-TW": "1960年代不丹結束鎖國後，痲瘋救濟會與挪威桑塔爾宣教會受邀設立醫院，但兩者後來都被要求離境。1963年天主教耶穌會士威廉·麥基受邀建立學校制度，此後印度籍教師進入各校，南部一些洛昌巴家庭經由來自南印度的基督徒教師聽到福音而歸信。敞開的門（Open Doors）的資料指出，教會活動從1965年起變得明顯並開始成長。"
+      },
+      "sources": [
+        2,
+        5,
+        6,
+        7,
+        16
+      ]
+    },
+    {
+      "year": "1969–1979",
+      "from": 1969,
+      "to": 1979,
+      "tags": [
+        "politics",
+        "persecution"
+      ],
+      "title": {
+        "ko": "국회 결의로 금지된 공개 신앙",
+        "en": "National Assembly resolutions ban open worship",
+        "zh-TW": "國民議會決議禁止公開信仰"
+      },
+      "text": {
+        "ko": "부탄 국회는 1969년과 1979년 결의를 통해 불교와 힌두교 밖의 종교를 공개적으로 믿는 것을 금지했다. 이에 따라 두 종교만 공개 예배와 예배 처소 건축이 가능했고, 수가 적은 기독교인들은 대부분 드러나지 않게 모였다.",
+        "en": "In resolutions of 1969 and 1979 the National Assembly banned the open practice of religions other than Buddhism and Hinduism. Only those two faiths could worship openly and build places of worship, and the small Christian community largely met out of sight.",
+        "zh-TW": "不丹國民議會在1969年和1979年的決議中，禁止公開信奉佛教和印度教以外的宗教。此後只有這兩個宗教能公開禮拜、興建宗教場所，人數不多的基督徒大多隱密聚會。"
+      },
+      "sources": [
+        8,
+        9
+      ]
+    },
+    {
+      "year": "1970–2012",
+      "from": 1970,
+      "to": 2012,
+      "tags": [
+        "bible"
+      ],
+      "title": {
+        "ko": "종카어 성경",
+        "en": "The Bible in Dzongkha",
+        "zh-TW": "宗喀語聖經"
+      },
+      "text": {
+        "ko": "국어인 종카어로는 1970년 마가복음이 처음 나왔고, 신약 번역본들이 2000~2007년에 완성됐다. 2012년 동히말라야 언어·문해 프로젝트가 신약을 펴냈으며(저작권 위클리프 성경번역회), 이 번역은 원어가 아닌 영어 신킹제임스역(NKJV)을 바탕으로 했다. 목록에는 2009년 성경 전서도 올라 있다.",
+        "en": "The first Dzongkha Scripture, the Gospel of Mark, appeared in 1970, and New Testament translations were completed between 2000 and 2007. In 2012 the Eastern Himalayan Language and Literacy Project published the New Testament (copyright Wycliffe Bible Translators), translated from the English New King James Version rather than the original languages; catalogues also list a complete Bible from 2009.",
+        "zh-TW": "國語宗喀語的第一份經文《馬可福音》於1970年出版，新約譯本在2000至2007年間完成。2012年，東喜馬拉雅語言與識字計畫出版新約（版權屬威克理夫聖經翻譯會），譯本並非譯自原文，而是以英文新英王欽定本（NKJV）為底本；書目中也列有2009年的全本聖經。"
+      },
+      "sources": [
+        10,
+        1
+      ]
+    },
+    {
+      "year": "1991–2020",
+      "from": 1991,
+      "to": 2020,
+      "tags": [
+        "politics",
+        "revival"
+      ],
+      "title": {
+        "ko": "로참파 난민과 국경 밖에서 자란 교회",
+        "en": "Lhotshampa refugees and churches that grew abroad",
+        "zh-TW": "洛昌巴難民與在境外成長的教會"
+      },
+      "text": {
+        "ko": "1989년 부탄 정부가 남부 네팔계 주민에게 부탄 복장과 언어를 요구한 뒤, 1991년 무렵 약 12만 명의 로참파가 나라를 떠나 대부분 네팔의 난민촌에 머물렀다. 부탄에서 이미 개종한 소수의 가정을 통해 난민촌에 교회가 생겼고, 2008~2020년 미국에 정착한 약 9만 6천 명 가운데 1만 500명가량이 정착할 때 기독교인이라고 밝혔다. 이들은 미국에 300곳 가까운 교회를 세웠다.",
+        "en": "After the government required Bhutanese dress and language of the Nepali-speaking south from 1989, about 120,000 Lhotshampa fled around 1991, most of them to refugee camps in Nepal. Churches arose in the camps through a few families who had become Christians in Bhutan; of about 96,000 resettled in the United States in 2008–2020, some 10,500 identified as Christian on arrival, and they planted nearly 300 churches there.",
+        "zh-TW": "1989年政府要求南部說尼泊爾語的居民穿不丹服裝、使用不丹語言後，約12萬名洛昌巴人在1991年前後逃離，多數住進尼泊爾的難民營。少數在不丹已歸信的家庭讓難民營中出現了教會；2008至2020年在美國定居的約9.6萬人中，約1萬500人在抵達時表明自己是基督徒，他們在美國建立了近300間教會。"
+      },
+      "sources": [
+        7,
+        6
+      ]
+    },
+    {
+      "year": "2007–2008",
+      "from": 2007,
+      "to": 2008,
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "종교단체법과 2008년 헌법",
+        "en": "The Religious Organizations Act and the 2008 constitution",
+        "zh-TW": "《宗教組織法》與2008年憲法"
+      },
+      "text": {
+        "ko": "2007년 종교단체법은 종교단체를 등록하고 감독하는 기구 최데 렌촉(종교단체위원회)을 두고, 등록하려면 지도자가 부탄 시민이어야 한다고 정했다. 이 법 아래에서 등록된 것은 불교와 힌두교 단체뿐이었다. 2008년 헌법은 불교를 나라의 '정신적 유산'으로 규정하고 종교의 자유를 보장하면서도 '누구도 강압이나 유인으로 다른 신앙에 속하도록 강요받지 않는다'고 정했다.",
+        "en": "The 2007 Religious Organizations Act created the Chhoedey Lhentshog (Commission for Religious Organizations) to register and regulate religious groups, and required their leaders to be citizens; only Buddhist and Hindu organisations were recognised under it. The 2008 constitution names Buddhism the country's \"spiritual heritage\" and guarantees freedom of religion, but states that \"no person shall be compelled to belong to another faith by means of coercion or inducement\".",
+        "zh-TW": "2007年《宗教組織法》設立負責登記與監管宗教團體的「宗教組織委員會」（Chhoedey Lhentshog），並規定團體領袖必須是不丹公民；依此法獲承認的只有佛教與印度教團體。2008年憲法把佛教定為國家的「精神遺產」，保障宗教自由，但也規定「任何人不得以強迫或利誘使他人歸屬另一信仰」。"
+      },
+      "sources": [
+        9,
+        11,
+        14
+      ]
+    },
+    {
+      "year": "2010–2011",
+      "from": 2010,
+      "to": 2011,
+      "tags": [
+        "persecution",
+        "politics"
+      ],
+      "title": {
+        "ko": "기독교 영화 상영으로 받은 징역형과 개종 처벌 조항",
+        "en": "Prison for showing Christian films, and a penal clause on conversion",
+        "zh-TW": "因放映基督教影片入獄，以及刑法改教條款"
+      },
+      "text": {
+        "ko": "2010년 10월 6일 프렘 싱 구룽은 지그메촐링 지역 두 마을에서 허가 없이 기독교 영화를 상영해 '사회 불안을 조장하려 했다'는 혐의 등으로 징역 3년을 선고받았다. 같은 해 11월 종교단체위원회는 기독교 단체의 등록 방법을 논의하겠다고 했고, 2011년 4월 지그미 틴레이 총리는 '개종은 가장 나쁜 형태의 불관용'이라고 말하면서도 기독교 연합체 등록에는 찬성한다고 밝혔다. 2011년 5월 개정 형법 제463A조는 강압이나 유인으로 개종시키는 것을 최고 3년 징역의 경범죄로 정했다.",
+        "en": "On 6 October 2010 Prem Singh Gurung was sentenced to three years in prison for screening Christian films without approval in two villages of Jigmecholing and \"attempting to promote civil unrest\". In November the Commission for Religious Organizations said it would discuss how a Christian body could register, and in April 2011 Prime Minister Jigmi Thinley called conversion \"the worst form of intolerance\" while backing registration of a Christian federation. In May 2011 a new Section 463(A) of the penal code made conversion by coercion or inducement a misdemeanour punishable by up to three years.",
+        "zh-TW": "2010年10月6日，普雷姆·辛·古隆因未經許可在吉格梅喬林兩個村莊放映基督教影片、「企圖煽動社會動亂」等罪名，被判三年徒刑。同年11月宗教組織委員會表示將討論基督教團體如何登記；2011年4月總理吉格梅·廷萊說「改教是最糟糕的不寬容」，但也贊成讓基督教聯合會登記。2011年5月修訂的刑法第463(A)條，把以強迫或利誘使人改教定為最高三年徒刑的輕罪。"
+      },
+      "sources": [
+        8,
+        9,
+        11,
+        12
+      ]
+    },
+    {
+      "year": "2014–2015",
+      "from": 2014,
+      "to": 2015,
+      "tags": [
+        "persecution"
+      ],
+      "title": {
+        "ko": "탄딘 왕얄 목사와 M. B. 타파 목사 사건",
+        "en": "The case of pastors Tandin Wangyal and M. B. Thapa",
+        "zh-TW": "丹丁·旺耶與M. B. 塔帕牧師案"
+      },
+      "text": {
+        "ko": "2014년 3월 5일 삼체 현 도로카 지역에서 탄딘 왕얄 목사와 M. B. 타파 목사가 체포돼 49일 동안 구금됐다. 혐의는 허가 없는 집회와 전도에서 시민사회단체법을 어기고 기독교 전파를 위한 돈을 모으고 받은 것으로 바뀌었고, 2014년 9월 왕얄 목사는 징역 3년 11개월, 타파 목사는 2년 4개월을 선고받고 벌금을 내 수감을 면했다. 2015년 1월 19일 법원은 왕얄 목사의 형을 보석이 가능한 2년 4개월로 줄였고, 그는 벌금을 내고 풀려났다.",
+        "en": "On 5 March 2014 pastors Tandin Wangyal and M. B. Thapa were arrested in the Dorokha area of Samtse District and held for 49 days. The charges shifted from an unapproved gathering and proselytism to raising and receiving funds to spread Christianity in breach of the Civil Society Organizations Act; in September 2014 Wangyal was sentenced to three years and eleven months, and Thapa paid a fine in place of two years and four months. On 19 January 2015 a court cut Wangyal's term to a bailable two years and four months, and he went free after paying.",
+        "zh-TW": "2014年3月5日，丹丁·旺耶牧師與M. B. 塔帕牧師在桑措縣多羅卡地區被捕，遭拘留49天。罪名從未經許可的聚會與傳教，改為違反《公民社會組織法》、為傳播基督教募款與收款；2014年9月旺耶被判三年十一個月，塔帕則繳納罰款代替兩年四個月的刑期。2015年1月19日法院把旺耶的刑期減為可交保的兩年四個月，他繳款後獲釋。"
+      },
+      "sources": [
+        13,
+        8
+      ]
+    }
+  ],
+  "issues": [
+    {
+      "asOf": "2025",
+      "tags": [
+        "statistics"
+      ],
+      "title": {
+        "ko": "기독교인은 몇 명인가: 1만 9,300명에서 3만 명까지",
+        "en": "How many Christians: from 19,300 to 30,000",
+        "zh-TW": "基督徒有多少：從19,300人到3萬人"
+      },
+      "text": {
+        "ko": "부탄 정부는 종교별 인구 통계를 내지 않는다. 오픈도어선교회가 인용한 세계기독교데이터베이스(2025년 4월 접속)는 인구 79만 7천 명 가운데 기독교인을 1만 9,300명(2.4%)으로, 그중 가톨릭을 약 1,400명으로 추산한다. 미국 국무부 보고서에 따르면 현지 목회자들은 2022년 2만~3만 명(약 250개 회중), 2023년 약 3만 명(250~300개 회중)으로 보았고, 2011년 '오퍼레이션 월드'는 6천~1만 5천 명으로 추산했다. 신자는 주로 남부의 네팔계와 팀푸에 있으며 대부분 오순절·복음주의 계열이다.",
+        "en": "Bhutan publishes no statistics by religion. The World Christian Database (accessed April 2025), cited by Open Doors, estimates 19,300 Christians (2.4%) in a population of 797,000, about 1,400 of them Catholic. According to the US State Department, local pastors put the number at 20,000–30,000 in about 250 congregations in 2022 and at about 30,000 in 250–300 congregations in 2023, while Operation World estimated 6,000 to nearly 15,000 in 2011. Most are of Nepali background in the south or live in Thimphu, and most are Pentecostal or evangelical.",
+        "zh-TW": "不丹政府不公布宗教別人口統計。敞開的門引用的世界基督教資料庫（2025年4月查閱）估計，79.7萬人口中基督徒為19,300人（2.4%），其中天主教徒約1,400人。據美國國務院報告，本地牧師在2022年估計為2萬至3萬人（約250個會眾），2023年約3萬人（250至300個會眾）；《普世宣教手冊》（Operation World）2011年則估計為6,000至近15,000人。信徒多為南部的尼泊爾裔或住在廷布，多數屬五旬節派或福音派。"
+      },
+      "sources": [
+        12,
+        14,
+        15,
+        11,
+        1
+      ]
+    },
+    {
+      "asOf": "2024",
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "등록되지 못한 교회와 가정 예배",
+        "en": "Unregistered churches and worship at home",
+        "zh-TW": "無法登記的教會與家庭聚會"
+      },
+      "text": {
+        "ko": "2022년 말 등록된 종교단체 139곳은 불교 137곳, 힌두교 2곳이었고, 종교단체위원회는 기독교 교회들의 등록 신청에 응답하지 않았다. 등록하지 못한 단체는 공개 예배, 재산 소유, 모금, 전도, 문서 수입을 할 수 없어 교인들은 집이나 사무실에서 모인다. 정부는 2019년과 2024년 유엔 보편적 정례 인권 검토에서 등록이 종교 모임의 전제 조건은 아니라고 밝혔지만, 오픈도어선교회는 기독교인에게 달라진 것이 없다고 본다.",
+        "en": "At the end of 2022 the 139 registered religious organisations were 137 Buddhist and two Hindu, and the Commission for Religious Organizations had not acted on Christian churches' applications. Unregistered groups may not hold public services, own property, raise funds, do outreach or import literature, so congregations meet in homes and offices. At its UN Universal Periodic Reviews in 2019 and 2024 the government said registration is not a prerequisite for religious meetings, but Open Doors says nothing has changed for Christians.",
+        "zh-TW": "2022年底登記在案的139個宗教團體中，佛教137個、印度教2個；宗教組織委員會對基督教會的登記申請一直沒有回應。未登記的團體不得舉行公開禮拜、擁有財產、募款、傳教或進口書刊，因此會眾在住家或辦公室聚會。政府在2019年和2024年聯合國普遍定期審議中表示，登記並非宗教聚會的前提，但敞開的門認為基督徒的處境沒有改變。"
+      },
+      "sources": [
+        14,
+        15,
+        12,
+        6
+      ]
+    },
+    {
+      "asOf": "2023",
+      "tags": [
+        "social"
+      ],
+      "title": {
+        "ko": "장지와 확인서: 일상의 어려움",
+        "en": "Burial plots and certificates: everyday obstacles",
+        "zh-TW": "墓地與證明文件：日常的難處"
+      },
+      "text": {
+        "ko": "미국 국무부 보고서에 따르면 기독교 단체들의 가장 큰 걱정은 장지를 얻을 수 없고 이를 얻는 정부 절차도 없다는 점이다. 일부는 마을에서 떨어진 빈 땅에 장례를 치르며, 오픈도어선교회는 인도로 시신을 옮겨 묻는 경우가 많다고 전한다. 오픈도어선교회는 대출·취업·신분증 갱신에 필요한 '이의 없음 확인서'를 지역 당국이 기독교인에게 자주 내주지 않는다고 주장했지만, 2022년 현지 목회자들은 한동안 그런 문제가 없었다고 말했다.",
+        "en": "According to the US State Department, Christian groups' main concern is that they cannot obtain burial plots and that no government process exists to get them; some bury their dead in undeveloped land away from settlements, and Open Doors says many are buried across the border in India. Open Doors alleges that local authorities often refuse Christians the \"non-objection certificate\" needed for loans, jobs and ID renewal, though in 2022 local pastors told the State Department this had not been a problem for a while.",
+        "zh-TW": "據美國國務院報告，基督教團體最大的憂慮是無法取得墓地，也沒有申請墓地的政府程序；有些人把死者葬在遠離聚落的荒地，敞開的門則說許多人被運到鄰國印度安葬。敞開的門指稱，地方當局常拒絕發給基督徒貸款、求職和換發身分證所需的「無異議證明」，但2022年本地牧師告訴美國國務院，這已有一段時間不成問題。"
+      },
+      "sources": [
+        14,
+        15,
+        12
+      ]
+    },
+    {
+      "asOf": "2026",
+      "tags": [
+        "persecution"
+      ],
+      "title": {
+        "ko": "오픈도어 박해 순위 34위",
+        "en": "34th on the Open Doors World Watch List",
+        "zh-TW": "敞開的門逼迫排名第34位"
+      },
+      "text": {
+        "ko": "오픈도어선교회의 2026년 월드워치리스트(조사 기간 2024년 10월~2025년 9월)에서 부탄은 71점으로 34위였다(2025년 36위, 69점). 이 단체는 가정교회 폐쇄와 체포가 늘어 폭력 점수가 올랐고, 2025년 1월 남부의 한 마을에서 주민들이 기독교 모임의 합법성을 문제 삼아 모임을 잠시 중단시켰다고 밝혔다. 미국의 기독교 단체 ICC는 2025년 기사에서 기독교인을 인구의 1~2%로 보고, 100명 넘게 모이는 지하 교회도 있다고 전했다.",
+        "en": "On the Open Doors World Watch List 2026 (reporting period October 2024 to September 2025) Bhutan ranked 34th with 71 points, up from 36th and 69 points in 2025. Open Doors attributes the rise to more house-church closures and arrests and reports that in January 2025 villagers in the south briefly disrupted a Christian gathering, questioning its legality. International Christian Concern put Christians at 1–2% of the population in 2025 and said some underground churches gather more than 100 people.",
+        "zh-TW": "在敞開的門2026年「世界守望名單」（調查期間2024年10月至2025年9月）中，不丹以71分排名第34位（2025年為第36位、69分）。該組織表示，家庭教會遭關閉和逮捕的事件增加，使暴力分數上升；2025年1月南部一個村莊的居民質疑一場基督徒聚會是否合法，使聚會一度中斷。美國基督教組織「國際基督徒關懷」（ICC）2025年的報導估計基督徒占人口1%至2%，並說有些地下教會的聚會人數超過100人。"
+      },
+      "sources": [
+        12,
+        17
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "Christianity in Bhutan",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Christianity_in_Bhutan",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 2,
+      "title": "Lap (Peoples of the Buddhist World)",
+      "publisher": "Paul Hattaway, Peoples of the Buddhist World (Asia Harvest)",
+      "url": "https://people-groups.asiaharvest.org/Bhutan/Lap.pdf",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 3,
+      "title": "On the Threshold of Three Closed Lands: The Guild Outpost in the Eastern Himalayas (J. A. Graham, 1897)",
+      "publisher": "Internet Archive",
+      "url": "https://archive.org/details/onthethresholdof00grahuoft",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 4,
+      "title": "History",
+      "publisher": "Kalimpong District Administration, Government of West Bengal",
+      "url": "https://kalimpong.gov.in/history/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 5,
+      "title": "Our history",
+      "publisher": "The Leprosy Mission International",
+      "url": "https://www.leprosymission.org/about-us/history/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 6,
+      "title": "Bhutan – Background Information – September 2024",
+      "publisher": "Open Doors International (World Watch Research)",
+      "url": "https://www.opendoors.org/research-reports/wwl-background/WWL-Background-Information-Bhutan-September-2024.pdf",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 7,
+      "title": "Bhutanese Nepali Refugees Turn Their Trials into Zeal for Evangelism",
+      "publisher": "Christianity Today",
+      "url": "https://www.christianitytoday.com/ct/2023/april/bhutanese-nepali-refugees-christianity-evangelism-resettle.html",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 8,
+      "title": "Bhutan: Christian sentenced to three years in prison",
+      "publisher": "The Voice of the Martyrs Canada",
+      "url": "https://vomcanada.com/bt-2010-10-21.htm",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 9,
+      "title": "Freedom of religion in Bhutan",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Freedom_of_religion_in_Bhutan",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 10,
+      "title": "Dzongkha 2012 Edition (DZOWBT)",
+      "publisher": "find.bible",
+      "url": "https://find.bible/bibles/DZOWBT/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 11,
+      "title": "Religious Conversion 'Worst Form of Intolerance,' Bhutan PM Says",
+      "publisher": "The Christian Post (Compass Direct News)",
+      "url": "https://www.christianpost.com/news/religious-conversion-worst-form-of-intolerance-bhutan-pm-says.html",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 12,
+      "title": "World Watch List 2026: Bhutan – Profile of Religious Freedom for Christians",
+      "publisher": "Open Doors International",
+      "url": "https://www.opendoors.org.za/wp-content/uploads/2025/12/34-bhutan-country-dossier-odi-2026.pdf",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 13,
+      "title": "Prison Time Withdrawn for Pastor in Bhutan Sentenced to Nearly Four Years",
+      "publisher": "Morning Star News",
+      "url": "https://morningstarnews.org/?p=3950",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 14,
+      "title": "2022 Report on International Religious Freedom: Bhutan",
+      "publisher": "US Department of State (via ecoi.net)",
+      "url": "https://www.ecoi.net/en/document/2092187.html",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 15,
+      "title": "2023 Report on International Religious Freedom: Bhutan",
+      "publisher": "US Department of State (via ecoi.net)",
+      "url": "https://www.ecoi.net/en/document/2111828.html",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 16,
+      "title": "Bhutan, The Catholic Church in",
+      "publisher": "New Catholic Encyclopedia (Encyclopedia.com)",
+      "url": "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/bhutan-catholic-church",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 17,
+      "title": "Christians Worship Without Churches in a Tiny Asian Hermit Kingdom",
+      "publisher": "International Christian Concern",
+      "url": "https://persecution.org/2025/07/07/christians-worship-without-churches-in-a-tiny-asian-hermit-kingdom/",
+      "accessed": "2026-12-08"
+    }
+  ]
+}

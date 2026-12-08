@@ -1,0 +1,450 @@
+{
+  "country": "az",
+  "status": "published",
+  "updated": "2026-12-08",
+  "firstYear": 1819,
+  "title": {
+    "ko": "아제르바이잔 개신교 역사",
+    "en": "History of Protestantism in Azerbaijan",
+    "zh-TW": "亞塞拜然基督新教歷史"
+  },
+  "summary": {
+    "ko": "1819년 헬레넨도르프의 독일 루터교 이주민과 슈샤의 바젤 선교회, 아제르바이잔어 성경, 바쿠의 루터교회와 침례교회, 소련 시기의 탄압과 독일인 추방, 1991년 독립 뒤의 개종자 증가와 엄격한 등록 제도까지 아제르바이잔 개신교의 흐름을 정리했습니다.",
+    "en": "Azerbaijani Protestant history: the German Lutheran colonists of Helenendorf (1819), the Basel mission at Shusha, the Azerbaijani Bible, Baku's Lutheran and Baptist churches, Soviet repression and deportation, and post-1991 growth under strict registration rules.",
+    "zh-TW": "從1819年海倫嫩多夫的德國路德宗移民、舒沙的巴色差會、亞塞拜然語聖經、巴庫的路德宗與浸信會教堂，到蘇聯時期的迫害與德裔遷徙，以及1991年獨立後在嚴格登記制度下成長的教會，整理亞塞拜然基督新教的發展。"
+  },
+  "overview": {
+    "ko": [
+      "아제르바이잔은 국민 대다수가 무슬림인 나라로, 개신교는 19세기 러시아 제국이 남캅카스를 차지한 뒤 들어왔다. 1819년 독일 뷔르템베르크 출신 루터교 이주민이 엘리자베트폴(지금의 간자) 근처에 헬레넨도르프(지금의 괴괴울)와 안넨펠트(지금의 샴키르)를 세웠고, 1823년에는 스위스 바젤 선교회 선교사들이 슈샤에 자리 잡았다. 바젤 선교사 펠릭스 자렘바와 미르자 파르루흐가 옮긴 마태복음은 1842년 첫 근대 아제르바이잔어 성경으로 나왔고, 신약은 1878년, 성경 전체는 1891년에 출간됐다.",
+      "석유 도시 바쿠에는 1899년 루터교회가 봉헌됐고, 몰로칸 배경의 신자가 적지 않았던 러시아계 침례교인들도 바쿠와 산간 마을에 공동체를 꾸려 1911년 바쿠에 예배당을 봉헌했다. 소련 정부는 1930년 침례교 예배당을 몰수했고, 1930년대에 루터교 목사들을 체포했으며, 1941년 독일계 주민 2만 2,741명을 카자흐스탄으로 강제 이주시켜 루터교 공동체는 사실상 사라졌다.",
+      "1991년 독립과 1992년 종교자유법 뒤 1990년대에는 한국·유럽 등에서 온 선교사와 현지 목회자를 통해 무슬림 배경의 아제르바이잔인 개종자가 늘었다. 그러나 1990년대 말부터 정부의 태도가 엄격해졌고, 2009년 개정 종교법은 성인 신자 50명의 서명과 재등록을 요구했다. 2018년 정부 집계로 등록된 복음주의 공동체의 신자는 6,100~6,300명이며, 등록하지 못한 교회의 모임은 불법으로 단속·벌금 대상이 된다."
+    ],
+    "en": [
+      "Azerbaijan is an overwhelmingly Muslim country; Protestantism arrived in the nineteenth century, after the Russian Empire took the South Caucasus. In 1819 Lutheran colonists from Württemberg founded Helenendorf (today's Göygöl) and Annenfeld (today's Shamkir) near Elisabethpol (today's Ganja), and in 1823 missionaries of the Basel Mission settled at Shusha. A Gospel of Matthew translated by the Basel missionary Feliks Zaremba and Mirza Farrukh appeared in 1842 as the first modern Azerbaijani Bible text; the New Testament followed in 1878 and the whole Bible in 1891.",
+      "In the oil city of Baku a Lutheran church was consecrated in 1899, and Russian Baptists, some of them from Molokan backgrounds, formed congregations in Baku and in mountain villages and dedicated a church in Baku in 1911. The Soviet state confiscated the Baptist church in 1930, arrested the Lutheran pastors in the 1930s and in 1941 deported 22,741 Germans to Kazakhstan, which all but ended the Lutheran community.",
+      "After independence in 1991 and the 1992 law on freedom of religion, Muslim-background Azerbaijanis joined new churches in the 1990s, helped by missionaries from Korea, Europe and elsewhere and by local pastors. From the late 1990s the government grew stricter, and the 2009 religion law required re-registration with the signatures of 50 adult members. In 2018 the authorities counted 6,100–6,300 adherents of registered evangelical communities; meetings of unregistered churches are illegal and are raided and fined."
+    ],
+    "zh-TW": [
+      "亞塞拜然是以穆斯林為主的國家，基督新教是在19世紀俄羅斯帝國取得南高加索之後傳入。1819年，來自德國符騰堡的路德宗移民在伊莉莎白波爾（今甘賈）附近建立海倫嫩多夫（今格伊格爾）和安嫩費爾德（今沙姆基爾）；1823年，巴色差會的宣教士在舒沙落腳。巴色差會宣教士扎倫巴（Feliks Zaremba）與米爾扎·法魯赫（Mirza Farrukh）翻譯的馬太福音於1842年出版，是第一部近代亞塞拜然語聖經譯本；新約於1878年、全本聖經於1891年出版。",
+      "石油城巴庫的路德宗教堂於1899年祝聖；不少出身莫洛坎派背景的俄羅斯浸信會信徒也在巴庫和山區村落建立會眾，並於1911年在巴庫奉獻禮拜堂。蘇聯政府在1930年沒收浸信會禮拜堂，1930年代逮捕路德宗牧師，1941年把22,741名德裔居民強制遷往哈薩克，路德宗群體幾乎消失。",
+      "1991年獨立及1992年宗教自由法通過後，1990年代在來自韓國、歐洲等地的宣教士與本地牧者帶領下，穆斯林背景的亞塞拜然人信徒增加。然而自1990年代末起政府態度轉趨嚴格，2009年修訂的宗教法要求重新登記，並須有50名成年信徒連署。依2018年官方統計，已登記的福音派群體信徒約6,100至6,300人；未登記教會的聚會屬違法，會遭突襲與罰款。"
+    ]
+  },
+  "events": [
+    {
+      "year": "1819",
+      "from": 1819,
+      "tags": [
+        "founding"
+      ],
+      "title": {
+        "ko": "헬레넨도르프와 안넨펠트의 독일 루터교 이주민",
+        "en": "German Lutheran colonists at Helenendorf and Annenfeld",
+        "zh-TW": "海倫嫩多夫與安嫩費爾德的德國路德宗移民"
+      },
+      "text": {
+        "ko": "1816~1819년 뷔르템베르크에서 남캅카스로 떠난 약 1,400가구 가운데 일부가 1819년 봄 엘리자베트폴 군으로 옮겨 왔다. 127가구(약 600명)가 헬레넨도르프(지금의 괴괴울)를, 67가구(300~400명)가 안넨펠트(지금의 샴키르)를 세웠다. 20세기 초까지 아제르바이잔 땅의 독일인 마을은 8곳으로 늘었고, 1841년부터 러시아 복음주의 루터교회의 일반 규정이 이 마을들에 적용됐다.",
+        "en": "Of about 1,400 families who left Württemberg for the South Caucasus in 1816–1819, some were moved to the Elisabethpol district in spring 1819. 127 families (about 600 people) founded Helenendorf (today's Göygöl) and 67 families (300–400 people) Annenfeld (today's Shamkir). By the early twentieth century there were eight German colonies in what is now Azerbaijan, and from 1841 the general charter of the Evangelical Lutheran Church in Russia applied to them.",
+        "zh-TW": "1816至1819年間從符騰堡遷往南高加索的約1,400戶人家中，有一部分在1819年春被安置到伊莉莎白波爾縣。127戶（約600人）建立了海倫嫩多夫（今格伊格爾），67戶（300至400人）建立了安嫩費爾德（今沙姆基爾）。到20世紀初，今亞塞拜然境內的德國村落增至8個；自1841年起，俄國福音路德教會的總章程也適用於這些村落。"
+      },
+      "sources": [
+        1
+      ]
+    },
+    {
+      "year": "1823–1837",
+      "from": 1823,
+      "to": 1837,
+      "tags": [
+        "mission"
+      ],
+      "title": {
+        "ko": "슈샤의 바젤 선교회",
+        "en": "The Basel Mission at Shusha",
+        "zh-TW": "舒沙的巴色差會"
+      },
+      "text": {
+        "ko": "1822년 러시아 정부가 스위스 바젤 복음선교회의 캅카스 활동을 허가하자, 1823년 아우구스트 디트리히와 펠릭스 자렘바가 카라바흐의 슈샤에 자리 잡았다. 슈샤에서의 학교·인쇄 활동은 아르메니아 항목에 적었다. 아제르바이잔 역사학자 제이날로바에 따르면 슈샤의 선교 활동은 1837년 폐지됐다.",
+        "en": "After the Russian government allowed the Basel Evangelical Missionary Society to work in the Caucasus in 1822, August Dittrich and Feliks Zaremba settled at Shusha in Karabakh in 1823. Their school and printing work at Shusha is described in the Armenia entry; according to the Azerbaijani historian Sudaba Zeinalova, its work at Shusha was abolished in 1837.",
+        "zh-TW": "1822年俄國政府准許瑞士巴色福音差會在高加索工作後，迪特里希（August Dittrich）與扎倫巴（Feliks Zaremba）於1823年在卡拉巴赫的舒沙落腳。他們在舒沙的辦學與印刷工作見亞美尼亞條目；據亞塞拜然歷史學者澤伊納洛娃記載，舒沙的宣教工作於1837年被廢止。"
+      },
+      "sources": [
+        1
+      ]
+    },
+    {
+      "year": "1842–1891",
+      "from": 1842,
+      "to": 1891,
+      "tags": [
+        "bible"
+      ],
+      "title": {
+        "ko": "첫 근대 아제르바이잔어 성경",
+        "en": "The first modern Azerbaijani Bible",
+        "zh-TW": "第一部近代亞塞拜然語聖經"
+      },
+      "text": {
+        "ko": "바젤 선교사 펠릭스 자렘바와 미르자 파르루흐가 옮긴 마태복음이 1842년 런던에서 바젤 선교회를 통해 출간되어 첫 근대 아제르바이잔어 성경 번역이 됐다. 신약 전체는 1878년에, 성경 전체는 1891년에 나왔다.",
+        "en": "A Gospel of Matthew translated by the Basel missionary Feliks Zaremba and Mirza Farrukh was published in London through the Basel Mission in 1842, the first modern Azerbaijani Bible translation. The complete New Testament followed in 1878 and the whole Bible in 1891.",
+        "zh-TW": "巴色差會宣教士扎倫巴與米爾扎·法魯赫翻譯的馬太福音，於1842年經巴色差會在倫敦出版，是第一部近代亞塞拜然語聖經譯本。新約全書於1878年、全本聖經於1891年出版。"
+      },
+      "sources": [
+        2,
+        3
+      ]
+    },
+    {
+      "year": "1854–1857",
+      "from": 1854,
+      "to": 1857,
+      "tags": [
+        "founding"
+      ],
+      "title": {
+        "ko": "헬레넨도르프 성 요한 교회",
+        "en": "St John's Church in Helenendorf",
+        "zh-TW": "海倫嫩多夫聖約翰教堂"
+      },
+      "text": {
+        "ko": "헬레넨도르프 주민들은 1820년대에 기도처를 지었고, 1854년 4월 24일 석조 교회의 머릿돌을 놓아 1857년 3월 10일 성 요한 교회로 봉헌했다. 이후 안넨펠트에도 1909년 교회가 세워졌다. 지금 괴괴울과 샴키르의 옛 루터교회는 국가 보호 기념물이다.",
+        "en": "The Helenendorf colonists built a prayer house in the 1820s, laid the foundation stone of a stone church on 24 April 1854 and consecrated it as St John's on 10 March 1857. Annenfeld followed with its own church in 1909. The former Lutheran churches of Göygöl and Shamkir are now state-protected monuments.",
+        "zh-TW": "海倫嫩多夫的移民在1820年代建了禱告所，1854年4月24日為石造教堂奠基，1857年3月10日祝聖為聖約翰教堂。安嫩費爾德隨後於1909年也建立教堂。今天格伊格爾和沙姆基爾的舊路德宗教堂都是國家保護的古蹟。"
+      },
+      "sources": [
+        1
+      ],
+      "image": {
+        "file": "File:Kirche Helenendorf.jpg",
+        "alt": {
+          "ko": "옛 헬레넨도르프(지금의 괴괴울)의 성 요한 루터교회 (2012년 사진)",
+          "en": "St John's Lutheran Church in former Helenendorf, today's Göygöl (2012 photo)",
+          "zh-TW": "舊海倫嫩多夫（今格伊格爾）的聖約翰路德宗教堂（2012年照片）"
+        },
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Kirche_Helenendorf.jpg/960px-Kirche_Helenendorf.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Kirche_Helenendorf.jpg",
+        "width": 640,
+        "height": 855,
+        "author": "Malabon",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
+    },
+    {
+      "year": "1885–1899",
+      "from": 1885,
+      "to": 1899,
+      "tags": [
+        "founding",
+        "social"
+      ],
+      "title": {
+        "ko": "바쿠 루터교회",
+        "en": "The Lutheran church in Baku",
+        "zh-TW": "巴庫路德宗教堂"
+      },
+      "text": {
+        "ko": "석유 산업으로 커진 바쿠에는 독일인이 많이 살았다(1897년 인구조사에서 바쿠 현에만 2,460명). 1885년 바쿠 시의회가 루터교 공동체에 텔레폰나야 거리(지금의 5월 28일 거리)의 땅을 내주었고, 건축가 A. 아이흘러가 설계한 교회와 교구 학교가 1899년 봉헌됐다. 1927년 바쿠의 독일·스웨덴 루터교 공동체 교인은 1,173명이었다.",
+        "en": "Oil made Baku a magnet for Germans (the 1897 census counted 2,460 in Baku province alone). In 1885 the city council gave the Lutheran community land on Telefonnaya Street (today's 28 May Street), and a church designed by A. Eichler was consecrated in 1899 together with a parish school. In 1927 Baku's German-Swedish Lutheran congregation had 1,173 members.",
+        "zh-TW": "石油產業使巴庫吸引了許多德國人（1897年人口普查中僅巴庫省就有2,460人）。1885年巴庫市議會撥給路德宗群體位於電話街（今5月28日街）的土地，由建築師艾希勒（A. Eichler）設計的教堂與堂區學校於1899年祝聖。1927年巴庫的德國－瑞典路德宗會眾有1,173人。"
+      },
+      "sources": [
+        1
+      ],
+      "image": {
+        "file": "File:Lutheran Church in Baku 1900.jpg",
+        "alt": {
+          "ko": "1900년 무렵의 바쿠 루터교회",
+          "en": "The Lutheran church in Baku around 1900",
+          "zh-TW": "約1900年的巴庫路德宗教堂"
+        },
+        "src": "https://upload.wikimedia.org/wikipedia/commons/7/72/Lutheran_Church_in_Baku_1900.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Lutheran_Church_in_Baku_1900.jpg",
+        "width": 640,
+        "height": 592,
+        "author": "Unknown author",
+        "license": "Public domain"
+      }
+    },
+    {
+      "year": "1903–1911",
+      "from": 1903,
+      "to": 1911,
+      "tags": [
+        "mission",
+        "founding"
+      ],
+      "title": {
+        "ko": "러시아계 침례교 공동체와 바쿠 침례교회",
+        "en": "Russian Baptist congregations and the Baku Baptist church",
+        "zh-TW": "俄羅斯浸信會群體與巴庫浸信會禮拜堂"
+      },
+      "text": {
+        "ko": "몰로칸 이주민 집안 출신인 침례교 지도자 바실리 파블로프는 1903년 남캅카스의 러시아 정착민 마을 이바놉카에서 침례교인 53명의 회중을 만났고, 바쿠 공동체 목사 V. I. 이바노프와 함께 노보이바놉카·노보사라톱카·미하일롭카의 회중을 찾아갔다. 이바노프는 1905년 런던 제1회 침례교 세계연맹 대회에서 유형과 투옥의 경험을 증언했다. 바쿠 침례교인들은 1900년대 첫 10년에 시내 중심가에 예배당을 지어 1911년 봉헌했다.",
+        "en": "In 1903 the Baptist leader Vasily Pavlov, himself from a family of Molokan settlers, found a congregation of 53 Baptists in Ivanovka, a Russian settler village in Transcaucasia, and with V. I. Ivanov, minister of the Baku congregation, visited the congregations of Novoivanovka, Novosaratovka and Mikhailovka. Ivanov told the first Baptist World Congress in London in 1905 of his years of exile and prison. Baku's Baptists built a church in the city centre in the 1900s and dedicated it in 1911.",
+        "zh-TW": "出身莫洛坎派移民家庭的浸信會領袖巴甫洛夫（Vasily Pavlov）於1903年在南高加索的俄羅斯移民村伊萬諾夫卡遇見一個有53名浸信會信徒的會眾，並與巴庫會眾的牧師伊萬諾夫（V. I. Ivanov）一同走訪新伊萬諾夫卡、新薩拉托夫卡和米哈伊洛夫卡的會眾。伊萬諾夫在1905年倫敦第一屆浸信會世界大會上講述了自己遭流放與監禁的經歷。巴庫浸信會信徒在1900年代於市中心興建禮拜堂，1911年奉獻。"
+      },
+      "sources": [
+        4,
+        5
+      ]
+    },
+    {
+      "year": "1930–1941",
+      "from": 1930,
+      "to": 1941,
+      "tags": [
+        "persecution"
+      ],
+      "title": {
+        "ko": "소련의 탄압과 독일계 주민 추방",
+        "en": "Soviet repression and the deportation of the Germans",
+        "zh-TW": "蘇聯的迫害與德裔居民遷徙"
+      },
+      "text": {
+        "ko": "소련 정부는 1930년 바쿠 침례교 예배당을 몰수했고, 이 건물은 뒤에 영화관이 됐다. 루터교 목사들은 1931~1937년 잇달아 체포됐고 안넨펠트의 마지막 목사 에밀 로이슈는 1937년 사형 선고를 받았다. 1941년 10월 8일 국가방위위원회 결정으로 아제르바이잔의 독일계 주민 2만 2,741명이 카자흐스탄으로 강제 이주됐다. 침례교·안식교·오순절 신자들도 오랜 박해를 겪다가 1960년대부터 감시 속에 예배를 다시 허락받았다.",
+        "en": "The Soviet authorities confiscated the Baku Baptist church in 1930; it later became a cinema. Lutheran pastors were arrested one after another in 1931–1937, and Emil Roisch, the last pastor of Annenfeld, was sentenced to death in 1937. A State Defence Committee resolution of 8 October 1941 ordered 22,741 Germans in Azerbaijan to be deported to Kazakhstan. Baptists, Adventists and Pentecostals also suffered years of persecution before being allowed to worship again, under close surveillance, from the 1960s.",
+        "zh-TW": "蘇聯當局在1930年沒收巴庫浸信會禮拜堂，該建築後來成為電影院。路德宗牧師在1931至1937年間相繼被捕，安嫩費爾德最後一位牧師羅伊施（Emil Roisch）於1937年被判死刑。1941年10月8日國防委員會決議，將亞塞拜然的22,741名德裔居民強制遷往哈薩克。浸信會、復臨會與五旬節派信徒也長年受迫害，直到1960年代才在嚴密監視下重新獲准禮拜。"
+      },
+      "sources": [
+        1,
+        5,
+        6
+      ]
+    },
+    {
+      "year": "1992–1999",
+      "from": 1992,
+      "to": 1999,
+      "tags": [
+        "revival",
+        "politics"
+      ],
+      "title": {
+        "ko": "독립 뒤의 '황금기'와 새 교회들",
+        "en": "The post-independence 'golden era' and new churches",
+        "zh-TW": "獨立後的「黃金時期」與新教會"
+      },
+      "text": {
+        "ko": "1992년 8월 20일 종교 신념의 자유에 관한 법이 제정된 뒤, 루터교·침례교·안식교·은사주의 교회들은 1990년대를 '황금기'로 기억한다. 한국과 유럽에서 온 목회자들을 통해 신앙을 가진 현지인들이 교회를 세웠고, 아제르바이잔 성서공회 회장 라심 할릴로프 목사는 1990년대 개종자를 2,500~3,000명으로 추산했다. 그러나 1990년대 말부터 정부와 언론의 태도가 바뀌어 새 교회들은 '종파'로 불리게 됐다.",
+        "en": "After the law on freedom of religious belief of 20 August 1992, Lutheran, Baptist, Adventist and charismatic churches remember the 1990s as a 'golden era'. Local believers brought to faith by pastors from Korea and Europe founded churches, and Pastor Rasim Khalilov, chairman of the Azerbaijan Bible Society, estimates the converts of the 1990s at 2,500–3,000. From the late 1990s, however, the attitude of officials and the media changed, and the new churches came to be labelled 'sects'.",
+        "zh-TW": "1992年8月20日《宗教信仰自由法》通過後，路德宗、浸信會、復臨會與靈恩派教會都把1990年代記為「黃金時期」。經由韓國與歐洲牧者而信主的本地信徒建立了教會；亞塞拜然聖經公會主席哈利洛夫（Rasim Khalilov）牧師估計1990年代的歸信者有2,500至3,000人。然而自1990年代末起，官員與媒體的態度轉變，新教會被稱為「教派」。"
+      },
+      "sources": [
+        6,
+        7
+      ]
+    },
+    {
+      "year": "2009–2010",
+      "from": 2009,
+      "to": 2010,
+      "tags": [
+        "politics",
+        "persecution"
+      ],
+      "title": {
+        "ko": "개정 종교법과 강제 재등록",
+        "en": "The revised religion law and compulsory re-registration",
+        "zh-TW": "修訂宗教法與強制重新登記"
+      },
+      "text": {
+        "ko": "2009년 5월 시행된 개정 종교법은 이미 등록된 모든 종교 단체에 2010년 1월 1일까지 예배 장소와 그 지역에 사는 성인 신자 50명의 정보를 내고 다시 등록하도록 했다. Forum 18에 따르면 2010년 4월까지 기존 534개 단체 중 252개만 재등록됐다. 바쿠의 뉴라이프 교회는 재등록됐지만 바쿠 침례교회와 안식교회, 영어 회중인 바쿠 국제 펠로십은 거부됐고, 바쿠 루터교회와 숨가이트·간자의 침례교회 등은 기다려야 했다.",
+        "en": "The revised religion law, in force from May 2009, required every registered community to re-register by 1 January 2010, naming its place of worship and at least 50 adult members living in that area. According to Forum 18, only 252 of the 534 previously registered communities had been re-registered by April 2010. Baku's New Life Church was re-registered, but the Baku Baptist and Adventist congregations and the English-language Baku International Fellowship were refused, while the Baku Lutheran congregation and the Baptist churches of Sumgait and Ganja were still waiting.",
+        "zh-TW": "2009年5月施行的修訂宗教法，要求所有已登記的宗教團體在2010年1月1日前重新登記，並提交禮拜地點及至少50名當地成年信徒的資料。據Forum 18報導，到2010年4月，原有534個團體中只有252個完成重新登記。巴庫的新生命教會獲准重新登記，但巴庫浸信會、復臨會及英語會眾「巴庫國際團契」遭拒，巴庫路德宗會眾以及蘇姆蓋特與甘賈的浸信會等仍在等待。"
+      },
+      "sources": [
+        6,
+        8
+      ]
+    },
+    {
+      "year": "2016",
+      "from": 2016,
+      "tags": [
+        "bible",
+        "founding"
+      ],
+      "title": {
+        "ko": "아제르바이잔 성서공회 등록",
+        "en": "The Azerbaijan Bible Society registered",
+        "zh-TW": "亞塞拜然聖經公會獲准登記"
+      },
+      "text": {
+        "ko": "아제르바이잔 성서공회는 20년 동안 노력한 끝에 2016년 정부 등록을 받아 러시아어와 아제르바이잔어로 성경과 기독교 서적을 낼 수 있게 됐다. 다만 인쇄하거나 들여오는 모든 책은 정부 승인을 받아야 한다. 성서공회는 복음주의 교회들의 공동 행사를 맡는 연합체 역할도 하며, 2016년부터 등록된 교회들이 함께 '성경의 날'을 지킨다.",
+        "en": "After a twenty-year effort the Azerbaijan Bible Society was registered in 2016, allowing it to publish Bibles and Christian books in Russian and Azerbaijani, though everything it prints or imports must be approved by the government. The society also acts as an umbrella for joint events of the evangelical churches, and since 2016 registered churches have marked a joint annual Bible Day.",
+        "zh-TW": "亞塞拜然聖經公會經過20年努力，於2016年獲政府登記，得以用俄語和亞塞拜然語出版聖經與基督教書籍，但所有印製或進口的書籍都須經政府核准。聖經公會也是福音派教會聯合活動的協調組織；自2016年起，已登記的教會每年共同舉辦「聖經日」。"
+      },
+      "sources": [
+        6,
+        9
+      ]
+    }
+  ],
+  "issues": [
+    {
+      "asOf": "2023",
+      "tags": [
+        "statistics"
+      ],
+      "title": {
+        "ko": "개신교인은 얼마나 되나",
+        "en": "How many Protestants?",
+        "zh-TW": "基督新教徒有多少"
+      },
+      "text": {
+        "ko": "아제르바이잔 인구조사는 종교를 묻지 않는다. 미국 국무부 보고서는 정부 자료를 인용해 2023년 인구 1,060만 명 가운데 96%가 무슬림이고 나머지 4%에 정교회·가톨릭·복음주의·침례교 등이 포함된다고 적었다. 2018년 정부 집계로 등록된 복음주의 공동체의 신자는 6,100~6,300명이었다. 침례교 세계연맹은 아제르바이잔 복음주의 그리스도인-침례교 연합을 22개 교회, 3,000명으로 집계한다. 크리스채너티 투데이(2020)는 복음주의자를 인구의 0.26%로 보도했고, 그 약 90%가 무슬림 배경이라는 현지 지도자의 추산을 전했다.",
+        "en": "Azerbaijan's census does not ask about religion. Citing government data, the US State Department reported that 96% of the 10.6 million people in 2023 were Muslim, the remaining 4% including Orthodox, Catholics, evangelicals, Baptists and others. In 2018 the authorities counted 6,100–6,300 adherents of registered evangelical communities. The Baptist World Alliance lists the Union of Evangelical Christians-Baptists of Azerbaijan with 22 churches and 3,000 members. Christianity Today (2020) put evangelicals at 0.26% of the population and quoted a local leader's estimate that about 90% of them come from Muslim backgrounds.",
+        "zh-TW": "亞塞拜然的人口普查不調查宗教。美國國務院報告引用政府資料指出，2023年1,060萬人口中96%為穆斯林，其餘4%包括東正教、天主教、福音派、浸信會等。依2018年官方統計，已登記福音派群體的信徒約6,100至6,300人。浸信會世界聯會列出亞塞拜然福音派基督徒－浸信會聯會有22間教會、3,000名會友。《今日基督教》（2020）報導福音派約佔人口0.26%，並引述本地領袖估計其中約90%出身穆斯林背景。"
+      },
+      "sources": [
+        6,
+        7,
+        10,
+        14
+      ]
+    },
+    {
+      "asOf": "2025",
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "막혀 있는 교회 등록",
+        "en": "Church registration blocked",
+        "zh-TW": "教會登記受阻"
+      },
+      "text": {
+        "ko": "종교 단체는 성인 신자 50명이 함께 공증한 신청서로 국가 등록을 받아야만 합법적으로 모일 수 있다. 2023년 말 등록 단체 995개 가운데 비무슬림은 37개(기독교 26개)였다. Forum 18에 따르면 2020년 12월 이후 등록된 비무슬림 단체는 2024년의 예수 그리스도 후기 성도 교회 하나뿐이고, 2025년 9월 현재 숨가이트의 평화교회 등 개신교회 최소 5곳의 신청이 길게는 몇 년째 답을 받지 못했다. 자카탈라 지역 알리아바드의 침례교회는 25년 가까이 등록을 거부당하고 목사 두 명이 수감된 끝에 2020년 1월부터 토요일 오전 두 시간 예배만 허락받았다.",
+        "en": "A religious community may meet legally only after state registration, applied for by at least 50 adult members together before a notary. At the end of 2023, 37 of the 995 registered communities were non-Muslim (26 of them Christian). According to Forum 18, the only non-Muslim community registered since December 2020 was the Church of Jesus Christ of Latter-day Saints in 2024, and as of September 2025 at least five Protestant churches, including Peace Church in Sumgait, had applications unanswered, some for years. The Baptist church in Aliabad, Zaqatala district, refused registration for about 25 years and with two pastors jailed, has since January 2020 been allowed only a two-hour meeting on Saturday mornings.",
+        "zh-TW": "宗教團體須由至少50名成年信徒一同在公證處提出申請、取得國家登記後才能合法聚會。2023年底登記的995個團體中，非穆斯林團體有37個（其中基督教26個）。據Forum 18報導，2020年12月以來唯一獲登記的非穆斯林團體是2024年的耶穌基督後期聖徒教會；截至2025年9月，包括蘇姆蓋特和平教會在內，至少5間新教教會的申請未獲回覆，有的已等了數年。扎卡塔拉區阿里阿巴德的浸信會近25年遭拒登記、兩位牧師曾被監禁，自2020年1月起才獲准每週六上午聚會兩小時。"
+      },
+      "sources": [
+        10,
+        11
+      ]
+    },
+    {
+      "asOf": "2026",
+      "tags": [
+        "persecution",
+        "politics"
+      ],
+      "title": {
+        "ko": "단속·벌금과 종교 서적 검열",
+        "en": "Raids, fines and censorship of religious literature",
+        "zh-TW": "突襲、罰款與宗教書刊審查"
+      },
+      "text": {
+        "ko": "등록하지 않은 모임은 행정법 515조에 따라 개인 1,500~2,000마나트(바쿠 평균 임금 약 두 달 치)의 벌금 대상이다. 2025년 4월 나히체반의 가정 예배가 단속되어 바쿠 바인야드 교회 교인 3명과 현지인 2명이 6월에 각각 1,500마나트의 벌금을 받았다. Forum 18은 2026년 9월 6일 당국이 숨가이트 평화교회를 급습해 교인 약 30명을 경찰서로 데려가 진술서를 쓰게 했다고 전했다. 모든 종교 서적은 국가 승인을 받아야 하고, 외국인의 전도는 금지되어 있다.",
+        "en": "Meeting without registration is punishable under Article 515 of the Administrative Code with fines of 1,500–2,000 manats for individuals (about two months' average wage in Baku). After a house meeting in Nakhichevan was raided in April 2025, three members of Baku's Vineyard church and two local people were each fined 1,500 manats in June. Forum 18 reported that on 6 September 2026 officials raided Peace Church in Sumgait and took about 30 members to a police station to write statements. All religious literature needs state approval, and proselytism by foreigners is banned.",
+        "zh-TW": "未登記而聚會，依《行政違法法》第515條可對個人處1,500至2,000馬納特罰款（約為巴庫兩個月的平均工資）。2025年4月納希契凡一處家庭聚會遭突襲，巴庫葡萄園教會的3名信徒與2名當地人於6月各被罰1,500馬納特。據Forum 18報導，2026年9月6日當局突襲蘇姆蓋特和平教會，把約30名信徒帶到警局寫書面陳述。所有宗教書刊都須經國家核准，外國人傳教也受禁止。"
+      },
+      "sources": [
+        10,
+        12,
+        13
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "The Evangelical-Lutheran community in Azerbaijan: a retrospective analysis",
+      "publisher": "Sudaba Zeinalova, The Caucasus & Globalization (2007), via CyberLeninka",
+      "url": "https://cyberleninka.ru/article/n/the-evangelical-lutheran-community-in-azerbaijan-a-retrospective-analysis",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 2,
+      "title": "Azeri (Azerbaijani)",
+      "publisher": "Bible Society (UK)",
+      "url": "https://biblesociety.org.uk/products/filters/Azeri%20(Azerbaijani)",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 3,
+      "title": "Bible translations into Azerbaijani",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Bible_translations_into_Azerbaijani",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 4,
+      "title": "Vasilii Gurevich Pavlov and the Early Years of the Baptist World Alliance",
+      "publisher": "Vladimir Popov, Baptist Quarterly 36.1 (January 1995), pp. 4–20",
+      "url": "https://www.gospelstudies.org.uk/biblicalstudies/pdf/bq/36-1_004.pdf",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 5,
+      "title": "AZERBAIJAN: Baha'is and Baptists want confiscated property back",
+      "publisher": "Felix Corley, Forum 18 News Service (2005-11-23), via World-Wide Religious News",
+      "url": "https://wwrn.org/articles/19617",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 6,
+      "title": "Everyday Nationalism and Non-Traditional Christian Communities in Baku",
+      "publisher": "Yuliya Aliyeva, New Diversities 23(2), 2021 (Max Planck Institute for the Study of Religious and Ethnic Diversity)",
+      "url": "https://newdiversities.mmg.mpg.de/wp-content/uploads/2022/01/2021_23-02_04_Aliyeva.pdf",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 7,
+      "title": "Azerbaijan Evangelicals: Conflict with Armenians Is Not a Religious War",
+      "publisher": "Jayson Casper, Christianity Today (2020-10-21)",
+      "url": "https://www.christianitytoday.com/news/2020/october/azerbaijan-evangelicals-nagorno-karabakh-armenia-conflict.html",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 8,
+      "title": "AZERBAIJAN: Official denies \"unprofessional work\" over re-registration denials and delays",
+      "publisher": "Felix Corley, Forum 18 News Service (2010-04-07), via World-Wide Religious News",
+      "url": "https://wwrn.org/articles/33151",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 9,
+      "title": "Azerbaijan's Ambiguous Bible Breakthrough",
+      "publisher": "World Watch Monitor, Christianity Today (2016-10-03)",
+      "url": "https://christianitytoday.com/news/2016/october/azerbaijan-ambiguous-bible-society-breakthrough.html",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 10,
+      "title": "2023 Report on International Religious Freedom: Azerbaijan",
+      "publisher": "US Department of State, via ecoi.net",
+      "url": "https://www.ecoi.net/en/document/2111661.html",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 11,
+      "title": "AZERBAIJAN: State restricts who can worship and where",
+      "publisher": "Felix Corley, Forum 18 News Service (2025-09-19), via ecoi.net",
+      "url": "https://www.ecoi.net/de/dokument/2130768.html",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 12,
+      "title": "AZERBAIJAN: Large fines for religious meeting",
+      "publisher": "Forum 18 News Service (2025-07-29)",
+      "url": "https://www.forum18.org/archive.php?article_id=2993",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 13,
+      "title": "AZERBAIJAN: More than 50 prosecutions in 2026 for unapproved religious meetings",
+      "publisher": "Forum 18 News Service (2026-09-17)",
+      "url": "https://www.forum18.org/archive.php?article_id=3069",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 14,
+      "title": "Union of Evangelical Christians-Baptist of Azerbaijan",
+      "publisher": "Baptist World Alliance",
+      "url": "https://baptistworld.org/member/union-of-evangelical-christians-baptist-of-azerbaijan",
+      "accessed": "2026-12-08"
+    }
+  ]
+}

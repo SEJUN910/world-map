@@ -1,7 +1,13 @@
 // Written by scripts/church-history-check.mjs: the history files that passed its checks.
+import file_ae from "../../content/church-history/ae.json";
+import file_af from "../../content/church-history/af.json";
 import file_am from "../../content/church-history/am.json";
+import file_az from "../../content/church-history/az.json";
 import file_bd from "../../content/church-history/bd.json";
+import file_bh from "../../content/church-history/bh.json";
+import file_bn from "../../content/church-history/bn.json";
 import file_br from "../../content/church-history/br.json";
+import file_bt from "../../content/church-history/bt.json";
 import file_cn from "../../content/church-history/cn.json";
 import file_de from "../../content/church-history/de.json";
 import file_fr from "../../content/church-history/fr.json";
@@ -11,11 +17,16 @@ import file_hk from "../../content/church-history/hk.json";
 import file_id from "../../content/church-history/id.json";
 import file_il from "../../content/church-history/il.json";
 import file_in from "../../content/church-history/in.json";
+import file_iq from "../../content/church-history/iq.json";
+import file_ir from "../../content/church-history/ir.json";
+import file_jo from "../../content/church-history/jo.json";
 import file_jp from "../../content/church-history/jp.json";
 import file_ke from "../../content/church-history/ke.json";
+import file_kg from "../../content/church-history/kg.json";
 import file_kh from "../../content/church-history/kh.json";
 import file_kp from "../../content/church-history/kp.json";
 import file_kr from "../../content/church-history/kr.json";
+import file_kw from "../../content/church-history/kw.json";
 import file_la from "../../content/church-history/la.json";
 import file_lb from "../../content/church-history/lb.json";
 import file_lk from "../../content/church-history/lk.json";
@@ -35,4 +46,4 @@ import file_tw from "../../content/church-history/tw.json";
 import file_us from "../../content/church-history/us.json";
 import file_vn from "../../content/church-history/vn.json";
 
-export const HISTORY_FILES: Record<string, unknown> = { am: file_am, bd: file_bd, br: file_br, cn: file_cn, de: file_de, fr: file_fr, gb: file_gb, ge: file_ge, hk: file_hk, id: file_id, il: file_il, in: file_in, jp: file_jp, ke: file_ke, kh: file_kh, kp: file_kp, kr: file_kr, la: file_la, lb: file_lb, lk: file_lk, mm: file_mm, mn: file_mn, mo: file_mo, my: file_my, ng: file_ng, np: file_np, ph: file_ph, pk: file_pk, sg: file_sg, th: file_th, tl: file_tl, tr: file_tr, tw: file_tw, us: file_us, vn: file_vn };
+export const HISTORY_FILES: Record<string, unknown> = { ae: file_ae, af: file_af, am: file_am, az: file_az, bd: file_bd, bh: file_bh, bn: file_bn, br: file_br, bt: file_bt, cn: file_cn, de: file_de, fr: file_fr, gb: file_gb, ge: file_ge, hk: file_hk, id: file_id, il: file_il, in: file_in, iq: file_iq, ir: file_ir, jo: file_jo, jp: file_jp, ke: file_ke, kg: file_kg, kh: file_kh, kp: file_kp, kr: file_kr, kw: file_kw, la: file_la, lb: file_lb, lk: file_lk, mm: file_mm, mn: file_mn, mo: file_mo, my: file_my, ng: file_ng, np: file_np, ph: file_ph, pk: file_pk, sg: file_sg, th: file_th, tl: file_tl, tr: file_tr, tw: file_tw, us: file_us, vn: file_vn };

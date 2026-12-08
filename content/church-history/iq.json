@@ -1,0 +1,548 @@
+{
+  "country": "iq",
+  "status": "published",
+  "updated": "2026-12-08",
+  "firstYear": 1850,
+  "title": {
+    "ko": "이라크 개신교 역사",
+    "en": "History of Protestantism in Iraq",
+    "zh-TW": "伊拉克基督新教歷史"
+  },
+  "summary": {
+    "ko": "19세기 바그다드·모술·바스라의 영국·미국 선교와 1924년 연합선교회, 1969년 선교사 추방 뒤 자립한 장로교회, 2003년 이후 새 복음주의 교회와 IS 이후의 기독교인 감소까지 이라크 개신교의 흐름을 정리했습니다.",
+    "en": "Iraqi Protestant history: British and American missions in Baghdad, Mosul and Basra, the 1924 United Mission, the Presbyterian churches left on their own in 1969, the new evangelical churches after 2003 and the Christian exodus after ISIS.",
+    "zh-TW": "從19世紀英美宣教士在巴格達、摩蘇爾、巴斯拉的工作、1924年的聯合差會、1969年宣教士被逐後自立的長老會，到2003年後的新福音派教會與伊斯蘭國之後基督徒的流失，整理伊拉克基督新教的發展。"
+  },
+  "overview": {
+    "ko": [
+      "이라크의 개신교는 19세기 오스만 제국 시대에 들어온 영국과 미국 선교사들에게서 시작됐다. 이 땅에는 이미 초기 교회 시대부터 이어진 아시리아 동방교회, 칼데아 가톨릭교회, 시리아 정교회와 가톨릭교회 같은 오래된 교회들이 있었고, 오늘날에도 기독교인 대부분은 이 교회들에 속한다. 1829년 영국의 앤서니 노리스 그로브스가 바그다드로 떠났고, 1841년부터 미국해외선교부(ABCFM)가 모술에서, 1883년부터 영국 교회선교회(CMS)가 바그다드와 모술에서, 1891년부터 미국 개혁교회 계열 아라비아 선교회가 바스라에서 활동했다.",
+      "1924년 미국의 장로교와 개혁교회들은 메소포타미아 연합선교회를 세워 학교와 병원을 운영했고, 바그다드·모술·키르쿠크·바스라에 장로교 회중이 자리 잡았다. 1969년 바트당 정부가 선교 학교를 국유화하고 미국 선교사들을 추방했지만, 회중들은 자립 교회로 남아 뒤에 이라크 장로교회 총회로 묶였고 정부의 인정을 받았다.",
+      "2003년 사담 후세인 정권이 무너진 뒤 침례교·오순절·얼라이언스 계열 등 새 복음주의 교회가 바그다드와 쿠르디스탄 지역에 세워졌지만, 연방 정부는 이들 대부분을 법적으로 인정하지 않았다. 같은 시기 종파 폭력과 2014년 '이슬람국가'(IS)의 모술 점령으로 기독교인이 대거 떠나, 2003년 이전 약 150만 명이던 기독교인은 15만~19만 명 정도로 줄어든 것으로 추산된다. 쿠르디스탄 지역에는 개신교·복음주의 단체 15곳이 등록돼 있고, 2017년에는 중앙 쿠르드어(소라니어) 완역 성경이 처음 나왔다."
+    ],
+    "en": [
+      "Protestantism in Iraq began with the British and American missionaries who arrived under Ottoman rule in the nineteenth century. The land already had ancient churches dating back to early Christianity, among them the Assyrian Church of the East, the Chaldean Catholic Church and the Syriac Orthodox and Catholic churches, and most Iraqi Christians still belong to them. Anthony Norris Groves set out for Baghdad in 1829; the American Board (ABCFM) worked in Mosul from 1841, the Church Missionary Society (CMS) in Baghdad and Mosul from 1883, and the Arabian Mission of the Reformed Church in America in Basra from 1891.",
+      "In 1924 American Presbyterian and Reformed churches formed the United Mission in Mesopotamia, which ran schools and medical work, and Presbyterian congregations took root in Baghdad, Mosul, Kirkuk and Basra. In 1969 the Ba'ath government nationalised the mission schools and expelled the American missionaries, but the congregations carried on as self-supporting churches and later joined together as the Assembly of Presbyterian Churches in Iraq, which the government recognises.",
+      "After the fall of Saddam Hussein in 2003, new evangelical churches, among them Baptist, Pentecostal and Alliance congregations, were founded in Baghdad and the Kurdistan Region, but the federal government has not given most of them legal recognition. Sectarian violence and the Islamic State's capture of Mosul in 2014 drove Christians out in large numbers: from an estimated 1.5 million before 2003 they are now put at roughly 150,000 to 190,000. In the Kurdistan Region, 15 Protestant and evangelical groups are registered, and in 2017 the first complete Bible in Central Kurdish (Sorani) was published."
+    ],
+    "zh-TW": [
+      "伊拉克的基督新教始於19世紀鄂圖曼帝國時期來到的英國與美國宣教士。這片土地上早有可追溯到初代教會的古老教會，如亞述東方教會、迦勒底天主教會、敘利亞正教會與敘利亞天主教會，今天大多數伊拉克基督徒仍屬於這些教會。1829年英國的格羅夫斯（Anthony Norris Groves）啟程前往巴格達；此後美部會（ABCFM）自1841年在摩蘇爾、英國聖公會差會（CMS）自1883年在巴格達和摩蘇爾、美國歸正教會的阿拉伯差會自1891年在巴斯拉展開工作。",
+      "1924年，美國的長老會與歸正教會成立美索不達米亞聯合差會，經營學校與醫療工作，長老會會眾也在巴格達、摩蘇爾、基爾庫克和巴斯拉建立起來。1969年復興黨政府將差會學校收歸國有並驅逐美國宣教士，但各會眾作為自養教會繼續存在，後來聯合為伊拉克長老教會總會，並獲政府承認。",
+      "2003年海珊政權垮台後，浸信會、五旬節派、宣道會等新的福音派教會在巴格達和庫德斯坦地區成立，但聯邦政府並未給予其中大多數法律承認。同一時期的教派暴力和2014年「伊斯蘭國」（IS）攻占摩蘇爾，使基督徒大批離開：2003年前估計約150萬人，如今估計只剩約15萬至19萬人。庫德斯坦地區登記有15個基督新教與福音派團體，2017年也首次出版了中部庫德語（索拉尼語）的全本聖經。"
+    ]
+  },
+  "events": [
+    {
+      "year": "1829–1833",
+      "from": 1829,
+      "to": 1833,
+      "tags": [
+        "mission"
+      ],
+      "title": {
+        "ko": "앤서니 노리스 그로브스의 바그다드 선교",
+        "en": "Anthony Norris Groves in Baghdad",
+        "zh-TW": "格羅夫斯在巴格達宣教"
+      },
+      "text": {
+        "ko": "영국의 앤서니 노리스 그로브스는 1829년 가족과 동료들을 데리고 바그다드로 떠났다. 그의 사역은 아랍어를 쓰는 무슬림을 향한 첫 개신교 선교로 꼽힌다. 1831년 바그다드가 내전·흑사병·홍수·기근을 한꺼번에 겪는 동안 아내 메리와 갓난 딸이 숨졌고, 그로브스는 1833년 인도로 건너갔다. 미국 장로교 자료는 이라크 개신교 활동의 시작을 1830년으로 잡는다.",
+        "en": "The Englishman Anthony Norris Groves set out for Baghdad in 1829 with his family and companions; his work is counted as the first Protestant mission to Arabic-speaking Muslims. In 1831, as Baghdad suffered civil war, plague, floods and famine, his wife Mary and their newborn daughter died, and in 1833 Groves went on to India. Presbyterian Church (USA) materials date the start of Protestant activity in Iraq to 1830.",
+        "zh-TW": "英國人格羅夫斯（Anthony Norris Groves）於1829年帶著家人和同工前往巴格達，他的工作被視為第一個向說阿拉伯語的穆斯林傳福音的基督新教宣教行動。1831年巴格達同時遭遇內戰、瘟疫、洪水與饑荒，他的妻子瑪麗和剛出生的女兒相繼過世；1833年格羅夫斯轉往印度。美國長老會的資料將伊拉克基督新教活動的開端定在1830年。"
+      },
+      "sources": [
+        3,
+        1
+      ],
+      "image": {
+        "file": "File:ANGroves1.jpg",
+        "alt": {
+          "ko": "앤서니 노리스 그로브스의 초상",
+          "en": "Portrait of Anthony Norris Groves",
+          "zh-TW": "格羅夫斯（Anthony Norris Groves）肖像"
+        },
+        "src": "https://upload.wikimedia.org/wikipedia/commons/e/e6/ANGroves1.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:ANGroves1.jpg",
+        "width": 640,
+        "height": 791,
+        "author": "The original uploader was CConnla77 at English Wikipedia .",
+        "license": "Public domain"
+      }
+    },
+    {
+      "year": "1841–1860",
+      "from": 1841,
+      "to": 1860,
+      "tags": [
+        "mission"
+      ],
+      "title": {
+        "ko": "미국해외선교부의 모술 선교",
+        "en": "The American Board's mission in Mosul",
+        "zh-TW": "美部會的摩蘇爾差會"
+      },
+      "text": {
+        "ko": "1841년 미국해외선교부(ABCFM) 소속 선교 인력 8명이 모술로 옮겨 왔으나 열악한 보건 환경 속에 5년 안에 5명이 숨져 사역이 한때 멈췄다. 1850년 장로교·회중교회 선교사들이 모술 선교를 다시 열었고, 1860년 이 '동시리아' 선교부는 동터키 선교부에 흡수됐다. 이라크 복음주의(장로교) 교회의 뿌리는 흔히 1850년 모술 선교에서 찾는다.",
+        "en": "In 1841 eight mission personnel of the American Board of Commissioners for Foreign Missions moved to Mosul; within five years five of them had died in poor health conditions and the work was halted. Presbyterian and Congregational missionaries reopened the Mosul mission in 1850, and in 1860 this 'Eastern Syria' mission was absorbed into the Eastern Turkey Mission. The roots of Iraq's Evangelical (Presbyterian) church are usually traced to the 1850 Mosul mission.",
+        "zh-TW": "1841年，美部會（ABCFM）的8名宣教人員遷到摩蘇爾，但在惡劣的衛生環境下，五年內有5人過世，工作一度中斷。1850年，長老會與公理會宣教士重新開設摩蘇爾差會；1860年，這個「東敘利亞」差會併入東土耳其差會。伊拉克福音派（長老會）教會的根源通常追溯到1850年的摩蘇爾差會。"
+      },
+      "sources": [
+        1,
+        4
+      ]
+    },
+    {
+      "year": "1883–1919",
+      "from": 1883,
+      "to": 1919,
+      "tags": [
+        "mission",
+        "social"
+      ],
+      "title": {
+        "ko": "영국 교회선교회의 바그다드·모술 병원",
+        "en": "The Church Missionary Society in Baghdad and Mosul",
+        "zh-TW": "英國聖公會差會在巴格達和摩蘇爾"
+      },
+      "text": {
+        "ko": "영국 성공회 계열의 교회선교회(CMS)는 1883년 바그다드에 선교부를 열고 1896년 병원을 세웠으며, 1901년에는 모술에도 병원을 열었다. 제1차 세계대전이 일어나자 오스만 당국은 선교사들을 억류한 뒤 이집트로 추방했고, CMS는 1919년 이 선교를 다시 시작하지 않기로 했다.",
+        "en": "The Anglican Church Missionary Society (CMS) opened a mission in Baghdad in 1883 and a hospital there in 1896, and opened a hospital in Mosul in 1901. When the First World War broke out, the Ottoman authorities interned the missionaries and then expelled them to Egypt, and in 1919 the CMS decided not to resume the mission.",
+        "zh-TW": "聖公會的英國聖公會差會（CMS）於1883年在巴格達設立差會，1896年開辦醫院，1901年又在摩蘇爾開設醫院。第一次世界大戰爆發後，鄂圖曼當局先拘留宣教士，再把他們驅逐到埃及；1919年CMS決定不再恢復這項工作。"
+      },
+      "sources": [
+        5
+      ]
+    },
+    {
+      "year": "1891",
+      "from": 1891,
+      "tags": [
+        "mission",
+        "social"
+      ],
+      "title": {
+        "ko": "아라비아 선교회가 바스라에 자리 잡다",
+        "en": "The Arabian Mission settles in Basra",
+        "zh-TW": "阿拉伯差會落腳巴斯拉"
+      },
+      "text": {
+        "ko": "미국 뉴브런즈윅 신학교 학생이던 제임스 캔틴과 새뮤얼 즈웨머가 1889년 세운 아라비아 선교회는 1891년 가을 바스라를 첫 근거지로 정했고, 1893년 미국 개혁교회(RCA) 해외선교부 소속이 됐다. 바스라의 의료 사역은 1892년 봄 시작돼 1911년 랜싱 기념병원이 완공됐고, 1912년에는 남학교 '높은 소망 학교'와 여학교 '여성의 소망 학교'가 문을 열었다.",
+        "en": "The Arabian Mission, founded in 1889 by James Cantine and Samuel Zwemer, students at New Brunswick Theological Seminary, chose Basra as its first home in the autumn of 1891 and came under the Board of Foreign Missions of the Reformed Church in America in 1893. Medical work in Basra began in the spring of 1892 and the Lansing Memorial Hospital was completed in 1911; in 1912 the School of High Hope for boys and the School of Woman's Hope for girls opened.",
+        "zh-TW": "由新布朗斯維克神學院學生坎廷（James Cantine）與茲威默（Samuel Zwemer）於1889年創立的阿拉伯差會，在1891年秋天選定巴斯拉為第一個據點，1893年歸入美國歸正教會（RCA）海外宣道部。巴斯拉的醫療工作始於1892年春，蘭辛紀念醫院於1911年落成；1912年，男校「崇望學校」（School of High Hope）與女校「婦女之望學校」相繼開辦。"
+      },
+      "sources": [
+        6,
+        7,
+        8
+      ],
+      "image": {
+        "file": "File:Founding Fathers of Arabian Mission for the Reformed Church of America.jpg",
+        "alt": {
+          "ko": "아라비아 선교회 창립자들 (1889~1890년경 사진)",
+          "en": "The founders of the Arabian Mission (photo from about 1889–1890)",
+          "zh-TW": "阿拉伯差會的創立者（約攝於1889至1890年）"
+        },
+        "src": "https://upload.wikimedia.org/wikipedia/commons/2/29/Founding_Fathers_of_Arabian_Mission_for_the_Reformed_Church_of_America.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Founding_Fathers_of_Arabian_Mission_for_the_Reformed_Church_of_America.jpg",
+        "width": 640,
+        "height": 520,
+        "author": "Unknown author",
+        "license": "Public domain"
+      }
+    },
+    {
+      "year": "1924",
+      "from": 1924,
+      "tags": [
+        "founding",
+        "social",
+        "split_union"
+      ],
+      "title": {
+        "ko": "메소포타미아 연합선교회의 출범",
+        "en": "The United Mission in Mesopotamia",
+        "zh-TW": "美索不達米亞聯合差會成立"
+      },
+      "text": {
+        "ko": "1924년 미국 장로교(PCUSA), 미국 개혁교회(RCA), 미합중국 개혁교회(RCUS)가 메소포타미아 연합선교회(뒤에 이라크 연합선교회)를 세웠다. 선교회는 바그다드의 여학교(바그다드 고등학교 만수르)와 바스라의 남학교(높은 소망 학교)를 운영하고, 바그다드·모술·키르쿠크·바스라에 회중을 세우는 일을 도왔다. 1940~50년대 장로교('복음주의') 교회의 세례교인은 수백 명, 회중은 네 곳이었고, 1961년 RCA는 바스라 선교부와 두 학교를 연합선교회에 넘겼다.",
+        "en": "In 1924 the Presbyterian Church in the U.S.A., the Reformed Church in America and the Reformed Church in the United States formed the United Mission in Mesopotamia (later the United Mission in Iraq). It ran Baghdad High School Mansour for girls and the School of High Hope for boys in Basra, and helped establish congregations in Baghdad, Mosul, Kirkuk and Basra. In the late 1940s and 1950s the Presbyterian ('Evangelical') church had several hundred communicant members in four congregations, and in 1961 the RCA handed its Basra station and two schools to the United Mission.",
+        "zh-TW": "1924年，美國北長老會（PCUSA）、美國歸正教會（RCA）與美國德裔歸正教會（RCUS）共同成立美索不達米亞聯合差會（後稱伊拉克聯合差會）。差會經營巴格達的女校（巴格達曼蘇爾高中）與巴斯拉的男校（崇望學校），並協助在巴格達、摩蘇爾、基爾庫克、巴斯拉建立會眾。1940至50年代，長老會（「福音派」）教會有數百名領聖餐的會友、四個會眾；1961年RCA把巴斯拉站和兩所學校移交給聯合差會。"
+      },
+      "sources": [
+        2,
+        1,
+        9
+      ]
+    },
+    {
+      "year": "1938",
+      "from": 1938,
+      "tags": [
+        "persecution"
+      ],
+      "title": {
+        "ko": "도후크에서 살해된 로저 컴벌랜드",
+        "en": "Roger Cumberland killed in Dohuk",
+        "zh-TW": "坎伯蘭在杜胡克遇害"
+      },
+      "text": {
+        "ko": "1938년 미국 장로교 전도자 로저 크레이그 컴벌랜드가 쿠르디스탄의 도후크에 있던 자기 집에서 쿠르드인 남성 두 명에게 살해됐다. 미국 장로교 역사협회는 그가 성경을 배포한 일이 살해의 이유였다고 적었다. 연합선교회는 1960년대 그의 이름을 딴 구호 기금을 만들었다.",
+        "en": "In 1938 the Presbyterian evangelist Roger Craig Cumberland was murdered in his home in Dohuk, in Kurdistan, by two Kurdish men; the Presbyterian Historical Society records that his Bible distribution was the reason. In the 1960s the United Mission set up a relief fund in his name.",
+        "zh-TW": "1938年，美國長老會傳道人坎伯蘭（Roger Craig Cumberland）在庫德斯坦杜胡克的住處，被兩名庫德族男子殺害。美國長老會歷史學會記載，他遇害的原因是分發聖經。聯合差會在1960年代設立了以他命名的救濟基金。"
+      },
+      "sources": [
+        2
+      ]
+    },
+    {
+      "year": "1969–1970",
+      "from": 1969,
+      "to": 1970,
+      "tags": [
+        "politics",
+        "persecution",
+        "founding"
+      ],
+      "title": {
+        "ko": "선교사 추방과 자립한 장로교회들",
+        "en": "Missionaries expelled; the Presbyterian churches stand alone",
+        "zh-TW": "宣教士被逐與自立的長老會"
+      },
+      "text": {
+        "ko": "1968년 바트당이 집권한 뒤 1969년 여름 선교 학교들이 국유화되고 미국 선교사들이 추방됐으며, 연합선교회는 1970년 6월 30일자로 해산됐다. 바그다드·모술·키르쿠크·바스라의 회중은 자립 교회로 남았고, 키르쿠크와 모술의 국민복음주의개신교회, 바그다드의 아랍·아시리아 복음주의장로교회, 바스라의 국민장로교회 등 다섯 회중이 이라크 장로교회 총회를 이뤘다. 정부는 이 총회를 다른 교회들과 같은 지위로 인정하며, 바그다드 장로교회는 오스만 제국 시대의 인가 칙령을 지금도 근거로 삼는다.",
+        "en": "After the Ba'ath Party took power in 1968, the mission schools were nationalised and the American missionaries expelled in the summer of 1969, and the United Mission was formally dissolved on 30 June 1970. The congregations in Baghdad, Mosul, Kirkuk and Basra carried on as self-supporting churches; five of them, including the National Evangelical Protestant churches of Kirkuk and Mosul, the Arab and Assyrian Evangelical Presbyterian churches of Baghdad and the National Presbyterian Church of Basra, form the Assembly of Presbyterian Churches in Iraq. The government recognises the Assembly on an equal footing with other churches, and the Baghdad Presbyterian Church still holds a recognition decree from the Ottoman Empire.",
+        "zh-TW": "1968年復興黨掌權後，差會學校在1969年夏天被收歸國有，美國宣教士遭驅逐，聯合差會於1970年6月30日正式解散。巴格達、摩蘇爾、基爾庫克和巴斯拉的會眾作為自養教會繼續存在；其中包括基爾庫克與摩蘇爾的全國福音派基督新教教會、巴格達的阿拉伯與亞述福音派長老教會、巴斯拉的全國長老教會等五個會眾，組成伊拉克長老教會總會。政府承認該總會與其他教會地位平等，巴格達長老教會至今仍持有鄂圖曼帝國時期頒發的認可詔令。"
+      },
+      "sources": [
+        2,
+        1,
+        9,
+        4,
+        14
+      ]
+    },
+    {
+      "year": "2003–2005",
+      "from": 2003,
+      "to": 2005,
+      "tags": [
+        "founding",
+        "mission"
+      ],
+      "title": {
+        "ko": "사담 정권 이후 새 복음주의 교회들",
+        "en": "New evangelical churches after Saddam",
+        "zh-TW": "海珊政權後的新福音派教會"
+      },
+      "text": {
+        "ko": "2003년 사담 후세인 정권이 무너진 뒤 미국 남침례교 국제선교부, 사마리아인의 지갑 같은 단체가 들어왔고, 침례교·오순절·나사렛·얼라이언스·하나님의성회 계열의 새 교회가 세워졌다. 워싱턴포스트는 2005년 6월 바그다드에 최근 2년 사이 적어도 7개 복음주의 교회가 새로 생겼고, 그중 국민복음주의침례교회가 이라크 첫 침례교 회중이라고 보도했다. 같은 기사는 복음주의자를 '수천 명' 정도로 보았고, 가톨릭 지도자들은 이 교회들이 다른 교회 신자를 데려간다고 비판했다.",
+        "en": "After the fall of Saddam Hussein in 2003, groups such as the Southern Baptist International Mission Board and Samaritan's Purse arrived, and new Baptist, Pentecostal, Nazarene, Alliance and Assemblies of God churches were founded. In June 2005 the Washington Post reported that at least seven evangelical churches had been established in Baghdad in the previous two years, among them the National Evangelical Baptist Church, Iraq's first Baptist congregation. The same report put evangelicals at 'perhaps a few thousand', and Catholic leaders criticised the new churches for drawing members away from other churches.",
+        "zh-TW": "2003年海珊政權垮台後，美南浸信會國際宣教部、撒瑪利亞救援會等團體進入伊拉克，浸信會、五旬節派、拿撒勒人會、宣道會、神召會等新教會相繼成立。《華盛頓郵報》在2005年6月報導，過去兩年巴格達至少新成立了7間福音派教會，其中全國福音浸信會是伊拉克第一個浸信會會眾。同一篇報導估計福音派信徒「大約數千人」，天主教領袖則批評這些教會拉走其他教會的信徒。"
+      },
+      "sources": [
+        10,
+        14,
+        18
+      ]
+    },
+    {
+      "year": "2004",
+      "from": 2004,
+      "tags": [
+        "persecution"
+      ],
+      "title": {
+        "ko": "모술 부근에서 숨진 남침례교 일꾼 4명",
+        "en": "Four Southern Baptist workers killed near Mosul",
+        "zh-TW": "四名美南浸信會工作者在摩蘇爾附近遇害"
+      },
+      "text": {
+        "ko": "2004년 3월 15일 모술 부근에서 미국 남침례교 국제선교부(IMB) 소속 일꾼 4명이 차량 총격으로 숨지고 1명이 크게 다쳤다. 이들은 쿠르드인을 위한 식수 공급 같은 인도적 사업의 필요를 조사하던 중이었다. 워싱턴포스트는 2005년까지 이라크에서 적어도 21개 교회가 폭탄 공격을 받았고, 치안이 나빠지자 외국인 복음주의자 대부분이 떠났다고 전했다.",
+        "en": "On 15 March 2004 four workers of the Southern Baptist International Mission Board were killed and one critically wounded in a drive-by shooting near Mosul; they had been assessing needs for humanitarian projects such as clean water for Kurds. The Washington Post reported in 2005 that at least 21 churches had been bombed in Iraq and that most foreign evangelicals had left as security deteriorated.",
+        "zh-TW": "2004年3月15日，美南浸信會國際宣教部（IMB）的四名工作者在摩蘇爾附近遭汽車槍擊身亡，另一人重傷；他們當時正在評估為庫德人提供潔淨飲水等人道計畫的需要。《華盛頓郵報》在2005年報導，伊拉克至少有21間教會遭炸彈攻擊，治安惡化後大多數外國福音派人士已離開。"
+      },
+      "sources": [
+        11,
+        10
+      ]
+    },
+    {
+      "year": "2014",
+      "from": 2014,
+      "tags": [
+        "persecution"
+      ],
+      "title": {
+        "ko": "IS의 모술 점령과 기독교인의 피난",
+        "en": "Islamic State takes Mosul and Christians flee",
+        "zh-TW": "伊斯蘭國攻占摩蘇爾，基督徒出逃"
+      },
+      "text": {
+        "ko": "2014년 6월 모술을 장악한 '이슬람국가'(IS)는 기독교인에게 이슬람으로 개종하거나 인두세(지즈야)를 내거나 떠나라고 요구했고, 7월 19일 정오 시한을 앞두고 남은 기독교인 대부분이 쿠르디스탄 지역 등으로 피난했다. 2003년 이전 모술의 기독교인은 약 3만 5,000명으로 추산됐다. 모술의 장로교회 교인들은 이미 치안 문제로 예배당 대신 가정에서 모이고 있었고, IS는 이 교회를 폐쇄했다.",
+        "en": "After seizing Mosul in June 2014, the Islamic State told Christians to convert to Islam, pay the jizya tax or leave, and most of the remaining Christians fled, many to the Kurdistan Region, before the deadline of noon on 19 July. Mosul's Christians had been estimated at about 35,000 before 2003. The members of Mosul's Presbyterian church, who for security reasons were already meeting in homes rather than their sanctuary, saw the church shut by ISIS.",
+        "zh-TW": "2014年6月攻占摩蘇爾的「伊斯蘭國」要求基督徒改信伊斯蘭教、繳納人頭稅（吉茲亞）或離開，在7月19日中午的期限前，剩下的基督徒大多逃往庫德斯坦地區等地。2003年以前摩蘇爾的基督徒估計約有3萬5,000人。摩蘇爾長老教會的會友因安全顧慮，早已改在家中聚會而不在禮拜堂，這間教會也被伊斯蘭國關閉。"
+      },
+      "sources": [
+        12,
+        13,
+        9,
+        14
+      ]
+    },
+    {
+      "year": "2017",
+      "from": 2017,
+      "tags": [
+        "bible"
+      ],
+      "title": {
+        "ko": "첫 소라니 쿠르드어 완역 성경",
+        "en": "The first complete Sorani Kurdish Bible",
+        "zh-TW": "第一部索拉尼庫德語全本聖經"
+      },
+      "text": {
+        "ko": "중앙 쿠르드어(소라니어)로 된 첫 완역 성경이 2017년 4월 쿠르디스탄 지역의 에르빌에서 출간됐다. 국제성서협회의 후신인 비블리카 번역팀이 1990년대 초 작업을 다시 시작했고, 영국 교회선교회(CMS) 선교사들도 참여해 28년 만에 마쳤다. 쿠르드 매체 루다우는 번역이 1850년대에 처음 시작됐다가 전쟁과 불안으로 미뤄졌다고 전했다.",
+        "en": "The first complete Bible in Central Kurdish (Sorani) was published in Erbil, in the Kurdistan Region, in April 2017. The translation team of Biblica (formerly the International Bible Society) had restarted the work in the early 1990s, with Church Mission Society missionaries taking part, and finished it after 28 years. The Kurdish broadcaster Rudaw reported that translation had first begun in the 1850s but was put off by wars and instability.",
+        "zh-TW": "2017年4月，第一部中部庫德語（索拉尼語）全本聖經在庫德斯坦地區的艾比爾出版。國際聖經協會的後身Biblica的翻譯團隊於1990年代初重新展開工作，英國聖公會差會（CMS）的宣教士也參與其中，歷經28年完成。庫德媒體Rudaw報導，翻譯工作最早始於1850年代，後因戰爭與動盪而延宕。"
+      },
+      "sources": [
+        15,
+        16
+      ]
+    }
+  ],
+  "issues": [
+    {
+      "asOf": "2026",
+      "tags": [
+        "statistics"
+      ],
+      "title": {
+        "ko": "15만~25만 명으로 줄어든 기독교인, 그 안의 작은 개신교",
+        "en": "Christians down to 150,000–250,000, with a small Protestant share",
+        "zh-TW": "基督徒減至15萬至25萬人，基督新教只占一小部分"
+      },
+      "text": {
+        "ko": "미국 국무부 2023년 보고서는 기독교 지도자·NGO·언론을 인용해 남은 기독교인을 15만 명 미만(2003년 이전 약 150만 명)으로 적었고, 오픈도어즈는 2026년 약 18만 7,000명(인구의 0.4%)으로 추산했다. 크리스채너티 투데이는 2021년 25만 명 미만으로 보도했다. 국무부에 따르면 기독교인의 약 67%가 칼데아 가톨릭, 약 20%가 아시리아 동방교회이고, 성공회와 개신교·복음주의는 나머지 일부에 속한다. 오픈도어즈는 쿠르디스탄 지역에 등록된 복음주의자를 약 2,000명으로 본다.",
+        "en": "The US State Department's 2023 report, citing Christian leaders, NGOs and media, put the remaining Christians at fewer than 150,000, down from about 1.5 million before 2003; Open Doors estimated about 187,000 (0.4% of the population) in 2026, and Christianity Today reported fewer than 250,000 in 2021. According to the State Department, about 67% of Christians are Chaldean Catholics and nearly 20% belong to the Assyrian Church of the East, with Anglicans, Protestants and evangelicals among the remainder. Open Doors puts registered evangelicals in the Kurdistan Region at around 2,000.",
+        "zh-TW": "美國國務院2023年報告引述基督教領袖、非政府組織與媒體，指出伊拉克剩下的基督徒不到15萬人（2003年前約150萬人）；敞開的門估計2026年約有18萬7,000人（占人口0.4%），《今日基督教》2021年則報導為不到25萬人。據國務院資料，約67%的基督徒屬迦勒底天主教會，近20%屬亞述東方教會，聖公會、基督新教與福音派屬於其餘部分。敞開的門估計庫德斯坦地區登記的福音派信徒約2,000人。"
+      },
+      "sources": [
+        17,
+        19,
+        14
+      ]
+    },
+    {
+      "asOf": "2023",
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "연방 정부가 인정하지 않는 복음주의 교회들",
+        "en": "Evangelical churches without federal recognition",
+        "zh-TW": "未獲聯邦政府承認的福音派教會"
+      },
+      "text": {
+        "ko": "이라크 신분법이 인정하는 종교 집단에는 국민개신교회, 성공회, 아시리아 복음주의개신교회, 제칠일안식일예수재림교회가 들어 있지만, 쿠르디스탄 밖에서는 새 종교 집단이 법적 인정을 받을 절차가 없다. 2003년 이후 세워진 교회들의 연합체인 이라크국민복음주의교회총회(GSINEC)는 그해부터 인정을 요청해 왔으나, 얼라이언스·침례교·오순절·나사렛 등 소속 7개 교단은 인정받지 못했다. 세계복음주의연맹은 이 때문에 은행 계좌 개설, 재산 등록, 출판, 학교·진료소 운영이 막힌다고 유엔에 보고했다.",
+        "en": "The religious groups recognised under Iraq's personal status law include the National Protestants, Anglicans, Evangelical Protestant Assyrians and Seventh-day Adventists, but outside the Kurdistan Region the law has no way for new religious groups to gain recognition. The General Society for Iraqi National Evangelical Churches (GSINEC), the umbrella of churches founded after 2003, has sought recognition since that year, but its seven member denominations, among them Alliance, Baptist, Pentecostal and Nazarene churches, remain unrecognised. The World Evangelical Alliance told the UN that this keeps them from opening bank accounts, registering property, publishing, and running schools or clinics.",
+        "zh-TW": "伊拉克個人身分法承認的宗教團體包括全國基督新教會、聖公會、亞述福音派基督新教會與基督復臨安息日會，但在庫德斯坦地區以外，法律沒有讓新宗教團體取得承認的程序。2003年後成立的教會聯合組織「伊拉克全國福音派教會總會」（GSINEC）自當年起就要求承認，但其所屬的宣道會、浸信會、五旬節派、拿撒勒人會等7個宗派至今未獲承認。世界福音聯盟向聯合國報告，這使它們無法開立銀行帳戶、登記財產、出版刊物，也不能開辦學校或診所。"
+      },
+      "sources": [
+        17,
+        18,
+        14
+      ]
+    },
+    {
+      "asOf": "2023",
+      "tags": [
+        "politics",
+        "statistics"
+      ],
+      "title": {
+        "ko": "쿠르디스탄 지역에 등록된 개신교·복음주의 단체 15곳",
+        "en": "Fifteen Protestant and evangelical groups registered in Kurdistan",
+        "zh-TW": "庫德斯坦地區登記的15個基督新教與福音派團體"
+      },
+      "text": {
+        "ko": "쿠르디스탄 자치정부 종교부 기독교사무국에 따르면 2023년 쿠르디스탄 지역에는 개신교·복음주의 단체 15곳이 등록돼 있다. 여기에는 쿠르드어로 예배하는 교회를 비롯해 침례교, 오순절, 하나님의성회, 성공회, 제칠일안식일예수재림교회 등이 들어 있다. 등록하려면 신자 150명 이상, 재정 출처 서류, '반이슬람이 아님'을 입증해야 한다. 그러나 자치정부도 무슬림 출신 개종자가 신분증의 종교를 바꾸는 것은 허용하지 않는다.",
+        "en": "According to the Directorate of Christian Affairs of the Kurdistan Regional Government's religious affairs ministry, 15 Protestant and evangelical groups were registered in the Kurdistan Region in 2023, including Kurdish-language congregations and Baptist, Pentecostal, Assemblies of God, Episcopal and Seventh-day Adventist churches. Registration requires at least 150 adherents, documents on funding and proof that a group is not 'anti-Islam'. The regional government still does not let converts from Islam change the religion on their identity cards.",
+        "zh-TW": "據庫德斯坦地區政府宗教事務部基督教事務局資料，2023年庫德斯坦地區登記有15個基督新教與福音派團體，包括以庫德語禮拜的教會，以及浸信會、五旬節派、神召會、聖公會與基督復臨安息日會等。登記須有至少150名信徒、提出經費來源文件，並證明不「反伊斯蘭」。不過地區政府仍不允許穆斯林背景的歸信者更改身分證上的宗教。"
+      },
+      "sources": [
+        17,
+        14
+      ]
+    },
+    {
+      "asOf": "2026",
+      "tags": [
+        "persecution"
+      ],
+      "title": {
+        "ko": "개종자와 비전통 교회가 받는 압력",
+        "en": "Pressure on converts and non-traditional churches",
+        "zh-TW": "歸信者與非傳統教會承受的壓力"
+      },
+      "text": {
+        "ko": "오픈도어즈 2026년 세계 기독교 박해 지수에서 이라크는 18위(79점, 전년 78점)였다. 신분법은 무슬림의 개종을 금지하고 부모 한쪽이 무슬림이면 자녀를 무슬림으로 등록하게 한다. 오픈도어즈는 무슬림 출신 개종자가 가족과 부족의 압력을 받고, 바그다드·바스라의 복음주의·침례교·오순절 교회가 차별을 겪으며, 일부 전통 교회 지도자들이 비전통 개신교 단체의 등록을 막는다고 보고했다. 2026년 5월에는 무슬림으로 등록됐던 한 여성의 종교 정정 청구가 하급심에서 받아들여져 파기원 심리를 앞두고 있다고 전했다.",
+        "en": "On Open Doors' 2026 World Watch List Iraq ranked 18th, with 79 points (78 the year before). The personal status laws bar Muslims from converting and register children as Muslim if a parent is Muslim. Open Doors reports that converts from Islam face family and tribal pressure, that evangelical, Baptist and Pentecostal churches in Baghdad and Basra face discrimination, and that some leaders of historical churches block the registration of non-traditional Protestant groups. In May 2026 it reported that a lower court had approved a woman's claim to have her registration changed from Muslim to Christian, with the case awaiting the Court of Cassation.",
+        "zh-TW": "在敞開的門2026年「世界守望名單」中，伊拉克排第18名（79分，前一年78分）。個人身分法禁止穆斯林改宗，父母一方為穆斯林時子女須登記為穆斯林。敞開的門報告指出，穆斯林背景的歸信者承受家庭與部族壓力，巴格達與巴斯拉的福音派、浸信會、五旬節派教會遭受歧視，部分傳統教會領袖也阻擋非傳統基督新教團體登記。2026年5月，敞開的門報導一名被登記為穆斯林的女子申請更正宗教登記，獲下級法院批准，案件正待最高上訴法院審理。"
+      },
+      "sources": [
+        19,
+        20,
+        21,
+        17
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "Iraq",
+      "publisher": "Presbyterian Mission Agency, Presbyterian Church (U.S.A.)",
+      "url": "https://pma.pcusa.org/ministries/global/iraq/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 2,
+      "title": "The United Mission in Iraq",
+      "publisher": "Presbyterian Historical Society blog (2018-05-15)",
+      "url": "https://pcusa.org/news-storytelling/blogs/historical-society-blog/united-mission-iraq",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 3,
+      "title": "Anthony Norris Groves",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Anthony_Norris_Groves",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 4,
+      "title": "Evangelical Church in Iraq",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Evangelical_Church_in_Iraq",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 5,
+      "title": "Church Missionary Society in the Middle East and North Africa",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Church_Missionary_Society_in_the_Middle_East_and_North_Africa",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 6,
+      "title": "Neglected Arabia, No. 86 (July–September 1913)",
+      "publisher": "The Arabian Mission, Reformed Church in America (Internet Archive)",
+      "url": "https://archive.org/stream/neglectedarabia86refo/neglectedarabia86refo_djvu.txt",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 7,
+      "title": "Arabian Mission",
+      "publisher": "Encyclopedia of the Modern Middle East and North Africa (Encyclopedia.com)",
+      "url": "https://encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/arabian-mission",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 8,
+      "title": "James Cantine",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/James_Cantine",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 9,
+      "title": "The Assembly of Presbyterian Churches in Iraq",
+      "publisher": "Global Ministries (Christian Church (Disciples of Christ) and United Church of Christ)",
+      "url": "https://www.globalministries.org/partner/the_assembly_of_presbyterian/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 10,
+      "title": "Evangelicals building a base in Iraq",
+      "publisher": "The Washington Post via NBC News (2005-06-23)",
+      "url": "https://www.nbcnews.com/id/wbna8322883",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 11,
+      "title": "Southern Baptists Remember Slain Missionaries During Week of Prayer for Kurds",
+      "publisher": "The Christian Post (2005-03-15)",
+      "url": "https://www.christianpost.com/news/southern-baptists-remember-slain-missionaries-during-week-of-prayer-for-kurds.html",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 12,
+      "title": "Last remaining Christians flee Iraq's Mosul",
+      "publisher": "Al Jazeera (2014-07-22)",
+      "url": "https://www.aljazeera.com/amp/news/2014/7/22/last-remaining-christians-flee-iraqs-mosul",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 13,
+      "title": "Mosul's Last Christians Flee Former Christian Stronghold",
+      "publisher": "Christianity Today (2014-07-21)",
+      "url": "https://www.christianitytoday.com/2014/07/mosuls-last-christians-flee-former-christian-stronghold",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 14,
+      "title": "Iraq's Evangelicals Use Pope Francis's Visit to Press for Equality",
+      "publisher": "Christianity Today (2021-03-05)",
+      "url": "https://www.christianitytoday.com/news/2021/march/iraq-pope-francis-visit-evangelical-christian-registration.html",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 15,
+      "title": "First full translation of the Bible into Kurdish Sorani is published",
+      "publisher": "Rudaw (2017-04-22)",
+      "url": "https://rudaw.net/english/kurdistan/22042017",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 16,
+      "title": "Missionaries complete 28-year project to publish Bible in Kurdish Sorani language",
+      "publisher": "Episcopal News Service (2017-04-19)",
+      "url": "https://www.episcopalnewsservice.org/2017/04/19/missionaries-complete-28-year-project-to-publish-bible-in-kurdish-sorani-language/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 17,
+      "title": "2023 Report on International Religious Freedom: Iraq",
+      "publisher": "U.S. Department of State (via ecoi.net)",
+      "url": "https://www.ecoi.net/de/dokument/2111575.html",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 18,
+      "title": "Iraq: Freedom of Religion and the Status of the Evangelical Churches (UPR submission, 2019-03-25)",
+      "publisher": "World Evangelical Alliance",
+      "url": "https://un.worldea.org/wp-content/uploads/2020/07/UPR2019-Freedom-of-Religion-and-the-Status-of-Evangelical-Churches-in-Iraq.pdf",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 19,
+      "title": "World Watch List 2026: Iraq — Profile of Religious Freedom for Christians",
+      "publisher": "Open Doors International",
+      "url": "https://www.opendoors.org.za/wp-content/uploads/2025/12/18-iraq-country-dossier-odi-2026.pdf",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 20,
+      "title": "Iraq",
+      "publisher": "Open Doors UK",
+      "url": "https://www.opendoorsuk.org/persecution/countries/iraq/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 21,
+      "title": "A step forward for religious freedom in Iraq",
+      "publisher": "Open Doors UK (2026-05-27)",
+      "url": "https://www.opendoorsuk.org/news/latest-news/iraq-religious-status-maryam/",
+      "accessed": "2026-12-08"
+    }
+  ]
+}

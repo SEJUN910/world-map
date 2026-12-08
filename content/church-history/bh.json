@@ -1,0 +1,433 @@
+{
+  "country": "bh",
+  "status": "published",
+  "updated": "2026-12-08",
+  "firstYear": 1892,
+  "title": {
+    "ko": "바레인 개신교 역사",
+    "en": "History of Protestantism in Bahrain",
+    "zh-TW": "巴林基督新教歷史"
+  },
+  "summary": {
+    "ko": "1892년 미국개혁교회 아라비아 선교회의 사무엘 즈웨머 도착과 1903년 선교 병원, 1906년 첫 교회 건물부터 성공회 성 크리스토퍼 대성당과 이주민 교회들, 오늘의 교회 등록 제도까지 바레인 개신교의 흐름을 정리했습니다.",
+    "en": "Protestant history in Bahrain: Samuel Zwemer of the Arabian Mission in 1892, the mission hospital of 1903, the first church building of 1906, St Christopher's Anglican Cathedral, migrant congregations and today's church registration rules.",
+    "zh-TW": "從1892年美國歸正教會阿拉伯宣教會的茲威默抵達、1903年的宣教醫院與1906年第一座教堂，到聖公會聖克里斯多福座堂、外籍移工教會與今日的教會登記制度，整理巴林基督新教的發展。"
+  },
+  "overview": {
+    "ko": [
+      "바레인의 개신교는 1889년 미국 뉴저지 뉴브런즈윅 신학교 출신들이 세운 아라비아 선교회에서 시작됐다. 1894년부터 미국개혁교회(RCA)가 운영을 맡은 이 선교회의 공동 창립자 사무엘 즈웨머가 1892년 12월 마나마에 도착해 이듬해 진료소와 서점을 열었다. 선교회는 1899년 학교, 1903년 바레인 최초의 근대식 병원인 메이슨 기념병원(지금의 미국선교병원)을 세웠고, 1906년에는 학교 겸 예배당인 교회 건물을 지었다. 이 교회가 지금의 국민복음교회(National Evangelical Church)다.",
+      "20세기 중반 이후 외국인 거주자가 늘면서 교회의 구성도 달라졌다. 1953년 통치자 가문이 기증한 땅에 성공회 성 크리스토퍼 교회가 세워졌고, 1960년대부터 이 교회는 인도 출신 오순절·개신교 회중 등 외국인 회중들에게 예배 공간을 내주었다. 국민복음교회에도 지금은 여러 언어의 회중이 모인다. 성 크리스토퍼 교회는 1976년 세워진 성공회 키프로스·걸프 교구의 대성당이 됐다.",
+      "오늘날 기독교인은 인구의 11~15% 정도로 추산되지만 대부분 외국인이며, 기독교인 시민은 약 1,000명으로 대부분 가톨릭이다. 개신교인만 따로 집계한 공식 통계는 없다. 비이슬람 종교 단체는 정부에 등록해야 하며, 2023년 기준 등록된 교회는 16곳이다. 선교회가 세운 병원과 학교, 교회는 지금도 운영되고 있으며, 국민복음교회는 2026년 설립 120주년을 맞았다."
+    ],
+    "en": [
+      "Protestantism in Bahrain began with the Arabian Mission, founded in 1889 by graduates of New Brunswick Theological Seminary in New Jersey and run by the Reformed Church in America from 1894. Its co-founder Samuel Zwemer landed in Manama in December 1892 and the next year opened a clinic and bookshop. The mission started a school in 1899, opened Bahrain's first modern hospital, the Mason Memorial Hospital (today's American Mission Hospital), in 1903, and in 1906 built a combined school and church, the forerunner of today's National Evangelical Church.",
+      "From the mid-twentieth century the number of foreign residents grew, and the churches changed with them. The Anglican St Christopher's Church was built in 1953 on land given by the ruling family, and from the 1960s it hosted migrant congregations, among them Indian Pentecostal and other Protestant groups; the National Evangelical Church too now gathers congregations in several languages. St Christopher's became a cathedral of the Anglican Diocese of Cyprus and the Gulf, founded in 1976.",
+      "Christians are estimated today at roughly 11–15% of the population, almost all of them foreign residents; Christian citizens number about 1,000, most of them Catholic. No official figure counts Protestants separately. Non-Muslim religious groups must register with the government, and 16 churches were registered as of 2023. The mission's hospital, school and church all still operate, and the National Evangelical Church marked its 120th anniversary in 2026."
+    ],
+    "zh-TW": [
+      "巴林的基督新教始於阿拉伯宣教會。這個宣教會在1889年由美國新澤西州新布朗斯維克神學院的畢業生創立，1894年起由美國歸正教會負責管理。共同創辦人茲威默（Samuel Zwemer）於1892年12月抵達麥納瑪，次年開設診所和書店。宣教會在1899年創辦學校，1903年開設巴林第一間現代醫院梅森紀念醫院（今美國宣教醫院），1906年建成兼作學校與禮拜堂的教堂，也就是今天國家福音教會（National Evangelical Church）的前身。",
+      "20世紀中葉起，外籍居民日益增加，教會的組成也隨之改變。1953年，聖公會聖克里斯多福教堂在統治家族捐贈的土地上建成；1960年代起，這間教堂為印度五旬節派等外籍新教會眾提供聚會場地；國家福音教會如今也有多個不同語言的會眾。聖克里斯多福教堂後來成為1976年成立的聖公會塞浦路斯與海灣教區的座堂。",
+      "今天巴林的基督徒估計約占人口的11%至15%，幾乎都是外籍居民；具公民身分的基督徒約1,000人，多數是天主教徒。官方沒有單獨統計基督新教人數。非伊斯蘭宗教團體必須向政府登記，截至2023年登記的教會有16間。宣教會創立的醫院、學校和教會至今仍在運作，國家福音教會在2026年迎來創立120週年。"
+    ]
+  },
+  "events": [
+    {
+      "year": "1889",
+      "from": 1889,
+      "tags": [
+        "mission"
+      ],
+      "title": {
+        "ko": "아라비아 선교회 창립",
+        "en": "The Arabian Mission is founded",
+        "zh-TW": "阿拉伯宣教會成立"
+      },
+      "text": {
+        "ko": "1889년 8월 1일 뉴브런즈윅 신학교 출신 제임스 캔틴과 사무엘 즈웨머가 스승 존 G. 랜싱과 함께 아라비아 선교회를 세웠다. 미국개혁교회가 처음에 선교 자금이 없다고 하자 초교파 개신교 선교 단체로 출발했고, 1894년 운영이 미국개혁교회 해외선교부로 넘어갔다.",
+        "en": "On 1 August 1889 James Cantine and Samuel Zwemer, graduates of New Brunswick Theological Seminary, founded the Arabian Mission with their teacher John G. Lansing. Because the Reformed Church in America said it had no funds for work in Arabia, the mission began as an interdenominational Protestant body; in 1894 its management passed to the church's foreign mission board.",
+        "zh-TW": "1889年8月1日，新布朗斯維克神學院畢業的坎廷（James Cantine）和茲威默與老師蘭辛（John G. Lansing）一同創立阿拉伯宣教會。由於美國歸正教會表示沒有經費支持阿拉伯宣教，宣教會先以跨宗派新教團體的形式成立，1894年才改由該教會的海外宣教部管理。"
+      },
+      "sources": [
+        1,
+        3
+      ],
+      "image": {
+        "file": "File:Founding Fathers of Arabian Mission for the Reformed Church of America.jpg",
+        "alt": {
+          "ko": "아라비아 선교회 창립자들 (1889년 또는 1890년경 사진)",
+          "en": "The founders of the Arabian Mission, photographed about 1889 or 1890",
+          "zh-TW": "阿拉伯宣教會的創辦人（約攝於1889或1890年）"
+        },
+        "src": "https://upload.wikimedia.org/wikipedia/commons/2/29/Founding_Fathers_of_Arabian_Mission_for_the_Reformed_Church_of_America.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Founding_Fathers_of_Arabian_Mission_for_the_Reformed_Church_of_America.jpg",
+        "width": 640,
+        "height": 520,
+        "author": "Unknown author",
+        "license": "Public domain"
+      }
+    },
+    {
+      "year": "1892",
+      "from": 1892,
+      "tags": [
+        "mission"
+      ],
+      "title": {
+        "ko": "사무엘 즈웨머의 바레인 도착",
+        "en": "Samuel Zwemer arrives in Bahrain",
+        "zh-TW": "茲威默抵達巴林"
+      },
+      "text": {
+        "ko": "1892년 12월 7일 베이루트에서 아랍어를 익힌 즈웨머가 바레인에 도착했다. 그는 마나마 시장의 가게를 빌려 1893년 2월부터 진료소와 서점을 운영하며 기독교 서적과 일반 서적을 팔았다(바레인 선교지의 개설을 1893년으로 적는 자료도 있다). 1895~1896년 바그다드에서 영국계 호주인 간호사 에이미 윌크스와 결혼한 뒤 함께 바레인에서 일했다.",
+        "en": "On 7 December 1892 Zwemer, who had studied Arabic in Beirut, landed in Bahrain. He rented a shop in the Manama souq and from February 1893 ran a clinic and a bookshop selling Christian and general books (some accounts date the opening of the Bahrain station to 1893). After marrying the English-Australian nurse Amy Wilkes in Baghdad in 1895–1896, he brought her to Bahrain to work with him.",
+        "zh-TW": "1892年12月7日，曾在貝魯特學習阿拉伯語的茲威默抵達巴林。他在麥納瑪市集租下店面，自1893年2月起經營診所與書店，販售基督教書籍和一般書籍（也有資料把巴林宣教站的開設定在1893年）。1895至1896年間，他在巴格達與英裔澳洲護士艾美・威爾克斯（Amy Wilkes）結婚，並帶她到巴林一同工作。"
+      },
+      "sources": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "year": "1899",
+      "from": 1899,
+      "tags": [
+        "social"
+      ],
+      "title": {
+        "ko": "에이미 즈웨머의 에이콘 학교",
+        "en": "Amy Zwemer's Acorn School",
+        "zh-TW": "艾美・茲威默創辦橡實學校"
+      },
+      "text": {
+        "ko": "1899년 에이미 즈웨머가 에이콘(Acorn) 학교를 시작했다. 이 학교는 뒤에 더 넓은 곳으로 옮겨 미국선교학교가 됐고, 1990년대에 알라자(Al Raja) 학교로 이름을 바꿔 지금도 운영되고 있다.",
+        "en": "In 1899 Amy Zwemer started the Acorn School. It later moved to a larger site as the American Mission School and was renamed Al Raja School in the 1990s; it still operates today.",
+        "zh-TW": "1899年，艾美・茲威默創辦橡實學校（Acorn School）。學校後來遷往較大的校地，成為美國宣教學校，1990年代改名為拉賈學校（Al Raja School），至今仍在運作。"
+      },
+      "sources": [
+        1,
+        2
+      ],
+      "image": {
+        "file": "File:Amy Elizabeth Wilkes Zwemer (The Union Signal, 1922).png",
+        "alt": {
+          "ko": "에이미 엘리자베스 윌크스 즈웨머 (1922년 잡지에 실린 사진)",
+          "en": "Amy Elizabeth Wilkes Zwemer, in a magazine photo published in 1922",
+          "zh-TW": "艾美・伊莉莎白・威爾克斯・茲威默（1922年雜誌刊登的照片）"
+        },
+        "src": "https://upload.wikimedia.org/wikipedia/commons/7/74/Amy_Elizabeth_Wilkes_Zwemer_%28The_Union_Signal%2C_1922%29.png",
+        "page": "https://commons.wikimedia.org/wiki/File:Amy_Elizabeth_Wilkes_Zwemer_(The_Union_Signal,_1922).png",
+        "width": 640,
+        "height": 881,
+        "author": "Photographer not named.",
+        "license": "Public domain"
+      }
+    },
+    {
+      "year": "1903",
+      "from": 1903,
+      "tags": [
+        "social"
+      ],
+      "title": {
+        "ko": "메이슨 기념병원(미국선교병원) 개원",
+        "en": "The Mason Memorial Hospital opens",
+        "zh-TW": "梅森紀念醫院開幕"
+      },
+      "text": {
+        "ko": "미시간대 의대를 나온 샤론 톰스와 매리언 웰스 톰스 부부가 1900년부터 바레인 최초의 근대식 의사로 일했고, 1901년 통치자 셰이크 이사 빈 알리의 승인으로 마나마에 땅을 얻었다. 1903년 1월 26일 메이슨 기념병원이 문을 열었으며, 1927년에는 1905년 장티푸스로 숨진 매리언 톰스를 기리는 여성·아동 병원이 세워졌다. 병원은 뒤에 미국선교병원으로 이름을 바꿨다.",
+        "en": "Sharon Thoms and Marion Wells Thoms, a doctor couple from the University of Michigan, began work in 1900 as Bahrain's first modern physicians, and in 1901 the mission obtained land in Manama with the approval of the ruler, Shaikh Isa bin Ali. The Mason Memorial Hospital opened on 26 January 1903; in 1927 a hospital for women and children was named after Marion Thoms, who had died of typhoid in 1905. The hospital later took the name American Mission Hospital.",
+        "zh-TW": "畢業於密西根大學醫學院的湯姆斯夫婦（Sharon Thoms、Marion Wells Thoms）自1900年起成為巴林最早的現代醫師；1901年，宣教會經統治者伊薩・賓・阿里酋長同意，在麥納瑪取得土地。梅森紀念醫院於1903年1月26日開幕；1927年又建成以1905年死於傷寒的瑪麗安・湯姆斯命名的婦幼醫院。這間醫院後來改名為美國宣教醫院。"
+      },
+      "sources": [
+        1,
+        4
+      ]
+    },
+    {
+      "year": "1906",
+      "from": 1906,
+      "tags": [
+        "founding"
+      ],
+      "title": {
+        "ko": "첫 교회 건물의 완공",
+        "en": "The first church building is completed",
+        "zh-TW": "第一座教堂落成"
+      },
+      "text": {
+        "ko": "1905년 12월 25일 머릿돌을 놓은 학교 겸 교회 건물이 1906년 6월에 완공됐다(미국선교병원 자료는 6월 6일, 현지 신문은 6월 10일로 적는다). 처음에는 '그리스도의 교회'(Church of Christ)라 불렸고, 1911년 12월 20일 이 건물에 바레인 최초의 공공 시계가 달렸다.",
+        "en": "The combined school and church building, whose cornerstone was laid on 25 December 1905, was completed in June 1906 (the American Mission Hospital gives 6 June, a local newspaper 10 June). It was first called the Church of Christ, and on 20 December 1911 Bahrain's first public clock was fixed to the building.",
+        "zh-TW": "這座兼作學校與教會的建築於1905年12月25日奠基，1906年6月落成（美國宣教醫院的資料記為6月6日，當地報紙記為6月10日）。教會最初稱為「基督的教會」（Church of Christ）；1911年12月20日，巴林第一座公共時鐘就裝在這座建築上。"
+      },
+      "sources": [
+        1,
+        2
+      ]
+    },
+    {
+      "year": "1953",
+      "from": 1953,
+      "tags": [
+        "founding"
+      ],
+      "title": {
+        "ko": "성공회 성 크리스토퍼 교회 봉헌",
+        "en": "St Christopher's Anglican Church is consecrated",
+        "zh-TW": "聖公會聖克里斯多福教堂祝聖"
+      },
+      "text": {
+        "ko": "1953년 셰이크 살만 빈 하마드 알칼리파가 기증한 땅에 성공회 성 크리스토퍼 교회가 지어졌고, 그해 3월 13일 교회로 봉헌됐다.",
+        "en": "In 1953 the Anglican St Christopher's Church was built in Manama on land donated by Shaikh Salman bin Hamad Al Khalifa, and it was consecrated as a church on 13 March that year.",
+        "zh-TW": "1953年，聖公會聖克里斯多福教堂在薩勒曼・賓・哈馬德・阿勒哈利法酋長捐贈的土地上建成，並於同年3月13日祝聖為教堂。"
+      },
+      "sources": [
+        5,
+        6
+      ]
+    },
+    {
+      "year": "1960s",
+      "from": 1960,
+      "tags": [
+        "founding"
+      ],
+      "title": {
+        "ko": "이주민 회중들의 성장",
+        "en": "Migrant congregations take root",
+        "zh-TW": "外籍移工會眾興起"
+      },
+      "text": {
+        "ko": "1960년대부터 성 크리스토퍼 교회는 인도오순절교회, 남인도교회, 마르토마교회, 콥트정교회 같은 외국인 회중들에게 예배 공간을 내주었다. 이후 하나님의성회 계열 교회와 하나님의교회(Full Gospel), 인도계 오순절 교회 등 이주민 개신교 회중이 여럿 생겨났다.",
+        "en": "From the 1960s St Christopher's hosted guest congregations such as the Indian Pentecostal Church, the Church of South India, the Mar Thoma Church and the Coptic Orthodox Church. Many more migrant Protestant congregations followed, among them an Assemblies of God church, the Church of God (Full Gospel) and several Indian Pentecostal churches.",
+        "zh-TW": "1960年代起，聖克里斯多福教堂為印度五旬節教會、南印度教會、馬多馬教會及科普特正教會等外籍會眾提供聚會場地。此後又陸續出現多個移工新教會眾，包括神召會教會、上帝教會（全備福音）以及數間印度五旬節教會。"
+      },
+      "sources": [
+        5,
+        11
+      ]
+    },
+    {
+      "year": "1971",
+      "from": 1971,
+      "tags": [
+        "founding",
+        "politics"
+      ],
+      "title": {
+        "ko": "국민복음교회 새 예배당 봉헌",
+        "en": "The National Evangelical Church's new building",
+        "zh-TW": "國家福音教會新堂落成"
+      },
+      "text": {
+        "ko": "그리스도의 교회는 '국민복음교회'라는 이름을 공식적으로 쓰기 시작했다(미국선교병원 연표는 1968년, 현지 신문은 1971년으로 적는다). 1969년 새 예배당 설계를 본 아미르 셰이크 이사 빈 살만이 종탑에 시계를 넣도록 청했고, 1971년 6월 3일 그가 1906년 건물을 대신한 새 예배당을 직접 개관했다. 당시 영어 회중과 아랍어 회중이 함께 모였다.",
+        "en": "The Church of Christ formally took the name National Evangelical Church (1968 according to the American Mission Hospital timeline, 1971 according to a local newspaper). In 1969 the Amir, Shaikh Isa bin Salman Al Khalifa, viewed the plans for a new building and asked for a clock in the tower, and on 3 June 1971 he opened the building that replaced the 1906 structure, home then to English- and Arabic-speaking congregations.",
+        "zh-TW": "「基督的教會」正式改名為國家福音教會（美國宣教醫院的年表記為1968年，當地報紙記為1971年）。1969年，埃米爾伊薩・賓・薩勒曼・阿勒哈利法看過新堂設計後，要求在鐘樓加上時鐘；1971年6月3日，他親自為取代1906年舊堂的新堂揭幕。當時教會有英語和阿拉伯語兩個會眾。"
+      },
+      "sources": [
+        1,
+        2
+      ],
+      "image": {
+        "file": "File:National evangelical church 2014-06-18 14-51.jpg",
+        "alt": {
+          "ko": "마나마의 국민복음교회 (2014년)",
+          "en": "The National Evangelical Church in Manama (2014)",
+          "zh-TW": "麥納瑪的國家福音教會（2014年）"
+        },
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/National_evangelical_church_2014-06-18_14-51.jpg/960px-National_evangelical_church_2014-06-18_14-51.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:National_evangelical_church_2014-06-18_14-51.jpg",
+        "width": 640,
+        "height": 640,
+        "author": "User:ال رضي",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
+    },
+    {
+      "year": "1976–1986",
+      "from": 1976,
+      "to": 1986,
+      "tags": [
+        "founding"
+      ],
+      "title": {
+        "ko": "키프로스·걸프 교구와 성 크리스토퍼 대성당",
+        "en": "The Diocese of Cyprus and the Gulf and St Christopher's Cathedral",
+        "zh-TW": "塞浦路斯與海灣教區和聖克里斯多福座堂"
+      },
+      "text": {
+        "ko": "1976년 성공회 키프로스·걸프 교구가 세워졌다. 성 크리스토퍼 교회는 1982년 준대성당이 됐고, 1986년 4월 23일 해리 무어 주교가 서명한 교서로 대성당이 됐다. 교구는 키프로스와 바레인에 대성당을 하나씩 둔다.",
+        "en": "The Anglican Diocese of Cyprus and the Gulf was established in 1976. St Christopher's became a pro-cathedral in 1982 and a cathedral by an episcopal mandate signed by Bishop Harry Moore on 23 April 1986; the diocese has two cathedrals, one in Cyprus and one in Bahrain.",
+        "zh-TW": "聖公會塞浦路斯與海灣教區於1976年成立。聖克里斯多福教堂在1982年成為代座堂，1986年4月23日依摩爾主教（Harry Moore）簽署的主教令升格為座堂；教區在塞浦路斯和巴林各有一座座堂。"
+      },
+      "sources": [
+        5,
+        6
+      ]
+    }
+  ],
+  "issues": [
+    {
+      "asOf": "2023",
+      "tags": [
+        "statistics"
+      ],
+      "title": {
+        "ko": "인구의 11~15%인 기독교인, 대부분 외국인",
+        "en": "Christians: about 11–15% of residents, mostly foreigners",
+        "zh-TW": "基督徒約占11%至15%，多為外籍居民"
+      },
+      "text": {
+        "ko": "미국 국무부 2023년 보고서에 따르면 바레인 인구는 약 150만 명(2023년 6월)이고 시민은 약 72만 명이며, 보스턴대 세계종교데이터베이스는 2020년 기독교인 비율을 12%로 추산했다. ACN은 2025년 11.1%로, 바티칸뉴스는 2022년 약 15%로 적었으며, 기독교인 시민은 약 1,000명으로 대부분 가톨릭이다. 개신교인만 따로 낸 공식 통계는 없다.",
+        "en": "According to the US State Department's 2023 report, Bahrain had about 1.5 million residents (June 2023), some 720,000 of them citizens, and Boston University's World Religion Database put Christians at 12% in 2020. ACN gives 11.1% for 2025 and Vatican News about 15% (2022), adding that Christian citizens number about 1,000, mostly Catholic. There is no official count of Protestants on their own.",
+        "zh-TW": "根據美國國務院2023年報告，巴林人口約150萬（2023年6月），其中公民約72萬；波士頓大學世界宗教資料庫估計2020年基督徒占12%。ACN記為2025年11.1%，梵蒂岡新聞網則記為約15%（2022年），並指出具公民身分的基督徒約1,000人，多數為天主教徒。官方沒有單獨統計基督新教人數。"
+      },
+      "sources": [
+        8,
+        9,
+        10
+      ]
+    },
+    {
+      "asOf": "2023",
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "교회 등록과 건축 규제",
+        "en": "Church registration and building rules",
+        "zh-TW": "教會登記與建堂規範"
+      },
+      "text": {
+        "ko": "비이슬람 종교 단체는 사회개발부에 등록해 허가를 받아야 하며, 2023년 기준 국민복음교회와 성 크리스토퍼 대성당을 포함해 교회 16곳이 등록돼 있고 등록하지 않은 채 가정에서 모이는 곳도 많다. 미국 국무부에 따르면 아왈리에 새 교회를 짓겠다는 세 회중의 신청이 2014년부터 승인되지 않았고, 2023년 9월 새 법은 예배 처소의 높이를 3층·15m로 제한했다.",
+        "en": "Non-Muslim religious groups must register with and be licensed by the Ministry of Social Development; as of 2023, 16 churches were registered, including the National Evangelical Church and St Christopher's Cathedral, and many other groups meet unlicensed in private homes. According to the US State Department, requests from three Christian congregations to build churches in Awali had been pending since 2014, and a law approved in September 2023 limits places of worship to three floors or 15 metres.",
+        "zh-TW": "非伊斯蘭宗教團體必須向社會發展部登記並取得許可；截至2023年，登記的教會有16間，包括國家福音教會與聖克里斯多福座堂，另有許多團體在私人住宅未經許可聚會。據美國國務院報告，三個基督教會眾自2014年起申請在阿瓦利興建教堂，至今未獲批准；2023年9月通過的法律則把宗教場所的高度限制在三層或15公尺。"
+      },
+      "sources": [
+        8,
+        9
+      ]
+    },
+    {
+      "asOf": "2024",
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "바레인 첫 성공회 주교 축성과 새 기독교 묘지",
+        "en": "Bahrain's first Anglican episcopal consecration and a new Christian cemetery",
+        "zh-TW": "巴林首次聖公會主教祝聖與新的基督徒墓地"
+      },
+      "text": {
+        "ko": "2024년 5월 24일 성 크리스토퍼 대성당에서 숀 셈플이 키프로스·걸프 교구의 여섯 번째 주교로 축성됐는데, 바레인에서 성공회 주교가 축성된 것은 처음이었다. ACN에 따르면 같은 해 10월 땅을 기증받은 지 10여 년 만에 바레인의 세 번째 기독교 묘지 건설이 허가됐다.",
+        "en": "On 24 May 2024 Sean Semple was consecrated at St Christopher's Cathedral as the sixth bishop of the Diocese of Cyprus and the Gulf, the first consecration of an Anglican bishop in Bahrain. According to ACN, permission was granted in October 2024, more than ten years after the land was donated, to build Bahrain's third Christian cemetery.",
+        "zh-TW": "2024年5月24日，森普（Sean Semple）在聖克里斯多福座堂被祝聖為塞浦路斯與海灣教區第六任主教，這是巴林首次舉行聖公會主教祝聖。據ACN報告，同年10月，在土地捐出十多年後，巴林第三座基督徒墓地終於獲准興建。"
+      },
+      "sources": [
+        7,
+        9
+      ]
+    },
+    {
+      "asOf": "2026",
+      "tags": [
+        "social",
+        "founding"
+      ],
+      "title": {
+        "ko": "선교 시대 기관들의 오늘",
+        "en": "The mission's institutions today",
+        "zh-TW": "宣教時代機構的今日"
+      },
+      "text": {
+        "ko": "미국선교병원은 2023년 1월 26일 아알리에 킹 하마드 미국선교병원을 열었고, 2024년 12월 메이요 클리닉 케어 네트워크 회원이 됐다. 국민복음교회는 2026년 11월 설립 120주년을 기념했으며, 현지 신문에 따르면 지금은 7개 회중이 모인다.",
+        "en": "The American Mission Hospital opened the King Hamad American Mission Hospital in A'ali on 26 January 2023 and joined the Mayo Clinic Care Network in December 2024. The National Evangelical Church marked its 120th anniversary in November 2026 and, according to a local newspaper, now has seven congregations.",
+        "zh-TW": "美國宣教醫院於2023年1月26日在阿阿里開設哈馬德國王美國宣教醫院，2024年12月加入梅約診所照護網絡。國家福音教會在2026年11月慶祝創立120週年；據當地報紙報導，教會目前有七個會眾。"
+      },
+      "sources": [
+        1,
+        2
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "The Birthplace of Modern Healthcare in Bahrain and the Arabian Gulf (AMH Brief History and Timeline)",
+      "publisher": "American Mission Hospital, Bahrain",
+      "url": "https://www.amh.org.bh/Media%20Room/Press%20Kit/MediaHandler/GenericHandler/Press%20Kit/AMH%20Brief%20History%20and%20Timeline.pdf",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 2,
+      "title": "A Church of 120 Years. A Reflection of Bahrain's Openness",
+      "publisher": "News of Bahrain (Joel Indrupati, 2026-11-24)",
+      "url": "https://www.newsofbahrain.com/en/article/a-church-of-120-years-a-reflection-of-bahrains-openness",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 3,
+      "title": "James Cantine",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/James_Cantine",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 4,
+      "title": "American Mission Hospital",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/American_Mission_Hospital",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 5,
+      "title": "The Diocese",
+      "publisher": "Anglican Diocese of Cyprus and the Gulf",
+      "url": "https://www.cypgulf.org/the-diocese/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 6,
+      "title": "Diamond Jubilee milestone",
+      "publisher": "Gulf Weekly (2013-03-13)",
+      "url": "https://www.gulfweekly.com/Articles/347699",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 7,
+      "title": "Secretary General attends the first consecration of an Anglican bishop in Bahrain",
+      "publisher": "Anglican Ink / Anglican Communion News Service (2024-05-28)",
+      "url": "https://anglican.ink/2024/05/28/secretary-general-attends-the-first-consecration-of-an-anglican-bishop-in-bahrain/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 8,
+      "title": "2023 Report on International Religious Freedom: Bahrain",
+      "publisher": "US Department of State (via ecoi.net)",
+      "url": "https://www.ecoi.net/en/document/2111713.html",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 9,
+      "title": "Religious Freedom Report 2025: Bahrain",
+      "publisher": "Aid to the Church in Need (ACN)",
+      "url": "https://acninternational.org/religiousfreedomreport/reports/country/2025/bahrain",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 10,
+      "title": "Overview of Church in Bahrain ahead of Pope's visit",
+      "publisher": "Vatican News (2022-10-29)",
+      "url": "https://www.vaticannews.va/en/church/news/2022-10/overview-catholic-church-bahrain-pope-francis-visit.html",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 11,
+      "title": "Christianity in Bahrain",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Christianity_in_Bahrain",
+      "accessed": "2026-12-08"
+    }
+  ]
+}
