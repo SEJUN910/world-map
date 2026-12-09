@@ -1,0 +1,617 @@
+{
+  "country": "hu",
+  "status": "published",
+  "updated": "2026-12-09",
+  "firstYear": 1521,
+  "title": {
+    "ko": "헝가리 개신교 역사",
+    "en": "History of Protestantism in Hungary",
+    "zh-TW": "匈牙利基督新教歷史"
+  },
+  "summary": {
+    "ko": "오스만 제국에 나뉜 땅에서 퍼진 종교개혁, '칼뱅주의의 로마' 데브레첸, 1590년 비졸리 성경, '애도의 10년'과 갤리선 노예 설교자들, 1781년 관용 칙령과 1848년 종교 평등, 공산 정권의 통제와 오늘날 인구조사 숫자까지 헝가리 개신교의 흐름을 정리했습니다.",
+    "en": "Hungarian Protestant history: the Reformation in a land divided by the Ottomans, Debrecen as the 'Calvinist Rome', the 1590 Vizsoly Bible, the 'decade of mourning' and the galley-slave preachers, toleration in 1781 and equality in 1848, Communist control and today's census figures.",
+    "zh-TW": "從在鄂圖曼帝國分割下傳開的宗教改革、「喀爾文派的羅馬」德布勒森、1590年維佐伊聖經、「哀悼的十年」與划槳奴隸傳道人，到1781年寬容特許令、1848年宗教平等、共產政權的管控與今日的普查數字，整理匈牙利基督新教的發展。"
+  },
+  "overview": {
+    "ko": [
+      "루터의 사상은 1520년대 초 북부 헝가리(오늘날 대부분 슬로바키아)의 독일어권 도시들을 통해 헝가리 왕국에 들어왔다. 1526년 모하치 전투 뒤 나라가 합스부르크 왕령 헝가리, 오스만 점령지, 동쪽의 트란실바니아로 셋으로 나뉘면서 가톨릭 위계가 약해졌고, 개신교는 세 지역 모두로 퍼졌다. 특히 칼뱅주의는 오스만 점령지와 동부에서 뿌리내렸고, 데브레첸은 '칼뱅주의의 로마'로 불리는 헝가리 개혁교회의 중심이 됐다. 1590년에는 카롤리 가스파르가 번역한 첫 헝가리어 완역 성경이 비졸리에서 인쇄됐다.",
+      "17세기 합스부르크 왕가와 예수회가 이끈 반종교개혁은 귀족층을 다시 가톨릭으로 돌렸고, 1671~1681년 '애도의 10년' 동안 수백 명의 목사와 교사가 재판을 받고 일부는 갤리선 노예로 팔려 갔다. 1781년 요제프 2세의 관용 칙령과 1790~1791년 의회 입법으로 개신교인은 다시 권리를 얻었고, 1848년 법은 공인 종교 사이의 완전한 평등을 선언했다. 1881년 데브레첸 총회는 오늘날 헝가리 개혁교회의 바탕을 놓았다.",
+      "1920년 트리아농 조약으로 많은 회중이 이웃 나라에 남게 됐고, 1948년 이후 공산 정권은 교회 학교와 재산을 빼앗고 교회를 통제했다. 1990년 종교 자유법으로 새 시대가 열렸지만, 2011년 종교법은 등급제를 다시 도입해 논란을 낳았다. 2022년 인구조사에서 개혁교회 신자는 94만 3,982명(전체 인구의 9.8%), 루터교인은 17만 6,503명(1.8%)으로 집계돼 20년 사이 크게 줄었다."
+    ],
+    "en": [
+      "Luther's ideas entered the Kingdom of Hungary in the early 1520s, above all through the German-speaking towns of Upper Hungary (today mostly Slovakia). After the Battle of Mohács in 1526 the country split into three parts, Habsburg Royal Hungary, the Ottoman-held centre and Transylvania in the east, and with the Catholic hierarchy weakened, Protestantism spread through all three. Calvinism took root above all in Ottoman Hungary and the east, and Debrecen became the centre of the Hungarian Reformed Church, the 'Calvinist Rome'. In 1590 the first complete Hungarian Bible, translated by Gáspár Károli, was printed at Vizsoly.",
+      "In the seventeenth century the Counter-Reformation led by the Habsburgs and the Jesuits won the nobility back to Catholicism, and during the 'decade of mourning' of 1671–1681 hundreds of ministers and teachers were put on trial and some were sold as galley slaves. Joseph II's Patent of Toleration of 1781 and the laws of the Diet of 1790–1791 gave Protestants back their rights, and an 1848 law declared perfect equality among the received religions. The 1881 synod of Debrecen laid the foundation of today's Reformed Church in Hungary.",
+      "The Treaty of Trianon in 1920 left many congregations in neighbouring countries, and after 1948 the Communist regime took the churches' schools and property and kept them under control. The 1990 law on freedom of religion opened a new era, but the 2011 religion law brought back a tiered system and drew criticism. In the 2022 census 943,982 people declared themselves Reformed (9.8% of the population) and 176,503 Lutheran (1.8%), far fewer than twenty years earlier."
+    ],
+    "zh-TW": [
+      "路德的思想在1520年代初，主要經由上匈牙利（今日大部分屬斯洛伐克）的德語城市傳入匈牙利王國。1526年莫哈奇戰役之後，國家分裂為哈布斯堡王室匈牙利、鄂圖曼占領的中部與東部的外西凡尼亞三塊，天主教體制隨之削弱，基督新教在三個地區都傳開了。喀爾文主義尤其在鄂圖曼占領區和東部扎根，德布勒森成為匈牙利改革宗的中心，被稱為「喀爾文派的羅馬」。1590年，由加斯帕·卡羅利翻譯的第一部完整匈牙利文聖經在維佐伊印行。",
+      "17世紀由哈布斯堡王室與耶穌會推動的反宗教改革，使貴族重新歸回天主教；在1671至1681年的「哀悼的十年」中，數百名牧師與教師受審，其中一些人被賣為划槳奴隸。1781年約瑟夫二世的寬容特許令與1790至1791年的議會立法，讓基督新教徒重新取得權利；1848年的法律則宣告各公認宗教完全平等。1881年的德布勒森總會奠定了今日匈牙利改革宗教會的基礎。",
+      "1920年《特里亞農條約》使許多會眾留在鄰國；1948年以後，共產政權沒收教會的學校與財產，並對教會加以管控。1990年的宗教自由法開啟新時代，但2011年的宗教法重新引入分級制度，引發爭議。2022年人口普查中，自認為改革宗的有943,982人（占總人口9.8%），路德宗176,503人（1.8%），比二十年前大幅減少。"
+    ]
+  },
+  "events": [
+    {
+      "year": "1521–1545",
+      "from": 1521,
+      "to": 1545,
+      "tags": [
+        "reformation"
+      ],
+      "title": {
+        "ko": "북부 헝가리 도시로 들어온 루터교",
+        "en": "Lutheranism arrives through the towns of Upper Hungary",
+        "zh-TW": "經由上匈牙利城市傳入的路德宗"
+      },
+      "text": {
+        "ko": "루터의 사상은 주로 북부 헝가리(오늘날 대부분 슬로바키아)의 독일어권 도시들을 통해 들어왔고, 1521년 토마스 프라이스너가 레이비츠(류비차)에서 루터의 논제를 공개적으로 읽은 것이 기록상 처음이다. 의회는 1523년 4월 24일 루터파를 처벌하라는 첫 반루터 법을 냈지만 운동은 계속 퍼졌고, 1545년 9월 에르되드 대회는 아우크스부르크 신앙고백에 바탕을 둔 12개 조항을 채택했다. 헝가리 루터교회는 종교개혁 사상이 들어온 해를 1518년으로 본다.",
+        "en": "Luther's ideas came in mainly through the German-speaking towns of Upper Hungary (today mostly Slovakia), and in 1521 Thomas Preisner gave the first documented public reading of Luther's theses at Leibitz (Ľubica). On 24 April 1523 the Diet issued a first anti-Lutheran law ordering Lutherans to be persecuted, but the movement kept spreading, and in September 1545 the synod of Erdőd adopted twelve articles based on the Augsburg Confession. The Lutheran church dates the arrival of Reformation ideas in Hungary to 1518.",
+        "zh-TW": "路德的思想主要經由上匈牙利（今日大部分屬斯洛伐克）的德語城市傳入；1521年托馬斯·普賴斯納在萊比茨（柳比察）公開宣讀路德的論綱，是有記錄的第一次。1523年4月24日議會頒布第一道反路德派法令，下令迫害路德派，但運動仍持續擴散；1545年9月，埃爾德德會議採納了以《奧斯堡信條》為基礎的十二條條文。匈牙利路德宗教會則將宗教改革思想傳入的年份定為1518年。"
+      },
+      "sources": [
+        2,
+        5
+      ]
+    },
+    {
+      "year": "1526–1541",
+      "from": 1526,
+      "to": 1541,
+      "tags": [
+        "politics",
+        "reformation"
+      ],
+      "title": {
+        "ko": "모하치 전투와 셋으로 나뉜 헝가리",
+        "en": "Mohács and a Hungary divided in three",
+        "zh-TW": "莫哈奇戰役與一分為三的匈牙利"
+      },
+      "text": {
+        "ko": "1526년 8월 29일 오스만 군대가 모하치에서 헝가리군을 무찌르고 러요시 2세가 죽었으며, 1541년 오스만이 부다를 차지하면서 나라는 합스부르크 왕령 헝가리, 대평원을 포함한 오스만 점령지, 동쪽의 트란실바니아로 나뉘었다. 가톨릭 위계가 약해진 틈에 개신교 설교가 세 지역 모두로 퍼졌다. 특히 칼뱅주의는 오스만이 가톨릭에 맞서 지지한 점령지와, 트란실바니아 군주들이 보호한 동부에서 크게 자랐다.",
+        "en": "On 29 August 1526 the Ottoman army defeated the Hungarians at Mohács and King Louis II died; after the Ottomans took Buda in 1541 the country was split into Habsburg Royal Hungary, the Ottoman-held centre including the Great Plain, and Transylvania in the east. With the Catholic hierarchy weakened, Protestant preaching spread through all three parts. Calvinism grew strongest in Ottoman Hungary, where the Ottomans supported it against Catholicism, and in the east under the protection of the Transylvanian princes.",
+        "zh-TW": "1526年8月29日，鄂圖曼軍隊在莫哈奇擊敗匈牙利軍，國王拉約什二世身亡；1541年鄂圖曼攻占布達後，國家分裂為哈布斯堡王室匈牙利、包括大平原在內的鄂圖曼占領區，以及東部的外西凡尼亞。天主教體制削弱之際，基督新教的講道傳遍三個地區。喀爾文主義在鄂圖曼為對抗天主教而予以支持的占領區，以及受外西凡尼亞諸侯保護的東部發展最盛。"
+      },
+      "sources": [
+        1,
+        2,
+        4
+      ]
+    },
+    {
+      "year": "1538–1567",
+      "from": 1538,
+      "to": 1567,
+      "tags": [
+        "founding",
+        "social"
+      ],
+      "title": {
+        "ko": "'칼뱅주의의 로마' 데브레첸",
+        "en": "Debrecen, the 'Calvinist Rome'",
+        "zh-TW": "「喀爾文派的羅馬」德布勒森"
+      },
+      "text": {
+        "ko": "1538년 세워진 데브레첸 개혁교회 학교(콜레기움)는 수백 년 동안 헝가리 교육과 문화의 중심이었고, 그 학부들이 뒷날 데브레첸 대학교의 바탕이 됐다. 개혁자 멜리우스 유하스 페테르(1532~1572)를 거치며 데브레첸은 헝가리 칼뱅주의의 중심, 곧 '칼뱅주의의 로마' 또는 '헝가리의 제네바'가 됐고, 16~17세기에는 헝가리에서 가장 많은 책이 이곳에서 인쇄됐다. 1567년 데브레첸 대회는 제2 스위스 신앙고백을 채택했으며, 이 고백은 하이델베르크 요리문답과 함께 지금도 헝가리 개혁교회의 교리 기준이다.",
+        "en": "The Reformed College of Debrecen, founded in 1538, was a centre of Hungarian education and culture for centuries, and its faculties later became the basis of the University of Debrecen. Through the reformer Péter Melius Juhász (1532–1572) Debrecen became the centre of Hungarian Calvinism, the 'Calvinist Rome' or 'Hungarian Geneva', and more books were printed there in the sixteenth and seventeenth centuries than anywhere else in Hungary. In 1567 a synod at Debrecen adopted the Second Helvetic Confession, which with the Heidelberg Catechism is still a doctrinal standard of the Reformed Church in Hungary.",
+        "zh-TW": "1538年創立的德布勒森改革宗學院，數百年來是匈牙利教育與文化的中心，其學部後來成為德布勒森大學的基礎。經由改教者梅利烏斯·尤哈斯·彼得（1532–1572），德布勒森成為匈牙利喀爾文主義的中心，被稱為「喀爾文派的羅馬」或「匈牙利的日內瓦」；16至17世紀在此印行的書籍比匈牙利其他任何地方都多。1567年德布勒森會議採納《第二瑞士信條》，此信條與《海德堡要理問答》至今仍是匈牙利改革宗教會的教義標準。"
+      },
+      "sources": [
+        6,
+        7,
+        1,
+        3,
+        4
+      ],
+      "image": {
+        "file": "File:Great Protestant Church, Hungary 2013, Debrecen.jpg",
+        "alt": {
+          "ko": "데브레첸 개혁교회 대교회",
+          "en": "The Reformed Great Church of Debrecen",
+          "zh-TW": "德布勒森改革宗大教堂"
+        },
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Great_Protestant_Church%2C_Hungary_2013%2C_Debrecen.jpg/960px-Great_Protestant_Church%2C_Hungary_2013%2C_Debrecen.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Great_Protestant_Church,_Hungary_2013,_Debrecen.jpg",
+        "width": 640,
+        "height": 480,
+        "author": "Nicu farcas",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
+    },
+    {
+      "year": "1568",
+      "from": 1568,
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "트란실바니아의 토르다 칙령",
+        "en": "The Edict of Torda in Transylvania",
+        "zh-TW": "外西凡尼亞的托爾達敕令"
+      },
+      "text": {
+        "ko": "1568년 1월 28일 동부 헝가리 왕국(트란실바니아)의 야노시 지그몬드와 토르다 의회는 설교자가 '각자 자기 이해에 따라' 복음을 전할 수 있고, 회중은 원하는 설교자를 둘 수 있다고 선언했다. 이 칙령은 가톨릭, 루터교, 개혁교회, 유니테리언을 '공인 종교'로 두는 트란실바니아 체제의 바탕이 됐으며, 정교회는 공인되지 않았다. 토르다는 오늘날 루마니아의 투르다다.",
+        "en": "On 28 January 1568 John Sigismund, ruler of the eastern Hungarian kingdom (Transylvania), and the Diet of Torda declared that preachers might preach the Gospel 'each according to his understanding of it' and that congregations might keep the preachers they chose. The edict became the basis of Transylvania's four 'received' religions, Catholic, Lutheran, Reformed and Unitarian, while the Orthodox were not among them. Torda is today Turda in Romania.",
+        "zh-TW": "1568年1月28日，東匈牙利王國（外西凡尼亞）的約翰·西吉斯蒙德與托爾達議會宣布，傳道人可以「各按自己的理解」傳講福音，會眾也可以保留自己認可的傳道人。這道敕令成為外西凡尼亞以天主教、路德宗、改革宗與一位論為四個「公認宗教」之體制的基礎，東正教則不在其中。托爾達即今日羅馬尼亞的圖爾達。"
+      },
+      "sources": [
+        8,
+        2
+      ]
+    },
+    {
+      "year": "1590",
+      "from": 1590,
+      "tags": [
+        "bible"
+      ],
+      "title": {
+        "ko": "카롤리 가스파르의 비졸리 성경",
+        "en": "Gáspár Károli's Vizsoly Bible",
+        "zh-TW": "加斯帕·卡羅利的維佐伊聖經"
+      },
+      "text": {
+        "ko": "괸츠의 개혁교회 목사 카롤리 가스파르가 동료들과 함께 성경 전체를 헝가리어로 옮겼고, 폴란드 출신 인쇄업자 만츠코비트 발린트가 1589년 2월부터 비졸리에서 찍어 1590년 완성했다. 헝가리어로 인쇄된 첫 완역 성경으로, 700~800부 가운데 50부 남짓이 전한다. 1608년 센치 몰나르 얼베르트가 하나우에서 펴낸 개정판 이후 '카롤리 성경'은 100차례 넘게 출판됐고, 지금도 헝가리어권에서 가장 널리 쓰이는 번역이다.",
+        "en": "Gáspár Károli, the Reformed pastor of Gönc, translated the whole Bible into Hungarian with helpers, and the Polish-born printer Bálint Mantskovit printed it at Vizsoly from February 1589, finishing in 1590. It was the first complete Bible printed in Hungarian; of 700–800 copies, scarcely more than 50 survive. After Albert Szenczi Molnár's revised edition (Hanau, 1608), the 'Károli Bible' has been published more than a hundred times and is still the most widely used Hungarian translation.",
+        "zh-TW": "貢茨的改革宗牧師加斯帕·卡羅利與同工將整本聖經譯成匈牙利文，由波蘭籍印刷商曼茨科維特·巴林特自1589年2月起在維佐伊印刷，1590年完成。這是第一部以匈牙利文印行的完整聖經，700至800部中僅存50部左右。自1608年聖齊·莫爾納·阿爾伯特在哈瑙出版修訂版以來，「卡羅利聖經」已出版一百多次，至今仍是匈牙利語地區最廣為使用的譯本。"
+      },
+      "sources": [
+        9,
+        18
+      ],
+      "image": {
+        "file": "File:A Vizsolyi Biblia címoldala.jpg",
+        "alt": {
+          "ko": "1590년 비졸리 성경의 속표지",
+          "en": "Title page of the Vizsoly Bible, 1590",
+          "zh-TW": "1590年維佐伊聖經的扉頁"
+        },
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/A_Vizsolyi_Biblia_c%C3%ADmoldala.jpg/960px-A_Vizsolyi_Biblia_c%C3%ADmoldala.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:A_Vizsolyi_Biblia_c%C3%ADmoldala.jpg",
+        "width": 640,
+        "height": 951,
+        "author": "Károli Gáspár",
+        "license": "Public domain"
+      }
+    },
+    {
+      "year": "1606",
+      "from": 1606,
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "보치커이 봉기와 빈 평화조약",
+        "en": "Bocskai's revolt and the Treaty of Vienna",
+        "zh-TW": "博奇考伊起事與維也納和約"
+      },
+      "text": {
+        "ko": "합스부르크 지배에 맞선 보치커이 이슈트반의 봉기 뒤 1606년 빈 평화조약으로 평화가 돌아왔고, 의회는 귀족의 종교 자유를 확인하고 이를 왕실 자유도시, 왕실 영지의 장터 도시, 국경 요새의 병사들에게까지 넓히는 법을 통과시켰다. 이 무렵 헝가리 세 지역 교구의 대부분을 개신교가 차지하고 있었지만, 합스부르크 왕가와 예수회가 이끈 반종교개혁이 고위 귀족을 되찾아 1640년대에는 고위 귀족 대부분이 가톨릭이 됐다.",
+        "en": "After István Bocskai's revolt against Habsburg rule, the Treaty of Vienna restored peace in 1606, and the Diet passed laws confirming the nobles' freedom of religion and extending it to the royal free towns, the market towns on royal estates and the soldiers of the border fortresses. Protestants then held most of the parishes in the three parts of Hungary, but the Counter-Reformation led by the Habsburgs and the Jesuits was winning back the great nobles, who were mostly Catholic by the 1640s.",
+        "zh-TW": "在博奇考伊·伊什特萬反抗哈布斯堡統治的起事之後，1606年的《維也納和約》恢復了和平；議會通過法律，確認貴族的宗教自由，並將其擴及王室自由城市、王室領地上的市集城鎮與邊境要塞的士兵。當時匈牙利三個地區的大多數堂區都由基督新教掌握，但由哈布斯堡王室與耶穌會推動的反宗教改革逐步爭回大貴族，到1640年代大貴族多已回歸天主教。"
+      },
+      "sources": [
+        2,
+        1,
+        5
+      ]
+    },
+    {
+      "year": "1671–1681",
+      "from": 1671,
+      "to": 1681,
+      "tags": [
+        "persecution"
+      ],
+      "title": {
+        "ko": "'애도의 10년'과 갤리선 노예 설교자들",
+        "en": "The 'decade of mourning' and the galley-slave preachers",
+        "zh-TW": "「哀悼的十年」與划槳奴隸傳道人"
+      },
+      "text": {
+        "ko": "1671년 반합스부르크 음모(베셀레니 음모)가 진압된 뒤 개신교인이 '애도의 10년'이라 부르는 강압적 반종교개혁이 이어졌다. 1674년 3월 5일 포조니(오늘날 브라티슬라바) 법정에 300명이 넘는 개신교 목사와 교사가 조작된 혐의로 불려 나왔고 120명이 사형과 재산 몰수를 선고받았다. 1년 옥살이 뒤 끝까지 버틴 70명이 나폴리로 보내져 1675년 5월 30명이 스페인 갤리선의 노에 묶였고, 개신교 국가들의 노력과 네덜란드 제독 미힐 더 라위터르의 도움으로 살아남은 26명이 1676년 2월 11일 풀려났다.",
+        "en": "After the anti-Habsburg Wesselényi conspiracy was crushed in 1671, a harsh Counter-Reformation followed that Protestants call the 'decade of mourning'. On 5 March 1674 more than 300 Protestant ministers and teachers were summoned before a tribunal in Pozsony (Bratislava) on fabricated charges, and 120 were sentenced to death and loss of property. After a year in prison the 70 most steadfast were sent to Naples, where 30 were chained to the oars of Spanish galleys in May 1675; through the efforts of Protestant powers and with the help of the Dutch admiral Michiel de Ruyter, the 26 survivors were freed on 11 February 1676.",
+        "zh-TW": "1671年反哈布斯堡的韋塞萊尼密謀被鎮壓後，接著是基督新教徒稱為「哀悼的十年」的嚴厲反宗教改革。1674年3月5日，三百多名基督新教牧師與教師以捏造的罪名被傳喚到波佐尼（今布拉提斯拉瓦）的法庭，其中120人被判處死刑並沒收財產。坐牢一年後，最堅定的70人被押往拿坡里，1675年5月其中30人被鎖在西班牙槳帆船的划槳座上；在各基督新教國家的奔走與荷蘭海軍將領德·魯伊特的協助下，倖存的26人於1676年2月11日獲釋。"
+      },
+      "sources": [
+        10,
+        5,
+        4
+      ]
+    },
+    {
+      "year": "1781–1791",
+      "from": 1781,
+      "to": 1791,
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "요제프 2세의 관용 칙령과 1791년 법",
+        "en": "Joseph II's Patent of Toleration and the laws of 1791",
+        "zh-TW": "約瑟夫二世的寬容特許令與1791年法律"
+      },
+      "text": {
+        "ko": "18세기 대부분 동안 헝가리 개신교인은 2등 시민이었다. 1781년 10월 13일 요제프 2세는 관용 칙령을 내려 합스부르크 영토의 루터교인, 칼뱅파, 정교회 신자에게 사적 예배와, 교회 건물처럼 보이지 않는 기도처를 지을 권리를 주었다. 이어 1790~1791년 헝가리 의회가 개신교인의 시민권을 법으로 되돌려 주었다.",
+        "en": "For most of the eighteenth century Hungarian Protestants were second-class citizens. On 13 October 1781 Joseph II issued the Patent of Toleration, which allowed Lutherans, Calvinists and Orthodox Christians in the Habsburg lands private worship and prayer houses that were not to look like churches. The Hungarian Diet of 1790–1791 then restored Protestants' civil rights in law.",
+        "zh-TW": "18世紀大部分時間，匈牙利基督新教徒是二等公民。1781年10月13日，約瑟夫二世頒布寬容特許令，允許哈布斯堡領地內的路德宗、喀爾文派與東正教信徒進行私人禮拜，並建造外觀不得像教堂的禱告所。隨後1790至1791年的匈牙利議會以法律恢復了基督新教徒的公民權利。"
+      },
+      "sources": [
+        11,
+        3,
+        4,
+        5
+      ],
+      "image": {
+        "file": "File:Patent of Tolerance 13.10.1781 p1.jpg",
+        "alt": {
+          "ko": "1781년 관용 칙령의 첫 쪽(슬로베니아 국립문서보관소 소장본)",
+          "en": "First page of the 1781 Patent of Toleration (copy in the Archives of the Republic of Slovenia)",
+          "zh-TW": "1781年寬容特許令首頁（斯洛維尼亞共和國檔案館藏本）"
+        },
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Patent_of_Tolerance_13.10.1781_p1.jpg/960px-Patent_of_Tolerance_13.10.1781_p1.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Patent_of_Tolerance_13.10.1781_p1.jpg",
+        "width": 640,
+        "height": 1059,
+        "author": "Joseph II, Holy Roman Emperor",
+        "license": "Public domain"
+      }
+    },
+    {
+      "year": "1848",
+      "from": 1848,
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "1848년 법 제20조: 공인 종교의 평등",
+        "en": "Act XX of 1848: equality of the received religions",
+        "zh-TW": "1848年第二十號法：公認宗教一律平等"
+      },
+      "text": {
+        "ko": "1848년 혁명기의 4월 법 가운데 제20조는 나라 안의 모든 공인 종교 사이에 차별 없는 '완전한 평등과 상호성'을 선언하고, 공인 교단의 교회와 학교 비용을 국가 재정에서 대기로 했다. 개신교인의 완전한 법적 해방은 1867년 오스트리아-헝가리 대타협 뒤에 이루어졌고, 이 타협이 정한 국가와 교회의 관계는 제2차 세계대전 끝까지 이어졌다.",
+        "en": "Among the April Laws of the 1848 revolution, Act XX declared 'perfect equality and reciprocity', without distinction, among all the lawfully received religions of the country and provided that the church and school needs of the received denominations be met from state funds. Protestants' full legal emancipation came after the Austro-Hungarian Compromise of 1867, which set church–state relations until the end of the Second World War.",
+        "zh-TW": "1848年革命時期的〈四月法〉中，第二十號法宣告國內所有合法公認宗教之間「完全平等與相互對等」、不得有所差別，並規定公認教派的教會與學校需要由國家公帑支應。基督新教徒在法律上的完全解放，則是在1867年奧匈妥協之後實現；這次妥協所定的政教關係一直延續到第二次世界大戰結束。"
+      },
+      "sources": [
+        12,
+        1,
+        3,
+        4
+      ]
+    },
+    {
+      "year": "1881",
+      "from": 1881,
+      "tags": [
+        "founding",
+        "split_union"
+      ],
+      "title": {
+        "ko": "데브레첸 총회와 하나가 된 개혁교회",
+        "en": "The Debrecen synod unites the Reformed Church",
+        "zh-TW": "德布勒森總會與改革宗教會的合一"
+      },
+      "text": {
+        "ko": "1881년 헝가리의 네 개혁교회 교구와 트란실바니아 개혁교회가 데브레첸에서 연합 총회를 열어 교회 헌법의 기초를 놓았고, 이것이 오늘날 헝가리 개혁교회의 출발로 여겨진다. 헝가리 개혁교회는 감독(주교) 직을 두되 위계가 아닌 행정 권한만 주며, 성직자와 평신도가 같은 수로 구성되는 총회가 최고 기관이다.",
+        "en": "In 1881 the four Reformed church districts of Hungary and the Transylvanian Reformed Church held a united synod in Debrecen that laid the foundation of the church's constitution, and it is regarded as the birth of the modern Reformed Church in Hungary. The church keeps the office of bishop with administrative rather than hierarchical authority, and its highest body is a general synod made up equally of clergy and lay members.",
+        "zh-TW": "1881年，匈牙利的四個改革宗教區與外西凡尼亞改革宗教會在德布勒森召開聯合總會，奠定了教會憲章的基礎，被視為現代匈牙利改革宗教會的誕生。該教會保留主教職，但只賦予行政而非階層權力；最高機構是由神職人員與平信徒各占一半組成的總會。"
+      },
+      "sources": [
+        3,
+        4
+      ]
+    },
+    {
+      "year": "1920",
+      "from": 1920,
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "트리아농 조약과 국경 밖에 남은 교회들",
+        "en": "The Treaty of Trianon and churches left across the border",
+        "zh-TW": "《特里亞農條約》與留在國界外的教會"
+      },
+      "text": {
+        "ko": "1920년 트리아농 조약으로 많은 헝가리인과 개혁교회·루터교 회중이 이웃 나라에 속하게 됐다. 헝가리 루터교회에 따르면 교인의 약 50%가 잃은 영토에 살고 있었다. 헝가리 개혁교회는 지금도 이웃 나라의 헝가리계 개혁교회들과 긴밀한 관계를 이어 가고 있다.",
+        "en": "The Treaty of Trianon in 1920 placed many Hungarians, and many Reformed and Lutheran congregations, in neighbouring countries. According to the Lutheran church, about 50 percent of its members lived in the lost territories. The Reformed Church in Hungary still keeps close ties with the Hungarian Reformed churches of the neighbouring countries.",
+        "zh-TW": "1920年的《特里亞農條約》使許多匈牙利人以及許多改革宗與路德宗會眾歸屬鄰國。據匈牙利路德宗教會表示，約50%的信徒住在割讓的領土上。匈牙利改革宗教會至今仍與鄰國的匈牙利裔改革宗教會保持密切關係。"
+      },
+      "sources": [
+        3,
+        5,
+        4
+      ]
+    },
+    {
+      "year": "1948–1989",
+      "from": 1948,
+      "to": 1989,
+      "tags": [
+        "persecution",
+        "politics"
+      ],
+      "title": {
+        "ko": "공산 정권 아래의 교회와 오르다시 주교",
+        "en": "The churches under Communism and Bishop Ordass",
+        "zh-TW": "共產政權下的教會與奧爾達什主教"
+      },
+      "text": {
+        "ko": "1948년 10월 7일 라코시 마차시 정권은 개혁교회에 교회의 활동과 인사를 비밀경찰과 공산당 아래 두는 협정에 서명하게 했고, 교회 학교는 국유화되고 재산은 몰수됐다. 교회 학교 국유화에 반대한 루터교 주교 오르다시 러요시는 1948년 여론 재판으로 유죄 판결을 받아 20개월을 갇혔고, 1956년 복직했다가 1958년 다시 쫓겨나 1978년 죽을 때까지 강제 은퇴 상태로 지냈다. 개혁교회는 개인들의 저항이 있었지만 교회 전체로는 당국과 협력하며 1989년까지 살아남았다고 스스로 설명한다.",
+        "en": "On 7 October 1948 Mátyás Rákosi's government made the Reformed Church sign an agreement placing its work and personnel under the secret police and the Communist Party; church schools were nationalised and church property confiscated. The Lutheran bishop Lajos Ordass, who opposed the nationalisation of church schools, was convicted in a show trial in 1948 and jailed for 20 months; reinstated in 1956, he was removed again in 1958 and lived in forced retirement until his death in 1978. The Reformed Church itself says that individuals resisted, but the church mostly survived until 1989 by cooperating with the authorities.",
+        "zh-TW": "1948年10月7日，拉科西·馬加什政府迫使改革宗教會簽署協議，將教會的工作與人事置於秘密警察和共產黨之下；教會學校被收歸國有，教會財產遭到沒收。反對教會學校國有化的路德宗主教奧爾達什·拉約什，於1948年在公審中被定罪，入獄20個月；1956年復職，1958年再度被撤職，直到1978年去世都處於被迫退休狀態。改革宗教會自述，當時雖有個人勇敢抵抗，但教會整體主要靠與當局合作才存續到1989年。"
+      },
+      "sources": [
+        3,
+        1,
+        13,
+        14,
+        4
+      ]
+    },
+    {
+      "year": "1990–2014",
+      "from": 1990,
+      "to": 2014,
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "1990년 종교 자유법과 2011년 종교법",
+        "en": "The 1990 religious freedom law and the 2011 church law",
+        "zh-TW": "1990年宗教自由法與2011年宗教法"
+      },
+      "text": {
+        "ko": "체제 전환 뒤 1990년 의회는 '양심과 종교의 자유 및 교회에 관한 법'을 제정했고 많은 교회 재산이 반환됐다. 2011년 제정된 법률 제206호(CCVI)는 이를 대신해 등급제를 다시 도입했고, 1990년 이후 등록된 많은 교회가 교회 지위를 잃었다. 2014년 유럽인권재판소는 이 법이 종교의 자유를 침해했다고 판결했다.",
+        "en": "After the change of system, Parliament passed the 1990 Act on Freedom of Conscience and Religion and the Churches, and many church properties were returned. Act CCVI of 2011 replaced it and brought back a tiered classification, under which many churches registered since 1990 lost their church status. In 2014 the European Court of Human Rights ruled that the law violated freedom of religion.",
+        "zh-TW": "體制轉型後，國會於1990年通過《良心與宗教自由及教會法》，許多教會財產獲得歸還。2011年的第CCVI號法取而代之，重新引入分級制度，1990年以後登記的許多教會因此失去教會地位。2014年，歐洲人權法院裁定該法侵害宗教自由。"
+      },
+      "sources": [
+        1,
+        4,
+        15
+      ]
+    },
+    {
+      "year": "2009",
+      "from": 2009,
+      "tags": [
+        "split_union"
+      ],
+      "title": {
+        "ko": "국경을 넘은 헝가리 개혁교회 연합",
+        "en": "A Hungarian Reformed Church across borders",
+        "zh-TW": "跨越國界的匈牙利改革宗教會聯合"
+      },
+      "text": {
+        "ko": "2009년 5월 22일 데브레첸에서 열린 창립 총회는 헝가리와 이웃 나라에 있는 헝가리계 개혁교회들이 함께하는 '헝가리 개혁교회'를 세웠다. 1881년 총회가 열렸던 같은 도시에서, 트리아농 조약 이후 나뉜 교회들이 하나의 연합체를 이룬 것이다.",
+        "en": "On 22 May 2009 a constituting synod in Debrecen established the Hungarian Reformed Church, bringing together the Reformed churches of Hungarians in Hungary and in the neighbouring countries. In the same city as the 1881 synod, churches divided by the Treaty of Trianon formed a single union.",
+        "zh-TW": "2009年5月22日在德布勒森召開的成立總會，建立了涵蓋匈牙利本國與鄰國匈牙利裔改革宗教會的「匈牙利改革宗教會」。在1881年總會召開的同一座城市，因《特里亞農條約》而分隔的教會組成了一個聯合體。"
+      },
+      "sources": [
+        3
+      ]
+    }
+  ],
+  "issues": [
+    {
+      "asOf": "2022",
+      "tags": [
+        "statistics"
+      ],
+      "title": {
+        "ko": "2022년 인구조사: 개혁교회 9.8%, 루터교 1.8%",
+        "en": "2022 census: 9.8% Reformed, 1.8% Lutheran",
+        "zh-TW": "2022年人口普查：改革宗9.8%、路德宗1.8%"
+      },
+      "text": {
+        "ko": "중앙통계청(KSH)의 2022년 인구조사에서 종교 질문은 선택 사항이었고 인구의 60%가 답했다. 응답자 가운데 가톨릭은 50%, 개혁교회 16%, 루터교 3.1%였고 27%는 종교가 없다고 답했다. 인원으로는 개혁교회 94만 3,982명(전체 인구의 9.8%), 루터교 17만 6,503명(1.8%)으로, 2001년의 약 160만 명과 30만 명에서 크게 줄었다. 교회가 세계교회협의회에 낸 숫자는 개혁교회 교인 62만 명(회중 1,230곳), 루터교 30만 5,000명이다.",
+        "en": "In the 2022 census of the Hungarian Central Statistical Office (KSH) the religion question was voluntary and 60% of the population answered. Of those who answered, 50% were Catholic, 16% Reformed and 3.1% Lutheran, and 27% said they were not religious. In numbers, 943,982 people declared themselves Reformed (9.8% of the whole population) and 176,503 Lutheran (1.8%), down from about 1.6 million and 300,000 in 2001. The churches' own figures on the World Council of Churches pages are 620,000 Reformed members in 1,230 congregations and 305,000 Lutherans.",
+        "zh-TW": "在匈牙利中央統計局（KSH）2022年的人口普查中，宗教問題為自由作答，有60%的人口回答。作答者中天主教占50%、改革宗16%、路德宗3.1%，另有27%表示沒有宗教信仰。以人數計，自認為改革宗的有943,982人（占總人口9.8%），路德宗176,503人（1.8%），比2001年的約160萬人和30萬人大幅減少。教會在世界基督教協進會頁面上提供的數字，則為改革宗成員62萬人、1,230個會眾，路德宗30萬5千人。"
+      },
+      "sources": [
+        16,
+        1,
+        17,
+        4,
+        5
+      ]
+    },
+    {
+      "asOf": "2022",
+      "tags": [
+        "statistics",
+        "revival"
+      ],
+      "title": {
+        "ko": "늘어난 은사주의 교회 '믿음의 회중'",
+        "en": "Growth of the charismatic Faith Church",
+        "zh-TW": "成長中的靈恩派「信心會眾」"
+      },
+      "text": {
+        "ko": "1979년 너메트 샨도르가 부다외르시의 다섯 명 기도 모임으로 시작한 오순절·은사주의 교회 '믿음의 회중'(히트 귀레케제테)은 인구조사에서 가장 빠르게 늘어난 집단 가운데 하나다. 2022년 2만 2,647명이 교인이라고 답해, 2001년의 3,708명에서 약 여섯 배가 됐다(2001년에는 교회가 신자들에게 답하지 말라고 했다고 한다). 교회는 교인 명부를 두지 않아 정확한 교인 수는 알 수 없다.",
+        "en": "The Pentecostal-charismatic Faith Church (Hit Gyülekezete), which Sándor Németh began in 1979 as a five-person prayer group in Budaörs, is one of the fastest-growing groups in the census. In 2022, 22,647 people declared themselves members, about six times the 3,708 of 2001 (when the church reportedly asked followers not to answer). The church keeps no membership register, so its exact size is not known.",
+        "zh-TW": "由內梅特·山多爾於1979年在布達厄爾什以五人禱告小組開始的五旬節－靈恩派教會「信心會眾」（Hit Gyülekezete），是普查中成長最快的群體之一。2022年有22,647人表明為其成員，約為2001年3,708人的六倍（據稱當年教會要求信徒不要作答）。該教會不設成員名冊，確切人數無從得知。"
+      },
+      "sources": [
+        19,
+        17
+      ]
+    },
+    {
+      "asOf": "2023",
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "4등급으로 나뉜 종교 단체",
+        "en": "A four-tier system of religious communities",
+        "zh-TW": "分為四級的宗教團體制度"
+      },
+      "text": {
+        "ko": "미국 국무부 보고서에 따르면, 2011년 종교법은 2019년 개정 이후 종교 공동체를 '공인 교회', '등록 교회', '명부 교회', '종교 단체'의 4등급으로 나눈다. 가장 높은 공인 교회 지위는 가톨릭교회와 여러 개신교·정교회 교단, 유대교 세 단체 등 32곳이 가지고 있다. 2014년 유럽인권재판소 판결에 따라 정부는 지위를 잃은 교회들과 지위 회복과 손해 배상을 합의해야 하며, 헝가리 시민자유연합이 그 이행을 지켜보고 있다.",
+        "en": "According to the US State Department, since a 2019 amendment the 2011 religion law sorts religious communities into four tiers: established churches, registered churches, listed churches and religious associations. Thirty-two churches hold the top status of established church, among them the Catholic Church, several Protestant and Orthodox denominations and three Jewish groups. After the 2014 European Court of Human Rights ruling, the government is required to agree with the deregistered churches on their status and compensation, and the Hungarian Civil Liberties Union monitors how this is carried out.",
+        "zh-TW": "據美國國務院報告，2011年的宗教法經2019年修正後，將宗教團體分為四級：公認教會、登記教會、列名教會與宗教協會。最高一級的公認教會共有32個，包括天主教會、多個基督新教與東正教宗派及三個猶太團體。依2014年歐洲人權法院的判決，政府須與被取消登記的教會就恢復地位與損害賠償達成協議，匈牙利公民自由聯盟則持續監督其執行情況。"
+      },
+      "sources": [
+        15
+      ]
+    },
+    {
+      "asOf": "2023",
+      "tags": [
+        "politics",
+        "social"
+      ],
+      "title": {
+        "ko": "헝가리 복음 형제단(MET)과 세무 분쟁",
+        "en": "The Hungarian Evangelical Fellowship and its tax dispute",
+        "zh-TW": "匈牙利福音弟兄會（MET）的稅務爭議"
+      },
+      "text": {
+        "ko": "이바니 가보르가 이끄는 헝가리 복음 형제단(MET)은 2011년 법으로 교회 지위를 잃었고, 2022년 '등록 교회'로 재분류돼 이 등급의 유일한 교회가 됐다. 미국 국무부에 따르면 2023년 9월 국세청은 연체료와 다른 부채를 이유로 국가가 MET와 그 자선 단체 '오털롬'에 지급해야 할 약 3억 8,400만 포린트(약 110만 달러)를 보류했고, 이 때문에 약 1,000명의 직원이 급여를 받지 못했다. 이바니는 정부가 권력에 맞선 자신들을 벌하고 있다고 말했다.",
+        "en": "The Hungarian Evangelical Fellowship (MET), led by Gábor Iványi, lost its church status under the 2011 law and in 2022 was reclassified as a registered church, the only one in that tier. According to the US State Department, in September 2023 the tax authority withheld nearly 384 million forints (about USD 1.1 million) that the state owed MET and its Oltalom Charity Association, citing late-payment penalties and other debts, leaving about 1,000 employees unpaid. Iványi said the government was punishing his organisations for standing up to those in power.",
+        "zh-TW": "由伊萬尼·加博爾領導的匈牙利福音弟兄會（MET）因2011年的法律失去教會地位，2022年被重新歸類為「登記教會」，是此一級別中唯一的教會。據美國國務院報告，2023年9月稅務機關以滯納金及其他債務為由，扣留國家應付給MET及其「庇護」（Oltalom）慈善協會的近3億8,400萬福林（約110萬美元），使約1,000名員工領不到薪水。伊萬尼表示，政府是在懲罰他們敢於對抗掌權者。"
+      },
+      "sources": [
+        15
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "Protestantism in Hungary",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Protestantism_in_Hungary",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 2,
+      "title": "Reformation in the Kingdom of Hungary",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Reformation_in_the_Kingdom_of_Hungary",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 3,
+      "title": "Reformed Church in Hungary",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Reformed_Church_in_Hungary",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 4,
+      "title": "Reformed Church in Hungary",
+      "publisher": "World Council of Churches",
+      "url": "https://www.oikoumene.org/member-churches/reformed-church-in-hungary",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 5,
+      "title": "Evangelical Lutheran Church in Hungary",
+      "publisher": "World Council of Churches",
+      "url": "https://www.oikoumene.org/member-churches/evangelical-lutheran-church-in-hungary",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 6,
+      "title": "From the Reformed College to the University of Debrecen",
+      "publisher": "University of Debrecen",
+      "url": "https://unideb.hu/en/reformed-college-university-debrecen",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 7,
+      "title": "The Calvinist Rome: The Protestant Reformation in Debrecen",
+      "publisher": "Debrecen In Your Pocket",
+      "url": "https://www.inyourpocket.com/Debrecen/the-calvinist-rome-the-protestant-reformation-in_75609f",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 8,
+      "title": "Edict of Torda",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Edict_of_Torda",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 9,
+      "title": "Vizsoly Bible",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Vizsoly_Bible",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 10,
+      "title": "Books of the Galley-Slave Preachers in Debrecen",
+      "publisher": "REAL repository, Library and Information Centre of the Hungarian Academy of Sciences (2026)",
+      "url": "https://real.mtak.hu/246624/1/Booksofthegalley-slavepreachersinDebrecen.pdf",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 11,
+      "title": "Patent of Toleration",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Patent_of_Toleration",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 12,
+      "title": "1848. évi XX. törvénycikk",
+      "publisher": "Ezer év törvényei, Wolters Kluwer Jogtár",
+      "url": "https://net.jogtar.hu/ezer-ev-torveny?docid=84800020.TV",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 13,
+      "title": "Religion: Bishop Without a Church",
+      "publisher": "TIME (7 July 1958)",
+      "url": "https://time.com/archive/6801021/religion-bishop-without-a-church/",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 14,
+      "title": "Lajos Ordass",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Lajos_Ordass",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 15,
+      "title": "2023 Report on International Religious Freedom: Hungary",
+      "publisher": "US Department of State (via ecoi.net)",
+      "url": "https://www.ecoi.net/en/document/2111879.html",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 16,
+      "title": "Népszámlálás 2022 – Végleges adatok: A népesség főbb jellemzői",
+      "publisher": "Központi Statisztikai Hivatal (KSH, Hungarian Central Statistical Office)",
+      "url": "https://nepszamlalas2022.ksh.hu/eredmenyek/vegleges-adatok/kiadvany/assets/nepszamlalas2022-vegleges-adatok.pdf",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 17,
+      "title": "Megduplázódott a muszlimok száma Magyarországon az elmúlt húsz évben, miközben feleződött a katolikusoké",
+      "publisher": "Telex (Weiler Vilmos, 26 September 2023)",
+      "url": "https://telex.hu/belfold/2023/09/26/ksh-nepszamlalas-vallasok-katolikus-reformatus-muszlim-hit-gyulekezete",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 18,
+      "title": "The Vizsoly Bible",
+      "publisher": "Petőfi Literary Museum, on Google Arts & Culture",
+      "url": "https://artsandculture.google.com/asset/the-vizsoly-bible-unknown/MgFsR6u7XYRA8g",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 19,
+      "title": "Hit Gyülekezete",
+      "publisher": "Wikipedia (magyar)",
+      "url": "https://hu.wikipedia.org/wiki/Hit_Gy%C3%BClekezete",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

@@ -1,0 +1,628 @@
+{
+  "country": "cz",
+  "status": "published",
+  "updated": "2026-12-09",
+  "firstYear": 1575,
+  "title": {
+    "ko": "체코 개신교 역사",
+    "en": "Protestant history of Czechia",
+    "zh-TW": "捷克基督新教歷史"
+  },
+  "summary": {
+    "ko": "1415년 얀 후스의 화형과 형제단, 크랄리체 성경부터 빌라호라 전투 뒤의 재가톨릭화, 1781년 관용령, 1918년 체코 형제 복음교회, 공산 시대를 거쳐 인구의 1%도 안 되는 오늘의 개신교까지 체코 개신교의 흐름을 정리했다.",
+    "en": "Czech Protestant history: Jan Hus (1415), the Unity of the Brethren and the Kralice Bible, re-Catholicisation after White Mountain, the 1781 Patent of Toleration, the 1918 Evangelical Church of Czech Brethren, communism and today's small minority.",
+    "zh-TW": "從1415年胡斯殉道、弟兄合一會與克拉利采聖經，到白山戰役後的天主教化、1781年寬容令、1918年捷克弟兄福音教會、共產時期，以及今天不到人口1%的基督新教，整理捷克基督新教的發展。"
+  },
+  "overview": {
+    "ko": [
+      "체코 땅의 개신교는 루터보다 100년 앞선 얀 후스에게서 뿌리를 찾는다. 1415년 후스가 콘스탄츠에서 화형당한 뒤 그의 추종자들은 로마 교회와 갈라섰고, 평신도도 빵과 포도주를 함께 받는 우트라키스트(성배파) 교회가 1436년 공식 인정을 받아 1620년까지 보헤미아의 주요 교회가 되었다. 1457년에는 후스파 가운데서 형제단(Unitas Fratrum)이 따로 섰고, 형제단은 원어에서 옮긴 크랄리체 성경(1579~1593)으로 체코어의 고전을 남겼다. 1575년 체코 신앙고백과 1609년 루돌프 2세의 칙서로 비가톨릭 교회들은 종교의 자유를 얻었고, 17세기 초에는 주민 대다수가 개신교인이었다.",
+      "1620년 빌라호라(백산) 전투에서 신분들의 봉기가 진압되자 합스부르크 왕가는 가톨릭을 유일한 신앙으로 정했다. 개신교인은 개종하거나 망명해야 했고, 형제단의 마지막 주교 코메니우스도 망명지에서 생을 마쳤다. 모라비아 출신 망명자들은 1722년 작센에 헤른후트를 세워 형제단을 되살렸고, 이는 세계 모라비아 교회의 출발점이 되었다. 고향에 남아 숨어 지내던 개신교인들은 1781년 요제프 2세의 관용령으로 루터파 또는 개혁파 교회로 다시 모일 수 있었고, 1861년과 1867년에 법적 평등과 종교 자유를 얻었다.",
+      "체코슬로바키아가 독립한 1918년 루터파와 개혁파는 체코 형제 복음교회로 합쳐 후스와 형제단의 전통을 잇는다고 밝혔다. 공산 시대(1948~1989)에 이 교회는 비가톨릭 교회 가운데 정권에 가장 강하게 맞선 교회로 꼽혔고, 국가 동의를 빼앗긴 목회자들이 77 헌장에 서명했다. 1989년 이후 종교 자유는 회복되었지만 교인 수는 계속 줄었다. 2021년 인구조사에서 국민의 절반 가까이가 종교가 없다고 답했고, 개신교 계열 교회에 속한다고 답한 사람은 인구의 1%에 못 미친다."
+    ],
+    "en": [
+      "Protestantism in the Czech lands traces its roots to Jan Hus, a century before Luther. After Hus was burned at Constance in 1415 his followers broke with Rome, and the Utraquist church, which gave lay people both the bread and the wine, was officially accepted in 1436 and remained the main church of Bohemia until 1620. In 1457 the Unity of the Brethren (Unitas Fratrum) formed out of the Hussite movement, and its Kralice Bible (1579–1593), translated from the original languages, became a classic of the Czech language. The Czech Confession of 1575 and Rudolf II's Letter of Majesty of 1609 gave the non-Catholic churches religious freedom, and in the early seventeenth century most of the population was Protestant.",
+      "When the estates' revolt was crushed at the Battle of White Mountain in 1620, the Habsburgs made Catholicism the only permitted faith. Protestants had to convert or leave; Comenius, the last bishop of the Unity, died in exile. Refugees from Moravia founded Herrnhut in Saxony in 1722 and revived the Unity there, the beginning of the worldwide Moravian Church. The secret Protestants who stayed at home were able to gather again in Lutheran or Reformed congregations after Joseph II's Patent of Toleration of 1781, and gained legal equality and religious freedom in 1861 and 1867.",
+      "In 1918, the year Czechoslovakia became independent, the Lutherans and the Reformed united as the Evangelical Church of Czech Brethren, presenting it as heir to Hus and the Brethren. Under communism (1948–1989) it was counted the most resistant of the non-Catholic churches, and pastors stripped of their state licences signed Charter 77. Religious freedom returned after 1989, but membership kept falling. In the 2021 census almost half the population said it had no religion, and those naming a Protestant church came to less than 1% of the population."
+    ],
+    "zh-TW": [
+      "捷克的基督新教把根源追溯到比路德早一百年的胡斯（Jan Hus）。1415年胡斯在康斯坦茨被處火刑後，他的追隨者與羅馬教會決裂；讓平信徒同領餅和杯的聖杯派（Utraquist）教會在1436年獲得正式承認，直到1620年都是波希米亞的主要教會。1457年，弟兄合一會（Unitas Fratrum）從胡斯運動中獨立出來，他們從原文翻譯的克拉利采聖經（1579–1593）成為捷克語的經典。1575年的《捷克信條》與1609年魯道夫二世的《陛下詔書》讓非天主教會得到宗教自由，17世紀初大多數居民都是基督新教徒。",
+      "1620年各等級的起義在白山戰役中被鎮壓後，哈布斯堡王朝規定天主教為唯一合法信仰。基督新教徒必須改宗或離開，弟兄合一會最後一位主教康米紐斯（Comenius）也在流亡中去世。來自摩拉維亞的流亡者在1722年於薩克森建立赫恩胡特（Herrnhut），使弟兄合一會重新興起，成為全球摩拉維亞教會的起點。留在故鄉、暗中守信的基督新教徒，在1781年約瑟夫二世頒布《寬容令》後才得以重新聚集為路德宗或改革宗會眾，並在1861年和1867年取得法律平等與宗教自由。",
+      "1918年捷克斯洛伐克獨立，路德宗與改革宗合併為捷克弟兄福音教會，宣告承接胡斯與弟兄合一會的傳統。共產時期（1948–1989），這個教會被視為非天主教會中最強力抵抗政權的一個，被吊銷國家許可的牧師簽署了《七七憲章》。1989年後宗教自由恢復，但信徒人數持續減少。2021年人口普查中，將近一半國民表示沒有宗教，自認屬於基督新教教會的人不到人口的1%。"
+    ]
+  },
+  "events": [
+    {
+      "year": "1415",
+      "from": 1415,
+      "tags": [
+        "reformation",
+        "persecution"
+      ],
+      "title": {
+        "ko": "얀 후스의 화형",
+        "en": "Jan Hus is burned at Constance",
+        "zh-TW": "胡斯在康斯坦茨殉道"
+      },
+      "text": {
+        "ko": "프라하 베들레헴 예배당의 설교자이자 프라하 대학 학장을 지낸 얀 후스는 위클리프의 영향을 받아 교회 개혁을 촉구하고 면죄부 판매에 반대했다. 안전 통행을 약속받고 콘스탄츠 공의회에 갔으나 투옥되었고, 주장을 철회하지 않아 1415년 7월 6일 화형당했다. 체코 개신교회들은 그를 종교개혁의 뿌리로 여기며, 7월 6일은 오늘날 체코의 공휴일이다.",
+        "en": "Jan Hus, preacher at Prague's Bethlehem Chapel and rector of the university, was influenced by Wycliffe, called for church reform and opposed the sale of indulgences. He went to the Council of Constance under a safe-conduct but was imprisoned and, refusing to recant, was burned at the stake on 6 July 1415. Czech Protestant churches regard him as the root of their reformation, and 6 July is a public holiday in the Czech Republic.",
+        "zh-TW": "胡斯曾任布拉格伯利恆禮拜堂的講道者和布拉格大學校長，受威克里夫影響，呼籲教會改革並反對販賣贖罪券。他持安全通行證前往康斯坦茨大公會議，卻遭監禁，因拒絕撤回主張，於1415年7月6日被處火刑。捷克的基督新教教會視他為宗教改革的根源，7月6日至今是捷克的國定假日。"
+      },
+      "sources": [
+        9,
+        1
+      ],
+      "image": {
+        "file": "File:Burning of jan hus at the stake at council of constance.jpg",
+        "alt": {
+          "ko": "콘스탄츠 공의회에서 화형당하는 얀 후스를 그린 칼 구스타프 헬크비스트의 그림",
+          "en": "Carl Gustaf Hellqvist's painting of Jan Hus being burned at the stake at the Council of Constance",
+          "zh-TW": "瑞典畫家赫爾奎斯特描繪胡斯在康斯坦茨大公會議被處火刑的畫作"
+        },
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Burning_of_jan_hus_at_the_stake_at_council_of_constance.jpg/960px-Burning_of_jan_hus_at_the_stake_at_council_of_constance.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Burning_of_jan_hus_at_the_stake_at_council_of_constance.jpg",
+        "width": 640,
+        "height": 433,
+        "author": "Carl Gustaf Hellqvist",
+        "license": "Public domain"
+      }
+    },
+    {
+      "year": "1419–1436",
+      "from": 1419,
+      "to": 1436,
+      "tags": [
+        "reformation",
+        "politics"
+      ],
+      "title": {
+        "ko": "후스 전쟁과 우트라키스트 교회",
+        "en": "The Hussite Wars and the Utraquist church",
+        "zh-TW": "胡斯戰爭與聖杯派教會"
+      },
+      "text": {
+        "ko": "후스가 처형된 뒤 그의 추종자들은 로마 교회에서 갈라섰고, 1419~1434년 후스 전쟁에서 교황이 일으킨 십자군을 여러 차례 물리쳤다. 1436년 바젤 협약으로 보헤미아에서는 평신도도 빵과 포도주를 함께 받는 양형 영성체가 인정되었고, 이를 따르는 우트라키스트(성배파) 교회는 1620년까지 이어졌다. 반면 타보르파 같은 다른 후스파 분파는 금지되었다.",
+        "en": "After Hus's execution his followers seceded from the Roman church, and in the Hussite Wars of 1419–1434 they defeated a series of papal crusades. The Compacts of Basel of 1436 allowed Bohemia to give communion in both kinds to lay people, and the Utraquist church that followed this practice lasted until 1620, while other Hussite factions such as the Taborites were banned.",
+        "zh-TW": "胡斯被處死後，他的追隨者脫離羅馬教會，並在1419至1434年的胡斯戰爭中多次擊退教宗發動的十字軍。1436年的《巴塞爾協定》准許波希米亞讓平信徒同領餅和杯，奉行此禮的聖杯派教會一直延續到1620年；塔博爾派等其他胡斯派別則遭禁止。"
+      },
+      "sources": [
+        9,
+        2,
+        3
+      ]
+    },
+    {
+      "year": "1457–1467",
+      "from": 1457,
+      "to": 1467,
+      "tags": [
+        "founding"
+      ],
+      "title": {
+        "ko": "쿤발트에서 시작된 형제단",
+        "en": "The Unity of the Brethren begins at Kunvald",
+        "zh-TW": "弟兄合一會在昆瓦爾德成立"
+      },
+      "text": {
+        "ko": "1457년 형제 그레고르가 페트르 헬치츠키의 가르침에 영향을 받은 신자들을 모아 동보헤미아 쿤발트에서 형제단(Jednota bratrská, Unitas Fratrum)을 세웠다. 형제단은 1467년 우트라키스트 교회에서 갈라져 나와 제비뽑기로 자체 사제를 세웠다. 1503년과 1508년 왕의 금령이 내려졌지만 16세기 초 루카스 프라시스키 주교 아래 조직을 다졌고, 이 교회가 오늘날 세계 모라비아 교회의 기원이다.",
+        "en": "In 1457 Brother Gregory gathered believers influenced by the teaching of Petr Chelčický at Kunvald in eastern Bohemia and founded the Unity of the Brethren (Jednota bratrská, Unitas Fratrum). In 1467 the Unity separated from the Utraquists and chose its own priests by lot. Despite royal mandates against it in 1503 and 1508, it consolidated under Bishop Lukáš of Prague in the early sixteenth century; it is the origin of today's worldwide Moravian Church.",
+        "zh-TW": "1457年，格雷戈爾弟兄召聚受謝爾契茨基（Petr Chelčický）教導影響的信徒，在波希米亞東部的昆瓦爾德成立弟兄合一會（Jednota bratrská, Unitas Fratrum）。1467年，合一會脫離聖杯派教會，以抽籤方式選立自己的神職人員。儘管國王在1503年和1508年頒布禁令，合一會在16世紀初於布拉格的路卡斯主教領導下穩固了組織；它就是今天全球摩拉維亞教會的源頭。"
+      },
+      "sources": [
+        5,
+        4,
+        13
+      ]
+    },
+    {
+      "year": "1575–1609",
+      "from": 1575,
+      "to": 1609,
+      "tags": [
+        "politics",
+        "split_union"
+      ],
+      "title": {
+        "ko": "체코 신앙고백과 루돌프 2세의 칙서",
+        "en": "The Czech Confession and the Letter of Majesty",
+        "zh-TW": "《捷克信條》與魯道夫二世的《陛下詔書》"
+      },
+      "text": {
+        "ko": "1575년 우트라키스트와 형제단 등 보헤미아의 비가톨릭 신분들은 함께 '체코 신앙고백'을 마련했다. 1609년 7월 9일 루돌프 2세는 신분의회의 압력 속에 이 고백을 따르는 귀족·도시민·농민 모두에게 종교의 자유를 보장하는 칙서(마예스타트)에 서명했고, 형제단은 우트라키스트 교회와 함께 하나의 성직회의 아래 들어갔다. 세계교회협의회 자료에 따르면 17세기 초 개신교인은 인구의 약 90%였다.",
+        "en": "In 1575 the non-Catholic estates of Bohemia, Utraquists and Brethren together, drew up the Czech Confession. On 9 July 1609, under pressure from the estates, Rudolf II signed the Letter of Majesty guaranteeing religious freedom to nobles, towns and subjects who held to it, and the Brethren joined the Utraquist church under a single consistory. According to the World Council of Churches, Protestants made up about 90% of the population in the early seventeenth century.",
+        "zh-TW": "1575年，聖杯派與弟兄合一會等波希米亞非天主教等級共同擬定《捷克信條》。1609年7月9日，魯道夫二世在等級會議的壓力下簽署《陛下詔書》，保障奉行此信條的貴族、城市與農民享有宗教自由；弟兄合一會也與聖杯派教會一同歸於同一個宗教議會之下。根據普世教會協會的資料，17世紀初基督新教徒約占人口的90%。"
+      },
+      "sources": [
+        8,
+        12,
+        1
+      ],
+      "image": {
+        "file": "File:Národní archiv - Rudolfův majestát, 1609.jpg",
+        "alt": {
+          "ko": "체코 국립문서보관소에 소장된 1609년 루돌프 2세의 칙서 원본",
+          "en": "The original 1609 Letter of Majesty of Rudolf II, held by the Czech National Archives",
+          "zh-TW": "捷克國家檔案館收藏的1609年魯道夫二世《陛下詔書》原件"
+        },
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/N%C3%A1rodn%C3%AD_archiv_-_Rudolf%C5%AFv_majest%C3%A1t%2C_1609.jpg/960px-N%C3%A1rodn%C3%AD_archiv_-_Rudolf%C5%AFv_majest%C3%A1t%2C_1609.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:N%C3%A1rodn%C3%AD_archiv_-_Rudolf%C5%AFv_majest%C3%A1t,_1609.jpg",
+        "width": 640,
+        "height": 533,
+        "author": "Unknown author",
+        "license": "Public domain"
+      }
+    },
+    {
+      "year": "1579–1593",
+      "from": 1579,
+      "to": 1593,
+      "tags": [
+        "bible"
+      ],
+      "title": {
+        "ko": "크랄리체 성경",
+        "en": "The Kralice Bible",
+        "zh-TW": "克拉利采聖經"
+      },
+      "text": {
+        "ko": "형제단은 1578년부터 1620년까지 모라비아 크랄리체 나드 오슬라보우의 요새에 비밀 인쇄소를 두었고, 이곳에서 1579~1593년 여섯 권짜리 성경을 펴냈다. 원어에서 직접 옮긴 첫 체코어 성경으로, 신약은 얀 블라호슬라프가 1564년 그리스어에서 옮긴 번역을 바탕으로 했다. 1613년 판은 고전으로 꼽히며 지금까지 가장 널리 알려진 체코어 성경이고, 재가톨릭화와 망명 시대에 체코어를 지키는 데도 이바지했다.",
+        "en": "From 1578 to 1620 the Brethren kept a secret printing house in the fortress at Kralice nad Oslavou in Moravia, where they published a six-volume Bible between 1579 and 1593. It was the first Czech Bible translated from the original languages, its New Testament built on Jan Blahoslav's 1564 translation from the Greek. The 1613 edition is regarded as the classic and remains the best-known Czech Bible, and its language helped preserve Czech through the Counter-Reformation and exile.",
+        "zh-TW": "1578至1620年間，弟兄合一會在摩拉維亞克拉利采（Kralice nad Oslavou）的城堡裡設有秘密印刷所，並在1579至1593年出版六卷本聖經。這是第一部從原文直接翻譯的捷克語聖經，新約以布拉霍斯拉夫（Jan Blahoslav）1564年從希臘文翻譯的譯本為基礎。1613年版被視為經典，至今仍是最廣為人知的捷克語聖經，在反宗教改革與流亡時期也幫助保存了捷克語。"
+      },
+      "sources": [
+        6,
+        7
+      ],
+      "image": {
+        "file": "File:Bible kralická, 1593.jpg",
+        "alt": {
+          "ko": "즐린 동남모라비아 박물관이 소장한 1593년 크랄리체 성경",
+          "en": "A 1593 volume of the Kralice Bible in the Museum of South-East Moravia in Zlín",
+          "zh-TW": "茲林東南摩拉維亞博物館收藏的1593年克拉利采聖經"
+        },
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Bible_kralick%C3%A1%2C_1593.jpg/960px-Bible_kralick%C3%A1%2C_1593.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Bible_kralick%C3%A1,_1593.jpg",
+        "width": 640,
+        "height": 421,
+        "author": "Muzeum jihovychodni Moravy ve Zline",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    },
+    {
+      "year": "1620–1627",
+      "from": 1620,
+      "to": 1627,
+      "tags": [
+        "persecution",
+        "politics"
+      ],
+      "title": {
+        "ko": "빌라호라 전투와 재가톨릭화",
+        "en": "White Mountain and re-Catholicisation",
+        "zh-TW": "白山戰役與再天主教化"
+      },
+      "text": {
+        "ko": "1618년 프라하 창문 투척 사건으로 시작된 보헤미아 신분들의 봉기는 1620년 빌라호라(백산) 전투에서 진압되었다. 페르디난트 2세는 칙서를 무효로 했고, 1627년 보헤미아에서는 가톨릭이 유일하게 허용된 신앙이 되었다. 개신교인은 개종하거나 나라를 떠나야 했으며, 많은 이들이 망명자(엑술란트)가 되고 남은 이들은 비밀리에 모였으나 대부분 결국 가톨릭으로 개종했다.",
+        "en": "The revolt of the Bohemian estates, begun with the Defenestration of Prague in 1618, was crushed at the Battle of White Mountain in 1620. Ferdinand II annulled the Letter of Majesty, and in 1627 Catholicism became the only permitted faith in Bohemia. Protestants had to convert or leave; many went into exile as 'exulants', while those who stayed met in secret, though most eventually became Catholic.",
+        "zh-TW": "1618年以「布拉格擲窗事件」揭開序幕的波希米亞等級起義，在1620年的白山戰役中被鎮壓。斐迪南二世廢除《陛下詔書》，1627年天主教成為波希米亞唯一准許的信仰。基督新教徒必須改宗或離開，許多人成為流亡者，留下的人暗中聚會，但大多數最終改信天主教。"
+      },
+      "sources": [
+        8,
+        4,
+        5,
+        1
+      ]
+    },
+    {
+      "year": "1627–1670",
+      "from": 1627,
+      "to": 1670,
+      "tags": [
+        "persecution",
+        "social"
+      ],
+      "title": {
+        "ko": "망명지의 코메니우스",
+        "en": "Comenius in exile",
+        "zh-TW": "流亡中的康米紐斯"
+      },
+      "text": {
+        "ko": "형제단 목사 얀 아모스 코메니우스(1592~1670)는 합스부르크의 박해를 피해 1627년 형제단을 이끌고 망명길에 올랐고, 폴란드 레슈노와 스웨덴, 잉글랜드, 헝가리 등지에서 활동했다. 형제단의 마지막 주교였던 그는 『대교수학』과 그림 교과서 『세계도회』(1658)로 '근대 교육의 아버지'로 불린다. 1656년 레슈노의 집과 원고가 불탄 뒤 암스테르담으로 옮겼고, 1670년 세상을 떠나 나아르던에 묻혔다.",
+        "en": "Jan Amos Comenius (1592–1670), a minister of the Brethren, led the Unity into exile in 1627 to escape Habsburg persecution and worked in Leszno in Poland, Sweden, England and Hungary. The last bishop of the Unity, he is called the 'father of modern education' for works such as the Didactica Magna and the picture textbook Orbis Pictus (1658). After his house and manuscripts in Leszno were burned in 1656 he moved to Amsterdam, where he died in 1670; he is buried at Naarden.",
+        "zh-TW": "弟兄合一會牧師康米紐斯（Jan Amos Comenius，1592–1670）為躲避哈布斯堡的迫害，在1627年帶領合一會流亡，先後在波蘭萊什諾、瑞典、英格蘭、匈牙利等地工作。他是合一會最後一位主教，因《大教學論》和圖畫課本《世界圖解》（1658）被稱為「現代教育之父」。1656年他在萊什諾的住所與手稿被焚毀後遷往阿姆斯特丹，1670年在當地去世，葬於納爾登。"
+      },
+      "sources": [
+        10,
+        1
+      ],
+      "image": {
+        "file": "File:Portret van Jan Amos Comenius, SK-A-2161.jpg",
+        "alt": {
+          "ko": "위르겐 오벤스가 그린 얀 아모스 코메니우스의 초상화(암스테르담 국립미술관)",
+          "en": "Portrait of Jan Amos Comenius by Jürgen Ovens (Rijksmuseum, Amsterdam)",
+          "zh-TW": "奧文斯（Jürgen Ovens）所繪的康米紐斯肖像（阿姆斯特丹國家博物館）"
+        },
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Portret_van_Jan_Amos_Comenius%2C_SK-A-2161.jpg/960px-Portret_van_Jan_Amos_Comenius%2C_SK-A-2161.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Portret_van_Jan_Amos_Comenius,_SK-A-2161.jpg",
+        "width": 640,
+        "height": 738,
+        "author": "Rijksmuseum",
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+      }
+    },
+    {
+      "year": "1722–1727",
+      "from": 1722,
+      "to": 1727,
+      "tags": [
+        "founding",
+        "mission"
+      ],
+      "title": {
+        "ko": "모라비아 망명자들의 헤른후트",
+        "en": "Moravian refugees found Herrnhut",
+        "zh-TW": "摩拉維亞流亡者建立赫恩胡特"
+      },
+      "text": {
+        "ko": "1722년 크리스티안 다비트가 이끈 모라비아 출신 개신교 피난민들이 작센 오버라우지츠의 친첸도르프 백작 영지에 정착해 헤른후트(체코어 오흐라노프)를 세웠다. 1727년 8월 13일 성찬 예배를 계기로 공동체가 하나가 되면서 형제단은 '갱신된 형제단'(모라비아 교회)으로 다시 일어섰고, 1732년 카리브해 세인트토머스섬으로 첫 선교사를 보냈다. 코메니우스의 손자 다니엘 에른스트 야블론스키는 이 교회의 주교직 계승을 잇는 고리로 여겨진다.",
+        "en": "In 1722 Protestant refugees from Moravia led by Christian David settled on Count Zinzendorf's estate in Upper Lusatia, Saxony, and founded Herrnhut (Ochranov in Czech). After a communion service on 13 August 1727 drew the community together, the Unity rose again as the Renewed Unity, or Moravian Church, which sent its first missionaries to St Thomas in the Caribbean in 1732. Comenius's grandson Daniel Ernst Jablonski is counted as the link in the church's episcopal succession.",
+        "zh-TW": "1722年，由克里斯蒂安·大衛（Christian David）帶領的摩拉維亞基督新教難民，定居在薩克森上盧薩蒂亞的親岑多夫伯爵領地，建立赫恩胡特（捷克語Ochranov）。1727年8月13日的聖餐禮拜使群體合而為一，弟兄合一會以「更新的合一會」（摩拉維亞教會）重新興起，並在1732年派出首批宣教士前往加勒比海的聖托馬斯島。康米紐斯的孫子雅布隆斯基（Daniel Ernst Jablonski）被視為這個教會主教傳承的連結。"
+      },
+      "sources": [
+        5,
+        4,
+        10
+      ]
+    },
+    {
+      "year": "1781",
+      "from": 1781,
+      "tags": [
+        "politics",
+        "founding"
+      ],
+      "title": {
+        "ko": "요제프 2세의 관용령",
+        "en": "Joseph II's Patent of Toleration",
+        "zh-TW": "約瑟夫二世的《寬容令》"
+      },
+      "text": {
+        "ko": "1781년 10월 13일 요제프 2세가 반포한 관용령으로 루터파(아우크스부르크 신앙고백)와 개혁파(헬베티아 신앙고백), 정교회가 허용되면서 150년 넘게 이어진 탄압이 끝났다. 숨어 지내던 개신교인 약 7만 명이 두 개신교회에 등록했고, 형제단은 독립 교회로 되살아날 수 없어 둘 중 한 교회에 들어가야 했다. 예배당은 큰길에 지을 수 없고 탑과 종을 둘 수 없었으며, 가톨릭에서 옮기려면 6주간 가톨릭 사제의 교육을 받아야 했다.",
+        "en": "Joseph II's Patent of Toleration of 13 October 1781 permitted the Lutheran (Augsburg), Reformed (Helvetic) and Orthodox confessions, ending more than 150 years of repression. About 70,000 hidden Protestants registered with the two Protestant churches; the Brethren could not revive their own church and had to join one of the two. Prayer houses could not stand on main streets or have towers or bells, and converts from Catholicism had to take a six-week course with a Catholic priest.",
+        "zh-TW": "1781年10月13日，約瑟夫二世頒布《寬容令》，准許路德宗（奧斯堡信條）、改革宗（海爾維第信條）與東正教，結束了長達150多年的壓迫。約7萬名隱藏的基督新教徒登記加入兩個新教教會；弟兄合一會無法以獨立教會復興，只能加入兩者之一。禮拜堂不得建在大街上，不得有塔樓和鐘，從天主教轉入者還須接受天主教神父為期六週的教導。"
+      },
+      "sources": [
+        11,
+        12,
+        3,
+        1
+      ]
+    },
+    {
+      "year": "1861–1880",
+      "from": 1861,
+      "to": 1880,
+      "tags": [
+        "politics",
+        "founding"
+      ],
+      "title": {
+        "ko": "개신교 특허령과 형제단의 귀환",
+        "en": "The Protestant Patent and the Brethren's return",
+        "zh-TW": "《新教特許令》與弟兄合一會歸來"
+      },
+      "text": {
+        "ko": "1861년 개신교 특허령으로 개신교인은 가톨릭과 법적으로 동등한 지위를 얻었고, 1867년 12월 헌법으로 완전한 종교 자유가 보장되었다. 헤른후트에서 다시 일어선 형제단(모라비아 교회)도 체코 땅으로 돌아와 1870년 포트슈테인에 첫 회중을 세웠고, 1880년 국가 승인을 받았다.",
+        "en": "The Protestant Patent of 1861 gave Protestants legal equality with Catholics, and the December Constitution of 1867 brought full religious freedom. The Unity renewed at Herrnhut (the Moravian Church) also returned to the Czech lands, founding its first congregation at Potštejn in 1870 and gaining state recognition in 1880.",
+        "zh-TW": "1861年的《新教特許令》使基督新教徒在法律上與天主教徒平等，1867年的《十二月憲法》則保障了完全的宗教自由。在赫恩胡特重新興起的弟兄合一會（摩拉維亞教會）也回到捷克，1870年在波特什坦（Potštejn）建立第一個會眾，1880年獲得國家承認。"
+      },
+      "sources": [
+        11,
+        13,
+        5
+      ]
+    },
+    {
+      "year": "1918",
+      "from": 1918,
+      "tags": [
+        "founding",
+        "split_union"
+      ],
+      "title": {
+        "ko": "체코 형제 복음교회의 탄생",
+        "en": "The Evangelical Church of Czech Brethren is formed",
+        "zh-TW": "捷克弟兄福音教會成立"
+      },
+      "text": {
+        "ko": "체코슬로바키아 독립 직후인 1918년 12월 17~18일 프라하 총회에서 보헤미아·모라비아·실레지아의 루터파와 개혁파 교회가 합쳐 체코 형제 복음교회(ČCE)를 세우고 후스와 형제단의 전통을 잇는다고 밝혔다. 연합 당시 교인은 약 16만 명(루터파 3만 4천, 개혁파 12만 6천 명)이었으나, 가톨릭을 떠난 이들이 옮겨 오면서 10년 만에 25만 명 가까이로 늘었다(인구조사로는 1921년 23만 1199명, 1930년 29만 994명). 1920년에는 가톨릭에서 갈라져 나온 체코슬로바키아 교회(오늘날 체코슬로바키아 후스파 교회)가 따로 세워졌다.",
+        "en": "Shortly after Czechoslovakia's independence, a general assembly in Prague on 17–18 December 1918 united the Lutheran and Reformed churches of Bohemia, Moravia and Silesia as the Evangelical Church of Czech Brethren (ČCE), which declared itself heir to Hus and the Brethren. It began with about 160,000 members (34,000 Lutheran and 126,000 Reformed) and, as people leaving the Catholic Church joined, grew to nearly 250,000 within ten years (the census counted 231,199 in 1921 and 290,994 in 1930). In 1920 the separate Czechoslovak Church, today's Czechoslovak Hussite Church, broke away from Rome.",
+        "zh-TW": "捷克斯洛伐克獨立後不久，1918年12月17至18日在布拉格召開的大會上，波希米亞、摩拉維亞與西里西亞的路德宗和改革宗教會合併為捷克弟兄福音教會（ČCE），宣告承接胡斯與弟兄合一會的傳統。合併時約有16萬名信徒（路德宗3.4萬、改革宗12.6萬），隨著脫離天主教的人陸續加入，十年內增至將近25萬人（人口普查1921年為231,199人，1930年為290,994人）。1920年，另有從天主教分出的捷克斯洛伐克教會（今捷克斯洛伐克胡斯教會）成立。"
+      },
+      "sources": [
+        12,
+        14,
+        17,
+        2
+      ]
+    },
+    {
+      "year": "1948–1989",
+      "from": 1948,
+      "to": 1989,
+      "tags": [
+        "persecution",
+        "politics"
+      ],
+      "title": {
+        "ko": "공산 정권 아래의 교회와 77 헌장",
+        "en": "The church under communism and Charter 77",
+        "zh-TW": "共產政權下的教會與《七七憲章》"
+      },
+      "text": {
+        "ko": "1948년 공산당 집권 뒤 목회자는 국가 동의가 있어야 사역할 수 있었고, 국가보안부(StB)는 체코 형제 복음교회 안의 저항 흐름인 '새 방향(Nová orientace)'을 감시하며 교회 지도부에 협력자를 심었다. 동의를 빼앗긴 목회자들은 화부나 노동자로 일했으며, 1977년 77 헌장에는 동의를 잃은 목회자 6명이 서명했고 이후 현직 목회자 11명과 평신도 3명이 더했다. 교회 자체 집계로 교인은 1950년 약 40만 명에서 1989년 약 21만 명으로 줄었다.",
+        "en": "After the communists took power in 1948, pastors needed state consent to serve, and the secret police (StB) watched the 'New Orientation', a current of resistance within the Evangelical Church of Czech Brethren, and placed collaborators in the church's leadership. Pastors stripped of consent worked as stokers or labourers; six of them signed Charter 77 in 1977, later joined by eleven serving pastors and three lay members. By the church's own count, membership fell from about 400,000 in 1950 to about 210,000 in 1989.",
+        "zh-TW": "1948年共產黨掌權後，牧師必須取得國家許可才能任職；國家安全局（StB）監視捷克弟兄福音教會內的抵抗潮流「新方向」（Nová orientace），並在教會領導層安插合作者。被吊銷許可的牧師只能當鍋爐工或工人；1977年有六位失去許可的牧師簽署《七七憲章》，之後又有十一位在職牧師和三位平信徒加入。根據教會自己的統計，信徒從1950年約40萬人減少到1989年約21萬人。"
+      },
+      "sources": [
+        14,
+        15
+      ]
+    },
+    {
+      "year": "1953",
+      "from": 1953,
+      "tags": [
+        "social"
+      ],
+      "title": {
+        "ko": "첫 여성 목사 안수",
+        "en": "The first women are ordained",
+        "zh-TW": "首批女性牧師按立"
+      },
+      "text": {
+        "ko": "1953년 10월 30일 체코 형제 복음교회 총회는 찬성 79, 반대 1, 기권 1로 충분히 준비된 남녀 모두에게 안수를 허락하기로 결의했다. 같은 해 12월 13일 포데브라디에서 알레나 스른코바, 안토니에 슬라모바, 에바 페로우트코바, 야르밀라 예슈케오바가 첫 여성 목사로 안수받았다. 교회에 따르면 지금까지 200명 넘는 여성이 목사·부목사·집사 등으로 안수받았다.",
+        "en": "On 30 October 1953 the synod of the Evangelical Church of Czech Brethren voted 79 to 1, with one abstention, to ordain all properly prepared men and women. On 13 December that year Alena Srnková, Antonie Slámová, Eva Peroutková and Jarmila Jeschkeová were ordained in Poděbrady as the first women pastors. According to the church, more than 200 women have since been ordained as ministers, vicars, deacons and assistant preachers.",
+        "zh-TW": "1953年10月30日，捷克弟兄福音教會總會以79票贊成、1票反對、1票棄權，決議按立所有受過完整裝備的男女。同年12月13日，斯爾恩科娃、斯拉莫娃、佩勞特科娃與耶什克歐娃四人在波傑布拉迪被按立為首批女牧師。據教會統計，至今已有200多位女性被按立為牧師、助理牧師、執事等。"
+      },
+      "sources": [
+        16,
+        15
+      ]
+    }
+  ],
+  "issues": [
+    {
+      "asOf": "2021",
+      "tags": [
+        "statistics"
+      ],
+      "title": {
+        "ko": "2021년 인구조사: 개신교 계열은 인구의 1% 미만",
+        "en": "2021 census: Protestant churches under 1% of the population",
+        "zh-TW": "2021年人口普查：基督新教教會不到人口1%"
+      },
+      "text": {
+        "ko": "2021년 인구조사(종교 문항은 선택 응답으로 30.1%가 답하지 않음)에서 종교가 없다고 답한 사람은 502만 7141명(47.8%)이었다. 체코 형제 복음교회에 속한다고 답한 사람은 3만 2577명으로 2011년(5만 1858명)보다 37% 줄었고, 체코 형제교회(Církev bratrská) 1만 762명, 실레지아 아우크스부르크 신앙고백 복음교회 7081명, 사도교회(오순절) 4958명, 침례교 연맹 3112명 등이 뒤를 이었다. 개신교 계열 교회를 모두 더해도 약 6만 8천 명(0.6%)이며, 체코슬로바키아 후스파 교회는 따로 2만 3610명이었다. 세계교회협의회는 교회 명부 기준으로 체코 형제 복음교회 교인을 7만 1847명, 회중을 251곳으로 소개하고, 퓨 리서치센터의 2015년 조사는 개신교인을 3%로 추산해 인구조사와 차이가 크다.",
+        "en": "In the 2021 census, where the religion question was optional and 30.1% left it blank, 5,027,141 people (47.8%) said they had no religion. 32,577 named the Evangelical Church of Czech Brethren, 37% fewer than in 2011 (51,858), followed by the Church of the Brethren (10,762), the Silesian Evangelical Church of the Augsburg Confession (7,081), the Pentecostal Apostolic Church (4,958) and the Baptist Union (3,112). All Protestant churches together come to about 68,000 (0.6%); the Czechoslovak Hussite Church, counted separately, had 23,610. The World Council of Churches lists the Evangelical Church of Czech Brethren with 71,847 members on its rolls and 251 congregations, and a 2015 Pew survey put Protestants at 3%, well above the census.",
+        "zh-TW": "2021年人口普查中（宗教題為自由作答，30.1%未作答），5,027,141人（47.8%）表示沒有宗教。自認屬於捷克弟兄福音教會的有32,577人，比2011年（51,858人）減少37%；其次是弟兄會（Církev bratrská）10,762人、西里西亞奧斯堡信條福音教會7,081人、五旬節派的使徒教會4,958人、浸信會聯會3,112人等。所有基督新教教會合計約6.8萬人（0.6%）；另計的捷克斯洛伐克胡斯教會為23,610人。普世教會協會依教會名冊列出捷克弟兄福音教會有71,847名信徒、251個會眾；皮尤研究中心2015年的調查則估計基督新教徒占3%，與普查差距很大。"
+      },
+      "sources": [
+        17,
+        18,
+        1,
+        19
+      ]
+    },
+    {
+      "asOf": "2024",
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "교회 재산 정산과 국가 지원의 종료",
+        "en": "Church property settlement and the end of state funding",
+        "zh-TW": "教會財產清算與國家補助終止"
+      },
+      "text": {
+        "ko": "2012년 법률 제428호에 따라 공산 정권이 몰수한 교회 재산 일부가 반환되고, 반환할 수 없는 재산에는 보상금이 지급되고 있다. 미국 국무부에 따르면 보상금은 모두 590억 코루나로 2042년까지 나눠 지급되며 약 79%가 가톨릭교회, 21%가 다른 16개 단체의 몫이다. 체코 형제 복음교회는 2013~2042년 30회에 걸쳐 22억 6660만 코루나(물가 반영)를 받고, 국가의 활동 지원금은 해마다 5%씩 줄어 2029년이 마지막이다. 2024년 이 교회 수입에서 국가 정산금이 차지한 비중은 22%였으며, 침례교 연맹은 보상금을 받지 않기로 했다.",
+        "en": "Under Law 428/2012, part of the church property seized by the communist regime is being returned, with compensation for what cannot be. According to the US State Department, compensation totals CZK 59 billion, paid until 2042, about 79% to the Catholic Church and 21% to 16 other groups. The Evangelical Church of Czech Brethren receives CZK 2,266.6 million plus inflation in 30 instalments from 2013 to 2042, while the state's contribution to its work falls by 5% a year until a last payment in 2029. State settlement money made up 22% of the church's income in 2024; the Baptist Union chose not to accept compensation.",
+        "zh-TW": "依據2012年第428號法律，共產政權沒收的部分教會財產正陸續歸還，無法歸還者則給予補償。據美國國務院資料，補償金總額590億克朗，分期支付至2042年，約79%歸天主教會，21%歸其他16個團體。捷克弟兄福音教會在2013至2042年分30期獲得22.666億克朗（另計通膨），國家對其事工的補助則每年減少5%，2029年為最後一筆。2024年國家清算款占該教會收入的22%；浸信會聯會則選擇不接受補償金。"
+      },
+      "sources": [
+        20,
+        19
+      ]
+    },
+    {
+      "asOf": "2023",
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "2단계 종교 단체 등록 제도",
+        "en": "A two-tier registration system",
+        "zh-TW": "兩級宗教團體登記制度"
+      },
+      "text": {
+        "ko": "체코는 종교 단체를 2단계로 등록하며, 2023년 기준 등록 단체는 44개(1단계 23, 2단계 21)였다. 1단계 등록에는 성인 300명의 서명이, 2단계 등록에는 10년의 1단계 등록과 인구의 약 0.1%(약 1만 700명)에 이르는 교인이 필요하다. 2단계 단체만 혼인 주례, 공립학교 종교 교육, 군대·교정시설 사목 같은 특별 권리를 가진다.",
+        "en": "The Czech Republic registers religious groups in two tiers; in 2023 there were 44 registered groups, 23 in the first tier and 21 in the second. First-tier registration needs 300 adult signatures; the second tier needs ten years in the first and membership of about 0.1% of the population (around 10,700 people). Only second-tier groups have special rights such as conducting weddings, teaching religion in state schools and providing military and prison chaplains.",
+        "zh-TW": "捷克對宗教團體實行兩級登記，2023年共有44個登記團體（第一級23個、第二級21個）。第一級登記需300名成年人簽名；第二級需已有十年第一級登記，且信徒約達人口的0.1%（約10,700人）。只有第二級團體享有主持婚禮、在公立學校教授宗教、提供軍中與監獄牧靈等特別權利。"
+      },
+      "sources": [
+        19
+      ]
+    },
+    {
+      "asOf": "2023",
+      "tags": [
+        "social"
+      ],
+      "title": {
+        "ko": "동성 커플 축복을 허용한 총회 결정",
+        "en": "Synod allows blessings for same-sex couples",
+        "zh-TW": "總會允許為同性伴侶祝福"
+      },
+      "text": {
+        "ko": "2023년 5월 체코 형제 복음교회 총회는 동성 커플이 요청하면 목회자가 공식적으로 축복할 수 있도록 결의했다(찬성 78%). 그때까지 이 문제는 각 목회자와 회중의 판단에 맡겨져 있었으며, 총회는 어떤 목회자도 축복할 의무는 없고 교회 안의 의견이 하나가 아니라는 점을 함께 밝혔다. 일부 교인은 이 결정의 철회를 요구하고 있다.",
+        "en": "In May 2023 the synod of the Evangelical Church of Czech Brethren resolved, with 78% in favour, that pastors may officially bless same-sex unions at the couple's request; until then the matter had been left to individual pastors and congregations. The synod stated that no pastor is obliged to perform such a blessing and acknowledged that the church is not of one mind; some members have asked for the decision to be revoked.",
+        "zh-TW": "2023年5月，捷克弟兄福音教會總會以78%贊成通過決議：同性伴侶提出請求時，牧師可正式為其祝福；此前這件事交由各牧師與會眾自行決定。總會同時表明沒有牧師有義務施行這種祝福，並承認教會內部意見並不一致；部分信徒要求撤回這項決定。"
+      },
+      "sources": [
+        21,
+        15
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "Evangelical Church of Czech Brethren",
+      "publisher": "World Council of Churches",
+      "url": "https://www.oikoumene.org/member-churches/evangelical-church-of-czech-brethren",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 2,
+      "title": "Protestantism in the Czech Republic",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Protestantism_in_the_Czech_Republic",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 3,
+      "title": "History",
+      "publisher": "Evangelical Church of Czech Brethren (e-cirkev.cz)",
+      "url": "https://e-cirkev.cz/en/about-us/history/",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 4,
+      "title": "History of the Moravian Church",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/History_of_the_Moravian_Church",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 5,
+      "title": "Jednota bratrská",
+      "publisher": "Wikipedie (česká)",
+      "url": "https://cs.wikipedia.org/wiki/Jednota_bratrská",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 6,
+      "title": "Bible of Kralice",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Bible_of_Kralice",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 7,
+      "title": "710 let od první písemné zmínky o Kralicích i 350 let od úmrtí J. A. Komenského (1670) připomene Den tiskařů v Kralicích",
+      "publisher": "Moravské zemské muzeum (tisková zpráva, 2020-09-03)",
+      "url": "https://www.mzm.cz/fileadmin/user_upload/tiskova-zprava/2020/Kralice-Dentiskaru_TZ_MZM_2020.pdf",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 8,
+      "title": "Rudolfův majestát",
+      "publisher": "Wikipedie (česká)",
+      "url": "https://cs.wikipedia.org/wiki/Rudolfův_majestát",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 9,
+      "title": "Jan Hus",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Jan_Hus",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 10,
+      "title": "John Amos Comenius",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/John_Amos_Comenius",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 11,
+      "title": "Toleranční patent",
+      "publisher": "Wikipedie (česká)",
+      "url": "https://cs.wikipedia.org/wiki/Toleranční_patent",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 12,
+      "title": "ČCE – českobratrská, nebo evangelická?",
+      "publisher": "Jan Štefan, Teologická reflexe 25 (2019), 73–87, Evangelická teologická fakulta Univerzity Karlovy",
+      "url": "https://web.etf.cuni.cz/ETFENG-305-version1-stefan.pdf",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 13,
+      "title": "Evangelical Church of Czech Brethren",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Evangelical_Church_of_Czech_Brethren",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 14,
+      "title": "Českobratrská církev evangelická v agenturním rozpracování StB",
+      "publisher": "Peter Dinuš, Úřad dokumentace a vyšetřování zločinů komunismu (Policie ČR), 2004",
+      "url": "https://archiv.policie.gov.cz/soubor/sesit-11-pdf.aspx",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 15,
+      "title": "Českobratrská církev evangelická",
+      "publisher": "Wikipedie (česká)",
+      "url": "https://cs.wikipedia.org/wiki/Českobratrská_církev_evangelická",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 16,
+      "title": "Women preachers – over 70 years in the Evangelical Church of Czech Brethren",
+      "publisher": "Evangelical Church of Czech Brethren, ECCB Bulletin 60 (2023-12-15)",
+      "url": "https://e-cirkev.cz/en/bulletin/bulletin-60-en/women-preachers-over-70-years-in-the-evangelical-church-of-czech-brethren/",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 17,
+      "title": "1.18 Obyvatelstvo podle náboženské víry a pohlaví podle výsledků sčítání lidu v letech 1921, 1930, 1950, 1991, 2001, 2011 a 2021",
+      "publisher": "Český statistický úřad (Czech Statistical Office)",
+      "url": "https://csu.gov.cz/docs/107508/d8903d9c-469b-6f3e-493f-a6f5888b5b81/130055260118.pdf?version=1.0",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 18,
+      "title": "Religious beliefs",
+      "publisher": "Czech Statistical Office, Census 2021 (scitani.gov.cz)",
+      "url": "https://scitani.gov.cz/religious-beliefs",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 19,
+      "title": "2023 Report on International Religious Freedom: Czech Republic",
+      "publisher": "US Department of State (2024-06-26), via ecoi.net",
+      "url": "https://www.ecoi.net/en/document/2111850.html",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 20,
+      "title": "Financing (data for the year 2024)",
+      "publisher": "Evangelical Church of Czech Brethren (e-cirkev.cz)",
+      "url": "https://e-cirkev.cz/en/about-us/financing/",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 21,
+      "title": "Čeští evangeličtí faráři mohou žehnat svazkům lidí stejného pohlaví",
+      "publisher": "ČTK, České noviny (2023-05-27)",
+      "url": "https://www.ceskenoviny.cz/zpravy/cesti-evangelicti-farari-mohou-zehnat-svazkum-lidi-stejneho-pohlavi/2371064",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

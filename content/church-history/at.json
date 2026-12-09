@@ -1,0 +1,675 @@
+{
+  "country": "at",
+  "status": "published",
+  "updated": "2026-12-09",
+  "firstYear": 1522,
+  "title": {
+    "ko": "오스트리아 개신교 역사",
+    "en": "History of Protestantism in Austria",
+    "zh-TW": "奧地利基督新教歷史"
+  },
+  "summary": {
+    "ko": "1522년 빈의 첫 복음주의 설교와 귀족층의 종교개혁, 재세례파 처형과 반종교개혁, 숨은 개신교인과 잘츠부르크 추방, 1781년 관용 칙령과 1861년 개신교 칙령을 거쳐 인구 3.8%의 소수 교회가 된 오늘까지 오스트리아 개신교의 흐름을 정리했습니다.",
+    "en": "Austrian Protestant history: the first evangelical sermon in Vienna in 1522, the noble Reformation, Anabaptist executions and the Counter-Reformation, crypto-Protestants and the Salzburg expulsion, the 1781 and 1861 patents, and today's church of 3.8%.",
+    "zh-TW": "從1522年維也納第一次福音派講道、貴族的宗教改革、重洗派殉道與反宗教改革，到祕密新教徒與薩爾斯堡大驅逐、1781年寬容詔令和1861年新教特許令，以及今天約占人口3.8%的少數教會，整理奧地利基督新教的發展。"
+  },
+  "overview": {
+    "ko": [
+      "오스트리아에는 1520년대 초부터 루터의 가르침이 설교와 소책자를 통해 퍼졌고, 16세기 말에는 주민의 약 3분의 2가 복음주의 신앙을 접했다. 종교개혁은 특히 귀족의 보호 아래 자랐고, 황제 막시밀리안 2세는 1568~1571년 개신교 귀족에게 자신과 영지 주민의 신앙 자유를 허락했다. 반면 유아세례를 거부한 재세례파는 국가의 적으로 몰려, 발타자르 후브마이어가 1528년 빈에서, 야코프 후터가 1536년 인스브루크에서 화형을 당했다.",
+      "합스부르크 왕가는 1570년대부터 반종교개혁을 밀어붙였다. 설교자와 교사가 추방되고 개신교 귀족은 개종하거나 떠나야 했으며, 약 10만 명이 나라를 떠난 것으로 추산된다. 남은 이들 가운데 일부는 겉으로는 가톨릭 생활을 하면서 성경과 설교집을 숨겨 신앙을 지켰다(숨은 개신교). 잘츠부르크 대주교는 1731~1732년 개신교인 수만 명(약 2만 명, 연구에 따라 약 1만 명)을 추방했고, 카를 6세와 마리아 테레지아는 1734년부터 약 4,000명을 트란실바니아로 강제 이주시켰다.",
+      "1781년 요제프 2세의 관용 칙령으로 개신교인은 종탑 없는 '기도의 집'을 짓고 목사를 둘 수 있게 됐고, 1861년 개신교 칙령으로 공적 예배와 자치를 보장받았으며, 1961년 개신교법으로 '자유로운 국가 안의 자유로운 교회'가 됐다. 오늘날 아우크스부르크 신앙고백(루터교)과 헬베티아 신앙고백(개혁교회) 두 교회는 법적으로 한 몸인 '복음주의교회 A.B.와 H.B.'를 이루며, 2021년 통계에서 인구의 3.8%를 차지했다. 2013년에는 오순절·침례교·메노나이트 등 다섯 자유교회 연합이 국가 공인을 받았다."
+    ],
+    "en": [
+      "Luther's teaching spread in Austria from the early 1520s through sermons and pamphlets, and by the end of the sixteenth century about two-thirds of the population had been reached by evangelical ideas. The Reformation grew above all under the protection of the nobility, and Emperor Maximilian II granted the Protestant nobles free practice of their faith for themselves and their subjects in 1568–71. Anabaptists, who rejected infant baptism, were treated as enemies of the state: Balthasar Hubmaier was burned in Vienna in 1528 and Jakob Hutter in Innsbruck in 1536.",
+      "From the 1570s the Habsburgs pressed the Counter-Reformation. Preachers and teachers were expelled, Protestant nobles had to convert or emigrate, and an estimated 100,000 people left the country. Some who stayed kept their faith in secret, attending Catholic services while hiding Bibles and sermon books. The Archbishop of Salzburg expelled tens of thousands of Protestants in 1731–32 (usually given as about 20,000; one study estimates about 10,000), and from 1734 Charles VI and Maria Theresa forcibly resettled about 4,000 crypto-Protestants in Transylvania.",
+      "Joseph II's Toleration Patent of 1781 let Protestants build towerless prayer houses and call pastors; the Protestant Patent of 1861 granted public worship and self-government, and the Protestant Act of 1961 made the church 'a free church in a free state'. Today the Lutheran (Augsburg Confession, A.B.) and Reformed (Helvetic Confession, H.B.) churches form one legal body, the Evangelical Church A. and H.B., whose members were 3.8% of the population in 2021. In 2013 five free-church federations, among them Pentecostals, Baptists and Mennonites, were recognised together as the Free Churches in Austria."
+    ],
+    "zh-TW": [
+      "1520年代初起，路德的教導透過講道和小冊子傳入奧地利；到16世紀末，約三分之二的居民接觸過福音派思想。宗教改革主要在貴族的保護下成長，皇帝馬克西米連二世於1568至1571年准許新教貴族及其領民自由信仰。拒絕嬰兒洗禮的重洗派則被視為國家的敵人：胡伯邁爾（Balthasar Hubmaier）1528年在維也納、胡特爾（Jakob Hutter）1536年在因斯布魯克被處以火刑。",
+      "1570年代起，哈布斯堡王朝全力推動反宗教改革。傳道人和教師遭驅逐，新教貴族必須改宗或離開，估計約有10萬人出走。留下的人當中，有些表面上參加天主教生活，暗中收藏聖經和講道集，守住信仰（祕密新教）。薩爾斯堡總主教在1731至1732年驅逐了數以萬計的新教徒（一般說約2萬人，也有研究估計約1萬人）；1734年起，查理六世和瑪麗亞·特蕾莎又把約4,000名祕密新教徒強制遷往外西凡尼亞。",
+      "1781年約瑟夫二世的《寬容詔令》讓新教徒可以建造沒有鐘樓的「禱告之家」並聘請牧師；1861年的《新教特許令》保障公開禮拜與自治；1961年的《新教法》則確立「自由國家中的自由教會」。今天，奧格斯堡信條（信義宗，A.B.）和海爾維第信條（改革宗，H.B.）兩個教會在法律上合為「奧地利A.B.與H.B.福音教會」，2021年的信徒占人口3.8%。2013年，包括五旬節派、浸信會、門諾會在內的五個自由教會聯會共同獲得國家承認。"
+    ]
+  },
+  "events": [
+    {
+      "year": "1522",
+      "from": 1522,
+      "tags": [
+        "reformation"
+      ],
+      "title": {
+        "ko": "빈 슈테판 대성당의 첫 복음주의 설교",
+        "en": "The first evangelical sermon in St Stephen's Cathedral",
+        "zh-TW": "維也納聖斯德望大教堂的第一次福音派講道"
+      },
+      "text": {
+        "ko": "1522년 1월 12일 파울 스페라투스가 빈 슈테판 대성당에서 복음주의 원리를 설교했다. 루터를 비롯한 종교개혁자들의 사상은 설교와 저술, 경건 서적을 통해 오늘날의 오스트리아 땅에 퍼졌고, 오스트리아 복음주의교회에 따르면 16세기 말에는 주민의 약 3분의 2가 이 가르침을 접했다.",
+        "en": "On 12 January 1522 Paul Speratus preached evangelical principles in St Stephen's Cathedral in Vienna. The ideas of Luther and other reformers reached the lands of today's Austria through sermons, writings and devotional books, and according to the Protestant Church in Austria about two-thirds of the population had been reached by them by the end of the sixteenth century.",
+        "zh-TW": "1522年1月12日，斯佩拉圖斯（Paul Speratus）在維也納聖斯德望大教堂宣講福音派原則。路德等改革者的思想透過講道、著作和靈修書籍傳入今天的奧地利地區；據奧地利福音教會的說法，到16世紀末約有三分之二的居民接觸過這些教導。"
+      },
+      "sources": [
+        1
+      ]
+    },
+    {
+      "year": "1527–1536",
+      "from": 1527,
+      "to": 1536,
+      "tags": [
+        "persecution"
+      ],
+      "title": {
+        "ko": "재세례파 처형: 후브마이어와 후터",
+        "en": "Anabaptists executed: Hubmaier and Hutter",
+        "zh-TW": "重洗派殉道：胡伯邁爾與胡特爾"
+      },
+      "text": {
+        "ko": "유아세례를 거부한 재세례파는 합스부르크 당국에게 종교적·정치적 급진파로 여겨져 혹독하게 박해받았다. 1526년부터 모라비아 니콜스부르크에서 재세례파 회중을 세운 발타자르 후브마이어는 1527년 오스트리아 정부에 넘겨졌고, 1528년 3월 10일 빈에서 화형을 당했다. 그의 아내도 며칠 뒤 도나우강에 수장됐다. 티롤 출신 모자 장인 야코프 후터는 푸스터 계곡과 모라비아의 공동체를 이끌다 1536년 2월 25일 인스브루크 황금지붕 앞에서 화형을 당했고, 재산을 공유하는 후터파는 그의 이름을 따랐다.",
+        "en": "Anabaptists, who rejected infant baptism, were seen by the Habsburg authorities as religious and political radicals and were harshly persecuted. Balthasar Hubmaier, who had formed an Anabaptist congregation in Nikolsburg in Moravia from 1526, was handed over to the Austrian government in 1527 and burned in Vienna on 10 March 1528; his wife was drowned in the Danube a few days later. The Tyrolean hatmaker Jakob Hutter led congregations in the Puster Valley and in Moravia and was burned in front of the Golden Roof in Innsbruck on 25 February 1536; the Hutterites, who hold goods in common, take their name from him.",
+        "zh-TW": "拒絕嬰兒洗禮的重洗派被哈布斯堡當局視為宗教和政治上的激進分子，遭到嚴厲迫害。1526年起在摩拉維亞尼科爾斯堡建立重洗派會眾的胡伯邁爾，1527年被交給奧地利政府，1528年3月10日在維也納被燒死，他的妻子幾天後也被溺死在多瑙河。提洛的製帽匠胡特爾帶領普斯特谷和摩拉維亞的會眾，1536年2月25日在因斯布魯克的黃金屋頂前被處以火刑；實行財產共有的胡特爾派（Hutterites）便以他命名。"
+      },
+      "sources": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "image": {
+        "file": "File:Hubmaier Balthasar.jpg",
+        "alt": {
+          "ko": "발타자르 후브마이어의 초상 (17세기 판화)",
+          "en": "Portrait of Balthasar Hubmaier (17th-century engraving)",
+          "zh-TW": "胡伯邁爾的肖像（17世紀版畫）"
+        },
+        "src": "https://upload.wikimedia.org/wikipedia/commons/2/28/Hubmaier_Balthasar.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Hubmaier_Balthasar.jpg",
+        "width": 640,
+        "height": 918,
+        "author": "Unknown author",
+        "license": "Public domain"
+      }
+    },
+    {
+      "year": "1568–1572",
+      "from": 1568,
+      "to": 1572,
+      "tags": [
+        "reformation",
+        "politics"
+      ],
+      "title": {
+        "ko": "개신교 귀족에게 허락된 신앙의 자유",
+        "en": "Religious concessions to the Protestant nobility",
+        "zh-TW": "新教貴族獲准信仰自由"
+      },
+      "text": {
+        "ko": "루터교는 주로 귀족의 보호 아래 퍼졌고, 오스트리아 땅에서 신앙의 자유는 군주와 지방 신분의회 사이의 합의로 보장되는 귀족의 특권이었다. 황제 막시밀리안 2세는 1568~1571년 개신교 귀족에게 자신과 영지 주민을 위한 자유로운 신앙 실천을 허락했고, 내오스트리아(슈타이어마르크·케른텐·크라인)의 카를 2세 대공도 1572년 개신교 귀족에게 신앙의 자유를 인정했다.",
+        "en": "Lutheranism spread largely under noble protection, and in the Austrian lands religious freedom was chiefly a privilege of the nobility, secured by agreements between the ruler and the provincial estates. Emperor Maximilian II granted the Protestant nobles free practice of their faith for themselves and their subjects in 1568–71, and Archduke Charles II of Inner Austria (Styria, Carinthia and Carniola) granted religious freedom to the Protestant nobility there in 1572.",
+        "zh-TW": "信義宗主要在貴族的保護下傳播；在奧地利各地，信仰自由主要是貴族的特權，由君主與各地等級議會的協議來保障。皇帝馬克西米連二世在1568至1571年准許新教貴族及其領民自由實踐信仰；內奧地利（施蒂利亞、克恩頓、卡尼奧拉）的查理二世大公也在1572年承認當地新教貴族的信仰自由。"
+      },
+      "sources": [
+        7,
+        8
+      ]
+    },
+    {
+      "year": "1576–1628",
+      "from": 1576,
+      "to": 1628,
+      "tags": [
+        "persecution",
+        "politics"
+      ],
+      "title": {
+        "ko": "반종교개혁과 개신교인의 추방",
+        "en": "The Counter-Reformation and the expulsion of Protestants",
+        "zh-TW": "反宗教改革與新教徒被逐"
+      },
+      "text": {
+        "ko": "1576년 루돌프 2세가 빈과 니더외스터라이히에서 개신교 억제에 나섰고, 1579년 뮌헨 회의에서 내오스트리아·티롤·바이에른의 군주들은 개신교를 차례로 억누르기로 합의했다. 내오스트리아에서는 1598년 그라츠의 개신교 학교가 문을 닫고 1599년 개신교인이 추방됐다. 1620년 백산 전투 뒤 1627년 니더외스터라이히의 설교자와 교사가 추방됐고, 1628년 내오스트리아 개신교 귀족은 개종이나 이주를 강요받았다. 오버외스터라이히에서는 재가톨릭화가 1625~1626년 농민전쟁을 불렀다. 약 10만 명의 개신교인이 오스트리아를 떠난 것으로 추산된다.",
+        "en": "In 1576 Rudolf II began measures against Protestants in Vienna and Lower Austria, and at the Munich conference of 1579 the rulers of Inner Austria, Tyrol and Bavaria agreed to suppress Protestantism step by step. In Inner Austria the Protestant school in Graz was closed in 1598 and Protestants were exiled in 1599. After the Battle of the White Mountain (1620), Protestant preachers and teachers were expelled from Lower Austria in 1627, and in 1628 the Protestant nobles of Inner Austria had to convert or emigrate. In Upper Austria re-Catholicisation provoked the Peasants' War of 1625–26. An estimated 100,000 Protestants left Austria.",
+        "zh-TW": "1576年魯道夫二世開始在維也納和下奧地利壓制新教；1579年的慕尼黑會議上，內奧地利、提洛和巴伐利亞的統治者同意逐步鎮壓新教。內奧地利在1598年關閉格拉茨的新教學校，1599年驅逐新教徒。1620年白山戰役之後，下奧地利的新教傳道人和教師在1627年被逐，內奧地利的新教貴族則在1628年被迫改宗或移民。上奧地利的再天主教化引發了1625至1626年的農民戰爭。估計約有10萬名新教徒離開奧地利。"
+      },
+      "sources": [
+        9,
+        10,
+        8
+      ]
+    },
+    {
+      "year": "1731–1732",
+      "from": 1731,
+      "to": 1732,
+      "tags": [
+        "persecution"
+      ],
+      "title": {
+        "ko": "잘츠부르크 개신교인 추방",
+        "en": "The expulsion of the Salzburg Protestants",
+        "zh-TW": "薩爾斯堡新教徒大驅逐"
+      },
+      "text": {
+        "ko": "대주교가 군주로 다스리던 잘츠부르크 대주교령에서는 이미 1684~1685년 데퍼레겐 계곡 주민 약 800명이 신앙 때문에 쫓겨났다. 예수회 선교가 반발을 부르고 수천 명이 개신교 예배의 자유나 이주의 자유를 요구하자, 레오폴트 안톤 폰 피르미안 대주교는 1731년 10월 이주 칙령으로 주로 퐁가우와 핀츠가우의 개신교인을 추방했다. 많은 이들이 프로이센 왕 프리드리히 빌헬름 1세의 초청을 받아 1732년 4~7월 약 800명씩 26개 무리로 동프로이센까지 걸어갔다. 추방자 수는 흔히 약 2만 명(오스트리아 사전은 2만 1천여 명)으로 전하지만, 티롤 주립문서보관소 연구는 약 1만 명이 더 현실적이라고 본다.",
+        "en": "The Prince-Archbishopric of Salzburg, ruled by its archbishop, had already driven about 800 people from the Defereggen valley for their faith in 1684–85. When a Jesuit mission provoked protests and thousands demanded free Protestant worship or free emigration, Archbishop Leopold Anton von Firmian issued an emigration patent in October 1731 expelling the Protestants, mostly from the Pongau and Pinzgau. Many accepted the invitation of King Frederick William I of Prussia and walked to East Prussia between April and July 1732 in 26 groups of about 800 people. The number of exiles is usually given as about 20,000 (the Österreich-Lexikon says more than 21,000); a study from the Tyrolean Provincial Archives considers about 10,000 more realistic.",
+        "zh-TW": "由總主教以君主身分統治的薩爾斯堡總主教區，早在1684至1685年就因信仰驅逐了德費雷根谷約800人。耶穌會的宣教引發抗議，數千人要求新教禮拜自由或自由移民；總主教菲爾米安（Leopold Anton von Firmian）於是在1731年10月頒布移民令，驅逐主要住在蓬高和平茨高的新教徒。許多人接受普魯士國王腓特烈·威廉一世的邀請，在1732年4月至7月分成26批、每批約800人，步行前往東普魯士。被逐人數一般說約2萬人（《奧地利百科》說超過2萬1千人），但提洛邦檔案館的研究認為約1萬人較為實際。"
+      },
+      "sources": [
+        6,
+        11,
+        10
+      ],
+      "image": {
+        "file": "File:Johann August Corvinus Salzburger Protestanten-Emigration.jpg",
+        "alt": {
+          "ko": "1731~1732년 잘츠부르크 개신교인의 이주를 그린 요한 아우구스트 코르비누스의 동판화",
+          "en": "Engraving by Johann August Corvinus of the emigration of the Salzburg Protestants in 1731–32",
+          "zh-TW": "科維努斯（Johann August Corvinus）描繪1731至1732年薩爾斯堡新教徒出走的銅版畫"
+        },
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Johann_August_Corvinus_Salzburger_Protestanten-Emigration.jpg/960px-Johann_August_Corvinus_Salzburger_Protestanten-Emigration.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Johann_August_Corvinus_Salzburger_Protestanten-Emigration.jpg",
+        "width": 640,
+        "height": 539,
+        "author": "Johann August Corvinus",
+        "license": "Public domain"
+      }
+    },
+    {
+      "year": "1734–1776",
+      "from": 1734,
+      "to": 1776,
+      "tags": [
+        "persecution"
+      ],
+      "title": {
+        "ko": "숨은 개신교인과 트란실바니아 강제 이주",
+        "en": "Crypto-Protestants and the transmigration to Transylvania",
+        "zh-TW": "祕密新教徒與遷往外西凡尼亞"
+      },
+      "text": {
+        "ko": "반종교개혁 뒤에도 오버외스터라이히·케른텐·슈타이어마르크의 외딴 계곡에는 겉으로는 가톨릭 생활을 하면서 성경과 설교집을 숨겨 신앙을 지킨 '숨은 개신교인'이 남았고, 람자우·고자우·고이제른 같은 곳에서는 이들이 다수였다. 카를 6세와 마리아 테레지아는 1734~1776년 이들 약 4,000명을 아우크스부르크 신앙고백이 인정되던 트란실바니아로 강제 이주시켰다. 1734년 7월 잘츠카머구트에서 첫 이송이 떠났고, 1736년까지 고이제른·할슈타트·이슐 등에서 624명이 헤르만슈타트(시비우) 근처로 보내졌다.",
+        "en": "After the Counter-Reformation, crypto-Protestants survived in remote valleys of Upper Austria, Carinthia and Styria, outwardly taking part in Catholic life while hiding Bibles and sermon books; in places such as Ramsau, Gosau and Goisern they were the majority. Between 1734 and 1776 Charles VI and Maria Theresa forcibly resettled about 4,000 of them in Transylvania, where the Augsburg Confession was recognised. The first transport left the Salzkammergut in July 1734, and by 1736 624 people from Goisern, Hallstatt, Ischl and other parishes had been taken to villages near Hermannstadt (Sibiu).",
+        "zh-TW": "反宗教改革之後，上奧地利、克恩頓和施蒂利亞的偏遠山谷仍有「祕密新教徒」：他們表面上參加天主教生活，暗中收藏聖經和講道集，在拉姆紹、戈紹、戈伊瑟恩等地甚至占多數。1734至1776年間，查理六世和瑪麗亞·特蕾莎把其中約4,000人強制遷往承認奧格斯堡信條的外西凡尼亞。第一批於1734年7月從薩爾茨卡默古特出發；到1736年，共有624人從戈伊瑟恩、哈爾施塔特、伊舍爾等教區被送到赫爾曼施塔特（錫比烏）附近。"
+      },
+      "sources": [
+        1,
+        10,
+        12
+      ]
+    },
+    {
+      "year": "1781",
+      "from": 1781,
+      "tags": [
+        "politics",
+        "founding"
+      ],
+      "title": {
+        "ko": "요제프 2세의 관용 칙령과 '기도의 집'",
+        "en": "Joseph II's Toleration Patent and the prayer houses",
+        "zh-TW": "約瑟夫二世的寬容詔令與「禱告之家」"
+      },
+      "text": {
+        "ko": "1781년 10월 13일 요제프 2세의 관용 칙령은 아우크스부르크·헬베티아 신앙고백 개신교인과 정교회 신자에게 사적 예배를 허락했다. 100가구가 사는 곳에서는 기도의 집과 학교를 지을 수 있었지만 종, 종탑, 거리 쪽 출입구가 없어야 했다. 개신교인은 목사와 교사를 두고, 재산을 사고, 시민권과 학위를 얻을 수 있게 됐다. 당시 오늘날의 오스트리아 땅에서 7만~8만 명이 개신교를 고백했고, 주로 오버외스터라이히와 케른텐에 46개 관용 교회가 세워졌다. 같은 달 헝가리 관용 칙령으로 지금의 부르겐란트 지역에도 루터교 18곳, 개혁교회 1곳이 생겼다.",
+        "en": "Joseph II's Toleration Patent of 13 October 1781 allowed Protestants of the Augsburg and Helvetic Confessions, and Orthodox Christians, private worship. Where 100 families lived they could build a prayer house and a school, but without bells, a tower or an entrance from the street; they could appoint pastors and teachers, buy property, become citizens and take degrees. An estimated 70,000–80,000 people in today's Austria were Protestant, and 46 toleration congregations were formed, most of them in Upper Austria and Carinthia. The Hungarian toleration patent of the same month led to 18 Lutheran and one Reformed parish in what is now Burgenland.",
+        "zh-TW": "1781年10月13日，約瑟夫二世頒布《寬容詔令》，准許奧格斯堡信條和海爾維第信條的新教徒以及東正教徒私下禮拜。凡有100個家庭居住的地方，可以建造禱告之家和學校，但不得有鐘、鐘樓或面向街道的入口。新教徒可以聘請牧師和教師、購買產業、取得市民權和學位。當時今天奧地利境內約有7萬至8萬名新教徒，共成立了46個寬容會眾，多數在上奧地利和克恩頓。同月的匈牙利寬容詔令也在今天的布爾根蘭地區催生了18個信義宗堂區和1個改革宗堂區。"
+      },
+      "sources": [
+        2,
+        1,
+        10
+      ],
+      "image": {
+        "file": "File:Toleranzbethaus Fresach.jpg",
+        "alt": {
+          "ko": "케른텐주 프레자흐의 관용 기도의 집 (2016년 사진)",
+          "en": "The toleration prayer house in Fresach, Carinthia (photo 2016)",
+          "zh-TW": "克恩頓邦弗雷薩赫的寬容禱告之家（2016年照片）"
+        },
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Toleranzbethaus_Fresach.jpg/960px-Toleranzbethaus_Fresach.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Toleranzbethaus_Fresach.jpg",
+        "width": 640,
+        "height": 428,
+        "author": "Herzi Pinki",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    },
+    {
+      "year": "1832–1837",
+      "from": 1832,
+      "to": 1837,
+      "tags": [
+        "persecution"
+      ],
+      "title": {
+        "ko": "치러탈 개신교인의 추방",
+        "en": "The Zillertal Protestants are expelled",
+        "zh-TW": "齊勒谷新教徒被逐"
+      },
+      "text": {
+        "ko": "티롤의 치러탈 주민들은 1832년 6월 약 240명의 이름으로 황제 프란츠 1세에게 아우크스부르크 신앙고백을 공개적으로 고백할 자유를 청원했다. 티롤 신분의회는 이들을 관용 칙령의 보호를 받지 못하는 '개신교 성향자(Inklinanten)'로 규정했고, 1837년 1월 12일 황제 칙령은 가톨릭에 남거나 티롤을 떠나라고 명령했다. 427명이 떠나기로 했고, 1837년 8월 31일부터 9월 4일까지 네 무리가 프로이센 니더슐레지엔으로 떠나 에르트만스도르프(오늘날 폴란드 미스와코비체)에 정착했다.",
+        "en": "In June 1832 Protestants in Tyrol's Zillertal petitioned Emperor Francis I, on behalf of about 240 people, for freedom to profess the Augsburg Confession openly. The Tyrolean estates declared them mere 'Inklinanten' (people inclined to Protestantism) not covered by the Toleration Patent, and an imperial decree of 12 January 1837 ordered them to remain Catholic or leave Tyrol. 427 chose to leave, and between 31 August and 4 September 1837 four treks set out for Prussian Lower Silesia, where they settled in Erdmannsdorf (today Mysłakowice in Poland).",
+        "zh-TW": "1832年6月，提洛齊勒谷的新教徒以約240人的名義向皇帝法蘭茲一世請願，要求公開承認奧格斯堡信條的自由。提洛等級議會把他們定為不受寬容詔令保護的「傾向新教者」（Inklinanten）；1837年1月12日的皇帝詔令命令他們留在天主教會，否則就離開提洛。共有427人選擇離開，1837年8月31日至9月4日分成四批前往普魯士的下西利西亞，定居在埃爾德曼斯多夫（今波蘭米斯瓦科維采）。"
+      },
+      "sources": [
+        6
+      ]
+    },
+    {
+      "year": "1861",
+      "from": 1861,
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "개신교 칙령: 공적 예배와 자치",
+        "en": "The Protestant Patent: public worship and self-government",
+        "zh-TW": "新教特許令：公開禮拜與自治"
+      },
+      "text": {
+        "ko": "1861년 4월 8일 프란츠 요제프 1세의 개신교 칙령은 개신교인에게 완전한 신앙고백의 자유와 공적 예배를 보장하고, 교회 일을 스스로 다스리며 해마다 국고 보조를 받을 수 있게 했다. 1849년 헌법과 이 칙령으로 개신교회는 가톨릭교회와 기본적인 법적 평등을 얻었지만, 국가의 감독권은 남았다. 1864년 첫 총회는 장로회·대회 체제의 교회 헌법을 채택했고, 종탑 없던 관용 기도의 집들은 대부분 이후 종탑을 올리거나 새로 지어졌다.",
+        "en": "Franz Joseph I's Protestant Patent of 8 April 1861 granted Protestants full freedom of confession and public worship, the right to govern their own church affairs and an annual contribution from state funds. With the 1849 constitution it gave the Protestant church basic legal equality with the Catholic Church, though the state kept supervisory rights. The first General Synod in 1864 adopted a presbyterial-synodal constitution, and most of the towerless toleration prayer houses were later given towers or replaced by new churches.",
+        "zh-TW": "1861年4月8日，法蘭茲·約瑟夫一世頒布《新教特許令》，保障新教徒完全的信仰告白自由和公開禮拜，讓他們自行管理教會事務，並每年獲得國庫補助。這項特許令與1849年憲法使新教教會在法律上與天主教會基本平等，但國家仍保有監督權。1864年第一屆總議會通過長老制與議會制的教會憲法；原本沒有鐘樓的寬容禱告之家，後來大多加建鐘樓或改建為新教堂。"
+      },
+      "sources": [
+        1,
+        13,
+        10,
+        14
+      ]
+    },
+    {
+      "year": "1897–1901",
+      "from": 1897,
+      "to": 1901,
+      "tags": [
+        "politics",
+        "statistics"
+      ],
+      "title": {
+        "ko": "'로마에서 떠나자' 운동",
+        "en": "The 'Away from Rome' movement",
+        "zh-TW": "「脫離羅馬」運動"
+      },
+      "text": {
+        "ko": "게오르크 폰 쇠네러를 중심으로 한 독일민족주의 진영은 1897년 바데니 언어 법령을 계기로 가톨릭교회를 떠나 개신교로 옮기자는 '로마에서 떠나자' 운동을 벌였고, 오스트리아와 독일제국의 통합 준비를 목표로 내걸었다. 절정기인 1898~1901년에 1만 4,835명이 개신교나 구가톨릭교회로 옮겼다. 오스트리아 복음주의교회는 이들이 대개 신앙보다 정치적 가톨릭에 대한 반감에서 들어왔다고 설명한다. 빈·니더외스터라이히·슈타이어마르크에 새 교회가 생겼고, 교인은 1900년 약 10만 7천 명에서 부르겐란트가 편입된 1921년 약 19만 5천 명으로 늘었다.",
+        "en": "Triggered by the Badeni language ordinances of 1897, German-nationalist circles around Georg von Schönerer urged people to leave the Catholic Church for Protestantism, with the stated aim of preparing Austria's union with the German Empire. At the movement's peak in 1898–1901, 14,835 people converted to Protestantism or the Old Catholic Church. The Protestant Church in Austria says most joined out of opposition to political Catholicism rather than interest in the gospel. New congregations arose mainly in Vienna, Lower Austria and Styria, and membership rose from about 107,000 in 1900 to about 195,000 in 1921, after Burgenland joined Austria.",
+        "zh-TW": "1897年的巴德尼語言法令觸發了以舍內雷爾（Georg von Schönerer）為首的德意志民族主義陣營發起「脫離羅馬」運動，呼籲人們離開天主教會、改信新教，並公開以準備奧地利與德意志帝國合併為目標。在1898至1901年的高峰期，有14,835人改信新教或老天主教會。奧地利福音教會指出，這些人多半是出於反對政治天主教，而非對福音的興趣。新會眾主要出現在維也納、下奧地利和施蒂利亞；信徒人數從1900年的約10萬7千人，增加到布爾根蘭併入奧地利後的1921年約19萬5千人。"
+      },
+      "sources": [
+        15,
+        1,
+        10
+      ]
+    },
+    {
+      "year": "1938–1945",
+      "from": 1938,
+      "to": 1945,
+      "tags": [
+        "politics",
+        "persecution"
+      ],
+      "title": {
+        "ko": "합병의 환영과 나치 시대",
+        "en": "Welcoming the Anschluss and the Nazi era",
+        "zh-TW": "歡迎德奧合併與納粹時期"
+      },
+      "text": {
+        "ko": "오스트리아 개신교회는 1938년 3월 나치 독일과의 합병을 환영했다. 미하엘 뷩커 감독은 2008년 설교에서 이때 아우크스부르크 신앙고백 교회가 '길을 잃었다'고 말하며, 합병이 '하나님이 우리 눈앞에서 행하신 기적'으로, 히틀러가 섭리의 도구로 불렸으며, 나치 운동에 가담한 목회자가 많아 목회자 대표단이 거의 모두가 운동에 속했다고 자랑할 정도였다고 밝혔다. 그러나 교회도 곧 탄압을 받아 1939년 국가 기관이던 상급교회위원회가 해산되고 디아코니아 기관 대부분이 몰수됐다. 1998년 총회는 선언문 '돌이킬 때'에서 교회도 쇼아(홀로코스트)의 죄책을 나눠 진다고 고백했다.",
+        "en": "The Protestant church in Austria welcomed the Anschluss with Nazi Germany in March 1938. In a 2008 sermon Bishop Michael Bünker said the Evangelical Church A.B. had 'gone astray' then: the Anschluss was hailed as 'a miracle before our eyes that God has done', Hitler as a tool of divine providence, and so many pastors were in the Nazi movement that their representatives boasted almost all of them were. The church itself soon faced repression: the state Upper Church Council was dissolved in 1939 and most diaconal institutions were confiscated. In its 1998 declaration 'Time to Turn' the General Synod confessed that the churches share in the guilt of the Shoah.",
+        "zh-TW": "奧地利新教教會在1938年3月歡迎與納粹德國合併。賓克爾（Michael Bünker）主教在2008年的講道中說，奧格斯堡信條教會當時「走錯了路」：合併被稱為「神在我們眼前行的神蹟」，希特勒被視為神意的工具；加入納粹運動的牧師多到牧師代表可以誇稱幾乎全體都是成員。但教會本身不久也受到壓制：1939年國家機構上級教會委員會被解散，大部分社福機構遭沒收。1998年總議會在宣言《轉向的時候》中承認，教會也對猶太人大屠殺（Shoah）負有罪責。"
+      },
+      "sources": [
+        16,
+        10,
+        17
+      ]
+    },
+    {
+      "year": "1961",
+      "from": 1961,
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "개신교법: '자유로운 국가 안의 자유로운 교회'",
+        "en": "The Protestant Act: 'a free church in a free state'",
+        "zh-TW": "新教法：「自由國家中的自由教會」"
+      },
+      "text": {
+        "ko": "1961년 7월 6일 오스트리아 의회는 1861년 칙령을 대신하는 개신교법(복음주의교회의 대외 법률관계에 관한 연방법)을 제정했다. 이 법은 '자유로운 국가 안의 자유로운 교회'라는 원칙 아래 교회에 완전한 내부 자유를 주었고, 개신교 신학부에 대한 국가 지원, 학교 종교 수업, 군종, 교회 복지사업을 법으로 보장했다. 교인 수는 이 무렵 정점에 이르러 교회 집계로 1962년 약 43만 명이었다(오스트리아 사전은 1968년 42만 5천여 명으로 적는다).",
+        "en": "On 6 July 1961 Parliament passed the Protestant Act (the federal law on the external legal relations of the Evangelical Church), replacing the 1861 patent. Under the principle of 'a free church in a free state' it gave the church full internal freedom and provided for state support of the Protestant theology faculty, religious instruction in schools, military chaplaincy and church welfare work. Membership peaked around this time at about 430,000 in 1962 by the church's count (the Österreich-Lexikon gives more than 425,000 in 1968).",
+        "zh-TW": "1961年7月6日，奧地利國會通過取代1861年特許令的《新教法》（關於福音教會對外法律關係的聯邦法）。這部法律在「自由國家中的自由教會」原則下給予教會完全的內部自由，並保障國家支持新教神學院、學校宗教課、隨軍牧師和教會社福工作。信徒人數在這段時期達到高峰，依教會統計1962年約43萬人（《奧地利百科》則記為1968年超過42萬5千人）。"
+      },
+      "sources": [
+        1,
+        13,
+        18,
+        10
+      ]
+    },
+    {
+      "year": "2013",
+      "from": 2013,
+      "tags": [
+        "founding",
+        "split_union"
+      ],
+      "title": {
+        "ko": "'오스트리아 자유교회' 국가 공인",
+        "en": "The Free Churches in Austria are recognised",
+        "zh-TW": "「奧地利自由教會」獲國家承認"
+      },
+      "text": {
+        "ko": "오스트리아에서 종교단체로 공인받으려면 인구의 0.2%(약 1만 6,800명)에 이르는 교인 등의 요건을 채워야 한다. 오순절교회인 자유그리스도인공동체, 복음주의교회연맹, 침례교회연맹, 엘라이아 그리스도인공동체, 메노나이트 자유교회 다섯 연합은 '오스트리아 자유교회'라는 우산 조직으로 뭉쳤고, 2013년 8월 연방법률공보에 실린 명령으로 16번째 공인 종교단체가 됐다. 이로써 공립학교에서 자체 종교 수업을 할 수 있게 됐다.",
+        "en": "Legal recognition as a religious society in Austria requires, among other things, membership of 0.2% of the population (about 16,800 people). Five federations, the Pentecostal Free Christian Community, the Federation of Evangelical Congregations, the Federation of Baptist Congregations, the Elaia Christian Congregations and the Mennonite Free Church, joined under the umbrella 'Free Churches in Austria', and in August 2013 a decree in the Federal Law Gazette made it the 16th recognised religious society, entitled to give denominational religious instruction in public schools.",
+        "zh-TW": "在奧地利要獲承認為宗教團體，條件之一是信徒須達人口的0.2%（約16,800人）。五旬節派的自由基督徒團契、福音派教會聯會、浸信會聯會、Elaia基督徒團契和門諾自由教會五個聯會，組成「奧地利自由教會」聯合組織；2013年8月，聯邦法律公報刊登的命令使它成為第16個獲承認的宗教團體，可以在公立學校開設本宗派的宗教課。"
+      },
+      "sources": [
+        19,
+        20
+      ]
+    }
+  ],
+  "issues": [
+    {
+      "asOf": "2021",
+      "tags": [
+        "statistics"
+      ],
+      "title": {
+        "ko": "인구의 3.8%, 부르겐란트와 케른텐에 많아",
+        "en": "3.8% of the population, most in Burgenland and Carinthia",
+        "zh-TW": "占人口3.8%，集中在布爾根蘭和克恩頓"
+      },
+      "text": {
+        "ko": "인구조사가 더는 종교를 묻지 않아 오스트리아 통계청은 2021년 마이크로센서스 부가 조사로 종교를 집계했다. 그 결과 복음주의교회 A.B.·H.B. 소속은 34만 300명(3.8%)으로, 로마가톨릭 55.2%, 이슬람 8.3%, 정교회 4.9%, 무종교 22.4%와 비교됐다. 비율은 부르겐란트(11.4%)와 케른텐(7.4%)이 가장 높았다. 인구조사에서 개신교인은 1951년 42만 9,493명, 1971년 44만 7,070명, 2001년 37만 6,150명(A.B. 35만 4,559명, H.B. 1만 9,463명)이었다.",
+        "en": "Because the census no longer asks about religion, Statistik Austria measured affiliation in 2021 through a supplementary microcensus survey. It found 340,300 members of the Evangelical Churches A.B. and H.B. (3.8%), against 55.2% Roman Catholic, 8.3% Muslim, 4.9% Orthodox and 22.4% with no religion. The share was highest in Burgenland (11.4%) and Carinthia (7.4%). Censuses counted 429,493 Protestants in 1951, 447,070 in 1971 and 376,150 in 2001 (354,559 A.B. and 19,463 H.B.).",
+        "zh-TW": "由於人口普查不再詢問宗教，奧地利統計局在2021年以微型普查的附加調查統計宗教歸屬。結果顯示，A.B.與H.B.福音教會的信徒有34萬300人（3.8%），羅馬天主教占55.2%，伊斯蘭教8.3%，東正教4.9%，無宗教22.4%。比例最高的是布爾根蘭（11.4%）和克恩頓（7.4%）。歷次人口普查中，新教徒在1951年為429,493人，1971年為447,070人，2001年為376,150人（A.B. 354,559人，H.B. 19,463人）。"
+      },
+      "sources": [
+        21,
+        22,
+        23
+      ]
+    },
+    {
+      "asOf": "2025",
+      "tags": [
+        "statistics",
+        "social"
+      ],
+      "title": {
+        "ko": "줄어드는 교인과 첫 여성 감독",
+        "en": "Falling membership and the first woman bishop",
+        "zh-TW": "信徒減少與第一位女性主教"
+      },
+      "text": {
+        "ko": "교회 자체 집계로 복음주의교회 A.B.·H.B.의 교인은 2024년 32만 5,314명이었다(세계교회협의회 자료는 32만 5,905명, 교회 205곳, 목사 266명). 루터교회인 A.B. 교회는 2025년 약 23만 7천 명이라고 밝혔고, 2026년 3월 보도에서는 약 23만 명, 전년 탈퇴자는 약 6,100명이었다. 2025년 5월 A.B. 교회 총회는 본 대학 신학 교수 코르넬리아 리히터를 68표 중 64표로 미하엘 찰루프카 감독의 후임으로 선출했다. 리히터는 이 교회를 이끄는 첫 여성이다.",
+        "en": "By the church's own count the Evangelical Church A. and H.B. had 325,314 members in 2024 (the World Council of Churches lists 325,905 members, 205 congregations and 266 pastors). The Lutheran Evangelical Church A.B. gave its membership as about 237,000 in 2025; a March 2026 report put it at about 230,000, with about 6,100 departures in the previous year. In May 2025 the A.B. synod elected Cornelia Richter, a theology professor from Bonn, with 64 of 68 votes to succeed Bishop Michael Chalupka; she is the first woman to lead the church.",
+        "zh-TW": "依教會自己的統計，A.B.與H.B.福音教會在2024年有325,314名信徒（普世教會協會的資料為325,905人、205個會眾、266位牧師）。信義宗的A.B.福音教會在2025年表示約有23萬7千名信徒；2026年3月的報導則說約23萬人，前一年約有6,100人退出。2025年5月，A.B.教會總議會以68票中的64票，選出波昂大學神學教授里希特（Cornelia Richter）接替查盧普卡（Michael Chalupka）主教；她是首位帶領這個教會的女性。"
+      },
+      "sources": [
+        24,
+        18,
+        25,
+        26
+      ]
+    },
+    {
+      "asOf": "2025",
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "성금요일 공휴일 폐지 논란",
+        "en": "The Good Friday holiday dispute",
+        "zh-TW": "耶穌受難日假期之爭"
+      },
+      "text": {
+        "ko": "성금요일은 복음주의교회 A.B.·H.B., 구가톨릭교회, 감리교회 교인에게만 유급 공휴일이었다. 2019년 1월 22일 유럽사법재판소가 이를 종교를 이유로 한 직접 차별로 판결하자, 정부는 성금요일을 모두의 공휴일에서 없애고 대신 연차 가운데 하루를 '개인 공휴일'로 쓸 권리를 주었다. 당시 뷩커 감독은 '아쉬움이 남는 긍정적 해법'이라고 평했다. 2025년 12월 리히터 감독은 성금요일 공휴일 문제에서 '물러서지 않겠다'고 밝혔다.",
+        "en": "Good Friday used to be a paid public holiday only for members of the Evangelical Churches A.B. and H.B., the Old Catholic Church and the Methodist Church. After the Court of Justice of the European Union ruled on 22 January 2019 that this was direct discrimination on grounds of religion, the government abolished Good Friday as a holiday and instead gave every employee the right to take one 'personal holiday' a year out of their annual leave. Bishop Michael Bünker called it 'a positive solution with a drop of bitterness'. In December 2025 Bishop Cornelia Richter said she would not give way on the Good Friday holiday.",
+        "zh-TW": "耶穌受難日過去只對A.B.與H.B.福音教會、老天主教會和衛理公會的信徒是有薪假日。2019年1月22日，歐盟法院裁定這構成基於宗教的直接歧視；政府隨後取消耶穌受難日假期，改為讓所有員工每年可從年假中指定一天作為「個人假日」。當時的賓克爾主教稱之為「帶有遺憾的正面方案」。2025年12月，里希特主教表示在耶穌受難日假期問題上「不會讓步」。"
+      },
+      "sources": [
+        27,
+        28,
+        29
+      ]
+    },
+    {
+      "asOf": "2023",
+      "tags": [
+        "politics",
+        "statistics"
+      ],
+      "title": {
+        "ko": "공인 종교단체 16곳과 작은 자유교회들",
+        "en": "Sixteen recognised religious societies and the small free churches",
+        "zh-TW": "16個獲承認的宗教團體與規模不大的自由教會"
+      },
+      "text": {
+        "ko": "미 국무부의 2023년 국제종교자유보고서에 따르면 오스트리아는 16개 종교단체를 공인하며, 그 가운데 개신교 계열은 복음주의교회 A.B.·H.B., 연합감리교회, 다섯 단체의 우산 조직인 자유교회다. 공인 단체는 공립·사립학교에서 국가 재정으로 종교 수업을 할 수 있다. 자유교회 교인 수는 따로 집계되지 않는다. 종교를 전부 물은 마지막 인구조사인 2001년에는 자유그리스도인공동체·오순절 7,186명, 복음주의 4,892명, 침례교 2,108명, 감리교 1,263명, 메노나이트 381명이었다.",
+        "en": "According to the US State Department's 2023 religious freedom report, Austria recognises 16 religious societies; the Protestant ones are the Evangelical Churches A.B. and H.B., the United Methodist Church and the Free Churches, an umbrella for five groups. Recognised societies can offer government-funded religious instruction in public and private schools. Free-church membership is not counted separately; in the 2001 census, the last to record religion in full, 7,186 people declared themselves Free Christian/Pentecostal, 4,892 evangelical, 2,108 Baptist, 1,263 Methodist and 381 Mennonite.",
+        "zh-TW": "根據美國國務院2023年國際宗教自由報告，奧地利承認16個宗教團體，其中屬基督新教的有A.B.與H.B.福音教會、聯合衛理公會，以及由五個團體組成的自由教會聯合組織。獲承認的團體可在公立和私立學校開設由國家出資的宗教課。自由教會的信徒人數沒有單獨統計；在最後一次完整詢問宗教的2001年人口普查中，自稱自由基督徒／五旬節派的有7,186人，福音派4,892人，浸信會2,108人，衛理公會1,263人，門諾會381人。"
+      },
+      "sources": [
+        30,
+        22
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "A Brief History",
+      "publisher": "Evangelische Kirche A. und H.B. in Österreich (evang.at)",
+      "url": "https://evang.at/english/a-brief-history/",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 2,
+      "title": "Toleranzpatent",
+      "publisher": "Evangelische Kirche A. und H.B. in Österreich (evang.at)",
+      "url": "https://evang.at/glaube-leben/toleranzpatent/",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 3,
+      "title": "Hubmaier, Balthasar (NDB/ADB)",
+      "publisher": "Deutsche Biographie (Historische Kommission bei der Bayerischen Akademie der Wissenschaften)",
+      "url": "https://www.deutsche-biographie.de/sfz34098.html",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 4,
+      "title": "Jakob Hutter",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Jakob_Hutter",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 5,
+      "title": "Hutterites",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Hutterites",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 6,
+      "title": "Die Zillertaler Protestanten oder Inklinanten und ihre Austreibung 1837 (Wilfried Beimrohr)",
+      "publisher": "Tiroler Landesarchiv, Land Tirol",
+      "url": "https://tirol.gv.at/fileadmin/themen/kunst-kultur/landesarchiv/downloads/Zillertaler-Inklinanten-ProtestantenAB.PDF",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 7,
+      "title": "Maximilian II.",
+      "publisher": "Austria-Forum (AEIOU Österreich-Lexikon)",
+      "url": "https://austria-forum.org/af/AEIOU/Maximilian_II.",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 8,
+      "title": "Die Gegenreformation in Innerösterreich (1579/80)",
+      "publisher": "German History in Documents and Images (German Historical Institute Washington)",
+      "url": "https://germanhistorydocs.org/de/von-den-reformationen-bis-zum-dreissigjaehrigen-krieg-1500-1648/ghdi:document-4512",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 9,
+      "title": "Counter-Reformation (Gegenreformation)",
+      "publisher": "Austria-Forum (AEIOU Österreich-Lexikon)",
+      "url": "https://austria-forum.org/af/AEIOU/Gegenreformation/Gegenreformation_english",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 10,
+      "title": "Protestantismus",
+      "publisher": "Austria-Forum (AEIOU Österreich-Lexikon)",
+      "url": "https://austria-forum.org/af/AEIOU/Protestantismus",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 11,
+      "title": "The Salzburg Protestants Are Driven out of Austria and Settle in Prussia in the Year 1732 (1732)",
+      "publisher": "German History in Documents and Images (German Historical Institute Washington)",
+      "url": "https://germanhistorydocs.org/en/the-holy-roman-empire-1648-1815/the-salzburg-protestants-are-driven-out-of-austria-and-settle-in-prussia-in-the-year-1732-1734",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 12,
+      "title": "Die „Transmigration“ der Evangelischen nach Siebenbürgen (Karl Pilz, Goiserer Kurzzeitung 1984)",
+      "publisher": "Salzkammergut Tourismus – Dachstein Salzkammergut",
+      "url": "https://dachstein.salzkammergut.at/artikel/detail/3351/transmigration-salzkammergut-siebenbuergen.html",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 13,
+      "title": "Protestantengesetz, -patent",
+      "publisher": "Austria-Forum (AEIOU Österreich-Lexikon)",
+      "url": "https://austria-forum.org/af/AEIOU/Protestantengesetz_-patent",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 14,
+      "title": "Toleranzkirche",
+      "publisher": "Austria-Forum (AustriaWiki)",
+      "url": "https://austria-forum.org/af/AustriaWiki/Toleranzkirche",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 15,
+      "title": "Los-von-Rom-Bewegung",
+      "publisher": "Austria-Forum (AEIOU Österreich-Lexikon)",
+      "url": "https://austria-forum.org/af/AEIOU/Los-von-Rom-Bewegung",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 16,
+      "title": "Wenn Kirche in die Irre geht … Predigt am Sonntag, 9. März 2008, Evangelische Heilandskirche Graz (Michael Bünker)",
+      "publisher": "Evangelische Kirche A. und H.B. in Österreich (evang.at)",
+      "url": "https://evang.at/wp-content/uploads/2015/07/080309_Buenker_PredigtGraz_1938_01.pdf",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 17,
+      "title": "'Time to Turn' – The Evangelical Churches A.B. and H.B. in Austria and the Jews",
+      "publisher": "Jewish-Christian Relations (International Council of Christians and Jews)",
+      "url": "https://www.jcrelations.net/article/time-to-turn-the-evangelical-churches-ab-and-hb-in-austria-and-the-jews.html",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 18,
+      "title": "Evangelical Church of the Augsburg and Helvetic Confessions in Austria",
+      "publisher": "World Council of Churches",
+      "url": "https://www.oikoumene.org/member-churches/evangelical-church-of-the-augsburg-and-helvetic-confessions-in-austria",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 19,
+      "title": "Freikirchen-Anerkennung offiziell vollzogen",
+      "publisher": "Salzburg24 (2013-08-27)",
+      "url": "https://www.salzburg24.at/s24-archiv/freikirchen-anerkennung-offiziell-vollzogen-art-22766",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 20,
+      "title": "2013 International Religious Freedom Report – Austria (USDOS)",
+      "publisher": "ecoi.net (Austrian Red Cross)",
+      "url": "https://www.ecoi.net/de/dokument/281831",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 21,
+      "title": "Bevölkerung 2021 nach ausgewählter Religion bzw. Kirche und Religionsgesellschaft und Bundesland",
+      "publisher": "Statistik Austria",
+      "url": "https://www.statistik.at/fileadmin/pages/439/neu__Religion_2021_Bundesland.ods",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 22,
+      "title": "Bevölkerung nach dem Religionsbekenntnis und Bundesländern 1951 bis 2001; Bevölkerung 2001 nach Religionsbekenntnis",
+      "publisher": "Statistik Austria",
+      "url": "https://www.statistik.at/fileadmin/pages/439/neu__Religion__1_.ods",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 23,
+      "title": "Religious denomination",
+      "publisher": "Statistik Austria",
+      "url": "https://www.statistik.at/en/statistics/population-and-society/population/further-population-statistics/religious-denomination",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 24,
+      "title": "Religionsgemeinschaften in Österreich – Statistik",
+      "publisher": "oesterreich.gv.at (Bundesministerium für Finanzen)",
+      "url": "https://www.oesterreich.gv.at/themen/gesetze_und_recht/religionsausuebung/3/Seite.820018.html",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 25,
+      "title": "Bonner Professorin wird erste evangelische Bischöfin in Österreich",
+      "publisher": "evangelisch.de (epd, 2025-05-24)",
+      "url": "https://www.evangelisch.de/inhalte/243681/24-05-2025/bonner-professorin-wird-erste-evangelische-bischoefin-oesterreich",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 26,
+      "title": "Bischöfin Richter: „Kirche im Wettbewerb“",
+      "publisher": "ORF Wien (2026-03-28)",
+      "url": "https://wien.orf.at/stories/3347830/",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 27,
+      "title": "Bezahlter Feiertag nur für Protestanten nicht rechtens",
+      "publisher": "evangelisch.de (epd, 2019-01-22)",
+      "url": "https://www.evangelisch.de/inhalte/154729/22-01-2019/bezahlter-feiertag-nur-fuer-protestanten-nicht-rechtens",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 28,
+      "title": "„Für 96 Prozent ändert sich nichts“",
+      "publisher": "ORF (2019-02-27)",
+      "url": "https://orf.at/stories/3113156/",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 29,
+      "title": "Evangelische Bischöfin will bei Karfreitag nicht nachgeben",
+      "publisher": "Tiroler Tageszeitung (2025-12-21)",
+      "url": "https://www.tt.com/artikel/30924255/evangelische-bischoefin-will-bei-karfreitag-nicht-nachgeben",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 30,
+      "title": "2023 Report on International Religious Freedom: Austria (USDOS)",
+      "publisher": "ecoi.net (Austrian Red Cross)",
+      "url": "https://www.ecoi.net/en/document/2111660.html",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

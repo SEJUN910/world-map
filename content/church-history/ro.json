@@ -1,0 +1,576 @@
+{
+  "country": "ro",
+  "status": "published",
+  "updated": "2026-12-09",
+  "firstYear": 1543,
+  "title": {
+    "ko": "루마니아 개신교 역사",
+    "en": "History of Protestantism in Romania",
+    "zh-TW": "羅馬尼亞基督新教歷史"
+  },
+  "summary": {
+    "ko": "1543년 브라쇼브의 혼테루스와 트란실바니아 작센인의 루터교, 헝가리인의 개혁교회와 1568년 토르다 칙령에서 침례교·오순절 운동, 공산 정권의 박해와 1989년 티미쇼아라, 오늘날의 인구조사까지 루마니아 개신교의 흐름을 정리했습니다.",
+    "en": "Romanian Protestant history: Honterus in Brașov in 1543, the Saxon Lutheran and Hungarian Reformed churches, the 1568 Edict of Torda, Baptists and Pentecostals, communist repression, Timișoara 1989 and the 2021 census.",
+    "zh-TW": "從1543年布拉索夫的洪特魯斯與特蘭西瓦尼亞撒克遜人的路德宗、匈牙利人的改革宗教會與1568年托爾達敕令，到浸信會與五旬節運動、共產政權的迫害、1989年蒂米什瓦拉事件以及今日的人口普查，整理羅馬尼亞基督新教的發展。"
+  },
+  "overview": {
+    "ko": [
+      "루마니아의 개신교는 오늘날 루마니아 땅이 된 트란실바니아에서 16세기 종교개혁과 함께 시작됐다. 독일어를 쓰는 작센인 도시들은 브라쇼브의 요하네스 혼테루스가 이끈 개혁을 받아들여 1550년 루터교를 공식 신앙으로 삼았고, 헝가리인 사이에서는 개혁교회(칼뱅파)가 자리를 잡았다. 1568년 토르다 칙령은 여러 개신교 교회의 공존을 법으로 인정했지만, 다수 주민인 정교회 루마니아인은 '공인 종교' 체제 밖에 남았다. 종교개혁 시기에는 루마니아어 교리문답과 복음서, 1582년 팔리아, 1648년 첫 완역 신약도 인쇄됐다.",
+      "19세기 중엽 부쿠레슈티에 침례교인이 들어왔고, 20세기 초에는 루마니아인 침례교회와 1920년 침례교 연맹, 1922년 아라드 지방 파울리슈의 첫 오순절 교회가 생겼다. 1921년 두미트루 코르닐레스쿠의 성경 번역은 이후 루마니아 개신교인이 가장 널리 쓰는 성경이 됐다. 이 새 교회들은 전간기와 제2차 세계대전 중 금지와 탄압을 겪었고, 1948년 이후 공산 정권 아래에서는 교회 학교와 기관이 국유화되고 많은 목회자가 투옥됐다. 루터교 목사 리하르트 부름브란트는 모두 14년 동안 옥살이를 했다.",
+      "1989년 12월 티미쇼아라에서 헝가리계 개혁교회 목사 퇴케시 라슬로의 강제 퇴거를 막으려고 모인 교인들의 시위가 혁명으로 번져 차우셰스쿠 정권이 무너졌다. 그 뒤 국경이 열리자 작센인 루터교인 대부분이 나라를 떠났고, 오순절교회와 침례교회 같은 복음주의 교회는 커졌다. 2021년 인구조사에서 종교를 밝힌 사람 가운데 정교회는 85.3%였고, 개혁교회 3.0%, 오순절교회 2.5%, 침례교회 0.6%였다."
+    ],
+    "en": [
+      "Protestantism in Romania began with the sixteenth-century Reformation in Transylvania, now part of the country. The German-speaking Saxon towns accepted the reform led by Johannes Honterus of Brașov and made Lutheranism their official faith in 1550, while the Reformed (Calvinist) church took root among the Hungarians. The 1568 Edict of Torda gave legal standing to several Protestant churches side by side, but the Orthodox Romanians who made up most of the population stayed outside the system of 'received' religions. The Reformation era also brought Romanian-language catechisms and Gospels, the Palia of 1582 and, in 1648, the first complete New Testament in Romanian.",
+      "Baptists reached Bucharest in the mid-nineteenth century; the early twentieth century saw the first ethnic Romanian Baptist church, a Baptist union in 1920 and, in 1922, the first Pentecostal church at Păuliș near Arad. Dumitru Cornilescu's 1921 Bible became the version most used by Romanian Protestants. These new churches faced bans and repression between the wars and during the Second World War, and after 1948 the communist regime nationalised church schools and institutions and imprisoned many pastors; the Lutheran pastor Richard Wurmbrand spent fourteen years in prison.",
+      "In December 1989 a protest by parishioners in Timișoara against the eviction of the Hungarian Reformed pastor László Tőkés grew into the revolution that brought down Ceaușescu. Once the borders opened, most of the Saxon Lutherans emigrated, while evangelical churches such as the Pentecostals and Baptists grew. In the 2021 census, 85.3% of those who stated a religion were Orthodox, 3.0% Reformed, 2.5% Pentecostal and 0.6% Baptist."
+    ],
+    "zh-TW": [
+      "羅馬尼亞的基督新教始於16世紀特蘭西瓦尼亞（今屬羅馬尼亞）的宗教改革。說德語的撒克遜人城市接受了布拉索夫的約翰尼斯·洪特魯斯所推動的改革，並在1550年把路德宗定為正式信仰；改革宗（喀爾文派）則在匈牙利人之間扎根。1568年的托爾達敕令以法律承認多個基督新教教會並存，但占人口多數的東正教羅馬尼亞人仍被排除在「公認宗教」體制之外。宗教改革時期也印行了羅馬尼亞語的教理問答與福音書、1582年的《帕利亞》，以及1648年第一部完整的羅馬尼亞語新約。",
+      "19世紀中葉，浸信會信徒來到布加勒斯特；20世紀初出現了第一間羅馬尼亞人浸信會教會、1920年的浸信會聯會，以及1922年阿拉德附近帕烏利什的第一間五旬節教會。杜米特魯·科尼列斯庫在1921年完成的聖經譯本，後來成為羅馬尼亞基督新教徒最常用的版本。這些新興教會在兩次大戰之間和第二次世界大戰期間遭到禁止與打壓；1948年以後，共產政權把教會學校和機構收歸國有，許多牧師入獄，路德宗牧師理查·汪布蘭前後坐牢共14年。",
+      "1989年12月，蒂米什瓦拉的會友為阻止匈牙利裔改革宗牧師特克什·拉斯洛被強制遷出而聚集抗議，抗議演變成推翻西奧塞古政權的革命。邊境開放後，大多數撒克遜路德宗信徒移居國外，而五旬節教會、浸信會等福音派教會則持續成長。在2021年人口普查中，表明宗教的人裡東正教占85.3%，改革宗3.0%，五旬節教會2.5%，浸信會0.6%。"
+    ]
+  },
+  "events": [
+    {
+      "year": "1543",
+      "from": 1543,
+      "tags": [
+        "reformation"
+      ],
+      "title": {
+        "ko": "혼테루스와 브라쇼브의 종교개혁",
+        "en": "Honterus and the Reformation in Brașov",
+        "zh-TW": "洪特魯斯與布拉索夫的宗教改革"
+      },
+      "text": {
+        "ko": "인문주의 학자 요하네스 혼테루스는 1533년 고향 브라쇼브(크론슈타트)로 돌아와 인쇄소와 학교를 세웠고, 1542년 이 도시에서 종교개혁을 공개적으로 시작했다. 1543년 그는 브라쇼브와 부르첸란트 지방의 교회 개혁안인 『코로나 교회 개혁』을 펴냈고, 멜란히톤은 이 책에 서문을 붙여 비텐베르크에서 다시 찍었다. 1544년 브라쇼브는 혼테루스를 도시 교회 목사로 뽑았다.",
+        "en": "The humanist scholar Johannes Honterus returned to his home town of Brașov (Kronstadt) in 1533, where he set up a printing press and a school, and in 1542 the Reformation was openly launched in the town. In 1543 he published the Reformatio ecclesiae Coronensis, a church reform plan for Brașov and the Burzenland, which Melanchthon reprinted in Wittenberg with his own preface. In 1544 Brașov chose Honterus as its town pastor.",
+        "zh-TW": "人文主義學者約翰尼斯·洪特魯斯於1533年回到家鄉布拉索夫（克朗施塔特），設立印刷所和學校，並在1542年於該城公開推行宗教改革。1543年，他出版了布拉索夫與布爾岑蘭地區的教會改革方案《克朗施塔特教會改革》，墨蘭頓為此書加上序言，在威登堡重新印行。1544年，布拉索夫選他為城市教會的牧師。"
+      },
+      "sources": [
+        1,
+        2
+      ],
+      "image": {
+        "file": "File:Johannes Honterus Bildnis.jpg",
+        "alt": {
+          "ko": "요하네스 혼테루스 초상 (프리드리히 미스 그림, 1897년)",
+          "en": "Portrait of Johannes Honterus by Friedrich Miess, 1897",
+          "zh-TW": "約翰尼斯·洪特魯斯畫像（弗里德里希·米斯繪，1897年）"
+        },
+        "src": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Johannes_Honterus_Bildnis.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Johannes_Honterus_Bildnis.jpg",
+        "width": 640,
+        "height": 902,
+        "author": "Friedrich Miess",
+        "license": "Public domain"
+      }
+    },
+    {
+      "year": "1544–1582",
+      "from": 1544,
+      "to": 1582,
+      "tags": [
+        "bible",
+        "reformation"
+      ],
+      "title": {
+        "ko": "루마니아어 교리문답과 오러슈티에 팔리아",
+        "en": "Romanian catechisms and the Palia of Orăștie",
+        "zh-TW": "羅馬尼亞語教理問答與奧拉什蒂耶《帕利亞》"
+      },
+      "text": {
+        "ko": "종교개혁은 루마니아어 출판으로도 이어졌다. 1544년 시비우에서 루마니아어 교리문답이 인쇄됐고(현재 전하는 책은 없다), 1560년 브라쇼브에서 교리문답, 1561년 4복음서가 나왔다. 1582년 오러슈티에에서는 창세기와 출애굽기를 처음 루마니아어로 옮긴 『팔리아』가 인쇄됐다. 바나트와 후네도아라의 개신교 주교 미하이 토르다슈 등이 번역했고 귀족 게스티 페렌츠가 비용을 댔으며, 1551년 클루지에서 나온 헬타이 가스파르의 헝가리어 모세오경을 주로 바탕으로 삼았다.",
+        "en": "The Reformation also led to printing in Romanian: a Romanian catechism was printed in Sibiu in 1544 (no copy survives), followed by a catechism in 1560 and the Four Gospels in 1561 in Brașov. In 1582 the Palia of Orăștie, the first Romanian translation of Genesis and Exodus, was printed at Orăștie. It was translated by Mihai Tordaș, Protestant bishop of Banat and Hunedoara, and others, paid for by the nobleman Ferenc Geszti, and based mainly on Gáspár Heltai's Hungarian Pentateuch printed in Cluj in 1551.",
+        "zh-TW": "宗教改革也帶動了羅馬尼亞語出版：1544年在錫比烏印行了一部羅馬尼亞語教理問答（今已無存本），1560年和1561年又在布拉索夫印行了教理問答和四福音書。1582年，奧拉什蒂耶印行了《帕利亞》，這是《創世記》和《出埃及記》最早的羅馬尼亞語譯本，由巴納特與胡內多阿拉的新教主教米哈伊·托爾達什等人翻譯，貴族蓋斯蒂·費倫茨出資，主要依據1551年在克盧日出版的海爾陶伊·加斯帕爾匈牙利語摩西五經。"
+      },
+      "sources": [
+        5
+      ],
+      "image": {
+        "file": "File:Palia.jpg",
+        "alt": {
+          "ko": "1582년 오러슈티에 팔리아의 한 면",
+          "en": "A page of the Palia of Orăștie, 1582",
+          "zh-TW": "1582年奧拉什蒂耶《帕利亞》的書頁"
+        },
+        "src": "https://upload.wikimedia.org/wikipedia/commons/4/42/Palia.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Palia.jpg",
+        "width": 640,
+        "height": 949,
+        "author": "Tordosi Mihály",
+        "license": "Public domain"
+      }
+    },
+    {
+      "year": "1550",
+      "from": 1550,
+      "tags": [
+        "reformation",
+        "founding"
+      ],
+      "title": {
+        "ko": "작센인 루터교회의 공식 출범",
+        "en": "The Saxons officially adopt the Lutheran Reformation",
+        "zh-TW": "撒克遜人正式採行路德宗改革"
+      },
+      "text": {
+        "ko": "혼테루스는 1547년 라틴어와 독일어로 『트란실바니아의 모든 독일인을 위한 교회 규정』을 펴냈고, 작센인의 자치 기구인 작센 대학(우니베르시타스 삭소눔)은 1550년 이를 작센 민족의 종교개혁 법으로 정했다. 이로써 모든 작센인 도시와 마을에 종교개혁이 공식 도입됐고, 교회는 아우크스부르크 신앙고백을 받아들였다. 오늘날 루마니아 아우크스부르크 신앙고백 복음주의교회의 시작이다.",
+        "en": "In 1547 Honterus issued, in Latin and German, a church order for all the Germans of Transylvania, and in 1550 the Saxon University (Universitas Saxonum), the Saxons' self-governing body, made it the reformation law of the Saxon nation. The Reformation was thus officially introduced in every Saxon town and village, and the church adopted the Augsburg Confession. This is the origin of today's Evangelical Church of the Augsburg Confession in Romania.",
+        "zh-TW": "洪特魯斯在1547年以拉丁文和德文頒布《特蘭西瓦尼亞全體德意志人教會規章》，撒克遜人的自治機構「撒克遜大學」於1550年將其定為撒克遜民族的宗教改革法。宗教改革從此在所有撒克遜城鎮和村莊正式推行，教會採用奧格斯堡信條，這就是今日羅馬尼亞奧格斯堡信條福音教會的起源。"
+      },
+      "sources": [
+        1,
+        3
+      ]
+    },
+    {
+      "year": "1564",
+      "from": 1564,
+      "tags": [
+        "founding",
+        "reformation"
+      ],
+      "title": {
+        "ko": "트란실바니아 개혁교회의 설립",
+        "en": "The Reformed Church in Transylvania is founded",
+        "zh-TW": "特蘭西瓦尼亞改革宗教會成立"
+      },
+      "text": {
+        "ko": "종교개혁은 1540년 무렵부터 헝가리인 사이에 퍼졌다. 1564년 트란실바니아의 군주 야노시 지그문드(요한 지기스문트)가 루터교에서 칼뱅주의로 옮겼고, 의회는 칼뱅파 교회를 별개의 교회로 인정했다. 같은 해 너지에녜드(아이우드)에서 열린 대회는 트란실바니아 개혁교회의 공식 설립으로 여겨진다.",
+        "en": "The Reformation took root among the Hungarians from around 1540. In 1564 Prince John Sigismund of Transylvania moved from Lutheranism to Calvinism, and the Diet recognised a separate Calvinist church. A synod held that year at Nagyenyed (Aiud) is regarded as the official founding of the Reformed Church in Transylvania.",
+        "zh-TW": "宗教改革自1540年前後在匈牙利人之間扎根。1564年，特蘭西瓦尼亞君主約翰·西吉斯蒙德由路德宗轉向喀爾文主義，議會承認喀爾文派為獨立的教會。同年在納吉埃涅德（阿尤德）舉行的大會，被視為特蘭西瓦尼亞改革宗教會的正式成立。"
+      },
+      "sources": [
+        4,
+        6
+      ]
+    },
+    {
+      "year": "1568",
+      "from": 1568,
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "토르다 칙령과 '공인 종교'",
+        "en": "The Edict of Torda and the 'received' religions",
+        "zh-TW": "托爾達敕令與「公認宗教」"
+      },
+      "text": {
+        "ko": "1568년 1월 28일 토르다 의회는 1557년 루터교회를 인정한 결정 등 앞선 관용 결의를 재확인하고, 각 회중이 스스로 인정하는 설교자를 둘 수 있게 했다. 반삼위일체론 설교도 허용해 유니테리언 교회를 인정한 첫 법이 됐다. 이후 가톨릭·루터교·개혁교회·유니테리언이 사실상 '공인 종교'가 됐지만, 정교회 루마니아인과 유대인, 무슬림은 이 체제에 들지 못했고 정교회는 존재만 인정받았다.",
+        "en": "On 28 January 1568 the Diet at Torda confirmed earlier toleration decrees, including the 1557 recognition of a Lutheran church, and allowed congregations to keep preachers whose teaching they approved. It also permitted Antitrinitarian preaching, making it the first law to sanction a Unitarian church. Catholics, Lutherans, Reformed and Unitarians thereafter became in practice the 'received' religions; the Orthodox Romanians, Jews and Muslims were left outside, the Orthodox church being tolerated but not received.",
+        "zh-TW": "1568年1月28日，托爾達議會確認了先前的寬容決議（包括1557年承認路德宗教會），並允許各會眾保留自己認可的傳道人。敕令也准許反三一論的講道，成為第一部承認一位論教會的法律。此後天主教、路德宗、改革宗和一位論實際上成為「公認宗教」，東正教羅馬尼亞人、猶太人和穆斯林則被排除在外，東正教只被容許存在。"
+      },
+      "sources": [
+        6
+      ]
+    },
+    {
+      "year": "1648",
+      "from": 1648,
+      "tags": [
+        "bible"
+      ],
+      "title": {
+        "ko": "벌그라드 신약: 첫 루마니아어 완역 신약",
+        "en": "The Bălgrad New Testament, the first complete Romanian New Testament",
+        "zh-TW": "巴爾格勒新約：第一部完整的羅馬尼亞語新約"
+      },
+      "text": {
+        "ko": "1648년 칼뱅파 군주 라코치 죄르지 1세 아래에서 벌그라드(알바이울리아)에서 루마니아어로 된 첫 완역 신약이 인쇄됐다. 대주교 시메온 슈테판이 작업을 이끌었고, 서문에서 그리스도를 제사장·선지자·왕으로 설명하는 등 칼뱅 신학에 가까운 요소가 많이 들어 있다.",
+        "en": "In 1648, under the Calvinist prince George I Rákóczi, the first complete New Testament in Romanian was printed at Bălgrad (Alba Iulia). Archbishop Simion Ștefan coordinated the work, and its prefaces contain many elements close to Calvin's theology, such as describing Christ as priest, prophet and king.",
+        "zh-TW": "1648年，在喀爾文派君主拉科齊·捷爾吉一世治下，第一部完整的羅馬尼亞語新約在巴爾格勒（阿爾巴尤利亞）印行。此項工作由大主教西米翁·斯特凡主持，序言中有許多接近喀爾文神學的內容，例如把基督描述為祭司、先知和君王。"
+      },
+      "sources": [
+        7
+      ],
+      "image": {
+        "file": "File:Noul Testament de la Bălgrad (1648).jpg",
+        "alt": {
+          "ko": "1648년 벌그라드 신약",
+          "en": "The Bălgrad New Testament of 1648",
+          "zh-TW": "1648年巴爾格勒新約"
+        },
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Noul_Testament_de_la_B%C4%83lgrad_%281648%29.jpg/960px-Noul_Testament_de_la_B%C4%83lgrad_%281648%29.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Noul_Testament_de_la_B%C4%83lgrad_(1648).jpg",
+        "width": 640,
+        "height": 480,
+        "author": "Țetcu Mircea Rareș",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
+    },
+    {
+      "year": "1856–1875",
+      "from": 1856,
+      "to": 1875,
+      "tags": [
+        "mission",
+        "founding"
+      ],
+      "title": {
+        "ko": "침례교의 시작",
+        "en": "The first Baptists",
+        "zh-TW": "浸信會的開始"
+      },
+      "text": {
+        "ko": "1845년 함부르크에서 요한 게르하르트 온켄에게 침례를 받은 목수 카를 샤르슈미트가 1856년 부쿠레슈티에 정착했다. 1863년 교회를 이룰 만큼 신자가 생기자 온켄은 아우구스트 리비히를 목사로 보냈고, 이 교회(오늘날 베다니 침례교회)가 루마니아에서 가장 오래된 침례교회다. 1869년 러시아계 이주민이 도브루자의 카탈로이에, 1875년 헝가리계 침례교인이 트란실바니아에 교회를 세웠다.",
+        "en": "Karl Scharschmidt, a carpenter baptised by Johann Gerhard Oncken in Hamburg in 1845, settled in Bucharest in 1856. By 1863 there were enough converts to form a church, and Oncken sent August Liebig to pastor it; this congregation, today's Bethany Baptist Church, is the oldest Baptist church in Romania. Russian Baptist immigrants founded a church at Cataloi in Dobruja in 1869, and Hungarian Baptists formed a church in Transylvania in 1875.",
+        "zh-TW": "1845年在漢堡由約翰·格哈德·翁肯施洗的木匠卡爾·沙爾施密特，於1856年定居布加勒斯特。到1863年信徒已足以組成教會，翁肯派奧古斯特·利比希前來牧養；這間教會（今日的伯大尼浸信會）是羅馬尼亞最古老的浸信會教會。1869年俄羅斯浸信會移民在多布羅加的卡塔洛伊建立教會，1875年匈牙利浸信會信徒也在特蘭西瓦尼亞成立教會。"
+      },
+      "sources": [
+        8
+      ]
+    },
+    {
+      "year": "1912–1922",
+      "from": 1912,
+      "to": 1922,
+      "tags": [
+        "founding",
+        "split_union"
+      ],
+      "title": {
+        "ko": "루마니아인 침례교회와 침례교 연맹",
+        "en": "Romanian Baptist churches and the Baptist Union",
+        "zh-TW": "羅馬尼亞人浸信會與浸信會聯會"
+      },
+      "text": {
+        "ko": "1912년 콘스탄틴 아도리안이 부쿠레슈티에 첫 루마니아인 침례교회를 세웠다. 1919년 6월 부테니에서 목회자들이 모여 연맹 결성을 논의했고, 1920년 2월 당국의 승인을 받은 총회에서 루마니아 침례교 연맹이 정식으로 출범했다. 1921년 부쿠레슈티에 침례교 신학교가 문을 열었고, 1922년 연맹은 루마니아의 헝가리인 침례교 연맹을 받아들였다.",
+        "en": "In 1912 Constantin Adorian formed the first ethnic Romanian Baptist church in Bucharest. Pastors met at Buteni in June 1919 to discuss a union, and in February 1920, with the authorities' approval, a congress formally created the Baptist Union of Romania. The Baptist Theological Institute opened in Bucharest in 1921, and in 1922 the union absorbed the Hungarian Baptist Union of Romania.",
+        "zh-TW": "1912年，康斯坦丁·阿多里安在布加勒斯特建立第一間羅馬尼亞人浸信會教會。1919年6月，牧師們在布泰尼聚會商議成立聯會；1920年2月，經當局批准的大會正式成立羅馬尼亞浸信會聯會。1921年布加勒斯特浸信會神學院開辦，1922年聯會併入羅馬尼亞的匈牙利人浸信會聯會。"
+      },
+      "sources": [
+        8
+      ]
+    },
+    {
+      "year": "1921",
+      "from": 1921,
+      "tags": [
+        "bible"
+      ],
+      "title": {
+        "ko": "코르닐레스쿠 성경",
+        "en": "The Cornilescu Bible",
+        "zh-TW": "科尼列斯庫聖經"
+      },
+      "text": {
+        "ko": "정교회 수도사 두미트루 코르닐레스쿠는 몰다비아 귀족 랄루 칼리마키 공녀의 후원으로 번역해 1920년 시편, 1921년 신약과 성경 전체를 펴냈고, 1924년 개정판은 성서공회의 루마니아어 표준 본문이 됐다. 정교회의 반대 속에 그는 정교회를 떠나 투도르 포페스쿠와 함께 루마니아 복음교회를 세웠고, 1923년 스위스로 떠났다. 그의 번역은 루마니아 개신교인이 가장 많이 쓰는 성경이다.",
+        "en": "Dumitru Cornilescu, an Orthodox monk whose work was funded by the Moldavian noblewoman Princess Ralu Callimachi, published the Psalms in 1920 and the New Testament and the whole Bible in 1921; the revised edition of 1924 became the Bible Society's standard text for Romania. Facing Orthodox opposition, he left the Orthodox Church, founded the Evangelical Church of Romania with Tudor Popescu, and went to Switzerland in 1923. His translation is the Bible most widely used by Romanian Protestants.",
+        "zh-TW": "東正教修士杜米特魯·科尼列斯庫在摩爾達維亞貴族拉盧·卡利馬基公主資助下從事翻譯，1920年出版詩篇，1921年出版新約和全本聖經；1924年的修訂版成為聖經公會的羅馬尼亞語標準譯本。由於東正教的反對，他離開東正教，與圖多爾·波佩斯庫一同創立羅馬尼亞福音教會，並在1923年前往瑞士。他的譯本是羅馬尼亞基督新教徒最常用的聖經。"
+      },
+      "sources": [
+        9
+      ]
+    },
+    {
+      "year": "1922",
+      "from": 1922,
+      "tags": [
+        "founding",
+        "revival"
+      ],
+      "title": {
+        "ko": "파울리슈의 첫 오순절 교회",
+        "en": "The first Pentecostal church at Păuliș",
+        "zh-TW": "帕烏利什的第一間五旬節教會"
+      },
+      "text": {
+        "ko": "1910년 이전부터 미국에서 살다 돌아온 게오르게 브라딘이 1922년 아라드주 파울리슈에서 30명 규모의 오순절 교회를 세웠고, 교단은 1922년 9월 10일을 시작일로 삼는다. 당국은 1923년 이 교회를 불법으로 선언했고 1924년과 1929년 공인 요청을 거부했다. 많은 오순절 교회가 1928년 종교법에 따라 침례교회로 등록해 활동했다.",
+        "en": "Gheorghe Bradin, who had lived in the United States since before 1910, founded a Pentecostal church of thirty members at Păuliș in Arad County in 1922; the denomination dates its origin to 10 September 1922. The authorities declared it illegal in 1923 and refused it official status in 1924 and 1929, and many Pentecostal churches registered as Baptist churches under the 1928 Law on Cults.",
+        "zh-TW": "1910年以前就旅居美國的格奧爾基·布拉丁，於1922年在阿拉德縣帕烏利什建立了一間30人的五旬節教會，該宗派以1922年9月10日為創立日。當局在1923年宣布該教會非法，並在1924年和1929年拒絕給予正式地位；許多五旬節教會便依1928年的宗教法登記為浸信會教會。"
+      },
+      "sources": [
+        10
+      ]
+    },
+    {
+      "year": "1940–1944",
+      "from": 1940,
+      "to": 1944,
+      "tags": [
+        "persecution",
+        "politics"
+      ],
+      "title": {
+        "ko": "전시의 금지령",
+        "en": "Wartime bans",
+        "zh-TW": "戰時禁令"
+      },
+      "text": {
+        "ko": "1940년 안토네스쿠 정권은 많은 오순절교인과 침례교인을 가두었다. 1942~1943년의 법은 종교 결사를 해산시켜 침례교인은 합법적으로 모이거나 예배하거나 전도할 수 없었고, 오순절교회도 1942년부터 금지됐다. 이 법들은 1944년 8월 쿠데타 뒤인 8월 31일 폐지됐다.",
+        "en": "In 1940 the Antonescu regime imprisoned many Pentecostals and Baptists. Laws of 1942–1943 dissolved religious associations, so that Baptists could not legally meet, worship or evangelise, and the Pentecostal church was outlawed from 1942. The laws were abrogated on 31 August 1944, after the August 1944 coup.",
+        "zh-TW": "1940年，安東內斯庫政權監禁了許多五旬節信徒和浸信會信徒。1942至1943年的法律解散了宗教團體，浸信會信徒不能合法聚會、禮拜或傳福音，五旬節教會也從1942年起遭到取締。這些法律在1944年8月政變後，於8月31日廢止。"
+      },
+      "sources": [
+        8,
+        10
+      ]
+    },
+    {
+      "year": "1948–1965",
+      "from": 1948,
+      "to": 1965,
+      "tags": [
+        "persecution",
+        "politics"
+      ],
+      "title": {
+        "ko": "공산 정권의 통제와 부름브란트의 투옥",
+        "en": "Communist control and the imprisonment of Richard Wurmbrand",
+        "zh-TW": "共產政權的控制與汪布蘭入獄"
+      },
+      "text": {
+        "ko": "1948년 공산 정권은 개혁교회의 기관과 학교를 국유화하고 교회 활동을 예배로만 제한했으며 많은 목회자를 투옥했다. 같은 해 침례교는 법적 '종교'로 공인됐고, 오순절교회는 1950년 공인됐다. 유대인 출신 루터교 목사 리하르트 부름브란트는 1948년 2월 29일 체포돼 두 차례에 걸쳐 모두 14년을 복역했고, 1965년 서방 지인들이 1만 달러를 내고 그의 가족을 출국시켰다. 그는 1967년 훗날 '순교자의 소리'가 된 선교 단체를 세웠다.",
+        "en": "From 1948 the communist regime nationalised the Reformed Church's institutions and schools, restricted church life to worship and imprisoned many pastors. That same year Baptists were recognised as a legal 'cult', and the Pentecostal church gained recognition in 1950. Richard Wurmbrand, a Lutheran pastor of Jewish birth, was arrested on 29 February 1948 and served two prison terms totalling fourteen years; in 1965 friends in the West ransomed his family for $10,000, and in 1967 he founded the ministry later known as The Voice of the Martyrs.",
+        "zh-TW": "1948年起，共產政權把改革宗教會的機構和學校收歸國有，把教會生活限制在禮拜之內，並監禁了許多牧師。同年浸信會獲承認為合法「宗教」，五旬節教會則在1950年獲得承認。猶太裔的路德宗牧師理查·汪布蘭於1948年2月29日被捕，兩度入獄共14年；1965年西方友人付出1萬美元將他一家贖出，1967年他創立了後來稱為「殉道者之聲」的機構。"
+      },
+      "sources": [
+        4,
+        8,
+        10,
+        11,
+        12
+      ]
+    },
+    {
+      "year": "1989",
+      "from": 1989,
+      "tags": [
+        "politics",
+        "persecution"
+      ],
+      "title": {
+        "ko": "티미쇼아라의 퇴케시 목사와 1989년 혁명",
+        "en": "Pastor László Tőkés in Timișoara and the 1989 revolution",
+        "zh-TW": "蒂米什瓦拉的特克什牧師與1989年革命"
+      },
+      "text": {
+        "ko": "티미쇼아라 헝가리계 개혁교회의 퇴케시 라슬로 목사는 몰래 녹화한 정권 비판 인터뷰가 1989년 7월 24일 헝가리 국영 TV에서 방송된 뒤 강제 퇴거 명령을 받았다. 퇴거 예정일인 12월 15일 교인들이 목사관을 인간 사슬로 둘러쌌고, 이튿날 루마니아인들이 합류하면서 시위는 정권에 맞선 봉기로 번졌다. 17일 군이 발포한 뒤 봉기는 전국으로 퍼져 12월 22일 차우셰스쿠 정권이 무너졌다. 자유유럽방송에 따르면 혁명 중 1,000명이 넘게 숨졌다.",
+        "en": "László Tőkés, pastor of the Hungarian Reformed congregation in Timișoara, was ordered evicted after a secretly recorded interview critical of the regime was broadcast on Hungarian state television on 24 July 1989. On 15 December, the day set for the eviction, parishioners formed a human chain around the parsonage; Romanians joined them the next day and the protest became a revolt against the regime. After troops fired on the crowd on 17 December the uprising spread, and Ceaușescu's rule collapsed on 22 December. More than 1,000 people died in the revolution, according to Radio Free Europe.",
+        "zh-TW": "蒂米什瓦拉匈牙利裔改革宗會眾的牧師特克什·拉斯洛，因一段秘密錄製、批評政權的訪談於1989年7月24日在匈牙利國家電視台播出，而被下令強制遷出。12月15日，也就是預定遷出之日，會友們手牽手圍住牧師住宅；次日羅馬尼亞人也加入，抗議演變為反政權的起義。17日軍隊向群眾開槍後，起義擴及全國，西奧塞古政權在12月22日垮台。據自由歐洲電台報導，革命中有超過1,000人喪生。"
+      },
+      "sources": [
+        4,
+        13,
+        14
+      ]
+    },
+    {
+      "year": "1990–2011",
+      "from": 1990,
+      "to": 2011,
+      "tags": [
+        "revival",
+        "statistics"
+      ],
+      "title": {
+        "ko": "작센인의 이주와 복음주의 교회의 성장",
+        "en": "Saxon emigration and evangelical growth",
+        "zh-TW": "撒克遜人外移與福音派教會成長"
+      },
+      "text": {
+        "ko": "1989년 이후 국경이 열리자 작센인 루터교인들이 대거 이주했다. 1945년 약 19만 명이던 아우크스부르크 신앙고백 복음주의교회는 세계교회협의회 자료에서 약 1만 4,000명이다. 반면 오순절교인은 인구조사에서 1992년 약 22만 명, 2002년 32만 4,000명, 2011년 약 36만 2,000명으로 늘었다(괸둘 보도). 위키백과의 표는 21만 9,151명, 33만 486명, 36만 7,938명으로 조금 다르다.",
+        "en": "When the borders opened after 1989, Saxon Lutherans emigrated en masse; the Evangelical Church of the Augsburg Confession, which had about 190,000 members in 1945, now has about 14,000, according to the World Council of Churches. Pentecostals, by contrast, grew in the census from about 220,000 in 1992 to 324,000 in 2002 and about 362,000 in 2011, as reported by Gândul; Wikipedia's table gives slightly different figures (219,151, 330,486 and 367,938).",
+        "zh-TW": "1989年後邊境開放，撒克遜路德宗信徒大量外移；據普世教會協會資料，奧格斯堡信條福音教會在1945年約有19萬名成員，如今約1萬4,000人。相反地，人口普查中的五旬節信徒從1992年約22萬人，增加到2002年的32萬4,000人和2011年約36萬2,000人（據《Gândul》報導）；維基百科的表格數字略有不同（219,151人、330,486人、367,938人）。"
+      },
+      "sources": [
+        3,
+        15,
+        10
+      ]
+    }
+  ],
+  "issues": [
+    {
+      "asOf": "2021",
+      "tags": [
+        "statistics"
+      ],
+      "title": {
+        "ko": "2021년 인구조사: 오순절교회 2.5%, 개혁교회 3.0%",
+        "en": "2021 census: Pentecostals 2.5%, Reformed 3.0%",
+        "zh-TW": "2021年人口普查：五旬節教會2.5%、改革宗3.0%"
+      },
+      "text": {
+        "ko": "국립통계청(INS)의 2021년 인구조사 결과(2022년 12월 발표)에서 종교를 밝힌 사람은 1,639만 7,300명이었고, 약 265만~270만 명(인구의 약 15%)은 종교가 기록되지 않았다. 종교를 밝힌 사람 가운데 정교회 85.3%, 로마 가톨릭 4.5%, 개혁교회 3.0%, 오순절교회 2.5%(40만 4,307명, 2011년 36만 2,314명), 침례교회 0.6%, 제칠일안식일예수재림교 0.4%였다. 개혁교회와 가톨릭, 정교회의 비율은 2011년보다 줄었고 오순절교회는 늘었다.",
+        "en": "In the 2021 census by the National Institute of Statistics (INS), whose results were released in December 2022, 16,397,300 people stated a religion, while the religion of about 2.65–2.7 million people (nearly 15% of the population) was not recorded. Of those who stated one, 85.3% were Orthodox, 4.5% Roman Catholic, 3.0% Reformed, 2.5% Pentecostal (404,307, against 362,314 in 2011), 0.6% Baptist and 0.4% Seventh-day Adventist. The Reformed, Catholic and Orthodox shares fell compared with 2011, while the Pentecostal share rose.",
+        "zh-TW": "在國家統計局（INS）2021年人口普查（2022年12月公布結果）中，有16,397,300人表明宗教，另有約265萬至270萬人（將近人口的15%）沒有宗教紀錄。在表明宗教的人當中，東正教占85.3%，羅馬天主教4.5%，改革宗3.0%，五旬節教會2.5%（404,307人，2011年為362,314人），浸信會0.6%，基督復臨安息日會0.4%。與2011年相比，改革宗、天主教和東正教的比例下降，五旬節教會則上升。"
+      },
+      "sources": [
+        16,
+        17
+      ]
+    },
+    {
+      "asOf": "2023",
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "2006년 종교법과 18개 공인 교단",
+        "en": "The 2006 religion law and the 18 recognised denominations",
+        "zh-TW": "2006年宗教法與18個受承認宗派"
+      },
+      "text": {
+        "ko": "미국 국무부 2023년 종교자유 보고서에 따르면 2006년 종교법은 공인 교단·종교 협회·종교 그룹의 3단계 제도를 두며, 공인 교단은 모두 2006년 법 제정 당시 이미 있던 18개다. 교단이 되려면 협회로 12년 이상 활동하고 최근 인구조사 인구의 0.1% 이상 신자가 있어야 하며, 협회 등록에는 시민 300명이 필요하다. 국가는 교단 성직자 급여 일부를 지원한다. 루마니아 하나님의 성회는 2022년 서류를 냈지만 2023년 말까지 교단 지위를 받지 못했다고 밝혔고, 작은 단체들은 300명 요건이 차별적이라고 비판했다.",
+        "en": "According to the US State Department's 2023 religious freedom report, the 2006 religion law sets up three tiers (denominations, religious associations and religious groups), and the 18 recognised denominations all existed when the law was passed. To become a denomination an association needs 12 years of continuous activity and members equal to at least 0.1% of the population in the latest census; registering an association takes 300 citizens. The state partly pays the salaries of denominations' clergy. Assemblies of God – Romania said it had not been granted denomination status despite submitting the documents in 2022, and small groups called the 300-member requirement discriminatory.",
+        "zh-TW": "根據美國國務院2023年宗教自由報告，2006年的宗教法設有三級制度（宗派、宗教協會、宗教團體），18個受承認的宗派都是立法時已存在的團體。協會要成為宗派，須連續活動12年，且信徒人數達最近一次普查人口的0.1%以上；登記協會則需300名公民。國家部分負擔宗派神職人員的薪資。羅馬尼亞神召會表示，雖已在2022年提交文件，仍未獲得宗派地位；一些小團體批評300人的門檻帶有歧視。"
+      },
+      "sources": [
+        18
+      ]
+    },
+    {
+      "asOf": "2023",
+      "tags": [
+        "politics",
+        "social"
+      ],
+      "title": {
+        "ko": "개혁교회 재산 반환 분쟁",
+        "en": "Reformed Church property restitution",
+        "zh-TW": "改革宗教會財產歸還爭議"
+      },
+      "text": {
+        "ko": "세계교회협의회에 따르면 개혁교회는 1948년 이전 500개가 넘는 학교를 운영했지만 대부분의 교회 재산은 반환이나 보상을 받지 못했다. 미국 국무부 2023년 보고서에 따르면 정부는 옛 소유주가 '개혁교회의 교육 기관'이었다는 이유로 일부 반환 청구를 거부했고, 2023년 11월 대법원 판결은 직접 소유를 입증하도록 요구했다. 개혁교회는 주교 두 사람(츄리 이슈트반, 카토 벨러)에 대한 뇌물 혐의 수사가 반환 청구를 막으려는 것이라고 주장했으며, 사건은 연말까지 계류 중이었다.",
+        "en": "According to the World Council of Churches, the Reformed Church ran more than 500 schools before 1948, and most church property has been neither returned nor compensated. The US State Department's 2023 report says the government rejected some claims because the former owners were 'educational institutions of the Reformed Church', and a supreme court ruling in November 2023 required proof of direct ownership. The church said a bribery investigation against two of its bishops, István Csűry and Béla Kató, was meant to block its claims; the case was still pending at the end of the year.",
+        "zh-TW": "據普世教會協會資料，改革宗教會在1948年以前經營500多所學校，但大部分教會財產至今未獲歸還或補償。美國國務院2023年報告指出，政府以原所有人是「改革宗教會的教育機構」為由駁回部分申請，2023年11月最高法院的判決則要求證明直接所有權。改革宗教會表示，對兩位主教丘里·伊什特萬和卡托·貝拉的受賄調查是為了阻撓其歸還申請；該案到年底仍未結案。"
+      },
+      "sources": [
+        4,
+        18
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "Honter, Johannes (Allgemeine Deutsche Biographie, Bd. 13, 1881; Georg Daniel Teutsch)",
+      "publisher": "Allgemeine Deutsche Biographie (Wikisource)",
+      "url": "https://de.wikisource.org/wiki/ADB:Honter,_Johannes",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 2,
+      "title": "Johannes Honterus",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Johannes_Honterus",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 3,
+      "title": "Evangelical Church of the Augsburg Confession in Romania",
+      "publisher": "World Council of Churches",
+      "url": "https://www.oikoumene.org/member-churches/evangelical-church-of-the-augsburg-confession-in-romania",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 4,
+      "title": "Reformed Church in Romania",
+      "publisher": "World Council of Churches",
+      "url": "https://www.oikoumene.org/member-churches/reformed-church-in-romania",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 5,
+      "title": "Palia de la Orăștie",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Palia_de_la_Or%C4%83%C8%99tie",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 6,
+      "title": "Edict of Torda",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Edict_of_Torda",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 7,
+      "title": "Noul Testament de la Bălgrad",
+      "publisher": "Wikipedia (română)",
+      "url": "https://ro.wikipedia.org/wiki/Noul_Testament_de_la_B%C4%83lgrad",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 8,
+      "title": "Union of Christian Baptist Churches in Romania",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Union_of_Christian_Baptist_Churches_in_Romania",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 9,
+      "title": "Dumitru Cornilescu",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Dumitru_Cornilescu",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 10,
+      "title": "Pentecostal Union of Romania",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Pentecostal_Union_of_Romania",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 11,
+      "title": "Richard Wurmbrand",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Richard_Wurmbrand",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 12,
+      "title": "Tortured for Christ",
+      "publisher": "Christian History Institute",
+      "url": "https://christianhistoryinstitute.org/magazine/article/tortured-for-christ",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 13,
+      "title": "László Tőkés",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/L%C3%A1szl%C3%B3_T%C5%91k%C3%A9s",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 14,
+      "title": "Revoluția Română din 1989 | De ce nu a renunțat Nicolae Ceaușescu la putere",
+      "publisher": "Europa Liberă România (Radio Free Europe/Radio Liberty)",
+      "url": "https://romania.rferl.org/a/revolutie-1989-nicolae-ceausescu/32182619.html",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 15,
+      "title": "Care este RELIGIA din România cu cea mai mare creștere. Numărul credincioșilor aproape s-a dublat, în ultimii 30 de ani",
+      "publisher": "Gândul",
+      "url": "https://www.gandul.ro/actualitate/religia-din-romania-cu-cea-mai-mare-crestere-in-ultimii-30-de-ani-20075003",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 16,
+      "title": "Recensământ: Biserica Ortodoxă a pierdut 2,3 milioane de credincioși într-un deceniu. A crescut ponderea penticostalilor",
+      "publisher": "G4Media",
+      "url": "https://www.g4media.ro/recensamant-biserica-ortodoxa-a-pierdut-23-milioane-de-credinciosi-intr-un-deceniu-a-crescut-ponderea-penticostalilor-aproape-1-din-populatie-atei.html",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 17,
+      "title": "Recensământ 2022. De ce este religia marea necunoscută, cu 15% dintre români nedeclarați",
+      "publisher": "Europa Liberă România (Radio Free Europe/Radio Liberty)",
+      "url": "https://romania.rferl.org/a/religie-recensamant2022-romani-/32210549.html",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 18,
+      "title": "2023 Report on International Religious Freedom: Romania (US Department of State)",
+      "publisher": "ecoi.net (Austrian Red Cross)",
+      "url": "https://www.ecoi.net/en/document/2111946.html",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

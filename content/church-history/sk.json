@@ -1,0 +1,560 @@
+{
+  "country": "sk",
+  "status": "published",
+  "updated": "2026-12-09",
+  "firstYear": 1520,
+  "title": {
+    "ko": "슬로바키아 개신교 역사",
+    "en": "History of Protestantism in Slovakia",
+    "zh-TW": "斯洛伐克基督新教歷史"
+  },
+  "summary": {
+    "ko": "16세기 상부 헝가리 도시들의 루터교 종교개혁과 1549년 다섯 도시 신앙고백, 반종교개혁기의 박해와 목조 조항 교회, 슈투르의 민족 부흥과 공산 통치를 거쳐 오늘에 이르는 슬로바키아 개신교의 흐름을 정리했습니다.",
+    "en": "Slovak Protestant history: the Lutheran Reformation in the towns of Upper Hungary, the 1549 Confessio Pentapolitana, the Counter-Reformation and the wooden articular churches, Štúr's national revival, communist rule and today's Lutheran and Reformed churches.",
+    "zh-TW": "從16世紀上匈牙利城市的路德宗宗教改革與1549年《五城信條》，到反宗教改革時期的迫害與木造「條款教堂」、什圖爾的民族復興與共產統治，整理斯洛伐克基督新教至今的發展。"
+  },
+  "overview": {
+    "ko": [
+      "오늘날의 슬로바키아 땅은 16세기에 헝가리 왕국의 북부, 곧 '상부 헝가리'였다. 루터의 가르침은 1520년대에 상인과 학생을 통해 독일계 시민이 많은 자유 왕국 도시와 광산 도시로 먼저 들어왔고, 1526년 모하치 전투에서 헝가리 가톨릭 교회의 고위 성직자 다수가 전사한 뒤 별다른 제지 없이 퍼졌다. 1549년 동부의 다섯 도시가 레오나르트 슈퇴켈이 쓴 '다섯 도시 신앙고백'을 채택했고, 1610년 질리나 교회회의에서 루터교회의 자치 조직이 세워졌다. 16세기 말 루터교 신자의 비율은 자료에 따라 주민의 3분의 2에서 90%로 추산된다.",
+      "17세기에는 합스부르크 왕가의 재가톨릭화 정책과 헝가리 귀족의 봉기가 얽히면서 개신교도가 큰 박해를 받았다. 1670년대에는 교회가 전면 금지됐고, 1681년 쇼프론 의회 이후에야 엄격한 제한 아래 다시 허용됐다. 이때 지어진 목조 '조항 교회' 가운데 셋은 2008년 유네스코 세계유산에 올랐다. 1687년 프레쇼우에서는 반란 가담 혐의로 개신교 시민과 귀족들이 처형됐다. 1781년 관용 칙령과 1848년 법적 평등으로 교회는 다시 자리를 잡았고, 19세기에는 루터교 학교에서 자란 류도비트 슈투르 등이 슬로바키아어 표준어와 민족 운동을 이끌었다.",
+      "1918년 체코슬로바키아가 세워지자 슬로바키아의 루터교회는 헝가리 교회에서 떨어져 나와 아우크스부르크 신앙고백 복음주의 교회(ECAV)가 됐고, 헝가리어를 주로 쓰는 개혁교회도 따로 조직을 갖췄다. 1948년 이후 공산 정권은 교회 학교와 단체, 출판물을 없앴고 100명이 넘는 목회자가 박해를 받았다. 1989년 이후 교회는 다시 자유롭게 활동하고 있지만, 2021년 인구총조사에서 ECAV 신자는 28만 6,907명(5.3%), 개혁교회 신자는 8만 5,271명(1.6%)으로 10년 전보다 줄었다."
+    ],
+    "en": [
+      "In the sixteenth century the land of today's Slovakia was the northern part of the Kingdom of Hungary, known as Upper Hungary. Luther's teaching arrived in the 1520s through merchants and students, first in the royal free towns and mining towns with their large German-speaking burgher class, and after the Battle of Mohács in 1526, in which most of Hungary's senior Catholic clergy were killed, it spread with little hindrance. In 1549 five eastern towns adopted the Confessio Pentapolitana written by Leonard Stöckel, and in 1610 the Synod of Žilina gave the Lutheran church its own self-governing organisation. Estimates of the Lutheran share of the population by the end of the century range from two-thirds to 90%.",
+      "In the seventeenth century Habsburg recatholicisation became entangled with the risings of the Hungarian nobility, and Protestants suffered heavy persecution. In the 1670s the church was banned outright, and only after the Diet of Sopron in 1681 was it allowed again under strict limits; three of the wooden 'articular' churches built under those rules were inscribed as UNESCO World Heritage in 2008. In 1687 Protestant burghers and nobles accused of supporting a rebellion were executed in Prešov. The Patent of Toleration of 1781 and legal equality in 1848 restored the church's place, and in the nineteenth century men educated in Lutheran schools, among them Ľudovít Štúr, led the codification of standard Slovak and the national movement.",
+      "When Czechoslovakia was founded in 1918, Slovakia's Lutherans separated from the church in Hungary to form the Evangelical Church of the Augsburg Confession (ECAV), and the mainly Hungarian-speaking Reformed congregations organised on their own. From 1948 the communist regime closed church schools, associations and periodicals, and more than a hundred pastors were persecuted. Since 1989 the churches have worked freely again, but in the 2021 census the ECAV counted 286,907 members (5.3%) and the Reformed Christian Church 85,271 (1.6%), both fewer than ten years before."
+    ],
+    "zh-TW": [
+      "16世紀時，今天的斯洛伐克是匈牙利王國的北部，稱為「上匈牙利」。路德的教導在1520年代經由商人和學生傳入，最先進入德語市民眾多的王室自由城市和礦業城市；1526年摩哈赤戰役中匈牙利天主教的高級神職人員大多陣亡，此後新教幾乎不受阻礙地傳開。1549年東部五座城市採用了由萊昂哈德·施特克爾撰寫的《五城信條》，1610年日利納會議則為路德宗教會建立了自治組織。到16世紀末，路德宗信徒占居民的比例，依不同資料估計為三分之二到90%。",
+      "17世紀，哈布斯堡王朝的再天主教化政策與匈牙利貴族的起事交織在一起，新教徒遭受嚴重迫害。1670年代教會被全面禁止，直到1681年索普朗議會後才在嚴格限制下重新獲准；當時依規定建造的木造「條款教堂」中，有三座在2008年列入聯合國教科文組織世界遺產。1687年，被控支持叛亂的新教市民與貴族在普雷紹夫遭到處決。1781年的寬容特許令與1848年的法律平等使教會重新站穩腳步；19世紀，在路德宗學校受教育的盧多維特·什圖爾等人帶領了斯洛伐克標準語的制定與民族運動。",
+      "1918年捷克斯洛伐克建國後，斯洛伐克的路德宗信徒脫離匈牙利的教會，組成奧斯堡信條福音教會（ECAV）；以匈牙利語為主的改革宗會眾也另行組織。1948年起，共產政權關閉了教會學校、團體和刊物，一百多位牧師遭到迫害。1989年後教會重新自由活動，但在2021年人口普查中，ECAV信徒為286,907人（5.3%），改革宗基督教會為85,271人（1.6%），都比十年前減少。"
+    ]
+  },
+  "events": [
+    {
+      "year": "1517–1526",
+      "from": 1517,
+      "to": 1526,
+      "tags": [
+        "reformation"
+      ],
+      "title": {
+        "ko": "상부 헝가리 도시들에 전해진 루터의 가르침",
+        "en": "Luther's teaching reaches the towns of Upper Hungary",
+        "zh-TW": "路德的教導傳入上匈牙利各城市"
+      },
+      "text": {
+        "ko": "ECAV에 따르면 상인들이 이미 1517년에 루터의 95개조 논제를 바르데요우로 가져왔고, 1520년에는 교사 토마시 프라이스너가 스피시 지방 류비차에서 이를 낭독했다. 1522~1525년 무렵 반스카비스트리차, 바르데요우, 사비노우, 코시체에서 종교개혁 설교자들이 활동했고, 1525년 콘라트 코르다투스는 루터의 가르침을 퍼뜨린 일로 투옥됐다. 새 가르침은 먼저 자유 왕국 도시와 광산 도시의 독일계 시민들이 받아들였고, 1526년 모하치 전투에서 헝가리의 고위 성직자 다수가 전사한 뒤 빠르게 퍼졌다.",
+        "en": "According to the Evangelical Church of the Augsburg Confession (ECAV), merchants brought Luther's 95 theses to Bardejov as early as 1517, and in 1520 the teacher Tomáš Preisner read them out at Ľubica in Spiš. By 1522–1525 Reformation preachers were active in Banská Bystrica, Bardejov, Sabinov and Košice, and in 1525 Konrad Cordatus was imprisoned for spreading Luther's teaching. The German-speaking burghers of the royal free towns and mining towns adopted it first, and after the Battle of Mohács in 1526, where most of Hungary's senior Catholic clergy were killed, it spread quickly.",
+        "zh-TW": "據奧斯堡信條福音教會（ECAV）的說法，商人早在1517年就把路德的《九十五條論綱》帶到巴爾代約夫；1520年，教師托馬什·普賴斯納在斯皮什地區的柳比察宣讀了論綱。1522至1525年間，班斯卡-比斯特里察、巴爾代約夫、薩比諾夫和科希策都有宗教改革傳道人活動，1525年康拉德·科達圖斯因傳播路德的教導而入獄。新教導最先由王室自由城市和礦業城市的德語市民接受；1526年摩哈赤戰役中匈牙利高級神職人員大多陣亡後，便迅速傳開。"
+      },
+      "sources": [
+        1,
+        2
+      ]
+    },
+    {
+      "year": "1549",
+      "from": 1549,
+      "tags": [
+        "reformation",
+        "founding"
+      ],
+      "title": {
+        "ko": "다섯 도시 신앙고백(Confessio Pentapolitana)",
+        "en": "The Confessio Pentapolitana",
+        "zh-TW": "《五城信條》"
+      },
+      "text": {
+        "ko": "더 급진적인 종교개혁 집단과 구별되기 위해 동부의 다섯 도시 코시체, 프레쇼우, 레보차, 바르데요우, 사비노우는 1549년 20개 조항으로 된 신앙고백을 채택했다. 작성자는 멜란히톤의 제자이자 바르데요우 학교 교장이던 독일계 레오나르트 슈퇴켈이었다. 중부의 광산 도시들은 1559년 '광산 도시 신앙고백'을, 스피시 도시들은 1569년 '스피시 신앙고백'을 따라 채택했다. 칼뱅주의도 퍼져, 1567년 동부 슬로바키아에 개혁교회 노회 넷이 생겼다.",
+        "en": "To set themselves apart from more radical Reformation groups, five eastern towns, Košice, Prešov, Levoča, Bardejov and Sabinov, adopted in 1549 a confession of 20 articles written by Leonard Stöckel, the German rector of the Bardejov school and a pupil of Melanchthon. The central mining towns followed with the Confessio Montana (1559) and the towns of Spiš with the Confessio Scepusiana (1569). Calvinism spread as well: in 1567 four Reformed presbyteries were formed in eastern Slovakia.",
+        "zh-TW": "為了與較激進的宗教改革團體有所區別，東部五座城市科希策、普雷紹夫、萊沃恰、巴爾代約夫和薩比諾夫在1549年採用了一份共20條的信條，作者是墨蘭頓的學生、巴爾代約夫學校的德裔校長萊昂哈德·施特克爾。中部礦業城市隨後在1559年採用《礦城信條》，斯皮什地區的城市則在1569年採用《斯皮什信條》。喀爾文主義也隨之傳開，1567年東斯洛伐克成立了四個改革宗區會。"
+      },
+      "sources": [
+        1,
+        12
+      ]
+    },
+    {
+      "year": "1610",
+      "from": 1610,
+      "tags": [
+        "founding",
+        "politics"
+      ],
+      "title": {
+        "ko": "질리나 교회회의와 루터교회의 자치 조직",
+        "en": "The Synod of Žilina and a self-governing Lutheran church",
+        "zh-TW": "日利納會議與路德宗教會的自治組織"
+      },
+      "text": {
+        "ko": "보치커이 이슈트반의 봉기를 끝낸 1606년 빈 평화조약과 1608년 대관 의회는 귀족과 도시, 농노에게까지 신앙의 자유를 인정하고 개신교회가 자체 조직을 갖는 길을 열었다. 1610년 팔라틴 투르조 죄르지(유라이 투르조)가 이끈 질리나 교회회의는 상부 헝가리 루터교회에 세 개의 감독구를 두고 엘리아시 라니, 사무엘 멜리크, 이자크 아브라하미데스를 감독으로 세웠다. 1614년 스피시스케포드흐라디에 교회회의는 동부에 감독구 둘을 더 만들었다.",
+        "en": "The Peace of Vienna (1606), which ended István Bocskai's rising, and the coronation diet of 1608 recognised religious freedom for the estates, the towns and even serfs, and opened the way for the Protestant churches to organise themselves. In 1610 the Synod of Žilina, led by Palatine György Thurzó (Juraj Turzo), gave the Lutheran church of Upper Hungary three superintendencies under Eliáš Láni, Samuel Melik and Izák Abrahamides. A synod at Spišské Podhradie in 1614 added two more in the east.",
+        "zh-TW": "結束博奇卡伊·伊什特萬起事的1606年《維也納和約》與1608年加冕議會，承認貴族、城市乃至農奴的信仰自由，並為新教教會建立自身組織開了路。1610年，由宮廷伯圖爾佐·捷爾吉（尤拉伊·圖爾佐）主導的日利納會議為上匈牙利的路德宗教會設立三個監督區，由埃利亞什·拉尼、薩穆埃爾·梅利克和伊札克·阿布拉哈米德斯擔任監督。1614年的斯皮什堡會議又在東部增設兩個監督區。"
+      },
+      "sources": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "year": "1636",
+      "from": 1636,
+      "tags": [
+        "social"
+      ],
+      "title": {
+        "ko": "트라노우스키의 찬송가 『키타라 상크토룸』",
+        "en": "Tranovský's hymnal Cithara Sanctorum",
+        "zh-TW": "特拉諾夫斯基的聖詩集《聖徒之琴》"
+      },
+      "text": {
+        "ko": "실레시아 치에신 출신으로 리프토우스키미쿨라시에서 목회한 루터교 목사 유라이 트라노우스키(1592년경~1637)는 1636년 레보차에서 체코어 찬송가 『키타라 상크토룸』을 펴냈다. '트라노스키우스'로 불린 이 찬송가는 오늘날까지 체코와 슬로바키아 루터교 찬송의 바탕이 됐고, 체코어 크랄리체 성경과 함께 슬로바키아 루터교회 신앙생활의 기둥이 됐다. 체코어에 바탕을 둔 이 교회 언어는 1980년대까지 루터교 예배에서 쓰였다.",
+        "en": "Juraj Tranovský (c. 1592–1637), a Lutheran pastor from Cieszyn in Silesia who served at Liptovský Mikuláš, published the Czech hymnal Cithara Sanctorum at Levoča in 1636. Known as the 'Tranoscius', it formed the basis of Czech and Slovak Lutheran hymnody to the present day and, with the Czech Kralice Bible, became a cornerstone of Slovak Lutheran church life. Czech-based church language of this kind remained in Protestant worship until the 1980s.",
+        "zh-TW": "出身西里西亞切申、在利普托夫斯基米庫拉什牧會的路德宗牧師尤拉伊·特拉諾夫斯基（約1592–1637）於1636年在萊沃恰出版了捷克語聖詩集《聖徒之琴》（Cithara Sanctorum）。這本人稱「特拉諾斯基烏斯」的聖詩集至今仍是捷克與斯洛伐克路德宗聖詩的基礎，並與捷克語的《克拉利采聖經》同為斯洛伐克路德宗教會生活的支柱。這種以捷克語為基礎的教會語言，在新教禮拜中一直使用到1980年代。"
+      },
+      "sources": [
+        4,
+        14
+      ],
+      "image": {
+        "file": "File:Cithara sanctorum 1828.JPG",
+        "alt": {
+          "ko": "1828년 페스트에서 펴낸 『키타라 상크토룸』",
+          "en": "An 1828 Pest edition of the Cithara Sanctorum",
+          "zh-TW": "1828年佩斯版《聖徒之琴》"
+        },
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Cithara_sanctorum_1828.JPG/960px-Cithara_sanctorum_1828.JPG",
+        "page": "https://commons.wikimedia.org/wiki/File:Cithara_sanctorum_1828.JPG",
+        "width": 640,
+        "height": 473,
+        "author": "Qasinka",
+        "license": "Public domain"
+      }
+    },
+    {
+      "year": "1670–1681",
+      "from": 1670,
+      "to": 1681,
+      "tags": [
+        "persecution"
+      ],
+      "title": {
+        "ko": "반종교개혁과 '10년 박해'",
+        "en": "The Counter-Reformation and the 'ten-year persecution'",
+        "zh-TW": "反宗教改革與「十年迫害」"
+      },
+      "text": {
+        "ko": "17세기 합스부르크 왕가의 재가톨릭화와 중앙집권 정책은 신앙의 자유와 귀족의 권리를 내건 헝가리 귀족의 봉기로 이어졌고, 개신교도는 이 싸움의 한쪽 편이 됐다. ECAV는 1670~1680년 반종교개혁 속에서 복음주의 교회가 전면 금지됐다고 적고, 1671~1681년을 루터교도에 대한 '10년 박해'로 기록한다.",
+        "en": "In the seventeenth century Habsburg recatholicisation and centralisation led to risings of the Hungarian nobility for religious freedom and noble rights, with Protestants on one side of the struggle. The ECAV states that during the Counter-Reformation of 1670–1680 the Lutheran church was banned outright, and records 1671–1681 as the 'ten-year persecution' of Lutherans.",
+        "zh-TW": "17世紀哈布斯堡王朝的再天主教化與中央集權政策，引發匈牙利貴族為信仰自由和貴族權利而起事，新教徒成為這場鬥爭的一方。ECAV指出，在1670至1680年的反宗教改革中，福音教會遭全面禁止，並把1671至1681年記為路德宗信徒的「十年迫害」。"
+      },
+      "sources": [
+        1,
+        2
+      ]
+    },
+    {
+      "year": "1681",
+      "from": 1681,
+      "tags": [
+        "politics",
+        "founding"
+      ],
+      "title": {
+        "ko": "쇼프론 조항과 목조 조항 교회",
+        "en": "The Sopron articles and the wooden articular churches",
+        "zh-TW": "索普朗條款與木造條款教堂"
+      },
+      "text": {
+        "ko": "1681년 쇼프론 의회는 조항 25조와 26조로 루터교와 개혁교회의 예배를 다시 허용했지만 엄격한 조건을 붙였다. 교회는 한 주에 둘까지, 나무로, 도시 성벽 밖에 지어야 했고, 슬로바키아 관광청에 따르면 못 같은 금속 부품과 탑도 쓸 수 없었다. 이렇게 지어진 '조항 교회' 가운데 케주마로크, 레슈티니, 흐론세크(1726년) 교회는 2008년 유네스코 세계유산 '카르파티아산맥 슬로바키아 지역의 목조 교회'에 포함됐다.",
+        "en": "The Diet of Sopron in 1681 allowed Lutheran and Reformed worship again under its Articles 25 and 26, but on strict terms: no more than two churches per county, built of wood and outside the town walls, and, according to Slovakia's tourism board, without metal parts such as nails and without a tower. Three of these 'articular' churches, at Kežmarok, Leštiny and Hronsek (1726), are among the eight wooden churches of the Slovak Carpathians inscribed on the UNESCO World Heritage List in 2008.",
+        "zh-TW": "1681年索普朗議會以第25和26條重新允許路德宗與改革宗禮拜，但附加嚴格條件：每個州最多兩座教堂，必須用木材建造並位於城牆之外；據斯洛伐克觀光局說明，也不得使用釘子等金屬零件，不得建塔。這些「條款教堂」中，凱日馬羅克、萊什蒂尼和赫隆塞克（1726年）三座，於2008年與其他木造教堂一同列入聯合國教科文組織世界遺產「斯洛伐克喀爾巴阡山區木造教堂」。"
+      },
+      "sources": [
+        2,
+        5,
+        6,
+        7
+      ],
+      "image": {
+        "file": "File:Wooden articular church in Kežmarok, Slovakia 01.jpg",
+        "alt": {
+          "ko": "케주마로크의 목조 조항 교회",
+          "en": "The wooden articular church in Kežmarok",
+          "zh-TW": "凱日馬羅克的木造條款教堂"
+        },
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Wooden_articular_church_in_Ke%C5%BEmarok%2C_Slovakia_01.jpg/960px-Wooden_articular_church_in_Ke%C5%BEmarok%2C_Slovakia_01.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Wooden_articular_church_in_Ke%C5%BEmarok,_Slovakia_01.jpg",
+        "width": 640,
+        "height": 416,
+        "author": "Michal Klajban",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    },
+    {
+      "year": "1687",
+      "from": 1687,
+      "tags": [
+        "persecution"
+      ],
+      "title": {
+        "ko": "프레쇼우 처형 사건",
+        "en": "The Prešov executions",
+        "zh-TW": "普雷紹夫處決事件"
+      },
+      "text": {
+        "ko": "1687년 황제군 장군 안토니오 카라파는 반합스부르크 봉기를 이끈 퇴쾰리 임레의 지지자들을 처벌하려고 프레쇼우에 특별 법정을 세웠다. 3월부터 9월까지 개신교 시민과 귀족 24명(일부 기록은 그 이상)이 루터교 학교 근처에서 처형됐고, 약 100명이 체포됐다. 슬로바키아 루터교회는 이 사건을 '프레쇼우 도살장(Prešovské jatky)'으로 기억한다.",
+        "en": "In 1687 the imperial general Antonio Caraffa set up a court in Prešov to punish supporters of Imre Thököly's anti-Habsburg rising. Between March and September 24 Protestant burghers and nobles (some accounts give more) were executed near the Lutheran college, and around a hundred people were arrested. The Slovak Lutheran church remembers the event as the 'Prešov slaughterhouse' (Prešovské jatky).",
+        "zh-TW": "1687年，帝國將軍安東尼奧·卡拉法在普雷紹夫設立特別法庭，懲處反哈布斯堡起事領袖特克伊·伊姆雷的支持者。3月至9月間，24名新教市民與貴族（部分記載為更多）在路德宗學院附近遭處決，約有一百人被捕。斯洛伐克路德宗教會稱此事為「普雷紹夫屠場」（Prešovské jatky）。"
+      },
+      "sources": [
+        2,
+        8,
+        9
+      ]
+    },
+    {
+      "year": "1781",
+      "from": 1781,
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "요제프 2세의 관용 칙령",
+        "en": "Joseph II's Patent of Toleration",
+        "zh-TW": "約瑟夫二世的寬容特許令"
+      },
+      "text": {
+        "ko": "1781년 10월 13일 요제프 2세의 관용 칙령으로 합스부르크 영토의 루터교도와 개혁교회 신자는 교회 건물처럼 보이지 않는 '기도의 집'에서 예배할 수 있게 됐다. ECAV는 이 칙령이 교회들에 부분적인 평등만을 주었으며, 법 앞의 완전한 평등은 1848년에야 이뤄졌다고 설명한다.",
+        "en": "Joseph II's Patent of Toleration of 13 October 1781 allowed Lutherans and Reformed in the Habsburg lands to worship in 'houses of prayer' that were not to look like churches. According to the ECAV it brought the churches only partial equality; full equality before the law came only in 1848.",
+        "zh-TW": "1781年10月13日，約瑟夫二世頒布寬容特許令，哈布斯堡領地內的路德宗與改革宗信徒可以在外觀不得像教堂的「祈禱所」中禮拜。ECAV指出，這道特許令只帶來部分平等，教會在法律上的完全平等要到1848年才實現。"
+      },
+      "sources": [
+        2,
+        3,
+        10
+      ]
+    },
+    {
+      "year": "1843",
+      "from": 1843,
+      "tags": [
+        "social",
+        "politics"
+      ],
+      "title": {
+        "ko": "류도비트 슈투르와 슬로바키아어 표준어",
+        "en": "Ľudovít Štúr and standard Slovak",
+        "zh-TW": "盧多維特·什圖爾與斯洛伐克標準語"
+      },
+      "text": {
+        "ko": "우흐로베츠의 루터교회에서 세례를 받고 프레스부르크(브라티슬라바)의 루터교 리체움과 할레 대학에서 공부한 류도비트 슈투르(1815~1856)는 상부 헝가리 개신교도가 쓰던 체코어가 보통 슬로바키아인에게 이해하기 어려워졌다고 보았다. 1843년 7월 그는 흘보케에 있던 요제프 밀로슬라우 후르반의 사제관에서 후르반, 미하일 밀로슬라우 호자와 함께 중부 방언에 바탕을 둔 새 표준어에 합의했고, 1847년 타트린 협회 모임에서 가톨릭과 개신교 양쪽이 이를 쓰기로 했다.",
+        "en": "Ľudovít Štúr (1815–1856), baptised in the Lutheran church at Uhrovec and educated at the Lutheran Lyceum in Pressburg (Bratislava) and the University of Halle, held that the Czech used by Upper Hungary's Protestants had become hard for ordinary Slovaks to understand. In July 1843, at Jozef Miloslav Hurban's parish house in Hlboké, Štúr, Hurban and Michal Miloslav Hodža agreed on a new standard based on central Slovak dialects, and at the Tatrín society's meeting in 1847 Catholics and Protestants agreed to use it.",
+        "zh-TW": "盧多維特·什圖爾（1815–1856）在烏赫羅韋茨的路德宗教會受洗，曾就讀普雷斯堡（布拉提斯拉瓦）的路德宗學院與哈勒大學。他認為上匈牙利新教徒使用的捷克語已讓一般斯洛伐克人難以理解。1843年7月，他與約瑟夫·米洛斯拉夫·胡爾班、米哈爾·米洛斯拉夫·霍賈在胡爾班位於赫爾博凱的牧師住宅，議定以中部方言為基礎的新標準語；1847年塔特林協會大會上，天主教與新教雙方同意採用。"
+      },
+      "sources": [
+        11
+      ],
+      "image": {
+        "file": "File:Ludovit Stur.jpg",
+        "alt": {
+          "ko": "류도비트 슈투르의 초상(요제프 보제테흐 클레멘스 그림)",
+          "en": "Portrait of Ľudovít Štúr by Jozef Božetech Klemens",
+          "zh-TW": "約瑟夫·博熱捷赫·克萊門斯所繪的什圖爾肖像"
+        },
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Ludovit_Stur.jpg/960px-Ludovit_Stur.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Ludovit_Stur.jpg",
+        "width": 640,
+        "height": 872,
+        "author": "Jozef Božetech Klemens",
+        "license": "Public domain"
+      }
+    },
+    {
+      "year": "1918–1921",
+      "from": 1918,
+      "to": 1921,
+      "tags": [
+        "founding",
+        "politics"
+      ],
+      "title": {
+        "ko": "아우크스부르크 신앙고백 복음주의 교회(ECAV)의 출범",
+        "en": "The Evangelical Church of the Augsburg Confession is formed",
+        "zh-TW": "奧斯堡信條福音教會（ECAV）成立"
+      },
+      "text": {
+        "ko": "1918년 체코슬로바키아가 세워지자 슬로바키아의 루터교도는 헝가리 복음주의 교회에서 떨어져 나와 독립된 아우크스부르크 신앙고백 복음주의 교회를 세웠다. 1919년 브라티슬라바에 슬로바키아 복음주의 신학 아카데미가 문을 열었고, 1921년 트렌치안스케테플리체 교회회의가 첫 헌법을 채택했다. 그때까지 헝가리 개혁교회에 속했던 개혁교회 회중도 따로 조직을 갖췄고, 1925년 루체네츠에 신학교를 열었다.",
+        "en": "When Czechoslovakia was founded in 1918, Slovakia's Lutherans separated from the Lutheran church of Hungary and formed an independent Evangelical Church of the Augsburg Confession. A Slovak Lutheran theological academy opened in Bratislava in 1919, and the Synod of Trenčianske Teplice adopted the church's first constitution in 1921. The Reformed congregations, until then part of the Reformed Church in Hungary, also organised separately and opened a seminary in Lučenec in 1925.",
+        "zh-TW": "1918年捷克斯洛伐克建國後，斯洛伐克的路德宗信徒脫離匈牙利福音教會，成立獨立的奧斯堡信條福音教會。1919年斯洛伐克福音神學院在布拉提斯拉瓦開辦，1921年特倫奇安斯凱特普利采會議通過了教會第一部憲章。原屬匈牙利改革宗教會的改革宗會眾也另行組織，並於1925年在盧切內茨開設神學院。"
+      },
+      "sources": [
+        2,
+        3,
+        12
+      ]
+    },
+    {
+      "year": "1936",
+      "from": 1936,
+      "tags": [
+        "bible"
+      ],
+      "title": {
+        "ko": "로하체크의 슬로바키아어 성경",
+        "en": "Roháček's Slovak Bible",
+        "zh-TW": "羅哈切克的斯洛伐克語聖經"
+      },
+      "text": {
+        "ko": "슬로바키아 개신교도는 오랫동안 체코어 성경을 썼다. 1936년 영국성서공회가 루터교 목사 요제프 로하체크(1877~1962)가 번역한 성경 전서를 펴냈는데, 이는 원어에서 슬로바키아어로 옮긴 첫 성경으로 꼽힌다. 개정판은 1951년에 나왔다.",
+        "en": "Slovak Protestants had long used Czech Bibles. In 1936 the British and Foreign Bible Society published the complete Bible translated by the Lutheran pastor Jozef Roháček (1877–1962), regarded as the first Slovak translation from the original languages; a revised edition was printed in 1951.",
+        "zh-TW": "斯洛伐克新教徒長期使用捷克語聖經。1936年，英國聖經公會出版了路德宗牧師約瑟夫·羅哈切克（1877–1962）翻譯的全本聖經，被視為第一部從原文譯成斯洛伐克語的聖經；修訂版於1951年印行。"
+      },
+      "sources": [
+        13,
+        14
+      ]
+    },
+    {
+      "year": "1948–1989",
+      "from": 1948,
+      "to": 1989,
+      "tags": [
+        "persecution",
+        "politics"
+      ],
+      "title": {
+        "ko": "공산 통치 아래의 교회",
+        "en": "The church under communist rule",
+        "zh-TW": "共產統治下的教會"
+      },
+      "text": {
+        "ko": "1948년 공산당이 권력을 잡은 뒤 정권은 교회 단체와 학교, 디아코니아(사회봉사), 정기 간행물을 없앴고, 1949년 교회 재정에 관한 법으로 교회 기관과 재산의 청산이 시작됐다. ECAV에 따르면 100명이 넘는 루터교 목사가 박해를 받았고, 많은 이가 투옥되거나 목회를 제한당했다. 1989년 이후 교회는 자유를 되찾았고, 1991년 1948~1989년에 박해받은 교회 일꾼들이 복권됐으며, 1993년 교회회의가 새 헌법을 채택했다.",
+        "en": "After the communist takeover of 1948 the regime closed church associations, schools, diaconal work and periodicals, and a 1949 law on the state financing of churches began the liquidation of church bodies and property. According to the ECAV, more than a hundred Lutheran pastors were persecuted, many of them imprisoned or barred from ministry. After 1989 the church regained its freedom; in 1991 church workers persecuted between 1948 and 1989 were rehabilitated, and in 1993 the synod adopted a new constitution.",
+        "zh-TW": "1948年共產黨掌權後，政權關閉了教會團體、學校、社會服務（diakonia）和刊物；1949年關於國家資助教會的法律更開始清算教會機構與財產。據ECAV說法，一百多位路德宗牧師遭到迫害，許多人入獄或被限制牧職。1989年後教會重獲自由，1991年為1948至1989年間受迫害的教會工作者平反，1993年會議通過了新的教會憲章。"
+      },
+      "sources": [
+        2,
+        15
+      ]
+    }
+  ],
+  "issues": [
+    {
+      "asOf": "2021",
+      "tags": [
+        "statistics"
+      ],
+      "title": {
+        "ko": "2021년 인구총조사: 루터교 5.3%, 개혁교회 1.6%",
+        "en": "2021 census: Lutherans 5.3%, Reformed 1.6%",
+        "zh-TW": "2021年人口普查：路德宗5.3%、改革宗1.6%"
+      },
+      "text": {
+        "ko": "2021년 인구총조사에서 ECAV 신자는 28만 6,907명(5.3%)으로, 로마 가톨릭(303만 8,511명, 55.8%) 다음으로 큰 교회였다. 주로 남부의 헝가리계가 속한 개혁 기독교회는 8만 5,271명(1.6%)이었다. 2011년에는 각각 31만 6,250명(5.9%)과 9만 8,797명(1.8%)이었다. 종교가 없다고 답한 사람은 13.4%에서 23.8%로 늘었고, 답이 확인되지 않은 사람은 10.6%에서 6.5%로 줄었다.",
+        "en": "In the 2021 census 286,907 people (5.3%) belonged to the ECAV, the largest church after the Roman Catholics (3,038,511, 55.8%), and 85,271 (1.6%) to the Reformed Christian Church, whose members are mostly Hungarians in the south. In 2011 the figures had been 316,250 (5.9%) and 98,797 (1.8%). The share with no religion rose from 13.4% to 23.8%, while those whose religion was not established fell from 10.6% to 6.5%.",
+        "zh-TW": "2021年人口普查中，ECAV信徒為286,907人（5.3%），是僅次於羅馬天主教（3,038,511人，55.8%）的教會；成員多為南部匈牙利裔的改革宗基督教會為85,271人（1.6%）。2011年兩者分別為316,250人（5.9%）和98,797人（1.8%）。無宗教者由13.4%增至23.8%，宗教未能確認者則由10.6%降至6.5%。"
+      },
+      "sources": [
+        16,
+        17,
+        12
+      ]
+    },
+    {
+      "asOf": "2021",
+      "tags": [
+        "statistics"
+      ],
+      "title": {
+        "ko": "작은 복음주의 교회들",
+        "en": "The smaller evangelical churches",
+        "zh-TW": "規模較小的福音派教會"
+      },
+      "text": {
+        "ko": "2021년 인구총조사에서 형제단 계열의 '기독교 회중(Kresťanské zbory)'은 1만 8,553명, 오순절 계열의 사도교회는 9,044명, 침례교 연합은 3,883명, 형제교회는 3,440명, 복음주의 감리교회는 3,018명이었다. 2011년과 비교하면 기독교 회중(7,720명)과 사도교회(5,831명)는 늘었고, 감리교회(1만 328명)는 크게 줄었다. 제칠일안식일예수재림교는 3,001명이었다.",
+        "en": "In the 2021 census the Christian Congregations (Kresťanské zbory, a Brethren body) counted 18,553 members, the Pentecostal Apostolic Church 9,044, the Baptist Union 3,883, the Church of the Brethren 3,440 and the Evangelical Methodist Church 3,018. Compared with 2011, the Christian Congregations (7,720) and the Apostolic Church (5,831) grew, while the Methodists (10,328) fell sharply. The Seventh-day Adventists numbered 3,001.",
+        "zh-TW": "2021年人口普查中，弟兄會系統的「基督徒聚會」（Kresťanské zbory）有18,553人，五旬節派的使徒教會9,044人，浸信會聯會3,883人，弟兄會教會3,440人，福音衛理公會3,018人。與2011年相比，基督徒聚會（7,720人）和使徒教會（5,831人）有所增加，衛理公會（10,328人）則大幅減少。基督復臨安息日會為3,001人。"
+      },
+      "sources": [
+        16
+      ]
+    },
+    {
+      "asOf": "2023",
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "등록 요건 5만 명과 국가 지원",
+        "en": "The 50,000-member registration rule and state funding",
+        "zh-TW": "五萬人登記門檻與國家資助"
+      },
+      "text": {
+        "ko": "미국 국무부의 2023년 종교 자유 보고서에 따르면 슬로바키아에서 종교 단체로 등록하려면 성인 영주 시민 신자 5만 명이 필요하며, 이 요건이 시행된 2017년 이후 새로 인정된 단체는 없다. 등록된 18개 단체 가운데에는 ECAV, 개혁교회, 사도교회, 침례교 연합, 형제교회, 감리교회가 있으며, 5만 명이 넘는 곳은 ECAV를 포함한 다섯 곳뿐이다. 등록 단체는 인구총조사 신자 수에 따라 국가 보조금을 받으며, 2023년 총액은 약 5,760만 유로였다.",
+        "en": "According to the US State Department's 2023 religious freedom report, a religious group in Slovakia needs 50,000 adult adherents who are citizens with permanent residence to register, and no new group has been recognised since the rule took effect in 2017. The 18 registered groups include the ECAV, the Reformed Christian Church, the Apostolic Church, the Baptist Union, the Church of the Brethren and the Methodists; only five, the ECAV among them, have more than 50,000 members. Registered groups receive state subsidies based on census numbers, about €57.6 million in all in 2023.",
+        "zh-TW": "據美國國務院2023年宗教自由報告，在斯洛伐克登記為宗教團體需要五萬名具永久居留權的成年公民信徒；自2017年此規定生效以來，沒有新的團體獲得承認。已登記的18個團體包括ECAV、改革宗基督教會、使徒教會、浸信會聯會、弟兄會教會和衛理公會，其中只有包括ECAV在內的五個團體超過五萬人。已登記團體依普查信徒人數獲得國家補助，2023年總額約5,760萬歐元。"
+      },
+      "sources": [
+        18
+      ]
+    },
+    {
+      "asOf": "2026",
+      "tags": [
+        "split_union"
+      ],
+      "title": {
+        "ko": "슬로바키아 교회 일치 협의회",
+        "en": "The Ecumenical Council of Churches in Slovakia",
+        "zh-TW": "斯洛伐克教會合一協會"
+      },
+      "text": {
+        "ko": "슬로바키아 교회 일치 협의회의 정회원은 ECAV, 개혁 기독교회, 침례교 연합, 형제교회, 복음주의 감리교회, 정교회, 체코슬로바키아 후스파 교회 등 일곱 교회이고, 로마 가톨릭과 그리스 가톨릭 교회는 참관 회원이다.",
+        "en": "The Ecumenical Council of Churches in Slovakia has seven full members: the ECAV, the Reformed Christian Church, the Baptist Union, the Church of the Brethren, the Evangelical Methodist Church, the Orthodox Church and the Czechoslovak Hussite Church. The Roman Catholic and Greek Catholic churches are observers.",
+        "zh-TW": "斯洛伐克教會合一協會有七個正式成員：ECAV、改革宗基督教會、浸信會聯會、弟兄會教會、福音衛理公會、東正教會和捷克斯洛伐克胡斯派教會；羅馬天主教會與希臘禮天主教會為觀察成員。"
+      },
+      "sources": [
+        19
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "Šírenie reformácie v Uhorsku (Učebné texty – Dejepis: Reformácia v Uhorsku a na Slovensku, vznik ECAV)",
+      "publisher": "Marián Damankoš, Evanjelická cirkev augsburského vyznania na Slovensku (ecav.sk)",
+      "url": "https://www.ecav.sk/files/user/3_sirenie_reform_v_uhorsku.pdf",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 2,
+      "title": "História: Stručné dejiny ECAV na Slovensku",
+      "publisher": "Evanjelická cirkev augsburského vyznania na Slovensku",
+      "url": "https://www.ecav.sk/ecav/historia",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 3,
+      "title": "Evanjelická cirkev augsburského vyznania na Slovensku",
+      "publisher": "Wikipédia (slovenská)",
+      "url": "https://sk.wikipedia.org/wiki/Evanjelická_cirkev_augsburského_vyznania_na_Slovensku",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 4,
+      "title": "Juraj Tranovský",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Juraj_Tranovský",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 5,
+      "title": "Articular church",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Articular_church",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 6,
+      "title": "Wooden churches of UNESCO World Heritage",
+      "publisher": "Slovakia.travel (Slovak Tourism Board)",
+      "url": "https://slovakia.travel/en/wooden-churches-of-unesco-world-heritage",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 7,
+      "title": "Wooden churches of the Slovak Carpathians",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Wooden_Churches_of_the_Slovak_part_of_the_Carpathian_Mountain_Area",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 8,
+      "title": "Executive Court of Prešov",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Executive_Court_of_Prešov",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 9,
+      "title": "Caraffa's Prison and Gallery",
+      "publisher": "OOCR Šariš (Šariš regional tourism organisation)",
+      "url": "https://www.regionsaris.sk/en/kultura-a-umenie/caraffova-vaznica/",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 10,
+      "title": "Patent of Toleration",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Patent_of_Toleration",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 11,
+      "title": "Ľudovít Štúr",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Ľudovít_Štúr",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 12,
+      "title": "Reformed Christian Church in Slovakia",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Reformed_Christian_Church_in_Slovakia",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 13,
+      "title": "Jozef Roháček",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Jozef_Roháček",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 14,
+      "title": "Bible translations into Slovak",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Bible_translations_into_Slovak",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 15,
+      "title": "Evangelical Church of the Augsburg Confession in Slovakia",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Evangelical_Church_of_the_Augsburg_Confession_in_Slovakia",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 16,
+      "title": "Náboženstvo podľa sčítania obyvateľov Slovenskej republiky (Dingir 1/2022)",
+      "publisher": "Lucia Grešková, Dingir (časopis o současné náboženské scéně)",
+      "url": "https://www.dingir.cz/cislo/22/1/stale_este_krestanska_krajina.pdf",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 17,
+      "title": "Ku kresťanským cirkvám sa hlási 68,5 percenta obyvateľov SR",
+      "publisher": "TASR (teraz.sk), 2022-12-23",
+      "url": "https://www.teraz.sk/slovensko/ku-krestanskym-cirkvam-sa-hlasi-685/683067-clanok.html",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 18,
+      "title": "2023 Report on International Religious Freedom: Slovakia",
+      "publisher": "US Department of State, via ecoi.net",
+      "url": "https://www.ecoi.net/en/document/2111953.html",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 19,
+      "title": "ECCSR – English",
+      "publisher": "Ekumenická rada cirkví v Slovenskej republike (Ecumenical Council of Churches in Slovakia)",
+      "url": "https://ekumena.sk/eccsr-english/",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

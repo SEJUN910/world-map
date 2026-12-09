@@ -1,0 +1,668 @@
+{
+  "country": "ie",
+  "status": "published",
+  "updated": "2026-12-09",
+  "firstYear": 1536,
+  "title": {
+    "ko": "아일랜드 개신교 역사",
+    "en": "Protestant history of Ireland",
+    "zh-TW": "愛爾蘭基督新教歷史"
+  },
+  "summary": {
+    "ko": "1536년 국교회 수립과 아일랜드어 성경, 장로교와 감리교의 뿌리, 1869년 국교 폐지와 분단 뒤 남부 개신교인의 감소, 이주민 교회와 2022년 인구조사까지 아일랜드 개신교의 흐름을 정리했습니다.",
+    "en": "Irish Protestant history: the established Church of Ireland from 1536, the Irish-language Bible, Presbyterian and Methodist roots, disestablishment in 1869, the decline after partition, migrant-led churches and the 2022 census.",
+    "zh-TW": "從1536年建立國教會與愛爾蘭語聖經、長老會與衛理公會的根源，到1869年廢除國教地位、分治後南部新教徒的減少，以及移民教會與2022年人口普查，整理愛爾蘭基督新教的發展。"
+  },
+  "overview": {
+    "ko": [
+      "아일랜드의 개신교는 잉글랜드 왕권과 함께 들어왔다. 1536년 아일랜드 의회는 헨리 8세를 교회의 수장으로 인정했고, 1560년 엘리자베스 1세 아래에서 수장령과 통일령을 통과시켜 아일랜드 국교회(Church of Ireland)를 세웠다. 1592년 성직자 양성을 위해 더블린에 트리니티 칼리지가 세워졌고, 1602년 아일랜드어 신약, 1685년 윌리엄 베델 주교가 번역한 구약이 나왔다. 그러나 주민 대부분은 가톨릭에 남았고, 국교회는 잉글랜드와 스코틀랜드 출신 정착민 중심의 소수 특권 교회가 됐다.",
+      "17세기 얼스터 식민 정착과 함께 스코틀랜드 장로교인이 들어와 1642년 첫 노회를 세웠고, 1840년 아일랜드 장로교회(PCI) 총회가 조직됐다. 1747년부터 존 웨슬리가 스물한 차례 아일랜드를 찾으면서 감리교가 퍼졌고, 갈라졌던 두 감리교 단체는 1878년 아일랜드 감리교회로 하나가 됐다. 1869년 아일랜드 교회법으로 국교회는 1871년부터 국가와 분리됐다.",
+      "1921~1922년 분단 뒤 남부 26개 주의 개신교인은 크게 줄었다. 1911년부터 1926년 사이 약 3분의 1이 줄었고, 그 원인은 지금도 역사가들 사이에서 논쟁이 된다. 그래도 국교회, 장로교회, 감리교회는 모두 섬 전체를 하나의 교회로 운영한다. 1990년대 말부터는 아프리카계 오순절 교회를 비롯한 이주민 교회가 크게 늘었다. 2022년 인구조사에서 아일랜드 국교회 신자는 12만 4,749명(2%), 장로교인은 2만 2,699명이었다."
+    ],
+    "en": [
+      "Protestantism reached Ireland with the English crown. In 1536 the Irish Parliament recognised Henry VIII as head of the church, and in 1560, under Elizabeth I, it passed Acts of Supremacy and Uniformity that established the Church of Ireland. Trinity College Dublin was founded in 1592 to train clergy, an Irish New Testament appeared in 1602, and Bishop William Bedell's Old Testament followed in 1685. Most of the population nevertheless stayed Catholic, and the established church became a privileged minority church serving English and Scottish settlers.",
+      "Scottish Presbyterians came with the seventeenth-century settlement of Ulster and formed the first presbytery in 1642; the General Assembly of the Presbyterian Church in Ireland was created in 1840. John Wesley's twenty-one visits from 1747 spread Methodism, and the two Methodist bodies that had divided in 1816 reunited in 1878 as the Methodist Church in Ireland. The Irish Church Act of 1869 disestablished the Church of Ireland from 1871.",
+      "After partition in 1921–22 the Protestant population of the southern 26 counties fell sharply: by about a third between 1911 and 1926, for reasons historians still debate. The Church of Ireland, the Presbyterian Church and the Methodist Church nonetheless remain single all-island churches. From the late 1990s migrant-led churches, many of them African Pentecostal, multiplied. In the 2022 census 124,749 people (2%) gave their religion as Church of Ireland and 22,699 as Presbyterian."
+    ],
+    "zh-TW": [
+      "基督新教隨著英格蘭王權進入愛爾蘭。1536年，愛爾蘭議會承認亨利八世為教會元首；1560年在伊莉莎白一世治下，議會通過《至尊法》與《統一法》，確立了愛爾蘭教會（Church of Ireland，聖公會）。1592年為培育神職人員創立了都柏林三一學院，1602年出版愛爾蘭語新約，1685年又出版貝德爾（William Bedell）主教翻譯的舊約。然而大多數居民仍是天主教徒，國教會成了以英格蘭與蘇格蘭移民為主的少數特權教會。",
+      "17世紀隨著阿爾斯特殖民墾殖，蘇格蘭長老會信徒移入，1642年成立第一個長老會區會，1840年組成愛爾蘭長老會（PCI）總會。約翰·衛斯理自1747年起21次造訪愛爾蘭，衛理運動隨之傳開；1816年分裂的兩個衛理團體於1878年合一為愛爾蘭衛理公會。1869年的《愛爾蘭教會法》使愛爾蘭教會自1871年起不再是國教。",
+      "1921至1922年分治後，南部26郡的新教人口大幅減少，1911至1926年間約減少三分之一，原因至今仍是史學界爭論的題目。儘管如此，愛爾蘭教會、長老會與衛理公會仍以全島為單一教會運作。1990年代末起，以非洲裔五旬節教會為主的移民教會快速增加。2022年人口普查中，愛爾蘭教會信徒有12萬4,749人（2%），長老會信徒有2萬2,699人。"
+    ]
+  },
+  "events": [
+    {
+      "year": "1536–1560",
+      "from": 1536,
+      "to": 1560,
+      "tags": [
+        "reformation",
+        "politics"
+      ],
+      "title": {
+        "ko": "아일랜드 국교회의 수립",
+        "en": "The established Church of Ireland",
+        "zh-TW": "愛爾蘭國教會的建立"
+      },
+      "text": {
+        "ko": "잉글랜드의 1534년 수장령에 이어 1536년 아일랜드 의회도 헨리 8세를 아일랜드 교회의 수장으로 인정했다. 엘리자베스 1세 때인 1560년 아일랜드 의회는 수장령과 통일령을 통과시켜 교회를 로마에서 독립시키고 여왕을 '최고 통치자'로 삼았으며 공동기도서를 다시 도입했다. 영어를 모르는 성직자에게는 라틴어 예배가 허용됐다. 그러나 주민 대부분은 가톨릭에 남았고, 아일랜드 국교회는 정착민 중심의 소수 특권 교회가 됐다.",
+        "en": "Following England's Act of Supremacy of 1534, the Irish Parliament in 1536 recognised Henry VIII as head of the church in Ireland. Under Elizabeth I, the Irish Parliament of 1560 passed Acts of Supremacy and Uniformity, making the Church of Ireland independent of Rome with the queen as 'supreme governor' and bringing back the Book of Common Prayer; clergy who knew no English were allowed to use Latin. Most of the population remained Catholic, and the Church of Ireland became a privileged minority church of the settlers.",
+        "zh-TW": "繼英格蘭1534年的《至尊法》之後，愛爾蘭議會於1536年承認亨利八世為愛爾蘭教會的元首。伊莉莎白一世時期，愛爾蘭議會在1560年通過《至尊法》與《統一法》，使教會脫離羅馬、以女王為「最高管理者」，並恢復使用《公禱書》；不懂英語的神職人員可用拉丁語主持禮拜。然而大多數居民仍是天主教徒，愛爾蘭教會成了以移民為主的少數特權教會。"
+      },
+      "sources": [
+        1,
+        2,
+        3
+      ],
+      "image": {
+        "file": "File:St Patrick's Cathedral Exterior, Dublin, Ireland - Diliff.jpg",
+        "alt": {
+          "ko": "더블린의 성 패트릭 대성당. 종교개혁 뒤 아일랜드 국교회의 대성당이 됐다 (2015년 사진)",
+          "en": "St Patrick's Cathedral, Dublin, a Church of Ireland cathedral since the Reformation (photo from 2015)",
+          "zh-TW": "都柏林聖博德主教座堂，宗教改革後成為愛爾蘭教會的座堂（2015年照片）"
+        },
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/St_Patrick%27s_Cathedral_Exterior%2C_Dublin%2C_Ireland_-_Diliff.jpg/960px-St_Patrick%27s_Cathedral_Exterior%2C_Dublin%2C_Ireland_-_Diliff.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:St_Patrick%27s_Cathedral_Exterior,_Dublin,_Ireland_-_Diliff.jpg",
+        "width": 640,
+        "height": 386,
+        "author": "Diliff",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
+    },
+    {
+      "year": "1602",
+      "from": 1602,
+      "tags": [
+        "bible",
+        "social"
+      ],
+      "title": {
+        "ko": "트리니티 칼리지와 아일랜드어 신약",
+        "en": "Trinity College and the Irish New Testament",
+        "zh-TW": "三一學院與愛爾蘭語新約"
+      },
+      "text": {
+        "ko": "1592년 개신교 성직자를 기르기 위해 더블린에 트리니티 칼리지가 세워졌다. 오소리 주교 니컬러스 월시, 존 커니 등이 시작한 아일랜드어 신약 번역은 윌리엄 오도널(Uilliam Ó Domhnaill)이 마무리해 1602년 더블린에서 『티오므나 누아』(Tiomna Nuadh)로 인쇄됐다(1603년 출간으로 적는 자료도 있다). 엘리자베스 1세가 비용을 댄 아일랜드어 공동기도서는 1608년에야 인쇄됐다.",
+        "en": "Trinity College Dublin was founded in 1592 to train Protestant clergy. An Irish translation of the New Testament, begun by Nicholas Walsh, bishop of Ossory, John Kearney and others and completed by Uilliam Ó Domhnaill (William Daniel), was printed in Dublin in 1602 as Tiomna Nuadh (some accounts date its appearance to 1603). An Irish Book of Common Prayer, funded by Elizabeth I, was not printed until 1608.",
+        "zh-TW": "1592年，為培育基督新教神職人員，都柏林三一學院創立。由奧索里主教沃爾什（Nicholas Walsh）、柯尼（John Kearney）等人開始的愛爾蘭語新約翻譯，由歐唐諾（Uilliam Ó Domhnaill，又名William Daniel）完成，1602年在都柏林以《Tiomna Nuadh》之名印行（也有資料記為1603年出版）。由伊莉莎白一世出資的愛爾蘭語《公禱書》則直到1608年才印行。"
+      },
+      "sources": [
+        2,
+        4,
+        5
+      ]
+    },
+    {
+      "year": "1613–1642",
+      "from": 1613,
+      "to": 1642,
+      "tags": [
+        "mission",
+        "founding"
+      ],
+      "title": {
+        "ko": "스코틀랜드 장로교인과 첫 노회",
+        "en": "Scottish Presbyterians and the first presbytery",
+        "zh-TW": "蘇格蘭長老會信徒與第一個區會"
+      },
+      "text": {
+        "ko": "얼스터 식민 정착과 함께 스코틀랜드 장로교인들이 아일랜드 북부로 건너왔다. 1613년 에드워드 브라이스 목사가 브로드아일랜드(밸리캐리)에서 아일랜드 최초의 스코틀랜드 장로교 목사로 사역했다. 1641년 봉기 뒤 로버트 먼로가 이끄는 스코틀랜드군이 들어왔고, 1642년 군목들이 캐릭퍼거스에서 아일랜드 첫 노회를 세웠다. 오늘의 아일랜드 장로교회는 이 노회를 기원으로 삼는다.",
+        "en": "Scottish Presbyterians came to the north of Ireland with the settlement of Ulster. In 1613 the Rev. Edward Brice, at Broadisland (Ballycarry), became the first Scottish Presbyterian minister in Ireland. After the 1641 rising a Scottish army under Robert Monro arrived, and in 1642 its chaplains set up the first presbytery in Ireland at Carrickfergus, from which today's Presbyterian Church in Ireland traces its descent.",
+        "zh-TW": "隨著阿爾斯特的殖民墾殖，蘇格蘭長老會信徒移居愛爾蘭北部。1613年，布萊斯（Edward Brice）牧師在布羅德艾蘭（Ballycarry）牧會，成為愛爾蘭第一位蘇格蘭長老會牧師。1641年起事後，門羅（Robert Monro）率領的蘇格蘭軍隊抵達，1642年隨軍牧師在卡里克弗格斯成立愛爾蘭第一個區會，今日的愛爾蘭長老會即以此為源頭。"
+      },
+      "sources": [
+        6,
+        7
+      ]
+    },
+    {
+      "year": "1685",
+      "from": 1685,
+      "tags": [
+        "bible"
+      ],
+      "title": {
+        "ko": "베델 주교의 아일랜드어 구약",
+        "en": "Bishop Bedell's Irish Old Testament",
+        "zh-TW": "貝德爾主教的愛爾蘭語舊約"
+      },
+      "text": {
+        "ko": "킬모어 주교 윌리엄 베델은 구약을 아일랜드어로 번역해 1640년까지 마쳤지만, 1641년 봉기가 일어나 출판하지 못했고 그 자신도 갇혔다가 1642년 세상을 떠났다. 친구 데니스 셰리든이 원고를 지켜 트리니티 칼리지 학장 나시서스 마시에게 넘겼고, 과학자 로버트 보일의 도움으로 1685년 런던에서 출판됐다. 신구약을 합친 아일랜드어 성경 전체는 1690년에 처음 나왔다.",
+        "en": "William Bedell, bishop of Kilmore, finished an Irish translation of the Old Testament by 1640, but the rising of 1641 broke out before it could be published; Bedell was imprisoned and died in 1642. His friend Denis Sheridan saved the manuscript and gave it to Narcissus Marsh, Provost of Trinity College, and with the help of the scientist Robert Boyle it was published in London in 1685. The complete Irish Bible, Old and New Testaments together, was first published in 1690.",
+        "zh-TW": "基爾莫爾主教貝德爾（William Bedell）在1640年前完成舊約的愛爾蘭語翻譯，但1641年起事爆發，譯本未能出版；他本人遭監禁，1642年去世。友人謝里丹（Denis Sheridan）保住手稿，交給三一學院院長馬許（Narcissus Marsh），在科學家波以耳（Robert Boyle）協助下，於1685年在倫敦出版。新舊約合訂的愛爾蘭語全本聖經則於1690年首次出版。"
+      },
+      "sources": [
+        8,
+        5
+      ],
+      "image": {
+        "file": "File:William Bedell plaque, Kilmore, County Cavan.jpg",
+        "alt": {
+          "ko": "캐번주 킬모어의 성 펠리미 대성당에 있는 윌리엄 베델 기념판",
+          "en": "Memorial plaque to William Bedell in St Fethlimidh's Cathedral, Kilmore, County Cavan",
+          "zh-TW": "卡文郡基爾莫爾聖費利米座堂內的貝德爾紀念牌"
+        },
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/William_Bedell_plaque%2C_Kilmore%2C_County_Cavan.jpg/960px-William_Bedell_plaque%2C_Kilmore%2C_County_Cavan.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:William_Bedell_plaque,_Kilmore,_County_Cavan.jpg",
+        "width": 640,
+        "height": 427,
+        "author": "Sarah777 at English Wikipedia . Edited by User:Scolaire to remove distortion using Photoshop Elements 14.",
+        "license": "Public domain"
+      }
+    },
+    {
+      "year": "1690–1704",
+      "from": 1690,
+      "to": 1704,
+      "tags": [
+        "founding",
+        "persecution"
+      ],
+      "title": {
+        "ko": "얼스터 대회와 심사법",
+        "en": "The Synod of Ulster and the Test Act",
+        "zh-TW": "阿爾斯特大會與《宣誓法》"
+      },
+      "text": {
+        "ko": "1690년 얼스터 총대회가 구성됐고, 1696년에는 남부에 먼스터 노회가 세워졌다. 그러나 1704년 성찬 심사법은 장로교인에게 국교회의 성찬을 받도록 요구해, 국교회 밖의 개신교인도 공직 등에서 불이익을 받았다.",
+        "en": "The General Synod of Ulster was constituted in 1690, and a Presbytery of Munster was formed in the south in 1696. The Sacramental Test Act of 1704, however, required Presbyterians to take the Lord's Supper in the established church, so that Protestants outside the Church of Ireland also faced disadvantages, among them in holding public office.",
+        "zh-TW": "1690年阿爾斯特總大會成立，1696年南部成立芒斯特區會。然而1704年的《聖餐宣誓法》要求長老會信徒在國教會領受聖餐，使國教會以外的新教徒在擔任公職等方面也受到不利待遇。"
+      },
+      "sources": [
+        6
+      ]
+    },
+    {
+      "year": "1747–1789",
+      "from": 1747,
+      "to": 1789,
+      "tags": [
+        "mission",
+        "revival"
+      ],
+      "title": {
+        "ko": "존 웨슬리의 방문과 감리교",
+        "en": "John Wesley's visits and Methodism",
+        "zh-TW": "約翰·衛斯理的造訪與衛理運動"
+      },
+      "text": {
+        "ko": "웨슬리보다 먼저 더블린에 감리교 신도회가 생겼고, 존 웨슬리는 1747년 처음 아일랜드를 찾은 뒤 1789년까지 스물한 차례, 모두 5년 반가량을 아일랜드에서 보냈다. 1756년에는 리머릭주의 팔츠 출신 이주민(Palatines)을 찾았고, 1760년 리머릭주에서 미국으로 건너간 감리교인들이 뉴욕에 감리교 신도회를 세웠다. 1791년 웨슬리가 죽을 때 아일랜드의 감리교인은 1만 4,000명이 넘었지만, 감리교는 아직 별도의 교단이 아니었다.",
+        "en": "A Methodist society had formed in Dublin before John Wesley first came to Ireland in 1747; he made twenty-one visits up to 1789, spending about five and a half years in the country. In 1756 he visited the Palatine settlers in County Limerick, and in 1760 Methodists from County Limerick who emigrated to America founded a Methodist society in New York. At his death in 1791 there were more than 14,000 Methodists in Ireland, though Methodism had not yet become a separate denomination.",
+        "zh-TW": "在約翰·衛斯理於1747年首次來到愛爾蘭之前，都柏林已有衛理會社；到1789年他共造訪21次，在愛爾蘭總共停留約五年半。1756年他探訪利默里克郡的普法爾茨移民（Palatines），1760年從利默里克郡移居美國的衛理信徒在紐約成立衛理會社。1791年衛斯理去世時，愛爾蘭有超過1萬4,000名衛理信徒，但衛理運動當時還不是獨立的宗派。"
+      },
+      "sources": [
+        9,
+        10
+      ]
+    },
+    {
+      "year": "1816–1878",
+      "from": 1816,
+      "to": 1878,
+      "tags": [
+        "split_union"
+      ],
+      "title": {
+        "ko": "감리교의 분열과 재통합",
+        "en": "Methodist division and reunion",
+        "zh-TW": "衛理會的分裂與再合一"
+      },
+      "text": {
+        "ko": "1816년 아일랜드 감리교는 설교자가 성례를 집례할 수 있는지, 국교회와 어떤 관계를 맺을지를 두고 웨슬리안 감리교와 원시 웨슬리안 감리교로 갈라졌다. 두 단체는 1878년 다시 하나가 됐는데, 영국의 감리교 재통합보다 50년 이상 앞섰다. 이후 아일랜드 연회는 '아일랜드 감리교회'라는 이름만 쓰게 됐다.",
+        "en": "In 1816 Irish Methodism divided into Wesleyan and Primitive Wesleyan branches over whether its preachers should administer the sacraments and over relations with the established church. The two reunited in 1878, more than fifty years before the equivalent reunion in Britain, and the Irish Conference became simply the Methodist Church in Ireland.",
+        "zh-TW": "1816年，愛爾蘭衛理會因傳道人能否施行聖禮、以及與國教會的關係問題，分裂為衛斯理宗衛理會與原始衛斯理宗衛理會。兩者於1878年重新合一，比英國的相應合一早了五十多年，此後愛爾蘭年議會便直接稱為愛爾蘭衛理公會。"
+      },
+      "sources": [
+        11,
+        12
+      ]
+    },
+    {
+      "year": "1840",
+      "from": 1840,
+      "tags": [
+        "founding",
+        "split_union"
+      ],
+      "title": {
+        "ko": "아일랜드 장로교회 총회 조직",
+        "en": "The General Assembly of the Presbyterian Church in Ireland",
+        "zh-TW": "愛爾蘭長老會總會成立"
+      },
+      "text": {
+        "ko": "1840년 얼스터 대회와 분리파(Seceder) 장로교 대회가 합쳐 아일랜드 장로교회(PCI) 총회가 조직됐다. 1854년에는 남부의 먼스터 노회도 여기에 합류했다. PCI는 분단 뒤에도 섬 전체를 하나의 교회로 운영하며, 그 회중은 지금도 대부분 북부에 있다.",
+        "en": "In 1840 the Synod of Ulster and the Seceder Presbyterians united to form the General Assembly of the Presbyterian Church in Ireland (PCI), and in 1854 the southern Presbytery of Munster joined it. The PCI has remained a single all-island church since partition, with most of its congregations in the north.",
+        "zh-TW": "1840年，阿爾斯特大會與分離派（Seceder）長老會合併，組成愛爾蘭長老會（PCI）總會；1854年南部的芒斯特區會也加入。分治後PCI仍以全島為單一教會運作，大部分堂會位於北部。"
+      },
+      "sources": [
+        6,
+        7
+      ]
+    },
+    {
+      "year": "1869–1871",
+      "from": 1869,
+      "to": 1871,
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "아일랜드 국교회의 국교 폐지",
+        "en": "Disestablishment of the Church of Ireland",
+        "zh-TW": "愛爾蘭教會國教地位的廢除"
+      },
+      "text": {
+        "ko": "글래드스턴 정부의 아일랜드 교회법이 1869년 7월 26일 국왕 재가를 받아 1871년 1월 1일 시행됐다. 아일랜드 국교회는 잉글랜드 국교회와의 결합에서 분리되고 국교 지위를 잃었으며, 십일조를 걷을 권리와 주교들의 상원 의석도 잃었다. 같은 법은 장로교 목회자에게 주던 국고 보조금(regium donum)과 가톨릭 메이누스 신학교 보조금도 보상과 함께 끝냈다.",
+        "en": "The Irish Church Act, passed by Gladstone's government, received royal assent on 26 July 1869 and took effect on 1 January 1871. It dissolved the union of the Churches of England and Ireland and disestablished the Church of Ireland, which lost the right to collect tithes and its bishops' seats in the House of Lords. The same Act ended, with compensation, the state grant to Presbyterian ministers (the regium donum) and the grant to the Catholic college at Maynooth.",
+        "zh-TW": "格萊斯頓政府提出的《愛爾蘭教會法》於1869年7月26日獲御准，1871年1月1日生效。法案解除英格蘭與愛爾蘭兩教會的合一，廢除愛爾蘭教會的國教地位，使其失去徵收什一稅的權利與主教在上議院的席位。同一法案也在給予補償後，終止了給長老會牧師的國庫津貼（regium donum）和天主教梅努斯學院的補助。"
+      },
+      "sources": [
+        13,
+        14
+      ],
+      "image": {
+        "file": "File:Carlo Pellegrini - Vanity Fair - Clergy ^If eloquence could justify injustice he would have saved the Irish Church ^ - B1979.14.135 - Yale Center for British Art.jpg",
+        "alt": {
+          "ko": "카를로 펠레그리니가 그린 1869년 『배니티 페어』 풍자화. '웅변이 불의를 정당화할 수 있었다면 그가 아일랜드 교회를 구했을 것'이라는 설명이 붙은 성직자",
+          "en": "Carlo Pellegrini's 1869 Vanity Fair caricature of a churchman, captioned 'If eloquence could justify injustice he would have saved the Irish Church'",
+          "zh-TW": "佩萊格里尼1869年為《浮華世界》所畫的神職人員諷刺畫，題為「若口才能使不義成為正當，他早已救下愛爾蘭教會」"
+        },
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Carlo_Pellegrini_-_Vanity_Fair_-_Clergy_%5EIf_eloquence_could_justify_injustice_he_would_have_saved_the_Irish_Church_%5E_-_B1979.14.135_-_Yale_Center_for_British_Art.jpg/960px-thumbnail.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Carlo_Pellegrini_-_Vanity_Fair_-_Clergy_%5EIf_eloquence_could_justify_injustice_he_would_have_saved_the_Irish_Church_%5E_-_B1979.14.135_-_Yale_Center_for_British_Art.jpg",
+        "width": 640,
+        "height": 1001,
+        "author": "Carlo Pellegrini",
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+      }
+    },
+    {
+      "year": "1911–1926",
+      "from": 1911,
+      "to": 1926,
+      "tags": [
+        "politics",
+        "statistics"
+      ],
+      "title": {
+        "ko": "분단과 남부 개신교인의 감소",
+        "en": "Partition and the fall in southern Protestant numbers",
+        "zh-TW": "分治與南部新教人口的減少"
+      },
+      "text": {
+        "ko": "1921~1922년 분단으로 남부 26개 주는 아일랜드 자유국이 됐지만, 국교회·장로교회·감리교회는 나뉘지 않고 섬 전체 교회로 남았다. 같은 지역의 국교회 신자는 1911년 24만 9,535명에서 1926년 16만 4,215명, 장로교인은 4만 5,486명에서 3만 2,429명, 감리교인은 1만 6,440명에서 1만 663명으로 줄었다. 1911~1926년 개신교인 감소율은 34%(약 10만 6,000명)로 추산되기도 한다. 제1차 세계대전 전사, 영국군 철수, 경제적 이주, 혁명기의 협박과 폭력 가운데 무엇이 더 컸는지는 역사가들 사이에서 논쟁이 이어지고 있다.",
+        "en": "Partition in 1921–22 made the 26 southern counties the Irish Free State, but the Church of Ireland, Presbyterian and Methodist churches stayed undivided as all-island bodies. In the same territory Church of Ireland members fell from 249,535 in 1911 to 164,215 in 1926, Presbyterians from 45,486 to 32,429 and Methodists from 16,440 to 10,663; one estimate puts the overall Protestant fall at 34% (about 106,000). Historians still debate how much was due to First World War deaths, the withdrawal of British forces, economic emigration, or intimidation and violence in the revolutionary years.",
+        "zh-TW": "1921至1922年分治後，南部26郡成為愛爾蘭自由邦，但愛爾蘭教會、長老會與衛理公會並未分裂，仍是全島教會。同一地區的愛爾蘭教會信徒從1911年的24萬9,535人減至1926年的16萬4,215人，長老會從4萬5,486人減至3萬2,429人，衛理公會從1萬6,440人減至1萬663人；也有估計認為新教人口共減少34%（約10萬6,000人）。第一次世界大戰陣亡、英軍撤離、經濟性移民，以及革命時期的恐嚇與暴力各占多少比重，史學界至今仍有爭論。"
+      },
+      "sources": [
+        15,
+        16,
+        17,
+        18,
+        19,
+        1
+      ]
+    },
+    {
+      "year": "1923",
+      "from": 1923,
+      "tags": [
+        "split_union"
+      ],
+      "title": {
+        "ko": "아일랜드 교회협의회의 출발",
+        "en": "The beginning of the Irish Council of Churches",
+        "zh-TW": "愛爾蘭教會協會的開端"
+      },
+      "text": {
+        "ko": "1923년 1월 23일, 국교회·장로교회·감리교회·비서명 장로교회·모라비아 교회·회중교회 연합·퀘이커 등 7개 교회가 '아일랜드 기독교 교회와 종교 공동체 연합협의회'의 첫 모임을 열었다. 이 기구가 오늘의 아일랜드 교회협의회(ICC)다. 북아일랜드 분쟁 중이던 1973년에는 루스주 밸리매스캔런에서 가톨릭 교회와 회담을 시작했고, 이는 아일랜드 교회 간 회의(Irish Inter-Church Meeting)로 이어졌다.",
+        "en": "On 23 January 1923 seven churches, the Church of Ireland, the Presbyterian Church, the Non-Subscribing Presbyterian Church, the Methodist Church, the Moravian Church, the Congregational Union and the Religious Society of Friends, held the first meeting of the United Council of Christian Churches and Religious Communities in Ireland, today's Irish Council of Churches. In 1973, during the Troubles, the Council began talks with the Catholic Church at Ballymascanlon in County Louth, which grew into the Irish Inter-Church Meeting.",
+        "zh-TW": "1923年1月23日，愛爾蘭教會、長老會、非認信長老會、衛理公會、摩拉維亞弟兄會、公理會聯會與貴格會（教友派）七個教會，召開「愛爾蘭基督教教會與宗教團體聯合協會」的第一次會議，這就是今天的愛爾蘭教會協會（ICC）。1973年北愛爾蘭動亂期間，協會在勞斯郡巴利馬斯坎倫與天主教會展開會談，後來發展為愛爾蘭教會間會議（Irish Inter-Church Meeting）。"
+      },
+      "sources": [
+        20,
+        21
+      ]
+    },
+    {
+      "year": "1957",
+      "from": 1957,
+      "tags": [
+        "persecution"
+      ],
+      "title": {
+        "ko": "페서드온시 불매 운동",
+        "en": "The Fethard-on-Sea boycott",
+        "zh-TW": "費瑟德海濱抵制事件"
+      },
+      "text": {
+        "ko": "1957년 웩스퍼드주 페서드온시에서 가톨릭 신자 남편과 개신교인 아내 부부의 자녀를 가톨릭 학교에 보내라는 지역 보좌신부의 압력을 둘러싸고 분쟁이 일어났고, 아내가 아이들을 데리고 떠나자 지역 가톨릭 신자들이 개신교인 가게를 불매했다. 개신교인 상점 두 곳이 가톨릭 손님을 잃었고, 개신교인 음악 교사는 학생 12명 가운데 11명을 잃었다. 에이먼 데 벌레라 총리는 7월 4일 하원에서 이를 비판했고, 불매는 그해 8월에 끝났다. 1998년 퍼언스 교구의 브렌던 코미스키 주교가 공식적으로 사과했다.",
+        "en": "In 1957 at Fethard-on-Sea, County Wexford, the local Catholic curate pressed a mixed-marriage couple, a Catholic husband and a Protestant wife, to send their daughters to the Catholic school. When the wife left with the children, local Catholics boycotted Protestant businesses: two Protestant shops lost their Catholic customers and a Protestant music teacher lost 11 of her 12 pupils. Taoiseach Éamon de Valera condemned the boycott in the Dáil on 4 July, and it ended in August 1957. In 1998 Bishop Brendan Comiskey of Ferns publicly apologised.",
+        "zh-TW": "1957年，韋克斯福德郡費瑟德海濱（Fethard-on-Sea）當地的天主教助理神父，向一對異宗婚姻夫婦（天主教徒丈夫、新教徒妻子）施壓，要他們把女兒送進天主教學校。妻子帶著孩子離開後，當地天主教徒抵制新教徒的商店：兩家新教徒商店失去天主教顧客，一位新教徒音樂老師的12名學生走了11名。總理戴·瓦勒拉於7月4日在眾議院譴責此事，抵制於同年8月結束。1998年，費恩斯教區的科米斯基（Brendan Comiskey）主教公開道歉。"
+      },
+      "sources": [
+        22,
+        23
+      ]
+    },
+    {
+      "year": "2002–2008",
+      "from": 2002,
+      "to": 2008,
+      "tags": [
+        "mission",
+        "revival"
+      ],
+      "title": {
+        "ko": "이주민 교회의 성장",
+        "en": "The growth of migrant-led churches",
+        "zh-TW": "移民教會的成長"
+      },
+      "text": {
+        "ko": "1990년대 말부터 아프리카 출신 이주민이 늘면서 오순절 교회가 잇따라 생겼다. 2002년 나이지리아계 '하나님의 구속받은 그리스도인 교회'(RCCG)는 아일랜드에 지부 17곳, 교인 약 4,000명을 두고 있었다. 2008년 교회들의 인종차별 대응 협의체가 펴낸 목록에는 이주민이 이끄는 교회와 사목 공동체가 361곳으로 나왔고, 대부분 지난 10년 사이에 세워진 아프리카계 오순절 교회였다. RCCG는 아일랜드 공화국에 70곳, 북아일랜드에 3곳으로 가장 컸다(361곳 가운데 70곳은 가톨릭 이주민 사목).",
+        "en": "As African immigration grew from the late 1990s, Pentecostal congregations multiplied. In 2002 the Nigerian-founded Redeemed Christian Church of God (RCCG) had 17 branches in Ireland and an estimated 4,000 members. A 2008 directory by the All-Ireland Churches Consultative Meeting on Racism counted 361 migrant-led churches and chaplaincies, most of them African Pentecostal congregations set up in the previous ten years; the RCCG was the largest, with 70 centres in the Republic and three in the North (70 of the 361 were Catholic chaplaincies).",
+        "zh-TW": "1990年代末起非洲移民增加，五旬節派教會相繼成立。2002年，源自奈及利亞的「上帝救贖基督教會」（RCCG）在愛爾蘭有17個分會、約4,000名會友。2008年，全愛爾蘭教會反種族主義諮詢會議編製的名錄列出361個由移民帶領的教會與牧靈團體，大多是過去十年間成立的非洲裔五旬節教會；RCCG規模最大，在愛爾蘭共和國有70處、北愛爾蘭有3處（361個中有70個是天主教移民牧靈團體）。"
+      },
+      "sources": [
+        24,
+        25
+      ]
+    }
+  ],
+  "issues": [
+    {
+      "asOf": "2022",
+      "tags": [
+        "statistics"
+      ],
+      "title": {
+        "ko": "2022년 인구조사: 인구 2% 남짓의 국교회",
+        "en": "Census 2022: a Church of Ireland of about 2%",
+        "zh-TW": "2022年人口普查：約占2%的愛爾蘭教會"
+      },
+      "text": {
+        "ko": "중앙통계청(CSO)의 2022년 인구조사에서 아일랜드 국교회(성공회) 신자는 12만 4,749명으로 2016년보다 2% 늘어 두 번째로 큰 종교 집단이었고, 장로교인은 2만 2,699명이었다. 국교회와 다른 개신교를 합친 비율은 1926년 6%에서 2022년 3%로 낮아졌다. '개신교와 기타 기독교'를 합치면 34만 368명(7%)이었다. 가톨릭은 69%, 무종교는 73만 6,210명(14% 남짓)이었다. CSO는 종교 문항의 표현이 바뀐 것이 가톨릭 비율 하락에 영향을 줬을 수 있다고 봤다.",
+        "en": "In the Central Statistics Office's 2022 census, 124,749 people gave their religion as Church of Ireland, Anglican or Episcopalian, up 2% on 2016 and still the second largest religious group, and 22,699 as Presbyterian. Church of Ireland and other Protestant denominations together fell from 6% of the population in 1926 to 3% in 2022; the wider 'Protestant and other Christian' group numbered 340,368 (7%). Catholics were 69% and people with no religion 736,210 (over 14%). The CSO believes the changed wording of the religion question may have contributed to the fall in the Catholic share.",
+        "zh-TW": "在中央統計局（CSO）2022年人口普查中，填報愛爾蘭教會（聖公會）的有12萬4,749人，比2016年增加2%，仍是第二大宗教群體；長老會有2萬2,699人。愛爾蘭教會與其他新教宗派合計的比例，從1926年的6%降至2022年的3%；範圍更廣的「新教及其他基督教」共34萬368人（7%）。天主教徒占69%，無宗教者有73萬6,210人（超過14%）。CSO認為，宗教題目措辭的改變可能是天主教比例下降的原因之一。"
+      },
+      "sources": [
+        26,
+        27,
+        28,
+        32,
+        15,
+        29
+      ]
+    },
+    {
+      "asOf": "2023",
+      "tags": [
+        "split_union",
+        "mission"
+      ],
+      "title": {
+        "ko": "섬 전체 교회와 새 이주민 교인",
+        "en": "All-island churches and newcomers",
+        "zh-TW": "全島教會與新移民信徒"
+      },
+      "text": {
+        "ko": "아일랜드의 주요 개신교회는 국경과 상관없이 섬 전체를 하나로 운영한다. 세계교회협의회(WCC)는 아일랜드 국교회 교인을 약 34만 3,000명, 아일랜드 감리교회를 약 6만 명으로 소개하며, 감리교회는 최근 난민과 망명 신청자의 유입으로 교인이 늘고 있다고 설명한다. 2023년 창립 100주년을 맞은 아일랜드 교회협의회의 회원 교회는 15곳이며, 정교회들과 함께 나이지리아에서 시작된 '케루빔과 세라핌' 교회도 들어 있다.",
+        "en": "Ireland's main Protestant churches are organised across the whole island, regardless of the border. The World Council of Churches lists the Church of Ireland with about 343,000 members and the Methodist Church in Ireland with about 60,000, noting that Methodist membership has been growing with the arrival of refugees and asylum seekers. The Irish Council of Churches, which marked its centenary in 2023, has 15 member churches, including several Orthodox churches and the Cherubim and Seraphim Church, which began in Nigeria.",
+        "zh-TW": "愛爾蘭主要的新教教會不分國界，以全島為單位運作。世界基督教協進會（WCC）列出愛爾蘭教會約有34萬3,000名信徒、愛爾蘭衛理公會約6萬人，並說明衛理公會因近年難民與尋求庇護者的湧入而人數增加。2023年迎來成立一百週年的愛爾蘭教會協會有15個成員教會，除數個東正教會外，也包括源自奈及利亞的基路伯與撒拉弗教會。"
+      },
+      "sources": [
+        30,
+        9,
+        20,
+        21
+      ]
+    },
+    {
+      "asOf": "2023",
+      "tags": [
+        "social",
+        "politics"
+      ],
+      "title": {
+        "ko": "소수 교파 학교와 종교 자유",
+        "en": "Minority-church schools and religious freedom",
+        "zh-TW": "少數宗派學校與宗教自由"
+      },
+      "text": {
+        "ko": "미국 국무부의 2023년 국제종교자유 보고서에 따르면 아일랜드 헌법은 종교의 자유를 보장하고 국가가 어떤 종교에도 재정 지원을 하지 않는다고 규정한다. 초등학교(national school)의 88%가 가톨릭, 5%가 아일랜드 국교회, 5%가 다종교 학교 법인에 속한다. 가톨릭 학교는 입학에서 종교로 차별할 수 없지만, 소수 종교 학교는 지원자가 넘칠 때 자기 신자를 우선할 수 있다. 농촌의 부모들은 가톨릭이 아닌 학교를 찾기 어렵다고 보고됐다.",
+        "en": "According to the US State Department's 2023 religious freedom report, Ireland's constitution guarantees freedom of religion and states that the state will not endow any religion. Of the country's national (primary) schools, 88% are under Catholic patronage, 5% under the Church of Ireland and 5% multidenominational. Catholic schools may not discriminate on religious grounds in admissions, but schools of minority faiths may give priority to their own members when oversubscribed, and parents in rural areas were reported to find it hard to locate a non-Catholic school.",
+        "zh-TW": "根據美國國務院2023年國際宗教自由報告，愛爾蘭憲法保障宗教自由，並規定國家不資助任何宗教。全國的國民（小學）學校中，88%由天主教會主辦，5%由愛爾蘭教會主辦，5%為多宗派學校。天主教學校招生時不得以宗教為由差別對待，但少數宗教的學校在報名人數超額時可優先錄取本宗信徒；報告也指出，鄉村家長難以找到非天主教學校。"
+      },
+      "sources": [
+        31
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "Church of Ireland",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Church_of_Ireland",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 2,
+      "title": "Church of Ireland: Elizabethan Era",
+      "publisher": "Encyclopedia of Irish History and Culture (Ute Lotz-Heumann), via Encyclopedia.com",
+      "url": "https://www.encyclopedia.com/international/encyclopedias-almanacs-transcripts-and-maps/church-ireland-elizabethan-era",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 3,
+      "title": "Act of Supremacy (Ireland) 1560",
+      "publisher": "legislation.gov.uk (The National Archives)",
+      "url": "https://www.legislation.gov.uk/aip/Eliz1/2/1/contents",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 4,
+      "title": "Tiomna Nuadh ar dTighearna agus ar slanaightheora Iosa Criosd",
+      "publisher": "CODECS (A. G. van Hamel Foundation for Celtic Studies)",
+      "url": "https://codecs.vanhamel.nl/Tiomna_Nuadh_ar_dTighearna_agus_ar_slanaightheora_Iosa_Criosd",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 5,
+      "title": "Bible translations into Irish",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Bible_translations_into_Irish",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 6,
+      "title": "Timeline for Presbyterianism in Ireland",
+      "publisher": "Presbyterian Historical Society of Ireland",
+      "url": "https://presbyterianhistoryireland.com/history/timeline-for-presbyterianism-in-ireland/",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 7,
+      "title": "Presbyterian Church in Ireland",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Presbyterian_Church_in_Ireland",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 8,
+      "title": "Leabhuir na Seintiomna (1685)",
+      "publisher": "The Library of Trinity College Dublin, on Google Arts & Culture",
+      "url": "https://artsandculture.google.com/asset/leabhuir-na-seintiomna/HQEsmdPiwweYog",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 9,
+      "title": "Methodist Church in Ireland",
+      "publisher": "World Council of Churches",
+      "url": "https://www.oikoumene.org/member-churches/methodist-church-in-ireland",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 10,
+      "title": "The prophet of experience",
+      "publisher": "The Irish Times (Dudley Levistone Cooney, 2003-06-14)",
+      "url": "https://www.irishtimes.com/news/the-prophet-of-experience-1.362632",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 11,
+      "title": "Index of Ministers who have served in Ireland",
+      "publisher": "Methodist History Ireland",
+      "url": "https://methodisthistoryireland.org/?p=30",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 12,
+      "title": "Methodist Church in Ireland",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Methodist_Church_in_Ireland",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 13,
+      "title": "Irish Church Act 1869",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Irish_Church_Act_1869",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 14,
+      "title": "Irish Church Act 1869",
+      "publisher": "legislation.gov.uk (The National Archives)",
+      "url": "https://www.legislation.gov.uk/ukpga/Vict/32-33/42/contents",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 15,
+      "title": "Place of Birth, Religion, and Irish Language — Then and Now: Life in Ireland in 1926 and 2022",
+      "publisher": "Central Statistics Office",
+      "url": "https://www.cso.ie/en/releasesandpublications/ep/p-tnli/thenandnowlifeinirelandin1926and2022/placeofbirthreligionandirishlanguage/",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 16,
+      "title": "Religion in the Republic of Ireland",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Religion_in_the_Republic_of_Ireland",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 17,
+      "title": "Time for our largest minority to celebrate its tradition",
+      "publisher": "The Irish Times (Robin Bury, 2004-05-17)",
+      "url": "https://www.irishtimes.com/opinion/time-for-our-largest-minority-to-celebrate-its-tradition-1.1140821",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 18,
+      "title": "Protestant depopulation and the Irish Revolution",
+      "publisher": "Irish Historical Studies 38:152 (David Fitzpatrick, 2013), Cambridge University Press",
+      "url": "https://www.cambridge.org/core/journals/irish-historical-studies/article/protestant-depopulation-and-the-irish-revolution/34A2BDB8858FEFF63D460589E1E25B5E",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 19,
+      "title": "Protestant population decline (letters)",
+      "publisher": "The Irish Times (2014-09-22)",
+      "url": "https://www.irishtimes.com/opinion/letters/protestant-population-decline-1.1935463",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 20,
+      "title": "100 years ago today",
+      "publisher": "Irish Council of Churches (2023-01-23)",
+      "url": "https://www.irishchurches.org/news-blog/2023/01/100-years-ago-today",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 21,
+      "title": "Who We Are",
+      "publisher": "Irish Council of Churches and Irish Inter-Church Meeting",
+      "url": "https://irishchurches.org/about",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 22,
+      "title": "Dr Comiskey apologises for Wexford boycott of Protestant firms in 1957",
+      "publisher": "The Irish Times (1998-06-01)",
+      "url": "https://www.irishtimes.com/news/dr-comiskey-apologises-for-wexford-boycott-of-protestant-firms-in-1957-1.158657",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 23,
+      "title": "Fethard-On-Sea Boycott",
+      "publisher": "RTÉ Archives",
+      "url": "https://www.rte.ie/archives/2019/0907/1070299-fethard-on-sea-boycott",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 24,
+      "title": "Nigerians are flocking to their own churches",
+      "publisher": "The Irish Times (Nuala Haughey, 2002-10-28)",
+      "url": "https://www.irishtimes.com/news/nigerians-are-flocking-to-their-own-churches-1.1102431",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 25,
+      "title": "Survey finds 360 migrant-led churches and chaplaincies",
+      "publisher": "The Irish Times (Ruadhán Mac Cormaic, 2008-12-08)",
+      "url": "https://www.irishtimes.com/news/survey-finds-360-migrant-led-churches-and-chaplaincies-1.920577",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 26,
+      "title": "Census of Population 2022 Profile 5 - Diversity, Migration, Ethnicity, Irish Travellers & Religion: Religion",
+      "publisher": "Central Statistics Office",
+      "url": "https://www.cso.ie/en/releasesandpublications/ep/p-cpp5/censusofpopulation2022profile5-diversitymigrationethnicityirishtravellersreligion/religion",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 27,
+      "title": "Census 2022: Five things we learned about ourselves",
+      "publisher": "The Irish Times (Ronan McGreevy, 2023-05-30)",
+      "url": "https://www.irishtimes.com/ireland/2023/05/30/census-analysis-five-things-we-learned-about-ourselves",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 28,
+      "title": "Census 2022: Catholicism declines, 'no religion' and Hinduism climb in latest data",
+      "publisher": "The Irish Times (Carl O'Brien, 2023-05-30)",
+      "url": "https://www.irishtimes.com/ireland/2023/05/30/census-2022-catholicism-declines-no-religion-and-hinduism-climb-in-latest-data",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 29,
+      "title": "Ethnicity, Place of Birth, Language, and Religion — Ireland and Northern Ireland: A Joint Census Publication 2021-2022",
+      "publisher": "Central Statistics Office",
+      "url": "https://www.cso.ie/en/releasesandpublications/ep/p-cpini/irelandandnorthernireland-ajointcensuspublication2021-2022/ethnicityplaceofbirthlanguageandreligion",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 30,
+      "title": "Church of Ireland",
+      "publisher": "World Council of Churches",
+      "url": "https://www.oikoumene.org/member-churches/church-of-ireland",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 31,
+      "title": "2023 Report on International Religious Freedom: Ireland",
+      "publisher": "US Department of State, via ecoi.net (2024-06-26)",
+      "url": "https://www.ecoi.net/en/document/2111883.html",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 32,
+      "title": "Census 2022: Number of Catholics in the State falls from 79% of population to 69% as country ages",
+      "publisher": "The Irish Times (Ronan McGreevy, 2023-05-30)",
+      "url": "https://www.irishtimes.com/ireland/2023/05/30/census-2022-number-of-catholics-in-the-state-falls-by-10-as-overall-population-ages",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

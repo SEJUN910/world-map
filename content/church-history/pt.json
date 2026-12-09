@@ -1,0 +1,518 @@
+{
+  "country": "pt",
+  "status": "published",
+  "updated": "2026-12-09",
+  "firstYear": 1838,
+  "title": {
+    "ko": "포르투갈 개신교 역사",
+    "en": "History of Protestantism in Portugal",
+    "zh-TW": "葡萄牙基督新教歷史"
+  },
+  "summary": {
+    "ko": "바타비아에서 번역된 알메이다 성경과 마데이라의 캘리 선교·박해에서 리스본·포르투의 첫 교회, 루시타니아 교회, 브라질에서 건너온 오순절 운동, 2001년 종교자유법과 이민으로 늘어난 오늘의 교회까지 포르투갈 개신교의 흐름을 정리했습니다.",
+    "en": "Portuguese Protestant history: the Almeida Bible translated in Batavia, Kalley's mission and the persecution on Madeira, the first churches in Lisbon and Porto, the Lusitanian Church, Pentecostalism from Brazil, the 2001 religious freedom law and today's immigrant-driven growth.",
+    "zh-TW": "從在巴達維亞翻譯的阿爾梅達聖經、馬德拉島上的柯利宣教與迫害，到里斯本和波爾圖的第一批教會、路西塔尼亞教會、從巴西傳來的五旬節運動、2001年宗教自由法，以及因移民而成長的今日教會，整理葡萄牙基督新教的發展。"
+  },
+  "overview": {
+    "ko": [
+      "포르투갈은 종교개혁을 받아들이지 않은 가톨릭 국가였고, 첫 포르투갈어 개신교 성경도 본국이 아니라 네덜란드령 동인도에서 나왔다. 바타비아의 개혁교회 목사 주앙 페헤이라 드 알메이다가 옮긴 신약이 1681년 암스테르담에서 인쇄됐고, 이 번역은 오늘날에도 포르투갈어권 개신교인이 가장 널리 쓰는 성경의 바탕이 됐다. 본국에서 포르투갈인 개신교 공동체가 처음 생긴 곳은 마데이라섬이었다. 스코틀랜드 의사 로버트 캘리의 전도로 1845년 푼샬에 장로교회가 섰지만, 1846년의 폭력 사태로 신자 수천 명이 서인도 제도와 미국으로 떠났다.",
+      "19세기 후반 입헌군주정 아래 제한적인 관용이 생기자 리스본과 포르투에 장로교·감리교 회중이 섰고, 1880년에는 로마 가톨릭에서 떨어져 나온 사제와 평신도들이 성공회 전통의 루시타니아 교회를 세웠다. 1913년부터는 브라질에서 개종하고 돌아온 이민자들이 오순절 운동을 들여왔고, 하나님의성회는 스웨덴 선교사들과 함께 여러 도시에 교회를 세웠다. 1921년에는 개신교 단체들이 포르투갈 복음주의 연맹을 만들었다.",
+      "1974년 혁명과 1976년 헌법으로 종교의 자유가 보장되었고, 아프리카 식민지에서 돌아온 신자들과 1980년대 이후 브라질 이민자들이 교회의 성장을 이끌었다. 2001년 종교자유법은 가톨릭이 아닌 교회에도 법인 지위와 세제 혜택, 국가와의 협약 길을 열었다. 2021년 인구총조사에서 개신교/복음주의 신자는 18만 6,832명(15세 이상 응답자의 2.1%)으로 10년 전의 두 배가 넘었으며, 오늘날 가장 큰 흐름은 오순절·복음주의 교회다."
+    ],
+    "en": [
+      "Portugal was a Catholic country that did not take up the Reformation, and even the first Protestant Bible in Portuguese came not from Portugal but from the Dutch East Indies. The New Testament translated by João Ferreira de Almeida, a Reformed minister in Batavia, was printed in Amsterdam in 1681, and his translation still underlies the Bible most widely used by Portuguese-speaking Protestants. The first community of Portuguese Protestants at home formed on Madeira: the preaching of the Scottish physician Robert Kalley led to a Presbyterian church in Funchal in 1845, but violence in 1846 drove thousands of believers to the West Indies and the United States.",
+      "Limited toleration under the constitutional monarchy allowed Presbyterian and Methodist congregations to form in Lisbon and Porto in the later nineteenth century, and in 1880 priests and lay people who had left the Roman Catholic Church founded the Lusitanian Church in the Anglican tradition. From 1913 emigrants who had been converted in Brazil brought Pentecostalism home, and the Assemblies of God, working with Swedish missionaries, planted churches in several cities. In 1921 Protestant bodies formed the Portuguese Evangelical Alliance.",
+      "The 1974 revolution and the 1976 constitution guaranteed religious freedom, and believers returning from the African colonies and, from the 1980s, Brazilian immigrants drove church growth. The 2001 Religious Freedom Law gave non-Catholic churches legal personality, tax benefits and a path to agreements with the state. In the 2021 census 186,832 people (2.1% of respondents aged 15 and over) identified as Protestant/Evangelical, more than twice the figure ten years earlier; Pentecostal and evangelical churches are now the largest current."
+    ],
+    "zh-TW": [
+      "葡萄牙是沒有接受宗教改革的天主教國家，連第一部葡萄牙文基督新教聖經也不是出自本國，而是出自荷屬東印度。巴達維亞的歸正教會牧師阿爾梅達（João Ferreira de Almeida）翻譯的新約，1681年在阿姆斯特丹印行；他的譯本至今仍是葡語基督新教徒最廣泛使用的聖經的基礎。葡萄牙本土最早的葡萄牙人基督新教群體出現在馬德拉島：蘇格蘭醫生柯利（Robert Kalley）傳道後，1845年在豐沙爾成立了長老教會，但1846年的暴力事件迫使數千名信徒遠走西印度群島和美國。",
+      "19世紀後期，君主立憲體制下有限度的宗教寬容，讓長老會和衛理公會的會眾得以在里斯本和波爾圖成立；1880年，離開羅馬天主教會的神父和平信徒建立了聖公會傳統的路西塔尼亞教會。1913年起，在巴西歸信的葡萄牙移民把五旬節運動帶回祖國，神召會與瑞典宣教士合作，在多個城市建立教會。1921年，各基督新教團體成立了葡萄牙福音聯盟。",
+      "1974年革命與1976年憲法保障了宗教自由，從非洲殖民地返國的信徒，以及1980年代以後的巴西移民，帶動了教會成長。2001年的宗教自由法讓非天主教教會也能取得法人地位、稅務優惠，並有機會與國家簽訂協議。在2021年人口普查中，自認為基督新教／福音派的有18萬6,832人（15歲以上作答者的2.1%），是十年前的兩倍多；今天規模最大的是五旬節派和福音派教會。"
+    ]
+  },
+  "events": [
+    {
+      "year": "1681",
+      "from": 1681,
+      "tags": [
+        "bible"
+      ],
+      "title": {
+        "ko": "알메이다의 포르투갈어 신약성경",
+        "en": "Almeida's Portuguese New Testament",
+        "zh-TW": "阿爾梅達的葡萄牙文新約聖經"
+      },
+      "text": {
+        "ko": "포르투갈에서 태어난 주앙 페헤이라 드 알메이다(1628?~1691)는 젊어서 개신교로 개종하고, 네덜란드령 동인도의 개혁교회에서 일하며 성경을 포르투갈어로 옮겼다. 그의 신약은 1681년 네덜란드 동인도회사의 비용으로 암스테르담에서 처음 인쇄됐지만 오류가 너무 많아 네덜란드 당국이 거의 모든 부수를 바다에 버리게 했고, 고친 판이 1693년 바타비아(지금의 자카르타)에서 나왔다. 그가 죽은 뒤 다른 이들이 마무리한 구약은 1748년과 1753년 바타비아에서 두 권으로 인쇄됐고, 신구약을 한 권에 담은 첫 포르투갈어 성경은 1819년 영국성서공회가 런던에서 펴냈다(1821년으로 적는 자료도 있다).",
+        "en": "Born in Portugal, João Ferreira de Almeida (1628?–1691) became a Protestant as a young man and, working for the Reformed church in the Dutch East Indies, translated the Bible into Portuguese. His New Testament was first printed in Amsterdam in 1681 at the Dutch East India Company's expense, but it was so full of errors that the Dutch authorities had almost all copies thrown into the sea; a corrected edition appeared in Batavia (now Jakarta) in 1693. The Old Testament, completed by others after his death, was printed in Batavia in two volumes in 1748 and 1753, and the first one-volume Portuguese Bible was published in London by the British and Foreign Bible Society in 1819 (some sources give 1821).",
+        "zh-TW": "生於葡萄牙的阿爾梅達（João Ferreira de Almeida，1628?–1691）年輕時改信基督新教，在荷屬東印度的歸正教會服事，並把聖經譯成葡萄牙文。他的新約於1681年由荷蘭東印度公司出資在阿姆斯特丹首次印行，但錯誤太多，荷蘭當局下令把幾乎所有印本丟進海裡；修訂版於1693年在巴達維亞（今雅加達）出版。他去世後由他人完成的舊約，於1748年和1753年在巴達維亞分兩冊印行；第一部新舊約合為一冊的葡萄牙文聖經，則由英國及海外聖經公會於1819年在倫敦出版（也有資料記為1821年）。"
+      },
+      "sources": [
+        1,
+        2
+      ],
+      "image": {
+        "file": "File:Novo testamento joão ferreira de almeida 1681.jpg",
+        "alt": {
+          "ko": "1681년 암스테르담에서 인쇄된 알메이다 신약성경의 속표지",
+          "en": "Title page of Almeida's New Testament, printed in Amsterdam in 1681",
+          "zh-TW": "1681年在阿姆斯特丹印行的阿爾梅達新約聖經扉頁"
+        },
+        "src": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Novo_testamento_jo%C3%A3o_ferreira_de_almeida_1681.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Novo_testamento_jo%C3%A3o_ferreira_de_almeida_1681.jpg",
+        "width": 640,
+        "height": 1027,
+        "author": "João ferreira de Almeida",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    },
+    {
+      "year": "1838–1845",
+      "from": 1838,
+      "to": 1845,
+      "tags": [
+        "mission",
+        "founding",
+        "social"
+      ],
+      "title": {
+        "ko": "로버트 캘리의 마데이라 선교와 푼샬의 첫 장로교회",
+        "en": "Robert Kalley on Madeira and the first Presbyterian church in Funchal",
+        "zh-TW": "柯利在馬德拉島宣教與豐沙爾第一間長老教會"
+      },
+      "text": {
+        "ko": "1838년 스코틀랜드 의사 로버트 리드 캘리가 아내의 요양을 위해 마데이라섬에 왔다. 그는 무료로 환자를 돌보고 작은 병원과 초등학교 17곳을 세웠으며, 영국에서 포르투갈어 성경을 들여와 설교했다. 푼샬 주교가 1841년 그의 강연을, 1843년 성경 배포를 금지했고, 캘리는 다섯 달 동안 투옥되기도 했다. 1845년 5월 8일 그는 푼샬에서 마데이라인 개종자 61명과 성찬을 나누며 포르투갈 최초의 장로교회를 세웠다. 개신교로 돌아선 주민이 1,000명에 가까웠다는 기록도 있다.",
+        "en": "In 1838 the Scottish physician Robert Reid Kalley came to Madeira for his wife's health. He treated patients free of charge, set up a small hospital and seventeen elementary schools, and preached using Portuguese Bibles brought from England. The Bishop of Funchal banned his lectures in 1841 and his Bible distribution in 1843, and Kalley was imprisoned for five months. On 8 May 1845 he founded the first Presbyterian church in Portugal in Funchal, celebrating the Lord's Supper with 61 Madeiran converts. One account puts the number of islanders who became Protestant at nearly 1,000.",
+        "zh-TW": "1838年，蘇格蘭醫生柯利（Robert Reid Kalley）為了妻子養病來到馬德拉島。他免費看診，設立了一間小醫院和17所小學，並從英國運來葡萄牙文聖經講道。豐沙爾主教在1841年禁止他講道，1843年又禁止他散發聖經，柯利還曾被監禁五個月。1845年5月8日，他在豐沙爾與61位馬德拉歸信者同領聖餐，成立葡萄牙第一間長老教會。也有記載說，改信基督新教的島民接近1,000人。"
+      },
+      "sources": [
+        3,
+        4,
+        5
+      ],
+      "image": {
+        "file": "File:Kalley.jpg",
+        "alt": {
+          "ko": "로버트 리드 캘리의 초상 (1840~1850년대)",
+          "en": "Portrait of Robert Reid Kalley (1840s)",
+          "zh-TW": "柯利（Robert Reid Kalley）肖像（1840年代）"
+        },
+        "src": "https://upload.wikimedia.org/wikipedia/commons/d/da/Kalley.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Kalley.jpg",
+        "width": 640,
+        "height": 883,
+        "author": "Unknown author",
+        "license": "Public domain"
+      }
+    },
+    {
+      "year": "1846",
+      "from": 1846,
+      "tags": [
+        "persecution"
+      ],
+      "title": {
+        "ko": "마데이라의 폭력 사태와 개신교 망명자들",
+        "en": "Violence on Madeira and the Protestant exiles",
+        "zh-TW": "馬德拉島暴力事件與基督新教流亡者"
+      },
+      "text": {
+        "ko": "1846년 캘리의 학교들이 폐쇄되었고, 그해 8월 첫 주에 가톨릭 군중이 개신교 신자들의 집을 부수고 불태우며 사람들을 몽둥이로 때렸다. 캘리는 변장하고 섬을 빠져나갔고, 산으로 피했던 신자들은 영국령 서인도 농장주들이 보낸 배 등을 타고 떠났다. 2,000명이 넘는 난민이 트리니다드·앤티가·데메라라·세인트키츠로 갔으며, 그 가운데 일부는 1849년부터 미국 일리노이주 스프링필드와 잭슨빌로 옮겨 1853년까지 약 1,000명이 정착했다.",
+        "en": "In 1846 Kalley's schools were closed, and in the first week of August a Catholic mob broke into and burned the converts' houses and beat people with clubs. Kalley escaped the island in disguise, and the believers, who had fled to the hills, left on ships sent by planters in the British West Indies and others. More than 2,000 refugees went to Trinidad, Antigua, Demerara and St Kitts; from 1849 some of them moved on to Springfield and Jacksonville, Illinois, where about 1,000 had settled by 1853.",
+        "zh-TW": "1846年，柯利的學校被關閉；同年8月第一週，天主教群眾闖入並焚燒歸信者的房屋，用棍棒毆打信徒。柯利喬裝逃離島上，躲進山裡的信徒則搭乘英屬西印度群島種植園主派來的船等離開。超過2,000名難民前往千里達、安地卡、德梅拉拉和聖克里斯多福；其中一部分人自1849年起再遷往美國伊利諾州的春田和傑克遜維爾，到1853年約有1,000人在當地定居。"
+      },
+      "sources": [
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "year": "1854–1871",
+      "from": 1854,
+      "to": 1871,
+      "tags": [
+        "mission",
+        "founding"
+      ],
+      "title": {
+        "ko": "포르투 지역에서 시작된 감리교회",
+        "en": "Methodism takes root around Porto",
+        "zh-TW": "衛理公會在波爾圖一帶紮根"
+      },
+      "text": {
+        "ko": "1854년 영국인 평신도 토머스 체그윈과 제임스 캐슬스가 작은 성경공부·기도 모임을 만든 것이 포르투갈 감리교회의 시작이다. 1868년 포르투 건너편 빌라노바드가이아에 첫 예배당이 섰고, 1871년 영국 감리교 선교회가 보낸 로버트 호키 모어턴 목사가 와서 교회를 정식으로 조직했다. 포르투의 미란트 감리교회는 이 도시에서 가장 오래된 개신교회로 꼽힌다. 교회는 1996년 포르투갈 복음주의 감리교회라는 이름으로 완전히 자립하고 자체 감독을 뽑았다.",
+        "en": "Portuguese Methodism began in 1854, when two English laymen, Thomas Chegwin and James Cassels, formed small Bible study and prayer groups. The first chapel was built in 1868 in Vila Nova de Gaia, across the river from Porto, and in 1871 the Rev. Robert Hawkey Moreton arrived from the Methodist Missionary Society to organise the church formally. The Mirante Methodist Church is described as the oldest Protestant church in Porto. In 1996 it became fully autonomous as the Evangelical Methodist Church of Portugal and elected its own bishop.",
+        "zh-TW": "1854年，兩位英國平信徒切格溫（Thomas Chegwin）和卡塞爾斯（James Cassels）組成小型查經禱告小組，成為葡萄牙衛理公會的開端。1868年，波爾圖對岸的新蓋亞建起第一座禮拜堂；1871年，英國衛理公會差會派來的莫頓牧師（Robert Hawkey Moreton）到任，正式組織教會。波爾圖的米蘭特衛理公會被視為該市最古老的基督新教教會。1996年，這個教會以「葡萄牙福音衛理公會」之名完全自立，並選出自己的會督。"
+      },
+      "sources": [
+        6,
+        13
+      ]
+    },
+    {
+      "year": "1868–1871",
+      "from": 1868,
+      "to": 1871,
+      "tags": [
+        "founding"
+      ],
+      "title": {
+        "ko": "리스본의 첫 포르투갈어 개신교 회중",
+        "en": "The first Portuguese-speaking Protestant congregations in Lisbon",
+        "zh-TW": "里斯本最早的葡萄牙語基督新教會眾"
+      },
+      "text": {
+        "ko": "1834년 입헌군주정이 들어서며 어느 정도 종교의 자유가 생기자, 1839년 리스본에서 잉글랜드 성공회에 들어간 스페인 출신 전직 사제가 성공회 전례를 쓰는 작은 포르투갈어 공동체를 시작했다. 1868년에는 미국 성공회에 들어간 또 다른 스페인 출신 전직 사제가 리스본에 회중을 세웠다. 1871년에는 마데이라를 떠났던 장로교 신자 일부가 돌아와 리스본에 첫 장로교회를 세웠고, 이 흐름은 1947년 포르투갈 복음주의 장로교회(IEPP)의 정관 채택과 1952년 종교개혁 기념일의 첫 총회로 이어졌다.",
+        "en": "After the constitutional monarchy of 1834 brought a measure of religious freedom, a former Spanish priest who had joined the Church of England started a small Portuguese-language community using Anglican liturgy in Lisbon in 1839. In 1868 another former Spanish priest, received into the Episcopal Church in the United States, founded a congregation in Lisbon. In 1871 some of the Presbyterians who had left Madeira returned and founded the first Presbyterian church in Lisbon, a line that led to the statutes of the Evangelical Presbyterian Church of Portugal (IEPP) in 1947 and its first synod on Reformation Day 1952.",
+        "zh-TW": "1834年君主立憲帶來一定程度的宗教自由後，1839年一位加入英格蘭聖公會的西班牙籍前神父在里斯本開始了一個使用聖公會禮儀的小型葡萄牙語群體。1868年，另一位加入美國聖公會的西班牙籍前神父在里斯本建立會眾。1871年，部分離開馬德拉的長老會信徒回國，在里斯本成立第一間長老教會；這條脈絡後來發展為葡萄牙福音長老會（IEPP），1947年通過章程，1952年在宗教改革紀念日召開第一次總會。"
+      },
+      "sources": [
+        7,
+        5
+      ]
+    },
+    {
+      "year": "1880",
+      "from": 1880,
+      "tags": [
+        "founding"
+      ],
+      "title": {
+        "ko": "루시타니아 교회의 설립",
+        "en": "The Lusitanian Church is founded",
+        "zh-TW": "路西塔尼亞教會成立"
+      },
+      "text": {
+        "ko": "1870년 제1차 바티칸 공의회의 교의에 반대하는 흐름과 성공회·구가톨릭 운동의 영향 속에서 로마 가톨릭을 떠난 일부 사제와 평신도들이 작은 공동체들을 이루었다. 1880년 3월 8일 이들은 미국 성공회 주교가 주재한 시노드에서 성공회 교리와 전례를 따르는 헌장을 채택하고 루시타니아 가톨릭 사도 복음교회(Igreja Lusitana)를 공식적으로 세웠다. 같은 해 포르투 근처 가이아의 공동체도 받아들였고, 1884년에는 자체 기도서를 펴냈다.",
+        "en": "Influenced by opposition to the dogmas of the First Vatican Council (1870) and by Anglican and Old Catholic currents, some priests and lay people who had left the Roman Catholic Church formed small communities. On 8 March 1880, at a synod presided over by a bishop of the American Episcopal Church, they adopted a constitution in line with Anglican doctrine and liturgy and formally founded the Lusitanian Catholic Apostolic Evangelical Church (Igreja Lusitana). The same year it admitted a community in Gaia, near Porto, and in 1884 it published its own prayer book.",
+        "zh-TW": "在反對1870年第一次梵蒂岡大公會議教義的潮流，以及聖公會和老公教運動的影響下，一些離開羅馬天主教會的神父和平信徒組成了小型群體。1880年3月8日，他們在一位美國聖公會主教主持的會議上通過依循聖公會教義與禮儀的章程，正式成立路西塔尼亞大公使徒福音教會（Igreja Lusitana）。同年，波爾圖附近蓋亞的一個群體也加入；1884年，教會出版了自己的公禱書。"
+      },
+      "sources": [
+        8,
+        7,
+        9
+      ],
+      "image": {
+        "file": "File:Igreja Lusitana Católica Apostólica Evangélica III.jpg",
+        "alt": {
+          "ko": "리스본 자넬라스베르드스 거리에 있는 루시타니아 교회 예배당",
+          "en": "A Lusitanian Church building on Rua das Janelas Verdes, Lisbon",
+          "zh-TW": "里斯本綠窗街（Rua das Janelas Verdes）上的路西塔尼亞教會禮拜堂"
+        },
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Igreja_Lusitana_Cat%C3%B3lica_Apost%C3%B3lica_Evang%C3%A9lica_III.jpg/960px-Igreja_Lusitana_Cat%C3%B3lica_Apost%C3%B3lica_Evang%C3%A9lica_III.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Igreja_Lusitana_Cat%C3%B3lica_Apost%C3%B3lica_Evang%C3%A9lica_III.jpg",
+        "width": 640,
+        "height": 360,
+        "author": "GualdimG",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    },
+    {
+      "year": "1913–1934",
+      "from": 1913,
+      "to": 1934,
+      "tags": [
+        "mission",
+        "founding",
+        "revival"
+      ],
+      "title": {
+        "ko": "브라질에서 건너온 하나님의성회",
+        "en": "The Assemblies of God arrive from Brazil",
+        "zh-TW": "從巴西傳來的神召會"
+      },
+      "text": {
+        "ko": "1911년 브라질 벨렝에서 시작된 하나님의성회에게 포르투갈은 첫 해외 선교지였다. 브라질에서 개종한 포르투갈 이민자 주제 플라시두 다 코스타가 1913년, 주제 드 마투스 카라벨라가 1921년 귀국해 오순절 전도를 시작했다. 1924년 마투스가 알가르브의 포르티망에 첫 조직 교회를 세웠고, 1930년 스웨덴 선교사 다니엘 베르그와 함께 포르투에, 1932년 에보라에, 1934년 리스본에 교회가 섰다. 포르투갈 하나님의성회는 처음에 스웨덴 오순절 운동과, 뒤에는 미국 하나님의성회와 손잡았다.",
+        "en": "For the Assemblies of God, begun in Belém, Brazil, in 1911, Portugal was the first mission field abroad. Portuguese emigrants converted in Brazil came home to evangelise: José Plácido da Costa in 1913 and José de Matos Caravela in 1921. In 1924 Matos founded the first organised church in Portimão in the Algarve; churches followed in Porto in 1930 with the Swedish missionary Daniel Berg, in Évora in 1932 and in Lisbon in 1934. The Portuguese Assemblies first worked with the Swedish Pentecostal movement and later aligned with the American Assemblies of God.",
+        "zh-TW": "對1911年始於巴西貝倫的神召會而言，葡萄牙是第一個海外宣教地。在巴西歸信的葡萄牙移民返鄉傳福音：科斯塔（José Plácido da Costa）於1913年、馬托斯（José de Matos Caravela）於1921年回國。1924年，馬托斯在阿爾加維的波爾蒂芒建立第一間有組織的教會；隨後1930年在瑞典宣教士伯格（Daniel Berg）協助下於波爾圖、1932年於埃武拉、1934年於里斯本相繼建立教會。葡萄牙神召會起初與瑞典五旬節運動合作，後來轉與美國神召會結盟。"
+      },
+      "sources": [
+        10,
+        11
+      ]
+    },
+    {
+      "year": "1921",
+      "from": 1921,
+      "tags": [
+        "split_union"
+      ],
+      "title": {
+        "ko": "포르투갈 복음주의 연맹 창립",
+        "en": "The Portuguese Evangelical Alliance is founded",
+        "zh-TW": "葡萄牙福音聯盟成立"
+      },
+      "text": {
+        "ko": "제1공화국(1910~1926)은 가톨릭이 아닌 예배당이 거리 쪽으로 출입문을 낼 수 없게 하던 금지를 없앴다. 이런 분위기에서 1921년 포르투갈에서 일하던 개신교 선교사·목회자·사역자들이 총회를 열고 서로의 관계를 넓히기 위해 포르투갈 복음주의 연맹(Aliança Evangélica Portuguesa)을 세웠다. 당시 개신교인은 수천 명에 지나지 않았다. 연맹은 2021년 포르투에서 창립 100주년을 기념했다.",
+        "en": "The First Republic (1910–1926) ended the ban that had prevented non-Catholic places of worship from having doors onto the street. In this climate, in 1921 Protestant missionaries, pastors and workers in Portugal met in a general assembly and founded the Portuguese Evangelical Alliance (Aliança Evangélica Portuguesa) to build closer relations among themselves. Protestants then numbered only a few thousand. The Alliance marked its centenary in Porto in 2021.",
+        "zh-TW": "第一共和（1910–1926）廢除了非天主教禮拜場所不得向街道開門的禁令。在這樣的氛圍下，1921年在葡萄牙工作的基督新教宣教士、牧師和同工召開全體大會，成立葡萄牙福音聯盟（Aliança Evangélica Portuguesa），以促進彼此的關係。當時基督新教徒只有數千人。聯盟於2021年在波爾圖慶祝成立一百週年。"
+      },
+      "sources": [
+        12
+      ]
+    },
+    {
+      "year": "1974–1976",
+      "from": 1974,
+      "to": 1976,
+      "tags": [
+        "politics",
+        "revival"
+      ],
+      "title": {
+        "ko": "혁명과 새 헌법, 종교의 자유",
+        "en": "Revolution, a new constitution and religious freedom",
+        "zh-TW": "革命、新憲法與宗教自由"
+      },
+      "text": {
+        "ko": "1974년 4월 25일 혁명 뒤 가톨릭이 아닌 교회에 대한 제약이 풀렸고, 1976년 헌법은 모든 종교가 자유롭게 신앙생활을 할 권리를 보장했다. 앙골라와 모잠비크에서 개신교 선교로 신자가 된 이들을 포함해 많은 개신교인이 돌아와 교회에 새 힘을 보탰다. 포르투갈 복음주의 연맹에 따르면 혁명 뒤 개신교인은 10만 명을 넘어섰다. 1950~1960년대에 들어와 기존 교단보다 빠르게 자란 오순절 교회들이 이 성장의 큰 몫을 차지했다.",
+        "en": "After the revolution of 25 April 1974 the restrictions on non-Catholic churches were lifted, and the 1976 constitution guaranteed every religion the right to practise its faith. Many Protestants returned from Angola and Mozambique, where Protestant missions had made converts, and renewed the churches. According to the Portuguese Evangelical Alliance, Protestants passed 100,000 after the revolution. Pentecostal churches, which had grown faster than the older denominations since the 1950s and 1960s, took a large share of this growth.",
+        "zh-TW": "1974年4月25日革命後，對非天主教教會的限制被解除，1976年憲法保障所有宗教自由實踐信仰的權利。許多基督新教徒從安哥拉和莫三比克返國（基督新教在當地的宣教曾帶領許多人歸信），為教會注入新的活力。據葡萄牙福音聯盟表示，革命後基督新教徒超過了10萬人。自1950、1960年代起就比傳統宗派成長得更快的五旬節教會，在這波成長中佔了很大比重。"
+      },
+      "sources": [
+        12,
+        13
+      ]
+    },
+    {
+      "year": "1980",
+      "from": 1980,
+      "tags": [
+        "split_union"
+      ],
+      "title": {
+        "ko": "루시타니아 교회, 세계 성공회 공동체에 가입",
+        "en": "The Lusitanian Church joins the Anglican Communion",
+        "zh-TW": "路西塔尼亞教會加入普世聖公宗"
+      },
+      "text": {
+        "ko": "루시타니아 교회는 1962년 세계교회협의회에 가입하고, 1963년 구가톨릭 교회들과 같은 조건으로 잉글랜드 성공회와 완전한 친교를 맺었다. 1980년에는 캔터베리 대주교를 관구장으로 하는 관구 외 교구로서 세계 성공회 공동체(Anglican Communion)의 정식 회원이 되었다. 이 교회는 장로교·감리교회와 함께 포르투갈 그리스도교회협의회(COPIC)를 세운 세 교회 가운데 하나이며, 1991년 시노드에서 여성 서품을 허용했다.",
+        "en": "The Lusitanian Church joined the World Council of Churches in 1962 and in 1963 entered full communion with the Church of England on the same basis as the Old Catholic churches. In 1980 it became a full member of the Anglican Communion as an extra-provincial diocese under the metropolitical authority of the Archbishop of Canterbury. With the Presbyterian and Methodist churches it is one of the three founding churches of the Portuguese Council of Christian Churches (COPIC), and in 1991 its synod opened ordination to women.",
+        "zh-TW": "路西塔尼亞教會於1962年加入普世教會協會，1963年以與老公教會相同的基礎和英格蘭聖公會建立完全共融。1980年，它以坎特伯里大主教為都主教權威的省外教區身分，正式成為普世聖公宗（Anglican Communion）的成員。它與長老會、衛理公會同為葡萄牙基督教會協會（COPIC）的三個創始教會之一，並在1991年的會議上開放女性按立。"
+      },
+      "sources": [
+        7,
+        8,
+        18
+      ]
+    },
+    {
+      "year": "2001",
+      "from": 2001,
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "종교자유법 제정",
+        "en": "The Religious Freedom Law",
+        "zh-TW": "宗教自由法通過"
+      },
+      "text": {
+        "ko": "2001년 6월 22일 공포된 종교자유법(법률 제16/2001호)은 1971년의 법률 제4/71호를 폐지하고, 등록된 교회와 종교 공동체에 법인 지위와 세제 혜택을 주었다. 포르투갈에서 30년 이상 조직적으로 활동했거나 외국에서 60년 이상 된 교회는 '정착 교회(radicada)'로 인정받아 국가와 협약을 맺을 수 있고, 납세자는 소득세의 0.5%를 그런 교회에 배정할 수 있게 됐다. 정부와 의회에 자문하는 독립 기구인 종교자유위원회도 이 법으로 만들어졌다.",
+        "en": "The Religious Freedom Law (Law 16/2001), published on 22 June 2001, repealed Law 4/71 of 1971 and gave registered churches and religious communities legal personality and tax benefits. Churches with 30 years of organised presence in Portugal, or founded abroad more than 60 years earlier, can be recognised as 'settled' (radicada) and conclude agreements with the state, and taxpayers can assign 0.5% of their income tax to such a church. The law also created the Religious Freedom Commission, an independent body advising parliament and the government.",
+        "zh-TW": "2001年6月22日公布的宗教自由法（第16/2001號法律）廢止了1971年的第4/71號法律，賦予已登記的教會和宗教團體法人地位與稅務優惠。在葡萄牙有組織地存在滿30年、或在國外成立已逾60年的教會，可被認定為「扎根」（radicada）教會並與國家簽訂協議，納稅人也可把所得稅的0.5%指定給這類教會。這部法律也設立了宗教自由委員會，作為向國會和政府提供諮詢的獨立機構。"
+      },
+      "sources": [
+        14,
+        17
+      ]
+    }
+  ],
+  "issues": [
+    {
+      "asOf": "2021",
+      "tags": [
+        "statistics",
+        "revival"
+      ],
+      "title": {
+        "ko": "10년 사이 두 배 넘게 늘어난 개신교인",
+        "en": "Protestants more than doubled in ten years",
+        "zh-TW": "十年間基督新教徒增加一倍以上"
+      },
+      "text": {
+        "ko": "2021년 인구총조사에서 15세 이상 응답자 가운데 '개신교/복음주의'라고 답한 사람은 18만 6,832명(2.1%)으로, 2011년의 7만 3,731명(0.9%)보다 두 배 넘게 늘어 가톨릭 다음으로 큰 종교가 됐다. 여호와의 증인(6만 3,609명)은 따로 집계됐다. 미국 국무부 보고서는 같은 조사에서 15세 이상 인구의 80%가 가톨릭, 14%가 무종교라고 정리했다. 한편 포르투갈 복음주의 연맹은 2021년, 대학 연구자들의 조사를 근거로 개신교인을 약 40만 명으로 추산했다.",
+        "en": "In the 2021 census 186,832 respondents aged 15 and over (2.1%) identified as Protestant/Evangelical, more than double the 73,731 (0.9%) of 2011, making it the second-largest religion after Catholicism. Jehovah's Witnesses (63,609) were counted separately. The US State Department's report summarises the same census as 80% Catholic and 14% with no religion among those over 15. The Portuguese Evangelical Alliance, citing a survey by university researchers, estimated in 2021 that there are about 400,000 Protestants.",
+        "zh-TW": "在2021年人口普查中，15歲以上作答者有18萬6,832人（2.1%）自認為基督新教／福音派，比2011年的7萬3,731人（0.9%）增加一倍以上，成為僅次於天主教的第二大宗教。耶和華見證人（6萬3,609人）另行統計。美國國務院的報告依同一普查整理，15歲以上人口中80%為天主教徒、14%無宗教。另一方面，葡萄牙福音聯盟在2021年根據大學研究者的調查，估計基督新教徒約有40萬人。"
+      },
+      "sources": [
+        15,
+        16,
+        17,
+        12
+      ]
+    },
+    {
+      "asOf": "2022",
+      "tags": [
+        "statistics",
+        "founding"
+      ],
+      "title": {
+        "ko": "브라질 이민자와 늘어나는 새 교회",
+        "en": "Brazilian immigrants and a wave of new churches",
+        "zh-TW": "巴西移民與不斷增加的新教會"
+      },
+      "text": {
+        "ko": "2022년 포르투갈에 새로 등록된 예배 장소는 26곳으로 2021년(16곳)보다 62.5% 늘어 최근 6년 가운데 가장 크게 늘었고, 그 중심은 복음주의 교회였다. 포르투갈 복음주의 연맹이 교회 지도자 350명을 조사했을 때 82%가 자기 교회에서 가장 많은 외국 국적이 브라질인이라고 답했다. 당시 브라질인은 23만 3,138명으로 외국인 거주자의 30.8%였다. 1980년대부터 브라질과 동유럽 이민자들이 기존 교회에 합류하며 성장에 힘을 보탰다.",
+        "en": "In 2022, 26 new places of worship were registered in Portugal, up 62.5% from 16 in 2021 and the largest rise in six years, led by evangelical churches. In a Portuguese Evangelical Alliance survey of 350 church leaders, 82% said Brazilians were the most represented foreign nationality in their churches. Brazilians then numbered 233,138, or 30.8% of foreign residents. Since the 1980s immigrants from Brazil and Eastern Europe have joined existing churches and added to their growth.",
+        "zh-TW": "2022年葡萄牙新登記的禮拜場所有26處，比2021年的16處增加62.5%，是近六年來最大的增幅，主要是福音派教會。葡萄牙福音聯盟調查350位教會領袖，82%表示自己教會中人數最多的外籍信徒是巴西人。當時巴西人有23萬3,138人，佔外籍居民的30.8%。自1980年代起，來自巴西和東歐的移民陸續加入既有教會，推動了教會成長。"
+      },
+      "sources": [
+        15,
+        12
+      ]
+    },
+    {
+      "asOf": "2023",
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "종교의 자유와 복음주의 연맹의 자리",
+        "en": "Religious freedom and the Evangelical Alliance's place",
+        "zh-TW": "宗教自由與福音聯盟的角色"
+      },
+      "text": {
+        "ko": "미국 국무부의 2023년 국제 종교자유 보고서는 포르투갈 헌법이 종교의 자유를 보장하고 종교에 따른 차별을 금지하며, 등록된 종교 단체는 종교 법인으로서 면세 지위를 받을 수 있다고 정리했다. 2001년 법으로 만들어진 종교자유위원회에는 법무부가 임명하는 복음주의 연맹 대표가 들어가 있고, 가톨릭교회와는 교황청과의 정교협약이 같은 역할을 한다. 이 보고서에는 개신교인을 겨냥한 사건이 기록되지 않았다.",
+        "en": "The US State Department's 2023 International Religious Freedom Report notes that Portugal's constitution guarantees freedom of religion and bans discrimination on religious grounds, and that registered groups can become religious corporations with tax-exempt status. The Religious Freedom Commission created by the 2001 law includes a representative of the Evangelical Alliance appointed by the Ministry of Justice, while a concordat with the Holy See plays the same role for the Catholic Church. The report records no incidents targeting Protestants.",
+        "zh-TW": "美國國務院《2023年國際宗教自由報告》指出，葡萄牙憲法保障宗教自由並禁止基於宗教的歧視，已登記的團體可成為享有免稅地位的宗教法人。依2001年法律設立的宗教自由委員會中，有一位由司法部任命的福音聯盟代表；天主教會則由與教廷簽訂的政教協定發揮相同作用。該報告沒有記錄針對基督新教徒的事件。"
+      },
+      "sources": [
+        17,
+        14
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "Os Efeitos da Cooperação Britânica na Tradução, Edição e Popularização da Bíblia Almeida: Do Século XVII ao Século XIX",
+      "publisher": "Luís Henrique Menezes Fernandes, Revista de Estudos Anglo-Portugueses (REAP/JAPS) 32",
+      "url": "https://revistas.fcsh.unl.pt/reap/article/download/66/33/67",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 2,
+      "title": "João Ferreira de Almeida",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Jo%C3%A3o_Ferreira_de_Almeida",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 3,
+      "title": "When Springfield took in Portuguese refugees",
+      "publisher": "Illinois Times (Erika Holst, 2015-09-24)",
+      "url": "https://www.illinoistimes.com/?p=27761",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 4,
+      "title": "Robert Reid Kalley",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Robert_Reid_Kalley",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 5,
+      "title": "Evangelical Presbyterian Church of Portugal",
+      "publisher": "World Council of Churches",
+      "url": "https://www.oikoumene.org/member-churches/evangelical-presbyterian-church-of-portugal",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 6,
+      "title": "Portugal (partner churches and organisations: Europe)",
+      "publisher": "The Methodist Church in Britain",
+      "url": "https://www.methodist.org.uk/for-churches/global-relationships/partner-churches-and-organisations/europe/portugal/",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 7,
+      "title": "Lusitanian Church of Portugal",
+      "publisher": "World Council of Churches",
+      "url": "https://www.oikoumene.org/member-churches/lusitanian-church-of-portugal",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 8,
+      "title": "Igreja Lusitana Católica Apostólica Evangélica – Comunhão Anglicana (brochura)",
+      "publisher": "Igreja Lusitana Católica Apostólica Evangélica",
+      "url": "https://arquivo.igreja-lusitana.org/uploads/r/igreja-lusitana-catolica-apostolica-evangelica/4/4/f/44fcaaea887f4f4c1072d7304c5b284df523254db1929e0c8228662533aa52dd/ilcae.pdf",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 9,
+      "title": "Lusitanian Catholic Apostolic Evangelical Church",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Lusitanian_Catholic_Apostolic_Evangelical_Church",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 10,
+      "title": "Assembleias de Deus em Portugal",
+      "publisher": "Wikipédia",
+      "url": "https://pt.wikipedia.org/wiki/Assembleias_de_Deus_em_Portugal",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 11,
+      "title": "Assembleias de Deus",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Assembleias_de_Deus",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 12,
+      "title": "Aliança Evangélica comemora cem anos e diz haver 400 mil protestantes em Portugal",
+      "publisher": "Observador (Lusa, 2021-11-14)",
+      "url": "https://observador.pt/2021/11/14/alianca-evangelica-comemora-cem-anos-e-diz-haver-400-mil-protestantes-em-portugal/",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 13,
+      "title": "Protestantism in Portugal",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Protestantism_in_Portugal",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 14,
+      "title": "Lei n.º 16/2001, de 22 de junho – Lei da Liberdade Religiosa",
+      "publisher": "Diário da República",
+      "url": "https://diariodarepublica.pt/dr/detalhe/lei/16-2001-362699",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 15,
+      "title": "2022 bate recorde de novas igrejas, em especial evangélicas e graças aos cidadãos brasileiros",
+      "publisher": "Diário de Notícias (Céu Neves, 2023-04-07)",
+      "url": "https://www.dn.pt/sociedade/2022-bate-recorde-de-novas-igrejas-em-especial-evangelicas-e-gracas-aos-cidadaos-brasileiros-16140774.html",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 16,
+      "title": "Diversidade de religiões aumenta em Portugal",
+      "publisher": "Diário de Notícias (Lusa, 2024-03-10)",
+      "url": "https://www.dn.pt/sociedade/diversidade-de-religioes-aumenta-em-portugal",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 17,
+      "title": "2023 Report on International Religious Freedom: Portugal",
+      "publisher": "US Department of State, via ecoi.net",
+      "url": "https://www.ecoi.net/de/dokument/2111943.html",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 18,
+      "title": "Portugal",
+      "publisher": "World Council of Churches",
+      "url": "https://www.oikoumene.org/countries/portugal",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

@@ -1,0 +1,590 @@
+{
+  "country": "es",
+  "status": "published",
+  "updated": "2026-12-09",
+  "firstYear": 1869,
+  "title": {
+    "ko": "스페인 개신교 역사",
+    "en": "History of Protestantism in Spain",
+    "zh-TW": "西班牙基督新教歷史"
+  },
+  "summary": {
+    "ko": "16세기 세비야·바야돌리드의 개신교 모임과 종교재판, 망명자들의 스페인어 성경(1569·1602)부터 1868년 혁명 뒤 세워진 교회, 프랑코 시대의 제약, 1992년 국가와의 협력 협정, 이민자와 히타노(집시) 교회로 커진 오늘의 복음주의까지 스페인 개신교의 흐름을 정리했습니다.",
+    "en": "Spanish Protestant history: the 16th-century circles in Seville and Valladolid crushed by the Inquisition, the exiles' Bible of 1569 and 1602, the churches founded after 1868, Franco-era restrictions, the 1992 agreement with the state, and today's growth through immigrant and Roma churches.",
+    "zh-TW": "從16世紀塞維亞與瓦拉多利德遭宗教裁判所撲滅的新教團體、流亡者翻譯的西班牙文聖經（1569、1602），到1868年革命後成立的教會、佛朗哥時期的限制、1992年與國家簽訂的合作協定，以及因移民與羅姆人（吉普賽人）教會而成長的今日福音派，整理西班牙基督新教的發展。"
+  },
+  "overview": {
+    "ko": [
+      "스페인에서는 16세기 중반 세비야와 바야돌리드를 중심으로 종교개혁 사상에 공감하는 성직자·수도사·귀족·시민의 모임이 생겼다. 그러나 종교재판소가 1557년부터 이들을 적발해 1559~1562년 여러 차례의 신앙 재판 의식(아우토 다 페)에서 처형했고, 세비야 산이시도로델캄포 수도원을 떠난 수도사들은 제네바와 런던 등지로 망명했다. 이 망명자 가운데 카시오도로 데 레이나가 1569년 바젤에서 스페인어 성경 전권을 펴냈고, 시프리아노 데 발레라가 이를 고쳐 1602년 암스테르담에서 다시 냈다. 이 번역은 오늘날까지 ‘레이나-발레라’라는 이름으로 개정되어 쓰인다.",
+      "그 뒤 300년 가까이 스페인 안에서 개신교는 거의 자취를 감췄다. 1830년대 영국인 조지 보로가 성경을 보급하려 했지만 금지됐고, 1868년 혁명 뒤 1869년 헌법이 다른 종교를 믿는 이들도 괴롭힘을 받지 않도록 하자 망명자들이 돌아오고 영국·독일·미국·스웨덴 선교사들이 들어와 교회와 학교를 세웠다. 이때의 모임들에서 개혁교회 전통의 스페인복음교회(IEE)와 성공회 전통의 스페인개혁성공회(IERE)가 나왔고, 침례교·형제단이 뒤따랐으며, 1920년대에는 오순절 교회가 들어왔다.",
+      "1936~1939년 내전과 프랑코 독재 아래에서 개신교회는 예배당 폐쇄와 학교 폐교를 겪었고, 1945년 ‘스페인인 헌장’은 사적인 예배만 허용했다. 1967년 종교자유법으로 숨통이 조금 트였고, 민주화 뒤 1980년 종교자유 기본법과 1992년 스페인복음주의종교단체연맹(FEREDE)과 국가의 협력 협정으로 법적 지위가 자리 잡았다. 오늘날 복음주의 예배 장소는 4,700곳이 넘고, FEREDE는 개신교인을 약 170만 명으로 추산한다. 중남미 등에서 온 이민자들의 교회와, 1965년에 시작된 히타노(집시)들의 필라델피아 교회가 성장을 이끌고 있다."
+    ],
+    "en": [
+      "In the mid-sixteenth century, circles of clergy, monks, nobles and townspeople sympathetic to Reformation ideas formed in Seville and Valladolid. From 1557 the Inquisition uncovered them, and their members were executed at a series of autos-da-fé between 1559 and 1562, while monks who had left the monastery of San Isidoro del Campo in Seville escaped to Geneva, London and elsewhere. One of these exiles, Casiodoro de Reina, published the first complete Spanish Bible in Basel in 1569, and Cipriano de Valera revised it and reissued it in Amsterdam in 1602. Revised again and again, it is still read today as the 'Reina–Valera' Bible.",
+      "For almost three centuries afterwards Protestantism all but disappeared inside Spain. In the 1830s the Englishman George Borrow tried to distribute Bibles but was banned. After the revolution of 1868, the Constitution of 1869 protected people of other faiths from being molested for their beliefs; exiles came home and missionaries from Britain, Germany, the United States and Sweden arrived to found churches and schools. Out of these congregations came the Spanish Evangelical Church (IEE), in the Reformed tradition, and the Spanish Reformed Episcopal Church (IERE), in the Anglican tradition, followed by Baptists and Brethren; Pentecostals arrived in the 1920s.",
+      "During the Civil War of 1936–1939 and the Franco dictatorship, chapels were closed and Protestant schools shut, and the 1945 Fuero de los Españoles allowed only private worship. The 1967 religious liberty law brought some relief; after the transition to democracy, the 1980 Organic Law on Religious Freedom and the 1992 cooperation agreement between the state and the Federation of Evangelical Religious Entities of Spain (FEREDE) settled the churches' legal position. Today there are more than 4,700 evangelical places of worship, and FEREDE estimates about 1.7 million Protestants. Churches of immigrants, many from Latin America, and the Roma (gitano) Philadelphia Church, begun in 1965, drive the growth."
+    ],
+    "zh-TW": [
+      "16世紀中葉，塞維亞與瓦拉多利德出現了認同宗教改革思想的神職人員、修士、貴族與市民團體。然而宗教裁判所從1557年起破獲這些團體，成員在1559至1562年間多次的「信仰審判儀式」（auto de fe）中被處死；離開塞維亞聖伊西多羅田野修道院的修士們則流亡到日內瓦、倫敦等地。流亡者之一卡西奧多羅·德·雷納（Casiodoro de Reina）於1569年在巴塞爾出版第一部完整的西班牙文聖經，西普里亞諾·德·瓦萊拉（Cipriano de Valera）加以修訂後，1602年在阿姆斯特丹再版。這個譯本經多次修訂，至今仍以「雷納—瓦萊拉譯本」之名通行。",
+      "此後近三百年，基督新教在西班牙境內幾乎銷聲匿跡。1830年代英國人喬治·博羅（George Borrow）試圖發行聖經，但遭到禁止。1868年革命後，1869年憲法規定信仰其他宗教者不因信仰受騷擾，流亡者紛紛返國，英國、德國、美國、瑞典的宣教士也來到西班牙建立教會與學校。這些會眾後來形成歸正傳統的西班牙福音教會（IEE）與聖公會傳統的西班牙改革聖公會（IERE），浸信會與弟兄會隨後跟進，1920年代五旬節教會也傳入。",
+      "1936至1939年內戰與佛朗哥獨裁期間，禮拜堂遭關閉、新教學校被迫停辦，1945年的《西班牙人憲章》只允許私下禮拜。1967年的宗教自由法使處境稍有緩和；民主化後，1980年的《宗教自由組織法》與1992年國家和西班牙福音派宗教團體聯合會（FEREDE）簽訂的合作協定確立了教會的法律地位。今天西班牙的福音派禮拜場所超過4,700處，FEREDE估計基督新教徒約170萬人。來自拉丁美洲等地的移民教會，以及1965年開始的羅姆人（吉普賽人）非拉鐵非教會，是成長的主要動力。"
+    ]
+  },
+  "events": [
+    {
+      "year": "1557–1562",
+      "from": 1557,
+      "to": 1562,
+      "tags": [
+        "reformation",
+        "persecution"
+      ],
+      "title": {
+        "ko": "세비야의 개신교 모임과 종교재판",
+        "en": "Seville's Protestant circle and the Inquisition",
+        "zh-TW": "塞維亞的新教團體與宗教裁判所"
+      },
+      "text": {
+        "ko": "1520년대 로드리고 데 발레르의 설교 이후 세비야에서는 설교자 후안 힐과 콘스탄티노 폰세 데 라 푸엔테 등을 중심으로 종교개혁 사상에 가까운 모임이 자랐고, 산이시도로델캄포 수도원은 성인 숭배와 죽은 이를 위한 기도를 그만뒀다. 1557년 여름~가을 카시오도로 데 레이나 등 최대 12명의 수도사가 제네바와 런던 쪽으로 달아났고, 그해 10월 개신교 서적을 몰래 들여오던 훌리안 에르난데스가 체포되면서 대대적인 적발이 시작됐다. 1557~1563년 많은 사람이 재판을 받았고, 특히 1559~1562년의 신앙 재판 의식(아우토 다 페)에서 많은 이가 처벌됐다. 이미 세상을 떠난 후안 힐과 콘스탄티노는 유해가 파내어져 불태워졌다.",
+        "en": "After Rodrigo de Valer's preaching in the 1520s, a circle close to Reformation ideas grew in Seville around the preacher Juan Gil and Constantino Ponce de la Fuente, and the monastery of San Isidoro del Campo dropped the cult of saints and prayers for the dead. In the summer and autumn of 1557 up to twelve monks, among them Casiodoro de Reina, fled towards Geneva and London, and in October Julián Hernández was arrested while smuggling Protestant books into the city, which set off a wide crackdown. Many were tried between 1557 and 1563, the largest autos-da-fé being those of 1559 to 1562; Juan Gil and Constantino, already dead, had their remains exhumed and burned.",
+        "zh-TW": "1520年代羅德里戈·德·瓦勒（Rodrigo de Valer）講道之後，塞維亞以講道者胡安·希爾（Juan Gil）與康斯坦蒂諾·龐塞·德拉富恩特（Constantino Ponce de la Fuente）等人為中心，形成接近宗教改革思想的團體；聖伊西多羅田野修道院也停止了聖徒崇拜與為亡者祈禱。1557年夏秋之間，包括卡西奧多羅·德·雷納在內最多12名修士逃往日內瓦與倫敦；同年10月，胡利安·埃爾南德斯（Julián Hernández）私運新教書籍入城時被捕，引發大規模搜捕。1557至1563年間許多人受審，其中以1559至1562年的信仰審判儀式規模最大。已經過世的胡安·希爾與康斯坦蒂諾則被掘墓焚屍。"
+      },
+      "sources": [
+        1,
+        2
+      ]
+    },
+    {
+      "year": "1559",
+      "from": 1559,
+      "tags": [
+        "persecution"
+      ],
+      "title": {
+        "ko": "바야돌리드의 신앙 재판 의식",
+        "en": "The autos-da-fé of Valladolid",
+        "zh-TW": "瓦拉多利德的信仰審判儀式"
+      },
+      "text": {
+        "ko": "궁정 도시 바야돌리드에서는 카를 5세의 궁정 사제였던 아구스틴 데 카사야를 중심으로 루터파 사상을 나누는 모임이 있었으나 적발됐다. 1559년 5월 21일 섭정 후아나 공주가 주재한 신앙 재판 의식에서 약 30명의 피고 가운데 15명이 화형 선고를 받았고(위키백과 영어판은 14명이 처형됐다고 적는다), 마지막에 뉘우친 카사야는 교살된 뒤 불태워졌다. 그해 10월(엘에스파뇰은 8일로 적는다) 두 번째 의식에서도 30명가량이 끌려 나왔다.",
+        "en": "In the court city of Valladolid, a circle sharing Lutheran ideas gathered around Agustín de Cazalla, a former chaplain of Charles V, until it was discovered. At the auto-da-fé of 21 May 1559, presided over by the regent Princess Juana, 15 of about 30 defendants were condemned to the stake (the English Wikipedia says 14 were executed); Cazalla, who recanted, was garrotted before being burned. A second auto that October (on the 8th, according to El Español) brought out about thirty more penitents.",
+        "zh-TW": "宮廷所在地瓦拉多利德有一群以曾任查理五世宮廷神父的阿古斯丁·德·卡薩亞（Agustín de Cazalla）為中心、交流路德派思想的團體，後來被破獲。1559年5月21日，由攝政胡安娜公主主持的信仰審判儀式上，約30名被告中有15人被判火刑（英文維基百科記為14人被處決）；臨終悔改的卡薩亞先被絞死再焚屍。同年10月（《西班牙人報》記為8日）的第二次儀式中，又有約30人被押出示眾。"
+      },
+      "sources": [
+        4,
+        5
+      ]
+    },
+    {
+      "year": "1569",
+      "from": 1569,
+      "tags": [
+        "bible"
+      ],
+      "title": {
+        "ko": "카시오도로 데 레이나의 ‘곰 성경’",
+        "en": "Casiodoro de Reina's 'Bear Bible'",
+        "zh-TW": "卡西奧多羅·德·雷納的「熊聖經」"
+      },
+      "text": {
+        "ko": "1557년 세비야를 떠난 카시오도로 데 레이나는 런던에서 스페인 망명자 회중을 이끌며 1560년 1월 ‘스페인 개신교인 신앙고백’을 썼고, 1563년 영국을 떠나 안트베르펜과 프랑크푸르트 등지를 옮겨 다녔다. 그는 1569년 말 스위스 바젤에서 첫 스페인어 성경 전권을 펴냈다. 표지의 곰 그림 때문에 ‘곰 성경(Biblia del Oso)’이라고 불린다. 레이나는 1594년 프랑크푸르트에서 세상을 떠났다.",
+        "en": "Having left Seville in 1557, Casiodoro de Reina led a congregation of Spanish exiles in London, where in January 1560 he drew up the Confession of Faith of the Spanish Protestants; he left England in 1563 and moved between Antwerp, Frankfurt and other cities. In late 1569 he published the first complete Bible in Spanish in Basel, known as the 'Bear Bible' (Biblia del Oso) for the bear on its title page. Reina died in Frankfurt in 1594.",
+        "zh-TW": "1557年離開塞維亞的卡西奧多羅·德·雷納在倫敦帶領西班牙流亡者會眾，1560年1月撰寫《西班牙新教徒信仰告白》；1563年離開英國，輾轉於安特衛普、法蘭克福等地。1569年底，他在瑞士巴塞爾出版第一部完整的西班牙文聖經，因扉頁上的熊圖案而被稱為「熊聖經」（Biblia del Oso）。雷納於1594年在法蘭克福去世。"
+      },
+      "sources": [
+        2,
+        6
+      ],
+      "image": {
+        "file": "File:Biblia del Oso.png",
+        "alt": {
+          "ko": "1569년 바젤에서 펴낸 ‘곰 성경’의 첫 장",
+          "en": "First page of the 'Bear Bible', published in Basel in 1569",
+          "zh-TW": "1569年在巴塞爾出版的「熊聖經」首頁"
+        },
+        "src": "https://upload.wikimedia.org/wikipedia/commons/3/32/Biblia_del_Oso.png",
+        "page": "https://commons.wikimedia.org/wiki/File:Biblia_del_Oso.png",
+        "width": 640,
+        "height": 868,
+        "author": "Unknown",
+        "license": "Public domain"
+      }
+    },
+    {
+      "year": "1602",
+      "from": 1602,
+      "tags": [
+        "bible"
+      ],
+      "title": {
+        "ko": "시프리아노 데 발레라의 개정판",
+        "en": "Cipriano de Valera's revision",
+        "zh-TW": "西普里亞諾·德·瓦萊拉的修訂版"
+      },
+      "text": {
+        "ko": "산이시도로델캄포 수도원에서 함께 달아난 시프리아노 데 발레라는 1558년 제네바 시민이 된 뒤 영국으로 건너가 케임브리지와 옥스퍼드에서 공부했고, 1588년 ‘두 논고’와 1597년 칼뱅의 ‘기독교 강요’ 스페인어 번역을 런던에서 펴냈다. 그는 약 20년에 걸쳐 레이나의 성경을 고쳐 1602년 암스테르담의 인쇄업자 로런스 야코프스에게서 냈다. ‘항아리 성경(Biblia del Cántaro)’이라고도 하는 이 판은 두 사람의 이름을 딴 ‘레이나-발레라’ 성경의 바탕이 됐다.",
+        "en": "Cipriano de Valera, who had fled San Isidoro del Campo with the other monks, became a citizen of Geneva in 1558, then moved to England and studied at Cambridge and Oxford; in London he published his Dos tratados (1588) and a Spanish translation of Calvin's Institutes (1597). After some twenty years of work he issued a revision of Reina's Bible in Amsterdam in 1602, printed by Laurens Jacobsz. Known as the 'Pitcher Bible' (Biblia del Cántaro), it became the basis of the Bible named after both men, the Reina–Valera.",
+        "zh-TW": "與其他修士一同逃離聖伊西多羅田野修道院的西普里亞諾·德·瓦萊拉，1558年成為日內瓦公民，之後前往英國，在劍橋與牛津求學；他在倫敦出版《兩篇論文》（1588）與加爾文《基督教要義》的西班牙文譯本（1597）。他花了約二十年修訂雷納的聖經，1602年由阿姆斯特丹印刷商勞倫斯·雅各布斯（Laurens Jacobsz）出版。這個版本又稱「水罐聖經」（Biblia del Cántaro），成為以兩人命名的「雷納—瓦萊拉譯本」的基礎。"
+      },
+      "sources": [
+        3,
+        6
+      ]
+    },
+    {
+      "year": "1835–1838",
+      "from": 1835,
+      "to": 1838,
+      "tags": [
+        "bible",
+        "mission"
+      ],
+      "title": {
+        "ko": "조지 보로의 성경 보급과 금지",
+        "en": "George Borrow's Bible distribution is banned",
+        "zh-TW": "喬治·博羅發行聖經遭禁"
+      },
+      "text": {
+        "ko": "16세기 박해 이후 17세기 말부터 스페인 안의 개신교 흔적은 거의 사라졌다. 1835년 영국인 조지 보로가 스페인에서 성경을 보급하기 시작했지만, 1838년 왕령(Real Orden)이 그가 퍼뜨린 성경과 책자를 금지했다. 보로는 이 경험을 담은 책 ‘스페인의 성경’으로 널리 알려졌고, 같은 시기 감리교의 윌리엄 룰 등 영국인들이 지브롤터를 거점으로 스페인어권 전도를 이어 갔다.",
+        "en": "After the persecutions of the sixteenth century, traces of Protestantism inside Spain had all but vanished by the end of the seventeenth. In 1835 the Englishman George Borrow began distributing Bibles in Spain, but a royal order of 1838 banned the literature he had circulated. Borrow became widely known through his book The Bible in Spain, while other Britons, such as the Methodist William Rule, kept up Spanish-language work from Gibraltar.",
+        "zh-TW": "16世紀的迫害之後，到17世紀末，西班牙境內的新教痕跡幾乎完全消失。1835年，英國人喬治·博羅開始在西班牙發行聖經，但1838年的一道王室命令（Real Orden）禁止了他散發的聖經與書冊。博羅因記述這段經歷的《聖經在西班牙》一書而廣為人知；同一時期，循道會的威廉·魯爾（William Rule）等英國人則以直布羅陀為據點，繼續向西班牙語世界傳道。"
+      },
+      "sources": [
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "year": "1868–1870",
+      "from": 1868,
+      "to": 1870,
+      "tags": [
+        "politics",
+        "mission",
+        "founding"
+      ],
+      "title": {
+        "ko": "1868년 혁명과 첫 개신교회들",
+        "en": "The 1868 revolution and the first Protestant churches",
+        "zh-TW": "1868年革命與最早的新教教會"
+      },
+      "text": {
+        "ko": "1868년 혁명으로 시작된 ‘혁명의 6년’(1868~1874) 동안 1869년 헌법은 국가가 가톨릭 예배와 성직자를 계속 지원하되, 다른 종교를 믿는 외국인과 스페인인도 신앙 때문에 괴롭힘을 받지 않도록 했다. 그 전에 중형을 받고 지브롤터·스위스·프랑스로 추방됐던 마누엘 마타모로스의 동료들과, 신부였다가 망명지에서 개신교인이 된 후안 바우티스타 카브레라 등이 돌아왔고, 영국·독일·미국·스웨덴 선교사들이 들어왔다. 1869년 마드리드 산타카탈리나 광장에 첫 개신교 예배당이 문을 열었고, 미국 침례교 선교사 윌리엄 냅은 1870년 8월 마드리드 침례교회를 세웠다. 교회마다 초등·중등 학교를 함께 연 것이 이 시기 개신교의 특징이었다.",
+        "en": "During the 'revolutionary six years' (1868–1874) that began with the revolution of 1868, the Constitution of 1869 kept state support for Catholic worship and clergy but provided that foreigners and Spaniards of other faiths should not be molested for their beliefs. Companions of Manuel Matamoros who had earlier been sentenced and exiled to Gibraltar, Switzerland or France, and former priests such as Juan Bautista Cabrera who had become Protestants in exile, returned, and missionaries arrived from Britain, Germany, the United States and Sweden. The first Protestant chapel in Madrid opened on the Plazuela de Santa Catalina in 1869, and the American Baptist missionary William Knapp organised the Baptist church of Madrid in August 1870. Churches typically opened a primary or secondary school alongside.",
+        "zh-TW": "1868年革命開啟的「革命六年」（1868–1874）期間，1869年憲法規定國家繼續維持天主教的禮拜與神職人員，但信仰其他宗教的外國人與西班牙人不因信仰受騷擾。先前被判重刑、流放到直布羅陀、瑞士或法國的馬努埃爾·馬塔莫羅斯（Manuel Matamoros）的同伴，以及原為神父、在流亡中成為新教徒的胡安·包蒂斯塔·卡布雷拉（Juan Bautista Cabrera）等人陸續返國，英國、德國、美國、瑞典的宣教士也來到西班牙。1869年，馬德里聖卡塔利娜廣場開設了第一間新教禮拜堂；美國浸信會宣教士威廉·納普（William Knapp）於1870年8月建立馬德里浸信會。這一時期的教會大多附設小學或中學。"
+      },
+      "sources": [
+        7,
+        6,
+        9
+      ]
+    },
+    {
+      "year": "1869–1886",
+      "from": 1869,
+      "to": 1886,
+      "tags": [
+        "founding",
+        "split_union"
+      ],
+      "title": {
+        "ko": "스페인복음교회(IEE)의 형성",
+        "en": "The formation of the Spanish Evangelical Church (IEE)",
+        "zh-TW": "西班牙福音教會（IEE）的形成"
+      },
+      "text": {
+        "ko": "1869년 7월 세비야 총회에서 여러 개신교 회중이 모여 ‘스페인개혁교회’를 세웠고, 1872년 세비야 총회는 장로회 제도를 받아들이며 이름을 ‘스페인기독교회’로 바꿨다. 이 교회는 1886년 마드리드 제10차 총회에서 ‘스페인복음교회(IEE)’라는 이름을 채택했다(세계교회협의회는 1874년에 이름을 바꿨다고 적는다). 장로교·회중교회·루터교·감리교 회중이 함께하는 연합 교회로, 1955년 감리교 회중이 합류했으며 1948년부터 세계교회협의회 회원이다.",
+        "en": "In July 1869 an assembly in Seville brought several Protestant congregations together as the Spanish Reformed Church; the 1872 assembly in Seville adopted a presbyterian system and the name Spanish Christian Church. The name Spanish Evangelical Church (IEE) was adopted at the tenth assembly in Madrid in 1886 (the World Council of Churches dates the change to 1874). A united church of Presbyterian, Congregational, Lutheran and Methodist congregations, it was joined by the Methodist congregations in 1955 and has been a WCC member since 1948.",
+        "zh-TW": "1869年7月，塞維亞的大會集合多個新教會眾，成立「西班牙改革教會」；1872年塞維亞大會採行長老制，並改名為「西班牙基督教會」。1886年在馬德里舉行的第十屆大會採用「西班牙福音教會」（IEE）之名（世界基督教協進會則記為1874年改名）。這是由長老會、公理會、路德會與循道會會眾組成的聯合教會，1955年循道會會眾加入，1948年起為世界基督教協進會成員。"
+      },
+      "sources": [
+        6,
+        7,
+        9,
+        11
+      ]
+    },
+    {
+      "year": "1880–1894",
+      "from": 1880,
+      "to": 1894,
+      "tags": [
+        "founding"
+      ],
+      "title": {
+        "ko": "스페인개혁성공회(IERE)와 카브레라 주교",
+        "en": "The Spanish Reformed Episcopal Church and Bishop Cabrera",
+        "zh-TW": "西班牙改革聖公會（IERE）與卡布雷拉主教"
+      },
+      "text": {
+        "ko": "세계교회협의회에 따르면 이 교회는 1868년 지브롤터에 피신해 있던 옛 가톨릭 사제들의 모임에서 시작됐다. 1880년 3월 2일 세비야 시노드는 성공회 전통을 따르는 스페인개혁성공회(IERE)를 세우고 후안 바우티스타 카브레라를 첫 주교로 뽑았으며, 카브레라는 1894년 아일랜드 성공회 주교들에게서 축성을 받았다. 이 교회는 모사라베(서고트) 전례를 되살린 자체 전례를 쓰고, 1962년 세계교회협의회에 가입했으며, 캔터베리 대주교 아래 세계성공회의 정식 회원이다.",
+        "en": "According to the World Council of Churches, the church began in 1868 among former Catholic priests who had taken refuge in Gibraltar. On 2 March 1880 a synod in Seville constituted the Spanish Reformed Episcopal Church (IERE) in the Anglican tradition and elected Juan Bautista Cabrera its first bishop; he was consecrated in 1894 by bishops of the Church of Ireland. The church uses its own liturgy drawing on the Mozarabic (Visigothic) rite, joined the WCC in 1962 and is a full member of the Anglican Communion under the Archbishop of Canterbury.",
+        "zh-TW": "據世界基督教協進會的資料，這個教會源於1868年避居直布羅陀的一群前天主教神父。1880年3月2日，塞維亞會議成立遵循聖公會傳統的西班牙改革聖公會（IERE），選出胡安·包蒂斯塔·卡布雷拉為首任主教；他於1894年由愛爾蘭聖公會的主教祝聖。該教會使用承襲莫札拉布（西哥德）禮儀的自有禮文，1962年加入世界基督教協進會，並在坎特伯里大主教之下為普世聖公宗的正式成員。"
+      },
+      "sources": [
+        10,
+        6,
+        7
+      ]
+    },
+    {
+      "year": "1923",
+      "from": 1923,
+      "tags": [
+        "mission",
+        "founding"
+      ],
+      "title": {
+        "ko": "오순절 교회의 시작",
+        "en": "The beginnings of Pentecostalism",
+        "zh-TW": "五旬節教會的開端"
+      },
+      "text": {
+        "ko": "스웨덴 선교사 율리아·마르틴 발스텐 부부가 1923년 히혼에 자리 잡고, 다른 스웨덴 선교사가 세운 작은 침례교 모임에서 스페인 첫 하나님의성회 교회를 일으켰다. 1927년에는 스웨덴인 스벤 욘손이 마드리드에서 교회를 시작했고(스페인어 위키백과는 1928년 토르토사 거리에 마드리드 첫 오순절 교회가 섰다고 적는다), 1930년에는 영국·미국 선교사들이 론다에서 오순절 사역을 시작했다. 1952년 이후 미국·영국의 영향 속에 퍼진 오순절·은사주의 교회는 오늘날 FEREDE 소속 교회 가운데 가장 큰 무리다.",
+        "en": "The Swedish missionaries Julia and Martin Wahlsten settled in Gijón in 1923 and, from a small Baptist group founded by another Swedish missionary, formed Spain's first Assemblies of God church. In 1927 the Swede Sven Johnson started a church in Madrid (the Spanish Wikipedia dates Madrid's first Pentecostal church, on Calle Tortosa, to 1928), and in 1930 British and American missionaries began Pentecostal work in Ronda. Spreading from 1952 under American and British influence, Pentecostal and charismatic churches are today the largest group among FEREDE's member congregations.",
+        "zh-TW": "瑞典宣教士尤莉亞與馬丁·瓦爾斯滕（Julia and Martin Wahlsten）夫婦於1923年定居希洪，從另一位瑞典宣教士所建立的小型浸信會團體中，發展出西班牙第一間神召會教會。1927年，瑞典人斯文·約翰松（Sven Johnson）在馬德里開設教會（西班牙文維基百科則記為1928年在托爾托薩街成立馬德里第一間五旬節教會）；1930年，英美宣教士在龍達展開五旬節事工。1952年後在美英影響下擴展的五旬節與靈恩派教會，如今是FEREDE所屬教會中最大的群體。"
+      },
+      "sources": [
+        7,
+        6,
+        15
+      ]
+    },
+    {
+      "year": "1936–1953",
+      "from": 1936,
+      "to": 1953,
+      "tags": [
+        "persecution",
+        "politics"
+      ],
+      "title": {
+        "ko": "내전과 프랑코 정권 초기의 탄압",
+        "en": "Civil War and repression under early Francoism",
+        "zh-TW": "內戰與佛朗哥政權初期的壓制"
+      },
+      "text": {
+        "ko": "1936년 7월 개신교 사역이 있던 147곳 가운데 3년 뒤 온전한 예배당이 남은 곳은 33곳뿐이었다. 역사가 비야르는 1939년 개신교인을 성찬 교인 약 7,000명(모두 1만 명가량)으로 추산하며, 적어도 목사 2명이 총살됐고 많은 지도자가 망명·투옥됐다. 지방 당국은 예배당 재개를 미루거나 폐쇄했고 개신교 학교는 문을 닫았으며, 1941년 1월 2일 경찰은 마드리드의 성서공회를 봉쇄했다. 1945년 7월 17일 공포된 ‘스페인인 헌장’ 제6조는 사적인 예배만 허용하고 가톨릭 외의 공개 의식을 금해, 교회 건물 밖에 표지도 달 수 없었다. 1953년 바티칸과의 정교협약과 미국과의 협정 뒤 관용이 조금 넓어졌다.",
+        "en": "Of 147 places with Protestant work in July 1936, only 33 still had a chapel in good condition three years later. The historian Juan B. Vilar estimates about 7,000 communicant Protestants in 1939 (some 10,000 in all); at least two pastors were shot and many leaders went into exile or prison. Local authorities delayed reopening chapels or closed them, Protestant schools were shut, and on 2 January 1941 police sealed the Bible Society's premises in Madrid. Article 6 of the Fuero de los Españoles, promulgated on 17 July 1945, allowed only private worship and banned non-Catholic public ceremonies, so churches could not even display outside signs. The 1953 Concordat with the Vatican and agreements with the United States brought somewhat wider tolerance.",
+        "zh-TW": "1936年7月有新教事工的147個地方，三年後只剩33處的禮拜堂保持完好。歷史學家胡安·比拉爾（Juan B. Vilar）估計1939年新教領聖餐信徒約7,000人（總計約1萬人）；至少兩名牧師遭槍決，許多領袖流亡或入獄。地方當局拖延禮拜堂重開或下令關閉，新教學校被迫停辦，1941年1月2日警方查封了馬德里的聖經公會。1945年7月17日頒布的《西班牙人憲章》第6條只允許私下禮拜，禁止天主教以外的公開儀式，教會建築外甚至不得掛上標誌。1953年與梵蒂岡簽訂政教協定、與美國簽署協議後，寬容的空間才稍微擴大。"
+      },
+      "sources": [
+        8,
+        10,
+        21,
+        22
+      ]
+    },
+    {
+      "year": "1965",
+      "from": 1965,
+      "tags": [
+        "revival",
+        "founding"
+      ],
+      "title": {
+        "ko": "히타노(집시)들의 필라델피아 교회",
+        "en": "The Roma Philadelphia Church",
+        "zh-TW": "羅姆人（吉普賽人）的非拉鐵非教會"
+      },
+      "text": {
+        "ko": "프랑스 하나님의성회 목사 클레망 르 코세크는 1952년 프랑스에서 계절노동을 하던 스페인 히타노(집시)들에게 전도하기 시작했고 1957년 집시복음선교회를 세웠다. 1965년 카탈루냐 레이다주 발라게르에 첫 교회가 서면서 스페인의 필라델피아 복음교회가 공식 출발했다(1963년으로 보는 연구도 있다). 히타노 목회자가 히타노 회중을 이끄는 이 오순절 교회는 1980년대에 많은 가정이 회심하면서 전국으로 퍼졌고, 지금은 18개 구역으로 나뉜 하나의 전국 교회로 운영된다.",
+        "en": "The French Assemblies of God pastor Clément Le Cossec began preaching in 1952 to Spanish Roma (gitanos) working as seasonal labourers in France, and founded the Gypsy Evangelical Mission in 1957. The Philadelphia Evangelical Church in Spain was officially founded in 1965 with its first church in Balaguer, Lleida (one study gives 1963). A Pentecostal church in which Roma pastors lead Roma congregations, it spread across Spain in a wave of family conversions in the 1980s and is run as a single national church divided into 18 zones.",
+        "zh-TW": "法國神召會牧師克萊蒙·勒科塞克（Clément Le Cossec）於1952年開始向在法國做季節工的西班牙羅姆人（吉普賽人）傳道，1957年創立吉普賽福音差會。1965年，加泰隆尼亞萊里達省巴拉格爾設立第一間教會，西班牙的非拉鐵非福音教會正式成立（也有研究記為1963年）。這個由羅姆人牧師牧養羅姆人會眾的五旬節教會，在1980年代隨著大批家庭歸信而遍及全國，現今以一個全國性教會的形式運作，下分18個區。"
+      },
+      "sources": [
+        16,
+        7
+      ]
+    },
+    {
+      "year": "1967",
+      "from": 1967,
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "1967년 종교자유법",
+        "en": "The 1967 religious liberty law",
+        "zh-TW": "1967年宗教自由法"
+      },
+      "text": {
+        "ko": "제2차 바티칸 공의회 뒤 프랑코 정부는 1967년 6월 28일 법률 44/1967로 종교 자유를 처음 법으로 인정했다. 그러나 이 자유는 가톨릭 교리에 따라 이해되고 국가의 가톨릭 국교 체제와 어긋나지 않아야 했으며, 비가톨릭 종교 단체는 정부 등록부에 등록하고 교인 명부와 회계 장부를 당국의 확인을 받아 두어야 했다. 역사가 비야르는 이 법을 ‘상당히 불완전한’ 종교자유법으로 평가했다.",
+        "en": "After the Second Vatican Council, the Franco government recognised religious liberty in law for the first time with Law 44/1967 of 28 June 1967. The freedom was to be understood according to Catholic doctrine and to remain compatible with the state's Catholic confessionality, and non-Catholic religious associations had to register with the government and keep membership registers and account books stamped by the authorities. The historian Juan B. Vilar calls it a 'rather incomplete' religious liberty law.",
+        "zh-TW": "梵蒂岡第二次大公會議之後，佛朗哥政府於1967年6月28日以第44/1967號法律首次在法律上承認宗教自由。然而這項自由須「依天主教教義理解」，並且不得違背國家以天主教為國教的體制；非天主教宗教團體必須向政府登記，並備有經當局核驗的成員名冊與帳簿。歷史學家比拉爾認為這是一部「相當不完整」的宗教自由法。"
+      },
+      "sources": [
+        12,
+        8,
+        10
+      ]
+    },
+    {
+      "year": "1980–1992",
+      "from": 1980,
+      "to": 1992,
+      "tags": [
+        "politics",
+        "split_union"
+      ],
+      "title": {
+        "ko": "종교자유 기본법과 FEREDE 협력 협정",
+        "en": "Religious freedom law and the FEREDE agreement",
+        "zh-TW": "宗教自由組織法與FEREDE合作協定"
+      },
+      "text": {
+        "ko": "1978년 헌법에 이어 1980년 7월 5일 종교자유 기본법은 어떤 종교도 국교가 될 수 없다고 정하고 1967년 법을 폐지했으며, 사회에 뚜렷이 뿌리내린 종교와 국가가 협력 협정을 맺을 길을 열었다. 1956년부터 활동한 복음주의수호위원회(CDE)를 이어 교회들은 스페인복음주의종교단체연맹(FEREDE)을 만들었고(FEREDE는 1987년, 스페인어 위키백과는 1986년으로 적는다), 1992년 4월 28일 국가와 협정을 맺었다. 그해 11월 10일 법률 24/1992로 승인된 이 협정은 예배 장소 보호, 목회자의 사회보장 가입, 교회 혼인의 민사 효력, 군·병원·교도소에서의 종교 활동, 학교의 복음주의 종교 교육, 세금 감면을 정했다.",
+        "en": "Following the 1978 Constitution, the Organic Law on Religious Freedom of 5 July 1980 declared that no faith would have state character, repealed the 1967 law, and allowed the state to sign cooperation agreements with religions 'clearly rooted' in Spain. Succeeding the Evangelical Defence Commission (CDE), active since 1956, the churches formed the Federation of Evangelical Religious Entities of Spain (FEREDE) (1987 according to FEREDE, 1986 according to the Spanish Wikipedia), which signed an agreement with the state on 28 April 1992. Approved by Law 24/1992 of 10 November, it covers protection of places of worship, social security for ministers, civil effects of church weddings, chaplaincy in the armed forces, hospitals and prisons, evangelical religious education in schools, and tax exemptions.",
+        "zh-TW": "繼1978年憲法之後，1980年7月5日的《宗教自由組織法》規定任何宗教都不具國教地位，廢止1967年法律，並開放國家與「在西班牙明顯紮根」的宗教簽訂合作協定。教會們承接自1956年起運作的福音派權益保護委員會（CDE），成立西班牙福音派宗教團體聯合會（FEREDE）（FEREDE自述為1987年，西班牙文維基百科記為1986年），並於1992年4月28日與國家簽訂協定。該協定經同年11月10日第24/1992號法律批准，內容包括保護禮拜場所、牧師納入社會保險、教會婚禮的民事效力、軍隊與醫院及監獄中的宗教關懷、學校的福音派宗教課程，以及稅賦減免。"
+      },
+      "sources": [
+        13,
+        14,
+        15,
+        6
+      ]
+    }
+  ],
+  "issues": [
+    {
+      "asOf": "2025",
+      "tags": [
+        "statistics"
+      ],
+      "title": {
+        "ko": "4,700곳이 넘는 복음주의 예배 장소",
+        "en": "More than 4,700 evangelical places of worship",
+        "zh-TW": "超過4,700處福音派禮拜場所"
+      },
+      "text": {
+        "ko": "종교다원주의관측소(Observatorio del Pluralismo Religioso) 집계로 2025년 9월 복음주의 예배 장소는 4,763곳으로, 1년 전 4,455곳, 2011년 2,944곳보다 늘었다(2018년 말에는 4,238곳으로 비가톨릭 예배 장소의 58.5%였다). 카탈루냐 1,010곳, 마드리드 855곳, 안달루시아 744곳, 발렌시아 지방 510곳 순이며, 가톨릭 예배 장소(22,922곳) 다음으로 많아 비가톨릭 종교 시설의 절반이 넘는다.",
+        "en": "According to the Observatory of Religious Pluralism, Spain had 4,763 evangelical places of worship in September 2025, up from 4,455 a year earlier and 2,944 in 2011 (at the end of 2018 there were 4,238, or 58.5% of non-Catholic places of worship). Catalonia has 1,010, Madrid 855, Andalusia 744 and the Valencia region 510. After Catholic places of worship (22,922), evangelical ones are the most numerous, more than half of all non-Catholic religious centres.",
+        "zh-TW": "據宗教多元觀察站（Observatorio del Pluralismo Religioso）統計，2025年9月西班牙的福音派禮拜場所有4,763處，高於一年前的4,455處與2011年的2,944處（2018年底為4,238處，占非天主教禮拜場所的58.5%）。加泰隆尼亞1,010處、馬德里855處、安達魯西亞744處、瓦倫西亞地區510處。福音派禮拜場所的數量僅次於天主教（22,922處），占非天主教宗教場所的一半以上。"
+      },
+      "sources": [
+        19,
+        20,
+        18
+      ]
+    },
+    {
+      "asOf": "2023",
+      "tags": [
+        "statistics"
+      ],
+      "title": {
+        "ko": "개신교인 약 150만~170만 명 추산",
+        "en": "An estimated 1.5–1.7 million Protestants",
+        "zh-TW": "基督新教徒估計約150萬至170萬人"
+      },
+      "text": {
+        "ko": "스페인에는 개신교인 수에 대한 정확한 공식 통계가 없다. 미국 국무부 2023년 보고서에 따르면 FEREDE는 개신교인을 170만 명으로 추산하며(인구 4,720만 명의 약 3.6%), 2018년 보고서에서는 그 가운데 90만 명이 이민자라고 했다. 2026년 유로뉴스 보도에서는 복음주의 단체들의 추산이 약 150만 명이었다. 정부 사회학연구소(CIS) 조사에서는 응답자의 52%가 가톨릭, 2.4%가 그 밖의 종교라고 답했다.",
+        "en": "Spain has no precise official statistics on the number of Protestants. According to the US State Department's 2023 report, FEREDE estimates 1.7 million Protestants (about 3.6% of a population of 47.2 million); its 2018 report added that 900,000 of them were immigrants. A 2026 Euronews report gave evangelical organisations' estimate as about 1.5 million. In a survey by the government's Centre for Sociological Research (CIS), 52% of respondents identified as Catholic and 2.4% as followers of other religions.",
+        "zh-TW": "西班牙沒有關於基督新教徒人數的精確官方統計。根據美國國務院2023年報告，FEREDE估計基督新教徒有170萬人（約占4,720萬人口的3.6%）；2018年報告則指出其中90萬人是移民。2026年歐洲新聞台（Euronews）的報導引述福音派團體的估計約為150萬人。在政府社會學研究中心（CIS）的調查中，52%的受訪者自認為天主教徒，2.4%信仰其他宗教。"
+      },
+      "sources": [
+        17,
+        18,
+        20
+      ]
+    },
+    {
+      "asOf": "2025",
+      "tags": [
+        "statistics",
+        "revival"
+      ],
+      "title": {
+        "ko": "오순절·이민자 교회가 이끄는 성장",
+        "en": "Growth led by Pentecostal and immigrant churches",
+        "zh-TW": "五旬節與移民教會帶動成長"
+      },
+      "text": {
+        "ko": "FEREDE 2025년 보고서에 등록된 교회·단체는 3,535곳이다. 오순절 교회가 1,162곳, 히타노들의 필라델피아 교회가 710곳, 침례교·자유교회가 373곳, 은사주의 교회가 222곳인 반면, 역사적 교단인 스페인복음교회는 32곳, 스페인개혁성공회는 31곳이다. 이 수에는 재림교회 110곳도 들어 있다. 유로뉴스는 콜롬비아·베네수엘라 등 중남미 이민자들의 교회가 성장을 이끈다고 보도했고, 2026년 5월 마드리드에서 프랭클린 그레이엄이 연 집회에는 주최 측 추산 이틀 동안 18,700명이 모였다.",
+        "en": "FEREDE's 2025 report lists 3,535 member churches and bodies: 1,162 Pentecostal, 710 of the Roma Philadelphia Church, 373 Baptist and free churches and 222 charismatic, against 32 for the historic Spanish Evangelical Church and 31 for the Spanish Reformed Episcopal Church; the total also includes 110 Seventh-day Adventist entries. Euronews reported that churches of Latin American immigrants, from Colombia, Venezuela and elsewhere, drive the growth; a rally led by Franklin Graham in Madrid in May 2026 drew 18,700 people over two days, according to the organisers.",
+        "zh-TW": "FEREDE 2025年報告列出的成員教會與團體共3,535個：五旬節教會1,162個、羅姆人的非拉鐵非教會710個、浸信會與自由教會373個、靈恩派教會222個；相較之下，歷史宗派西班牙福音教會只有32個，西班牙改革聖公會31個。此總數也包括基督復臨安息日會110個。歐洲新聞台報導，來自哥倫比亞、委內瑞拉等拉丁美洲移民的教會是成長的主要動力；2026年5月葛福臨（Franklin Graham）在馬德里舉行的佈道會，據主辦單位統計兩天共有18,700人參加。"
+      },
+      "sources": [
+        15,
+        20
+      ]
+    },
+    {
+      "asOf": "2025",
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "목회자 연금과 예배 장소 규제",
+        "en": "Pastors' pensions and rules on places of worship",
+        "zh-TW": "牧師年金與禮拜場所規範"
+      },
+      "text": {
+        "ko": "개신교 목회자는 1999년 이전에는 사회보장에 가입할 수 없었고, FEREDE는 2025년에도 이 기간을 가입 기간으로 인정하는 왕령과 공개적인 배상을 정부에 요구했다. 미국 국무부 2023년 보고서는 개신교 성직자의 연금 산정이 최대 15년 경력으로 제한돼 가톨릭 성직자보다 불리하다고 적었다. 예배 장소를 예배 전용 건물로 제한한 로르카 시의 조례 개정에 FEREDE가 2023년 12월 소송을 냈고, 2025년 말 판결을 기다리고 있었다. 바르셀로나 등에서는 공업지대에 있는 많은 예배 장소의 허가 문제가 쟁점이다.",
+        "en": "Protestant ministers could not pay into social security before 1999, and in 2025 FEREDE was still pressing the government for a royal decree recognising those years and for a public act of reparation. The US State Department's 2023 report noted that Protestant clergy pensions are capped at a maximum credit of 15 years of service, more restrictive than for Catholic clergy. FEREDE appealed in December 2023 against an amendment in Lorca requiring places of worship to be in buildings used exclusively for worship, and was awaiting judgment at the end of 2025; in Barcelona and elsewhere, licences for many places of worship located in industrial zones remain an issue.",
+        "zh-TW": "基督新教牧師在1999年以前無法加入社會保險；2025年FEREDE仍要求政府頒布王室法令，承認這段期間的年資，並公開作出補償。美國國務院2023年報告指出，新教神職人員的年金最多只能計算15年年資，比天主教神職人員更受限制。羅爾卡市修訂規定，要求禮拜場所必須設在專供禮拜的建築內，FEREDE於2023年12月提起訴訟，至2025年底仍在等待判決；在巴塞隆納等地，許多位於工業區的禮拜場所能否取得許可也是爭議焦點。"
+      },
+      "sources": [
+        15,
+        17
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "La Reforma en Sevilla",
+      "publisher": "Universidad Pablo de Olavide (exposición «La Reforma en Sevilla: reflexiones sobre un fenómeno olvidado»)",
+      "url": "https://www.upo.es/lareformaensevilla/la-reforma-en-sevilla-2/",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 2,
+      "title": "Casiodoro de Reina (1520-1594)",
+      "publisher": "Universidad Pablo de Olavide (exposición «La Reforma en Sevilla»)",
+      "url": "https://www.upo.es/lareformaensevilla/casiodoro-de-reina-1520-1594/",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 3,
+      "title": "Cipriano de Valera (¿1532?-16??)",
+      "publisher": "Universidad Pablo de Olavide (exposición «La Reforma en Sevilla»)",
+      "url": "https://www.upo.es/lareformaensevilla/cipriano-de-valera-1532-16/",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 4,
+      "title": "El Auto de Fe de Valladolid: malos tiempos para tener inquietudes culturales",
+      "publisher": "El Español (Pablo Calvo, 2023-02-19)",
+      "url": "https://elespanol.com/castilla-y-leon/region/valladolid/20230219/auto-fe-valladolid-malos-tiempos-inquietudes-culturales/742175805_0.html",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 5,
+      "title": "Agustín de Cazalla",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Agust%C3%ADn_de_Cazalla",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 6,
+      "title": "Protestantismo en España",
+      "publisher": "Wikipedia (español)",
+      "url": "https://es.wikipedia.org/wiki/Protestantismo_en_Espa%C3%B1a",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 7,
+      "title": "Corrientes teológicas y sociológicas que han influido en el protestantismo español",
+      "publisher": "Máximo García Ruiz, Anales de Historia Contemporánea 17 (2001), Universidad de Murcia",
+      "url": "https://revistas.um.es/analeshc/article/download/56311/54281/238231",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 8,
+      "title": "Los protestantes españoles: la doble lucha por la libertad durante el primer franquismo (1939-1953)",
+      "publisher": "Juan B. Vilar, Anales de Historia Contemporánea 17 (2001), Universidad de Murcia",
+      "url": "https://revistas.um.es/analeshc/article/view/56371",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 9,
+      "title": "Spanish Evangelical Church",
+      "publisher": "World Council of Churches",
+      "url": "https://www.oikoumene.org/member-churches/spanish-evangelical-church",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 10,
+      "title": "Spanish Reformed Episcopal Church",
+      "publisher": "World Council of Churches",
+      "url": "https://www.oikoumene.org/member-churches/spanish-reformed-episcopal-church",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 11,
+      "title": "Spain",
+      "publisher": "The Methodist Church in Britain (partner churches)",
+      "url": "https://www.methodist.org.uk/for-churches/global-relationships/partner-churches-and-organisations/europe/spain/",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 12,
+      "title": "Ley 44/1967, de 28 de junio, regulando el ejercicio del derecho civil a la libertad en materia religiosa",
+      "publisher": "Boletín Oficial del Estado, núm. 156 (1967-07-01)",
+      "url": "https://www.boe.es/boe/dias/1967/07/01/pdfs/A09191-09194.pdf",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 13,
+      "title": "Ley Orgánica 7/1980, de 5 de julio, de Libertad Religiosa",
+      "publisher": "Boletín Oficial del Estado",
+      "url": "https://www.boe.es/eli/es/lo/1980/07/05/7",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 14,
+      "title": "Ley 24/1992, de 10 de noviembre, por la que se aprueba el Acuerdo de Cooperación del Estado con la Federación de Entidades Religiosas Evangélicas de España",
+      "publisher": "Boletín Oficial del Estado",
+      "url": "https://www.boe.es/eli/es/l/1992/11/10/24",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 15,
+      "title": "Memoria de servicios y actividades 2025",
+      "publisher": "FEREDE (Federación de Entidades Religiosas Evangélicas de España)",
+      "url": "https://ferede.es/wp-content/uploads/ferede_memoria2025_web_compressed.pdf",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 16,
+      "title": "Christianity: The Philadelphia Evangelical Church",
+      "publisher": "Ajuntament de Barcelona, Oficina d'Afers Religiosos",
+      "url": "https://ajuntament.barcelona.cat/oficina-afers-religiosos/en/blog/christianity-philadelphia-evangelical-church",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 17,
+      "title": "2023 Report on International Religious Freedom: Spain",
+      "publisher": "US Department of State (via ecoi.net)",
+      "url": "https://www.ecoi.net/en/document/2111960.html",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 18,
+      "title": "2018 Report on International Religious Freedom: Spain",
+      "publisher": "US Department of State (via ecoi.net)",
+      "url": "https://www.ecoi.net/en/document/2011039.html",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 19,
+      "title": "Evangelical places of worship on rise in Spain: 4,763 evangelical churches in 2025",
+      "publisher": "Evangelical Focus (2025-12-29)",
+      "url": "https://evangelicalfocus.com/europe/33366/evangelical-places-of-worship-on-rise-in-spain-4763-evangelical-churches-in-2025",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 20,
+      "title": "Trump's pastor highlights evangelical surge in Spain in Madrid days before papal visit",
+      "publisher": "Euronews (2026-06-03)",
+      "url": "https://www.euronews.com/2026/06/03/trumps-pastor-highlights-evangelical-surge-in-spain-in-madrid-days-before-papal-visit",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 21,
+      "title": "Francoism against Protestants: Recovering stories of repression and resilience",
+      "publisher": "Evangelical Focus / Protestante Digital (Marina Fernández Soto, 2025-12-23)",
+      "url": "https://evangelicalfocus.com/europe/33362/francoism-against-protestants-recovering-stories-of-repression-and-resilience",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 22,
+      "title": "Protestantism in Spain",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Protestantism_in_Spain",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

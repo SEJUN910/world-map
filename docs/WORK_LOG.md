@@ -1,5 +1,13 @@
 # Work Log
 
+## 2026-12-09 - LukeMap Church: Europe history, batch 2 (11 countries)
+
+- Same process as the earlier batches (brief `.omc/research/church-history-brief.md`, progress `.omc/research/church-history-progress.md`).
+- New: Austria (1522~, 13 events), Belgium (1523~, 12), Czechia (1575~, 13; Hus 1415 and the Unity of the Brethren 1457 are events, but the checker takes start years from 1500), Hungary (1521~, 14), Ireland (1536~, 13; the Republic only), Spain (1869~, 13), Portugal (1838~, 11), Italy (1532~, 14), Romania (1543~, 14), Slovakia (1520~, 12), Slovenia (1550~, 10). 3–5 issues each, 33 photos credited. 79 countries now have a history.
+- Rule check: Czechia's "about 78,000 by 1787" (Czech Wikipedia only) was removed. Dropped one photo: File:Juan Bautista Cabrera Ivars.png (Spain), whose Commons source is a SlideShare deck. Several early events in Romania, Portugal, Italy and Ireland rest on Wikipedia for dates only; see each `.omc/research/church-history-europe/<iso>.md`.
+- Excluded-group scan: Jehovah's Witnesses only as "counted separately" in Portugal's census; 召會 hits are 神召會.
+- Verified: check script, 145 unit tests, build, headless Chrome (11 pages, photos, no CSP blocks or page errors, globe and picker count 79, timeline 954 entries). Data only.
+
 ## 2026-12-09 - LukeMap Church: Europe history, batch 1 (11 countries)
 
 - Same process as the Asia batches (brief `.omc/research/church-history-brief.md`, progress `.omc/research/church-history-progress.md`). The researchers stopped at the usage limit once and were resumed; the shared web-search allowance ran out partway, so they worked more from pages fetched directly.

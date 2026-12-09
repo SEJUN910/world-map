@@ -1,0 +1,683 @@
+{
+  "country": "it",
+  "status": "published",
+  "updated": "2026-12-09",
+  "firstYear": 1532,
+  "title": {
+    "ko": "이탈리아 개신교 역사",
+    "en": "History of Protestantism in Italy",
+    "zh-TW": "義大利基督新教歷史"
+  },
+  "summary": {
+    "ko": "1532년 종교개혁에 합류한 발도파와 망명한 개혁자들, 1655년 피에몬테 학살과 1848년 해방 칙령, 통일 뒤의 감리교·침례교 선교, 파시즘 아래 박해받은 오순절파와 1984년 국가와의 협약까지 이탈리아 개신교의 역사와 현재를 정리했습니다.",
+    "en": "Italian Protestantism from the Waldensians joining the Reformation in 1532 and the reformers in exile, through the 1655 Piedmont massacre and the 1848 emancipation, to the persecuted Pentecostals and the 1984 agreement with the state.",
+    "zh-TW": "從1532年加入宗教改革的瓦勒度派與流亡的改革者，經1655年皮埃蒙特大屠殺與1848年解放詔書、統一後的衛理會與浸信會宣教、法西斯時期受迫害的五旬節派，到1984年與國家簽訂的協議，整理義大利基督新教的歷史與現況。"
+  },
+  "overview": {
+    "ko": [
+      "이탈리아 개신교의 뿌리는 12세기 리옹의 상인 발도에게서 시작된 발도파다. 피에몬테 서부 알프스 계곡에 살던 발도파는 1532년 샹포랑 회의에서 종교개혁에 합류해 개혁교회가 됐다. 같은 시기 이탈리아 여러 도시에서도 개혁 사상이 퍼졌지만, 1542년 로마 종교재판소가 재편되자 페트루스 마르티르 베르밀리와 베르나르디노 오키노 같은 개혁자들은 알프스 너머로 망명했다. 망명자 가문 출신의 조반니 디오다티가 1607년 제네바에서 펴낸 이탈리아어 성경은 이후 수백 년 동안 이탈리아 개신교의 표준 성경이 됐다.",
+      "발도파는 1655년 '피에몬테의 부활절' 학살과 1686년의 추방을 겪은 뒤 1689년 계곡으로 돌아왔지만, 1848년 카를로 알베르토 국왕의 개봉 칙허장으로 시민권과 정치적 권리를 얻을 때까지 계곡 안에 갇혀 살았다. 이탈리아 통일 전후로 발도파는 전국으로 교회와 학교를 넓혔고, 영국과 미국의 감리교·침례교 선교사들도 들어왔다. 20세기 초에는 미국에 이민한 이탈리아인들을 통해 오순절 운동이 전해져 남부를 중심으로 빠르게 퍼졌다.",
+      "1929년 라테라노 조약과 '허용된 종교' 법 아래 개신교는 제약을 받았고, 1935년 내무부 회람으로 오순절 예배가 금지되어 1955년까지 많은 신자가 체포됐다. 공화국 헌법 아래 1984년 발도파·감리교회가 국가와 처음으로 협약(인테사)을 맺었고, 이후 오순절·침례교·루터교 등이 뒤를 이었다. 오늘날 이탈리아 시민 가운데 개신교인은 약 37만 명으로 추산되며 그 3분의 2 이상이 오순절파다. 발도파·감리교 같은 역사적 교회는 작지만 소득세 0.8% 배분 제도와 인도주의 통로 사업으로 사회에서 눈에 띄는 역할을 한다."
+    ],
+    "en": [
+      "Italian Protestantism has its roots in the Waldensians, a movement begun by the Lyon merchant Valdes in the twelfth century. The Waldensians of the Alpine valleys of western Piedmont joined the Reformation at Chanforan in 1532 and became a Reformed church. Reformation ideas also spread in several Italian cities, but after the Roman Inquisition was reorganised in 1542, reformers such as Peter Martyr Vermigli and Bernardino Ochino went into exile beyond the Alps. The Italian Bible that Giovanni Diodati, a son of exiles, published in Geneva in 1607 became the standard Bible of Italian Protestants for centuries.",
+      "The Waldensians survived the 1655 massacre known as the Piedmontese Easter and expulsion in 1686, returning to their valleys in 1689, but remained confined there until King Charles Albert's letters patent of 1848 granted them civil and political rights. Around Italian unification they spread churches and schools across the country, and British and American Methodist and Baptist missionaries arrived. Early in the twentieth century Pentecostalism came through Italian emigrants in the United States and grew quickly, above all in the south.",
+      "Under the 1929 Lateran settlement and the law on 'admitted cults', Protestants faced restrictions, and a 1935 Interior Ministry circular banned Pentecostal worship, leading to many arrests until 1955. Under the republican constitution, the Waldensian and Methodist churches signed the first agreement (intesa) with the state in 1984, followed by Pentecostal, Baptist, Lutheran and other churches. Protestants among Italian citizens are estimated at about 370,000 today, more than two-thirds of them Pentecostal. The historic Waldensian and Methodist churches are small but visible in society through the 0.8% income-tax allocation and the humanitarian corridors programme."
+    ],
+    "zh-TW": [
+      "義大利基督新教的根源是瓦勒度派，這個運動由12世紀里昂商人瓦勒度發起。居住在皮埃蒙特西部阿爾卑斯山谷的瓦勒度派於1532年在尚福蘭加入宗教改革，成為改革宗教會。同一時期，改革思想也在義大利多個城市傳播，但1542年羅馬宗教裁判所重整後，韋爾米利、奧基諾等改革者流亡到阿爾卑斯山以北。出身流亡者家族的狄奧達蒂於1607年在日內瓦出版的義大利文聖經，此後數百年成為義大利新教徒的標準譯本。",
+      "瓦勒度派經歷1655年「皮埃蒙特復活節」大屠殺與1686年的驅逐，於1689年重返山谷，但一直被限制在山谷之中，直到1848年國王卡洛．阿爾貝托頒布特許狀，才獲得公民權與政治權利。義大利統一前後，瓦勒度派把教會與學校擴展到全國，英美的衛理會與浸信會宣教士也陸續到來。20世紀初，五旬節運動經由移居美國的義大利人傳回，以南部為中心迅速擴展。",
+      "在1929年拉特朗協定與「許可宗教」法之下，新教受到限制；1935年內政部通函禁止五旬節派聚會，直到1955年有許多信徒遭到逮捕。共和國憲法之下，瓦勒度派與衛理會教會於1984年首先與國家簽訂協議（intesa），五旬節派、浸信會、信義會等隨後跟進。今天義大利公民中的新教徒估計約37萬人，其中三分之二以上屬五旬節派。瓦勒度派與衛理會等歷史教會規模雖小，卻透過所得稅千分之八分配制度與人道走廊計畫在社會上相當顯眼。"
+    ]
+  },
+  "events": [
+    {
+      "year": "1532",
+      "from": 1532,
+      "tags": [
+        "reformation"
+      ],
+      "title": {
+        "ko": "샹포랑 회의: 발도파의 종교개혁 합류",
+        "en": "Chanforan: the Waldensians join the Reformation",
+        "zh-TW": "尚福蘭會議：瓦勒度派加入宗教改革"
+      },
+      "text": {
+        "ko": "1532년 9월 피에몬테 앙그로냐 계곡의 샹포랑에 발도파 지도자들이 모여 종교개혁에 합류하기로 했다. 제네바의 개혁자 기욤 파렐이 이 모임에 참석했고, 발도파는 새 프랑스어 성경 번역 비용을 대기로 해 1535년 올리베탕 성경이 나왔다.",
+        "en": "In September 1532 Waldensian leaders met at Chanforan in the Angrogna valley of Piedmont and decided to join the Reformation. The Geneva reformer Guillaume Farel attended, and the Waldensians agreed to fund a new French Bible translation, which appeared in 1535 as the Olivétan Bible.",
+        "zh-TW": "1532年9月，瓦勒度派領袖在皮埃蒙特安格羅尼亞山谷的尚福蘭聚會，決定加入宗教改革。日內瓦改革者法雷爾出席了這次聚會，瓦勒度派也同意資助新的法文聖經翻譯，即1535年出版的奧利維坦聖經。"
+      },
+      "sources": [
+        1,
+        2,
+        6
+      ],
+      "image": {
+        "file": "File:Angrogna Chanforan Monument (01).jpg",
+        "alt": {
+          "ko": "앙그로냐에 있는 1532년 샹포랑 회의 기념비",
+          "en": "Monument to the 1532 Chanforan assembly in Angrogna",
+          "zh-TW": "安格羅尼亞的1532年尚福蘭會議紀念碑"
+        },
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Angrogna_Chanforan_Monument_%2801%29.jpg/960px-Angrogna_Chanforan_Monument_%2801%29.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Angrogna_Chanforan_Monument_(01).jpg",
+        "width": 640,
+        "height": 898,
+        "author": "Heinrich Stürzl",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    },
+    {
+      "year": "1542",
+      "from": 1542,
+      "tags": [
+        "reformation",
+        "persecution"
+      ],
+      "title": {
+        "ko": "베르밀리와 오키노의 망명",
+        "en": "Vermigli and Ochino flee Italy",
+        "zh-TW": "韋爾米利與奧基諾出亡"
+      },
+      "text": {
+        "ko": "1542년 로마 종교재판소가 재편되며 압박이 커지자, 루카의 산 프레디아노 수도원장 페트루스 마르티르 베르밀리는 8월 12일 루카를 떠났고 카푸친회 총대리 베르나르디노 오키노에게도 망명을 권했다. 베르밀리는 스트라스부르, 옥스퍼드, 취리히에서 가르치다 1562년 취리히에서 죽었다. 오키노는 그해 9월 제네바에 닿은 뒤 아우크스부르크와 취리히의 이탈리아인 망명자 교회를 섬겼고 잉글랜드에서도 활동했다.",
+        "en": "As pressure grew with the reorganisation of the Roman Inquisition in 1542, Peter Martyr Vermigli, prior of San Frediano in Lucca, left the city on 12 August and persuaded Bernardino Ochino, vicar-general of the Capuchins, to flee as well. Vermigli taught in Strasbourg, Oxford and Zurich and died in Zurich in 1562. Ochino reached Geneva that September and later ministered to Italian exile congregations in Augsburg and Zurich, with a spell in England in between.",
+        "zh-TW": "1542年羅馬宗教裁判所重整、壓力加大，盧卡聖弗雷迪亞諾修道院院長韋爾米利於8月12日離開盧卡，並勸嘉布遣會總代理奧基諾一同出亡。韋爾米利先後在史特拉斯堡、牛津和蘇黎世任教，1562年逝於蘇黎世。奧基諾同年9月抵達日內瓦，之後在奧格斯堡與蘇黎世牧養義大利流亡者會眾，其間也曾在英格蘭工作。"
+      },
+      "sources": [
+        4,
+        5
+      ],
+      "image": {
+        "file": "File:Pietro Vermigli by Hans Asper.jpg",
+        "alt": {
+          "ko": "한스 아스퍼가 그린 페트루스 마르티르 베르밀리 초상(1560년)",
+          "en": "Portrait of Peter Martyr Vermigli by Hans Asper (1560)",
+          "zh-TW": "漢斯．阿斯珀所繪韋爾米利肖像（1560年）"
+        },
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Pietro_Vermigli_by_Hans_Asper.jpg/960px-Pietro_Vermigli_by_Hans_Asper.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Pietro_Vermigli_by_Hans_Asper.jpg",
+        "width": 640,
+        "height": 779,
+        "author": "Hans Asper",
+        "license": "Public domain"
+      }
+    },
+    {
+      "year": "1555–1561",
+      "from": 1555,
+      "to": 1561,
+      "tags": [
+        "founding"
+      ],
+      "title": {
+        "ko": "계곡의 첫 예배당과 개혁교회 조직",
+        "en": "First temples and a Reformed church in the valleys",
+        "zh-TW": "山谷中的第一批禮拜堂與改革宗教會"
+      },
+      "text": {
+        "ko": "1555년부터 피에몬테 계곡에 첫 발도파 예배당이 세워졌고, 샹포랑 뒤 20년쯤 지나 발도파는 개혁교회로 자리를 잡았다. 1561년 사보이아 공작과 맺은 협정은 계곡 안에서의 개신교 예배를 보장했지만, 이는 발도파를 정해진 지역에 가두는 '알프스 게토'의 시작이기도 했다.",
+        "en": "From 1555 the first Waldensian temples were built in the Piedmont valleys, and some twenty years after Chanforan the Waldensians had organised as a Reformed church. A 1561 convention with the Duke of Savoy guaranteed Protestant worship in the valleys, but it also began the 'Alpine ghetto' that confined the Waldensians to set territories.",
+        "zh-TW": "自1555年起，皮埃蒙特山谷陸續建起第一批瓦勒度派禮拜堂；尚福蘭會議約二十年後，瓦勒度派已組成改革宗教會。1561年與薩伏依公爵訂立的協約保障了山谷內的新教禮拜，但也開啟了把瓦勒度派限制在特定地區的「阿爾卑斯隔離區」。"
+      },
+      "sources": [
+        1,
+        2,
+        6
+      ]
+    },
+    {
+      "year": "1607",
+      "from": 1607,
+      "tags": [
+        "bible"
+      ],
+      "title": {
+        "ko": "디오다티 성경",
+        "en": "The Diodati Bible",
+        "zh-TW": "狄奧達蒂聖經"
+      },
+      "text": {
+        "ko": "루카 출신 개신교 망명자 가문에서 1576년 제네바에 태어난 조반니 디오다티가 1607년 제네바에서 주석을 붙인 이탈리아어 성경 전권을 펴냈다. 그는 히브리어·그리스어 원문에서 번역했고, 1640~1641년 개정판은 이탈리아 개신교의 표준 성경이 되어 1917년까지 여러 차례 개정됐다. 한 자료는 번역이 1603년에 처음 나왔다고 적고 있다.",
+        "en": "Giovanni Diodati, born in Geneva in 1576 to a Protestant family exiled from Lucca, published a complete annotated Italian Bible in Geneva in 1607. He translated from the Hebrew and Greek originals; his revised edition of 1640–41 became the standard Bible of Italian Protestants and was revised several more times up to 1917. One account dates the translation's first appearance to 1603.",
+        "zh-TW": "1576年生於日內瓦、出身盧卡新教流亡家族的狄奧達蒂，於1607年在日內瓦出版附註釋的義大利文聖經全書。他從希伯來文與希臘文原文翻譯，1640至1641年的修訂版成為義大利新教徒的標準聖經，此後至1917年又經多次修訂。另有資料指這部譯本最早於1603年問世。"
+      },
+      "sources": [
+        7,
+        8
+      ],
+      "image": {
+        "file": "File:Diodati Bibbia Titelblatt.jpg",
+        "alt": {
+          "ko": "1607년 제네바에서 인쇄된 디오다티 성경의 속표지",
+          "en": "Title page of the Diodati Bible, printed in Geneva in 1607",
+          "zh-TW": "1607年在日內瓦印行的狄奧達蒂聖經扉頁"
+        },
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Diodati_Bibbia_Titelblatt.jpg/960px-Diodati_Bibbia_Titelblatt.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Diodati_Bibbia_Titelblatt.jpg",
+        "width": 640,
+        "height": 981,
+        "author": "Titelblatt aus der Druckerei Jean de Turnes (1539 - 1615)",
+        "license": "Public domain"
+      }
+    },
+    {
+      "year": "1655",
+      "from": 1655,
+      "tags": [
+        "persecution"
+      ],
+      "title": {
+        "ko": "'피에몬테의 부활절' 학살",
+        "en": "The Piedmontese Easter massacre",
+        "zh-TW": "「皮埃蒙特復活節」大屠殺"
+      },
+      "text": {
+        "ko": "1655년 4월 24일부터 피아네차 후작이 이끄는 사보이아 공국 군대가 피에몬테 계곡의 발도파 주민을 학살했다. 희생자 수는 '1천 명 이상'부터 4천~6천 명까지 역사가마다 다르다. 소식이 퍼지자 개신교 유럽이 들끓었고 잉글랜드의 올리버 크롬웰은 개입을 경고했으며 존 밀턴은 소네트를 썼다. 그해 8월 18일 피네롤로 선언으로 사태가 일단락됐다.",
+        "en": "From 24 April 1655 ducal troops under the Marquis of Pianezza massacred Waldensian villagers in the Piedmont valleys. Historians' estimates of the dead range from 'more than a thousand' to 4,000–6,000. The news caused outrage across Protestant Europe: Oliver Cromwell threatened intervention and John Milton wrote a sonnet on the massacre. The Pinerolo declaration of 18 August 1655 ended the conflict.",
+        "zh-TW": "1655年4月24日起，皮亞內扎侯爵率領的公國軍隊在皮埃蒙特山谷屠殺瓦勒度派居民。死亡人數的估計從「一千多人」到四千至六千人不等。消息傳開後，新教歐洲群情激憤，英格蘭的克倫威爾威脅干預，詩人彌爾頓也為此寫下十四行詩。同年8月18日的皮內羅洛宣言結束了這場衝突。"
+      },
+      "sources": [
+        9,
+        6,
+        3
+      ]
+    },
+    {
+      "year": "1686–1689",
+      "from": 1686,
+      "to": 1689,
+      "tags": [
+        "persecution"
+      ],
+      "title": {
+        "ko": "추방과 '영광스러운 귀환'",
+        "en": "Exile and the Glorious Return",
+        "zh-TW": "流放與「光榮歸鄉」"
+      },
+      "text": {
+        "ko": "1685년 프랑스의 낭트 칙령 폐지에 이어 1686년 1월 사보이아 공작 비토리오 아메데오 2세는 발도파 목회자를 추방하고 공개 예배를 금지했다. 짧은 전쟁 뒤 약 8,500명이 갇혔고, 살아남은 약 3천 명이 스위스로 피신했다. 1689년 약 900명이 무장한 채 계곡으로 돌아왔고, 9월 8일 프랄리에서 첫 공개 예배를 드렸다.",
+        "en": "After France revoked the Edict of Nantes in 1685, Duke Victor Amadeus II of Savoy banished the Waldensian pastors and banned public worship in January 1686. After a short war about 8,500 people were imprisoned, and the roughly 3,000 survivors found refuge in Switzerland. In 1689 about 900 armed men returned to the valleys and held their first public service at Prali on 8 September.",
+        "zh-TW": "法國於1685年廢除南特詔令後，薩伏依公爵維托里奧．阿梅迪奧二世於1686年1月驅逐瓦勒度派牧師並禁止公開禮拜。短暫戰爭後約8,500人被囚，倖存的約3,000人逃往瑞士。1689年約900名武裝男子返回山谷，9月8日在普拉利舉行第一次公開禮拜。"
+      },
+      "sources": [
+        1,
+        3,
+        6
+      ]
+    },
+    {
+      "year": "1848",
+      "from": 1848,
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "카를로 알베르토의 해방 칙허장",
+        "en": "Charles Albert's letters patent of emancipation",
+        "zh-TW": "卡洛．阿爾貝托的解放特許狀"
+      },
+      "text": {
+        "ko": "1848년 2월 17일 사르데냐 국왕 카를로 알베르토가 개봉 칙허장을 내려 발도파에게 시민권과 정치적 권리를 인정했다. 이로써 계곡에 갇혀 있던 발도파가 이탈리아 곳곳에서 활동할 길이 열렸고, 이날은 지금도 해마다 기념된다. 다만 칙허장이 준 것은 시민권이지 완전한 종교 자유는 아니었다는 지적도 있다.",
+        "en": "On 17 February 1848 King Charles Albert of Sardinia issued letters patent recognising the civil and political rights of the Waldensians. This opened the way for a community long confined to its valleys to work throughout Italy, and the date is still celebrated every year. Some sources stress that the letters granted civil rights rather than full religious freedom.",
+        "zh-TW": "1848年2月17日，薩丁尼亞國王卡洛．阿爾貝托頒布特許狀，承認瓦勒度派的公民與政治權利。長期被限制在山谷中的瓦勒度派從此得以在義大利各地活動，這一天至今每年都有紀念活動。不過也有資料強調，特許狀賦予的是公民權，而非完整的宗教自由。"
+      },
+      "sources": [
+        6,
+        1,
+        2
+      ]
+    },
+    {
+      "year": "1853–1858",
+      "from": 1853,
+      "to": 1858,
+      "tags": [
+        "mission",
+        "social"
+      ],
+      "title": {
+        "ko": "발도파의 전국 전도와 신학교",
+        "en": "Waldensian outreach across Italy and a theology faculty",
+        "zh-TW": "瓦勒度派向全義大利傳道與神學院創立"
+      },
+      "text": {
+        "ko": "해방 뒤 발도파는 1853년 토리노에 예배당을 열고 1855년 토레 펠리체에 신학부를 세웠다. 이후 전국에 교회와 누구나 다닐 수 있는 초등학교, 자선 기관을 세웠고, 권서인들은 19세기 동안 성경과 신약 약 2천만 부를 보급했다. 가난 때문에 1858년부터 많은 발도파가 우루과이와 아르헨티나로 이주해 그곳에도 교회를 세웠다.",
+        "en": "After emancipation the Waldensians opened a temple in Turin in 1853 and founded a theology faculty at Torre Pellice in 1855. They went on to found churches, elementary schools open to all and charities across Italy, and their colporteurs distributed some 20 million Bibles and New Testaments during the nineteenth century. From 1858 poverty drove many Waldensians to emigrate to Uruguay and Argentina, where they also founded churches.",
+        "zh-TW": "獲得解放後，瓦勒度派於1853年在杜林開設禮拜堂，1855年在托雷佩利切創辦神學院。之後他們在全國設立教會、向所有人開放的小學與慈善機構，售書員在19世紀間散發了約2,000萬冊聖經與新約。自1858年起，許多瓦勒度派信徒因貧困移民烏拉圭與阿根廷，也在當地建立教會。"
+      },
+      "sources": [
+        1,
+        6,
+        10
+      ]
+    },
+    {
+      "year": "1859–1874",
+      "from": 1859,
+      "to": 1874,
+      "tags": [
+        "mission",
+        "founding"
+      ],
+      "title": {
+        "ko": "통일기 감리교·침례교 선교",
+        "en": "Methodist and Baptist missions in the era of unification",
+        "zh-TW": "統一時期的衛理會與浸信會宣教"
+      },
+      "text": {
+        "ko": "영국 웨슬리 감리교 선교회의 윌리엄 아서가 1859년 이탈리아를 찾았고, 1861년 헨리 피곳이 밀라노에, 리처드 그린이 피렌체에 자리 잡았다. 미국 감리교회의 르로이 버넌은 1871년에 와서 1874년 볼로냐에서 이탈리아 감리교 감독교회를 세웠다. 침례교는 1863년 볼로냐, 1866년 라스페치아에서 선교를 시작했고 1870년 로마 점령 뒤에는 로마에 세 선교회가 활동했다.",
+        "en": "William Arthur of the British Wesleyan Methodist Missionary Society visited Italy in 1859, and in 1861 Henry Piggott settled in Milan and Richard Green in Florence. Leroy Vernon of the American Methodist Episcopal Church arrived in 1871 and founded the Methodist Episcopal Church of Italy in Bologna in 1874. Baptist missions began in Bologna in 1863 and La Spezia in 1866, and after the capture of Rome in 1870 three Baptist missions worked in the city.",
+        "zh-TW": "英國衛斯理衛理宗差會的威廉．亞瑟於1859年訪問義大利，1861年皮戈特定居米蘭、格林定居佛羅倫斯。美國監理會的弗農於1871年抵達，1874年在波隆那成立義大利監理會。浸信會則於1863年在波隆那、1866年在拉斯佩齊亞展開宣教；1870年羅馬被攻占後，有三個浸信會差會在羅馬工作。"
+      },
+      "sources": [
+        11,
+        12,
+        13
+      ]
+    },
+    {
+      "year": "1907–1908",
+      "from": 1907,
+      "to": 1908,
+      "tags": [
+        "mission",
+        "revival"
+      ],
+      "title": {
+        "ko": "이민자들이 가져온 오순절 운동",
+        "en": "Emigrants bring Pentecostalism",
+        "zh-TW": "移民帶回五旬節運動"
+      },
+      "text": {
+        "ko": "시카고의 이탈리아 이민자 루이지 프란체스콘이 1907년 윌리엄 더럼을 만나 성령 세례를 받았고, 그해 9월 15일 시카고의 '기독교 집회'가 첫 이탈리아인 오순절 교회가 됐다. 1908년 자코모 롬바르디가 로마와 라스페치아에서 이탈리아 첫 오순절 예배를 열었다고 전해지지만, 이 날짜는 문서보다 훗날의 회고에 기댄 것이다.",
+        "en": "In 1907 Luigi Francescon, an Italian immigrant in Chicago, met William Durham and received Spirit baptism; on 15 September that year Chicago's Assemblea Cristiana became the first Italian Pentecostal church. Giacomo Lombardi is said to have held the first Pentecostal services in Italy in 1908, in Rome and La Spezia, though these dates rest on later recollections rather than documents.",
+        "zh-TW": "1907年，芝加哥的義大利移民弗朗切斯孔遇見德翰（William Durham）並領受聖靈洗禮；同年9月15日，芝加哥的「基督徒聚會」成為第一間義大利人五旬節教會。據說隆巴迪於1908年在羅馬與拉斯佩齊亞舉行義大利最早的五旬節聚會，但這些日期依據的是後來的回憶，而非文獻。"
+      },
+      "sources": [
+        14,
+        16
+      ]
+    },
+    {
+      "year": "1929–1955",
+      "from": 1929,
+      "to": 1955,
+      "tags": [
+        "persecution",
+        "politics"
+      ],
+      "title": {
+        "ko": "파시즘 아래의 제약과 오순절 금지",
+        "en": "Fascist restrictions and the ban on Pentecostals",
+        "zh-TW": "法西斯時期的限制與五旬節派禁令"
+      },
+      "text": {
+        "ko": "1929년 라테라노 조약과 '허용된 종교'에 관한 법(1929년 제1159호)으로 개신교 활동은 더 제약을 받았다. 1935년 부파리니 구이디 내무차관의 회람은 오순절 예배를 '사회 질서에 반한다'며 전국에서 금지했고, 많은 신자가 체포됐으며 안토니오 브루네티는 마우트하우젠에서 죽었다. 회람은 전쟁이 끝난 뒤 1955년 4월 16일에야 효력이 없다고 선언됐다. 발도파 대회는 1943년 정권에 맞서지 못한 것을 하나님 앞에서 뉘우치는 결의를 채택했다.",
+        "en": "The 1929 Lateran settlement and the law on 'admitted cults' (no. 1159 of 1929) tightened restrictions on Protestant activity. A 1935 circular by Interior Under-Secretary Guido Buffarini Guidi banned Pentecostal worship throughout the kingdom as 'contrary to social order'; many believers were arrested, and Antonio Brunetti died at Mauthausen. The circular was declared no longer in force only on 16 April 1955, a decade after the war. In 1943 the Waldensian Synod adopted a statement of humiliation before God for not having opposed the regime.",
+        "zh-TW": "1929年的拉特朗協定與「許可宗教」法（1929年第1159號）使新教活動受到更多限制。1935年內政部次長布法里尼．圭迪發布通函，以「違反社會秩序」為由在全國禁止五旬節派聚會，許多信徒被捕，布魯內蒂死於毛特豪森集中營。此通函直到戰後的1955年4月16日才被宣布失效。瓦勒度派大會則在1943年通過決議，在神面前為未能對抗政權而自省。"
+      },
+      "sources": [
+        14,
+        15,
+        6,
+        17
+      ]
+    },
+    {
+      "year": "1947",
+      "from": 1947,
+      "tags": [
+        "founding"
+      ],
+      "title": {
+        "ko": "이탈리아 하나님의 성회(ADI) 출범",
+        "en": "The Assemblies of God in Italy are formed",
+        "zh-TW": "義大利神召會成立"
+      },
+      "text": {
+        "ko": "1947년 8월 16~18일 나폴리 대회에서 이탈리아 오순절 교회들이 미국 하나님의 성회와 제휴하기로 하면서 이탈리아 하나님의 성회(ADI)가 생겼고, 1948년 5월 22일 설립 문서에 서명했다. 이 때문에 자료에 따라 창립 연도를 1947년 또는 1948년으로 적는다. ADI는 이후 이탈리아에서 가장 큰 개신교 교단이 됐다.",
+        "en": "At a convention in Naples on 16–18 August 1947 Italian Pentecostal churches agreed to affiliate with the American Assemblies of God, creating the Assemblies of God in Italy (ADI); the founding act was signed on 22 May 1948, so sources give 1947 or 1948 as the founding year. The ADI went on to become Italy's largest Protestant denomination.",
+        "zh-TW": "1947年8月16至18日的那不勒斯大會上，義大利五旬節教會決定與美國神召會結盟，義大利神召會（ADI）由此成立；設立文件於1948年5月22日簽署，因此各資料記載的成立年份為1947或1948年。神召會後來成為義大利最大的新教宗派。"
+      },
+      "sources": [
+        14,
+        16
+      ]
+    },
+    {
+      "year": "1967–1975",
+      "from": 1967,
+      "to": 1975,
+      "tags": [
+        "split_union"
+      ],
+      "title": {
+        "ko": "개신교연맹 결성과 발도파·감리교 통합 협약",
+        "en": "The Protestant federation and the Waldensian–Methodist pact",
+        "zh-TW": "新教聯會成立與瓦勒度派—衛理會整合協約"
+      },
+      "text": {
+        "ko": "1967년 11월 5일 밀라노에서 침례교·루터교·감리교·발도파 교회 등이 참여하는 이탈리아 복음주의교회연맹(FCEI)이 세워졌다. 1946년 하나로 합친 이탈리아 감리교회는 1962년 영국 감리교회에서 자립했고, 1975년 발도파와 통합 협약을 맺어 각자의 정체성은 지키되 발도파 집행부(타볼라 발데세)를 공동 지도부로 삼았다. 이 통합은 1979년부터 실제로 시행됐다.",
+        "en": "On 5 November 1967 the Federation of Evangelical Churches in Italy (FCEI), which brings together Baptist, Lutheran, Methodist, Waldensian and other churches, was founded in Milan. The Methodist Church of Italy, united in 1946 and autonomous from British Methodism from 1962, signed an integration pact with the Waldensians in 1975: each kept its identity, but they share one executive, the Waldensian Table. The integration took effect in 1979.",
+        "zh-TW": "1967年11月5日，集合浸信會、信義會、衛理會、瓦勒度派等教會的義大利福音教會聯會（FCEI）在米蘭成立。1946年合一的義大利衛理會於1962年脫離英國衛理會而自立，1975年與瓦勒度派簽訂整合協約：雙方保留各自特色，但共用一個執行機構「瓦勒度桌會」。整合於1979年正式施行。"
+      },
+      "sources": [
+        20,
+        11,
+        12,
+        3
+      ]
+    },
+    {
+      "year": "1984",
+      "from": 1984,
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "국가와의 첫 협약(인테사)",
+        "en": "The first agreement (intesa) with the state",
+        "zh-TW": "與國家簽訂的第一份協議"
+      },
+      "text": {
+        "ko": "1984년 2월 21일 정부와 발도파 집행부가 헌법 제8조에 따른 협약을 맺었고, 의회는 같은 해 8월 11일 법률 제449호로 이를 승인했다. 이로써 1929년 '허용된 종교' 법은 발도파·감리교회에 더 이상 적용되지 않게 됐다. 이어 ADI(1986년 서명, 1988년 법률 제517호), 침례교연합(1993년 서명, 1995년 법률 제116호), 루터교회, 이탈리아 사도교회 등도 협약을 맺었고, 2023년 기준 협약을 맺은 종교 단체는 13곳이다.",
+        "en": "On 21 February 1984 the government and the Waldensian Table signed an agreement under Article 8 of the Constitution, approved by Parliament as Law no. 449 of 11 August 1984; the 1929 law on admitted cults ceased to apply to the Waldensian and Methodist churches. Agreements followed with the ADI (signed 1986, Law 517 of 1988), the Baptist Union (signed 1993, Law 116 of 1995), the Lutherans, the Italian Apostolic Church and others; by 2023 thirteen religious groups had one.",
+        "zh-TW": "1984年2月21日，政府與瓦勒度桌會依憲法第8條簽訂協議，國會於同年8月11日以第449號法律批准；1929年的「許可宗教」法從此不再適用於瓦勒度派與衛理會教會。神召會（1986年簽署，1988年第517號法律）、浸信會聯會（1993年簽署，1995年第116號法律）、信義會、義大利使徒教會等隨後也簽訂協議；到2023年，共有13個宗教團體與國家訂有協議。"
+      },
+      "sources": [
+        17,
+        3,
+        13,
+        14,
+        18
+      ]
+    }
+  ],
+  "issues": [
+    {
+      "asOf": "2023",
+      "tags": [
+        "statistics"
+      ],
+      "title": {
+        "ko": "개신교인 규모: 오순절파가 3분의 2",
+        "en": "How many Protestants? Pentecostals are two-thirds",
+        "zh-TW": "新教徒規模：五旬節派占三分之二"
+      },
+      "text": {
+        "ko": "이탈리아에는 종교 인구 센서스가 없어 추정치에 기댄다. 종교연구센터 CESNUR는 2023년 이탈리아 시민 가운데 개신교인을 약 36만 6천 명으로 추산했고, 그중 25만 명(68.3%)이 오순절파, 역사적 개신교회는 6만 1천 명이었다. 외국인 거주자 가운데 개신교인은 약 21만 4천 명으로 추산됐다. 미국 국무부 보고서는 CESNUR의 2021년 조사를 인용해 비가톨릭 그리스도인을 인구의 4.1%로 적었다.",
+        "en": "Italy has no census of religion, so figures are estimates. The research centre CESNUR estimated about 366,000 Protestants among Italian citizens in 2023, of whom 250,000 (68.3%) were Pentecostals and 61,000 belonged to the historic Protestant churches; it estimated a further 214,000 Protestants among foreign residents. The US State Department, citing a 2021 CESNUR study, put non-Catholic Christians at 4.1% of the population.",
+        "zh-TW": "義大利的人口普查不調查宗教，因此只能依靠估計。宗教研究中心CESNUR估計，2023年義大利公民中的新教徒約36.6萬人，其中25萬人（68.3%）屬五旬節派，歷史新教會約6.1萬人；外籍居民中另有約21.4萬名新教徒。美國國務院報告引用CESNUR 2021年研究，指非天主教基督徒占人口4.1%。"
+      },
+      "sources": [
+        19,
+        18
+      ]
+    },
+    {
+      "asOf": "2023",
+      "tags": [
+        "statistics"
+      ],
+      "title": {
+        "ko": "작은 역사적 교회들",
+        "en": "Small historic churches",
+        "zh-TW": "規模不大的歷史教會"
+      },
+      "text": {
+        "ko": "CESNUR에 따르면 2023년 발도파는 정식 교인이 아닌 사람까지 약 3만 명이며, 그중 이탈리아에 2만 216명, 남미에 약 1만 명이 있다. 이탈리아 복음주의교회연맹은 발도파를 약 3만 명, 감리교인을 약 5천 명, 침례교연합을 성인 교인 5천 명(전체 약 1만 5천 명), 루터교회를 12개 공동체 약 7천 명으로 소개한다. 침례교 전체 규모는 CESNUR가 약 2만 5천 명으로 잡아 차이가 있다. ADI는 2023년 교회·모임 1,094곳, '복음주의 인구' 약 12만 명을 헤아렸다.",
+        "en": "According to CESNUR, the Waldensian church counted about 30,000 people in 2023 including non-full members, 20,216 of them in Italy and about 10,000 in South America. The Protestant federation FCEI gives about 30,000 Waldensians in Italy, about 5,000 Methodists, 5,000 adult Baptist members (about 15,000 people in all) and about 7,000 Lutherans in 12 congregations; CESNUR puts the wider Baptist community at about 25,000. The ADI counted 1,094 churches and groups and an 'evangelical population' of about 120,000 in 2023.",
+        "zh-TW": "根據CESNUR，2023年瓦勒度派連同非正式成員約3萬人，其中20,216人在義大利，約1萬人在南美。新教聯會FCEI則介紹瓦勒度派在義大利約3萬人、衛理會約5,000人、浸信會聯會成年會友5,000人（總人口約1.5萬人）、信義會12個會眾約7,000人；CESNUR估計的浸信會總人口則約2.5萬人。神召會2023年有1,094間教會與聚會點，「福音派人口」約12萬人。"
+      },
+      "sources": [
+        3,
+        20,
+        13,
+        14
+      ]
+    },
+    {
+      "asOf": "2026",
+      "tags": [
+        "social",
+        "politics"
+      ],
+      "title": {
+        "ko": "소득세 0.8% 배분과 발도파",
+        "en": "The 0.8% tax allocation and the Waldensians",
+        "zh-TW": "千分之八所得稅分配與瓦勒度派"
+      },
+      "text": {
+        "ko": "이탈리아 납세자는 소득세의 0.8%(오토 페르 밀레)를 국가나 협약을 맺은 종교 단체에 배분할 수 있다. 발도파 대회 기자회견에 따르면 2026년 납세자의 2.94%인 약 50만 명이 발도파·감리교회를 골라 4,500만 유로가 배정됐다. 교회는 이 돈을 예배에 쓰지 않는다는 원칙에 따라 2026년 이탈리아 997건, 해외 400건 등 1,397건의 사회·의료·문화 사업에 나눴다.",
+        "en": "Italian taxpayers can direct 0.8% of their income tax (the otto per mille) to the state or to a religious body with an agreement. According to a 2026 Waldensian Synod press briefing, nearly 500,000 taxpayers, 2.94% of the total, chose the Waldensian and Methodist churches, allocating 45 million euros. Keeping to its rule of not using the money for worship, the church funded 1,397 social, health and cultural projects in 2026, 997 in Italy and 400 abroad.",
+        "zh-TW": "義大利納稅人可把所得稅的千分之八指定給國家或與國家訂有協議的宗教團體。根據2026年瓦勒度派大會的記者會，近50萬名納稅人（占總數2.94%）選擇了瓦勒度派與衛理會教會，分配到4,500萬歐元。教會依照不把這筆錢用於禮拜的原則，2026年資助了1,397項社會、醫療與文化計畫，其中997項在義大利、400項在海外。"
+      },
+      "sources": [
+        21
+      ]
+    },
+    {
+      "asOf": "2023",
+      "tags": [
+        "social"
+      ],
+      "title": {
+        "ko": "인도주의 통로",
+        "en": "Humanitarian corridors",
+        "zh-TW": "人道走廊"
+      },
+      "text": {
+        "ko": "2016년 2월부터 이탈리아 복음주의교회연맹과 발도파 집행부는 가톨릭 공동체 산테지디오, 이탈리아 주교회의(카리타스)와 함께 내무부·외무부와 협력해 난민을 안전하고 합법적인 경로로 데려오는 '인도주의 통로'를 운영하고 있다. 2023년 3월까지 이 경로로 이탈리아에 5,395명, 유럽 전체로 6,091명이 들어왔다.",
+        "en": "Since February 2016 the FCEI and the Waldensian Table, together with the Catholic Community of Sant'Egidio and the Italian Bishops' Conference (through Caritas), have run 'humanitarian corridors' with the Interior and Foreign ministries, bringing refugees to Italy by safe and legal routes. By March 2023, 5,395 people had come to Italy this way and 6,091 to Europe as a whole.",
+        "zh-TW": "自2016年2月起，義大利福音教會聯會與瓦勒度桌會偕同天主教的聖艾智德團體、義大利主教團（透過明愛會），與內政部、外交部合作推動「人道走廊」，以安全合法的途徑接難民來義大利。到2023年3月，經此途徑抵達義大利的有5,395人，全歐洲共6,091人。"
+      },
+      "sources": [
+        22
+      ]
+    },
+    {
+      "asOf": "2025",
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "금지 해제 70년, 남은 법적 과제",
+        "en": "Seventy years after the ban ended, legal hurdles remain",
+        "zh-TW": "禁令解除70年，法律難題仍在"
+      },
+      "text": {
+        "ko": "2025년 10월 나폴리의 한 ADI 교회는 오순절 금지 회람 폐지 70년 기념식을 열었고, 나폴리 도지사와 시장이 처음으로 참석했다. 그러나 복음주의 지도자들은 협약을 얻기가 어렵고, 협약이 없는 단체는 예배 공간 확보나 병원·교도소 사역에 어려움을 겪으며, 종교 자유 일반법은 수십 년째 논의만 되고 있다고 지적한다. 2024년 6월 대법원은 로마의 한 복음주의 교회 공간을 겉모습 때문에 종교 건물로 인정하지 않았다.",
+        "en": "In October 2025 an ADI church in Naples marked 70 years since the Pentecostal ban was lifted, with the city's prefect and mayor attending such an event for the first time. Evangelical leaders say agreements with the state remain hard to obtain, that groups without one struggle to secure places of worship or chaplaincy in hospitals and prisons, and that a general religious freedom law has been discussed for decades without passing. In June 2024 Italy's Supreme Court ruled that an evangelical church's space in Rome was not a religious building because of its appearance.",
+        "zh-TW": "2025年10月，那不勒斯一間神召會教會舉行五旬節派禁令解除70週年紀念會，那不勒斯省長與市長首次出席這類活動。但福音派領袖指出，與國家簽訂協議仍然困難，沒有協議的團體難以取得禮拜場所或進入醫院與監獄服事，而宗教自由基本法已討論數十年仍未通過。2024年6月，義大利最高法院以外觀為由，裁定羅馬一間福音派教會的空間不屬宗教建築。"
+      },
+      "sources": [
+        23
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "A History of the Waldensians",
+      "publisher": "Musée protestant",
+      "url": "https://museeprotestant.org/en/notice/a-history-of-the-waldensians/",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 2,
+      "title": "Italy",
+      "publisher": "Routes of Reformation Association",
+      "url": "https://reformationroutes.eu/sights/italy/",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 3,
+      "title": "Il movimento valdese (Le Religioni in Italia)",
+      "publisher": "CESNUR",
+      "url": "https://cesnur.com/il-movimento-valdese/",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 4,
+      "title": "Peter Martyr Vermigli",
+      "publisher": {
+        "ko": "Wikipedia (English)",
+        "en": "Wikipedia (English)",
+        "zh-TW": "Wikipedia（英文）"
+      },
+      "url": "https://en.wikipedia.org/wiki/Peter_Martyr_Vermigli",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 5,
+      "title": "OCHINO, Bernardino (Dizionario Biografico degli Italiani)",
+      "publisher": "Treccani",
+      "url": "https://www.treccani.it/enciclopedia/bernardino-ochino_(Dizionario-Biografico)/",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 6,
+      "title": "Storia: i valdesi",
+      "publisher": "Chiesa Evangelica Valdese",
+      "url": "https://chiesavaldese.org/chi-siamo/storia/valdesi/",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 7,
+      "title": "Giovanni Diodati",
+      "publisher": {
+        "ko": "Wikipedia (English)",
+        "en": "Wikipedia (English)",
+        "zh-TW": "Wikipedia（英文）"
+      },
+      "url": "https://en.wikipedia.org/wiki/Giovanni_Diodati",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 8,
+      "title": "Bibbia Diodati",
+      "publisher": {
+        "ko": "Wikipedia (이탈리아어)",
+        "en": "Wikipedia (Italian)",
+        "zh-TW": "Wikipedia（義大利文）"
+      },
+      "url": "https://it.wikipedia.org/wiki/Bibbia_Diodati",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 9,
+      "title": "Piedmontese Easter",
+      "publisher": {
+        "ko": "Wikipedia (English)",
+        "en": "Wikipedia (English)",
+        "zh-TW": "Wikipedia（英文）"
+      },
+      "url": "https://en.wikipedia.org/wiki/Piedmontese_Easter",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 10,
+      "title": "Chi siamo",
+      "publisher": "Chiesa Evangelica Valdese",
+      "url": "https://chiesavaldese.org/chi-siamo/",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 11,
+      "title": "Le Chiese metodiste (Le Religioni in Italia)",
+      "publisher": "CESNUR",
+      "url": "https://cesnur.com/le-chiese-metodiste/",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 12,
+      "title": "Storia: i metodisti",
+      "publisher": "Chiesa Evangelica Valdese",
+      "url": "https://chiesavaldese.org/chi-siamo/storia/metodisti/",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 13,
+      "title": "Le Chiese battiste (Le Religioni in Italia)",
+      "publisher": "CESNUR",
+      "url": "https://cesnur.com/le-chiese-battiste/",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 14,
+      "title": "La prima ondata (b): i cosiddetti \"battisti\", le ADI e le congregazioni indipendenti (Le Religioni in Italia)",
+      "publisher": "CESNUR",
+      "url": "https://cesnur.com/la-prima-ondata-b-i-cosiddetti-battisti-le-adi-e-le-congregazioni-indipendenti/",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 15,
+      "title": "Sui pentecostali l'odio del fascismo",
+      "publisher": "Avvenire",
+      "url": "https://www.avvenire.it/agora/cultura/sui-pentecostali-lodio-del-fascismo_16357",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 16,
+      "title": "Assemblies of God in Italy",
+      "publisher": {
+        "ko": "Wikipedia (English)",
+        "en": "Wikipedia (English)",
+        "zh-TW": "Wikipedia（英文）"
+      },
+      "url": "https://en.wikipedia.org/wiki/Assemblies_of_God_in_Italy",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 17,
+      "title": "Legge 11 agosto 1984, n. 449: Norme per la regolazione dei rapporti tra lo Stato e le chiese rappresentate dalla Tavola valdese",
+      "publisher": "Normattiva (Istituto Poligrafico e Zecca dello Stato)",
+      "url": "https://www.normattiva.it/eli/id/1984/08/13/084U0449/ORIGINAL",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 18,
+      "title": "2023 Report on International Religious Freedom: Italy",
+      "publisher": "US Department of State (ecoi.net)",
+      "url": "https://www.ecoi.net/en/document/2111885.html",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 19,
+      "title": "Dimensioni del pluralismo religioso in Italia (Le Religioni in Italia)",
+      "publisher": "CESNUR",
+      "url": "https://cesnur.com/dimensioni-del-pluralismo-religioso-in-italia/",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 20,
+      "title": "Membri",
+      "publisher": "Federazione delle Chiese Evangeliche in Italia (FCEI)",
+      "url": "https://www.fcei.it/membri/",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 21,
+      "title": "Approfondimento al comunicato stampa Sinodo 2026 n. 06: Otto per mille valdese",
+      "publisher": "Chiesa Evangelica Valdese",
+      "url": "https://chiesavaldese.org/wp-content/uploads/2026/08/Approfondimento-al-comunicato-stampa-Sinodo-2026-n-06.pdf",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 22,
+      "title": "L'alternativa a Cutro: da Siria e Africa senza rischiare la vita",
+      "publisher": "Avvenire",
+      "url": "https://www.avvenire.it/attualita/lalternativa-a-cutro-da-siria-e-africa-senza-rischiare-la-vita_66234",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 23,
+      "title": "In Catholic Italy, Protestants Still Face Fascist-Era Land Restrictions",
+      "publisher": "Religion Unplugged",
+      "url": "https://religionunplugged.com/news/italy-evangelicals-urge-repeal-of-religious-freedom-curbs-as-nation-marks-70-years-since-end-of-fascist-ban-on-pentecostals",
+      "accessed": "2026-12-09"
+    }
+  ]
+}
