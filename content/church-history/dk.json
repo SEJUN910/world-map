@@ -1,0 +1,642 @@
+{
+  "country": "dk",
+  "status": "published",
+  "updated": "2026-12-08",
+  "firstYear": 1526,
+  "title": {
+    "ko": "덴마크 개신교 역사",
+    "en": "Protestant history of Denmark",
+    "zh-TW": "丹麥基督新教歷史"
+  },
+  "summary": {
+    "ko": "한스 타우센의 설교와 1536년 종교개혁, 1550년 덴마크어 성경부터 경건주의, 그룬트비와 내지선교회, 1849년 헌법이 정한 국민교회와 1948년 첫 여성 목사, 국민의 약 70%가 교인인 오늘의 국민교회까지 덴마크 개신교의 흐름을 정리했습니다.",
+    "en": "Danish Protestant history: Hans Tausen and the 1536 Reformation, the 1550 Danish Bible, pietism, Grundtvig and the Inner Mission, the 1849 Folkekirke, the first women priests in 1948, and a national church that about 70% still belong to.",
+    "zh-TW": "從陶森（Hans Tausen）的講道與1536年宗教改革、1550年丹麥文聖經，到敬虔主義、葛隆維與內地宣教會、1849年憲法確立的國民教會和1948年首批女牧師，以及今日約七成國民仍是會友的國民教會，整理丹麥基督新教的發展。"
+  },
+  "overview": {
+    "ko": [
+      "덴마크의 종교개혁은 1520년대에 시작됐다. 비보르에서 설교한 한스 타우센을 비롯한 복음주의 설교자들이 도시 시민들의 지지를 얻었고, 왕위 계승을 둘러싼 내전(백작의 전쟁)에서 이긴 크리스티안 3세가 1536년 가톨릭 주교들을 투옥하고 주교령을 몰수하면서 루터교가 국가 교회가 됐다. 1537년 교회법(Kirkeordinans)이 공포되고 주교 대신 감독(superintendent) 7명이 세워졌으며, 1550년에는 첫 덴마크어 완역 성경인 '크리스티안 3세 성경'이 나왔다. 이 체제는 같은 왕 아래 있던 노르웨이에도 적용됐다.",
+      "18세기에는 할레의 경건주의가 왕실의 후원을 받았다. 프레데리크 4세는 1706년 인도 트랑케바르에 루터교 선교사를 보냈고, 1721년에는 한스 에게데가 그린란드 선교를 시작했다. 크리스티안 6세 때인 1736년 견진(입교) 제도가 도입됐다. 19세기에는 시인이자 목사였던 N. F. S. 그룬트비가 넓고 자유로운 국민교회와 국민고등학교 운동을 이끌었고, 1861년 전국 조직이 된 내지선교회(Indre Mission)는 평신도 설교자와 선교회관을 중심으로 각성 운동을 펼쳤다. 두 흐름은 국민교회를 떠나지 않은 채 그 안의 큰 신앙 운동으로 남았다.",
+      "1849년 헌법은 '복음주의 루터교회가 덴마크 국민교회(folkekirke)이며 국가가 이를 지원한다'고 정하는 동시에 종교의 자유를 보장했다. 이후 침례교 같은 자유교회들도 합법적으로 활동하게 됐다. 국민교회는 1948년 여성 목사를 처음 세웠고 2012년부터 동성 부부의 교회 결혼식을 허용했다. 덴마크 통계청에 따르면 2026년 1월 1일 국민교회 교인은 421만 7,476명으로 인구의 약 70%였는데, 2007년의 약 83%에서 꾸준히 줄었다."
+    ],
+    "en": [
+      "The Reformation in Denmark began in the 1520s. Evangelical preachers such as Hans Tausen in Viborg won support among the townspeople, and after Christian III won the civil war over the succession (the Count's Feud), he imprisoned the Catholic bishops in 1536 and confiscated their estates, making Lutheranism the state religion. A Church Ordinance followed in 1537, seven superintendents took the place of the bishops, and in 1550 the first complete Danish Bible, Christian III's Bible, was printed. The new order was also imposed on Norway, which came under the Danish crown at the same time.",
+      "In the eighteenth century Halle pietism enjoyed royal backing. Frederik IV sent Lutheran missionaries to Tranquebar in India in 1706, Hans Egede began a mission in Greenland in 1721, and under Christian VI confirmation was introduced in 1736. In the nineteenth century the poet and priest N. F. S. Grundtvig inspired a broad, free folk church and the folk high school movement, while the Inner Mission, organised nationally in 1861, carried a revival through lay preachers and mission houses. Both movements stayed inside the national church and became its two great currents.",
+      "The 1849 constitution declared that the Evangelical Lutheran Church is the Danish folk church and is supported as such by the state, and at the same time granted religious freedom, so that free churches such as the Baptists could work legally. The national church ordained its first women priests in 1948 and has allowed church weddings for same-sex couples since 2012. According to Statistics Denmark, the Folkekirke had 4,217,476 members on 1 January 2026, about 70% of the population, down steadily from about 83% in 2007."
+    ],
+    "zh-TW": [
+      "丹麥的宗教改革始於1520年代。在維堡（Viborg）講道的陶森等福音派傳道人得到城市市民的支持；克里斯蒂安三世在王位繼承內戰（伯爵之戰）中獲勝後，於1536年囚禁天主教主教、沒收其領地，使路德宗成為國家宗教。1537年頒布《教會條例》，以七位監督（superintendent）取代主教；1550年第一部丹麥文全本聖經《克里斯蒂安三世聖經》問世。這套體制也推行到同時歸於丹麥王權之下的挪威。",
+      "18世紀，哈勒（Halle）敬虔主義受到王室支持。腓特烈四世於1706年派遣路德宗宣教士前往印度特蘭奎巴（Tranquebar），1721年埃格德（Hans Egede）開始在格陵蘭宣教，克里斯蒂安六世時期的1736年則引入堅信禮。19世紀，詩人兼牧師葛隆維（N. F. S. Grundtvig）推動寬廣自由的國民教會與民眾高等學校運動；1861年成為全國組織的內地宣教會（Indre Mission）則透過平信徒傳道人和宣教會所推動奮興。兩股潮流都留在國民教會之內，成為其中最主要的兩大信仰運動。",
+      "1849年憲法規定「福音派路德教會是丹麥國民教會，並以此身分受國家支持」，同時保障宗教自由，浸信會等自由教會從此得以合法活動。國民教會於1948年首次按立女牧師，2012年起允許同性伴侶在教會舉行婚禮。根據丹麥統計局，2026年1月1日國民教會會友為421萬7,476人，約占人口70%，比2007年的約83%持續下降。"
+    ]
+  },
+  "events": [
+    {
+      "year": "1526–1530",
+      "from": 1526,
+      "to": 1530,
+      "tags": [
+        "reformation"
+      ],
+      "title": {
+        "ko": "한스 타우센과 코펜하겐 신앙고백",
+        "en": "Hans Tausen and the Copenhagen Confession",
+        "zh-TW": "陶森與哥本哈根信條"
+      },
+      "text": {
+        "ko": "1526년 국왕과 귀족 회의는 주교 선출에 더 이상 교황의 승인을 받지 않기로 해 사실상 로마와 갈라섰다. 같은 해 10월 프레데리크 1세는 비보르에서 루터파 설교로 많은 청중을 모으던 한스 타우센(1494–1561)을 왕실 사제로 임명했고, 1529년 그를 코펜하겐으로 불렀다. 1530년 코펜하겐 의회에서 타우센 등 복음주의 설교자들은 상업 도시 시민들의 지지를 받아 '코펜하겐 신앙고백(Confessio Hafniensis)'을 내놓았다.",
+        "en": "In 1526 the king and the council of the realm decided that bishops no longer needed papal confirmation, in effect breaking with Rome. That October Frederik I made Hans Tausen (1494–1561), whose Lutheran preaching in Viborg drew large crowds, a royal chaplain, and in 1529 he called him to Copenhagen. At the 1530 assembly in Copenhagen, Tausen and other evangelical preachers, backed by the burghers of the market towns, presented the Confessio Hafniensis (Copenhagen Confession).",
+        "zh-TW": "1526年，國王與王國議會決定主教選任不再需要教宗批准，實際上與羅馬決裂。同年10月，腓特烈一世任命在維堡以路德派講道吸引大批聽眾的陶森（Hans Tausen，1494–1561）為王室牧師，1529年又召他到哥本哈根。1530年哥本哈根議會上，陶森等福音派傳道人在商業城鎮市民支持下提出《哥本哈根信條》（Confessio Hafniensis）。"
+      },
+      "sources": [
+        1,
+        2
+      ],
+      "image": {
+        "file": "File:Hans Tausen - Jacob Kornerup efter maleri i Ribe Domkirke.jpg",
+        "alt": {
+          "ko": "한스 타우센 초상 (야코브 코르네루프가 리베 대성당의 그림을 따라 그린 것)",
+          "en": "Hans Tausen, drawn by Jacob Kornerup after a painting in Ribe Cathedral",
+          "zh-TW": "陶森畫像（科納魯普依里伯主教座堂的畫作繪製）"
+        },
+        "src": "https://upload.wikimedia.org/wikipedia/commons/1/15/Hans_Tausen_-_Jacob_Kornerup_efter_maleri_i_Ribe_Domkirke.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Hans_Tausen_-_Jacob_Kornerup_efter_maleri_i_Ribe_Domkirke.jpg",
+        "width": 640,
+        "height": 864,
+        "author": "Unknown",
+        "license": "Public domain"
+      }
+    },
+    {
+      "year": "1536–1537",
+      "from": 1536,
+      "to": 1537,
+      "tags": [
+        "reformation",
+        "politics"
+      ],
+      "title": {
+        "ko": "종교개혁의 법제화와 1537년 교회법",
+        "en": "The Reformation made law and the 1537 Church Ordinance",
+        "zh-TW": "宗教改革入法與1537年《教會條例》"
+      },
+      "text": {
+        "ko": "백작의 전쟁(1534–1536)에서 이긴 크리스티안 3세는 가톨릭 주교들을 투옥했고, 1536년 10월 30일의 법령(recess)으로 주교권을 폐지하고 주교령을 몰수했다. 1537년 9월 2일 루터와 부겐하겐이 검토한 라틴어 교회법(Kirkeordinans)이 공포됐고, 같은 날 셸란 감독 페데르 팔라디우스를 비롯한 첫 루터교 감독 7명이 세워졌다. 노르웨이는 이때 독립을 잃고 덴마크 왕권 아래 루터교를 받아들였다.",
+        "en": "Having won the Count's Feud (1534–1536), Christian III imprisoned the Catholic bishops, and the recess of 30 October 1536 abolished episcopal power and confiscated the bishops' estates. On 2 September 1537 a Latin Church Ordinance, reviewed by Luther and Bugenhagen, was issued, and the same day the first seven Lutheran superintendents were consecrated, among them Peder Palladius for Zealand. Norway lost its independence at this time and was brought into Lutheranism under the Danish crown.",
+        "zh-TW": "克里斯蒂安三世在伯爵之戰（1534–1536）獲勝後囚禁天主教主教，並以1536年10月30日的法令（recess）廢除主教權力、沒收主教領地。1537年9月2日頒布經路德與布根哈根（Bugenhagen）審閱的拉丁文《教會條例》，同日按立包括西蘭監督帕拉迪烏斯（Peder Palladius）在內的首批七位路德宗監督。挪威也在此時失去獨立，在丹麥王權下改奉路德宗。"
+      },
+      "sources": [
+        1,
+        3,
+        14
+      ]
+    },
+    {
+      "year": "1550",
+      "from": 1550,
+      "tags": [
+        "bible"
+      ],
+      "title": {
+        "ko": "첫 덴마크어 완역 성경, 크리스티안 3세 성경",
+        "en": "Christian III's Bible, the first complete Danish Bible",
+        "zh-TW": "第一部丹麥文全本聖經《克里斯蒂安三世聖經》"
+      },
+      "text": {
+        "ko": "국왕의 명으로 페데르 팔라디우스가 감수한 첫 덴마크어 완역 성경이 1550년 코펜하겐에서 나왔다. 루터 성경 1545년판을 바탕으로 번역됐고, 1548년 국왕이 로스토크에서 불러온 인쇄업자 루트비히 디츠가 3,000부를 찍어 미리 신청한 교회들에 보냈으며, 독일 판화가 에르하르트 알트도르퍼의 목판화가 실렸다. 1529년 안트베르펜에서 덴마크어 신약을 펴낸 크리스티에른 페데르센이 이 번역에 얼마나 관여했는지는 분명하지 않다.",
+        "en": "The first complete Danish Bible, commissioned by the king and overseen by Peder Palladius, appeared in Copenhagen in 1550. It was translated from the 1545 edition of Luther's Bible, and the printer Ludwig Dietz, whom the king had called from Rostock in 1548, printed 3,000 copies for churches that had subscribed in advance, illustrated with woodcuts by the German artist Erhard Altdorfer. How much Christiern Pedersen, who had published a Danish New Testament in Antwerp in 1529, contributed to the translation is uncertain.",
+        "zh-TW": "由國王下令、帕拉迪烏斯監修的第一部丹麥文全本聖經於1550年在哥本哈根出版。它譯自1545年版路德聖經，由國王1548年從羅斯托克請來的印刷商迪茨（Ludwig Dietz）印製3,000部，分送預先訂購的教會，並附有德國版畫家阿爾特多弗（Erhard Altdorfer）的木刻插圖。1529年在安特衛普出版丹麥文新約的佩德森（Christiern Pedersen）參與了多少翻譯工作，至今仍不清楚。"
+      },
+      "sources": [
+        4,
+        5,
+        6
+      ],
+      "image": {
+        "file": "File:Bible of Christian III 1550.jpg",
+        "alt": {
+          "ko": "1550년 크리스티안 3세 성경의 표제면",
+          "en": "Title page of Christian III's Bible, 1550",
+          "zh-TW": "1550年《克里斯蒂安三世聖經》扉頁"
+        },
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Bible_of_Christian_III_1550.jpg/960px-Bible_of_Christian_III_1550.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Bible_of_Christian_III_1550.jpg",
+        "width": 640,
+        "height": 897,
+        "author": "Cover designed by Erhard Altdorfer (wood carving)",
+        "license": "Public domain"
+      }
+    },
+    {
+      "year": "1706",
+      "from": 1706,
+      "tags": [
+        "mission"
+      ],
+      "title": {
+        "ko": "트랑케바르 선교: 첫 루터교 해외 선교",
+        "en": "The Tranquebar mission, the first Lutheran mission abroad",
+        "zh-TW": "特蘭奎巴宣教：第一個路德宗海外宣教"
+      },
+      "text": {
+        "ko": "경건주의를 후원한 프레데리크 4세는 1705년 할레 출신의 바르톨로메우스 치겐발크와 하인리히 플뤼차우를 인도의 덴마크 무역 거점 트랑케바르에 보냈고, 두 사람은 1706년 도착했다. 이는 인도 개신교 선교의 시작이자 역사상 첫 루터교 선교로 꼽히며, 1707년 첫 개종자 5명이 세례를 받았다. 1714년에는 선교를 관할하는 선교 위원회(Missionskollegiet)가 세워졌고, 1845년 트랑케바르가 영국 동인도회사에 팔리면서 선교는 독일 라이프치히 선교회로 넘어갔다.",
+        "en": "Frederik IV, a patron of pietism, sent Bartholomäus Ziegenbalg and Heinrich Plütschau of Halle in 1705 to Tranquebar, the Danish trading post in India, where they arrived in 1706. It is counted as the start of Protestant mission in India and the first Lutheran mission in history; the first five converts were baptised in 1707. A Mission College (Missionskollegiet) was set up in 1714 to oversee the work, and when Tranquebar was sold to the British East India Company in 1845 the mission passed to the German Leipzig Mission.",
+        "zh-TW": "支持敬虔主義的腓特烈四世於1705年派遣來自哈勒的齊根巴格（Bartholomäus Ziegenbalg）與普呂肖（Heinrich Plütschau）前往丹麥在印度的貿易據點特蘭奎巴，兩人於1706年抵達。這被視為印度基督新教宣教的開端，也是史上第一個路德宗宣教；1707年首批五位歸信者受洗。1714年設立主管宣教的宣教委員會（Missionskollegiet）；1845年特蘭奎巴賣給英國東印度公司後，宣教工作轉交德國萊比錫宣教會。"
+      },
+      "sources": [
+        7,
+        8
+      ]
+    },
+    {
+      "year": "1721",
+      "from": 1721,
+      "tags": [
+        "mission"
+      ],
+      "title": {
+        "ko": "한스 에게데의 그린란드 선교",
+        "en": "Hans Egede's mission to Greenland",
+        "zh-TW": "埃格德的格陵蘭宣教"
+      },
+      "text": {
+        "ko": "덴마크-노르웨이의 목사 한스 에게데(1686–1758)는 1721년 7월 3일 그린란드에 도착해 선교를 시작했고, 1728년 지금의 누크 근처에 고트호프(Godthåb)를 세웠다. 그는 1736년 덴마크로 돌아갔지만 아들 포울이 선교를 이어 갔으며, 1733년부터는 헤른후트 형제단(모라비아 교회)도 그린란드에서 선교했다. 1905년 덴마크 의회는 그린란드를 더 이상 선교지로 보지 않는 교회·학교법을 만들었다.",
+        "en": "The Dano-Norwegian priest Hans Egede (1686–1758) landed in Greenland on 3 July 1721 to begin a mission, and in 1728 founded Godthåb near today's Nuuk. He returned to Denmark in 1736 while his son Poul carried on the work, and from 1733 the Herrnhut Brethren (Moravians) also ran a mission in Greenland. In 1905 the Danish parliament passed a church and school law under which Greenland was no longer treated as a mission field.",
+        "zh-TW": "丹麥－挪威牧師埃格德（Hans Egede，1686–1758）於1721年7月3日抵達格陵蘭開始宣教，1728年在今日努克附近建立戈特霍布（Godthåb）。他在1736年返回丹麥，由兒子保羅接續工作；1733年起，赫恩胡特弟兄會（摩拉維亞教會）也在格陵蘭宣教。1905年丹麥國會通過教會與學校法，格陵蘭從此不再被視為宣教區。"
+      },
+      "sources": [
+        9,
+        10,
+        8
+      ]
+    },
+    {
+      "year": "1730–1741",
+      "from": 1730,
+      "to": 1741,
+      "tags": [
+        "social",
+        "politics"
+      ],
+      "title": {
+        "ko": "국가 경건주의와 견진 제도",
+        "en": "State pietism and the introduction of confirmation",
+        "zh-TW": "國家敬虔主義與堅信禮的引入"
+      },
+      "text": {
+        "ko": "1730년 크리스티안 6세가 즉위하자 할레와 헤른후트 계열의 경건주의가 권력을 잡아 고위 성직이 모두 경건주의자로 채워졌다. 1736년 견진(입교) 제도가 도입됐고, 같은 해 에리크 폰토피단의 교리 해설서 '경건에 이르는 진리'가 나왔다. 한편 1741년 비밀집회법(Konventikelplakaten)은 평신도 모임을 교구 목사의 감독 아래 두었다.",
+        "en": "When Christian VI came to the throne in 1730, pietism in its Halle and Herrnhut forms came to power and all the high church offices were filled with pietists. Confirmation was introduced in 1736, the same year Erik Pontoppidan's catechism explanation 'Sandhed til Gudfrygtighed' (Truth unto Godliness) appeared. The Conventicle Placard of 1741, on the other hand, placed lay gatherings under the control of the parish priests.",
+        "zh-TW": "1730年克里斯蒂安六世即位，哈勒與赫恩胡特派敬虔主義掌權，高階神職全由敬虔主義者擔任。1736年引入堅信禮，同年龐托皮丹（Erik Pontoppidan）的教理解說《通往敬虔的真理》出版。另一方面，1741年的《秘密聚會條例》（Konventikelplakaten）把平信徒聚會置於堂區牧師的管控之下。"
+      },
+      "sources": [
+        8
+      ]
+    },
+    {
+      "year": "1825–1872",
+      "from": 1825,
+      "to": 1872,
+      "tags": [
+        "revival",
+        "social"
+      ],
+      "title": {
+        "ko": "그룬트비와 자유로운 국민교회",
+        "en": "Grundtvig and a free folk church",
+        "zh-TW": "葛隆維與自由的國民教會"
+      },
+      "text": {
+        "ko": "목사이자 시인인 N. F. S. 그룬트비(1783–1872)는 1825년 세례와 성찬을 교회의 중심으로 보는 '비할 데 없는 발견'을 내놓았고, 신학자 클라우센을 공격한 글 때문에 1837년 12월까지 검열을 받았다. 그는 평생 약 1,500편의 찬송을 썼고, 1844년부터 그의 생각을 따른 국민고등학교와 자유학교가 세워졌다. 그를 따른 그룬트비파는 국민교회 안에서 '밝은' 기독교를 내세우며 내지선교회와 함께 덴마크 교회의 큰 흐름이 됐다.",
+        "en": "The priest and poet N. F. S. Grundtvig (1783–1872) announced his 'matchless discovery' in 1825, placing baptism and communion at the centre of the church, and an attack on the theologian H. N. Clausen left him under censorship until December 1837. He wrote some 1,500 hymns, and from 1844 folk high schools and free schools inspired by his ideas were founded. His followers, the Grundtvigians, stood for a 'bright' Christianity within the national church and, with the Inner Mission, became one of its two main currents.",
+        "zh-TW": "牧師兼詩人葛隆維（N. F. S. Grundtvig，1783–1872）於1825年提出以洗禮和聖餐為教會中心的「無與倫比的發現」，又因撰文攻擊神學家克勞森（H. N. Clausen）而受審查直到1837年12月。他一生寫了約1,500首詩歌；1844年起，依他理念創辦的民眾高等學校和自由學校陸續成立。追隨他的葛隆維派在國民教會內主張「明朗」的基督教，與內地宣教會並列為丹麥教會的兩大潮流。"
+      },
+      "sources": [
+        11
+      ],
+      "image": {
+        "file": "File:Grundtvig.jpg",
+        "alt": {
+          "ko": "N. F. S. 그룬트비 (1872년, 아돌프 뢴보르 사진)",
+          "en": "N. F. S. Grundtvig, photographed by Adolph Lønborg in 1872",
+          "zh-TW": "葛隆維（1872年，倫博格攝）"
+        },
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Grundtvig.jpg/960px-Grundtvig.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Grundtvig.jpg",
+        "width": 640,
+        "height": 775,
+        "author": "Adolph Lønborg",
+        "license": "Public domain"
+      }
+    },
+    {
+      "year": "1839",
+      "from": 1839,
+      "tags": [
+        "founding",
+        "persecution"
+      ],
+      "title": {
+        "ko": "북유럽 첫 침례교회와 박해",
+        "en": "The first Baptist congregation in the Nordic countries",
+        "zh-TW": "北歐第一間浸信會與迫害"
+      },
+      "text": {
+        "ko": "1839년 코펜하겐에서 북유럽 최초의 침례교회가 세워졌다. 함부르크에서 '유럽 침례교의 아버지' J. G. 온켄에게 세례를 받은 율리우스 쾨브너가 덴마크의 각성 운동 모임과 연결된 것이 계기였다. 1849년 헌법이 종교의 자유를 보장하기 전까지 침례교인들은 법적 박해를 받았고, 자녀들은 부모의 항의에도 루터교회에서 유아세례를 받아야 했다.",
+        "en": "The first Baptist congregation in the Nordic countries was founded in Copenhagen in 1839, after Julius Köbner, baptised in Hamburg by J. G. Oncken, 'the father of European Baptists', made contact with Danish revival circles. Until the 1849 constitution granted religious freedom, Baptists faced legal persecution, and their children were baptised in the Lutheran church over their parents' protests.",
+        "zh-TW": "1839年，北歐第一間浸信會在哥本哈根成立，起因是在漢堡由「歐洲浸信會之父」翁肯（J. G. Oncken）施洗的科布納（Julius Köbner）與丹麥奮興團體建立聯繫。在1849年憲法保障宗教自由之前，浸信會信徒遭受法律迫害，其子女也不顧父母抗議，被帶到路德教會受洗。"
+      },
+      "sources": [
+        12
+      ]
+    },
+    {
+      "year": "1849",
+      "from": 1849,
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "1849년 헌법: 국민교회와 종교의 자유",
+        "en": "The 1849 constitution: the Folkekirke and religious freedom",
+        "zh-TW": "1849年憲法：國民教會與宗教自由"
+      },
+      "text": {
+        "ko": "1849년 6월 헌법은 종교의 자유를 보장하면서 '국민교회(folkekirke)'라는 말을 썼고, 복음주의 루터교회를 국가가 지원하는 국민교회로 정했다. 이 조항은 지금 헌법 제4조('복음주의 루터교회는 덴마크 국민교회이며 국가가 이를 지원한다')로 이어진다. 헌법은 교회의 조직을 따로 법으로 정하겠다고 약속했지만(제66조), 1853년부터 2014년까지 여러 차례 시도에도 그런 교회 헌법은 만들어지지 않았다.",
+        "en": "The June Constitution of 1849 established religious freedom and used the term 'folkekirke', making the Evangelical Lutheran Church a folk church supported by the state. The provision survives as §4 of today's constitution: 'The Evangelical Lutheran Church is the Danish folk church and is supported as such by the state.' The constitution promised a law setting out the church's own constitution (§66), but despite attempts between 1853 and 2014 none was ever passed.",
+        "zh-TW": "1849年6月憲法保障宗教自由，並使用「國民教會」（folkekirke）一詞，把福音派路德教會定為受國家支持的國民教會。這一條款延續為現行憲法第4條：「福音派路德教會是丹麥國民教會，並以此身分受國家支持。」憲法承諾另以法律規定教會體制（第66條），但從1853年到2014年雖多次嘗試，始終未能立法。"
+      },
+      "sources": [
+        13,
+        14
+      ]
+    },
+    {
+      "year": "1854–1855",
+      "from": 1854,
+      "to": 1855,
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "키르케고르의 국가교회 비판",
+        "en": "Kierkegaard's attack on the established church",
+        "zh-TW": "齊克果對國家教會的批判"
+      },
+      "text": {
+        "ko": "1854년 2월 마르텐센 교수가 세상을 떠난 셸란 감독 뮌스테르를 '진리의 증인'이라 부르자, 철학자 쇠렌 키르케고르는 신문 기고와 직접 펴낸 소책자 '순간(Øieblikket)' 9호를 통해 교회와 세속화된 성직자를 공격했다. 그는 이 논쟁 중이던 1855년 11월 11일 세상을 떠났다.",
+        "en": "When Professor H. Martensen called the late Bishop J. P. Mynster of Zealand a 'witness to the truth' in February 1854, the philosopher Søren Kierkegaard attacked the church and its worldly clergy in newspaper articles and in nine issues of his own broadsheet, Øieblikket (The Moment). He died in the midst of the campaign on 11 November 1855.",
+        "zh-TW": "1854年2月，馬滕森（H. Martensen）教授稱已故西蘭主教明斯特（J. P. Mynster）為「真理的見證人」，哲學家齊克果（Søren Kierkegaard）隨即透過報刊文章和自辦的九期小報《瞬間》（Øieblikket）抨擊教會和世俗化的神職人員。他在這場論戰期間於1855年11月11日去世。"
+      },
+      "sources": [
+        15
+      ]
+    },
+    {
+      "year": "1855–1868",
+      "from": 1855,
+      "to": 1868,
+      "tags": [
+        "politics",
+        "founding"
+      ],
+      "title": {
+        "ko": "교구 선택의 자유와 선택 회중",
+        "en": "Freedom to choose a parish and elective congregations",
+        "zh-TW": "選擇堂區的自由與選擇會眾"
+      },
+      "text": {
+        "ko": "그룬트비가 주장한 교회 안의 자유가 법으로 이어졌다. 1855년 교인들은 자기 교구 밖의 목사를 택할 수 있게 됐고(교구 구속 해제), 1868년 선택 회중법은 20가구가 모이면 국민교회 안에서 스스로 목사를 부르는 회중을 만들 수 있게 했다(1972년 50명으로 변경). 1903년에는 교구 위원회법이 만들어져 선출된 교구 위원회가 지역 교회를 맡게 됐다.",
+        "en": "The freedoms Grundtvig had argued for within the church became law. From 1855 church members could choose a priest outside their own parish (the lifting of the parish bond), and the Elective Congregations Act of 1868 let 20 families form their own congregation within the folk church and call their own priest (changed to 50 persons in 1972). A Parish Council Act followed in 1903, giving elected parish councils charge of local church affairs.",
+        "zh-TW": "葛隆維主張的教會內自由陸續入法。1855年起，會友可以選擇自己堂區以外的牧師（解除堂區束縛）；1868年的《選擇會眾法》允許20個家庭在國民教會內組成自己的會眾、自聘牧師（1972年改為50人）。1903年通過《堂區議會法》，由選舉產生的堂區議會負責地方教會事務。"
+      },
+      "sources": [
+        13,
+        11,
+        14
+      ]
+    },
+    {
+      "year": "1861",
+      "from": 1861,
+      "tags": [
+        "revival"
+      ],
+      "title": {
+        "ko": "내지선교회의 전국 조직",
+        "en": "The Inner Mission becomes a national movement",
+        "zh-TW": "內地宣教會成為全國運動"
+      },
+      "text": {
+        "ko": "1853년 셸란의 스텐릴레에서 평신도들이 만든 내지선교회는 1861년 '덴마크 내지선교 교회협회(KFIMD)'로 재조직되며 전국으로 퍼졌다. 목사 빌헬름 베크가 사실상 지도자가 됐고, 순회 설교자는 1870년 35명에서 1900년 무렵 약 147명으로, 선교회관은 1880년 10곳에서 1900년 399곳으로 늘었다. 내지선교회는 국민교회 안에 머물렀으며 지금도 중·서부 윌란, 남윌란, 보른홀름에서 가장 강하다.",
+        "en": "Founded by lay people at Stenlille on Zealand in 1853, the Inner Mission was reorganised in 1861 as the Church Association for the Inner Mission in Denmark (KFIMD) and spread across the country. The priest Vilhelm Beck became its de facto leader; its travelling preachers grew from 35 in 1870 to about 147 around 1900, and its mission houses from 10 in 1880 to 399 in 1900. The movement stayed inside the national church and is still strongest in mid- and west Jutland, South Jutland and Bornholm.",
+        "zh-TW": "1853年由平信徒在西蘭島斯滕利勒（Stenlille）創立的內地宣教會，於1861年改組為「丹麥內地宣教教會協會」（KFIMD）並擴展到全國。牧師貝克（Vilhelm Beck）成為實際領袖；巡迴傳道人從1870年的35人增至1900年前後約147人，宣教會所從1880年的10處增至1900年的399處。該運動始終留在國民教會內，至今在日德蘭中西部、南日德蘭和博恩霍爾姆島最為興盛。"
+      },
+      "sources": [
+        16
+      ]
+    },
+    {
+      "year": "1948",
+      "from": 1948,
+      "tags": [
+        "social",
+        "politics"
+      ],
+      "title": {
+        "ko": "첫 여성 목사 안수",
+        "en": "The first women priests are ordained",
+        "zh-TW": "首批女牧師按立"
+      },
+      "text": {
+        "ko": "1947년 의회가 성직 임용법의 '남성'을 '사람'으로 고치자, 1948년 4월 28일 오덴세 대성당에서 요한네 안데르센, 루트 페르메렌, 에디트 브렌네케 페테르센이 덴마크 첫 여성 목사로 안수를 받았다. 주교 7명 가운데 안수를 맡겠다고 한 사람은 한스 욀고르 주교뿐이었고, 많은 목사가 이 법에 반대했다. 1995년 리세로테 레벨이 첫 여성 주교로 선출됐고, 오늘날 국민교회 목사의 다수는 여성이다.",
+        "en": "After parliament changed 'men' to 'persons' in the law on access to church posts in 1947, Johanne Andersen, Ruth Vermehren and Edith Brenneche Petersen were ordained as Denmark's first women priests in Odense Cathedral on 28 April 1948. Bishop Hans Øllgaard was the only one of the seven bishops willing to ordain them, and many priests protested the law. Lise-Lotte Rebel was elected the first woman bishop in 1995, and most priests in the national church today are women.",
+        "zh-TW": "1947年國會把神職任用法中的「男性」改為「人」後，安德森（Johanne Andersen）、費梅倫（Ruth Vermehren）和布倫內克·彼得森（Edith Brenneche Petersen）於1948年4月28日在歐登塞主教座堂受按立，成為丹麥首批女牧師。七位主教中只有厄爾高（Hans Øllgaard）願意主持按立，許多牧師反對這項法律。1995年雷貝爾（Lise-Lotte Rebel）當選首位女主教；今天國民教會的牧師多數是女性。"
+      },
+      "sources": [
+        17,
+        13
+      ]
+    },
+    {
+      "year": "2007–2010",
+      "from": 2007,
+      "to": 2010,
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "페로 제도와 그린란드 교회의 자치",
+        "en": "Self-governing churches in the Faroes and Greenland",
+        "zh-TW": "法羅群島與格陵蘭教會自治"
+      },
+      "text": {
+        "ko": "1990년 덴마크 국민교회의 독자 교구가 된 페로 제도 교회는 2007년 7월 29일 덴마크 교회에서 완전히 독립했다. 그린란드는 1979년 자치정부가 들어서자 교회를 가장 먼저 넘겨받았고 1993년 독자 교구가 됐으며, 2010년 교회법으로 그린란드 교회는 왕국 국민교회의 일부로 남으면서 자치정부 아래에 놓였다. 그린란드 교회는 교회세 없이 자치정부 예산으로 운영되며 인구의 약 95%가 교인이다.",
+        "en": "The Faroese church, a separate diocese of the Church of Denmark from 1990, became fully independent on 29 July 2007. Greenland took over its church first of all when home rule began in 1979, became its own diocese in 1993, and under a 2010 church law the Greenlandic church came under the Self-Government while remaining part of the realm's folk church. It is funded from the Self-Government budget with no church tax, and about 95% of Greenlanders are members.",
+        "zh-TW": "法羅群島教會自1990年起是丹麥國民教會的獨立教區，2007年7月29日完全脫離丹麥教會獨立。格陵蘭在1979年實施地方自治時最先接管教會，1993年成為獨立教區；依2010年的教會法，格陵蘭教會在仍屬王國國民教會的前提下歸自治政府管轄。格陵蘭教會不收教會稅，由自治政府預算支應，約95%的居民是會友。"
+      },
+      "sources": [
+        18,
+        10
+      ]
+    },
+    {
+      "year": "2012",
+      "from": 2012,
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "동성 부부의 교회 결혼식 허용",
+        "en": "Church weddings for same-sex couples",
+        "zh-TW": "允許同性伴侶在教會結婚"
+      },
+      "text": {
+        "ko": "1989년 세계 처음으로 동성 등록 동반자 제도를 만든 덴마크는 2012년 6월 15일 성별 중립 혼인법을 시행하면서 국민교회 예배당에서 동성 부부의 결혼식을 올릴 수 있게 했다. 개별 목사는 주례를 거부할 수 있지만, 이 경우 해당 교회 건물에서 다른 목사가 결혼식을 맡도록 해야 한다.",
+        "en": "Denmark, which in 1989 became the first country to create registered partnerships, brought in a gender-neutral marriage law on 15 June 2012 that allowed same-sex couples to marry in Church of Denmark churches. Individual priests may refuse to officiate, but arrangements must then be made for another priest to do so in that church building.",
+        "zh-TW": "丹麥在1989年成為全球第一個設立同性註冊伴侶制度的國家，2012年6月15日施行性別中立的婚姻法，允許同性伴侶在國民教會的禮拜堂結婚。個別牧師可以拒絕主持，但須安排其他牧師在該教堂主持婚禮。"
+      },
+      "sources": [
+        19
+      ]
+    }
+  ],
+  "issues": [
+    {
+      "asOf": "2026",
+      "tags": [
+        "statistics"
+      ],
+      "title": {
+        "ko": "국민교회 교인, 인구의 약 70%",
+        "en": "Folkekirke members: about 70% of the population",
+        "zh-TW": "國民教會會友約占人口七成"
+      },
+      "text": {
+        "ko": "덴마크 통계청에 따르면 2026년 1월 1일 국민교회 교인은 421만 7,476명, 비교인은 180만 8,127명으로 교인 비율은 약 70.0%였다. 2007년 1월의 449만 9,343명(약 82.6%)에서 교인 수와 비율 모두 꾸준히 줄었고, 2026년 10월 1일에는 420만 5,884명(약 69.6%)이었다. 세계교회협의회(WCC) 회원 교회 소개 페이지에는 아직 인구의 약 85%, 450만 명이라는 예전 수치가 실려 있다.",
+        "en": "According to Statistics Denmark, on 1 January 2026 the Folkekirke had 4,217,476 members and 1,808,127 people were not members, a membership share of about 70.0%. Both the number and the share have fallen steadily from 4,499,343 (about 82.6%) in January 2007, and on 1 October 2026 it stood at 4,205,884 (about 69.6%). The World Council of Churches' member-church page still gives an older figure of about 85% of the population, or 4.5 million.",
+        "zh-TW": "根據丹麥統計局，2026年1月1日國民教會會友為421萬7,476人，非會友為180萬8,127人，會友比例約70.0%。與2007年1月的449萬9,343人（約82.6%）相比，人數和比例都持續下降；2026年10月1日則為420萬5,884人（約69.6%）。世界基督教協進會（WCC）的成員教會頁面仍列出約占人口85%、450萬人的舊數字。"
+      },
+      "sources": [
+        20,
+        14
+      ]
+    },
+    {
+      "asOf": "2016",
+      "tags": [
+        "politics",
+        "statistics"
+      ],
+      "title": {
+        "ko": "교회세와 국민교회의 구조",
+        "en": "Church tax and the structure of the Folkekirke",
+        "zh-TW": "教會稅與國民教會的結構"
+      },
+      "text": {
+        "ko": "국민교회는 교회부 장관을 최고 행정 책임자로 두며, 덴마크 본토와 그린란드에 11개 교구(stift), 2,201개 지역 교구, 약 2,000명의 목사가 있다(2016년). 연간 수입과 지출은 약 77억 크로네이고 그중 약 77%가 교인이 내는 교회세에서 나온다(2013년). 교회세율은 평균 0.8%로 지역에 따라 0.4~1.5%다.",
+        "en": "The Folkekirke has the minister for ecclesiastical affairs as its highest administrative authority, and counts 11 dioceses (stifter) in Denmark and Greenland, 2,201 parishes and about 2,000 priests (2016). Its annual income and spending are about DKK 7.7 billion, some 77% of it from the church tax paid by members (2013). The church tax averages 0.8% and ranges locally from 0.4% to 1.5%.",
+        "zh-TW": "國民教會以教會事務部長為最高行政主管，在丹麥本土與格陵蘭共有11個教區（stift）、2,201個堂區和約2,000位牧師（2016年）。年收支約77億丹麥克朗，其中約77%來自會友繳納的教會稅（2013年）。教會稅率平均0.8%，各地介於0.4%至1.5%之間。"
+      },
+      "sources": [
+        13,
+        14
+      ]
+    },
+    {
+      "asOf": "2024",
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "대기도일(Store Bededag) 공휴일 폐지",
+        "en": "Great Prayer Day abolished as a public holiday",
+        "zh-TW": "廢除大祈禱日公共假日"
+      },
+      "text": {
+        "ko": "1686년 셸란 감독 한스 바게르의 제안으로 생긴 교회 축일 '대기도일'은 2023년 2월 28일 의회 표결(찬성 95, 반대 68)로 공휴일에서 빠졌고, 2024년 1월 1일부터 시행됐다. 정부는 러시아의 우크라이나 침공 뒤 늘어난 국방비 마련을 이유로 들었다. 주교들은 공동 성명에서 교회부 장관이 이를 왕령으로도 폐지할 수 있다고 한 발언이 국민교회 제도를 깨뜨리는 것이라고 비판했다.",
+        "en": "Great Prayer Day (Store Bededag), a church holiday created in 1686 on the initiative of Bishop Hans Bagger of Zealand, was removed as a public holiday by a parliamentary vote of 95 to 68 on 28 February 2023, with effect from 1 January 2024. The government cited the need for extra defence funding after Russia's invasion of Ukraine. In a joint statement the bishops criticised the church minister's remark that the holiday could be abolished by royal resolution, calling it a breach of the folk church arrangement.",
+        "zh-TW": "大祈禱日（Store Bededag）是1686年因西蘭主教巴格（Hans Bagger）提議而設立的教會節日，2023年2月28日國會以95票對68票通過取消其公共假日地位，2024年1月1日起生效。政府以俄羅斯入侵烏克蘭後需要增加國防經費為由。主教們發表聯合聲明，批評教會事務部長稱可用王室決議廢除假日的說法，認為這破壞了國民教會體制。"
+      },
+      "sources": [
+        21
+      ]
+    },
+    {
+      "asOf": "2026",
+      "tags": [
+        "split_union",
+        "statistics"
+      ],
+      "title": {
+        "ko": "자유교회와 덴마크 교회협의회",
+        "en": "Free churches and the National Council of Churches",
+        "zh-TW": "自由教會與丹麥基督教協會"
+      },
+      "text": {
+        "ko": "국민교회 밖의 개신교회는 규모가 작다. 예를 들어 덴마크 침례교회 교인은 2011년 약 5,300명이었다. 2004년 두 협의체가 합쳐 만들어진 덴마크 교회협의회(Danske Kirkers Råd)에는 2026년 현재 국민교회 교구들과 함께 교회 17곳과 참관 교회 1곳, 교회 단체 32곳이 속해 있다.",
+        "en": "Protestant churches outside the Folkekirke are small: the Baptist Church in Denmark, for example, had about 5,300 members in 2011. The National Council of Churches in Denmark (Danske Kirkers Råd), formed in 2004 by the merger of two earlier bodies, has as of 2026 17 member churches and one observer, alongside dioceses of the national church and 32 other church organisations.",
+        "zh-TW": "國民教會以外的基督新教教會規模都不大，例如丹麥浸信會在2011年約有5,300名會友。2004年由兩個機構合併成立的丹麥基督教協會（Danske Kirkers Råd），截至2026年除國民教會各教區外，還有17個成員教會、1個觀察員教會和32個教會團體。"
+      },
+      "sources": [
+        12,
+        22
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "Reformationen i Danmark",
+      "publisher": "Lex.dk (Den Store Danske)",
+      "url": "https://lex.dk/Reformationen_i_Danmark",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 2,
+      "title": "Hans Tausen",
+      "publisher": "Lex.dk (Den Store Danske)",
+      "url": "https://lex.dk/Hans_Tausen",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 3,
+      "title": "Christian 3.",
+      "publisher": "Lex.dk (Den Store Danske)",
+      "url": "https://lex.dk/Christian_3.",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 4,
+      "title": "Ludwig Dietz",
+      "publisher": "Lex.dk (Den Store Danske)",
+      "url": "https://lex.dk/Ludwig_Dietz",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 5,
+      "title": "Christiern Pedersen",
+      "publisher": "Lex.dk (Den Store Danske)",
+      "url": "https://lex.dk/Christiern_Pedersen",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 6,
+      "title": "Peder Palladius",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Peder_Palladius",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 7,
+      "title": "Den lutherske mission i Tranquebar 1705-1845",
+      "publisher": "Lex.dk (Den Store Danske)",
+      "url": "https://lex.dk/Den_lutherske_mission_i_Tranquebar_1705-1845",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 8,
+      "title": "pietisme",
+      "publisher": "Lex.dk (Den Store Danske)",
+      "url": "https://lex.dk/pietisme",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 9,
+      "title": "Hans Egede",
+      "publisher": "Lex.dk (Den Store Danske)",
+      "url": "https://lex.dk/Hans_Egede",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 10,
+      "title": "Den grønlandske kirke",
+      "publisher": "Lex.dk (Den Store Danske)",
+      "url": "https://lex.dk/Den_gr%C3%B8nlandske_kirke",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 11,
+      "title": "N.F.S. Grundtvig",
+      "publisher": "Lex.dk (Den Store Danske)",
+      "url": "https://lex.dk/N.F.S._Grundtvig",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 12,
+      "title": "baptisme",
+      "publisher": "Lex.dk (Den Store Danske)",
+      "url": "https://lex.dk/baptisme",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 13,
+      "title": "folkekirken",
+      "publisher": "Lex.dk (Den Store Danske)",
+      "url": "https://lex.dk/folkekirken",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 14,
+      "title": "Evangelical Lutheran Church in Denmark",
+      "publisher": "World Council of Churches",
+      "url": "https://www.oikoumene.org/member-churches/evangelical-lutheran-church-in-denmark",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 15,
+      "title": "Søren Kierkegaard",
+      "publisher": "Lex.dk (Den Store Danske)",
+      "url": "https://lex.dk/S%C3%B8ren_Kierkegaard",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 16,
+      "title": "Indre Mission",
+      "publisher": "Lex.dk (Den Store Danske)",
+      "url": "https://lex.dk/Indre_Mission",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 17,
+      "title": "The struggle for female priests",
+      "publisher": "Royal Danish Library (Det Kgl. Bibliotek)",
+      "url": "https://kb.dk/en/inspiration/womens-struggle-citizenship/struggle-female-priests",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 18,
+      "title": "Church of the Faroe Islands",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Church_of_the_Faroe_Islands",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 19,
+      "title": "Same-sex marriage in Denmark",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Same-sex_marriage_in_Denmark",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 20,
+      "title": "KM1: Befolkningen den 1. i kvartalet efter sogn, folkekirkemedlemskab og tid",
+      "publisher": "Danmarks Statistik (Statistikbanken)",
+      "url": "https://www.statistikbanken.dk/KM1",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 21,
+      "title": "store bededag",
+      "publisher": "Lex.dk (Den Store Danske)",
+      "url": "https://lex.dk/store_bededag",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 22,
+      "title": "Danske Kirkers Råd",
+      "publisher": "Lex.dk (Den Store Danske)",
+      "url": "https://lex.dk/Danske_Kirkers_R%C3%A5d",
+      "accessed": "2026-12-08"
+    }
+  ]
+}

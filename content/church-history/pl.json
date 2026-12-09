@@ -1,0 +1,592 @@
+{
+  "country": "pl",
+  "status": "published",
+  "updated": "2026-12-08",
+  "firstYear": 1525,
+  "title": {
+    "ko": "폴란드 개신교 역사",
+    "en": "History of Protestantism in Poland",
+    "zh-TW": "波蘭基督新教歷史"
+  },
+  "summary": {
+    "ko": "16세기 왕령 프로이센의 루터교와 귀족층의 칼뱅주의, 1573년 바르샤바 연맹의 종교 관용에서 반종교개혁, 치에신 실롱스크의 루터교, 부르셰 주교의 순교와 오늘날 인구 0.3% 안팎의 소수 교회까지 폴란드 개신교의 흐름을 정리했습니다.",
+    "en": "Polish Protestant history: Lutheran towns in Royal Prussia and Calvinist nobles, the 1573 Warsaw Confederation, the Counter-Reformation, Lutheran Cieszyn Silesia, Bishop Bursche's death in Nazi custody, and today's small minority.",
+    "zh-TW": "從16世紀王室普魯士的路德宗與貴族間的喀爾文主義、1573年華沙聯盟的宗教寬容，到反宗教改革、切申西里西亞的路德宗、布爾謝主教的殉難，以及今日約占人口0.3%的少數教會，整理波蘭基督新教的發展。"
+  },
+  "overview": {
+    "ko": [
+      "폴란드의 종교개혁은 1520년대 그단스크 같은 왕령 프로이센의 독일어권 도시들에서 루터교로 시작됐다. 지그문트 1세는 처음에 루터의 가르침을 금지하고 1525년 그단스크의 봉기를 진압했지만, 같은 해 폴란드 왕의 봉신이 된 프로이센 공국은 루터교 국가가 됐다. 16세기 중엽에는 소폴란드와 리투아니아의 귀족과 대귀족 사이에 칼뱅주의가 퍼졌고, 1563년 브레스트 성경과 1570년 산도미에시 협약, 1573년 모든 종파의 평화를 약속한 바르샤바 연맹이 나왔다.",
+      "17세기부터 예수회가 이끈 반종교개혁이 힘을 얻으면서 개신교는 점차 밀려났다. 1658년 반삼위일체파인 폴란드 형제단이 추방됐고, 18세기 초에는 개신교인이 의회 의원이 될 수 없게 됐으며, 1724년 토룬 사건으로 루터교 시장이 처형됐다. 반면 합스부르크령이던 치에신 실롱스크에서는 1709년 '은혜의 교회'인 예수교회가 세워졌고, 이 지역은 오늘날까지 폴란드 루터교의 중심지로 남아 있다.",
+      "1918년 독립 뒤 아우크스부르크 신앙고백 복음주의교회(루터교회)가 가장 큰 개신교회가 됐고, 율리우시 부르셰 주교가 이끌었다. 제2차 세계대전 중 부르셰를 비롯한 많은 목회자가 나치 독일에 체포되어 목숨을 잃었고, 전후에는 독일계 신자들이 떠나면서 교회가 크게 줄었다. 공산 정권 시기에는 오순절 계열 교회들이 연합복음교회로 묶였다가 1988년 오순절교회로 독립했다. 2021년 인구총조사에서 개신교와 그 전통에 속한다고 답한 사람은 약 12만 6천 명(인구의 0.33%)이었다."
+    ],
+    "en": [
+      "The Reformation reached Poland in the 1520s as Lutheranism in the German-speaking towns of Royal Prussia such as Gdańsk. Sigismund I banned Luther's teaching and put down a rising in Gdańsk in 1525, yet that same year the Duchy of Prussia, now a fief of the Polish king, became a Lutheran state. In the mid-sixteenth century Calvinism spread among the nobles and magnates of Lesser Poland and Lithuania, producing the Brest Bible of 1563, the Consensus of Sandomierz of 1570 and, in 1573, the Warsaw Confederation, which promised peace among all denominations.",
+      "From the seventeenth century the Jesuit-led Counter-Reformation gradually pushed Protestantism back. The non-trinitarian Polish Brethren were expelled in 1658, Protestants were barred from sitting in the Sejm in the early eighteenth century, and in 1724 the Lutheran mayor of Toruń was executed after a riot. In Habsburg-ruled Cieszyn Silesia, by contrast, the Jesus Church was built from 1709 as one of the 'churches of grace', and the region remains the heartland of Polish Lutheranism.",
+      "After independence in 1918 the Evangelical Church of the Augsburg Confession (the Lutheran church) was the largest Protestant body, led by Bishop Juliusz Bursche. During the Second World War Bursche and many pastors were arrested by Nazi Germany and died, and after the war the departure of ethnic German members shrank the church sharply. Under communism the Pentecostal groups were held inside the United Evangelical Church until they became independent as the Pentecostal Church in 1988. In the 2021 census about 126,000 people (0.33% of the population) declared a Protestant or Protestant-tradition affiliation."
+    ],
+    "zh-TW": [
+      "宗教改革在1520年代以路德宗的形式傳入波蘭，起點是格但斯克等王室普魯士的德語城市。齊格蒙特一世起初禁止路德的教導，並在1525年鎮壓格但斯克的動亂；但同一年成為波蘭國王藩屬的普魯士公國改信路德宗。16世紀中葉，喀爾文主義在小波蘭與立陶宛的貴族和大貴族之間傳開，催生了1563年的布列斯特聖經、1570年的桑多梅日協議，以及1573年承諾各宗派和平共處的華沙聯盟。",
+      "17世紀起，由耶穌會主導的反宗教改革逐漸壓縮了基督新教的空間。否認三位一體的波蘭弟兄會在1658年被驅逐，18世紀初基督新教徒不得擔任議會議員，1724年托倫騷亂後路德宗市長遭處決。相對地，在哈布斯堡統治下的切申西里西亞，耶穌教堂自1709年作為「恩典教堂」興建，這個地區至今仍是波蘭路德宗的重鎮。",
+      "1918年獨立後，奧格斯堡信條福音教會（路德宗教會）成為最大的基督新教教會，由尤利烏什·布爾謝主教領導。第二次世界大戰期間，布爾謝和許多牧師遭納粹德國逮捕並喪命；戰後德裔信徒離去，教會大幅縮小。共產政權時期，五旬節派團體被併入聯合福音教會，直到1988年才以五旬節教會之名獨立。2021年人口普查中，表明屬於基督新教及其傳統的約有12萬6千人（占人口0.33%）。"
+    ]
+  },
+  "events": [
+    {
+      "year": "1525",
+      "from": 1525,
+      "tags": [
+        "reformation",
+        "politics"
+      ],
+      "title": {
+        "ko": "왕령 프로이센의 루터교와 프로이센 공국",
+        "en": "Lutheranism in Royal Prussia and the Duchy of Prussia",
+        "zh-TW": "王室普魯士的路德宗與普魯士公國"
+      },
+      "text": {
+        "ko": "지그문트 1세는 1520년 첫 칙령으로 루터의 가르침을 금지했고, 1525년 그단스크에서 일어난 루터교 민중 봉기를 1526년 군대를 이끌고 가서 진압했다. 그러나 같은 1525년 튜턴 기사단령이 폴란드 왕의 봉신인 루터교 국가 프로이센 공국으로 바뀌었고, 왕령 프로이센의 도시들은 지그문트 2세 아우구스트 아래에서 1559년까지 루터교 예배를 보장받았다.",
+        "en": "Sigismund I banned Luther's teaching in a first edict in 1520 and, in 1526, came with an army to put down the Lutheran popular rising that had broken out in Gdańsk in 1525. In that same year of 1525, however, the Teutonic Order's state was turned into the Lutheran Duchy of Prussia under the Polish king, and by 1559 the towns of Royal Prussia had Lutheran worship guaranteed under Sigismund II Augustus.",
+        "zh-TW": "齊格蒙特一世在1520年以第一道敕令禁止路德的教導，並於1526年率軍鎮壓1525年在格但斯克爆發的路德宗民眾起事。然而同在1525年，條頓騎士團國改為向波蘭國王稱臣的路德宗普魯士公國；到1559年，王室普魯士各城市在齊格蒙特二世·奧古斯特治下獲得了路德宗禮拜的保障。"
+      },
+      "sources": [
+        1,
+        2
+      ]
+    },
+    {
+      "year": "1550–1556",
+      "from": 1550,
+      "to": 1556,
+      "tags": [
+        "reformation",
+        "founding"
+      ],
+      "title": {
+        "ko": "귀족층에 퍼진 칼뱅주의와 얀 와스키",
+        "en": "Calvinism among the nobility and Jan Łaski",
+        "zh-TW": "貴族間傳開的喀爾文主義與揚·瓦斯基"
+      },
+      "text": {
+        "ko": "16세기 중엽 칼뱅주의는 특히 소폴란드와 리투아니아의 귀족과 대귀족 사이에 널리 퍼졌다. 1550년 핀추프에서 첫 칼뱅파 예배가 드려졌고, 1552년 리투아니아에도 전해졌다. 1556년 귀국한 얀 와스키(요하네스 아 라스코)는 폴란드 개혁교회를 조직하며 하나의 폴란드 국민교회를 세우려 했다.",
+        "en": "In the mid-sixteenth century Calvinism won wide support among the nobles and magnates, above all in Lesser Poland and Lithuania. The first Calvinist service was held at Pińczów in 1550 and the movement reached Lithuania in 1552. Jan Łaski (John a Lasco), who returned to Poland in 1556, organised the Polish Reformed church and worked for a single Polish national church.",
+        "zh-TW": "16世紀中葉，喀爾文主義在貴族和大貴族之間廣為流傳，尤其是在小波蘭和立陶宛。1550年在平丘夫舉行了第一場喀爾文派禮拜，1552年傳入立陶宛。1556年返國的揚·瓦斯基（約翰·拉斯科）組織了波蘭改革宗教會，並致力於建立統一的波蘭國家教會。"
+      },
+      "sources": [
+        1,
+        2
+      ]
+    },
+    {
+      "year": "1563",
+      "from": 1563,
+      "tags": [
+        "bible"
+      ],
+      "title": {
+        "ko": "브레스트 성경",
+        "en": "The Brest Bible",
+        "zh-TW": "布列斯트聖經"
+      },
+      "text": {
+        "ko": "1563년 브레스트에서 개신교 최초의 폴란드어 완역 성경인 브레스트 성경이 나왔다. 1559년과 1560년 핀추프 칼뱅파 대회가 정한 학자들이 6년 동안 번역했고, 리투아니아의 대귀족 미코와이 라지비우 '흑공'이 비용을 댔다. 가톨릭으로 개종한 그의 아들은 사들인 책을 빌뉴스 시장에서 불태웠지만 일부가 남았다.",
+        "en": "In 1563 the Brest Bible, the first complete Protestant translation of the Bible into Polish, was printed in Brest. Scholars chosen by the Calvinist synods of Pińczów in 1559 and 1560 worked on it for six years, and the Lithuanian magnate Mikołaj Radziwiłł 'the Black' paid for it. His son, who had become a Catholic, bought up copies and burned them in the market in Vilnius, but some survived.",
+        "zh-TW": "1563年，第一部完整的基督新教波蘭文聖經「布列斯特聖經」在布列斯特印行。譯者由1559年和1560年平丘夫喀爾文派會議選定，歷時六年完成，費用由立陶宛大貴族「黑公」米科瓦伊·拉濟維烏承擔。改信天主教的兒子收購並在維爾紐斯市場焚燒此書，但仍有部分存留。"
+      },
+      "sources": [
+        3,
+        4
+      ],
+      "image": {
+        "file": "File:Brest Bible - title page (67678265).jpg",
+        "alt": {
+          "ko": "1563년 브레스트 성경의 속표지",
+          "en": "Title page of the Brest Bible, 1563",
+          "zh-TW": "1563年布列斯特聖經的扉頁"
+        },
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Brest_Bible_-_title_page_%2867678265%29.jpg/960px-Brest_Bible_-_title_page_%2867678265%29.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Brest_Bible_-_title_page_(67678265).jpg",
+        "width": 640,
+        "height": 976,
+        "author": "Unknown author",
+        "license": "Public domain"
+      }
+    },
+    {
+      "year": "1565–1570",
+      "from": 1565,
+      "to": 1570,
+      "tags": [
+        "split_union"
+      ],
+      "title": {
+        "ko": "폴란드 형제단의 분리와 산도미에시 협약",
+        "en": "The Polish Brethren split and the Consensus of Sandomierz",
+        "zh-TW": "波蘭弟兄會分裂與桑多梅日協議"
+      },
+      "text": {
+        "ko": "1565년 삼위일체를 부정하는 무리가 칼뱅파 교회와 갈라져 '소교회', 곧 폴란드 형제단(아리우스파)을 세웠다(이 책의 분류상 개신교에는 넣지 않는다). 1570년 루터교, 칼뱅파, 보헤미아 형제단은 산도미에시 협약을 맺어 서로를 인정하고 반종교개혁에 함께 맞서기로 했으며, 폴란드 형제단은 여기서 빠졌다.",
+        "en": "In 1565 a non-trinitarian faction broke with the Calvinist church and formed the 'Minor Church', the Polish Brethren or Arians (not counted as Protestant here). In 1570 the Lutherans, the Calvinists and the Bohemian Brethren agreed the Consensus of Sandomierz, recognising one another and standing together against the Counter-Reformation; the Polish Brethren were left out.",
+        "zh-TW": "1565年，否認三位一體的一派與喀爾文派教會分裂，組成「小教會」，即波蘭弟兄會（阿里烏派，此處不列入基督新教）。1570年，路德宗、喀爾文派與波希米亞弟兄會簽訂桑多梅日協議，彼此承認並共同對抗反宗教改革，波蘭弟兄會則被排除在外。"
+      },
+      "sources": [
+        7,
+        1,
+        2
+      ]
+    },
+    {
+      "year": "1573",
+      "from": 1573,
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "바르샤바 연맹과 종교 관용",
+        "en": "The Warsaw Confederation and religious toleration",
+        "zh-TW": "華沙聯盟與宗教寬容"
+      },
+      "text": {
+        "ko": "1573년 1월 28일 바르샤바의 소집 의회는 '종파가 다른 이들 사이의 영구한 평화'를 약속하는 바르샤바 연맹을 채택했다. 주로 귀족에게 적용됐지만, 종교전쟁이 잦던 시대에 개신교인에게 가톨릭과 같은 보호를 보장한 유럽의 이른 사례로 꼽히며, 2003년 유네스코 세계기록유산에 올랐다.",
+        "en": "On 28 January 1573 the Convocation Sejm in Warsaw adopted the Warsaw Confederation, which promised 'everlasting peace' among those who differed in religion. It applied mainly to the nobility, but at a time of religious wars it gave dissenters protection equal to Catholics and is counted among Europe's earliest acts of religious toleration; it was added to UNESCO's Memory of the World Register in 2003.",
+        "zh-TW": "1573年1月28日，華沙的召集議會通過華沙聯盟，承諾信仰不同者之間「永久和平」。它主要適用於貴族，但在宗教戰爭頻仍的時代，讓異議者享有與天主教徒同等的保護，被視為歐洲最早的宗教寬容法令之一，2003年列入聯合國教科文組織世界記憶名錄。"
+      },
+      "sources": [
+        6,
+        1,
+        2
+      ],
+      "image": {
+        "file": "File:Akt Konfederacji Warszawskiej.jpg",
+        "alt": {
+          "ko": "1573년 바르샤바 연맹 문서",
+          "en": "The act of the Warsaw Confederation, 1573",
+          "zh-TW": "1573年華沙聯盟文件"
+        },
+        "src": "https://upload.wikimedia.org/wikipedia/commons/7/72/Akt_Konfederacji_Warszawskiej.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Akt_Konfederacji_Warszawskiej.jpg",
+        "width": 640,
+        "height": 381,
+        "author": "Unknown from Warsaw",
+        "license": "Public domain"
+      }
+    },
+    {
+      "year": "1632",
+      "from": 1632,
+      "tags": [
+        "bible"
+      ],
+      "title": {
+        "ko": "그단스크 성경",
+        "en": "The Gdańsk Bible",
+        "zh-TW": "格但斯克聖經"
+      },
+      "text": {
+        "ko": "1632년 그단스크의 안드레아스 휘네펠트 인쇄소에서 개혁교회 목사 다니엘 미코와예프스키가 원어에서 번역한 그단스크 성경이 나왔다. 브레스트 성경과 체코의 크랄리체 성경을 참고한 이 번역은 폴란드 개신교인의 표준 성경이 됐고, 폴란드 에큐메니컬 협의회 소속 교회 번역자들이 만든 바르샤바 성경이 1975년 나올 때까지 예배에 쓰였다.",
+        "en": "In 1632 the Gdańsk Bible, translated from the original languages by the Reformed minister Daniel Mikołajewski, came off Andreas Hünefeld's press in Gdańsk. Drawing on the Brest Bible and the Czech Kralice Bible, it became the standard Bible of Polish Protestants and was used in worship until 1975, when the Warsaw Bible, made by translators from the churches of the Polish Ecumenical Council, replaced it.",
+        "zh-TW": "1632年，改革宗牧師達尼埃爾·米科瓦耶夫斯基從原文翻譯的格但斯克聖經，在格但斯克的安德烈亞斯·許內費爾德印刷所出版。此譯本參考了布列斯特聖經和捷克的克拉利采聖經，成為波蘭基督新教徒的標準聖經，一直用於禮拜，直到1975年由波蘭普世教會協會所屬教會譯者完成的華沙聖經問世才被取代。"
+      },
+      "sources": [
+        5
+      ]
+    },
+    {
+      "year": "1658–1724",
+      "from": 1658,
+      "to": 1724,
+      "tags": [
+        "persecution",
+        "politics"
+      ],
+      "title": {
+        "ko": "반종교개혁과 토룬 사건",
+        "en": "The Counter-Reformation and the Tumult of Thorn",
+        "zh-TW": "反宗教改革與托倫騷亂"
+      },
+      "text": {
+        "ko": "예수회의 영향을 받은 지그문트 3세 이후 반종교개혁이 강해졌고, 스웨덴 침공(대홍수) 뒤 바르샤바 연맹의 보장은 사실상 힘을 잃었다. 1658년 의회는 스웨덴과 내통했다는 의심을 받은 폴란드 형제단을 추방했고, 1717~1718년에는 개신교인이 의회 의원이 될 수 없게 됐다. 1724년 토룬에서 예수회 학교와 충돌이 일어난 뒤 루터교 시장 요한 고트프리트 뢰스너와 다른 시 관리들이 12월 7일 처형됐다.",
+        "en": "The Counter-Reformation grew stronger under the Jesuit-influenced Sigismund III, and after the Swedish invasion (the Deluge) the guarantees of the Warsaw Confederation were in effect emptied. In 1658 the Sejm expelled the Polish Brethren, suspected of siding with Sweden, and in 1717–1718 Protestants were barred from election to the Sejm. After a clash with the Jesuit college in Toruń in 1724, the Lutheran mayor Johann Gottfried Rösner and other town officials were executed on 7 December.",
+        "zh-TW": "受耶穌會影響的齊格蒙特三世以後，反宗教改革日益強勢；瑞典入侵（大洪水）之後，華沙聯盟的保障實際上名存實亡。1658年議會驅逐了被懷疑與瑞典勾結的波蘭弟兄會；1717至1718年，基督新教徒被禁止當選議會議員。1724年托倫發生與耶穌會學校的衝突後，路德宗市長約翰·戈特弗里德·羅斯納和其他市府官員於12月7日被處決。"
+      },
+      "sources": [
+        2,
+        7,
+        8
+      ]
+    },
+    {
+      "year": "1709",
+      "from": 1709,
+      "tags": [
+        "founding"
+      ],
+      "title": {
+        "ko": "치에신의 예수교회",
+        "en": "The Jesus Church in Cieszyn",
+        "zh-TW": "切申的耶穌教堂"
+      },
+      "text": {
+        "ko": "합스부르크가의 반종교개혁으로 위축됐던 치에신 실롱스크의 루터교인들은 1707년 알트란슈테트 조약으로 공개 예배와 '은혜의 교회' 여섯 곳을 허락받았다. 치에신에서는 1709년 목조 예배당이 섰고 1710~1730년 약 8,000명이 들어가는 석조 교회가 지어졌다. 1781년 관용 칙령 전까지 오스트리아령 실롱스크의 유일한 합법 개신교 중심지였고, 지금도 예배를 드리는 유일한 은혜의 교회다.",
+        "en": "The Lutherans of Cieszyn Silesia, hard pressed by the Habsburg Counter-Reformation, won the right to public worship and six 'churches of grace' under the Treaty of Altranstädt of 1707. In Cieszyn a wooden church went up in 1709 and a masonry church for about 8,000 people was built in 1710–1730. Until the Patent of Toleration of 1781 it was the only legal Protestant centre in Austrian Silesia, and it is the only church of grace still used as a Lutheran church.",
+        "zh-TW": "在哈布斯堡反宗教改革下處境艱難的切申西里西亞路德宗信徒，透過1707年的阿爾特蘭施泰特條約取得公開禮拜權和六座「恩典教堂」。切申於1709年建起木造禮拜堂，1710至1730年建成可容納約8,000人的磚石教堂。在1781年寬容敕令之前，它是奧屬西里西亞唯一合法的基督新教中心，也是至今唯一仍作為路德宗教堂使用的恩典教堂。"
+      },
+      "sources": [
+        9
+      ],
+      "image": {
+        "file": "File:2012 Powiat cieszyński, Cieszyn, Kościół Jezusowy 02.jpg",
+        "alt": {
+          "ko": "치에신의 예수교회",
+          "en": "The Jesus Church in Cieszyn",
+          "zh-TW": "切申的耶穌教堂"
+        },
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/2012_Powiat_cieszy%C5%84ski%2C_Cieszyn%2C_Ko%C5%9Bci%C3%B3%C5%82_Jezusowy_02.jpg/960px-2012_Powiat_cieszy%C5%84ski%2C_Cieszyn%2C_Ko%C5%9Bci%C3%B3%C5%82_Jezusowy_02.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:2012_Powiat_cieszy%C5%84ski,_Cieszyn,_Ko%C5%9Bci%C3%B3%C5%82_Jezusowy_02.jpg",
+        "width": 640,
+        "height": 427,
+        "author": "Marcin Konsek",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    },
+    {
+      "year": "1858",
+      "from": 1858,
+      "tags": [
+        "mission",
+        "founding"
+      ],
+      "title": {
+        "ko": "아다무프의 첫 침례교인",
+        "en": "The first Baptists at Adamów",
+        "zh-TW": "阿達穆夫的第一批浸信會信徒"
+      },
+      "text": {
+        "ko": "1858년 11월 28일 동프로이센의 독일인 침례교 목사 빌헬름 바이스트가 러시아령 폴란드 아다무프에서 교사 고트프리트 알프와 8명에게 침례를 줬고, 이어 이틀 동안 35명이 더 침례를 받았다. 알프는 러시아령 폴란드의 첫 침례교회를 세웠으며, 루터교 당국과 러시아 당국의 압박 속에 1866년까지 30번 넘게 투옥됐다.",
+        "en": "On 28 November 1858 the German Baptist pastor Wilhelm Weist from East Prussia baptised the schoolteacher Gottfried Alf and eight others at Adamów in Russian Poland, and 35 more over the next two days. Alf formed the first Baptist church in Russian Poland and, under pressure from Lutheran and Russian authorities, was jailed more than thirty times by 1866.",
+        "zh-TW": "1858年11月28日，來自東普魯士的德國浸信會牧師威廉·韋斯特在俄屬波蘭的阿達穆夫為教師戈特弗里德·阿爾夫等9人施浸，其後兩天又有35人受浸。阿爾夫建立了俄屬波蘭第一間浸信會；在路德宗與俄國當局的壓力下，他到1866年為止被監禁三十多次。"
+      },
+      "sources": [
+        10
+      ]
+    },
+    {
+      "year": "1918–1936",
+      "from": 1918,
+      "to": 1936,
+      "tags": [
+        "founding",
+        "politics"
+      ],
+      "title": {
+        "ko": "독립 폴란드의 루터교회와 1936년 법령",
+        "en": "The Lutheran church in independent Poland and the 1936 decree",
+        "zh-TW": "獨立波蘭的路德宗教會與1936年法令"
+      },
+      "text": {
+        "ko": "1918년 독립 당시 폴란드에는 대부분 루터교인 개신교 교회 7곳에 약 50만 명이 있었다. 1904년부터 러시아령 폴란드 루터교회의 총감독이던 율리우시 부르셰는 폴란드어 예배를 넓히며 폴란드 국가에 충성하는 교회를 이끌었다. 1936년 11월 25일 대통령령이 아우크스부르크 신앙고백 복음주의교회와 국가의 관계를 정했고, 부르셰는 이 교회의 첫 주교가 됐다(주교 칭호를 쓴 해는 자료에 따라 1936년 또는 1938년).",
+        "en": "At independence in 1918 Poland had seven Protestant church bodies, mostly Lutheran, with about 500,000 members. Juliusz Bursche, general superintendent of the Lutheran church in Russian Poland since 1904, widened the use of Polish in worship and led a church loyal to the Polish state. A presidential decree of 25 November 1936 set the relationship between the state and the Evangelical Church of the Augsburg Confession, and Bursche became its first bishop (sources date his title of bishop to 1936 or 1938).",
+        "zh-TW": "1918年獨立時，波蘭有七個基督新教教會團體，多為路德宗，信徒約50萬人。自1904年起擔任俄屬波蘭路德宗教會總監督的尤利烏什·布爾謝擴大了波蘭語禮拜，帶領一個效忠波蘭國家的教會。1936年11月25日的總統令規範了國家與奧格斯堡信條福音教會的關係，布爾謝成為該教會第一位主教（他使用主教頭銜的年份，資料記為1936年或1938年）。"
+      },
+      "sources": [
+        11,
+        12,
+        13,
+        16
+      ]
+    },
+    {
+      "year": "1939–1945",
+      "from": 1939,
+      "to": 1945,
+      "tags": [
+        "persecution"
+      ],
+      "title": {
+        "ko": "부르셰 주교의 체포와 전쟁 중의 희생",
+        "en": "Bishop Bursche's arrest and wartime losses",
+        "zh-TW": "布爾謝主教被捕與戰時的犧牲"
+      },
+      "text": {
+        "ko": "부르셰 주교는 1939년 10월 3일 독일 보안국에 체포되어 라돔과 베를린에서 심문을 받았고, 1940년 초 작센하우젠 강제수용소에 격리 수감됐다. 그는 1942년 2월 숨졌는데, 사망 장소는 작센하우젠으로 알려져 있지만 가족에게는 베를린(모아비트)의 병원에서 숨졌다고 통보되어 정확한 경위는 밝혀지지 않았다. 전쟁 중 많은 목회자가 체포되어 독일의 강제수용소로 보내졌고, 전후 독일계 신자들이 떠나면서 교인은 약 8만 명으로 줄었다.",
+        "en": "Bishop Bursche was arrested by the German security service on 3 October 1939, interrogated in Radom and Berlin, and held in isolation in Sachsenhausen concentration camp from early 1940. He died in February 1942; Sachsenhausen is often given as the place, but his family was told he had died in a hospital in Berlin (Moabit), and the circumstances remain unclear. Many other pastors were arrested and sent to concentration camps in Germany, and after it the departure of ethnic German members reduced the church to about 80,000.",
+        "zh-TW": "布爾謝主教於1939年10月3日遭德國保安處逮捕，在拉多姆和柏林受審訊，1940年初被隔離關押在薩克森豪森集中營。他於1942年2月去世；死亡地點常被記為薩克森豪森，但家屬接到的通知是死於柏林（莫阿比特）的醫院，確切經過至今不明。戰爭期間許多牧師被捕並送往德國的集中營；戰後德裔信徒離去，教會人數降至約8萬人。"
+      },
+      "sources": [
+        15,
+        16,
+        14,
+        11
+      ],
+      "image": {
+        "file": "File:Juliusz Bursche.jpg",
+        "alt": {
+          "ko": "율리우시 부르셰 주교 (1938년 무렵)",
+          "en": "Bishop Juliusz Bursche (around 1938)",
+          "zh-TW": "尤利烏什·布爾謝主教（約1938年）"
+        },
+        "src": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Juliusz_Bursche.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Juliusz_Bursche.jpg",
+        "width": 640,
+        "height": 820,
+        "author": "Unknown author",
+        "license": "Public domain"
+      }
+    },
+    {
+      "year": "1947–1988",
+      "from": 1947,
+      "to": 1988,
+      "tags": [
+        "split_union",
+        "founding"
+      ],
+      "title": {
+        "ko": "연합복음교회와 오순절교회의 독립",
+        "en": "The United Evangelical Church and the Pentecostal Church",
+        "zh-TW": "聯合福音教會與五旬節教會的獨立"
+      },
+      "text": {
+        "ko": "1910년부터 이어진 '확고한 그리스도인 연합'과 1929년부터의 '복음신앙 그리스도인 교회'라는 두 오순절 흐름은 공산 정권 아래에서 각각 1947년과 1953년부터 연합복음교회에 속했다. 1987년 5월 22~23일 이 교회 소속 82개 회중의 대표가 바르샤바에서 창립 대회를 열어 폴란드 오순절교회를 세웠고, 교회는 1988년 2월 1일 법적으로 인정받았다.",
+        "en": "Two Pentecostal streams, the Union of Firm Christians (from 1910) and the Church of Christians of Evangelical Faith (from 1929), were held inside the United Evangelical Church under communism, from 1947 and 1953 respectively. On 22–23 May 1987 delegates of 82 of its congregations met in Warsaw in a founding synod and formed the Pentecostal Church in Poland, which was legally recognised on 1 February 1988.",
+        "zh-TW": "1910年起的「堅定基督徒聯合會」與1929年起的「福音信仰基督徒教會」這兩股五旬節潮流，在共產政權下分別自1947年和1953年起隸屬聯合福音教會。1987年5月22至23日，該教會82個會眾的代表在華沙召開成立大會，組成波蘭五旬節教會；教會於1988年2月1日獲得法律承認。"
+      },
+      "sources": [
+        17
+      ]
+    },
+    {
+      "year": "2021–2022",
+      "from": 2021,
+      "to": 2022,
+      "tags": [
+        "social"
+      ],
+      "title": {
+        "ko": "루터교회의 첫 여성 목사 안수",
+        "en": "The Lutheran church ordains its first women pastors",
+        "zh-TW": "路德宗教會首次按立女牧師"
+      },
+      "text": {
+        "ko": "아우크스부르크 신앙고백 복음주의교회 대회는 2021년 10월 16일 찬성 45, 반대 13, 기권 1로 여성의 목사 안수를 허용했고, 이 결정은 2022년 1월 1일부터 효력을 얻었다. 2022년 5월 7일 바르샤바의 성삼위일체교회에서 이미 부제로 섬기던 여성 9명이 처음으로 목사 안수를 받았다.",
+        "en": "On 16 October 2021 the synod of the Evangelical Church of the Augsburg Confession voted 45 to 13, with one abstention, to allow women to be ordained as pastors, with effect from 1 January 2022. On 7 May 2022, in Holy Trinity Church in Warsaw, nine women who had been serving as deacons were the first to be ordained.",
+        "zh-TW": "奧格斯堡信條福音教會的大會於2021年10月16日以45票贊成、13票反對、1票棄權通過允許女性按立為牧師，決定自2022年1月1日起生效。2022年5月7日，九位原本擔任執事的女性在華沙聖三一教堂首批受按立為牧師。"
+      },
+      "sources": [
+        18,
+        19
+      ]
+    }
+  ],
+  "issues": [
+    {
+      "asOf": "2021",
+      "tags": [
+        "statistics"
+      ],
+      "title": {
+        "ko": "2021년 인구총조사: 개신교 전통 0.33%",
+        "en": "2021 census: 0.33% in the Protestant tradition",
+        "zh-TW": "2021年人口普查：基督新教傳統占0.33%"
+      },
+      "text": {
+        "ko": "중앙통계청(GUS)의 2021년 인구총조사에서 전체 3,803만 6,118명 가운데 '개신교와 개신교 전통'에 속한다고 답한 사람은 12만 6,458명(0.33%)이었다. 루터교회가 6만 5,407명, 오순절교회 3만 105명, 침례교회 5,181명, 개혁교회 1,189명, 감리교회 764명이었고, 이 묶음에는 제칠일안식일예수재림교 등도 들어 있다. 로마 가톨릭은 2,712만 1,331명(71.3%)이었으며, 종교 질문은 선택 사항이라 780만 7,553명(20.5%)이 답하지 않았다.",
+        "en": "In Statistics Poland's 2021 census, 126,458 of 38,036,118 people (0.33%) declared an affiliation in the 'Protestantism and Protestant tradition' group: 65,407 Lutherans, 30,105 Pentecostals, 5,181 Baptists, 1,189 Reformed and 764 Methodists among others; the group also includes bodies such as the Seventh-day Adventists. Roman Catholics numbered 27,121,331 (71.3%). The religion question was voluntary, and 7,807,553 people (20.5%) declined to answer.",
+        "zh-TW": "在波蘭中央統計局（GUS）2021年人口普查中，全國38,036,118人裡有126,458人（0.33%）表明屬於「基督新教及新教傳統」：其中路德宗65,407人、五旬節教會30,105人、浸信會5,181人、改革宗1,189人、衛理宗764人；此類別也包含基督復臨安息日會等團體。羅馬天主教徒為27,121,331人（71.3%）。宗教問題為自由作答，有7,807,553人（20.5%）拒答。"
+      },
+      "sources": [
+        20,
+        21
+      ]
+    },
+    {
+      "asOf": "2021",
+      "tags": [
+        "statistics"
+      ],
+      "title": {
+        "ko": "치에신 실롱스크에 모인 루터교인",
+        "en": "Lutherans concentrated in Cieszyn Silesia",
+        "zh-TW": "集中在切申西里西亞的路德宗信徒"
+      },
+      "text": {
+        "ko": "2021년 인구총조사에서 루터교인 6만 5,407명 가운데 4만 3,374명(약 66%)이 치에신 실롱스크가 속한 실롱스크주에 살았다. 산간 도시 비스와에서는 주민 1만 887명 중 5,084명(46.7%, 응답자 기준 61.5%)이 루터교인이라고 답해 가장 큰 종교 집단이었다. 교회 쪽 집계로는 세계교회협의회 페이지가 교인 약 8만 명, 회중 132곳을 든다.",
+        "en": "Of the 65,407 Lutherans in the 2021 census, 43,374 (about 66%) lived in Silesian Voivodeship, which includes Cieszyn Silesia. In the mountain town of Wisła, 5,084 of 10,887 residents (46.7%, or 61.5% of those who answered) declared themselves Lutheran, the largest religious group. The World Council of Churches page, drawing on church figures, gives about 80,000 members in 132 congregations.",
+        "zh-TW": "在2021年人口普查的65,407名路德宗信徒中，有43,374人（約66%）住在包含切申西里西亞的西里西亞省。山城維斯瓦的10,887名居民中，有5,084人（46.7%，以作答者計為61.5%）表明為路德宗，是當地最大的宗教群體。世界基督教協進會的頁面依教會資料記為約8萬名成員、132個會眾。"
+      },
+      "sources": [
+        20,
+        11
+      ]
+    },
+    {
+      "asOf": "2025",
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "교회마다 따로 정한 국가와의 관계",
+        "en": "Church-by-church laws on relations with the state",
+        "zh-TW": "逐一立法規範的政教關係"
+      },
+      "text": {
+        "ko": "폴란드는 1989년 5월 17일 양심과 종교의 자유 보장법을 제정했고, 주요 교회와 국가의 관계를 교회별 법률로 정한다. 루터교회는 1994년 5월 13일 법률로, 오순절교회는 1997년 2월 20일 법률로 법적 지위가 규정되어 있다.",
+        "en": "Poland's Act of 17 May 1989 guarantees freedom of conscience and religion, and the relationship between the state and each major church is set by a separate statute. The Lutheran church's legal position rests on an act of 13 May 1994, and the Pentecostal Church's on an act of 20 February 1997.",
+        "zh-TW": "波蘭於1989年5月17日制定《良心與宗教自由保障法》，國家與各主要教會的關係則以個別法律規範。路德宗教會的法律地位依據1994年5月13日的法律，五旬節教會則依據1997年2月20日的法律。"
+      },
+      "sources": [
+        17,
+        13
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "Reformation in Poland",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Reformation_in_Poland",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 2,
+      "title": "Reformacja w Polsce",
+      "publisher": "Wikipedia (polska)",
+      "url": "https://pl.wikipedia.org/wiki/Reformacja_w_Polsce",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 3,
+      "title": "Brest Bible",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Brest_Bible",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 4,
+      "title": "Two Bibles",
+      "publisher": "Protection and Preservation of Cieszyn's Writing Heritage (eog.kc-cieszyn.pl)",
+      "url": "https://eog.kc-cieszyn.pl/en/two-bibles/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 5,
+      "title": "Relikty leksykalne szesnastowiecznej czeskiej Biblii kralickiej w Nowym Testamencie Biblii warszawskiej (1975)",
+      "publisher": "Tomasz Lisowski, Slavia Occidentalis 69 (2012), Uniwersytet im. Adama Mickiewicza w Poznaniu",
+      "url": "https://pressto.amu.edu.pl/index.php/so/article/download/6649/6701/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 6,
+      "title": "MFA statement on anniversary of signing Warsaw Confederation",
+      "publisher": "Ministry of Foreign Affairs of the Republic of Poland (gov.pl, 2023-01-27)",
+      "url": "https://www.gov.pl/web/southafrica/mfa-statement-on-anniversary-of-signing-warsaw-confederation",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 7,
+      "title": "Polish Brethren",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Polish_Brethren",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 8,
+      "title": "Tumult of Thorn",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Tumult_of_Thorn",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 9,
+      "title": "Evangelical-Augsburg Church of Grace, the so-called Church of Jesus",
+      "publisher": "Zabytek.pl, National Heritage Institute (Narodowy Instytut Dziedzictwa)",
+      "url": "https://zabytek.pl/en/obiekty/cieszyn-kosciol-ewangelicko-augsburski-laski-tzw-kosciol-jezus",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 10,
+      "title": "Alf Would Not Be Stopped From Planting Churches",
+      "publisher": "Christian History Institute",
+      "url": "https://christianhistoryinstitute.org/dailystory/permalink/alf-would-not-be-stopped-from-planting-churches",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 11,
+      "title": "Evangelical Church of the Augsburg Confession in Poland",
+      "publisher": "World Council of Churches",
+      "url": "https://www.oikoumene.org/member-churches/evangelical-church-of-the-augsburg-confession-in-poland",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 12,
+      "title": "Evangelical Church of the Augsburg Confession in Poland",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Evangelical_Church_of_the_Augsburg_Confession_in_Poland",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 13,
+      "title": "Kościół Ewangelicko-Augsburski w Rzeczypospolitej Polskiej",
+      "publisher": "Wikipedia (polska)",
+      "url": "https://pl.wikipedia.org/wiki/Kościół_Ewangelicko-Augsburski_w_Rzeczypospolitej_Polskiej",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 14,
+      "title": "Juliusz Bursche",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Juliusz_Bursche",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 15,
+      "title": "Pastorzy niemieccy i polscy przeciwko niemieckiemu narodowemu socjalizmowi",
+      "publisher": "Przystanek Historia, Instytut Pamięci Narodowej (Renata Lesiakowska, 2023-02-02)",
+      "url": "https://przystanekhistoria.pl/pa2/tematy/niemcy/98520,Pastorzy-niemieccy-i-polscy-przeciwko-niemieckiemu-narodowemu-socjalizmowi.html",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 16,
+      "title": "\"Ohne ihn gäbe es in Polen keine evangelische Kirche\"",
+      "publisher": "evangelisch.de (epd, Jürgen Heilig, 2012-09-20)",
+      "url": "https://www.evangelisch.de/inhalte/8612/20-09-2012",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 17,
+      "title": "Prawo Wewnętrzne Kościoła Zielonoświątkowego w Rzeczypospolitej Polskiej",
+      "publisher": "Kościół Zielonoświątkowy w RP (2025)",
+      "url": "https://kz.pl/wp-content/uploads/2025/11/Prawo-Wewnetrzne-KZ-2025.pdf",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 18,
+      "title": "Ordynacja kobiet",
+      "publisher": "Biuro Informacji Kościoła Ewangelicko-Augsburskiego w RP (bik.luteranie.pl, 2021-10-16)",
+      "url": "https://bik.luteranie.pl/ordynacja-kobiet/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 19,
+      "title": "9 nowych księży",
+      "publisher": "Zwiastun Ewangelicki 10/2022, Wydawnictwo Augustana",
+      "url": "https://zwiastun.pl/2022/05/9-nowych-ksiezy/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 20,
+      "title": "Przynależność wyznaniowa – dane NSP 2021 dla kraju i jednostek podziału terytorialnego",
+      "publisher": "Główny Urząd Statystyczny (Statistics Poland)",
+      "url": "https://stat.gov.pl/download/gfx/portalinformacyjny/pl/defaultaktualnosci/6536/10/1/1/przynaleznosc_wyznaniowa_-_dane_nsp_2021_dla_kraju_i_jednostek_podzialu_terytorialnego_1.xlsx",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 21,
+      "title": "Tablice z ostatecznymi danymi w zakresie przynależności narodowo-etnicznej, języka używanego w domu oraz przynależności do wyznania religijnego",
+      "publisher": "Główny Urząd Statystyczny (Statistics Poland)",
+      "url": "https://stat.gov.pl/spisy-powszechne/nsp-2021/nsp-2021-wyniki-ostateczne/tablice-z-ostatecznymi-danymi-w-zakresie-przynaleznosci-narodowo-etnicznej-jezyka-uzywanego-w-domu-oraz-przynaleznosci-do-wyznania-religijnego,10,1.html",
+      "accessed": "2026-12-08"
+    }
+  ]
+}

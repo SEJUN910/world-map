@@ -1,0 +1,520 @@
+{
+  "country": "is",
+  "status": "published",
+  "updated": "2026-12-08",
+  "firstYear": 1540,
+  "title": {
+    "ko": "아이슬란드 개신교 역사",
+    "en": "Protestant history of Iceland",
+    "zh-TW": "冰島基督新教歷史"
+  },
+  "summary": {
+    "ko": "1540년 아이슬란드어 신약과 1550년 욘 아라손 주교 처형으로 마무리된 종교개혁, 1584년 구드브란두르 성경과 수난 찬송, 1874년 헌법의 국민교회부터 교인 비율이 60% 아래로 내려간 오늘까지 아이슬란드 루터교의 흐름을 정리했습니다.",
+    "en": "Iceland's Lutheran story: the 1540 New Testament, the Reformation sealed by Bishop Jón Arason's execution in 1550, the 1584 Guðbrandur Bible, the Passion Hymns, the 1874 national church and today's falling membership.",
+    "zh-TW": "從1540年的冰島文新約、以1550年約恩·阿拉松主教被處決告終的宗教改革、1584年的古茲布蘭杜爾聖經與受難詩篇、1874年憲法下的國民教會，到成員比例跌破六成的今天，整理冰島路德宗的發展。"
+  },
+  "overview": {
+    "ko": [
+      "아이슬란드는 1000년 알팅(의회)의 결정으로 기독교를 받아들였고, 스칼홀트와 홀라르 두 교구를 중심으로 가톨릭 교회가 500년 넘게 이어졌다. 덴마크 국왕이 1537년 루터교를 국교로 정한 뒤 개혁은 아이슬란드에도 밀려왔다. 1540년 오두르 고트스칼크손이 번역한 신약이 덴마크 로스킬레에서 인쇄됐고, 같은 해 루터파 주교가 스칼홀트에 부임했다. 북부 홀라르의 욘 아라손 주교가 끝까지 저항했지만 1550년 두 아들과 함께 처형됐고, 이듬해 덴마크 군함이 오면서 저항은 끝났다.",
+      "루터교 교회는 아이슬란드어와 문화에 깊은 흔적을 남겼다. 홀라르 주교 구드브란두르 소를라크손은 1584년 첫 아이슬란드어 성경 전권을 펴냈고, 목사이자 시인인 할그리무르 페투르손이 1659년 완성한 수난 찬송 50편은 지금도 해마다 사순절에 국영 라디오에서 낭독된다. 1801년 두 교구가 하나로 합쳐져 주교좌가 레이캬비크로 옮겨졌고, 1815년에는 지금도 활동하는 나라 안 가장 오래된 단체인 아이슬란드 성서공회가 세워졌다.",
+      "1874년 헌법은 종교의 자유를 보장하면서도 복음주의 루터교회를 국민교회로 정했고, 이 규정은 1944년 독립 뒤에도 이어졌다. 1899년에는 국민교회에서 독립한 루터파 자유교회가 레이캬비크에 섰다. 1998년 새 법으로 교회 운영의 많은 부분이 의회에서 교회총회로 넘어갔고, 2012년 국민투표에서는 국민교회 조항 유지에 찬성이 많았다. 국민교회 교인 비율은 2011년 77.6%에서 2025년 57.2%로 줄었다."
+    ],
+    "en": [
+      "Iceland accepted Christianity by decision of the Althing in the year 1000, and for more than five centuries the Catholic Church was organised in two dioceses, Skálholt and Hólar. After the Danish king made Lutheranism the state religion in 1537, the Reformation reached Iceland. In 1540 Oddur Gottskálksson's New Testament was printed in Roskilde, Denmark, and a Lutheran bishop took office at Skálholt the same year. Bishop Jón Arason of Hólar in the north held out, but he was executed with two of his sons in 1550, and resistance ended when Danish warships arrived the following year.",
+      "The Lutheran church left a deep mark on Icelandic language and culture. Bishop Guðbrandur Þorláksson of Hólar published the first complete Icelandic Bible in 1584, and the fifty Passion Hymns completed in 1659 by the pastor and poet Hallgrímur Pétursson are still read on state radio every Lent. In 1801 the two dioceses were merged into one with its see in Reykjavík, and in 1815 the Icelandic Bible Society, today the country's oldest working association, was founded.",
+      "The 1874 constitution granted freedom of religion while keeping the Evangelical Lutheran Church as the national church, an arrangement retained after independence in 1944. In 1899 a Lutheran free church independent of the national church was formed in Reykjavík. A 1998 law moved many decisions from parliament to the church assembly, and in a 2012 referendum a majority favoured keeping a national church provision in the constitution. The national church's share of the population fell from 77.6% in 2011 to 57.2% in 2025."
+    ],
+    "zh-TW": [
+      "冰島於公元1000年經阿爾庭（議會）決議接受基督教，此後五百多年間，天主教會以斯卡爾霍特與霍拉爾兩個教區為中心。丹麥國王在1537年把路德宗定為國教後，宗教改革也傳到冰島。1540年，奧杜爾·戈特斯卡克松翻譯的新約在丹麥羅斯基勒印行，同年一位路德宗主教在斯卡爾霍特就任。北部霍拉爾的約恩·阿拉松主教堅持抵抗，但在1550年與兩個兒子一同被處決；次年丹麥軍艦到來，抵抗就此結束。",
+      "路德宗教會在冰島的語言和文化上留下深刻印記。霍拉爾主教古茲布蘭杜爾·索爾拉克松於1584年出版第一部冰島文聖經全書；牧師兼詩人哈爾格林姆·彼得松在1659年完成的50首受難詩篇，至今每年大齋期仍在國營電台朗讀。1801年兩個教區合併為一，主教座移到雷克雅維克；1815年，今天仍在運作、冰島歷史最悠久的團體——冰島聖經公會成立。",
+      "1874年憲法保障宗教自由，同時把福音信義會（路德宗）定為國民教會，1944年獨立後仍保留這項規定。1899年，一間獨立於國民教會的路德宗自由教會在雷克雅維克成立。1998年的新法律把許多決定權從議會移交給教會議會；2012年的公投中，多數人贊成在憲法中保留國民教會條款。國民教會成員占人口的比例，從2011年的77.6%降到2025年的57.2%。"
+    ]
+  },
+  "events": [
+    {
+      "year": "1540",
+      "from": 1540,
+      "tags": [
+        "bible",
+        "reformation"
+      ],
+      "title": {
+        "ko": "오두르 고트스칼크손의 아이슬란드어 신약",
+        "en": "Oddur Gottskálksson's Icelandic New Testament",
+        "zh-TW": "奧杜爾·戈特斯卡克松的冰島文新約"
+      },
+      "text": {
+        "ko": "오두르 고트스칼크손이 번역한 신약이 1540년 덴마크 로스킬레에서 인쇄됐다. 라틴어 불가타를 바탕으로 루터의 독일어 번역을 참고한 이 책은 지금 남아 있는 가장 오래된 아이슬란드어 인쇄본이며, 그 뒤 나온 신약 번역 대부분의 바탕이 됐다. 같은 해 국왕이 지명한 기수르 에이나르손이 루터파 주교로 스칼홀트에 돌아왔다.",
+        "en": "Oddur Gottskálksson's translation of the New Testament was printed in Roskilde, Denmark, in 1540. Based on the Latin Vulgate with reference to Luther's German, it is the oldest surviving printed book in Icelandic and set the tone for most later New Testament translations. The same year Gissur Einarsson, nominated by the king, returned to Skálholt as a Lutheran bishop.",
+        "zh-TW": "奧杜爾·戈特斯卡克松翻譯的新約於1540年在丹麥羅斯基勒印行。這部譯本以拉丁文武加大譯本為底本，並參考路德的德文譯本，是現存最古老的冰島文印刷書，也奠定了此後多數新約譯本的基調。同年，由國王提名的吉蘇爾·埃納松以路德宗主教身分回到斯卡爾霍特。"
+      },
+      "sources": [
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "year": "1541",
+      "from": 1541,
+      "tags": [
+        "reformation",
+        "politics"
+      ],
+      "title": {
+        "ko": "스칼홀트 교구의 루터교 교회법 채택",
+        "en": "Skálholt diocese adopts the Lutheran church order",
+        "zh-TW": "斯卡爾霍特教區採行路德宗教會法"
+      },
+      "text": {
+        "ko": "덴마크 국왕 크리스티안 3세는 1536~1537년 덴마크에 루터교 교회를 세우고 교회법을 아이슬란드에도 보냈다. 스칼홀트의 외그문두르 팔손 주교는 이를 거부했지만 1541년 봄 덴마크 병사들에게 체포되어 덴마크로 끌려갔고 이듬해 숨졌다. 같은 해 알팅은 폭력과 덴마크의 압력 속에서 남부 스칼홀트 교구에 루터교 교회법을 받아들였다.",
+        "en": "King Christian III of Denmark established the Lutheran church in Denmark in 1536–1537 and sent its church order to Iceland. Bishop Ögmundur Pálsson of Skálholt rejected it, but in spring 1541 Danish soldiers arrested him and took him to Denmark, where he died the next year. That year, amid violence and Danish pressure, the Althing accepted the Lutheran church order for the southern diocese of Skálholt.",
+        "zh-TW": "丹麥國王克里斯蒂安三世於1536至1537年在丹麥建立路德宗教會，並把教會法送到冰島。斯卡爾霍特的厄格門杜爾·帕爾松主教拒絕接受，1541年春遭丹麥士兵逮捕押往丹麥，次年死於羈押中。同年，在暴力與丹麥施壓下，阿爾庭讓南部的斯卡爾霍特教區接受了路德宗教會法。"
+      },
+      "sources": [
+        1,
+        6,
+        5
+      ]
+    },
+    {
+      "year": "1550–1551",
+      "from": 1550,
+      "to": 1551,
+      "tags": [
+        "reformation",
+        "persecution",
+        "politics"
+      ],
+      "title": {
+        "ko": "욘 아라손 주교의 처형과 종교개혁의 완성",
+        "en": "Bishop Jón Arason executed; the Reformation completed",
+        "zh-TW": "約恩·阿拉松主教被處決，宗教改革完成"
+      },
+      "text": {
+        "ko": "북부 홀라르 교구의 마지막 가톨릭 주교 욘 아라손은 1548년 기수르 주교가 죽자 루터교에 맞서 반격에 나섰다. 1550년 가을 그는 다디 구드뮌드손에게 붙잡혀 11월 7일 스칼홀트에서 두 아들 아리, 비외르든과 함께 참수됐다. 1551년 국왕이 군함 2척과 병사 300명을 북부로 보내면서 저항은 끝났고 홀라르 교구도 루터교로 바뀌었다. 그가 가톨릭 신앙을 위해 싸웠는지, 덴마크에 맞선 아이슬란드의 권리를 위해 싸웠는지를 두고 역사가들의 해석은 엇갈린다.",
+        "en": "Jón Arason, the last Catholic bishop of Hólar in the north, launched a counter-attack on Lutheranism after Bishop Gissur died in 1548. In autumn 1550 he was captured by Daði Guðmundsson and on 7 November beheaded at Skálholt with his sons Ari and Björn. In 1551 the king sent two warships and 300 men north, ending resistance, and Hólar too became Lutheran. Historians disagree on whether he fought chiefly for the Catholic faith or for Iceland's rights against Denmark.",
+        "zh-TW": "北部霍拉爾教區最後一位天主教主教約恩·阿拉松，在吉蘇爾主教於1548年去世後對路德宗發動反擊。1550年秋，他被達迪·古德蒙松俘虜，11月7日與兒子阿里、比約恩一同在斯卡爾霍特被斬首。1551年國王派兩艘軍艦和300名士兵北上，抵抗就此結束，霍拉爾教區也轉為路德宗。他究竟主要是為天主教信仰而戰，還是為冰島對抗丹麥的權利而戰，歷史學者看法不一。"
+      },
+      "sources": [
+        5,
+        6
+      ]
+    },
+    {
+      "year": "1584",
+      "from": 1584,
+      "tags": [
+        "bible"
+      ],
+      "title": {
+        "ko": "첫 아이슬란드어 성경 전권, 구드브란두르 성경",
+        "en": "The Guðbrandur Bible, the first complete Icelandic Bible",
+        "zh-TW": "第一部冰島文聖經全書：古茲布蘭杜爾聖經"
+      },
+      "text": {
+        "ko": "1571년부터 1627년까지 홀라르 주교였던 구드브란두르 소를라크손은 1584년 홀라르에서 아이슬란드어 성경 전권을 펴냈다. 구약은 루터의 독일어 성경과 1550년 덴마크어 성경을 참고했고, 인쇄는 1530년 무렵 욘 아라손 주교가 들여온 인쇄기로 했다. 그는 1589년 첫 아이슬란드어 찬송가도 냈으며, 이 성경은 아이슬란드어와 문화에 큰 영향을 끼친 것으로 평가된다.",
+        "en": "Guðbrandur Þorláksson, bishop of Hólar from 1571 to 1627, published the complete Bible in Icelandic at Hólar in 1584. The Old Testament drew on Luther's German and the 1550 Danish Bible, and it was printed on the press that Bishop Jón Arason had brought to Iceland around 1530. He also published the first Icelandic hymnal in 1589; the Bible is credited with a strong influence on Icelandic language and culture.",
+        "zh-TW": "1571至1627年任霍拉爾主教的古茲布蘭杜爾·索爾拉克松，於1584年在霍拉爾出版冰島文聖經全書。舊約參考了路德的德文譯本和1550年的丹麥文聖經，印刷所用的是約恩·阿拉松主教約在1530年引進的印刷機。他也在1589年出版第一本冰島文聖詩集；這部聖經被認為對冰島語言和文化影響深遠。"
+      },
+      "sources": [
+        1,
+        4,
+        9,
+        7
+      ],
+      "image": {
+        "file": "File:Gudbrand's Bible - title page.jpg",
+        "alt": {
+          "ko": "1584년 구드브란두르 성경의 속표지",
+          "en": "Title page of the Guðbrandur Bible, 1584",
+          "zh-TW": "1584年古茲布蘭杜爾聖經的書名頁"
+        },
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Gudbrand%27s_Bible_-_title_page.jpg/960px-Gudbrand%27s_Bible_-_title_page.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Gudbrand%27s_Bible_-_title_page.jpg",
+        "width": 640,
+        "height": 910,
+        "author": "Guðbrandur Þorláksson",
+        "license": "Public domain"
+      }
+    },
+    {
+      "year": "1659",
+      "from": 1659,
+      "tags": [
+        "social"
+      ],
+      "title": {
+        "ko": "할그리무르 페투르손의 수난 찬송",
+        "en": "Hallgrímur Pétursson's Passion Hymns",
+        "zh-TW": "哈爾格林姆·彼得松的受難詩篇"
+      },
+      "text": {
+        "ko": "목사이자 시인 할그리무르 페투르손(1614~1674)은 1659년 그리스도의 수난을 묵상한 수난 찬송 50편을 완성했다. 사순절 7주 동안 평일마다 한 편씩 부르도록 지은 이 찬송은 여러 언어로 번역됐고, 지금도 해마다 사순절에 국영 라디오에서 낭독된다. 일부 구절은 반유대적이라는 비판을 받기도 했다. 레이캬비크의 할그림스키르캬는 그의 이름을 따 1945년 짓기 시작해 1986년 10월 26일 봉헌됐다.",
+        "en": "The pastor and poet Hallgrímur Pétursson (1614–1674) completed fifty Passion Hymns, meditations on the suffering of Christ, in 1659. Written to be sung one each working day through the seven weeks of Lent, they have been translated into many languages and are still read on state radio every Lent; some passages have been criticised as anti-Jewish. Hallgrímskirkja in Reykjavík, named after him, was begun in 1945 and consecrated on 26 October 1986.",
+        "zh-TW": "牧師兼詩人哈爾格林姆·彼得松（1614–1674）於1659年完成默想基督受難的50首受難詩篇。這些詩篇原本設計為大齋期七週內每個平日唱一首，已譯成多種語言，至今每年大齋期仍在國營電台朗讀；部分段落曾被批評帶有反猶色彩。以他命名的雷克雅維克哈爾格林姆教堂於1945年動工，1986年10月26日祝聖。"
+      },
+      "sources": [
+        10,
+        12,
+        11
+      ],
+      "image": {
+        "file": "File:Hallgrimur petursson.png",
+        "alt": {
+          "ko": "할그리무르 페투르손의 흉상",
+          "en": "Bust of Hallgrímur Pétursson",
+          "zh-TW": "哈爾格林姆·彼得松半身像"
+        },
+        "src": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Hallgrimur_petursson.png",
+        "page": "https://commons.wikimedia.org/wiki/File:Hallgrimur_petursson.png",
+        "width": 640,
+        "height": 607,
+        "author": "Unknown author",
+        "license": "Public domain"
+      }
+    },
+    {
+      "year": "1801",
+      "from": 1801,
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "두 교구의 통합과 레이캬비크 주교좌",
+        "en": "The two dioceses merged, with the see in Reykjavík",
+        "zh-TW": "兩教區合併，主教座設在雷克雅維克"
+      },
+      "text": {
+        "ko": "1801년 스칼홀트와 홀라르 두 교구가 하나로 합쳐져 아이슬란드 전체가 한 교구가 됐고, 주교는 레이캬비크에 머물게 됐다. 1909년에는 옛 두 주교좌의 이름을 되살려 보좌주교 두 자리가 만들어졌다.",
+        "en": "In 1801 the dioceses of Skálholt and Hólar were united, making the whole island a single diocese with its bishop residing in Reykjavík. In 1909 two suffragan bishoprics were created, reviving the names of the two old sees.",
+        "zh-TW": "1801年，斯卡爾霍特與霍拉爾兩個教區合併，全島成為單一教區，主教駐在雷克雅維克。1909年又恢復兩個舊主教座的名稱，設立兩位副主教。"
+      },
+      "sources": [
+        1,
+        2
+      ]
+    },
+    {
+      "year": "1815",
+      "from": 1815,
+      "tags": [
+        "bible",
+        "founding"
+      ],
+      "title": {
+        "ko": "아이슬란드 성서공회 창립",
+        "en": "The Icelandic Bible Society is founded",
+        "zh-TW": "冰島聖經公會成立"
+      },
+      "text": {
+        "ko": "스코틀랜드 선교사 에버니저 헨더슨의 제안으로 1815년 7월 10일 레이캬비크 교회 회의에서 아이슬란드 성서공회가 세워졌다. 성경 번역·출판·보급을 맡은 이 단체는 지금도 활동하는 아이슬란드에서 가장 오래된 단체다. 처음에는 목사만 회원이 될 수 있었으나 1945년부터 평신도도 받았으며, 1841년 비데이 성경, 1981년 번역, 2007년 열한 번째 아이슬란드어 성경을 냈다.",
+        "en": "On the initiative of the Scottish missionary Ebenezer Henderson, the Icelandic Bible Society was founded at the church synod in Reykjavík on 10 July 1815 to translate, publish and distribute the Bible. It is the oldest working association in Iceland. Membership was at first limited to priests; lay people were admitted from 1945. It has issued the Viðey Bible of 1841, the 1981 translation and, in 2007, the eleventh Icelandic Bible.",
+        "zh-TW": "在蘇格蘭宣教士亨德森（Ebenezer Henderson）的倡議下，冰島聖經公會於1815年7月10日在雷克雅維克的教會會議上成立，負責聖經的翻譯、出版與發行，是冰島至今仍在運作的最古老團體。起初只有牧師能入會，1945年起開放平信徒加入。公會出版了1841年的維澤島聖經、1981年譯本，以及2007年第十一部冰島文聖經。"
+      },
+      "sources": [
+        13,
+        8,
+        4
+      ]
+    },
+    {
+      "year": "1874",
+      "from": 1874,
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "1874년 헌법과 국민교회",
+        "en": "The 1874 constitution and the national church",
+        "zh-TW": "1874年憲法與國民教會"
+      },
+      "text": {
+        "ko": "덴마크 국왕이 아이슬란드에 준 1874년 헌법은 종교의 자유를 보장하면서도 복음주의 루터교회를 국가가 지원하고 보호하는 국민교회로 정했다. 이 규정은 1944년 아이슬란드가 공화국으로 독립한 뒤에도 헌법에 남았다.",
+        "en": "The constitution granted to Iceland in 1874 guaranteed freedom of religion while naming the Evangelical Lutheran Church the national church, to be supported and protected by the state. The provision was kept when Iceland became an independent republic in 1944.",
+        "zh-TW": "1874年冰島獲頒的憲法保障宗教自由，同時把福音信義會（路德宗）定為由國家支持和保護的國民教會。1944年冰島獨立為共和國後，這項規定仍保留在憲法中。"
+      },
+      "sources": [
+        1,
+        2
+      ]
+    },
+    {
+      "year": "1899",
+      "from": 1899,
+      "tags": [
+        "founding",
+        "split_union"
+      ],
+      "title": {
+        "ko": "레이캬비크 자유교회 설립",
+        "en": "The Free Church in Reykjavík is founded",
+        "zh-TW": "雷克雅維克自由教會成立"
+      },
+      "text": {
+        "ko": "1899년 11월 19일 국민교회에서 독립한 루터파 회중인 레이캬비크 자유교회(프리키르캰)가 600명 가까운 교인으로 세워졌다. 교리 다툼이 아니라 국민교회 조직의 일부에 대한 반대에서 나온 교회로 알려져 있으며, 1903년 2월 22일 트외르든 호숫가의 예배당을 봉헌했다. 이후 하프나르피외르뒤르 등에도 루터파 자유교회가 생겼다.",
+        "en": "On 19 November 1899 the Free Church in Reykjavík (Fríkirkjan), a Lutheran congregation independent of the national church, was founded with nearly 600 members. It is described as arising not from a doctrinal dispute but from objections to aspects of the national church's organisation; its church by the Tjörnin pond was consecrated on 22 February 1903. Lutheran free churches later formed elsewhere, including Hafnarfjörður.",
+        "zh-TW": "1899年11月19日，獨立於國民教會的路德宗會眾——雷克雅維克自由教會（Fríkirkjan）以近600名成員成立。據說它並非出於教義爭議，而是因為反對國民教會組織的某些方面而產生；位於托寧湖畔的禮拜堂於1903年2月22日祝聖。後來哈夫納夫約杜爾等地也出現了路德宗自由教會。"
+      },
+      "sources": [
+        14,
+        15
+      ],
+      "image": {
+        "file": "File:7 Frikirkja Reykjavik 270918.jpg",
+        "alt": {
+          "ko": "트외르든 호숫가의 레이캬비크 자유교회 (2018년)",
+          "en": "The Free Church in Reykjavík by the Tjörnin pond (2018)",
+          "zh-TW": "托寧湖畔的雷克雅維克自由教會（2018年）"
+        },
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/7_Frikirkja_Reykjavik_270918.jpg/960px-7_Frikirkja_Reykjavik_270918.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:7_Frikirkja_Reykjavik_270918.jpg",
+        "width": 640,
+        "height": 427,
+        "author": "NAC",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    },
+    {
+      "year": "1998",
+      "from": 1998,
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "교회의 지위를 정한 새 법",
+        "en": "A new law on the church's status",
+        "zh-TW": "規範教會地位的新法律"
+      },
+      "text": {
+        "ko": "1998년 1월 1일 시행된 법은 국민교회의 지위와 정부와의 관계를 새로 정했다. 세계교회협의회(WCC)는 이 법이 교회를 ‘자유롭고 독립된 교회’로 규정하고, 대부분의 결정권을 의회에서 해마다 열리는 교회총회로 옮겼다고 설명한다.",
+        "en": "A law that took effect on 1 January 1998 redefined the national church's status and its relations with the government. According to the World Council of Churches, it defined the church as 'a free and independent church' and moved most decisions from parliament to the annual church assembly.",
+        "zh-TW": "1998年1月1日生效的法律重新界定了國民教會的地位及其與政府的關係。據普世教會協會（WCC）說明，這項法律把教會定為「自由而獨立的教會」，並把大部分決定權從議會移交給每年召開的教會議會。"
+      },
+      "sources": [
+        1,
+        2
+      ]
+    },
+    {
+      "year": "2012",
+      "from": 2012,
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "국민교회 조항 국민투표와 첫 여성 주교",
+        "en": "Referendum on the national church; the first woman bishop",
+        "zh-TW": "國民教會條款公投與首位女主教"
+      },
+      "text": {
+        "ko": "2012년 10월 20일 새 헌법안을 두고 열린 자문 국민투표에서 ‘새 헌법에 국민교회 조항을 둘 것인가’라는 질문에 5만 8,455명(유효 응답의 57.1%)이 찬성, 4만 3,914명(42.9%)이 반대했다. 투표율은 48.9%였다. 같은 해 아그네스 M. 시구르다르도티르가 첫 여성 아이슬란드 주교로 선출됐다.",
+        "en": "In an advisory referendum on a new constitution on 20 October 2012, the question whether the new constitution should contain a provision on a national church drew 58,455 yes votes (57.1% of valid answers) and 43,914 no votes (42.9%); turnout was 48.9%. The same year Agnes M. Sigurðardóttir was elected the first woman bishop of Iceland.",
+        "zh-TW": "2012年10月20日就新憲法舉行的諮詢性公投中，「新憲法是否應納入國民教會條款」一題有58,455票贊成（占有效回答57.1%）、43,914票反對（42.9%），投票率48.9%。同年，阿格妮絲·西古爾達多蒂爾當選冰島第一位女主教。"
+      },
+      "sources": [
+        16,
+        2
+      ]
+    }
+  ],
+  "issues": [
+    {
+      "asOf": "2025",
+      "tags": [
+        "statistics"
+      ],
+      "title": {
+        "ko": "국민교회 교인 비율 57%로 감소",
+        "en": "National church membership down to 57%",
+        "zh-TW": "國民教會成員比例降至57%"
+      },
+      "text": {
+        "ko": "아이슬란드 통계청 자료를 정리한 독일 연구단체 fowid에 따르면 국민교회 교인은 2025년 1월 1일 인구의 57.2%로, 2011년의 77.6%에서 해마다 평균 1.5%포인트쯤 줄었다. 언론사 헤이밀딘은 2025년 12월 아이슬란드 국적자 가운데 국민교회 등록자가 54.5%로, 2019년 12월의 65.2%보다 낮아졌다고 보도했다.",
+        "en": "According to fowid, a German research group summarising Statistics Iceland data, the national church counted 57.2% of the population on 1 January 2025, down from 77.6% in 2011, an average fall of about 1.5 percentage points a year. The news outlet Heimildin reported that in December 2025 54.5% of Icelandic nationals were registered in the national church, against 65.2% in December 2019.",
+        "zh-TW": "德國研究團體fowid整理冰島統計局資料指出，2025年1月1日國民教會成員占人口的57.2%，2011年為77.6%，平均每年下降約1.5個百分點。媒體Heimildin報導，2025年12月冰島國籍者中登記於國民教會的比例為54.5%，低於2019年12月的65.2%。"
+      },
+      "sources": [
+        18,
+        17,
+        20
+      ]
+    },
+    {
+      "asOf": "2025",
+      "tags": [
+        "statistics"
+      ],
+      "title": {
+        "ko": "루터파 자유교회와 다른 개신교회",
+        "en": "Lutheran free churches and other Protestants",
+        "zh-TW": "路德宗自由教會與其他基督新教教會"
+      },
+      "text": {
+        "ko": "국민교회 밖에도 레이캬비크 자유교회, 하프나르피외르뒤르 자유교회, 독립회중 같은 루터파 자유교회와 오순절교회가 아이슬란드 통계청에 등록된 종교단체로 따로 집계된다. 세계교회협의회는 인구의 약 5%가 루터파 자유교회에 속한다고 설명한다.",
+        "en": "Outside the national church, Lutheran free churches such as the Free Church in Reykjavík, the Free Church in Hafnarfjörður and the Independent Congregation, as well as the Pentecostal Church of Iceland, are counted separately as registered religious organisations by Statistics Iceland. The World Council of Churches puts about 5% of the population in Lutheran free congregations.",
+        "zh-TW": "在國民教會之外，雷克雅維克自由教會、哈夫納夫約杜爾自由教會、獨立會眾等路德宗自由教會，以及冰島五旬節教會，都由冰島統計局作為登記的宗教團體分別統計。普世教會協會指出，約5%的人口屬於路德宗自由教會。"
+      },
+      "sources": [
+        1,
+        17
+      ]
+    },
+    {
+      "asOf": "2025",
+      "tags": [
+        "statistics"
+      ],
+      "title": {
+        "ko": "다시 높아진 교회 신뢰도",
+        "en": "Trust in the church rises again",
+        "zh-TW": "對教會的信任度回升"
+      },
+      "text": {
+        "ko": "2025년 12월 갤럽 조사에서 국민교회를 높게 신뢰한다는 응답은 47%로, 2023년 9월의 28%보다 19%포인트 올라 2008년 이후 가장 높았다. 2024년 아그네스 주교의 뒤를 이은 구드룬 카를스 헬구도티르 주교의 직무 지지율은 57%로, 21년 동안 주교 가운데 가장 높았다.",
+        "en": "In a Gallup poll reported in December 2025, 47% said they had high confidence in the national church, up 19 points from 28% in September 2023 and the highest since 2008. Bishop Guðrún Karls Helgudóttir, who succeeded Agnes M. Sigurðardóttir in 2024, had 57% approval, the highest for a bishop in 21 years.",
+        "zh-TW": "2025年12月公布的蓋洛普調查中，表示高度信任國民教會的受訪者占47%，比2023年9月的28%高出19個百分點，為2008年以來最高。2024年接替阿格妮絲的古德倫·卡爾斯·赫爾古多蒂爾主教，工作支持度為57%，是21年來主教的最高紀錄。"
+      },
+      "sources": [
+        20,
+        2
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "Evangelical Lutheran Church of Iceland",
+      "publisher": "World Council of Churches",
+      "url": "https://www.oikoumene.org/member-churches/evangelical-lutheran-church-of-iceland",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 2,
+      "title": "Church of Iceland",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Church_of_Iceland",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 3,
+      "title": "Þýðingar (Heimir Pálsson og Veturliði Óskarsson)",
+      "publisher": "Alfræði íslenskrar tungu, Stofnun Árna Magnússonar í íslenskum fræðum",
+      "url": "https://ait.arnastofnun.is/grein.php?id=202",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 4,
+      "title": "Bible translations into Icelandic",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Bible_translations_into_Icelandic",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 5,
+      "title": "Hvað er að segja um siðaskipti á Íslandi og hlutverk Jóns Arasonar í því ferli? (Gunnar Karlsson, 2007)",
+      "publisher": "Vísindavefurinn, Háskóli Íslands",
+      "url": "https://www.visindavefur.is/svar.php?id=6473",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 6,
+      "title": "Icelandic Reformation",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Icelandic_Reformation",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 7,
+      "title": "Hver var fyrsti prentarinn á Íslandi? (Einar G. Pétursson, 2003)",
+      "publisher": "Vísindavefurinn, Háskóli Íslands",
+      "url": "https://www.visindavefur.is/svar.php?id=3423",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 8,
+      "title": "Icelandic Bible Society",
+      "publisher": "Hið íslenska biblíufélag",
+      "url": "https://biblian.is/icelandic-bible-society/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 9,
+      "title": "Guðbrandur Þorláksson",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Gu%C3%B0brandur_%C3%9Eorl%C3%A1ksson",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 10,
+      "title": "Hallgrímur Pétursson",
+      "publisher": "Hallgrímskirkja",
+      "url": "https://www.hallgrimskirkja.is/hallgrimur-petursson",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 11,
+      "title": "Hallgrímskirkja og saga kirkjunnar",
+      "publisher": "Hallgrímskirkja",
+      "url": "https://www.hallgrimskirkja.is/husi%C3%B0-og-sagan",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 12,
+      "title": "Hallgrímur Pétursson",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Hallgr%C3%ADmur_P%C3%A9tursson",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 13,
+      "title": "„Þann arf vér bestan fengum“",
+      "publisher": "Landsbókasafn Íslands – Háskólabókasafn",
+      "url": "https://landsbokasafn.is/en/thann-arf-ver-bestan-fengum/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 14,
+      "title": "Saga safnaðar",
+      "publisher": "Fríkirkjan í Reykjavík",
+      "url": "https://frikirkjan.is/wp/saga-safnadar/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 15,
+      "title": "Fríkirkjan í Reykjavík",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Fr%C3%ADkirkjan_%C3%AD_Reykjav%C3%ADk",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 16,
+      "title": "Þjóðaratkvæðagreiðsla 20. október 2012 / Referendum 20 October 2012 (Hagtíðindi 2013:1)",
+      "publisher": "Hagstofa Íslands (Statistics Iceland)",
+      "url": "https://hagstofas3bucket.hagstofa.is/hagstofan/media/public/054fde13-26b9-4a3f-8b7b-5b352f736630/pub_doc_cLUdNTs.pdf",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 17,
+      "title": "Populations by religious and life stance organizations 1998–2026 (MAN10001)",
+      "publisher": "Statistics Iceland",
+      "url": "https://px.hagstofa.is/pxen/pxweb/en/Samfelag/Samfelag__menning__5_trufelog__trufelog/MAN10001.px",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 18,
+      "title": "Island – Weltanschauliche Trends 2025",
+      "publisher": "Forschungsgruppe Weltanschauungen in Deutschland (fowid), 2025-09-18",
+      "url": "https://fowid.de/meldung/island-weltanschauliche-trends-2025",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 20,
+      "title": "Public confidence towards national church shoots up, membership never lower",
+      "publisher": "The Reykjavík Grapevine (2025-12-18)",
+      "url": "https://grapevine.is/news/2025/12/18/public-confidence-towards-national-church-shoots-up-membership-never-lower/",
+      "accessed": "2026-12-08"
+    }
+  ]
+}

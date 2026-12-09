@@ -1,0 +1,618 @@
+{
+  "country": "lv",
+  "status": "published",
+  "updated": "2026-12-08",
+  "firstYear": 1521,
+  "title": {
+    "ko": "라트비아 개신교 역사",
+    "en": "History of Protestantism in Latvia",
+    "zh-TW": "拉脫維亞基督新教歷史"
+  },
+  "summary": {
+    "ko": "1521년 리가의 종교개혁과 1694년 글뤼크 성경, 모라비아 형제단의 부흥, 1922년 독립 루터교회, 소련 시대의 탄압과 망명 교회, 2016년 여성 안수 금지까지 라트비아 개신교의 흐름을 정리했습니다.",
+    "en": "Latvian Protestant history: the Reformation in Riga from 1521, Glück's Bible of 1694, the Moravian revival, the independent Lutheran church of 1922, Soviet repression and the exile church, and the 2016 end of women's ordination.",
+    "zh-TW": "從1521年里加的宗教改革、1694年格呂克的拉脫維亞文聖經、摩拉維亞弟兄會的復興、1922年獨立的信義會，到蘇聯時期的迫害、流亡教會與2016年禁止女性按立，整理拉脫維亞基督新教的發展。"
+  },
+  "overview": {
+    "ko": [
+      "라트비아의 개신교는 1521년 리가에서 루터의 가르침을 전한 설교자 안드레아스 크노프켄에게서 시작됐다. 리가는 루터의 사상을 가장 먼저 받아들인 도시 가운데 하나였지만, 개혁은 주로 독일어를 쓰는 도시민과 귀족 사이에 뿌리내렸고 목사도 거의 모두 독일인이었다. 라트비아어를 쓰는 농민들이 교회와 가까워진 것은 1694년 에른스트 글뤼크가 번역한 라트비아어 성경이 나오고, 18세기에 모라비아 형제단(헤른후트 형제단)의 경건주의가 비제메 지방 농민들 사이에 퍼진 뒤였다. 19세기 중반에는 침례교회가 쿠르제메에서 시작됐다.",
+      "1918년 독립한 라트비아에서 루터교회는 1922년 독자적인 교회(라트비아 복음주의 루터교회)로 조직되어 첫 주교를 세웠다. 그러나 1940년 소련 점령과 전쟁을 거치며 많은 목사가 처형되거나 유배됐고, 1944년에는 대주교를 포함해 목사의 절반가량이 서방으로 떠났다. 이들이 망명지에서 꾸린 교회는 오늘날 세계 라트비아 복음주의 루터교회로 이어진다. 소련 시대 국내 교회는 재산을 잃고 예배 외의 활동을 제한받았으며, 1975년부터는 여성 목사를 안수하기도 했다.",
+      "1980년대 말 종교의 자유가 돌아오면서 교회는 지도부를 새로 세우고 예배당을 되찾았다. 국가는 루터교회와 침례교회 등 여덟 개 '전통' 종교단체와 각각 별도의 법을 맺었다. 법무부에 보고된 루터교회 교인 수는 70만 명에 이르지만, 실제로 교회에 나오는 사람은 훨씬 적은 것으로 보인다. 2016년 루터교회 총회가 여성 안수를 공식적으로 금지하면서, 여성을 안수하는 망명 교회 계열과의 차이가 더 뚜렷해졌다."
+    ],
+    "en": [
+      "Protestantism in Latvia began in 1521, when the preacher Andreas Knopken started preaching Luther's teaching in Riga. Riga was among the first cities to take up Luther's ideas, but the Reformation took root mainly among the German-speaking townspeople and nobility, and almost all pastors were German. Latvian-speaking peasants drew closer to the church only after Ernst Glück's Latvian Bible appeared in 1694 and Moravian (Herrnhut) pietism spread among the peasants of Vidzeme in the eighteenth century. In the mid-nineteenth century Baptist congregations began in Courland.",
+      "In independent Latvia, proclaimed in 1918, the Lutheran church organised itself in 1922 as a church of its own, the Evangelical Lutheran Church of Latvia, with its own bishop. Soviet occupation in 1940 and the war brought the killing or deportation of many pastors, and in 1944 about half of the Lutheran pastors, the archbishop among them, went west. The church they formed in exile continues today as the Latvian Evangelical Lutheran Church Worldwide. At home the church lost its property and was limited to worship; from 1975 it also ordained women.",
+      "When religious freedom returned in the late 1980s, the church elected new leaders and reclaimed its sanctuaries. The state has since concluded separate laws with eight 'traditional' religious groups, among them the Lutheran and Baptist churches. The Lutheran church reports some 700,000 members to the Ministry of Justice, though far fewer appear to take part in church life. In 2016 its synod formally limited ordination to men, sharpening the difference with the exile-founded church, which ordains women."
+    ],
+    "zh-TW": [
+      "拉脫維亞的基督新教始於1521年，傳道人克諾普肯（Andreas Knopken）開始在里加宣講路德的教導。里加是最早接受路德思想的城市之一，但宗教改革主要在說德語的市民與貴族之間扎根，牧師也幾乎全是德意志人。說拉脫維亞語的農民要到1694年格呂克（Ernst Glück）翻譯的拉脫維亞文聖經出版、18世紀摩拉維亞弟兄會（赫恩胡特弟兄會）的敬虔主義在維澤梅地區農民中傳開之後，才與教會親近。19世紀中葉，浸信會在庫爾澤梅開始發展。",
+      "1918年拉脫維亞獨立後，信義會於1922年組成獨立的拉脫維亞福音信義會，並選出自己的主教。然而1940年蘇聯占領與戰爭期間，許多牧師遭殺害或流放；1944年，包括大主教在內約一半的信義會牧師逃往西方，他們在流亡地建立的教會延續為今天的世界拉脫維亞福音信義會。蘇聯時期國內教會失去財產，活動被限制在主日禮拜；從1975年起，教會也按立女性牧師。",
+      "1980年代末宗教自由恢復後，教會改選領導層並收回禮拜堂。國家其後與信義會、浸信會等八個「傳統」宗教團體分別訂立專法。信義會向司法部申報的成員約70萬人，但實際參與教會生活的人顯然少得多。2016年信義會總會正式規定只按立男性，與按立女性的流亡教會一系之間的差異更加明顯。"
+    ]
+  },
+  "events": [
+    {
+      "year": "1521–1524",
+      "from": 1521,
+      "to": 1524,
+      "tags": [
+        "reformation"
+      ],
+      "title": {
+        "ko": "리가에 들어온 종교개혁",
+        "en": "The Reformation reaches Riga",
+        "zh-TW": "宗教改革傳入里加"
+      },
+      "text": {
+        "ko": "1521년 설교자 안드레아스 크노프켄이 리가에서 루터의 가르침을 전하기 시작했다. 리가는 루터의 사상을 가장 먼저 받아들인 도시 가운데 하나였다. 뒤이어 더 급진적인 설교자 질베스터 테게트마이어가 왔고, 1524년 3월 16일 군중이 리가의 거의 모든 교회에 몰려가 제단과 성화, 성인상을 부쉈다. 그해 봄 수도원에서 거둔 책들은 리가 시립도서관의 시작이 됐다. 새 신앙은 주로 독일어를 쓰는 도시민과 지배층 사이에 퍼졌고, 목사도 거의 모두 독일인이었다.",
+        "en": "In 1521 the preacher Andreas Knopken began preaching Luther's teaching in Riga, one of the first cities to take up Luther's ideas. A more radical preacher, Sylvester Tegetmeier, followed, and on 16 March 1524 crowds stormed almost all of Riga's churches, destroying altars, altarpieces and statues of saints; books taken from the friaries that spring became the start of the city library. The new faith spread mainly among the German-speaking townspeople and ruling class, and almost all pastors were German.",
+        "zh-TW": "1521年，傳道人克諾普肯開始在里加宣講路德的教導，里加是最早接受路德思想的城市之一。其後較激進的傳道人特格特邁爾（Sylvester Tegetmeier）來到，1524年3月16日群眾衝進里加幾乎所有教堂，搗毀祭壇、祭壇畫與聖人像；同年春天從修道院收來的書籍成為里加市立圖書館的開端。新信仰主要在說德語的市民與統治階層之間傳開，牧師也幾乎全是德意志人。"
+      },
+      "sources": [
+        1,
+        2
+      ],
+      "image": {
+        "file": "File:St. Peter's Church facade, Riga, Latvia - Diliff.jpg",
+        "alt": {
+          "ko": "리가 구시가지의 성 베드로 교회 정면 (2014년)",
+          "en": "The facade of St Peter's Church in Riga's old town (2014)",
+          "zh-TW": "里加舊城聖彼得教堂的正面（2014年）"
+        },
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/St._Peter%27s_Church_facade%2C_Riga%2C_Latvia_-_Diliff.jpg/960px-St._Peter%27s_Church_facade%2C_Riga%2C_Latvia_-_Diliff.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:St._Peter%27s_Church_facade,_Riga,_Latvia_-_Diliff.jpg",
+        "width": 640,
+        "height": 931,
+        "author": "Diliff",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
+    },
+    {
+      "year": "1689–1694",
+      "from": 1689,
+      "to": 1694,
+      "tags": [
+        "bible"
+      ],
+      "title": {
+        "ko": "에른스트 글뤼크의 라트비아어 성경",
+        "en": "Ernst Glück's Latvian Bible",
+        "zh-TW": "格呂克的拉脫維亞文聖經"
+      },
+      "text": {
+        "ko": "스웨덴 통치 아래 리보니아에 1682년 부임한 신학자 요한 피셔는 스웨덴 국왕에게 라트비아어와 에스토니아어 두 방언 성경 번역 비용을 받아냈다. 루터교 목사 에른스트 글뤼크가 번역을 맡아 1689년 신약이 나왔고(일반에 배포되지는 않았다), 1694년 약 2,500쪽의 성경 전체가 완성되어 리가의 왕립 인쇄소에서 1,500부가 찍혔다. 250부는 비제메의 교회와 학교로 갔고 800부는 농민들이 샀다. 이후 19세기 말까지 수많은 라트비아인이 성경과 찬송가로 글을 깨쳤다.",
+        "en": "Johann Fischer, a theologian who came to Swedish-ruled Livonia in 1682, obtained funds from the King of Sweden for Bible translations into Latvian and two Estonian dialects. The Lutheran pastor Ernst Glück did the Latvian translation: the New Testament came out in 1689 (though not for general distribution), and the whole Bible, some 2,500 pages, was completed in 1694 and printed in 1,500 copies at the royal press in Riga. 250 copies went to churches and schools in Vidzeme and 800 were bought by peasants; until the late nineteenth century countless Latvians learned to read from the Bible and hymnals.",
+        "zh-TW": "1682年來到瑞典統治下利沃尼亞的神學家菲舍爾（Johann Fischer），向瑞典國王爭取到把聖經譯成拉脫維亞語和兩種愛沙尼亞方言的經費。信義會牧師格呂克負責拉脫維亞文翻譯：1689年新約出版（但未公開發行），1694年約2,500頁的全本聖經完成，由里加的皇家印刷所印行1,500部，其中250部送到維澤梅的教會與學校，800部由農民購買。直到19世紀末，無數拉脫維亞人靠聖經和詩歌本學會讀寫。"
+      },
+      "sources": [
+        3,
+        4
+      ],
+      "image": {
+        "file": "File:Bible Museum in Aluksne.jpg",
+        "alt": {
+          "ko": "알룩스네의 에른스트 글뤼크 성경박물관 (2013년)",
+          "en": "The Ernst Glück Bible Museum in Alūksne (2013)",
+          "zh-TW": "阿盧克斯內的格呂克聖經博物館（2013年）"
+        },
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Bible_Museum_in_Aluksne.jpg/960px-Bible_Museum_in_Aluksne.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Bible_Museum_in_Aluksne.jpg",
+        "width": 640,
+        "height": 425,
+        "author": "WikedKentaur",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
+    },
+    {
+      "year": "1729–1743",
+      "from": 1729,
+      "to": 1743,
+      "tags": [
+        "revival",
+        "persecution"
+      ],
+      "title": {
+        "ko": "모라비아 형제단의 부흥",
+        "en": "The Moravian revival",
+        "zh-TW": "摩拉維亞弟兄會的復興"
+      },
+      "text": {
+        "ko": "1729년 11월 모라비아 형제단(헤른후트 형제단)의 지도자 크리스티안 다비트가 직공 두 사람과 함께 리가에 왔고, 장군 미망인 막달레나 폰 할라르트의 초청으로 발미에라 근처 발미에르무이자에 자리 잡았다. 1736년에는 친첸도르프 백작이 직접 찾아왔고, 1738년 발미에라에 교사 양성소가 열렸다. 그때까지 독일인이 이끄는 교회와 거리를 두던 라트비아 농민들 사이에 기도처(사이에샤나스 나미)를 중심으로 한 평신도 운동이 퍼졌다. 1743년 4월 16일 러시아 여제 엘리자베타가 기도처를 닫고 집회를 금지했지만, 모임은 숨어서 이어지다 1770년 다시 허용됐다.",
+        "en": "In November 1729 Christian David, a leader of the Moravian (Herrnhut) Brethren, arrived in Riga with two weavers and, invited by a general's widow, Magdalena Elisabeth von Hallart, settled at Valmiermuiža near Valmiera. Count Zinzendorf himself visited in 1736, and a teacher-training seminary opened in Valmiera in 1738. A lay movement centred on prayer houses spread among Latvian peasants who had until then stood apart from the German-led church. On 16 April 1743 Empress Elizabeth closed the prayer houses and banned their meetings, but the Brethren met in secret until they were allowed again in 1770.",
+        "zh-TW": "1729年11月，摩拉維亞弟兄會（赫恩胡特弟兄會）領袖大衛（Christian David）帶著兩名織工來到里加，應一位將軍遺孀哈拉特（Magdalena Elisabeth von Hallart）邀請，落腳瓦爾米耶拉附近的瓦爾米耶爾莊園。1736年親岑多夫伯爵親自到訪，1738年瓦爾米耶拉開設師資培訓所。以聚會所為中心的平信徒運動在原本與德意志人主導的教會保持距離的拉脫維亞農民之間傳開。1743年4月16日，俄國女皇伊莉莎白下令關閉聚會所、禁止集會，但弟兄會轉入地下繼續聚會，直到1770年才再獲准許。"
+      },
+      "sources": [
+        5,
+        6,
+        7
+      ],
+      "image": {
+        "file": "File:Mikužu saiešanas nams, Trapenes pagasts, Apes novads 01.jpg",
+        "alt": {
+          "ko": "트라페네 교구의 미쿠지 모라비아 형제단 기도처 (2016년)",
+          "en": "The Mikuži Moravian prayer house in Trapene parish (2016)",
+          "zh-TW": "特拉佩內教區的米庫日摩拉維亞弟兄會聚會所（2016年）"
+        },
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Miku%C5%BEu_saie%C5%A1anas_nams%2C_Trapenes_pagasts%2C_Apes_novads_01.jpg/960px-Miku%C5%BEu_saie%C5%A1anas_nams%2C_Trapenes_pagasts%2C_Apes_novads_01.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Miku%C5%BEu_saie%C5%A1anas_nams,_Trapenes_pagasts,_Apes_novads_01.jpg",
+        "width": 640,
+        "height": 427,
+        "author": "Evita wiki",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    },
+    {
+      "year": "1860–1861",
+      "from": 1860,
+      "to": 1861,
+      "tags": [
+        "mission",
+        "founding"
+      ],
+      "title": {
+        "ko": "라트비아 침례교회의 시작",
+        "en": "The first Latvian Baptists",
+        "zh-TW": "拉脫維亞浸信會的開端"
+      },
+      "text": {
+        "ko": "1860년 9월 2일 메멜(지금의 리투아니아 클라이페다)의 독일인 침례교회 안에서 라트비아인 침례교도 첫 모임이 생겼다(첫 교회가 1860년 리가에 생겼다고 적은 자료도 있다). 1861년 쿠르제메의 사카, 우자바, 벤츠필스에 라트비아인 침례교회가 세워졌고, 아담스 게르트네르스가 1861~1874년 이들을 이끌었다. 1879년 쿠르제메·비제메 침례교 협회가 세워졌고, 1890년부터는 해외로 선교사를 보냈다.",
+        "en": "On 2 September 1860 the first group of Latvian Baptists formed within the German Baptist congregation in Memel (now Klaipėda, Lithuania); another account places the first congregation in Riga in 1860. In 1861 Latvian Baptist congregations were founded at Saka, Užava and Ventspils in Courland, led from 1861 to 1874 by Ādams Gertners. A Baptist society for Courland and Vidzeme was founded in 1879, and from 1890 Latvian congregations sent missionaries abroad.",
+        "zh-TW": "1860年9月2日，第一批拉脫維亞浸信會信徒在梅梅爾（今立陶宛克萊佩達）的德語浸信會內組成聚會（另有資料說第一間教會1860年成立於里加）。1861年，庫爾澤梅的薩卡、烏扎瓦與文茨皮爾斯成立了拉脫維亞人的浸信會，由格特納斯（Ādams Gertners）於1861至1874年帶領。1879年成立庫爾澤梅與維澤梅浸信會協會，1890年起拉脫維亞教會開始差派宣教士到海外。"
+      },
+      "sources": [
+        8,
+        9,
+        7
+      ]
+    },
+    {
+      "year": "1922",
+      "from": 1922,
+      "tags": [
+        "founding",
+        "politics"
+      ],
+      "title": {
+        "ko": "독립 라트비아 복음주의 루터교회의 출범",
+        "en": "The Evangelical Lutheran Church of Latvia is organised",
+        "zh-TW": "拉脫維亞福音信義會成立"
+      },
+      "text": {
+        "ko": "1918년 라트비아가 독립하자 루터교회는 러시아 교회 조직에서 벗어나 스스로 조직을 갖췄다. 1922년 2월 총회는 라트비아어 교회들의 주교로 카를리스 이르베를 뽑았고, 7월 16일 웁살라 대주교 나탄 쇠데르블롬이 리가의 성 야고보 교회에서 그를 축성했다. 독일어 교회들에는 따로 주교를 세웠다. 라트비아 대학교에 신학부가 생기고 새 교회와 성가대, 주일학교, 선교 활동이 늘었다. 1931년 국민투표로 리가 대성당이 루터교회에 돌아왔고, 1932년 테오도르스 그린베르그스가 처음으로 대주교 칭호를 받았다.",
+        "en": "After Latvia's independence in 1918 the Lutheran church, until then part of the Russian church organisation, set up its own structures. In February 1922 the synod elected Kārlis Irbe bishop of the Latvian-speaking congregations, and on 16 July Nathan Söderblom, Archbishop of Uppsala, consecrated him in St James's Church in Riga; a separate bishop was chosen for the German congregations. A faculty of theology opened at the University of Latvia, and new churches, choirs, Sunday schools and mission work followed. A 1931 referendum returned Riga Cathedral to the Lutheran church, and in 1932 Teodors Grīnbergs became the first to hold the title of archbishop.",
+        "zh-TW": "1918年拉脫維亞獨立後，原屬俄國教會體系的信義會開始自行組織。1922年2月總會選出伊爾貝（Kārlis Irbe）為拉脫維亞語教會的主教，7月16日由烏普薩拉大主教瑟德布魯姆（Nathan Söderblom）在里加聖雅各教堂為他祝聖；德語教會另立主教。拉脫維亞大學設立神學院，新教堂、詩班、主日學與宣教事工隨之增加。1931年公投把里加主教座堂歸還信義會，1932年格林貝格斯（Teodors Grīnbergs）成為第一位擁有大主教稱號的領袖。"
+      },
+      "sources": [
+        6,
+        2,
+        10,
+        13,
+        21
+      ]
+    },
+    {
+      "year": "1940–1954",
+      "from": 1940,
+      "to": 1954,
+      "tags": [
+        "persecution",
+        "politics"
+      ],
+      "title": {
+        "ko": "소련 점령과 교회 탄압",
+        "en": "Soviet occupation and repression",
+        "zh-TW": "蘇聯占領與教會受迫害"
+      },
+      "text": {
+        "ko": "1940년 소련 점령과 제2차 세계대전을 거치며 많은 목사가 처형되거나 유배됐고, 교회 재산은 국유화되어 많은 예배당이 다른 용도로 바뀌었으며 활동은 주일 예배로 제한됐다. 1944년에는 대주교와 대부분의 감독을 포함해 루터교 목사의 절반가량이 서방으로 떠났다(목사 131명, 약 55%라는 자료와 최대 80%가 망명하거나 유배됐다는 자료가 있다). 침례교 지도자 야니스 리스는 1950년 체포되어 이르쿠츠크로 유배된 뒤 1953년 타이셰트에서 숨졌다. 교회 활동은 1954년 제한 속에서 다시 합법화됐다.",
+        "en": "Through the Soviet occupation of 1940 and the Second World War many pastors were killed or deported; church property was nationalised, many churches were turned to other uses and activity was limited to Sunday worship. In 1944 about half of the Lutheran pastors, including the archbishop and most deans, went west (sources give 131 clergy, about 55%, or up to 80% who emigrated or were deported). The Baptist leader Jānis Rīss was arrested in 1950, exiled to Irkutsk and died in Taishet in 1953. Church activity was re-legalised, under restrictions, in 1954.",
+        "zh-TW": "1940年蘇聯占領與第二次世界大戰期間，許多牧師遭殺害或流放；教會財產被收歸國有，許多教堂改作他用，活動被限制在主日禮拜。1944年，包括大主教和多數教區長在內約一半的信義會牧師逃往西方（有資料說是131名神職人員、約55%，也有資料說多達80%流亡或被流放）。浸信會領袖里斯（Jānis Rīss）於1950年被捕、流放伊爾庫次克，1953年死於泰舍特。教會活動在1954年於限制下重新合法化。"
+      },
+      "sources": [
+        6,
+        11,
+        2,
+        12,
+        9
+      ]
+    },
+    {
+      "year": "1944–1947",
+      "from": 1944,
+      "to": 1947,
+      "tags": [
+        "founding",
+        "split_union"
+      ],
+      "title": {
+        "ko": "망명 루터교회의 형성",
+        "en": "The Lutheran church in exile",
+        "zh-TW": "流亡信義會的形成"
+      },
+      "text": {
+        "ko": "1944년 하반기 대주교 테오도르스 그린베르그스는 독일 당국에 의해 다른 교회 지도자들과 함께 독일로 보내졌고, 대주교 칭호를 유지한 채 망명 교회를 이끌었다. 전쟁 난민들은 유럽, 북미, 오스트레일리아, 뉴질랜드, 남미에 라트비아어 교회를 세웠다. 망명 교회는 1947년 루터교세계연맹(LWF)에 가입했고 그 지도자들은 연맹 창립에 참여했다. 이로써 소련 아래의 국내 교회와 해외 교회가 각자의 대주교를 둔 채 나뉘었고, 이 구분은 지금도 이어진다.",
+        "en": "In the second half of 1944 Archbishop Teodors Grīnbergs was taken to Germany by the German authorities together with other church leaders; keeping his title, he led the church in exile. Refugees formed Latvian congregations in Europe, North America, Australia, New Zealand and South America. The church abroad joined the Lutheran World Federation in 1947, and its leaders took part in founding it. The church was now divided into a part in Soviet Latvia and a part abroad, each with its own archbishop, a division that still exists.",
+        "zh-TW": "1944年下半年，大主教格林貝格斯與其他教會領袖被德國當局送往德國；他保留大主教稱號，帶領流亡教會。戰爭難民在歐洲、北美、澳洲、紐西蘭與南美建立拉脫維亞語教會。流亡教會於1947年加入信義宗世界聯會（LWF），其領袖也參與了聯會的創立。教會從此分為蘇聯統治下的國內教會與海外教會，各有自己的大主教，這種劃分延續至今。"
+      },
+      "sources": [
+        13,
+        11,
+        12
+      ]
+    },
+    {
+      "year": "1965",
+      "from": 1965,
+      "tags": [
+        "bible"
+      ],
+      "title": {
+        "ko": "런던에서 나온 개정 라트비아어 성경",
+        "en": "A revised Latvian Bible printed in London",
+        "zh-TW": "在倫敦出版的修訂版拉脫維亞文聖經"
+      },
+      "text": {
+        "ko": "1931년 시작된 글뤼크 성경 개정판이 1965년 망명 교회를 통해 런던에서 출판됐다. 위키백과는 연합성서공회가, 망명 교회는 영국성서공회가 펴냈다고 적고 있다. 언어 편집은 에르네스츠 블레세 교수가 맡았고, 전쟁 전 라트비아와 망명 사회에서 쓰던 옛 철자를 지켰다. 독립 뒤 라트비아 성서공회는 1995년 새 번역을 시작해 1999년 복음서와 사도행전, 2007년 신약 전체를 완성했다.",
+        "en": "A revision of the Glück Bible, begun in 1931, was published in London in 1965 through the exile church; Wikipedia names the United Bible Societies as publisher, the exile church the British and Foreign Bible Society. Professor Ernests Blese was the main language editor, and the text kept the older spelling used in pre-war Latvia and among exiles. After independence the Latvian Bible Society began a new translation in 1995, completing the Gospels and Acts in 1999 and the whole New Testament in 2007.",
+        "zh-TW": "1931年開始的格呂克聖經修訂版，於1965年透過流亡教會在倫敦出版；維基百科記為聯合聖經公會出版，流亡教會則說是英國聖經公會。語言編輯由布萊塞（Ernests Blese）教授主持，保留了戰前拉脫維亞與流亡社群使用的舊拼寫。獨立後，拉脫維亞聖經公會於1995年開始新譯本，1999年完成福音書與使徒行傳，2007年完成全部新約。"
+      },
+      "sources": [
+        4,
+        11
+      ]
+    },
+    {
+      "year": "1975",
+      "from": 1975,
+      "tags": [
+        "social"
+      ],
+      "title": {
+        "ko": "소련 시대의 여성 목사 안수",
+        "en": "Women ordained in Soviet Latvia",
+        "zh-TW": "蘇聯時期按立女性牧師"
+      },
+      "text": {
+        "ko": "소련 치하의 라트비아 복음주의 루터교회는 반대 속에서도 1975년 여성을 목사로 안수하기로 했고, 라트비아 루터교 여성신학자협회에 따르면 1975년부터 1993년까지 여성 안수가 이뤄졌다. 1993년 1월 26일 특별 총회에서 여성 안수에 반대하는 입장을 밝힌 야니스 바낙스가 대주교로 뽑힌 뒤 교회는 더 이상 여성을 안수하지 않았다.",
+        "en": "Under Soviet rule the Evangelical Lutheran Church of Latvia decided, despite opposition, to ordain women as pastors in 1975; according to the Latvian Lutheran Women Theologians' Association, women were ordained from 1975 to 1993. After a special synod on 26 January 1993 elected Jānis Vanags archbishop, who had spoken against women's ordination, the church ordained no more women.",
+        "zh-TW": "蘇聯統治下的拉脫維亞福音信義會在反對聲中，於1975年決定按立女性為牧師；據拉脫維亞信義宗女性神學家協會，1975年至1993年間都有女性按立。1993年1月26日特別總會選出曾表態反對女性按立的瓦納格斯（Jānis Vanags）為大主教後，教會就不再按立女性。"
+      },
+      "sources": [
+        14,
+        2
+      ]
+    },
+    {
+      "year": "1988–1991",
+      "from": 1988,
+      "to": 1991,
+      "tags": [
+        "revival",
+        "founding"
+      ],
+      "title": {
+        "ko": "종교 자유의 회복과 교회 재건",
+        "en": "Religious freedom returns and churches rebuild",
+        "zh-TW": "宗教自由恢復與教會重建"
+      },
+      "text": {
+        "ko": "1988년 종교의 자유가 돌아오자 루터교회는 소련 당국에 협력했다는 지도자들을 물리고, 1989년 4월 특별 총회에서 지도부를 거의 모두 새로 뽑았다. 대주교가 된 카를리스 가일리티스는 1992년 교통사고로 숨졌다. 교회는 예배당을 되찾고 빠르게 성장했으며 목회자 양성을 위해 루터 아카데미를 세웠다. 소련 시대 연주회장으로 쓰이던 리가 대성당은 1991년 다시 예배를 열었다. 침례교 연합도 1990년 복원되어 1991년 신학교를 다시 열었다.",
+        "en": "When religious freedom returned in 1988, the Lutheran church removed leaders accused of collaborating with the Soviet authorities, and a special synod in April 1989 elected an almost entirely new leadership; the new archbishop, Kārlis Gailītis, died in a car accident in 1992. The church reclaimed its sanctuaries, grew rapidly and founded the Luther Academy to train clergy. Riga Cathedral, used as a concert hall in the Soviet period, reopened for worship in 1991. The Baptist Union was restored in 1990 and reopened its seminary in 1991.",
+        "zh-TW": "1988年宗教自由恢復後，信義會撤換被指與蘇聯當局合作的領袖，1989年4月特別總會幾乎全面改選領導層；新任大主教蓋利蒂斯（Kārlis Gailītis）於1992年死於車禍。教會收回禮拜堂並迅速成長，設立路德學院培養牧者。蘇聯時期作為音樂廳使用的里加主教座堂於1991年恢復禮拜。浸信會聯會也在1990年恢復，1991年重開神學院。"
+      },
+      "sources": [
+        6,
+        2,
+        21,
+        8
+      ],
+      "image": {
+        "file": "File:Riga Cathedral Nave, Riga, Latvia - Diliff.jpg",
+        "alt": {
+          "ko": "리가 대성당의 회중석. 소련 시대에는 연주회장으로 쓰였다 (2014년)",
+          "en": "The nave of Riga Cathedral, used as a concert hall in the Soviet period (2014)",
+          "zh-TW": "里加主教座堂的中殿，蘇聯時期曾作為音樂廳（2014年）"
+        },
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Riga_Cathedral_Nave%2C_Riga%2C_Latvia_-_Diliff.jpg/960px-Riga_Cathedral_Nave%2C_Riga%2C_Latvia_-_Diliff.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Riga_Cathedral_Nave,_Riga,_Latvia_-_Diliff.jpg",
+        "width": 640,
+        "height": 648,
+        "author": "Diliff",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
+    },
+    {
+      "year": "2007–2008",
+      "from": 2007,
+      "to": 2008,
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "침례교회법과 루터교회법",
+        "en": "Laws on the Baptist and Lutheran churches",
+        "zh-TW": "浸信會法與信義會法"
+      },
+      "text": {
+        "ko": "라트비아는 1937년 민법에서 이미 침례교를 혼인 주례 자격이 있는 전통 종교로 인정했다. 독립 회복 뒤 국가는 여덟 개 전통 종교단체와 각각 별도의 법을 맺었다. 의회(사에이마)는 2007년 5월 17일 라트비아 침례교회연합법을, 2008년 11월 20일 라트비아 복음주의 루터교회법을 채택했다(2008년 12월 17일 시행). 루터교회법은 교회가 성경을 해석하고 교리를 정할 권리를 국가가 인정한다고 정하고, 군대·병원·교도소 등의 군종·원목 활동, 공립학교의 기독교 교육, 민법상 효력이 있는 혼인 주례, 예배당의 강제 수용 금지를 규정했다.",
+        "en": "Latvia's Civil Law of 1937 had already recognised the Baptists as a traditional faith whose clergy could solemnise marriages. After independence was restored, the state concluded a separate law with each of eight traditional religious groups. The Saeima adopted the Law on the Latvian Baptist Union on 17 May 2007 and the Law on the Evangelical Lutheran Church of Latvia on 20 November 2008 (in force 17 December 2008). The Lutheran law recognises the church's right to interpret Scripture and define its doctrine, and provides for chaplains in the armed forces, hospitals and prisons, Christian teaching in state schools, marriages with civil effect and protection of churches from seizure.",
+        "zh-TW": "拉脫維亞1937年的民法已承認浸信會為可主持婚禮的傳統宗教。恢復獨立後，國家與八個傳統宗教團體分別訂立專法。國會於2007年5月17日通過《拉脫維亞浸信會聯會法》，2008年11月20日通過《拉脫維亞福音信義會法》（2008年12月17日生效）。信義會法規定國家承認教會解釋聖經、制定教義的權利，並規範軍隊、醫院、監獄等處的院牧事工、公立學校的基督教課程、具民法效力的婚禮，以及禮拜堂不得被強制徵收。"
+      },
+      "sources": [
+        8,
+        18,
+        17,
+        20
+      ]
+    },
+    {
+      "year": "2016",
+      "from": 2016,
+      "tags": [
+        "split_union",
+        "politics"
+      ],
+      "title": {
+        "ko": "루터교회 총회의 여성 안수 금지",
+        "en": "The Lutheran synod bars women's ordination",
+        "zh-TW": "信義會總會禁止女性按立"
+      },
+      "text": {
+        "ko": "2015년 10월 목회자 회의가 찬성 57, 반대 6, 기권 2로 안수 대상을 남성으로 제한하자는 안을 지지했고, 2016년 6월 3일 라트비아 복음주의 루터교회 총회는 이를 헌장에 넣었다. 개정에는 75%가 필요했는데 77%의 찬성으로 통과됐다. 망명 교회 계열의 라우마 주셰비차 대주교는 교회법에 따라 기권표를 세지 않았기 때문이라며, 기권을 넣었다면 75%에 미치지 못했을 것이라고 문제를 제기했다. 그 뒤 리예파야의 한 교회가 루터교회를 떠나 망명 교회 계열로 옮겼다.",
+        "en": "In October 2015 a pastors' conference backed limiting ordination to men by 57 votes to 6 with 2 abstentions, and on 3 June 2016 the synod of the Evangelical Lutheran Church of Latvia wrote this into the church constitution. The amendment needed 75% and passed with 77%. Archbishop Lauma Zušēvica of the exile-founded church objected that abstentions had not been counted, as church rules provide, and that with them the measure would have fallen short of 75%. Shortly afterwards a congregation in Liepāja left the church and joined the exile-founded church.",
+        "zh-TW": "2015年10月，牧師會議以57票贊成、6票反對、2票棄權支持把按立限於男性的提案；2016年6月3日，拉脫維亞福音信義會總會把這項規定寫入教會憲章。修正案需要75%贊成，最後以77%通過。流亡教會一系的大主教祖舍維查（Lauma Zušēvica）質疑依教會規定未計入棄權票，若計入就達不到75%。不久後，利耶帕亞的一間教會脫離信義會，轉入流亡教會一系。"
+      },
+      "sources": [
+        15,
+        16,
+        14,
+        12
+      ]
+    }
+  ],
+  "issues": [
+    {
+      "asOf": "2022",
+      "tags": [
+        "statistics"
+      ],
+      "title": {
+        "ko": "루터교인은 몇 명인가: 엇갈리는 수치",
+        "en": "How many Lutherans? Figures that diverge",
+        "zh-TW": "信義會信徒有多少：彼此出入的數字"
+      },
+      "text": {
+        "ko": "라트비아의 교인 통계는 주로 각 종교단체가 해마다 법무부에 내는 활동 보고에서 나온다. 미국 국무부 2023년 종교자유 보고서는 법무부의 2022년 자료를 인용해 루터교 38%, 가톨릭 18%, 라트비아 정교회 14%, 무소속 29%로 적었다(합이 100%를 넘는다). 법무부 2019년 보고서에서 루터교회는 교인 70만 명(2015년 70만 465명), 교회 287곳, 성직자 231명을 보고했다. 반면 세계교회협의회(WCC) 회원 교회 소개에는 교인 3만 9,000명, 교회 299곳, 목사 136명으로 나와 있어, 명부상 교인과 실제 활동 교인의 차이가 크다.",
+        "en": "Latvian membership figures come mainly from the annual activity reports that religious bodies must file with the Ministry of Justice. The US State Department's 2023 religious freedom report, citing the ministry's 2022 data, gives Lutherans 38%, Catholics 18%, Latvian Orthodox 14% and the unaffiliated 29% (the shares add up to more than 100%). In the ministry's 2019 report the Lutheran church reported 700,000 members (700,465 in 2015), 287 congregations and 231 clergy. The World Council of Churches' member page, by contrast, lists 39,000 members, 299 congregations and 136 pastors, a sign of the gap between those on the rolls and those active in church life.",
+        "zh-TW": "拉脫維亞的教會成員數字主要來自各宗教團體每年必須向司法部提交的活動報告。美國國務院2023年宗教自由報告引用司法部2022年資料，列出信義會38%、天主教18%、拉脫維亞東正教14%、無宗教歸屬29%（合計超過100%）。在司法部2019年報告中，信義會申報成員70萬人（2015年為70萬465人）、教會287間、神職人員231人。相較之下，普世教會協會（WCC）的成員教會介紹列出成員3萬9,000人、教會299間、牧師136人，顯示名冊上的成員與實際參與者落差很大。"
+      },
+      "sources": [
+        20,
+        19,
+        6
+      ]
+    },
+    {
+      "asOf": "2019",
+      "tags": [
+        "statistics"
+      ],
+      "title": {
+        "ko": "작은 개신교회들",
+        "en": "The smaller Protestant churches",
+        "zh-TW": "規模較小的基督新教教會"
+      },
+      "text": {
+        "ko": "법무부 2019년 보고서에 따르면 침례교회는 교인 6,615명(교회 94곳), 오순절교회는 4,062명(56곳), 복음신앙 그리스도인 교회는 2,330명(37곳), '새 세대'(Jaunā Paaudze)는 3,000명(19곳), 감리교회는 557명(13곳), 개혁교회는 161명(3곳), 성공회는 97명을 보고했다. 제칠일안식일예수재림교회는 3,774명(51곳)이었다. 같은 해 침례교 목회자는 101명이었고, 침례교회는 118건, 루터교회는 748건의 혼인을 주례했다. 침례교 교인 수는 2015년 6,888명에서 조금씩 줄었다.",
+        "en": "According to the Ministry of Justice's 2019 report, the Baptists reported 6,615 members (94 congregations), Pentecostals 4,062 (56), Christians of Evangelical Faith 2,330 (37), New Generation 3,000 (19), Methodists 557 (13), Reformed 161 (3) and Anglicans 97; Seventh-day Adventists reported 3,774 (51). The Baptists had 101 clergy that year, and Baptist clergy solemnised 118 marriages against 748 by Lutheran clergy. Baptist membership edged down from 6,888 in 2015.",
+        "zh-TW": "根據司法部2019年報告，浸信會申報成員6,615人（94間教會），五旬節教會4,062人（56間），福音信仰基督徒教會2,330人（37間），「新世代」（Jaunā Paaudze）3,000人（19間），衛理公會557人（13間），改革宗161人（3間），聖公會97人；基督復臨安息日會為3,774人（51間）。同年浸信會有神職人員101人，浸信會主持婚禮118場，信義會748場。浸信會成員從2015年的6,888人略為減少。"
+      },
+      "sources": [
+        19
+      ]
+    },
+    {
+      "asOf": "2023",
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "여덟 개 전통 종교와 등록 관리",
+        "en": "Eight traditional faiths and the reporting rule",
+        "zh-TW": "八個傳統宗教與申報規定"
+      },
+      "text": {
+        "ko": "미국 국무부 2023년 보고서에 따르면 루터교회, 가톨릭, 라트비아 정교회, 구교도, 침례교회, 감리교회, 제칠일안식일예수재림교회, 유대교 등 여덟 개 '전통' 종교단체는 공립학교 종교 수업과 별도 허가 없는 혼인 주례 같은 권리를 가지며, 총리가 주재하는 자문기구인 교회협의회에 참여한다. 2022년 4월 21일 시행된 종교단체법 개정으로 연례 보고를 내지 않는 단체를 해산할 수 있게 됐고, 2022년 10월 기업등록청은 처음으로 17개 종교단체의 활동 종료를 결정했다.",
+        "en": "According to the US State Department's 2023 report, eight 'traditional' groups, the Lutherans, Catholics, Latvian Orthodox, Old Believers, Baptists, Methodists, Seventh-day Adventists and Jews, have rights such as teaching religion in state schools and solemnising marriages without a civil licence, and sit on the Ecclesiastical Council, an advisory body chaired by the prime minister. Amendments to the Law on Religious Organisations in force from 21 April 2022 allow bodies that fail to file annual reports to be dissolved, and in October 2022 the Enterprise Register for the first time decided to end the activity of 17 religious organisations.",
+        "zh-TW": "據美國國務院2023年報告，信義會、天主教、拉脫維亞東正教、舊禮儀派、浸信會、衛理公會、基督復臨安息日會與猶太教這八個「傳統」宗教團體，享有在公立學校教授宗教課、無需另行許可即可主持婚禮等權利，並參加由總理主持的諮詢機構「教會理事會」。2022年4月21日生效的《宗教組織法》修正案，允許解散未提交年度報告的團體；2022年10月，企業登記處首次決定終止17個宗教組織的活動。"
+      },
+      "sources": [
+        20,
+        22
+      ]
+    },
+    {
+      "asOf": "2026",
+      "tags": [
+        "split_union"
+      ],
+      "title": {
+        "ko": "라트비아 안의 두 루터교회",
+        "en": "Two Lutheran churches in Latvia",
+        "zh-TW": "拉脫維亞境內的兩個信義會"
+      },
+      "text": {
+        "ko": "망명 교회에서 이어진 교회는 2014년 포르보 선언에 서명해 포르보 공동체 정회원이 됐고(라트비아 복음주의 루터교회는 옵서버), 2016년 라트비아 안에 교구를 세웠으며, 2020년 10월 총회 결정으로 이름을 '세계 라트비아 복음주의 루터교회'(LELBP)로 바꿨다. 지금 대주교 카를리스 졸스는 라트비아에 산다. 이 교회는 여성을 안수해 1995년 크리스티네 수나, 2014년 이에바 푸리냐, 2018년 다체 발로데를 목사로 세웠고, 푸리냐와 발로데는 라트비아에서 목회한다. 위키백과는 이 교회의 세례 교인을 2만 5,020명으로 적고 있다.",
+        "en": "The church that grew out of the exile church signed the Porvoo Declaration in 2014 and became a full member of the Porvoo Communion (the Evangelical Lutheran Church of Latvia has observer status), set up a deanery inside Latvia in 2016, and in October 2020, by synod decision, renamed itself the Latvian Evangelical Lutheran Church Worldwide (LELBP). Its current archbishop, Kārlis Žols, lives in Latvia. It ordains women: Kristīne Sūna in 1995, Ieva Puriņa in 2014 and Dace Balode in 2018, the last two to serve in Latvia. Wikipedia gives its baptised membership as 25,020.",
+        "zh-TW": "由流亡教會延續而來的教會於2014年簽署波爾沃宣言，成為波爾沃共融的正式成員（拉脫維亞福音信義會為觀察員），2016年在拉脫維亞境內設立教區，2020年10月經總會決議更名為「世界拉脫維亞福音信義會」（LELBP）。現任大主教若爾斯（Kārlis Žols）住在拉脫維亞。這個教會按立女性：1995年的蘇娜（Kristīne Sūna）、2014年的普麗尼亞（Ieva Puriņa）與2018年的巴洛德（Dace Balode），後兩位在拉脫維亞牧會。維基百科記載其受洗成員為2萬5,020人。"
+      },
+      "sources": [
+        11,
+        14,
+        16,
+        12,
+        2
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "Reformācijai 500: Kā svētbilžu grautiņos Rīgā dzima pirmā pilsētas bibliotēka Ziemeļeiropā",
+      "publisher": "LSM – Latvijas Sabiedriskie mediji (2017-10-30)",
+      "url": "https://www.lsm.lv/raksts/dzive--stils/vesture/reformacijai-500-ka-svetbilzu-grautinos-riga-dzima-pirma-pilsetas-biblioteka-ziemeleiropa.a255453/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 2,
+      "title": "Evangelical Lutheran Church of Latvia",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Evangelical_Lutheran_Church_of_Latvia",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 3,
+      "title": "National treasure: The first Bible in Latvian",
+      "publisher": "LSM English (2016-08-24)",
+      "url": "https://eng.lsm.lv/article/culture/culture/national-treasure-the-first-bible-in-latvian.a197713/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 4,
+      "title": "Bible translations into Latvian",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Bible_translations_into_Latvian",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 5,
+      "title": "Brāļu draudze",
+      "publisher": "Vikipēdija (Latvian Wikipedia)",
+      "url": "https://lv.wikipedia.org/wiki/Br%C4%81%C4%BCu_draudze",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 6,
+      "title": "Evangelical Lutheran Church of Latvia",
+      "publisher": "World Council of Churches",
+      "url": "https://www.oikoumene.org/member-churches/evangelical-lutheran-church-of-latvia",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 7,
+      "title": "Religion in Latvia",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Religion_in_Latvia",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 8,
+      "title": "Baptisti",
+      "publisher": "Vikipēdija (Latvian Wikipedia)",
+      "url": "https://lv.wikipedia.org/wiki/Baptisti",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 9,
+      "title": "LBDS bīskapi un ievērojami darbinieki",
+      "publisher": "Latvijas Baptistu draudžu savienība",
+      "url": "https://www.lbds.lv/par/lbds-biskapi-un-ieverojami-darbinieki",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 10,
+      "title": "Kārlis Irbe",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/K%C4%81rlis_Irbe",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 11,
+      "title": "Par mums",
+      "publisher": "Latvijas Evaņģēliski luteriskā Baznīca pasaulē (LELBP)",
+      "url": "https://www.lelbpasaule.lv/sakums/par-mums/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 12,
+      "title": "Latvian Evangelical Lutheran Church Worldwide",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Latvian_Evangelical_Lutheran_Church_Worldwide",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 13,
+      "title": "Teodors Grīnbergs",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Teodors_Gr%C4%ABnbergs",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 14,
+      "title": "An overview of women ordination in Latvia since 1992",
+      "publisher": "Latvian Lutheran Women Theologians' Association (sieviesuordinacija.lv, 2018-11-05)",
+      "url": "https://sieviesuordinacija.lv/en/2018/11/05/an-overview-of-women-ordination-in-latvia-since-1992/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 15,
+      "title": "Latvian Lutheran church officially bans women's ordination",
+      "publisher": "The Baltic Times (2016-06-04)",
+      "url": "https://www.baltictimes.com/latvian_lutheran_church_officially_bans_women_s_ordination/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 16,
+      "title": "The Latvian Archbishop who is... a woman!",
+      "publisher": "LSM English (2016-06-08)",
+      "url": "https://eng.lsm.lv/article/society/society/the-latvian-archbishop-who-is...-a-woman.a186748/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 17,
+      "title": "Latvijas Evaņģēliski luteriskās Baznīcas likums",
+      "publisher": "Latvijas Vēstnesis / likumi.lv",
+      "url": "https://likumi.lv/ta/id/184625",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 18,
+      "title": "Latvijas Baptistu draudžu savienības likums",
+      "publisher": "Latvijas Baptistu draudžu savienība",
+      "url": "https://www.lbds.lv/par/baptistu-likums",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 19,
+      "title": "Ziņojums par Tieslietu ministrijā iesniegtajiem reliģisko organizāciju pārskatiem par darbību 2019.gadā",
+      "publisher": "Latvijas Republikas Tieslietu ministrija (Ministry of Justice)",
+      "url": "https://www.tm.gov.lv/lv/media/3934/download",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 20,
+      "title": "2023 Report on International Religious Freedom: Latvia",
+      "publisher": "US Department of State (via ecoi.net)",
+      "url": "https://www.ecoi.net/de/dokument/2111901.html",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 21,
+      "title": "Riga Cathedral",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Riga_Cathedral",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 22,
+      "title": "TM: Nolemts par septiņpadsmit reliģisko organizāciju darbības izbeigšanu",
+      "publisher": "LV portāls (2022-11-09)",
+      "url": "https://lvportals.lv/dienaskartiba/346348-tm-nolemts-par-septinpadsmit-religisko-organizaciju-darbibas-izbeigsanu-2022",
+      "accessed": "2026-12-08"
+    }
+  ]
+}

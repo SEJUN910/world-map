@@ -1,0 +1,578 @@
+{
+  "country": "ee",
+  "status": "published",
+  "updated": "2026-12-08",
+  "firstYear": 1523,
+  "title": {
+    "ko": "에스토니아 개신교 역사",
+    "en": "Protestant history of Estonia",
+    "zh-TW": "愛沙尼亞基督新教歷史"
+  },
+  "summary": {
+    "ko": "1520년대 탈린·타르투의 종교개혁과 1535년 교리문답, 1739년 성경, 농민 사이의 모라비아 형제단 운동부터 국민교회 출범, 소련 시기의 탄압과 망명 교회, 그리고 종교인이 적은 오늘의 모습까지 에스토니아 개신교의 흐름을 정리했습니다.",
+    "en": "Estonian Protestant history: the 1520s Reformation in Tallinn and Tartu, the 1535 catechism, the 1739 Bible, the Moravian movement among peasants, the people's church, Soviet repression and exile, and one of Europe's least religious societies today.",
+    "zh-TW": "從1520年代塔林與塔爾圖的宗教改革、1535年的教理問答、1739年的聖經、農民間的摩拉維亞弟兄會運動，到國民教會成立、蘇聯時期的打壓與流亡教會，以及今日宗教人口偏少的現況，整理愛沙尼亞基督新教的發展。"
+  },
+  "overview": {
+    "ko": [
+      "에스토니아에는 13세기에 교회 조직이 들어섰고, 1523~1525년 탈린과 타르투에서 루터의 가르침을 따르는 설교와 성상 파괴가 일어나며 종교개혁이 시작됐다. 1535년 에스토니아어가 실린 첫 인쇄물인 교리문답이 나왔고, 1645년 스웨덴이 에스토니아 전역을 다스리면서 '루터교 시대'가 자리 잡았다. 1686년과 1715년의 신약성경에 이어 1739년 첫 완역 성경이 탈린에서 인쇄됐다.",
+      "러시아 제국 시기 교회는 발트 독일인 귀족과 목사들이 이끌었지만, 1730년대부터 퍼진 모라비아(헤른후트) 형제단 운동은 에스토니아 농민의 신앙과 읽기·쓰기, 합창 문화를 크게 바꿨다. 1840년대에는 땅을 얻으려는 기대 속에 많은 농민이 정교회로 옮겨 갔고, 1870~80년대에는 자유교회와 침례교회가 생겨났다. 1917년 타르투 총회와 1919년 첫 에스토니아인 감독 선출로 루터교회는 국민교회로 다시 태어났다.",
+      "1940년 소련 병합 뒤 교회는 재산과 교육 기관을 잃고 감시를 받았으며, 1944년 감독과 70명이 넘는 목사가 서방으로 떠나 망명 교회를 세웠다. 루터교회는 1967년부터 여성에게 목사 안수를 주었다. 1988년 이후 교회 활동이 되살아났고 2010년 망명 교회와 국내 교회가 다시 합쳤지만, 2021년 인구조사에서 종교가 없다는 응답이 58%, 루터교인은 8%로 에스토니아는 유럽에서 가장 종교인이 적은 나라 가운데 하나다."
+    ],
+    "en": [
+      "Church structures came to Estonia in the thirteenth century, and the Reformation began in 1523–1525 with Lutheran preaching and iconoclastic riots in Tallinn and Tartu. In 1535 a catechism became the first printed book containing Estonian, and when Sweden took control of all Estonian territory in 1645 the 'Lutheran era' was firmly established. New Testaments in 1686 and 1715 were followed in 1739 by the first complete Bible, printed in Tallinn.",
+      "Under the Russian Empire the church was run by Baltic German nobles and clergy, but the Moravian (Herrnhut) movement that spread from the 1730s changed the faith, literacy and choral singing of Estonian peasants. In the 1840s many peasants hoping for land converted to Orthodoxy, and free churches and Baptist congregations appeared in the 1870s and 1880s. The Tartu church congress of 1917 and the election of the first Estonian bishop in 1919 remade the Lutheran church as a people's church.",
+      "After the Soviet annexation of 1940 the churches lost property and schools and lived under surveillance; in 1944 the bishop and more than 70 pastors fled west and formed a church in exile. The Lutheran church has ordained women since 1967. Church life revived after 1988 and the exile and home churches reunited in 2010, yet in the 2021 census 58% reported no religion and 8% were Lutheran, making Estonia one of the least religious countries in Europe."
+    ],
+    "zh-TW": [
+      "愛沙尼亞在13世紀建立教會組織，1523至1525年間，塔林與塔爾圖出現信義宗講道與破壞聖像的騷動，宗教改革由此展開。1535年出版的教理問答是最早印有愛沙尼亞文的印刷品；1645年瑞典統治愛沙尼亞全境後，「信義宗時代」正式確立。繼1686年與1715年的新約聖經之後，第一部完整的愛沙尼亞文聖經於1739年在塔林印行。",
+      "俄羅斯帝國時期，教會由波羅的海德意志貴族與牧師主導；但自1730年代擴展的摩拉維亞（赫恩胡特）弟兄會運動，深刻改變了愛沙尼亞農民的信仰、讀寫能力與合唱文化。1840年代許多農民期盼取得土地而改宗東正教，1870至80年代則出現自由教會與浸信會。1917年塔爾圖教會大會與1919年選出首位愛沙尼亞籍主教，使信義會重組為國民教會。",
+      "1940年蘇聯併吞愛沙尼亞後，教會失去財產與教育機構並受到監控；1944年主教與70多位牧師逃往西方，成立流亡教會。信義會自1967年起按立女性牧師。1988年後教會活動復甦，2010年流亡教會與國內教會重新合一；但在2021年人口普查中，58%的人表示沒有宗教，信義宗信徒僅占8%，愛沙尼亞是歐洲宗教人口最少的國家之一。"
+    ]
+  },
+  "events": [
+    {
+      "year": "1523–1525",
+      "from": 1523,
+      "to": 1525,
+      "tags": [
+        "reformation"
+      ],
+      "title": {
+        "ko": "탈린과 타르투의 종교개혁",
+        "en": "The Reformation in Tallinn and Tartu",
+        "zh-TW": "塔林與塔爾圖的宗教改革"
+      },
+      "text": {
+        "ko": "1523년 전직 수도사 요한 랑게가 탈린 성 니콜라이 교회에서 허가 없이 개혁 설교를 시작했고, 1524년 9월 14일 성십자가 축일에 성 카타리나 수도원과 성령 교회, 성 올라프 교회의 성물이 부서지거나 치워졌다. 타르투에서는 1524년 루터의 제자 헤르만 마르소브가 설교했고, 독일에서 온 평신도 설교자 멜히오르 호프만을 둘러싼 소동 끝에 1525년 1월 성상 파괴가 일어났다. 두 도시에서 에스토니아인은 따로 모이는 교회를 얻었고, 1645년 스웨덴이 에스토니아 전역을 다스리면서 옛 교회에서 루터교로의 전환이 마무리됐다.",
+        "en": "In 1523 the former monk Johann Lange began preaching reform without permission at St Nicholas' Church in Tallinn, and on Holy Cross Day, 14 September 1524, sacred objects were smashed or carried off from St Catherine's convent, the Holy Spirit Church and St Olaf's. In Tartu, Luther's student Hermann Marsow preached from 1524, and unrest over the lay preacher Melchior Hoffmann from Germany ended in iconoclasm in January 1525. Estonians gained churches of their own in both towns, and the change from the old church was completed in 1645, when Sweden took control of all Estonian territory.",
+        "zh-TW": "1523年，前修士朗格（Johann Lange）未經許可在塔林聖尼古拉教堂宣講改革信息；1524年9月14日聖十字架節，聖加大肋納修院、聖靈教堂與聖奧拉夫教堂的聖物遭到破壞或搬走。塔爾圖方面，路德的學生馬索（Hermann Marsow）自1524年講道，來自德國的平信徒傳道人霍夫曼（Melchior Hoffmann）引發的風波，最後在1525年1月演變成破壞聖像事件。兩座城市的愛沙尼亞人都得到自己聚會的教堂；1645年瑞典統治愛沙尼亞全境後，由舊教會轉向信義宗的過程才告完成。"
+      },
+      "sources": [
+        2,
+        1
+      ]
+    },
+    {
+      "year": "1535",
+      "from": 1535,
+      "tags": [
+        "reformation",
+        "bible"
+      ],
+      "title": {
+        "ko": "반라트·쾰 교리문답: 에스토니아어 첫 인쇄물",
+        "en": "The Wanradt–Koell catechism, the first printed Estonian",
+        "zh-TW": "萬拉特與柯爾教理問答：最早的愛沙尼亞文印刷品"
+      },
+      "text": {
+        "ko": "1535년 탈린의 성직자 지몬 반라트와 요한 쾰이 저지독일어와 에스토니아어 본문을 나란히 실은 루터교 교리문답을 비텐베르크에서 인쇄했다. 탈린 시의회가 이 책을 폐기하라고 명해 일부 조각만 남았는데, 1929년 역사가 헬무트 바이스가 찾아낸 이 조각들은 에스토니아어가 실린 가장 오래된 인쇄물로 알려져 있다.",
+        "en": "In 1535 the Tallinn clergymen Simon Wanradt and Johann Koell had a Lutheran catechism with parallel Low German and Estonian texts printed in Wittenberg. The Tallinn city council ordered it destroyed, and only fragments survive; found in 1929 by the historian Hellmuth Weiss, they are the oldest known printed text in Estonian.",
+        "zh-TW": "1535年，塔林神職人員萬拉特（Simon Wanradt）與柯爾（Johann Koell）在威登堡印行一部低地德語與愛沙尼亞語對照的信義宗教理問答。塔林市議會下令銷毀此書，僅存部分殘頁；這些由歷史學家魏斯（Hellmuth Weiss）於1929年發現的殘頁，是目前已知最古老的愛沙尼亞文印刷品。"
+      },
+      "sources": [
+        2,
+        4
+      ],
+      "image": {
+        "file": "File:Wanradti-Koelli katekismus, fragment.jpg",
+        "alt": {
+          "ko": "1535년 반라트·쾰 교리문답의 남은 조각",
+          "en": "A surviving fragment of the 1535 Wanradt–Koell catechism",
+          "zh-TW": "1535年萬拉特與柯爾教理問答的殘頁"
+        },
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Wanradti-Koelli_katekismus%2C_fragment.jpg/960px-Wanradti-Koelli_katekismus%2C_fragment.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Wanradti-Koelli_katekismus,_fragment.jpg",
+        "width": 640,
+        "height": 956,
+        "author": "https://linnaarhiiv.wordpress.com/2018/03/14/wanradt-koelli-katekismus/",
+        "license": "Public domain"
+      }
+    },
+    {
+      "year": "1686–1715",
+      "from": 1686,
+      "to": 1715,
+      "tags": [
+        "bible"
+      ],
+      "title": {
+        "ko": "남·북 에스토니아어 신약성경",
+        "en": "New Testaments in South and North Estonian",
+        "zh-TW": "南、北愛沙尼亞語新約聖經"
+      },
+      "text": {
+        "ko": "1686년 남에스토니아어 신약성경 『Wastne Testament』가 처음으로 완역 출판됐고, 1715년에는 북에스토니아어 신약성경이 나왔다. 북에스토니아어 신약의 주 번역자는 에버하르트 구츨레프(아버지)였으며, 1729년 재판은 안톤 토르 헬레와 하인리히 구츨레프가 크게 손질했다.",
+        "en": "The first complete New Testament in South Estonian, the Wastne Testament, was published in 1686, and a North Estonian New Testament followed in 1715. Its main translator was Eberhard Gutsleff the elder, and the 1729 reprint was thoroughly revised by Anton thor Helle and Heinrich Gutsleff.",
+        "zh-TW": "1686年，第一部完整的南愛沙尼亞語新約聖經《Wastne Testament》出版；1715年，北愛沙尼亞語新約聖經接著問世。北愛沙尼亞語新約的主要譯者是老古茨列夫（Eberhard Gutsleff），1729年再版時由托爾．赫勒（Anton thor Helle）與海因里希．古茨列夫（Heinrich Gutsleff）大幅修訂。"
+      },
+      "sources": [
+        5,
+        17
+      ]
+    },
+    {
+      "year": "1729–1743",
+      "from": 1729,
+      "to": 1743,
+      "tags": [
+        "mission",
+        "revival",
+        "persecution"
+      ],
+      "title": {
+        "ko": "모라비아(헤른후트) 형제단의 도래와 농민 각성",
+        "en": "The Moravian Brethren arrive and peasants awaken",
+        "zh-TW": "摩拉維亞（赫恩胡特）弟兄會到來與農民覺醒"
+      },
+      "text": {
+        "ko": "헤른후트를 세운 목수 크리스티안 다비트가 1729년 리보니아에, 1730년 탈린에 온 뒤 1743년까지 적어도 81명의 형제·자매가 에스토니아와 리보니아로 파견됐다. 1736년 친첸도르프 백작의 방문 뒤 경건주의 목사와 지주가 있는 교구를 중심으로 퍼진 운동은 1730년대 말 농민에게 번져, 1740년대 초에는 약 1만~1만 2천 명(인구의 3.0~3.6%)이 참여했다. 1743년 러시아 제국은 형제단 활동을 금지했다.",
+        "en": "Christian David, the carpenter who founded Herrnhut, reached Livonia in 1729 and Tallinn in 1730, and at least 81 Moravian brothers and sisters were sent to Estonia and Livonia by 1743. After Count Zinzendorf's visit in 1736 the movement spread through parishes with Pietist pastors and landowners and reached the peasants in the late 1730s; by the early 1740s some 10,000–12,000 people (3.0–3.6% of the population) were involved. In 1743 the Russian Empire banned the Brethren's activity.",
+        "zh-TW": "創立赫恩胡特的木匠大衛（Christian David）於1729年抵達利沃尼亞、1730年抵達塔林，至1743年至少有81位弟兄姊妹被派往愛沙尼亞與利沃尼亞。1736年親岑多夫伯爵來訪後，運動在有敬虔派牧師與地主的教區擴展，1730年代末傳入農民之間；到1740年代初約有1萬至1萬2千人（占人口3.0%至3.6%）參與。1743年俄羅斯帝國禁止弟兄會的活動。"
+      },
+      "sources": [
+        6
+      ]
+    },
+    {
+      "year": "1739",
+      "from": 1739,
+      "tags": [
+        "bible"
+      ],
+      "title": {
+        "ko": "첫 에스토니아어 완역 성경",
+        "en": "The first complete Estonian Bible",
+        "zh-TW": "第一部完整的愛沙尼亞文聖經"
+      },
+      "text": {
+        "ko": "1739년 유리 교구 목사 안톤 토르 헬레의 감독 아래 여러 목사가 번역한 북에스토니아어 완역 성경 『Piibli Ramat』가 탈린에서 인쇄됐다. 이 성경은 1968년 새 번역이 나오기까지 20세기 중반까지 에스토니아어 성경으로 쓰였고, 적어도 한 세기 동안 문어의 본보기가 되어 북에스토니아어가 통일 문어의 바탕이 되는 데 큰 영향을 줬다.",
+        "en": "In 1739 the complete Bible in North Estonian, Piibli Ramat, translated by several pastors under the direction of Anton thor Helle, pastor of Jüri, was printed in Tallinn. It remained the Estonian Bible until the mid-twentieth century (a new translation appeared in 1968), served as the chief model for written Estonian for at least a century, and helped make North Estonian the basis of the common literary language.",
+        "zh-TW": "1739年，由于里（Jüri）教區牧師托爾．赫勒督導、多位牧師合譯的北愛沙尼亞語完整聖經《Piibli Ramat》在塔林印行。這部聖經一直使用到20世紀中葉（1968年才有新譯本），至少一個世紀都是書面語的主要範本，也使北愛沙尼亞語成為統一書面語的基礎。"
+      },
+      "sources": [
+        5,
+        3
+      ],
+      "image": {
+        "file": "File:Piibli Ramat, se on keik se Jummala Sanna.jpg",
+        "alt": {
+          "ko": "에스토니아 문학박물관에 있는 1739년 『Piibli Ramat』",
+          "en": "The 1739 Piibli Ramat at the Estonian Literary Museum",
+          "zh-TW": "愛沙尼亞文學博物館收藏的1739年《Piibli Ramat》"
+        },
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Piibli_Ramat%2C_se_on_keik_se_Jummala_Sanna.jpg/960px-Piibli_Ramat%2C_se_on_keik_se_Jummala_Sanna.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Piibli_Ramat,_se_on_keik_se_Jummala_Sanna.jpg",
+        "width": 640,
+        "height": 427,
+        "author": "Ivo Kruusamägi",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    },
+    {
+      "year": "1817–1855",
+      "from": 1817,
+      "to": 1855,
+      "tags": [
+        "revival",
+        "social"
+      ],
+      "title": {
+        "ko": "형제단 운동의 절정과 민족 각성의 토대",
+        "en": "The Moravian movement at its height",
+        "zh-TW": "弟兄會運動的高峰與民族覺醒的基礎"
+      },
+      "text": {
+        "ko": "금지 뒤에도 일부 지역에서 몰래 이어지던 형제단 활동은 1817년 다시 공식 허용됐고, 1850년대 중반 회원 50,531명(에스토니아 인구의 약 6.7%)으로 정점에 이르렀다. 1839년 에스토니아의 형제단 기도처는 156곳(G. 필리피) 또는 134곳(V. 일랴)으로 집계된다. 연구자들은 남녀와 어린이의 읽기·쓰기 확산, 합창, 농민들의 찬송 번역과 저술이 19세기 말 에스토니아 민족 각성의 밑바탕이 됐다고 본다. 형제단은 루터교회 안의 운동으로 남았고 19세기 후반부터 크게 줄었다.",
+        "en": "Continuing underground in parts of Estonia after the ban, Moravian activity was officially permitted again in 1817 and peaked in the mid-1850s with 50,531 members, about 6.7% of the population. Counts of Moravian prayer houses in Estonia in 1839 range from 156 (G. Philippi) to 134 (V. Ilja). Researchers see the spread of reading and writing among men, women and children, choral singing, and peasants' own hymn translations and writings as groundwork for the Estonian national awakening of the late nineteenth century. The Brethren remained a movement within the Lutheran church and declined sharply from the later nineteenth century.",
+        "zh-TW": "禁令之後，弟兄會在部分地區轉入地下，1817年重獲正式許可，並在1850年代中期達到高峰，會員50,531人，約占愛沙尼亞人口6.7%。1839年愛沙尼亞的弟兄會禱告所數目，有156處（G. Philippi）與134處（V. Ilja）兩種統計。研究者認為，男女與兒童讀寫能力的普及、合唱，以及農民自己的詩歌翻譯與寫作，奠定了19世紀末愛沙尼亞民族覺醒的基礎。弟兄會始終是信義會內部的運動，19世紀後半起大幅衰退。"
+      },
+      "sources": [
+        6
+      ],
+      "image": {
+        "file": "File:Hageri vennastekoguduse palvemaja.jpg",
+        "alt": {
+          "ko": "1818년 또는 1820년에 지은 것으로 보이는 하게리 형제단 기도처",
+          "en": "The Moravian prayer house at Hageri, probably built in 1818 or 1820",
+          "zh-TW": "約建於1818或1820年的哈格里弟兄會禱告所"
+        },
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Hageri_vennastekoguduse_palvemaja.jpg/960px-Hageri_vennastekoguduse_palvemaja.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Hageri_vennastekoguduse_palvemaja.jpg",
+        "width": 640,
+        "height": 290,
+        "author": "Iifar",
+        "license": "CC BY-SA 3.0 ee",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/ee/deed.en"
+      }
+    },
+    {
+      "year": "1845–1848",
+      "from": 1845,
+      "to": 1848,
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "농민들의 정교회 개종 운동",
+        "en": "Peasant conversions to Orthodoxy",
+        "zh-TW": "農民改宗東正教運動"
+      },
+      "text": {
+        "ko": "1840년대, 특히 1845~1848년 리보니아 현(오늘날 에스토니아 남부와 라트비아 북부)에서 땅을 얻거나 지주에 대한 부담을 덜 수 있다는 기대 속에 수만 명의 루터교 농민이 러시아 정교회로 옮겨 갔다. 이 운동에는 발트 독일인 지주가 좌우하던 루터교회에 대한 반감도 담겨 있었고, 1880년대에는 에스토니아 서부에서 두 번째 개종 물결이 일었다. 기대가 이뤄지지 않자 일부는 루터교로 돌아갔지만, 정교회를 떠나는 일은 1905년 종교 관용 칙령 뒤에야 공식 인정됐다.",
+        "en": "In the 1840s, above all in 1845–1848, tens of thousands of Lutheran peasants in the Governorate of Livonia (today's southern Estonia and northern Latvia) converted to Russian Orthodoxy, hoping for land or lighter manorial duties. The movement also expressed protest against the Baltic German landowners' control of the Lutheran church, and a second wave followed in western Estonia in the 1880s. When the hopes came to nothing some returned to Lutheranism, but leaving Orthodoxy was officially recognised only after the 1905 decree on religious tolerance.",
+        "zh-TW": "1840年代，尤其是1845至1848年，利沃尼亞省（今愛沙尼亞南部與拉脫維亞北部）數以萬計的信義宗農民，期望取得土地或減輕對地主的負擔而改宗俄羅斯東正教。這場運動也帶有對波羅的海德意志地主掌控信義會的不滿；1880年代，愛沙尼亞西部又出現第二波改宗潮。期望落空後，部分人回歸信義宗，但脫離東正教直到1905年宗教寬容詔令後才獲正式承認。"
+      },
+      "sources": [
+        7,
+        8
+      ]
+    },
+    {
+      "year": "1876–1910",
+      "from": 1876,
+      "to": 1910,
+      "tags": [
+        "revival",
+        "founding"
+      ],
+      "title": {
+        "ko": "자유교회 각성과 첫 침례교회",
+        "en": "Free church revival and the first Baptist churches",
+        "zh-TW": "自由教會覺醒與最早的浸信會"
+      },
+      "text": {
+        "ko": "1876년 보름시섬에서 시작된 신앙 각성 속에 1882년 리달라에 첫 자유교회가, 1884년 합살루·케르들라·탈린·패르누에 첫 침례교회들이 세워졌다. 1900년 에스토니아 침례교회들은 독립된 연합으로 인정받았고, 1905년 탈린에서 시작된 복음주의 그리스도인 운동은 1910년 에두아르트 릴리엔탈이 이끄는 첫 복음주의 그리스도인 자유교회로 이어졌다. 1936~1937년 결성된 복음주의 그리스도인 자유교회 연합에는 오순절 교회들도 합류했다.",
+        "en": "A revival that began on the island of Vormsi in 1876 led to the first free congregation at Ridala in 1882 and the first Baptist congregations in Haapsalu, Kärdla, Tallinn and Pärnu in 1884. In 1900 the Estonian Baptist congregations were recognised as an independent union, and the Evangelical Christian movement that began in Tallinn in 1905 produced the first Evangelical Christian free congregation, led by Eduard Lilienthal, in 1910. Pentecostal congregations joined the Union of Evangelical Christian Free Congregations formed in 1936–1937.",
+        "zh-TW": "1876年從沃爾姆西島開始的屬靈覺醒，促成1882年在里達拉成立第一間自由教會，並在1884年於哈普薩盧、凱爾德拉、塔林與派爾努成立最早的浸信會。1900年，愛沙尼亞浸信會獲承認為獨立聯會；1905年在塔林興起的福音派基督徒運動，於1910年成立第一間由利林塔爾（Eduard Lilienthal）帶領的福音派基督徒自由教會。1936至1937年成立的福音派基督徒自由教會聯會，也有五旬節教會加入。"
+      },
+      "sources": [
+        9,
+        16
+      ]
+    },
+    {
+      "year": "1917–1920",
+      "from": 1917,
+      "to": 1920,
+      "tags": [
+        "founding",
+        "politics"
+      ],
+      "title": {
+        "ko": "에스토니아 복음주의 루터교회, 국민교회로",
+        "en": "The Estonian Evangelical Lutheran Church becomes a people's church",
+        "zh-TW": "愛沙尼亞福音信義會成為國民教會"
+      },
+      "text": {
+        "ko": "1917년 타르투에서 열린 제1차 교회 총회는 발트 독일인 귀족이 이끌던 루터교회를 '자유 국민교회'로 다시 조직하기로 했다. 1919년 500명이 넘는 교회 대의원회에서 발트 독일인은 주도권을 잃었고, 야코프 쿠크가 첫 감독이 되어 1933년 세상을 떠날 때까지 이끌었다. 같은 해 토지 개혁으로 교회는 농촌 재산 대부분을 잃었고, 1920년 헌법은 국교를 두지 않았다. 전간기 인구의 78%(세계교회협의회 자료는 약 82%)가 루터교인이었다.",
+        "en": "The first church congress, held in Tartu in 1917, decided to reorganise the Lutheran church, until then led by Baltic German nobles, as a 'free people's church'. At the 1919 Church Diet of more than 500 members the Baltic Germans lost their leading position, and Jakob Kukk became the first bishop, serving until his death in 1933. The land reform of the same year took most of the church's rural property, and the 1920 constitution established no state religion. Between the wars 78% of the population was Lutheran (about 82% according to the World Council of Churches).",
+        "zh-TW": "1917年在塔爾圖召開的第一屆教會大會，決定把向來由波羅的海德意志貴族主導的信義會重組為「自由的國民教會」。1919年超過500人的教會代表大會上，德意志人失去主導地位，庫克（Jakob Kukk）成為首任主教，直到1933年去世。同年的土地改革使教會失去大部分農村財產，1920年憲法也規定不設國教。兩次大戰之間，78%的人口是信義宗信徒（世界基督教協進會的資料為約82%）。"
+      },
+      "sources": [
+        1,
+        3
+      ]
+    },
+    {
+      "year": "1940–1945",
+      "from": 1940,
+      "to": 1945,
+      "tags": [
+        "persecution",
+        "politics"
+      ],
+      "title": {
+        "ko": "소련 병합과 교회 탄압",
+        "en": "Soviet annexation and repression of the churches",
+        "zh-TW": "蘇聯併吞與教會受壓"
+      },
+      "text": {
+        "ko": "1940년 소련이 에스토니아를 병합하자 대부분의 기독교 단체가 해산되고 교회 재산이 몰수됐으며, 선교와 청소년 활동, 종교 교육이 금지되고 신학자들이 시베리아로 유배됐다. 타르투 대학교 신학부는 문을 닫았고, 많은 교회 건물이 창고나 체육관으로 바뀌거나 버려졌다. 1945년 당국은 침례교·복음주의 그리스도인·자유교회 연합을 하나로 강제 통합해 전연방 복음주의 그리스도인-침례교 평의회에 편입했다.",
+        "en": "When the Soviet Union annexed Estonia in 1940, most Christian organisations were dissolved and church property confiscated; mission, youth work and religious education were outlawed and theologians were exiled to Siberia. The Faculty of Theology at Tartu was closed, and many church buildings became warehouses or gyms or fell into ruin. In 1945 the authorities forced the Baptist, Evangelical Christian and free church unions into a single body under the All-Union Council of Evangelical Christians-Baptists.",
+        "zh-TW": "1940年蘇聯併吞愛沙尼亞後，多數基督教團體被解散、教會財產遭沒收，宣教、青年工作與宗教教育被禁止，神學家被流放到西伯利亞。塔爾圖大學神學院被關閉，許多教堂被改作倉庫或體育館，或任其荒廢。1945年，當局把浸信會、福音派基督徒與自由教會的聯會強行合併為一，納入全聯盟福音派基督徒－浸信會委員會。"
+      },
+      "sources": [
+        1,
+        10,
+        9
+      ]
+    },
+    {
+      "year": "1944",
+      "from": 1944,
+      "tags": [
+        "politics",
+        "founding"
+      ],
+      "title": {
+        "ko": "망명과 해외 에스토니아 루터교회",
+        "en": "Flight to the West and the church in exile",
+        "zh-TW": "流亡西方與海外愛沙尼亞信義會"
+      },
+      "text": {
+        "ko": "1944년 소련군이 다시 들어오기 전 약 7만 명(세계교회협의회 자료는 교인 약 8만 명)이 나라를 떠났고, 그 가운데에는 요한 쾨프 감독과 70명이 넘는 목사가 있었다. 쾨프는 스웨덴 교회의 도움으로 스웨덴에서 망명 교회를 조직했고, 이 교회는 1947년 루터교세계연맹 창립 회원이 되고 1948년 세계교회협의회 창립 총회에 참여해 정회원이 됐다. 1950년대 말 망명 교회는 약 60개 회중, 목사 65명, 교인 약 6만 5천 명이었다.",
+        "en": "In 1944, ahead of the returning Soviet army, about 70,000 Estonians fled (the World Council of Churches speaks of some 80,000 church members), among them Bishop Johan Kõpp and more than 70 pastors. With help from the Church of Sweden, Kõpp organised a church in exile in Sweden, which became a founding member of the Lutheran World Federation in 1947 and a full member of the World Council of Churches at its founding assembly in 1948. By the late 1950s the exile church had about 60 congregations, 65 ministers and some 65,000 members.",
+        "zh-TW": "1944年蘇軍再度進入之前，約有7萬名愛沙尼亞人出逃（世界基督教協進會的資料為約8萬名教友），其中包括柯普（Johan Kõpp）主教與70多位牧師。柯普在瑞典教會協助下於瑞典組織流亡教會，該教會於1947年成為信義宗世界聯會創始會員，並在1948年世界基督教協進會創立大會中成為正式會員。到1950年代末，流亡教會約有60個堂會、65位牧師、約6萬5千名會友。"
+      },
+      "sources": [
+        1,
+        3,
+        10
+      ]
+    },
+    {
+      "year": "1988–1992",
+      "from": 1988,
+      "to": 1992,
+      "tags": [
+        "revival",
+        "split_union"
+      ],
+      "title": {
+        "ko": "교회 활동의 부활과 연합 기구 재건",
+        "en": "Church life revives and church bodies are rebuilt",
+        "zh-TW": "教會活動復甦與教會組織重建"
+      },
+      "text": {
+        "ko": "1988년 소련에서 종교 관용 분위기가 일자 교회 활동이 되살아나, 1988~1991년 루터교회는 1940년 이전의 노래 축제와 목회자 회의 같은 행사를 다시 열었다. 1989년 2월 16일 에스토니아 교회협의회가 세워졌고, 같은 해 12월 9일 복음주의 그리스도인·침례교 교회 연합이 80개 교회, 교인 5,793명으로 다시 조직됐다. 1992년에는 에스토니아 복음주의 형제단도 독립 단체로 재건됐다.",
+        "en": "As a movement for religious tolerance began in the Soviet Union in 1988, church life revived, and between 1988 and 1991 the Lutheran church brought back pre-1940 events such as song festivals and clergy conferences. The Estonian Council of Churches was founded on 16 February 1989, and on 9 December 1989 the Union of Evangelical Christian and Baptist Churches was re-established with 80 congregations and 5,793 members. In 1992 the Estonian Moravian Church was re-established as an independent body.",
+        "zh-TW": "1988年蘇聯興起宗教寬容的風潮，教會活動隨之復甦；1988至1991年間，信義會恢復了1940年以前的詩歌節與牧師大會等活動。1989年2月16日成立愛沙尼亞教會協會；同年12月9日，福音派基督徒與浸信會教會聯會以80間教會、5,793名會友重新組成。1992年，愛沙尼亞福音弟兄會也重建為獨立團體。"
+      },
+      "sources": [
+        1,
+        10,
+        9,
+        11,
+        6
+      ]
+    },
+    {
+      "year": "2010",
+      "from": 2010,
+      "tags": [
+        "split_union"
+      ],
+      "title": {
+        "ko": "망명 교회와 국내 교회의 재통합",
+        "en": "The exile and home churches reunite",
+        "zh-TW": "流亡教會與國內教會重新合一"
+      },
+      "text": {
+        "ko": "국내 루터교회는 소련 시기인 1962년 세계교회협의회, 1963년 루터교세계연맹에 가입했다. 2010년 캐나다 토론토에 본부를 둔 해외 에스토니아 복음주의 루터교회가 국내 교회와 다시 하나가 되어, 여러 나라의 회중을 아우르는 '해외 교구'가 됐다.",
+        "en": "The Lutheran church at home had joined the World Council of Churches in 1962 and the Lutheran World Federation in 1963, during the Soviet period. In 2010 the Estonian Evangelical Lutheran Church Abroad, based in Toronto, Canada, reunited with the church in Estonia and became its Diocese Abroad, covering congregations in several countries.",
+        "zh-TW": "國內的信義會在蘇聯時期，於1962年加入世界基督教協進會、1963年加入信義宗世界聯會。2010年，總部設在加拿大多倫多的海外愛沙尼亞福音信義會與國內教會重新合一，成為涵蓋多國堂會的「海外教區」。"
+      },
+      "sources": [
+        3,
+        1,
+        10
+      ]
+    }
+  ],
+  "issues": [
+    {
+      "asOf": "2021",
+      "tags": [
+        "statistics"
+      ],
+      "title": {
+        "ko": "종교 없는 사람이 58%인 나라",
+        "en": "A country where 58% have no religion",
+        "zh-TW": "58%人口沒有宗教的國家"
+      },
+      "text": {
+        "ko": "에스토니아 통계청의 2021년 인구조사(2022년 11월 발표)에서 종교가 있다는 사람은 29%로 지난 세 번의 조사와 같았고, 종교가 없다는 사람은 2011년 54%에서 58%로 늘었다(13%는 답하지 않았다). 가장 큰 종교는 정교회(16%)였고, 루터교인 비율은 2000년 14%, 2011년 10%에서 2021년 8%로 줄었다. 통계청은 거의 모든 종교에서 젊은 신자의 비율이 나이 든 신자보다 낮다고 밝혔다.",
+        "en": "In the 2021 census (published by Statistics Estonia in November 2022), 29% said they had a religious affiliation, the same as in the previous three censuses, while those with no religion rose from 54% in 2011 to 58% (13% did not answer). Orthodoxy was the largest affiliation at 16%, and the Lutheran share fell from 14% in 2000 and 10% in 2011 to 8% in 2021. Statistics Estonia noted that in almost all religions younger followers make up a smaller share than older ones.",
+        "zh-TW": "愛沙尼亞統計局2021年人口普查（2022年11月公布）顯示，有宗教歸屬者占29%，與前三次普查相同；沒有宗教者由2011年的54%增至58%（13%未作答）。最大的宗教是東正教（16%），信義宗的比例則由2000年的14%、2011年的10%降至2021年的8%。統計局指出，幾乎所有宗教中，年輕信徒的比例都低於年長信徒。"
+      },
+      "sources": [
+        12
+      ]
+    },
+    {
+      "asOf": "2024",
+      "tags": [
+        "statistics"
+      ],
+      "title": {
+        "ko": "오늘의 개신교 교회들",
+        "en": "Protestant churches today",
+        "zh-TW": "今日的基督新教教會"
+      },
+      "text": {
+        "ko": "에스토니아 복음주의 루터교회는 167개 회중에 인구의 약 10%가 교인이며, 목회자 220여 명 가운데 40명 이상이 여성이라고 밝힌다. 교인 수는 집계마다 달라 루터교세계연맹은 16만 명, 세계교회협의회는 26만 5,700명(228개 회중)으로 적고 있다. 복음주의 그리스도인·침례교 교회 연합은 85개 교회, 교인 6,500명 이상(2024년 3월 성인 교인 6,329명)이며, 루터교회·침례교 연합·감리교회·오순절 교회 등 10개 교회가 에스토니아 교회협의회에 속해 있다.",
+        "en": "The Estonian Evangelical Lutheran Church reports 167 congregations, members amounting to about 10% of the population and more than 220 ministers, over 40 of them women. Membership figures differ: the Lutheran World Federation lists 160,000 members and the World Council of Churches 265,700 (in 228 congregations). The Union of Evangelical Christian and Baptist Churches has 85 congregations and more than 6,500 members (6,329 adult members in March 2024), and ten churches, among them the Lutherans, the Baptist union, the Methodists and the Pentecostals, belong to the Estonian Council of Churches.",
+        "zh-TW": "愛沙尼亞福音信義會表示，該會有167個堂會，會友約占人口10%，220多位牧者中有40多位是女性。會友人數依統計而異：信義宗世界聯會列為16萬人，世界基督教協進會則列為26萬5,700人（228個堂會）。福音派基督徒與浸信會教會聯會有85間教會、6,500多名會友（2024年3月成年會友為6,329人）；信義會、浸信會聯會、衛理公會、五旬節教會等10個教會屬於愛沙尼亞教會協會。"
+      },
+      "sources": [
+        1,
+        13,
+        3,
+        9,
+        16,
+        11
+      ]
+    },
+    {
+      "asOf": "2023",
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "정부, 루터교회와의 협력 협정 종료",
+        "en": "Government ends its cooperation agreement with the Lutheran church",
+        "zh-TW": "政府終止與信義會的合作協議"
+      },
+      "text": {
+        "ko": "2023년 5월 에스토니아 정부는 30년 넘게 이어 온 루터교회와의 협력 협정을 끝내고, 에스토니아 교회협의회가 참여하는 위원회로 대신하기로 했다. 라우리 래네메츠 내무장관은 '국가가 한 교회를 다른 교회보다 우대할 수 없다'고 말했고, 우르마스 빌마 대주교는 이유 설명 없이 편지로만 통보받았다며 '이상한' 결정이라고 했다. 두 사람 모두 같은 주에 1차 독회를 통과한 동성 결혼 법안과는 관계가 없다고 말했다.",
+        "en": "In May 2023 the Estonian government ended a cooperation agreement with the Lutheran church that dated back more than 30 years, replacing it with a committee involving the Estonian Council of Churches. Interior Minister Lauri Läänemets said 'the state cannot favor one church over others'; Archbishop Urmas Viilma called the decision 'strange', saying the church had been informed only by letter without reasons. Both said it was unrelated to the same-sex marriage bill that passed its first reading the same week.",
+        "zh-TW": "2023年5月，愛沙尼亞政府終止與信義會維持30多年的合作協議，改由愛沙尼亞教會協會參與的委員會取代。內政部長萊內梅茨（Lauri Läänemets）表示「國家不能偏袒某一個教會」；大主教維爾馬（Urmas Viilma）則說教會只收到一封沒有說明理由的信，稱此決定「奇怪」。兩人都表示，這與同一週通過一讀的同性婚姻法案無關。"
+      },
+      "sources": [
+        14
+      ]
+    },
+    {
+      "asOf": "2024",
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "동성 결혼 합법화와 교회 혼인 등록",
+        "en": "Same-sex marriage and church registration of marriages",
+        "zh-TW": "同性婚姻合法化與教會的婚姻登記"
+      },
+      "text": {
+        "ko": "2024년 1월 1일 동성 결혼을 허용하는 가족법 개정이 시행되자, 루터교회 감독회의는 2023년 10월 혼인 등록 권한이 있는 성직자가 앞으로도 혼인 등록을 하되 남녀 사이의 결혼만 등록하기로 결정했다. 빌마 대주교는 '민법상 결혼과 교회 결혼은 본질과 의미가 늘 달랐다'고 말했다. 교회는 결정이 나기까지 혼인 등록을 잠시 멈췄다.",
+        "en": "Ahead of the Family Law Act amendments allowing same-sex marriage, which took effect on 1 January 2024, the Lutheran Episcopal Council decided in October 2023 that clergy authorised to register civil marriages would continue to do so, but only for marriages between a man and a woman. Archbishop Viilma said that 'civil marriage and church marriage have always differed in substance and meaning'. The church had suspended marriage registration until the decision was made.",
+        "zh-TW": "允許同性婚姻的《家庭法》修正案於2024年1月1日生效前，信義會主教會議於2023年10月決定，具婚姻登記權的神職人員今後仍可辦理登記，但只登記一男一女的婚姻。維爾馬大主教表示：「民事婚姻與教會婚姻在本質與意義上一向不同。」在作出決定之前，教會曾暫停辦理婚姻登記。"
+      },
+      "sources": [
+        15
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "A Short History of the EELC",
+      "publisher": "Estonian Evangelical Lutheran Church (EELK)",
+      "url": "https://eelk.ee/our-church/history/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 2,
+      "title": "Ecclesia semper reformanda – The church is always to be reformed (Reformation 500)",
+      "publisher": "Estonian Evangelical Lutheran Church (EELK)",
+      "url": "https://eelk.ee/reformation-500",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 3,
+      "title": "Estonian Evangelical Lutheran Church",
+      "publisher": "World Council of Churches",
+      "url": "https://www.oikoumene.org/member-churches/estonian-evangelical-lutheran-church",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 4,
+      "title": "Wanradt–Koell Catechism",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Wanradt%E2%80%93Koell_Catechism",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 5,
+      "title": "Anton thor Helle",
+      "publisher": "Estonian Writers' Online Dictionary (University of Tartu)",
+      "url": "https://sisu.ut.ee/ewod/h/helle/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 6,
+      "title": "Vennastekoguduse liikumine Eestis",
+      "publisher": "Eesti Kirik (Jaanus Plaat, 2016-06-08)",
+      "url": "https://eestikirik.ee/vennastekoguduse-liikumine-eestis/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 7,
+      "title": "Usuvahetusliikumine",
+      "publisher": "Vikipeedia",
+      "url": "https://et.wikipedia.org/wiki/Usuvahetusliikumine",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 8,
+      "title": "Estonian Apostolic Orthodox Church",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Estonian_Apostolic_Orthodox_Church",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 9,
+      "title": "Liidust ja ajaloost",
+      "publisher": "Eesti Evangeeliumi Kristlaste ja Baptistide Koguduste Liit",
+      "url": "https://kogudused.ee/ekb-liit/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 10,
+      "title": "Estonian Evangelical Lutheran Church",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Estonian_Evangelical_Lutheran_Church",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 11,
+      "title": "EKN in English",
+      "publisher": "Estonian Council of Churches (Eesti Kirikute Nõukogu)",
+      "url": "https://ekn.ee/ekn-in-english/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 12,
+      "title": "Population census: the proportion of people with a religious affiliation remains stable, Orthodox Christianity still most widespread",
+      "publisher": "Statistics Estonia (2022-11-02)",
+      "url": "https://stat.ee/en/news/population-census-proportion-people-religious-affiliation-remains-stable-orthodox-christianity-still-most-widespread",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 13,
+      "title": "Member churches: Estonia",
+      "publisher": "The Lutheran World Federation",
+      "url": "https://lutheranworld.org/member-churches/search?field_n_country=EE",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 14,
+      "title": "Estonian government ends long-standing agreement with Lutheran Church",
+      "publisher": "ERR News (May 2023)",
+      "url": "https://news.err.ee/1608990614/estonian-government-ends-long-standing-agreement-with-lutheran-church",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 15,
+      "title": "Estonia's Lutheran clergy to continue registering only man-woman marriages",
+      "publisher": "ERR News (2023-10-18)",
+      "url": "https://news.err.ee/1609136516/estonia-s-lutheran-clergy-to-continue-registering-only-man-woman-marriages",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 16,
+      "title": "Eesti Evangeeliumi Kristlaste ja Baptistide Koguduste Liit",
+      "publisher": "Vikipeedia",
+      "url": "https://et.wikipedia.org/wiki/Eesti_Evangeeliumi_Kristlaste_ja_Baptistide_Koguduste_Liit",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 17,
+      "title": "Bible translations into Estonian",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Bible_translations_into_Estonian",
+      "accessed": "2026-12-08"
+    }
+  ]
+}

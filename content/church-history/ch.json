@@ -1,0 +1,615 @@
+{
+  "country": "ch",
+  "status": "published",
+  "updated": "2026-12-08",
+  "firstYear": 1519,
+  "title": {
+    "ko": "스위스 개신교 역사",
+    "en": "Protestant history of Switzerland",
+    "zh-TW": "瑞士基督新教歷史"
+  },
+  "summary": {
+    "ko": "1519년 취리히의 츠빙글리와 1525년 재세례파, 칼뱅의 제네바와 제2 스위스 신앙고백, 1815년 바젤 선교회를 거쳐 2020년 스위스개혁교회(EKS) 출범과 교인 감소까지 스위스 개신교의 흐름을 정리했습니다.",
+    "en": "Swiss Protestant history: Zwingli in Zurich from 1519, the Anabaptists of 1525, Calvin's Geneva and the Second Helvetic Confession, the Basel Mission of 1815, and the 2020 Protestant Church in Switzerland amid falling membership.",
+    "zh-TW": "從1519年慈運理在蘇黎世、1525年的重洗派、加爾文的日內瓦與《第二瑞士信條》、1815年的巴色會，到2020年瑞士基督新教教會（EKS）成立與信徒減少，整理瑞士基督新教的發展。"
+  },
+  "overview": {
+    "ko": [
+      "스위스는 종교개혁의 두 번째 중심지였다. 1519년 취리히 그로스뮌스터 성당에서 설교를 시작한 훌드리히 츠빙글리는 1523년 공개 토론을 거쳐 시의회가 개혁을 받아들이게 했고, 개혁은 베른·바젤·장크트갈렌·샤프하우젠으로 퍼졌다. 같은 시기 취리히에서는 성인 세례를 주장한 재세례파(스위스 형제단)가 갈라져 나와 오랫동안 처형과 추방을 겪었다. 가톨릭 주들과의 카펠 전쟁에서 츠빙글리가 1531년 전사한 뒤 맺은 제2차 카펠 평화조약은 각 주가 신앙을 정하도록 했고, 이 신앙 분할은 오랫동안 스위스 연방의 모습을 결정했다.",
+      "프랑스어권에서는 파렐과 칼뱅이 제네바를 개혁교회의 국제 중심지로 만들었다. 칼뱅은 목사·교사·장로·집사의 네 직분으로 교회를 조직하고 1559년 아카데미를 세웠다. 취리히의 후계자 하인리히 불링거와 칼뱅은 1549년 성찬에 관해 합의했고, 불링거가 쓴 제2 스위스 신앙고백(1566년)은 개혁교회들을 잇는 고백서가 됐다. 19세기에는 1815년 세워진 바젤 선교회가 가나·인도·중국·카메룬 등으로 선교사를 보냈고, 침례교·감리교·오순절 교회 같은 자유교회도 생겨났다.",
+      "스위스의 개혁교회는 오늘날에도 주(칸톤)마다 독립된 주 교회로 조직되어 있고, 주는 교회를 공법상 단체로 인정하고 교회세를 걷게 한다. 1920년 주 교회들이 스위스개신교연맹(SEK)을 세웠고, 이 연맹은 2020년 스위스개혁교회(EKS)로 재편됐다. 1970년에는 인구의 절반 가까이가 개혁교회에 속했지만, 연방통계청에 따르면 2023년에는 19%로 줄었고 종교가 없는 사람(36%)이 가장 큰 집단이 됐다."
+    ],
+    "en": [
+      "Switzerland was the Reformation's second centre. Huldrych Zwingli began preaching at Zurich's Grossmünster in 1519, and after public disputations in 1523 the city council adopted his reform, which then spread to Bern, Basel, St Gallen and Schaffhausen. In the same years the Anabaptists, or Swiss Brethren, who insisted on adult baptism, broke away in Zurich and faced executions and expulsions for generations. After Zwingli fell in battle against the Catholic cantons in 1531, the Second Peace of Kappel let each canton decide its own faith, a confessional division that shaped the Confederation for centuries.",
+      "In the French-speaking west, Farel and Calvin made Geneva an international centre of the Reformed churches; Calvin organised the church in four offices, pastors, teachers, elders and deacons, and founded the Academy in 1559. Zwingli's successor Heinrich Bullinger and Calvin reached agreement on the Lord's Supper in 1549, and Bullinger's Second Helvetic Confession of 1566 became a common bond of Reformed churches. In the nineteenth century the Basel Mission, founded in 1815, sent missionaries to Ghana, India, China, Cameroon and Borneo, while Baptist, Methodist and later Pentecostal free churches took root at home.",
+      "Reformed Protestantism is still organised canton by canton in independent cantonal churches, which the cantons recognise as public bodies with the right to levy church tax. In 1920 these churches formed the Federation of Swiss Protestant Churches (SEK), which became the Protestant Church in Switzerland (EKS) in 2020. Nearly half the population was Reformed in 1970; by 2023, according to the Federal Statistical Office, the share had fallen to 19%, and people with no religion (36%) had become the largest group."
+    ],
+    "zh-TW": [
+      "瑞士是宗教改革的第二個中心。慈運理自1519年起在蘇黎世大教堂講道，1523年經過公開辯論後，市議會接受了他的改革，改革隨後擴展到伯恩、巴塞爾、聖加侖和沙夫豪森。同一時期，主張成人受洗的重洗派（瑞士弟兄會）在蘇黎世分離出來，此後長期遭到處決與驅逐。慈運理在1531年與天主教各州的卡佩爾戰爭中陣亡，隨後簽訂的《第二次卡佩爾和約》讓各州自行決定信仰，這種宗派分立長期塑造了瑞士邦聯的面貌。",
+      "在法語區，法惹勒與加爾文使日內瓦成為改革宗教會的國際中心；加爾文以牧師、教師、長老、執事四種職分組織教會，並於1559年創辦日內瓦學院。慈運理的繼任者布靈格與加爾文在1549年就聖餐問題達成協議，布靈格撰寫的《第二瑞士信條》（1566年）成為連結各改革宗教會的信條。19世紀，1815年成立的巴色會差派宣教士前往迦納、印度、中國、喀麥隆和婆羅洲，國內也出現了浸信會、衛理公會以及後來的五旬節派等自由教會。",
+      "瑞士的改革宗教會至今仍按州（canton）組成各自獨立的州教會，各州承認它們為公法團體，並允許徵收教會稅。1920年各州教會成立瑞士基督新教聯會（SEK），2020年改組為瑞士基督新教教會（EKS）。1970年將近一半人口屬於改革宗教會；根據聯邦統計局，2023年這一比例已降至19%，無宗教者（36%）成為最大的群體。"
+    ]
+  },
+  "events": [
+    {
+      "year": "1519–1524",
+      "from": 1519,
+      "to": 1524,
+      "tags": [
+        "reformation"
+      ],
+      "title": {
+        "ko": "츠빙글리와 취리히 종교개혁",
+        "en": "Zwingli and the Reformation in Zurich",
+        "zh-TW": "慈運理與蘇黎世宗教改革"
+      },
+      "text": {
+        "ko": "훌드리히 츠빙글리는 1519년 1월 1일 취리히 그로스뮌스터의 사제로 부임해 설교를 시작했다. 1522년 인쇄업자 프로샤우어의 집에서 사순절 금식을 깬 '소시지 사건'이 콘스탄츠 주교와의 갈등으로 번졌고, 1523년 1월 29일 제1차 취리히 토론 뒤 시의회는 금식 규정을 폐지했다. 그해 10월 제2차 토론 뒤 시의회는 츠빙글리의 가르침을 구속력 있는 것으로 정하고 성상 제거를 명령했으며, 1524년 교회의 성상이 치워졌다.",
+        "en": "Huldrych Zwingli took up his post as priest at Zurich's Grossmünster on 1 January 1519 and began to preach. In 1522 the 'sausage affair', a breach of the Lenten fast at the printer Christoph Froschauer's house, led to conflict with the Bishop of Constance, and after the First Zurich Disputation on 29 January 1523 the council abolished the fasting rules. After a second disputation that October the council made Zwingli's teaching binding and ordered religious images removed, and the churches were cleared of images in 1524.",
+        "zh-TW": "慈運理於1519年1月1日就任蘇黎世大教堂的神父，開始講道。1522年，印刷商弗羅紹爾家中破除大齋期禁食的「香腸事件」引發與康士坦茲主教的衝突；1523年1月29日第一次蘇黎世辯論後，市議會廢除了禁食規定。同年10月第二次辯論後，市議會規定慈運理的教導具有約束力，並下令移除聖像，1524年各教堂的聖像被清除。"
+      },
+      "sources": [
+        1,
+        2
+      ],
+      "image": {
+        "file": "File:Ulrich Zwingli by Asper.jpg",
+        "alt": {
+          "ko": "한스 아스퍼가 그린 훌드리히 츠빙글리의 초상",
+          "en": "Portrait of Huldrych Zwingli by Hans Asper",
+          "zh-TW": "漢斯·阿斯珀繪製的慈運理肖像"
+        },
+        "src": "https://upload.wikimedia.org/wikipedia/commons/8/85/Ulrich_Zwingli_by_Asper.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Ulrich_Zwingli_by_Asper.jpg",
+        "width": 640,
+        "height": 1014,
+        "author": "Hans Asper",
+        "license": "Public domain"
+      }
+    },
+    {
+      "year": "1525–1527",
+      "from": 1525,
+      "to": 1527,
+      "tags": [
+        "founding",
+        "persecution"
+      ],
+      "title": {
+        "ko": "스위스 형제단(재세례파)의 시작과 박해",
+        "en": "The Swiss Brethren (Anabaptists) and their persecution",
+        "zh-TW": "瑞士弟兄會（重洗派）的開端與迫害"
+      },
+      "text": {
+        "ko": "츠빙글리의 개혁이 너무 느리다고 비판한 콘라트 그레벨과 펠릭스 만츠 등은 유아세례를 거부했고, 1525년 1월 21일 취리히에서 그레벨이 그라우뷘덴 출신의 옛 사제 외르크 카야코프(블라우로크)에게 신앙고백에 따른 세례를 베풀면서 재세례파 운동이 시작됐다. 취리히 당국은 이를 금지했고, 만츠는 1527년 1월 5일 리마트강에 빠뜨려지는 방식으로 처형됐다. 이후 베른 등지에서도 재세례파는 투옥과 추방을 겪어 독일·네덜란드·남북 아메리카로 흩어졌고, 오늘날의 메노나이트와 아미시는 이 흐름에서 나왔다.",
+        "en": "Conrad Grebel, Felix Manz and others who thought Zwingli's reform too cautious rejected infant baptism, and on 21 January 1525 in Zurich Grebel baptised Jörg Cajacob, called Blaurock, a former priest from Graubünden, on confession of faith, the start of the Anabaptist movement. The Zurich authorities banned it, and Manz was executed by drowning in the Limmat on 5 January 1527. In Bern and elsewhere Anabaptists were later imprisoned and expelled, scattering to Germany, the Netherlands and the Americas; today's Mennonites and Amish descend from this movement.",
+        "zh-TW": "認為慈運理改革過於緩慢的格列伯、曼茲等人拒絕嬰兒洗禮；1525年1月21日，格列伯在蘇黎世為出身格勞賓登的前神父卡雅科（人稱布勞洛克）按信仰告白施洗，重洗派運動由此開始。蘇黎世當局禁止此舉，曼茲於1527年1月5日被溺死於利馬特河。此後在伯恩等地，重洗派也遭監禁和驅逐，散居德國、荷蘭及南北美洲；今天的門諾會與阿米許人就源自這一運動。"
+      },
+      "sources": [
+        3,
+        1
+      ]
+    },
+    {
+      "year": "1528–1536",
+      "from": 1528,
+      "to": 1536,
+      "tags": [
+        "reformation"
+      ],
+      "title": {
+        "ko": "베른·바젤과 보(Vaud)로 퍼진 개혁",
+        "en": "The Reformation spreads to Bern, Basel and Vaud",
+        "zh-TW": "改革擴展到伯恩、巴塞爾與沃州"
+      },
+      "text": {
+        "ko": "베른은 1528년 베른 토론 뒤 취리히에 이어 두 번째로 개신교를 받아들인 주가 됐고, 바젤은 요하네스 외콜람파디우스의 활동 속에 1529년 개혁을 받아들여 주교가 포랑트뤼로 자리를 옮겼다. 장크트갈렌은 시장 요아힘 바디안의 주도로, 샤프하우젠도 그 무렵 개혁에 합류했다. 1536년 베른은 사보이아 공국의 영토였던 보 지방을 정복해 개신교를 도입했다.",
+        "en": "After the Bern Disputation of 1528, Bern became the second canton after Zurich to adopt Protestantism, and Basel, where Johannes Oecolampadius was active, followed in 1529, when its bishop moved his seat to Porrentruy. St Gallen, led by its mayor Joachim Vadian, and Schaffhausen also joined the Reformation in these years. In 1536 Bern conquered the Savoyard territory of Vaud and introduced Protestantism there.",
+        "zh-TW": "1528年伯恩辯論之後，伯恩成為繼蘇黎世之後第二個接受基督新教的州；巴塞爾在俄科蘭帕迪的推動下於1529年接受改革，主教因而遷往波朗特呂。聖加侖在市長瓦迪安領導下，沙夫豪森也在這段期間加入改革。1536年，伯恩征服原屬薩伏依公國的沃州，並在當地推行基督新教。"
+      },
+      "sources": [
+        2
+      ]
+    },
+    {
+      "year": "1529–1531",
+      "from": 1529,
+      "to": 1531,
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "카펠 전쟁과 츠빙글리의 죽음, 신앙에 따른 주의 분할",
+        "en": "The Kappel wars, Zwingli's death and the confessional split of the cantons",
+        "zh-TW": "卡佩爾戰爭、慈運理之死與各州的宗派分立"
+      },
+      "text": {
+        "ko": "개혁파 주들과 가톨릭 주들 사이의 제1차 카펠 전쟁은 1529년 6월 싸움 없이 끝났지만, 1531년 제2차 전쟁에서 취리히가 패하고 츠빙글리가 10월 11일 카펠 근처에서 전사했다. 11월 20일 맺은 제2차 카펠 평화조약은 각 주가 주민 전체의 신앙을 정하도록 했고, 프라이암트·라퍼스빌 등 여러 공동 지배지는 다시 가톨릭으로 돌아가 가톨릭에 유리한 균형이 1712년 제2차 필메르겐 전쟁 때까지 이어졌다. 츠빙글리의 뒤는 12월 9일 하인리히 불링거가 이었다.",
+        "en": "The First War of Kappel between the Reformed and Catholic cantons ended without battle in June 1529, but in the second war of 1531 Zurich was defeated and Zwingli was killed near Kappel on 11 October. The Second Peace of Kappel, concluded on 20 November, let each canton decide the faith of all its inhabitants, while the Freie Ämter, Rapperswil and other shared territories were returned to Catholicism; the balance it set, favouring the Catholic side, was corrected only after the Second Villmergen War of 1712. Heinrich Bullinger succeeded Zwingli on 9 December.",
+        "zh-TW": "改革宗各州與天主教各州之間的第一次卡佩爾戰爭於1529年6月未經交戰而結束，但在1531年的第二次戰爭中蘇黎世戰敗，慈運理於10月11日在卡佩爾附近陣亡。11月20日簽訂的《第二次卡佩爾和約》讓各州決定全體居民的信仰，自由區、拉珀斯維爾等多個共管地區恢復天主教；這個對天主教有利的均勢，直到1712年第二次菲爾默根戰爭後才被修正。12月9日，布靈格接替慈運理。"
+      },
+      "sources": [
+        1,
+        4,
+        2
+      ]
+    },
+    {
+      "year": "1531",
+      "from": 1531,
+      "tags": [
+        "bible"
+      ],
+      "title": {
+        "ko": "취리히 성경(프로샤우어 성경) 완간",
+        "en": "The Zurich Bible (Froschauer Bible) is completed",
+        "zh-TW": "《蘇黎世聖經》（弗羅紹爾聖經）出版"
+      },
+      "text": {
+        "ko": "츠빙글리의 지도 아래 1524년 시작된 번역 작업은 1531년 크리스토프 프로샤우어가 인쇄한 완역 독일어 성경으로 결실을 맺었다. 루터의 완역 성경보다 약 3년 앞선 것으로, 취리히 중앙도서관은 이를 첫 완역 독일어 성경으로 소개하며 한 권짜리 판은 1530년, 호화 2절판은 1531년에 나왔다고 설명한다.",
+        "en": "Translation work begun in 1524 under Zwingli's leadership produced a complete German Bible printed by Christoph Froschauer in Zurich in 1531, about three years before Luther's complete Bible. The Zurich Central Library describes it as the first complete German Bible translation and dates a single-volume edition to 1530 and the luxury folio edition to 1531.",
+        "zh-TW": "在慈運理領導下於1524年展開的翻譯工作，於1531年由弗羅紹爾在蘇黎世印成完整的德文聖經，約比路德的全本聖經早三年。蘇黎世中央圖書館稱之為第一部完整的德文聖經譯本，並指出單冊版於1530年、豪華對開本於1531年出版。"
+      },
+      "sources": [
+        1,
+        5
+      ],
+      "image": {
+        "file": "File:Titel Bibel Zwingli zürich.jpg",
+        "alt": {
+          "ko": "1531년 취리히 성경의 표제지",
+          "en": "Title page of the 1531 Zurich Bible",
+          "zh-TW": "1531年《蘇黎世聖經》的書名頁"
+        },
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Titel_Bibel_Zwingli_z%C3%BCrich.jpg/960px-Titel_Bibel_Zwingli_z%C3%BCrich.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Titel_Bibel_Zwingli_z%C3%BCrich.jpg",
+        "width": 640,
+        "height": 967,
+        "author": "Christoffel Froschauer (Druck)",
+        "license": "Public domain"
+      }
+    },
+    {
+      "year": "1535–1559",
+      "from": 1535,
+      "to": 1559,
+      "tags": [
+        "reformation",
+        "social"
+      ],
+      "title": {
+        "ko": "칼뱅과 제네바",
+        "en": "Calvin and Geneva",
+        "zh-TW": "加爾文與日內瓦"
+      },
+      "text": {
+        "ko": "베른의 보호 아래 기욤 파렐이 설교해 온 제네바는 1535년(독일역사박물관) 또는 1536년(다른 자료) 종교개혁을 받아들였고, 프랑스를 떠난 칼뱅이 파렐과 함께 개혁을 이끌었다. 두 사람은 1538년 추방됐으나 1541년 시의회의 요청으로 돌아온 칼뱅은 목사·교사·장로·집사의 네 직분으로 교회를 재조직했다. 프랑스에서 위그노 피난민 수천 명이 몰려와 몇 년 만에 인구가 두 배로 늘었고, 1559년 세워진 제네바 아카데미는 유럽 각지 개혁파 신학자들의 출발점이 됐다.",
+        "en": "Geneva, where Guillaume Farel had preached under Bern's protection, adopted the Reformation in 1535 (according to the German Historical Museum) or 1536 (according to other accounts), and Calvin, who had left France, joined Farel in leading the reform. Both were banished in 1538, but Calvin returned at the council's request in 1541 and reorganised the church in four offices: pastors, teachers, elders and deacons. Thousands of Huguenot refugees from France doubled the city's population within a few years, and the Geneva Academy, founded in 1559, became a starting point for Reformed theologians across Europe.",
+        "zh-TW": "法惹勒在伯恩保護下於日內瓦傳道，日內瓦於1535年（德國歷史博物館）或1536年（其他資料）接受宗教改革；離開法國的加爾文與法惹勒一同領導改革。兩人於1538年被逐，1541年加爾文應市議會之請返回，以牧師、教師、長老、執事四種職分重整教會。數千名法國胡格諾派難民湧入，數年間城市人口倍增；1559年創立的日內瓦學院成為歐洲各地改革宗神學家的出發點。"
+      },
+      "sources": [
+        6,
+        2
+      ],
+      "image": {
+        "file": "File:Reformation Wall Geneva.jpg",
+        "alt": {
+          "ko": "제네바의 종교개혁 기념비. 파렐·칼뱅·베자·녹스의 석상이 서 있다",
+          "en": "The Reformation Wall in Geneva, with statues of Farel, Calvin, Beza and Knox",
+          "zh-TW": "日內瓦宗教改革紀念牆，立有法惹勒、加爾文、伯撒與諾克斯的石像"
+        },
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Reformation_Wall_Geneva.jpg/960px-Reformation_Wall_Geneva.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Reformation_Wall_Geneva.jpg",
+        "width": 640,
+        "height": 480,
+        "author": "Isaiahk",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
+    },
+    {
+      "year": "1549–1566",
+      "from": 1549,
+      "to": 1566,
+      "tags": [
+        "split_union"
+      ],
+      "title": {
+        "ko": "취리히 일치서와 제2 스위스 신앙고백",
+        "en": "The Consensus Tigurinus and the Second Helvetic Confession",
+        "zh-TW": "《蘇黎世協議》與《第二瑞士信條》"
+      },
+      "text": {
+        "ko": "1536년 독일어권 개혁파 주들이 제1 스위스 신앙고백을 낸 데 이어, 1549년 5월 불링거와 칼뱅은 취리히에서 성찬에 관한 합의서(취리히 일치서)에 서명해 츠빙글리 계열과 칼뱅 계열을 하나로 묶었다. 불링거가 1561년에 쓴 신앙고백은 1566년 개혁교회들에 채택되어 제2 스위스 신앙고백이 됐고, 세계교회협의회는 이 고백서를 지금도 스위스 개혁교회들의 영적 일치를 잇는 주된 끈으로 소개한다.",
+        "en": "After the German-speaking Reformed cantons issued the First Helvetic Confession in 1536, Bullinger and Calvin signed an agreement on the Lord's Supper, the Consensus Tigurinus, in Zurich in May 1549, bringing the Zwinglian and Calvinist branches together. The confession Bullinger wrote in 1561 was adopted by Reformed churches in 1566 as the Second Helvetic Confession, which the World Council of Churches still describes as the main link in the spiritual unity of the Swiss Reformed churches.",
+        "zh-TW": "1536年德語區改革宗各州發表《第一瑞士信條》後，1549年5月布靈格與加爾文在蘇黎世簽署關於聖餐的《蘇黎世協議》，使慈運理派與加爾文派合而為一。布靈格於1561年撰寫的信條於1566年被各改革宗教會採納，成為《第二瑞士信條》；普世教會協會至今仍稱它是瑞士改革宗教會屬靈合一的主要紐帶。"
+      },
+      "sources": [
+        1,
+        7,
+        11
+      ]
+    },
+    {
+      "year": "1815",
+      "from": 1815,
+      "tags": [
+        "mission"
+      ],
+      "title": {
+        "ko": "바젤 선교회 창립",
+        "en": "The Basel Mission is founded",
+        "zh-TW": "巴色會成立"
+      },
+      "text": {
+        "ko": "1815년 9월 25일 바젤에서 선교회가 세워졌고, 이듬해 선교사 양성 학교를 열었다. 바젤 선교회는 1828년 골드코스트(가나)와 러시아, 1834년 인도, 1847년 중국, 1886년 카메룬, 1921년 보르네오로 선교사를 보냈다. 2001년 스위스의 다른 선교 단체들과 함께 미션21을 세웠고, 바젤 선교회는 그 가장 큰 회원 단체가 됐다.",
+        "en": "A missionary society was founded in Basel on 25 September 1815 and opened a training school for missionaries the following year. The Basel Mission sent missionaries to the Gold Coast (Ghana) and Russia in 1828, India in 1834, China in 1847, Cameroon in 1886 and Borneo in 1921. In 2001 it joined other Swiss mission societies in founding Mission 21, of which it became the largest member.",
+        "zh-TW": "1815年9月25日，一個宣教會在巴塞爾成立，次年開辦宣教士訓練學校。巴色會於1828年差派宣教士前往黃金海岸（迦納）和俄國，1834年前往印度，1847年前往中國，1886年前往喀麥隆，1921年前往婆羅洲。2001年它與瑞士其他宣教團體共同成立「宣教21」（Mission 21），並成為其中最大的成員團體。"
+      },
+      "sources": [
+        9,
+        8,
+        10
+      ]
+    },
+    {
+      "year": "1849–1925",
+      "from": 1849,
+      "to": 1925,
+      "tags": [
+        "founding"
+      ],
+      "title": {
+        "ko": "자유교회의 등장",
+        "en": "Free churches take root",
+        "zh-TW": "自由教會的興起"
+      },
+      "text": {
+        "ko": "주 교회 밖에서도 개신교 교파들이 자리를 잡았다. 1849년 침례교회가 세워졌고, 1925년에는 오순절 교단인 스위스 오순절 선교회가 조직됐다. 감리교회는 1920년 설립된 스위스개신교연맹에 가입했으며, 오늘날 스위스 복음주의 감리교회는 연맹을 이은 스위스개혁교회(EKS)의 회원 교회다.",
+        "en": "Protestant denominations also established themselves outside the cantonal churches. A Baptist church was founded in 1849, and the Swiss Pentecostal Mission was organised in 1925. The Methodist Church joined the Federation of Swiss Protestant Churches after its founding in 1920, and today the Evangelical Methodist Church of Switzerland is a member church of its successor, the Protestant Church in Switzerland.",
+        "zh-TW": "在州教會之外，基督新教各宗派也逐漸立足。1849年成立了浸信會，1925年組成五旬節派的瑞士五旬節宣教會。衛理公會在1920年瑞士基督新教聯會成立後加入該聯會，今天瑞士福音衛理公會是其後繼組織瑞士基督新教教會（EKS）的成員教會。"
+      },
+      "sources": [
+        11,
+        10,
+        7
+      ]
+    },
+    {
+      "year": "1920",
+      "from": 1920,
+      "tags": [
+        "founding",
+        "split_union"
+      ],
+      "title": {
+        "ko": "스위스개신교연맹(SEK) 창립",
+        "en": "The Federation of Swiss Protestant Churches is founded",
+        "zh-TW": "瑞士基督新教聯會（SEK）成立"
+      },
+      "text": {
+        "ko": "1920년 9월 7일 올텐 시청에서 15개 개혁파 주 교회와 2개 디아스포라 연합의 대표 32명이 스위스개신교연맹(SEK)을 세웠다. 연맹은 1858년부터 있던 스위스 개신교회 협의회를 대신해 전국적 공동 행동과 대외 대표를 맡았고, 회원 교회들은 자율을 유지했다. 제네바·뇌샤텔·보의 교회들도 뒤이어 회원이 됐다.",
+        "en": "On 7 September 1920, 32 delegates from 15 Reformed cantonal churches and two diaspora associations founded the Federation of Swiss Protestant Churches (SEK) in Olten's town hall. It replaced the Swiss Protestant Church Conference that had existed since 1858, coordinating joint action and representing Swiss Protestantism at home and abroad while its member churches remained autonomous. The churches of Geneva, Neuchâtel and Vaud later became members.",
+        "zh-TW": "1920年9月7日，來自15個改革宗州教會和2個散居聯會的32名代表在奧爾滕市政廳成立瑞士基督新教聯會（SEK）。聯會取代自1858年起存在的瑞士基督新教教會會議，負責全國性的共同行動與對外代表，各成員教會則保持自主。日內瓦、納沙泰爾和沃州的教會隨後也成為成員。"
+      },
+      "sources": [
+        10,
+        7
+      ]
+    },
+    {
+      "year": "1946–1948",
+      "from": 1946,
+      "to": 1948,
+      "tags": [
+        "social",
+        "split_union"
+      ],
+      "title": {
+        "ko": "구호기관 HEKS 설립과 세계교회협의회 가입",
+        "en": "The relief agency HEKS and membership of the World Council of Churches",
+        "zh-TW": "成立救援機構HEKS與加入普世教會協會"
+      },
+      "text": {
+        "ko": "전쟁으로 피폐해진 유럽을 돕기 위해 연맹은 1946년 취리히에 스위스 개신교회 구호기관(HEKS)을 세웠고, HEKS는 1949년 국내 난민 지원을, 1954년부터는 개발 협력을 맡았다. 1948년 147개 교회가 모인 암스테르담 제1차 총회에서 세계교회협의회(WCC)가 출범할 때 연맹도 회원이 됐으며, WCC 본부는 제네바 근교 그랑사코네에 있다.",
+        "en": "To help war-torn Europe, the Federation founded the relief agency HEKS in Zurich in 1946; HEKS took over refugee aid in Switzerland in 1949 and began development work in 1954. When the World Council of Churches came into being with 147 member churches at its first assembly in Amsterdam in 1948, the Federation joined; the WCC has its headquarters at Le Grand-Saconnex near Geneva.",
+        "zh-TW": "為援助戰後殘破的歐洲，聯會於1946年在蘇黎世成立瑞士基督新教教會救援機構（HEKS）；HEKS於1949年接手國內的難民救助，1954年起投入發展合作。1948年普世教會協會（WCC）在阿姆斯特丹第一屆大會上以147個成員教會成立時，聯會也成為成員；WCC總部設於日內瓦近郊的大薩科內。"
+      },
+      "sources": [
+        10,
+        13,
+        12,
+        20
+      ]
+    },
+    {
+      "year": "2007",
+      "from": 2007,
+      "tags": [
+        "bible"
+      ],
+      "title": {
+        "ko": "새 취리히 성경",
+        "en": "The new Zurich Bible",
+        "zh-TW": "新版《蘇黎世聖經》"
+      },
+      "text": {
+        "ko": "취리히 개혁교회 총회가 1984년 의뢰한 새 번역이 23년의 작업과 약 400만 스위스프랑의 비용을 들여 완성되어 2007년 6월 24일 취리히에서 공개됐다. 새 번역은 1907~1931년 개정판을 대신했다.",
+        "en": "A new translation commissioned in 1984 by the synod of the Reformed Church of Zurich was completed after 23 years of work at a cost of about four million francs and presented in Zurich on 24 June 2007, replacing the edition revised between 1907 and 1931.",
+        "zh-TW": "蘇黎世改革宗教會總會於1984年委託的新譯本，歷經23年、耗資約400萬瑞士法郎完成，於2007年6月24日在蘇黎世發表，取代了1907至1931年修訂的版本。"
+      },
+      "sources": [
+        5
+      ]
+    },
+    {
+      "year": "2020",
+      "from": 2020,
+      "tags": [
+        "founding",
+        "split_union"
+      ],
+      "title": {
+        "ko": "스위스개혁교회(EKS) 출범",
+        "en": "The Protestant Church in Switzerland (EKS) is formed",
+        "zh-TW": "瑞士基督新教教會（EKS）成立"
+      },
+      "text": {
+        "ko": "스위스개신교연맹은 2020년 1월 1일 새 헌법과 함께 교회 공동체인 스위스개혁교회(EKS)로 재편됐다. 세계교회협의회는 회원 교회를 24개 주 교회와 제네바 복음자유교회, 스위스 복음주의 감리교회의 26개로, 영어 위키백과는 24개 주 교회와 감리교회의 25개로 적고 있다. WCC 자료의 교인 수는 214만 7,552명이다.",
+        "en": "On 1 January 2020 the Federation of Swiss Protestant Churches was reorganised, with a new constitution, as a church communion, the Protestant Church in Switzerland (EKS). The World Council of Churches lists 26 member churches (24 cantonal churches, the Evangelical Free Church of Geneva and the Evangelical Methodist Church), while English Wikipedia lists 25 (24 cantonal churches and the Methodist Church); the WCC gives membership as 2,147,552.",
+        "zh-TW": "2020年1月1日，瑞士基督新教聯會依新憲章改組為教會共同體「瑞士基督新教教會」（EKS）。普世教會協會列出26個成員教會（24個州教會、日內瓦福音自由教會和瑞士福音衛理公會），英文維基百科則列為25個（24個州教會和衛理公會）；WCC資料的信徒人數為2,147,552人。"
+      },
+      "sources": [
+        10,
+        7,
+        14
+      ]
+    }
+  ],
+  "issues": [
+    {
+      "asOf": "2024",
+      "tags": [
+        "statistics"
+      ],
+      "title": {
+        "ko": "인구의 19%로 줄어든 개혁교회",
+        "en": "The Reformed share has fallen to 19%",
+        "zh-TW": "改革宗比例降至19%"
+      },
+      "text": {
+        "ko": "연방통계청에 따르면 15세 이상 인구 가운데 2023년 로마 가톨릭은 31%, 개혁교회는 19%, 기타 복음주의 및 그 밖의 기독교 공동체는 6%였다. 지난 50년 동안 가톨릭은 3분의 1 넘게 줄었고 개혁교회는 신자의 약 60%를 잃었으며, 종교가 없는 사람은 1970년 1%에서 36%로 늘었다. 2024년 수치는 개혁교회 19%, 가톨릭 30%, 무종교 37%이며, 무종교 인구는 2022년(34%) 처음으로 가톨릭(32%)을 앞질렀다.",
+        "en": "According to the Federal Statistical Office, among residents aged 15 and over in 2023, 31% were Roman Catholic, 19% Reformed and 6% belonged to other evangelical and other Christian communities. Over fifty years the Catholic community shrank by more than a third and the Reformed community lost about 60% of its members, while those with no religion grew from 1% in 1970 to 36%. The 2024 figures are 19% Reformed, 30% Catholic and 37% with no religion; the unaffiliated first overtook Catholics in 2022 (34% against 32%).",
+        "zh-TW": "根據聯邦統計局，2023年15歲以上居民中，羅馬天主教占31%，改革宗占19%，其他福音派及其他基督教團體占6%。五十年間天主教縮減了三分之一以上，改革宗失去約60%的成員，無宗教者則從1970年的1%增至36%。2024年的數字為改革宗19%、天主教30%、無宗教37%；無宗教人口在2022年（34%）首次超過天主教（32%）。"
+      },
+      "sources": [
+        15,
+        16,
+        17
+      ]
+    },
+    {
+      "asOf": "2025",
+      "tags": [
+        "statistics"
+      ],
+      "title": {
+        "ko": "이어지는 교인 감소와 탈퇴",
+        "en": "Continuing loss of members and church exits",
+        "zh-TW": "信徒持續減少與退出教會"
+      },
+      "text": {
+        "ko": "장크트갈렌 사목사회학연구소(SPI)의 교회 통계를 인용한 SRF 보도에 따르면 개혁교회 교인은 2024년 178만 명에서 2025년 177만 명으로 줄었고, 2025년 탈퇴자는 2만 6,243명으로 전년보다 6,300명가량 적었다. 위키백과가 정리한 EKS 회원 교회의 교인 수는 2016년 221만 2,881명에서 2024년 178만 2,513명으로 줄었다. 연방통계청 조사에서 개혁교회를 떠난 사람들은 탈퇴 이유로 신앙이 없거나 잃었다는 응답(36%)을 교회 입장에 대한 반대(13%)보다 훨씬 많이 들었다.",
+        "en": "According to SRF, citing church statistics from the Swiss Institute for Pastoral Sociology (SPI) in St Gallen, the Reformed churches had 1.77 million members in 2025, down from 1.78 million in 2024, and 26,243 people left in 2025, about 6,300 fewer than the year before. Membership of the EKS member churches, as tabulated by Wikipedia, fell from 2,212,881 in 2016 to 1,782,513 in 2024. In the Federal Statistical Office survey, people who left the Reformed church most often gave having no or lost faith (36%) as their reason, far more than disagreement with church positions (13%).",
+        "zh-TW": "根據瑞士廣播電視台（SRF）引用聖加侖牧養社會學研究所（SPI）的教會統計，改革宗信徒從2024年的178萬人減至2025年的177萬人，2025年退出教會者為26,243人，比前一年少約6,300人。維基百科整理的EKS成員教會信徒數，從2016年的2,212,881人降至2024年的1,782,513人。在聯邦統計局的調查中，離開改革宗教會的人最常提到的理由是沒有或失去信仰（36%），遠多於不認同教會立場（13%）。"
+      },
+      "sources": [
+        18,
+        14,
+        15
+      ]
+    },
+    {
+      "asOf": "2023",
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "주마다 다른 교회와 국가의 관계",
+        "en": "Church and state, canton by canton",
+        "zh-TW": "各州不同的政教關係"
+      },
+      "text": {
+        "ko": "미국 국무부의 2023년 종교자유 보고서에 따르면 연방 헌법은 종교 단체와 국가의 관계를 26개 주에 맡기고 있다. 개혁교회·로마 가톨릭·기독가톨릭·유대교 공동체가 공법상 단체로 인정되어 교인에게 걷는 교회세로 지원받고, 26개 주 중 18개 주에서는 기업도 교회세를 낸다. 티치노·뇌샤텔·제네바에서는 교회세 납부가 자발적이며, 보 주는 교회세 대신 개혁교회와 가톨릭교회에 직접 보조금을 준다.",
+        "en": "According to the US State Department's 2023 religious freedom report, the federal constitution leaves relations between the state and religious groups to the 26 cantons. The Reformed, Roman Catholic, Christian Catholic and Jewish communities are recognised as public bodies and supported by a church tax on registered members, and in 18 of the 26 cantons businesses also pay church tax. Paying church tax is voluntary in Ticino, Neuchâtel and Geneva, while Vaud levies none but subsidises the Reformed and Catholic churches directly.",
+        "zh-TW": "根據美國國務院2023年宗教自由報告，聯邦憲法把國家與宗教團體的關係交由26個州規範。改革宗、羅馬天主教、基督公教會和猶太教團體被承認為公法團體，由向登記成員徵收的教會稅支持；26個州中有18個州的企業也須繳納教會稅。在提契諾、納沙泰爾和日內瓦，繳納教會稅屬自願；沃州不徵教會稅，而是直接補助改革宗和天主教會。"
+      },
+      "sources": [
+        19
+      ]
+    },
+    {
+      "asOf": "2023",
+      "tags": [
+        "statistics",
+        "politics"
+      ],
+      "title": {
+        "ko": "자유교회와 복음주의자들",
+        "en": "Free churches and evangelicals",
+        "zh-TW": "自由教會與福音派"
+      },
+      "text": {
+        "ko": "미국 국무부 보고서가 인용한 연방통계청 2019~2021년 자료에서 주 교회에 속하지 않은 기타 개신교(자유교회·복음주의·오순절 등)는 15세 이상 인구의 2.7%였고, 연방통계청은 2023년 기타 복음주의 및 그 밖의 기독교 공동체를 6%로 집계했다. 같은 보고서에 따르면 제네바 주는 두 자유교회의 레만호 공개 세례를 계속 금지했고, 자유교회연합은 공공장소 신앙 활동 제한과 면세 지위 심사 강화에 우려를 나타냈다.",
+        "en": "In Federal Statistical Office data for 2019–2021 cited by the US State Department, Protestants outside the cantonal churches (free church, evangelical, Pentecostal and similar) were 2.7% of residents aged 15 and over; the Statistical Office put other evangelical and other Christian communities at 6% in 2023. According to the same report, the canton of Geneva continued to prohibit public baptisms in Lake Geneva by two free churches, and the Free Churches Association voiced concern over tighter limits on public religious activity and stricter grants of tax-exempt status.",
+        "zh-TW": "美國國務院報告引用的聯邦統計局2019至2021年資料顯示，州教會以外的其他基督新教（自由教會、福音派、五旬節派等）占15歲以上居民的2.7%；聯邦統計局則統計2023年其他福音派及其他基督教團體占6%。根據同一報告，日內瓦州繼續禁止兩間自由教會在日內瓦湖公開施洗，自由教會聯會也對公共場所宗教活動受限和免稅資格審查趨嚴表示關切。"
+      },
+      "sources": [
+        19,
+        15
+      ]
+    },
+    {
+      "asOf": "2025",
+      "tags": [
+        "statistics",
+        "persecution"
+      ],
+      "title": {
+        "ko": "재세례파 500주년",
+        "en": "500 years of Anabaptism",
+        "zh-TW": "重洗派500週年"
+      },
+      "text": {
+        "ko": "2025년은 취리히에서 첫 신자 세례가 있은 지 500년이 되는 해로, 5월 승천절에 해외의 재세례파 수백 명이 '사랑할 용기'를 주제로 취리히에 모였다. SRF에 따르면 스위스의 재세례파는 오늘날 약 2,000명, 전 세계에서는 200만 명이 넘으며, 재세례파 수감자들이 갇혔던 베른 주 트라흐젤발트 성에는 그 역사를 다루는 상설 전시가 있다.",
+        "en": "2025 marked 500 years since the first believers' baptism in Zurich, and at Ascension in May hundreds of Anabaptists from abroad gathered in Zurich under the motto 'Courage to love'. According to SRF, about 2,000 Anabaptists live in Switzerland today and more than two million worldwide, and Trachselwald Castle in the canton of Bern, where Anabaptist prisoners were held, has a permanent exhibition on their history.",
+        "zh-TW": "2025年是蘇黎世首次信徒洗禮500週年，5月耶穌升天節，數百名來自海外的重洗派信徒以「愛的勇氣」為主題聚集在蘇黎世。根據SRF，今天瑞士約有2,000名重洗派信徒，全世界則超過200萬人；伯恩州曾關押重洗派囚犯的特拉赫瑟爾瓦爾德城堡設有介紹這段歷史的常設展覽。"
+      },
+      "sources": [
+        3
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "Reformation",
+      "publisher": "Zentralbibliothek Zürich",
+      "url": "https://zb.uzh.ch/en/zuerich/reformation",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 2,
+      "title": "Reformation in Switzerland",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Reformation_in_Switzerland",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 3,
+      "title": "500 Jahre Täufertum – Verfolgt, eingesperrt, getötet: Die bewegte Geschichte der Täufer",
+      "publisher": "SRF (Judith Wipfler, 2025-01-19)",
+      "url": "https://www.srf.ch/kultur/gesellschaft-religion/500-jahre-taeufertum-verfolgt-eingesperrt-getoetet-die-bewegte-geschichte-der-taeufer",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 4,
+      "title": "Zweiter Kappeler Landfriede",
+      "publisher": "Wikipedia (deutsch)",
+      "url": "https://de.wikipedia.org/wiki/Zweiter_Kappeler_Landfriede",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 5,
+      "title": "Zürcher Bibel: Das alte Buch im neuen Sprachkleid",
+      "publisher": "SWI swissinfo.ch (Alexandra Stark, 2007-06-27)",
+      "url": "https://www.swissinfo.ch/ger/geschichte/zuercher-bibel-das-alte-buch-im-neuen-sprachkleid/5971174",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 6,
+      "title": "Calvinism – The Reformed Protestants in Germany and Europe: Calvin and Geneva",
+      "publisher": "Deutsches Historisches Museum",
+      "url": "https://dhm.de/archiv/ausstellungen/calvinismus/en/calvin_und_genf.html",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 7,
+      "title": "Protestant Church in Switzerland",
+      "publisher": "World Council of Churches",
+      "url": "https://www.oikoumene.org/member-churches/protestant-church-in-switzerland",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 8,
+      "title": "BM Archives: About",
+      "publisher": "Basel Mission Archives / Mission 21",
+      "url": "https://bmarchives.org/about",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 9,
+      "title": "Basel Mission",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Basel_Mission",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 10,
+      "title": "100 Jahre Schweizerischer Evangelischer Kirchenbund SEK: Chronik 1920–2020",
+      "publisher": "Evangelisch-reformierte Kirche Schweiz (EKS)",
+      "url": "https://www.evref.ch/wp-content/uploads/2020/08/Chronik_1920-2020.pdf",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 11,
+      "title": "Protestantism in Switzerland",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Protestantism_in_Switzerland",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 12,
+      "title": "History",
+      "publisher": "World Council of Churches",
+      "url": "https://www.oikoumene.org/about-the-wcc/history",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 13,
+      "title": "Hilfswerk der Evangelisch-reformierten Kirche Schweiz",
+      "publisher": "Wikipedia (deutsch)",
+      "url": "https://de.wikipedia.org/wiki/Hilfswerk_der_Evangelisch-reformierten_Kirche_Schweiz",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 14,
+      "title": "Protestant Church of Switzerland",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Protestant_Church_of_Switzerland",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 15,
+      "title": "Religion und Spiritualität in der Schweiz: Ergebnisse der Erhebung zur Sprache, Religion und Kultur 2024",
+      "publisher": "Bundesamt für Statistik (BFS), Neuchâtel 2025",
+      "url": "https://dam-api.bfs.admin.ch/hub/api/dam/assets/35408039/master",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 16,
+      "title": "Religion 2024 (Religionszugehörigkeit, 1980–2024)",
+      "publisher": "Bundesamt für Statistik (BFS), 2026",
+      "url": "https://dam-api.bfs.admin.ch/hub/api/dam/assets/36343791/master",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 17,
+      "title": "The population with no religious affiliation is now the largest group in Switzerland",
+      "publisher": "Federal Statistical Office, press release (2024-01-26)",
+      "url": "https://admin.ch/gov/en/start/documentation/media-releases.msg-id-99816.html",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 18,
+      "title": "Taufquote sinkt – Kirchen verlieren weiter Mitglieder – aber auf tieferem Niveau",
+      "publisher": "SRF (2026-09-19)",
+      "url": "https://www.srf.ch/news/schweiz/taufquote-sinkt-kirchen-verlieren-weiter-mitglieder-aber-auf-tieferem-niveau",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 19,
+      "title": "2023 Report on International Religious Freedom: Switzerland",
+      "publisher": "U.S. Department of State (2024-06-26)",
+      "url": "https://www.state.gov/reports/2023-report-on-international-religious-freedom/switzerland/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 20,
+      "title": "What is the World Council of Churches?",
+      "publisher": "World Council of Churches",
+      "url": "https://www.oikoumene.org/about-the-wcc",
+      "accessed": "2026-12-08"
+    }
+  ]
+}

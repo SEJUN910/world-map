@@ -1,0 +1,673 @@
+{
+  "country": "fi",
+  "status": "published",
+  "updated": "2026-12-08",
+  "firstYear": 1527,
+  "title": {
+    "ko": "핀란드 개신교 역사",
+    "en": "History of Protestantism in Finland",
+    "zh-TW": "芬蘭基督新教歷史"
+  },
+  "summary": {
+    "ko": "스웨덴 왕국 시절의 종교개혁과 아그리콜라의 1548년 핀란드어 신약, 1642년 첫 완역 성경, 19세기 부흥 운동과 1869년 교회법, 1988년 여성 목사 안수, 그리고 교인 감소가 이어지는 오늘까지 핀란드 개신교의 흐름을 정리했습니다.",
+    "en": "Finnish Protestant history: the Reformation under the Swedish crown, Agricola's 1548 New Testament, the 1642 Bible, the 19th-century revivals, the 1869 Church Act, women pastors from 1988 and today's falling membership.",
+    "zh-TW": "從瑞典王國時期的宗教改革、阿格里科拉1548年的芬蘭文新約、1642年第一部芬蘭文全本聖經，到19世紀的復興運動、1869年教會法、1988年首批女牧師按立，以及會友持續減少的今天，整理芬蘭基督新教的發展。"
+  },
+  "overview": {
+    "ko": [
+      "핀란드는 16세기에 스웨덴 왕국의 일부였기 때문에 종교개혁도 스웨덴 국왕의 결정으로 시작됐다. 1527년 베스테로스 의회 뒤 구스타브 바사 왕은 교황의 권위에서 벗어나 교회의 수장이 되고 교회 재산을 거둬들였다. 비텐베르크에서 공부한 미카엘 아그리콜라는 1543년 무렵 첫 핀란드어 책인 『아베세 책』을, 1548년 핀란드어 신약성경을 펴내 핀란드어 문어의 기초를 놓았다. 1593년 웁살라 교회회의가 루터교를 나라의 종교로 확정했고, 1642년 첫 핀란드어 완역 성경이 나왔다.",
+      "1809년 핀란드가 러시아 제국에 넘어간 뒤에도 루터교회는 그대로 핀란드의 국가 교회로 남았다. 18세기 말부터 각성 운동(헤렌네이쉬위스), 기도 운동, 복음주의 운동, 레스타디우스 운동 같은 평신도 중심의 부흥 운동이 일어났는데, 초기에는 재판과 벌금을 받았지만 결국 교회를 떠나지 않고 그 안에 자리 잡았다. 1859년에는 핀란드선교회가 세워져 1870년부터 지금의 나미비아 북부에서 선교했다. 1869년 교회법은 교회에 자체 법과 총회를 주었고, 1889년 비국교도법으로 침례교와 감리교가 독립 교단을 세울 수 있게 됐으며, 1911년 이후에는 오순절 운동이 퍼졌다.",
+      "1917년 독립 뒤 1923년 종교자유법이 시행되어 어느 종교에도 속하지 않을 권리가 인정됐다. 핀란드복음루터교회는 1988년 처음으로 여성을 목사로 안수했다. 정교회(핀란드정교회)도 루터교회와 함께 법적인 국가 교회 지위를 갖지만 인구의 1% 정도다. 1900년 인구의 98.1%였던 루터교회 교인 비율은 2024년 말 62.2%로 줄었고, 종교 단체에 속하지 않은 사람이 34.9%가 됐다. 동성 결혼을 둘러싼 논의가 오늘날 교회의 큰 쟁점이다."
+    ],
+    "en": [
+      "In the sixteenth century Finland was part of the Kingdom of Sweden, so the Reformation began there by royal decision. After the Riksdag of Västerås in 1527, King Gustav Vasa broke with papal authority, made himself head of the church and took over most of its property. Mikael Agricola, who had studied at Wittenberg, published the first Finnish book, an ABC primer, around 1543 and a Finnish New Testament in 1548, laying the foundations of written Finnish. The Uppsala Assembly of 1593 fixed Lutheranism as the religion of the realm, and the first complete Finnish Bible appeared in 1642.",
+      "When Finland passed to the Russian Empire in 1809, the Lutheran Church remained its national church. From the late eighteenth century, lay-led revival movements arose: the Awakened, the Prayer movement, the Evangelical movement and Laestadianism. Their followers were at first tried and fined, but the movements stayed inside the church rather than leaving it. The Finnish Missionary Society was founded in 1859 and from 1870 worked in what is now northern Namibia. The Church Act of 1869 gave the church its own law and synod, the Dissenters Act of 1889 let Baptists and Methodists form independent denominations, and from 1911 the Pentecostal movement spread.",
+      "After independence in 1917, the Freedom of Religion Act of 1923 recognised the right to belong to no religious community. The Evangelical Lutheran Church of Finland ordained its first women pastors in 1988. The Orthodox Church of Finland shares the legal status of a national church but counts about 1% of the population. Lutheran membership fell from 98.1% of the population in 1900 to 62.2% at the end of 2024, while 34.9% belonged to no religious community. Same-sex marriage is the most debated question in the church today."
+    ],
+    "zh-TW": [
+      "16世紀的芬蘭是瑞典王國的一部分，因此宗教改革也由瑞典國王的決定開始。1527年韋斯特羅斯議會之後，古斯塔夫·瓦薩國王脫離教宗權威，自任教會元首，並收走大部分教會財產。曾在威登堡求學的米卡埃爾·阿格里科拉約於1543年出版第一本芬蘭文書籍《ABC書》，1548年出版芬蘭文新約聖經，奠定了芬蘭書面語的基礎。1593年烏普薩拉教會會議確立路德宗為國教，1642年第一部芬蘭文全本聖經問世。",
+      "1809年芬蘭歸入俄羅斯帝國後，路德宗教會仍是芬蘭的國家教會。從18世紀末起，覺醒運動、禱告運動、福音運動和萊斯塔迪烏斯運動等以平信徒為主的復興運動相繼興起；信徒起初曾遭審判和罰款，但這些運動最終留在教會之內，沒有另立教會。1859年芬蘭宣教會成立，1870年起在今日納米比亞北部宣教。1869年教會法使教會擁有自己的法律與總會；1889年的非國教徒法讓浸信會與衛理公會得以成立獨立宗派；1911年後五旬節運動傳開。",
+      "1917年獨立後，1923年施行的宗教自由法承認人民有不屬於任何宗教團體的權利。芬蘭福音路德會在1988年首次按立女性為牧師。芬蘭東正教會與路德宗教會同享國家教會的法律地位，但信徒約占人口1%。路德宗信徒占人口的比例從1900年的98.1%降到2024年底的62.2%，不屬於任何宗教團體的人則達到34.9%。同性婚姻是今日教會最大的爭議。"
+    ]
+  },
+  "events": [
+    {
+      "year": "1527",
+      "from": 1527,
+      "tags": [
+        "reformation",
+        "politics"
+      ],
+      "title": {
+        "ko": "베스테로스 의회와 스웨덴 왕국의 종교개혁",
+        "en": "The Riksdag of Västerås and the Reformation in the Swedish realm",
+        "zh-TW": "韋斯特羅斯議會與瑞典王國的宗教改革"
+      },
+      "text": {
+        "ko": "1527년 베스테로스 의회는 종교개혁을 시작하고 교회 재산을 줄이는 데 동의했다. 1523년 즉위한 구스타브 바사 왕은 교황의 권위에서 벗어나 자신을 왕국 교회의 수장으로 선언했고, 주교와 성당 참사회에 재산을 보고하게 한 뒤 교회 재산 대부분을 가져갔다. 당시 스웨덴 왕국에 속했던 핀란드에서도 교회 땅이 몰수되고 금제 제단 기물이 녹여졌으며, 1536년에는 투르쿠 대성당에서 처음으로 스웨덴어 예배가 드려졌다.",
+        "en": "In 1527 the Riksdag of Västerås approved the start of the Reformation and a reduction of church property. King Gustav Vasa, crowned in 1523, broke with papal authority and declared himself head of the church in his realm; bishops and cathedral chapters had to account for their property, and the Crown took most of it. In Finland, then part of the Swedish kingdom, church lands were seized and golden altar vessels melted down, and in 1536 the first Swedish-language service was held in Turku Cathedral.",
+        "zh-TW": "1527年，韋斯特羅斯議會同意展開宗教改革並削減教會財產。1523年加冕的古斯塔夫·瓦薩國王脫離教宗權威，宣布自己為王國教會的元首；主教和座堂參議會必須向國王申報財產，王室隨後收走大部分教會財產。當時屬於瑞典王國的芬蘭，教會土地也遭沒收，黃金祭壇器皿被熔掉；1536年，圖爾庫主教座堂舉行了第一場瑞典語禮拜。"
+      },
+      "sources": [
+        2,
+        3
+      ],
+      "image": {
+        "file": "File:Turku Cathedral.jpg",
+        "alt": {
+          "ko": "핀란드 투르쿠 대성당",
+          "en": "Turku Cathedral, Finland",
+          "zh-TW": "芬蘭圖爾庫主教座堂"
+        },
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Turku_Cathedral.jpg/960px-Turku_Cathedral.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Turku_Cathedral.jpg",
+        "width": 640,
+        "height": 480,
+        "author": "Mikkoau",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    },
+    {
+      "year": "1543",
+      "from": 1543,
+      "tags": [
+        "reformation",
+        "social"
+      ],
+      "title": {
+        "ko": "아그리콜라의 『아베세 책』, 첫 핀란드어 책",
+        "en": "Agricola's ABC book, the first book in Finnish",
+        "zh-TW": "阿格里科拉的《ABC書》：第一本芬蘭文書籍"
+      },
+      "text": {
+        "ko": "1510년 무렵 페르나야에서 태어난 미카엘 아그리콜라는 1536~1539년 비텐베르크에서 신학을 공부하고 돌아와 투르쿠 대성당 학교 교장이 됐다. 1537년부터 성찬 예배를 백성의 말로 드리게 되자 핀란드어 본문이 필요해졌고, 아그리콜라는 1543년 무렵 루터와 멜란히톤 등의 교리문답을 바탕으로 한 짧은 글자 교본 『아베세 책(Abckiria)』을 펴냈다. 첫 핀란드어 책으로 꼽히며, 이듬해에는 큰 기도서 『루쿠키리아』를 냈다.",
+        "en": "Born around 1510 in Pernaja, Mikael Agricola studied theology at Wittenberg from 1536 to 1539 and returned to become rector of the Turku Cathedral School. From 1537 Holy Communion was to be celebrated in the vernacular, so Finnish texts were needed; around 1543 Agricola published the Abckiria, a short ABC book with a catechism drawn from Luther, Melanchthon and Osiander. It is counted as the first book in Finnish, and a large prayer book, the Rucouskiria, followed in 1544.",
+        "zh-TW": "米卡埃爾·阿格里科拉約於1510年生於佩爾納亞，1536至1539年在威登堡攻讀神學，返國後出任圖爾庫座堂學校校長。由於自1537年起聖餐禮拜須以民眾的語言舉行，芬蘭文經文成為必需；阿格里科拉約於1543年出版以路德、墨蘭頓、奧西安德的教理問答為本的簡短識字課本《ABC書》（Abckiria），被視為第一本芬蘭文書籍，次年又出版大部頭的祈禱書《Rucouskiria》。"
+      },
+      "sources": [
+        2,
+        4,
+        5
+      ]
+    },
+    {
+      "year": "1548",
+      "from": 1548,
+      "tags": [
+        "bible"
+      ],
+      "title": {
+        "ko": "핀란드어 신약성경 『세 우시 테스타멘티』",
+        "en": "The Finnish New Testament, Se Wsi Testamenti",
+        "zh-TW": "芬蘭文新約聖經《Se Wsi Testamenti》"
+      },
+      "text": {
+        "ko": "아그리콜라가 번역한 핀란드어 신약성경이 자금 문제를 겪은 끝에 1548년 출간됐다. 비텐베르크에서 함께 공부한 친구 마르티누스 테이트 등이 번역을 도왔다. 핀란드복음루터교회는 아그리콜라가 루터교 사상을 핀란드에 들여오고 핀란드어 문어의 기초를 놓았다고 평가한다.",
+        "en": "Agricola's Finnish translation of the New Testament was published in 1548, after problems with financing; his childhood friend and fellow Wittenberg student Martinus Teit was among those who helped. The Evangelical Lutheran Church of Finland describes Agricola as the man who brought Lutheran ideas to Finland and laid the foundations of written Finnish.",
+        "zh-TW": "阿格里科拉翻譯的芬蘭文新約聖經在經歷經費困難後，於1548年出版；他的兒時好友、同在威登堡求學的馬丁努斯·泰特（Martinus Teit）等人參與協助。芬蘭福音路德會認為，阿格里科拉把路德宗思想帶進芬蘭，並奠定了芬蘭書面語的基礎。"
+      },
+      "sources": [
+        1,
+        2,
+        5
+      ],
+      "image": {
+        "file": "File:Mikael Agricola.jpg",
+        "alt": {
+          "ko": "헬싱키 대성당의 미카엘 아그리콜라 조각상(빌레 발그렌, 1887년)",
+          "en": "Statue of Mikael Agricola at Helsinki Cathedral, by Ville Vallgren (1887)",
+          "zh-TW": "赫爾辛基主教座堂的米卡埃爾·阿格里科拉雕像（維勒·瓦爾格倫作，1887年）"
+        },
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Mikael_Agricola.jpg/960px-Mikael_Agricola.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Mikael_Agricola.jpg",
+        "width": 640,
+        "height": 962,
+        "author": "Fanny Schertzer",
+        "license": "CC BY-SA 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5"
+      }
+    },
+    {
+      "year": "1554",
+      "from": 1554,
+      "tags": [
+        "reformation",
+        "founding"
+      ],
+      "title": {
+        "ko": "아그리콜라, 투르쿠 주교가 되다",
+        "en": "Agricola becomes Bishop of Turku",
+        "zh-TW": "阿格里科拉出任圖爾庫主教"
+      },
+      "text": {
+        "ko": "투르쿠 대성당 측 자료에 따르면 구스타브 바사 왕은 1554년 아그리콜라를 투르쿠 주교로 임명했고, 같은 해 비푸리(비보르크) 교구가 새로 생겼다. 투르쿠 대학교의 종교개혁 전시 자료는 축성 연도를 1544년으로 적고 있다. 아그리콜라는 핀란드의 첫 루터교 주교로 불리며, 1557년 모스크바에 간 평화 협상 사절단에서 돌아오는 길에 세상을 떠났다.",
+        "en": "According to Turku Cathedral, King Gustav Vasa appointed Agricola Bishop of Turku in 1554, the same year the Diocese of Vyborg was created; the University of Turku's Reformation exhibition gives 1544 as the year of his consecration. Called the first Lutheran bishop of Finland, Agricola died in 1557 on his way back from a royal peace delegation to Moscow.",
+        "zh-TW": "根據圖爾庫主教座堂的資料，古斯塔夫·瓦薩國王於1554年任命阿格里科拉為圖爾庫主教，同年並新設維堡（Viipuri）教區；圖爾庫大學的宗教改革展覽資料則把他受祝聖的年份記為1544年。阿格里科拉被稱為芬蘭第一位路德宗主教，1557年隨王室和談使團出訪莫斯科，於返程途中去世。"
+      },
+      "sources": [
+        2,
+        4
+      ]
+    },
+    {
+      "year": "1593",
+      "from": 1593,
+      "tags": [
+        "politics",
+        "reformation"
+      ],
+      "title": {
+        "ko": "웁살라 교회회의, 루터교를 국교로 확정",
+        "en": "The Uppsala Assembly confirms Lutheranism",
+        "zh-TW": "烏普薩拉教會會議確立路德宗為國教"
+      },
+      "text": {
+        "ko": "가톨릭 왕비와 결혼한 요한 3세가 1592년 죽고, 이미 폴란드-리투아니아 왕이던 가톨릭 신자 지기스문트가 스웨덴 왕위를 물려받자 카를 공작이 웁살라 회의를 소집했다. 1593년 웁살라 교회회의는 루터교를 스웨덴 왕국의 종교로 공식 채택했다. 핀란드 귀족 상당수는 1599년까지 지기스문트를 지지했으나, 카를이 왕국을 장악하면서 스웨덴과 핀란드는 루터교 국가로 굳어졌다.",
+        "en": "When John III, husband of a Catholic queen, died in 1592 and the Catholic Sigismund, already King of Poland-Lithuania, inherited the Swedish crown, Duke Charles summoned a meeting at Uppsala. In 1593 the Uppsala Church Assembly formally adopted Lutheranism as the religion of the Swedish realm. Many Finnish nobles stayed loyal to Sigismund until 1599, but Charles's seizure of the kingdom settled Sweden and Finland as Lutheran.",
+        "zh-TW": "娶天主教王后的約翰三世於1592年去世，已是波蘭－立陶宛國王的天主教徒西吉斯蒙德繼承瑞典王位，卡爾公爵於是召開烏普薩拉會議。1593年，烏普薩拉教會會議正式把路德宗定為瑞典王國的宗教。許多芬蘭貴族直到1599年仍效忠西吉斯蒙德，但卡爾掌握王國後，瑞典與芬蘭的路德宗地位就此底定。"
+      },
+      "sources": [
+        2,
+        3
+      ]
+    },
+    {
+      "year": "1642",
+      "from": 1642,
+      "tags": [
+        "bible"
+      ],
+      "title": {
+        "ko": "첫 핀란드어 완역 성경 『비블리아』",
+        "en": "Biblia, the first complete Finnish Bible",
+        "zh-TW": "第一部芬蘭文全本聖經《Biblia》"
+      },
+      "text": {
+        "ko": "1642년 첫 핀란드어 완역 성경 『비블리아, 곧 핀란드어로 된 온전한 성경』이 스톡홀름에서 인쇄됐다. 1602년 카를 공작이 세운 번역 위원회에서 시작된 작업으로, 아그리콜라의 신약과 구약 일부 번역을 바탕으로 했고 크리스티나 여왕에게 헌정됐다. 핀란드에서는 감사 예배가 드려졌지만 인쇄본은 절반 남짓만 핀란드에 도착했다. 이 성경은 1685·1758·1776년에 개정됐고, 1776년판은 1930년대 새 번역이 나올 때까지 교회 성경으로 쓰였다.",
+        "en": "In 1642 the first complete Bible in Finnish, Biblia, se on Coco Pyhä Ramattu Suomexi, was printed in Stockholm. The work went back to a committee set up by Duke Charles in 1602, drew on Agricola's New Testament and partial Old Testament translations, and was dedicated to Queen Christina. A thanksgiving service was held in Finland, though only slightly more than half of the copies reached the country. The text was revised in 1685, 1758 and 1776, and the 1776 edition remained the church Bible until new translations replaced it in 1933 and 1938.",
+        "zh-TW": "1642年，第一部芬蘭文全本聖經《Biblia, se on Coco Pyhä Ramattu Suomexi》在斯德哥爾摩印成。這項工作源自卡爾公爵於1602年成立的翻譯委員會，以阿格里科拉的新約及部分舊約譯本為基礎，並獻給克莉絲蒂娜女王。芬蘭為此舉行了感恩禮拜，但印本只有一半多一點運抵芬蘭。這部聖經在1685、1758、1776年經過修訂，1776年版一直作為教會聖經使用，直到1933年與1938年被新譯本取代。"
+      },
+      "sources": [
+        5,
+        7
+      ],
+      "image": {
+        "file": "File:Finnish Biblia 1642.jpg",
+        "alt": {
+          "ko": "1642년 핀란드어 성경 『비블리아』의 속표지",
+          "en": "Title page of the 1642 Finnish Bible, Biblia",
+          "zh-TW": "1642年芬蘭文聖經《Biblia》的書名頁"
+        },
+        "src": "https://upload.wikimedia.org/wikipedia/commons/8/82/Finnish_Biblia_1642.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Finnish_Biblia_1642.jpg",
+        "width": 640,
+        "height": 1000,
+        "author": "Helsinki University Library, http://www.lib.helsinki.fi/yleistieto/historia.htm",
+        "license": "Public domain"
+      }
+    },
+    {
+      "year": "1796–1852",
+      "from": 1796,
+      "to": 1852,
+      "tags": [
+        "revival",
+        "persecution"
+      ],
+      "title": {
+        "ko": "각성 운동과 파보 루오찰라이넨",
+        "en": "The Awakening and Paavo Ruotsalainen",
+        "zh-TW": "覺醒運動與帕沃·魯奧察萊寧"
+      },
+      "text": {
+        "ko": "각성 운동(헤렌네이쉬위스)은 사보 지방의 18세기 부흥에 뿌리를 두며, 1796년 텔패스니티 집회가 잘 알려져 있다. 글을 모르던 농부 파보 루오찰라이넨(1777~1852)은 1799년 사보 부흥에 들어갔고 1820년대에 운동의 지도자가 됐다. 국가와 교회 당국은 이들을 경계해 1838~1844년 대규모 재판을 열고 신자에게 벌금을 물렸으며 성직자를 징계했다. 같은 무렵 남서부에서는 헨리크 렌크비스트(1789~1866)의 기도 운동이, 각성 운동에서는 프레드리크 가브리엘 헤드베리(1811~1893)의 복음주의 운동이 갈라져 나왔다.",
+        "en": "The Awakening (herännäisyys) grew out of eighteenth-century revivals in Savo; its best-known early event was the meeting at Telppäsniitty in 1796. Paavo Ruotsalainen (1777–1852), a farmer who could not write, joined the Savo revival in 1799 and became the movement's leader in the 1820s. Church and state authorities held mass trials in 1838–1844, fining converts and disciplining clergy. In the same period Henrik Renqvist (1789–1866) led the Prayer movement in the south-west, and Fredrik Gabriel Hedberg (1811–1893) broke away from the Awakened to found the Evangelical movement.",
+        "zh-TW": "覺醒運動（herännäisyys）源自薩沃地區18世紀的復興，其中最有名的是1796年的Telppäsniitty聚會。不會寫字的農夫帕沃·魯奧察萊寧（1777–1852）於1799年加入薩沃的復興，1820年代成為運動的領袖。教會與國家當局在1838至1844年間舉行大規模審判，對信徒處以罰款並懲處神職人員。同一時期，西南部有亨里克·倫克維斯特（1789–1866）帶領的禱告運動，弗雷德里克·加布里埃爾·赫德伯格（1811–1893）則從覺醒運動分出，形成福音運動。"
+      },
+      "sources": [
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "image": {
+        "file": "File:Paavo Ruotsalainen.jpg",
+        "alt": {
+          "ko": "각성 운동 지도자 파보 루오찰라이넨",
+          "en": "Paavo Ruotsalainen, leader of the Awakening",
+          "zh-TW": "覺醒運動領袖帕沃·魯奧察萊寧"
+        },
+        "src": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Paavo_Ruotsalainen.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Paavo_Ruotsalainen.jpg",
+        "width": 640,
+        "height": 920,
+        "author": "K. O. Lindeqvist (1858–1927)",
+        "license": "Public domain"
+      }
+    },
+    {
+      "year": "1844",
+      "from": 1844,
+      "tags": [
+        "revival"
+      ],
+      "title": {
+        "ko": "레스타디우스 부흥 운동의 시작",
+        "en": "The Laestadian revival begins",
+        "zh-TW": "萊斯塔迪烏斯復興運動開始"
+      },
+      "text": {
+        "ko": "스웨덴 라플란드의 목사 라르스 레비 레스타디우스(1800~1861)는 1844년 새해 첫날 오셀레 교회를 방문했다가 사미인 여성 밀라 클레멘츠도테르를 만난 뒤 설교가 달라졌고, 이 해가 운동의 시작으로 꼽힌다. 운동은 절주 운동과 함께 퍼져 1846~1847년 겨울 핀란드 쪽 에논테키외와 무오니오, 1849년 키틸레에서 부흥이 일어났다. 1899년 이후 여러 갈래로 나뉘었고, 보수 레스타디우스파는 1906년 조직을 갖추고 1917년 중앙협회(SRK)를 세웠다.",
+        "en": "Lars Levi Laestadius (1800–1861), a pastor in Swedish Lapland, changed his preaching after meeting a Sámi woman, Milla Clementsdotter, during a visit to Åsele church on New Year's Day 1844, the year counted as the start of the movement. Spreading together with temperance work, it reached the Finnish side with awakenings in Enontekiö and Muonio in the winter of 1846–47 and in Kittilä in 1849. The movement split into branches after 1899; the Conservative Laestadians organised in 1906 and formed their Central Association (SRK) in 1917.",
+        "zh-TW": "瑞典拉普蘭的牧師拉爾斯·列維·萊斯塔迪烏斯（1800–1861）於1844年元旦造訪奧塞勒教堂時，遇見薩米女子米拉·克萊門茨多特，此後講道風格改變，這一年被視為運動的開端。運動與禁酒運動一同擴散，1846至1847年冬天在芬蘭一側的埃農泰基厄與穆奧尼奧、1849年在基蒂萊引發復興。1899年後運動分成多支；保守派萊斯塔迪烏斯派於1906年組織起來，1917年成立中央協會（SRK）。"
+      },
+      "sources": [
+        12,
+        13
+      ]
+    },
+    {
+      "year": "1859",
+      "from": 1859,
+      "tags": [
+        "mission",
+        "founding"
+      ],
+      "title": {
+        "ko": "핀란드선교회 창립과 오밤볼란드 선교",
+        "en": "The Finnish Missionary Society and the Ovamboland mission",
+        "zh-TW": "芬蘭宣教會成立與奧萬博蘭宣教"
+      },
+      "text": {
+        "ko": "핀란드선교회(현 펠름, Felm)는 1859년 1월 19일 헬싱키에서 세워졌다. 1868년 훈련을 마친 첫 선교사들은 1870년 지금의 나미비아 북부와 앙골라 남부에 걸친 오밤보 지역으로 파송됐고, 1925년 첫 오밤보인 목사들이 안수를 받았다. 펠름은 핀란드복음루터교회의 해외 사역 기관으로, 오늘날 16개국에서 활동한다.",
+        "en": "The Finnish Missionary Society (now Felm) was founded in Helsinki on 19 January 1859. Its first missionaries, who completed their training in 1868, were sent in 1870 to the Ovambo region, now divided between northern Namibia and southern Angola, and the first Ovambo pastors were ordained in 1925. Felm is the Evangelical Lutheran Church of Finland's agency for international work and today operates in 16 countries.",
+        "zh-TW": "芬蘭宣教會（今Felm）於1859年1月19日在赫爾辛基成立。首批宣教士於1868年完成培訓，1870年被派往奧萬博地區（今分屬納米比亞北部與安哥拉南部），1925年首批奧萬博人牧師受按立。Felm是芬蘭福音路德會負責海外事工的機構，今天在16個國家工作。"
+      },
+      "sources": [
+        14,
+        15
+      ]
+    },
+    {
+      "year": "1869",
+      "from": 1869,
+      "tags": [
+        "politics",
+        "founding"
+      ],
+      "title": {
+        "ko": "1869년 교회법과 총회 설립",
+        "en": "The Church Act of 1869 and the General Synod",
+        "zh-TW": "1869年教會法與總會的設立"
+      },
+      "text": {
+        "ko": "1809년 핀란드가 러시아 제국의 대공국이 된 뒤에도 루터교회는 계속 활동했다. 1869년 교회법은 교회의 자치를 강화하고 중앙 의결 기구인 총회(키르콜리스코쿠스)를 세웠다. 세계교회협의회 소개에 따르면 이 법은 교회에 자체 교회법과 총회를 주어 원칙적으로 교회와 국가를 분리했다.",
+        "en": "After Finland became a grand duchy of the Russian Empire in 1809, the Lutheran Church carried on its work. The Church Act of 1869 strengthened the church's self-government and established the General Synod as its central decision-making body. According to the World Council of Churches, the law separated church and state in principle by giving the church its own ecclesiastical law and assembly.",
+        "zh-TW": "1809年芬蘭成為俄羅斯帝國的大公國後，路德宗教會仍持續運作。1869年的教會法加強了教會自治，並設立總會作為中央決策機構。根據普世教會協會的介紹，這部法律讓教會擁有自己的教會法和總會，在原則上分開了教會與國家。"
+      },
+      "sources": [
+        1,
+        16
+      ]
+    },
+    {
+      "year": "1889",
+      "from": 1889,
+      "tags": [
+        "politics",
+        "founding"
+      ],
+      "title": {
+        "ko": "비국교도법과 침례교·감리교",
+        "en": "The Dissenters Act: Baptists and Methodists",
+        "zh-TW": "非國教徒法：浸信會與衛理公會"
+      },
+      "text": {
+        "ko": "1889년 11월 11일 제정된 비국교도법은 사람들이 복음루터교회를 떠나 다른 개신교 종교 공동체로 옮기는 것을 허용했다. 침례교와 감리교가 이 법을 이용해 독립된 교단을 꾸렸다.",
+        "en": "The Dissenters Act, passed on 11 November 1889, allowed people to move from the Evangelical Lutheran Church to another Protestant religious community. Baptists and Methodists used it to organise as independent denominations.",
+        "zh-TW": "1889年11月11日通過的非國教徒法，允許人民離開福音路德會、轉入其他基督新教宗教團體。浸信會與衛理公會藉此成立獨立宗派。"
+      },
+      "sources": [
+        17
+      ]
+    },
+    {
+      "year": "1911–1915",
+      "from": 1911,
+      "to": 1915,
+      "tags": [
+        "revival",
+        "founding"
+      ],
+      "title": {
+        "ko": "오순절 운동의 시작",
+        "en": "The Pentecostal movement begins",
+        "zh-TW": "五旬節運動開始"
+      },
+      "text": {
+        "ko": "노르웨이에서 사역하던 영국 출신 감리교 목사 토머스 볼 배럿이 1911년 처음 핀란드를 방문했다. 1912년 여름 지지자들이 세례와 성찬을 따로 행하고 선교사를 보내며 독자적인 운동의 첫걸음을 뗐고, 배럿의 잡지가 핀란드어판 『리스틴 보이토』로 나왔다. 1912~1914년 카렐리야 등의 침례교인 사이에 크게 퍼졌으며, 1915년 핀란드 첫 오순절 교회인 헬싱키 실로아 교회가 세워졌다. 교인은 1950년 1만 5,300명, 1985년 말 191개 교회 4만 2,500명이었다.",
+        "en": "Thomas Ball Barratt, an English-born Methodist minister working in Norway, first visited Finland in 1911. In the summer of 1912 his supporters took the first steps toward a separate movement, holding their own baptisms and communion and sending out a missionary, and Barratt's paper appeared in Finnish as Ristin Voitto. The movement spread strongly among Baptists, including in Karelia, in 1912–1914, and Finland's first Pentecostal congregation, Siloa in Helsinki, was founded in 1915. Membership was 15,300 in 1950 and 42,500 in 191 congregations at the end of 1985.",
+        "zh-TW": "在挪威事奉、出身英國的衛理公會牧師湯瑪斯·鮑爾·巴拉特於1911年首次訪問芬蘭。1912年夏天，支持者自行施洗、守聖餐並差派宣教士，邁出獨立運動的第一步，巴拉特的刊物也以芬蘭文版《Ristin Voitto》發行。1912至1914年，運動在卡累利阿等地的浸信會信徒中迅速擴展；1915年，芬蘭第一間五旬節教會——赫爾辛基的西羅亞教會成立。信徒在1950年為1萬5,300人，1985年底為191間教會、4萬2,500人。"
+      },
+      "sources": [
+        18
+      ]
+    },
+    {
+      "year": "1923",
+      "from": 1923,
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "독립과 종교자유법",
+        "en": "Independence and the Freedom of Religion Act",
+        "zh-TW": "獨立與宗教自由法"
+      },
+      "text": {
+        "ko": "핀란드는 1917년 독립했고, 1923년 종교자유법이 시행되어 종교 공동체에 속하거나 어디에도 속하지 않을 권리가 인정됐다. 이 법으로 교회를 떠날 수 있게 됐지만, 2016년에도 인구의 71.9%가 루터교회 교인이었다.",
+        "en": "Finland became independent in 1917, and the Freedom of Religion Act came into force in 1923, recognising the right to belong to a religious community or to none. The law made it possible to leave the church, yet in 2016 71.9% of the population were still members.",
+        "zh-TW": "芬蘭於1917年獨立，1923年宗教自由法施行，承認人民有加入某一宗教團體或不加入任何團體的權利。這部法律使人可以退出教會，但到2016年，仍有71.9%的人口是路德宗教會會友。"
+      },
+      "sources": [
+        1,
+        6
+      ]
+    },
+    {
+      "year": "1988",
+      "from": 1988,
+      "tags": [
+        "social"
+      ],
+      "title": {
+        "ko": "첫 여성 목사 안수",
+        "en": "The first women ordained as pastors",
+        "zh-TW": "首批女牧師按立"
+      },
+      "text": {
+        "ko": "핀란드복음루터교회는 1988년 처음으로 여성을 목사로 안수했다. 여성 목사 문제는 1963년 총회에서 처음 논의됐으나 그때는 통과되지 못했다.",
+        "en": "The Evangelical Lutheran Church of Finland ordained women as pastors for the first time in 1988. Opening the priesthood to women had first been discussed in the Synod in 1963, when it did not pass.",
+        "zh-TW": "芬蘭福音路德會於1988年首次按立女性為牧師。開放女性擔任牧職的議題早在1963年就於總會中討論，但當時未獲通過。"
+      },
+      "sources": [
+        1,
+        22
+      ]
+    },
+    {
+      "year": "2003–2015",
+      "from": 2003,
+      "to": 2015,
+      "tags": [
+        "statistics"
+      ],
+      "title": {
+        "ko": "온라인 교회 탈퇴와 무소속 인구 증가",
+        "en": "Online resignations and the rise of the unaffiliated",
+        "zh-TW": "網路退出教會與無宗教人口增加"
+      },
+      "text": {
+        "ko": "2003년 문을 연 교회 탈퇴 웹사이트 eroakirkosta.fi를 통해 2015년 9월까지 50만 명 넘게 교회를 떠났다고 운영 측은 밝혔다. 종교 단체에 속하지 않은 사람은 2003년 약 70만 명에서 2015년 약 130만 명으로 늘었고, 2013년부터는 교인 사망자가 유아 세례자보다 많아졌다. 2010년에는 동성애를 다룬 TV 토론 뒤 탈퇴가 크게 늘었다.",
+        "en": "The resignation website eroakirkosta.fi, launched in 2003, said that more than 500,000 people had left a state church through it by September 2015. The number of people outside any religious community grew from about 700,000 in 2003 to about 1.3 million, and from 2013 more members died each year than babies were baptised. In 2010 resignations surged after a television debate on homosexuality.",
+        "zh-TW": "2003年上線的退出教會網站eroakirkosta.fi表示，到2015年9月已有超過50萬人透過它退出國家教會。不屬於任何宗教團體的人從2003年約70萬人增加到約130萬人；自2013年起，每年去世的會友多於受洗的嬰兒。2010年一場討論同性戀的電視辯論之後，退出人數大增。"
+      },
+      "sources": [
+        19,
+        22
+      ]
+    }
+  ],
+  "issues": [
+    {
+      "asOf": "2024",
+      "tags": [
+        "statistics"
+      ],
+      "title": {
+        "ko": "인구의 62%, 줄어드는 루터교회 교인 비율",
+        "en": "62% of the population: a shrinking Lutheran share",
+        "zh-TW": "占人口62%：持續下降的路德宗比例"
+      },
+      "text": {
+        "ko": "핀란드 통계청에 따르면 2024년 말 인구 563만 5,971명 가운데 복음루터교회(다른 루터교회 포함) 교인은 62.2%였다. 이 비율은 1900년 98.1%, 1950년 95.0%, 2000년 85.1%, 2020년 67.8%였다. 종교 단체에 속하지 않은 사람은 1950년 2.8%, 2000년 12.7%에서 2024년 34.9%로 늘었고, 정교회는 1.0%, 기타 종교는 1.8%였다.",
+        "en": "According to Statistics Finland, 62.2% of the 5,635,971 people living in Finland at the end of 2024 belonged to the Evangelical Lutheran Church (including other Lutheran churches), down from 98.1% in 1900, 95.0% in 1950, 85.1% in 2000 and 67.8% in 2020. People outside any religious community rose from 2.8% in 1950 and 12.7% in 2000 to 34.9% in 2024; the Orthodox were 1.0% and other religions 1.8%.",
+        "zh-TW": "根據芬蘭統計局，2024年底芬蘭人口563萬5,971人中，福音路德會（含其他路德宗教會）會友占62.2%；這個比例在1900年為98.1%，1950年95.0%，2000年85.1%，2020年67.8%。不屬於任何宗教團體的人從1950年的2.8%、2000年的12.7%增加到2024年的34.9%；東正教占1.0%，其他宗教占1.8%。"
+      },
+      "sources": [
+        20
+      ]
+    },
+    {
+      "asOf": "2025",
+      "tags": [
+        "statistics"
+      ],
+      "title": {
+        "ko": "교회 집계: 교인 346만 명, 인구의 61%",
+        "en": "The church's count: 3.46 million members, 61% of the population",
+        "zh-TW": "教會統計：會友346萬人，占人口61%"
+      },
+      "text": {
+        "ko": "핀란드복음루터교회는 2025년 말 교인이 346만 명으로 인구의 61.1%였다고 밝혔다. 2025년 한 해 2만 5,000명이 새로 교회에 가입했고, 예배 참석은 연인원 330만 회였다. 2026년 1월 1일 기준 교구(본당)는 343곳, 주교구는 9곳이다. 핀란드 통계청 표를 인용한 위키백과는 2025년 교인을 345만 7,125명(61.2%)으로 적고 있다.",
+        "en": "The Evangelical Lutheran Church of Finland reports 3.46 million members at the end of 2025, 61.1% of the population. In 2025, 25,000 people joined the church and services drew 3.3 million visits. On 1 January 2026 it had 343 parishes in 9 dioceses. Wikipedia, citing a Statistics Finland table, gives 3,457,125 members (61.2%) for 2025.",
+        "zh-TW": "芬蘭福音路德會表示，2025年底會友為346萬人，占人口61.1%。2025年有2萬5,000人加入教會，禮拜出席共計330萬人次。截至2026年1月1日，共有343個堂區、9個教區。引用芬蘭統計局資料表的維基百科則記載2025年會友為345萬7,125人（61.2%）。"
+      },
+      "sources": [
+        21,
+        22
+      ]
+    },
+    {
+      "asOf": "2025",
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "동성 결혼을 둘러싼 논쟁",
+        "en": "The debate over same-sex marriage",
+        "zh-TW": "同性婚姻的爭議"
+      },
+      "text": {
+        "ko": "2025년 5월 8일 교회 총회는 결혼을 '남녀의 결합'과 '두 사람의 결합'으로 함께 정의하자는 주교회의 안을 찬성 62표, 반대 40표로 부결했다. 필요한 4분의 3에 15표가 모자랐다. 6월 주교들은 동성 커플의 결혼식이나 축복에 교회 건물을 따로 승인 없이 열어 주라고 권고하는 목회 지침을 냈으나, 이는 강제가 아니며 쿠오피오와 라푸아 주교는 반대 의견을 냈다. 교회의 공식 교리는 여전히 결혼을 남녀의 결합으로 정의한다.",
+        "en": "On 8 May 2025 the church's General Synod rejected, by 62 votes to 40, a Bishops' Conference proposal to define marriage in parallel as a union of a man and a woman and as a union of two people; it fell 15 votes short of the three-quarters majority required. In June the bishops issued a pastoral guideline recommending that congregations open church buildings to same-sex weddings or blessings without separate approval; it is not binding, and the bishops of Kuopio and Lapua dissented. Church doctrine still defines marriage as a union of a man and a woman.",
+        "zh-TW": "2025年5月8日，教會總會以62票贊成、40票反對否決了主教會議的提案；該案主張同時把婚姻定義為「一男一女的結合」與「兩個人的結合」，距離所需的四分之三多數差15票。6月，主教們發布牧養指引，建議各堂會無須另行核准即可開放教堂供同性伴侶舉行婚禮或祝福；此指引不具約束力，庫奧皮奧與拉普阿兩位主教提出異議。教會的正式教義仍把婚姻定義為一男一女的結合。"
+      },
+      "sources": [
+        23,
+        24
+      ]
+    },
+    {
+      "asOf": "2019",
+      "tags": [
+        "statistics"
+      ],
+      "title": {
+        "ko": "루터교회 밖의 개신교: 오순절 교회",
+        "en": "Protestants outside the Lutheran Church: the Pentecostals",
+        "zh-TW": "路德宗以外的基督新教：五旬節教會"
+      },
+      "text": {
+        "ko": "핀란드 오순절교회에 따르면 핀란드어·스웨덴어 오순절 교회는 265곳이며, 2019년 말 교인은 약 5만 명이었다. 2002년 오순절 운동 안에 종교 공동체 '핀란드 오순절교회(Suomen Helluntaikirkko)'가 등록됐고, 2020년 말 82개 교회가 여기에 속했다. 나머지 오순절 교회들은 협회 형태로 활동한다.",
+        "en": "According to the Finnish Pentecostal Church, there are 265 Finnish- and Swedish-speaking Pentecostal congregations, with about 50,000 members at the end of 2019. In 2002 a registered religious community, Suomen Helluntaikirkko, was formed within the movement, and 82 congregations belonged to it at the end of 2020; the other Pentecostal congregations work as associations.",
+        "zh-TW": "根據芬蘭五旬節教會的資料，芬蘭語和瑞典語的五旬節教會共有265間，2019年底信徒約5萬人。2002年，五旬節運動內部成立了登記的宗教團體「芬蘭五旬節教會」（Suomen Helluntaikirkko），2020年底有82間教會加入；其餘五旬節教會則以協會形式運作。"
+      },
+      "sources": [
+        18
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "Our History",
+      "publisher": "Evangelical Lutheran Church of Finland",
+      "url": "https://evl.fi/en/our-faith/lutheranism-in-finland/history/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 2,
+      "title": "16th Century – The Century of the Reformation",
+      "publisher": "Turku Cathedral (Turku and Kaarina Parish Union)",
+      "url": "https://turunseurakunnat.fi/en/turun-tuomiokirkko/history-of-turku-cathedral/16th-century/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 3,
+      "title": "2. The Reformation in Sweden and Finland",
+      "publisher": "University of Turku, Reformation in Finland exhibition (2017)",
+      "url": "https://blogit.utu.fi/reformationfinland/2017/07/01/2-the-reformation-in-sweden-and-finland/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 4,
+      "title": "3. Mikael Agricola and Other Reformers of Finland",
+      "publisher": "University of Turku, Reformation in Finland exhibition (2017)",
+      "url": "https://blogit.utu.fi/reformationfinland/2017/07/01/3-mikael-agricola-and-other-reformers-of-finland/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 5,
+      "title": "4. Creation of the Written Finnish Language",
+      "publisher": "University of Turku, Reformation in Finland exhibition (2017)",
+      "url": "https://blogit.utu.fi/reformationfinland/?p=105",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 6,
+      "title": "7. Lutheran Finland? How Did the Reformation Shape Finnish Culture and Identity?",
+      "publisher": "University of Turku, Reformation in Finland exhibition (2017)",
+      "url": "https://blogit.utu.fi/reformationfinland/2017/07/01/7-lutheran-finland-how-did-the-reformation-shape-finnish-culture-and-identity/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 7,
+      "title": "Biblia, se on Coco Pyhä Ramattu Suomexi",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Biblia,_se_on_Coco_Pyh%C3%A4_Ramattu_Suomexi",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 8,
+      "title": "Paavo Ruotsalainen",
+      "publisher": "Store norske leksikon",
+      "url": "https://snl.no/Paavo_Ruotsalainen",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 9,
+      "title": "Ruotsalainen Fanned the Flames of Finnish Faith",
+      "publisher": "Christian History Institute",
+      "url": "https://christianhistoryinstitute.org/dailystory/permalink/ruotsalainen-fanned-the-flames-of-finnish-faith",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 10,
+      "title": "Awakening (Finnish religious movement)",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Awakening_(Finnish_religious_movement)",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 11,
+      "title": "Revivalist movements and religious contracultures in Finland (Juha Pentikäinen, Scripta Instituti Donneriani Aboensis 7, 1975)",
+      "publisher": "Donner Institute / journal.fi",
+      "url": "https://journal.fi/scripta/article/view/67085",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 12,
+      "title": "Finland: Revivalist Movements Within the Lutheran Church",
+      "publisher": "Library of Congress, Finland: A Country Study (1988), reproduced by country-studies.com",
+      "url": "https://country-studies.com/finland/revivalist-movements-within-the-lutheran-church.html",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 13,
+      "title": "Læstadianism",
+      "publisher": "University of Texas at Austin, Sámi culture site",
+      "url": "https://www.laits.utexas.edu/sami/diehtu/siida/christian/laest.htm",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 14,
+      "title": "Who we are",
+      "publisher": "Felm (Finnish Evangelical Lutheran Mission)",
+      "url": "https://felm.org/who-we-are/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 15,
+      "title": "Finnish Evangelical Lutheran Mission",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Finnish_Evangelical_Lutheran_Mission",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 16,
+      "title": "Evangelical Lutheran Church of Finland",
+      "publisher": "World Council of Churches",
+      "url": "https://www.oikoumene.org/member-churches/evangelical-lutheran-church-of-finland",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 17,
+      "title": "1889 (Finland 100 timeline)",
+      "publisher": "Suomi Finland 100 / Edita Publishing",
+      "url": "https://finland100.fi/?p=295",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 18,
+      "title": "Historia",
+      "publisher": "Suomen Helluntaikirkko (Finnish Pentecostal Church)",
+      "url": "https://helluntaikirkko.fi/simple_page/tietoja/historia/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 19,
+      "title": "Eroakirkosta.fi-palvelulla 500 000 käyttäjää – Uskontokuntiin kuulumattomien osuus kaksinkertaistunut (2015-09-30)",
+      "publisher": "Eroakirkosta.fi (Freethinkers' Union of Finland)",
+      "url": "https://eroakirkosta.fi/media/none/tiedote_10_2015.html?year=2015",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 20,
+      "title": "Finland in Figures 2025: Population structure 1900–2024",
+      "publisher": "Statistics Finland",
+      "url": "https://otos.stat.fi/bitstreams/f814d535-d394-411b-b813-daea6e78ead3/download",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 21,
+      "title": "The Church in Numbers",
+      "publisher": "Evangelical Lutheran Church of Finland",
+      "url": "https://evl.fi/en/the-church-in-finland/about-the-church/the-church-in-numbers/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 22,
+      "title": "Evangelical Lutheran Church of Finland",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Evangelical_Lutheran_Church_of_Finland",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 23,
+      "title": "Finnish Church rejects same-sex unions, two definitions of marriage",
+      "publisher": "Yle News (2025-05-09)",
+      "url": "https://yle.fi/a/74-20160784",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 24,
+      "title": "Bishops call for all churches to open doors to same-sex couples",
+      "publisher": "Helsinki Times (2025-07-05)",
+      "url": "https://www.helsinkitimes.com/finland/finland-news/domestic/27330-bishops-call-for-all-churches-to-open-doors-to-same-sex-couples.html",
+      "accessed": "2026-12-08"
+    }
+  ]
+}

@@ -1,5 +1,13 @@
 # Work Log
 
+## 2026-12-09 - LukeMap Church: Europe history, batch 1 (11 countries)
+
+- Same process as the Asia batches (brief `.omc/research/church-history-brief.md`, progress `.omc/research/church-history-progress.md`). The researchers stopped at the usage limit once and were resumed; the shared web-search allowance ran out partway, so they worked more from pages fetched directly.
+- New: Netherlands (1525~, 14 events), Switzerland (1519~, 13), Denmark (1526~, 15), Norway (1537~, 15), Sweden (1527~, 15), Finland (1527~, 15), Iceland (1540~, 11), Estonia (1523~, 13), Latvia (1521~, 12), Lithuania (1557~, 10), Poland (1525~, 13). 3–5 issues each, 37 photos credited. 68 countries now have a history.
+- Rule check: numbers that rested on Wikipedia alone were removed from the Netherlands, Iceland and Lithuania files (sent back to their researchers). Some events in Switzerland, Sweden, Finland and Poland still lean on Wikipedia for wording (not numbers); see each `.omc/research/church-history-europe/<iso>.md`. Finland cites the Library of Congress country study through a reproduction (country-studies.com, labelled as such) because loc.gov could not be reached.
+- Excluded-group scan: Jehovah's Witnesses and Latter-day Saints only as non-Protestant context in the Norwegian and Swedish statistics.
+- Verified: check script, 145 unit tests, build, headless Chrome (11 pages, photos, no CSP blocks or page errors, globe and picker count 68, timeline 815 entries). Data only.
+
 ## 2026-12-09 - LukeMap Church: Asia history, batch 4 (11 countries)
 
 - Same process as the earlier batches (brief `.omc/research/church-history-brief.md`, progress `.omc/research/church-history-progress.md`). Three researchers stopped at the usage limit and were resumed after it reset.
