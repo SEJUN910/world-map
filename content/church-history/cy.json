@@ -1,0 +1,433 @@
+{
+  "country": "cy",
+  "status": "published",
+  "updated": "2026-12-09",
+  "firstYear": 1878,
+  "title": {
+    "ko": "키프로스 개신교 역사",
+    "en": "History of Protestantism in Cyprus",
+    "zh-TW": "賽普勒斯基督新教歷史"
+  },
+  "summary": {
+    "ko": "1834년 미국 선교사 피스의 라르나카 학교와 1878년 영국 통치 아래 시작된 성공회, 개혁장로교 선교와 아르메니아 복음교회, 1974년 분단, 키프로스·걸프 교구와 오늘의 이주민 교회까지 정교회 국가 키프로스의 작은 개신교 역사를 정리했습니다.",
+    "en": "Protestants in Orthodox Cyprus: Pease's Larnaca schools in 1834, the Anglican church under British rule from 1878, the Reformed Presbyterian mission and the Armenian Evangelicals, the 1974 division, the Diocese of Cyprus and the Gulf and today's migrant congregations.",
+    "zh-TW": "從1834年美國宣教士皮斯在拉納卡辦學、1878年英國統治下開始的聖公會，到改革長老會宣教與亞美尼亞福音派、1974年的分治、賽普勒斯與海灣教區以及今天的移民教會，整理東正教國家賽普勒斯的基督新教小歷史。"
+  },
+  "overview": {
+    "ko": [
+      "키프로스는 주민 대다수가 키프로스 정교회에 속한 나라로, 개신교는 처음부터 작은 소수였다. 1834년 미국 해외선교위원회(ABCFM)의 장로교 선교사 로렌조 워리너 피스가 라르나카에 와서 학교를 세웠지만, 그가 1839년 세상을 떠난 뒤 학교들은 정교회로 넘어갔다. 지속적인 개신교 공동체는 1878년 영국이 섬을 다스리게 되면서 시작된 성공회 예배에서 비롯했고, 니코시아의 성바울 교회는 1893년 축성됐다.",
+      "1887년부터는 북미 개혁장로교회 선교회가 들어와 순회 전도와 학교 사업을 벌였다. 1908년 라르나카에 문을 연 아메리칸 아카데미와 1922년 니코시아의 여학교가 대표적이며, 1927년 조직된 교회들은 1933년 그리스어 회중과 아르메니아어 회중으로 나뉘었다. 아르메니아 복음주의 신자들은 1947년 니코시아에 예배당을 봉헌했지만, 1963~64년 공동체 간 충돌 뒤 이 건물을 더는 쓰지 못하게 됐다.",
+      "1974년 섬이 분단되자 개혁장로교 선교회는 철수했고, 그리스어 복음교회는 1976년 자치를 얻었다. 같은 해 성공회는 키프로스·걸프 교구를 세웠고, 성바울 교회는 1981년 교구 대성당이 됐다. 2011년 인구조사에서 정부 관할 지역 주민의 2%가 개신교인으로 집계됐으며, 오늘날에는 영국인 거주자의 성공회 교회와 함께 스리랑카 이주 노동자 교회, 국제 복음주의 교회 같은 여러 언어의 회중이 모인다."
+    ],
+    "en": [
+      "Most people in Cyprus belong to the Church of Cyprus, an Orthodox church, and Protestants have always been a small minority. In 1834 Lorenzo Warriner Pease, a Presbyterian missionary of the American Board of Commissioners for Foreign Missions (ABCFM), came to Larnaca and opened schools, but after his death in 1839 they passed to the Orthodox Church. A lasting Protestant community grew from the Anglican worship that began when Britain took over the island's administration in 1878; St Paul's Church in Nicosia was consecrated in 1893.",
+      "From 1887 the Reformed Presbyterian Church of North America ran a mission of travelling evangelists and schools. Its best-known works were the American Academy, opened in Larnaca in 1908, and a girls' school in Nicosia from 1922; the churches it organised in 1927 divided in 1933 into Greek-speaking and Armenian-speaking congregations. The Armenian Evangelicals dedicated their own church in Nicosia in 1947, but lost the use of it after the intercommunal fighting of 1963–64.",
+      "When the island was divided in 1974 the Reformed Presbyterian mission withdrew, and its Greek Evangelical church became autonomous in 1976. The same year the Anglicans formed the Diocese of Cyprus and the Gulf, and St Paul's became its cathedral in 1981. In the 2011 census 2% of the population of the government-controlled area were Protestants; today, alongside the Anglican churches of British residents, there are congregations in many languages, such as a church of Sri Lankan migrant workers and an international evangelical church."
+    ],
+    "zh-TW": [
+      "賽普勒斯居民大多屬於東正教的賽普勒斯教會，基督新教自始至終都是小小的少數。1834年，美部會（ABCFM）的長老會宣教士皮斯（Lorenzo Warriner Pease）來到拉納卡開辦學校，但他在1839年去世後，這些學校轉由東正教會接手。持續至今的基督新教群體，源自1878年英國接管該島後開始的聖公會禮拜；尼古西亞的聖保羅教堂於1893年祝聖。",
+      "1887年起，北美改革長老會的宣教團在島上展開巡迴佈道與辦學。最具代表性的是1908年在拉納卡開辦的美國學院，以及1922年在尼古西亞設立的女校；宣教團在1927年組織的教會，於1933年分為希臘語會眾與亞美尼亞語會眾。亞美尼亞福音派信徒在1947年於尼古西亞奉獻了自己的禮拜堂，但在1963至64年的族群衝突後便無法再使用。",
+      "1974年島嶼分治後，改革長老會宣教團撤出，希臘語福音教會於1976年取得自治。同年聖公會成立賽普勒斯與海灣教區，聖保羅教堂於1981年成為教區主教座堂。2011年人口普查中，政府控制地區有2%的居民為基督新教徒；今天除了英國僑民的聖公會教會，還有斯里蘭卡移工教會、國際福音教會等以多種語言聚會的會眾。"
+    ]
+  },
+  "events": [
+    {
+      "year": "1834–1839",
+      "from": 1834,
+      "to": 1839,
+      "tags": [
+        "mission",
+        "social"
+      ],
+      "title": {
+        "ko": "미국 선교사 피스의 라르나카 학교",
+        "en": "Pease's mission schools in Larnaca",
+        "zh-TW": "皮斯在拉納卡開辦的宣教學校"
+      },
+      "text": {
+        "ko": "미국 해외선교위원회(ABCFM)가 파송한 장로교 선교사 로렌조 워리너 피스가 1834년 11월 아내와 함께 키프로스에 도착했다. 그는 라르나카의 항구 지역 스칼라와 라르나카 시내에 랭커스터식 학교를 세우고 1837년까지 중등학교도 열었으며, 1837년에는 제임스 톰슨과 대니얼 래드 부부가 선교에 합류했다. 피스는 1839년 라르나카에서 세상을 떠났고, 그가 세운 학교들은 뒤에 정교회가 넘겨받았다.",
+        "en": "Lorenzo Warriner Pease, a Presbyterian missionary of the American Board of Commissioners for Foreign Missions (ABCFM), reached Cyprus with his wife in November 1834. He set up Lancastrian schools at Scala, the port of Larnaca, and in Larnaca itself, and by 1837 a Greek high school as well; James Thompson and Daniel Ladd and his wife joined the mission in 1837. Pease died in Larnaca in 1839, and his schools were later taken over by the Orthodox Church.",
+        "zh-TW": "美部會（ABCFM）差派的長老會宣教士皮斯（Lorenzo Warriner Pease）於1834年11月偕妻子抵達賽普勒斯。他在拉納卡的港區斯卡拉和拉納卡城內開辦蘭卡斯特式學校，到1837年又開設一所中學；同年湯普森（James Thompson）與賴德（Daniel Ladd）夫婦加入宣教。皮斯於1839年在拉納卡去世，他創辦的學校後來由東正教會接手。"
+      },
+      "sources": [
+        1
+      ]
+    },
+    {
+      "year": "1878",
+      "from": 1878,
+      "tags": [
+        "politics",
+        "founding"
+      ],
+      "title": {
+        "ko": "영국 통치와 첫 성공회 예배",
+        "en": "British rule and the first Anglican services",
+        "zh-TW": "英國統治與最早的聖公會禮拜"
+      },
+      "text": {
+        "ko": "1878년 영국이 키프로스를 다스리게 되면서 영국군이 라르나카에 상륙했고, 섬의 성공회 신자들은 지브롤터 주교 찰스 샌드퍼드의 관할 아래 놓였다. 샌드퍼드는 그해 12월 라르나카의 철제 건물에서 예배를 인도했다. 섬에 파견된 두 성직자는 처음에 무슬림 주민들이 니코시아 파포스 문 근처에 내준 집을 썼다.",
+        "en": "When Britain took over the government of Cyprus in 1878, British troops landed at Larnaca, and the island's Anglicans were placed under the Bishop of Gibraltar, Charles Sandford, who held a service in an iron building in Larnaca that December. The two clergy sent to the island at first used a house near the Paphos Gate of Nicosia provided by Muslim residents.",
+        "zh-TW": "1878年英國接管賽普勒斯，英軍在拉納卡登陸，島上的聖公會信徒歸直布羅陀主教桑福德（Charles Sandford）管轄；同年12月，桑福德在拉納卡一座鐵皮建築裡主持禮拜。派到島上的兩位神職人員起初使用穆斯林居民在尼古西亞帕福斯門附近提供的房子。"
+      },
+      "sources": [
+        2,
+        3
+      ]
+    },
+    {
+      "year": "1885–1893",
+      "from": 1885,
+      "to": 1893,
+      "tags": [
+        "founding"
+      ],
+      "title": {
+        "ko": "니코시아 성바울 교회",
+        "en": "St Paul's Church, Nicosia",
+        "zh-TW": "尼古西亞聖保羅教堂"
+      },
+      "text": {
+        "ko": "니코시아의 첫 성공회 교회인 성바울 교회는 성조지 언덕에 1,200파운드를 들여 지어졌고, 1885년 성탄절에 첫 예배를 드렸다. 벽에 금이 가자 교회는 고등판무관 헨리 불워 경이 기증한 지금의 터로 옮겨졌고, 새 교회는 1893년 예루살렘의 성공회 주교가 축성했다. 교구 자료는 1885년 완공만 적고 있으며, 종탑에는 1930년대에야 종이 달렸다.",
+        "en": "St Paul's, the first Anglican church in Nicosia, was built on St George's Hill for £1,200 and held its first service on Christmas Day 1885. After cracks appeared, the church moved to its present site, given by the High Commissioner Sir Henry Bulwer, and the new building was consecrated in 1893 by the Anglican Bishop in Jerusalem. The diocese's own history gives only the 1885 completion, and notes that the belfry had no bell until the 1930s.",
+        "zh-TW": "尼古西亞第一座聖公會教堂聖保羅堂以1,200英鎊建於聖喬治山，1885年聖誕節舉行首次禮拜。牆壁出現裂縫後，教堂遷到高級專員布爾沃爵士（Sir Henry Bulwer）捐出的現址，新堂於1893年由耶路撒冷的聖公會主教祝聖。教區自己的史料只記載1885年完工，並提到鐘樓直到1930年代才掛上鐘。"
+      },
+      "sources": [
+        3,
+        2
+      ],
+      "image": {
+        "file": "File:St-Pauls-Cathedral-Nicosia.jpg",
+        "alt": {
+          "ko": "니코시아의 성바울 성공회 대성당",
+          "en": "St Paul's Anglican Cathedral in Nicosia",
+          "zh-TW": "尼古西亞的聖保羅聖公會主教座堂"
+        },
+        "src": "https://upload.wikimedia.org/wikipedia/commons/a/ac/St-Pauls-Cathedral-Nicosia.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:St-Pauls-Cathedral-Nicosia.jpg",
+        "width": 640,
+        "height": 956,
+        "author": "Mafioz123",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    },
+    {
+      "year": "1887–1906",
+      "from": 1887,
+      "to": 1906,
+      "tags": [
+        "mission",
+        "persecution"
+      ],
+      "title": {
+        "ko": "북미 개혁장로교회 선교의 시작",
+        "en": "The Reformed Presbyterian mission begins",
+        "zh-TW": "北美改革長老會開始宣教"
+      },
+      "text": {
+        "ko": "북미 개혁장로교회는 1887년 시리아에서 일하던 이슨 목사를 키프로스에 보내 선교를 시작했다. 처음 15년 동안 학교를 네 번 열었다가 닫았고, 성경을 팔며 섬을 돌던 순회 전도자들은 정교회 지도자들과 군중의 거센 반대를 받아 1906년 이후 활동을 멈췄다. 1878년 이후 섬에 온 소수의 아르메니아 복음주의 신자들도 1887년부터 이 교회와 관계를 맺었다.",
+        "en": "The Reformed Presbyterian Church of North America opened its Cyprus mission in 1887, sending the Rev. Easson from Syria. In the first fifteen years schools were begun and abandoned four times, and the travelling evangelists who preached and sold Bibles around the island met violent opposition from Orthodox leaders and crowds, ending that work after 1906. The few Armenian Evangelicals who had come to the island after 1878 became affiliated with the church from 1887.",
+        "zh-TW": "北美改革長老會於1887年派在敘利亞工作的伊森牧師（Easson）到賽普勒斯開始宣教。最初十五年間，學校四度開辦又關閉；在島上巡迴佈道、販售聖經的佈道者遭到東正教領袖和群眾的激烈反對，這項工作在1906年後停止。1878年後來到島上的少數亞美尼亞福音派信徒，自1887年起也與該會建立關係。"
+      },
+      "sources": [
+        4,
+        6
+      ]
+    },
+    {
+      "year": "1903–1922",
+      "from": 1903,
+      "to": 1922,
+      "tags": [
+        "social"
+      ],
+      "title": {
+        "ko": "아메리칸 아카데미와 니코시아 여학교",
+        "en": "The American Academy and the Nicosia girls' school",
+        "zh-TW": "美國學院與尼古西亞女校"
+      },
+      "text": {
+        "ko": "1903년 도착한 월터 매캐럴 선교사는 학교 중심의 선교를 주장했고, 선교부가 1908년 이를 승인하면서 라르나카에 남자 중등학교인 아메리칸 아카데미가 문을 열었다. 학생은 1908년 35명에서 1920년 무렵 약 200명으로 늘었고, 1922년에는 니코시아에 여학교가 세워졌다. 의사 캘빈 매캐럴은 1905년부터 1933년까지 니코시아에서 의료 선교를 했다.",
+        "en": "Walter McCarroll, who arrived in 1903, argued for a mission built around schools; the mission board approved the plan in 1908, and the American Academy, a boys' secondary school, opened in Larnaca. It grew from 35 pupils in 1908 to about 200 by 1920, and a girls' school followed in Nicosia in 1922. Dr Calvin McCarroll ran medical work in Nicosia from 1905 to 1933.",
+        "zh-TW": "1903年抵達的宣教士麥卡羅（Walter McCarroll）主張以學校為中心宣教，差會於1908年核准後，男子中學美國學院在拉納卡開辦。學生從1908年的35人增加到1920年前後約200人，1922年尼古西亞又成立一所女校。醫師卡爾文·麥卡羅（Calvin McCarroll）於1905至1933年在尼古西亞從事醫療宣教。"
+      },
+      "sources": [
+        4,
+        5
+      ],
+      "image": {
+        "file": "File:American Academy of Larnaca Aerial.JPG",
+        "alt": {
+          "ko": "하늘에서 본 라르나카의 아메리칸 아카데미",
+          "en": "Aerial view of the American Academy in Larnaca",
+          "zh-TW": "從空中俯瞰拉納卡的美國學院"
+        },
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/American_Academy_of_Larnaca_Aerial.JPG/960px-American_Academy_of_Larnaca_Aerial.JPG",
+        "page": "https://commons.wikimedia.org/wiki/File:American_Academy_of_Larnaca_Aerial.JPG",
+        "width": 640,
+        "height": 480,
+        "author": "Pburgesscy at en.wikipedia",
+        "license": "Public domain"
+      }
+    },
+    {
+      "year": "1927–1933",
+      "from": 1927,
+      "to": 1933,
+      "tags": [
+        "founding",
+        "split_union"
+      ],
+      "title": {
+        "ko": "교회 조직과 그리스어·아르메니아어 회중",
+        "en": "Organised churches and Greek and Armenian congregations",
+        "zh-TW": "組織教會與希臘語、亞美尼亞語會眾"
+      },
+      "text": {
+        "ko": "개혁장로교 선교회는 1927년 라르나카와 니코시아에 교회를 조직했다. 1933년 이 교회들은 아르메니아인 교인과 그리스인 교인에 따라 네 회중으로 나뉘었고, 라르나카의 그리스어 회중은 1930년대에 해산했다. 1940~50년대에 아르메니아 복음주의 신자는 키프로스 아르메니아인 공동체의 약 10%였다.",
+        "en": "The Reformed Presbyterian mission organised churches in Larnaca and Nicosia in 1927. In 1933 these divided into four congregations, Armenian and Greek, and the Greek congregation in Larnaca dissolved later in the 1930s. In the 1940s and 1950s Armenian Evangelicals made up about 10% of the Armenian community of Cyprus.",
+        "zh-TW": "改革長老會宣教團於1927年在拉納卡和尼古西亞組織教會。1933年這些教會依亞美尼亞裔與希臘裔信徒分為四個會眾，拉納卡的希臘語會眾在1930年代解散。1940至50年代，亞美尼亞福音派信徒約占賽普勒斯亞美尼亞人社群的10%。"
+      },
+      "sources": [
+        4,
+        6
+      ]
+    },
+    {
+      "year": "1946–1964",
+      "from": 1946,
+      "to": 1964,
+      "tags": [
+        "founding",
+        "politics"
+      ],
+      "title": {
+        "ko": "니코시아의 아르메니아 복음교회",
+        "en": "The Armenian Evangelical church in Nicosia",
+        "zh-TW": "尼古西亞的亞美尼亞福音教會"
+      },
+      "text": {
+        "ko": "요한나 데르 메게르디치안 목사는 1946년 7월 28일 니코시아의 아르메니아 복음교회 머릿돌을 놓고 1947년 7월 1일 예배당을 봉헌했다. 아르메니아 복음주의 신자들은 1954년 개혁장로교 선교회로부터 잠정 자치를 얻었고 1962년 이를 공식화했다. 1963~64년 공동체 간 충돌 뒤 예배당은 튀르키예계 키프로스인의 관리 아래 들어갔고, 예배는 1973년까지 아메리칸 아카데미 예배당에서 드렸다.",
+        "en": "Pastor Yohanna Der Megerditchian laid the foundation stone of the Armenian Evangelical church in Nicosia on 28 July 1946 and inaugurated it on 1 July 1947. The Armenian Evangelicals gained provisional autonomy from the Reformed Presbyterian mission in 1954, made formal in 1962. After the intercommunal fighting of 1963–64 the building came under Turkish Cypriot control, and services moved to the American Academy chapel until 1973.",
+        "zh-TW": "德梅格迪奇安牧師（Yohanna Der Megerditchian）於1946年7月28日為尼古西亞的亞美尼亞福音教會奠基，1947年7月1日奉獻啟用。亞美尼亞福音派信徒於1954年從改革長老會宣教團取得暫時自治，1962年正式確立。1963至64年族群衝突後，禮拜堂歸土耳其裔賽普勒斯人管理，禮拜改在美國學院的禮拜堂舉行，直到1973年。"
+      },
+      "sources": [
+        7,
+        6
+      ],
+      "image": {
+        "file": "File:Nicosia Armenian Evangelical.jpg",
+        "alt": {
+          "ko": "니코시아의 옛 아르메니아 복음교회 건물",
+          "en": "The old Armenian Evangelical church in Nicosia",
+          "zh-TW": "尼古西亞的舊亞美尼亞福音教會建築"
+        },
+        "src": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Nicosia_Armenian_Evangelical.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Nicosia_Armenian_Evangelical.jpg",
+        "width": 640,
+        "height": 479,
+        "author": "Alexander-Michael Hadjilyra",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
+    },
+    {
+      "year": "1974–1976",
+      "from": 1974,
+      "to": 1976,
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "1974년 분단과 선교회 철수",
+        "en": "The 1974 division and the end of the mission",
+        "zh-TW": "1974年分治與宣教團撤出"
+      },
+      "text": {
+        "ko": "1974년 7월 마카리오스 대통령에 대한 쿠데타와 엿새 뒤 튀르키예군의 진입 이후 한 달 안에 섬의 북쪽 약 40%가 튀르키예군 통제 아래 들어갔다. 개혁장로교 선교부는 몇 주 안에 인력 대부분을 철수하고 키프로스 선교를 닫기로 했으며, 라르나카의 아메리칸 아카데미는 1975년 동문 재단이 넘겨받았다. 개혁장로교 총회는 1976년 그리스어 교회에 자치를 주었고, 이 교회는 니코시아와 라르나카에서 이어지고 있다.",
+        "en": "In July 1974 a coup against President Makarios was followed six days later by a Turkish military intervention, and within a month the northern 40% of the island was under Turkish army control. Within weeks the Reformed Presbyterian mission board decided to withdraw most of its staff and close the Cyprus mission; the American Academy in Larnaca passed to its alumni foundation in 1975. In 1976 the Synod granted the Greek church its autonomy, and it continues in Nicosia with a smaller group in Larnaca.",
+        "zh-TW": "1974年7月發生針對馬卡里奧斯總統的政變，六天後土耳其軍隊介入，一個月內島嶼北部約40%落入土耳其軍隊控制。改革長老會差會在數週內決定撤回大部分人員並結束賽普勒斯宣教；拉納卡的美國學院於1975年由校友基金會接管。1976年該會總會給予希臘語教會自治，這個教會至今仍在尼古西亞聚會，拉納卡另有一個較小的聚會。"
+      },
+      "sources": [
+        4,
+        5
+      ]
+    },
+    {
+      "year": "1976–1981",
+      "from": 1976,
+      "to": 1981,
+      "tags": [
+        "founding",
+        "split_union"
+      ],
+      "title": {
+        "ko": "키프로스·걸프 교구",
+        "en": "The Diocese of Cyprus and the Gulf",
+        "zh-TW": "賽普勒斯與海灣教區"
+      },
+      "text": {
+        "ko": "성공회는 1976년 키프로스와 걸프 지역의 회중을 묶은 키프로스·걸프 교구를 세웠고, 처음 두 부분으로 구상된 교구는 1980년 하나로 통합됐다. 1981년 5월 15일 초대 주교 레너드 애슈턴이 니코시아의 성바울 교회를 교구 대성당으로 다시 봉헌했다. 교구는 예루살렘·중동 성공회 관구에 속한다.",
+        "en": "In 1976 the Anglicans created the Diocese of Cyprus and the Gulf, bringing together the congregations of Cyprus and the Gulf; first conceived as a dual structure, it was fully unified in 1980. On 15 May 1981 Leonard Ashton, the first bishop, re-hallowed St Paul's in Nicosia as the diocesan cathedral. The diocese belongs to the Province of Jerusalem and the Middle East.",
+        "zh-TW": "聖公會於1976年成立賽普勒斯與海灣教區，把賽普勒斯和海灣地區的會眾合為一個教區；教區起初設計為雙重結構，1980年才完全統一。1981年5月15日，首任主教阿什頓（Leonard Ashton）將尼古西亞的聖保羅堂重新祝聖為教區主教座堂。該教區隸屬耶路撒冷與中東聖公會教省。"
+      },
+      "sources": [
+        2,
+        3
+      ]
+    }
+  ],
+  "issues": [
+    {
+      "asOf": "2023",
+      "tags": [
+        "statistics"
+      ],
+      "title": {
+        "ko": "인구의 약 2%인 개신교인",
+        "en": "Protestants at about 2% of the population",
+        "zh-TW": "約占人口2%的基督新教徒"
+      },
+      "text": {
+        "ko": "미국 국무부 2023년 보고서는 2011년 인구조사를 근거로 정부 관할 지역 주민의 89.1%를 정교회 신자, 2%를 개신교인으로 적었다. 2021년 인구조사에서 이 지역 인구는 923,381명이었지만, 국무부 보고서는 2021년의 종교별 수치를 싣지 않았다. 성공회 교구는 키프로스에 여섯 개 교구(패리시)를 두고 있으며, 니코시아 성바울 대성당의 성공회 교인은 50명 안팎이고 다른 다섯 회중이 이 건물을 함께 쓴다.",
+        "en": "The US State Department's 2023 report, citing the 2011 census, puts 89.1% of the population of the government-controlled area as Orthodox and 2% as Protestant. The 2021 census counted 923,381 people in the area, but the report gives no religious breakdown from it. The Anglican diocese has six parishes in Cyprus; St Paul's Cathedral in Nicosia has an Anglican congregation of around 50 and hosts five guest congregations.",
+        "zh-TW": "美國國務院2023年報告依據2011年人口普查，指出政府控制地區居民有89.1%為東正教徒、2%為基督新教徒。2021年人口普查統計該地區人口為923,381人，但國務院報告並未列出2021年的宗教分布。聖公會教區在賽普勒斯設有六個堂區；尼古西亞聖保羅主教座堂的聖公會會眾約50人，另有五個客席會眾共用該堂。"
+      },
+      "sources": [
+        8,
+        9,
+        11,
+        2
+      ]
+    },
+    {
+      "asOf": "2019",
+      "tags": [
+        "founding",
+        "mission"
+      ],
+      "title": {
+        "ko": "이주민과 국제 회중",
+        "en": "Migrant and international congregations",
+        "zh-TW": "移民與國際會眾"
+      },
+      "text": {
+        "ko": "2019년 보도에 따르면 니코시아의 믿음침례교회는 키프로스 최초이자 유일한 침례교회로, 약 2년 전 정식 등록됐으며 주로 이주 노동자인 스리랑카 여성 30~40명이 싱할라어로 예배한다. 라르나카의 국제복음주의교회와 리마솔의 지교회에는 여러 나라 출신 신자들이 함께 모인다. 30년 가까이 활동이 끊겼던 아르메니아 복음주의 신자들은 2002년 다시 모이기 시작해, 2005년부터 니코시아의 그리스어 복음교회에서 몇 달에 한 번 예배한다.",
+        "en": "According to a 2019 report, Faith Baptist Church in Nicosia, described as the first and only Baptist church in Cyprus, had been officially registered about two years earlier; its 30 to 40 worshippers, mainly Sri Lankan women working as migrant workers, meet in Sinhala. The International Evangelical Church in Larnaca and its daughter congregation in Limassol gather believers from many countries. After nearly thirty years of inactivity the Armenian Evangelicals regrouped in 2002, and since 2005 have held services every few months at the Greek Evangelical church in Nicosia.",
+        "zh-TW": "據2019年報導，尼古西亞的信心浸信會被稱為賽普勒斯第一間也是唯一一間浸信會，約在兩年前正式登記；30至40名會眾主要是在當地工作的斯里蘭卡女性移工，以僧伽羅語禮拜。拉納卡的國際福音教會及其在利馬索的分堂，聚集了來自許多國家的信徒。停止活動近三十年的亞美尼亞福音派信徒於2002年重新聚集，自2005年起每隔幾個月在尼古西亞的希臘語福音教會舉行禮拜。"
+      },
+      "sources": [
+        10,
+        12,
+        6
+      ]
+    },
+    {
+      "asOf": "2023",
+      "tags": [
+        "politics",
+        "persecution"
+      ],
+      "title": {
+        "ko": "종교 자유와 소수 교회",
+        "en": "Religious freedom and minority churches",
+        "zh-TW": "宗教自由與少數教會"
+      },
+      "text": {
+        "ko": "미국 국무부 2023년 보고서에 따르면 키프로스공화국 헌법은 교리와 의식이 비밀이 아닌 모든 종교의 자유와 평등을 보장하지만, 헌법에 명시되지 않은 종교 단체는 재정을 다루려면 비영리 단체로 등록해야 한다. 공립학교에서는 정교회 종교 교육이 필수이며, 다른 종교의 초등학생은 부모의 요청으로 면제받을 수 있다. 같은 보고서는 섬 북부에 대해 튀르키예어권 개신교협회가 튀르키예어를 쓰는 개신교인을 1,200~1,500명으로 추산하며, 당국이 신자들을 감시하고 경찰서로 불러 신앙을 묻는다고 보고했다고 적었다.",
+        "en": "According to the US State Department's 2023 report, the constitution of the Republic of Cyprus makes all religions whose doctrines or rites are not secret free and equal, but groups not named in the constitution must register as non-profit organisations to handle their finances. Greek Orthodox religious instruction is compulsory in public schools, though primary pupils of other faiths can be excused at their parents' request. For the north, the same report says the Turkish Speaking Protestant Association estimates 1,200–1,500 Turkish-speaking Protestants and reports that the authorities monitor believers and summon new believers to police stations to question them about their faith.",
+        "zh-TW": "根據美國國務院2023年報告，賽普勒斯共和國憲法規定，凡教義與儀式並非祕密的宗教皆自由平等，但未列入憲法的宗教團體須登記為非營利組織才能處理財務。公立學校必修希臘東正教宗教課，其他宗教的小學生可經家長申請免修。關於島嶼北部，同一報告指出，土耳其語基督新教協會估計當地有1,200至1,500名說土耳其語的基督新教徒，並表示當局監視信徒、傳喚新信徒到警察局詢問其信仰。"
+      },
+      "sources": [
+        8
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "Lorenzo Warriner Pease in Cyprus (1834-1839)",
+      "publisher": "Rita C. Severis, Journal of Cyprus Studies 17 (41), 2013 (EMU Press)",
+      "url": "https://dergipark.org.tr/en/download/article-file/1101450",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 2,
+      "title": "The Diocese",
+      "publisher": "The Anglican Diocese of Cyprus and the Gulf",
+      "url": "https://www.cypgulf.org/the-diocese/",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 3,
+      "title": "Still a hive of activity: St Paul's Anglican Cathedral in Nicosia is 125",
+      "publisher": "Cyprus Mail (30 September 2018)",
+      "url": "https://archive.cyprus-mail.com/?p=209562",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 4,
+      "title": "Founding Churches in Ottoman Empire Territory",
+      "publisher": "Broomall Reformed Presbyterian Church",
+      "url": "https://broomallrpc.org/articles/founding-churches-in-ottoman-empire-territory",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 5,
+      "title": "American Academy of Larnaca",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/American_Academy_of_Larnaca",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 6,
+      "title": "Armenian religion in Cyprus",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Armenian_religion_in_Cyprus",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 7,
+      "title": "The Armenians of Cyprus",
+      "publisher": "Republic of Cyprus (publications.gov.cy)",
+      "url": "https://publications.gov.cy/assets/user/publications/ARMENIANS/EN/30/",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 8,
+      "title": "2023 Report on International Religious Freedom: Cyprus",
+      "publisher": "US Department of State (via ecoi.net)",
+      "url": "https://www.ecoi.net/en/document/2111849.html",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 9,
+      "title": "Απογραφή Πληθυσμού και Κατοικιών 2021: Τελικά αποτελέσματα (9 Αυγούστου 2024)",
+      "publisher": "Στατιστική Υπηρεσία Κύπρου (Statistical Service of Cyprus)",
+      "url": "https://census.cystat.mof.gov.cy/Announements/09%20%ce%91%cf%85%ce%b3%ce%bf%cf%8d%cf%83%cf%84%ce%bf%cf%85%202024%20%ce%91%ce%a0%ce%9f%ce%93%ce%a1%ce%91%ce%a6%ce%97%20%ce%a0%ce%9b%ce%97%ce%98%ce%a5%ce%a3%ce%9c%ce%9f%ce%a5%202021%20-%20%ce%a4%ce%95%ce%9b%ce%99%ce%9a%ce%91%20%ce%91%ce%a0%ce%9f%ce%a4%ce%95%ce%9b%ce%95%ce%a3%ce%9c%ce%91%ce%a4%ce%91.pdf",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 10,
+      "title": "Meet the Only Baptist Church on the Island of Cyprus",
+      "publisher": "Word&Way (Daniel Trusiewicz, European Baptist Federation, 25 March 2019)",
+      "url": "https://wordandway.org/2019/03/25/meet-the-only-baptist-church-on-the-island-of-cyprus/",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 11,
+      "title": "Christianity in Cyprus",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Christianity_in_Cyprus",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 12,
+      "title": "The gospel on the island of Cyprus",
+      "publisher": "Evangelical Times (October 2012)",
+      "url": "https://evangelical-times.org/the-gospel-on-the-island-of-cyprus",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

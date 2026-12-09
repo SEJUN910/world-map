@@ -1,0 +1,434 @@
+{
+  "country": "xk",
+  "status": "published",
+  "updated": "2026-12-09",
+  "firstYear": 1984,
+  "title": {
+    "ko": "코소보 개신교 역사",
+    "en": "History of Protestantism in Kosovo",
+    "zh-TW": "科索沃基督新教歷史"
+  },
+  "summary": {
+    "ko": "1984~1985년 프리슈티나의 첫 알바니아인 개신교회에서 시작해, 1999년 전쟁 뒤의 성장, 복음주의 교회를 이름으로 명시한 2006년 종교자유법, 법인격 문제가 풀리지 않은 오늘까지 코소보 개신교의 흐름을 정리했습니다.",
+    "en": "Kosovo's Protestant story: the first Albanian Protestant church in Pristina in 1984–1985, growth after the 1999 war, the 2006 religion law that names the Evangelical Church, and the unresolved question of legal status.",
+    "zh-TW": "從1984至1985年普里什蒂納第一間阿爾巴尼亞人基督新教教會，到1999年戰爭後的成長、明列福音派教會的2006年宗教自由法，以及至今未解決的法人地位問題，整理科索沃基督新教的發展。"
+  },
+  "overview": {
+    "ko": [
+      "코소보 주민의 대다수는 무슬림 배경의 알바니아인이고, 세르비아인 대부분은 세르비아 정교회, 일부 알바니아인은 가톨릭 신자다. 알바니아인 개신교 운동의 뿌리는 19세기 말 오늘날 알바니아의 코르처와 북마케도니아의 비톨라(모나스티르)를 중심으로 한 성서공회·선교 활동에 있지만, 코소보 안에서 알바니아인 개신교회가 자리를 잡은 것은 유고슬라비아 시대인 1980년대였다. 1984~1985년 프리슈티나에서 오순절 계열의 '주님의 백성 교제회'가 세워졌고, 이것이 오늘날 코소보 개신교 복음주의 교회(KPEC)의 출발점으로 여겨진다.",
+      "1999년 전쟁 전까지 복음주의 신자는 300명이 채 되지 않았지만, 전쟁과 대규모 피란, 국제 구호 활동을 거치며 교회와 신자 수가 빠르게 늘었다. 외국 선교사들이 많은 교회를 개척했고, 무슬림 가정 출신 개종자가 가족과 이웃의 압력을 받는 일도 보고됐다. 같은 시기 세르비아인 개신교 신자들은 대부분 코소보를 떠났다.",
+      "2006년 의회가 통과시키고 유엔 코소보 임시행정부(UNMIK)가 공포한 종교자유법은 '복음주의 교회'를 다섯 공동체의 하나로 명시했지만, 종교 단체가 법인격을 얻는 절차는 두지 않았다. 코소보는 2008년 독립을 선언했으나 세르비아는 이를 인정하지 않으며 국제적 승인도 엇갈린다. 개신교 교회들은 법인 등록, 묘지, 토지와 건축 허가 문제의 해결을 계속 요구하고 있고, 법 개정안은 여러 차례 제출됐지만 2023년 말까지 통과되지 않았다."
+    ],
+    "en": [
+      "Most people in Kosovo are Albanians of Muslim background; most Serbs belong to the Serbian Orthodox Church, and some Albanians are Catholic. The roots of Albanian Protestantism lie in the late-nineteenth-century Bible Society and mission work centred on Korçë in today's Albania and Bitola (Monastir) in today's North Macedonia, but an Albanian Protestant church took root inside Kosovo only in the 1980s, while it was part of Yugoslavia. In 1984–1985 a Pentecostal congregation, the Fellowship of the Lord's People, was formed in Pristina; it is regarded as the starting point of today's Kosovo Protestant Evangelical Church (KPEC).",
+      "Before the 1999 war there were fewer than 300 evangelicals, but the war, the mass flight of refugees and the international relief effort that followed were accompanied by a rapid rise in the number of churches and believers. Foreign missionaries planted many of the new churches, and converts from Muslim families reported pressure from relatives and neighbours. In the same period most of Kosovo's Serbian Protestants left.",
+      "The 2006 Law on Freedom of Religion, passed by the Assembly and promulgated by the UN Interim Administration Mission in Kosovo (UNMIK), names the Evangelical Church among five communities but sets out no way for religious groups to gain legal status. Kosovo declared independence in 2008; Serbia does not accept it and international recognition is divided. Protestant churches continue to seek solutions on registration, burial sites, land and building permits, and amendments to the law have been submitted several times without passing as of the end of 2023."
+    ],
+    "zh-TW": [
+      "科索沃居民多為穆斯林背景的阿爾巴尼亞人，塞爾維亞人大多屬於塞爾維亞東正教會，也有部分阿爾巴尼亞人是天主教徒。阿爾巴尼亞人基督新教運動的根源，在於19世紀末以今日阿爾巴尼亞的科爾察和北馬其頓的比托拉（莫納斯提爾）為中心的聖經公會與宣教工作；但阿爾巴尼亞人的基督新教教會在科索沃境內扎根，要到南斯拉夫時期的1980年代。1984至1985年間，五旬節派的「主的子民團契」在普里什蒂納成立，被視為今日科索沃基督新教福音教會（KPEC）的起點。",
+      "1999年戰爭之前，福音派信徒不到300人；但隨著戰爭、大規模難民潮與其後的國際救援，教會和信徒人數迅速增加。許多新教會由外國宣教士建立，也有來自穆斯林家庭的歸信者表示受到親屬與鄰里的壓力。同一時期，科索沃的塞爾維亞人基督新教信徒大多離開。",
+      "2006年由議會通過、聯合國科索沃臨時行政當局（UNMIK）頒布的宗教自由法，把「福音教會」列為五個宗教團體之一，卻沒有規定宗教團體取得法人地位的程序。科索沃於2008年宣布獨立，塞爾維亞不予承認，國際承認情況也不一致。基督新教教會持續要求解決登記、墓地、土地與建築許可等問題；修法草案多次提出，但截至2023年底仍未通過。"
+    ]
+  },
+  "events": [
+    {
+      "year": "1984–1985",
+      "from": 1984,
+      "to": 1985,
+      "tags": [
+        "founding"
+      ],
+      "title": {
+        "ko": "프리슈티나에 첫 알바니아인 개신교회",
+        "en": "The first Albanian Protestant church in Pristina",
+        "zh-TW": "普里什蒂納第一間阿爾巴尼亞人基督新教教會"
+      },
+      "text": {
+        "ko": "기독교 잡지 카리스마(2004)에 따르면 프리슈티나 시내의 오순절 교회 '주님의 백성 교제회'가 1984년에 세워져 오늘날 코소보에서 첫 알바니아인 개신교회가 되었다. 코소보 총리실은 1985년을 '하나님의 백성 교제회'라는 이름의 개신교회가 공식 창립된 해로 소개하며, 이를 오늘날 개신교 복음주의 교회의 시작으로 본다. 2000년대에는 아르투르·드리톤 크라스니치 형제가 이 교회를 이끌었다.",
+        "en": "According to Charisma magazine (2004), the Fellowship of the Lord's People, a Pentecostal church in central Pristina, was founded in 1984 as the first Albanian Protestant church in what is now Kosovo. The Prime Minister's Office dates the official founding of the Protestant church, under the name \"Fellowship of God's People\", to 1985 and treats it as the beginning of today's Evangelical Protestant Church. In the 2000s the brothers Artur and Driton Krasniqi led the congregation.",
+        "zh-TW": "據基督教雜誌《Charisma》（2004年）報導，普里什蒂納市中心的五旬節派教會「主的子民團契」成立於1984年，是今日科索沃境內第一間阿爾巴尼亞人基督新教教會。科索沃總理辦公室則以1985年為這間名為「神的子民團契」的基督新教教會正式創立之年，並視之為今日基督新教福音教會的開端。2000年代由阿爾圖爾與德里頓·克拉斯尼奇兄弟牧養。"
+      },
+      "sources": [
+        1,
+        2
+      ]
+    },
+    {
+      "year": "1998–1999",
+      "from": 1998,
+      "to": 1999,
+      "tags": [
+        "politics",
+        "social"
+      ],
+      "title": {
+        "ko": "코소보 전쟁과 피란민 구호",
+        "en": "The Kosovo War and refugee relief",
+        "zh-TW": "科索沃戰爭與難民救援"
+      },
+      "text": {
+        "ko": "크리스채너티 투데이는 1999년 5월 코소보의 복음주의 신자가 약 7개 교회에 300명이 채 안 되며 가장 큰 교회의 교인이 60명이라고 보도했고, 오퍼레이션 월드는 1998년 전쟁이 시작될 때 신자가 약 80명이었다고 적는다. 1999년 봄 35만 명이 알바니아로 피란하자 알바니아 교회들은 음식, 담요, 의료를 나누고 국제성서공회의 소책자 2만 부를 배포했다. 프리슈티나 첫 알바니아인 오순절 교회의 목회자 가족은 마케도니아 스코페의 복음주의 교회로 피신했다.",
+        "en": "Christianity Today reported in May 1999 that Kosovo had fewer than 300 evangelicals in about seven churches, the largest with 60 members; Operation World puts the number of believers at about 80 when the war broke out in 1998. When 350,000 people fled into Albania in spring 1999, Albanian churches handed out food, blankets and medical care and distributed 20,000 copies of an International Bible Society booklet. The family of the pastor of Pristina's first Albanian Pentecostal church escaped to an evangelical church in Skopje, Macedonia.",
+        "zh-TW": "《今日基督教》1999年5月報導，科索沃的福音派信徒不到300人，分屬約7間教會，最大的一間有60名會友；《Operation World》則記載1998年戰爭爆發時信徒約80人。1999年春天有35萬人逃往阿爾巴尼亞，當地教會發放食物、毛毯和醫療，並分送國際聖經協會的小冊子2萬份。普里什蒂納第一間阿爾巴尼亞人五旬節教會的牧師一家則逃到馬其頓斯科普里的一間福音派教會。"
+      },
+      "sources": [
+        3,
+        4
+      ],
+      "image": {
+        "file": "File:Kukes Refugee Camp.jpg",
+        "alt": {
+          "ko": "1999년 여름 알바니아 쿠커스 근처 옛 광산 터의 코소보 피란민 캠프",
+          "en": "A camp for Kosovo refugees on the site of an old mine near Kukës, Albania, in summer 1999",
+          "zh-TW": "1999年夏天阿爾巴尼亞庫克斯附近舊礦場上的科索沃難民營"
+        },
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Kukes_Refugee_Camp.jpg/960px-Kukes_Refugee_Camp.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Kukes_Refugee_Camp.jpg",
+        "width": 640,
+        "height": 434,
+        "author": "User:Albinfo",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+      }
+    },
+    {
+      "year": "1999–2004",
+      "from": 1999,
+      "to": 2004,
+      "tags": [
+        "revival",
+        "mission"
+      ],
+      "title": {
+        "ko": "전후 교회 개척과 성장",
+        "en": "Church planting and growth after the war",
+        "zh-TW": "戰後的植堂與成長"
+      },
+      "text": {
+        "ko": "전쟁 뒤 약 100명의 외국 선교사가 들어와 활동했고, 2003년 초 코소보의 약 20개 교회 가운데 절반가량을 이들이 세웠다. 같은 보도는 세례받고 정기적으로 모이는 알바니아인 복음주의 신자를 400~500명으로 추산했다. 포럼 18은 2003년 복음주의 교회를 22개로 집계했고, 2004년 카리스마는 교회와 개척 모임이 약 25개, 신자는 전쟁 전의 10배 이상이라고 보도했다. 1999년 페치(페야)에서 추방된 세르비아인 목회자 시모 랄레비치는 코소보에 세르비아인 개신교 신자가 거의 남지 않았다고 말했다.",
+        "en": "After the war about 100 foreign missionaries worked in Kosovo, and by early 2003 they had founded about half of its roughly 20 churches; the same report estimated 400–500 baptised Albanian evangelicals who attended regularly. Forum 18 counted 22 evangelical churches in 2003, and in 2004 Charisma reported some 25 churches and church plants and at least ten times as many believers as before the war. Simo Ralević, a Serbian pastor expelled from Peć (Peja) in 1999, said almost no Serbian Protestants remained in Kosovo.",
+        "zh-TW": "戰後約有100名外國宣教士在科索沃工作，到2003年初，全境約20間教會中約一半由他們建立；同一報導估計受洗並固定聚會的阿爾巴尼亞人福音派信徒有400至500人。Forum 18在2003年統計福音派教會有22間；2004年《Charisma》報導教會與植堂聚會約25處，信徒至少是戰前的10倍。1999年被逐出佩奇（佩亞）的塞爾維亞人牧師西莫·拉萊維奇表示，科索沃幾乎已沒有塞爾維亞人基督新教信徒。"
+      },
+      "sources": [
+        5,
+        6,
+        1
+      ]
+    },
+    {
+      "year": "2001–2003",
+      "from": 2001,
+      "to": 2003,
+      "tags": [
+        "persecution"
+      ],
+      "title": {
+        "ko": "개종자에 대한 압력과 교회 피해",
+        "en": "Pressure on converts and attacks on churches",
+        "zh-TW": "歸信者承受的壓力與教會受損"
+      },
+      "text": {
+        "ko": "2003년 7월 개신교 측이 낸 종교자유 보고서에 따르면 많은 알바니아인 개신교 신자가 가족 몰래 예배에 나왔고, 가족 전체가 따돌림 위협을 받거나 신자가 폭행당하는 일도 있었다. 2003년 5월 11일에는 길란(그닐라네) 복음주의 교회의 무슬림 출신 교인이 협박 끝에 심하게 폭행당했고, 2001년 프리슈티나 교회 공격범은 기소되지 않았다고 이 보고서는 주장했다. 프리슈티나 이슬람학부의 자비르 하미티는 개신교 목회자들에게서 그런 두려움을 들은 적이 없다고 말했다.",
+        "en": "A July 2003 religious freedom report by Kosovo's Protestants said many Albanian Protestants attended services without their families' knowledge, that whole families were sometimes threatened with ostracism and that believers had occasionally been beaten. It said a former Muslim from the evangelical church in Gjilan (Gnjilane) was badly beaten on 11 May 2003 after threats, and that those who attacked a Pristina church in 2001 had not been prosecuted. Xhabir Hamiti of Pristina's Faculty of Islamic Studies said pastors he knew had never mentioned such fears.",
+        "zh-TW": "據科索沃基督新教人士2003年7月發表的宗教自由報告，許多阿爾巴尼亞人信徒瞞著家人參加聚會，有時全家受到被排斥的威脅，也有信徒遭毆打。報告指出，2003年5月11日吉蘭（格尼拉內）福音教會一名穆斯林背景的會友在受到威脅後遭重毆，2001年襲擊普里什蒂納一間教會的人也未被起訴。普里什蒂納伊斯蘭研究學院的賈比爾·哈米提則表示，他認識的牧師從未提過這類恐懼。"
+      },
+      "sources": [
+        6
+      ]
+    },
+    {
+      "year": "2006",
+      "from": 2006,
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "종교자유법: '복음주의 교회'가 다섯 공동체의 하나로",
+        "en": "The Law on Freedom of Religion names the Evangelical Church",
+        "zh-TW": "宗教自由法將「福音教會」列為五個團體之一"
+      },
+      "text": {
+        "ko": "2006년 2월의 법안은 이슬람, 세르비아 정교회, 가톨릭, 벡타시, 유대교만 '전통' 공동체로 꼽아 개신교 지도자들의 반발을 샀다. 코소보 의회는 7월 13일 법을 통과시켰고, UNMIK는 8월 24일 공포하면서 제5.4조에 이슬람 공동체, 세르비아 정교회, 가톨릭교회, 유대 공동체와 함께 복음주의 교회를 명시했다. 등록 조항은 막판에 빠져 법인격 문제는 남았다. 당시 KPEC에는 31개 교회가 속해 코소보 개신교 단체의 약 85%를 차지했고, 아르투르 크라스니치는 이 조항을 법의 '가장 중요한 부분'이라 했지만 재림교회 목회자는 '모두를 넣든지 아무도 넣지 말아야 한다'고 반대했다.",
+        "en": "A February 2006 draft listed only the Islamic, Serbian Orthodox, Catholic, Bektashi and Jewish communities as \"traditional\", drawing Protestant objections. The Assembly passed the law on 13 July, and UNMIK promulgated it on 24 August with Article 5.4 naming the Islamic Community, the Serbian Orthodox Church, the Catholic Church, the Jewish community and the Evangelical Church. Registration provisions were dropped late in drafting, leaving legal status unresolved. KPEC, with 31 member churches, about 85% of Protestant organisations, called the clause \"the most important part\" of the law, while an Adventist pastor said \"all should be mentioned or none.\"",
+        "zh-TW": "2006年2月的草案只把伊斯蘭、塞爾維亞東正教、天主教、拜克塔什和猶太教列為「傳統」團體，引起基督新教領袖反對。議會於7月13日通過此法，UNMIK於8月24日頒布，第5.4條明列伊斯蘭團體、塞爾維亞東正教會、天主教會、猶太團體和福音教會。登記條款在最後階段被刪除，法人地位問題仍未解決。當時KPEC有31間會員教會，約占科索沃基督新教組織的85%；阿爾圖爾·克拉斯尼奇稱此條為法律「最重要的部分」，一位基督復臨安息日會牧師則認為「要嘛全部列出，要嘛都不列」。"
+      },
+      "sources": [
+        7,
+        8
+      ]
+    },
+    {
+      "year": "2008",
+      "from": 2008,
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "독립 선언과 세속 헌법",
+        "en": "The declaration of independence and a secular constitution",
+        "zh-TW": "宣布獨立與世俗憲法"
+      },
+      "text": {
+        "ko": "코소보 의회는 2008년 2월 17일 독립을 선언했고, 세르비아는 이를 불법이라 보고 국제사법재판소에 권고적 의견을 구했다(재판소는 2010년 선언이 일반 국제법을 위반하지 않았다고 판단했다). 국제적 승인은 나라마다 엇갈린다. 2008년 6월 15일 시행된 헌법은 국가가 세속적이고 종교에 중립적이라고 규정하고 모든 종교 공동체에 동등한 권리를 보장한다.",
+        "en": "Kosovo's Assembly declared independence on 17 February 2008. Serbia called the declaration illegal and sought an advisory opinion from the International Court of Justice, which found in 2010 that it did not violate general international law; international recognition remains divided. The constitution, in force from 15 June 2008, states that the country is secular and neutral in matters of religion and grants equal rights to all religious communities.",
+        "zh-TW": "科索沃議會於2008年2月17日宣布獨立。塞爾維亞認為該宣言非法，並請求國際法院提供諮詢意見；國際法院於2010年認定宣言並未違反一般國際法。國際承認情況至今不一。2008年6月15日生效的憲法規定國家為世俗國家、對宗教保持中立，並保障所有宗教團體享有平等權利。"
+      },
+      "sources": [
+        9,
+        10
+      ]
+    },
+    {
+      "year": "2009",
+      "from": 2009,
+      "tags": [
+        "split_union"
+      ],
+      "title": {
+        "ko": "KPEC, 세계복음주의연맹 가입",
+        "en": "KPEC joins the World Evangelical Alliance",
+        "zh-TW": "KPEC加入世界福音聯盟"
+      },
+      "text": {
+        "ko": "2009년 아르투르 크라스니치가 회장으로 있던 코소보 개신교 복음주의 교회(KPEC)는 아제르바이잔 복음주의 연맹과 함께 유럽복음주의연맹을 통해 세계복음주의연맹(WEA)에 가입했다. 크리스천 포스트는 KPEC가 코소보 교회의 일치를 강화했으며, 복음주의 신자가 코소보의 다섯 종교 공동체 가운데 하나로 올라 있다고 전했다.",
+        "en": "In 2009 the Kosovo Protestant Evangelical Church (KPEC), then led by its president Artur Krasniqi, joined the World Evangelical Alliance (WEA) through the European Evangelical Alliance, together with the Evangelical Alliance of Azerbaijan. The Christian Post reported that KPEC had strengthened the unity of the Kosovar church and that evangelicals were listed among Kosovo's five religious communities.",
+        "zh-TW": "2009年，由阿爾圖爾·克拉斯尼奇擔任會長的科索沃基督新教福音教會（KPEC）與亞塞拜然福音聯盟一同透過歐洲福音聯盟加入世界福音聯盟（WEA）。《基督郵報》報導，KPEC加強了科索沃教會的合一，福音派信徒也名列科索沃五個宗教團體之中。"
+      },
+      "sources": [
+        11
+      ]
+    },
+    {
+      "year": "2017",
+      "from": 2017,
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "종교개혁 500주년 행사와 대통령 면담",
+        "en": "The Reformation's 500th anniversary and a meeting with the president",
+        "zh-TW": "宗教改革500週年活動與總統會面"
+      },
+      "text": {
+        "ko": "2017년 10월 KPEC는 종교개혁 500주년을 맞아 일주일 동안 기념행사를 열었고, 세계복음주의연맹 사무총장 에프라임 텐데로가 주강사로 초청됐다. 텐데로와 KPEC 회장 드리톤 크라스니치는 하심 타치 대통령을 만났으며, 대통령은 행사가 정부의 종교 간 대화 정책과 맞닿아 있다고 평가했다. 텐데로는 앞으로의 법 개정에서도 모든 종교의 자유가 보장되기를 바란다고 말했다.",
+        "en": "In October 2017 KPEC held a week of events for the 500th anniversary of the Reformation, with the WEA Secretary General Efraim Tendero as main speaker. Tendero and KPEC president Driton Krasniqi met President Hashim Thaçi, who linked the celebrations to his government's policy of inter-faith dialogue; Tendero urged that freedom for all religions be kept in any future amendments to the relevant laws.",
+        "zh-TW": "2017年10月，KPEC為宗教改革500週年舉辦為期一週的紀念活動，邀請世界福音聯盟秘書長滕德羅（Efraim Tendero）擔任主講。滕德羅與KPEC會長德里頓·克拉斯尼奇會見總統哈辛·塔奇，總統表示這些活動與政府促進宗教間對話的政策相合；滕德羅則希望日後修法時仍保障所有宗教的自由。"
+      },
+      "sources": [
+        12
+      ]
+    },
+    {
+      "year": "2025",
+      "from": 2025,
+      "tags": [
+        "founding"
+      ],
+      "title": {
+        "ko": "개신교 복음주의 교회 창립 40주년",
+        "en": "The Evangelical Protestant Church at 40",
+        "zh-TW": "基督新教福音教會成立40週年"
+      },
+      "text": {
+        "ko": "2025년 6월 14일 프리슈티나에서 열린 코소보 개신교 복음주의 교회 창립 40주년 기념식에 알빈 쿠르티 총리가 참석해 연설했다. 총리는 1985년 '하나님의 백성 교제회'라는 이름으로 교회가 공식 창립되었고 그 활동의 뿌리는 20세기 초로 거슬러 올라간다고 말하며, 교회가 교육·사회·인도주의 분야에 기여했다고 평가했다.",
+        "en": "On 14 June 2025 Prime Minister Albin Kurti spoke in Pristina at the 40th anniversary of the Evangelical Protestant Church in Kosovo. He said the church had been officially founded in 1985 as the \"Fellowship of God's People\", with roots going back to the early twentieth century, and praised its educational, social and humanitarian contribution.",
+        "zh-TW": "2025年6月14日，總理阿爾賓·庫爾蒂在普里什蒂納出席科索沃基督新教福音教會成立40週年紀念活動並致詞。他表示教會於1985年以「神的子民團契」之名正式成立，其活動根源可追溯至20世紀初，並肯定教會在教育、社會與人道領域的貢獻。"
+      },
+      "sources": [
+        2
+      ]
+    }
+  ],
+  "issues": [
+    {
+      "asOf": "2024",
+      "tags": [
+        "statistics"
+      ],
+      "title": {
+        "ko": "인구조사에는 개신교 항목이 없다",
+        "en": "No Protestant category in the census",
+        "zh-TW": "人口普查沒有基督新教類別"
+      },
+      "text": {
+        "ko": "코소보 통계청의 2011년·2024년 인구조사 종교 항목은 이슬람, 정교회, 가톨릭, 기타, 무종교, 응답 거부로만 나뉜다. 2024년 조사(세르비아인 다수 지역인 북부 4개 시는 불참해 추정치에서 제외)에서 이슬람 148만 2,276명, 정교회 3만 6,683명, 가톨릭 2만 7,815명, 기타 종교 7,175명, 무종교 7,899명이었다. 미 국무부에 따르면 2011년에는 개신교, 유대교, 기타·무종교·무응답을 합쳐도 1% 미만이었고, 개신교 측은 조사 방식을 신뢰하지 않는다며 결과에 이의를 제기했다.",
+        "en": "The religion question in the Kosovo Agency of Statistics' 2011 and 2024 censuses offers only Islam, Orthodox, Catholic, other, no religious affiliation and prefer not to answer. In 2024 (the four northern, mainly Serb municipalities, which largely boycotted, are excluded) there were 1,482,276 Muslims, 36,683 Orthodox, 27,815 Catholics, 7,175 of other religions and 7,899 with no religion. According to the US State Department, Protestants, Jews and those answering other, none or not at all made up less than 1% together in 2011, and Protestants contested the data, saying they distrusted the census methods.",
+        "zh-TW": "科索沃統計局2011年與2024年人口普查的宗教選項只有伊斯蘭、東正教、天主教、其他、無宗教與不願回答。2024年（以塞爾維亞人為主、大多抵制普查的北部4個城市不計入）穆斯林1,482,276人、東正教徒36,683人、天主教徒27,815人、其他宗教7,175人、無宗教7,899人。據美國國務院資料，2011年基督新教徒、猶太教徒與回答其他、無宗教或未作答者合計不到1%；基督新教方面表示不信任普查方法，對結果提出異議。"
+      },
+      "sources": [
+        14,
+        15,
+        13,
+        10
+      ]
+    },
+    {
+      "asOf": "2015",
+      "tags": [
+        "statistics"
+      ],
+      "title": {
+        "ko": "신자 수 추정: 2천여 명, 교회 약 35곳",
+        "en": "Estimates: over 2,000 believers in about 35 churches",
+        "zh-TW": "信徒人數估計：2,000多人、約35間教會"
+      },
+      "text": {
+        "ko": "공식 통계가 없어 개신교 인구는 추정에 의존한다. 오퍼레이션 월드(2010·2015년판 자료)는 복음주의 신자를 2,000명 이상, 교회를 약 35곳으로 보며, 신자는 주로 젊은 남성과 청소년이고 외국 구호 활동 시기에 늘었던 교회 가운데 일부는 문을 닫았다고 적는다. 미 국무부는 복음주의 개신교인이 전국에 흩어져 있으나 프리슈티나와 자코바(댜코비차)에 몰려 있고 침례교, 오순절, 개혁교회, 독립 교회 등이 있다고 보고한다.",
+        "en": "With no official figures, the size of the Protestant community rests on estimates. Operation World (data from its 2010 and 2015 editions) counts over 2,000 evangelicals in about 35 churches, mostly young men and teenagers, and notes that some churches that multiplied during the foreign humanitarian presence have since closed. The US State Department reports that evangelical Protestants live throughout the country, concentrated in Pristina and Gjakova (Djakovica), and include Baptists, Pentecostals, Reformed and non-denominational groups.",
+        "zh-TW": "由於沒有官方數字，基督新教人口只能依靠估計。《Operation World》（2010與2015年版資料）估計福音派信徒有2,000多人、教會約35間，信徒多為年輕男性與青少年，並指出部分在外國人道救援時期增加的教會後來已關閉。美國國務院報告指出，福音派基督新教徒分布全國，集中在普里什蒂納和賈科維察（佳科維察），包括浸信會、五旬節派、改革宗與無宗派教會。"
+      },
+      "sources": [
+        4,
+        13
+      ]
+    },
+    {
+      "asOf": "2023",
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "법인격 없는 종교 공동체와 멈춘 법 개정",
+        "en": "No legal status for religious communities, and stalled amendments",
+        "zh-TW": "宗教團體沒有法人地位，修法停滯"
+      },
+      "text": {
+        "ko": "종교자유법에는 종교 단체가 법인격을 얻는 절차가 없어, 교회는 공동체 이름으로 재산을 소유하거나 은행 계좌를 열거나 직원을 고용할 수 없고 교회나 교인 개인 명의로 처리한다. 당국은 법의 '복음주의 교회'를 교파와 관계없이 모든 개신교 단체로 해석한다. 정부는 2020년과 2023년 3월 법인격을 허용하는 개정안을 의회에 냈지만 2023년 말까지 표결되지 않았고, 종교 관련 법 개정에는 소수민족 대표 의원 과반의 찬성도 필요하다.",
+        "en": "The Law on Freedom of Religion offers no way for religious groups to gain legal status, so churches cannot own property, open bank accounts or employ staff as a community and do so in the names of congregations or members. The authorities read the law's \"Evangelical Church\" as covering all Protestant groups regardless of denomination. The government sent amendments granting legal status to the Assembly in 2020 and again in March 2023, but they had not been voted on by the end of 2023; changes to religion laws also need a majority of the deputies representing minority communities.",
+        "zh-TW": "宗教自由法沒有讓宗教團體取得法人地位的程序，因此教會無法以團體名義擁有財產、開立銀行帳戶或聘用員工，只能以個別教會或會友名義辦理。當局把法中的「福音教會」解釋為涵蓋所有基督新教團體，不分宗派。政府曾於2020年和2023年3月向議會提出允許取得法人地位的修正案，但到2023年底仍未表決；修改宗教相關法律還須獲得少數族群代表議員的過半數支持。"
+      },
+      "sources": [
+        13,
+        10
+      ]
+    },
+    {
+      "asOf": "2023",
+      "tags": [
+        "politics",
+        "social"
+      ],
+      "title": {
+        "ko": "묘지·토지·방송: 개신교 측의 요구",
+        "en": "Burial sites, land and broadcasting: Protestant concerns",
+        "zh-TW": "墓地、土地與廣播：基督新教方面的訴求"
+      },
+      "text": {
+        "ko": "미 국무부 보고서에 따르면 KPEC는 전용 묘지에 대한 제도적 지원이 없어 교인들이 신앙에 따른 장례를 치르지 못한다고 말했다. 2022년 자코바 시는 KPEC 교회와 공동체 센터를 위한 토지 배정에 동의했지만 지방행정부가 도시계획 지침을 이유로 이를 뒤집었다. 2023년 KPEC는 공영방송이 개신교 공동체에 동등한 방송 시간을 주지 않고 종교개혁 관련 프로그램 편성을 거부했으며, 정부 공휴일 달력에 '개신교' 축일 표기가 없다고 문제를 제기했다.",
+        "en": "According to the US State Department, KPEC said a lack of institutional support for dedicated burial sites kept its members from holding burials according to their beliefs. In 2022 Gjakova municipality agreed to allocate land for a KPEC church and community centre, but the Ministry of Local Government overruled it, citing urban planning guidelines. In 2023 KPEC said the public broadcaster did not give the Protestant community equal airtime and refused a programme on the Reformation, and that the official holiday calendar does not name \"Protestant\" holidays.",
+        "zh-TW": "據美國國務院報告，KPEC表示由於缺乏對專用墓地的制度支持，會友無法依照信仰舉行葬禮。2022年賈科維察市同意撥地給KPEC興建教會與社區中心，但地方政府部以都市計畫準則為由予以否決。2023年KPEC表示，公共廣播機構未給予基督新教團體平等的播出時間，並拒絕安排關於宗教改革的節目，政府的官方節日表上也沒有「基督新教」節日。"
+      },
+      "sources": [
+        10,
+        13
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "In War's Aftermath (Tomas Dixon, 31 October 2004)",
+      "publisher": "Charisma Magazine",
+      "url": "https://mycharisma.com/charisma-archive/in-wars-aftermath/",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 2,
+      "title": "The speech of Prime Minister Kurti in marking the 40th anniversary of the Evangelical Protestant Church",
+      "publisher": "Office of the Prime Minister of Kosovo",
+      "url": "https://kryeministri.rks-gov.net/en/news/fjala-e-kryeministrit-kurti-ne-shenimin-e-40-vjetorit-te-kishes-protestante-ungjillore/",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 3,
+      "title": "Firebombs Threaten Messianic Jews (24 May 1999 issue; Balkans report)",
+      "publisher": "Christianity Today",
+      "url": "https://www.christianitytoday.com/1999/05/firebombs-threaten-messianic-jews/",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 4,
+      "title": "Kosovo",
+      "publisher": "Operation World",
+      "url": "https://operationworld.org/locations/kosovo",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 5,
+      "title": "Yugoslavia: Divided by distrust (Kristian Kahrs, February 2003)",
+      "publisher": "Christianity Today",
+      "url": "https://christianitytoday.com/ct/2003/february/18.28.html",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 6,
+      "title": "KOSOVO: Religious freedom survey, September 2003",
+      "publisher": "Forum 18 News Service",
+      "url": "https://www.forum18.org/archive.php?article_id=137",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 7,
+      "title": "KOSOVO: Controversial provisions in latest religion law draft (15 February 2006)",
+      "publisher": "Forum 18 News Service",
+      "url": "https://www.forum18.org/archive.php?article_id=727",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 8,
+      "title": "KOSOVO: Religion law fails to tackle contentious legal status question (20 September 2006)",
+      "publisher": "Forum 18 News Service",
+      "url": "https://www.forum18.org/archive.php?article_id=843",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 9,
+      "title": "2008 Kosovo declaration of independence",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/2008_Kosovo_declaration_of_independence",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 10,
+      "title": "2022 Report on International Religious Freedom: Kosovo",
+      "publisher": "US Department of State (via ecoi.net)",
+      "url": "https://www.ecoi.net/en/document/2091897.html",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 11,
+      "title": "Evangelical Bodies in Kosovo, Azerbaijan Join WEA (16 September 2009)",
+      "publisher": "The Christian Post",
+      "url": "https://www.christianpost.com/news/kosovo-azerbaijan-evangelical-alliances-join-wea-network.html",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 12,
+      "title": "Kosovo President Hashim Thaçi supports Reformation events (26 October 2017)",
+      "publisher": "Evangelical Focus",
+      "url": "https://evangelicalfocus.com/europe/2977/kosovo-president-hashim-thaci-supports-weeklong-reformation-events",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 13,
+      "title": "2023 Report on International Religious Freedom: Kosovo",
+      "publisher": "US Department of State (via ecoi.net)",
+      "url": "https://www.ecoi.net/en/document/2111897.html",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 14,
+      "title": "Population by religion and sex at country and municipal level for the years 2011 and 2024",
+      "publisher": "Kosovo Agency of Statistics (ASKdata)",
+      "url": "https://askdata.rks-gov.net/pxweb/en/ASKdata/ASKdata__Census%20population__1_Demographic_Characteristics/census2024_10.px",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 15,
+      "title": "Kosovo: Cities and municipalities (2024 census, religion)",
+      "publisher": "City Population (Thomas Brinkhoff), from the Kosovo Agency of Statistics",
+      "url": "https://www.citypopulation.de/en/kosovo/cities/?admid=8147",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

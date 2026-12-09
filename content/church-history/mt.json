@@ -1,0 +1,540 @@
+{
+  "country": "mt",
+  "status": "published",
+  "updated": "2026-12-09",
+  "firstYear": 1815,
+  "title": {
+    "ko": "몰타 개신교 역사",
+    "en": "Protestant history of Malta",
+    "zh-TW": "馬爾他基督新教歷史"
+  },
+  "summary": {
+    "ko": "영국 수비대의 감리교 병사들과 교회선교회의 몰타어 성경 번역, 1844년 아델레이드 왕비가 세운 성 바울 성공회 대성당과 1858년 무렵의 스코틀랜드 교회부터 1964년 헌법, 1970년대 이후의 몰타인 복음주의 교회까지 몰타의 작은 개신교 역사를 정리했습니다.",
+    "en": "Malta's small Protestant story: Methodist soldiers of the British garrison, mission Bible translation into Maltese, Queen Adelaide's St Paul's (1844) and St Andrew's Scots Church, the 1964 constitution and Maltese evangelical churches since the 1970s.",
+    "zh-TW": "從英國駐軍中的衛理會士兵、差會的馬爾他語聖經翻譯、1844年阿德萊德王太后興建的聖保羅聖公會座堂與蘇格蘭人的聖安德烈堂，到1964年憲法與1970年代以後的馬爾他福音派教會，整理馬爾他規模不大的基督新教歷史。"
+  },
+  "overview": {
+    "ko": [
+      "몰타는 1800년 영국의 지배 아래 들어갔지만, 영국 정부는 몰타 사람들의 가톨릭 신앙을 존중하겠다고 약속했다. 그래서 몰타의 개신교는 처음부터 주로 영국 군인과 관리, 그 가족을 위한 교회였다. 1815년 수비대의 감리교 병사들이 런던에 목회자를 보내 달라고 요청했고, 1824년 존 킬링이 발레타에 몰타 최초의 감리교 예배당을 열었다. 같은 무렵 영국 교회선교회(CMS)는 윌리엄 조잇을 보내 몰타를 지중해 선교의 거점으로 삼고 인쇄소를 세웠으며, 몰타어 요한복음(1822)과 바살리의 복음서·사도행전(1829)을 펴냈다.",
+      "1839년 아델레이드 왕대비가 머릿돌을 놓은 성 바울 성공회 성당이 1844년 발레타에 봉헌됐고, 1843년 감리교 예배당을 사들인 스코틀랜드 자유교회는 1857~1858년 성 앤드루 스코틀랜드 교회를 지었다. 1847년에는 가톨릭 사제 출신 미카엘 카밀레리가 번역한 몰타어 신약이 나왔다. 그러나 개신교 선교는 가톨릭 교회의 경계와 주민들의 반발에 부딪혔고, 감리교 선교사가 돌팔매를 맞거나 대주교가 신자들에게 감리교의 전도를 경계하라는 교서를 내기도 했다. 1851년 이후 감리교는 다시 군인 선교에 집중해 1883년 플로리아나에 큰 교회를 세웠다.",
+      "1964년 독립 헌법은 로마 가톨릭을 몰타의 종교로 정하면서도 양심과 예배의 자유를 보장했다. 1970년대 초 노르웨이 선교사가 거리에서 전도하면서 몰타인 복음주의 신자가 생기기 시작했고, 1980년대 이후 침례교·오순절 교회 등이 자리 잡았다. 1975년에는 감리교 회중이 성 앤드루 교회의 장로교 회중과 합쳤다. 2021년 인구조사에서 성공회 신자는 약 1%, 그 밖의 개신교인은 0.8%였다."
+    ],
+    "en": [
+      "Malta came under British rule in 1800, but the British government pledged to respect the Maltese people's Catholic religion, so Protestantism in Malta long served mainly British soldiers, officials and their families. In 1815 Methodist soldiers of the garrison asked London for a minister, and in 1824 John Keeling opened Malta's first Methodist chapel in Valletta. At the same time the Church Missionary Society sent William Jowett to make the island a base for Protestant mission in the Mediterranean; its press printed a Maltese Gospel of John in 1822 and Mikiel Anton Vassalli's Gospels and Acts in 1829.",
+      "St Paul's, whose foundation stone the Dowager Queen Adelaide laid in 1839, was dedicated in Valletta in 1844, and the Free Church of Scotland, which bought the Methodist chapel in 1843, built St Andrew's Scots Church in 1857–1858. A Maltese New Testament translated by the former Catholic priest Michael Camilleri appeared in 1847. Protestant missions met suspicion from the Catholic Church and hostility from crowds: a Methodist missionary was stoned in the street, and in 1839 the Archbishop warned the faithful against Methodist proselytising. After 1851 the Methodists concentrated again on soldiers and sailors and in 1883 opened a large church in Floriana.",
+      "The independence constitution of 1964 made Roman Catholicism the religion of Malta while guaranteeing freedom of conscience and worship. Maltese evangelicals appeared after a Norwegian missionary began street preaching in the early 1970s, and Baptist, Pentecostal and other churches took root from the 1980s. In 1975 the Methodists joined the Presbyterian congregation at St Andrew's. In the 2021 census about 1% of residents aged 15 and over were Anglican and 0.8% other Protestants."
+    ],
+    "zh-TW": [
+      "馬爾他於1800年歸英國統治，但英國政府承諾尊重馬爾他人的天主教信仰，因此長期以來，馬爾他的基督新教主要服務英國軍人、官員及其家屬。1815年，駐軍中的衛理會士兵請求倫敦派遣牧師；1824年，基林（John Keeling）在瓦勒他開設馬爾他第一間衛理會禮拜堂。同一時期，英國聖公會差會（CMS）派遣喬維特（William Jowett）前來，要把馬爾他建成地中海的新教宣教據點；差會的印刷所於1822年印行馬爾他語約翰福音，1829年印行瓦薩利（Mikiel Anton Vassalli）翻譯的福音書與使徒行傳。",
+      "1839年由阿德萊德王太后奠基的聖保羅堂於1844年在瓦勒他奉獻；1843年買下衛理會禮拜堂的蘇格蘭自由教會，則在1857至1858年興建聖安德烈蘇格蘭教會。1847年，由前天主教神父卡米萊里（Michael Camilleri）翻譯的馬爾他語新約出版。新教宣教遭到天主教會的戒備與民眾的敵意：衛理會宣教士曾在街上遭投石攻擊，1839年總主教也發布牧函，要信徒提防衛理會的傳教。1851年以後，衛理會重新專注於軍人與水手，並在1883年於弗洛里亞納建成一座大教堂。",
+      "1964年的獨立憲法規定羅馬天主教為馬爾他的宗教，同時保障良心與禮拜自由。1970年代初一位挪威宣教士開始街頭佈道後，才出現馬爾他人福音派信徒；1980年代以後，浸信會、五旬節派等教會逐漸立足。1975年，衛理會會眾與聖安德烈堂的長老會會眾合併。2021年人口普查中，15歲以上居民約1%為聖公會信徒，另有0.8%為其他新教徒。"
+    ]
+  },
+  "events": [
+    {
+      "year": "1815–1824",
+      "from": 1815,
+      "to": 1824,
+      "tags": [
+        "mission",
+        "founding"
+      ],
+      "title": {
+        "ko": "감리교 병사들과 첫 감리교 예배당",
+        "en": "Methodist soldiers and the first Methodist chapel",
+        "zh-TW": "衛理會士兵與第一間衛理會禮拜堂"
+      },
+      "text": {
+        "ko": "1800년 영국의 지배가 시작된 뒤, 1813년 왕실 훈령은 영국 정부가 몰타 사람들의 '거룩한 종교'를 존중하도록 했다. 1815년 이미 셋방에서 모임을 갖던 수비대의 감리교 병사들이 런던 감리교 선교위원회에 목회자를 요청했고, 1823년 시찰 온 찰스 쿡 목사는 설교 처소 세 곳과 포병대에만 118명의 교인이 있다고 보고했다. 1824년 8월 존 킬링 목사가 도착해 9월 17일 발레타 스트라다 브리타니카의 건물을 사들였는데, 법이 가톨릭 이외의 교회 건축과 개신교 단체의 재산 소유를 막았기 때문에 그의 개인 명의로 두어야 했다.",
+        "en": "After British rule began in 1800, the Royal Instructions of 1813 bound the British government to respect the Maltese people's \"holy religion\". In 1815 Methodist soldiers of the garrison, who already met in hired rooms, asked the Methodist Missionary Committee in London for a minister; visiting in 1823, the Rev. Charles Cook found three preaching places and 118 members in the Artillery alone. John Keeling arrived in August 1824 and on 17 September bought premises in Strada Britannica, Valletta, for a house and chapel, which he had to hold in his own name because the law allowed only Roman Catholics to build churches and barred Protestant bodies from owning such property.",
+        "zh-TW": "1800年英國統治開始後，1813年的王室訓令要求英國政府尊重馬爾他人的「神聖宗教」。1815年，已在租來的房間聚會的駐軍衛理會士兵請求倫敦的衛理會宣教委員會派遣牧師；1823年前來考察的庫克牧師（Charles Cook）發現有三處講道點，光是砲兵部隊就有118名會友。基林牧師於1824年8月抵達，9月17日在瓦勒他不列顛街（Strada Britannica）買下房舍作為住所與禮拜堂；由於法律只准天主教興建教堂，也不准新教團體擁有這類產業，房產只能登記在他個人名下。"
+      },
+      "sources": [
+        1,
+        2,
+        11
+      ]
+    },
+    {
+      "year": "1816–1829",
+      "from": 1816,
+      "to": 1829,
+      "tags": [
+        "mission",
+        "bible"
+      ],
+      "title": {
+        "ko": "교회선교회와 첫 몰타어 복음서",
+        "en": "The Church Missionary Society and the first Maltese Gospels",
+        "zh-TW": "聖公會差會與最早的馬爾他語福音書"
+      },
+      "text": {
+        "ko": "성공회의 교회선교회(CMS)는 1816년 윌리엄 조잇을 몰타에 보내 지중해 선교의 거점으로 삼게 했다. 영국성서공회 대리인도 겸한 조잇은 여러 언어의 전도지와 책을 찍는 인쇄소를 세웠고, 바젤에서 공부한 루터교인으로 뒤에 성공회 사제가 된 C. F. 슐리엔츠가 1827~1842년 이 인쇄소를 이끌었다. 1822년 주세페 마리아 카놀로가 옮긴 몰타어 요한복음이 인쇄됐고, 조잇이 의뢰한 학자 미키엘 안톤 바살리의 복음서·사도행전 번역은 그가 1829년 1월 12일 세상을 떠난 뒤 같은 해 라틴어와 몰타어 대역으로 출간됐다.",
+        "en": "The Anglican Church Missionary Society sent William Jowett to Malta in 1816 to make the island a centre of Protestant mission in the Mediterranean. Jowett, who was also the agent of the British and Foreign Bible Society, set up a press for tracts and books in several languages, run from 1827 to 1842 by C. F. Schlienz, a Basel-trained Lutheran who became an Anglican priest. A Maltese Gospel of John by Giuseppe Maria Canolo was printed in 1822, and the Gospels and Acts translated by the scholar Mikiel Anton Vassalli at Jowett's request appeared in parallel Latin and Maltese columns in 1829, after Vassalli's death on 12 January that year.",
+        "zh-TW": "聖公會的差會（CMS）於1816年派遣喬維特來到馬爾他，要把這座島建成地中海的新教宣教中心。兼任英國聖經公會代理人的喬維特設立印刷所，以多種語言印製單張與書籍；1827至1842年由在巴塞爾受訓、後來成為聖公會牧師的路德會信徒施林茨（C. F. Schlienz）主持。1822年，卡諾洛（Giuseppe Maria Canolo）翻譯的馬爾他語約翰福音付印；學者瓦薩利應喬維特之託翻譯的福音書與使徒行傳，在他於1829年1月12日去世後，同年以拉丁文與馬爾他文對照出版。"
+      },
+      "sources": [
+        2,
+        8
+      ]
+    },
+    {
+      "year": "1826–1843",
+      "from": 1826,
+      "to": 1843,
+      "tags": [
+        "persecution"
+      ],
+      "title": {
+        "ko": "반발과 첫 감리교 선교의 끝",
+        "en": "Hostility and the end of the first Methodist mission",
+        "zh-TW": "敵意與第一階段衛理會宣教的結束"
+      },
+      "text": {
+        "ko": "1826년 도착한 감리교 선교사 윌리엄 해리스 룰과 그의 아내는 코스피쿠아(부르몰라)에서 군중에게 거듭 돌팔매를 맞았고, 1827년 1월 12일 가해자가 붙잡힌 뒤 당국이 그 거리 주민들에게 퇴거 경고를 내리고서야 공격이 멈췄다. 1839년 몰타 대주교는 사목 교서로 신자들에게 감리교의 개종 권유를 경계하라고 했고, 1842년 발레타에서는 반감리교 소책자가 나왔다. 감리교 선교회는 비용 절감을 이유로 1843년 7월 12일 몰타 선교를 중단했고, 정교인 16명에 예배 참석 약 200명이던 발레타 예배당은 같은 해 12월 26일 스코틀랜드 자유교회에 900파운드에 팔렸다.",
+        "en": "The Methodist missionary William Harris Rule, who arrived in 1826, and his wife were repeatedly stoned by crowds in Cospicua (Burmola); the attacks stopped only after a culprit was seized on 12 January 1827 and the authorities warned the street's tenants they would be evicted. In 1839 the Archbishop of Malta issued a pastoral warning the faithful against Methodist proselytising, and an anti-Methodist pamphlet was published in Valletta in 1842. The Methodist mission closed its Malta station on 12 July 1843 to save money, and the Valletta chapel, with 16 full members and about 200 at worship, was sold on 26 December 1843 to the Free Church of Scotland for £900.",
+        "zh-TW": "1826年抵達的衛理會宣教士魯爾（William Harris Rule）夫婦在科斯皮夸（Burmola）屢遭群眾投石；直到1827年1月12日一名肇事者被捕，當局警告該街住戶若再犯將被逐出，攻擊才停止。1839年，馬爾他總主教發布牧函，要信徒提防衛理會的勸人改宗；1842年，瓦勒他也出版了反衛理會的小冊子。衛理會宣教會為節省經費，於1843年7月12日停止馬爾他的宣教站；當時有正式會友16人、聚會約200人的瓦勒他禮拜堂，在同年12月26日以900英鎊賣給蘇格蘭自由教會。"
+      },
+      "sources": [
+        1
+      ]
+    },
+    {
+      "year": "1839–1844",
+      "from": 1839,
+      "to": 1844,
+      "tags": [
+        "founding",
+        "politics"
+      ],
+      "title": {
+        "ko": "아델레이드 왕대비의 성 바울 성공회 성당",
+        "en": "Queen Adelaide's St Paul's, Valletta",
+        "zh-TW": "阿德萊德王太后的聖保羅堂"
+      },
+      "text": {
+        "ko": "1838년 몰타를 찾은 아델레이드 왕대비는 영국 식민지에 제대로 지은 성공회 성당이 없는 것을 보고 자비로 성당을 짓기로 했고, 1839년 3월 20일 발레타의 옛 독일 기사단 숙소(오베르주 달마뉴) 자리에 머릿돌을 놓았다. 리처드 랭크시어의 설계로 시작했다가 건물이 불안정해 1841년부터 윌리엄 스캠프의 설계로 다시 지은 성 바울 성당은 1844년 11월 1일 봉헌됐고, 1842년 세워진 지브롤터 교구에 속했다. 역사학자 니컬러스 딕슨에 따르면 영국이 가톨릭 유지를 약속한 상황이었기에 복음주의자와 가톨릭 모두 이 성당을 개신교 확산의 도구가 될 수 있는 것으로 보았다.",
+        "en": "Visiting Malta in 1838, the Dowager Queen Adelaide was dismayed that the British colony had no purpose-built Anglican church; she paid for one herself and laid its foundation stone on 20 March 1839 on the site of the Auberge d'Allemagne in Valletta. Begun to plans by Richard Lankesheer and, after the structure proved unstable, rebuilt from 1841 to William Scamp's design, St Paul's was dedicated on 1 November 1844 and belonged to the diocese of Gibraltar created in 1842. According to the historian Nicholas Dixon, because Britain had pledged to maintain Roman Catholicism, evangelicals and Catholics alike saw the church as a possible tool for spreading Protestantism.",
+        "zh-TW": "1838年造訪馬爾他的阿德萊德王太后，對這個英國殖民地竟沒有一座正式的聖公會教堂感到失望，決定自費興建，並於1839年3月20日在瓦勒他昔日德意志騎士團館（Auberge d'Allemagne）的舊址奠基。教堂最初按蘭克希爾（Richard Lankesheer）的設計施工，因結構不穩，1841年起改依斯坎普（William Scamp）的設計重建，於1844年11月1日奉獻，隸屬1842年設立的直布羅陀教區。據歷史學者狄克森（Nicholas Dixon）指出，由於英國曾承諾維護天主教，福音派與天主教雙方都把這座教堂看作可能推廣新教的工具。"
+      },
+      "sources": [
+        5,
+        6
+      ],
+      "image": {
+        "file": "File:St Paul's Pro-Cathedral, Valletta.jpg",
+        "alt": {
+          "ko": "발레타의 성 바울 성공회 대성당 (2019년)",
+          "en": "St Paul's Anglican Pro-Cathedral in Valletta, 2019",
+          "zh-TW": "瓦勒他的聖保羅聖公會副座堂（2019年）"
+        },
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/St_Paul%27s_Pro-Cathedral%2C_Valletta.jpg/960px-St_Paul%27s_Pro-Cathedral%2C_Valletta.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:St_Paul%27s_Pro-Cathedral,_Valletta.jpg",
+        "width": 640,
+        "height": 480,
+        "author": "Borgden",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    },
+    {
+      "year": "1847",
+      "from": 1847,
+      "tags": [
+        "bible"
+      ],
+      "title": {
+        "ko": "카밀레리의 몰타어 신약",
+        "en": "Camilleri's Maltese New Testament",
+        "zh-TW": "卡米萊里的馬爾他語新約"
+      },
+      "text": {
+        "ko": "성공회의 기독교지식진흥회(SPCK)는 1847년 가톨릭 사제 출신 미카엘 카밀레리가 번역한 몰타어 신약을 펴냈다. 카밀레리는 바살리의 어휘를 고치고 낯선 문자를 더 쉬운 표기로 바꾸었으며 본문을 흠정역(킹 제임스 성경)에 맞췄다. 그는 성공회 기도서도 몰타어로 옮겼고, 1870~1872년 번역을 다시 손보았다.",
+        "en": "In 1847 the Anglican Society for Promoting Christian Knowledge published a Maltese New Testament translated by Michael Camilleri, a former Catholic priest. Camilleri revised Vassalli's vocabulary, replaced his unusual alphabet with a simpler script and brought the text into line with the King James Version. He also translated the Book of Common Prayer into Maltese and revised his translation again in 1870–1872.",
+        "zh-TW": "1847年，聖公會的基督教知識促進會（SPCK）出版由前天主教神父卡米萊里翻譯的馬爾他語新約。卡米萊里修訂了瓦薩利的用詞，把他特殊的字母改為較簡易的拼寫，並使經文與英王欽定本一致。他也把《公禱書》譯成馬爾他語，並在1870至1872年再次修訂譯本。"
+      },
+      "sources": [
+        2,
+        8
+      ]
+    },
+    {
+      "year": "1851–1883",
+      "from": 1851,
+      "to": 1883,
+      "tags": [
+        "founding",
+        "social"
+      ],
+      "title": {
+        "ko": "군인 사역과 플로리아나 웨슬리 교회",
+        "en": "Work among servicemen and the Floriana Wesleyan Church",
+        "zh-TW": "軍人事工與弗洛里亞納衛斯理堂"
+      },
+      "text": {
+        "ko": "감리교는 1851년 더럼 경보병연대의 감리교 병사들이 비토리오사에 집을 빌려 예배당 겸 군인·선원 쉼터를 열면서 다시 자리 잡았고, 1868년 안수받은 감리교 목사가 다시 파송됐으며 1870년 첫 공식 웨슬리 감리교 군인 숙소가 문을 열었다. 토머스 멀릿 엘리스가 설계하고 4,200파운드가 든 신고딕 양식의 플로리아나 웨슬리 감리교회는 1883년 3월 18일 첫 예배를 드렸고, 몰타에서 처음으로 전등을 단 건물이었다.",
+        "en": "Methodism revived in 1851, when Methodist soldiers of the Durham Light Infantry rented a house in Vittoriosa as a chapel and home for soldiers and sailors; an ordained Methodist minister was again posted to Malta in 1868, and the first official Wesleyan soldiers' home opened in 1870. The neo-Gothic Floriana Wesleyan Methodist Church, designed by Thomas Mullet Ellis and costing £4,200, opened for worship on 18 March 1883 and was the first building in Malta fitted with electric light.",
+        "zh-TW": "1851年，杜倫輕步兵團的衛理會士兵在維多里奧薩租屋，作為禮拜堂兼軍人與水手之家，衛理會才重新立足；1868年再度派駐按立的衛理會牧師，1870年第一間正式的衛斯理軍人之家開幕。由艾利斯（Thomas Mullet Ellis）設計、耗資4,200英鎊的新哥德式弗洛里亞納衛斯理衛理會教堂，於1883年3月18日開始崇拜，也是馬爾他第一棟裝設電燈的建築。"
+      },
+      "sources": [
+        1,
+        9,
+        10
+      ],
+      "image": {
+        "file": "File:Malta - Floriana - Triq Sarria - Robert Samut Hall 02 ies.jpg",
+        "alt": {
+          "ko": "옛 플로리아나 웨슬리 감리교회, 지금의 로베르트 사무트 홀 (2013년)",
+          "en": "The former Floriana Wesleyan Methodist Church, now Robert Samut Hall, in 2013",
+          "zh-TW": "昔日的弗洛里亞納衛斯理衛理會教堂，今為羅伯特·薩穆特廳（2013年）"
+        },
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Malta_-_Floriana_-_Triq_Sarria_-_Robert_Samut_Hall_02_ies.jpg/960px-Malta_-_Floriana_-_Triq_Sarria_-_Robert_Samut_Hall_02_ies.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Malta_-_Floriana_-_Triq_Sarria_-_Robert_Samut_Hall_02_ies.jpg",
+        "width": 640,
+        "height": 427,
+        "author": "Frank Vincentz",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
+    },
+    {
+      "year": "1856–1858",
+      "from": 1856,
+      "to": 1858,
+      "tags": [
+        "founding"
+      ],
+      "title": {
+        "ko": "성 앤드루 스코틀랜드 교회",
+        "en": "St Andrew's Scots Church",
+        "zh-TW": "聖安德烈蘇格蘭教會"
+      },
+      "text": {
+        "ko": "1854년부터 스코틀랜드 회중의 목사이자 몰타 주둔군 장로교 군목이던 조지 와이즐리 목사가 발레타에 성 앤드루 스코틀랜드 교회를 지었다. 몰타 건축가 주세페 보나비아가 설계한 이 교회는 몰타 최초의 신고딕 양식 교회다. 위키백과는 1857년 건축으로, 1963년 감리교 역사서는 1858년 개당으로 적는다. 1843년 사들인 옛 감리교 예배당은 이후 학교 교실과 창고로 쓰이다가 1942년 전쟁 피해로 헐렸다.",
+        "en": "The Rev. George Wisely, minister of the Scots congregation and Presbyterian chaplain to the forces in Malta from 1854, built St Andrew's Scots Church in Valletta to a design by the Maltese architect Giuseppe Bonavia; it was the first neo-Gothic church in Malta. Wikipedia dates the building to 1857, while the 1963 Methodist history says it opened in 1858. The old Methodist chapel bought in 1843 then served as a schoolroom and store until war damage forced its demolition in 1942.",
+        "zh-TW": "自1854年起擔任蘇格蘭會眾牧師及駐馬爾他部隊長老會隨軍牧師的懷斯利牧師（George Wisely），在瓦勒他興建聖安德烈蘇格蘭教會，由馬爾他建築師博納維亞（Giuseppe Bonavia）設計，是馬爾他第一座新哥德式教堂。維基百科記為1857年建成，1963年的衛理會史則說1858年啟用。1843年買下的舊衛理會禮拜堂之後改作教室與倉庫，1942年因戰火損毀而拆除。"
+      },
+      "sources": [
+        7,
+        1
+      ],
+      "image": {
+        "file": "File:St. Andrew's Scots Church, Malta.jpeg",
+        "alt": {
+          "ko": "발레타의 성 앤드루 스코틀랜드 교회 (2016년)",
+          "en": "St Andrew's Scots Church in Valletta, 2016",
+          "zh-TW": "瓦勒他的聖安德烈蘇格蘭教會（2016年）"
+        },
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/St._Andrew%27s_Scots_Church%2C_Malta.jpeg/960px-St._Andrew%27s_Scots_Church%2C_Malta.jpeg",
+        "page": "https://commons.wikimedia.org/wiki/File:St._Andrew%27s_Scots_Church,_Malta.jpeg",
+        "width": 640,
+        "height": 857,
+        "author": "Continentaleurope",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
+    },
+    {
+      "year": "1926–1937",
+      "from": 1926,
+      "to": 1937,
+      "tags": [
+        "bible"
+      ],
+      "title": {
+        "ko": "몰타어 시편과 실패한 신약 출간 계획",
+        "en": "The Maltese Psalms and a New Testament that never appeared",
+        "zh-TW": "馬爾他語詩篇與未能出版的新約"
+      },
+      "text": {
+        "ko": "영국성서공회는 1912년 몰타어 요한복음을 펴냈고, 1926년에는 세계복음주의연맹의 튀니스·몰타 대리인 J. 팔존이 옮긴 몰타어 시편을 출간했다. 1927~1937년 새 개신교 몰타어 신약을 내려는 시도가 이어졌지만, 1937년 몰타를 방문한 성서공회 총무 W. H. 레이니가 출간이 아직 이르다고 권고하면서 성서공회는 손을 뗐다. 성서공회는 수십 년 뒤 몰타 성서공회와 다시 접촉해 1971년 마가복음을 공동으로 냈고, 1984년 몰타 성서공회가 낸 한 권짜리 몰타어 성경을 환영했다.",
+        "en": "The British and Foreign Bible Society issued a Maltese Gospel of John in 1912 and in 1926 published the Book of Psalms translated by J. Falzon, agent of the World Evangelical Alliance in Tunis and Malta. Attempts in 1927–1937 to bring out a new Protestant Maltese New Testament came to nothing: after visiting Malta in 1937 the Society's secretary W. H. Rainey advised that the time was not yet right, and the Society withdrew. Decades later it resumed contact with the Malta Bible Society, with which it published the Gospel of Mark jointly in 1971, and welcomed the one-volume Maltese Bible that the Malta Bible Society published in 1984.",
+        "zh-TW": "英國聖經公會於1912年出版馬爾他語約翰福音，1926年出版由世界福音聯盟駐突尼斯與馬爾他代理人法爾宗（J. Falzon）翻譯的馬爾他語詩篇。1927至1937年間，出版新的新教馬爾他語新約的嘗試都未成功：聖經公會秘書雷尼（W. H. Rainey）1937年訪問馬爾他後認為時機未到，聖經公會隨即退出。數十年後，聖經公會重新與馬爾他聖經公會聯繫，1971年共同出版馬可福音，並對馬爾他聖經公會1984年出版的單冊馬爾他語聖經表示讚揚。"
+      },
+      "sources": [
+        3,
+        4
+      ]
+    },
+    {
+      "year": "1964",
+      "from": 1964,
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "독립 헌법과 종교 조항",
+        "en": "The independence constitution and its religion clause",
+        "zh-TW": "獨立憲法與宗教條款"
+      },
+      "text": {
+        "ko": "1964년 5월 국민투표를 거쳐 9월 21일 시행된 독립 헌법은 제2조에서 로마 가톨릭을 몰타의 종교로 정하고 국립학교의 의무교육에 가톨릭 교육을 포함하도록 했으며, 다른 조항으로 양심과 예배의 자유를 보장했다. 목회자 제프 토머스에 따르면 1964년 전까지 영국 군인 가족을 위한 성공회와 감리교·장로교 교회에 몰타 사람은 예배하러 들어갈 수 없었고 경찰이 이를 막았다.",
+        "en": "The independence constitution, approved by referendum in May 1964 and in force from 21 September, makes the Roman Catholic Apostolic religion the religion of Malta in Article 2 and provides for Catholic teaching in compulsory state education, while guaranteeing freedom of conscience and worship. According to the pastor Geoff Thomas, until 1964 Maltese were not permitted to worship in the Anglican and Methodist-Presbyterian churches that served British military families, and police kept them out.",
+        "zh-TW": "1964年5月經公民投票通過、9月21日施行的獨立憲法，在第2條規定羅馬天主教為馬爾他的宗教，並將天主教教育納入公立學校的義務教育，同時以其他條文保障良心與禮拜自由。據牧師湯瑪斯（Geoff Thomas）表示，1964年以前，馬爾他人不得進入為英國軍眷服務的聖公會與衛理會、長老會教堂禮拜，警察會加以阻止。"
+      },
+      "sources": [
+        11,
+        12,
+        14
+      ]
+    },
+    {
+      "year": "1971–1994",
+      "from": 1971,
+      "to": 1994,
+      "tags": [
+        "mission",
+        "founding"
+      ],
+      "title": {
+        "ko": "몰타인 복음주의 교회의 시작",
+        "en": "The beginnings of Maltese evangelical churches",
+        "zh-TW": "馬爾他人福音派教會的開端"
+      },
+      "text": {
+        "ko": "1970년대 초 노르웨이 선교사 다비드 울프가 발레타 리퍼블릭 거리에서 전도했고, 1971년 그와 논쟁한 17살 에드윈 카루아나는 뒤에 침례(신자 세례)를 받았다. 카루아나에 따르면 오랫동안 섬에 알려진 몰타인 복음주의 신자는 그의 부부와 두 사람뿐이었다. 1984년 몰타계 미국인 조 미프수드가 자기 집에서 성경침례교회 모임을 시작했을 때 다른 복음주의 모임은 10여 명의 플리머스 형제단 집회뿐이었고, 의회가 영구 양도 금지법(Mortmain Act)을 고쳐 교회 건축을 허용한 뒤 1994년 예배당 1단계가 완공됐다.",
+        "en": "In the early 1970s the Norwegian missionary David Wulff preached in Valletta's Republic Street, where in 1971 the 17-year-old Edwin Caruana argued with him and was later baptised as a believer; by Caruana's account, for many years the only known Maltese evangelicals were he, his wife and two others. When Joe Mifsud, a Maltese American, began a Bible Baptist congregation in his home in 1984, the only other known evangelical group was a Plymouth Brethren assembly of about a dozen; after Parliament amended the Mortmain Act to let the congregation build, the first stage of its church was completed in 1994.",
+        "zh-TW": "1970年代初，挪威宣教士伍爾夫（David Wulff）在瓦勒他共和街佈道；1971年，17歲的卡魯阿納（Edwin Caruana）與他辯論，後來受了信徒洗禮。據卡魯阿納表示，多年來島上已知的馬爾他人福音派信徒只有他們夫婦和另外兩人。1984年，馬爾他裔美國人米夫蘇德（Joe Mifsud）在家中開始聖經浸信會的聚會，當時唯一的其他福音派團體是約十來人的普利茅斯弟兄會；國會修改《永久管業法》（Mortmain Act）准許該會建堂後，教堂第一期工程於1994年完工。"
+      },
+      "sources": [
+        15,
+        14
+      ]
+    },
+    {
+      "year": "1975",
+      "from": 1975,
+      "tags": [
+        "split_union"
+      ],
+      "title": {
+        "ko": "감리교와 장로교 회중의 통합",
+        "en": "Methodists and Presbyterians unite at St Andrew's",
+        "zh-TW": "衛理會與長老會會眾合一"
+      },
+      "text": {
+        "ko": "정부 관리로 넘어간 옛 플로리아나 웨슬리 교회는 1975년 4월 4일 문화 시설로 다시 문을 열었고, 뒤에 몰타 국가 작곡가의 이름을 따 로베르트 사무트 홀로 불리게 됐다. 같은 해 감리교 회중은 성 앤드루 교회의 장로교 회중과 합쳤고, 이 교회는 지금 스코틀랜드 교회(유럽 노회)와 영국 감리교회가 함께하는 연합 회중이다. 주로 독일인과 스칸디나비아인으로 이루어진 루터교 회중도 따로 이 교회에서 예배한다.",
+        "en": "The former Floriana Wesleyan church, by then under government control, reopened on 4 April 1975 as a cultural centre and was later named Robert Samut Hall after the composer of the Maltese national anthem. The same year the Methodist congregation united with the Presbyterians at St Andrew's, which is now a joint congregation of the Church of Scotland (Presbytery of Europe) and the Methodist Church of Great Britain; a separate Lutheran congregation, mostly Germans and Scandinavians, also worships there.",
+        "zh-TW": "已歸政府管理的昔日弗洛里亞納衛斯理堂，於1975年4月4日改作文化中心重新啟用，後來以馬爾他國歌作曲者之名命名為羅伯特·薩穆特廳。同年，衛理會會眾與聖安德烈堂的長老會會眾合併；這間教會今天是蘇格蘭教會（歐洲區會）與英國衛理公會的聯合會眾。另有一個以德國人和斯堪地那維亞人為主的路德會會眾也在此聚會。"
+      },
+      "sources": [
+        9,
+        10,
+        12,
+        7
+      ]
+    }
+  ],
+  "issues": [
+    {
+      "asOf": "2021",
+      "tags": [
+        "statistics"
+      ],
+      "title": {
+        "ko": "2021년 인구조사: 성공회 1%, 개신교 0.8%",
+        "en": "2021 census: Anglicans 1%, Protestants 0.8%",
+        "zh-TW": "2021年人口普查：聖公會1%、新教0.8%"
+      },
+      "text": {
+        "ko": "15세 이상 주민을 대상으로 한 2021년 인구조사에서 로마 가톨릭은 72%, 성공회는 1%(5,706명), 그 밖의 개신교는 0.8%(4,516명)였고, 무슬림은 3.3%, 정교회는 3.1%, 무종교는 4.7%였다. 미국 국무부는 전체 인구를 46만 7,000명(미국 정부 추정, 2023년 중반) 또는 54만 2,000명(몰타 통계청, 2022년)으로 전했다.",
+        "en": "In the 2021 census of residents aged 15 and over, 72% were Roman Catholic, 1% Anglican (5,706 people) and 0.8% other Protestant (4,516), with 3.3% Muslim, 3.1% Orthodox and 4.7% of no religion. The US State Department gives the total population as 467,000 (US estimate, mid-2023) or 542,000 (Malta's statistics office, 2022).",
+        "zh-TW": "在以15歲以上居民為對象的2021年人口普查中，羅馬天主教占72%，聖公會1%（5,706人），其他新教0.8%（4,516人），穆斯林3.3%，東正教3.1%，無宗教4.7%。美國國務院列出的總人口為46.7萬（美國政府估計，2023年年中）或54.2萬（馬爾他統計局，2022年）。"
+      },
+      "sources": [
+        13,
+        12
+      ]
+    },
+    {
+      "asOf": "2023",
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "국교 조항과 종교의 자유",
+        "en": "The state religion and freedom of religion",
+        "zh-TW": "國教條款與宗教自由"
+      },
+      "text": {
+        "ko": "미국 국무부 2023년 보고서에 따르면 헌법은 로마 가톨릭을 국교로 정하고 가톨릭 교회에 '무엇이 옳고 그른지 가르칠 의무와 권리'를 주지만, 양심과 예배의 자유도 보장한다. 국립학교에서 가톨릭 교육은 필수이나 학생은 빠질 수 있고 16세 미만은 부모 동의가 필요하다. 종교 단체는 등록할 의무가 없으며 등록 여부와 관계없이 면세를 받을 수 있고, 예배 장소로 쓰려면 계획청의 허가가 필요하다.",
+        "en": "According to the US State Department's 2023 report, the constitution establishes Roman Catholicism as the state religion and gives the Catholic Church \"the duty and the right to teach which principles are right and which are wrong\", while providing for freedom of conscience and worship. Catholic education is compulsory in state schools, but students may opt out, with parental consent under age 16. Religious groups need not register, registered and unregistered groups can obtain tax exemptions, and property used for worship needs a Planning Authority permit.",
+        "zh-TW": "據美國國務院2023年報告，憲法規定羅馬天主教為國教，並賦予天主教會「教導何者為是、何者為非的義務與權利」，同時保障良心與禮拜自由。公立學校的天主教教育是必修，但學生可以選擇不上，未滿16歲須經家長同意。宗教團體不必登記，無論登記與否都可申請免稅；作為禮拜場所的房產須取得規劃局許可。"
+      },
+      "sources": [
+        13
+      ]
+    },
+    {
+      "asOf": "2026",
+      "tags": [
+        "statistics",
+        "founding"
+      ],
+      "title": {
+        "ko": "오늘의 개신교 교회들",
+        "en": "Protestant churches today",
+        "zh-TW": "今日的新教教會"
+      },
+      "text": {
+        "ko": "성공회는 영국 성공회 유럽 교구에 속해 발레타의 성 바울 성당과 슬리에마의 성 삼위일체 교회, 고조섬 담당 사목을 두고 있다. 복음주의 쪽에는 몰타 복음주의연맹(TEAMalta), 하나님의성회 계열의 코너스톤 오순절 교회, 그지라의 성경침례교회, 개혁침례교 계열 교회들이 있다. 에드윈 카루아나는 2001년 복음주의 교회에 다니는 몰타인을 약 500명으로 추산했다.",
+        "en": "The Anglicans, part of the Church of England's Diocese in Europe, have St Paul's in Valletta, Holy Trinity in Sliema and a chaplaincy for Gozo. Evangelical churches include those of the Evangelical Alliance of Malta (TEAMalta), the Assemblies of God's Cornerstone Pentecostal Church, the Bible Baptist Church in Gżira and Reformed Baptist congregations. In 2001 Edwin Caruana put the number of Maltese attending evangelical churches at some 500.",
+        "zh-TW": "聖公會隸屬英格蘭教會歐洲教區，設有瓦勒他的聖保羅堂、斯利馬的聖三一堂，以及負責戈佐島的牧區。福音派教會則包括馬爾他福音聯盟（TEAMalta）的會員教會、神召會系統的房角石五旬節教會、格日拉的聖經浸信會，以及改革宗浸信會的教會。卡魯阿納在2001年估計，參加福音派教會的馬爾他人約有500人。"
+      },
+      "sources": [
+        12,
+        15,
+        18
+      ]
+    },
+    {
+      "asOf": "2026",
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "매슈 그레크 재판과 무죄 판결",
+        "en": "The Matthew Grech case",
+        "zh-TW": "葛雷赫案"
+      },
+      "text": {
+        "ko": "복음주의 단체 '리버 오브 러브'의 일원인 매슈 그레크는 2022년 인터뷰에서 동성애를 떠난 경험을 말한 일로 2023년 2월 2016년 제정된 전환 치료 금지법에 따라 '전환 치료 광고' 혐의로 기소됐고, 미국 국무부는 그가 기독교 신앙을 근거로 변론했다고 전했다. 2026년 3월 4일 몰타 법원은 그와 인터뷰한 PMnews Malta 기자 두 명에게 모두 무죄를 선고했다. 변론은 영국의 기독교법률센터(Christian Legal Centre)가 도왔고, 영국 단체 크리스천 콘선의 한 연구원은 이 판결이 법 적용에 넓은 영향을 줄 수 있다고 말했다.",
+        "en": "Matthew Grech, a member of the evangelical group River of Love, was charged in February 2023 with advertising conversion practices under Malta's 2016 ban, over a 2022 interview about leaving homosexuality; the US State Department noted that he based his defence on his Christian beliefs. On 4 March 2026 a Maltese court found him and the two PMnews Malta journalists who interviewed him not guilty. The UK-based Christian Legal Centre assisted his defence, and a researcher for Christian Concern said the ruling could have wide implications for how the law is applied.",
+        "zh-TW": "福音派團體「愛之河」（River of Love）成員葛雷赫（Matthew Grech）因2022年一次談及離開同性戀經歷的訪談，於2023年2月依2016年禁止扭轉治療的法律，被控「為扭轉治療做廣告」；美國國務院指出，他以基督教信仰作為辯護依據。2026年3月4日，馬爾他法院判他與採訪他的兩名PMnews Malta記者無罪。英國的基督徒法律中心（Christian Legal Centre）協助其辯護；英國團體「基督徒關懷」（Christian Concern）的一名研究員表示，這項判決可能廣泛影響該法的適用。"
+      },
+      "sources": [
+        13,
+        16,
+        17
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "The Floriana Story: being an account of Methodism in Malta (Eric H. Fawthrop, 1963)",
+      "publisher": "Malta Methodist Church, via University of Malta OAR@UM",
+      "url": "https://www.um.edu.mt/library/oar/bitstream/123456789/94235/1/FAWTHROP_ERIC%20H._The%20Floriana%20story.pdf",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 2,
+      "title": "Rev. W. Jowett u M.A. Vassalli (Karm Sant), Journal of Maltese Studies 23–24 (1993), 53–73",
+      "publisher": "University of Malta",
+      "url": "https://www.um.edu.mt/library/oar/handle/123456789/29535",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 3,
+      "title": "Attempts by Protestants to Publish the New Testament 1927–1937 (Carmelo Sant), Journal of Maltese Studies 19–20 (1990), 1–23",
+      "publisher": "University of Malta",
+      "url": "https://www.um.edu.mt/library/oar/handle/123456789/28613",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 4,
+      "title": "Protestant Bible translation into Maltese: the book of Psalms 1919–1926 (Carmelo Sant), Journal of Maltese Studies 15 (1983), 3–13",
+      "publisher": "University of Malta",
+      "url": "https://www.um.edu.mt/library/oar/handle/123456789/27985",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 5,
+      "title": "Queen Adelaide and the Extension of Anglicanism in Malta (Nicholas Dixon), Studies in Church History 54 (2018), 281–295",
+      "publisher": "Cambridge University Press",
+      "url": "https://www.cambridge.org/core/journals/studies-in-church-history/article/queen-adelaide-and-the-extension-of-anglicanism-in-malta/F14A13D91519F233C318BD059BC862BD",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 6,
+      "title": "St Paul's Pro-Cathedral, Valletta",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/St_Paul%27s_Pro-Cathedral,_Valletta",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 7,
+      "title": "St Andrew's Scots Church, Malta",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/St_Andrew%27s_Scots_Church,_Malta",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 8,
+      "title": "Bible translations into Maltese",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Bible_translations_into_Maltese",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 9,
+      "title": "Robert Samut Hall",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Robert_Samut_Hall",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 10,
+      "title": "Robert Samut Hall",
+      "publisher": "Floriana Local Council",
+      "url": "https://www.florianalocalcouncil.com/?p=615",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 11,
+      "title": "Constitution of Malta",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Constitution_of_Malta",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 12,
+      "title": "Religion in Malta",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Religion_in_Malta",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 13,
+      "title": "2023 Report on International Religious Freedom: Malta",
+      "publisher": "US Department of State, via ecoi.net",
+      "url": "https://www.ecoi.net/en/document/2111918.html",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 14,
+      "title": "Evangelicalism in Malta (Geoff Thomas, 2 October 2017)",
+      "publisher": "Banner of Truth",
+      "url": "https://banneroftruth.org/uk/?p=29470",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 15,
+      "title": "Missionary spotlight: Malta (Edwin Caruana, 1 April 2001)",
+      "publisher": "Evangelical Times",
+      "url": "https://evangelical-times.org/missionary-spotlight-malta",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 16,
+      "title": "Victory for ex-gay Christian who was prosecuted in Malta over 'conversion therapy' comments (4 March 2026)",
+      "publisher": "Christian Today",
+      "url": "https://christiantoday.com/news/victory-for-ex-gay-christian-who-was-prosecuted-in-malta-over-conversion-therapy-comments",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 17,
+      "title": "Malta conversion therapist acquittal has wider legal implications, experts say (7 April 2026)",
+      "publisher": "Evangelical Times",
+      "url": "https://www.evangelical-times.org/malta-conversion-therapist-acquittal-has-wider-legal-implications-experts-say/",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 18,
+      "title": "Maltese Evangelical Christianity: an ethnography (Michael Buttigieg, B.A. dissertation, 2017)",
+      "publisher": "University of Malta",
+      "url": "https://www.um.edu.mt/library/oar/handle/123456789/31571",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

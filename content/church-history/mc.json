@@ -1,0 +1,427 @@
+{
+  "country": "mc",
+  "status": "published",
+  "updated": "2026-12-09",
+  "firstYear": 1925,
+  "title": {
+    "ko": "모나코 개신교 역사",
+    "en": "History of Protestantism in Monaco",
+    "zh-TW": "摩納哥基督新教歷史"
+  },
+  "summary": {
+    "ko": "가톨릭이 국교인 모나코에서 1888년 국경 너머 보솔레이의 영국인 교회, 1925년 축성된 성공회 성 바울 교회, 1957~1959년 세워진 모나코 개혁교회 예배당, 그리고 인구의 약 2%로 추산되는 오늘의 개신교인까지 그 흐름을 정리했습니다.",
+    "en": "Protestants in Catholic Monaco: the English church of 1888 just over the border in Beausoleil, St Paul's Anglican Church consecrated in 1925, the Reformed Church of Monaco's temple built in 1957–1959, and today's Protestants, estimated at about 2% of residents.",
+    "zh-TW": "在以天主教為國教的摩納哥，從1888年邊境另一側博索萊伊的英國人教堂、1925年祝聖的聖公會聖保羅堂、1957至1959年興建的摩納哥歸正教會禮拜堂，到今日約占人口2%的新教徒，整理其發展脈絡。"
+  },
+  "overview": {
+    "ko": [
+      "모나코는 헌법(1962년) 제9조에 따라 로마 가톨릭이 국교이고, 제23조가 종교와 공적 예배의 자유를 보장한다. 개신교는 19세기 말 몬테카를로에 모여든 영국인 거주자와 휴양객에서 시작됐다. 1888년 모나코 주재 영국 부영사였던 은행가 에드워드 스미스가 국경 바로 너머 프랑스 보솔레이에 영어권 교회인 성 키프리아누스 교회를 세웠다. 이 교회가 헐린 뒤 대공이 몬테카를로에 부지를 내주었고, 1923년 머릿돌을 놓은 성공회 성 바울 교회가 1925년 2월 19일 축성됐다. 모나코 영토 안에 세워진 첫 개신교 교회다.",
+      "프랑스어권 개신교인은 1950년대에 모나코 개혁교회를 세웠다. 1957년 12월 라 콩다민에서 예배당의 머릿돌을 놓았고, 1958년 5월 정부가 '모나코 개혁교회 협회'를 인가했으며, 스위스 기업가 아담 오저의 주도로 1959년 예배당이 완공됐다. 성 바울 교회도 1958년 협회로 인가를 받았다. 오늘날 모나코 인구는 38,423명(2024년)이며, 개신교 지도자들은 개신교인을 인구의 약 2%, 200~220가구로 추산한다. 개혁교회 예배당은 러시아 정교회 본당과 영어권 회중에게도 예배 공간을 내주고 있다."
+    ],
+    "en": [
+      "Under Article 9 of Monaco's 1962 constitution the Roman Catholic faith is the state religion, while Article 23 guarantees freedom of religion and of public worship. Protestantism arrived with the British residents and visitors drawn to Monte Carlo in the late nineteenth century. In 1888 the banker Edward Smith, British vice-consul in Monaco, paid for St Cyprian's, an English-speaking church just over the border in Beausoleil, France. After it was pulled down, the Prince gave a site in Monte Carlo; St Paul's Anglican Church, whose foundation stone was laid in 1923, was consecrated on 19 February 1925 as the first Protestant church on Monegasque soil.",
+      "French-speaking Protestants founded the Reformed Church of Monaco in the 1950s. The foundation stone of its temple in La Condamine was laid in December 1957, the government authorised the Association of the Reformed Church of Monaco in May 1958, and the building, initiated by the Swiss industrialist Adam Oser, was finished in 1959; St Paul's had been registered as an association in 1958. Monaco had 38,423 residents in 2024, and Protestant leaders put Protestants at about 2% of the population, or 200–220 families. The Reformed temple also hosts a Russian Orthodox parish and an English-speaking congregation."
+    ],
+    "zh-TW": [
+      "依照摩納哥1962年憲法第9條，羅馬天主教為國教，第23條則保障宗教與公開禮拜的自由。基督新教隨著19世紀末來到蒙地卡羅的英國居民與度假客而出現。1888年，曾任英國駐摩納哥副領事的銀行家愛德華・史密斯（Edward Smith）出資，在邊境另一側的法國博索萊伊建立英語教堂聖居普良堂。該堂拆除後，親王在蒙地卡羅提供土地；1923年奠基的聖公會聖保羅堂於1925年2月19日祝聖，成為摩納哥境內第一座新教教堂。",
+      "說法語的新教徒在1950年代成立摩納哥歸正教會。1957年12月，教會在拉孔達明為禮拜堂奠基；1958年5月政府核准「摩納哥歸正教會協會」；由瑞士實業家亞當・奧澤（Adam Oser）發起興建的禮拜堂於1959年落成。聖保羅堂則已於1958年登記為協會。摩納哥2024年人口為38,423人，新教領袖估計新教徒約占人口2%，即200至220個家庭。歸正教會禮拜堂也供一個俄羅斯東正教堂區和一個英語會眾使用。"
+    ]
+  },
+  "events": [
+    {
+      "year": "1888",
+      "from": 1888,
+      "tags": [
+        "founding",
+        "mission"
+      ],
+      "title": {
+        "ko": "보솔레이에 영국인 교회 성 키프리아누스 교회 개설",
+        "en": "St Cyprian's, an English church, opens in Beausoleil",
+        "zh-TW": "英國人教堂聖居普良堂在博索萊伊啟用"
+      },
+      "text": {
+        "ko": "1888년 모나코 주재 영국 부영사였던 은행가 에드워드 스미스의 후원으로 몬테카를로와 맞닿은 프랑스 보솔레이의 빌렌 대로에 영어권 교회인 성 키프리아누스 교회가 문을 열었다. 몬테카를로 일대의 영국인 성공회 신자들이 이 교회에 다녔고, 1898년부터는 아메티스 가문이 교회 관리인을 맡았다. 성 바울 교회 기록 보관소에 남은 가장 오래된 사진(1893년)은 이 교회를 관리하던 몬테카를로의 공방 사람들을 찍은 것이다.",
+        "en": "In 1888 St Cyprian's, an English-speaking church funded by the banker Edward Smith, British vice-consul in Monaco, opened on the avenue de Villaine in Beausoleil, the French town bordering Monte Carlo. Anglicans living around Monte Carlo worshipped there, and from 1898 the Ametis family served as its sacristans. The oldest photograph in St Paul's archive (1893) shows the Monte Carlo workshop that looked after the church.",
+        "zh-TW": "1888年，由曾任英國駐摩納哥副領事的銀行家愛德華・史密斯出資，英語教堂聖居普良堂在與蒙地卡羅相鄰的法國博索萊伊維蘭大道啟用，蒙地卡羅一帶的英國聖公會信徒在此聚會；1898年起由阿梅蒂斯（Ametis）家族擔任司事。聖保羅堂檔案中最早的照片（1893年）拍的正是負責維護這座教堂的蒙地卡羅工坊人員。"
+      },
+      "sources": [
+        1,
+        2
+      ]
+    },
+    {
+      "year": "1911",
+      "from": 1911,
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "1911년 헌법, 모든 주민에게 종교의 자유 보장",
+        "en": "The 1911 constitution grants religious freedom to all residents",
+        "zh-TW": "1911年憲法保障全體居民的宗教自由"
+      },
+      "text": {
+        "ko": "알베르 1세 시대인 1911년 모나코 헌법에 모든 주민의 종교의 자유가 명시됐다. 가톨릭이 국교인 나라에서 외국인 개신교인도 법적으로 자유롭게 예배할 수 있는 근거가 마련된 것이다.",
+        "en": "In 1911, under Prince Albert I, religious freedom for all residents was written into Monaco's constitution. It gave foreign Protestants a legal basis to worship freely in a state whose religion is Catholicism.",
+        "zh-TW": "1911年阿爾貝一世在位時，摩納哥憲法明訂全體居民享有宗教自由，使外籍新教徒在以天主教為國教的國家中也有自由禮拜的法律依據。"
+      },
+      "sources": [
+        15
+      ]
+    },
+    {
+      "year": "1923",
+      "from": 1923,
+      "tags": [
+        "founding"
+      ],
+      "title": {
+        "ko": "대공의 부지 기증과 성 바울 교회 머릿돌",
+        "en": "The Prince gives a site and St Paul's foundation stone is laid",
+        "zh-TW": "親王捐地，聖保羅堂奠基"
+      },
+      "text": {
+        "ko": "성 키프리아누스 교회는 1914년(교회 측 자료는 제1차 세계대전 뒤로 적는다) 헐렸고, 1917~1920년에는 메트로폴 호텔과 그랑 호텔에서 예배를 드렸다. 1923년 대공이 '12개월 동안 예배가 없으면 부지를 돌려받는다'는 조건으로 몬테카를로에 교회 부지를 내주었고, 프랭크 프랫바로의 유산 1,500파운드로 건축 모금이 시작됐다. 1923년 2월 27일 빅토리아 여왕의 아들 코노트 공작이 머릿돌을 놓았고, 공사는 같은 해 10월 시작됐다.",
+        "en": "St Cyprian's was pulled down in 1914 (the church's own pages say after the First World War), and from 1917 to 1920 services were held at the Metropole Hotel and the Grand Hotel. In 1923 the Prince donated a site in Monte Carlo on condition that it would revert to the Principality if no service were held for 12 months, and a £1,500 legacy from Frank Pratt-Barlow launched the building appeal. The Duke of Connaught, a son of Queen Victoria, laid the foundation stone on 27 February 1923, and building began that October.",
+        "zh-TW": "聖居普良堂於1914年拆除（教會自己的資料記為第一次世界大戰後），1917至1920年間禮拜改在大都會飯店（Metropole Hotel）與大飯店（Grand Hotel）舉行。1923年親王在蒙地卡羅捐出教堂用地，條件是若連續12個月沒有禮拜，土地即歸還公國；法蘭克・普拉特-巴洛（Frank Pratt-Barlow）留下的1,500英鎊遺贈則開啟了建堂募款。1923年2月27日，維多利亞女王之子康諾特公爵為教堂奠基，同年10月動工。"
+      },
+      "sources": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "year": "1925",
+      "from": 1925,
+      "tags": [
+        "founding"
+      ],
+      "title": {
+        "ko": "성공회 성 바울 교회 축성",
+        "en": "St Paul's Anglican Church is consecrated",
+        "zh-TW": "聖公會聖保羅堂祝聖"
+      },
+      "text": {
+        "ko": "1925년 2월 19일 몬테카를로의 성 바울 교회가 축성됐다. 교회 측은 루이 2세 대공이 제1차 세계대전에서 영국이 치른 희생을 기려 이 교회를 영국 국교회에 기증했다고 적고 있으며, 축성 뒤 교회 앞 플뢰르 대로는 그랑드브르타뉴(영국) 대로로 이름이 바뀌었다. 성 키프리아누스 교회의 종과 제단, 기념물은 1924년 이곳으로 옮겨졌고, 같은 해 12월 5일 첫 결혼식이 열렸다.",
+        "en": "St Paul's, Monte Carlo, was consecrated on 19 February 1925. The church says Prince Louis II gave it to the Church of England in recognition of Britain's sacrifice in the First World War, and after the consecration the avenue des Fleurs was renamed avenue de Grande-Bretagne. The bell, altar and memorials of St Cyprian's had been moved there in 1924, and the first wedding took place on 5 December 1925.",
+        "zh-TW": "1925年2月19日，蒙地卡羅的聖保羅堂祝聖。教會方面記載，路易二世親王為紀念英國在第一次世界大戰中的犧牲，將教堂贈予英格蘭教會；祝聖後，教堂所在的花之大道（avenue des Fleurs）改名為大不列顛大道。聖居普良堂的鐘、祭壇與紀念物已於1924年遷入，同年12月5日舉行了第一場婚禮。"
+      },
+      "sources": [
+        4,
+        1,
+        2,
+        5,
+        6
+      ],
+      "image": {
+        "file": "File:Monaco Église Saint Paul.jpg",
+        "alt": {
+          "ko": "몬테카를로 그랑드브르타뉴 대로의 성공회 성 바울 교회 (2019년)",
+          "en": "St Paul's Anglican Church on the avenue de Grande-Bretagne, Monte Carlo (2019)",
+          "zh-TW": "蒙地卡羅大不列顛大道上的聖公會聖保羅堂（2019年）"
+        },
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Monaco_%C3%89glise_Saint_Paul.jpg/960px-Monaco_%C3%89glise_Saint_Paul.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Monaco_%C3%89glise_Saint_Paul.jpg",
+        "width": 640,
+        "height": 486,
+        "author": "Aimelaime",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    },
+    {
+      "year": "1957",
+      "from": 1957,
+      "tags": [
+        "founding"
+      ],
+      "title": {
+        "ko": "모나코 개혁교회 예배당 머릿돌",
+        "en": "Foundation stone of the Reformed Church's temple",
+        "zh-TW": "摩納哥歸正教會禮拜堂奠基"
+      },
+      "text": {
+        "ko": "1957년 12월 1일 모나코 개혁교회 예배당(탕플)의 머릿돌이 놓였다. 정부 관보에 따르면 로베르 부아송 모나코 시장과 시의회 의원들이 참석했고, 교구 목사 O. 프뤼네와 1929~1961년 프랑스 개신교 연맹 의장이던 마르크 뵈그네르 목사가 연설했으며, 니스 개혁교회 성가대가 노래했다.",
+        "en": "The foundation stone of the Reformed Church of Monaco's temple was laid on 1 December 1957. According to the official gazette, the Mayor of Monaco, Robert Boisson, and members of the town council attended; the parish pastor O. Prunet and Pastor Marc Boegner, president of the Protestant Federation of France from 1929 to 1961, spoke, and the choir of the Reformed Church of Nice sang.",
+        "zh-TW": "1957年12月1日，摩納哥歸正教會禮拜堂舉行奠基禮。據政府公報記載，摩納哥市長羅貝爾・布瓦松（Robert Boisson）與市議會議員出席；堂區牧師普呂內（O. Prunet）以及1929至1961年擔任法國基督新教聯盟主席的馬克・博格內（Marc Boegner）牧師致詞，尼斯歸正教會詩班獻唱。"
+      },
+      "sources": [
+        7,
+        8
+      ]
+    },
+    {
+      "year": "1958",
+      "from": 1958,
+      "tags": [
+        "politics",
+        "founding"
+      ],
+      "title": {
+        "ko": "개혁교회와 성공회, 협회로 법적 인가",
+        "en": "The Reformed and Anglican churches are authorised as associations",
+        "zh-TW": "歸正教會與聖公會獲准成立協會"
+      },
+      "text": {
+        "ko": "1949년 결사법에 따라 모나코 정부는 1958년 성 바울 성공회 교회 협회를 인가했고(장관령 58-119호, 3월 31일 관보 게재), 5월 13일에는 피에르 모랭 등 신자 세 명의 신청을 받아 '모나코 개혁교회 협회'를 인가하고 정관을 승인했다(장관령 58-163호). 개혁교회 협회가 정관을 바꾸려면 정부의 승인을 받아야 한다.",
+        "en": "Under the 1949 law on associations, the government authorised the Association of St Paul's Anglican Church in 1958 (Ministerial Order 58-119, published on 31 March), and on 13 May, on the request of three members including Pierre Maurin, it authorised the Association of the Reformed Church of Monaco and approved its statutes (Ministerial Order 58-163). Any change to the Reformed association's statutes needs government approval.",
+        "zh-TW": "依據1949年的結社法，摩納哥政府於1958年核准聖保羅聖公會協會（部長令58-119號，3月31日刊登公報），並於5月13日應皮耶・莫蘭（Pierre Maurin）等三名信徒的申請，核准「摩納哥歸正教會協會」並批准其章程（部長令58-163號）。歸正教會協會的章程如有修改，須經政府批准。"
+      },
+      "sources": [
+        9,
+        10
+      ]
+    },
+    {
+      "year": "1959",
+      "from": 1959,
+      "tags": [
+        "founding"
+      ],
+      "title": {
+        "ko": "라 콩다민의 개혁교회 예배당 완공",
+        "en": "The Reformed temple in La Condamine is completed",
+        "zh-TW": "拉孔達明的歸正教會禮拜堂落成"
+      },
+      "text": {
+        "ko": "스위스 기업가 아담 오저의 주도로 지은 모나코 개혁교회 예배당이 1959년 라 콩다민 지구 루이 노타리 거리 7번지에 완공됐다. 장식을 줄인 단순한 건물로, 탐부리니 오르간과 기하학 무늬의 스테인드글라스가 있다.",
+        "en": "The Reformed Church of Monaco's temple, built on the initiative of the Swiss industrialist Adam Oser, was completed in 1959 at 7 rue Louis Notari in the La Condamine district. It is a plain, minimalist building with a Tamburini organ and stained glass in geometric patterns.",
+        "zh-TW": "由瑞士實業家亞當・奧澤發起興建的摩納哥歸正教會禮拜堂於1959年在拉孔達明區路易・諾塔里街7號落成。建築樸素簡約，設有坦布里尼（Tamburini）管風琴和幾何圖案彩繪玻璃。"
+      },
+      "sources": [
+        11,
+        12
+      ],
+      "image": {
+        "file": "File:Monaco Temple protestant.jpg",
+        "alt": {
+          "ko": "라 콩다민의 모나코 개혁교회 예배당 (2019년)",
+          "en": "The Reformed Church of Monaco's temple in La Condamine (2019)",
+          "zh-TW": "拉孔達明的摩納哥歸正教會禮拜堂（2019年）"
+        },
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Monaco_Temple_protestant.jpg/960px-Monaco_Temple_protestant.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Monaco_Temple_protestant.jpg",
+        "width": 640,
+        "height": 853,
+        "author": "Aimelaime",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    },
+    {
+      "year": "1962",
+      "from": 1962,
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "새 헌법: 가톨릭 국교와 예배의 자유",
+        "en": "New constitution: Catholic state religion and freedom of worship",
+        "zh-TW": "新憲法：天主教國教與禮拜自由"
+      },
+      "text": {
+        "ko": "1962년 헌법(2002년 개정) 제9조는 '가톨릭, 사도적, 로마 종교'를 국교로 정했다. 제23조는 종교와 공적 예배의 자유, 모든 문제에 관한 의견 표현의 자유를 보장하고, 누구도 어떤 종교의 의식에 참여하거나 그 안식일을 지키도록 강요받지 않는다고 규정한다.",
+        "en": "Article 9 of the 1962 constitution (revised in 2002) makes \"the Catholic, Apostolic and Roman religion\" the religion of the State. Article 23 guarantees freedom of religion and of public worship and freedom of opinion, and states that no one may be compelled to take part in the rites of any religion or to observe its days of rest.",
+        "zh-TW": "1962年憲法（2002年修訂）第9條規定「天主教、使徒的、羅馬的宗教」為國教；第23條保障宗教與公開禮拜自由及意見表達自由，並規定任何人不得被強迫參加任何宗教的儀式或遵守其安息日。"
+      },
+      "sources": [
+        13
+      ]
+    }
+  ],
+  "issues": [
+    {
+      "asOf": "2024",
+      "tags": [
+        "statistics"
+      ],
+      "title": {
+        "ko": "인구 3만 8천여 명 중 개신교인 약 2%",
+        "en": "About 2% Protestant among some 38,000 residents",
+        "zh-TW": "約3.8萬居民中新教徒約占2%"
+      },
+      "text": {
+        "ko": "모나코 통계청(IMSEE)의 2024년 인구조사에 따르면 거주 인구는 38,423명이고, 이 가운데 모나코 국적자는 24.1%, 영국인은 7.6%다. 종교별 공식 통계는 없다. 휴머니스트 인터내셔널이 미국 국무부 보고서를 인용해 정리한 자료(2021년)에 따르면 개신교 지도자들은 개신교인을 인구의 약 2%, 200~220가구로 추산하며, 프랑스 정부는 가톨릭 신자를 93%로 추산한다.",
+        "en": "Monaco's statistics institute (IMSEE) counted 38,423 residents in its 2024 census; 24.1% were Monegasque and 7.6% British. There are no official figures by religion. According to Humanists International (2021), drawing on US State Department reports, Protestant officials put Protestants at about 2% of the population, or 200–220 families, while the French government estimates that 93% are Catholic.",
+        "zh-TW": "摩納哥統計與經濟研究所（IMSEE）2024年人口普查顯示，居民共38,423人，其中摩納哥籍占24.1%，英國籍占7.6%。官方沒有按宗教分類的統計。根據國際人文主義者組織（2021年）引用美國國務院報告整理的資料，新教領袖估計新教徒約占人口2%，即200至220個家庭；法國政府則估計天主教徒占93%。"
+      },
+      "sources": [
+        17,
+        16
+      ]
+    },
+    {
+      "asOf": "2025",
+      "tags": [
+        "split_union"
+      ],
+      "title": {
+        "ko": "한 예배당을 나눠 쓰는 여러 회중",
+        "en": "Several congregations sharing one temple",
+        "zh-TW": "多個會眾共用一座禮拜堂"
+      },
+      "text": {
+        "ko": "라 콩다민의 개혁교회 예배당에서는 러시아 정교회 '거룩한 황실 순교자' 본당(케르소네스 교구)도 예배를 드린다. 영어권 독립 회중인 모나코 크리스천 펠로십은 매주 일요일 오후 5시에 모인다.",
+        "en": "Besides the Reformed congregation, the temple in La Condamine hosts the Russian Orthodox parish of the Holy Royal Martyrs (Diocese of Chersonese). The Monaco Christian Fellowship, an English-speaking international church, meets every Sunday at 5 pm.",
+        "zh-TW": "拉孔達明的歸正教會禮拜堂除歸正教會會眾外，也供俄羅斯東正教「神聖皇室殉道者」堂區（赫爾松教區）舉行禮拜。英語國際教會「摩納哥基督徒團契」則每週日下午5點聚會。"
+      },
+      "sources": [
+        11,
+        12,
+        18
+      ]
+    },
+    {
+      "asOf": "2025",
+      "tags": [
+        "founding"
+      ],
+      "title": {
+        "ko": "성 바울 교회 100주년",
+        "en": "St Paul's centenary",
+        "zh-TW": "聖保羅堂百年"
+      },
+      "text": {
+        "ko": "성 바울 교회는 2023년 10월 29일 리처드 차트리스 전 런던 주교가 설교한 머릿돌 100주년 예배를 시작으로 100주년 행사를 열었다. 축성 100주년인 2025년 2월 19일 저녁기도회에는 약 90명이 참석했고, 2025년 10월에는 성공회 유럽 교구의 앤드루 주교가 방문해 행사를 함께했다. 2024년에는 알베르 2세 대공이 참석한 가운데 영국 재향군인회 지부의 옛 깃발이 이 교회에 봉안됐다.",
+        "en": "St Paul's opened its centenary with a service on 29 October 2023 marking 100 years since the foundation stone, at which the former Bishop of London Richard Chartres preached. About 90 people attended Evensong on 19 February 2025, the centenary of the consecration, and in October 2025 Bishop Andrew of the Diocese in Europe joined the celebrations. In 2024, in the presence of Prince Albert II, the old standard of the local Royal British Legion branch was laid up in the church.",
+        "zh-TW": "聖保羅堂於2023年10月29日舉行奠基百年禮拜，由前倫敦主教查爾特斯（Richard Chartres）證道，揭開百年紀念活動。2025年2月19日祝聖百年的晚禱約有90人參加；2025年10月，聖公會歐洲教區的安德魯主教到訪一同慶祝。2024年，在阿爾貝二世親王出席下，英國皇家退伍軍人協會當地分會的舊會旗被安放於該堂。"
+      },
+      "sources": [
+        3,
+        4,
+        14,
+        5
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "Dani Carew contributes a history of Monaco's Anglican Church",
+      "publisher": "NEWS.MC (Ian Brodie, 2022-05-13)",
+      "url": "https://news.mc/?p=19524",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 2,
+      "title": "Centenary",
+      "publisher": "St Paul's Anglican Church, Monaco",
+      "url": "https://stpaulsmonaco.com/centenary/",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 3,
+      "title": "Senior UK cleric helps St. Paul's Monte-Carlo celebrate centenary",
+      "publisher": "NEWS.MC (Ian Brodie, 2023-10-29)",
+      "url": "https://news.mc/?p=31295",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 4,
+      "title": "Centenary Evensong",
+      "publisher": "St Paul's Anglican Church, Monaco",
+      "url": "https://stpaulsmonaco.com/?p=10650",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 5,
+      "title": "St Paul's Centenary Pilgrimage to Ypres",
+      "publisher": "St Paul's Anglican Church, Monaco",
+      "url": "https://stpaulsmonaco.com/?p=11802",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 6,
+      "title": "Well I Never Knew That! #1",
+      "publisher": "St Paul's Anglican Church, Monaco",
+      "url": "https://stpaulsmonaco.com/?p=8333",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 7,
+      "title": "Journal de Monaco n° 5227 (9 décembre 1957), Informations diverses : Église Réformée de Monaco",
+      "publisher": "Journal de Monaco (Gouvernement Princier)",
+      "url": "https://journaldemonaco.gouv.mc/content/download/56799/1319602/file/JO_1957_J_5227.pdf",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 8,
+      "title": "Marc Boegner (1881-1970)",
+      "publisher": "Musée protestant",
+      "url": "https://museeprotestant.org/en/notice/marc-boegner-1881-1970/",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 9,
+      "title": "Arrêté Ministériel n° 58-119 portant autorisation et approbation des statuts de l'Association de l'Église Anglicane de St-Paul à Monte-Carlo",
+      "publisher": "Journal de Monaco n° 5243 (31 mars 1958)",
+      "url": "https://journaldemonaco.gouv.mc/Journaux/1958/Journal-5243/Arrete-Ministeriel-n-58-119-portant-autorisation-et-approbation-des-statuts-de-l-Association-de-l-Eglise-Anglicane-de-St-Paul-a-Monte-Carlo",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 10,
+      "title": "Journal de Monaco n° 5250 (19 mai 1958) : Arrêté Ministériel n° 58-163 du 13 mai 1958 (Association de l'Église Réformée de Monaco)",
+      "publisher": "Journal de Monaco (Gouvernement Princier)",
+      "url": "https://journaldemonaco.gouv.mc/content/download/57168/1328389/file/JO_1958_J_5250.pdf",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 11,
+      "title": "Religious buildings in Monaco",
+      "publisher": "Visit Monaco (Monaco Government Tourist Office)",
+      "url": "https://www.visitmonaco.com/en/explore/activities/architectural-and-artistic-heritage/religious-buildings",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 12,
+      "title": "The Reformed Church of Monaco",
+      "publisher": "Principocket",
+      "url": "https://www.principocket.com/en/places/106-Eglise-Reformee-de-Monaco",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 13,
+      "title": "Monaco 1962 (rev. 2002)",
+      "publisher": "Constitute Project",
+      "url": "https://www.constituteproject.org/constitution/Monaco_2002.html",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 14,
+      "title": "Bishop Andrew helps Monaco Chaplaincy celebrate centenary",
+      "publisher": "Diocese in Europe (Church of England), 2025-10-23",
+      "url": "https://www.europe.anglican.org/news/latest-news/bishop-andrew-helps-monaco-chaplaincy-celebrate-centenary",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 15,
+      "title": "Monaco (Worldmark Encyclopedia of Religious Practices)",
+      "publisher": "Encyclopedia.com",
+      "url": "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/monaco",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 16,
+      "title": "Monaco (Freedom of Thought Report)",
+      "publisher": "Humanists International (updated 2021-11-15)",
+      "url": "https://fot.humanists.international/Monaco/",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 17,
+      "title": "Monaco en chiffres : Le recensement 2024 dévoile un microcosme international",
+      "publisher": "Monaco Tribune (2025-03-28)",
+      "url": "https://www.monaco-tribune.com/2025/03/monaco-une-mosaique-de-145-nationalites-dans-un-ecrin-de-2-km%c2%b2/",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 18,
+      "title": "Monaco Christian Fellowship (podcast)",
+      "publisher": "Monaco Christian Fellowship",
+      "url": "https://mcf.buzzsprout.com/2542165/episodes/18120833-special-guest-jim-beerly-former-pastor-of-mcf",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

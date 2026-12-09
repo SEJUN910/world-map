@@ -1,0 +1,357 @@
+{
+  "country": "me",
+  "status": "published",
+  "updated": "2026-12-09",
+  "firstYear": 1921,
+  "title": {
+    "ko": "몬테네그로 개신교 역사",
+    "en": "Protestant history of Montenegro",
+    "zh-TW": "蒙特內哥羅基督新教歷史"
+  },
+  "summary": {
+    "ko": "1921년 재림교회의 첫 모임과 사회주의 시기의 감시, 1990년대 포드고리차와 니크시치의 첫 복음주의 교회, 2019년 종교법과 2020년 개정, 2023년 인구조사의 개신교인 568명까지 몬테네그로의 작은 개신교 공동체의 흐름을 정리했습니다.",
+    "en": "Montenegro's small Protestant story: Adventist groups from 1921, surveillance under socialism, the first evangelical churches in Podgorica and Nikšić in the 1990s, the 2019 religion law and its 2020 amendment, and 568 Protestants in the 2023 census.",
+    "zh-TW": "從1921年復臨教會的最初聚會、社會主義時期的監視、1990年代波德戈里察與尼克希奇的第一批福音派教會，到2019年宗教法與2020年修正案，以及2023年人口普查中的568名基督新教徒，整理蒙特內哥羅小型基督新教群體的發展。"
+  },
+  "overview": {
+    "ko": [
+      "몬테네그로는 정교회가 다수이고 이슬람과 가톨릭이 그 뒤를 잇는 나라로, 개신교는 역사적으로 거의 뿌리를 내리지 못했다. 제2차 세계대전 이전에는 정교회, 로마 가톨릭, 이슬람의 세 공동체만 전통 종교로 인정됐다. 개신교 계열에서 가장 먼저 자리 잡은 것은 재림교회(안식일예수재림교회)로, 1921년 목사 밀란 샤르찬스키가 보카코토르스카와 포드고리차 등에 모임을 세웠고 1930년대에 첫 개종자가 나왔다. 사회주의 유고슬라비아 시기에 재림교인들은 외국 정보기관과 관련이 있다는 의심을 받으며 당국의 감시를 받았다.",
+      "복음주의 교회는 유고슬라비아가 해체되던 1990년대에야 생겼다. 1990년대 초 세르비아에서 온 오순절교회와 형제단 선교사들이 수도 포드고리차에서 모임을 시작했고, 1996년에는 미국 출신 선교사 가족이 제2의 도시 니크시치에서 개혁교회 개척을 시작했다. 2000년대 후반에는 세 개신교회가 함께 연 전국 모임에 약 130명이 모였다.",
+      "2006년 독립한 몬테네그로는 2019년 12월 1977년 사회주의 시기 법을 대신하는 종교자유법을 제정했다. 1918년 이전 종교 재산 조항을 두고 세르비아 정교회가 대규모로 반발하자 의회는 2020년 12월 이 조항을 삭제했다. 복음주의 교회들은 새 법 덕분에 법적 지위를 얻었다고 평가했다. 2023년 인구조사에서 개신교인은 568명(0.09%)이었고, 복음주의자는 200~300명으로 추산된다."
+    ],
+    "en": [
+      "Montenegro is mostly Orthodox, with Muslim and Catholic minorities, and Protestantism has historically struggled to take root there. Before the Second World War only three communities, the Orthodox, the Roman Catholic and the Islamic, were recognised as traditional. The first Protestant-related group to settle was the Seventh-day Adventist Church: in 1921 the pastor Milan Šarčanski started groups in the Bay of Kotor and in Podgorica, and the first converts came in the 1930s. In socialist Yugoslavia, Adventists were suspected of links to a foreign service and closely watched by the authorities.",
+      "Evangelical churches appeared only in the 1990s, as Yugoslavia broke up. In the early 1990s Pentecostal and Brethren missionaries from Serbia started groups in the capital, Podgorica, and in 1996 an American-born missionary family began a Reformed church plant in Nikšić, the second-largest city. By the late 2000s a national meeting organised by the three Protestant churches drew about 130 people.",
+      "Independent since 2006, Montenegro passed a Law on Freedom of Religion in December 2019 to replace a socialist-era law of 1977. After mass protests led by the Serbian Orthodox Church over a clause on pre-1918 religious property, parliament removed that clause in December 2020. Evangelical churches said the law gave them a legal footing. The 2023 census counted 568 Protestants (0.09%), and evangelicals are estimated at 200 to 300."
+    ],
+    "zh-TW": [
+      "蒙特內哥羅以東正教徒為多數，其次是穆斯林與天主教徒，基督新教在歷史上一直難以紮根。第二次世界大戰前，只有東正教、羅馬天主教與伊斯蘭教三個群體被承認為傳統宗教。最早立足的基督新教相關群體是基督復臨安息日會：1921年牧師米蘭·沙爾昌斯基在科托爾灣與波德戈里察等地成立聚會，1930年代出現第一批歸信者。在社會主義南斯拉夫時期，復臨信徒被懷疑與外國情報機構有關，受到當局密切監視。",
+      "福音派教會直到1990年代南斯拉夫解體時才出現。1990年代初，來自塞爾維亞的五旬節派與弟兄會宣教士在首都波德戈里察開始聚會；1996年，一個美國出生的宣教士家庭在第二大城尼克希奇開始植堂，成立改革宗教會。到2000年代後期，三間基督新教教會合辦的全國聚會約有130人參加。",
+      "2006年獨立的蒙特內哥羅於2019年12月通過宗教自由法，取代1977年社會主義時期的法律。由於塞爾維亞東正教會針對1918年以前宗教財產的條款發起大規模抗議，議會在2020年12月刪除了該條款。福音派教會認為新法讓他們取得了法律地位。2023年人口普查中，基督新教徒為568人（0.09%），福音派信徒估計為200至300人。"
+    ]
+  },
+  "events": [
+    {
+      "year": "1921",
+      "from": 1921,
+      "tags": [
+        "mission"
+      ],
+      "title": {
+        "ko": "재림교회의 첫 모임",
+        "en": "The first Adventist groups",
+        "zh-TW": "復臨教會最初的聚會"
+      },
+      "text": {
+        "ko": "재림교회는 1909년부터 옛 유고슬라비아 지역에 선교사를 보냈고, 한 신자의 증언으로는 오늘날 몬테네그로 땅에서의 선교가 1916년에 시작됐다. 추방됐다가 1921년 돌아온 목사 밀란 샤르찬스키는 약 석 달 머무는 동안 보카코토르스카, 젤레니카, 헤르체그노비, 포드고리차에 모임을 세워 몬테네그로 재림교회의 창시자로 여겨진다. 첫 개종자는 1930년대에 나왔고, 당시 몬테네그로는 정교회, 가톨릭, 이슬람만 전통 종교로 인정했다.",
+        "en": "Adventist missionaries had come to the lands of the later Yugoslavia from 1909, and by one believer's account mission work on present-day Montenegrin soil began in 1916. Pastor Milan Šarčanski, who had been expelled, returned in 1921 and in a stay of about three months set up groups in the Bay of Kotor, Zelenika, Herceg Novi and Podgorica; he is regarded as the founder of Adventism in Montenegro. The first converts came in the 1930s, when Montenegro recognised only the Orthodox, Catholic and Islamic communities as traditional.",
+        "zh-TW": "復臨教會自1909年起派宣教士到後來的南斯拉夫地區；據一位信徒的說法，在今日蒙特內哥羅境內的宣教始於1916年。曾遭驅逐的牧師米蘭·沙爾昌斯基於1921年返回，在約三個月的停留期間於科托爾灣、澤萊尼卡、新海爾采格與波德戈里察成立聚會，被視為蒙特內哥羅復臨運動的創始人。第一批歸信者出現在1930年代，當時蒙特內哥羅只承認東正教、天主教與伊斯蘭教為傳統宗教。"
+      },
+      "sources": [
+        4
+      ]
+    },
+    {
+      "year": "1977",
+      "from": 1977,
+      "tags": [
+        "politics",
+        "persecution"
+      ],
+      "title": {
+        "ko": "사회주의 시기의 감시와 1977년 종교공동체법",
+        "en": "Surveillance under socialism and the 1977 law on religious communities",
+        "zh-TW": "社會主義時期的監視與1977年宗教團體法"
+      },
+      "text": {
+        "ko": "사회주의 유고슬라비아에서 재림교인들은 외국 정보기관과 관련이 있다는 의심을 받으며 당국의 면밀한 감시를 받았다. 1977년 몬테네그로 사회주의공화국이 제정한 종교공동체의 법적 지위에 관한 법은 2020년까지 효력을 유지했고, 이후 생긴 작은 개신교 공동체들도 이 법에 따라 등록했다.",
+        "en": "In socialist Yugoslavia, Adventists were suspected of links to a foreign service and were closely watched by the authorities. The law on the legal status of religious communities passed in 1977, in the communist era, stayed in force until 2020, and the small Protestant communities that appeared later also registered under it.",
+        "zh-TW": "在社會主義南斯拉夫，復臨信徒被懷疑與外國情報機構有關，受到當局密切監視。1977年共產時期通過的宗教團體法律地位法一直沿用到2020年，後來出現的小型基督新教群體也依此法登記。"
+      },
+      "sources": [
+        4,
+        2,
+        5
+      ]
+    },
+    {
+      "year": "1993",
+      "from": 1993,
+      "tags": [
+        "mission",
+        "founding"
+      ],
+      "title": {
+        "ko": "포드고리차의 첫 복음주의 모임",
+        "en": "The first evangelical groups in Podgorica",
+        "zh-TW": "波德戈里察最早的福音派聚會"
+      },
+      "text": {
+        "ko": "니크시치의 선교사 스탄 수르바토비치는 2008년 글에서 20년 전까지 몬테네그로에는 개신교회가 하나도 없었고, 15년 전쯤 세르비아에서 온 오순절교회와 형제단 선교사들이 수도 포드고리차에서 교회 모임을 시작했다고 썼다. 재림교회 쪽 연구에 따르면 1990년대 초 재림교인은 수십 명 규모였다.",
+        "en": "Writing in 2008, Stan Surbatovich, a missionary in Nikšić, said that until twenty years earlier there had not been a single Protestant church in Montenegro, and that about fifteen years earlier Pentecostal and Brethren missionaries from Serbia had started church groups in the capital, Podgorica. A study of the Adventists puts their community at several dozen members in the early 1990s.",
+        "zh-TW": "尼克希奇的宣教士斯坦·蘇爾巴托維奇在2008年寫道，直到20年前蒙特內哥羅還沒有任何基督新教教會；約15年前，來自塞爾維亞的五旬節派與弟兄會宣教士在首都波德戈里察開始了教會聚會。一項關於復臨信徒的研究指出，1990年代初復臨信徒只有數十人。"
+      },
+      "sources": [
+        1,
+        4
+      ]
+    },
+    {
+      "year": "1996",
+      "from": 1996,
+      "tags": [
+        "founding"
+      ],
+      "title": {
+        "ko": "니크시치의 개혁교회 개척",
+        "en": "A Reformed church plant in Nikšić",
+        "zh-TW": "尼克希奇的改革宗植堂"
+      },
+      "text": {
+        "ko": "포드고리차에 이미 두 개척 교회가 있던 1996년, 수르바토비치 가족은 아는 그리스도인이 한 명도 없던 제2의 도시 니크시치에서 사역을 시작해 세 번째 개신교 개척지를 열었다. 이 교회는 셋 가운데 유일하게 개혁주의를 표방했다. 미국 캘리포니아 출신으로 세르비아 정교회 교구에서 자란 스타니샤 수르바토비치는 2020년 몬테네그로인 출신의 유일한 복음주의 목사로 소개됐고, 그의 교회 교인은 25명이었다.",
+        "en": "In 1996, when Podgorica already had two church plants, the Surbatovich family began work in Nikšić, the second-largest city, where they knew no Christians, making it the third Protestant church-planting work in the country and the only self-consciously Reformed one. Stanisa Surbatovich, from California and raised in American Serbian Orthodox parishes, was described in 2020 as the only ethnic Montenegrin evangelical pastor, with a congregation of 25.",
+        "zh-TW": "1996年，波德戈里察已有兩處植堂事工，蘇爾巴托維奇一家在一個基督徒也不認識的第二大城尼克希奇開始事工，成為全國第三處基督新教植堂，也是其中唯一自覺屬於改革宗的教會。來自美國加州、在美國的塞爾維亞東正教堂區長大的斯塔尼沙·蘇爾巴托維奇，在2020年被介紹為唯一的蒙特內哥羅族福音派牧師，他的會眾有25人。"
+      },
+      "sources": [
+        1,
+        2
+      ]
+    },
+    {
+      "year": "2008",
+      "from": 2008,
+      "tags": [
+        "split_union",
+        "statistics"
+      ],
+      "title": {
+        "ko": "세 개신교회의 전국 모임",
+        "en": "A national meeting of the three Protestant churches",
+        "zh-TW": "三間基督新教教會的全國聚會"
+      },
+      "text": {
+        "ko": "2008년 6월 수르바토비치의 보고에 따르면, 몬테네그로의 세 개신교회가 함께 연 전국 모임에 약 130명이 참석했다. 이는 5년 전 모임보다 크게 늘어난 수였고, 참석자의 출신 도시 수는 세 배가 됐다.",
+        "en": "According to Surbatovich's report of June 2008, a national meeting organised by Montenegro's three Protestant churches drew about 130 people, a marked rise on the meeting five years earlier, and the number of towns represented had tripled.",
+        "zh-TW": "根據蘇爾巴托維奇2008年6月的報告，蒙特內哥羅三間基督新教教會合辦的全國聚會約有130人參加，比五年前的聚會明顯增加，與會者來自的城鎮數也增加為三倍。"
+      },
+      "sources": [
+        1
+      ]
+    },
+    {
+      "year": "2019",
+      "from": 2019,
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "종교자유법 제정",
+        "en": "The Law on Freedom of Religion",
+        "zh-TW": "宗教自由法通過"
+      },
+      "text": {
+        "ko": "의회는 2019년 12월 27일 여당 의원 45명의 찬성으로 종교자유법을 통과시켰다. 이 법은 1977년 법을 대신해 개종할 권리를 보장하고 등록을 쉽게 했으며, 외국인 지도자와 해외 본부도 허용했다. 1918년 이전에 종교 목적으로 쓰였으나 소유를 증명하지 못한 재산을 국가 재산으로 삼는 조항은 세르비아 정교회의 대규모 항의를 불렀다. 포드고리차의 한 복음주의 목사는 이 법이 작은 종교 공동체에 활동의 법적 근거를 준다고 말했다.",
+        "en": "Parliament passed the Law on Freedom of Religion on 27 December 2019 with the votes of 45 ruling-coalition members. Replacing the 1977 law, it guaranteed the right to change religion, eased registration and allowed foreign-born leaders and headquarters abroad. A clause making pre-1918 religious property without proof of ownership state property set off mass protests led by the Serbian Orthodox Church. A Podgorica evangelical pastor said the law gave small religious communities a legal basis to operate.",
+        "zh-TW": "議會於2019年12月27日以執政聯盟45名議員的贊成票通過宗教自由法。新法取代1977年的法律，保障改宗的權利、簡化登記，並允許外籍領袖與海外總部。其中規定1918年以前用於宗教目的、卻無法證明所有權的財產歸國家所有的條款，引發塞爾維亞東正教會主導的大規模抗議。波德戈里察一位福音派牧師表示，這部法律讓小型宗教團體有了運作的法律依據。"
+      },
+      "sources": [
+        2,
+        9
+      ],
+      "image": {
+        "file": "File:SkupštinaCG.JPG",
+        "alt": {
+          "ko": "포드고리차의 몬테네그로 의회 건물",
+          "en": "The Parliament of Montenegro building in Podgorica",
+          "zh-TW": "波德戈里察的蒙特內哥羅議會大樓"
+        },
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Skup%C5%A1tinaCG.JPG/960px-Skup%C5%A1tinaCG.JPG",
+        "page": "https://commons.wikimedia.org/wiki/File:Skup%C5%A1tinaCG.JPG",
+        "width": 640,
+        "height": 480,
+        "author": "Rasho992",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
+    },
+    {
+      "year": "2020–2021",
+      "from": 2020,
+      "to": 2021,
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "종교법 개정과 복음주의 교회들의 공동 서한",
+        "en": "The religion law amended and the evangelicals' joint letter",
+        "zh-TW": "宗教法修正與福音派教會的聯名信"
+      },
+      "text": {
+        "ko": "의회는 2020년 12월 말 개정안을 41 대 0으로 통과시켰고, 대통령 밀로 주카노비치가 이를 돌려보냈지만 의회가 다시 의결해 2021년 1월 발효됐다. 개정법은 1918년 이전 재산의 소유 증명 조항을 없앴고, 세 사람만 있으면 종교 공동체를 세울 수 있게 했다. 등록된 복음주의 회중 여섯 곳과 재림교회는 협의 과정에서 자신들이 빠졌다고 지적하면서도 정부와 협력하겠다는 서한을 보냈다.",
+        "en": "Parliament passed amendments 41–0 at the end of December 2020; President Milo Đukanović sent them back, but parliament adopted them again and they took effect in January 2021. The amended law dropped the requirement to prove ownership of pre-1918 property and allowed a religious community to be founded by just three people. The six registered evangelical congregations and the Adventist Church sent a letter noting that they had been left out of the consultations while signalling goodwill towards the government.",
+        "zh-TW": "議會於2020年12月底以41比0通過修正案；總統米洛·久卡諾維奇將其退回，但議會再次通過，修正案於2021年1月生效。修正後的法律刪除了證明1918年以前財產所有權的規定，並允許只要三人即可成立宗教團體。六個已登記的福音派會眾與復臨教會聯名致函，指出他們在諮詢過程中被忽略，同時表達願與政府合作的善意。"
+      },
+      "sources": [
+        3,
+        5
+      ]
+    },
+    {
+      "year": "2021",
+      "from": 2021,
+      "tags": [
+        "founding",
+        "politics"
+      ],
+      "title": {
+        "ko": "통합 종교공동체 등록부와 복음주의 교회들",
+        "en": "The Unified Register and the evangelical churches",
+        "zh-TW": "統一宗教團體登記簿與福音派教會"
+      },
+      "text": {
+        "ko": "2021년 4월 법무·인권·소수자권리부 아래 통합 종교공동체 등록부가 만들어졌다. 그리스도복음교회, 하나님말씀복음교회, 기독교등대센터, 모자이크기독교공동체, 성경기독교공동체, 예수그리스도복음공동체와 기독교재림교회가 기존 공동체로 올랐고, 새로 등록한 공동체는 복음주의교회 '크로스로즈(Crossroads)' 하나였다. 포드고리차의 목사 시니샤 나다주딘은 복음주의자들이 '회색 지대를 벗어나 법적 존재가 됐다'고 말했다.",
+        "en": "A Unified Register of Religious Communities was set up in April 2021 under the Ministry of Justice, Human and Minority Rights. The Church of Christ's Gospel, the Evangelical Church of the Word of God, the Christian Lighthouse Center, the Mosaic Christian Community, the Biblical Christian Community, the Community of the Gospel of Jesus Christ and the Christian Adventist Church were enrolled as existing communities, and the only newly registered one was the Evangelical Church Crossroads. Sinisa Nadazdin, a Podgorica pastor, said evangelicals were 'out of the gray zone and drawn into legal existence'.",
+        "zh-TW": "2021年4月，司法、人權與少數群體權利部設立統一宗教團體登記簿。基督福音教會、上帝之道福音教會、基督教燈塔中心、馬賽克基督徒團體、聖經基督徒團體、耶穌基督福音團體以及基督復臨教會作為既有團體列入，唯一新登記的團體是「十字路口」福音教會。波德戈里察的牧師西尼沙·納達日丁表示，福音派信徒「走出灰色地帶，取得了合法地位」。"
+      },
+      "sources": [
+        5,
+        3
+      ]
+    }
+  ],
+  "issues": [
+    {
+      "asOf": "2023",
+      "tags": [
+        "statistics"
+      ],
+      "title": {
+        "ko": "2023년 인구조사: 개신교인 568명(0.09%)",
+        "en": "2023 census: 568 Protestants (0.09%)",
+        "zh-TW": "2023年人口普查：基督新教徒568人（0.09%）"
+      },
+      "text": {
+        "ko": "몬테네그로 통계청(Monstat)이 2024년 10월 발표한 2023년 인구조사 결과에 따르면 인구 62만 3,633명 가운데 정교회 71.10%(44만 3,394명), 이슬람 19.99%, 가톨릭 3.27%였고, 개신교는 568명(0.09%)이었다. '기타 기독교' 2,727명(0.44%)과 여호와의 증인 252명은 따로 집계됐다.",
+        "en": "In the 2023 census results released by the statistics office Monstat in October 2024, the 623,633 residents were 71.10% Orthodox (443,394), 19.99% Muslim and 3.27% Catholic, with 568 Protestants (0.09%). 'Other Christians' (2,727, or 0.44%) and Jehovah's Witnesses (252) were counted separately.",
+        "zh-TW": "根據蒙特內哥羅統計局（Monstat）2024年10月公布的2023年人口普查結果，在623,633名居民中，東正教徒占71.10%（443,394人），穆斯林19.99%，天主教徒3.27%，基督新教徒為568人（0.09%）。「其他基督徒」2,727人（0.44%）與耶和華見證人252人另行統計。"
+      },
+      "sources": [
+        8
+      ]
+    },
+    {
+      "asOf": "2021",
+      "tags": [
+        "statistics"
+      ],
+      "title": {
+        "ko": "복음주의자 200~300명, 재림교인 약 235명",
+        "en": "200 to 300 evangelicals and about 235 Adventists",
+        "zh-TW": "福音派信徒200至300人，復臨信徒約235人"
+      },
+      "text": {
+        "ko": "크리스채너티투데이는 2020년 몬테네그로의 복음주의자를 약 200명, 그 가운데 시민권자는 절반이 안 된다고 보도했고, 2021년에는 등록된 여섯 교회의 200~300명으로 전했다. 오퍼레이션 월드는 복음주의자를 인구의 0.1%로 본다. 별도로 재림교회는 2018년 신자 235명, 교회 다섯 곳(포드고리차, 수토모레, 코토르, 비옐라, 베라네)이었다.",
+        "en": "Christianity Today put Montenegro's evangelicals at about 200 in 2020, fewer than half of them citizens, and at 200 to 300 in six registered churches in 2021. Operation World gives evangelicals as 0.1% of the population. Separately, the Adventist Church had 235 members in 2018 in five churches: Podgorica, Sutomore, Kotor, Bijela and Berane.",
+        "zh-TW": "《今日基督教》在2020年報導蒙特內哥羅的福音派信徒約200人，其中具公民身分者不到一半；2021年則報導為分屬六間已登記教會的200至300人。《普世宣教手冊》（Operation World）估計福音派占人口0.1%。另外，復臨教會在2018年有信徒235人，教會五間：波德戈里察、蘇托莫雷、科托爾、比耶拉和貝拉內。"
+      },
+      "sources": [
+        2,
+        3,
+        10,
+        4
+      ]
+    },
+    {
+      "asOf": "2023",
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "23개 등록 공동체와 정부 협정",
+        "en": "23 registered communities and state agreements",
+        "zh-TW": "23個登記團體與政府協定"
+      },
+      "text": {
+        "ko": "미국 국무부에 따르면 2023년 통합 등록부에 오른 종교 공동체는 23곳이며, 여기에는 여러 복음주의 교회와 재림교회가 포함된다. 등록에는 성인 세 명 이상이 필요하고, 등록하지 않은 단체도 예배와 전도를 할 수 있다. 정부는 이슬람 공동체, 유대인 공동체, 세르비아 정교회, 교황청과는 법적 지위를 정하는 협정을 맺었지만 다른 공동체와는 협정이 없다. 2022년 8월 세르비아 정교회와의 기본 협정 서명은 논란을 불렀고, 아바조비치 정부는 그달 불신임으로 무너졌다.",
+        "en": "According to the US State Department, 23 religious communities were on the Unified Register in 2023, among them several evangelical churches and the Adventist Church. Registration needs at least three adult members, and unregistered groups may still worship and evangelise. The government has agreements defining legal status with the Islamic Community, the Jewish community, the Serbian Orthodox Church and the Holy See, but none with other groups. Its signing of an agreement with the Serbian Orthodox Church in August 2022 was disputed, and the Abazović government fell in a no-confidence vote that month.",
+        "zh-TW": "據美國國務院資料，2023年列入統一登記簿的宗教團體共23個，其中包括數間福音派教會與復臨教會。登記需要至少三名成年成員，未登記的團體仍可敬拜與傳教。政府與伊斯蘭教團體、猶太團體、塞爾維亞東正教會及教廷簽有界定法律地位的協定，但與其他團體沒有協定。2022年8月與塞爾維亞東正教會簽署協定引發爭議，阿巴佐維奇政府在當月的不信任投票中倒台。"
+      },
+      "sources": [
+        7,
+        6
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "Missionary Spotlight – The story so far (Stan Surbatovich, June 2008)",
+      "publisher": "Evangelical Times",
+      "url": "https://evangelical-times.org/missionary-spotlight-the-story-so-far",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 2,
+      "title": "Religious Freedom Comes to Europe's Second-Newest Nation. But Christians Are Concerned. (Jayson Casper, 4 February 2020)",
+      "publisher": "Christianity Today",
+      "url": "https://www.christianitytoday.com/2020/02/montenegro-religion-law-serbian-orthodox-church-balkans/",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 3,
+      "title": "Montenegro's Churches Get a Religious Freedom Do-Over (Jayson Casper, 22 January 2021)",
+      "publisher": "Christianity Today",
+      "url": "https://www.christianitytoday.com/2021/01/montenegro-religion-law-serbian-orthodox-church-property/",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 4,
+      "title": "Adventists in Montenegro: From the Atheistic Psychosis of Socialism to the Post-socialist Individuation of Adventism (Vladimir Bakrač et al., Religions 11(5):233, 2020)",
+      "publisher": "MDPI",
+      "url": "https://www.mdpi.com/2077-1444/11/5/233",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 5,
+      "title": "2021 Report on International Religious Freedom: Montenegro",
+      "publisher": "US Department of State (via ecoi.net)",
+      "url": "https://www.ecoi.net/en/document/2074088.html",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 6,
+      "title": "2022 Report on International Religious Freedom: Montenegro",
+      "publisher": "US Department of State (via ecoi.net)",
+      "url": "https://www.ecoi.net/en/document/2092384.html",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 7,
+      "title": "2023 Report on International Religious Freedom: Montenegro",
+      "publisher": "US Department of State (via ecoi.net)",
+      "url": "https://www.ecoi.net/en/document/2111924.html",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 8,
+      "title": "Saopštenje 135/2024: Popis stanovništva, domaćinstava i stanova, 2023. godine – Stanovništvo Crne Gore prema nacionalnoj odnosno etničkoj pripadnosti, vjeri, maternjem jeziku i jeziku kojim se uobičajeno govori",
+      "publisher": "Uprava za statistiku Crne Gore (Monstat)",
+      "url": "https://monstat.org/uploads/files/popis%202021/saopstenja/SAOPSTENJE_Popis%20stanovnistva%202023%20II_cg.pdf",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 9,
+      "title": "2019–2020 clerical protests in Montenegro",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/2019%E2%80%932020_clerical_protests_in_Montenegro",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 10,
+      "title": "Montenegro",
+      "publisher": "Operation World",
+      "url": "https://operationworld.org/locations/montenegro/",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

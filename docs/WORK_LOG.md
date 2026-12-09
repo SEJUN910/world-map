@@ -1,5 +1,13 @@
 # Work Log
 
+## 2026-12-09 - LukeMap Church: Europe history, last batch (8 countries; Europe complete)
+
+- Same process as the earlier batches (brief `.omc/research/church-history-brief.md`, progress `.omc/research/church-history-progress.md`).
+- New: Andorra (no start year: no source dates a lasting congregation; 9 events), Cyprus (1878~, 9; the 1974 division written neutrally, the north only via the State Department report), Liechtenstein (1869~, 8), Luxembourg (1815~, 8), Monaco (1925~, 8), Montenegro (1921~, 8; Adventists counted as Protestant, as Pew and the Polish census do), Malta (1815~, 11), Kosovo (1984~, 9; independence written neutrally). 3–4 issues each, 17 photos credited. 98 countries now have a history.
+- Skipped with a note only (fewer than 3 sourced Protestant events): Vatican City and San Marino (`.omc/research/church-history-europe/va.md`, `sm.md`).
+- Rule check: Luxembourg's "1,300 registered" (Wikipedia only) removed. Excluded-group scan: Jehovah's Witnesses only as "counted separately" in Montenegro's census; 召會 hit is 神召會.
+- Verified: check script, 145 unit tests, build, headless Chrome (8 pages, photos, no CSP blocks or page errors, globe and picker count 98, timeline 1,144 entries). Data only.
+
 ## 2026-12-09 - LukeMap Church: Europe history, batch 3 (11 countries)
 
 - Same process as the earlier batches (brief `.omc/research/church-history-brief.md`, progress `.omc/research/church-history-progress.md`).
