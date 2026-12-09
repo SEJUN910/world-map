@@ -1,0 +1,526 @@
+{
+  "country": "bg",
+  "status": "published",
+  "updated": "2026-12-09",
+  "firstYear": 1857,
+  "title": {
+    "ko": "불가리아 개신교 역사",
+    "en": "History of Protestantism in Bulgaria",
+    "zh-TW": "保加利亞基督新教歷史"
+  },
+  "summary": {
+    "ko": "1857~1858년 미국 감리교·회중교회 선교와 1871년 불가리아어 성경, 미스 스톤 사건과 소피아 아메리칸 칼리지, 오순절 운동, 1949년 목사 재판, 1989년 이후의 성장과 2021년 인구조사까지 불가리아 개신교의 흐름을 정리했습니다.",
+    "en": "Bulgarian Protestant history: the American Methodist and Congregational missions of 1857–58, the 1871 Bulgarian Bible, the Miss Stone affair, the American College, Pentecostals, the 1949 pastors' trial, growth after 1989 and the 2021 census.",
+    "zh-TW": "從1857至1858年美國衛理公會與公理會的宣教、1871年保加利亞文聖經，到斯通小姐事件、索菲亞美國學院、五旬節運動、1949年牧師審判，以及1989年後的成長與2021年人口普查，整理保加利亞基督新教的發展。"
+  },
+  "overview": {
+    "ko": [
+      "불가리아의 개신교는 이 땅이 아직 오스만 제국에 속해 있던 1857~1858년 미국 선교사들이 들어오면서 시작됐다. 미국 감리교 선교사들은 1857년 북동부의 슈멘에 자리를 잡았고, 회중교회 계열의 미국 해외선교위원회(ABCFM)는 에디르네·플로브디프·스타라자고라를 거점으로 삼았다. 두 선교회는 비공식적으로 발칸산맥 북쪽은 감리교, 남쪽은 회중교회가 맡기로 나눴다. 1871년 이스탄불에서 나온 현대 불가리아어 완역 성경은 미국 선교사 일라이어스 릭스·앨버트 롱과 불가리아 문인들이 함께 만든 것으로, 불가리아 문어의 정착에도 영향을 줬다. 선교사들은 플로브디프·스타라자고라·사모코프·로베치에 학교를 세웠고, 이 학교들이 오늘날 소피아 아메리칸 칼리지로 이어졌다.",
+      "1878년 독립 뒤 불가리아 민족 정체성은 불가리아어와 불가리아 정교회 소속을 중심으로 형성됐고, 개신교인은 의심의 눈길과 간헐적 박해를 받는 소수로 남았다. 그래도 침례교회와 1920년대의 오순절 운동이 더해졌고, 1901년에는 미국 선교사 엘런 스톤이 마케도니아 혁명 조직에 납치되는 '미스 스톤 사건'이 국제적 관심을 끌었다. 1944년 이후 공산 정권은 교회 재산을 몰수하고 목회자를 투옥했으며, 1949년에는 개신교 목사 15명이 영국·미국을 위한 간첩 혐의로 재판을 받아 4명이 종신형을 선고받았다.",
+      "1989년 공산 정권이 무너진 뒤 개신교는 빠르게 성장했고, 특히 로마(집시) 공동체에서 많은 신자가 생겼다. 2002년 종교단체법은 정교회를 '전통 종교'로 두고 다른 종교 단체는 소피아 시법원에 등록하게 했으며, 2018년 소수 종교를 제한하는 개정안이 나오자 복음주의 교회들이 여러 주 동안 시위를 벌여 가장 제한적인 조항을 철회시켰다. 2021년 인구조사에서 개신교인이라고 답한 사람은 6만 9,852명이었다."
+    ],
+    "en": [
+      "Protestantism in Bulgaria began in 1857–58, while the land was still part of the Ottoman Empire, with the arrival of American missionaries. American Methodists settled in Shumen in the north-east in 1857, and the Congregationalist American Board of Commissioners for Foreign Missions (ABCFM) worked from Edirne, Plovdiv and Stara Zagora. The two missions informally divided the field: the Methodists north of the Balkan Mountains, the Congregationalists to the south. The complete Bible in modern Bulgarian, published in Constantinople in 1871 by the American missionaries Elias Riggs and Albert Long with Bulgarian writers, also helped settle the norms of the literary language. The missionaries founded schools in Plovdiv, Stara Zagora, Samokov and Lovech, from which today's American College of Sofia descends.",
+      "After independence in 1878, Bulgarian national identity came to rest on the Bulgarian language and membership of the Bulgarian Orthodox Church, and Protestants remained a minority that was viewed with suspicion and periodically persecuted. Baptists and, in the 1920s, Pentecostals were added, and in 1901 the kidnapping of the American missionary Ellen Stone by Macedonian revolutionaries, the 'Miss Stone affair', drew international attention. After 1944 the communist government confiscated church property and imprisoned pastors; in 1949 fifteen Protestant pastors were tried for espionage for Britain and the United States, and four were sentenced to life imprisonment.",
+      "After the fall of the communist government in 1989, Protestant churches grew quickly, especially among the Roma. The 2002 religious denominations law names Orthodoxy the 'traditional' religion and requires other groups to register with the Sofia City Court. In 2018 evangelical churches protested for weeks against amendments restricting minority faiths, and the most restrictive provisions were dropped. In the 2021 census 69,852 people stated a Protestant denomination."
+    ],
+    "zh-TW": [
+      "保加利亞的基督新教始於1857至1858年，當時這片土地仍屬鄂圖曼帝國，美國宣教士開始來到此地。美國衛理公會宣教士於1857年在東北部的舒門落腳，屬公理會系統的美國海外宣道會（ABCFM）則以埃迪爾內、普羅夫迪夫和舊扎戈拉為據點。兩個差會非正式地劃分工場：巴爾幹山脈以北由衛理公會負責，以南由公理會負責。1871年在君士坦丁堡出版的現代保加利亞文聖經全書，由美國宣教士里格斯（Elias Riggs）、艾伯特·朗（Albert Long）與保加利亞文人合作完成，也有助於確立保加利亞書面語的規範。宣教士在普羅夫迪夫、舊扎戈拉、薩莫科夫和洛維奇設立學校，今日的索菲亞美國學院即源於此。",
+      "1878年獨立後，保加利亞的民族認同以保加利亞語和隸屬保加利亞正教會為核心，新教徒成為受到懷疑、並不時遭受迫害的少數群體。此後又有浸信會加入，1920年代出現五旬節運動；1901年美國宣教士艾倫·斯通遭馬其頓革命組織綁架的「斯通小姐事件」引起國際關注。1944年後，共產政權沒收教會財產並監禁牧師；1949年有15名新教牧師被控為英美從事間諜活動而受審，其中4人被判無期徒刑。",
+      "1989年共產政權垮台後，新教教會迅速成長，尤其在羅姆人（吉普賽人）社群中。2002年的宗教團體法將東正教定為「傳統宗教」，其他宗教團體須向索菲亞市法院登記。2018年出現限制少數宗教的修法草案，福音派教會連續數週抗議，最嚴格的條款因而撤回。在2021年人口普查中，有69,852人表明屬於新教宗派。"
+    ]
+  },
+  "events": [
+    {
+      "year": "1857–1858",
+      "from": 1857,
+      "to": 1858,
+      "tags": [
+        "mission"
+      ],
+      "title": {
+        "ko": "미국 감리교·회중교회 선교의 시작",
+        "en": "The American Methodist and Congregational missions begin",
+        "zh-TW": "美國衛理公會與公理會宣教的開始"
+      },
+      "text": {
+        "ko": "1857년 미국 감리교 선교사들이 오스만 제국령이던 불가리아 북동부 슈멘에 정착했다. 그해 6월 미국을 떠난 앨버트 롱은 슈멘에 머물다 약 2년 뒤 타르노보로 옮겨 1859년 불가리아 감리교회를 세웠다. 회중교회 계열 미국 해외선교위원회(ABCFM)는 1857~1858년 에디르네·플로브디프·스타라자고라에 거점을 열었고, 두 선교회는 비공식적으로 발칸산맥 북쪽은 감리교, 남쪽은 회중교회가 맡았다.",
+        "en": "In 1857 American Methodist missionaries settled in Shumen in north-eastern Bulgaria, then part of the Ottoman Empire. Albert Long, who had left the United States in June 1857, stayed in Shumen before moving about two years later to Tarnovo, where he established a Bulgarian Methodist Episcopal church in 1859. The Congregationalist American Board of Commissioners for Foreign Missions (ABCFM) opened stations in Edirne, Plovdiv and Stara Zagora in 1857–58, and the two missions informally divided the field: the Methodists north of the Balkan Mountains, the Congregationalists to the south.",
+        "zh-TW": "1857年，美國衛理公會宣教士在當時屬鄂圖曼帝國的保加利亞東北部舒門定居。同年6月離開美國的艾伯特·朗先在舒門停留，約兩年後遷往特爾諾沃，並於1859年建立保加利亞衛理公會教會。屬公理會系統的美國海外宣道會（ABCFM）於1857至1858年在埃迪爾內、普羅夫迪夫和舊扎戈拉設立據點；兩個差會非正式地劃分工場，巴爾幹山脈以北由衛理公會負責，以南由公理會負責。"
+      },
+      "sources": [
+        1,
+        3,
+        4
+      ]
+    },
+    {
+      "year": "1860–1882",
+      "from": 1860,
+      "to": 1882,
+      "tags": [
+        "social"
+      ],
+      "title": {
+        "ko": "플로브디프·사모코프·로베치의 선교 학교",
+        "en": "Mission schools in Plovdiv, Samokov and Lovech",
+        "zh-TW": "普羅夫迪夫、薩莫科夫與洛維奇的宣教學校"
+      },
+      "text": {
+        "ko": "미국 선교사들은 1860~1861학년도에 플로브디프에 남학교를, 3년 뒤 스타라자고라에 여학교를 열었다. 두 학교는 1871년 사모코프로 옮겨 약 50년 동안 운영됐고, 이것이 오늘날 소피아 아메리칸 칼리지의 뿌리다. 북쪽에서는 감리교 선교회가 1882년 로베치에 미국 여학교를 세웠다.",
+        "en": "American missionaries opened a boys' school in Plovdiv for the 1860–61 school year and a girls' school in Stara Zagora three years later. In 1871 both schools moved to Samokov, where they ran for about fifty years; they are the roots of today's American College of Sofia. In the north the Methodist mission opened the American School for Girls in Lovech in 1882.",
+        "zh-TW": "美國宣教士於1860至1861學年在普羅夫迪夫開辦男校，三年後在舊扎戈拉開辦女校。1871年兩校遷往薩莫科夫，在當地辦學約五十年，成為今日索菲亞美國學院的前身。在北部，衛理公會差會於1882年在洛維奇創辦美國女子學校。"
+      },
+      "sources": [
+        5,
+        1,
+        3
+      ]
+    },
+    {
+      "year": "1864–1868",
+      "from": 1864,
+      "to": 1868,
+      "tags": [
+        "founding"
+      ],
+      "title": {
+        "ko": "소피아·반스코의 첫 개신교 회중과 잡지 『조르니차』",
+        "en": "The first congregations in Sofia and Bansko, and the journal Zornitsa",
+        "zh-TW": "索菲亞與班斯科最早的新教會眾及《晨星》雜誌"
+      },
+      "text": {
+        "ko": "소피아 제1복음교회는 1864년 회중이 생긴 것으로 기록하며(건물은 1879년), 불가리아에서 가장 오래된 개신교 교회 가운데 하나다. 피린산맥의 반스코에서는 정교회 사제와 교사들이 이스탄불의 선교회에 편지를 보낸 뒤 1866~1867년 찰스 모스가 회중을 세웠고, 1868년 지은 예배당은 남아 있는 가장 오래된 회중교회 건물이다. 1864년 앨버트 롱은 불가리아 최초의 기독교 잡지로 꼽히는 『조르니차』(샛별)를 창간했다.",
+        "en": "The First Evangelical Church of Sofia dates its congregation to 1864 (the building dates from 1879) and is one of the oldest Protestant churches in Bulgaria. In Bansko in the Pirin mountains, after an Orthodox priest and teachers wrote to the mission in Istanbul, Charles Morse gathered a congregation in 1866–67; its church, built in 1868, is the oldest surviving Congregational house of worship. In 1864 Albert Long founded Zornitsa ('Morning Star'), described as the first Bulgarian Christian magazine.",
+        "zh-TW": "索菲亞第一福音教會將會眾的成立定於1864年（教堂建於1879年），是保加利亞最古老的新教教會之一。在皮林山區的班斯科，一位東正教神父和幾位教師寫信給伊斯坦堡的差會後，查爾斯·莫爾斯於1866至1867年建立會眾；1868年建成的教堂是現存最古老的公理會禮拜堂。1864年，艾伯特·朗創辦被視為保加利亞第一份基督教刊物的《晨星》（Zornitsa）。"
+      },
+      "sources": [
+        1,
+        4
+      ],
+      "image": {
+        "file": "File:First Evangelical Church Sofia TB.jpg",
+        "alt": {
+          "ko": "소피아 제1복음교회(1864년 설립)",
+          "en": "The First Evangelical Church in Sofia, founded in 1864",
+          "zh-TW": "索菲亞第一福音教會（1864年成立）"
+        },
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/First_Evangelical_Church_Sofia_TB.jpg/960px-First_Evangelical_Church_Sofia_TB.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:First_Evangelical_Church_Sofia_TB.jpg",
+        "width": 640,
+        "height": 942,
+        "author": "Todor Bozhinov",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    },
+    {
+      "year": "1866",
+      "from": 1866,
+      "tags": [
+        "mission",
+        "founding"
+      ],
+      "title": {
+        "ko": "침례교의 시작",
+        "en": "The first Baptists",
+        "zh-TW": "浸信會的開始"
+      },
+      "text": {
+        "ko": "첫 침례교인은 1866년경 영국·미국 성서공회의 성경 판매인으로 불가리아에 왔고, 첫 침례교회는 카잔락·롬·루세에 생겼다. 1878년 이후 소피아·바르나·치르판·아센오브그라드에도 교회가 섰고, 19세기 말 롬 근처 골렌치에는 로마(집시) 목회자가 이끄는 첫 침례교회가 세워졌다.",
+        "en": "The first Baptists came to Bulgaria around 1866 as booksellers for the British and American Bible societies, and the first Baptist churches were in Kazanlak, Lom and Ruse. After 1878 churches were also built in Sofia, Varna, Chirpan and Asenovgrad, and at the end of the 19th century the first Baptist church with a Roma pastor was founded at Golentsi near Lom.",
+        "zh-TW": "最早的浸信會信徒約在1866年以英國與美國聖經公會售書員的身分來到保加利亞，第一批浸信會教會位於卡贊勒克、洛姆和魯塞。1878年後，索菲亞、瓦爾納、奇爾潘和阿森諾夫格勒也建立了教會；19世紀末，洛姆附近的戈連齊成立了第一間由羅姆人牧師帶領的浸信會教會。"
+      },
+      "sources": [
+        1
+      ]
+    },
+    {
+      "year": "1871",
+      "from": 1871,
+      "tags": [
+        "bible"
+      ],
+      "title": {
+        "ko": "현대 불가리아어 완역 성경",
+        "en": "The complete Bible in modern Bulgarian",
+        "zh-TW": "第一部現代保加利亞文聖經全書"
+      },
+      "text": {
+        "ko": "1840년 영국성서공회가 스미르나에서 네오피트 릴스키의 신약을 펴낸 데 이어, 1871년 이스탄불에서 첫 현대 불가리아어 완역 성경이 나왔다. 미국 선교사 일라이어스 릭스와 앨버트 롱이 작업을 이끌었고, 작가 페트코 슬라베이코프와 흐리스토둘 코스토비치 시찬니콜로프가 번역과 교정에 참여했다(한 백과사전은 시찬니콜로프 대신 콘스탄틴 포티노프를 든다). 이 성경은 불가리아 문어의 규범을 세우는 데 중요한 역할을 한 것으로 평가된다.",
+        "en": "After the British and Foreign Bible Society printed Neofit Rilski's New Testament in Smyrna in 1840, the first complete Bible in modern Bulgarian was published in Constantinople in 1871. The American missionaries Elias Riggs and Albert Long led the work, and the writers Petko Slaveykov and Hristodul Kostovich Sichan-Nikolov helped translate and revise it (one encyclopedia names Konstantin Fotinov instead of Sichan-Nikolov). The translation is credited with an important part in setting the norms of literary Bulgarian.",
+        "zh-TW": "繼英國及海外聖經公會於1840年在士麥那印行內奧菲特·里爾斯基翻譯的新約後，第一部現代保加利亞文聖經全書於1871年在君士坦丁堡出版。美國宣教士里格斯與艾伯特·朗主持這項工作，作家佩特科·斯拉維科夫與赫里斯托杜爾·科斯托維奇·西昌-尼科洛夫參與翻譯與修訂（一部百科全書列出的則是康斯坦丁·福蒂諾夫，而非西昌-尼科洛夫）。這部譯本被認為在確立保加利亞書面語規範上發揮了重要作用。"
+      },
+      "sources": [
+        6,
+        7,
+        1
+      ],
+      "image": {
+        "file": "File:Hristodul Kostovich Sichan Nikolov, Elias Riggs, Albert Long and Petko Slaveykov in Constantinople, circa 1864 - 1865.jpg",
+        "alt": {
+          "ko": "1864~1865년경 이스탄불의 성경 번역자들: 시찬니콜로프, 릭스, 롱, 슬라베이코프",
+          "en": "The Bible translators Sichan-Nikolov, Riggs, Long and Slaveykov in Constantinople, about 1864–65",
+          "zh-TW": "約1864至1865年在君士坦丁堡的聖經譯者：西昌-尼科洛夫、里格斯、朗與斯拉維科夫"
+        },
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Hristodul_Kostovich_Sichan_Nikolov%2C_Elias_Riggs%2C_Albert_Long_and_Petko_Slaveykov_in_Constantinople%2C_circa_1864_-_1865.jpg/960px-Hristodul_Kostovich_Sichan_Nikolov%2C_Elias_Riggs%2C_Albert_Long_and_Petko_Slaveykov_in_Constantinople%2C_circa_1864_-_1865.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Hristodul_Kostovich_Sichan_Nikolov,_Elias_Riggs,_Albert_Long_and_Petko_Slaveykov_in_Constantinople,_circa_1864_-_1865.jpg",
+        "width": 640,
+        "height": 472,
+        "author": "Unknown author",
+        "license": "Public domain"
+      }
+    },
+    {
+      "year": "1875–1909",
+      "from": 1875,
+      "to": 1909,
+      "tags": [
+        "split_union",
+        "founding"
+      ],
+      "title": {
+        "ko": "복음주의 협회와 회중교회 연합",
+        "en": "The Evangelical Society and the Congregational union",
+        "zh-TW": "福音協會與公理會聯合"
+      },
+      "text": {
+        "ko": "1875년 개신교 교회들이 불가리아 복음주의 자선협회로 모였고, 이 협회는 뒤에 불가리아 복음주의교회 연합이 됐다. 남부의 회중교회들은 1909년 연합 조직을 이뤘는데, 이때 19개 교회에 교인 1,456명이 있었다.",
+        "en": "In 1875 the Protestant churches came together in the Bulgarian Evangelical Philanthropic Society, which later became the Union of Evangelical Churches in Bulgaria. The Congregational churches of the south formed a united association in 1909, when they had 19 churches with 1,456 members.",
+        "zh-TW": "1875年，各新教教會聯合成立保加利亞福音慈善協會，後來發展為保加利亞福音教會聯會。南部的公理會教會於1909年組成聯合組織，當時共有19間教會、1,456名會友。"
+      },
+      "sources": [
+        2,
+        3
+      ]
+    },
+    {
+      "year": "1901–1902",
+      "from": 1901,
+      "to": 1902,
+      "tags": [
+        "mission",
+        "politics"
+      ],
+      "title": {
+        "ko": "미스 스톤 사건",
+        "en": "The Miss Stone affair",
+        "zh-TW": "斯通小姐事件"
+      },
+      "text": {
+        "ko": "1901년 9월 3일(구력 8월 21일) 오늘날 불가리아 남서부의 반스코와 고르나주마야(블라고에브그라드) 사이에서, 1878년부터 불가리아인 사이에서 일한 미국 선교사 엘런 스톤과 불가리아인 동료 카테리나 칠카가 야네 산단스키가 이끄는 내부마케도니아혁명기구(IMRO) 부대에 납치됐다. 선교사들이 모금한 몸값(자료에 따라 금화 1만 4,000리라 또는 1만 4,500리라)이 1902년 1월 반스코에서 지급됐고, 두 사람은 2월 스트루미차 근처에서 풀려났다. 칠카는 억류 중 딸을 낳았으며, 이 사건은 흔히 미국 최초의 현대적 인질 사건으로 불린다.",
+        "en": "On 3 September 1901 (21 August, Old Style), between Bansko and Gorna Dzhumaya (Blagoevgrad) in today's south-western Bulgaria, a detachment of the Internal Macedonian Revolutionary Organization (IMRO) led by Yane Sandanski kidnapped Ellen Stone, an American missionary who had worked among Bulgarians since 1878, and her Bulgarian colleague Katerina Tsilka. A ransom raised by the missionaries (14,000 or 14,500 gold lira, depending on the source) was paid in Bansko in January 1902, and the two were freed near Strumica in February. Tsilka gave birth to a daughter in captivity; the episode is often called America's first modern hostage crisis.",
+        "zh-TW": "1901年9月3日（舊曆8月21日），在今日保加利亞西南部的班斯科與上朱馬亞（布拉格耶夫格勒）之間，由亞內·桑丹斯基率領的內部馬其頓革命組織（IMRO）小隊綁架了自1878年起在保加利亞人中工作的美國宣教士艾倫·斯通及其保加利亞同工卡特琳娜·齊爾卡。宣教士募得的贖金（依資料不同為14,000或14,500枚金里拉）於1902年1月在班斯科交付，兩人於2月在斯特魯米察附近獲釋。齊爾卡在被囚期間生下一名女嬰；此事常被稱為美國第一起現代人質危機。"
+      },
+      "sources": [
+        8,
+        9,
+        3
+      ],
+      "image": {
+        "file": "File:Ellen Maria Stone.png",
+        "alt": {
+          "ko": "미국 선교사 엘런 마리아 스톤",
+          "en": "The American missionary Ellen Maria Stone",
+          "zh-TW": "美國宣教士艾倫·瑪麗亞·斯通"
+        },
+        "src": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Ellen_Maria_Stone.png",
+        "page": "https://commons.wikimedia.org/wiki/File:Ellen_Maria_Stone.png",
+        "width": 640,
+        "height": 801,
+        "author": "The original uploader was Revizionist at Macedonian Wikipedia .",
+        "license": "Public domain"
+      }
+    },
+    {
+      "year": "1920–1928",
+      "from": 1920,
+      "to": 1928,
+      "tags": [
+        "founding",
+        "revival"
+      ],
+      "title": {
+        "ko": "오순절 운동의 시작",
+        "en": "The beginnings of the Pentecostal movement",
+        "zh-TW": "五旬節運動的開始"
+      },
+      "text": {
+        "ko": "1920년 미국을 거쳐 온 러시아인 선교사들이 부르가스에 첫 오순절 교회를 세웠고, 운동은 얌볼·슬리벤·플로브디프·바르나로 퍼졌다. 1928년 미주리의 성경학교에서 공부한 니콜라이 니콜로프 목사가 불가리아 오순절교회 연합을 출범시켰다. 오순절 교회는 1944년 이후 특히 성장해, 1991년에는 가장 큰 개신교 집단으로 추정됐다.",
+        "en": "In 1920 Russian missionaries who had come by way of the United States founded the first Pentecostal church in Burgas, and the movement spread to Yambol, Sliven, Plovdiv and Varna. In 1928 Pastor Nikolay Nikolov, trained at a Bible institute in Missouri, launched the Union of Pentecostal Churches in Bulgaria. Pentecostals grew especially after 1944 and by 1991 were estimated to be the largest Protestant group.",
+        "zh-TW": "1920年，經由美國而來的俄羅斯宣教士在布爾加斯建立第一間五旬節教會，運動隨後傳到揚博爾、斯利文、普羅夫迪夫和瓦爾納。1928年，曾在密蘇里州聖經學院受訓的尼古拉·尼科洛夫牧師成立保加利亞五旬節教會聯會。五旬節教會在1944年後成長尤快，到1991年被估計為最大的新教群體。"
+      },
+      "sources": [
+        1,
+        2
+      ]
+    },
+    {
+      "year": "1926–1947",
+      "from": 1926,
+      "to": 1947,
+      "tags": [
+        "social",
+        "politics"
+      ],
+      "title": {
+        "ko": "소피아 아메리칸 칼리지의 이전과 폐쇄",
+        "en": "The American College moves to Sofia and is closed",
+        "zh-TW": "美國學院遷往索菲亞與關閉"
+      },
+      "text": {
+        "ko": "제1차 세계대전 뒤 미국 선교회들이 불가리아 사역을 접기로 하자, 사모코프의 학교들은 1926년 새 법인 '소피아 아메리칸 스쿨'에 넘겨졌고 1928~1930년 소피아 교외 시메오노보의 새 캠퍼스로 옮겼다. 1941년 12월 불가리아가 미국에 선전포고한 뒤 미국인 교사들은 1942년 가을 나라를 떠나야 했고, 1947년 정부가 캠퍼스와 장비, 도서관을 몰수했다. 학교는 공산 정권이 무너진 뒤 1992년 9월 다시 문을 열었다.",
+        "en": "After the American mission boards decided to end their work in Bulgaria following the First World War, the Samokov schools were handed in 1926 to a new body, Sofia American Schools, Inc., and moved in 1928–30 to a new campus at Simeonovo outside Sofia. After Bulgaria declared war on the United States in December 1941, the American teachers had to leave in the autumn of 1942, and in 1947 the government confiscated the campus, equipment and library. The college reopened in September 1992, after the fall of communism.",
+        "zh-TW": "第一次世界大戰後，美國各差會決定結束在保加利亞的工作，薩莫科夫的學校於1926年移交新成立的「索菲亞美國學校公司」，並於1928至1930年遷到索菲亞郊外西美奧諾沃的新校園。1941年12月保加利亞向美國宣戰後，美國教師於1942年秋被迫離境；1947年政府沒收校園、設備與圖書館。共產政權垮台後，學院於1992年9月重新開辦。"
+      },
+      "sources": [
+        5
+      ]
+    },
+    {
+      "year": "1949",
+      "from": 1949,
+      "tags": [
+        "persecution",
+        "politics"
+      ],
+      "title": {
+        "ko": "개신교 목사 15명 재판",
+        "en": "The trial of fifteen Protestant pastors",
+        "zh-TW": "十五名新教牧師受審"
+      },
+      "text": {
+        "ko": "1949년 2월 25일부터 3월 8일까지 소피아 지방법원에서 회중교회·감리교·침례교·오순절교회 지도자 15명이 영국과 미국을 위한 간첩·반역·외환 거래 혐의로 재판을 받았다. 주피고는 회중교회 지도자 바실 쟈프코프였고, 피고들은 모두 혐의를 자백했다. 4명이 종신형, 나머지는 더 가벼운 형을 받았다. 미국 대리대사는 이 재판을 선전을 주목적으로 한 연출된 재판으로 보고했다. 공산 정권 아래 교회 재산은 몰수됐고 많은 목회자가 투옥됐다.",
+        "en": "From 25 February to 8 March 1949, fifteen leaders of the Congregational, Methodist, Baptist and Pentecostal churches were tried in the Sofia District Court for espionage for Britain and the United States, treason and currency offences. The chief defendant was the Congregational leader Vasil Ziapkov, and all the accused confessed. Four were sentenced to life imprisonment and the others to lesser terms. The US chargé d'affaires reported the trial as a staged proceeding whose main purpose was propaganda. Under communist rule church property was confiscated and many pastors were imprisoned.",
+        "zh-TW": "1949年2月25日至3月8日，公理會、衛理公會、浸信會與五旬節教會的15名領袖在索菲亞地方法院受審，被控為英國和美國從事間諜活動、叛國及外匯犯罪。主要被告是公理會領袖瓦西爾·齊亞普科夫，所有被告都認罪。4人被判無期徒刑，其餘人被判較輕刑期。美國代辦向國務院報告，認為這是一場以宣傳為主要目的的安排好的審判。共產統治下，教會財產被沒收，許多牧師遭監禁。"
+      },
+      "sources": [
+        10,
+        11,
+        1
+      ]
+    },
+    {
+      "year": "1989–1998",
+      "from": 1989,
+      "to": 1998,
+      "tags": [
+        "revival",
+        "statistics"
+      ],
+      "title": {
+        "ko": "공산 정권 붕괴 뒤의 성장",
+        "en": "Growth after the fall of communism",
+        "zh-TW": "共產政權垮台後的成長"
+      },
+      "text": {
+        "ko": "1989년 이후 종교의 자유가 넓어지자 소피아에서 개신교 연맹이 결성돼 서유럽·미국의 교회들과 연결됐다. 2013년 미국 정부 위원회 보고서에 따르면 등록된 개신교인은 1989년 2만 5,000명에서 1998년 12만 명으로 늘었다. 성장은 주로 새로 들어온 미국 선교사들과 로마(집시) 공동체의 개종에 힘입은 것으로 설명된다. 오순절교회 연합은 약 450개 마을에 신자 약 5만 명(활동 교인 약 2만 명)이 있다고 밝혔다.",
+        "en": "As religious freedom widened after 1989, a Protestant alliance was formed in Sofia and linked the churches with those of Western Europe and the United States. According to a 2013 report by a US government commission, registered Protestants rose from 25,000 in 1989 to 120,000 in 1998. The growth is attributed largely to newly arrived, mostly American, missionaries and to conversions among the Roma. The Union of Evangelical Pentecostal Churches reported churches in some 450 villages with about 50,000 believers, about 20,000 of them active members.",
+        "zh-TW": "1989年後宗教自由擴大，新教聯盟在索菲亞成立，使各教會與西歐和美國的教會建立聯繫。根據美國政府委員會2013年的報告，登記的新教徒從1989年的25,000人增加到1998年的120,000人。這波成長主要歸因於新來的（多為美國的）宣教士，以及羅姆人中的歸信。福音五旬節教會聯會表示，在約450個村莊設有教會，信徒約50,000人，其中活躍會友約20,000人。"
+      },
+      "sources": [
+        1,
+        2
+      ]
+    },
+    {
+      "year": "2018",
+      "from": 2018,
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "종교단체법 개정안 반대 시위",
+        "en": "Protests against amendments to the religion law",
+        "zh-TW": "反對宗教團體法修正案的抗議"
+      },
+      "text": {
+        "ko": "2018년 의회에 나온 종교단체법 개정안 초안은 외국 자금과 외국 성직자 활동을 제한하고, 불가리아어 외의 언어로 하는 설교를 금지하며, 등록에 신자 300명(뒤에 3,000명)을 요구하고 교회 건물 밖의 활동과 종교 교육을 제한하려 했다. 복음주의 교회들은 10월부터 여러 주 동안 매주 시위와 기도회를 열었고 의원들에게 성경과 호소문을 전했다. 의회는 2018년 마지막 근무일에 제한 조항 대부분을 뺀 개정안을 통과시켰고, 개정법은 2019년 1월 1일 시행됐다.",
+        "en": "Draft amendments to the Religious Denominations Act tabled in 2018 would have restricted foreign funding and the activities of foreign clergy, banned preaching in languages other than Bulgarian, required 300 (later 3,000) members for registration, and limited activities outside church buildings and religious education. From October evangelical churches held weekly demonstrations and prayer gatherings for several weeks and gave every member of parliament a Bible and a personal appeal. On its last working day of 2018 parliament passed a version without most of the restrictive provisions, which took effect on 1 January 2019.",
+        "zh-TW": "2018年提交國會的宗教團體法修正草案，原本要限制外國資金與外國神職人員的活動、禁止以保加利亞語以外的語言講道、要求登記須有300名（後改為3,000名）信徒，並限制教堂以外的活動和宗教教育。福音派教會自10月起連續數週每週舉行示威與禱告會，並向每位國會議員遞送聖經和個人呼籲。國會於2018年最後一個工作日通過刪除大部分限制條款的版本，修正法自2019年1月1日起施行。"
+      },
+      "sources": [
+        16,
+        15
+      ]
+    }
+  ],
+  "issues": [
+    {
+      "asOf": "2021",
+      "tags": [
+        "statistics"
+      ],
+      "title": {
+        "ko": "2021년 인구조사: 개신교인 6만 9,852명",
+        "en": "2021 census: 69,852 Protestants",
+        "zh-TW": "2021年人口普查：新教徒69,852人"
+      },
+      "text": {
+        "ko": "국립통계청(NSI)의 2021년 9월 7일 기준 인구조사에서 기독교인이라고 답한 사람은 421만 9,270명(응답자의 71.5%)이었고, 그 가운데 정교회가 97.0%, 개신교 6만 9,852명(1.7%), 가톨릭 3만 8,709명(0.9%)이었다. 무슬림은 10.8%, 종교가 없다는 사람은 5.2%였고 8.0%는 답하지 않았다. 미국 국무부 보고서는 개신교인을 1.2%로 제시하며, 2011년 인구조사에서는 1.1%였다.",
+        "en": "In the census of the National Statistical Institute (NSI) as of 7 September 2021, 4,219,270 people (71.5% of those who answered) said they were Christian; of these 97.0% were Orthodox, 69,852 (1.7%) Protestant and 38,709 (0.9%) Catholic. Muslims were 10.8%, 5.2% said they had no religion and 8.0% did not wish to answer. The US State Department's report gives Protestants as 1.2%, against 1.1% in the 2011 census.",
+        "zh-TW": "在國家統計局（NSI）以2021年9月7日為基準的人口普查中，自稱基督徒者有4,219,270人（占作答者71.5%），其中東正教占97.0%，新教69,852人（1.7%），天主教38,709人（0.9%）。穆斯林占10.8%，表示無宗教者占5.2%，另有8.0%不願回答。美國國務院報告列出新教徒比例為1.2%，2011年普查則為1.1%。"
+      },
+      "sources": [
+        12,
+        13,
+        14,
+        15
+      ]
+    },
+    {
+      "asOf": "2023",
+      "tags": [
+        "statistics",
+        "social"
+      ],
+      "title": {
+        "ko": "로마(집시) 공동체와 개신교",
+        "en": "Protestantism among the Roma",
+        "zh-TW": "羅姆人社群中的新教"
+      },
+      "text": {
+        "ko": "미국 국무부 2023년 보고서에 따르면 불가리아 개신교인의 3분의 2 이상이 로마(집시)이며, 개신교인은 로마 인구가 많은 지역에 더 많다. 2023년 3월 선거 전 매표 수사 과정에서 경찰이 페르니크의 오순절교회 목사를 몇 시간 구금하고 집과 교회를 수색했으나 기소 없이 10월 수사가 종결됐다. 복음주의 연맹은 경찰이 증거 없이 로마 지역 개신교 공동체를 위협했다고 비판했다.",
+        "en": "According to the US State Department's 2023 report, more than two-thirds of Bulgaria's Protestants are Roma, and Protestants are more numerous in areas with large Roma populations. In March 2023, during a pre-election operation against vote buying, police held a Pentecostal pastor in Pernik for a few hours and searched his home and church; the investigation was closed in October without charges. The Evangelical Alliance accused the police of acting without evidence and intimidating Protestant communities in Roma neighbourhoods.",
+        "zh-TW": "根據美國國務院2023年報告，保加利亞三分之二以上的新教徒是羅姆人，新教徒在羅姆人口較多的地區也較多。2023年3月，警方在選前打擊買票行動中，將佩爾尼克一名五旬節教會牧師拘留數小時，並搜查其住所與教會；調查於10月終結，未提起控訴。福音聯盟批評警方在沒有證據的情況下恫嚇羅姆人社區的新教群體。"
+      },
+      "sources": [
+        14
+      ]
+    },
+    {
+      "asOf": "2023",
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "종교단체 등록과 지방 조례",
+        "en": "Registration of religious groups and local ordinances",
+        "zh-TW": "宗教團體登記與地方條例"
+      },
+      "text": {
+        "ko": "헌법은 정교회를 '전통 종교'로 규정하고, 2002년 종교단체법에 따라 불가리아 정교회를 제외한 종교 단체는 소피아 시법원에 등록해야 법인격을 얻는다. 2023년 말 정교회 외에 228개 단체가 등록돼 있었다. 국가 보조금은 인구의 1%를 넘는 단체에는 신자 1인당 10레프, 더 작은 단체에는 단체마다 다른 금액이 지급된다. 큐스텐딜·마리차·플레벤·슈멘 등 여러 지자체는 방문 전도나 미등록 단체의 활동을 금지하는 조례를 두고 있으며, 큐스텐딜 조례는 2018년 대법원의 위헌 판결 뒤에도 유지되고 있다.",
+        "en": "The constitution names Eastern Orthodoxy the 'traditional' religion, and under the 2002 religious denominations law every group except the Bulgarian Orthodox Church must register with the Sofia City Court to gain legal status; at the end of 2023, 228 groups besides the Orthodox Church were registered. Groups above 1% of the population receive state funding of 10 levs per adherent; smaller groups receive varying amounts. Several municipalities, including Kyustendil, Maritsa, Pleven and Shumen, have ordinances banning door-to-door proselytising or the activities of unregistered groups; Kyustendil's remains in force despite a 2018 Supreme Administrative Court ruling that it was unconstitutional.",
+        "zh-TW": "憲法將東正教定為「傳統」宗教；依2002年的宗教團體法，除保加利亞正教會外，其他宗教團體須向索菲亞市法院登記才能取得法人地位。2023年底，除正教會外共有228個團體登記。占人口1%以上的團體可獲得每名信徒10列弗的國家補助，較小的團體則獲得不等的金額。丘斯滕迪爾、馬里察、普列文、舒門等多個地方政府訂有禁止挨家挨戶傳教或禁止未登記團體活動的條例；丘斯滕迪爾的條例在2018年最高行政法院裁定違憲後仍然有效。"
+      },
+      "sources": [
+        14,
+        15
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "Selected Protestant Historic Monuments and Sites in Bulgaria (2013)",
+      "publisher": "United States Commission for the Preservation of America's Heritage Abroad",
+      "url": "https://www.heritageabroad.gov/wp-content/uploads/2022/10/Bulgaria-Protestant-Report-web.pdf",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 2,
+      "title": "Protestantism in Bulgaria",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Protestantism_in_Bulgaria",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 3,
+      "title": "Bulgaria Congregationalists",
+      "publisher": "Institute for Bulgarian Protestant History (Protestantstvo.com)",
+      "url": "https://protestantstvo.com/bulgaria-congregationalists/",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 4,
+      "title": "Albert Long",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Albert_Long",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 5,
+      "title": "History - ACS",
+      "publisher": "American College of Sofia",
+      "url": "https://www.acs.bg/about-acs/history",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 6,
+      "title": "Bible / classics translations: Bulgarian (Nikolay Aretov, 2022)",
+      "publisher": "Encyclopedia of Romantic Nationalism in Europe (ed. Joep Leerssen)",
+      "url": "https://ernie.uva.nl/viewer.p/21/56/object/122-160300",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 7,
+      "title": "Bible translations into Bulgarian",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Bible_translations_into_Bulgarian",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 8,
+      "title": "Bulgaria and USA in the Miss Stone Affair: Terrorism As It Once Was (Ivan Dikov, 29 November 2010)",
+      "publisher": "Novinite.com",
+      "url": "https://www.novinite.com/articles/122679/Bulgaria+and+USA+in+the+Miss+Stone+Affair%3A+Terrorism+As+It+Once+Was",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 9,
+      "title": "Miss Stone Affair",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Miss_Stone_Affair",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 10,
+      "title": "Foreign Relations of the United States, 1949, Volume V, Document 203: The Chargé in Bulgaria (O'Donoghue) to the Secretary of State, 5 March 1949",
+      "publisher": "Office of the Historian, US Department of State",
+      "url": "https://history.state.gov/historicaldocuments/frus1949v05/d203",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 11,
+      "title": "The Case of the Protestant Spies in Bulgaria (Hugo Dewar, The Modern Inquisition, 1953, ch. VI)",
+      "publisher": "Institute for Bulgarian Protestant History (Protestantstvo.com)",
+      "url": "https://protestantstvo.com/?p=20165",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 12,
+      "title": "Ethno-cultural characteristics of the population as of September 7, 2021",
+      "publisher": "National Statistical Institute of Bulgaria (NSI)",
+      "url": "https://www.nsi.bg/en/press-release/etnokulturni-harakteristiki-na-naselenieto-kam-7-septemvri-2021-godina-6833",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 13,
+      "title": "Census 2021: Close to 72% of Bulgarians say they are Christians",
+      "publisher": "The Sofia Globe",
+      "url": "https://sofiaglobe.com/?p=109993",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 14,
+      "title": "2023 Report on International Religious Freedom: Bulgaria",
+      "publisher": "US Department of State (via ecoi.net)",
+      "url": "https://www.ecoi.net/en/document/2111833.html",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 15,
+      "title": "2018 Report on International Religious Freedom: Bulgaria",
+      "publisher": "US Department of State (via ecoi.net)",
+      "url": "https://www.ecoi.net/en/document/2011053.html",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 16,
+      "title": "Ahead of 2019, Bulgaria Rejects Severe Church Restrictions (Kate Shellnutt, 26 December 2018)",
+      "publisher": "Christianity Today",
+      "url": "https://www.christianitytoday.com/2018/12/bulgaria-rejects-religious-freedom-law-church-restrictions/",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

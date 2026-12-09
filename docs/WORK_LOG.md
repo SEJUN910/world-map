@@ -1,5 +1,13 @@
 # Work Log
 
+## 2026-12-09 - LukeMap Church: Europe history, batch 3 (11 countries)
+
+- Same process as the earlier batches (brief `.omc/research/church-history-brief.md`, progress `.omc/research/church-history-progress.md`).
+- New: Greece (1828~, 11 events), Bulgaria (1857~, 12), Russia (1576~, 14), Ukraine (1789~, 14), Belarus (1553~, 11), Moldova (1814~, 10), Serbia (1745~, 10), Croatia (1551~, 10), Bosnia and Herzegovina (1864~, 8), Albania (1890~, 11), North Macedonia (1873~, 9). 3–4 issues each, 30 photos credited. 90 countries now have a history.
+- Rule check: Wikipedia-only numbers removed from Serbia, Greece, Russia and Belarus (sent back to their researchers); Belarus also lost two claims no opened source confirmed. Ukraine's recent wartime items rest on single sources (Forum 18, Christian Post), attributed. Notes in `.omc/research/church-history-europe/<iso>.md`.
+- Excluded-group scan: Jehovah's Witnesses only as context (Greek court cases, a Ukrainian source title); 召會 hits are 神召會.
+- Verified: check script, 145 unit tests, build, headless Chrome (11 pages; one Bosnia photo was slow on the first run and loaded on the re-run; no CSP blocks or page errors, globe and picker count 90, timeline 1,074 entries). Data only.
+
 ## 2026-12-09 - LukeMap Church: Europe history, batch 2 (11 countries)
 
 - Same process as the earlier batches (brief `.omc/research/church-history-brief.md`, progress `.omc/research/church-history-progress.md`).

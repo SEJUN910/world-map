@@ -1,0 +1,475 @@
+{
+  "country": "md",
+  "status": "published",
+  "updated": "2026-12-09",
+  "firstYear": 1814,
+  "title": {
+    "ko": "몰도바 개신교 역사",
+    "en": "History of Protestantism in Moldova",
+    "zh-TW": "摩爾多瓦基督新教歷史"
+  },
+  "summary": {
+    "ko": "1814년 베사라비아에 정착한 독일 루터교 이주민과 20세기 초 침례교회, 소련 시대의 통제, 독립 뒤 침례교·오순절 교회의 성장과 트란스니스트리아의 제한까지 몰도바 개신교의 흐름을 정리했습니다.",
+    "en": "Protestantism in Moldova: the German Lutheran colonists of 1814, the first Baptist churches, Soviet control, growth after 1991 and restrictions in Transnistria.",
+    "zh-TW": "從1814年移居比薩拉比亞的德意志路德宗移民、20世紀初的浸信會，到蘇聯時期的管控、獨立後浸信會與五旬節教會的成長，以及聶斯特河沿岸地區的限制，整理摩爾多瓦基督新教的發展。"
+  },
+  "overview": {
+    "ko": [
+      "지금의 몰도바 땅인 베사라비아는 1812년 러시아 제국에 편입됐고, 1814년부터 차르의 초청을 받은 독일 이주민들이 남부 초원에 마을을 세웠다. 이들 대부분은 루터교인이었고, 교회는 이주민 마을의 행정과 교육까지 맡는 중심이었다. 수도 키시너우(키시뇨프)에도 1827년 루터교 회중이 생겼다. 그러나 정교회가 압도적인 사회에서 개신교는 오랫동안 독일인 같은 소수민족의 신앙에 머물렀다.",
+      "19세기 후반에는 독일 이주민의 경건주의 성경 모임과 러시아계 몰로칸 공동체에서 침례교가 자라났고, 1910년 무렵 키시너우에 침례교회가 공식적으로 문을 열었다. 1918~1940년 루마니아 시기에 베사라비아의 복음주의 교회들은 연합회를 만들어 1939년 무렵 약 200개 교회, 1만 명이 넘는 교인으로 늘었다. 1940년 소련이 이 지역을 점령하자 독일계 주민 9만여 명이 독일로 이주하면서 루터교 교구는 사실상 사라졌고, 제2차 세계대전 중에는 오순절 공동체가 처음 나타났다.",
+      "소련 시대에는 예배당이 국유화되거나 폐쇄되고 신자들이 투옥·유배되는 등 종교 활동이 엄격히 통제됐다. 1991년 독립 뒤 제한이 풀리면서 침례교와 오순절 교회는 빠르게 늘었고, 루터교회도 다시 세워졌다. 2024년 인구총조사에서 침례교인은 2만 6,200명(1.1%), 오순절교인은 1만 2,600명(0.5%)으로 정교회 다음으로 큰 그리스도교 공동체에 속한다. 한편 몰도바 정부의 통제가 미치지 않는 트란스니스트리아에서는 등록 요건과 전도 제한이 소수 종교 단체의 활동을 제약하고 있다."
+    ],
+    "en": [
+      "Bessarabia, the land of today's Moldova, was annexed by the Russian Empire in 1812, and from 1814 German colonists invited by the tsar founded villages on its southern steppe. Most of them were Lutherans, and the church was the centre of colony life, with administrative and educational roles. A Lutheran congregation was also formed in the capital, Chișinău (Kishinev), in 1827. In an overwhelmingly Orthodox society, however, Protestantism long remained the faith of minorities such as the Germans.",
+      "In the later nineteenth century Baptist churches grew out of the German colonists' pietist Bible hours and the Russian Molokan communities, and a Baptist church was officially opened in Chișinău around 1910. Under Romanian rule (1918–1940) the evangelical churches of Bessarabia formed a union that had grown to about 200 churches and more than 10,000 members by 1939. When the Soviet Union occupied the region in 1940, more than 90,000 ethnic Germans were resettled to the Reich and the Lutheran parishes all but disappeared; the first Pentecostal communities appeared during the Second World War.",
+      "In the Soviet period prayer houses were nationalised or closed and believers were imprisoned or exiled. After independence in 1991 the restrictions were lifted, Baptist and Pentecostal churches grew quickly and a Lutheran church was re-founded. In the 2024 census 26,200 people (1.1%) declared themselves Baptists and 12,600 (0.5%) Pentecostals, among the largest Christian communities after the Orthodox. In Transnistria, which is outside the Moldovan government's control, registration rules and limits on proselytising restrict minority religious groups."
+    ],
+    "zh-TW": [
+      "今日摩爾多瓦所在的比薩拉比亞於1812年併入俄羅斯帝國，1814年起，應沙皇邀請而來的德意志移民在南部草原建立村莊。他們大多是路德宗信徒，教會是移民村落的中心，也承擔行政和教育功能。1827年，首都基希訥烏（基希涅夫）也成立了路德宗會眾。然而在東正教占絕大多數的社會裡，基督新教長期只是德意志人等少數民族的信仰。",
+      "19世紀後期，浸信會從德意志移民的敬虔主義查經聚會和俄羅斯裔莫洛坎派群體中發展出來，約1910年基希訥烏的浸信會教會正式成立。1918至1940年羅馬尼亞統治期間，比薩拉比亞的福音派教會組成聯會，到1939年前後已有約200間教會、逾1萬名會友。1940年蘇聯占領此地後，9萬多名德意志裔居民遷往德國，路德宗教區幾乎消失；第二次世界大戰期間則首次出現五旬節派群體。",
+      "蘇聯時期，禮拜堂遭收歸國有或關閉，信徒遭監禁或流放，宗教活動受到嚴格管控。1991年獨立後限制解除，浸信會和五旬節教會迅速成長，路德宗教會也重新建立。2024年人口普查中，浸信會信徒2萬6,200人（1.1%）、五旬節派信徒1萬2,600人（0.5%），是僅次於東正教的較大基督教群體。至於摩爾多瓦政府管轄不到的聶斯特河沿岸地區（德涅斯特河沿岸），登記規定和傳教限制則約束著少數宗教團體的活動。"
+    ]
+  },
+  "events": [
+    {
+      "year": "1814–1842",
+      "from": 1814,
+      "to": 1842,
+      "tags": [
+        "founding"
+      ],
+      "title": {
+        "ko": "독일 루터교 이주민의 베사라비아 정착",
+        "en": "German Lutheran colonists settle in Bessarabia",
+        "zh-TW": "德意志路德宗移民定居比薩拉比亞"
+      },
+      "text": {
+        "ko": "러시아의 알렉산드르 1세가 1813년 땅과 세금 면제, 종교의 자유를 약속하자 1814년부터 1842년까지 독일인 2,000여 가구(약 9,000명)가 베사라비아로 이주해 '모(母) 식민촌'을 세웠다. 대부분 루터교인이었고, 교회는 이주민 공동체의 행정과 교육까지 맡는 중심이었다. 독일계 마을은 나중에 150곳이 넘었는데, 대부분 남부 부자크 초원에 있었고 이 지역의 상당 부분은 지금 우크라이나에 속한다.",
+        "en": "After Tsar Alexander I promised land, tax exemption and freedom of religion in 1813, more than 2,000 German families (about 9,000 people) moved to Bessarabia between 1814 and 1842 and founded the 'mother colonies'. Most were Lutherans, and the church was the centre of each colony, with administrative and educational roles as well. The German villages later numbered more than 150, most of them on the southern Budjak steppe, much of which now belongs to Ukraine.",
+        "zh-TW": "俄皇亞歷山大一世於1813年承諾提供土地、免稅和宗教自由後，1814至1842年間有2,000多戶德意志人（約9,000人）遷往比薩拉比亞，建立「母殖民村」。他們大多是路德宗信徒，教會是各村的中心，也承擔行政和教育功能。德意志村落後來超過150個，多數位於南部的布賈克草原，這一帶今日大部分屬於烏克蘭。"
+      },
+      "sources": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "year": "1827–1838",
+      "from": 1827,
+      "to": 1838,
+      "tags": [
+        "founding"
+      ],
+      "title": {
+        "ko": "키시너우 루터교회의 시작",
+        "en": "The Lutheran congregation of Chișinău",
+        "zh-TW": "基希訥烏路德宗會眾成立"
+      },
+      "text": {
+        "ko": "1827년 키시너우에 첫 개신교(루터교) 회중이 생겼고, 11년 뒤인 1838년 무렵 성 니콜라이 교회가 봉헌됐다(위키미디어 공용의 옛 사진 설명은 건축 연도를 1834~1836년으로 적는다). 이 교회는 1918년 이후 루마니아 시기에는 시비우의 루마니아 복음교회와 연결됐고, 1940년 이후 문을 닫았다가 1962년 철거됐다.",
+        "en": "The first Protestant (Lutheran) congregation in Chișinău was founded in 1827, and its St Nicholas Church was consecrated about eleven years later, around 1838 (the caption of an old photograph on Wikimedia Commons dates the building to 1834–1836). After 1918 the congregation was linked to the Evangelical Church in Romania in Sibiu; the church was closed after 1940 and demolished in 1962.",
+        "zh-TW": "1827年，基希訥烏成立了第一個基督新教（路德宗）會眾，約11年後的1838年前後，聖尼古拉教堂祝聖啟用（維基共享資源上一張舊照片的說明則記為1834至1836年建成）。1918年後，會眾隸屬錫比烏的羅馬尼亞福音教會；1940年後教堂被關閉，1962年遭拆除。"
+      },
+      "sources": [
+        4
+      ],
+      "image": {
+        "file": "File:Lutheran church Chisinau (XIX century).jpg",
+        "alt": {
+          "ko": "19세기 키시너우의 루터교회",
+          "en": "The Lutheran church in Chișinău in the 19th century",
+          "zh-TW": "19世紀基希訥烏的路德宗教堂"
+        },
+        "src": "https://upload.wikimedia.org/wikipedia/commons/4/41/Lutheran_church_Chisinau_%28XIX_century%29.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Lutheran_church_Chisinau_(XIX_century).jpg",
+        "width": 640,
+        "height": 411,
+        "author": "Unknown author",
+        "license": "Public domain"
+      }
+    },
+    {
+      "year": "1876–1910",
+      "from": 1876,
+      "to": 1910,
+      "tags": [
+        "founding"
+      ],
+      "title": {
+        "ko": "첫 침례교회와 키시너우 침례교회",
+        "en": "The first Baptist churches",
+        "zh-TW": "最早的浸信會教會"
+      },
+      "text": {
+        "ko": "베사라비아의 침례교 신앙은 먼저 독일 이주민 마을에 퍼졌고, 러시아계 주민의 첫 침례교회는 1876년 무렵 툴체아에서 온 선교사들이 이즈마일 군의 치슈멜레(지금 우크라이나의 스트루모크)에 세웠다. 러시아 정부는 1879년 3월 27일 침례교를 인정하는 법을 만들었다. 키시너우에서는 몰로칸 출신 안드레이 이바노프 등이 1908년 오데사에서 침례를 받았고, 침례교회는 1910년 공식적으로 문을 열었다(첫 러시아어 회중의 설립을 1908년으로 보는 자료도 있다).",
+        "en": "Baptist belief spread first among the German colonies of Bessarabia; the first Baptist church of Russian-speaking villagers was founded around 1876 at Cișmele in Ismail district (now Strumok in Ukraine) by missionaries from Tulcea. A Russian law of 27 March 1879 recognised the Baptist faith. In Chișinău, Andrei Ivanov and others of Molokan background were baptised in Odessa in 1908, and a Baptist church officially opened in 1910 (some sources date the first Russian-speaking congregation to 1908).",
+        "zh-TW": "浸信會信仰在比薩拉比亞先於德意志移民村落中傳開；俄語村民的第一間浸信會教會約於1876年由來自圖爾恰的宣教士在伊茲梅爾縣的奇什梅萊（今烏克蘭斯特魯莫克）建立。1879年3月27日，俄國立法承認浸信會。在基希訥烏，出身莫洛坎派的安德烈·伊萬諾夫等人於1908年在敖德薩受洗，浸信會教會於1910年正式成立（也有資料把第一個俄語會眾的成立定在1908年）。"
+      },
+      "sources": [
+        3,
+        5,
+        6
+      ]
+    },
+    {
+      "year": "1920–1927",
+      "from": 1920,
+      "to": 1927,
+      "tags": [
+        "split_union",
+        "revival"
+      ],
+      "title": {
+        "ko": "루마니아 시기의 베사라비아 복음주의 연합회",
+        "en": "The evangelical union of Bessarabia under Romanian rule",
+        "zh-TW": "羅馬尼亞時期的比薩拉比亞福音派聯會"
+      },
+      "text": {
+        "ko": "베사라비아가 루마니아에 속하게 된 뒤 1920년 지역 교회들이 '베사라비아 복음주의 그리스도인 연합회'를 만들었고, 1927년 첫 총회에서 복음주의 그리스도인과 침례교인이 합쳐 '베사라비아 복음주의 침례교 그리스도인 연합회'가 됐다. 교회들은 루마니아 정부에 등록해 합법적으로 활동했고, 1939년 무렵에는 지역 교회 약 200곳, 교인 1만 명 이상으로 늘었다. 독일계 침례교인은 이미 1907년에 따로 연합회를 만들었다.",
+        "en": "After Bessarabia became part of Romania, local churches formed the Union of Evangelical Christians of Bessarabia in 1920, and at its first congress in 1927 Evangelical Christians and Baptists merged as the Union of Evangelical Christian Baptists of Bessarabia. The churches registered with the Romanian state and worked legally, and by about 1939 there were some 200 local churches with more than 10,000 members. German Baptists had formed their own association in 1907.",
+        "zh-TW": "比薩拉比亞歸屬羅馬尼亞後，各地教會於1920年組成「比薩拉比亞福音派基督徒聯會」；1927年首屆大會上，福音派基督徒與浸信會信徒合併為「比薩拉比亞福音派浸信會基督徒聯會」。教會向羅馬尼亞政府登記，合法活動，到1939年前後已有約200間地方教會、逾1萬名會友。德意志裔浸信會信徒則早在1907年另組聯會。"
+      },
+      "sources": [
+        5,
+        6
+      ],
+      "image": {
+        "file": "File:Baptist Church Chisinau.jpg",
+        "alt": {
+          "ko": "1922년에 지은 키시너우 침례교회 예배당",
+          "en": "The Baptist prayer house in Chișinău, built in 1922",
+          "zh-TW": "1922年建成的基希訥烏浸信會禮拜堂"
+        },
+        "src": "https://upload.wikimedia.org/wikipedia/commons/1/13/Baptist_Church_Chisinau.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Baptist_Church_Chisinau.jpg",
+        "width": 640,
+        "height": 457,
+        "author": "Unknown author",
+        "license": "Public domain"
+      }
+    },
+    {
+      "year": "1940",
+      "from": 1940,
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "소련 점령과 독일계 주민의 이주",
+        "en": "Soviet occupation and the German resettlement",
+        "zh-TW": "蘇聯占領與德意志裔居民遷出"
+      },
+      "text": {
+        "ko": "1940년 6월 소련이 베사라비아를 점령했고, 같은 해 9월 독일과 소련의 이주 협정에 따라 가을에 베사라비아 독일인 9만 3,500명이 '제국으로 귀환' 정책으로 대부분 독일 점령하의 폴란드로 옮겨졌다. 이로써 120여 년 이어진 베사라비아 루터교 공동체는 사실상 끝났다.",
+        "en": "The Soviet Union occupied Bessarabia in June 1940, and under a German–Soviet resettlement agreement of September that year, 93,500 Bessarabian Germans were moved in the autumn under the 'Heim ins Reich' programme, mostly to occupied Poland. This effectively ended the Lutheran community of Bessarabia after more than 120 years.",
+        "zh-TW": "1940年6月蘇聯占領比薩拉比亞；根據同年9月德蘇簽訂的遷移協定，9萬3,500名比薩拉比亞德意志人於秋季依「回歸帝國」政策遷出，大多被安置到德國占領下的波蘭。延續120多年的比薩拉比亞路德宗群體就此實際上走入歷史。"
+      },
+      "sources": [
+        7,
+        1,
+        4
+      ]
+    },
+    {
+      "year": "1941–1945",
+      "from": 1941,
+      "to": 1945,
+      "tags": [
+        "founding"
+      ],
+      "title": {
+        "ko": "첫 오순절 공동체",
+        "en": "The first Pentecostal communities",
+        "zh-TW": "最早的五旬節派群體"
+      },
+      "text": {
+        "ko": "이탈리아 학술지에 실린 코조카루의 2009년 보고서에 따르면, 오순절 교인들은 제2차 세계대전 중 베사라비아에 처음 나타났다. 남부의 서라타갈베너와 베슈기오즈, 북부의 코르제우치·벌러시네슈티·로마노브카 같은 마을과 키시너우, 벨치 시에 공동체가 생겼고, 소련 시기에 박해를 받았다.",
+        "en": "According to a 2009 report by Viorel Cojocaru in an Italian law journal, Pentecostals first appeared in Bessarabia during the Second World War. Communities formed in villages such as Sărata-Galbenă and Beșghioz in the south and Corjeuți, Bălăsinești and Romanovca in the north, and in the towns of Chișinău and Bălți; they were persecuted in the Soviet period.",
+        "zh-TW": "據科若卡魯（Viorel Cojocaru）2009年發表於義大利法學期刊的報告，五旬節派信徒在第二次世界大戰期間首次出現在比薩拉比亞。南部的瑟拉塔加爾貝納、貝什吉奧茲，北部的科爾熱烏齊、伯勒西內什蒂、羅馬諾夫卡等村莊，以及基希訥烏和伯爾茨兩市都形成了群體；蘇聯時期他們遭受迫害。"
+      },
+      "sources": [
+        8
+      ]
+    },
+    {
+      "year": "1944–1962",
+      "from": 1944,
+      "to": 1962,
+      "tags": [
+        "persecution",
+        "politics"
+      ],
+      "title": {
+        "ko": "소련 체제의 통제와 예배당 폐쇄",
+        "en": "Soviet control and the closure of prayer houses",
+        "zh-TW": "蘇聯體制的管控與禮拜堂關閉"
+      },
+      "text": {
+        "ko": "1944년 소련 통치가 다시 시작되자 1945년 소련 각료회의의 비밀 지시로 재림교회를 시작으로 소수 교파의 예배당이 국유화됐다. 침례교 연합회에 따르면 1946년 키시너우 총회 때 남은 교회는 88곳, 신자는 3,085명이었고, 1949년 정부 비밀 보고서는 복음주의 침례교인을 83개 공동체, 5,065명으로 셌다. 신자들은 투옥·유배와 직장·학교 차별을 겪었다. 1962년 몰다비아 공화국 각료회의는 여러 지역의 예배당 폐쇄를 결정했고, 같은 해 키시너우의 루터교회도 철거됐다.",
+        "en": "When Soviet rule returned in 1944, secret directives of the USSR Council of Ministers in 1945 began the nationalisation of minority prayer houses, starting with those of the Adventists. The Baptist union records that at its 1946 congress in Chișinău 88 churches with 3,085 believers remained, while a secret government report of 1949 counted 5,065 Evangelical Christian Baptists in 83 communities. Believers faced prison, exile and discrimination at work and school. In 1962 the Moldavian SSR Council of Ministers ordered prayer houses closed in several districts, and the Lutheran church of Chișinău was demolished the same year.",
+        "zh-TW": "1944年蘇聯恢復統治後，蘇聯部長會議於1945年發出秘密指令，先從復臨教會開始，將少數教派的禮拜堂收歸國有。據浸信會聯會記載，1946年在基希訥烏召開大會時只剩88間教會、3,085名信徒；1949年政府秘密報告則統計福音派浸信會信徒83個群體、5,065人。信徒遭監禁、流放，並在工作和學校受到歧視。1962年摩爾達維亞蘇維埃共和國部長會議下令關閉多個地區的禮拜堂，同年基希訥烏的路德宗教堂也被拆除。"
+      },
+      "sources": [
+        5,
+        8,
+        4
+      ]
+    },
+    {
+      "year": "1986–1989",
+      "from": 1986,
+      "to": 1989,
+      "tags": [
+        "bible"
+      ],
+      "title": {
+        "ko": "키릴 문자 성경과 찬송가",
+        "en": "A Bible and hymnal in Cyrillic script",
+        "zh-TW": "西里爾字母版聖經與詩歌本"
+      },
+      "text": {
+        "ko": "몰다비아 소비에트 공화국에서는 현지 언어를 키릴 문자로 적었기 때문에, 침례교 연합회는 1986~1989년 성경과 찬송가를 키릴 문자로 옮기는 작업을 했고 1989년 첫 인쇄본이 나왔다.",
+        "en": "Because the local language was written in Cyrillic in the Moldavian SSR, the Baptist union prepared the Bible and its hymnal in Cyrillic script in 1986–1989, and the first print run appeared in 1989.",
+        "zh-TW": "由於摩爾達維亞蘇維埃共和國的當地語言以西里爾字母書寫，浸信會聯會於1986至1989年把聖經和詩歌本轉為西里爾字母版，1989年首次印行。"
+      },
+      "sources": [
+        5
+      ]
+    },
+    {
+      "year": "1991–2000",
+      "from": 1991,
+      "to": 2000,
+      "tags": [
+        "founding",
+        "revival"
+      ],
+      "title": {
+        "ko": "독립 뒤 교회의 재건과 성장",
+        "en": "Rebuilding and growth after independence",
+        "zh-TW": "獨立後教會的重建與成長"
+      },
+      "text": {
+        "ko": "1991년 8월 27일 독립 뒤 공개 전도와 어린이·청년 사역, 종교 서적 반입이 허용됐다. 침례교 연합회는 1992년 첫 주교로 빅토르 로기노프를 세웠고, 교회 수는 코조카루 보고서 기준 1995년 195곳에 이르렀다. 오순절 연합회는 1993년 2월 9일 정부에 등록됐다. 루터교회는 1994년부터 독일계 가정들과 다시 세워져 1999년 등록됐고, 키시너우 루터교 회중은 2000년 2월 다시 설립됐다.",
+        "en": "After independence on 27 August 1991, open preaching, children's and youth work and the import of religious literature were allowed. The Baptist union installed its first bishop, Victor Loginov, in 1992, and according to Cojocaru it had 195 churches by 1995. The Pentecostal union was registered by the state on 9 February 1993. A Lutheran church was rebuilt with German families from 1994 and registered in 1999, and the Lutheran congregation in Chișinău was re-founded in February 2000.",
+        "zh-TW": "1991年8月27日獨立後，公開傳道、兒童與青年事工以及宗教書籍進口都獲准。浸信會聯會於1992年按立首任主教維克多·洛吉諾夫，據科若卡魯統計，1995年已有195間教會。五旬節派聯會於1993年2月9日獲政府登記。路德宗教會自1994年起與德意志裔家庭重新建立，1999年登記；基希訥烏的路德宗會眾則於2000年2月重新成立。"
+      },
+      "sources": [
+        5,
+        8,
+        9,
+        4
+      ]
+    },
+    {
+      "year": "2007",
+      "from": 2007,
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "2007년 종교법",
+        "en": "The 2007 law on religious denominations",
+        "zh-TW": "2007年宗教法"
+      },
+      "text": {
+        "ko": "2007년 5월 11일 '종교 교파와 그 구성 단위에 관한 법'(제125호)이 제정됐다. 교파는 몰도바 시민 100명 이상, 지역 공동체는 10명 이상의 설립자 서명으로 법무부에 등록하도록 했고, 모든 교파는 국가와 분리되어 법 앞에 평등하다고 정했다. 동시에 '남용적 개종 권유'를 금지하고, 정교회와 몰도바 정교회가 국민의 삶과 역사, 문화에서 특별한 중요성과 주도적 역할을 가진다고 명시했다.",
+        "en": "The Law on Religious Denominations and their Component Parts (No. 125) was adopted on 11 May 2007. Denominations register with the Ministry of Justice with at least 100 founding citizens, and local communities with at least 10; all denominations are declared separate from the state and equal before the law. The law also forbids 'abusive proselytism' and recognises the 'special importance and leading role' of Orthodoxy and the Moldovan Orthodox Church in the life, history and culture of the people.",
+        "zh-TW": "2007年5月11日通過《宗教教派及其組成單位法》（第125號）。教派須有至少100名摩爾多瓦公民創始人、地方群體至少10人簽名，向司法部登記；法律宣布各教派與國家分離、在法律面前平等。同時禁止「濫用性的勸人改教」，並明訂東正教和摩爾多瓦東正教會在人民生活、歷史與文化中具有「特殊重要性和主導作用」。"
+      },
+      "sources": [
+        10
+      ]
+    }
+  ],
+  "issues": [
+    {
+      "asOf": "2024",
+      "tags": [
+        "statistics"
+      ],
+      "title": {
+        "ko": "2024년 인구총조사: 침례교 1.1%, 오순절 0.5%",
+        "en": "2024 census: Baptists 1.1%, Pentecostals 0.5%",
+        "zh-TW": "2024年人口普查：浸信會1.1%、五旬節派0.5%"
+      },
+      "text": {
+        "ko": "트란스니스트리아를 뺀 2024년 인구총조사에서 정교회는 227만 1,100명(94.3%)이었고, 침례교 2만 6,200명(1.1%), 오순절 1만 2,600명(0.5%), 재림교 6,900명(0.3%), '복음에 따른 그리스도인' 6,300명(0.3%)이었다. 2014년 조사에서는 침례교 1.0%, 오순절 0.4%, 재림교 0.3%였다. 침례교 세계연맹은 몰도바 침례교 연합회를 교회 486곳, 교인 1만 7,361명으로 소개한다.",
+        "en": "In the 2024 census, which excludes Transnistria, 2,271,100 people (94.3%) declared themselves Orthodox, 26,200 (1.1%) Baptist, 12,600 (0.5%) Pentecostal, 6,900 (0.3%) Adventist and 6,300 (0.3%) 'Christians according to the Gospel'. In the 2014 census the shares were Baptists 1.0%, Pentecostals 0.4% and Adventists 0.3%. The Baptist World Alliance lists the Moldovan Baptist union with 486 churches and 17,361 members.",
+        "zh-TW": "在不含聶斯特河沿岸地區的2024年人口普查中，東正教徒227萬1,100人（94.3%），浸信會2萬6,200人（1.1%），五旬節派1萬2,600人（0.5%），復臨教會6,900人（0.3%），「依福音的基督徒」6,300人（0.3%）。2014年普查時浸信會占1.0%、五旬節派0.4%、復臨教會0.3%。浸信會世界聯盟列出摩爾多瓦浸信會聯會有486間教會、1萬7,361名會友。"
+      },
+      "sources": [
+        13,
+        14,
+        15
+      ]
+    },
+    {
+      "asOf": "2023",
+      "tags": [
+        "persecution",
+        "politics"
+      ],
+      "title": {
+        "ko": "트란스니스트리아의 종교 제한",
+        "en": "Religious restrictions in Transnistria",
+        "zh-TW": "聶斯特河沿岸地區的宗教限制"
+      },
+      "text": {
+        "ko": "미국 국무부 2023년 보고서에 따르면, 트란스니스트리아의 사실상 당국은 종교 단체 등록에 그 지역에서 10년 이상 활동한 이력과 현지 시민권자 10명 이상의 명단을 요구하고, 외국 종교 단체의 등록과 활동, 개인 집에서의 전도를 금지한다. 포럼18은 2007~2008년 티라스폴의 약 300명 규모 오순절 교회가 당국 명령으로 예배당 사용을 금지당했고, 등록하지 않는 침례교인들이 벌금을 받았다고 보도했다.",
+        "en": "According to the US State Department's 2023 report, the de facto authorities in Transnistria require a religious group to show ten years of activity in the region and a list of at least ten local citizens to register, bar foreign religious groups from registering or operating, and ban proselytising in private homes. Forum 18 reported that in 2007–2008 a Pentecostal church of about 300 members in Tiraspol was ordered to stop worship in its building, and that unregistered Baptists were fined.",
+        "zh-TW": "據美國國務院2023年報告，聶斯特河沿岸地區的實際當局要求宗教團體須在當地活動滿10年，並提交至少10名當地公民名單才能登記；外國宗教團體不得登記或活動，也禁止在私人住宅傳教。據「論壇18」報導，2007至2008年蒂拉斯波爾一間約300人的五旬節派教會被當局下令停止在其禮拜堂聚會，未登記的浸信會信徒也遭罰款。"
+      },
+      "sources": [
+        12,
+        11
+      ]
+    },
+    {
+      "asOf": "2023",
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "등록과 재산 문제",
+        "en": "Registration and property",
+        "zh-TW": "登記與財產問題"
+      },
+      "text": {
+        "ko": "미국 국무부 2023년 보고서에 따르면 몰도바에서 등록은 의무가 아니며, 그해 공공서비스청은 침례교와 오순절 연합회의 새 지부를 포함해 신청한 33개 종교 단체를 모두 등록했다. 다만 오순절 연합회는 2006년 코프체아크 마을에서 산 예배용 건물의 건축 허가를 여전히 받지 못했고, 루터교 공동체가 홀로코스트·소련 시기에 잃은 재산을 돌려받으려는 요청도 해결되지 않았다.",
+        "en": "According to the US State Department's 2023 report, registration in Moldova is not compulsory, and that year the Public Services Agency registered all 33 religious entities that applied, including new branches of the Baptist and Pentecostal unions. The Union of Pentecostal Churches, however, still could not obtain a zoning permit for a building in Copceac village that it bought in 2006 and uses for worship, and the Lutheran community's efforts to regain property lost in the Holocaust and Soviet eras remained unaddressed.",
+        "zh-TW": "據美國國務院2023年報告，在摩爾多瓦登記並非強制；當年公共服務署為所有提出申請的33個宗教團體辦理了登記，其中包括浸信會和五旬節派聯會的新分支。不過，五旬節派教會聯會2006年在科普恰克村購買、用於禮拜的建築仍未取得規劃許可；路德宗群體要求歸還在大屠殺和蘇聯時期失去的財產，也仍未獲處理。"
+      },
+      "sources": [
+        12
+      ]
+    },
+    {
+      "asOf": "2023",
+      "tags": [
+        "social"
+      ],
+      "title": {
+        "ko": "우크라이나 난민 지원",
+        "en": "Aid to refugees from Ukraine",
+        "zh-TW": "援助烏克蘭難民"
+      },
+      "text": {
+        "ko": "러시아의 우크라이나 침공 이후 몰도바 침례교회들은 종교와 관계없이 수많은 우크라이나 난민을 도왔다. 바실레 필라트의 2024년 박사논문 요약에 따르면 키시너우의 부나베스티레 침례교회 한 곳에서만 2023년 8월까지 6만 명이 넘는 난민이 물질적·영적 지원을 받았다.",
+        "en": "Since Russia's invasion of Ukraine, Moldovan Baptist churches have helped many thousands of Ukrainian refugees regardless of their beliefs. According to the summary of Vasile Filat's 2024 doctoral thesis, more than 60,000 refugees received material and spiritual help at the Buna-Vestire Baptist church in Chișinău alone by August 2023.",
+        "zh-TW": "俄羅斯入侵烏克蘭後，摩爾多瓦的浸信會教會不論宗教背景，援助了成千上萬的烏克蘭難民。據瓦西里·菲拉特2024年博士論文摘要，至2023年8月，光是基希訥烏的布納-韋斯蒂雷（報喜）浸信會教會就為6萬多名難民提供物資和屬靈上的幫助。"
+      },
+      "sources": [
+        3
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "Bessarabia Germans",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Bessarabia_Germans",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 2,
+      "title": "Instituţia bisericii ca instrument de coordonare a vieţii spirituale a coloniştilor germani din Basarabia (1814-1875)",
+      "publisher": "Ion Gumenâi, Studia Universitatis Moldaviae 4(104), Universitatea de Stat din Moldova (2017)",
+      "url": "https://msuir.usm.md/items/9f3ee8c0-1e59-4550-b32c-e0a808b598b0/full",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 3,
+      "title": "Mișcările evanghelice din Basarabia (sec. XIX-XX): rezumatul tezei de doctorat",
+      "publisher": "Vasile Filat, Universitatea de Stat din Moldova / ANACEC (2024)",
+      "url": "https://www.anacec.md/files/Filat-rezumat.pdf",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 4,
+      "title": "Moldau: Die wiedererfundene Gemeinde",
+      "publisher": "evangelisch.de (Silviu Mihai, 2011-11-16)",
+      "url": "https://www.evangelisch.de/inhalte/106886/16-11-2011",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 5,
+      "title": "Istoria",
+      "publisher": "Uniunea Bisericilor Creștine Evanghelice Baptiste din Moldova",
+      "url": "https://ro.baptist.org.md/page/?id=893",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 6,
+      "title": "Union of Christian Evangelical Baptist Churches of Moldova",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Union_of_Christian_Evangelical_Baptist_Churches_of_Moldova",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 7,
+      "title": "\"Pious and able people ...\": The German Settlements in Bessarabia (1814-1940)",
+      "publisher": "Donauschwäbisches Zentralmuseum Ulm",
+      "url": "https://www.dzm-museum.de/en/?p=109408",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 8,
+      "title": "Rapporto sui movimenti religiosi nella Repubblica Moldavia",
+      "publisher": "Viorel Cojocaru, Stato, Chiese e pluralismo confessionale (2009-09)",
+      "url": "https://d1vbhhqv6ow083.cloudfront.net/contributi/cojocaru_rapportom.09.pdf",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 9,
+      "title": "Evangelical Lutheran Church in the Republic of Moldova",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Evangelical_Lutheran_Church_in_the_Republic_of_Moldova",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 10,
+      "title": "Law on Religious Denominations and their Component Parts No. 125 of 11.05.2007 (English translation)",
+      "publisher": "International Center for Not-for-Profit Law (ICNL)",
+      "url": "https://www.icnl.org/wp-content/uploads/Moldova_Religious2007_ENG.pdf",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 11,
+      "title": "TRANSDNIESTER: Still banned from worshipping in church",
+      "publisher": "Forum 18 News Service (Felix Corley, 2008-05-08)",
+      "url": "https://www.forum18.org/archive.php?article_id=1126",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 12,
+      "title": "2023 Report on International Religious Freedom: Moldova",
+      "publisher": "US Department of State (ecoi.net)",
+      "url": "https://www.ecoi.net/de/dokument/2111922.html",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 13,
+      "title": "Rezultatele finale ale Recensământului Populației și Locuințelor 2024: Caracteristici etnoculturale ale populației",
+      "publisher": "Biroul Național de Statistică al Republicii Moldova (2025-10-20)",
+      "url": "https://statistica.gov.md/ro/rezultatele-finale-ale-recensamantului-populatiei-si-locuintelor-2024-caracteris-10121_62043.html",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 14,
+      "title": "Recensământul Populației și Locuințelor 2014: caracteristici etno-lingvistice (infografic)",
+      "publisher": "Biroul Național de Statistică al Republicii Moldova",
+      "url": "https://statistica.gov.md/files/files/Recensamint/Recensamint_pop_2014/Rezultate/Infografic_RPL2014_2.pdf",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 15,
+      "title": "Union of Christian Evangelical Baptist Churches of Moldova",
+      "publisher": "Baptist World Alliance",
+      "url": "https://baptistworld.org/?p=243085",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

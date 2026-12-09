@@ -1,0 +1,653 @@
+{
+  "country": "ua",
+  "status": "published",
+  "updated": "2026-12-09",
+  "firstYear": 1789,
+  "title": {
+    "ko": "우크라이나 개신교 역사",
+    "en": "History of Protestantism in Ukraine",
+    "zh-TW": "烏克蘭基督新教歷史"
+  },
+  "summary": {
+    "ko": "16세기 볼린의 종교개혁 공동체와 메노나이트 정착촌, 1860년대 슈툰디즘과 첫 우크라이나 침례교인, 소련 시대의 박해와 '소련의 바이블 벨트', 독립 뒤의 성장과 2022년 이후 전쟁 속 교회까지 우크라이나 개신교의 흐름을 정리했습니다.",
+    "en": "Ukrainian Protestant history: Reformation congregations in 16th-century Volhynia, Mennonite colonies, Stundism and the first Ukrainian Baptists, Soviet persecution, growth after 1991 and the churches in the war since 2022.",
+    "zh-TW": "從16世紀沃里尼亞的宗教改革會眾、門諾會移民區、1860年代的施通德運動與第一批烏克蘭浸信會信徒，到蘇聯時期的迫害、獨立後的成長以及2022年以來戰爭中的教會，整理烏克蘭基督新教的發展。"
+  },
+  "overview": {
+    "ko": [
+      "우크라이나 땅에 개신교 사상이 들어온 것은 16세기, 이 지역이 폴란드·리투아니아 연방에 속해 있던 때였다. 보헤미아와 독일에서 공부하고 돌아온 학생들과 귀족 가문을 통해 칼뱅파와 반삼위일체파(소치니파) 공동체가 볼린 등지에 세워졌고, 개혁 사상의 영향 아래 성경을 민중의 말로 옮기려는 시도도 나왔다. 그러나 반종교개혁과 17세기 중반 흐멜니츠키 봉기를 거치며 이 공동체들은 대부분 사라졌고, 헝가리 왕국에 속했던 자카르파티아의 개혁교회만 오늘까지 이어졌다.",
+      "지속적인 개신교 공동체는 1789년부터 남부 우크라이나에 정착한 독일계 메노나이트와 루터교 이주민에게서 시작됐다. 이들의 성경 읽기 모임을 본뜬 우크라이나 농민들의 '슈툰디즘'이 1860년대 헤르손 지방에서 일어났고, 1869년 첫 우크라이나인 침례가 이루어지면서 우크라이나 침례교 운동이 시작됐다. 제정 러시아 정부와 정교회는 이들을 '특히 해로운 분파'로 보고 탄압했으나 1905년 신앙의 자유가 일부 허용됐다. 1921년에는 오데사에 첫 오순절 교회가 세워졌다.",
+      "소련 시대에 개신교인은 체포와 유형, 교회 폐쇄를 겪었고, 국가는 1944~1945년 침례교·복음주의 그리스도인·오순절파를 하나의 연합회로 묶어 통제했다. 그럼에도 우크라이나는 소련에서 침례교인과 오순절 신자가 가장 많은 지역이었다. 1991년 독립 뒤 우크라이나는 옛 소련 지역 복음주의 교육과 선교의 중심지가 됐다. 2014년과 2022년 이후 러시아의 침공 속에서 많은 교회 건물이 파괴되고 점령지 교회들이 금지·몰수됐다는 보고가 나오는 한편, 개신교인 비율은 여론조사에서 2~3% 안팎으로 나타난다."
+    ],
+    "en": [
+      "Protestant ideas reached the Ukrainian lands in the sixteenth century, when they were part of the Polish-Lithuanian Commonwealth. Through students returning from Bohemia and Germany and through noble families, Calvinist and Antitrinitarian (Socinian) congregations and schools were founded in Volhynia and elsewhere, and under Reformation influence there were attempts to put Scripture into the vernacular. The Counter-Reformation and the mid-seventeenth-century Khmelnytsky uprising ended most of these communities; only the Reformed churches of Transcarpathia, then under the Hungarian crown, have continued to the present.",
+      "Lasting Protestant communities began with the German Mennonite and Lutheran colonists who settled in southern Ukraine from 1789. Ukrainian peasants who copied their Bible-reading 'hours' formed the Stundist movement in Kherson province in the 1860s, and the first Ukrainian believer's baptism in 1869 marked the start of the Ukrainian Baptist movement. The tsarist government and the Orthodox Church treated them as an especially harmful sect, until the Revolution of 1905 brought a measure of religious freedom. In 1921 the first Pentecostal church was founded in Odesa.",
+      "Under Soviet rule Protestants faced arrest, exile and church closures, and in 1944–1945 the state brought Baptists, Evangelical Christians and Pentecostals into a single, controlled union. Even so, Ukraine remained the Soviet republic with the most Baptists and Pentecostals, and after independence in 1991 it became a centre of evangelical education and missions for the former Soviet Union. During Russia's war since 2014 and especially since 2022, many church buildings have been damaged or destroyed and churches in occupied areas have been reported banned or seized, while surveys put Protestants at around 2–3% of adults."
+    ],
+    "zh-TW": [
+      "16世紀，烏克蘭土地仍屬波蘭立陶宛聯邦，新教思想在這時傳入。透過從波希米亞和德意志學成歸國的學生以及貴族家族，喀爾文派和反三一論派（蘇西尼派）的會眾與學校在沃里尼亞等地建立；在宗教改革的影響下，也出現了把聖經譯成民眾語言的嘗試。然而經過反宗教改革和17世紀中葉的赫梅利尼茨基起義，這些群體大多消失，只有當時屬於匈牙利王國的外喀爾巴阡改革宗教會延續至今。",
+      "持續存在的新教群體始於1789年起在烏克蘭南部定居的德意志門諾會與路德會移民。仿效他們讀經「時辰」聚會的烏克蘭農民，在1860年代於赫爾松省形成施通德運動（Stundism）；1869年第一位烏克蘭人受浸，烏克蘭浸信會運動由此開始。帝俄政府與東正教會視他們為「特別有害的教派」而加以打壓，直到1905年革命後才獲得一定的信仰自由。1921年，第一間五旬節教會在敖德薩成立。",
+      "蘇聯時期，新教徒遭受逮捕、流放和教會關閉；1944至1945年，國家把浸信會、福音派基督徒和五旬節派併入一個受控制的聯會。儘管如此，烏克蘭仍是蘇聯浸信會與五旬節派信徒最多的地區；1991年獨立後，更成為前蘇聯地區福音派教育與宣教的中心。2014年以來、尤其是2022年以來的俄羅斯戰爭中，許多教堂遭毀損，占領區的教會據報遭禁止或沒收；民調顯示新教徒約占成年人口的2%至3%。"
+    ]
+  },
+  "events": [
+    {
+      "year": "1556–1581",
+      "from": 1556,
+      "to": 1581,
+      "tags": [
+        "reformation",
+        "bible"
+      ],
+      "title": {
+        "ko": "종교개혁의 영향과 민중어 성경 번역",
+        "en": "Reformation influence and vernacular Scripture",
+        "zh-TW": "宗教改革的影響與民眾語言的經文翻譯"
+      },
+      "text": {
+        "ko": "개혁 사상은 보헤미아와 독일에서 돌아온 학생들과 연방 안의 후스파·독일계 이주민을 통해 들어왔다. 1556~1561년 '평범한 그리스도인 백성을 더 잘 깨우치기 위해' 복음서를 민중의 말로 옮긴 페레솝니차 복음서도 종교개혁의 영향 아래 만들어졌다고 평가된다(정교회 전통의 필사본이다). 1581년에는 주로 개신교 문헌을 바탕으로 한 발렌틴 네할레프스키의 신약 일부 번역이 나왔다.",
+        "en": "Reformist ideas arrived with students returning from Bohemia and Germany and with Hussite and German colonists in the Commonwealth. The Peresopnytsia Gospel of 1556–1561, an Orthodox manuscript that put the Gospels into the vernacular 'for the greater enlightenment of the common Christian people', is described as made under Reformation influence. In 1581 Valentyn Nehalevsky produced a translation of part of the New Testament based mainly on Protestant texts.",
+        "zh-TW": "改革思想經由從波希米亞和德意志歸國的學生，以及聯邦境內的胡斯派與德意志移民傳入。1556至1561年完成、把福音書譯成民眾語言「使一般基督徒百姓得到更多啟蒙」的佩列索普尼察福音書（屬東正教傳統的抄本），被認為是在宗教改革影響下產生的。1581年，瓦連廷·內哈列夫斯基以新教文獻為主要依據，翻譯了部分新約。"
+      },
+      "sources": [
+        1,
+        2
+      ],
+      "image": {
+        "file": "File:Peresopnytske Gospel 04.jpg",
+        "alt": {
+          "ko": "페레솝니차 복음서(1556~1561)의 성 마태 세밀화",
+          "en": "Miniature of Saint Matthew in the Peresopnytsia Gospel (1556–1561)",
+          "zh-TW": "佩列索普尼察福音書（1556–1561）中的聖馬太細密畫"
+        },
+        "src": "https://upload.wikimedia.org/wikipedia/commons/8/80/Peresopnytske_Gospel_04.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Peresopnytske_Gospel_04.jpg",
+        "width": 640,
+        "height": 1011,
+        "author": "Федуско із Самбора",
+        "license": "Public domain"
+      }
+    },
+    {
+      "year": "1569–1658",
+      "from": 1569,
+      "to": 1658,
+      "tags": [
+        "reformation",
+        "social",
+        "persecution"
+      ],
+      "title": {
+        "ko": "볼린의 칼뱅파·소치니파 공동체와 쇠퇴",
+        "en": "Calvinist and Socinian communities in Volhynia, and their decline",
+        "zh-TW": "沃里尼亞的喀爾文派與蘇西尼派群體及其衰落"
+      },
+      "text": {
+        "ko": "1569년 루블린 연합 뒤 루스·벨즈 지방에 63곳, 볼린에 27곳, 포딜리아에 6곳, 키이우·브라츨라우 지방에 7곳의 개혁파 회중이 세워졌다. 오스트로흐와 베레스테치코의 칼뱅파 학교, 키셀린·호시차 등지의 소치니파 학교는 많은 학생을 끌었다. 그러나 예수회가 이끈 반종교개혁 속에 1658년 폴란드 의회가 소치니파에게 개종 아니면 추방을 명령했고, 흐멜니츠키 봉기 무렵 대부분의 공동체가 사라졌다. 헝가리 왕국에 속했던 자카르파티아의 개혁교회는 16세기부터 이어져 우크라이나에서 가장 오래된 개신교회로 꼽힌다.",
+        "en": "After the 1569 Union of Lublin, Reformed congregations were founded: 63 in the Rus' and Belz voivodeships, 27 in Volhynia, 6 in Podilia and 7 in the Kyiv and Bratslav regions. Calvinist schools at Ostroh and Berestechko and Socinian schools at Kyselyn, Hoshcha and elsewhere drew many students. But with the Jesuit-led Counter-Reformation, the Polish Sejm in 1658 ordered the Socinians to convert or leave, and most communities had disappeared by the time of the Khmelnytsky uprising. The Reformed Church in Transcarpathia, then under the Hungarian crown, dates from the 16th century and is described as the oldest Protestant church in Ukraine.",
+        "zh-TW": "1569年盧布林聯合後，各地成立了改革宗會眾：羅斯與貝爾茲省63處、沃里尼亞27處、波多里亞6處、基輔與布拉茨拉夫地區7處。奧斯特羅赫和別列斯捷奇科的喀爾文派學校，以及基謝林、霍什恰等地的蘇西尼派學校吸引了許多學生。但在耶穌會主導的反宗教改革中，波蘭議會於1658年命令蘇西尼派改宗或離境，到赫梅利尼茨基起義前後，大多數群體已經消失。當時屬於匈牙利王國的外喀爾巴阡改革宗教會則可追溯到16世紀，被視為烏克蘭最古老的新教教會。"
+      },
+      "sources": [
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "year": "1789–1804",
+      "from": 1789,
+      "to": 1804,
+      "tags": [
+        "founding"
+      ],
+      "title": {
+        "ko": "호르티차와 몰로치나의 메노나이트 정착촌",
+        "en": "Mennonite colonies at Khortytsia and Molochna",
+        "zh-TW": "霍爾蒂察與莫洛奇納的門諾會移民區"
+      },
+      "text": {
+        "ko": "신앙의 자유와 병역 면제를 약속한 예카테리나 2세의 이주민 초청에 따라 1789년 첫 메노나이트 무리가 드니프로강의 호르티차섬 근처에 정착했고, 1804년에는 서프로이센에서 온 이주민들이 몰로치나강 유역에 두 번째이자 가장 큰 정착촌을 세웠다. 1835년 두 지역에는 72개 마을에 약 1,600가구가, 1911년 남부 우크라이나에는 메노나이트 10만 4,000명이 살았다.",
+        "en": "Under Catherine II's invitation to foreign settlers, which promised religious freedom and exemption from military service, the first Mennonite group settled near Khortytsia Island on the Dnipro in 1789; in 1804 settlers from West Prussia founded a second and larger colony on the Molochna River. By 1835 about 1,600 Mennonite families lived in 72 colonies there, and in 1911 there were 104,000 Mennonites in southern Ukraine.",
+        "zh-TW": "葉卡捷琳娜二世邀請外國移民，承諾信仰自由並免服兵役。1789年，第一批門諾會信徒在聶伯河的霍爾蒂察島附近定居；1804年，來自西普魯士的移民在莫洛奇納河流域建立了第二個、也是最大的移民區。1835年，這兩地72個村落約有1,600戶門諾會家庭；1911年，烏克蘭南部的門諾會信徒達10萬4,000人。"
+      },
+      "sources": [
+        5,
+        6
+      ],
+      "image": {
+        "file": "File:Mennonitenansiedlung Molotschna 1852.jpg",
+        "alt": {
+          "ko": "1852년 무렵 몰로치나 메노나이트 정착촌 지도",
+          "en": "Map of the Molochna Mennonite settlement around 1852",
+          "zh-TW": "約1852年莫洛奇納門諾會移民區地圖"
+        },
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Mennonitenansiedlung_Molotschna_1852.jpg/960px-Mennonitenansiedlung_Molotschna_1852.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Mennonitenansiedlung_Molotschna_1852.jpg",
+        "width": 640,
+        "height": 447,
+        "author": "Unknown",
+        "license": "Public domain"
+      }
+    },
+    {
+      "year": "1860s–1870s",
+      "from": 1860,
+      "to": 1870,
+      "tags": [
+        "revival"
+      ],
+      "title": {
+        "ko": "헤르손 농민들의 슈툰디즘",
+        "en": "Stundism among the peasants of Kherson province",
+        "zh-TW": "赫爾松省農民的施通德運動"
+      },
+      "text": {
+        "ko": "1860년대 초 헤르손 지방(오데사 북동쪽 오스노바 마을)의 우크라이나 농민들이 독일계 이주민의 '시간(Stunde)' 모임을 본떠 함께 성경을 읽고 찬송하기 시작했고, 1870년 무렵 정교회와 공개적으로 갈라섰다. 1870년대에 운동은 키이우·카테리노슬라우·타우리다 지방으로 퍼져, 1870년대 말 신자는 헤르손 지방 약 3,000명, 키이우 지방 약 2,000명이었다. 1880년대 말에는 그 두 배로 늘어 관청 추산 2만 명에 이르렀다.",
+        "en": "In the early 1860s Ukrainian peasants in Kherson province, starting in the village of Osnova north-east of Odesa, began meeting to read Scripture and sing hymns on the model of the German colonists' 'hours' (Stunde), and by 1870 they had openly broken with the Orthodox Church. In the 1870s the movement spread to Kyiv, Katerynoslav and Taurida provinces; by the end of the decade there were about 3,000 Stundists in Kherson province and 2,000 in Kyiv province, and by the end of the 1880s the official estimate had doubled to 20,000.",
+        "zh-TW": "1860年代初，赫爾松省（始於敖德薩東北的奧斯諾瓦村）的烏克蘭農民仿效德意志移民的「時辰」（Stunde）聚會，一起讀經唱詩，到1870年前後公開與東正教會決裂。1870年代，運動擴展到基輔、葉卡捷琳諾斯拉夫和塔夫利達各省；1870年代末，赫爾松省約有3,000名、基輔省約有2,000名施通德派信徒，到1880年代末官方估計已倍增至2萬人。"
+      },
+      "sources": [
+        7
+      ]
+    },
+    {
+      "year": "1869–1871",
+      "from": 1869,
+      "to": 1871,
+      "tags": [
+        "founding"
+      ],
+      "title": {
+        "ko": "첫 우크라이나 침례교인",
+        "en": "The first Ukrainian Baptists",
+        "zh-TW": "第一批烏克蘭浸信會信徒"
+      },
+      "text": {
+        "ko": "1869년 6월 11일 헤르손 지방 카를리우카의 농민 예핌 침발이 독일계 정착촌 스타리 단치히에서 메노나이트 형제단 설교자 아브라함 웅거에게 침례를 받았다. 침발은 류보미르카에서 이반 랴보샤프카에게 침례를 주었고, 랴보샤프카는 1871년 미하일로 라투시니와 오데사 군의 추종자 48명에게 침례를 주었다. 이보다 앞서 1864년 인훌강에서 독일계 정착민 사이의 첫 신자 침례가 있었다는 기록도 있다.",
+        "en": "On 11 June 1869 Yefym Tsymbal, a peasant from Karlivka in Kherson province, was baptized by the Mennonite Brethren preacher Abraham Unger at the German colony of Staryi Dantsig. Tsymbal baptized Ivan Ryaboshapka at Liubomyrka, who in 1871 baptized Mykhailo Ratushny and forty-eight of his followers from Odesa district. An earlier believer's baptism, among German settlers on the Inhul River in 1864, is also recorded.",
+        "zh-TW": "1869年6月11日，赫爾松省卡爾利夫卡的農民葉菲姆·岑巴爾在德意志移民村斯塔雷但齊格，由門諾弟兄會傳道人亞伯拉罕·昂格爾施浸。岑巴爾又在柳博米爾卡為伊凡·里亞博沙普卡施浸；1871年，里亞博沙普卡為米哈伊洛·拉圖什尼及其來自敖德薩縣的48名追隨者施浸。另有記載指出，更早在1864年，因胡爾河畔的德意志移民中已有第一次信徒受浸。"
+      },
+      "sources": [
+        8,
+        9
+      ]
+    },
+    {
+      "year": "1894–1905",
+      "from": 1894,
+      "to": 1905,
+      "tags": [
+        "persecution",
+        "politics"
+      ],
+      "title": {
+        "ko": "'특히 해로운 분파'로 금지된 슈툰디스트",
+        "en": "Stundists banned as an 'especially harmful' sect",
+        "zh-TW": "施通德派被列為「特別有害」的教派而遭禁止"
+      },
+      "text": {
+        "ko": "신성종무원 총감 포베도노스체프가 이끈 반대 속에 1894년 대신위원회는 슈툰디스트 모임을 '특히 해로운 분파'로 규정해 금지했다. 기도처 집회가 금지되고 학교가 닫혔으며 국내 여권 발급이 거부됐고, 많은 이가 체포되어 시베리아와 캅카스로 유형을 갔다. 박해는 1905년 혁명으로 다른 그리스도교 교파로의 개종이 합법화될 때까지 이어졌고, 일부는 미국과 캐나다로 이주했다.",
+        "en": "With Konstantin Pobedonostsev, director general of the Holy Synod, leading the opposition, the Committee of Ministers in 1894 banned Stundist meetings as those of an 'especially harmful' sect. Prayer-house meetings were forbidden, schools closed and internal passports refused, and many were arrested and exiled to Siberia and the Caucasus. The persecution lasted until the Revolution of 1905 made conversion to other Christian confessions legal; some Stundists emigrated to the United States and Canada.",
+        "zh-TW": "在至聖主教公會總監波別多諾斯采夫的主導下，部長委員會於1894年把施通德派聚會列為「特別有害」教派的活動而加以禁止。禱告所聚會被禁、學校被關閉、國內護照遭拒發，許多人被捕並流放到西伯利亞和高加索。迫害一直持續到1905年革命使改信其他基督教派成為合法為止；也有部分施通德派信徒移居美國和加拿大。"
+      },
+      "sources": [
+        7,
+        8,
+        10
+      ]
+    },
+    {
+      "year": "1903",
+      "from": 1903,
+      "tags": [
+        "bible"
+      ],
+      "title": {
+        "ko": "쿨리시·풀류이·네추이레비츠키의 우크라이나어 성경",
+        "en": "The Kulish–Puliui–Nechui-Levytsky Ukrainian Bible",
+        "zh-TW": "庫利什、普柳伊與內丘伊-列維茨基的烏克蘭語聖經"
+      },
+      "text": {
+        "ko": "러시아 정교회 종무원이 우크라이나어 성경 인쇄에 반대하던 가운데, 판텔레이몬 쿨리시는 1869년 리비우에서 모세오경을, 1871년 빈에서 이반 풀류이와 함께 신약을 펴냈다. 두 사람과 이반 네추이레비츠키가 함께 옮긴 첫 우크라이나어 신구약 전서는 1903년 빈에서 영국성서공회가 외경 없이 출판했다. 1962년 나온 이반 오히옌코의 번역은 오늘날 정교회와 개신교회가 함께 쓴다.",
+        "en": "While the Russian Orthodox Synod opposed printing the Bible in Ukrainian, Panteleimon Kulish published a translation of the Pentateuch in Lviv in 1869 and, with Ivan Puliui, the New Testament in Vienna in 1871. The first complete Ukrainian Bible, translated by the two with Ivan Nechui-Levytsky, was published without the Apocrypha by the British Bible Society in Vienna in 1903. Ivan Ohiienko's 1962 translation is used today by both Orthodox and Protestant churches.",
+        "zh-TW": "在俄羅斯東正教至聖主教公會反對以烏克蘭語印行聖經的情況下，潘捷萊蒙·庫利什於1869年在利維夫出版摩西五經譯本，1871年又與伊凡·普柳伊在維也納出版新約。兩人與伊凡·內丘伊-列維茨基合譯的第一部烏克蘭語新舊約全書，於1903年由英國聖經公會在維也納出版，不含次經。伊凡·奧希延科1962年的譯本，今天為東正教會和新教教會共同使用。"
+      },
+      "sources": [
+        1
+      ],
+      "image": {
+        "file": "File:Panteleimon Kulish Bible.jpg",
+        "alt": {
+          "ko": "1903년 출판된 쿨리시 번역 우크라이나어 성경 속표지",
+          "en": "Title page of the Ukrainian Bible translated by Kulish, published in 1903",
+          "zh-TW": "1903年出版的庫利什烏克蘭語聖經扉頁"
+        },
+        "src": "https://upload.wikimedia.org/wikipedia/commons/0/05/Panteleimon_Kulish_Bible.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Panteleimon_Kulish_Bible.jpg",
+        "width": 640,
+        "height": 1067,
+        "author": "Unknown author",
+        "license": "Public domain"
+      }
+    },
+    {
+      "year": "1921–1937",
+      "from": 1921,
+      "to": 1937,
+      "tags": [
+        "founding",
+        "persecution"
+      ],
+      "title": {
+        "ko": "오데사의 첫 오순절 교회와 보로나예프",
+        "en": "The first Pentecostal church in Odesa and Ivan Voronaev",
+        "zh-TW": "敖德薩第一間五旬節教會與沃羅納耶夫"
+      },
+      "text": {
+        "ko": "미국으로 이주했다가 돌아온 설교자 이반 보로나예프가 오데사에 정착해(1920년 또는 1921년) 1921년 11월 12일 첫 오순절 교회를 세웠고, 곧 복음신앙그리스도인연합이 만들어졌다. 1926년 무렵 우크라이나 대부분의 지역에 회중이 생겨 교회 350여 곳, 신자 약 1만 7,000명을 헤아렸다. 1930년 보로나예프와 동료들은 체포되어 유형을 갔고, 그는 1937년 11월 수용소에서 처형된 것으로 알려지나 마지막 행적은 확실하지 않다는 자료도 있다.",
+        "en": "Ivan Voronaev, a preacher who had emigrated to the United States, returned and settled in Odesa (in 1920 or 1921) and on 12 November 1921 opened the first Pentecostal church there; a Union of Christians of Evangelical Faith followed a few years later. By around 1926 there were congregations in almost every region of Ukraine, some 350 churches with about 17,000 members. In 1930 Voronaev and his associates were arrested and exiled; he is reported executed in a camp in November 1937, though one source says nothing reliable is known of his last years.",
+        "zh-TW": "曾移居美國的傳道人伊凡·沃羅納耶夫回國後定居敖德薩（1920年或1921年），於1921年11月12日開設第一間五旬節教會，數年後成立了福音信仰基督徒聯會。到1926年前後，烏克蘭幾乎各地都有會眾，約有350間教會、1萬7,000名信徒。1930年，沃羅納耶夫與同工被捕並遭流放；據報他於1937年11月在勞改營被處決，但也有資料指出他最後幾年的情況並無可靠記載。"
+      },
+      "sources": [
+        11,
+        12
+      ]
+    },
+    {
+      "year": "1930–1943",
+      "from": 1930,
+      "to": 1943,
+      "tags": [
+        "persecution"
+      ],
+      "title": {
+        "ko": "소련의 탄압과 메노나이트 정착촌의 종말",
+        "en": "Soviet repression and the end of the Mennonite colonies",
+        "zh-TW": "蘇聯的打壓與門諾會移民區的終結"
+      },
+      "text": {
+        "ko": "소련 당국은 1930년대 들어 개신교 '분파'에 제정 러시아보다 훨씬 노골적으로 적대했다. 1920년대에 메노나이트 약 2만 명이 소련을 떠나 주로 캐나다 서부에 정착했고, 남은 이들 가운데 많은 이가 농업 집단화와 1932~1933년 대기근 속에 '쿨라크'로 몰려 시베리아로 추방됐다. 1941년 독일군이 진격하자 일부는 동쪽으로 소개됐고, 1943년에는 남은 이들이 물러나는 독일군과 함께 서쪽으로 떠나면서 정착촌은 사라졌다.",
+        "en": "From the 1930s Soviet authorities were far more openly hostile to Protestant 'sects' than the tsarist regime had been. Nearly 20,000 Mennonites left the Soviet Union in the 1920s, most for western Canada, and many of those who stayed were deported to Siberia as kulaks during collectivization and the famine of 1932–1933. Some were evacuated eastward ahead of the German advance in 1941, and in 1943 the rest left westward ahead of the Soviet army, ending the colonies.",
+        "zh-TW": "1930年代起，蘇聯當局對新教「教派」的敵意遠比帝俄政府公開。1920年代約有2萬名門諾會信徒離開蘇聯，多數定居加拿大西部；留下的人當中，許多在農業集體化和1932至1933年大饑荒期間被打成「富農」，流放到西伯利亞。1941年德軍推進時，部分人被向東疏散；1943年其餘的人在蘇軍到來前向西撤離，移民區從此消失。"
+      },
+      "sources": [
+        5,
+        13
+      ]
+    },
+    {
+      "year": "1944–1945",
+      "from": 1944,
+      "to": 1945,
+      "tags": [
+        "split_union",
+        "politics"
+      ],
+      "title": {
+        "ko": "국가가 묶은 복음주의 그리스도인-침례교 연합",
+        "en": "The state-sponsored union of Evangelical Christians-Baptists",
+        "zh-TW": "國家主導的福音派基督徒－浸信會聯會"
+      },
+      "text": {
+        "ko": "1944년 소련에서 침례교와 복음주의 그리스도인이 합쳐 전연방 복음주의 그리스도인-침례교 협의회 아래 하나가 됐다. 1945년에는 오순절파(복음신앙그리스도인)와 자카르파티아의 다비파가, 1947년에는 다른 복음주의 교파가, 1963년에는 메노나이트 형제단이 합류했다. 하리키우 인권보호그룹은 오순절파가 이때 '강제로 종속'되었고 대부분의 오순절 공동체가 등록하지 않은 채 지하에 남았다고 기록한다.",
+        "en": "In 1944 the Baptists and Evangelical Christians of the Soviet Union were merged under the All-Union Council of Evangelical Christians-Baptists. Pentecostals (Christians of Evangelical Faith) and the Darbyists of Transcarpathia were added in 1945, other evangelical groups in 1947 and the Mennonite Brethren in 1963. The Kharkiv Human Rights Protection Group describes the Pentecostals as 'forcibly subordinated', with most of their communities staying unregistered and underground.",
+        "zh-TW": "1944年，蘇聯的浸信會與福音派基督徒合併，歸於全聯盟福音派基督徒－浸信會理事會之下。1945年，五旬節派（福音信仰基督徒）和外喀爾巴阡的達秘派加入，1947年其他福音派團體加入，1963年門諾弟兄會也加入。哈爾基夫人權保護組織記載，五旬節派當時是「被迫歸屬」，大多數五旬節群體仍未登記，留在地下。"
+      },
+      "sources": [
+        14,
+        16
+      ]
+    },
+    {
+      "year": "1960–1981",
+      "from": 1960,
+      "to": 1981,
+      "tags": [
+        "persecution",
+        "split_union"
+      ],
+      "title": {
+        "ko": "미등록 침례교회와 오순절파의 이민 운동",
+        "en": "Unregistered Baptists and the Pentecostal emigration movement",
+        "zh-TW": "未登記的浸信會與五旬節派的移民運動"
+      },
+      "text": {
+        "ko": "1960년 협의회가 국가 통제를 받아들인 새 규약과 비밀 '지침 서신'을 내자 프로코피예프·크류치코프·빈스 등이 '발의 그룹'을 만들었고, 1960~1963년 반대자 약 200명이 체포됐다. 이들은 1965년 별도의 복음주의 그리스도인-침례교 교회협의회를 세웠으나 1966년 지도자들이 투옥됐다. 1974년 우크라이나의 오순절 공동체는 미등록 539곳, 등록 16곳이었고, 1970년대 말 수천 명의 우크라이나 오순절 신자가 출국을 신청했다(소련 전체 약 3만 명).",
+        "en": "In 1960 the All-Union Council issued a new statute and a secret 'Instructive Letter' accepting state restrictions; an 'Initiative Group' led by A. Prokofyev, G. Kriuchkov and G. Vins opposed it, and about 200 opponents were arrested in 1960–1963. They formed a separate Council of Churches of Evangelical Christians-Baptists in 1965, whose leaders were imprisoned in 1966. In 1974 Ukraine had 539 unregistered and 16 registered Pentecostal communities, and in the late 1970s thousands of Ukrainian Pentecostals applied to emigrate (about 30,000 across the USSR).",
+        "zh-TW": "1960年，全聯盟理事會發布接受國家限制的新章程和秘密「指示信」；普羅科菲耶夫、克留奇科夫、溫斯等人組成「倡議小組」表示反對，1960至1963年約有200名反對者被捕。他們於1965年另立福音派基督徒－浸信會教會理事會，領袖們在1966年被捕入獄。1974年，烏克蘭有539個未登記、16個已登記的五旬節群體；1970年代末，數千名烏克蘭五旬節派信徒申請移民出境（全蘇聯約3萬人）。"
+      },
+      "sources": [
+        14,
+        15,
+        16
+      ]
+    },
+    {
+      "year": "1990–2008",
+      "from": 1990,
+      "to": 2008,
+      "tags": [
+        "revival",
+        "mission",
+        "founding"
+      ],
+      "title": {
+        "ko": "독립 뒤의 성장: 옛 소련의 '바이블 벨트'",
+        "en": "Growth after independence: the region's 'Bible Belt'",
+        "zh-TW": "獨立後的成長：前蘇聯地區的「聖經帶」"
+      },
+      "text": {
+        "ko": "1990년 우크라이나 침례교 공동체들은 전연방 협의회에서 독립해 자체 연합을 꾸렸고(1994년 전우크라이나 복음주의 그리스도인-침례교 교회연합으로 재편), 같은 해 오순절 연합도 다시 세워졌다. 역사학자 캐서린 와너는 1991년 이후 우크라이나가 러시아보다 너그러운 법 덕분에 신학교와 기독교 출판이 자리 잡아 옛 소련 지역 복음주의 교육·선교의 중심지가 되었고, 우크라이나인 선교사들이 러시아와 다른 옛 소련 나라로 나갔다고 설명한다. 한편 경험 많은 목회자와 오랜 신자 상당수는 난민으로 미국에 이주했다.",
+        "en": "In 1990 Ukraine's Baptist communities left the All-Union Council and formed their own union (reorganized in 1994 as the All-Ukrainian Union of Churches of Evangelical Christians-Baptists), and the Pentecostal union was revived the same year. The historian Catherine Wanner describes how, after 1991, Ukraine's more permissive laws let seminaries and Christian publishing take root, making it a hub of evangelical education and missions for the former Soviet Union, with Ukrainian missionaries going to Russia and other post-Soviet states; many experienced clergy and long-time believers, meanwhile, emigrated to the United States as refugees.",
+        "zh-TW": "1990年，烏克蘭的浸信會群體脫離全聯盟理事會，成立自己的聯會（1994年改組為全烏克蘭福音派基督徒－浸信會教會聯會）；同年五旬節派聯會也重新成立。歷史學者凱瑟琳·瓦納指出，1991年後烏克蘭的法律比俄羅斯寬鬆，神學院和基督教出版得以紮根，使烏克蘭成為前蘇聯地區福音派教育與宣教的中心，烏克蘭宣教士前往俄羅斯和其他前蘇聯國家；與此同時，許多資深牧者和老信徒以難民身分移居美國。"
+      },
+      "sources": [
+        9,
+        17,
+        18,
+        19
+      ]
+    },
+    {
+      "year": "2014",
+      "from": 2014,
+      "tags": [
+        "persecution",
+        "politics"
+      ],
+      "title": {
+        "ko": "슬로뱐스크 복음주의 교회 교인 4명 피살",
+        "en": "Four members of a Sloviansk evangelical church killed",
+        "zh-TW": "斯拉維揚斯克福音派教會四名成員遇害"
+      },
+      "text": {
+        "ko": "돈바스 전쟁 초기인 2014년 6월 8일, 무장 세력이 장악한 슬로뱐스크에서 복음주의 변화산교회 목사의 두 아들 루빔과 알베르트 파벤코, 집사 빅토르 브로다르스키와 볼로디미르 벨리치코가 납치되어 살해됐다. 하리키우 인권보호그룹은 이들이 러시아가 지원하는 '도네츠크 인민공화국' 무장대원들에게 고문당하고 살해됐다고 전했으며, 동기로는 우크라이나 군인을 도운 일과 금품 갈취가 함께 거론됐다.",
+        "en": "Early in the Donbas war, on 8 June 2014, in Sloviansk, then held by armed separatists, Ruvim and Albert Pavenko, sons of the pastor of the evangelical Church of the Transfiguration, and the deacons Viktor Brodarsky and Volodymyr Velychko were abducted and killed. The Kharkiv Human Rights Protection Group reported that they were tortured and killed by Kremlin-backed militants of the self-proclaimed Donetsk People's Republic; help given to Ukrainian soldiers and extortion were both suggested as motives.",
+        "zh-TW": "頓巴斯戰爭初期的2014年6月8日，在當時由武裝分離勢力控制的斯拉維揚斯克，福音派變像教會牧師的兩個兒子魯維姆和阿爾伯特·帕文科，以及執事維克托·布羅達爾斯基和沃洛迪米爾·韋利奇科遭綁架殺害。哈爾基夫人權保護組織報導，他們遭克里姆林宮支持的「頓內茨克人民共和國」武裝人員酷刑並殺害；動機有協助烏克蘭士兵和勒索錢財兩種說法。"
+      },
+      "sources": [
+        20
+      ]
+    },
+    {
+      "year": "2022–2024",
+      "from": 2022,
+      "to": 2024,
+      "tags": [
+        "persecution",
+        "politics"
+      ],
+      "title": {
+        "ko": "전면 침공 이후 파괴되고 금지된 교회들",
+        "en": "Churches damaged and banned after the full-scale invasion",
+        "zh-TW": "全面入侵後遭毀損與禁止的教會"
+      },
+      "text": {
+        "ko": "키이우의 종교자유연구소(IRF)는 2024년 초까지 종교 시설 최소 630곳이 손상·파괴됐고, 그 가운데 복음주의 교회 건물이 최소 206곳(오순절 94곳, 침례교 60곳 포함)이라고 집계했다. 포럼 18에 따르면 점령된 자포리자주에서는 2022년 9월 멜리토폴의 은혜교회가 예배 중 무장 괴한들에게 장악됐고, 12월 26일 러시아가 세운 주지사 발리츠키가 은혜교회·멜리토폴 그리스도교회·생명의 말씀 교회를 외국 '특수기관'과 연계됐다며 금지했다. 2023년 10월에는 멜리토폴 중앙침례교회가 압류됐다.",
+        "en": "Kyiv's Institute for Religious Freedom counted at least 630 religious buildings damaged or destroyed by early 2024, including at least 206 evangelical churches (94 Pentecostal and 60 Baptist among them). According to Forum 18, in occupied Zaporizhzhia region armed men seized Melitopol's Grace Church during worship in September 2022, and on 26 December 2022 the Russian-installed governor Yevgeny Balitsky banned Grace Church, Melitopol Christian Church and Word of Life, accusing them of links with foreign 'special services'. Melitopol's Central Baptist Church was seized in October 2023.",
+        "zh-TW": "基輔的宗教自由研究所（IRF）統計，到2024年初至少有630處宗教建築受損或被毀，其中福音派教會至少206處（包括五旬節派94處、浸信會60處）。據Forum 18報導，在被占領的扎波羅熱州，梅利托波爾的恩典教會於2022年9月在聚會時遭武裝人員占據；12月26日，俄方任命的州長巴利茨基以與外國「特務機關」有聯繫為由，禁止恩典教會、梅利托波爾基督教會和生命之道教會。2023年10月，梅利托波爾中央浸信會也遭沒收。"
+      },
+      "sources": [
+        21,
+        22
+      ]
+    }
+  ],
+  "issues": [
+    {
+      "asOf": "2025",
+      "tags": [
+        "statistics"
+      ],
+      "title": {
+        "ko": "개신교인은 성인의 2~3%",
+        "en": "Protestants: 2–3% of adults",
+        "zh-TW": "新教徒約占成年人口2%至3%"
+      },
+      "text": {
+        "ko": "라줌코우 센터의 2025년 11월 조사(정부 통제 지역 성인 2,009명)에서 자신을 개신교·복음주의 교회 소속이라고 답한 사람은 2.6%였다. 이 비율은 2000년 2.0%, 2022년 3.7%, 2023년 1.4%, 2024년 2.5%였다. 실제 개신교 공동체의 교인이라고 답한 사람은 2%(2021년 1%)였다. 개신교에 대한 호감은 20%, 반감은 11%로, 두 응답이 엇비슷하던 2023년(14%, 15%)보다 호감이 늘었다. 점령지와 전선 지역은 조사에서 빠졌다.",
+        "en": "In the Razumkov Centre's November 2025 survey (2,009 adults in government-controlled areas), 2.6% identified with Protestant and Evangelical churches, compared with 2.0% in 2000, 3.7% in 2022, 1.4% in 2023 and 2.5% in 2024; 2% said they were members of a Protestant community (1% in 2021). Attitudes to Protestantism were 20% positive and 11% negative, up from roughly equal shares in 2023 (14% and 15%). Occupied and front-line areas were not surveyed.",
+        "zh-TW": "拉祖姆科夫中心2025年11月的調查（政府控制地區成年人2,009名）中，認同新教與福音派教會的人占2.6%；這一比例在2000年為2.0%、2022年為3.7%、2023年為1.4%、2024年為2.5%。表示自己是新教群體成員的占2%（2021年為1%）。對新教持正面看法的占20%、負面的占11%，比兩者大致相當的2023年（14%、15%）有所改善。占領區和前線地區未納入調查。"
+      },
+      "sources": [
+        23
+      ]
+    },
+    {
+      "asOf": "2017",
+      "tags": [
+        "statistics"
+      ],
+      "title": {
+        "ko": "가장 큰 개신교 교단, 침례교 연합",
+        "en": "The largest Protestant body: the Baptist union",
+        "zh-TW": "最大的新教團體：浸信會聯會"
+      },
+      "text": {
+        "ko": "전우크라이나 복음주의 그리스도인-침례교 교회연합은 2017년 1월 1일 기준으로 교회 2,272곳과 선교 그룹 320곳, 침례 교인 11만 3,000명 이상이 있고 예배 참석자는 약 30만 명이라고 밝혔다. 우크라이나 안에 지역 연합 25곳, 해외 디아스포라 연합 5곳을 두고 있다.",
+        "en": "The All-Ukrainian Union of Churches of Evangelical Christians-Baptists reported, as of 1 January 2017, 2,272 churches and 320 mission groups with more than 113,000 baptized members and about 300,000 people attending services, organized in 25 regional associations in Ukraine and five diaspora associations.",
+        "zh-TW": "全烏克蘭福音派基督徒－浸信會教會聯會表示，截至2017年1月1日，共有教會2,272間、宣教小組320個，受浸會友超過11萬3,000人，參加聚會者約30萬人，在烏克蘭國內設有25個地區聯會，另有5個海外僑民聯會。"
+      },
+      "sources": [
+        17
+      ]
+    },
+    {
+      "asOf": "2025",
+      "tags": [
+        "revival"
+      ],
+      "title": {
+        "ko": "전쟁 속의 세례와 새 교회",
+        "en": "Baptisms and new churches in wartime",
+        "zh-TW": "戰時的洗禮與新教會"
+      },
+      "text": {
+        "ko": "크리스천 포스트(2026년 11월, 크리스천 투데이 기사 전재)에 따르면 우크라이나 복음주의 그리스도인 교회(오순절 연합)는 2023년 세례 4,618건을 보고했고, 침례교 측은 2022년 침공 뒤 3년 동안 1만 명 넘게 침례를 받고 교회 86곳이 새로 세워졌다고 밝혔다. 성장은 전선에 가까운 지역에서 가장 두드러졌고, 이곳 교회에 대한 신뢰는 전쟁·점령·해방 시기에 교회가 보인 행동에 크게 좌우됐다고 한다.",
+        "en": "According to the Christian Post (November 2026, republishing Christian Today), the Ukrainian Christian Evangelical Church (the Pentecostal union) reported 4,618 baptisms in 2023, and Ukrainian Baptists said more than 10,000 people were baptized and 86 new churches founded in the first three years after the 2022 invasion. Growth was strongest near the front line, where trust in churches was often shaped by how they acted during war, occupation and liberation.",
+        "zh-TW": "據《基督郵報》（2026年11月轉載《今日基督教》報導），烏克蘭福音派基督徒教會（五旬節派聯會）2023年報告了4,618次洗禮；浸信會方面則表示，2022年入侵後的頭三年有超過1萬人受浸，並新設立86間教會。成長在靠近前線的地區最明顯，當地民眾對教會的信任，往往取決於教會在戰爭、占領與解放期間的作為。"
+      },
+      "sources": [
+        24
+      ]
+    },
+    {
+      "asOf": "2026",
+      "tags": [
+        "persecution",
+        "politics"
+      ],
+      "title": {
+        "ko": "점령지 개신교회에 대한 금지와 재판",
+        "en": "Bans and court cases against Protestant churches in occupied areas",
+        "zh-TW": "占領區新教教會遭禁止與起訴"
+      },
+      "text": {
+        "ko": "포럼 18에 따르면 2023년 말 점령된 자포리자주에서 러시아법에 따라 등록된 종교 공동체 24곳 가운데 침례교는 5곳, 오순절은 1곳뿐이었고, 은혜교회 목사 브리친은 멜리토폴에서만 개신교회 13곳이 닫혔다고 말했다. 2026년 8월 25일에는 점령된 루한스크의 법원이 등록이나 신고 없이 예배한다는 이유로 교회협의회 소속 침례교 공동체를 금지했다. 러시아 측은 '법을 지키는' 공동체만 활동할 수 있다는 입장이다.",
+        "en": "According to Forum 18, by late 2023 only 5 Baptist and 1 Pentecostal communities were among the 24 religious communities registered under Russian law in occupied Zaporizhzhia region, and Grace Church pastor Mikhail Britsin said 13 Protestant churches had been closed in Melitopol alone. On 25 August 2026 a court in occupied Luhansk banned a Council of Churches Baptist community for meeting 'without registration or notification'. Russian-appointed officials say only 'law-abiding' communities may operate.",
+        "zh-TW": "據Forum 18報導，到2023年底，在被占領的扎波羅熱州依俄羅斯法律登記的24個宗教群體中，只有5個浸信會和1個五旬節派群體；恩典教會牧師布里欽表示，僅梅利托波爾就有13間新教教會被關閉。2026年8月25日，被占領的盧甘斯克一家法院以「未登記也未通報」聚會為由，禁止一個教會理事會系統的浸信會群體。俄方官員則表示，只有「守法」的群體才能活動。"
+      },
+      "sources": [
+        22,
+        25
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "Bible",
+      "publisher": "Internet Encyclopedia of Ukraine (Canadian Institute of Ukrainian Studies)",
+      "url": "https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CB%5CI%5CBible.htm",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 2,
+      "title": "Reformation (Ivan Korovytsky)",
+      "publisher": "Internet Encyclopedia of Ukraine (Canadian Institute of Ukrainian Studies)",
+      "url": "https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CR%5CE%5CReformation.htm",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 3,
+      "title": "Socinians (Ivan Korovytsky)",
+      "publisher": "Internet Encyclopedia of Ukraine (Canadian Institute of Ukrainian Studies)",
+      "url": "https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CS%5CO%5CSocinians.htm",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 4,
+      "title": "Reformed Church in Sub-Carpathia / Reformed Church in Transcarpathia",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Reformed_Church_in_Sub-Carpathia/_Reformed_Church_in_Transcarpathia",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 5,
+      "title": "Mennonites",
+      "publisher": "Internet Encyclopedia of Ukraine (Canadian Institute of Ukrainian Studies)",
+      "url": "https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CM%5CE%5CMennonites.htm",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 6,
+      "title": "Molotschna",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Molotschna",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 7,
+      "title": "Stundists (Andrij Makuch)",
+      "publisher": "Internet Encyclopedia of Ukraine (Canadian Institute of Ukrainian Studies)",
+      "url": "https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CS%5CT%5CStundists.htm",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 8,
+      "title": "Baptist Beginnings in Russia and Ukraine (Heather J. Coleman)",
+      "publisher": "Baptist History & Heritage Society (Baptist History & Heritage Journal)",
+      "url": "https://www.thebhhs.org/?p=2550",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 9,
+      "title": "Baptists in Ukraine",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Baptists_in_Ukraine",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 10,
+      "title": "Stundists",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Stundists",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 11,
+      "title": "Ukrainian Evangelical Christians celebrate 90th anniversary of the Pentecostal movement in the former Soviet Union",
+      "publisher": "Religious Information Service of Ukraine (RISU)",
+      "url": "https://risu.ua/en/index/all_news/protestants/christians_of_evangelical_faith/43661/",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 12,
+      "title": "Ivan Voronaev",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Ivan_Voronaev",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 13,
+      "title": "Sects",
+      "publisher": "Internet Encyclopedia of Ukraine (Canadian Institute of Ukrainian Studies)",
+      "url": "https://www.encyclopediaofukraine.com/pages%5CS%5CE%5CSects.htm",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 14,
+      "title": "Євангельські християни-баптисти (ЄХБ) (А. М. Колодний)",
+      "publisher": "Енциклопедія Сучасної України, Інститут енциклопедичних досліджень НАН України",
+      "url": "https://esu.com.ua/article-17270",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 15,
+      "title": "The Council of Churches of Evangelical Christian Baptists (CC ECB) (Borys Zakharov)",
+      "publisher": "Kharkiv Human Rights Protection Group, virtual museum 'Dissident Movement in Ukraine'",
+      "url": "https://museum.khpg.org/1628664607",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 16,
+      "title": "The Pentecostals. The 'Right to Emigrate' Committee (Borys Zakharov)",
+      "publisher": "Kharkiv Human Rights Protection Group, virtual museum 'Dissident Movement in Ukraine'",
+      "url": "https://museum.khpg.org/1628664618",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 17,
+      "title": "Про Союз ЄХБ",
+      "publisher": "Всеукраїнський Союз Церков Євангельських Християн-Баптистів",
+      "url": "https://www.baptyst.com/?p=3551",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 18,
+      "title": "Protestantism in Ukraine",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Protestantism_in_Ukraine",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 19,
+      "title": "Eastern Europe's Evangelical Hub (interview with Catherine Wanner)",
+      "publisher": "Christianity Today",
+      "url": "https://www.christianitytoday.com/ct/2008/januaryweb-only/105-22.0.html",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 20,
+      "title": "Four murdered members of a Slovyansk evangelical church laid to rest (Halya Coynash)",
+      "publisher": "Kharkiv Human Rights Protection Group",
+      "url": "https://archive.khpg.org/1405936264",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 21,
+      "title": "630 Places of Worship in Ukraine Destroyed or Damaged by Russia's War (Human Rights Without Frontiers)",
+      "publisher": "Kyiv Post",
+      "url": "https://www.kyivpost.com/post/30874",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 22,
+      "title": "OCCUPIED UKRAINE: Zaporizhzhia priests still \"disappeared\", 4 Churches banned (Forum 18, 20 December 2023)",
+      "publisher": "ecoi.net (Austrian Red Cross)",
+      "url": "https://www.ecoi.net/en/document/2102468.html",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 23,
+      "title": "Ukrainian Society, State and Church in Wartime: Church and Religious Situation in Ukraine 2025",
+      "publisher": "Razumkov Centre",
+      "url": "https://razumkov.org.ua/images/2026/03/01/2025-Religion-ENGL.pdf",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 24,
+      "title": "Protestantism seeing growth in Ukraine in midst of war",
+      "publisher": "The Christian Post",
+      "url": "https://www.christianpost.com/books/protestantism-seeing-growth-in-ukraine-in-midst-of-war.html",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 25,
+      "title": "Baptist community banned, alongside Jehovah's Witnesses, Orthodox Church of Ukraine, Greek Catholics (Felix Corley, Forum 18, 12 October 2026)",
+      "publisher": "ecoi.net (Austrian Red Cross)",
+      "url": "https://www.ecoi.net/de/dokument/2145934.html",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

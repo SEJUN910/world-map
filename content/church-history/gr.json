@@ -1,0 +1,570 @@
+{
+  "country": "gr",
+  "status": "published",
+  "updated": "2026-12-09",
+  "firstYear": 1828,
+  "title": {
+    "ko": "그리스 개신교 역사",
+    "en": "History of Protestantism in Greece",
+    "zh-TW": "希臘基督新教歷史"
+  },
+  "summary": {
+    "ko": "1828년 미국 선교사 요나스 킹의 도착과 1858년 칼로포타키스의 그리스 복음교회 시작부터 성경 번역 논쟁, 개종 권유 금지법, 오순절교회, 2014년 법인격 인정까지 정교회 국가 그리스의 작은 개신교 역사를 정리했습니다.",
+    "en": "Protestants in Orthodox Greece: Jonas King's arrival in 1828, Kalopothakes and the Greek Evangelical Church from 1858, the Bible translation disputes, the proselytism ban, the Pentecostals and legal recognition in 2014.",
+    "zh-TW": "從1828年美國宣教士約拿斯·金抵達、1858年卡洛波塔基斯開創希臘福音教會，到聖經翻譯爭議、禁止傳教的法律、五旬節教會與2014年取得法人地位，整理東正教國家希臘的基督新教小歷史。"
+  },
+  "overview": {
+    "ko": [
+      "그리스는 국민 대다수가 그리스 정교회에 속한 나라로, 헌법은 정교회를 '우세한 종교'로 규정한다. 개신교는 독립 전쟁 직후인 1828년 미국 해외선교위원회(ABCFM)의 요나스 킹이 들어와 학교를 열면서 자리를 잡기 시작했다. 영국성서공회는 네오피토스 밤바스에게 현대 그리스어 성경 번역을 맡겼지만, 정교회는 이를 개신교 단체의 작업이라며 거듭 정죄했고, 킹은 파문과 유죄 판결을 받았다.",
+      "킹의 집회에 다니던 의사 미하일 칼로포타키스는 미국에서 신학을 공부하고 1858년 돌아와 잡지 '동방의 별'을 펴냈고, 1871년 아테네에 첫 그리스 복음교회 예배당을 세웠다. 소아시아에서는 미국 선교회의 영향으로 그리스계 복음주의 공동체들이 생겼는데, 1922년 이후 이들이 난민으로 그리스에 오면서 두 흐름이 합쳐져 1938년 지금의 그리스 복음교회가 됐다. 1901년 복음서 번역을 둘러싼 아테네 폭동 뒤 헌법은 교회 승인 없는 성경 번역을 금지했고, 1938년 메탁사스 독재 정부는 '개종 권유(프로셀리티즘)'를 범죄로 만들었다.",
+      "제2차 세계대전 뒤에는 오순절 선교가 들어와, 1965년 세워진 자유사도오순절교회가 가장 큰 개신교 교단이 됐다. 개종 권유 금지는 여호와의 증인과 오순절 신자들의 유럽인권재판소 소송으로 국제적 관심을 받았고, 2014년 법으로 그리스 복음교회는 처음으로 종교 법인 지위를 얻었다. 미국 국무부는 개신교인을 다른 소수 종교들과 합쳐 인구의 5% 미만으로만 적고 있으며, 그리스 복음교회 교인은 약 5,000명이다."
+    ],
+    "en": [
+      "Most Greeks belong to the Church of Greece, and the constitution names Eastern Orthodoxy the \"prevailing religion\". Protestantism took root after the war of independence, when Jonas King of the American Board of Commissioners for Foreign Missions (ABCFM) arrived in 1828 and opened schools. The British and Foreign Bible Society commissioned a modern Greek Bible from Neophytos Vamvas, but the Orthodox Church repeatedly condemned it as the work of a Protestant society, and King himself was excommunicated and convicted.",
+      "Michael Kalopothakes, a physician who had attended King's services, studied theology in the United States and in 1858 returned to publish the magazine Star of the East; in 1871 he built the first Greek Evangelical church in Athens. In Asia Minor, American missions gave rise to Greek evangelical communities of their own, and when these came to Greece as refugees after 1922 the two strands joined, taking the name Greek Evangelical Church in 1938. After riots in Athens over a Gospel translation in 1901, the constitution banned Bible translation without Church approval, and in 1938 the Metaxas dictatorship made proselytism a crime.",
+      "Pentecostal missions arrived after the Second World War, and the Free Apostolic Church of Pentecost, founded in 1965, became the largest Protestant body. The proselytism ban drew international attention through cases brought to the European Court of Human Rights by Jehovah's Witnesses and Pentecostals, and a 2014 law gave the Greek Evangelical Church legal status as a religious body for the first time. The US State Department counts Protestants only within a group of minorities that together make up under 5% of the population; the Evangelical Church of Greece has about 5,000 members."
+    ],
+    "zh-TW": [
+      "希臘國民大多屬於希臘東正教會，憲法把東正教定為「主要宗教」。獨立戰爭之後，美國海外傳道會（ABCFM）的約拿斯·金（Jonas King）於1828年來到希臘並開辦學校，基督新教由此扎根。英國及海外聖經公會委託萬瓦斯（Neophytos Vamvas）把聖經譯成現代希臘文，但東正教會一再以「新教團體的作品」為由加以譴責，約拿斯·金本人也遭開除教籍並被判有罪。",
+      "曾參加約拿斯·金聚會的醫師卡洛波塔基斯（Michael Kalopothakes）赴美修讀神學，1858年回國創辦《東方之星》雜誌，1871年在雅典建成第一座希臘福音教會禮拜堂。在小亞細亞，美國宣教會也催生了希臘裔福音派群體；1922年後他們以難民身分來到希臘，兩股力量合流，1938年定名為希臘福音教會。1901年雅典因福音書翻譯爆發騷亂後，憲法禁止未經教會核准翻譯聖經；1938年梅塔克薩斯獨裁政府更把「勸人改宗」列為犯罪。",
+      "第二次世界大戰後五旬節宣教傳入，1965年成立的自由使徒五旬節教會成為最大的基督新教宗派。禁止勸人改宗的規定因耶和華見證人和五旬節信徒向歐洲人權法院提起的訴訟而受到國際關注；2014年的法律首次讓希臘福音教會取得宗教法人地位。美國國務院只把基督新教徒與其他少數宗教合併計算，合計不到人口的5%；希臘福音教會約有5,000名信徒。"
+    ]
+  },
+  "events": [
+    {
+      "year": "1828",
+      "from": 1828,
+      "tags": [
+        "mission",
+        "social"
+      ],
+      "title": {
+        "ko": "요나스 킹의 도착과 선교 학교",
+        "en": "Jonas King arrives and opens mission schools",
+        "zh-TW": "約拿斯·金抵達並開辦宣教學校"
+      },
+      "text": {
+        "ko": "미국 회중교회 목사이자 미국 해외선교위원회(ABCFM)와 연결된 선교사 요나스 킹(1792~1869)은 그리스 독립이 거의 확정된 1828년 그리스에 왔다. 그리스 복음교회는 그가 카포디스트리아스 총독의 환영을 받았다고 적는다. 그는 그리스 여성과 결혼해 티노스섬에 학교를 열었고, 1831년 아테네로 옮겨 집에서 성경 공부 모임을 시작했다. 선교회 지원으로 아테네와 인근 섬들에 여학교를 포함한 여러 학교를 세워 학생이 250명을 넘었다.",
+        "en": "Jonas King (1792–1869), a Congregationalist minister working with the American Board of Commissioners for Foreign Missions (ABCFM), came to Greece in 1828, when independence was all but secured; the Greek Evangelical Church records that Governor Kapodistrias welcomed him. He married a Greek woman, opened a school on Tinos, and in 1831 moved to Athens, where he began a Bible study in his home. With mission funding he founded several schools in Athens and on nearby islands, including a girls' school, with more than 250 pupils.",
+        "zh-TW": "美國公理會牧師、與美國海外傳道會（ABCFM）合作的宣教士約拿斯·金（Jonas King，1792–1869）在希臘獨立大致底定的1828年來到希臘；希臘福音教會記載他曾受到總督卡波迪斯特里亞斯的歡迎。他與一位希臘女子結婚，在蒂諾斯島開辦學校，1831年遷往雅典，在家中開始查經聚會。他靠傳道會的經費在雅典和附近島嶼創辦了包括女校在內的多所學校，學生超過250人。"
+      },
+      "sources": [
+        4,
+        5,
+        1
+      ],
+      "image": {
+        "file": "File:Jonas King.jpg",
+        "alt": {
+          "ko": "미국 선교사 요나스 킹의 초상(1830년대)",
+          "en": "Portrait of the American missionary Jonas King, 1830s",
+          "zh-TW": "美國宣教士約拿斯·金的肖像（1830年代）"
+        },
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Jonas_King.jpg/960px-Jonas_King.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Jonas_King.jpg",
+        "width": 640,
+        "height": 957,
+        "author": "Unknown Artist",
+        "license": "Public domain"
+      }
+    },
+    {
+      "year": "1833–1850",
+      "from": 1833,
+      "to": 1850,
+      "tags": [
+        "bible"
+      ],
+      "title": {
+        "ko": "밤바스의 현대 그리스어 성경과 정교회의 정죄",
+        "en": "The Vamvas Bible and the Orthodox condemnations",
+        "zh-TW": "萬瓦斯譯本與東正教會的譴責"
+      },
+      "text": {
+        "ko": "영국성서공회는 이오니아 아카데미 교수이자 부제였던 네오피토스 밤바스에게 성경 번역을 맡겼다. 신약은 1833년, 구약은 1850년에 나왔다(구약 완성을 1851년으로 적는 연구도 있다). 콘스탄티노폴리스 총대주교청은 이미 1823년 현대 그리스어 성경 번역을 모두 정죄했고, 1836년에는 밤바스 번역을 개신교 성서공회의 작업이라며 정죄했으며, 1839년에는 모든 구약 번역을 정죄했다. 밤바스 성경은 1924년에야 공적 사용이 허용됐고, 오늘날 그리스 복음교회의 공식 성경이다.",
+        "en": "The British and Foreign Bible Society commissioned a Bible translation from Neophytos Vamvas, a deacon and professor at the Ionian Academy; the New Testament appeared in 1833 and the Old Testament in 1850 (one study dates its completion to 1851). The Patriarchate of Constantinople had condemned all translations of Scripture into modern Greek in 1823; in 1836 the Church condemned Vamvas's work as that of a Protestant Bible society, and in 1839 any Old Testament translation. The Vamvas Bible was not allowed for public use until 1924 and is today the official Bible of the Evangelical Church of Greece.",
+        "zh-TW": "英國及海外聖經公會委託伊奧尼亞學院教授、輔祭萬瓦斯（Neophytos Vamvas）翻譯聖經；新約於1833年問世，舊約於1850年出版（也有研究把舊約完成時間記為1851年）。君士坦丁堡牧首區早在1823年就譴責一切現代希臘文聖經譯本；1836年教會以「新教聖經公會的作品」為由譴責萬瓦斯譯本，1839年又譴責所有舊約譯本。萬瓦斯譯本直到1924年才獲准公開使用，今天是希臘福音教會的正式聖經。"
+      },
+      "sources": [
+        7,
+        8,
+        9
+      ]
+    },
+    {
+      "year": "1845–1854",
+      "from": 1845,
+      "to": 1854,
+      "tags": [
+        "persecution",
+        "politics"
+      ],
+      "title": {
+        "ko": "요나스 킹의 파문과 재판",
+        "en": "Jonas King excommunicated and tried",
+        "zh-TW": "約拿斯·金被開除教籍並受審"
+      },
+      "text": {
+        "ko": "킹의 전도가 비판을 받으면서 그리스 정교회 시노드는 1845년 그를 파문했다. 그는 1846~1847년 형사 법정에 소환되자 한때 이탈리아로 피했고, 1852년 3월 성경에 근거한 가르침 때문에 신성모독으로 유죄 판결을 받아 15일 구금과 추방형을 받았다. 미국 정부가 외교관 조지 마시를 군함에 태워 보내 조사하게 하면서 외교 문제로 번졌고, 위키백과는 1854년 왕의 명령으로 형이 면제됐다고, 프린스턴 동문지는 1855년 풀려났다고 적는다.",
+        "en": "As his preaching drew criticism, the Greek Orthodox Synod excommunicated King in 1845. Summoned before a criminal court in 1846–1847, he briefly fled to Italy, and in March 1852 he was convicted of blasphemy over his Bible-based teaching and sentenced to fifteen days' imprisonment and exile. The case became a diplomatic affair when the United States sent the diplomat George Marsh on a warship to investigate; Wikipedia says a royal order freed him from the penalty in 1854, while the Princeton Alumni Weekly gives 1855 for his release.",
+        "zh-TW": "由於他的傳道受到批評，希臘東正教主教會議在1845年開除了他的教籍。1846至1847年他被傳喚到刑事法庭，一度避往義大利；1852年3月他因依據聖經的教導被判褻瀆罪，處15天監禁並驅逐出境。美國政府派外交官馬什（George Marsh）搭軍艦前往調查，事件演變成外交問題；維基百科說他在1854年因王室命令獲免刑罰，《普林斯頓校友週刊》則記為1855年獲釋。"
+      },
+      "sources": [
+        4,
+        5,
+        1
+      ]
+    },
+    {
+      "year": "1858",
+      "from": 1858,
+      "tags": [
+        "founding",
+        "mission"
+      ],
+      "title": {
+        "ko": "칼로포타키스와 '동방의 별'",
+        "en": "Kalopothakes and the Star of the East",
+        "zh-TW": "卡洛波塔基斯與《東方之星》"
+      },
+      "text": {
+        "ko": "마니 지방 아레오폴리 출신의 미하일 칼로포타키스(1825~1911)는 아테네 대학 의학부에 다니며 킹의 예배에 참석했고, 1853년 미국으로 건너가 유니언 신학교 등에서 공부한 뒤 1857년 장로교 목사로 안수받았다. 1858년 1월 귀국해 잡지 '아스티르 티스 아나톨리스(동방의 별)'를 창간했는데, 이 잡지는 지금도 나온다. 그리스 복음교회는 이 해를 교회의 시작으로 보며, 그는 1860년 그리스 첫 주일학교를 열었고 영국성서공회 아테네 지부의 첫 그리스인 책임자가 됐다.",
+        "en": "Michael Kalopothakes (1825–1911), from Areopoli in the Mani, attended King's services while studying medicine at the University of Athens; in 1853 he went to the United States, studied at Union Theological Seminary and elsewhere, and was ordained a Presbyterian minister in 1857. Back in Greece in January 1858 he founded the magazine Astir tis Anatolis (Star of the East), which is still published. The Greek Evangelical Church dates its beginning to that year; he opened the first Sunday school in Greece in 1860 and became the first Greek director of the British and Foreign Bible Society in Athens.",
+        "zh-TW": "出身馬尼地區阿雷奧波利的卡洛波塔基斯（Michael Kalopothakes，1825–1911）在雅典大學醫學院就讀期間參加約拿斯·金的禮拜，1853年赴美在協和神學院等校就讀，1857年按立為長老會牧師。1858年1月回國後，他創辦了至今仍在發行的雜誌《東方之星》（Astir tis Anatolis）。希臘福音教會把這一年視為教會的開端；他在1860年開辦希臘第一所主日學，並成為英國及海外聖經公會雅典分會的首位希臘籍負責人。"
+      },
+      "sources": [
+        6,
+        1,
+        2
+      ],
+      "image": {
+        "file": "File:Mixail Kalapothakis.JPG",
+        "alt": {
+          "ko": "그리스 복음교회를 세운 미하일 칼로포타키스(1896년 출판물)",
+          "en": "Michael Kalopothakes, founder of the Greek Evangelical Church (published 1896)",
+          "zh-TW": "希臘福音教會創立者卡洛波塔基斯（1896年出版物）"
+        },
+        "src": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Mixail_Kalapothakis.JPG",
+        "page": "https://commons.wikimedia.org/wiki/File:Mixail_Kalapothakis.JPG",
+        "width": 640,
+        "height": 877,
+        "author": "Meissner & Kargadouri",
+        "license": "Public domain"
+      }
+    },
+    {
+      "year": "1871",
+      "from": 1871,
+      "tags": [
+        "founding"
+      ],
+      "title": {
+        "ko": "아테네의 첫 그리스 복음교회 예배당",
+        "en": "The first Greek Evangelical church in Athens",
+        "zh-TW": "雅典第一座希臘福音教會禮拜堂"
+      },
+      "text": {
+        "ko": "칼로포타키스와 그리스인 동료들은 국가 교회와 당국의 반대 속에서 1871년 아크로폴리스 아래, 올림피에이온 기둥들 맞은편에 첫 그리스 복음교회(장로교) 예배당을 지었다. 미국 남장로교회가 그의 출판과 교회 건축을 도왔다. 이에 앞서 1866~1869년 크레타 봉기 때 그와 동료들은 크레타 난민 구호에 나섰다. 이 예배당은 교인이 늘어나자 1956년 헐고 다시 지어졌다.",
+        "en": "Facing opposition from the state church and the authorities, Kalopothakes and fellow Greeks built the first Greek Evangelical (Presbyterian) church in 1871 at the foot of the Acropolis, opposite the columns of the Olympieion. The Southern Presbyterian Church in the United States supported his publishing and the building. Earlier, during the Cretan revolt of 1866–1869, he and his colleagues had organised relief for refugees from Crete. The church was demolished and rebuilt in 1956 as membership grew.",
+        "zh-TW": "卡洛波塔基斯和希臘同工在國家教會與當局的反對下，於1871年在衛城山腳、奧林匹亞宙斯神廟石柱對面建成第一座希臘福音教會（長老會）禮拜堂。美國南方長老會資助了他的出版事工和建堂。在此之前，1866至1869年克里特起義期間，他和同工曾為克里特難民組織救濟。這座禮拜堂後因信徒增加，於1956年拆除重建。"
+      },
+      "sources": [
+        3,
+        1,
+        11,
+        21
+      ],
+      "image": {
+        "file": "File:Evangelical Church of Greece at Athens.JPG",
+        "alt": {
+          "ko": "아테네 아말리아스 대로에 있는 그리스 복음교회 제1공동체 건물(2014년)",
+          "en": "The First Community of the Evangelical Church of Greece on Amalias Avenue, Athens, in 2014",
+          "zh-TW": "雅典阿瑪利亞斯大道上的希臘福音教會第一會堂（2014年）"
+        },
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Evangelical_Church_of_Greece_at_Athens.JPG/960px-Evangelical_Church_of_Greece_at_Athens.JPG",
+        "page": "https://commons.wikimedia.org/wiki/File:Evangelical_Church_of_Greece_at_Athens.JPG",
+        "width": 640,
+        "height": 853,
+        "author": "Shi Annan",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
+    },
+    {
+      "year": "1901",
+      "from": 1901,
+      "tags": [
+        "bible",
+        "politics"
+      ],
+      "title": {
+        "ko": "복음서 번역을 둘러싼 아테네 폭동",
+        "en": "The Gospel riots in Athens",
+        "zh-TW": "雅典的「福音書騷亂」"
+      },
+      "text": {
+        "ko": "1901년 올가 왕비가 후원한 문어체 복음서에 이어, 일간지 '아크로폴리스'가 알렉산드로스 팔리스의 구어체(디모티키) 마태복음 번역을 연재하자 학생들과 보수 언론이 신성모독이라며 들고일어났다. 11월 8일(신력 21일) 군과의 충돌로 8명이 죽고 약 70명이 다쳤으며, 테오토키스 총리와 아테네 대주교 프로코피오스가 물러났다. 비판자들은 번역 뒤에 개신교의 영향이 있다고 의심했고, 1911년 헌법은 교회 승인 없는 성경 번역을 금지했으며 같은 취지의 조항이 지금 헌법에도 있다.",
+        "en": "In 1901, after Queen Olga sponsored a Gospel edition in formal Greek, the daily Akropolis serialised Alexandros Pallis's translation of Matthew into spoken (demotic) Greek; students and conservative newspapers denounced it as blasphemy. On 8 November (21 November New Style) clashes with the army left eight dead and some 70 wounded, and Prime Minister Theotokis and Metropolitan Prokopios of Athens resigned. Critics suspected Protestant influence behind the translations; the 1911 constitution banned translating Scripture without Church approval, and similar wording remains in the current constitution.",
+        "zh-TW": "1901年，繼奧爾加王后資助出版書面語福音書之後，日報《衛城報》連載帕利斯（Alexandros Pallis）譯成口語（通俗希臘語）的馬太福音，學生和保守派報紙斥之為褻瀆。11月8日（新曆21日）與軍隊衝突造成8人死亡、約70人受傷，總理塞奧托基斯和雅典都主教普羅科皮奧斯相繼下台。批評者懷疑翻譯背後有新教影響；1911年憲法禁止未經教會核准翻譯聖經，現行憲法仍有類似條文。"
+      },
+      "sources": [
+        9,
+        10,
+        7
+      ],
+      "image": {
+        "file": "File:Evangelika1901.jpg",
+        "alt": {
+          "ko": "1901년 아테네 복음서 폭동을 그린 당대 석판화",
+          "en": "Contemporary lithograph of the Gospel riots, Athens, 1901",
+          "zh-TW": "描繪1901年雅典福音書騷亂的當時石版畫"
+        },
+        "src": "https://upload.wikimedia.org/wikipedia/commons/6/69/Evangelika1901.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Evangelika1901.jpg",
+        "width": 640,
+        "height": 446,
+        "author": "Unknown author",
+        "license": "Public domain"
+      }
+    },
+    {
+      "year": "1922–1938",
+      "from": 1922,
+      "to": 1938,
+      "tags": [
+        "split_union",
+        "founding"
+      ],
+      "title": {
+        "ko": "소아시아 난민과 그리스 복음교회의 통합",
+        "en": "Refugees from Asia Minor and the united Greek Evangelical Church",
+        "zh-TW": "小亞細亞難民與希臘福音教會的合一"
+      },
+      "text": {
+        "ko": "오스만 제국의 그리스계 주민 사이에서는 미국 해외선교위원회의 영향으로 1867년 부르사 근처 데미르데시온을 시작으로 스미르나, 아미소스 등에 회중교회식 복음주의 교회들이 생겼다. 1922~1923년 이들이 난민으로 그리스에 오면서 기존 장로교회에 합류하거나 아테네, 카테리니, 베리아 등에 새 공동체를 세웠다. 교회 자료에 따르면 1924년 범그리스 복음주의 연합이 만들어져 1938년 그리스 복음교회로 이름을 바꿨다(세계교회협의회는 통합을 1922년 이후로, 글로벌 미니스트리즈는 1938년의 두 교회 합동으로 적는다).",
+        "en": "Among the Ottoman Empire's Greeks, the American Board's work produced congregational-style evangelical churches, beginning at Demirdesion near Bursa in 1867 and spreading to Smyrna, Amisos and elsewhere. When they came to Greece as refugees in 1922–1923, they joined the existing Presbyterian churches or formed new communities in Athens, Katerini, Veria and other towns. According to the church, a Panhellenic Evangelical Union formed in 1924 took the name Greek Evangelical Church in 1938 (the WCC places the union after 1922, and Global Ministries describes a merger of two bodies in 1938).",
+        "zh-TW": "在鄂圖曼帝國的希臘人當中，美國海外傳道會的工作催生了公理制的福音派教會，1867年始於布爾薩附近的德米爾德西翁，之後擴及士麥那、阿米索斯等地。1922至1923年他們以難民身分來到希臘，有的加入原有的長老會教會，有的在雅典、卡特里尼、維里亞等地建立新群體。據教會資料，1924年成立的泛希臘福音聯合會在1938年改名為希臘福音教會（世界基督教協進會把合一記在1922年之後，全球事工則記為1938年兩個團體合併）。"
+      },
+      "sources": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "year": "1938",
+      "from": 1938,
+      "tags": [
+        "politics",
+        "persecution"
+      ],
+      "title": {
+        "ko": "개종 권유 금지법과 전후의 제약",
+        "en": "The proselytism law and post-war restrictions",
+        "zh-TW": "禁止勸人改宗的法律與戰後的限制"
+      },
+      "text": {
+        "ko": "메탁사스 독재 정부(1936~1940)는 1938년 법 제1363호로 처음 '개종 권유(프로셀리티즘)'를 범죄로 정했고, 1939년 법은 이를 '다른 신앙을 가진 사람의 종교적 믿음에 직간접으로 침입하려는 모든 시도'로 정의했다. 1958년 미국 기독교 잡지는 복음주의 신자를 약 1만 5,000명으로 추산하면서, 교회를 지으려면 대주교의 동의를 거친 정부 허가가 필요하고, 1953년 대법원 판결에도 복음주의자들이 초등학교를 운영하지 못하며, '개신교' 도장이 없는 성경을 판 권서인들이 체포됐다고 전했다.",
+        "en": "The Metaxas dictatorship (1936–1940) first made proselytism a crime in Law 1363/1938, and a 1939 law defined it as \"any direct or indirect attempt to intrude on the religious beliefs of a person of a different religious persuasion\". In 1958 Christianity Today estimated evangelicals at about 15,000 and reported that no church could be built without a government permit approved by the archbishop, that evangelicals were still barred from running primary schools despite a 1953 supreme court ruling, and that colporteurs had been arrested over Bibles without a \"Protestant\" stamp.",
+        "zh-TW": "梅塔克薩斯獨裁政府（1936–1940）以1938年第1363號法律首次把「勸人改宗」列為犯罪，1939年的法律將其定義為「直接或間接企圖侵擾不同信仰者之宗教信念的任何行為」。1958年《今日基督教》估計福音派信徒約1萬5,000人，並報導：沒有經大主教同意的政府許可就不能建教堂；儘管最高法院在1953年作出判決，福音派仍不得開辦小學；販售沒有「新教」印記之聖經的售經員曾遭逮捕。"
+      },
+      "sources": [
+        12,
+        11
+      ]
+    },
+    {
+      "year": "1965",
+      "from": 1965,
+      "tags": [
+        "founding",
+        "revival"
+      ],
+      "title": {
+        "ko": "자유사도오순절교회의 설립",
+        "en": "The Free Apostolic Church of Pentecost is founded",
+        "zh-TW": "自由使徒五旬節教會成立"
+      },
+      "text": {
+        "ko": "제2차 세계대전 뒤 하나님의성회 등 새 선교 단체들이 그리스에 선교사를 보냈다. 1965년 레오니다스 펭고스가 아테네에서 세운 자유사도오순절교회는 그리스에서 가장 큰 오순절·개신교 교단이 됐다. 인류학자 카라야니스는 이 교회가 그리스인의 종교적 기대에 맞춰 적응하면서 오순절 신자 사이에서 우위를 차지했지만, 세계 오순절 운동과는 멀어지고 지금은 정체돼 있다고 분석했다.",
+        "en": "After the Second World War newer missions such as the Assemblies of God sent missionaries to Greece. The Free Apostolic Church of Pentecost, founded in Athens in 1965 by Leonidas Feggos, became the largest Pentecostal and Protestant body in Greece. The anthropologist Evangelos Karagiannis argues that its adaptation to Greek religious expectations secured its dominance among Greek Pentecostals but cut it off from global Pentecostalism, and that it is now stagnating.",
+        "zh-TW": "第二次世界大戰後，神召會等較新的宣教團體派宣教士來到希臘。1965年由費戈斯（Leonidas Feggos）在雅典創立的自由使徒五旬節教會，成為希臘最大的五旬節及基督新教宗派。人類學者卡拉吉安尼斯（Evangelos Karagiannis）認為，這個教會順應希臘人的宗教期待，因而在五旬節信徒中取得主導地位，卻也與全球五旬節運動疏離，如今陷於停滯。"
+      },
+      "sources": [
+        15,
+        16,
+        11
+      ]
+    },
+    {
+      "year": "1992–1998",
+      "from": 1992,
+      "to": 1998,
+      "tags": [
+        "persecution",
+        "politics"
+      ],
+      "title": {
+        "ko": "오순절 공군 장교들의 개종 권유 재판",
+        "en": "Pentecostal air force officers tried for proselytism",
+        "zh-TW": "五旬節派空軍軍官的勸人改宗案"
+      },
+      "text": {
+        "ko": "자유사도오순절교회 신자인 공군 장교 라리시스 등 3명은 부하 병사들과 민간인에게 신앙을 전했다는 이유로 1992년 5월 군사 법원에서 개종 권유죄로 유죄 판결을 받았다(벌금형으로 전환). 유럽인권재판소는 1998년 2월 24일 부하 병사들에 대한 부분은 군대 안의 위계를 이유로 위반이 아니라고 봤지만, 민간인에 대한 유죄는 종교의 자유(제9조) 침해라고 판결했다. 이에 앞서 1993년 재판소는 여호와의 증인 코키나키스 사건에서 처음으로 그리스의 개종 권유 처벌이 제9조를 위반했다고 판결했다.",
+        "en": "Three air force officers, Dimitrios Larissis and two others, members of the Free Apostolic Church of Pentecost, were convicted of proselytism by a military court in May 1992 for sharing their faith with airmen under their command and with civilians (the sentences were converted to fines). On 24 February 1998 the European Court of Human Rights found no violation as regards the airmen, given the military hierarchy, but held that the convictions concerning civilians breached freedom of religion (Article 9). In 1993 the Court had first found a Greek proselytism conviction in breach of Article 9 in Kokkinakis v. Greece, a Jehovah's Witness case.",
+        "zh-TW": "自由使徒五旬節教會信徒、空軍軍官拉里西斯（Dimitrios Larissis）等三人，因向部屬士兵和平民傳揚信仰，於1992年5月被軍事法庭以勸人改宗罪定罪（刑期易科罰金）。歐洲人權法院在1998年2月24日判決，涉及部屬士兵的部分考量軍中上下關係，不構成違反；但涉及平民的定罪侵犯了宗教自由（第9條）。在此之前，法院於1993年的耶和華見證人科基納基斯案中，首次判定希臘以勸人改宗罪定罪違反第9條。"
+      },
+      "sources": [
+        13,
+        14,
+        12
+      ]
+    },
+    {
+      "year": "2014",
+      "from": 2014,
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "종교 법인 지위를 얻은 그리스 복음교회",
+        "en": "The Greek Evangelical Church gains legal personality",
+        "zh-TW": "希臘福音教會取得宗教法人地位"
+      },
+      "text": {
+        "ko": "2014년 법 제4301호는 정교회, 유대교, 트라키아 무슬림 외의 종교 공동체도 종교 법인이 될 수 있게 했다. 이 법으로 그리스 복음교회와 독일어권 복음교회가 가톨릭·성공회·여러 동방 교회와 함께 종교 법인 지위를 얻었고, 다른 단체는 신자 300명의 서명 등 요건을 갖춰 법원에 신청해야 한다. 글로벌 미니스트리즈는 이를 그리스에서 개신교회가 받은 첫 법적 인정이라고 적었고, 교회는 이름을 그리스 복음교회(Ευαγγελική Εκκλησία της Ελλάδος)로 정했다.",
+        "en": "Law 4301/2014 allowed religious communities other than the Orthodox Church, the Jewish communities and the Muslims of Thrace to become religious legal entities. Under it the Greek Evangelical Church and the Evangelical Church of German-speakers gained that status alongside the Catholic and Anglican churches and several Eastern churches; other groups must apply to a court with, among other things, 300 member signatures. Global Ministries described it as the first such legal recognition in Greece for a Protestant church, which took the name Evangelical Church of Greece.",
+        "zh-TW": "2014年第4301號法律允許東正教會、猶太社群和色雷斯穆斯林以外的宗教團體成為宗教法人。依此法，希臘福音教會和德語福音教會與天主教、聖公會及數個東方教會一同取得宗教法人地位；其他團體則須具備300名信徒連署等條件向法院申請。全球事工稱這是希臘首次在法律上承認基督新教教會，該教會也定名為「希臘福音教會」（Ευαγγελική Εκκλησία της Ελλάδος）。"
+      },
+      "sources": [
+        17,
+        3,
+        1,
+        19
+      ]
+    }
+  ],
+  "issues": [
+    {
+      "asOf": "2023",
+      "tags": [
+        "statistics"
+      ],
+      "title": {
+        "ko": "따로 집계되지 않는 소수 개신교인",
+        "en": "A small Protestant minority without an official count",
+        "zh-TW": "未單獨統計的少數基督新教徒"
+      },
+      "text": {
+        "ko": "미국 국무부 2023년 보고서는 인구 1,050만 명 가운데 그리스 정교회 신자를 81~90%로 보고, 오순절을 포함한 개신교인은 다른 소수 종교 공동체들과 합쳐 5% 미만이라고만 적었고, 개신교인만의 공식 통계는 없다. 그리스 복음교회는 세계교회협의회 자료로 교인 5,000명, 33개 회중이며, 글로벌 미니스트리즈는 32개 회중으로 적는다. 가장 큰 개신교 교단인 자유사도오순절교회의 교인 수는 독립된 자료로 확인되지 않는다.",
+        "en": "The US State Department's 2023 report puts Greece's population at 10.5 million with 81–90% Greek Orthodox, and counts Protestants, including Pentecostals, only within a group of smaller communities that together make up less than 5%; there is no official count of Protestants alone. The Evangelical Church of Greece has 5,000 members in 33 congregations according to the WCC (Global Ministries gives 32). Membership of the Free Apostolic Church of Pentecost, the largest Protestant body, could not be confirmed from an independent source.",
+        "zh-TW": "美國國務院2023年報告指出，希臘人口1,050萬，希臘東正教徒占81%至90%；包括五旬節派在內的基督新教徒只與其他少數宗教群體合併計算，合計不到5%，並無基督新教徒單獨的官方統計。依世界基督教協進會資料，希臘福音教會有5,000名信徒、33個會眾（全球事工記為32個）。最大的基督新教宗派自由使徒五旬節教會的信徒人數，無法從獨立資料得到確認。"
+      },
+      "sources": [
+        17,
+        2,
+        3
+      ]
+    },
+    {
+      "asOf": "2023",
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "헌법의 개종 권유 금지와 기도처 허가",
+        "en": "The constitutional proselytism ban and house-of-prayer permits",
+        "zh-TW": "憲法的勸人改宗禁令與禱告所許可"
+      },
+      "text": {
+        "ko": "헌법은 여전히 '개종 권유'를 금지하지만, 미국 국무부는 이 조항이 거의 집행되지 않는다고 평가했다. 2019년 형법 개정으로 신성모독죄는 폐지됐다. 개신교 모임은 '기도처' 허가를 받아야 하는데, 2022년 정부는 오순절 단체 4곳(아테네 2곳, 테살로니키, 스파르티)에 새 허가를 내주는 한편 오순절 단체 4곳의 허가를 취소했고, 2023년에는 아테네와 크레타의 여러 개신교 단체 4곳의 허가를 활동 중단이나 소방 기준 미달을 이유로 취소했다.",
+        "en": "The constitution still prohibits proselytism, though the US State Department describes the ban as rarely enforced; a 2019 penal code amendment abolished the blasphemy offences. Protestant groups need house-of-prayer permits: in 2022 the government granted new permits to four Pentecostal groups (two in Athens, one in Thessaloniki, one in Sparti) while revoking four held by Pentecostal groups, and in 2023 it revoked four permits of various Protestant groups in Athens and Crete for inactivity or failure to meet fire-safety rules.",
+        "zh-TW": "憲法至今仍禁止「勸人改宗」，但美國國務院評估此規定很少執行；2019年刑法修正已廢除褻瀆罪。基督新教團體須取得「禱告所」許可：2022年政府向4個五旬節團體（雅典2個、塞薩洛尼基和斯巴達各1個）核發新許可，同時撤銷了4個五旬節團體的許可；2023年又以停止活動或未符消防規定為由，撤銷雅典和克里特島4個新教團體的許可。"
+      },
+      "sources": [
+        17,
+        18
+      ]
+    },
+    {
+      "asOf": "2025",
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "2025년 예배 장소법과 스웨덴 교회의 법인 인정",
+        "en": "The 2025 places-of-worship law and recognition of the Church of Sweden",
+        "zh-TW": "2025年禮拜場所法與瑞典教會獲承認"
+      },
+      "text": {
+        "ko": "2025년 법 제5224호는 정교회를 제외한 모든 종교 공동체의 예배 장소 허가·설립·운영 절차를 법인격 유무와 관계없이 새로 정리하고, 200㎡ 이하는 '기도처', 그보다 크면 '성전'으로 나눴다. 같은 법은 루터교회인 '그리스 내 스웨덴 교회'를 2014년 법 제4301호에 따른 종교 법인으로 인정했다.",
+        "en": "Law 5224/2025 set out new procedures for licensing, establishing and operating the places of worship of all religious communities except the Orthodox Church, whether or not they have legal personality, classing those up to 200 m² as houses of prayer and larger ones as temples. The same law recognised the Church of Sweden in Greece, a Lutheran church, as a religious legal entity under Law 4301/2014.",
+        "zh-TW": "2025年第5224號法律為東正教會以外所有宗教團體的禮拜場所，不論是否具法人地位，重新規定許可、設立與運作程序，並把200平方公尺以下者列為「禱告所」、較大者列為「聖殿」。同一法律也依2014年第4301號法律，承認信義宗的「瑞典教會在希臘」為宗教法人。"
+      },
+      "sources": [
+        19
+      ]
+    },
+    {
+      "asOf": "2019",
+      "tags": [
+        "social"
+      ],
+      "title": {
+        "ko": "난민 지원과 사회 봉사",
+        "en": "Refugee aid and social work",
+        "zh-TW": "難民援助與社會服務"
+      },
+      "text": {
+        "ko": "그리스 복음교회는 2016년 이후 중동과 북아프리카에서 온 난민을 맞아 교육, 법률 지원, 직업 훈련을 제공해 왔다. 2016년 10월 카테리니 복음교회 교인들은 난민 지원 단체 '페리코리시스'를 세웠고, 이 단체는 2019년 미국 글로벌 미니스트리즈의 상을 받았다. 교회는 마약 중독자 재활 센터 2곳과 알바니아 남부의 선교 센터, 탄자니아의 고아원과 학교도 운영한다.",
+        "en": "Since 2016 the Evangelical Church of Greece has welcomed refugees from the Middle East and North Africa with education, legal aid and job training. In October 2016 members of the Greek Evangelical Church of Katerini founded Perichoresis, a refugee-aid NGO that received an award from the US-based Global Ministries in 2019. The church also runs two rehabilitation centres for drug users, a mission centre in southern Albania, and an orphanage and school in Tanzania.",
+        "zh-TW": "自2016年起，希臘福音教會接待來自中東和北非的難民，提供教育、法律援助與職業訓練。2016年10月，卡特里尼福音教會的信徒成立難民援助組織「Perichoresis」，該組織於2019年獲美國全球事工頒獎。教會也經營兩所戒毒康復中心、阿爾巴尼亞南部的宣教中心，以及坦尚尼亞的孤兒院和學校。"
+      },
+      "sources": [
+        3
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "Ιστορία",
+      "publisher": "Ευαγγελική Εκκλησία της Ελλάδος (Evangelical Church of Greece)",
+      "url": "https://gec.gr/%cf%80%ce%bf%ce%b9%ce%bf%ce%b9-%ce%b5%ce%af%ce%bc%ce%b1%cf%83%cf%84%ce%b5/%ce%b9%cf%83%cf%84%ce%bf%cf%81%ce%af%ce%b1/",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 2,
+      "title": "Greek Evangelical Church",
+      "publisher": "World Council of Churches",
+      "url": "https://www.oikoumene.org/member-churches/greek-evangelical-church",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 3,
+      "title": "Evangelical Church of Greece",
+      "publisher": "Global Ministries (Christian Church (Disciples of Christ) and United Church of Christ)",
+      "url": "https://www.globalministries.org/evangelical_church_of_greece",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 4,
+      "title": "A Missionary Who Provoked an International Diplomatic Crisis",
+      "publisher": "Princeton Alumni Weekly (Harrison Blackman, 2025-01-30)",
+      "url": "https://paw.princeton.edu/article/missionary-who-provoked-international-diplomatic-crisis",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 5,
+      "title": "Jonas King",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Jonas_King",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 6,
+      "title": "Reverend Dr. Michael D. Kalopothakis (1825–1911)",
+      "publisher": "AHEPA History (AHEPA Bergen Knights Chapter 285)",
+      "url": "https://ahepahistory.org/biographies/Reverend-Dr-Michael-D-Kalopothakis-1825-1911.html",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 7,
+      "title": "Bible translations: Greek",
+      "publisher": "Alexandra Sfoini, Encyclopedia of Romantic Nationalism in Europe (University of Amsterdam, 2022)",
+      "url": "https://ernie.uva.nl/viewer.p/21/56/object/122-160316",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 8,
+      "title": "Neophytos Vamvas",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Neophytos_Vamvas",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 9,
+      "title": "Gospel riots",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Gospel_riots",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 10,
+      "title": "Evangelakia Events (Athens, 1901)",
+      "publisher": "OrthodoxWiki",
+      "url": "https://orthodoxwiki.org/Evangelakia_Events_(Athens,_1901)",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 11,
+      "title": "Greek Hostility to Evangelical Witness",
+      "publisher": "Christianity Today (Clyde W. Taylor, 1958-01-20)",
+      "url": "https://www.christianitytoday.com/ct/1958/january-20/greek-hostility-to-evangelical-witness.html",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 12,
+      "title": "Case of Kokkinakis v. Greece (application no. 14307/88), judgment of 25 May 1993",
+      "publisher": "European Court of Human Rights (HUDOC)",
+      "url": "https://hudoc.echr.coe.int/eng?i=001-57827",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 13,
+      "title": "Case of Larissis and Others v. Greece (140/1996/759/958–960), judgment of 24 February 1998",
+      "publisher": "European Court of Human Rights (HUDOC)",
+      "url": "https://hudoc.echr.coe.int/eng?i=001-58139",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 14,
+      "title": "Court Upholds Right to Evangelize",
+      "publisher": "Christianity Today (1998-04-27)",
+      "url": "https://www.christianitytoday.com/1998/04/court-upholds-right-to-evangelize/",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 15,
+      "title": "Free Apostolic Church of Pentecost",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Free_Apostolic_Church_of_Pentecost",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 16,
+      "title": "Pfingsten im Kontext. Zur Adaption des Pfingstglaubens in Griechenland (abstract)",
+      "publisher": "Evangelos Karagiannis, Anthropos 115/1 (2020)",
+      "url": "https://www.anthropos.eu/anthropos/journal/abstracts/1151/115-1-11.php",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 17,
+      "title": "2023 Report on International Religious Freedom: Greece",
+      "publisher": "US Department of State (via ecoi.net)",
+      "url": "https://www.ecoi.net/en/document/2111872.html",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 18,
+      "title": "2022 Report on International Religious Freedom: Greece",
+      "publisher": "US Department of State (via ecoi.net)",
+      "url": "https://www.ecoi.net/de/dokument/2092212.html",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 19,
+      "title": "Law 5224/2025 (GG A' 142), Part B, Articles 21–31: Places of Worship (unofficial English translation)",
+      "publisher": "Ministry of Education, Religious Affairs and Sports – General Secretariat for Religious Affairs",
+      "url": "https://religiousaffairs.minedu.gov.gr/images/Files/%CE%9D._5224-2025_Places_of_Worship.pdf",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 21,
+      "title": "Evangelical Church of Greece",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Evangelical_Church_of_Greece",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

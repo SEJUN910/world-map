@@ -1,0 +1,624 @@
+{
+  "country": "ru",
+  "status": "published",
+  "updated": "2026-12-09",
+  "firstYear": 1576,
+  "title": {
+    "ko": "러시아 개신교 역사",
+    "en": "History of Protestantism in Russia",
+    "zh-TW": "俄羅斯基督新教歷史"
+  },
+  "summary": {
+    "ko": "모스크바 독일인 구역의 루터교회와 볼가 독일인부터 러시아 성서공회, 슈툰디스트와 침례교, 파시코프파, 1905년 관용 칙령, 소련의 탄압과 1944년 연합, 1961년 분열, 1997년 종교법과 2016년 선교 제한법까지 러시아 개신교의 흐름을 정리했습니다.",
+    "en": "Russia's Protestant history: Lutherans in Moscow's German Quarter and on the Volga, the Russian Bible Society, Stundists and Baptists, the Pashkovites, the 1905 toleration edict, Soviet repression, the 1944 union and 1961 split, and the 1997 and 2016 laws.",
+    "zh-TW": "從莫斯科日耳曼區與伏爾加河的路德會、俄國聖經公會、施通德派與浸信會、帕什科夫派、1905年寬容詔令，到蘇聯迫害、1944年合併與1961年分裂，以及1997年宗教法和2016年宣教限制法，整理俄羅斯基督新教的發展。"
+  },
+  "overview": {
+    "ko": [
+      "러시아의 개신교는 외국인 공동체에서 시작됐다. 16세기 이반 4세가 부른 독일인 기술자와 전쟁 포로가 1576년 모스크바에 첫 루터교회를 세웠고, 17세기에는 외국인이 모여 산 '독일인 구역'에 루터교회와 개혁교회가 섰다. 1760년대 예카테리나 2세의 초청으로 볼가강 유역에 독일인 이주민이 정착하면서 루터교회는 제국 곳곳으로 퍼졌고, 1832년 법으로 공식 교회 조직을 갖춰 1914년에는 교인이 360만 명을 넘었다. 다만 이 교회들은 주로 독일계와 발트계 주민의 교회였고, 다수 민족인 러시아인은 정교회에 속했다.",
+      "러시아인 사이의 개신교는 19세기에 성경 보급과 함께 자랐다. 1812년 세워진 러시아 성서공회가 현대 러시아어 신약을 펴냈고, 1876년에는 정교회가 시노드역 성경 전권을 냈다. 1860~70년대 남부 농민의 슈툰디스트 운동과 침례교, 수도 귀족층의 파시코프파가 일어났으나, 정교회를 떠나는 것이 불법이었기에 1880~90년대 심한 탄압을 받았다. 1905년 관용 칙령으로 개종이 합법이 되자 침례교와 복음주의 그리스도인은 빠르게 성장했다.",
+      "소련 시대인 1929년 이후 거의 모든 교회가 문을 닫고 지도자들이 체포됐으며, 1941년에는 독일계 주민이 강제 이주됐다. 1944년 국가는 침례교와 복음주의 그리스도인을 하나의 협의회로 묶어 관리했고, 1961년 이에 반대한 교회들이 등록을 거부하며 갈라져 나갔다. 1990년 이후 종교 자유가 넓어지며 오순절·은사주의 교회를 중심으로 개신교가 늘었지만, 1997년 종교법과 2016년 '선교 활동' 제한, 우크라이나 전쟁 이후의 통제 속에서 오늘날 개신교인은 인구의 1% 안팎으로 추산된다."
+    ],
+    "en": [
+      "Protestantism in Russia began in foreign communities. German specialists and war prisoners brought in under Ivan IV founded Moscow's first Lutheran church in 1576, and in the seventeenth century Lutheran and Reformed churches stood in the German Quarter where foreigners lived. From the 1760s German settlers invited by Catherine II spread Lutheranism along the Volga and beyond; the church received an official structure by law in 1832 and had more than 3.6 million members by 1914. These were mostly churches of Germans and Baltic peoples, while ethnic Russians belonged to the Orthodox Church.",
+      "Protestantism among Russians grew in the nineteenth century alongside Bible distribution. The Russian Bible Society, founded in 1812, published a New Testament in modern Russian, and in 1876 the Orthodox Synod issued the complete Synodal Bible. The Stundist and Baptist movements among southern peasants and the Pashkovites among the capital's aristocracy arose in the 1860s and 1870s, but because leaving Orthodoxy was illegal they faced harsh repression in the 1880s and 1890s. Once the 1905 toleration edict made conversion legal, Baptists and Evangelical Christians grew quickly.",
+      "Under Soviet rule from 1929 almost all churches were closed and their leaders arrested, and in 1941 the ethnic Germans were deported. In 1944 the state brought Baptists and Evangelical Christians under one council, and in 1961 congregations opposed to its compromises broke away and refused registration. After 1990 religious freedom widened and Protestantism grew, above all Pentecostal and charismatic churches, but under the 1997 religion law, the 2016 restrictions on 'missionary activity' and tighter control since the war in Ukraine, Protestants today are estimated at around 1% of the population or less."
+    ],
+    "zh-TW": [
+      "俄羅斯的基督新教始於外國人社群。16世紀伊凡四世招來的德意志技術人員與戰俘，於1576年在莫斯科建立第一間路德會教堂；17世紀，外國人聚居的「日耳曼區」中已有路德會與改革宗教堂。1760年代起，應凱薩琳二世之邀定居伏爾加河流域的德意志移民，把路德會帶到帝國各地；1832年該教會依法取得正式組織，到1914年信徒超過360萬人。不過這些教會主要屬於德裔與波羅的海民族，多數俄羅斯人仍屬東正教。",
+      "俄羅斯人中的新教在19世紀隨著聖經傳播而成長。1812年成立的俄國聖經公會出版了現代俄語新約，1876年東正教主教公會出版了《主教公會譯本》聖經全書。1860至70年代，南部農民中興起施通德派與浸信會，首都貴族中出現帕什科夫派；但由於離開東正教屬於違法，他們在1880至90年代遭到嚴厲打壓。1905年寬容詔令使改宗合法化後，浸信會與福音派基督徒迅速成長。",
+      "蘇聯時期自1929年起，幾乎所有教會被關閉、領袖遭逮捕，1941年德裔居民被強制遷徙。1944年國家把浸信會與福音派基督徒納入同一議會管理，1961年反對其妥協的教會拒絕登記而分裂出走。1990年後宗教自由擴大，以五旬節派與靈恩派為主的新教有所成長；但在1997年宗教法、2016年「宣教活動」限制以及烏克蘭戰爭後的管控之下，今天新教徒估計約占人口1%或更少。"
+    ]
+  },
+  "events": [
+    {
+      "year": "1576–1672",
+      "from": 1576,
+      "to": 1672,
+      "tags": [
+        "founding"
+      ],
+      "title": {
+        "ko": "모스크바의 첫 루터교회와 '독일인 구역'",
+        "en": "Moscow's first Lutheran church and the German Quarter",
+        "zh-TW": "莫斯科第一間路德會教堂與「日耳曼區」"
+      },
+      "text": {
+        "ko": "16세기 중반 이반 4세가 불러들인 독일인 기술자와 리보니아 전쟁의 포로들이 러시아의 첫 루터교인이 됐다. 1576년 모스크바에 첫 루터교회인 성 미하엘 교회가 세워졌는데, 일부 자료는 회중의 시작이나 황제의 허가를 1559~1565년으로 본다. 1652년 알렉세이 황제가 가톨릭과 개신교 외국인을 모두 야우자강 변의 '새 독일인 구역(네메츠카야 슬로보다)'으로 옮기게 했고, 1672년 무렵 이곳에는 루터교회 3곳과 개혁교회 2곳이 있었다.",
+        "en": "German specialists invited by Ivan IV in the mid-1500s and prisoners from the Livonian War were Russia's first Lutherans. St Michael's, Moscow's first Lutheran church, dates from 1576, though some sources date the congregation or the tsar's permission to 1559–1565. In 1652 Tsar Alexis required all Catholic and Protestant foreigners to move to the New German Quarter (Nemetskaya sloboda) on the Yauza; by 1672 it had three Lutheran and two Reformed (Calvinist) churches.",
+        "zh-TW": "16世紀中葉伊凡四世招來的德意志技術人員，以及利沃尼亞戰爭的俘虜，成為俄國最早的路德會信徒。莫斯科第一間路德會教堂聖米迦勒堂建於1576年，也有資料把會眾的開始或沙皇的許可定在1559至1565年。1652年阿列克謝沙皇命令所有天主教與新教外國人遷往亞烏扎河畔的「新日耳曼區」（Nemetskaya sloboda）；到1672年，區內有3間路德會和2間改革宗（喀爾文派）教堂。"
+      },
+      "sources": [
+        2,
+        3,
+        4,
+        1
+      ],
+      "image": {
+        "file": "File:N.A.Naidenov (1884). Views of Moscow. 77. Lutheran.png",
+        "alt": {
+          "ko": "1884년 사진집에 실린 모스크바 루터교 성 미하엘 교회",
+          "en": "St Michael's Lutheran church in Moscow, from an 1884 photographic album",
+          "zh-TW": "1884年攝影集中的莫斯科路德會聖米迦勒堂"
+        },
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/N.A.Naidenov_%281884%29._Views_of_Moscow._77._Lutheran.png/960px-N.A.Naidenov_%281884%29._Views_of_Moscow._77._Lutheran.png",
+        "page": "https://commons.wikimedia.org/wiki/File:N.A.Naidenov_(1884)._Views_of_Moscow._77._Lutheran.png",
+        "width": 640,
+        "height": 835,
+        "author": "Nikolay Naidenov (1834-1905).",
+        "license": "Public domain"
+      }
+    },
+    {
+      "year": "1763–1769",
+      "from": 1763,
+      "to": 1769,
+      "tags": [
+        "founding",
+        "politics"
+      ],
+      "title": {
+        "ko": "예카테리나 2세의 초청과 볼가 독일인",
+        "en": "Catherine II's invitation and the Volga Germans",
+        "zh-TW": "凱薩琳二世的邀請與伏爾加德意志人"
+      },
+      "text": {
+        "ko": "예카테리나 2세는 1762년과 1763년 칙서로 외국인 이주민을 불러들이며 병역 면제 같은 특권을 약속했다. 1763~1769년 약 2만 5천 명의 독일인이 사라토프 주변 볼가강 하류에 정착했는데, 3분의 2 이상이 루터교인이었고 4분의 1 가까이가 가톨릭, 나머지는 메노나이트와 개혁교회 신자였다. 메노나이트도 같은 초청으로 제국 남부에 정착했으나, 뒤에 병역 면제가 없어지자 많은 이가 해외로 떠났다.",
+        "en": "Catherine II's manifestos of 1762 and 1763 invited foreign settlers and promised privileges such as exemption from military service. Between 1763 and 1769 about 25,000 Germans settled along the lower Volga around Saratov; more than two-thirds were Lutheran, nearly a quarter Catholic and the rest Mennonite and Reformed. Mennonites also settled in the south of the empire under the same invitation, but many emigrated after their exemption from military service was later withdrawn.",
+        "zh-TW": "凱薩琳二世於1762年與1763年頒布詔書招募外國移民，承諾免服兵役等特權。1763至1769年間，約2萬5千名德意志人定居在薩拉托夫一帶的伏爾加河下游，其中三分之二以上是路德會信徒，近四分之一是天主教徒，其餘為門諾會與改革宗。門諾會也因同一邀請定居於帝國南部，但後來免役權被取消，許多人移居海外。"
+      },
+      "sources": [
+        3,
+        1
+      ]
+    },
+    {
+      "year": "1812–1826",
+      "from": 1812,
+      "to": 1826,
+      "tags": [
+        "bible"
+      ],
+      "title": {
+        "ko": "러시아 성서공회",
+        "en": "The Russian Bible Society",
+        "zh-TW": "俄國聖經公會"
+      },
+      "text": {
+        "ko": "1812년 영국 성서공회(BFBS)의 지원으로 러시아 성서공회가 세워졌다. 1813~1826년 41개 언어로 50만 부가 넘는 성경과 성경 관련 책을 펴냈고, 1820년대 초에는 현대 러시아어 신약을 처음 출판했다. 그러나 니콜라이 1세가 1826년 공회를 닫고 현대어 성경 번역을 금지하면서, 러시아어 번역은 약 30년 동안 멈췄다.",
+        "en": "The Russian Bible Society was founded in 1812 with the support of the British and Foreign Bible Society. Between 1813 and 1826 it distributed more than 500,000 Bibles and related books in 41 languages, and in the early 1820s it published the first New Testament in modern Russian. Nicholas I closed the society in 1826 and banned modern Bible translation, halting Russian translation work for about 30 years.",
+        "zh-TW": "1812年，俄國聖經公會在英國聖經公會（BFBS）支持下成立。1813至1826年間，它以41種語言發行了50多萬冊聖經及相關書籍，並在1820年代初首次出版現代俄語新約。然而尼古拉一世於1826年關閉該會並禁止現代語言譯經，俄語聖經翻譯因此停頓了約30年。"
+      },
+      "sources": [
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "year": "1832–1914",
+      "from": 1832,
+      "to": 1914,
+      "tags": [
+        "founding",
+        "statistics"
+      ],
+      "title": {
+        "ko": "러시아 복음주의 루터교회의 법적 설립",
+        "en": "The Evangelical Lutheran Church in Russia is established by law",
+        "zh-TW": "俄國福音路德會依法成立"
+      },
+      "text": {
+        "ko": "1832년 황제의 칙령으로 러시아 복음주의 루터교회가 공식 설립되어, 제국 안의 루터교회가 하나의 법적 틀을 갖게 됐다. 1914년 러시아 제국의 루터교회는 교회·기도처 1,828곳에 교인 약 366만~367만 명이었고, 이 가운데 독일계는 약 110만 명이었다.",
+        "en": "An imperial decree of 1832 formally established the Evangelical Lutheran Church in Russia, giving the empire's Lutheran congregations one legal framework. In 1914 the Lutheran church in the Russian Empire had 1,828 churches and prayer houses and about 3.66 to 3.67 million members, of whom about 1.1 million were Germans.",
+        "zh-TW": "1832年沙皇詔令正式成立俄國福音路德會，使帝國境內的路德會有了統一的法律架構。1914年，俄羅斯帝國的路德會有教堂和禮拜所1,828處、信徒約366萬至367萬人，其中德裔約110萬人。"
+      },
+      "sources": [
+        3,
+        2
+      ]
+    },
+    {
+      "year": "1867–1884",
+      "from": 1867,
+      "to": 1884,
+      "tags": [
+        "founding",
+        "revival"
+      ],
+      "title": {
+        "ko": "슈툰디스트와 러시아 침례교 연합",
+        "en": "Stundists and the Union of Russian Baptists",
+        "zh-TW": "施通德派與俄羅斯浸信會聯會"
+      },
+      "text": {
+        "ko": "1860년대 후반 제국 남부의 정교회 농민 사이에서 독일계 이주민의 성경 공부 '시간(슈툰데)'에서 이름을 딴 '슈툰디스트' 운동이 일어났다. 1867년 8월 몰로칸 출신 니키타 보로닌이 티플리스(지금의 조지아 트빌리시)에서 침례를 받은 일은 러시아인 침례교의 출발점으로 꼽힌다. 1884년 4월 30일~5월 1일 노보바실리예프카 대회에서 슬라브계 침례교인의 첫 상설 조직인 러시아 침례교 연합이 세워졌다.",
+        "en": "In the late 1860s a 'Stundist' movement, named after the Bible-study 'hours' (Stunden) of German colonists, arose among Orthodox peasants in the south of the empire. The baptism of the former Molokan Nikita Voronin in Tiflis (today Tbilisi, Georgia) in August 1867 is counted as the start of Russian Baptists. On 30 April–1 May 1884 a conference at Novo-Vasilevka set up the first permanent organisation of Slavic Baptists, the Union of Russian Baptists.",
+        "zh-TW": "1860年代後期，帝國南部的東正教農民中興起了得名於德裔移民查經「時段」（Stunde）的「施通德派」運動。1867年8月，原屬莫洛坎派的尼基塔・沃羅寧在提弗利斯（今喬治亞第比利斯）受浸，被視為俄羅斯人浸信會的起點。1884年4月30日至5月1日，在新瓦西列夫卡召開的大會成立了斯拉夫浸信會的第一個常設組織——俄羅斯浸信會聯會。"
+      },
+      "sources": [
+        8,
+        1
+      ]
+    },
+    {
+      "year": "1874–1884",
+      "from": 1874,
+      "to": 1884,
+      "tags": [
+        "revival",
+        "mission"
+      ],
+      "title": {
+        "ko": "래드스톡 경과 페테르부르크의 파시코프파",
+        "en": "Lord Radstock and the Pashkovites of St Petersburg",
+        "zh-TW": "拉德斯托克勳爵與聖彼得堡的帕什科夫派"
+      },
+      "text": {
+        "ko": "1874년 영국의 래드스톡 경이 엘리자베타 체르트코바의 초청으로 상트페테르부르크 귀족들의 응접실에서 전도 집회를 열었다. 퇴역 대령 바실리 파시코프가 운동의 중심이 되어 '파시코프파'로 불렸고, 1876년 세워진 '영적·윤리적 독서 장려 협회'가 값싼 소책자를 펴냈다. 1884년 정부는 페테르부르크의 복음주의자 대회를 해산하고 파시코프와 코르프를 국외로 추방했으며, 그 뒤 여성 신자들이 운동을 이어 갔다. 이 흐름은 훗날 '복음주의 그리스도인'의 뿌리가 됐다.",
+        "en": "In 1874 the English evangelist Lord Radstock, invited by Elizaveta Chertkova, began preaching in the drawing rooms of St Petersburg's aristocracy. The retired colonel Vasily Pashkov became the movement's leader, giving it the name Pashkovites, and the Society for the Encouragement of Spiritual and Ethical Reading, founded in 1876, published cheap tracts. In 1884 the government broke up a conference of evangelicals in St Petersburg and exiled Pashkov and Count Modest Korf; women members then kept the movement going. It became one root of the later Evangelical Christians.",
+        "zh-TW": "1874年，英國佈道家拉德斯托克勳爵應伊莉莎薇塔・切爾特科娃之邀，在聖彼得堡貴族的客廳中講道。退役上校瓦西里・帕什科夫成為運動的核心，因此被稱為「帕什科夫派」；1876年成立的「鼓勵屬靈與倫理閱讀協會」印行廉價小冊。1884年政府解散了在聖彼得堡召開的福音派大會，並將帕什科夫與科爾夫伯爵驅逐出境，此後由女信徒維持運動。這股潮流後來成為「福音派基督徒」的源頭之一。"
+      },
+      "sources": [
+        8,
+        9,
+        1
+      ],
+      "image": {
+        "file": "File:Полковник Василий Александрович Пашков.jpg",
+        "alt": {
+          "ko": "파시코프파를 이끈 바실리 파시코프(1831~1902)",
+          "en": "Vasily Pashkov (1831–1902), leader of the Pashkovites",
+          "zh-TW": "帕什科夫派領袖瓦西里・帕什科夫（1831–1902）"
+        },
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/%D0%9F%D0%BE%D0%BB%D0%BA%D0%BE%D0%B2%D0%BD%D0%B8%D0%BA_%D0%92%D0%B0%D1%81%D0%B8%D0%BB%D0%B8%D0%B9_%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80%D0%BE%D0%B2%D0%B8%D1%87_%D0%9F%D0%B0%D1%88%D0%BA%D0%BE%D0%B2.jpg/960px-%D0%9F%D0%BE%D0%BB%D0%BA%D0%BE%D0%B2%D0%BD%D0%B8%D0%BA_%D0%92%D0%B0%D1%81%D0%B8%D0%BB%D0%B8%D0%B9_%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80%D0%BE%D0%B2%D0%B8%D1%87_%D0%9F%D0%B0%D1%88%D0%BA%D0%BE%D0%B2.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:%D0%9F%D0%BE%D0%BB%D0%BA%D0%BE%D0%B2%D0%BD%D0%B8%D0%BA_%D0%92%D0%B0%D1%81%D0%B8%D0%BB%D0%B8%D0%B9_%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80%D0%BE%D0%B2%D0%B8%D1%87_%D0%9F%D0%B0%D1%88%D0%BA%D0%BE%D0%B2.jpg",
+        "width": 640,
+        "height": 848,
+        "author": "Unknown author",
+        "license": "Public domain"
+      }
+    },
+    {
+      "year": "1876",
+      "from": 1876,
+      "tags": [
+        "bible"
+      ],
+      "title": {
+        "ko": "시노드역 러시아어 성경 완간",
+        "en": "The complete Russian Synodal Bible",
+        "zh-TW": "俄語《主教公會譯本》全本出版"
+      },
+      "text": {
+        "ko": "러시아 정교회 최고 기관인 신성종무원(시노드)이 모스크바·페테르부르크·카잔·키예프의 신학대학에 맡긴 번역이 1876년 성경 전권으로 출판됐다. 신약은 1820년대 성서공회 번역을 거의 그대로 썼고, 한 자료는 완간 연도를 1875년으로 적는다. 정교회 번역이지만 러시아 침례교회를 비롯한 개신교회도 오늘날까지 표준 성경으로 쓴다.",
+        "en": "A translation that the Holy Synod, the governing body of the Russian Orthodox Church, had entrusted to the theological academies of Moscow, St Petersburg, Kazan and Kiev was published as a complete Bible in 1876. Its New Testament kept the Bible Society's translation of the 1820s with very few changes; one source dates the complete edition to 1875. Although an Orthodox translation, it is still used by Russian Baptists and other Protestant churches.",
+        "zh-TW": "俄羅斯東正教最高機構「神聖主教公會」委託莫斯科、聖彼得堡、喀山和基輔神學院進行的翻譯，於1876年出版聖經全書。其新約幾乎沿用1820年代聖經公會的譯文；另有資料把全本出版定在1875年。雖然是東正教譯本，俄羅斯浸信會等新教教會至今仍以它為標準譯本。"
+      },
+      "sources": [
+        7,
+        5
+      ],
+      "image": {
+        "file": "File:Библія или Книги Священнаго Писанія 1876.jpg",
+        "alt": {
+          "ko": "1876년 상트페테르부르크 시노드 인쇄소에서 펴낸 러시아어 성경의 속표지",
+          "en": "Title page of the 1876 Russian Bible, printed by the Synodal Printing House in St Petersburg",
+          "zh-TW": "1876年聖彼得堡主教公會印刷所出版的俄語聖經扉頁"
+        },
+        "src": "https://upload.wikimedia.org/wikipedia/commons/4/4c/%D0%91%D0%B8%D0%B1%D0%BB%D1%96%D1%8F_%D0%B8%D0%BB%D0%B8_%D0%9A%D0%BD%D0%B8%D0%B3%D0%B8_%D0%A1%D0%B2%D1%8F%D1%89%D0%B5%D0%BD%D0%BD%D0%B0%D0%B3%D0%BE_%D0%9F%D0%B8%D1%81%D0%B0%D0%BD%D1%96%D1%8F_1876.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:%D0%91%D0%B8%D0%B1%D0%BB%D1%96%D1%8F_%D0%B8%D0%BB%D0%B8_%D0%9A%D0%BD%D0%B8%D0%B3%D0%B8_%D0%A1%D0%B2%D1%8F%D1%89%D0%B5%D0%BD%D0%BD%D0%B0%D0%B3%D0%BE_%D0%9F%D0%B8%D1%81%D0%B0%D0%BD%D1%96%D1%8F_1876.jpg",
+        "width": 640,
+        "height": 1074,
+        "author": "Святейший правительствующий синод",
+        "license": "Public domain"
+      }
+    },
+    {
+      "year": "1881–1894",
+      "from": 1881,
+      "to": 1894,
+      "tags": [
+        "persecution"
+      ],
+      "title": {
+        "ko": "포베도노스체프 시대의 탄압",
+        "en": "Repression under Pobedonostsev",
+        "zh-TW": "波別多諾斯采夫時期的打壓"
+      },
+      "text": {
+        "ko": "1879년 법은 독일계 침례교인의 신앙을 합법화했지만, 정교회 신자였던 러시아인의 개종은 여전히 불법이었다. 신성종무원 총감 포베도노스체프는 1881년 '러시아인 침례교인은 없고, 있어서도 안 된다'고 썼다. 1884년 페테르부르크 대회 도중 경찰이 러시아인 대표들을 체포했고, 1894년 각료위원회는 슈툰디스트를 '특히 해로운 종파'로 규정해 집회를 금지했다.",
+        "en": "A law of 1879 legalised the Baptist faith for Russia's Germans, but conversion by Orthodox Russians remained illegal. In 1881 Konstantin Pobedonostsev, chief procurator of the Holy Synod, wrote that 'there are and must be no Russian Baptists'. In April 1884 police arrested the Russian delegates halfway through the St Petersburg conference, and in 1894 the Committee of Ministers declared the Stundists an 'especially harmful' sect and banned their meetings.",
+        "zh-TW": "1879年的法律雖使德裔浸信會信仰合法化，原屬東正教的俄羅斯人改宗仍屬違法。1881年，主教公會總監波別多諾斯采夫寫道：「沒有、也不能有俄羅斯人浸信會信徒。」1884年4月，警察在聖彼得堡大會進行到一半時逮捕了俄羅斯代表；1894年，大臣委員會宣布施通德派為「特別有害」的教派，禁止其聚會。"
+      },
+      "sources": [
+        8
+      ]
+    },
+    {
+      "year": "1905",
+      "from": 1905,
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "1905년 종교 관용 칙령",
+        "en": "The 1905 edict of religious toleration",
+        "zh-TW": "1905年宗教寬容詔令"
+      },
+      "text": {
+        "ko": "1905년 4월 17일 니콜라이 2세의 종교 관용 칙령으로 정교회를 떠나 다른 기독교 교파로 옮기는 것이 처음 합법이 됐다. 같은 해 침례교 연합이 등록하고 첫 전국 대회를 열었으며, 루터교회도 러시아어로 예배할 수 있게 됐다. 이반 프로하노프가 이끈 복음주의 그리스도인과 침례교인이 공개적으로 활동하면서 출판과 교회 설립이 늘었다.",
+        "en": "The decree on religious toleration issued by Nicholas II on 17 April 1905 made it legal for the first time to leave Orthodoxy for another Christian church. That year the Baptist union registered and held its first national congress, and Lutherans were allowed to hold services in Russian. Evangelical Christians, led by Ivan Prokhanov, and Baptists began to work openly, publishing and founding churches.",
+        "zh-TW": "1905年4月17日尼古拉二世頒布宗教寬容詔令，首次准許人們離開東正教、改入其他基督教會。同年浸信會聯會完成登記並召開第一次全國大會，路德會也獲准以俄語舉行禮拜。普羅漢諾夫領導的福音派基督徒與浸信會開始公開活動，出版和建立教會日益增加。"
+      },
+      "sources": [
+        1,
+        8,
+        2
+      ]
+    },
+    {
+      "year": "1929–1941",
+      "from": 1929,
+      "to": 1941,
+      "tags": [
+        "persecution"
+      ],
+      "title": {
+        "ko": "소련의 종교 탄압과 독일인 강제 이주",
+        "en": "Soviet repression and the deportation of the Germans",
+        "zh-TW": "蘇聯的宗教迫害與德裔強制遷徙"
+      },
+      "text": {
+        "ko": "1929년 4월 '종교 단체법'은 교회를 법인으로 인정하지 않고 어린이·청년·여성 모임을 금지했으며, 이 법은 소련 말까지 유지됐다. 침례교 연합은 1935년 마지막 지도자들이 체포되며 해체됐고, 그 전에 80만(침례교 연구자 추산)~210만 명(반종교 저술가 추산)이던 침례교·복음주의 그리스도인 교회는 거의 모두 문을 닫았다. 루터교 목사는 1924년 81명에서 1936년 10명으로 줄었고 1938년 마지막 교회가 닫혔다. 1941년 8월에는 독일계 약 90만~100만 명이 시베리아와 중앙아시아로 강제 이주됐다.",
+        "en": "The April 1929 Law on Religious Associations denied churches legal personality and banned special meetings for children, young people and women; it remained in force until the end of the USSR. The Baptist Union was dissolved in 1935 when its last leaders were arrested, and almost all congregations of Baptists and Evangelical Christians, whose membership had been estimated at between 800,000 (Baptist researchers) and 2.1 million (anti-religious writers), were closed. Lutheran pastors fell from 81 in 1924 to 10 in 1936, and the last Lutheran church closed in 1938. In August 1941 some 900,000 to one million ethnic Germans were deported to Siberia and Central Asia.",
+        "zh-TW": "1929年4月的《宗教團體法》不承認教會的法人地位，並禁止兒童、青年和婦女的專門聚會，此法一直沿用到蘇聯末期。浸信會聯會於1935年最後一批領袖被捕後解散；原有成員估計80萬（浸信會研究者）至210萬人（反宗教作者）的浸信會與福音派基督徒教會，幾乎全部被關閉。路德會牧師從1924年的81人減至1936年的10人，最後一間教堂於1938年關閉。1941年8月，約90萬至100萬名德裔居民被強制遷往西伯利亞和中亞。"
+      },
+      "sources": [
+        10,
+        3,
+        2
+      ]
+    },
+    {
+      "year": "1944",
+      "from": 1944,
+      "tags": [
+        "split_union",
+        "politics"
+      ],
+      "title": {
+        "ko": "복음주의 그리스도인-침례교 전연방협의회 결성",
+        "en": "The All-Union Council of Evangelical Christians-Baptists",
+        "zh-TW": "全蘇福音派基督徒－浸信會議會成立"
+      },
+      "text": {
+        "ko": "제2차 세계대전 중 종교 정책이 다소 풀리면서 1944년 10월 26~29일 모스크바에서 34명이 모인 회의가 복음주의 그리스도인과 침례교를 합친 '복음주의 그리스도인-침례교 전연방협의회(AUCECB)'를 선포했다. 1년 뒤에는 오순절파 일부와 소수 교파까지 묶는 상위 기구가 됐다. 역사가 요하네스 디크는 이 기구가 고위 장로 제도를 통해 국가가 자유교회를 통제하는 수단이 됐다고 평가한다.",
+        "en": "As religious policy eased during the Second World War, a conference of 34 people meeting in Moscow on 26–29 October 1944 proclaimed the All-Union Council of Evangelical Christians-Baptists (AUCECB), joining the Evangelical Christians and the Baptists. Within a year it had become an umbrella that also took in some Pentecostals and smaller groups. The historian Johannes Dyck describes it, with its system of senior presbyters, as an instrument through which the state controlled the free churches.",
+        "zh-TW": "第二次世界大戰期間宗教政策略為放寬，1944年10月26日至29日在莫斯科召開、34人出席的會議，宣告福音派基督徒與浸信會合併為「全蘇福音派基督徒－浸信會議會」（AUCECB）。一年後，它成為也納入部分五旬節派和小教派的聯合機構。歷史學者戴克（Johannes Dyck）認為，這個設有高級長老制度的組織成了國家控制自由教會的工具。"
+      },
+      "sources": [
+        10,
+        1,
+        20
+      ]
+    },
+    {
+      "year": "1961–1965",
+      "from": 1961,
+      "to": 1965,
+      "tags": [
+        "split_union",
+        "persecution"
+      ],
+      "title": {
+        "ko": "등록을 거부한 침례교회의 분리",
+        "en": "The unregistered Baptists break away",
+        "zh-TW": "拒絕登記的浸信會分裂出走"
+      },
+      "text": {
+        "ko": "흐루쇼프의 반종교 운동 속에서 전연방협의회가 1960년 국가 규제에 맞춘 고위 장로 지침서를 내자, 1961년 프로코피예프와 크류치코프가 이끈 '이니시아티브 그룹'이 총회 소집을 요구하며 반발했다. 분열은 1963년 확정됐고, 1965년 1월까지 283개 교회·모임의 8,686명이 이들에 합류했다. 이들은 국가 등록을 거부하는 '복음주의 그리스도인-침례교 교회협의회'를 이뤘고, 1984년까지 163명(네볼린) 또는 소련 시대 약 30년간 1,055명(푸르만)이 처벌받았다고 한다.",
+        "en": "During Khrushchev's anti-religious campaign the AUCECB issued a 1960 letter of instructions to senior presbyters in line with state restrictions; in 1961 an 'Initiative Group' led by Alexei Prokofiev and Gennady Kryuchkov protested and demanded a congress. The split became final in 1963, and by January 1965, 283 churches and groups with 8,686 people had joined them. They formed the Council of Churches of Evangelical Christians-Baptists, which refuses state registration; by 1984, 163 members had been sentenced or confined to psychiatric hospitals according to Nevolin, while Furman counts about 1,055 convicted over nearly 30 years of Soviet rule.",
+        "zh-TW": "在赫魯雪夫的反宗教運動中，全蘇議會於1960年向高級長老發出配合國家限制的指示信；1961年，由普羅科菲耶夫與克留奇科夫領導的「倡議小組」起而反對，要求召開大會。分裂於1963年定局，到1965年1月已有283個教會與聚會、共8,686人加入他們。他們組成拒絕向國家登記的「福音派基督徒－浸信會教會議會」；據涅沃林統計，到1984年有163人被判刑或關進精神病院，富爾曼則估計蘇聯時期近30年間約有1,055人被定罪。"
+      },
+      "sources": [
+        11,
+        12,
+        10
+      ]
+    },
+    {
+      "year": "1990–1997",
+      "from": 1990,
+      "to": 1997,
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "1990년 자유화와 1997년 종교법",
+        "en": "Freedom in 1990 and the 1997 religion law",
+        "zh-TW": "1990年的開放與1997年宗教法"
+      },
+      "text": {
+        "ko": "1990년 10월의 '신앙의 자유에 관한 법'은 러시아 역사상 가장 자유로운 종교법으로 평가되며, 이후 외국 선교사와 새 개신교회가 크게 늘었다. 옐친 대통령은 1997년 7월 22일 새 종교법에 거부권을 행사했다가 9월 26일 수정안에 서명했다. 새 법 전문은 정교회의 '특별한 역할'을 명시했고, 15년 이상 존재를 입증하지 못한 단체에는 완전한 법적 지위를 주지 않았다. 침례교와 오순절파 지도자들은 이에 반대했고, 시행 직후 몇몇 지역에서 개신교회 폐쇄 시도가 보고됐다.",
+        "en": "The October 1990 law on freedom of religion is described as the most liberal in Russian history, and foreign missionaries and new Protestant churches multiplied after it. President Yeltsin vetoed a new religion bill on 22 July 1997 and signed an amended version on 26 September. Its preamble named the 'special role' of Orthodoxy, and groups unable to prove 15 years' existence in Russia were denied full legal status. Baptist and Pentecostal leaders objected, and attempts to close Protestant churches in several regions were reported soon after it took effect.",
+        "zh-TW": "1990年10月的《信仰自由法》被視為俄國史上最寬鬆的宗教法，此後外國宣教士和新的新教教會大量增加。葉爾欽總統於1997年7月22日否決新宗教法案，9月26日簽署修正版本。該法序言載明東正教的「特殊角色」，無法證明在俄國存在15年以上的團體不能取得完整法律地位。浸信會與五旬節派領袖表示反對，法律生效後不久，數個地區傳出試圖關閉新教教會的事件。"
+      },
+      "sources": [
+        13,
+        14,
+        1
+      ]
+    },
+    {
+      "year": "2016",
+      "from": 2016,
+      "tags": [
+        "politics",
+        "persecution"
+      ],
+      "title": {
+        "ko": "야로바야법의 '선교 활동' 제한",
+        "en": "The Yarovaya law restricts 'missionary activity'",
+        "zh-TW": "《雅羅瓦婭法》限制「宣教活動」"
+      },
+      "text": {
+        "ko": "2016년 7월 '반테러' 법안 묶음인 야로바야법이 행정법과 종교법을 고쳐, 선교 활동을 등록된 단체의 허가받은 구성원에게만 허용했다. 위반 시 개인은 5천~5만 루블, 단체는 10만~100만 루블의 벌금을 물고, 외국인은 추방될 수 있다. 포럼18은 이 조항에 따른 기소를 2018년 105건, 2019년 100건으로 집계했다. 2016년 가정에서 성경 모임을 연 미국인 침례교인 도널드 오세바르데는 4만 루블의 벌금을 받았으나, 2023년 유럽인권재판소가 그의 손을 들어줬다.",
+        "en": "In July 2016 the Yarovaya package of 'anti-terrorism' laws amended the Administrative Code and the religion law so that missionary activity is allowed only to authorised members of registered groups. Individuals can be fined 5,000–50,000 roubles and organisations 100,000–1,000,000 roubles, and foreigners can be deported. Forum 18 counted 105 known prosecutions under these provisions in 2018 and 100 in 2019. The American Baptist Donald Ossewaarde was fined 40,000 roubles in 2016 for holding Bible meetings at home; in 2023 the European Court of Human Rights ruled in his favour.",
+        "zh-TW": "2016年7月，「反恐」法案組合《雅羅瓦婭法》修改了行政法與宗教法，規定只有已登記團體的獲授權成員才能從事宣教活動。違者個人可處5千至5萬盧布、團體可處10萬至100萬盧布罰款，外國人可被驅逐出境。根據Forum 18統計，依此條款的起訴2018年有105件、2019年有100件。美國浸信會信徒奧塞瓦爾德（Donald Ossewaarde）因2016年在家中舉行查經聚會被罰4萬盧布，2023年歐洲人權法院判他勝訴。"
+      },
+      "sources": [
+        15,
+        16,
+        1
+      ]
+    }
+  ],
+  "issues": [
+    {
+      "asOf": "2025",
+      "tags": [
+        "statistics"
+      ],
+      "title": {
+        "ko": "개신교인은 인구의 1% 안팎",
+        "en": "Protestants: around 1% of the population or less",
+        "zh-TW": "新教徒約占人口1%或更少"
+      },
+      "text": {
+        "ko": "미야진(2025)은 2010년~2020년대 초 여론조사를 평균해 개신교인을 인구의 약 0.6%로 보고, 1991~2020년 비율이 약 6배 늘었지만 최근 10년 동안 성장이 멈췄으며 등록 침례교인·재림교인 수는 2000년대 중반이 정점이었다고 분석했다. 개신교는 소수민족 공화국과 극동에서 상대적으로 강하다. 미국 국무부(2023)는 개신교인을 인구의 1% 이하로 추산했다.",
+        "en": "Averaging surveys from 2010 to the early 2020s, Miazin (2025) puts Protestants at about 0.6% of the population; their share grew about sixfold between 1991 and 2020 but stopped growing in the last decade, and registered Baptist and Adventist membership peaked in the mid-2000s. Protestantism is relatively strong in the ethnic republics and the Far East. The US State Department (2023) puts Protestants at 1% or less of the population.",
+        "zh-TW": "Miazin（2025）綜合2010年至2020年代初的民調，估計新教徒約占人口0.6%；1991至2020年間其比例增加約6倍，但近十年停止成長，已登記的浸信會與復臨會人數在2000年代中期達到高峰。新教在少數民族共和國與遠東地區相對較強。美國國務院（2023）估計新教徒占人口1%以下。"
+      },
+      "sources": [
+        18,
+        16
+      ]
+    },
+    {
+      "asOf": "2023",
+      "tags": [
+        "statistics",
+        "founding"
+      ],
+      "title": {
+        "ko": "등록된 침례교 연합과 등록하지 않은 교회들",
+        "en": "The registered Baptist union and the unregistered churches",
+        "zh-TW": "已登記的浸信會聯會與未登記的教會"
+      },
+      "text": {
+        "ko": "전연방협의회를 이어받은 러시아 복음주의 그리스도인-침례교 연합은 세계침례교연맹(BWA) 자료로 교회 1,413곳, 교인 66,732명이다. 국가 등록을 거부하는 '복음주의 그리스도인-침례교 교회 국제연합'(옛 교회협의회)은 2,500개가 넘는 회중을 두고 있다.",
+        "en": "The Russian Union of Evangelical Christians-Baptists, successor to the AUCECB in Russia, has 1,413 churches and 66,732 members according to the Baptist World Alliance. The International Union of Churches of Evangelical Christians-Baptists (the former Council of Churches), which refuses state registration, unites more than 2,500 congregations.",
+        "zh-TW": "俄羅斯福音派基督徒－浸信會聯會承接全蘇議會在俄國的工作，據世界浸信會聯盟（BWA）資料有教會1,413間、會員66,732人。拒絕向國家登記的「福音派基督徒－浸信會教會國際聯會」（原教會議會）則有2,500多個會眾。"
+      },
+      "sources": [
+        19,
+        12
+      ]
+    },
+    {
+      "asOf": "2025",
+      "tags": [
+        "persecution",
+        "politics"
+      ],
+      "title": {
+        "ko": "등록하지 않은 침례교회에 대한 단속",
+        "en": "Crackdown on unregistered Baptist congregations",
+        "zh-TW": "取締未登記浸信會聚會"
+      },
+      "text": {
+        "ko": "포럼18은 '불법 선교 활동' 조항에 따른 기소를 2021년 최소 71건으로 집계했다. 2025년 '노바야 가제타 유럽'에 따르면 등록을 거부하는 침례교회가 집중 단속을 받아, 2월 크라스노다르 지방 쿠르가닌스크 법원이 600명이 넘는 회중의 활동을 금지했고 블라고베셴스크와 브랸스크에서는 장로와 예배당 주인이 벌금을 받았다. 국가두마에서는 주거 공간에서의 공개 예배를 금지하는 개정안이 논의되고 있는데, 이 교회들 대부분이 가정집을 예배당으로 쓴다.",
+        "en": "Forum 18 counted at least 71 prosecutions for 'illegal missionary activity' in 2021. According to Novaya Gazeta Europe (2025), unregistered Baptist congregations have become a particular target: in February 2025 a court in Kurganinsk, Krasnodar region, banned a congregation of more than 600 members, and a presbyter in Blagoveshchensk and a prayer-house owner in Bryansk were fined. State Duma amendments banning public worship in residential premises would affect most of these churches, which meet in private houses.",
+        "zh-TW": "Forum 18統計，2021年依「非法宣教活動」條款的起訴至少有71件。據《新報歐洲版》（2025）報導，拒絕登記的浸信會成為取締重點：2025年2月，克拉斯諾達爾邊疆區庫爾加寧斯克的法院禁止了一個600多人的會眾，布拉戈維申斯克的長老和布良斯克的禮拜所屋主也遭罰款。國家杜馬審議中的修正案將禁止在住宅內舉行公開禮拜，而這些教會大多在私人住宅聚會。"
+      },
+      "sources": [
+        17,
+        12
+      ]
+    },
+    {
+      "asOf": "2024",
+      "tags": [
+        "politics",
+        "persecution"
+      ],
+      "title": {
+        "ko": "우크라이나 전쟁과 개신교",
+        "en": "Protestants and the war in Ukraine",
+        "zh-TW": "烏克蘭戰爭與新教"
+      },
+      "text": {
+        "ko": "미국 국무부(2023)에 따르면 여러 복음주의 단체가 '극단주의' 또는 '바람직하지 않은 단체'로 지정됐고, 라트비아·우크라이나에 본부를 둔 '새 세대' 교회 3곳도 여기에 포함됐다. 같은 해 브랸스크의 한 침례교회 목사는 음악회 형식의 예배를 이유로 불법 선교 활동 유죄 판결을 받았다. 포럼18(2024)은 신앙을 이유로 전쟁에 반대한 개신교인 지방의원 니나 벨랴예바가 형사 기소됐고 일부 목사가 연방보안국(FSB)의 경고를 받은 반면, 오순절 연합의 세르게이 랴홉스키 주교는 침공을 지지했다고 전했다.",
+        "en": "According to the US State Department (2023), several evangelical groups have been designated 'extremist' or 'undesirable', including three New Generation churches based in Latvia and Ukraine, and that year a pastor of an Evangelical Christian-Baptist church in Bryansk was convicted of illegal missionary activity over a service held as a concert. Forum 18 (2024) reported that the Protestant municipal deputy Nina Belyayeva was criminally prosecuted after opposing the war on religious grounds and that some pastors received FSB warnings, while Bishop Sergey Ryakhovsky of the Pentecostal union supported the invasion.",
+        "zh-TW": "據美國國務院（2023）報告，數個福音派團體被列為「極端主義」或「不受歡迎組織」，其中包括總部在拉脫維亞和烏克蘭的3個「新世代」教會；同年布良斯克一間福音派基督徒－浸信會教會的牧師，因以音樂會形式舉行禮拜而被判非法宣教。Forum 18（2024）報導，基於信仰反對戰爭的新教徒市議員妮娜・別利亞耶娃遭刑事起訴，部分牧師收到聯邦安全局（FSB）警告；另一方面，五旬節派聯會的里亞霍夫斯基主教則支持入侵。"
+      },
+      "sources": [
+        16,
+        17
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "Protestantism in Russia",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Protestantism_in_Russia",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 2,
+      "title": "Lutherans in Russia (Valeria Sorokina)",
+      "publisher": "East-West Church & Ministry Report 11/2 (2003)",
+      "url": "https://eastwestreport.org/articles/ew11203.html",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 3,
+      "title": "Lutheran Church",
+      "publisher": "Center for Volga German Studies, Concordia University (volgagermans.org)",
+      "url": "https://volgagermans.org/who-are-volga-germans/culture/religion/lutheran-church",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 4,
+      "title": "German Quarter",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/German_Quarter",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 5,
+      "title": "Which text? Whose job? What language? (Stephen K. Batalden)",
+      "publisher": "Christian History 146 (2023), Christian History Institute",
+      "url": "https://christianhistoryinstitute.org/magazine/article/ch-146-bible-into-russian",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 6,
+      "title": "Russian Bible Society",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Russian_Bible_Society",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 7,
+      "title": "Russian Synodal Bible",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Russian_Synodal_Bible",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 8,
+      "title": "Baptist Beginnings in Russia and Ukraine (Heather J. Coleman)",
+      "publisher": "Baptist History & Heritage Journal 47/1 (2007), Baptist History & Heritage Society",
+      "url": "https://thebhhs.org/?p=2550",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 9,
+      "title": "The Pashkovite women in Russia (M. R. Kuznetsova, Hoffie Hofmeyr)",
+      "publisher": "Studia Historiae Ecclesiasticae 36/2, University of Pretoria",
+      "url": "https://www.scielo.org.za/j/she/a/yG5WJrDJGz46wmJwYmdt46G/?lang=en",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 10,
+      "title": "A Root Out of Dry Ground: Revival Patterns in the German Free Churches in the USSR After World War II (Johannes Dyck)",
+      "publisher": "Journal of Mennonite Studies, University of Winnipeg",
+      "url": "https://jms.uwinnipeg.ca/index.php/jms/article/download/1454/1442/2456",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 11,
+      "title": "The Conflict in the Union of Evangelical Christians-Baptists: 1959–1963 (Mikhail Nevolin)",
+      "publisher": "Bogoslovski Rozdumy / Theological Reflections (2006), via CyberLeninka",
+      "url": "https://cyberleninka.ru/article/n/the-conflict-in-the-union-of-evangelical-christians-baptists-1959-1963",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 12,
+      "title": "«Инициативники» наказуемы (Лера Фурман)",
+      "publisher": "Новая газета Европа",
+      "url": "https://novayagazeta.eu/articles/2025/08/12/initsiativniki-nakazuemy",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 13,
+      "title": "Russia's Religion Law: Assessments and Implications (CRS Report 97-696)",
+      "publisher": "Congressional Research Service (via EveryCRSReport.com)",
+      "url": "https://www.everycrsreport.com/reports/97-696.html",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 14,
+      "title": "New Religion Law Fraught with Potential for Abuses",
+      "publisher": "Christianity Today (1997)",
+      "url": "https://www.christianitytoday.com/1997/11/new-religion-law-fraught-with-potential-for-abuses",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 15,
+      "title": "Russia: 100 known \"missionary activity\" prosecutions in 2019 (Victoria Arnold, Forum 18)",
+      "publisher": "ecoi.net (Austrian Red Cross)",
+      "url": "https://www.ecoi.net/en/document/2036283.html",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 16,
+      "title": "2023 Report on International Religious Freedom: Russia (US Department of State)",
+      "publisher": "ecoi.net (Austrian Red Cross)",
+      "url": "https://www.ecoi.net/en/document/2111573.html",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 17,
+      "title": "Russia: Religious freedom survey, March 2024 (Victoria Arnold, John Kinahan, Forum 18)",
+      "publisher": "ecoi.net (Austrian Red Cross)",
+      "url": "https://www.ecoi.net/en/document/2105606.html",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 18,
+      "title": "Changes in the Size of Protestant Communities in Russia, Ukraine, Belarus in the Post-Soviet Period (Nikolai A. Miazin)",
+      "publisher": "Religiovedenie / Study of Religion 2025 No. 4, Amur State University",
+      "url": "https://religio.amursu.ru/index.php/en/118-articles-en/4-2025/1711-changes-in-the-size-of-protestant-communities-in-russia-ukraine-belarus-in-the-post-soviet-period",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 19,
+      "title": "Russian Union of Evangelical Christians-Baptists",
+      "publisher": "Baptist World Alliance",
+      "url": "https://baptistworld.org/?p=244103",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 20,
+      "title": "Russian Union of Evangelical Christians-Baptists",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Russian_Union_of_Evangelical_Christians-Baptists",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

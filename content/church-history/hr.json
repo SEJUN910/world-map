@@ -1,0 +1,475 @@
+{
+  "country": "hr",
+  "status": "published",
+  "updated": "2026-12-09",
+  "firstYear": 1551,
+  "title": {
+    "ko": "크로아티아 개신교 역사",
+    "en": "History of Protestantism in Croatia",
+    "zh-TW": "克羅埃西亞基督新教歷史"
+  },
+  "summary": {
+    "ko": "라빈 출신 종교개혁가 플라키우스와 우라흐의 글라골 문자·키릴 문자 크로아티아어 인쇄, 1604~1609년 의회의 개신교 금지, 슬라보니아의 루터교·개혁교회, 침례교와 오순절 교회, 2003년 국가와의 협약과 인구 0.26%의 오늘까지 크로아티아 개신교의 흐름을 정리했습니다.",
+    "en": "Croatian Protestant history: Flacius of Labin, the Glagolitic and Cyrillic printings of Urach, the Sabor's ban of 1604–1609, Lutherans and Reformed in Slavonia, Baptists and Pentecostals, and the 2003 agreements with the state.",
+    "zh-TW": "從拉賓出身的改教家弗拉齊烏斯、烏拉赫的格拉哥里字母與西里爾字母克羅埃西亞文印刷、1604至1609年議會禁止新教，到斯拉沃尼亞的路德宗與改革宗、浸信會與五旬節教會、2003年與國家簽訂的協議，以及僅占人口0.26%的今日，整理克羅埃西亞基督新教的發展。"
+  },
+  "overview": {
+    "ko": [
+      "16세기 종교개혁은 크로아티아 땅에 깊이 뿌리내리지 못했지만, 몇몇 크로아티아인은 종교개혁사에 큰 자취를 남겼다. 이스트라의 라빈에서 태어난 마티아스 플라키우스 일리리쿠스(마티야 블라치치 일리리크)는 비텐베르크와 마그데부르크에서 활동한 루터파 신학자였고, 스테판 콘줄 이스트라닌과 안툰 달마틴은 1561~1565년 독일 우라흐의 인쇄소에서 신약성경과 교리서를 글라골 문자·키릴 문자·라틴 문자로 펴냈다. 오스만 제국이 다스리던 슬라보니아와 바라냐에서는 헝가리에서 건너온 개혁파 설교자들이 교구를 세웠고, 그 가운데 토르딘치의 개혁교회 공동체는 오늘날까지 이어진다.",
+      "합스부르크 왕가가 다스리던 크로아티아·슬라보니아 왕국에서는 반종교개혁이 거셌다. 크로아티아 의회(사보르)는 1604년 개신교 설교자 추방을 결의했고, 1608년부터 가톨릭이 사실상 유일하게 허용된 신앙이 됐다. 1781년 요제프 2세의 관용 칙령 뒤에도 슬라보니아에 개신교인이 정착하는 것은 금지됐고, 이 금지는 1859년 개신교 특허장으로 풀렸다. 그 뒤 독일·헝가리·체코·슬로바키아 출신 루터교인과 개혁교인이 슬라보니아와 도시에 교구를 세웠고, 19세기 말부터는 침례교가, 20세기에는 오순절 운동이 들어왔다.",
+      "제2차 세계대전 말 독일계 주민이 떠나면서 많은 루터교 교구가 사라졌지만, 공산 정권 아래에서도 오순절 교회와 침례교는 오시예크와 자그레브를 중심으로 교회를 세우고 신학교를 열었다. 1991년 독립 뒤 2002년 종교공동체법과 2003년 정부와의 협약으로 주요 개신교 교회는 학교 종교교육과 혼인 인정, 국가 지원을 얻었다. 2021년 인구조사에서 개신교인은 9,956명(0.26%)으로, 인구의 약 79%가 가톨릭인 나라에서 작은 소수다."
+    ],
+    "en": [
+      "The sixteenth-century Reformation never took deep root in the Croatian lands, but a few Croats left a large mark on its history. Matthias Flacius Illyricus (Matija Vlačić Ilirik), born in Labin in Istria, became a leading Lutheran theologian in Wittenberg and Magdeburg, and Stjepan Konzul Istranin and Antun Dalmatin printed the New Testament and catechisms in Glagolitic, Cyrillic and Latin script at Urach in Germany between 1561 and 1565. In Ottoman-ruled Slavonia and Baranja, Reformed preachers from Hungary founded parishes, and the Reformed community of Tordinci survives to this day.",
+      "In the Habsburg-ruled Kingdom of Croatia and Slavonia the Counter-Reformation was strong. In 1604 the Croatian Sabor voted to expel Protestant preachers, and from 1608 Catholicism was in practice the only permitted faith. Even after Joseph II's Toleration Patent of 1781, Protestants were barred from settling in Slavonia until the Protestant Patent of 1859. Lutheran and Reformed settlers from Germany, Hungary and the Czech and Slovak lands then founded parishes in Slavonia and the towns, Baptists arrived from the 1870s and the Pentecostal movement in the twentieth century.",
+      "Many Lutheran parishes disappeared when the German population left at the end of the Second World War, but under communism Pentecostals and Baptists built churches around Osijek and Zagreb and opened theological schools. After independence in 1991, a 2002 law on religious communities and agreements with the government in 2003 gave the main Protestant churches religious education in schools, recognition of church weddings and state funding. The 2021 census counted 9,956 Protestants (0.26%), a small minority in a country where about 79% are Catholic."
+    ],
+    "zh-TW": [
+      "16世紀的宗教改革並未在克羅埃西亞地區深深扎根，但有幾位克羅埃西亞人在宗教改革史上留下重要足跡。生於伊斯特拉半島拉賓的弗拉齊烏斯（Matthias Flacius Illyricus，克羅埃西亞文名Matija Vlačić Ilirik）是在威登堡與馬格德堡活動的路德宗神學家；斯特潘‧孔祖爾（Stjepan Konzul Istranin）與安通‧達爾馬丁（Antun Dalmatin）則於1561至1565年間，在德國烏拉赫的印刷所以格拉哥里字母、西里爾字母和拉丁字母出版新約聖經與教理問答。在鄂圖曼帝國統治的斯拉沃尼亞與巴拉尼亞，來自匈牙利的改革宗傳道人建立了堂區，其中托爾丁齊（Tordinci）的改革宗群體延續至今。",
+      "在哈布斯堡王朝統治的克羅埃西亞－斯拉沃尼亞王國，反宗教改革勢力強大。克羅埃西亞議會（Sabor）在1604年決議驅逐新教傳道人，自1608年起天主教實際上成為唯一被允許的信仰。1781年約瑟夫二世頒布《寬容詔令》後，新教徒仍不得在斯拉沃尼亞定居，直到1859年的《新教特許令》才解除禁令。此後來自德國、匈牙利、捷克與斯洛伐克的路德宗和改革宗移民在斯拉沃尼亞與各城市建立堂區；浸信會自1870年代傳入，五旬節運動則在20世紀傳入。",
+      "第二次世界大戰末期德裔居民離開，許多路德宗堂區隨之消失；但在共產政權下，五旬節教會與浸信會仍以奧西耶克和札格雷布為中心建立教會並開辦神學院。1991年獨立後，2002年的宗教團體法與2003年和政府簽訂的協議，使主要新教教會得以在學校開設宗教課、教會婚禮獲得法律承認並取得國家補助。2021年人口普查中新教徒為9,956人（占0.26%），在約79%人口為天主教徒的國家裡是很小的少數。"
+    ]
+  },
+  "events": [
+    {
+      "year": "1520–1575",
+      "from": 1520,
+      "to": 1575,
+      "tags": [
+        "reformation"
+      ],
+      "title": {
+        "ko": "라빈 출신의 종교개혁가 플라키우스",
+        "en": "Flacius Illyricus, a reformer from Labin",
+        "zh-TW": "出身拉賓的改教家弗拉齊烏斯"
+      },
+      "text": {
+        "ko": "마티아스 플라키우스 일리리쿠스(마티야 블라치치 일리리크)는 1520년 3월 3일 이스트라의 라빈에서 태어나, 1541년 비텐베르크로 가서 멜란히톤의 환영을 받았고 1544년 그곳의 히브리어 교수가 됐다. 아우크스부르크 잠정협정에 반대해 1549년 마그데부르크로 옮겼으며, 『진리의 증인 목록』(1556), 교회사 『마그데부르크 세기사』(1559~1574), 성경 해석 사전 『성경의 열쇠』(1567)를 펴냈다. 1575년 3월 11일 프랑크푸르트에서 세상을 떠났다.",
+        "en": "Matthias Flacius Illyricus (Matija Vlačić Ilirik) was born in Labin in Istria on 3 March 1520. He went to Wittenberg in 1541, where Melanchthon welcomed him, and became professor of Hebrew there in 1544. Opposing the Augsburg Interim, he moved to Magdeburg in 1549 and produced the Catalogus testium veritatis (1556), the church history known as the Magdeburg Centuries (1559–1574) and the biblical lexicon Clavis Scripturae Sacrae (1567). He died in Frankfurt on 11 March 1575.",
+        "zh-TW": "弗拉齊烏斯（Matthias Flacius Illyricus，克羅埃西亞文名Matija Vlačić Ilirik）於1520年3月3日生於伊斯特拉半島的拉賓，1541年前往威登堡，受到墨蘭頓接納，1544年成為當地的希伯來文教授。他反對《奧格斯堡臨時協定》，1549年遷往馬格德堡，編撰《真理見證人名錄》（1556）、教會史《馬格德堡世紀史》（1559–1574）和聖經詞典《聖經之鑰》（1567）。1575年3月11日卒於法蘭克福。"
+      },
+      "sources": [
+        3,
+        1
+      ],
+      "image": {
+        "file": "File:Matthias Flacius.png",
+        "alt": {
+          "ko": "마티아스 플라키우스 일리리쿠스의 초상 (17세기)",
+          "en": "Portrait of Matthias Flacius Illyricus (17th century)",
+          "zh-TW": "弗拉齊烏斯畫像（17世紀）"
+        },
+        "src": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Matthias_Flacius.png",
+        "page": "https://commons.wikimedia.org/wiki/File:Matthias_Flacius.png",
+        "width": 640,
+        "height": 947,
+        "author": "From English Wikipedia: en:Image:Matthiasflacius.png Original source: http://www.flacius.com/images/flacius_big.jpg",
+        "license": "Public domain"
+      }
+    },
+    {
+      "year": "1543–1551",
+      "from": 1543,
+      "to": 1551,
+      "tags": [
+        "reformation",
+        "founding"
+      ],
+      "title": {
+        "ko": "오스만 치하 슬라보니아의 개혁교회와 토르딘치",
+        "en": "Reformed parishes in Ottoman Slavonia and Tordinci",
+        "zh-TW": "鄂圖曼統治下斯拉沃尼亞的改革宗堂區與托爾丁齊"
+      },
+      "text": {
+        "ko": "가톨릭보다 개신교에 너그러웠던 오스만 제국 치하의 슬라보니아와 바라냐에는 헝가리를 거쳐 종교개혁이 들어왔다. 미하엘 스타린(스타라이 미하이)은 1543년 또는 1544년 바라냐의 라스카펠트(지금의 루그)에 교회를 세웠고, 그의 편지에 따르면 헝가리인·크로아티아인 개신교 교구 약 120곳을 세웠다. 그 가운데 1551년에 이미 있던 토르딘치의 크로아티아인 개혁교회는, 오스만이 물러난 뒤 18세기 전반 많은 개혁교회 교구가 폐지되는 가운데서도 홀로 살아남았다.",
+        "en": "The Reformation reached Ottoman-ruled Slavonia and Baranja from Hungary; the Ottoman authorities were more favourable to Protestants than to Catholics. Mihael Starin (Sztárai Mihály) founded a church at Laskafeld (today Lug) in Baranja in 1543 or 1544 and, by his own account, some 120 Hungarian and Croatian Protestant parishes. One of them, the Croatian Reformed parish of Tordinci, already existed in 1551; after the Ottomans withdrew, many Reformed parishes were abolished in the first half of the eighteenth century, but Tordinci alone among the Croatian ones survived.",
+        "zh-TW": "宗教改革經由匈牙利傳入鄂圖曼帝國統治下的斯拉沃尼亞與巴拉尼亞，當時鄂圖曼當局對新教徒比對天主教徒寬容。斯塔林（Mihael Starin，匈牙利文名Sztárai Mihály）於1543或1544年在巴拉尼亞的拉斯卡費爾德（今盧格）建立教會；據他本人信中所述，他共建立了約120個匈牙利人與克羅埃西亞人的新教堂區。其中托爾丁齊（Tordinci）的克羅埃西亞人改革宗堂區在1551年已經存在；鄂圖曼人撤離後，許多改革宗堂區在18世紀上半葉被廢除，克羅埃西亞人的堂區中只有托爾丁齊保存下來。"
+      },
+      "sources": [
+        4
+      ]
+    },
+    {
+      "year": "1561–1565",
+      "from": 1561,
+      "to": 1565,
+      "tags": [
+        "bible"
+      ],
+      "title": {
+        "ko": "우라흐에서 인쇄된 글라골 문자·키릴 문자 크로아티아어 성경",
+        "en": "Croatian scriptures printed in Glagolitic and Cyrillic at Urach",
+        "zh-TW": "在烏拉赫以格拉哥里與西里爾字母印刷的克羅埃西亞文經書"
+      },
+      "text": {
+        "ko": "개신교로 돌아선 귀족 한스 웅그나트는 1561년 프리모시 트루바르, 스테판 콘줄 이스트라닌, 뷔르템베르크 공작 크리스토프와 뜻을 모아 우라흐의 옛 수도원 아만덴호프에 인쇄소를 차렸다. 콘줄과 1561년 3월 말 합류한 안툰 달마틴은 아이들을 위한 첫걸음 책과 교리서(1561)에 이어, 1562~1563년 두 권으로 된 글라골 문자 신약성경을 번역해 펴냈고, 1562년 한 해에만 글라골 문자 책 다섯 권과 키릴 문자 책 두 권이 나왔다. 인쇄소는 웅그나트가 1564년 12월 27일 숨진 뒤 1565년까지 활동했다.",
+        "en": "Hans Ungnad, a nobleman who had turned Protestant, set up a press in 1561 in the former Amandenhof monastery at Urach, in agreement with Primož Trubar, Stjepan Konzul Istranin and Duke Christoph of Württemberg. Konzul and Antun Dalmatin, who joined him at the end of March 1561, translated a primer and a catechism (1561) and then the Glagolitic New Testament in two parts (1562–1563); in 1562 alone five Croatian books were printed in Glagolitic and two in Cyrillic. The press worked until 1565, after Ungnad's death on 27 December 1564.",
+        "zh-TW": "改信新教的貴族翁格納德（Hans Ungnad）於1561年與特魯巴爾（Primož Trubar）、孔祖爾及符騰堡公爵克里斯多福協議，在烏拉赫的前修道院阿曼登霍夫（Amandenhof）設立印刷所。孔祖爾與1561年3月底加入的達爾馬丁先後譯出兒童識字課本和教理問答（1561），接著翻譯出版分兩冊的格拉哥里字母新約聖經（1562–1563）；僅1562年一年就印行了五本格拉哥里字母和兩本西里爾字母的克羅埃西亞文書籍。翁格納德於1564年12月27日去世後，印刷所運作至1565年。"
+      },
+      "sources": [
+        5,
+        6,
+        1,
+        2
+      ],
+      "image": {
+        "file": "File:South Slavic Bible Society.jpg",
+        "alt": {
+          "ko": "우라흐 인쇄소가 있던 아만덴호프 (프라뇨 부차르의 1910년 그림)",
+          "en": "The Amandenhof in Urach, home of the press (drawing by Franjo Bučar, 1910)",
+          "zh-TW": "烏拉赫印刷所所在的阿曼登霍夫（布查爾1910年繪）"
+        },
+        "src": "https://upload.wikimedia.org/wikipedia/commons/e/e4/South_Slavic_Bible_Society.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:South_Slavic_Bible_Society.jpg",
+        "width": 640,
+        "height": 434,
+        "author": "Franjo Bučar (1866-1946)",
+        "license": "Public domain"
+      }
+    },
+    {
+      "year": "1604–1609",
+      "from": 1604,
+      "to": 1609,
+      "tags": [
+        "persecution",
+        "politics"
+      ],
+      "title": {
+        "ko": "크로아티아 의회의 개신교 금지",
+        "en": "The Croatian Sabor bans Protestantism",
+        "zh-TW": "克羅埃西亞議會禁止新教"
+      },
+      "text": {
+        "ko": "메지무리예의 유라이 4세 즈린스키처럼 루터교 목회자를 들이고 1570년대 네델리셰에 인쇄소를 연 귀족도 있었지만, 크로아티아·슬라보니아 의회는 1604년 7월 5일 모든 이단자, 특히 슈타이어마르크에서 쫓겨나 오잘 영지에 머물던 설교자들을 추방하기로 만장일치로 결의했다. 루돌프 왕은 1608년 1월 16일 이 결의를 승인했고, 의회가 1608년 2월 25일 이를 공포하면서 가톨릭이 사실상 유일하게 허용된 신앙이 됐다. 1609년 2월 27일 의회는 왕국에 들어온 개신교 설교자를 누구나 붙잡아 반(총독)이나 주교에게 넘길 수 있고, 붙잡지 못하면 죽여도 된다고 결의했다.",
+        "en": "Some nobles, such as Juraj IV Zrinski in Međimurje, brought in Lutheran pastors and in the 1570s supported a press at Nedelišće. But on 5 July 1604 the Croatian-Slavonian Sabor resolved unanimously to expel all heretics, especially the preachers expelled from Styria who were staying on the Ozalj estates. King Rudolf confirmed the resolutions on 16 January 1608, and when the Sabor proclaimed them on 25 February 1608 Catholicism became in practice the only permitted faith. On 27 February 1609 the Sabor decided that anyone could seize a Protestant preacher entering the kingdom and hand him to the ban or a bishop, or even kill him if he could not be caught.",
+        "zh-TW": "雖然有像梅吉穆列的祖林斯基四世（Juraj IV Zrinski）那樣引進路德宗牧師、並於1570年代在內德利舍（Nedelišće）支持印刷所的貴族，克羅埃西亞－斯拉沃尼亞議會仍於1604年7月5日一致決議驅逐所有異端，特別是從施蒂利亞被逐、寄居奧扎爾領地的傳道人。魯道夫國王於1608年1月16日批准這些決議，議會於1608年2月25日公布後，天主教實際上成為唯一被允許的信仰。1609年2月27日，議會更決議：凡進入王國的新教傳道人，人人都可將他捉拿交給總督（ban）或主教，若無法捉拿甚至可以將他殺死。"
+      },
+      "sources": [
+        7,
+        8
+      ]
+    },
+    {
+      "year": "1781–1859",
+      "from": 1781,
+      "to": 1859,
+      "tags": [
+        "politics",
+        "founding"
+      ],
+      "title": {
+        "ko": "관용 칙령과 1859년 개신교 특허장",
+        "en": "The Toleration Patent and the Protestant Patent of 1859",
+        "zh-TW": "《寬容詔令》與1859年《新教特許令》"
+      },
+      "text": {
+        "ko": "1781년 요제프 2세의 관용 칙령으로 개신교 신앙이 허용됐지만, 슬라보니아에서 개신교인의 정착과 교회·학교 건축은 여전히 금지됐고 1791년 헝가리 의회는 이미 있던 '아래 슬라보니아'의 교구만 예외로 두고 이 금지를 재확인했다. 1859년 9월 1일 황제의 개신교 특허장으로 정착 금지가 풀리자 독일·헝가리·체코·슬로바키아 출신 루터교인과 개혁교인이 슬라보니아와 모슬라비나·빌로고라, 오시예크 같은 도시에 교구를 세웠고, 토르딘치도 1862년부터 독립 교구로 다시 섰다. 이 독일계 교구 가운데 상당수는 1944년 독일계 주민의 피난과 함께 사라졌다.",
+        "en": "Joseph II's Toleration Patent of 1781 allowed Protestant worship, but Protestants were still barred from settling and from building churches and schools in Slavonia; in 1791 the Hungarian Diet confirmed the ban, exempting only the existing parishes of 'Lower Slavonia'. After the imperial Protestant Patent of 1 September 1859 lifted the ban, Lutheran and Reformed settlers from Germany, Hungary and the Czech and Slovak lands founded parishes in Slavonia, Moslavina and Bilogora and in towns such as Osijek, and Tordinci was rebuilt as an independent parish from 1862. Many of these German parishes ended with the evacuation of the German population in 1944.",
+        "zh-TW": "1781年約瑟夫二世的《寬容詔令》允許新教信仰，但新教徒仍不得在斯拉沃尼亞定居或興建教堂與學校；1791年匈牙利議會再次確認此禁令，只豁免「下斯拉沃尼亞」原有的堂區。1859年9月1日皇帝頒布《新教特許令》解除定居禁令後，來自德國、匈牙利、捷克和斯洛伐克的路德宗與改革宗移民在斯拉沃尼亞、莫斯拉維納、比洛戈拉以及奧西耶克等城市建立堂區，托爾丁齊也自1862年起重建為獨立堂區。這些德裔堂區中有不少在1944年德裔居民撤離時隨之消失。"
+      },
+      "sources": [
+        4,
+        9
+      ]
+    },
+    {
+      "year": "1872–1922",
+      "from": 1872,
+      "to": 1922,
+      "tags": [
+        "mission",
+        "founding"
+      ],
+      "title": {
+        "ko": "침례교의 시작과 침례교 연맹",
+        "en": "The first Baptists and a Baptist union",
+        "zh-TW": "浸信會的開端與浸信會聯會"
+      },
+      "text": {
+        "ko": "1872~1873년 하인리히 마이어가 자그레브에서 첫 침례교 모임을 이끌었고, 1883년 요한 로츠가 다루바르에서 예배를 시작했으며, 1891년 자그레브에 첫 침례교회가 세워졌다. 1922년 세르브·크로아트·슬로벤 왕국 안에서 침례교 연맹이 만들어져 빈코 바체크가 1939년까지 초대 회장을 맡았다. 크로아티아 독립 해인 1991년에는 크로아티아 침례교회 연맹이 따로 세워졌고, 브랑코 로브레츠가 초대 회장이 됐다.",
+        "en": "Heinrich Meyer led the first Baptist meetings in Zagreb in 1872–1873, Johann Lotz began services in Daruvar in 1883, and the first Baptist church was founded in Zagreb in 1891. In 1922 a Baptist union was formed in the Kingdom of Serbs, Croats and Slovenes, with Vinko Vacek as its first president until 1939. In 1991, the year of Croatian independence, the Union of Baptist Churches in the Republic of Croatia was founded, with Branko Lovrec as its first president.",
+        "zh-TW": "1872至1873年，邁爾（Heinrich Meyer）在札格雷布帶領最早的浸信會聚會；1883年洛茨（Johann Lotz）在達魯瓦爾開始禮拜；1891年札格雷布成立第一間浸信會教會。1922年，塞爾維亞人、克羅埃西亞人和斯洛維尼亞人王國境內成立浸信會聯會，由瓦采克（Vinko Vacek）擔任首任會長至1939年。1991年克羅埃西亞獨立之年，克羅埃西亞共和國浸信會聯會另行成立，首任會長為洛夫雷茨（Branko Lovrec）。"
+      },
+      "sources": [
+        10
+      ]
+    },
+    {
+      "year": "1907–1989",
+      "from": 1907,
+      "to": 1989,
+      "tags": [
+        "revival",
+        "founding"
+      ],
+      "title": {
+        "ko": "오순절 운동과 복음오순절교회",
+        "en": "The Pentecostal movement and the Evangelical Pentecostal Church",
+        "zh-TW": "五旬節運動與福音五旬節教會"
+      },
+      "text": {
+        "ko": "오순절 운동은 1907년 스렘 지방 베슈카(지금은 세르비아)에서 경건주의의 영향을 받은 독일계 루터교·개혁교회 신자들 사이에서 시작됐고, 1945년까지는 주로 독일계가 참여했다. 크로아티아인 사이의 사역은 1932년 빈코브치에서 시작됐다. 오시예크와 그 주변에서 신자가 늘자 1946년 총회에서 '그리스도의 영적 교회'가 세워졌고, 이 교회는 1954년 '그리스도의 오순절교회', 1989년 '복음교회(복음오순절교회)'로 이름을 바꿨다. 21세기 초 크로아티아의 오순절 운동에는 다섯 교단이 있고, 그 가운데 복음오순절교회가 가장 크다.",
+        "en": "The Pentecostal movement began in 1907 at Beška in Srem (now in Serbia) among German Lutheran and Reformed believers influenced by Pietism, and until 1945 its members were mostly German. Work among Croats began in Vinkovci in 1932. As believers multiplied in and around Osijek, an assembly in 1946 founded the Spiritual Church of Christ, renamed the Pentecostal Church of Christ in 1954 and the Evangelical Church (Evangelical Pentecostal Church) in 1989. In the early twenty-first century five denominations made up the Pentecostal movement in Croatia, the Evangelical Pentecostal Church being the largest.",
+        "zh-TW": "五旬節運動於1907年在斯雷姆地區的貝什卡（Beška，今屬塞爾維亞）受敬虔主義影響的德裔路德宗與改革宗信徒中興起，直到1945年參與者多為德裔。在克羅埃西亞人中的工作於1932年從溫科夫齊開始。奧西耶克及周邊信徒增加後，1946年的大會成立「基督屬靈教會」，1954年改名「基督五旬節教會」，1989年再改名「福音教會」（福音五旬節教會）。21世紀初，克羅埃西亞的五旬節運動共有五個宗派，其中以福音五旬節教會最大。"
+      },
+      "sources": [
+        11
+      ]
+    },
+    {
+      "year": "1972–1984",
+      "from": 1972,
+      "to": 1984,
+      "tags": [
+        "social",
+        "founding"
+      ],
+      "title": {
+        "ko": "공산 정권 아래 문을 연 개신교 신학교",
+        "en": "Protestant theological schools under communism",
+        "zh-TW": "共產政權下開辦的新教神學院"
+      },
+      "text": {
+        "ko": "그리스도의 오순절교회는 1972년 가을 자그레브에서 페테르 쿠즈미치가 이끄는 성경신학원(BTI)을 열었고, 이 학교는 1984년 오시예크로 옮겨 갔다. 루터교인 복음교회와 침례교회 연맹은 1975년 신학교 설립을 시작해, 종교개혁 기념일인 1976년 10월 31일 '마티야 블라치치 일리리크 신학부'를 열었다. 이 학교는 2001년 공인 고등교육기관이 됐다.",
+        "en": "In autumn 1972 the Pentecostal Church of Christ opened the Biblical Theological Institute (BTI) in Zagreb under Peter Kuzmič; it moved to Osijek in 1984. The (Lutheran) Evangelical Church and the Union of Baptist Churches began work on a theological school in 1975, and the Theological Faculty 'Matija Vlačić Ilirik' opened on Reformation Day, 31 October 1976. In 2001 it was recognised as a higher education institution with public status.",
+        "zh-TW": "基督五旬節教會於1972年秋在札格雷布開辦由庫茲米奇（Peter Kuzmič）領導的聖經神學院（BTI），該校於1984年遷往奧西耶克。路德宗的福音教會與浸信會聯會於1975年著手籌辦神學院，並在1976年10月31日宗教改革紀念日開辦「馬蒂亞‧弗拉契奇‧伊利里克神學院」，該校於2001年獲承認為具公法地位的高等教育機構。"
+      },
+      "sources": [
+        11,
+        12
+      ]
+    },
+    {
+      "year": "2003",
+      "from": 2003,
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "정부와 개신교 교회들의 협약",
+        "en": "Agreements between the government and Protestant churches",
+        "zh-TW": "政府與新教教會簽訂協議"
+      },
+      "text": {
+        "ko": "2002년 종교공동체 법적 지위법에 따라, 2003년 7월 4일 이비차 라찬 총리의 정부는 자그레브에서 복음교회(루터교)·개혁기독교회와 한 협약을, 복음오순절교회·기독재림교회·침례교회 연맹과 또 하나의 협약을 맺었다. 협약은 공립학교의 선택 종교교육, 교회 혼인의 민사 효력 인정, 군·경찰·교도소·병원의 사목, 국가 예산 지원을 정했다. 하나님의 교회·그리스도 오순절교회 연맹·그리스도의 교회 같은 작은 교회들도 이 협약에 함께 묶였다.",
+        "en": "Under the 2002 Law on the Legal Status of Religious Communities, Prime Minister Ivica Račan's government signed two agreements in Zagreb on 4 July 2003: one with the (Lutheran) Evangelical Church and the Reformed Christian Church, and another with the Evangelical Pentecostal Church, the Christian Adventist Church and the Union of Baptist Churches. They provided for elective religious education in public schools, civil effect for church weddings, chaplaincy in the army, police, prisons and hospitals, and annual state funding. Smaller bodies such as the Church of God, the Union of Pentecostal Churches of Christ and the Churches of Christ were attached to them.",
+        "zh-TW": "依據2002年《宗教團體法律地位法》，拉昌（Ivica Račan）總理的政府於2003年7月4日在札格雷布簽訂兩項協議：一項與路德宗的福音教會及改革宗基督教會簽訂，另一項與福音五旬節教會、基督復臨教會和浸信會聯會簽訂。協議規定公立學校開設選修宗教課、教會婚禮具民事效力、在軍隊、警察、監獄和醫院提供牧養，以及每年的國家預算補助。神的教會、基督五旬節教會聯會、基督教會等較小的團體也附屬於這些協議。"
+      },
+      "sources": [
+        13,
+        14
+      ]
+    },
+    {
+      "year": "2010–2014",
+      "from": 2010,
+      "to": 2014,
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "유럽인권재판소 판결과 2014년 협약",
+        "en": "The European Court ruling and the 2014 agreement",
+        "zh-TW": "歐洲人權法院判決與2014年協議"
+      },
+      "text": {
+        "ko": "정부가 협약 체결을 거부하자 '생명의 말씀' 교회 연맹, 순복음교회, 개신교 개혁기독교회는 다른 종교공동체와 달리 공립학교 종교교육을 하거나 교회 혼인을 인정받을 수 없다며 유럽인권재판소에 제소했다. 재판소는 2010년 12월 9일 차별 금지(제14조)와 결합한 종교의 자유(제9조) 위반을 인정했다. 이 판결에 따라 정부는 2014년 9월 12일 세 교회와 협약을 맺었다.",
+        "en": "When the government refused to conclude agreements with them, the Union of Churches 'Word of Life', the Church of the Full Gospel and the Protestant Reformed Christian Church complained to the European Court of Human Rights that, unlike other religious communities, they could not provide religious education in public schools or have their church weddings recognised. On 9 December 2010 the Court found a violation of Article 9 (freedom of religion) taken with Article 14 (prohibition of discrimination). Citing the judgment, the government signed an agreement with the three churches on 12 September 2014.",
+        "zh-TW": "政府拒絕與「生命之道」教會聯會、全備福音教會和新教改革宗基督教會簽訂協議後，這三個教會向歐洲人權法院申訴，指出它們不像其他宗教團體能在公立學校開設宗教課，教會婚禮也不被承認。法院於2010年12月9日裁定，克羅埃西亞違反與禁止歧視（第14條）結合的宗教自由（第9條）。政府援引此判決，於2014年9月12日與這三個教會簽訂協議。"
+      },
+      "sources": [
+        15,
+        16
+      ]
+    }
+  ],
+  "issues": [
+    {
+      "asOf": "2021",
+      "tags": [
+        "statistics"
+      ],
+      "title": {
+        "ko": "인구조사의 개신교인 9,956명",
+        "en": "9,956 Protestants in the census",
+        "zh-TW": "人口普查中的9,956名新教徒"
+      },
+      "text": {
+        "ko": "국가통계청의 2021년 인구조사에서 개신교인은 9,956명으로 전체 인구 387만 1,833명의 0.26%였다. 2001년 1만 1,824명(0.27%), 2011년 1만 4,653명(0.34%)보다 줄었다. 같은 조사에서 가톨릭은 78.97%였고, 18만 6,960명(4.83%)이 '기타 기독교인'으로 분류됐는데 대부분 종교를 그냥 '기독교인'이라고 답한 사람들이다. 미국 국무부 보고서에 따르면 침례교·가톨릭·정교회 관계자들은 질문 문구가 응답자를 혼란스럽게 해 교회별 수치가 왜곡됐을 수 있다고 말했다.",
+        "en": "In the 2021 census of the Croatian Bureau of Statistics, 9,956 people, or 0.26% of a population of 3,871,833, were Protestants, down from 11,824 (0.27%) in 2001 and 14,653 (0.34%) in 2011. Catholics made up 78.97%, and 186,960 people (4.83%) were classed as 'other Christians', most of whom simply answered 'Christian'. According to the US State Department, Baptist, Catholic and Serbian Orthodox officials said the census wording confused some respondents and may have skewed the figures for individual churches.",
+        "zh-TW": "克羅埃西亞國家統計局2021年人口普查中，新教徒為9,956人，占總人口3,871,833人的0.26%，少於2001年的11,824人（0.27%）和2011年的14,653人（0.34%）。同次普查中天主教徒占78.97%，另有186,960人（4.83%）歸入「其他基督徒」，其中大多只回答自己是「基督徒」。據美國國務院報告，浸信會、天主教和塞爾維亞正教會人士表示，普查問題的措辭讓部分受訪者困惑，可能扭曲了各教會的數字。"
+      },
+      "sources": [
+        17,
+        18
+      ]
+    },
+    {
+      "asOf": "2023",
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "협약이 있는 교회와 없는 교회",
+        "en": "Churches with and without an agreement",
+        "zh-TW": "有協議與無協議的教會"
+      },
+      "text": {
+        "ko": "미국 국무부 2023년 보고서에 따르면 크로아티아에는 55개 종교공동체가 등록돼 있고, 가톨릭교회 말고 20개 공동체가 정부와 협약을 맺었다. 협약이 있는 공동체는 국가 지원(2023년 예산 350만 유로)을 받고, 학생이 7명 이상이면 공립학교에서 종교교육을 할 수 있으며, 교회 혼인이 별도 민사 신고 없이 인정된다. 협약이 없는 공동체는 예배와 전도, 재산 소유는 할 수 있지만 이런 권리는 없다. 새 공동체가 등록하려면 신자 500명 이상과 5년 이상의 단체 활동이 필요하다.",
+        "en": "According to the US State Department's 2023 report, 55 religious communities were registered in Croatia, and 20 besides the Catholic Church had agreements with the government. Communities with an agreement receive state funding (3.5 million euros budgeted in 2023), may teach religion in public schools where at least seven pupils enrol, and have their weddings recognised without a separate civil ceremony; those without one may worship, evangelise and own property but lack these rights. A new community needs at least 500 members and five years of activity as an association to register.",
+        "zh-TW": "據美國國務院2023年報告，克羅埃西亞有55個登記的宗教團體，除天主教會外有20個團體與政府簽有協議。有協議的團體可獲國家補助（2023年預算350萬歐元），在至少7名學生選修時可於公立學校開設宗教課，教會婚禮也無須另行辦理民事登記即獲承認；沒有協議的團體雖可禮拜、傳教和擁有財產，但不享有這些權利。新團體登記須有至少500名成員，並以社團形式活動滿五年。"
+      },
+      "sources": [
+        18
+      ]
+    },
+    {
+      "asOf": "2017",
+      "tags": [
+        "social"
+      ],
+      "title": {
+        "ko": "국립대학 안의 개신교 신학",
+        "en": "Protestant theology inside the state university",
+        "zh-TW": "國立大學裡的新教神學"
+      },
+      "text": {
+        "ko": "자그레브 대학교 평의회는 2017년 1월 17일 결정으로 '마티야 블라치치 일리리크 개신교 신학 대학센터'를 세웠다. 이 센터는 1976년 복음교회(루터교)와 침례교회 연맹이 세운 신학부의 일을 이어받아, 개신교 신학 교육을 국립대학 안에서 하고 있다.",
+        "en": "By a decision of its Senate on 17 January 2017, the University of Zagreb established the University Centre for Protestant Theology 'Matija Vlačić Ilirik'. The centre continues the work of the theological faculty founded in 1976 by the (Lutheran) Evangelical Church and the Union of Baptist Churches, bringing Protestant theological education inside a state university.",
+        "zh-TW": "札格雷布大學評議會於2017年1月17日決議成立「馬蒂亞‧弗拉契奇‧伊利里克新教神學大學中心」。該中心延續1976年由路德宗福音教會與浸信會聯會創辦之神學院的工作，使新教神學教育進入國立大學體系。"
+      },
+      "sources": [
+        12
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "reformacija",
+      "publisher": "Hrvatska enciklopedija, Leksikografski zavod Miroslav Krleža",
+      "url": "https://www.enciklopedija.hr/clanak/reformacija",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 2,
+      "title": "protestantizam",
+      "publisher": "Hrvatska enciklopedija, Leksikografski zavod Miroslav Krleža",
+      "url": "https://www.enciklopedija.hr/clanak/protestantizam",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 3,
+      "title": "Matthias Flacius",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Matthias_Flacius",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 4,
+      "title": "Povijesni razvoj protestantizma s posebnim osvrtom na kalvinizam u Slavoniji",
+      "publisher": "Jasmin Milić, Ivan Balta, Život i škola 14 (2/2005), Hrčak",
+      "url": "https://hrcak.srce.hr/file/39589",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 5,
+      "title": "Pogovor uz pretisak glagoljičkoga Novoga testamenta [1562.|1563.] (izvadak)",
+      "publisher": "Alojz Jembrih, Zagreb 2016; Sveučilišni centar za protestantsku teologiju Matija Vlačić Ilirik",
+      "url": "https://mvi.unizg.hr/wp-content/uploads/2024/10/novi-testament-1562-1563-izvadak.pdf",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 6,
+      "title": "Urach – južnoslavenski prevoditeljski i izdavački projekt u doba reformacije",
+      "publisher": "Alojz Jembrih, Slavia Centralis 12/1 (2019), Univerza v Mariboru",
+      "url": "https://journals.um.si/index.php/slaviacentralis/article/view/921",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 7,
+      "title": "O katoličkoj obnovi i obrazovanju na prostorima Senjske, Modruške i Zagrebačke biskupije u 17. stoljeću",
+      "publisher": "Hrvoje Petrić, Podravina 4/8 (2005), Hrčak",
+      "url": "https://hrcak.srce.hr/file/116629",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 8,
+      "title": "Juraj IV Zrinski",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Juraj_IV_Zrinski",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 9,
+      "title": "German Protestants in the Moslavina and Bilogora Regions – Part I: Ethnic-Confessional Background and Settling in the Area",
+      "publisher": "Vatroslav Župančić, Kairos: Evangelical Journal of Theology 15/1 (2021), Hrčak",
+      "url": "https://hrcak.srce.hr/file/374829",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 10,
+      "title": "Baptisti u RH (Hrvatski baptistički vremeplov)",
+      "publisher": "Savez baptističkih crkava u Republici Hrvatskoj",
+      "url": "https://www.baptist.hr/o-baptistima",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 11,
+      "title": "Pentekostni pokret u Hrvatskoj 1907-2007.",
+      "publisher": "Stanko Jambrek, Kairos – Evanđeoski teološki časopis 1/2 (2007), Hrčak",
+      "url": "https://hrcak.srce.hr/file/38515",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 12,
+      "title": "Povijest i razvoj",
+      "publisher": "Sveučilišni centar za protestantsku teologiju Matija Vlačić Ilirik, Sveučilište u Zagrebu",
+      "url": "https://mvi.unizg.hr/povijest-i-razvoj/",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 13,
+      "title": "Ugovor između Vlade Republike Hrvatske i Evangeličke crkve u Republici Hrvatskoj i Reformirane kršćanske crkve u Hrvatskoj o pitanjima od zajedničkog interesa",
+      "publisher": "Narodne novine 196/2003",
+      "url": "https://narodne-novine.nn.hr/clanci/sluzbeni/2003_12_196_3111.html",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 14,
+      "title": "Ugovor između Vlade Republike Hrvatske i Evanđeoske (Pentekostne) crkve u Republici Hrvatskoj, Kršćanske adventističke crkve u Republici Hrvatskoj i Saveza baptističkih crkava u Republici Hrvatskoj o pitanjima od zajedničkog interesa",
+      "publisher": "Narodne novine 196/2003",
+      "url": "https://narodne-novine.nn.hr/clanci/sluzbeni/2003_12_196_3112.html",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 15,
+      "title": "Press country profile – Croatia",
+      "publisher": "European Court of Human Rights",
+      "url": "https://www.echr.coe.int/documents/d/echr/CP_Croatia_ENG",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 16,
+      "title": "Ugovor između Vlade Republike Hrvatske i Saveza crkava \"Riječ života\", Crkve cjelovitog evanđelja i Protestantske reformirane kršćanske crkve u Republici Hrvatskoj o pitanjima od zajedničkog interesa",
+      "publisher": "Narodne novine 112/2014",
+      "url": "https://narodne-novine.nn.hr/clanci/sluzbeni/2014_09_112_2151.html",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 17,
+      "title": "Prezentacija u povodu objavljivanja konačnih rezultata o etno-kulturalnim obilježjima stanovništva, Popis 2021.",
+      "publisher": "Državni zavod za statistiku",
+      "url": "https://dzs.gov.hr/UserDocsImages/Press%20Corner/Prezentacije/Prezentacija%20u%20povodu%20objavljivanja%20kona%C4%8Dnih%20rezultata%20o%20etno-kulturalnim%20obilje%C5%BEjima%20stanovni%C5%A1tva%20Popis%202021.%20.pdf",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 18,
+      "title": "2023 Report on International Religious Freedom: Croatia",
+      "publisher": "US Department of State (via ecoi.net)",
+      "url": "https://www.ecoi.net/en/document/2111847.html",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

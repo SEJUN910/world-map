@@ -1,0 +1,515 @@
+{
+  "country": "al",
+  "status": "published",
+  "updated": "2026-12-09",
+  "firstYear": 1890,
+  "title": {
+    "ko": "알바니아 개신교 역사",
+    "en": "Protestant history of Albania",
+    "zh-TW": "阿爾巴尼亞基督新教歷史"
+  },
+  "summary": {
+    "ko": "영국성서공회의 알바니아어 성경 번역과 크리스토포리디, 제라심 치리아지와 코르처의 첫 복음주의 교회·여학교, 1967년 종교 전면 금지, 1991년 이후의 재건과 2023년 인구조사까지 알바니아 개신교의 흐름을 정리했습니다.",
+    "en": "Albanian Protestant history: Bible Society translations and Kristoforidhi, Gjerasim Qiriazi's evangelical church and girls' school in Korçë, the 1967 ban on religion, rebuilding after 1991 and the 2023 census.",
+    "zh-TW": "從英國與海外聖經公會的阿爾巴尼亞文聖經翻譯與克里斯托佛里迪、吉拉辛·奇里亞齊在科爾察建立的第一間福音派教會與女子學校，到1967年全面禁止宗教、1991年後的重建與2023年人口普查，整理阿爾巴尼亞基督新教的發展。"
+  },
+  "overview": {
+    "ko": [
+      "알바니아 개신교는 성경 번역에서 시작됐다. 영국성서공회(BFBS)는 1819년 방겔 멕시와 번역 계약을 맺어 1827년 코르푸에서 첫 알바니아어 신약을 펴냈고, 1850년대 말부터는 엘바산 출신 학자 코스탄딘 크리스토포리디가 성서공회와 함께 북부 게그 방언(1869년)과 남부 토스크 방언(1879년) 신약, 구약 일부를 번역했다. 그의 번역은 알바니아어 문어 형성에도 영향을 줬다.",
+      "1880년대에는 모나스티르(오늘날 북마케도니아 비톨라) 출신 제라심 치리아지가 성서공회 일꾼이자 미국 해외선교위원회(ABCFM)의 전도자로 일하며 1890년 코르처에 알바니아인 복음주의 교회를 세웠다. 그는 1891년 누이 세바스티 치리아지와 함께 코르처에 알바니아어로 가르치는 첫 여학교를 열었고, 알바니아 복음주의자들은 1892년 무렵 '복음주의 형제회'를 조직했다. 1908년부터는 미국 선교사 피니어스·바이올렛 케네디 부부가 코르처에서 일했다.",
+      "공산 정권은 1967년 모든 종교 시설을 닫고 종교를 금지했다. 1990년 말 금지가 풀렸을 때 남은 복음주의 신자는 20명이 채 안 됐다고 전해지지만, 1991년 이후 외국 선교단체와 알바니아 신자들이 교회를 다시 세워 신자가 수천 명으로 늘었다. 복음주의 교회 연합체인 알바니아 복음주의 형제회(VUSH)는 2011년 국가와 협약을 맺어 공인 종교 공동체 다섯 곳 가운데 하나가 됐다. 2023년 인구조사에서 복음주의 신자는 9,658명(약 0.4%)이었다."
+    ],
+    "en": [
+      "Albanian Protestantism began with Bible translation. The British and Foreign Bible Society (BFBS) contracted Vangjel Meksi in 1819 and published the first Albanian New Testament in Corfu in 1827. From the late 1850s the Elbasan-born scholar Kostandin Kristoforidhi worked with the Bible Society on New Testaments in the northern Gheg dialect (1869) and the southern Tosk dialect (1879) and on parts of the Old Testament. His translations also shaped written Albanian.",
+      "In the 1880s Gjerasim Qiriazi of Monastir (today Bitola in North Macedonia), a Bible Society worker and an evangelist of the American Board of Commissioners for Foreign Missions (ABCFM), founded an Albanian evangelical church in Korçë in 1890. In 1891 he and his sister Sevasti Qiriazi opened the first girls' school teaching in Albanian in Korçë, and around 1892 Albanian evangelicals formed the Evangelical Brotherhood. From 1908 the American missionaries Phineas and Violet Kennedy worked in Korçë.",
+      "The communist regime closed every religious institution and banned religion in 1967. When the ban was lifted at the end of 1990, fewer than 20 evangelical believers are reported to have remained, but from 1991 foreign mission agencies and Albanian believers rebuilt the churches and their numbers grew into the thousands. The Evangelical Brotherhood of Albania (VUSH), the umbrella body of evangelical churches, signed an agreement with the state in 2011 and became one of five recognised religious communities. The 2023 census counted 9,658 Evangelicals (about 0.4%)."
+    ],
+    "zh-TW": [
+      "阿爾巴尼亞的基督新教從聖經翻譯開始。英國與海外聖經公會（BFBS）於1819年與萬傑爾·梅克西（Vangjel Meksi）簽約，1827年在科孚島出版第一部阿爾巴尼亞文新約。1850年代末起，出身愛爾巴桑的學者科斯坦丁·克里斯托佛里迪（Kostandin Kristoforidhi）與聖經公會合作，翻譯了北部蓋格方言（1869年）與南部托斯克方言（1879年）新約以及部分舊約，他的譯本也影響了阿爾巴尼亞書面語的形成。",
+      "1880年代，出身莫納斯提爾（今北馬其頓比托拉）的吉拉辛·奇里亞齊（Gjerasim Qiriazi）以聖經公會同工及美部會（ABCFM）傳道人的身分工作，1890年在科爾察建立阿爾巴尼亞人的福音派教會。1891年，他與妹妹塞瓦斯蒂·奇里亞齊（Sevasti Qiriazi）在科爾察開辦第一所以阿爾巴尼亞語教學的女子學校；約1892年，阿爾巴尼亞福音派信徒組成「福音弟兄會」。1908年起，美國宣教士甘迺迪夫婦（Phineas and Violet Kennedy）在科爾察工作。",
+      "共產政權於1967年關閉所有宗教機構並禁止宗教。1990年底禁令解除時，據稱留下的福音派信徒不到20人；但從1991年起，外國差會與阿爾巴尼亞信徒重建教會，信徒增至數千人。福音派教會的聯合組織阿爾巴尼亞福音弟兄會（VUSH）於2011年與國家簽訂協議，成為五個獲承認的宗教團體之一。2023年人口普查中，福音派信徒為9,658人（約0.4%）。"
+    ]
+  },
+  "events": [
+    {
+      "year": "1819–1827",
+      "from": 1819,
+      "to": 1827,
+      "tags": [
+        "bible"
+      ],
+      "title": {
+        "ko": "영국성서공회의 첫 알바니아어 신약",
+        "en": "The Bible Society's first Albanian New Testament",
+        "zh-TW": "英國與海外聖經公會出版第一部阿爾巴尼亞文新約"
+      },
+      "text": {
+        "ko": "영국성서공회 대리인 로버트 핑커턴은 1819년 가을 이스탄불에서 방겔 멕시를 만나 그해 10월 19일 알바니아어 신약 번역 계약을 맺었다. 멕시는 1821년 초 번역을 마치고 1823년 세상을 떠났으며, 1824년 마태복음이, 1827년 코르푸에서 그리고르 지로카스트리티가 교정한 첫 알바니아어(토스크 방언) 신약이 인쇄됐다. 멕시는 정교회 신자였지만 이 번역은 개신교 성서공회의 사업이었다.",
+        "en": "Robert Pinkerton of the British and Foreign Bible Society met Vangjel Meksi in Istanbul in autumn 1819 and signed an agreement with him on 19 October 1819 to translate the New Testament into Albanian. Meksi finished in early 1821 and died in 1823; Matthew was printed in 1824 and, in 1827, the first Albanian (Tosk) New Testament, edited by Gregory of Gjirokastër, was published in Corfu. Meksi was Orthodox, but the translation was a project of the Protestant Bible Society.",
+        "zh-TW": "英國與海外聖經公會的羅伯特·平克頓（Robert Pinkerton）於1819年秋在伊斯坦堡會見萬傑爾·梅克西，同年10月19日簽約請他將新約譯成阿爾巴尼亞文。梅克西於1821年初完成翻譯，1823年去世；馬太福音於1824年印行，1827年由吉諾卡斯特的格里戈爾（Grigor Gjirokastriti）校訂的第一部阿爾巴尼亞文（托斯克方言）新約在科孚島出版。梅克西是東正教徒，但這項翻譯是基督新教聖經公會的事工。"
+      },
+      "sources": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "year": "1866–1884",
+      "from": 1866,
+      "to": 1884,
+      "tags": [
+        "bible"
+      ],
+      "title": {
+        "ko": "크리스토포리디의 게그·토스크 방언 신약",
+        "en": "Kristoforidhi's Gheg and Tosk New Testaments",
+        "zh-TW": "克里斯托佛里迪的蓋格與托斯克方言新約"
+      },
+      "text": {
+        "ko": "엘바산 출신 학자 코스탄딘 크리스토포리디는 1857년 미국 선교사 사이러스 햄린의 권유로 번역을 시작했고, 1860년대부터 성서공회 대표 알렉산더 톰슨과 함께 일했다. 1866년 복음서와 사도행전, 1868년 시편에 이어 게그 방언 신약 전체를 냈고(1869년, 일부 자료는 1872년), 1879년에는 토스크 방언 신약을 펴냈다. 1880~1884년에는 창세기·출애굽기·신명기·잠언·이사야를 토스크 방언으로 냈다.",
+        "en": "Kostandin Kristoforidhi, a scholar from Elbasan, began translating in 1857 at the invitation of the American missionary Cyrus Hamlin and from the 1860s worked with the Bible Society's agent Alexander Thompson. After the Gospels and Acts (1866) and the Psalms (1868) he published the whole New Testament in Gheg (1869; some sources say 1872) and in 1879 the New Testament in Tosk. Between 1880 and 1884 Genesis, Exodus, Deuteronomy, Proverbs and Isaiah appeared in Tosk.",
+        "zh-TW": "出身愛爾巴桑的學者科斯坦丁·克里斯托佛里迪於1857年應美國宣教士哈姆林（Cyrus Hamlin）之邀開始翻譯，1860年代起與聖經公會代表湯普森（Alexander Thompson）合作。繼1866年的四福音書與使徒行傳、1868年的詩篇之後，他出版了蓋格方言新約全書（1869年，部分資料作1872年），1879年又出版托斯克方言新約。1880至1884年間，創世記、出埃及記、申命記、箴言與以賽亞書的托斯克方言譯本陸續出版。"
+      },
+      "sources": [
+        1,
+        2,
+        3
+      ],
+      "image": {
+        "file": "File:Kostandin Kristoforidhi (foto origjinale).jpg",
+        "alt": {
+          "ko": "피에트로 마루비가 찍은 코스탄딘 크리스토포리디 사진",
+          "en": "Kostandin Kristoforidhi, photographed by Pietro Marubi",
+          "zh-TW": "彼得羅·馬魯比拍攝的科斯坦丁·克里斯托佛里迪"
+        },
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Kostandin_Kristoforidhi_%28foto_origjinale%29.jpg/960px-Kostandin_Kristoforidhi_%28foto_origjinale%29.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Kostandin_Kristoforidhi_(foto_origjinale).jpg",
+        "width": 640,
+        "height": 1059,
+        "author": "Pietro Marubi",
+        "license": "Public domain"
+      }
+    },
+    {
+      "year": "1883–1885",
+      "from": 1883,
+      "to": 1885,
+      "tags": [
+        "mission",
+        "founding"
+      ],
+      "title": {
+        "ko": "제라심 치리아지, 성서공회 일꾼이 되다",
+        "en": "Gjerasim Qiriazi joins the Bible Society",
+        "zh-TW": "吉拉辛·奇里亞齊加入聖經公會"
+      },
+      "text": {
+        "ko": "1858년 모나스티르에서 태어난 제라심 치리아지는 1870년대에 개신교 신앙을 받아들이고 불가리아 사모코프에서 공부한 뒤, 1883~1884년 무렵 코르처에서 성서공회 일을 시작해 크리스토포리디의 뒤를 이었다. 1884년에는 모나스티르에 알바니아인 개신교 교회를 세웠다고 전해진다. 같은 해 11월 15일 그는 오흐리드 호수로 가던 중 산적에게 납치돼 1년 넘게 몸값을 요구받으며 붙잡혀 있었다.",
+        "en": "Gjerasim Qiriazi, born in Monastir in 1858, became a Protestant in the 1870s and, after studying at Samokov in Bulgaria, began working for the Bible Society in Korçë around 1883–1884, succeeding Kristoforidhi. In 1884 he is said to have founded an Albanian Protestant church in Monastir. On 15 November that year he was kidnapped by bandits on the way to Lake Ohrid and held for ransom for more than a year.",
+        "zh-TW": "1858年生於莫納斯提爾的吉拉辛·奇里亞齊在1870年代接受基督新教信仰，於保加利亞薩莫科夫求學後，約在1883至1884年間開始在科爾察為聖經公會工作，接續克里斯托佛里迪的職務。據記載，他於1884年在莫納斯提爾建立阿爾巴尼亞人的基督新教教會。同年11月15日，他在前往奧赫里德湖途中遭土匪綁架，被扣押索取贖金一年多。"
+      },
+      "sources": [
+        1,
+        2,
+        4,
+        5
+      ],
+      "image": {
+        "file": "File:Gjerasim Qiriazi.JPG",
+        "alt": {
+          "ko": "1894년 이전에 찍은 제라심 치리아지 사진",
+          "en": "Gjerasim Qiriazi, photographed before 1894",
+          "zh-TW": "1894年以前拍攝的吉拉辛·奇里亞齊"
+        },
+        "src": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Gjerasim_Qiriazi.JPG",
+        "page": "https://commons.wikimedia.org/wiki/File:Gjerasim_Qiriazi.JPG",
+        "width": 640,
+        "height": 906,
+        "author": "Anonymous",
+        "license": "Public domain"
+      }
+    },
+    {
+      "year": "1890",
+      "from": 1890,
+      "tags": [
+        "founding",
+        "mission"
+      ],
+      "title": {
+        "ko": "ABCFM 안수와 코르처 복음주의 교회",
+        "en": "ABCFM ordination and the evangelical church in Korçë",
+        "zh-TW": "美部會按立與科爾察福音派教會"
+      },
+      "text": {
+        "ko": "1890년 4월 모나스티르에서 열린 미국 해외선교위원회(ABCFM) 연례회의는 제라심 치리아지를 첫 알바니아인 전도자이자 설교자로 안수했다. 같은 해 코르처에 알바니아인 개신교 교회가 문을 열었다. 이 교회는 공산 정권 이전까지 이어진 알바니아에서 가장 오래된 개신교 공동체로 꼽힌다.",
+        "en": "In April 1890 the annual meeting of the American Board of Commissioners for Foreign Missions (ABCFM) in Monastir ordained Gjerasim Qiriazi as the first Albanian evangelist and preacher. The same year an Albanian Protestant church opened in Korçë. It is regarded as the oldest Protestant community in Albania, one that lasted until the communist period.",
+        "zh-TW": "1890年4月，美部會（ABCFM）在莫納斯提爾召開年會，按立吉拉辛·奇里亞齊為第一位阿爾巴尼亞人傳道人與講道者。同年，科爾察的阿爾巴尼亞人基督新教教會開始聚會。這間教會被視為阿爾巴尼亞最古老、一直延續到共產時期之前的基督新教群體。"
+      },
+      "sources": [
+        2,
+        4,
+        10
+      ]
+    },
+    {
+      "year": "1891",
+      "from": 1891,
+      "tags": [
+        "social"
+      ],
+      "title": {
+        "ko": "코르처의 첫 알바니아 여학교",
+        "en": "The first Albanian girls' school in Korçë",
+        "zh-TW": "科爾察第一所阿爾巴尼亞女子學校"
+      },
+      "text": {
+        "ko": "대학을 마치고 1891년 돌아온 세바스티 치리아지와 오빠 제라심은 1891년 10월(15일 또는 23일) 코르처에 알바니아어로 가르치는 첫 여학교를 열었다. 제라심의 설교도 이 학교에서 행해졌다. 2016년 알바니아 복음주의자들은 이 학교 설립 125주년을 기념했다.",
+        "en": "Sevasti Qiriazi, who had returned from college in 1891, and her brother Gjerasim opened the first girls' school teaching in Albanian in Korçë in October 1891 (on the 15th or the 23rd, by different accounts). Gjerasim's sermons were also preached there. In 2016 Albanian evangelicals marked its 125th anniversary.",
+        "zh-TW": "1891年完成大學學業返國的塞瓦斯蒂·奇里亞齊與哥哥吉拉辛於1891年10月（一說15日，一說23日）在科爾察開辦第一所以阿爾巴尼亞語教學的女子學校。吉拉辛的講道也在這裡進行。2016年，阿爾巴尼亞福音派信徒紀念了建校125週年。"
+      },
+      "sources": [
+        4,
+        5,
+        6
+      ],
+      "image": {
+        "file": "File:Sevasti Qiriazi (portrait).jpg",
+        "alt": {
+          "ko": "1910년대의 세바스티 치리아지 초상",
+          "en": "Portrait of Sevasti Qiriazi, 1910s",
+          "zh-TW": "1910年代的塞瓦斯蒂·奇里亞齊肖像"
+        },
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Sevasti_Qiriazi_%28portrait%29.jpg/960px-Sevasti_Qiriazi_%28portrait%29.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Sevasti_Qiriazi_(portrait).jpg",
+        "width": 640,
+        "height": 842,
+        "author": "Unknown author",
+        "license": "Public domain"
+      }
+    },
+    {
+      "year": "1892",
+      "from": 1892,
+      "tags": [
+        "founding"
+      ],
+      "title": {
+        "ko": "알바니아 '복음주의 형제회' 결성",
+        "en": "The Albanian Evangelical Brotherhood is formed",
+        "zh-TW": "阿爾巴尼亞「福音弟兄會」成立"
+      },
+      "text": {
+        "ko": "알바니아 복음주의자들은 제라심 치리아지를 중심으로 '복음주의 형제회'(Vëllazëria Ungjillore)를 조직했다. 오늘날의 VUSH는 1892년을 창립 연도로 보고 2017년 125주년을 기념했지만, 1890년이나 1891년으로 적은 자료도 있다. 형제회는 알바니아 땅에서 인쇄된 첫 알바니아어 신문으로 소개되는 『형제회 소식지』를 냈다. 치리아지는 1894년 1월 결핵으로 세상을 떠났다.",
+        "en": "Albanian evangelicals led by Gjerasim Qiriazi formed the Evangelical Brotherhood (Vëllazëria Ungjillore). Today's VUSH dates its founding to 1892 and marked its 125th anniversary in 2017, though other sources give 1890 or 1891. The Brotherhood published a journal described as the first Albanian newspaper printed inside Albania. Qiriazi died of tuberculosis in January 1894.",
+        "zh-TW": "阿爾巴尼亞福音派信徒以吉拉辛·奇里亞齊為中心組成「福音弟兄會」（Vëllazëria Ungjillore）。今日的VUSH以1892年為創立年份，並於2017年紀念125週年，但也有資料記為1890年或1891年。弟兄會出版的會刊被稱為第一份在阿爾巴尼亞境內印行的阿爾巴尼亞文報紙。奇里亞齊於1894年1月因結核病去世。"
+      },
+      "sources": [
+        2,
+        4,
+        6
+      ]
+    },
+    {
+      "year": "1908",
+      "from": 1908,
+      "tags": [
+        "mission"
+      ],
+      "title": {
+        "ko": "케네디 부부의 코르처 선교",
+        "en": "The Kennedys' mission in Korçë",
+        "zh-TW": "甘迺迪夫婦在科爾察宣教"
+      },
+      "text": {
+        "ko": "세바스티 치리아지의 요청으로 미국 선교사 피니어스·바이올렛 케네디 부부가 1908년 코르처에 와서 복음주의 공동체와 함께 일했다. 피니어스 케네디는 1913년 알바니아 국경 문제에 관해 글을 쓰기도 했다. 외국 선교사들이 제2차 세계대전 중 떠난 뒤에는 알바니아인 코치 트레스카가 교회를 이끌었고, 엔베르 호자는 1982년 회고록에서 케네디를 '선교사로 온' 미국 첩자 가운데 하나로 지목했다.",
+        "en": "At Sevasti Qiriazi's request the American missionaries Phineas and Violet Kennedy came to Korçë in 1908 and worked with the evangelical community; in 1913 Phineas Kennedy wrote on the question of Albania's borders. After the foreign missionaries left during the Second World War, the Albanian Koci Treska led the church, and in a 1982 memoir Enver Hoxha named Kennedy among American agents who had 'come as missionaries'.",
+        "zh-TW": "應塞瓦斯蒂·奇里亞齊之請，美國宣教士甘迺迪夫婦於1908年來到科爾察，與當地福音派群體同工；1913年，菲尼亞斯·甘迺迪曾撰文討論阿爾巴尼亞的邊界問題。第二次世界大戰期間外國宣教士離開後，由阿爾巴尼亞人科奇·特雷斯卡（Koci Treska）帶領教會；恩維爾·霍查在1982年的回憶錄中，把甘迺迪列為「以宣教士身分前來」的美國間諜之一。"
+      },
+      "sources": [
+        2,
+        7,
+        17
+      ]
+    },
+    {
+      "year": "1967",
+      "from": 1967,
+      "tags": [
+        "persecution",
+        "politics"
+      ],
+      "title": {
+        "ko": "종교 전면 금지와 '무신론 국가'",
+        "en": "All religion banned: the 'atheist state'",
+        "zh-TW": "全面禁止宗教：「無神論國家」"
+      },
+      "text": {
+        "ko": "엔베르 호자가 1967년 2월 6일 연설로 '종교 이데올로기'와의 싸움을 선언한 뒤, 그해 모스크 740곳, 정교회 교회 608곳, 가톨릭 교회 157곳을 포함한 종교 시설 2,169곳이 문을 닫거나 다른 용도로 바뀌었다. 1976년 헌법은 국가가 어떤 종교도 인정하지 않으며 종교 단체를 금지한다고 명시했다. 소수의 개신교 공동체도 예외가 아니어서, 코르처 교회의 신자는 공산 정권 이전 약 200명에서 정권이 끝날 무렵 5명만 남았다고 전해진다.",
+        "en": "After Enver Hoxha's speech of 6 February 1967 declared war on 'religious ideology', 2,169 religious institutions, including 740 mosques, 608 Orthodox churches and 157 Catholic churches, were closed or converted that year. The 1976 constitution stated that the state recognised no religion and banned religious organisations. The small Protestant community was not spared: of about 200 believers in the Korçë church before communism, only five are reported to have survived.",
+        "zh-TW": "恩維爾·霍查於1967年2月6日發表演說，宣布向「宗教意識形態」開戰；同年，包括740座清真寺、608座東正教堂和157座天主教堂在內的2,169處宗教機構被關閉或改作他用。1976年憲法明定國家不承認任何宗教，並禁止宗教組織。人數很少的基督新教群體也不例外：據稱科爾察教會在共產時期之前約有200名信徒，到最後只剩5人。"
+      },
+      "sources": [
+        8,
+        9,
+        10,
+        14
+      ]
+    },
+    {
+      "year": "1990–1998",
+      "from": 1990,
+      "to": 1998,
+      "tags": [
+        "revival",
+        "mission",
+        "statistics"
+      ],
+      "title": {
+        "ko": "종교 자유 회복과 복음주의 교회의 재건",
+        "en": "Religious freedom restored and evangelical churches rebuilt",
+        "zh-TW": "宗教自由恢復與福音派教會重建"
+      },
+      "text": {
+        "ko": "종교 금지는 1990년 12월 공식적으로 풀렸다. 당시 남은 복음주의 신자는 20명이 채 안 됐다(16~19명이라는 자료도 있다). 1991년 7월 선교단체 11곳이 모인 '알바니아 격려 프로젝트'가 티라나에서 복음주의 집회 허가를 받았고, 참여 단체는 뒤에 45곳으로 늘었다. 1998년 티라나에 첫 개신교 예배당인 임마누엘 교회가 봉헌됐고, 크리스채너티 투데이는 당시 개신교인을 약 8,000명으로 추산했다.",
+        "en": "The ban on religion was officially lifted in December 1990, when fewer than 20 evangelical believers remained (16 to 19, by one account). In July 1991 the Albanian Encouragement Project, a consortium of 11 mission agencies that later grew to 45, obtained permission for an evangelical gathering in Tirana. In 1998 Emanuel Church, the first Protestant church building in Tirana, was dedicated; Christianity Today then put the number of Protestants at about 8,000.",
+        "zh-TW": "宗教禁令於1990年12月正式解除，當時留下的福音派信徒不到20人（一說16至19人）。1991年7月，由11個差會組成、後來擴大到45個的「阿爾巴尼亞鼓勵計畫」獲准在地拉那舉行福音派聚會。1998年，地拉那第一座基督新教教堂以馬內利教會奉獻啟用；《今日基督教》當時估計基督新教徒約8,000人。"
+      },
+      "sources": [
+        2,
+        5,
+        9,
+        14
+      ]
+    },
+    {
+      "year": "1993–1994",
+      "from": 1993,
+      "to": 1994,
+      "tags": [
+        "bible"
+      ],
+      "title": {
+        "ko": "첫 알바니아어 성경 전권",
+        "en": "The first complete Bible in Albanian",
+        "zh-TW": "第一部阿爾巴尼亞文聖經全書"
+      },
+      "text": {
+        "ko": "알바니아 성서공회에 따르면 1974년부터 성경 문서를 준비해 온 이들이 공산 체제가 무너진 직후 대규모 번역에 나서, 1993년 구약 39권 전체를 처음으로 알바니아어로 내놓았고 1994년 봄 신약까지 갖춘 성경 전권을 펴냈다. 1993년에는 유럽기독교선교회(ECM)의 표준 알바니아어 성경 전권도 나왔다. 단체는 1995년 티라나 법원에 비영리 단체로 등록했다.",
+        "en": "According to the Albanian Bible Society, people who had prepared Albanian biblical literature since 1974 launched a major translation project soon after the fall of the old system: the complete Old Testament (39 books) appeared in Albanian for the first time in 1993, and the whole Bible, with the New Testament, in spring 1994. A complete Bible in Standard Albanian from European Christian Mission (ECM) also appeared in 1993. The society registered as a non-profit with the Tirana court in 1995.",
+        "zh-TW": "據阿爾巴尼亞聖經公會表示，自1974年起準備阿爾巴尼亞文聖經讀物的同工在舊體制瓦解後隨即展開大型翻譯計畫：1993年首次出版完整的阿爾巴尼亞文舊約39卷，1994年春出版含新約的聖經全書。同在1993年，歐洲基督教宣教會（ECM）也出版了標準阿爾巴尼亞語的聖經全書。該會於1995年在地拉那法院登記為非營利組織。"
+      },
+      "sources": [
+        3,
+        11
+      ]
+    },
+    {
+      "year": "2011",
+      "from": 2011,
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "VUSH와 국가의 협약, 다섯 번째 공인 종교",
+        "en": "VUSH agreement with the state: the fifth recognised faith",
+        "zh-TW": "VUSH與國家簽約，成為第五個獲承認的宗教"
+      },
+      "text": {
+        "ko": "개신교·복음주의 교회들을 대표하는 알바니아 복음주의 형제회(VUSH)는 2011년 정부와 협약을 맺어, 수니 무슬림·벡타시·가톨릭·정교회에 이어 국가와 협약을 맺은 다섯 번째 종교 공동체가 됐다. 미국 국무부에 따르면 이 협약은 공인, 재산 반환, 세금 면제를 다룬다.",
+        "en": "In 2011 the Evangelical Brotherhood of Albania (VUSH), which represents Protestant and evangelical churches, signed an agreement with the government, becoming the fifth religious community with such an agreement after the Sunni Muslims, the Bektashi, the Catholic Church and the Orthodox Church. According to the US State Department, the agreements cover recognition, property restitution and tax exemptions.",
+        "zh-TW": "代表基督新教與福音派教會的阿爾巴尼亞福音弟兄會（VUSH）於2011年與政府簽訂協議，成為繼遜尼派穆斯林、拜克塔什教團、天主教會與東正教會之後，第五個與國家簽約的宗教團體。據美國國務院表示，這些協議涵蓋承認地位、財產歸還與免稅。"
+      },
+      "sources": [
+        5,
+        6,
+        12
+      ]
+    }
+  ],
+  "issues": [
+    {
+      "asOf": "2023",
+      "tags": [
+        "statistics"
+      ],
+      "title": {
+        "ko": "2023년 인구조사: 복음주의 신자 9,658명(약 0.4%)",
+        "en": "2023 census: 9,658 Evangelicals (about 0.4%)",
+        "zh-TW": "2023年人口普查：福音派信徒9,658人（約0.4%）"
+      },
+      "text": {
+        "ko": "알바니아 통계청(INSTAT)의 2023년 인구조사(인구 약 240만 명)에서 복음주의 신자는 9,658명(약 0.4%)이었다. 무슬림은 110만 1,718명(45.86%), 벡타시 11만 5,644명, 가톨릭 20만 1,530명, 정교회 17만 3,645명이었고, 교파 없이 믿는다는 사람과 답하지 않은 사람도 많았다. 알바니아 정교회는 정교회 비율이 실제를 반영하지 않는다고 이의를 제기했다.",
+        "en": "In the 2023 census by the Institute of Statistics (INSTAT), with a population of about 2.4 million, 9,658 people (about 0.4%) were Evangelical. There were 1,101,718 Muslims (45.86%), 115,644 Bektashi, 201,530 Catholics and 173,645 Orthodox, and many said they were believers without a denomination or did not answer. The Orthodox Church of Albania said the census figure for Orthodox Christians did not reflect reality.",
+        "zh-TW": "阿爾巴尼亞統計局（INSTAT）2023年人口普查（人口約240萬）中，福音派信徒為9,658人（約0.4%）。穆斯林1,101,718人（45.86%），拜克塔什115,644人，天主教徒201,530人，東正教徒173,645人；另有許多人表示信仰但無宗派，或未作答。阿爾巴尼亞東正教會表示，普查中的東正教比例並未反映實況。"
+      },
+      "sources": [
+        13,
+        14,
+        15
+      ]
+    },
+    {
+      "asOf": "2023",
+      "tags": [
+        "statistics"
+      ],
+      "title": {
+        "ko": "작은 공동체, 많은 단체: 추정치의 차이",
+        "en": "A small community with many organisations: differing estimates",
+        "zh-TW": "群體小、組織多：估計數字不一"
+      },
+      "text": {
+        "ko": "미국 국무부에 따르면 2023년 국가종교위원회가 집계한 종교 단체 195곳 가운데 174곳이 복음주의 기독교 단체였다. 오퍼레이션 월드는 복음주의자를 인구의 0.5%로 보고 VUSH가 200곳 넘는 교회와 단체를 잇는다고 소개한다. 2016년 에반젤리컬 포커스는 복음주의자를 약 2만 명(0.7% 미만)으로 보도해, 인구조사(9,658명)보다 많게 봤다.",
+        "en": "According to the US State Department, 174 of the 195 religious organisations counted by the State Committee on Religion in 2023 were evangelical Christian. Operation World puts evangelicals at 0.5% of the population and says VUSH links more than 200 congregations and organisations. In 2016 Evangelical Focus reported about 20,000 evangelicals (under 0.7%), more than the census count of 9,658.",
+        "zh-TW": "據美國國務院表示，國家宗教委員會在2023年統計的195個宗教組織中，有174個是福音派基督教組織。Operation World估計福音派占人口0.5%，並指VUSH聯繫200多個教會與機構。2016年Evangelical Focus報導福音派約2萬人（不到0.7%），高於人口普查的9,658人。"
+      },
+      "sources": [
+        5,
+        12,
+        16
+      ]
+    },
+    {
+      "asOf": "2023",
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "국가 지원과 교회 부지 문제",
+        "en": "State funding and church land",
+        "zh-TW": "國家補助與教會土地問題"
+      },
+      "text": {
+        "ko": "미국 국무부 2023년 보고서에 따르면 정부는 가톨릭·무슬림·정교회·벡타시 공동체에 1억 1,300만 레크(약 120만 달러)를 지원했지만, 재정 지원법은 VUSH에 적용되지 않아 개신교 단체는 지원을 받지 못했다. VUSH는 2022년 여러 도시에서 교회 건축 허가 6건을 받았고, 2023년 정부가 티라나의 분쟁 부지에서 건설사의 공사를 막고 VUSH의 교회 건축을 허가했다고 밝혔다. 2019년 지진으로 피해를 입은 교회 하나는 재건 허가도 보상도 받지 못했다.",
+        "en": "According to the US State Department's 2023 report, the government gave 113 million lek ($1.2 million) to the Catholic, Muslim, Orthodox and Bektashi communities, but the law on financial support does not apply to VUSH and Protestant groups received nothing. VUSH received six permits in 2022 to build churches in several cities and said that in 2023 the government stopped a construction company from building on disputed land in Tirana and allowed VUSH to build a church there. A church damaged in the 2019 earthquake had received neither a rebuilding permit nor compensation.",
+        "zh-TW": "據美國國務院2023年報告，政府向天主教、穆斯林、東正教與拜克塔什社群提供1億1,300萬列克（約120萬美元），但財政補助法不適用於VUSH，基督新教團體未獲補助。VUSH於2022年在多個城市取得6張教堂建築許可，並表示2023年政府制止一家建商在地拉那的爭議土地上施工，允許VUSH在該地興建教堂。一間在2019年地震中受損的教堂則既未獲准重建，也未得到補償。"
+      },
+      "sources": [
+        12
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "The Bible Society and Albanian Translations (Xhevat Lloshi)",
+      "publisher": "Institute for Albanian and Protestant Studies",
+      "url": "https://instituti.org/bible-society-albanian-translations/",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 2,
+      "title": "Protestantism in Albania",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Protestantism_in_Albania",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 3,
+      "title": "Bible translations into Albanian",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Bible_translations_into_Albanian",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 4,
+      "title": "Gjerasim Qiriazi",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Gjerasim_Qiriazi",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 5,
+      "title": "Albanians celebrate 125th anniversary of the first girls' school, started by evangelicals",
+      "publisher": "Evangelical Focus",
+      "url": "https://evangelicalfocus.com/culture/2031/albanians-celebrate-125th-anniversary-of-the-first-school-for-girls-started-by-evangelicals",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 6,
+      "title": "Albanian evangelicals celebrate their contribution to language and education",
+      "publisher": "Evangelical Focus",
+      "url": "https://evangelicalfocus.com/europe/3050/Albanian-evangelicals-celebrate-their-contribution-to-language-and-education",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 7,
+      "title": "Phineas Kennedy (tag archive)",
+      "publisher": "Institute for Albanian and Protestant Studies",
+      "url": "https://instituti.org/tag/phineas-kennedy/",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 8,
+      "title": "How Albania Became the World's First Atheist Country",
+      "publisher": "Balkan Insight (BIRN)",
+      "url": "https://balkaninsight.com/2019/08/28/how-albania-became-the-worlds-first-atheist-country/",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 9,
+      "title": "First Protestant Church Dedicated",
+      "publisher": "Christianity Today",
+      "url": "https://www.christianitytoday.com/ct/1998/july13/8t819c.html",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 10,
+      "title": "Restoration of religious plurality in modern Albania",
+      "publisher": "ResetDOC",
+      "url": "https://www.resetdoc.org/story/restoration-religious-plurality-modern-albania/",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 11,
+      "title": "Albanian Bible Society",
+      "publisher": "Shoqëria Biblike Shqiptare (Albanian Bible Society)",
+      "url": "https://www.shoqeriabiblike.org/e2_Shoqeria.htm",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 12,
+      "title": "2023 Report on International Religious Freedom: Albania (US Department of State)",
+      "publisher": "ecoi.net (Austrian Red Cross)",
+      "url": "https://www.ecoi.net/en/document/2111619.html",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 13,
+      "title": "Church of Albania: The results of the 2023 Census do not reflect reality",
+      "publisher": "Orthodox Times",
+      "url": "https://orthodoxtimes.com/?p=142930",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 14,
+      "title": "Religion in Albania",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Religion_in_Albania",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 15,
+      "title": "Albania's Muslim population drops below 50% for first time in centuries",
+      "publisher": "Türkiye Today",
+      "url": "https://www.turkiyetoday.com/world/albanias-muslim-population-drops-below-50-for-first-time-in-centuries-24897/",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 16,
+      "title": "Albania",
+      "publisher": "Operation World",
+      "url": "https://operationworld.org/locations/albania/",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 17,
+      "title": "The Evangelical Faith: an alien body introduced into Albanian culture by agents of foreign powers?",
+      "publisher": "Institute for Albanian and Protestant Studies",
+      "url": "https://instituti.org/the-evangelical-faith-an-alien-body-introduced-into-albanian-culture-by-agents-of-foreign-powers/",
+      "accessed": "2026-12-09"
+    }
+  ]
+}
