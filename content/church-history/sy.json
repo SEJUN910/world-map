@@ -1,0 +1,507 @@
+{
+  "country": "sy",
+  "status": "published",
+  "updated": "2026-12-08",
+  "firstYear": 1849,
+  "title": {
+    "ko": "시리아 개신교 역사",
+    "en": "History of Protestantism in Syria",
+    "zh-TW": "敘利亞基督新教歷史"
+  },
+  "summary": {
+    "ko": "다마스쿠스의 아일랜드 장로교 선교와 라타키아의 개혁장로교 선교, 알레포·홈스의 첫 교회, 아르메니아 피란민의 복음주의 교회들, 2011년 이후 내전의 피해와 2024년 정권 교체 뒤의 오늘까지 시리아 개신교의 흐름을 정리했습니다.",
+    "en": "Syrian Protestant history: Irish Presbyterians in Damascus and Covenanters in Latakia, the first churches in Aleppo and Homs, the Armenian evangelical churches of genocide survivors, the civil war from 2011 and the years since the 2024 change of government.",
+    "zh-TW": "從大馬士革的愛爾蘭長老會宣教與拉塔基亞的改革長老會宣教、阿勒坡與霍姆斯最早的教會、亞美尼亞難民的福音派教會，到2011年以後內戰的衝擊與2024年政權更替後的今天，整理敘利亞基督新教的發展。"
+  },
+  "overview": {
+    "ko": [
+      "시리아의 기독교인은 대부분 고대부터 이어진 정교회와 동방 가톨릭 교회에 속하며, 개신교는 19세기에 들어왔다. 1823년부터 베이루트를 거점으로 삼은 미국 선교사들(레바논 항목 참조)이 홈스와 하마, 알레포를 오가며 활동했고, 1849년 무렵에는 아일랜드 장로교회가 다마스쿠스에서, 1856년부터는 북미 개혁장로교회가 해안 도시 라타키아에서 선교를 벌였다. 1850년대 초 알레포와 홈스에 복음주의 교회가 세워졌다.",
+      "20세기에는 두 갈래의 개신교 공동체가 자리를 잡았다. 아랍어를 쓰는 장로교회들은 1920년 시리아·레바논 복음주의 대회로 묶였고, 1915년 이후 지금의 튀르키예에서 쫓겨나 알레포로 온 아르메니아인들은 복음주의 교회와 알레포 대학(아인타브의 중앙 튀르키예 대학이 옮겨 온 학교)을 중심으로 공동체를 다시 꾸렸다. 제2차 세계대전 뒤 독립한 시리아 정부는 선교 학교를 닫고 외국인 선교사를 내보냈으며, 교회들은 현지 지도자들이 이끌게 됐다.",
+      "2011년 시작된 내전으로 홈스·알레포·이들리브 등지의 교회가 부서지거나 점거됐고, 많은 교인이 나라를 떠났다. 교회들은 피란민 구호에 나섰고, 일부 교회는 무슬림 배경 신자와 쿠르드인 신자를 맞아들였다. 2024년 12월 아사드 정권이 무너진 뒤 기독교인을 겨냥한 공격과 지역 분쟁이 이어졌다. 2025년 세계종교데이터베이스는 개신교인을 인구의 0.24%로 추산한다."
+    ],
+    "en": [
+      "Most Christians in Syria belong to the ancient Orthodox and Eastern Catholic churches; Protestantism arrived in the nineteenth century. From 1823 American missionaries based in Beirut (see Lebanon) travelled to Homs, Hama and Aleppo; by 1849 the Irish Presbyterian Church had a mission in Damascus, and from 1856 the Reformed Presbyterian Church of North America worked in the coastal city of Latakia. Evangelical churches were founded in Aleppo and Homs in the early 1850s.",
+      "In the twentieth century two Protestant communities took shape. The Arabic-speaking Presbyterian churches were joined in the National Evangelical Synod of Syria and Lebanon in 1920, while Armenians driven from what is now Turkey after 1915 rebuilt their communities in Aleppo around evangelical churches and Aleppo College, the former Central Turkey College of Aintab. After the Second World War the government of independent Syria closed mission schools and sent foreign missionaries away, and the churches passed into local hands.",
+      "The civil war that began in 2011 damaged or occupied churches in Homs, Aleppo, Idlib and elsewhere, and many members left the country. Churches organised relief for the displaced, and some welcomed believers from Muslim and Kurdish backgrounds. Since the fall of the Assad government in December 2024, attacks on Christians and local conflicts have continued. The World Religion Database (2025) estimates Protestants at 0.24% of the population."
+    ],
+    "zh-TW": [
+      "敘利亞的基督徒大多屬於自古延續的東正教與東儀天主教會，基督新教則在19世紀傳入。1823年起以貝魯特為據點的美國宣教士（見黎巴嫩條目）往來於霍姆斯、哈馬與阿勒坡；到1849年，愛爾蘭長老會已在大馬士革宣教，1856年起北美改革長老會則在沿海城市拉塔基亞工作。1850年代初，阿勒坡與霍姆斯相繼成立福音派教會。",
+      "20世紀形成了兩支基督新教群體。說阿拉伯語的長老會教會於1920年合組為敘利亞與黎巴嫩國家福音總會；1915年後從今日土耳其被驅逐到阿勒坡的亞美尼亞人，則以福音派教會和阿勒坡學院（由艾因塔布的中部土耳其學院遷來）為中心重建社群。第二次世界大戰後，獨立的敘利亞政府關閉宣教學校並驅逐外國宣教士，教會轉由本地領袖帶領。",
+      "2011年爆發的內戰使霍姆斯、阿勒坡、伊德利卜等地的教會被毀或被占，許多信徒離開敘利亞。教會投入救助流離失所者，部分教會也接納了穆斯林與庫德族背景的信徒。2024年12月阿塞德政權倒台後，針對基督徒的攻擊與地方衝突仍持續發生。世界宗教資料庫（2025年）估計基督新教徒占人口0.24%。"
+    ]
+  },
+  "events": [
+    {
+      "year": "1823–1856",
+      "from": 1823,
+      "to": 1856,
+      "tags": [
+        "mission"
+      ],
+      "title": {
+        "ko": "베이루트의 미국 선교사들, 시리아 내륙으로",
+        "en": "American missionaries from Beirut reach inland Syria",
+        "zh-TW": "貝魯特的美國宣教士前往敘利亞內陸"
+      },
+      "text": {
+        "ko": "1823년 미국 선교사들이 '대시리아'에 들어와 베이루트에 거점을 세웠다. 엘리 스미스는 탐사 여행 중 홈스와 하마까지 올라갔고, 비들 선교사가 1841년 알레포에 선교 거점을 열었으나 오래 이어지지 못했다. 미국해외선교회(ABCFM)는 1856년 무렵 알레포와 안티오키아를 시리아 선교부에서 아르메니아 선교부로 넘겼다.",
+        "en": "American missionaries entered 'Greater Syria' in 1823 and made Beirut their base. On a survey journey Eli Smith travelled through Homs as far as Hama, and a station opened at Aleppo by the missionary Beadle in 1841 did not last long. Around 1856 the American Board (ABCFM) transferred Aleppo and Antioch from its Syria mission to its Armenian mission.",
+        "zh-TW": "1823年，美國宣教士進入「大敘利亞」，以貝魯特為據點。史密斯（Eli Smith）在考察旅行中經霍姆斯北上到哈馬；比德爾（Beadle）宣教士於1841年在阿勒坡開設宣教站，但未能長久維持。約1856年，美國海外宣教委員會（ABCFM）把阿勒坡與安提阿從敘利亞宣教部移交給亞美尼亞宣教部。"
+      },
+      "sources": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "year": "1849–1860",
+      "from": 1849,
+      "to": 1860,
+      "tags": [
+        "mission",
+        "persecution"
+      ],
+      "title": {
+        "ko": "다마스쿠스의 아일랜드 장로교 선교와 1860년 학살",
+        "en": "The Irish Presbyterian mission in Damascus and the 1860 massacre",
+        "zh-TW": "大馬士革的愛爾蘭長老會宣教與1860年屠殺"
+      },
+      "text": {
+        "ko": "아일랜드 장로교회 선교부는 1849년 조사이어스 레슬리 포터를 다마스쿠스에 유대인 선교사로 보냈고, 그는 약 10년간 머물며 1855년 『다마스쿠스에서의 5년』을 펴냈다. 1860년 다마스쿠스의 기독교인 구역이 습격당한 사건 때 아일랜드 장로교 선교부의 그레이엄 선교사가 목숨을 잃었다. 선교사 기록은 그해 분쟁에서 수백 명 규모의 개신교 공동체 가운데 9명이 희생됐다고 적는다.",
+        "en": "In 1849 the Irish Presbyterian Church's mission board sent Josias Leslie Porter to Damascus as a missionary to the Jews; he stayed about ten years and published Five Years in Damascus in 1855. In the 1860 attack on Damascus's Christian quarter, the Rev. Mr Graham of the Irish Presbyterian Mission was killed. A missionary account records that nine Protestants, out of a community of several hundred, were killed in that year's conflict.",
+        "zh-TW": "1849年，愛爾蘭長老會差會派波特（Josias Leslie Porter）到大馬士革向猶太人宣教；他在當地約十年，1855年出版《大馬士革五年》。1860年大馬士革基督徒區遭襲擊時，愛爾蘭長老會宣教部的格雷厄姆（Graham）牧師遇害。一份宣教士記載指出，那一年的衝突中，數百人的基督新教群體有9人罹難。"
+      },
+      "sources": [
+        4,
+        5
+      ],
+      "image": {
+        "file": "File:Josias Leslie Porter Hooke.jpg",
+        "alt": {
+          "ko": "다마스쿠스에서 선교한 조사이어스 레슬리 포터의 초상 (리처드 후크 그림)",
+          "en": "Portrait of Josias Leslie Porter, missionary in Damascus (painting by Richard Hooke)",
+          "zh-TW": "曾在大馬士革宣教的波特肖像（胡克繪）"
+        },
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Josias_Leslie_Porter_Hooke.jpg/960px-Josias_Leslie_Porter_Hooke.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Josias_Leslie_Porter_Hooke.jpg",
+        "width": 640,
+        "height": 930,
+        "author": "Richard Hooke (c.1822-1887)",
+        "license": "Public domain"
+      }
+    },
+    {
+      "year": "1852–1853",
+      "from": 1852,
+      "to": 1853,
+      "tags": [
+        "founding"
+      ],
+      "title": {
+        "ko": "알레포와 홈스의 첫 복음주의 교회",
+        "en": "The first evangelical churches in Aleppo and Homs",
+        "zh-TW": "阿勒坡與霍姆斯最早的福音派教會"
+      },
+      "text": {
+        "ko": "시리아·레바논 복음주의 대회는 베이루트(1848년)와 하스바야(1852년)에 이어 알레포(1853년)와 홈스에 교회가 세워졌다고 적는다. 알레포의 아르메니아 복음주의 엠마누엘 교회는 회중의 시작을 1852년으로 잡는다.",
+        "en": "The National Evangelical Synod of Syria and Lebanon records that after Beirut (1848) and Hasbaya (1852), churches were founded in Aleppo (1853) and Homs. The Armenian Evangelical Emmanuel Church in Aleppo dates its congregation to 1852.",
+        "zh-TW": "敘利亞與黎巴嫩國家福音總會記載，繼貝魯特（1848年）與哈斯巴亞（1852年）之後，阿勒坡（1853年）與霍姆斯也成立了教會。阿勒坡的亞美尼亞福音派以馬內利教會則把會眾的開始定在1852年。"
+      },
+      "sources": [
+        6,
+        7
+      ]
+    },
+    {
+      "year": "1856–1880",
+      "from": 1856,
+      "to": 1880,
+      "tags": [
+        "mission",
+        "social"
+      ],
+      "title": {
+        "ko": "라타키아의 개혁장로교(커버넌터) 선교",
+        "en": "The Reformed Presbyterian (Covenanter) mission in Latakia",
+        "zh-TW": "拉塔基亞的改革長老會（聖約派）宣教"
+      },
+      "text": {
+        "ko": "북미 개혁장로교회는 1856년 로버트 도즈와 조지프 비티 부부를 시리아에 보냈고, 이들은 라타키아 일대에 자리 잡아 알라위파 주민 사이에서 일했다. 1859년 빌린 집에서 첫 예배를 드렸고, 1865년 의사 데이비드 메서니가 오면서 의료 사역이 시작됐다. 1880년에는 산간 마을의 주간 학교 14곳과 라타키아의 기숙학교 2곳을 운영했다.",
+        "en": "In 1856 the Reformed Presbyterian Church of North America sent Robert Dodds and Joseph Beattie with their wives to Syria; they settled in the Latakia district and worked among the Alawite population. The first service was held in a rented house in 1859, and medical work began when Dr David Metheny arrived in 1865. By 1880 the mission ran 14 day schools in the hills and two boarding schools in Latakia.",
+        "zh-TW": "1856年，北美改革長老會差派多茲（Robert Dodds）與比蒂（Joseph Beattie）兩對夫婦前往敘利亞；他們定居拉塔基亞地區，在阿拉維派居民中工作。1859年在租來的房子裡舉行第一次禮拜，1865年梅瑟尼（David Metheny）醫師到來後開始醫療事工。到1880年，宣教部在山區經營14所日間學校，並在拉塔基亞設有2所寄宿學校。"
+      },
+      "sources": [
+        8,
+        9
+      ]
+    },
+    {
+      "year": "1915–1937",
+      "from": 1915,
+      "to": 1937,
+      "tags": [
+        "founding",
+        "social"
+      ],
+      "title": {
+        "ko": "아르메니아 피란민과 알레포의 복음주의 교회·알레포 대학",
+        "en": "Armenian refugees, Aleppo's evangelical churches and Aleppo College",
+        "zh-TW": "亞美尼亞難民、阿勒坡的福音派教會與阿勒坡學院"
+      },
+      "text": {
+        "ko": "1915년 아르메니아인 학살 뒤 많은 아르메니아 개신교인이 알레포에 정착했다. 미국해외선교회가 아인타브(지금의 가지안테프)에 세운 중앙 튀르키예 대학은 존 메릴 학장의 노력으로 알레포로 옮겨 와 알레포 대학이 됐고(1923년), 같은 해 엠마누엘 교회 건물이 세워졌다. 알레포 대학은 1936~1939년 새 교사를 지었으며, 근동 아르메니아 복음주의 교회 연합회와 복음주의 대회가 함께 운영에 참여한다.",
+        "en": "After the Armenian genocide of 1915 many Armenian Protestants settled in Aleppo. Central Turkey College, founded by the American Board in Aintab (today Gaziantep), was moved to Aleppo through the efforts of its president John E. Merrill and became Aleppo College (1923), the same year the Emmanuel Church building was erected. Aleppo College built a new campus in 1936–1939 and is affiliated with both the Union of the Armenian Evangelical Churches in the Near East and the National Evangelical Synod.",
+        "zh-TW": "1915年亞美尼亞大屠殺後，許多亞美尼亞基督新教徒定居阿勒坡。美國海外宣教委員會在艾因塔布（今加濟安泰普）創辦的中部土耳其學院，在梅里爾（John E. Merrill）院長的努力下遷到阿勒坡，成為阿勒坡學院（1923年）；同年以馬內利教會的教堂落成。阿勒坡學院於1936至1939年興建新校舍，並與近東亞美尼亞福音派教會聯會及國家福音總會都有隸屬關係。"
+      },
+      "sources": [
+        10,
+        7
+      ],
+      "image": {
+        "file": "File:Emmanuel Armenian Evangelical Cathedral, Aleppo (exterior).jpg",
+        "alt": {
+          "ko": "알레포의 아르메니아 복음주의 엠마누엘 교회 (1950년 사진)",
+          "en": "The Armenian Evangelical Emmanuel Church in Aleppo (photo from 1950)",
+          "zh-TW": "阿勒坡的亞美尼亞福音派以馬內利教會（1950年照片）"
+        },
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Emmanuel_Armenian_Evangelical_Cathedral%2C_Aleppo_%28exterior%29.jpg/960px-Emmanuel_Armenian_Evangelical_Cathedral%2C_Aleppo_%28exterior%29.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Emmanuel_Armenian_Evangelical_Cathedral,_Aleppo_(exterior).jpg",
+        "width": 640,
+        "height": 412,
+        "author": "Unknown author",
+        "license": "Public domain"
+      }
+    },
+    {
+      "year": "1920",
+      "from": 1920,
+      "tags": [
+        "mission",
+        "split_union"
+      ],
+      "title": {
+        "ko": "미국 장로교의 알레포 선교부와 복음주의 대회 결성",
+        "en": "A Presbyterian station in Aleppo and the new synod",
+        "zh-TW": "美國長老會的阿勒坡宣教站與國家福音總會成立"
+      },
+      "text": {
+        "ko": "1920년 미국 장로교 해외선교부는 알레포 선교부를 열고 하마와 데이르에조르를 지선교부로 두었다. 같은 해 시리아와 레바논의 복음주의 교회들이 하나의 대회로 재조직되어 지금의 시리아·레바논 복음주의 대회가 됐다.",
+        "en": "In 1920 the Presbyterian Board of Foreign Missions opened a station in Aleppo, with Hama and Deir ez-Zor as substations. In the same year the evangelical churches of Syria and Lebanon were reorganised into one synod, today's National Evangelical Synod of Syria and Lebanon.",
+        "zh-TW": "1920年，美國長老會海外宣教部開設阿勒坡宣教站，並以哈馬與代爾祖爾為分站。同年，敘利亞與黎巴嫩的福音派教會重組為單一總會，即今天的敘利亞與黎巴嫩國家福音總會。"
+      },
+      "sources": [
+        11,
+        6
+      ]
+    },
+    {
+      "year": "1921–1961",
+      "from": 1921,
+      "to": 1961,
+      "tags": [
+        "politics",
+        "split_union"
+      ],
+      "title": {
+        "ko": "현지 목회자 시대와 선교 학교의 폐쇄",
+        "en": "Local pastors, closed mission schools and departing missionaries",
+        "zh-TW": "本地牧者時代與宣教學校關閉"
+      },
+      "text": {
+        "ko": "1921년 라타키아에서 시리아 출신 첫 목사 칼릴 아와드가 세워졌다. 제2차 세계대전 뒤 시리아 정부는 선교회의 학교를 닫았고, 마지막 미국 개혁장로교 선교사들은 1958년까지 나라를 떠나야 했다. 1961년 라타키아와 그나이미아에 남은 두 교회는 복음주의 대회에 가입했다.",
+        "en": "In 1921 Khalil Awad was installed in Latakia as the first pastor of Syrian origin. After the Second World War the Syrian government closed the mission's schools, and the last American Reformed Presbyterian missionaries had been expelled by 1958. In 1961 the two remaining congregations, in Latakia and Gunaimia, joined the National Evangelical Synod.",
+        "zh-TW": "1921年，阿瓦德（Khalil Awad）在拉塔基亞就任，成為第一位敘利亞籍牧師。第二次世界大戰後，敘利亞政府關閉宣教部的學校，最後一批美國改革長老會宣教士在1958年前被驅逐出境。1961年，拉塔基亞與古奈米亞僅存的兩間教會加入國家福音總會。"
+      },
+      "sources": [
+        9,
+        8
+      ]
+    },
+    {
+      "year": "2011–2016",
+      "from": 2011,
+      "to": 2016,
+      "tags": [
+        "politics",
+        "persecution"
+      ],
+      "title": {
+        "ko": "내전과 교회의 파괴",
+        "en": "Civil war and damaged churches",
+        "zh-TW": "內戰與教會被毀"
+      },
+      "text": {
+        "ko": "복음주의 대회 보고에 따르면 2012년 2월 홈스에서 기독교인 5만 명이 피란했고 홈스 교회는 로켓에 지붕이 부서졌으며, 알레포 교회는 2013년 무너졌고 가사니예와 카라바의 교회는 반군에게 점거됐다. 2015년 3월 이들리브가 함락될 무렵 그곳 교회는 이미 교인이 떠나 문을 닫은 상태였다. 2016년 1월 17일에는 알레포의 아르메니아 복음주의 엠마누엘 교회가 예배 몇 시간 뒤 로켓 공격으로 크게 부서졌으나 사상자는 없었다.",
+        "en": "According to the Synod, 50,000 Christians fled Homs in February 2012 and a rocket destroyed the roof of the Homs church; the Aleppo church was destroyed in 2013, and the churches in Ghassanieh and Kharaba were occupied by rebels. When Idlib fell in March 2015 its church had already stopped functioning because its members had left. On 17 January 2016 the Armenian Evangelical Emmanuel Church in Aleppo was badly damaged in a rocket attack hours after the morning service; no one was hurt.",
+        "zh-TW": "根據國家福音總會的報告，2012年2月霍姆斯有5萬名基督徒逃離，霍姆斯教會的屋頂被火箭擊毀；阿勒坡的教會於2013年被毀，加薩尼耶與卡拉巴的教會被反抗軍占據。2015年3月伊德利卜陷落時，當地教會因信徒早已離開而停止聚會。2016年1月17日，阿勒坡的亞美尼亞福音派以馬內利教會在主日崇拜結束數小時後遭火箭攻擊嚴重受損，所幸無人傷亡。"
+      },
+      "sources": [
+        12,
+        13,
+        14
+      ]
+    },
+    {
+      "year": "2013–2023",
+      "from": 2013,
+      "to": 2023,
+      "tags": [
+        "social"
+      ],
+      "title": {
+        "ko": "피란민 구호와 교회 재건",
+        "en": "Relief work and rebuilding",
+        "zh-TW": "救助流離失所者與重建教會"
+      },
+      "text": {
+        "ko": "복음주의 대회는 2013년 8월 1일 다마스쿠스를 중심으로 16개 지역 위원회를 둔 구호 사업을 시작해 첫해에 1만 4,000건(6,400만 시리아 파운드)의 지원을 나눴다. 2016년 로잔 운동의 분석은 적어도 다섯 교회 연결망이 기독교인과 비기독교인을 함께 돕고 있다고 전했다. 폭격으로 부서진 나베크 교회는 독일 구스타프 아돌프 사업회의 지원으로 복구되어 2018년 8월 10일 다시 봉헌됐고, 라타키아 교회는 2023년 튀르키예·시리아 지진 피해자에게 피난처를 제공했다.",
+        "en": "On 1 August 2013 the Synod launched a relief programme centred in Damascus with local committees in 16 places, distributing 14,000 aid shares (64 million Syrian pounds) in its first year. A 2016 Lausanne analysis said at least five church networks were helping Christians and non-Christians alike. The Nabek church, damaged by shelling, was restored with help from Germany's Gustav-Adolf-Werk and rededicated on 10 August 2018, and the Latakia church sheltered people affected by the 2023 Turkey–Syria earthquakes.",
+        "zh-TW": "2013年8月1日，國家福音總會以大馬士革為中心、在16個地方設立委員會，展開救助計畫，第一年發放1萬4,000份援助（合6,400萬敘利亞鎊）。2016年洛桑運動的分析指出，至少有五個教會網絡同時幫助基督徒與非基督徒。遭砲擊受損的納卜克教會在德國古斯塔夫・阿道夫協會的支援下修復，於2018年8月10日重新奉獻；拉塔基亞教會則在2023年土耳其–敘利亞大地震時收容災民。"
+      },
+      "sources": [
+        12,
+        13,
+        15,
+        8
+      ]
+    },
+    {
+      "year": "2024–2026",
+      "from": 2024,
+      "to": 2026,
+      "tags": [
+        "politics",
+        "persecution"
+      ],
+      "title": {
+        "ko": "아사드 정권 붕괴 뒤의 폭력과 교회",
+        "en": "Violence and the churches after the fall of Assad",
+        "zh-TW": "阿塞德政權倒台後的暴力與教會"
+      },
+      "text": {
+        "ko": "2024년 12월 이슬람주의 반군이 바샤르 알아사드 정권을 무너뜨렸다. 2025년 6월 22일 다마스쿠스의 마르 엘리아스 정교회 성당 폭탄 공격으로 최소 25명(다른 집계는 30명)이 숨졌고, 7월 스웨이다 분쟁 때는 드루즈교에서 개종해 선한목자 복음주의 교회를 이끌던 칼레드 메즈헤르가 친척 11명과 함께 숨졌다(오픈도어 측은 그의 드루즈 정체성 때문이라고 봤다). 2026년 1월 알레포 시가전 때 기독교 복음주의 연합교회는 피란한 50여 가구에 숙소와 음식, 약을 제공했다.",
+        "en": "In December 2024 Islamist rebel forces overthrew Bashar al-Assad. On 22 June 2025 a bombing at the Greek Orthodox Mar Elias Church in Damascus killed at least 25 people (other counts say 30), and during the July 2025 fighting in Suwayda Khaled Mezher, a convert from the Druze faith who led the Good Shepherd Evangelical Church, was killed with eleven relatives; an Open Doors spokesperson attributed his death to his Druze identity. During the January 2026 fighting in Aleppo the Christian Evangelical Alliance Church gave shelter, meals and medicine to more than 50 displaced families.",
+        "zh-TW": "2024年12月，伊斯蘭主義反抗軍推翻了阿塞德（Bashar al-Assad）政權。2025年6月22日，大馬士革的希臘正教會聖以利亞堂遭炸彈攻擊，至少25人死亡（另有統計為30人）；7月蘇韋達衝突期間，由德魯茲教改信基督、帶領好牧人福音教會的梅茲赫爾（Khaled Mezher）與11名親屬遇害，敞開的門（Open Doors）發言人認為他是因德魯茲身分而遇害。2026年1月阿勒坡巷戰時，基督教福音聯盟教會為50多個流離失所的家庭提供住處、餐食與藥品。"
+      },
+      "sources": [
+        16,
+        17,
+        18
+      ]
+    }
+  ],
+  "issues": [
+    {
+      "asOf": "2025",
+      "tags": [
+        "statistics"
+      ],
+      "title": {
+        "ko": "인구의 0.24%로 추산되는 개신교인",
+        "en": "Protestants: estimated at 0.24% of the population",
+        "zh-TW": "基督新教徒估計占人口0.24%"
+      },
+      "text": {
+        "ko": "세계종교데이터베이스(WRD) 2025년 자료는 시리아 인구 가운데 기독교인을 2.45%, 개신교인을 0.24%, 독립교회를 0.01%로 본다. 미국 국무부 2023년 보고서는 인구를 2,390만 명으로 추산하며, 미국 정부의 기존 추정치(기독교인 10%)와 달리 실제 기독교인은 약 2.5%라고 적었다. 오픈도어는 2023년 약 57만 9,000명(2.8%), 2026년에는 약 30만 명이 남아 있다고 봤다. 시리아·레바논 복음주의 대회는 두 나라를 합쳐 교회 38곳, 교인 공동체 1만 2,000~1만 5,000명이라고 밝힌다.",
+        "en": "The World Religion Database (2025) puts Christians at 2.45% of Syria's population, Protestants at 0.24% and independents at 0.01%. The US State Department's 2023 report estimates the population at 23.9 million and says that, unlike the US government's estimate of 10% Christian, the real figure is about 2.5%. Open Doors estimated about 579,000 Christians (2.8%) in 2023 and about 300,000 remaining in 2026. The National Evangelical Synod reports 38 churches and a community of 12,000–15,000 across Syria and Lebanon combined.",
+        "zh-TW": "世界宗教資料庫（WRD）2025年資料估計，敘利亞人口中基督徒占2.45%，基督新教徒占0.24%，獨立教會占0.01%。美國國務院2023年報告估計人口為2,390萬，並指出實際基督徒比例約2.5%，而非美國政府先前估計的10%。敞開的門（Open Doors）在2023年估計約有57萬9,000名基督徒（2.8%），2026年則估計約剩30萬人。敘利亞與黎巴嫩國家福音總會表示，兩國合計有38間教會、1萬2,000至1萬5,000人的信徒群體。"
+      },
+      "sources": [
+        19,
+        20,
+        18,
+        6
+      ]
+    },
+    {
+      "asOf": "2023",
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "등록 의무와 개종·전도 제한",
+        "en": "Registration, and limits on conversion and proselytising",
+        "zh-TW": "登記義務與改宗、傳教限制"
+      },
+      "text": {
+        "ko": "미국 국무부 2023년 보고서에 따르면 시리아의 모든 종교 단체는 정부에 등록해야 하며, 정기 예배 외의 모임에는 허가가 필요하다. 법은 전도와 개종을 제한하고 무슬림의 개종을 금지한다. 기독교인의 혼인 같은 신분 문제는 교회법이 다룬다. 보고서는 내전 전 정권이 복음주의 기독교인의 가정 교회 개설을 허용했다고 적었으며, 여호와의 증인은 금지돼 있다.",
+        "en": "According to the US State Department's 2023 report, all religious groups in Syria must register with the government, and meetings other than regular worship need a permit. The law restricts proselytising and conversion and prohibits Muslims from converting. Church law governs personal status matters such as marriage for Christians. The report notes that before the civil war the government allowed evangelical Christians to open house churches; Jehovah's Witnesses are banned.",
+        "zh-TW": "根據美國國務院2023年報告，敘利亞所有宗教團體都必須向政府登記，定期禮拜以外的聚會需取得許可。法律限制傳教與改宗，並禁止穆斯林改信他教。基督徒的婚姻等身分事務由教會法處理。報告指出，內戰前政府曾允許福音派基督徒開設家庭教會；耶和華見證人則遭禁止。"
+      },
+      "sources": [
+        20
+      ]
+    },
+    {
+      "asOf": "2026",
+      "tags": [
+        "persecution",
+        "statistics"
+      ],
+      "title": {
+        "ko": "박해 지수 6위, 이민과 쿠르드인 교회",
+        "en": "Sixth on the persecution index, emigration and Kurdish churches",
+        "zh-TW": "迫害指數第6名、移民潮與庫德族教會"
+      },
+      "text": {
+        "ko": "오픈도어의 2026년 세계 기독교 박해 지수에서 시리아는 전년 18위에서 12계단 오른 6위가 됐다. 2026년 3월 크리스채너티 투데이 보도에 따르면 이민 규모에 대한 믿을 만한 통계는 없지만 교회 지도자들은 폭력과 불안, 경제난으로 떠나는 교인이 늘었다고 말했다. 알레포의 한 목사는 당국에게서 박해를 받지 않았다고 했고, 그의 교회는 무슬림 배경 쿠르드인 신자들을 섬기며 하사카에는 쿠르드인 교회가 새로 생겼다.",
+        "en": "On Open Doors' 2026 World Watch List Syria rose twelve places, from 18th to 6th. Christianity Today reported in March 2026 that there is no reliable data on emigration, but church leaders said more members were leaving because of violence, instability and economic hardship. One Aleppo pastor said he had faced no persecution from the authorities; his church serves Kurdish believers from Muslim backgrounds, and a new Kurdish church has been founded in Hasakah.",
+        "zh-TW": "在敞開的門（Open Doors）2026年世界守望名單中，敘利亞從前一年的第18名上升12名，排名第6。《今日基督教》2026年3月報導，雖然沒有可靠的移民統計，但教會領袖表示，因暴力、不安與經濟困難而離開的信徒增加了。一位阿勒坡牧師說他沒有受到當局迫害；他的教會服事穆斯林背景的庫德族信徒，哈塞克也新成立了一間庫德族教會。"
+      },
+      "sources": [
+        21,
+        18
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "PC(USA) Mission History: Lebanon and Syria",
+      "publisher": "Presbyterian Mission Agency, Presbyterian Church (U.S.A.)",
+      "url": "https://pma.pcusa.org/ministries/global/pcusa-mission-history-lebanon-and-syria/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 2,
+      "title": "History of the Missions of the American Board of Commissioners for Foreign Missions to the Oriental Churches, Vol. I (Rufus Anderson, 1872)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/18930",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 3,
+      "title": "History of the Missions of the American Board of Commissioners for Foreign Missions to the Oriental Churches, Vol. II (Rufus Anderson, 1872)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/19939",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 4,
+      "title": "Josias Leslie Porter",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Josias_Leslie_Porter",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 5,
+      "title": "Light After Darkness (from Fifty-Three Years in Syria)",
+      "publisher": "ArabicBible.com",
+      "url": "https://www.arabicbible.com/for-christians/the-bible/148-fifty-three-years-in-syria/1454-light-after-darkness.html",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 6,
+      "title": "History",
+      "publisher": "National Evangelical Synod of Syria and Lebanon",
+      "url": "https://synod-sl.org/history/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 7,
+      "title": "Emmanuel Church, Aleppo",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Emmanuel_Church,_Aleppo",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 8,
+      "title": "National Evangelical Presbyterian Church of Latakia",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/National_Evangelical_Presbyterian_Church_of_Latakia",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 9,
+      "title": "Founding Churches in Ottoman Empire Territory: RP Foreign Missions, 1856–1974",
+      "publisher": "Broomall Reformed Presbyterian Church (Bill Edgar, 1998)",
+      "url": "https://broomallrpc.org/articles/founding-churches-in-ottoman-empire-territory",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 10,
+      "title": "Aleppo College",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Aleppo_College",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 11,
+      "title": "Guide to the United Presbyterian Church in the U.S.A. Syria Mission Records (RG 115)",
+      "publisher": "Presbyterian Historical Society",
+      "url": "https://pcusa.org/es/historical-society/collections/research-tools/guides-archival-collections/rg-115",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 12,
+      "title": "NESSL update and Advent wishes – 2015",
+      "publisher": "Global Ministries (Mary Mikhael, 2015-12-01)",
+      "url": "https://globalministries.org/?p=28878",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 13,
+      "title": "The Crisis in Syria",
+      "publisher": "Lausanne Global Analysis (2016-01)",
+      "url": "https://lausanne.org/global-analysis/the-crisis-in-syria",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 14,
+      "title": "Children dead and church damaged in rocket attacks and bombings in Syria",
+      "publisher": "Christian Today (Ruth Gledhill, 2016-01-18)",
+      "url": "https://christiantoday.com/news/children-dead-and-church-damaged-in-rocket-attacks-and-bombings-in-syria",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 15,
+      "title": "Re-dedication of National Evangelical Church in Nabek",
+      "publisher": "National Evangelical Synod of Syria and Lebanon (2018-08-27)",
+      "url": "https://synod-sl.org/2018/08/27/re-dedication-of-national-evangelical-church-in-nabek/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 16,
+      "title": "Christianity in Syria",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Christianity_in_Syria",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 17,
+      "title": "Druze convert and family killed in Syrian violence",
+      "publisher": "Christian Today (2025-07-25)",
+      "url": "https://www.christiantoday.com/news/druze-convert-and-family-killed-in-syrian-violence",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 18,
+      "title": "The Syrian Pastors Who Stayed",
+      "publisher": "Christianity Today (Hunter Williamson, 2026-03-04)",
+      "url": "https://www.christianitytoday.com/2026/03/syria-christian-migration-violence-fear-kurds/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 19,
+      "title": "Syria: National Profile (World Religion Database, 2025)",
+      "publisher": "Association of Religion Data Archives (ARDA)",
+      "url": "https://www.thearda.com/world-religion/national-profiles?u=217c",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 20,
+      "title": "2023 Report on International Religious Freedom: Syria",
+      "publisher": "U.S. Department of State (via ecoi.net)",
+      "url": "https://www.ecoi.net/en/document/2111572.html",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 21,
+      "title": "Why is persecution increasing in Syria?",
+      "publisher": "Open Doors UK & Ireland (2026-02-20)",
+      "url": "https://www.opendoorsuk.org/news/latest-news/syria-persecution-increase/",
+      "accessed": "2026-12-08"
+    }
+  ]
+}

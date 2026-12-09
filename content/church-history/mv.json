@@ -1,0 +1,453 @@
+{
+  "country": "mv",
+  "status": "published",
+  "updated": "2026-12-08",
+  "firstYear": null,
+  "title": {
+    "ko": "몰디브 개신교 역사",
+    "en": "History of Protestantism in the Maldives",
+    "zh-TW": "馬爾地夫基督新教歷史"
+  },
+  "summary": {
+    "ko": "1810년 존 레이든의 디베히어 복음서 번역 시도부터 1998년 기독교인 체포와 외국인 추방, 디베히어 신약과 인터넷 차단, 무슬림만 국민이 될 수 있는 헌법 아래 외국인 노동자 중심의 작은 기독교 공동체가 마주한 오늘의 제약까지 몰디브 개신교의 흐름을 정리했습니다.",
+    "en": "Protestant history of the Maldives: John Leyden's 1810 Dhivehi Gospels, the 1998 arrests and expulsions, the Dhivehi New Testament and blocked websites, and the small, mostly expatriate Christian presence under a constitution that makes every citizen Muslim.",
+    "zh-TW": "從1810年約翰·萊登的迪維希語福音書翻譯嘗試，到1998年基督徒被捕與外國人遭驅逐、迪維希語新約與網站封鎖，以及在只有穆斯林才能成為公民的憲法下、以外籍勞工為主的小型基督徒群體今日面對的限制，整理馬爾地夫基督新教的發展。"
+  },
+  "overview": {
+    "ko": [
+      "인도양의 섬나라 몰디브는 오래전부터 이슬람 국가였다. 1558년 포르투갈이 말레를 점령하고 기독교를 강요했지만 1573년 무함마드 보두 타쿠루파누가 이들을 몰아내면서 가톨릭도 사라졌고, 그 뒤 네덜란드와 영국은 섬의 종교에 간섭하지 않았다. 개신교와 몰디브의 첫 접점은 성경 번역이었다. 1810년 콜카타의 포트윌리엄 대학에 있던 스코틀랜드 언어학자 존 레이든이 성서공회의 후원으로 네 복음서를 디베히어로 옮겼지만, 원고는 출판되지 못한 채 행방이 묘연해졌다.",
+      "몰디브에는 공인된 교회가 세워진 적이 없고, 개신교의 존재는 외국인 노동자와 극소수의 몰디브인 신자, 국외에서 들어오는 방송과 문서로 이어졌다. 1994년 종교통합보호법은 이슬람 외의 종교를 퍼뜨리는 일을 처벌하게 했고, 세이셸에서 디베히어 기독교 라디오 방송이 송출되던 1998년에는 몰디브인 수십 명이 기독교 신앙을 의심받아 구금되고 외국인 기독교인들이 추방됐다. 2008년 헌법은 비무슬림은 몰디브 국민이 될 수 없다고 못박았다.",
+      "디베히어 성경은 2005년 누가복음이 처음 출판됐고, 위클리프 성경번역회의 신약이 인터넷으로 퍼졌다. 정부는 2008~2009년 디베히어 기독교 웹사이트를 차단했고, 2021년에는 우편으로 배달된 디베히어 기독교 문서와 인터넷 광고를 조사했으며, 2024년에는 디베히어 성경으로 연결되는 QR코드를 우편함에 넣은 외국인 관광객 두 명을 구금했다. 오늘날 기독교인은 인구의 0.3% 안팎으로 추산되며 대부분 인도·스리랑카 출신 외국인이다. 외국인은 집 안에서만 예배할 수 있고, 몰디브인 신자는 신앙을 숨기고 산다."
+    ],
+    "en": [
+      "The Maldives, an island nation in the Indian Ocean, has long been a Muslim country. The Portuguese took Malé in 1558 and tried to impose Christianity, but Muhammad Bodu Thakurufaanu drove them out in 1573 and Catholicism receded; the Dutch and the British who followed did not interfere with the islands' religion. The first Protestant link with the Maldives was a translation: in 1810 the Scottish linguist John Leyden, at the College of Fort William in Calcutta, had the four Gospels translated into Dhivehi with Bible Society support, but the manuscripts were never published and their fate is unknown.",
+      "No recognised church has ever existed in the Maldives. The Protestant presence has consisted of expatriate workers, a very small number of Maldivian believers, and broadcasts and literature from abroad. The 1994 Protection of Religious Unity Act made it an offence to spread any religion other than Islam. In 1998, the year Christian radio programmes in Dhivehi were being broadcast from the Seychelles, dozens of Maldivians suspected of Christian belief were detained and foreign Christians were expelled. The 2008 constitution laid down that a non-Muslim may not become a citizen.",
+      "The first book of the Bible published in Dhivehi was Luke, in 2005, and a Wycliffe New Testament later circulated online. The government blocked Dhivehi Christian websites in 2008–2009, investigated Christian literature mailed in Dhivehi and online advertising in 2021, and in 2024 detained two foreign tourists who had put QR codes linking to a Dhivehi Bible into letterboxes. Christians today are estimated at about 0.3% of the population, most of them expatriates from India and Sri Lanka. Foreigners may worship only in private, and Maldivian believers keep their faith hidden."
+    ],
+    "zh-TW": [
+      "印度洋島國馬爾地夫長久以來都是伊斯蘭國家。1558年葡萄牙人占領馬列並強迫居民改信基督教，但1573年穆罕默德·博杜·塔庫魯法努驅逐了葡萄牙人，天主教也隨之消失；其後的荷蘭與英國都未干涉島上的宗教。基督新教與馬爾地夫最早的接觸是聖經翻譯：1810年，在加爾各答威廉堡學院任職的蘇格蘭語言學家約翰·萊登在聖經公會支持下把四福音書譯成迪維希語，但手稿始終未能出版，下落不明。",
+      "馬爾地夫從未有過獲得承認的教會，基督新教的存在主要靠外籍勞工、極少數馬爾地夫信徒，以及從國外傳入的廣播與文字資料。1994年的《宗教統一保護法》把傳播伊斯蘭教以外的宗教定為犯罪。1998年，正值塞席爾播出迪維希語基督教廣播之際，數十名被懷疑信奉基督教的馬爾地夫人遭到拘留，外籍基督徒也被驅逐出境。2008年憲法明定非穆斯林不得成為馬爾地夫公民。",
+      "迪維希語聖經中最早出版的是2005年的路加福音，威克理夫的新約譯本後來在網路上流傳。政府在2008至2009年封鎖迪維希語基督教網站，2021年調查以郵寄方式送達的迪維希語基督教文字與網路廣告，2024年又拘留了兩名把連往迪維希語聖經的QR碼投入信箱的外國遊客。今天的基督徒估計約占人口的0.3%，大多是來自印度和斯里蘭卡的外籍人士。外國人只能在住處私下敬拜，馬爾地夫本地信徒則必須隱藏信仰。"
+    ]
+  },
+  "events": [
+    {
+      "year": "1810–1811",
+      "from": 1810,
+      "to": 1811,
+      "tags": [
+        "bible"
+      ],
+      "title": {
+        "ko": "존 레이든의 디베히어 복음서 번역",
+        "en": "John Leyden's Dhivehi Gospels",
+        "zh-TW": "約翰·萊登的迪維希語福音書"
+      },
+      "text": {
+        "ko": "콜카타의 포트윌리엄 대학에서 일하던 스코틀랜드 언어학자 존 레이든은 성서공회의 후원을 받아 네 복음서의 디베히어 번역을 조직했다. 1810년 7월까지 마태복음 18장까지 번역이 끝났고, 레이든은 네 복음서 원고를 모두 넘긴 뒤 1811년 8월 자바에서 열병으로 숨졌다. 이 원고는 출판되지 않았고 행방도 알려지지 않았다.",
+        "en": "The Scottish linguist John Leyden, working at the College of Fort William in Calcutta, organised a translation of the four Gospels into Dhivehi with the support of a Bible Society. By July 1810 Matthew had been translated as far as chapter 18, and Leyden handed over manuscripts of all four Gospels before he died of fever in Java in August 1811. The manuscripts were never published and their fate is unknown.",
+        "zh-TW": "在加爾各答威廉堡學院工作的蘇格蘭語言學家約翰·萊登，在聖經公會支持下組織把四福音書譯成迪維希語。到1810年7月，馬太福音已譯到第18章；萊登交出四福音書全部手稿後，於1811年8月在爪哇死於熱病。這些手稿從未出版，下落也無人知曉。"
+      },
+      "sources": [
+        2
+      ],
+      "image": {
+        "file": "File:John Leyden, 1775 - 1811. Physician and poet.jpg",
+        "alt": {
+          "ko": "존 레이든(1775~1811)의 초상",
+          "en": "Portrait of John Leyden (1775–1811)",
+          "zh-TW": "約翰·萊登（1775–1811）肖像"
+        },
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/John_Leyden%2C_1775_-_1811._Physician_and_poet.jpg/960px-John_Leyden%2C_1775_-_1811._Physician_and_poet.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:John_Leyden,_1775_-_1811._Physician_and_poet.jpg",
+        "width": 640,
+        "height": 834,
+        "author": "W. and A.K. Johnston",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+      }
+    },
+    {
+      "year": "1994",
+      "from": 1994,
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "종교통합보호법 제정",
+        "en": "The Protection of Religious Unity Act",
+        "zh-TW": "《宗教統一保護法》"
+      },
+      "text": {
+        "ko": "1994년 법률 제6/94호로 제정된 종교통합보호법은 정부와 국민 모두가 '종교적 통합'을 지켜야 한다고 규정하고, 이슬람 외의 신앙을 표현하거나 다른 종교를 전파하는 행위를 범죄로 삼았다. 미국 국무부에 따르면 이슬람 외의 종교를 전파하면 2~5년의 징역이나 가택연금, 최고 2만 루피야의 벌금을 받을 수 있고 외국인은 추방될 수 있다. 이 법은 이후 기독교인 체포와 추방, 웹사이트 차단의 근거가 됐다.",
+        "en": "The Protection of Religious Unity Act (Law No. 6/94) requires both the government and the people to protect \"religious unity\" and makes it an offence to express non-Islamic beliefs or to spread another religion. According to the US State Department, propagating a religion other than Islam carries two to five years' imprisonment or house arrest and fines of up to 20,000 rufiyaa, and foreigners may be deported. The act became the legal basis for later arrests, deportations and website blocks.",
+        "zh-TW": "1994年以第6/94號法律制定的《宗教統一保護法》規定政府與人民都必須維護「宗教統一」，並把表達非伊斯蘭信仰或傳播其他宗教定為犯罪。據美國國務院報告，傳播伊斯蘭教以外的宗教可處2至5年徒刑或居家軟禁，罰款最高2萬拉菲亞，外國人則可能被驅逐出境。這部法律後來成為逮捕、驅逐基督徒與封鎖網站的依據。"
+      },
+      "sources": [
+        4,
+        14,
+        12
+      ]
+    },
+    {
+      "year": "1998",
+      "from": 1998,
+      "tags": [
+        "persecution",
+        "mission"
+      ],
+      "title": {
+        "ko": "디베히어 기독교 방송과 1998년 체포·추방",
+        "en": "Dhivehi Christian radio and the arrests and expulsions of 1998",
+        "zh-TW": "迪維希語基督教廣播與1998年的逮捕和驅逐"
+      },
+      "text": {
+        "ko": "1998년 이슬람최고위원회는 극동방송협회(FEBA)가 세이셸에서 내보낸 첫 디베히어 기독교 라디오 방송을 들으면 체포될 수 있다고 경고했다. 6월 말 기독교를 전파했거나 믿는다는 의심을 받은 몰디브인들이 체포되어 대부분 두니두 섬 구치소에 갇혔고, 국제앰네스티는 그 수를 약 20명으로, 크리스채너티 투데이는 최대 50명으로 전했다. 외국인 기독교인은 앰네스티 집계로 17명, 크리스채너티 투데이 집계로 15명 이상이 추방됐다. 정부는 종교 때문에 체포한 것이 아니라고 부인했고, 구금자 20명은 재판 없이 갇혀 있다가 1998년 12월 무렵 풀려났다.",
+        "en": "In 1998 the Supreme Council for Islamic Affairs warned Maldivians that listening to the first Christian radio programmes in Dhivehi, broadcast from the Seychelles by the Far East Broadcasting Association (FEBA), could lead to arrest. At the end of June, Maldivians suspected of spreading or holding Christian beliefs were arrested and held mostly at the Dhoonidhoo detention centre; Amnesty International put their number at about 20 and Christianity Today at up to 50. Foreign Christians were deported: 17 according to Amnesty, at least 15 according to Christianity Today. The government denied that anyone had been arrested for their faith; the 20 detainees, held without trial, were released by December 1998.",
+        "zh-TW": "1998年，伊斯蘭事務最高委員會警告國民，收聽遠東廣播協會（FEBA）從塞席爾播出的首批迪維希語基督教廣播可能會被逮捕。同年6月底，被懷疑傳播或信奉基督教的馬爾地夫人遭到逮捕，大多被關在杜尼杜島拘留所；國際特赦組織說約有20人，《今日基督教》則說多達50人。外籍基督徒遭驅逐出境，特赦組織說有17人，《今日基督教》說至少15人。政府否認有人因信仰被捕；這20名被拘留者未經審判，到1998年12月前後獲釋。"
+      },
+      "sources": [
+        5,
+        6,
+        7,
+        8,
+        1
+      ],
+      "image": {
+        "file": "File:Dhoonidhoo prison island - Male,maldives- 2013-05-06 22-55 (cropped).jpg",
+        "alt": {
+          "ko": "말레 앞바다의 두니두 섬",
+          "en": "Dhoonidhoo island off Malé",
+          "zh-TW": "馬列外海的杜尼杜島"
+        },
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Dhoonidhoo_prison_island_-_Male%2Cmaldives-_2013-05-06_22-55_%28cropped%29.jpg/960px-Dhoonidhoo_prison_island_-_Male%2Cmaldives-_2013-05-06_22-55_%28cropped%29.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Dhoonidhoo_prison_island_-_Male,maldives-_2013-05-06_22-55_(cropped).jpg",
+        "width": 640,
+        "height": 333,
+        "author": "User:Charlie youg",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
+    },
+    {
+      "year": "2005–2019",
+      "from": 2005,
+      "to": 2019,
+      "tags": [
+        "bible"
+      ],
+      "title": {
+        "ko": "디베히어 누가복음과 신약",
+        "en": "Luke and the New Testament in Dhivehi",
+        "zh-TW": "迪維希語路加福音與新約"
+      },
+      "text": {
+        "ko": "레이든의 원고 이후 거의 200년 만인 2005년, 누가복음이 디베히어로 완역되어 출판된 첫 성경이 됐다. 위클리프 성경번역회가 낸 디베히어 신약 '키타불 무카다스'는 2019년 저작권 표시로 eBible.org 같은 온라인 성경 서비스에 올라 있다. 몰디브에서는 이런 디베히어 성경을 배포하는 일이 종교통합보호법 위반으로 다뤄진다.",
+        "en": "Almost two centuries after Leyden's manuscripts, Luke became in 2005 the first book of the Bible to be completed and published in Dhivehi. The Wycliffe Bible Translators' Dhivehi New Testament, Kithaabul Muqaddhas, is available online with a 2019 copyright on services such as eBible.org. Inside the Maldives, distributing such Dhivehi scripture is treated as a breach of the Religious Unity Act.",
+        "zh-TW": "在萊登的手稿之後將近兩百年，路加福音於2005年成為第一卷完整譯成迪維希語並出版的聖經書卷。威克理夫聖經翻譯會的迪維希語新約《基塔布·穆嘎達斯》（Kithaabul Muqaddhas）以2019年的版權標示上載到eBible.org等線上聖經平台。在馬爾地夫境內，散發這類迪維希語經文被視為違反《宗教統一保護法》。"
+      },
+      "sources": [
+        2,
+        3
+      ]
+    },
+    {
+      "year": "2008",
+      "from": 2008,
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "새 헌법: 비무슬림은 국민이 될 수 없다",
+        "en": "The new constitution: no non-Muslim citizens",
+        "zh-TW": "新憲法：非穆斯林不得成為公民"
+      },
+      "text": {
+        "ko": "2008년 헌법 제10조는 이슬람을 국교로 정했고, 제9조 (d)항은 '비무슬림은 몰디브 국민이 될 수 없다'고 규정했다. 대통령은 수니파 무슬림이어야 한다(제109조). 포럼18에 따르면 당시 정보장관이던 모하메드 나시드는 이 조항이 이슬람이 아닌 신앙을 가진 국민의 국적을 빼앗게 될 것이라고 썼다.",
+        "en": "Article 10 of the 2008 constitution makes Islam the state religion, and Article 9(d) states that \"a non-Muslim may not become a citizen of the Maldives\"; the president must be a Sunni Muslim (Article 109). According to Forum 18, Mohamed Nasheed, then information minister, wrote that the provision would take away the citizenship of Maldivians who held a faith other than Islam.",
+        "zh-TW": "2008年憲法第10條規定伊斯蘭教為國教，第9條(d)款規定「非穆斯林不得成為馬爾地夫公民」，總統也必須是遜尼派穆斯林（第109條）。據十八論壇（Forum 18）報導，時任資訊部長的穆罕默德·納希德曾撰文指出，這項條文將剝奪信奉伊斯蘭教以外信仰之國民的公民身分。"
+      },
+      "sources": [
+        9,
+        4
+      ]
+    },
+    {
+      "year": "2008–2009",
+      "from": 2008,
+      "to": 2009,
+      "tags": [
+        "persecution"
+      ],
+      "title": {
+        "ko": "디베히어 기독교 웹사이트 차단",
+        "en": "Dhivehi Christian websites blocked",
+        "zh-TW": "迪維希語基督教網站遭封鎖"
+      },
+      "text": {
+        "ko": "2008년 10월 포럼18은 디베히어 기독교 웹사이트 시다히툰(Sidahitun.com)이 몰디브 안에서 차단됐다고 전했다. 2009년 3월에는 이슬람부의 요청으로 통신청이 '디베히어로 된 반이슬람·친기독교 내용'을 이유로 웹사이트 8곳을 막았고, 글로벌 보이스에 따르면 여기에는 seedhaahithun.com, sidahitun.com, gospelgo.com이 포함됐다.",
+        "en": "In October 2008 Forum 18 reported that the Dhivehi Christian website Sidahitun.com was blocked inside the Maldives. In March 2009, at the request of the Ministry of Islamic Affairs, the telecommunications authority blocked eight websites for \"anti-Islamic and pro-Christianity content in the Dhivehi\" language; according to Global Voices they included seedhaahithun.com, sidahitun.com and gospelgo.com.",
+        "zh-TW": "2008年10月，十八論壇報導迪維希語基督教網站Sidahitun.com在馬爾地夫境內遭到封鎖。2009年3月，電信管理局應伊斯蘭事務部要求，以含有「迪維希語的反伊斯蘭與親基督教內容」為由封鎖了8個網站；據全球之聲（Global Voices）報導，其中包括seedhaahithun.com、sidahitun.com和gospelgo.com。"
+      },
+      "sources": [
+        4,
+        10
+      ]
+    },
+    {
+      "year": "2021",
+      "from": 2021,
+      "tags": [
+        "persecution"
+      ],
+      "title": {
+        "ko": "우편 기독교 문서와 인터넷 차단 명령",
+        "en": "Mailed Christian literature and a court order to block websites",
+        "zh-TW": "郵寄的基督教文字與法院封網令"
+      },
+      "text": {
+        "ko": "2021년 7월 6일 몰디브 세관은 디베히어 기독교 문서가 국내 기관과 회사, 개인에게 우편으로 배달됐다며 경찰과 공동 조사에 나섰지만, 12월 발송처를 확인하지 못하고 조사를 마쳤다. 2019년부터 인터넷에 퍼진 디베히어 '예수' 영화와 어린이를 겨냥한 디베히어 기독교 광고가 언론에 크게 보도되자, 11월 형사법원은 경찰의 요청에 따라 '이슬람 외의 종교를 퍼뜨리려는' 사이트를 막으라고 모든 인터넷 업체에 명령했다.",
+        "en": "On 6 July 2021 the Maldives Customs Service announced a joint investigation with the police into Christian literature in Dhivehi mailed to institutions, companies and individuals; in December it said it could not verify where the items came from, and the case was closed. After heavy press coverage of the Jesus Film in Dhivehi, circulating online since 2019, and of Christian advertising in Dhivehi aimed at children, the Criminal Court in November ordered all internet providers, at police request, to block sites targeting Maldivians \"with the intention of spreading religions other than Islam\".",
+        "zh-TW": "2021年7月6日，馬爾地夫海關宣布與警方聯合調查寄給國內機構、公司和個人的迪維希語基督教文字；12月海關表示無法查明寄件來源，調查隨之結束。2019年起在網路上流傳的迪維希語《耶穌傳》影片，以及針對兒童的迪維希語基督教廣告引起媒體大幅報導後，刑事法院於11月應警方要求，命令所有網路業者封鎖「意圖傳播伊斯蘭教以外宗教」的網站。"
+      },
+      "sources": [
+        11,
+        12
+      ]
+    },
+    {
+      "year": "2024",
+      "from": 2024,
+      "tags": [
+        "persecution"
+      ],
+      "title": {
+        "ko": "디베히어 성경 QR코드와 외국인 관광객 구금",
+        "en": "Dhivehi Bible QR codes and two tourists detained",
+        "zh-TW": "迪維希語聖經QR碼與外國遊客被拘留"
+      },
+      "text": {
+        "ko": "2024년 3월 27일 훌후말레 2단계 지역 히야 아파트의 우편함에서 디베히어 성경과 '예수' 영상 사이트로 연결되는 QR코드가 적힌 종이가 발견됐고, 경찰은 관광 비자로 입국한 독일 출신으로 보이는 여성 두 명을 종교통합보호법 위반 혐의로 조사했다. 오픈도어선교회에 따르면 두 사람은 10일 동안 구금됐다가 추방됐다.",
+        "en": "On 27 March 2024 slips of paper with QR codes linking to websites offering the Bible and a \"Jesus\" film in Dhivehi were found in letterboxes at the Hiyaa flats in Hulhumalé Phase 2. Police investigated two women, believed to be German, who had entered on tourist visas, under the Religious Unity Act. According to Open Doors, the two were held for ten days and then deported.",
+        "zh-TW": "2024年3月27日，在胡魯馬累第二期希亞公寓的信箱中發現印有QR碼的紙條，可連到提供迪維希語聖經與《耶穌》影片的網站。警方依《宗教統一保護法》調查兩名持觀光簽證入境、據信來自德國的女性。據敞開的門報告，兩人被拘留10天後遭驅逐出境。"
+      },
+      "sources": [
+        13,
+        12
+      ]
+    }
+  ],
+  "issues": [
+    {
+      "asOf": "2025",
+      "tags": [
+        "statistics"
+      ],
+      "title": {
+        "ko": "기독교인은 몇 명인가: 인구의 0.3% 안팎",
+        "en": "How many Christians: about 0.3% of the population",
+        "zh-TW": "基督徒有多少：約占人口0.3%"
+      },
+      "text": {
+        "ko": "몰디브 정부는 종교별 통계를 내지 않으며, 미국 국무부는 신뢰할 만한 종교 분포 추정치가 없다고 밝혔다. 정부는 2023년 인구를 59만 명으로, 그 가운데 외국인을 약 19만 명으로 추산했다. 세계종교데이터베이스(2025)는 기독교인을 0.30%(가톨릭 0.15%, 개신교 0.14%)로 본다. 기독교인은 대부분 외국인 노동자이며, 오픈도어선교회는 기독교인 수를 '수백 명'으로, 순교자의소리(VOM)는 '알려진 현지인 신자가 30명이 안 된다'고 추산한다.",
+        "en": "The Maldives publishes no statistics by religion, and the US State Department says there are no reliable estimates of religious affiliation. The government estimated the 2023 population at 590,000, about 190,000 of them foreigners. The World Religion Database (2025) puts Christians at 0.30% (Catholics 0.15%, Protestants 0.14%). Most Christians are expatriate workers; Open Doors estimates the number of Christians in the \"hundreds\", and the Voice of the Martyrs says there are \"fewer than 30 known indigenous believers\".",
+        "zh-TW": "馬爾地夫不公布宗教別統計，美國國務院也表示沒有可靠的宗教人口估計。政府估計2023年人口為59萬，其中外國人約19萬。世界宗教資料庫（2025）估計基督徒占0.30%（天主教0.15%、基督新教0.14%）。基督徒大多是外籍勞工；敞開的門估計基督徒有「數百人」，殉道之聲（VOM）則說「已知的本地信徒不到30人」。"
+      },
+      "sources": [
+        14,
+        15,
+        12,
+        18
+      ]
+    },
+    {
+      "asOf": "2023",
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "국적과 이슬람: 개종과 전도는 범죄",
+        "en": "Citizenship and Islam: conversion and evangelism are crimes",
+        "zh-TW": "國籍與伊斯蘭：改教與傳教皆屬犯罪"
+      },
+      "text": {
+        "ko": "미국 국무부 2023년 보고서에 따르면 헌법은 종교의 자유를 언급하지 않으며, 이슬람에서 개종하는 것은 금지되어 국적을 잃을 수 있다. 이슬람 외의 종교를 전파하거나 몰디브인을 비이슬람 집회에 참여시키면 최고 5년의 징역이나 가택연금, 5천~2만 루피야의 벌금을 받고 외국인은 추방될 수 있다. 비이슬람 예배 처소는 세울 수 없어서 몰디브에는 교회가 하나도 없다.",
+        "en": "According to the US State Department's 2023 report, the constitution does not mention freedom of religion, and conversion from Islam is prohibited and may cost a convert their citizenship. Spreading a religion other than Islam, or involving Maldivians in non-Islamic gatherings, carries up to five years' imprisonment or house arrest and fines of 5,000–20,000 rufiyaa, and foreigners may be deported. Non-Islamic places of worship may not be established, so there is no church building in the country.",
+        "zh-TW": "據美國國務院2023年報告，憲法沒有提到宗教自由，離開伊斯蘭教是被禁止的，改教者可能失去公民身分。傳播伊斯蘭教以外的宗教，或讓馬爾地夫人參加非伊斯蘭聚會，可處最高5年徒刑或居家軟禁，並罰款5,000至20,000拉菲亞，外國人則可能被驅逐出境。法律不允許設立非伊斯蘭的敬拜場所，因此全國沒有任何教堂。"
+      },
+      "sources": [
+        14
+      ]
+    },
+    {
+      "asOf": "2024",
+      "tags": [
+        "persecution",
+        "social"
+      ],
+      "title": {
+        "ko": "외국인 기독교인: 집 안에서만 하는 예배",
+        "en": "Expatriate Christians: worship only behind closed doors",
+        "zh-TW": "外籍基督徒：只能在家中敬拜"
+      },
+      "text": {
+        "ko": "이슬람부에 따르면 교사·노동자·관광객 같은 외국인은 자기 거처에서 예배할 수 있지만, 다른 곳에 모이거나 몰디브인을 참여시키는 것은 불법이다. 세관은 개인용 성경 반입은 허용한다고 밝혔다. 오픈도어선교회는 주로 인도·스리랑카 출신으로 관광업에 종사하는 외국인 기독교인들이 엄격한 감시를 받아 조용히 모일 뿐이고 몰디브인 개종자와는 접촉하지 않는다고 전한다. 2011년에는 성경과 묵주를 가지고 있던 인도인 가톨릭 교사가 약 2주 구금된 뒤 추방됐다고 보도됐다.",
+        "en": "According to the Ministry of Islamic Affairs, foreign residents such as teachers, labourers and tourists may worship in their own residences, but gathering elsewhere or involving Maldivians is illegal; customs says Bibles may be brought in for personal use. Open Doors reports that expatriate Christians, mostly from India and Sri Lanka and working in tourism, are closely watched, meet only quietly and have no contact with Maldivian converts. In 2011 an Indian Catholic teacher found with a Bible and a rosary was reportedly held for about two weeks and deported.",
+        "zh-TW": "據伊斯蘭事務部說明，教師、勞工和遊客等外國人可以在自己的住處敬拜，但在其他地方聚會或讓馬爾地夫人參加則屬違法；海關表示可攜帶個人使用的聖經入境。敞開的門指出，外籍基督徒多來自印度和斯里蘭卡、在觀光業工作，受到嚴密監視，只能低調聚會，也不與馬爾地夫本地的歸信者接觸。據報導，2011年一名被搜出聖經和念珠的印度籍天主教教師遭拘留約兩週後被驅逐出境。"
+      },
+      "sources": [
+        14,
+        12,
+        17
+      ]
+    },
+    {
+      "asOf": "2026",
+      "tags": [
+        "persecution"
+      ],
+      "title": {
+        "ko": "오픈도어 박해 순위 19위",
+        "en": "19th on the Open Doors World Watch List",
+        "zh-TW": "敞開的門逼迫排名第19位"
+      },
+      "text": {
+        "ko": "오픈도어선교회의 2026년 세계 기독교 박해 순위에서 몰디브는 19위에 올랐다(2025년 16위, 78점). 오픈도어는 박해가 가장 심한 대상을 몰디브인 개종자로 꼽으며, 개종 사실이 알려지면 국적을 잃고 가족과 사회에서 고립될 수 있어 많은 이가 신앙을 숨기거나 해외로 떠난다고 전한다.",
+        "en": "On the Open Doors 2026 World Watch List the Maldives ranks 19th (16th with 78 points in 2025). Open Doors says Maldivian converts face the most severe pressure: if their faith becomes known they may lose their citizenship and be cut off by family and society, so many keep it hidden or leave the country.",
+        "zh-TW": "在敞開的門2026年世界逼迫守望名單中，馬爾地夫排名第19位（2025年為第16位，78分）。敞開的門指出，受逼迫最嚴重的是馬爾地夫本地的歸信者：一旦信仰曝光，可能失去公民身分並遭家庭與社會孤立，因此許多人隱藏信仰或出走國外。"
+      },
+      "sources": [
+        16,
+        12
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "Christianity in the Maldives",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Christianity_in_the_Maldives",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 2,
+      "title": "Dhivehi New Testament (DIVWBT)",
+      "publisher": "Find.Bible",
+      "url": "https://find.bible/bibles/DIVWBT/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 3,
+      "title": "ކިތާބުލް މުޤައްދަސް (Kithaabul Muqaddhas): The New Testament in the Maldivian language",
+      "publisher": "eBible.org",
+      "url": "https://ebible.org/study/content/texts/div/about.html",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 4,
+      "title": "MALDIVES: Religious freedom survey, October 2008",
+      "publisher": "Forum 18 News Service",
+      "url": "https://www.forum18.org/archive.php?article_id=1203",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 5,
+      "title": "Christians Expelled from Maldives",
+      "publisher": "Christianity Today (7 September 1998)",
+      "url": "https://www.christianitytoday.com/1998/09/christians-expelled-from-maldives/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 6,
+      "title": "UA 197/98: Prisoners of conscience / Fear of torture or ill-treatment (ASA 29/05/98, 8 July 1998)",
+      "publisher": "Amnesty International",
+      "url": "https://www.amnesty.org/ar/wp-content/uploads/2021/06/asa290051998en.pdf",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 7,
+      "title": "Further information on UA 197/98 (ASA 29/06/98, 26 August 1998)",
+      "publisher": "Amnesty International",
+      "url": "https://www.amnesty.org/es/wp-content/uploads/2021/06/asa290061998en.pdf",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 8,
+      "title": "Further information on UA 197/98 (ASA 29/09/98, 1 December 1998)",
+      "publisher": "Amnesty International",
+      "url": "https://www.amnesty.org/ar/wp-content/uploads/2021/06/asa290091998en.pdf",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 9,
+      "title": "Maldives's Constitution of 2008",
+      "publisher": "Constitute Project",
+      "url": "https://www.constituteproject.org/constitution/Maldives_2008",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 10,
+      "title": "Maldives: Dissident And Anti-Islamic Sites Blocked (18 March 2009)",
+      "publisher": "Global Voices",
+      "url": "https://globalvoices.org/2009/03/18/maldives/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 11,
+      "title": "2021 Report on International Religious Freedom: Maldives",
+      "publisher": "US Department of State (via ecoi.net)",
+      "url": "https://www.ecoi.net/en/document/2074084.html",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 12,
+      "title": "Maldives: Full Country Dossier (World Watch List 2025)",
+      "publisher": "Open Doors International / World Watch Research",
+      "url": "https://www.opendoors.org/persecution/reports/maldives-full_country_dossier-odi-2025.pdf",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 13,
+      "title": "Christian literature discovered in Hiyaa flat, prompting police investigation (27 March 2024)",
+      "publisher": "The Edition (edition.mv)",
+      "url": "https://edition.mv/eu/32581",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 14,
+      "title": "2023 Report on International Religious Freedom: Maldives",
+      "publisher": "US Department of State (via ecoi.net)",
+      "url": "https://www.ecoi.net/en/document/2111916.html",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 15,
+      "title": "National Profiles: Maldives (World Religion Database, 2025)",
+      "publisher": "Association of Religion Data Archives (ARDA)",
+      "url": "https://www.thearda.com/world-religion/national-profiles?u=140c",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 16,
+      "title": "Maldives: World Watch List",
+      "publisher": "Open Doors UK & Ireland",
+      "url": "https://www.opendoorsuk.org/persecution/world-watch-list/maldives/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 17,
+      "title": "Maldives Deport Indian Teacher For Having Bible (22 October 2011)",
+      "publisher": "BosNewsLife",
+      "url": "https://bosnewslife.com/2011/10/22/maldives-deport-indian-teacher-for-having-bible/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 18,
+      "title": "Maldives (Global Prayer Guide)",
+      "publisher": "The Voice of the Martyrs (USA)",
+      "url": "https://www.persecution.com/globalprayerguide/maldives/",
+      "accessed": "2026-12-08"
+    }
+  ]
+}

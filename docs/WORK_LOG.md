@@ -1,5 +1,13 @@
 # Work Log
 
+## 2026-12-09 - LukeMap Church: Asia history, batch 4 (11 countries)
+
+- Same process as the earlier batches (brief `.omc/research/church-history-brief.md`, progress `.omc/research/church-history-progress.md`). Three researchers stopped at the usage limit and were resumed after it reset.
+- New: Kazakhstan (1880~, 15 events), Maldives (no start year: no recognised church ever; 8), Oman (1893~, 7), Palestine (1845~, 11; West Bank and Gaza only, Jerusalem left to the Israel file without taking a side), Qatar (1951~, 8), Saudi Arabia (1917~, 9), Syria (1849~, 10), Tajikistan (1929~, 8), Turkmenistan (1901~, 9), Uzbekistan (1877~, 11), Yemen (1863~, 9). 3–4 issues each, 12 photos credited. 57 countries now have a history.
+- Dropped one photo: File:AkMetchet.jpg (Uzbekistan). Commons describes it as the Khan's estate in Khiva, not the Mennonite settlement, and gives no reason for public domain.
+- Uncertainties per country in `.omc/research/church-history-asia/<iso>.md`; single-source points include Oman's 2016 service (one blog), Saudi Arabia's 1919 trip and Qatar's 1988 worship easing (Wikipedia, written as "reported"). Excluded-group scan: Jehovah's Witnesses only as context (Syria ban, a Forum 18 headline for Tajikistan); 召會 hits are 神召會.
+- Verified: check script (only committed + this batch listed), 145 unit tests, build, headless Chrome (11 pages incl. the Maldives page without a start year, photos, no CSP blocks or page errors, globe and picker count 57, timeline 669 entries). Data only.
+
 ## 2026-12-08 - LukeMap Church: Asia history, batch 3 (11 countries)
 
 - Same process as batch 2 (brief `.omc/research/church-history-brief.md`, progress `.omc/research/church-history-progress.md`).

@@ -1,0 +1,608 @@
+{
+  "country": "ps",
+  "status": "published",
+  "updated": "2026-12-08",
+  "firstYear": 1845,
+  "title": {
+    "ko": "팔레스타인 개신교 역사",
+    "en": "History of Protestantism in Palestine",
+    "zh-TW": "巴勒斯坦基督新教歷史"
+  },
+  "summary": {
+    "ko": "1845년 베이트잘라의 성경 공부 모임과 베들레헴 성탄 루터교회, 라말라의 퀘이커 학교, 가자의 성공회 병원과 침례교회, 베들레헴 성경대학부터 2023~2025년 가자 전쟁 속 교회들의 오늘까지 요르단강 서안과 가자의 개신교 흐름을 정리했습니다.",
+    "en": "Protestant history in the West Bank and Gaza: Bible studies in Beit Jala from 1845, the Christmas Lutheran Church in Bethlehem, Quaker schools in Ramallah, the Anglican hospital and Baptist church in Gaza, Bethlehem Bible College, and the churches during the 2023–2025 Gaza war.",
+    "zh-TW": "從1845年貝特賈拉的查經聚會、伯利恆聖誕信義會、拉姆安拉的貴格會學校、加薩的聖公會醫院與浸信會教會、伯利恆聖經學院，到2023至2025年加薩戰爭中的教會，整理約旦河西岸與加薩的基督新教發展。"
+  },
+  "overview": {
+    "ko": [
+      "팔레스타인 땅의 기독교인은 대부분 고대부터 이어진 정교회와 가톨릭에 속하며, 개신교는 19세기 중반 독일 루터교와 영국 성공회 선교로 들어왔다. 이 선교들의 중심이던 예루살렘은 지위를 두고 분쟁이 이어지는 도시여서, 이 페이지는 요르단강 서안과 가자의 역사를 주로 다룬다. 1845년 베이트잘라에서 독일 선교사가 성경 공부 모임을 열었고, 루트비히 슈넬러가 세운 루터교 회중은 1886년 교회당을 봉헌했다. 1893년에는 베들레헴 성탄 루터교회가 봉헌됐다. 영국 교회선교회(CMS)는 1855년 나블루스에 선교사를 보냈고 1882년 가자에 병원을 열었으며, 미국 퀘이커들은 라말라에 학교를 세웠다.",
+      "1948년 전쟁 뒤 리다·람레·야파 등지에서 온 피란민 개신교인들을 위해 라말라에 루터교회가 세워졌고, 가자의 병원은 1954~1982년 미국 남침례교가 운영하며 가자 침례교회가 생겨났다. 1976년 성공회, 1979년 루터교회에서 첫 팔레스타인인 주교가 나왔고, 1979년 베들레헴 성경대학이 문을 열었다. 2007년 가자에서는 성서공회 서점 책임자 라미 아야드가 살해됐고, 2019년 팔레스타인 자치정부는 지역 복음주의 교회 협의회를 공식 인정했다.",
+      "팔레스타인 중앙통계청의 2017년 인구조사에서 기독교인은 약 4만 6,850명으로 인구의 약 1%였고 98%가 서안에 살았다. 개신교만 따로 센 공식 수치는 없다. 2023년 10월 시작된 가자 전쟁 동안 가자의 성공회 알아흘리 병원이 여러 차례 피해를 입었고, 약 1,000명이던 가자의 기독교인은 2025년 말 그 절반 정도로 줄었다고 교회 관계자들은 전한다. 베들레헴은 2023~2024년 성탄 축제를 취소했다가 2025년 다시 열었다."
+    ],
+    "en": [
+      "Most Christians in the Palestinian territories belong to the ancient Orthodox and Catholic churches; Protestantism arrived in the mid-nineteenth century through German Lutheran and British Anglican missions. Their centre was Jerusalem, a city whose status remains disputed, so this page covers mainly the West Bank and Gaza. In 1845 a German missionary began Bible studies in Beit Jala, where the Lutheran congregation founded by Ludwig Schneller dedicated its church in 1886; the Christmas Lutheran Church in Bethlehem was dedicated in 1893. The Church Missionary Society (CMS) sent a missionary to Nablus in 1855 and opened a hospital in Gaza in 1882, and American Quakers founded schools in Ramallah.",
+      "After the 1948 war a Lutheran church was founded in Ramallah for Protestant refugees from Lydda, Ramle and Jaffa, and in Gaza Southern Baptists ran the hospital from 1954 to 1982, from which the Gaza Baptist Church grew. The first Palestinian bishops were consecrated in the Anglican church in 1976 and the Lutheran church in 1979, and Bethlehem Bible College opened in 1979. In 2007 Rami Ayyad, manager of the Bible Society's bookshop in Gaza, was murdered; in 2019 the Palestinian Authority officially recognised the Council of Local Evangelical Churches.",
+      "The 2017 census of the Palestinian Central Bureau of Statistics counted about 46,850 Christians, roughly 1% of the population, 98% of them in the West Bank; there is no official count of Protestants alone. During the Gaza war that began in October 2023 the Anglican Al-Ahli Hospital was hit several times, and church sources say Gaza's roughly 1,000 Christians had fallen to about half by late 2025. Bethlehem cancelled its public Christmas celebrations in 2023 and 2024 and resumed them in 2025."
+    ],
+    "zh-TW": [
+      "巴勒斯坦地區的基督徒大多屬於自古延續的東正教與天主教，基督新教則在19世紀中葉經由德國信義會和英國聖公會的宣教傳入。這些宣教的中心耶路撒冷，其地位至今仍有爭議，因此本頁主要介紹約旦河西岸與加薩。1845年，一位德國宣教士在貝特賈拉開始查經聚會，施奈勒（Ludwig Schneller）建立的信義會會眾於1886年奉獻教堂；1893年，伯利恆聖誕信義會教堂奉獻啟用。英國聖公會差會（CMS）於1855年派宣教士到納布盧斯，1882年在加薩開設醫院；美國貴格會則在拉姆安拉創辦學校。",
+      "1948年戰爭後，為了從呂大、拉姆拉、雅法等地逃來的基督新教難民，拉姆安拉成立了信義會教會；在加薩，美國南方浸信會於1954至1982年經營醫院，加薩浸信會教會也由此產生。聖公會在1976年、信義會在1979年先後有了首位巴勒斯坦籍主教，伯利恆聖經學院也在1979年創立。2007年，聖經公會加薩書店的負責人拉米·阿亞德（Rami Ayyad）遇害；2019年，巴勒斯坦自治政府正式承認本地福音派教會協會。",
+      "巴勒斯坦中央統計局2017年的人口普查顯示，基督徒約4萬6,850人，約占人口1%，其中98%住在西岸；目前沒有單獨統計基督新教的官方數字。2023年10月爆發的加薩戰爭中，聖公會的阿赫利醫院多次受損；據教會人士表示，加薩原約1,000名基督徒到2025年底只剩約一半。伯利恆在2023和2024年取消公開的聖誕慶典，2025年才恢復舉行。"
+    ]
+  },
+  "events": [
+    {
+      "year": "1845–1887",
+      "from": 1845,
+      "to": 1887,
+      "tags": [
+        "mission",
+        "founding"
+      ],
+      "title": {
+        "ko": "베이트잘라의 첫 루터교 회중",
+        "en": "The first Lutheran congregation in Beit Jala",
+        "zh-TW": "貝特賈拉的第一個信義會會眾"
+      },
+      "text": {
+        "ko": "1845년 남독일 출신 선교사 뮐러가 베이트잘라 주민들을 모아 성경 공부와 기도 모임을 시작했다. 뒤를 이은 선교사 슈넬러가 정식 루터교 회중을 세웠고, 마을 이장 기리스 아부 다이예가 첫 교인이 됐다. 회중과 베를린의 예루살렘 재단이 함께 지은 교회당은 1886년 봉헌됐고, 1887년 아랍인 전도자 비샤라 카난이 이 교회에 파송됐다.",
+        "en": "In 1845 Mueller, a missionary from southern Germany, began gathering people in Beit Jala for Bible study and devotions. His successor Schneller formed a Lutheran congregation, whose first member was the village headman Giries Abu Dayyeh. The church, built by the congregation with help from the Jerusalem Foundation in Berlin, was dedicated in 1886, and in 1887 the Arab evangelist Bishara Can'an was appointed to serve it.",
+        "zh-TW": "1845年，來自德國南部的宣教士穆勒（Mueller）開始在貝特賈拉召集居民查經和禱告。繼任的宣教士施奈勒建立了正式的信義會會眾，第一位會友是村長吉里斯·阿布·戴耶（Giries Abu Dayyeh）。由會眾與柏林耶路撒冷基金會合力興建的教堂於1886年奉獻，1887年阿拉伯籍傳道人比沙拉·迦南（Bishara Can'an）被派來牧養這間教會。"
+      },
+      "sources": [
+        2
+      ]
+    },
+    {
+      "year": "1855",
+      "from": 1855,
+      "tags": [
+        "mission"
+      ],
+      "title": {
+        "ko": "교회선교회(CMS)의 나블루스 선교와 성공회 교회들",
+        "en": "The Church Missionary Society in Nablus and the Anglican parishes",
+        "zh-TW": "英國聖公會差會（CMS）在納布盧斯的宣教與聖公會堂會"
+      },
+      "text": {
+        "ko": "영국 성공회의 교회선교회(CMS)는 1855년 존 젤러를 나블루스에 보냈고, 이후 나블루스와 가자 등에 병원과 학교를 열었다. 1899년 팔레스타인에서 일하는 CMS 선교사는 59명이었다. 오늘날 예루살렘 성공회 교구는 서안의 라말라, 비르자이트, 라피디아, 나블루스, 자바브데와 가자시티에 교회를 두고 있다.",
+        "en": "The Anglican Church Missionary Society (CMS) sent John Zeller to Nablus in 1855 and later ran hospitals and schools in Nablus, Gaza and elsewhere; in 1899 it had 59 missionaries in Palestine. Today the Anglican Diocese of Jerusalem has parishes in Ramallah, Birzeit, Rafidia, Nablus and Zababdeh in the West Bank and a chapel in Gaza City.",
+        "zh-TW": "英國聖公會差會（CMS）於1855年派策勒（John Zeller）到納布盧斯，後來在納布盧斯、加薩等地開設醫院和學校；1899年，CMS在巴勒斯坦有59名宣教士。今天耶路撒冷聖公會教區在西岸的拉姆安拉、比爾宰特、拉菲迪亞、納布盧斯、扎巴卜德及加薩城都設有教會。"
+      },
+      "sources": [
+        7,
+        8
+      ]
+    },
+    {
+      "year": "1869–1919",
+      "from": 1869,
+      "to": 1919,
+      "tags": [
+        "social",
+        "mission"
+      ],
+      "title": {
+        "ko": "라말라의 퀘이커 학교",
+        "en": "Quaker schools in Ramallah",
+        "zh-TW": "拉姆安拉的貴格會學校"
+      },
+      "text": {
+        "ko": "1869년 미국 뉴잉글랜드의 퀘이커(친우회) 일라이·시빌 존스 부부가 라말라에서 열다섯 살 소녀 미리암 카람의 요청을 받고 여학교를 세우기로 했다. 학교 측 연혁에 따르면 1889년 학생 15명으로 '라말라 여자 훈련원'이 문을 열었고(위키백과는 개교를 1869년으로 적는다), 1901년 남학교가 시작됐으며 1910년에는 집회소가 지어졌다. 두 학교는 1990년 남녀공학인 라말라 프렌즈 스쿨로 합쳐졌다.",
+        "en": "In 1869 Eli and Sybil Jones, Quakers (Friends) from New England, were asked by Miriam Karam, a fifteen-year-old girl in Ramallah, to start a school for girls. According to the school's own history the Girls Training Home opened in 1889 with 15 pupils (Wikipedia dates the opening to 1869); a boys' school began in 1901 and a meeting house was built in 1910. The two schools merged in 1990 into the co-educational Ramallah Friends School.",
+        "zh-TW": "1869年，來自美國新英格蘭的貴格會（公誼會）信徒伊萊與西比爾·瓊斯（Eli and Sybil Jones）夫婦，在拉姆安拉應15歲少女米莉安·卡拉姆（Miriam Karam）的請求，決定開辦女子學校。據校方沿革，「拉姆安拉女子訓練院」於1889年以15名學生開學（維基百科記為1869年）；1901年男校開辦，1910年建成聚會所。兩校於1990年合併為男女合校的拉姆安拉公誼會學校。"
+      },
+      "sources": [
+        9,
+        10
+      ],
+      "image": {
+        "file": "File:Ramallah, Quaker Mission School. Photographed in 1937 LOC matpc.09098.jpg",
+        "alt": {
+          "ko": "1937년 라말라의 퀘이커 선교 학교",
+          "en": "The Quaker Mission School in Ramallah, 1937",
+          "zh-TW": "1937年拉姆安拉的貴格會宣教學校"
+        },
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Ramallah%2C_Quaker_Mission_School._Photographed_in_1937_LOC_matpc.09098.jpg/960px-Ramallah%2C_Quaker_Mission_School._Photographed_in_1937_LOC_matpc.09098.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Ramallah,_Quaker_Mission_School._Photographed_in_1937_LOC_matpc.09098.jpg",
+        "width": 640,
+        "height": 472,
+        "author": "Matson Collection",
+        "license": "Public domain"
+      }
+    },
+    {
+      "year": "1882–1982",
+      "from": 1882,
+      "to": 1982,
+      "tags": [
+        "social",
+        "mission",
+        "founding"
+      ],
+      "title": {
+        "ko": "가자의 선교 병원과 가자 침례교회",
+        "en": "The mission hospital in Gaza and the Gaza Baptist Church",
+        "zh-TW": "加薩的宣教醫院與加薩浸信會教會"
+      },
+      "text": {
+        "ko": "영국 교회선교회(CMS)는 1882년 가자에 의료 선교 병원을 세웠다. 1954년 미국 남침례교 해외선교부가 병원을 넘겨받아 '침례교 병원'으로 운영했고, 이 무렵 가자 침례교회가 생겼다(위키백과는 1954년, 침례교 측 증언은 1959년 병원 안에서 시작됐다고 한다). 남침례교는 1982년 1월 1일 병원을 성공회에 돌려주었고, 예루살렘 성공회 교구가 '알아흘리 아랍 병원'으로 이름을 바꿔 운영하고 있다.",
+        "en": "The Church Missionary Society (CMS) founded a medical mission hospital in Gaza in 1882. In 1954 the Southern Baptist Foreign Mission Board took it over and ran it as the Baptist Hospital, and the Gaza Baptist Church began in this period (1954 according to Wikipedia; 1959, inside the hospital, according to a Baptist account). The Baptists returned the hospital to the Anglicans on 1 January 1982, and the Anglican Diocese of Jerusalem has run it since as Al-Ahli Arab Hospital.",
+        "zh-TW": "英國聖公會差會（CMS）於1882年在加薩創立醫療宣教醫院。1954年，美國南方浸信會海外宣道部接手，以「浸信會醫院」名義經營，加薩浸信會教會也在這段時期成立（維基百科記為1954年，浸信會方面的說法則是1959年在醫院內開始）。浸信會於1982年1月1日把醫院交還聖公會，此後由耶路撒冷聖公會教區以「阿赫利阿拉伯醫院」之名經營。"
+      },
+      "sources": [
+        11,
+        12,
+        13,
+        7
+      ]
+    },
+    {
+      "year": "1886–1893",
+      "from": 1886,
+      "to": 1893,
+      "tags": [
+        "founding"
+      ],
+      "title": {
+        "ko": "베들레헴 성탄 루터교회 봉헌",
+        "en": "The Christmas Lutheran Church in Bethlehem",
+        "zh-TW": "伯利恆聖誕信義會教堂奉獻"
+      },
+      "text": {
+        "ko": "루트비히 슈넬러의 주도로 독일 개신교 교회건축협회가 1886년 베들레헴에 교회를 짓기 시작해 1891년 완공했다. 오스만 정부의 허가가 나지 않아 문을 열지 못하다가, 독일 황후 아우구스테 빅토리아가 1893년 이스탄불을 방문해 허가를 받아 낸 뒤 그해 11월 6일 봉헌됐다. 이 교회는 1967년 전쟁과 2002년 전투 때 피해를 입었으며, 다르 알칼리마 루터교 학교와 대학과 가까운 관계에 있다.",
+        "en": "On Ludwig Schneller's initiative a German Protestant church-building society began building a church in Bethlehem in 1886 and completed it in 1891. Without an Ottoman permit it could not open until Empress Auguste Victoria obtained approval during a visit to Istanbul in 1893; it was dedicated on 6 November 1893. The church was damaged in the 1967 war and in fighting in 2002, and it is closely linked to the Dar al-Kalima Lutheran school and university college.",
+        "zh-TW": "在施奈勒（Ludwig Schneller）推動下，德國基督新教教堂建築協會於1886年在伯利恆動工建堂，1891年完工。由於未獲鄂圖曼政府許可，教堂一直無法啟用，直到德國皇后奧古斯塔·維多利亞於1893年訪問伊斯坦堡取得批准，才在同年11月6日奉獻。這座教堂在1967年戰爭和2002年的戰鬥中受損，與達爾卡利瑪信義會學校及大學學院關係密切。"
+      },
+      "sources": [
+        4,
+        3
+      ],
+      "image": {
+        "file": "File:BethlehemChristmasLutheran.jpg",
+        "alt": {
+          "ko": "베들레헴 성탄 루터교회 (2008년)",
+          "en": "The Evangelical Lutheran Christmas Church in Bethlehem (2008)",
+          "zh-TW": "伯利恆聖誕信義會教堂（2008年）"
+        },
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/BethlehemChristmasLutheran.jpg/960px-BethlehemChristmasLutheran.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:BethlehemChristmasLutheran.jpg",
+        "width": 640,
+        "height": 853,
+        "author": "User:FRowold (Faith Rowold)",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
+    },
+    {
+      "year": "1954–1965",
+      "from": 1954,
+      "to": 1965,
+      "tags": [
+        "founding",
+        "social"
+      ],
+      "title": {
+        "ko": "피란민을 위한 라말라 소망 루터교회와 탈리타 쿰",
+        "en": "The Lutheran Church of Hope in Ramallah and Talitha Kumi",
+        "zh-TW": "為難民設立的拉姆安拉希望信義會與大比大古米學校"
+      },
+      "text": {
+        "ko": "1948년 전쟁 뒤 라말라에 살게 된 루터교 학교 졸업생들의 요청으로 1954년 38가정이 소망 루터교회를 세웠다. 처음에는 퀘이커 집회소와 성공회 성 앤드루 교회에서 예배했고, 1963년 교회당을 봉헌했으며 1965년 유치원으로 학교를 시작했다. 1851년(교회 측 자료는 1855년 무렵) 예루살렘에서 아랍 소녀들을 위해 시작된 루터교 여학교 탈리타 쿰은 1961년 베이트잘라의 새 캠퍼스로 옮겼다.",
+        "en": "After the 1948 war, graduates of Lutheran schools living in Ramallah asked for a church, and in 1954 thirty-eight families founded the Lutheran Church of Hope. It first met in the Quaker meeting house and in St Andrew's Episcopal Church, dedicated its own building in 1963, and opened a kindergarten in 1965 that grew into a school. Talitha Kumi, a Lutheran school begun in Jerusalem for Arab girls in 1851 (about 1855 according to the church), opened on its new campus in Beit Jala in 1961.",
+        "zh-TW": "1948年戰爭後，住在拉姆安拉的信義會學校畢業生請求設立教會，1954年由38個家庭創立希望信義會。教會最初在貴格會聚會所和聖公會聖安得烈堂聚會，1963年奉獻自己的教堂，1965年開辦幼稚園，後來發展成學校。1851年（教會資料記為約1855年）在耶路撒冷為阿拉伯女孩創辦的信義會學校「大比大古米」（Talitha Kumi），於1961年遷到貝特賈拉的新校區。"
+      },
+      "sources": [
+        5,
+        6,
+        1
+      ]
+    },
+    {
+      "year": "1976–1979",
+      "from": 1976,
+      "to": 1979,
+      "tags": [
+        "founding"
+      ],
+      "title": {
+        "ko": "첫 팔레스타인인 주교들",
+        "en": "The first Palestinian bishops",
+        "zh-TW": "首批巴勒斯坦籍主教"
+      },
+      "text": {
+        "ko": "1976년 파이크 하다드가 예루살렘 성공회 교구의 첫 팔레스타인인 주교가 됐다. 1959년 요르단 국왕의 칙령으로 자치 공동체가 된 루터교회에서는 1979년 10월 31일 다우드 하다드가 첫 팔레스타인인이자 중동의 첫 아랍인 루터교 주교가 됐다. 루터교회는 1974년 루터교세계연맹, 2013년 세계교회협의회에 가입했고, 2005년 '요르단과 성지 복음주의 루터교회(ELCJHL)'로 이름을 바꾸었다.",
+        "en": "In 1976 Faik Haddad became the first Palestinian Anglican bishop in Jerusalem. In the Lutheran church, made an autonomous community by a Jordanian royal decree in 1959, Daoud Haddad became on 31 October 1979 the first Palestinian bishop and the first Arab Lutheran bishop in the Middle East. The Lutheran church joined the Lutheran World Federation in 1974 and the World Council of Churches in 2013, and in 2005 took the name Evangelical Lutheran Church in Jordan and the Holy Land (ELCJHL).",
+        "zh-TW": "1976年，哈達德（Faik Haddad）成為耶路撒冷聖公會首位巴勒斯坦籍主教。1959年經約旦國王敕令成為自治團體的信義會，於1979年10月31日由達烏德·哈達德（Daoud Haddad）出任首位巴勒斯坦籍主教，他也是中東第一位阿拉伯籍信義會主教。信義會於1974年加入信義宗世界聯會，2013年加入普世教會協會，並於2005年改名為「約旦與聖地福音信義會」（ELCJHL）。"
+      },
+      "sources": [
+        8,
+        1
+      ]
+    },
+    {
+      "year": "1979",
+      "from": 1979,
+      "tags": [
+        "founding",
+        "social"
+      ],
+      "title": {
+        "ko": "베들레헴 성경대학 설립",
+        "en": "Bethlehem Bible College is founded",
+        "zh-TW": "伯利恆聖經學院創立"
+      },
+      "text": {
+        "ko": "1979년 베이트잘라 희망 기독학교 교장 비샤라 아와드가 초교파 복음주의 성경대학을 구상했고, 정교회·가톨릭·루터교·성공회·복음주의 지도자들로 이사회가 꾸려졌다. 학교는 희망 학교 캠퍼스에서 학생 9명으로 야간 수업을 시작해 1990년 헤브론 길의 새 캠퍼스로 옮겼다. 이후 가자 분교를 열었고, 2년마다 '검문소의 그리스도' 국제 대회를 열고 있다.",
+        "en": "In 1979 Bishara Awad, principal of Hope Christian School in Beit Jala, conceived an interdenominational evangelical Bible college, and a board was formed with Orthodox, Catholic, Lutheran, Anglican and evangelical leaders. Evening classes began on the Hope School campus with nine students, and in 1990 the college moved to a new campus on the Hebron road. It later opened a satellite campus in Gaza and holds the international Christ at the Checkpoint conference every two years.",
+        "zh-TW": "1979年，貝特賈拉希望基督教學校校長比沙拉·阿瓦德（Bishara Awad）構想成立一所跨宗派的福音派聖經學院，並由東正教、天主教、信義會、聖公會和福音派領袖組成董事會。學院在希望學校校園以9名學生開始夜間課程，1990年遷到希伯崙路上的新校區。後來又在加薩開設分校，並每兩年舉辦國際會議「檢查站上的基督」。"
+      },
+      "sources": [
+        14
+      ]
+    },
+    {
+      "year": "2007",
+      "from": 2007,
+      "tags": [
+        "persecution"
+      ],
+      "title": {
+        "ko": "가자 성서공회 서점 책임자 라미 아야드 피살",
+        "en": "Rami Ayyad of the Gaza Bible Society bookshop is killed",
+        "zh-TW": "加薩聖經公會書店負責人拉米·阿亞德遇害"
+      },
+      "text": {
+        "ko": "팔레스타인 성서공회가 운영하던 가자의 유일한 기독교 서점은 2006년 2월과 2007년 4월 폭탄 공격을 받았다. 2007년 10월 6일 서점 책임자이자 가자 침례교회 교사였던 26세 라미 아야드가 납치됐고, 이튿날 흉기와 총에 맞은 시신으로 발견됐다. 하마스 내무부는 살해를 규탄하고 수사를 발표했으나 책임을 주장한 단체는 없었다. 같은 해 파타 경찰이 가자 침례교회 건물을 감시 초소로 점거했고, 이후 교인 다수가 가자를 떠났다.",
+        "en": "Gaza's only Christian bookshop, run by the Palestinian Bible Society, was bombed in February 2006 and April 2007. On 6 October 2007 its manager Rami Ayyad, 26, who also led children's work at the Gaza Baptist Church, was abducted; he was found dead the next morning with stab and gunshot wounds. Hamas's interior ministry condemned the killing and announced an investigation, and no group claimed responsibility. The same year Fatah police occupied the Gaza Baptist Church building as an observation post, and many members later left Gaza.",
+        "zh-TW": "由巴勒斯坦聖經公會經營、加薩唯一的基督教書店，在2006年2月和2007年4月遭炸彈攻擊。2007年10月6日，書店負責人、同時在加薩浸信會教會帶領兒童事工的26歲拉米·阿亞德遭綁架，次日清晨被發現身中刀傷與槍傷死亡。哈瑪斯內政部譴責這起謀殺並宣布調查，但沒有任何團體宣稱犯案。同年，法塔赫警察占用加薩浸信會教會大樓作為監視哨，此後許多會友離開加薩。"
+      },
+      "sources": [
+        15,
+        16,
+        13
+      ]
+    },
+    {
+      "year": "2019",
+      "from": 2019,
+      "tags": [
+        "politics",
+        "split_union"
+      ],
+      "title": {
+        "ko": "자치정부의 복음주의 교회 협의회 인정",
+        "en": "The Palestinian Authority recognises the evangelical council",
+        "zh-TW": "自治政府承認福音派教會協會"
+      },
+      "text": {
+        "ko": "1994년 팔레스타인 자치정부가 출범한 뒤 목회자들은 '성지 지역 복음주의 교회 협의회'를 만들었다. 2019년 마흐무드 아바스 대통령이 이 협의회를 공식 인정하는 칙령에 서명했고, 협의회 회장 무니르 카키시가 11월 세계복음주의연맹 총회에서 이를 알렸다. 23개 회원 단체를 둔 협의회는 이로써 혼인 증명서 발급, 교회 명의의 은행 계좌와 토지 소유가 가능해졌다.",
+        "en": "After the Palestinian Authority was established in 1994, pastors formed the Council of Local Evangelical Churches in the Holy Land. In 2019 President Mahmoud Abbas signed a decree recognising it, which council president Munir Kakish announced in November at the World Evangelical Alliance general assembly. The council, with 23 member organisations, can now issue marriage licences and open bank accounts and own land in the church's name.",
+        "zh-TW": "1994年巴勒斯坦自治政府成立後，牧者們組成了「聖地本地福音派教會協會」。2019年，阿巴斯總統簽署敕令正式承認該協會，協會會長卡基什（Munir Kakish）於11月在世界福音聯盟大會上宣布此事。擁有23個成員組織的協會從此可以簽發結婚證書，並以教會名義開設銀行帳戶和持有土地。"
+      },
+      "sources": [
+        17,
+        18
+      ]
+    },
+    {
+      "year": "2023–2025",
+      "from": 2023,
+      "to": 2025,
+      "tags": [
+        "politics",
+        "social"
+      ],
+      "title": {
+        "ko": "가자 전쟁과 성공회 알아흘리 병원",
+        "en": "The Gaza war and the Anglican Al-Ahli Hospital",
+        "zh-TW": "加薩戰爭與聖公會阿赫利醫院"
+      },
+      "text": {
+        "ko": "2023년 10월 17일 알아흘리 병원에서 폭발이 일어나 많은 사람이 숨졌다. 가자 보건부는 471명, 미국 정보 당국은 100~300명이 숨졌다고 했다. 팔레스타인 측은 이스라엘 공습이라고 했고, 이스라엘과 미국 등은 이슬라믹 지하드 로켓의 오발이라고 했으며, 이슬라믹 지하드는 이를 부인했다. 2025년 4월 13일 종려주일에는 이스라엘군이 하마스 지휘 시설을 겨냥했다며 병원을 공습해 응급실과 성 빌립 예배당 등이 파손됐고, 교구는 사망자는 없었으나 전쟁 중 다섯 번째 공격이라고 밝혔다.",
+        "en": "On 17 October 2023 an explosion at Al-Ahli Hospital killed many people: 471 according to Gaza's health ministry, 100 to 300 according to US intelligence. Palestinian officials blamed an Israeli airstrike; Israel, the United States and others said it was a misfired Palestinian Islamic Jihad rocket, which the group denied. On Palm Sunday, 13 April 2025, Israeli strikes that the army said targeted a Hamas command centre damaged the emergency department and St Philip's chapel; the diocese said no one was killed in the blasts and called it the fifth attack on the hospital since 2023.",
+        "zh-TW": "2023年10月17日，阿赫利醫院發生爆炸，造成大量死亡：加薩衛生部稱471人，美國情報評估為100至300人。巴勒斯坦方面指為以色列空襲；以色列、美國等則說是巴勒斯坦伊斯蘭聖戰組織的火箭誤射，該組織予以否認。2025年4月13日棕枝主日，以色列軍方稱以哈瑪斯指揮中心為目標發動空襲，醫院急診部和聖腓力堂等受損；教區表示爆炸未造成死亡，並稱這是開戰以來醫院第五次遭到攻擊。"
+      },
+      "sources": [
+        11,
+        12,
+        22,
+        23
+      ]
+    }
+  ],
+  "issues": [
+    {
+      "asOf": "2023",
+      "tags": [
+        "statistics"
+      ],
+      "title": {
+        "ko": "인구의 약 1%인 기독교인, 그 가운데 작은 개신교",
+        "en": "Christians at about 1% of the population, Protestants a small part",
+        "zh-TW": "基督徒約占人口1%，基督新教只占其中一小部分"
+      },
+      "text": {
+        "ko": "팔레스타인 중앙통계청의 2017년 인구조사에서 기독교인은 4만 6,850명으로 인구의 약 1%였고, 그중 4만 5,712명(약 98%)이 서안, 1,138명이 가자에 살았다. 미 국무부 2023년 보고서는 서안과 예루살렘에 약 5만 명, 가자에 약 1,000명으로 추산했다. 개신교만 따로 센 공식 통계는 없으며, 정부가 인정한 개신교 계열은 성공회, 루터교회, 지역 복음주의 교회 협의회다. 하나님의성회와 나사렛교회 등은 인정받지 못한 채 비공식 양해 아래 활동한다.",
+        "en": "The Palestinian Central Bureau of Statistics' 2017 census counted 46,850 Christians, about 1% of the population: 45,712 (about 98%) in the West Bank and 1,138 in Gaza. The US State Department's 2023 report estimated about 50,000 in the West Bank and Jerusalem and about 1,000 in Gaza. There is no official count of Protestants; the recognised Protestant bodies are the Anglican and Lutheran churches and the Council of Local Evangelical Churches, while the Assemblies of God, the Church of the Nazarene and others operate under unwritten understandings.",
+        "zh-TW": "巴勒斯坦中央統計局2017年人口普查統計基督徒4萬6,850人，約占人口1%，其中4萬5,712人（約98%）住在西岸，1,138人住在加薩。美國國務院2023年報告估計西岸與耶路撒冷約有5萬人、加薩約1,000人。目前沒有基督新教的官方統計；獲承認的基督新教團體有聖公會、信義會和本地福音派教會協會，神召會、拿撒勒人會等則在非正式默契下運作。"
+      },
+      "sources": [
+        19,
+        20,
+        21,
+        18
+      ]
+    },
+    {
+      "asOf": "2025",
+      "tags": [
+        "persecution",
+        "statistics"
+      ],
+      "title": {
+        "ko": "전쟁 속 가자 기독교인의 감소",
+        "en": "Gaza's shrinking Christian community in the war",
+        "zh-TW": "戰爭中加薩基督徒人數銳減"
+      },
+      "text": {
+        "ko": "가자의 기독교인은 대부분 정교회와 가톨릭 신자이고 침례교회는 작은 회중이다. 워싱턴 포스트는 2025년 12월 교회 관계자들을 인용해 전쟁 전 약 1,000명이던 가자 기독교인이 절반 정도로 줄었고, 팔레스타인 정부가 감독하는 위원회 집계로 적어도 44명이 숨졌다고 전했다. 다른 보도는 전쟁 전 1,700명에서 약 600명(ABC 뉴스), 또는 500명 미만과 사망 54명(제니트, 2025년 7월)으로 수치를 달리 적는다. 2023년 10월 19일 피란민이 머물던 정교회 성 포르피리우스 교회 경내가 공습을 받아 18명이 숨졌다.",
+        "en": "Most Christians in Gaza are Orthodox or Catholic; the Baptist church is a small congregation. In December 2025 the Washington Post, citing church officials, reported that Gaza's roughly 1,000 Christians before the war had fallen to about half, and that at least 44 had been killed according to a committee overseen by the Palestinian government. Other reports differ: from 1,700 to about 600 (ABC News), or under 500 with 54 dead (Zenit, July 2025). On 19 October 2023 a strike on the Orthodox St Porphyrius compound, where displaced people were sheltering, killed 18.",
+        "zh-TW": "加薩的基督徒大多屬於東正教和天主教，浸信會只是一個小會眾。《華盛頓郵報》2025年12月引述教會人士報導，加薩戰前約1,000名基督徒已減少到約一半，且據巴勒斯坦政府監督的委員會統計，至少44人死亡。其他報導數字不同：從1,700人減至約600人（ABC新聞），或不到500人、54人死亡（Zenit，2025年7月）。2023年10月19日，收容流離失所者的東正教聖波斐利堂院遭空襲，造成18人死亡。"
+      },
+      "sources": [
+        24,
+        26,
+        25,
+        18
+      ]
+    },
+    {
+      "asOf": "2025",
+      "tags": [
+        "social"
+      ],
+      "title": {
+        "ko": "베들레헴의 '잔해 속 그리스도'와 성탄의 재개",
+        "en": "Bethlehem's 'Christ in the rubble' and Christmas resumed",
+        "zh-TW": "伯利恆的「瓦礫中的基督」與聖誕慶典恢復"
+      },
+      "text": {
+        "ko": "가자 전쟁이 시작된 뒤 베들레헴은 공개 성탄 축제를 취소했다. 2023년 성탄 루터교회는 아기 예수를 잔해 더미 속에 눕힌 성탄 장식을 만들었고, 12월 23일 문터 아이작 목사는 '오늘 예수가 태어난다면 가자의 잔해 밑에서 태어날 것'이라고 설교했다. 2025년 12월 6일 베들레헴은 2022년 이후 처음으로 성탄 트리를 밝혔다. 베들레헴 상공회의소는 방문객이 2년 전보다 90% 줄고 실업률이 34%라고 밝혔다.",
+        "en": "After the Gaza war began, Bethlehem cancelled its public Christmas celebrations. In 2023 the Christmas Lutheran Church set up a nativity scene with the infant Jesus lying in rubble, and on 23 December its pastor Munther Isaac preached that 'if Jesus were to be born today, he would be born under the rubble in Gaza.' On 6 December 2025 Bethlehem lit its Christmas tree for the first time since 2022; the Bethlehem Chamber of Commerce said visitor numbers were down 90% on two years earlier and unemployment stood at 34%.",
+        "zh-TW": "加薩戰爭爆發後，伯利恆取消了公開的聖誕慶典。2023年，聖誕信義會布置了聖嬰躺在瓦礫堆中的馬槽場景；12月23日，以撒（Munther Isaac）牧師講道說：「如果耶穌今天出生，他會生在加薩的瓦礫之下。」2025年12月6日，伯利恆自2022年以來首次點亮聖誕樹；伯利恆商會表示，遊客比兩年前減少90%，失業率達34%。"
+      },
+      "sources": [
+        27,
+        28,
+        29
+      ]
+    },
+    {
+      "asOf": "2020",
+      "tags": [
+        "statistics",
+        "social"
+      ],
+      "title": {
+        "ko": "기독교인의 해외 이주",
+        "en": "Christian emigration",
+        "zh-TW": "基督徒移居海外"
+      },
+      "text": {
+        "ko": "팔레스타인 정책조사연구소(PCPSR)가 2020년 1~2월 기독교인을 조사한 결과, 이주를 원하는 비율은 무슬림보다 기독교인이 훨씬 높았고 서안에서는 거의 두 배였다. 가장 큰 이유는 경제였고 교육, 안전, 부패, 자유와 종교적 관용이 뒤를 이었다. 미 국무부 2023년 보고서도 지역 교회 지도자들이 '기독교인의 이주가 빠르게 이어지고 있다'고 말했다고 전했다.",
+        "en": "A survey of Christians by the Palestinian Center for Policy and Survey Research (PCPSR) in January–February 2020 found the wish to emigrate much higher among Christians than Muslims, almost twice as high in the West Bank. The main reason was economic, followed by education, safety, corruption, freedoms and religious tolerance. The US State Department's 2023 report also quoted local church leaders as saying that 'Palestinian Christian emigration has continued at rapid rates.'",
+        "zh-TW": "巴勒斯坦政策與民調研究中心（PCPSR）2020年1至2月對基督徒的調查發現，基督徒想移民的比例遠高於穆斯林，在西岸幾乎是兩倍。主要原因是經濟，其次是教育、安全、貪腐、自由與宗教寬容。美國國務院2023年報告也引述當地教會領袖的話說：「巴勒斯坦基督徒的移民持續快速進行。」"
+      },
+      "sources": [
+        19,
+        18
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "Overview",
+      "publisher": "Evangelical Lutheran Church in Jordan and the Holy Land",
+      "url": "https://elcjhl.org/overview",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 2,
+      "title": "Church of the Reformation – Beit Jala",
+      "publisher": "Evangelical Lutheran Church in Jordan and the Holy Land",
+      "url": "https://elcjhl.org/church-of-the-reformation-beit-jala",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 3,
+      "title": "Christmas Lutheran Church – Bethlehem",
+      "publisher": "Evangelical Lutheran Church in Jordan and the Holy Land",
+      "url": "https://www.elcjhl.org/christmas-lutheran-church-bethlehem",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 4,
+      "title": "Weihnachtskirche (Bethlehem)",
+      "publisher": "Wikipedia (Deutsch)",
+      "url": "https://de.wikipedia.org/wiki/Weihnachtskirche_(Bethlehem)",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 5,
+      "title": "Church of Hope – Ramallah",
+      "publisher": "Evangelical Lutheran Church in Jordan and the Holy Land",
+      "url": "https://elcjhl.org/church-of-hope-ramallah",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 6,
+      "title": "Talitha Kumi School",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Talitha_Kumi_School",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 7,
+      "title": "Church Missionary Society in the Middle East and North Africa",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Church_Missionary_Society_in_the_Middle_East_and_North_Africa",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 8,
+      "title": "Episcopal Diocese of Jerusalem",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Episcopal_Diocese_of_Jerusalem",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 9,
+      "title": "Pictorial History & Narrative by Decade",
+      "publisher": "Ramallah Friends School",
+      "url": "https://www.rfs.edu.ps/en/page/1475495099",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 10,
+      "title": "Ramallah Friends School",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Ramallah_Friends_School",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 11,
+      "title": "Al-Ahli Arab Hospital",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Al-Ahli_Arab_Hospital",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 12,
+      "title": "Gaza hospital hit by airstrike was run by Baptists for three decades",
+      "publisher": "Baptist News Global (Mark Wingfield, 2023-10-18)",
+      "url": "https://baptistnews.com/article/gaza-hospital-hit-by-airstrike-was-run-by-baptists-for-three-decades/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 13,
+      "title": "Gaza Baptist Church",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Gaza_Baptist_Church",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 14,
+      "title": "History",
+      "publisher": "Bethlehem Bible College",
+      "url": "https://bethbc.edu/about/history/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 15,
+      "title": "Christian Bookstore Manager Martyred in Gaza City",
+      "publisher": "Christianity Today (October 2007)",
+      "url": "https://www.christianitytoday.com/news/2007/october/christian-bookstore-manager-martyred-in-gaza-city.html",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 16,
+      "title": "Gaza church continues witness despite persecution",
+      "publisher": "Baptist News Global / Religious Herald (2008-01-23)",
+      "url": "https://baptistnews.com/article/gazachurchcontinueswitnessdespitepersecution/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 17,
+      "title": "Palestinian Evangelicals Gain Official Recognition",
+      "publisher": "Christianity Today (Jayson Casper, 2019-11-27)",
+      "url": "https://www.christianitytoday.com/news/2019/november/palestinian-evangelicals-gain-official-recognition.html",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 18,
+      "title": "2023 Report on International Religious Freedom: Israel, West Bank and Gaza: West Bank and Gaza",
+      "publisher": "US Department of State (via ecoi.net)",
+      "url": "https://www.ecoi.net/en/document/2111912.html",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 19,
+      "title": "Migration of Palestinian Christians: Drivers and Means of Combating it",
+      "publisher": "Palestinian Center for Policy and Survey Research (PCPSR), June 2020",
+      "url": "https://pcpsr.org/en/node/806",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 20,
+      "title": "Gesellschaft – Zahlen zu den Palästinensischen Gebieten",
+      "publisher": "Konrad-Adenauer-Stiftung, Auslandsbüro Palästinensische Gebiete (2018)",
+      "url": "https://www.kas.de/en/web/palaestinensische-gebiete/gesellschaft",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 21,
+      "title": "Palestinian Christians",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Palestinian_Christians",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 22,
+      "title": "Global faith leaders condemn latest Gaza attacks as blasts damage Anglican hospital",
+      "publisher": "Episcopal News Service (2025-04-14)",
+      "url": "https://episcopalnewsservice.org/2025/04/14/global-faith-leaders-condemn-latest-gaza-attacks-as-blasts-damage-anglican-hospital/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 23,
+      "title": "Israel strikes Al-Ahli hospital in Gaza City",
+      "publisher": "CBS News / AP (2025-04-13)",
+      "url": "https://cbsnews.com/news/israel-strike-al-ahili-hospital-gaza-city-hamas",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 24,
+      "title": "Gaza's Christians celebrate Christmas",
+      "publisher": "The Washington Post (Mohamad El Chamaa, Siham Shamalakh), via The Philadelphia Inquirer, 2025-12-24",
+      "url": "https://www.inquirer.com/news/nation-world/gaza-christians-celebrate-christmas-20251224.html",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 25,
+      "title": "How many Christians remain in Gaza after nearly two years of war?",
+      "publisher": "Abouna (Catholic Center for Studies and Media, Jordan), from Zenit, 2025-07-26",
+      "url": "https://en.abouna.org/content/how-many-christians-remain-gaza-after-nearly-two-years-war",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 26,
+      "title": "Under Israeli Occupation, Palestine's Christians fall below 50,000",
+      "publisher": "Roya News (2025-12-25)",
+      "url": "https://en.royanews.tv/news/66073",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 27,
+      "title": "A Bethlehem Pastor's Christmas Sermon: 'Christ in the Rubble'",
+      "publisher": "TIME (Mallory Moench, 2023-12-24)",
+      "url": "https://time.com/6550851/bethlehem-christmas-sermon-nativity-rubble",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 28,
+      "title": "'Christ in the Rubble' service at Christmas Lutheran Church in Bethlehem draws large online crowd",
+      "publisher": "Presbyterian News Service, PC(USA) (2023-12-24)",
+      "url": "https://pcusa.org/news-storytelling/news/2023/12/24/christ-rubble-service-christmas-lutheran-church-bethlehem-draws-large-online-crowd",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 29,
+      "title": "Bethlehem lights up Christmas tree amid hopes for economic recovery",
+      "publisher": "Al Jazeera (2025-12-06)",
+      "url": "https://www.aljazeera.com/news/2025/12/6/bethlehem-lights-up-christmas-tree-amid-hopes-for-economic-recovery",
+      "accessed": "2026-12-08"
+    }
+  ]
+}

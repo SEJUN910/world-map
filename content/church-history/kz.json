@@ -1,0 +1,635 @@
+{
+  "country": "kz",
+  "status": "published",
+  "updated": "2026-12-08",
+  "firstYear": 1880,
+  "title": {
+    "ko": "카자흐스탄 개신교 역사",
+    "en": "History of Protestantism in Kazakhstan",
+    "zh-TW": "哈薩克基督新教歷史"
+  },
+  "summary": {
+    "ko": "1820년 첫 카자흐어 신약과 1880년대 독일계 이주민의 루터교·메노나이트·침례교 공동체부터 스탈린 시대 강제 이주와 지하 예배, 독일인의 대규모 출국, 독립 뒤의 성장과 2011년 종교법까지 카자흐스탄 개신교의 흐름을 정리했습니다.",
+    "en": "Kazakhstan's Protestant history: the 1820 Kazakh New Testament, German Lutheran, Mennonite and Baptist settlers from the 1880s, Stalin-era deportations and hidden worship, the German exodus, growth after 1991 and the 2011 religion law.",
+    "zh-TW": "從1820年第一部哈薩克語新約、1880年代德裔移民的路德會、門諾會與浸信會群體，到史達林時期的強制遷徙與地下聚會、德裔大批出走、獨立後的成長以及2011年宗教法，整理哈薩克基督新教的發展。"
+  },
+  "overview": {
+    "ko": [
+      "카자흐스탄의 개신교는 러시아 제국의 이주민과 함께 자리를 잡았다. 스코틀랜드 선교사 찰스 프레이저가 옮긴 카자흐어 신약이 1820년 아스트라한에서 인쇄됐고, 1880년대부터 유럽 러시아에서 온 독일계와 러시아·우크라이나계 이주민이 첫 루터교, 침례교, 메노나이트 공동체를 이뤘다. 이 공동체들은 대부분 이주민 자신들의 교회였고, 카자흐인 사이의 전도는 드물었다.",
+      "소련 시대에 교회는 큰 고난을 겪었다. 1920년대 말부터 예배당이 닫히고 지도자들이 체포됐으며, 1930년대에는 부농으로 몰린 메노나이트 가정이, 1941년 이후에는 독일인 40만여 명이 카자흐스탄으로 강제 이주됐다. 공인된 예배당이 없는 가운데 평신도들이 몰래 예배와 세례를 이어 갔고, 1950년대 중반 독일인에 대한 규제가 풀린 뒤 첼리노그라드(지금의 아스타나)의 루터교회와 카라간다의 메노나이트 형제단 교회가 소련에서 드물게 등록을 받았다. 등록을 거부한 침례교 '이니시아티브니키'도 카자흐스탄에 많았다.",
+      "1987년 출국 규제가 풀리고 1991년 독립한 뒤 독일인 대부분이 떠나면서 루터교와 메노나이트 교회는 크게 줄었다. 대신 러시아어와 카자흐어로 예배하는 침례교, 오순절, 장로교 교회가 늘었고, 한국 교회의 선교도 고려인 사회를 중심으로 활발해졌다. 그러나 2011년 종교법이 등록 요건을 강화하면서 많은 소규모 교회가 문을 닫았고, 오늘날에도 등록하지 않은 교회의 예배는 단속과 벌금의 대상이 된다. 2021년 인구조사에서 기독교인은 인구의 17.2%였으며, 대부분 러시아 정교회 신자다."
+    ],
+    "en": [
+      "Protestantism took root in Kazakhstan with settlers from the Russian Empire. A Kazakh New Testament translated by the Scottish missionary Charles Fraser was printed in Astrakhan in 1820, and from the 1880s German, Russian and Ukrainian settlers from European Russia formed the first Lutheran, Baptist and Mennonite communities. These were largely the settlers' own churches, and mission among Kazakhs was rare.",
+      "The Soviet period brought hardship. From the late 1920s meeting houses were closed and leaders arrested; in the 1930s Mennonite families branded as kulaks, and after 1941 some 400,000 or more Germans, were deported to Kazakhstan. With no authorised places of worship, lay people kept up secret services and baptisms. Once restrictions on Germans eased in the mid-1950s, the Lutheran congregation in Tselinograd (today Astana) and the Mennonite Brethren congregation in Karaganda became rare examples of registered churches in the USSR, while the unregistered 'Initsiativniki' Baptists were also strong in Kazakhstan.",
+      "After exit rules were relaxed in 1987 and independence came in 1991, most Germans emigrated and the Lutheran and Mennonite churches shrank sharply. Baptist, Pentecostal and Presbyterian churches worshipping in Russian and Kazakh grew instead, and South Korean churches became active, first among the Koryo-saram, the ethnic Korean community. The 2011 religion law tightened registration and many small churches closed; unregistered worship is still raided and fined. In the 2021 census Christians made up 17.2% of the population, most of them Russian Orthodox."
+    ],
+    "zh-TW": [
+      "哈薩克的基督新教隨著俄羅斯帝國的移民扎根。蘇格蘭宣教士傅雷澤（Charles Fraser）翻譯的哈薩克語新約於1820年在阿斯特拉罕印行；1880年代起，來自歐俄的德裔、俄裔與烏克蘭裔移民組成了最早的路德會、浸信會和門諾會群體。這些多半是移民自己的教會，在哈薩克人中間傳福音的情形很少。",
+      "蘇聯時期教會歷經苦難。1920年代末起禮拜堂陸續被關閉、領袖遭逮捕；1930年代被打成富農的門諾會家庭，以及1941年後40多萬名德裔居民，被強制遷往哈薩克。在沒有合法聚會場所的情況下，平信徒暗中維持聚會和洗禮。1950年代中期對德裔的限制放寬後，切利諾格勒（今阿斯塔納）的路德會和卡拉干達的門諾弟兄會成為蘇聯少數獲准登記的教會；拒絕登記的浸信會「倡議派」在哈薩克也很有勢力。",
+      "1987年出境限制放寬、1991年獨立後，大多數德裔離開，路德會和門諾會因此大幅萎縮；以俄語和哈薩克語聚會的浸信會、五旬節派和長老會教會則增加，韓國教會的宣教也從高麗人社群開始活躍起來。然而2011年宗教法收緊登記條件，許多小教會被迫關閉，至今未登記教會的聚會仍會遭到搜查和罰款。2021年人口普查中，基督徒占人口的17.2%，其中多數是俄羅斯東正教徒。"
+    ]
+  },
+  "events": [
+    {
+      "year": "1818–1820",
+      "from": 1818,
+      "to": 1820,
+      "tags": [
+        "bible",
+        "mission"
+      ],
+      "title": {
+        "ko": "첫 카자흐어 신약",
+        "en": "The first Kazakh New Testament",
+        "zh-TW": "第一部哈薩克語新約"
+      },
+      "text": {
+        "ko": "1803년 스코틀랜드 선교회의 파송으로 러시아 남부에 간 찰스 프레이저는 처음으로 성경을 카자흐어로 옮기려 한 사람으로 꼽힌다. 그가 옮긴 마태복음이 1818년, 신약 전체가 1820년 아스트라한에서 러시아 성서공회를 통해 인쇄됐다. 영국 성서공회(BFBS)는 1880년 카잔에서 J. M. E. 고트발트가 고친 개정판을 냈다.",
+        "en": "Charles Fraser, sent to southern Russia by the Scottish Missionary Society in 1803, is described as the first person to attempt a Kazakh translation of the Bible. His Gospel of Matthew was printed in 1818 and the whole New Testament in 1820, both by the Russian Bible Society in Astrakhan. The British and Foreign Bible Society published a revision by J. M. E. Gottwald in Kazan in 1880.",
+        "zh-TW": "1803年由蘇格蘭宣教會差派到俄國南部的傅雷澤（Charles Fraser），被視為第一位嘗試把聖經譯成哈薩克語的人。他翻譯的馬太福音於1818年、整本新約於1820年由俄國聖經公會在阿斯特拉罕印行。英國聖經公會（BFBS）於1880年在喀山出版了戈特瓦爾德（J. M. E. Gottwald）的修訂本。"
+      },
+      "sources": [
+        11,
+        10
+      ]
+    },
+    {
+      "year": "1880s–1910",
+      "from": 1880,
+      "to": 1910,
+      "tags": [
+        "founding"
+      ],
+      "title": {
+        "ko": "이주민의 첫 개신교 공동체",
+        "en": "Settlers form the first Protestant communities",
+        "zh-TW": "移民建立最早的新教群體"
+      },
+      "text": {
+        "ko": "1880년대 유럽 러시아에서 이주민이 늘면서 첫 소규모 루터교, 침례교, 메노나이트 공동체가 생겼다. 메노나이트는 투르키스탄의 아울리에아타 군과 스텝 지방의 아크몰린스크·세미팔라틴스크 주에 정착했고, 1900~1910년 파블로다르 군에만 14개 마을을 세웠다. 1907년 5월 31일 새 마을 자바로프카에서 첫 세례가 베풀어졌다. 메노나이트는 다른 민족에게 거의 전도하지 않았고, 일부 교인은 침례교나 재림교로 옮겨 갔다.",
+        "en": "As settlement from European Russia grew in the 1880s, the first small Lutheran, Baptist and Mennonite communities formed. Mennonites settled in Aulie-Ata district of Turkestan and in the Akmolinsk and Semipalatinsk oblasts of the Steppe region, founding 14 daughter settlements in Pavlodar district alone between 1900 and 1910; on 31 May 1907 the first baptism was held in the new village of Zabarovka. Mennonites did little mission among other peoples, and some members moved to Baptist and Adventist groups.",
+        "zh-TW": "1880年代來自歐俄的移民增加，最早的小型路德會、浸信會和門諾會群體隨之出現。門諾會信徒定居在突厥斯坦的奧利埃阿塔縣，以及草原地區的阿克莫林斯克州和塞米巴拉金斯克州，1900至1910年間僅在巴甫洛達爾縣就建立了14個村落；1907年5月31日，新村落扎巴羅夫卡舉行了第一次洗禮。門諾會很少向其他民族傳福音，部分信徒轉入浸信會和復臨會。"
+      },
+      "sources": [
+        3,
+        1
+      ]
+    },
+    {
+      "year": "1917",
+      "from": 1917,
+      "tags": [
+        "founding",
+        "mission"
+      ],
+      "title": {
+        "ko": "알마티의 첫 침례교회",
+        "en": "The first Baptist church in Almaty",
+        "zh-TW": "阿拉木圖第一間浸信會"
+      },
+      "text": {
+        "ko": "1917년 우크라이나 출신 이주민들이 알마티(당시 베르니)에 첫 침례교회를 세운 것으로 전해지며, 이 교회는 오늘날 카자흐스탄 복음주의 그리스도인 침례교 연맹의 뿌리로 꼽힌다. 1920년대에는 내전을 피해 러시아 각지의 신자들이 중앙아시아로 몰려들면서 개신교 공동체가 늘었고, 침례교인들은 카자흐인과 키르기스인을 대상으로 전도 운동도 벌였다.",
+        "en": "Ukrainian settlers are said to have founded the first Baptist church in Almaty (then Verny) in 1917, counted as the origin of today's Union of Evangelical Christians-Baptists of Kazakhstan. In the 1920s, as believers from all over Russia streamed into Central Asia during and after the Civil War, Protestant communities multiplied, and Baptists ran campaigns to convert Kazakhs and Kyrgyz.",
+        "zh-TW": "據說1917年烏克蘭裔移民在阿拉木圖（當時稱維爾內）建立了第一間浸信會，被視為今日哈薩克福音派基督徒浸信會聯會的源頭。1920年代內戰期間及之後，俄國各地的信徒湧入中亞，新教群體隨之增加，浸信會還發起了向哈薩克人和吉爾吉斯人傳福音的運動。"
+      },
+      "sources": [
+        8,
+        2
+      ]
+    },
+    {
+      "year": "1920s–1930s",
+      "from": 1920,
+      "to": 1930,
+      "tags": [
+        "persecution"
+      ],
+      "title": {
+        "ko": "예배당 폐쇄와 탄압",
+        "en": "Closures and repression",
+        "zh-TW": "禮拜堂關閉與鎮壓"
+      },
+      "text": {
+        "ko": "1920년대 중반부터 침례교인에 대한 재판이 시작됐고, 알마아타의 침례교 예배당은 1930년에 닫혔다. 루터교회는 1924년 총회에서 소비에트 정권에 대한 충성을 선언했는데도 빠르게 쇠퇴했다. 1920년대 말 집단농장화와 반종교 운동 속에 메노나이트 예배당도 닫히고 장로와 집사들이 탄압받았으며, 자바로프카 메노나이트 형제단의 지도자 A. A. 운루는 1929년 출국을 시도하다 모스크바에서 체포됐다. 1930년대 초에는 부농으로 몰린 메노나이트 수십 가정이 볼가, 우크라이나, 캅카스에서 카라간다 근교의 특별 정착촌으로 유배됐다.",
+        "en": "Trials of Baptists began in the mid-1920s, and the Baptist meeting place in Alma-Ata was closed in 1930. The Lutheran church declined rapidly even though its 1924 synod had declared loyalty to the Soviet authorities. Amid collectivisation and anti-religious campaigns from the late 1920s, Mennonite meeting houses were closed and their elders and deacons repressed; A. A. Unruh, leader of the Mennonite Brethren in Zabarovka, was arrested in Moscow in 1929 while trying to emigrate. In the early 1930s dozens of Mennonite families branded as kulaks were exiled from the Volga, Ukraine and the Caucasus to special settlements around Karaganda.",
+        "zh-TW": "1920年代中期起浸信會信徒開始遭到審判，阿拉木圖的浸信會禮拜堂於1930年被關閉。路德會雖然在1924年的總會上宣示效忠蘇維埃政權，仍迅速衰落。1920年代末的集體化和反宗教運動中，門諾會禮拜堂也被關閉，長老和執事遭到鎮壓；扎巴羅夫卡門諾弟兄會領袖溫魯（A. A. Unruh）於1929年試圖移民時在莫斯科被捕。1930年代初，數十個被打成富農的門諾會家庭從伏爾加、烏克蘭和高加索被流放到卡拉干達近郊的特別移民村。"
+      },
+      "sources": [
+        2,
+        1
+      ]
+    },
+    {
+      "year": "1941–1955",
+      "from": 1941,
+      "to": 1955,
+      "tags": [
+        "persecution",
+        "politics"
+      ],
+      "title": {
+        "ko": "독일인 강제 이주와 숨은 예배",
+        "en": "Deportation of the Germans and hidden worship",
+        "zh-TW": "德裔強制遷徙與秘密聚會"
+      },
+      "text": {
+        "ko": "독소전쟁이 시작되자 1941년 8월 28일 포고령으로 소련 독일인들이 동쪽으로 강제 이주됐다. 전쟁 중 카자흐스탄으로 보내진 독일인은 역사학자 알프레트 아이스펠트에 따르면 44만 4천 명이 넘고, 포도프리고라는 40만 명으로 적었으며 그 안에 메노나이트도 있었다. 남자들은 노동군에 끌려갔다. 메노나이트들은 감옥과 노동군, 특별 정착촌에서도 몰래 모여 기도하고 세례를 베풀었고, 공인된 예배당이 없어 평신도가 교회 생활을 이끌었다. 특별 정착민 제도는 1955년 12월 13일 포고령으로 폐지됐지만 옛 거주지로 돌아가는 것은 금지됐다.",
+        "en": "After the German invasion, a decree of 28 August 1941 deported Soviet Germans eastward. According to the historian Alfred Eisfeld, more than 444,000 Germans were sent to Kazakhstan during the war; Podoprigora gives 400,000, Mennonites among them. Men were drafted into the labour army. Mennonites held secret meetings, baptisms and prayers even in prisons, the labour army and the special settlements, and with no authorised prayer houses, lay people led church life. The special-settler regime was lifted by a decree of 13 December 1955, but return to the old homelands was forbidden.",
+        "zh-TW": "德軍入侵後，1941年8月28日的法令將蘇聯德裔強制遷往東部。據史學家艾斯菲爾德（Alfred Eisfeld）統計，戰時被送往哈薩克的德裔超過44萬4千人；波多普里戈拉則記為40萬人，其中包括門諾會信徒。男子被徵入勞動軍。門諾會信徒即使在監獄、勞動軍和特別移民村中，仍秘密聚會、施洗和禱告；由於沒有合法的禱告所，教會生活由平信徒帶領。特別移民制度於1955年12月13日的法令中廢除，但禁止返回原居地。"
+      },
+      "sources": [
+        5,
+        1,
+        2
+      ]
+    },
+    {
+      "year": "1944–1945",
+      "from": 1944,
+      "to": 1945,
+      "tags": [
+        "split_union"
+      ],
+      "title": {
+        "ko": "복음주의 그리스도인-침례교 연합",
+        "en": "The union of Evangelical Christians and Baptists",
+        "zh-TW": "福音派基督徒與浸信會合併"
+      },
+      "text": {
+        "ko": "1944년 10월 모스크바 대회에서 복음주의 그리스도인과 침례교인이 국가가 공인한 하나의 연합으로 묶였고, 두 교파가 많았던 카자흐스탄에서는 특히 많은 대의원이 참석했다. 1945년 8월에는 오순절파도 이 연합에 들어왔다. 반면 루터교회와 가톨릭교회는 중앙아시아 어디에서도 등록이나 예배 장소를 얻지 못했다.",
+        "en": "In October 1944 a congress in Moscow joined Evangelical Christians and Baptists in a single state-sanctioned union, and delegates from Kazakhstan, where both groups were strong, were especially numerous. Pentecostals joined the union in August 1945. The Lutheran and Catholic churches, by contrast, had no registration or places of worship anywhere in Central Asia.",
+        "zh-TW": "1944年10月的莫斯科大會將福音派基督徒和浸信會合併為一個由國家認可的聯會；兩派信徒眾多的哈薩克派出的代表特別多。1945年8月，五旬節派也加入了這個聯會。相較之下，路德會和天主教在中亞各地都沒有獲得登記，也沒有聚會場所。"
+      },
+      "sources": [
+        2
+      ]
+    },
+    {
+      "year": "1953–1972",
+      "from": 1953,
+      "to": 1972,
+      "tags": [
+        "founding"
+      ],
+      "title": {
+        "ko": "첼리노그라드 루터교회의 재건",
+        "en": "The Lutheran congregation of Tselinograd",
+        "zh-TW": "切利諾格勒路德會重建"
+      },
+      "text": {
+        "ko": "1953년 레닌그라드의 옛 루터교 신학교를 나온 오이겐 바흐만 목사가 아크몰린스크(뒤의 첼리노그라드, 지금의 아스타나)에서 루터교 회중을 다시 세웠다. 그는 당시 소련 동부에서 유일하게 안수받은 루터교 목사로, 1972년 소련을 떠날 때까지 이 교회와 주변 회중을 돌봤다. 카자흐스탄 역사 포털 e-history는 이 회중이 1955년 등록돼 카자흐스탄 최초의 등록 루터교회가 됐다고 적었다. 1980년 무렵에는 알마아타와 카라간다에도 등록된 루터교회가 있었고, 평신도 설교자가 이끄는 수백 개의 미등록 모임이 있었다.",
+        "en": "In 1953 Pastor Eugen Bachmann, a graduate of the former Lutheran seminary in Leningrad, re-established a Lutheran congregation in Akmolinsk (later Tselinograd, today Astana). He was then the only ordained Lutheran pastor in the eastern USSR and served this and nearby congregations until he left the Soviet Union in 1972. The Kazakh history portal e-history says the congregation was registered in 1955, the first registered Lutheran congregation in Kazakhstan. By about 1980 registered Lutheran congregations also existed in Alma-Ata and Karaganda, alongside hundreds of small unregistered groups led by lay preachers.",
+        "zh-TW": "1953年，畢業於列寧格勒舊路德會神學院的巴赫曼（Eugen Bachmann）牧師在阿克莫林斯克（後稱切利諾格勒，今阿斯塔納）重建了路德會會眾。他是當時蘇聯東部唯一按立的路德會牧師，牧養這間教會和周邊會眾，直到1972年離開蘇聯。哈薩克歷史入口網站e-history記載，這個會眾在1955年獲得登記，成為哈薩克第一間登記的路德會。到1980年前後，阿拉木圖和卡拉干達也有登記的路德會，另有數百個由平信徒傳道人帶領的未登記小組。"
+      },
+      "sources": [
+        4,
+        5,
+        3
+      ]
+    },
+    {
+      "year": "1956–1986",
+      "from": 1956,
+      "to": 1986,
+      "tags": [
+        "founding",
+        "split_union",
+        "statistics"
+      ],
+      "title": {
+        "ko": "카라간다 메노나이트 형제단의 등록",
+        "en": "Mennonite Brethren registered in Karaganda",
+        "zh-TW": "卡拉干達門諾弟兄會獲准登記"
+      },
+      "text": {
+        "ko": "1956년 카라간다의 메노나이트 형제단 21가정이 침례교회에서 나와 따로 모였다. 합법적으로 활동하려고 1963년 많은 메노나이트 형제단 회중이 전연방 복음주의 그리스도인-침례교 협의회(AUCECB)에 들어갔고, 일부는 미등록 침례교 협의회로 갔다. 1967년 카라간다 메노나이트 형제단이 등록돼 소련에서 처음으로 공식 지위를 얻었고, 1976년 게오르기옙카와 메르케가 뒤를 이었다. 1973년 메노나이트 회중은 옛 메노나이트 11곳, 형제단 8곳에 신자 1,133명이었고, 1984~1986년에 2,246~2,360명으로 정점에 이르렀다.",
+        "en": "In 1956, 21 Mennonite Brethren families in Karaganda left the Baptist congregation to meet on their own. To act legally, many Mennonite Brethren congregations joined the All-Union Council of Evangelical Christians-Baptists (AUCECB) in 1963, while others joined the unregistered Council of Churches. In 1967 the Karaganda Mennonite Brethren were registered, the first Mennonite Brethren congregation in the USSR to gain official status; Georgievka and Merke followed in 1976. In 1973 there were 11 Kirchliche and 8 Mennonite Brethren congregations with 1,133 believers, and membership peaked at 2,246–2,360 in 1984–1986.",
+        "zh-TW": "1956年，卡拉干達21個門諾弟兄會家庭退出浸信會，另組聚會。為了合法活動，許多門諾弟兄會會眾於1963年加入全聯盟福音派基督徒浸信會理事會（AUCECB），另一些則加入未登記的教會理事會。1967年卡拉干達門諾弟兄會獲准登記，成為蘇聯第一個取得正式地位的門諾弟兄會會眾；1976年格奧爾吉耶夫卡和梅爾克相繼登記。1973年哈薩克有11個傳統門諾會和8個門諾弟兄會會眾，信徒1,133人；1984至1986年人數達到高峰，為2,246至2,360人。"
+      },
+      "sources": [
+        2,
+        1
+      ]
+    },
+    {
+      "year": "1961–1965",
+      "from": 1961,
+      "to": 1965,
+      "tags": [
+        "split_union",
+        "persecution"
+      ],
+      "title": {
+        "ko": "미등록 침례교회의 분리",
+        "en": "The unregistered Baptists split away",
+        "zh-TW": "未登記浸信會分裂而出"
+      },
+      "text": {
+        "ko": "공인 침례교 연합에 새 지위가 주어진 데 반발한 성직자와 신자들이 1961년 8월 별도의 침례교 연합을 만들었고, 1965년 '복음주의 그리스도인-침례교 교회 협의회'(이니시아티브니키)를 세워 국가 등록을 거부했다. 중앙아시아에서는 1964년 남아시아 교회 형제 협의회가 생겼고, 이니시아티브니키 공동체는 주로 카자흐스탄에 있었다. 소련의 침례교 수감자는 1979년 87명, 1984년 200명이 넘었다. 이 흐름의 교회들은 오늘날에도 원칙적으로 등록을 거부한다.",
+        "en": "Protesting against the new status given to the official Baptist union, dissenters formed a dissident Baptist union in August 1961 and in 1965 founded the Council of Churches of Evangelical Christians-Baptists (the 'Initsiativniki'), which refused state registration. In Central Asia a Brotherly Council of the Churches of Southern Asia was set up in 1964, and Initsiativniki communities were mostly in Kazakhstan. Baptist prisoners in the USSR numbered 87 in 1979 and more than 200 in 1984. Council of Churches Baptists still refuse registration on principle today.",
+        "zh-TW": "官方浸信會聯會被賦予新地位後，反對的牧者和信徒於1961年8月另組浸信會聯會，並在1965年成立「福音派基督徒浸信會教會理事會」（俗稱「倡議派」），拒絕向國家登記。1964年中亞成立了南亞教會弟兄理事會，倡議派群體主要分布在哈薩克。蘇聯被囚禁的浸信會信徒在1979年有87人，1984年超過200人。這一派的教會至今仍基於原則拒絕登記。"
+      },
+      "sources": [
+        2,
+        16
+      ]
+    },
+    {
+      "year": "1983–2015",
+      "from": 1983,
+      "to": 2015,
+      "tags": [
+        "bible"
+      ],
+      "title": {
+        "ko": "현대 카자흐어 성경",
+        "en": "The modern Kazakh Bible",
+        "zh-TW": "現代哈薩克語聖經"
+      },
+      "text": {
+        "ko": "스톡홀름의 성경번역연구소(IBT)는 1901년판 카자흐어 사복음서를 다시 찍은 데 이어 누가복음(1983), 마태복음(1989), 마가복음(1990)과 구약·신약 발췌본(1994~1996)을 펴냈다. 카자흐어 성경 전서 '키엘리 키타프'는 2010년에 나왔으며, 출판사는 이스탄불의 예니 야샴 출판사로 알려져 있고 유버전(YouVersion)에는 '오르타 아지아 바스파스'로 올라 있다. 2015년에는 카자흐 성서공회가 연구용 성경과 본문만 담은 성경, 두 가지로 새 번역을 펴냈다.",
+        "en": "The Institute for Bible Translation in Stockholm reprinted the 1901 Kazakh Gospels and then published Luke (1983), Matthew (1989), Mark (1990) and Old and New Testament selections (1994–1996). The complete Kazakh Bible, Kieli kitap, appeared in 2010; its publisher is given as Yeni Yaşam Yayınları in Istanbul, while YouVersion lists Orta Asia Baspasy. In 2015 the Kazakh Bible Society published a new translation in two forms, a study Bible and a plain-text Bible.",
+        "zh-TW": "斯德哥爾摩的聖經翻譯研究所（IBT）重印1901年版哈薩克語四福音書後，陸續出版路加福音（1983）、馬太福音（1989）、馬可福音（1990）以及新舊約選集（1994–1996）。哈薩克語全本聖經《Kieli kitap》於2010年出版，出版者據載為伊斯坦堡的Yeni Yaşam出版社，YouVersion則列為Orta Asia Baspasy。2015年，哈薩克聖經公會以研讀本和純經文本兩種形式出版了新譯本。"
+      },
+      "sources": [
+        12,
+        10,
+        13
+      ]
+    },
+    {
+      "year": "1987–1999",
+      "from": 1987,
+      "to": 1999,
+      "tags": [
+        "statistics",
+        "politics"
+      ],
+      "title": {
+        "ko": "독일인의 대규모 출국",
+        "en": "The German exodus",
+        "zh-TW": "德裔大批出走"
+      },
+      "text": {
+        "ko": "1987년 소련 출입국법이 바뀌어 내무부 허가 대신 상대국 입국 비자만 있으면 되자, 독일로 떠나는 사람이 해마다 크게 늘었다. 독립 뒤 많은 독일계 루터교인이 떠나면서 몇 해 사이에 많은 회중이 사라졌다. 메노나이트 회중도 대부분 흩어져, 2000년대 후반에는 카라간다에 지교회 몇 곳을 둔 메노나이트 형제단 교회 하나(교인 200명)만 등록돼 남았고, 이 교회는 1996년부터 러시아어로 예배한다.",
+        "en": "A 1987 change to the Soviet entry and exit law replaced the Interior Ministry permit with a foreign entry visa, and emigration to Germany rose sharply year after year. After independence many German Lutherans left, and many congregations disappeared within a few years. Most Mennonite congregations also broke up: by the late 2000s only one registered Mennonite Brethren congregation remained, in Karaganda with several branches and 200 members, worshipping in Russian since 1996.",
+        "zh-TW": "1987年蘇聯修改出入境法，不再需要內政部許可，只需取得前往國的入境簽證，移居德國的人數逐年急增。獨立後許多德裔路德會信徒離開，不少會眾在幾年內消失。門諾會會眾也大多解散，到2000年代後期只剩卡拉干達一間登記的門諾弟兄會（另有數個分會，會友200人），自1996年起改用俄語聚會。"
+      },
+      "sources": [
+        5,
+        7,
+        1
+      ]
+    },
+    {
+      "year": "1991–2011",
+      "from": 1991,
+      "to": 2011,
+      "tags": [
+        "revival",
+        "mission",
+        "founding"
+      ],
+      "title": {
+        "ko": "독립 뒤의 성장과 한국 교회 선교",
+        "en": "Growth after independence and Korean missions",
+        "zh-TW": "獨立後的成長與韓國教會宣教"
+      },
+      "text": {
+        "ko": "독립 뒤 비교적 자유로운 법 환경에서 외국 교회들이 신학교, 학교, 자선 단체와 예배 처소를 열었다. 한국의 장로교, 침례교, 감리교, 오순절 교회는 처음에 고려인 사회를 중심으로 활동하다 다른 민족으로 넓혀 갔다. 소련 해체 무렵 등록된 복음주의 그리스도인-침례교 공동체는 109곳으로 모스크의 두 배였고, 1992년 10월 알마티에서 카자흐스탄 침례교 연맹이 창립됐다. 2011년 초 국가 집계에서 장로교 공동체는 229곳에 이르렀다.",
+        "en": "After independence a relatively liberal legal climate let foreign churches open seminaries, schools, charities and places of worship. Presbyterian, Baptist, Methodist and Pentecostal churches from South Korea worked first among the Koryo-saram and then reached other peoples. By the end of the Soviet Union 109 Evangelical Christian-Baptist communities were registered, twice the number of mosques, and in October 1992 a founding congress in Almaty set up the Union of Evangelical Christians-Baptists of Kazakhstan. At the start of 2011 official figures counted 229 Presbyterian communities.",
+        "zh-TW": "獨立後相對寬鬆的法律環境，讓外國教會得以開設神學院、學校、慈善機構和聚會場所。來自韓國的長老會、浸信會、衛理公會和五旬節派教會起初在高麗人社群中工作，之後擴展到其他民族。蘇聯解體時已登記的福音派基督徒浸信會群體有109個，是清真寺數量的兩倍；1992年10月，哈薩克福音派基督徒浸信會聯會在阿拉木圖召開成立大會。2011年初的官方統計中，長老會群體多達229個。"
+      },
+      "sources": [
+        21,
+        3,
+        9,
+        14
+      ]
+    },
+    {
+      "year": "1993–2017",
+      "from": 1993,
+      "to": 2017,
+      "tags": [
+        "statistics",
+        "politics"
+      ],
+      "title": {
+        "ko": "러시아어로 바뀐 루터교회",
+        "en": "A Russian-speaking Lutheran church",
+        "zh-TW": "改用俄語的路德會"
+      },
+      "text": {
+        "ko": "카자흐스탄 공화국 복음주의 루터교회는 1993년 예배 언어를 독일어에서 러시아어로 바꾸며 여러 민족의 교회가 됐다. 회중은 1993년 228곳에서 2010년 무렵 약 50곳으로 줄었다. 국가는 2000년 루터교회를 나라의 역사와 이어진 '전통 종교'로 인정했고, 유리 노브고로도프가 2005년부터 감독(뒤에 대감독)을 맡았다. 2017년부터는 수도에 처음부터 교회로 설계해 지은 예배당을 쓰고 있다.",
+        "en": "In 1993 the Evangelical Lutheran Church in the Republic of Kazakhstan moved its services from German to Russian and became a multi-ethnic church. Its congregations fell from 228 in 1993 to about 50 around 2010. In 2000 the state recognised the Lutheran church as a traditional religion linked to the country's history, and Yuri Novgorodov has led it as bishop, later archbishop, since 2005. Since 2017 it has had a building in the capital that was designed and built as a church.",
+        "zh-TW": "哈薩克共和國福音路德會於1993年把禮拜語言從德語改為俄語，成為多民族教會。會眾從1993年的228個減少到2010年前後的約50個。國家在2000年承認路德會為與本國歷史相連的「傳統宗教」，諾夫哥羅多夫（Yuri Novgorodov）自2005年起擔任主教（後為大主教）。自2017年起，教會在首都擁有一座專為教堂設計建造的禮拜堂。"
+      },
+      "sources": [
+        6,
+        7
+      ],
+      "image": {
+        "file": "File:Evangelic church in Astana.jpg",
+        "alt": {
+          "ko": "아스타나에 있는 카자흐스탄 복음주의 루터교회의 그리스도 구세주 교회 (2021년 사진)",
+          "en": "The Church of Christ the Saviour of the Evangelical Lutheran Church in Kazakhstan, Astana (photo from 2021)",
+          "zh-TW": "位於阿斯塔納的哈薩克福音路德會基督救主堂（2021年照片）"
+        },
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Evangelic_church_in_Astana.jpg/960px-Evangelic_church_in_Astana.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Evangelic_church_in_Astana.jpg",
+        "width": 640,
+        "height": 427,
+        "author": "Лютеранская Церковь Казахстан",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    },
+    {
+      "year": "2011–2012",
+      "from": 2011,
+      "to": 2012,
+      "tags": [
+        "politics",
+        "persecution",
+        "statistics"
+      ],
+      "title": {
+        "ko": "2011년 종교법과 재등록",
+        "en": "The 2011 religion law and re-registration",
+        "zh-TW": "2011年宗教法與重新登記"
+      },
+      "text": {
+        "ko": "'종교 활동과 종교 단체에 관한 법'이 2011년 10월 25일 시행됐다. 지역 단체는 성인 시민 설립자 50명, 광역 단체는 500명, 전국 단체는 5,000명이 필요했고, 모든 공동체는 2012년 10월 25일까지 다시 등록해야 했다. 포럼 18이 전한 정부 수치로 등록 공동체는 2011년 초 4,551곳(법인격 없는 소모임 579곳 포함)에서 3,088곳(지부 포함)으로 줄었고, 장로교는 229곳에서 55곳, 루터교는 32곳에서 13곳, 메노나이트는 6곳에서 1곳이 됐다. 법원은 남카자흐스탄주의 '세상의 빛' 오순절 교회(2012년 11월 28일) 등을 해산시켰고, 일부 교인은 카자흐인이 많은 교회가 표적이 됐다고 주장했다.",
+        "en": "The Law on Religious Activity and Religious Associations came into force on 25 October 2011. A local organisation needed 50 adult citizen founders, a regional one 500 and a national one 5,000, and every community had to re-register by 25 October 2012. Official figures reported by Forum 18 show registered communities falling from 4,551 at the start of 2011 (including 579 small groups without legal status) to 3,088 communities and branches; Presbyterian communities fell from 229 to 55, Lutheran from 32 to 13 and Mennonite from 6 to 1. Courts liquidated churches such as the Light of the World Pentecostal Church in South Kazakhstan Region (28 November 2012), and some members alleged that mainly ethnic Kazakh congregations were targeted.",
+        "zh-TW": "《宗教活動與宗教團體法》於2011年10月25日生效。地方團體須有50名成年公民創始人，區域團體須500名，全國性團體須5,000名，所有群體都必須在2012年10月25日前重新登記。據Forum 18引述的官方數字，登記群體從2011年初的4,551個（含579個不具法人資格的小團體）減為3,088個（含分支）；長老會從229個減為55個，路德會從32個減為13個，門諾會從6個減為1個。法院解散了南哈薩克州的「世上之光」五旬節教會（2012年11月28日）等教會，部分信徒指稱以哈薩克族為主的教會成了目標。"
+      },
+      "sources": [
+        14,
+        15,
+        16,
+        17
+      ]
+    },
+    {
+      "year": "2019–2023",
+      "from": 2019,
+      "to": 2023,
+      "tags": [
+        "persecution"
+      ],
+      "title": {
+        "ko": "뉴라이프 교회 지도자 궐석 재판",
+        "en": "New Life Church leaders sentenced in absentia",
+        "zh-TW": "新生命教會領袖遭缺席判刑"
+      },
+      "text": {
+        "ko": "2019년 7월 알마티의 오순절 계열 뉴라이프 교회 지도자 3명이 궐석 재판에서 4~5년형을 받았다. 이들은 미국에 살고 있으며, 인권 운동가 예브게니 좁티스는 이 사건을 '완전한 헛소리'라고 비판했다. 미국 국무부 2023년 보고서에 따르면 당국은 압수했던 재산을 돌려주었지만, 은행들이 탈가르의 뉴라이프 교회 협회에 계좌 개설을 거부해 협회는 급여 지급과 활동을 멈췄다.",
+        "en": "In July 2019 three leaders of the Pentecostal New Life Church in Almaty, who now live in the United States, were sentenced in absentia to four to five years in prison; human rights defender Yevgeni Zhovtis called the case 'complete drivel'. According to the US State Department's 2023 report, the authorities returned the confiscated properties, but banks refused accounts to the church's Talgar association, which stopped paying staff and ceased operations.",
+        "zh-TW": "2019年7月，阿拉木圖五旬節派新生命教會的三名領袖遭缺席判處四至五年徒刑，他們目前住在美國；人權工作者佐夫季斯（Yevgeni Zhovtis）批評此案「完全是胡扯」。據美國國務院2023年報告，當局已歸還沒收的財產，但銀行拒絕為該教會的塔爾加爾協會開戶，協會因此停發薪資並停止運作。"
+      },
+      "sources": [
+        16,
+        17
+      ]
+    }
+  ],
+  "issues": [
+    {
+      "asOf": "2021",
+      "tags": [
+        "statistics"
+      ],
+      "title": {
+        "ko": "기독교인은 인구의 17%",
+        "en": "Christians: 17% of the population",
+        "zh-TW": "基督徒占人口17%"
+      },
+      "text": {
+        "ko": "2021년 인구조사에서 무슬림은 69.3%, 기독교인은 17.2%로 2009년 인구조사의 약 26%보다 줄었다. 기독교인 대부분은 러시아 정교회 신자이고, 루터교, 장로교, 감리교, 오순절, 침례교, 재림교 등이 있지만 인구조사는 개신교를 따로 집계하지 않는다. 오픈도어선교회는 2026년 기독교인을 약 350만 명(17.9%)으로 추산한다.",
+        "en": "The 2021 census counted 69.3% Muslims and 17.2% Christians, down from about 26% in the 2009 census. Most Christians are Russian Orthodox; there are also Lutherans, Presbyterians, Methodists, Pentecostals, Baptists and Seventh-day Adventists, but the census does not count Protestants separately. Open Doors (2026) estimates about 3.5 million Christians (17.9%).",
+        "zh-TW": "2021年人口普查中，穆斯林占69.3%，基督徒占17.2%，低於2009年普查的約26%。基督徒大多是俄羅斯東正教徒，另有路德會、長老會、衛理公會、五旬節派、浸信會和復臨會等，但人口普查並未單獨統計基督新教。敞開的門（Open Doors）2026年估計基督徒約350萬人（17.9%）。"
+      },
+      "sources": [
+        17,
+        18,
+        20
+      ]
+    },
+    {
+      "asOf": "2023",
+      "tags": [
+        "statistics"
+      ],
+      "title": {
+        "ko": "교파별 교회 수",
+        "en": "Churches by denomination",
+        "zh-TW": "各宗派教會數"
+      },
+      "text": {
+        "ko": "2012년 10월 25일 기준 정부 집계에서 등록 공동체는 오순절 189곳, 침례교 100곳, 장로교 55곳, 루터교 13곳, 감리교 11곳이었다. 카자흐스탄 침례교 연맹은 자체 집계로 교회 256곳, 그룹·선교 지점 252곳, 교인 9,187명을 보고한다(2023년 확인). 루터교회는 2010년 무렵 회중이 약 50곳이었다.",
+        "en": "Official figures as of 25 October 2012 counted 189 Pentecostal, 100 Baptist, 55 Presbyterian, 13 Lutheran and 11 Methodist registered communities. The Union of Evangelical Christians-Baptists reports, by its own count, 256 churches, 252 groups and mission points and 9,187 members (as retrieved in 2023). The Lutheran church had about 50 congregations around 2010.",
+        "zh-TW": "截至2012年10月25日的官方統計，登記群體中五旬節派有189個、浸信會100個、長老會55個、路德會13個、衛理公會11個。哈薩克福音派基督徒浸信會聯會自行統計有教會256間、小組與宣教點252處、會友9,187人（2023年查閱）。路德會在2010年前後約有50個會眾。"
+      },
+      "sources": [
+        3,
+        9,
+        8,
+        7
+      ]
+    },
+    {
+      "asOf": "2025",
+      "tags": [
+        "politics",
+        "persecution"
+      ],
+      "title": {
+        "ko": "등록 요건과 미등록 교회 단속",
+        "en": "Registration rules and raids on unregistered churches",
+        "zh-TW": "登記門檻與未登記教會遭取締"
+      },
+      "text": {
+        "ko": "종교법은 등록하지 않은 종교 활동을 금지하며, 지역 단체 등록에 필요한 50명 기준은 작은 기독교 모임에 큰 장벽이 된다. 미국 국제종교자유위원회(USCIRF)는 2025년 아스타나의 한 개신교회가 교인 수 등을 이유로 여러 번 등록을 거부당했다고 전했다. 포럼 18에 따르면 2024년 3~4월 슈 지구에서 개신교회 세 곳의 모임 네 번이 단속됐고, 2025년 11월 19일 발픽비의 교회 협의회 침례교 예배가 단속돼 9명이 입건됐으나 12월 24일 법원이 모두 기각했다. 2025년 1월 개정으로 최고 벌금은 절반으로 줄었다.",
+        "en": "The religion law bans unregistered religious activity, and the 50-member threshold for local registration is a major hurdle for small Christian groups; USCIRF reported that in 2025 a Protestant church in Astana was refused registration several times, partly over membership numbers. According to Forum 18, police raided four meetings of three Protestant churches in Shu District in March and April 2024, and on 19 November 2025 raided a Council of Churches Baptist service in Balpyk-Bi, opening cases against nine members that a court closed on 24 December. January 2025 amendments halved the maximum fines.",
+        "zh-TW": "宗教法禁止未登記的宗教活動，地方團體登記所需的50人門檻對小型基督徒團體是一大障礙；美國國際宗教自由委員會（USCIRF）指出，2025年阿斯塔納一間新教教會多次因會友人數等理由被拒絕登記。據Forum 18報導，2024年3至4月警方在舒區搜查了三間新教教會的四次聚會；2025年11月19日又搜查巴爾佩克比的教會理事會浸信會聚會，對九名會友立案，但法院於12月24日全部撤銷。2025年1月的修法將最高罰款減半。"
+      },
+      "sources": [
+        18,
+        19,
+        16
+      ]
+    },
+    {
+      "asOf": "2026",
+      "tags": [
+        "persecution",
+        "politics"
+      ],
+      "title": {
+        "ko": "국제 평가",
+        "en": "International ratings",
+        "zh-TW": "國際評估"
+      },
+      "text": {
+        "ko": "오픈도어선교회의 2026년 세계 기독교 박해 순위에서 카자흐스탄은 45위로, 전년 38위에서 일곱 계단 내려갔다. 이 단체는 침례교와 오순절 교회, 특히 카자흐인에게 전도하는 교회가 가장 자주 단속되고, 이슬람에서 개종한 신자들이 가장 심한 압박을 받는다고 본다. USCIRF는 2026년 보고서에서 카자흐스탄을 특별 감시 대상국에 올리도록 권고했다.",
+        "en": "On the Open Doors World Watch List 2026 Kazakhstan ranks 45th, down seven places from 38th. Open Doors says Baptist and Pentecostal churches, especially those reaching out to Kazakhs, are raided most often, and that converts from Islam face the heaviest pressure. USCIRF's 2026 report recommended placing Kazakhstan on the Special Watch List.",
+        "zh-TW": "在敞開的門2026年「世界守望名單」中，哈薩克排名第45，比前一年的第38名下降七名。該組織認為浸信會和五旬節派教會、特別是向哈薩克人傳福音的教會最常遭到搜查，而從伊斯蘭改信的信徒承受最大壓力。USCIRF在2026年報告中建議將哈薩克列入特別觀察名單。"
+      },
+      "sources": [
+        20,
+        18
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "The Formation and Development of the Mennonite Congregations in Kazakhstan: From the End of the Nineteenth Century to the Early Twenty First Century (Yulia I. Podoprigora)",
+      "publisher": "Journal of Mennonite Studies, University of Winnipeg",
+      "url": "https://jms.uwinnipeg.ca/index.php/jms/article/download/1447/1435/0",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 2,
+      "title": "Christian Movements in Central Asia: Managing a Religious Minority in Soviet Times (Sébastien Peyrouse)",
+      "publisher": "Acta Slavica Iaponica 25 (2008), Slavic-Eurasian Research Center, Hokkaido University",
+      "url": "https://src-h.slav.hokudai.ac.jp/publictn/acta/25/peyrouse.pdf",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 3,
+      "title": "Protestantism history in Kazakhstan",
+      "publisher": "e-history.kz (Qazaqstan tarihy)",
+      "url": "https://e-history.kz/en/contents/view/688",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 4,
+      "title": "Soviet Lutheranism after the Second World War (Edgar C. Dunn)",
+      "publisher": "Religion in Communist Lands 8/2 (1980), Keston College",
+      "url": "https://biblicalstudies.gospelstudies.org.uk/pdf/rcl/08-2_113.pdf",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 5,
+      "title": "Leben und Kultur der Deutschen in der Kasachischen SSR nach der Deportation (Alfred Eisfeld)",
+      "publisher": "Bundeszentrale für politische Bildung (2018-10-30)",
+      "url": "https://www.bpb.de/themen/migration-integration/russlanddeutsche/277018/leben-und-kultur-der-deutschen-in-der-kasachischen-ssr-nach-der-deportation/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 6,
+      "title": "The long road to public recognition",
+      "publisher": "Lutheran World Federation (2019-07-05)",
+      "url": "https://www.lutheranworld.org/news/long-road-public-recognition",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 7,
+      "title": "Kazakhstan: The strength to survive",
+      "publisher": "Lutheran World Federation, Eleventh Assembly 2010",
+      "url": "https://2010.lwfassembly.org/explore/lwf-stories-of-daily-bread/kazakhstan-the-strength-to-survive/index.html",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 8,
+      "title": "Union of Evangelical Christian Baptists of Kazakhstan",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Union_of_Evangelical_Christian_Baptists_of_Kazakhstan",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 9,
+      "title": "О Союзе",
+      "publisher": "Союз церквей евангельских христиан-баптистов Казахстана",
+      "url": "https://baptist.kz/about-union/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 10,
+      "title": "Bible translations into Kazakh",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Bible_translations_into_Kazakh",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 11,
+      "title": "Charles Fraser (missionary)",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Charles_Fraser_(missionary)",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 12,
+      "title": "Kazakh: projects",
+      "publisher": "Institute for Bible Translation",
+      "url": "https://ibtrussia.org/Kazakh/projects",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 13,
+      "title": "Киелі кітап (КК 2010)",
+      "publisher": "YouVersion (bible.com)",
+      "url": "https://www.bible.com/versions/2733",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 14,
+      "title": "KAZAKHSTAN: \"Complex\", \"arbitrary\", \"unnecessary\" and \"expensive\" re-registration process",
+      "publisher": "Forum 18 News Service (2012-11-21)",
+      "url": "https://www.forum18.org/archive.php?article_id=1768",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 15,
+      "title": "KAZAKHSTAN: Mosques and churches forcibly closed",
+      "publisher": "Forum 18 News Service (2012-12-11)",
+      "url": "https://www.forum18.org/archive.php?article_id=1780",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 16,
+      "title": "KAZAKHSTAN: Religious freedom survey, June 2022",
+      "publisher": "Forum 18 News Service (2022-06-23)",
+      "url": "https://www.forum18.org/archive.php?article_id=2753",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 17,
+      "title": "2023 Report on International Religious Freedom: Kazakhstan",
+      "publisher": "US Department of State (via ecoi.net)",
+      "url": "https://www.ecoi.net/en/document/2111895.html",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 18,
+      "title": "Annual Report 2026: Kazakhstan",
+      "publisher": "US Commission on International Religious Freedom (via ecoi.net)",
+      "url": "https://www.ecoi.net/en/file/local/2137792/USCIRF+2026+Annual+Report+Kazakhstan.pdf",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 19,
+      "title": "KAZAKHSTAN: Complaint against church \"under pressure and dictation from police\"",
+      "publisher": "Forum 18 News Service (2026-01-09)",
+      "url": "https://www.forum18.org/archive.php?article_id=3022",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 20,
+      "title": "Kazakhstan: World Watch List",
+      "publisher": "Open Doors UK",
+      "url": "https://www.opendoorsuk.org/persecution/world-watch-list/kazakhstan/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 21,
+      "title": "Opinion: Christian Missions in Central Asia: Religious Freedom and Social Tensions (German Kim)",
+      "publisher": "The Times of Central Asia (2026-07-08)",
+      "url": "https://timesca.com/opinion-christian-missions-in-central-asia-religious-freedom-and-social-tensions/",
+      "accessed": "2026-12-08"
+    }
+  ]
+}
