@@ -1,0 +1,346 @@
+{
+  "country": "cg",
+  "status": "published",
+  "updated": "2026-12-11",
+  "firstYear": 1909,
+  "title": {
+    "ko": "콩고공화국 개신교 역사",
+    "en": "Protestant history of the Republic of the Congo",
+    "zh-TW": "剛果共和國基督新教歷史"
+  },
+  "summary": {
+    "ko": "1909년 스웨덴 선교사들의 킨칼라 선교와 1961년 콩고복음교회의 자치부터 사회주의 시기의 종교 제한, 1991년 이후 부흥교회의 확산, 인구의 3분의 1 이상이 개신교로 집계되는 오늘까지 정리했습니다.",
+    "en": "Protestantism in the Republic of the Congo: the Swedish mission near Kinkala in 1909, the autonomous Evangelical Church of Congo in 1961, state restrictions until 1991, the rise of revival churches, and today's census figures.",
+    "zh-TW": "整理剛果共和國基督新教的發展：1909年瑞典宣教士在金卡拉附近開展工作、1961年剛果福音教會自立、1991年以前的宗教限制、其後覺醒教會的興起，以及今日的人口統計。"
+  },
+  "overview": {
+    "ko": [
+      "콩고공화국(콩고-브라자빌)의 개신교는 1909년 스웨덴 선교사들이 킨칼라 근처에 첫 개신교 선교부를 세우면서 시작됐다. 이 선교는 스웨덴 선교언약교회에서 비롯됐고, 뒤에 노르웨이·핀란드 언약교회 선교사들도 합류했다. 이 교회는 1961년 콩고복음교회로 자치를 얻었다. 구세군은 1937년부터 브라자빌에서 활동했다.",
+      "1960~70년대에 사회주의 정부는 사립학교를 국유화하고 종교 활동을 제한했다. 1991년 이전에는 국가가 신흥 종파를 금지하고 가톨릭, 개신교, 구세군, 킴방구교회 등 7개 종교 단체만 인정했다. 1991년 국민회의 뒤 예배가 자유로워지자 영미권 오순절 교회의 영향을 받은 이른바 '부흥교회'가 늘어났고, 1990년대 내전 중에는 성직자가 살해되고 교회 재산이 약탈되거나 파괴됐다.",
+      "2012년 인구조사(미국 국무부 인용)는 토착 인구의 32%를 개신교로, 55%를 가톨릭으로 집계했지만 같은 해 정부 설문조사는 이 비율을 거의 반대로 제시했다. 종교 단체는 내무부에 등록하고 승인을 받아야 한다. 아래 내용은 열어 본 자료에서 확인되는 것만 담았으며, 일부 연도와 통계는 자료가 제한적이다."
+    ],
+    "en": [
+      "Protestantism in the Republic of the Congo (Congo-Brazzaville) began in 1909, when Swedish missionaries founded the first Protestant mission near Kinkala. The work grew out of the Mission Covenant Church of Sweden and was later joined by missionaries of the Covenant churches of Norway and Finland. It became the autonomous Evangelical Church of Congo in 1961. The Salvation Army has worked in Brazzaville since 1937.",
+      "In the 1960s and 1970s the socialist government nationalised private schools and restricted religious activity. Before 1991 the state banned sects and recognised only seven religious bodies, among them the Catholic Church, the Protestant Church, the Salvation Army and the Kimbanguist church. After the national conference of 1991 liberalised worship, so-called revival churches, inspired by Anglo-Saxon Pentecostal churches, multiplied; during the civil wars of the 1990s clergy were killed and church property looted and destroyed.",
+      "The 2012 census, as cited by the US State Department, counted 32 percent of the native-born population as Protestant and 55 percent as Catholic, while a government survey the same year gave nearly the reverse. Religious groups must register with and be approved by the Ministry of Interior. This file records only what the sources opened for it confirm, and some dates and statistics are thinly documented."
+    ],
+    "zh-TW": [
+      "剛果共和國（剛果布拉薩）的基督新教始於1909年，瑞典宣教士在金卡拉（Kinkala）附近設立第一個基督新教宣教站。這項工作源自瑞典宣道盟教會（Mission Covenant Church of Sweden），後來挪威與芬蘭盟約教會的宣教士也加入。1961年，教會自立為剛果福音教會。救世軍自1937年起在布拉薩活動。",
+      "1960至1970年代，社會主義政府將私立學校收歸國有並限制宗教活動。1991年以前，國家禁止各類教派，只承認天主教、新教、救世軍、金邦古教會等七個宗教團體。1991年全國會議使崇拜自由化之後，受英美五旬節教會影響的「覺醒教會」迅速增加；1990年代內戰期間，神職人員遭殺害，教會財產被洗劫或摧毀。",
+      "2012年人口普查（美國國務院引述）把本土人口的32%列為新教徒、55%為天主教徒，同年政府的調查則給出幾乎相反的比例。宗教團體必須向內政部登記並獲核准。本文僅收錄所查閱資料能夠確認的內容，部分年份與統計資料有限。"
+    ]
+  },
+  "events": [
+    {
+      "year": "1909",
+      "from": 1909,
+      "tags": [
+        "mission",
+        "founding"
+      ],
+      "title": {
+        "ko": "스웨덴 선교사들이 킨칼라 근처에 첫 선교부를 세움",
+        "en": "Swedish missionaries open the first Protestant mission near Kinkala",
+        "zh-TW": "瑞典宣教士在金卡拉附近設立第一個宣教站"
+      },
+      "text": {
+        "ko": "1909년 스웨덴 선교사들이 킨칼라 근처에 콩고공화국 최초의 개신교 선교부를 세웠다. 위키백과는 스웨덴 선교언약교회가 그해 선교를 시작했다고 적지만 '벨기에령 콩고'라고 표기해 지역이 모호하다.",
+        "en": "In 1909 Swedish missionaries founded the first Protestant mission in what is now the Republic of the Congo, near Kinkala. Wikipedia says the Mission Covenant Church of Sweden began its work that year but writes 'Belgian Congo', so its wording on the place is unclear.",
+        "zh-TW": "1909年，瑞典宣教士在今日剛果共和國的金卡拉附近設立第一個基督新教宣教站。維基百科記載瑞典宣道盟教會於該年開始工作，但寫作「比屬剛果」，地點的說法並不明確。"
+      },
+      "sources": [
+        1,
+        2
+      ]
+    },
+    {
+      "year": "1937",
+      "from": 1937,
+      "tags": [
+        "mission",
+        "founding"
+      ],
+      "title": {
+        "ko": "구세군이 브라자빌에서 활동 시작",
+        "en": "The Salvation Army begins work in Brazzaville",
+        "zh-TW": "救世軍在布拉薩展開工作"
+      },
+      "text": {
+        "ko": "구세군 국제본부의 2016년 기사는 구세군이 1937년부터 브라자빌에서 활동해 왔다고 밝힌다. 2017년 구세군은 이를 기념해 창립 80주년 대회를 열었다.",
+        "en": "A 2016 Salvation Army international news item says the Salvation Army has worked in Brazzaville since 1937. In 2017 the territory held an 80th-anniversary congress.",
+        "zh-TW": "救世軍國際總部2016年的報導指出，救世軍自1937年起在布拉薩工作。2017年該領地舉行了80週年大會。"
+      },
+      "sources": [
+        3,
+        7
+      ]
+    },
+    {
+      "year": "1947",
+      "from": 1947,
+      "tags": [
+        "revival"
+      ],
+      "title": {
+        "ko": "콩고복음교회의 은사 중심 흐름",
+        "en": "Charismatic emphasis in the Evangelical Church of Congo",
+        "zh-TW": "剛果福音教會的靈恩傾向"
+      },
+      "text": {
+        "ko": "《월드마크 종교 관행 백과》는 1947년 콩고복음교회가 예언, 환상, 안수 치유 같은 영적 은사를 강조하는 더 은사적인 접근을 취했다고 기술한다. 이 항목은 이 서술의 출처가 하나뿐이다.",
+        "en": "The Worldmark Encyclopedia of Religious Practices says that in 1947 the Evangelical Church of Congo took a more charismatic approach, stressing gifts such as prophecy, visions and healing by the laying on of hands. This rests on a single source.",
+        "zh-TW": "《世界標記宗教實踐百科》記載，1947年剛果福音教會採取較具靈恩色彩的作法，強調預言、異象與按手醫治等屬靈恩賜。此說只有一個來源。"
+      },
+      "sources": [
+        1
+      ]
+    },
+    {
+      "year": "1961",
+      "from": 1961,
+      "tags": [
+        "founding",
+        "politics"
+      ],
+      "title": {
+        "ko": "콩고복음교회의 자치",
+        "en": "The Evangelical Church of Congo becomes autonomous",
+        "zh-TW": "剛果福音教會自立"
+      },
+      "text": {
+        "ko": "1961년 스웨덴 선교에서 비롯된 교회가 자치를 얻어 콩고복음교회(EEC)가 됐다. 이 교회는 세계개혁교회공동체 회원이며, 가톨릭에 이은 두 번째로 큰 교단으로 소개되고 약 15만 명 교인이 있다고 한다(백과사전 항목, 연도 미상).",
+        "en": "In 1961 the church that grew out of the Swedish mission became autonomous as the Evangelical Church of Congo (EEC). It is a member of the World Communion of Reformed Churches and is described as the second-largest denomination after the Catholic Church, with some 150,000 members (encyclopedia entry, undated).",
+        "zh-TW": "1961年，由瑞典宣教工作發展出的教會自立，成為剛果福音教會（EEC）。該會是世界歸正教會聯盟成員，被描述為僅次於天主教的第二大教派，約有15萬名信徒（百科條目，年份不詳）。"
+      },
+      "sources": [
+        1,
+        2
+      ]
+    },
+    {
+      "year": "1963–1970",
+      "from": 1963,
+      "to": 1970,
+      "tags": [
+        "politics",
+        "social"
+      ],
+      "title": {
+        "ko": "학교 국유화와 사회주의 정부의 종교 제한",
+        "en": "School nationalisation and socialist restrictions on religion",
+        "zh-TW": "學校國有化與社會主義政府的宗教限制"
+      },
+      "text": {
+        "ko": "1963년 정부가 사립학교를 국유화했고, 1970년 시작된 사회주의 시기에 종교 활동과 교회의 공적 참여가 제한됐다. ACN은 이를 주로 가톨릭 학교 국유화를 중심으로 서술한다. 열어 본 자료에는 개신교에 한정된 구체적 내용이 없다.",
+        "en": "The government nationalised private schools in 1963, and the socialist period that began in 1970 restricted religious activity and church participation in public affairs. ACN describes this mainly in terms of Catholic schools. The sources opened give no Protestant-specific details.",
+        "zh-TW": "1963年政府將私立學校國有化；1970年開始的社會主義時期限制宗教活動與教會參與公共事務。ACN主要從天主教學校的角度敘述此事。所查閱的資料沒有關於新教的具體細節。"
+      },
+      "sources": [
+        1,
+        4
+      ]
+    },
+    {
+      "year": "1970–1991",
+      "from": 1970,
+      "to": 1991,
+      "tags": [
+        "politics",
+        "persecution"
+      ],
+      "title": {
+        "ko": "신흥 종파 금지와 7개 종교 단체 인정",
+        "en": "Sects banned and seven religious bodies recognised",
+        "zh-TW": "禁止教派並僅承認七個宗教團體"
+      },
+      "text": {
+        "ko": "1991년 이전 국가는 모든 종파를 금지하고 가톨릭교회, 개신교회, 구세군, 킴방구교회, 라시교회, 이슬람위원회, 덴리쿄의 7개 단체만 인정했다. 자료는 이 제한이 시작된 정확한 해를 밝히지 않아 사회주의 시기 전체를 기간으로 적었다.",
+        "en": "Before 1991 the state banned sects and recognised only seven bodies: the Catholic Church, the Protestant Church, the Salvation Army, the Kimbanguist church, the Lassyste church, the Islamic committee and Tenrikyo. The source does not say when this began, so the span follows the socialist period.",
+        "zh-TW": "1991年以前，國家禁止各類教派，只承認天主教會、新教會、救世軍、金邦古教會、拉西教會、伊斯蘭委員會與天理教七個團體。資料未說明起始年份，因此期間依社會主義時期而定。"
+      },
+      "sources": [
+        5,
+        4
+      ]
+    },
+    {
+      "year": "1990–1999",
+      "from": 1990,
+      "to": 1999,
+      "tags": [
+        "persecution",
+        "politics"
+      ],
+      "title": {
+        "ko": "내전기의 성직자 살해와 교회 재산 파괴",
+        "en": "Clergy killed and church property destroyed in the civil wars",
+        "zh-TW": "內戰期間神職人員遇害、教會財產遭毀"
+      },
+      "text": {
+        "ko": "《월드마크 종교 관행 백과》에 따르면 1990년대 두 차례의 내전 동안 사병 조직과 이탈한 군인들이 개신교와 가톨릭 성직자를 살해하고 교회 재산을 약탈하거나 파괴했다.",
+        "en": "According to the Worldmark Encyclopedia of Religious Practices, during two civil wars in the 1990s private militias and renegade soldiers killed Protestant and Catholic clergy and looted or destroyed church property.",
+        "zh-TW": "據《世界標記宗教實踐百科》，1990年代兩次內戰期間，私人民兵與叛變士兵殺害新教與天主教神職人員，並洗劫或摧毀教會財產。"
+      },
+      "sources": [
+        1
+      ]
+    },
+    {
+      "year": "1991",
+      "from": 1991,
+      "tags": [
+        "revival",
+        "politics"
+      ],
+      "title": {
+        "ko": "예배 자유화와 부흥교회의 확산",
+        "en": "Liberalised worship and the spread of revival churches",
+        "zh-TW": "崇拜自由化與覺醒教會的擴散"
+      },
+      "text": {
+        "ko": "1991년 2월 국민회의 이후 예배가 자유화되면서 영미권 오순절 교회에서 영감을 받은 '부흥교회(églises de réveil)'가 퍼졌다. 라디오 신문 보도 기반의 자료이며 교인 수는 열어 본 자료에 없다.",
+        "en": "After the national conference of February 1991, worship was liberalised and the 'églises de réveil', inspired by Anglo-Saxon Pentecostal churches, spread. The source is a newspaper-based summary and gives no membership figure.",
+        "zh-TW": "1991年2月全國會議後，崇拜自由化，受英美五旬節教會啟發的「覺醒教會」（églises de réveil）逐漸擴散。此資料為報紙來源的摘要，沒有提供信徒人數。"
+      },
+      "sources": [
+        5
+      ]
+    }
+  ],
+  "issues": [
+    {
+      "asOf": "2012",
+      "tags": [
+        "statistics"
+      ],
+      "title": {
+        "ko": "인구조사와 정부 설문의 엇갈린 개신교 비율",
+        "en": "Conflicting Protestant shares in the census and a government survey",
+        "zh-TW": "人口普查與政府調查對新教比例的歧異"
+      },
+      "text": {
+        "ko": "미국 국무부 2023년 보고서에 따르면 2012년 인구조사는 토착 인구의 55%를 가톨릭, 32%를 개신교(그중 약 33%가 복음주의 교회)로 집계했다. 같은 해 정부 설문조사는 개신교 55%, 가톨릭 32%로 거의 반대였고, 킴방구교회·구세군 등 기타가 9%였다.",
+        "en": "The US State Department's 2023 report says the 2012 census counted 55 percent of the native-born population as Catholic and 32 percent as Protestant (about 33 percent of them in evangelical churches). A government survey of the same year gave 55 percent Protestant and 32 percent Catholic, with 9 percent in other groups including the Kimbanguist church and the Salvation Army.",
+        "zh-TW": "美國國務院2023年報告指出，2012年人口普查將本土人口的55%列為天主教徒、32%為新教徒（其中約33%屬福音派教會）。同年政府調查則為新教55%、天主教32%，另有9%屬金邦古教會、救世軍等其他團體。"
+      },
+      "sources": [
+        6
+      ]
+    },
+    {
+      "asOf": "2021",
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "종교 단체의 내무부 등록 의무",
+        "en": "Registration of religious groups with the Ministry of Interior",
+        "zh-TW": "宗教團體須向內政部登記"
+      },
+      "text": {
+        "ko": "2021년 미국 국무부 보고서에 따르면 종교 단체를 포함한 모든 조직은 내무부에 등록하고 승인을 받아야 한다. 미등록 시 벌금, 물품 몰수, 계약 무효화, 외국인 단체 구성원의 추방이 가능하다.",
+        "en": "The US State Department's 2021 report says all organisations, including religious groups, must register with and be approved by the Ministry of Interior. Penalties for not registering include fines, confiscation of goods, invalidation of contracts and deportation of foreign members.",
+        "zh-TW": "美國國務院2021年報告指出，包括宗教團體在內的所有組織都必須向內政部登記並獲核准；未登記者可能面臨罰款、沒收物品、契約無效，外籍成員甚至遭驅逐。"
+      },
+      "sources": [
+        8
+      ]
+    },
+    {
+      "asOf": "2016",
+      "tags": [
+        "social"
+      ],
+      "title": {
+        "ko": "2016년 브라자빌 교전 때 구세군의 피난처 제공",
+        "en": "Salvation Army shelters displaced people in Brazzaville in 2016",
+        "zh-TW": "2016年布拉薩戰火中救世軍收容流離失所者"
+      },
+      "text": {
+        "ko": "2016년 4월 브라자빌에서 정부군과 야권 민병대의 교전이 벌어지자 구세군에 따르면 한때 약 1만 명이 무앙갈리 교구 구내로 피신했고, 로아 지역에도 1,200명용 피난처가 열렸다.",
+        "en": "When fighting broke out in Brazzaville in April 2016 between government forces and opposition militias, the Salvation Army reported that nearly 10,000 displaced people at one point sought refuge at its corps compound in Moungali, and a second refuge for 1,200 opened in the Loua area.",
+        "zh-TW": "2016年4月，布拉薩發生政府軍與反對派民兵的交火。據救世軍表示，一度近一萬名流離失所者湧入其在穆恩加利的會堂院區避難，並在盧阿地區另設可容1,200人的收容所。"
+      },
+      "sources": [
+        3
+      ]
+    },
+    {
+      "asOf": "2017",
+      "tags": [
+        "statistics"
+      ],
+      "title": {
+        "ko": "구세군 창립 80주년 대회와 신규 군우 등록",
+        "en": "Salvation Army 80th-anniversary congress and new soldiers",
+        "zh-TW": "救世軍80週年大會與新兵註冊"
+      },
+      "text": {
+        "ko": "2017년 80주년 대회에서 구세군 대장이 성인 군우 456명과 소년 군우 277명을 등록했다. 브라자빌 제2지구에 1,500석 규모의 새 회관도 봉헌됐다.",
+        "en": "At the 2017 eightieth-anniversary congress the General enrolled 456 senior and 277 junior soldiers, and a new 1,500-seat hall was dedicated at Ngangouoni in Brazzaville 2 Division.",
+        "zh-TW": "2017年80週年大會上，救世軍總會長註冊了456名成人兵士與277名少年兵士，並在布拉薩第二區恩岡古奧尼奉獻了可容1,500人的新會堂。"
+      },
+      "sources": [
+        7
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "Republic of the Congo",
+      "publisher": "Worldmark Encyclopedia of Religious Practices, Gale (read on Encyclopedia.com)",
+      "url": "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/republic-congo",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 2,
+      "title": "Evangelical Church of Congo",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Evangelical_Church_of_Congo",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 3,
+      "title": "Thousands seek refuge in Congo Salvation Army centres as violence erupts in Brazzaville",
+      "publisher": "The Salvation Army International Headquarters",
+      "url": "https://www.salvationarmy.org/ihq/news/inr050416",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 4,
+      "title": "Congo-Brazzaville: A forgotten Church",
+      "publisher": "ACN International (Aid to the Church in Need)",
+      "url": "https://acninternational.org/congo-brazzaville-a-forgotten-church/",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 5,
+      "title": "Religion",
+      "publisher": "ADIAC-Congo (text from Les Dépêches de Brazzaville), 30 July 2013",
+      "url": "https://adiac-congo.com/print/content/religion",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 6,
+      "title": "2023 Report on International Religious Freedom: Republic of the Congo",
+      "publisher": "U.S. Department of State (copy read on ecoi.net)",
+      "url": "https://www.ecoi.net/en/document/2111945.html",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 7,
+      "title": "Hundreds of Soldiers Enrolled by the General During Eightieth Anniversary Congress in the Republic of Congo",
+      "publisher": "The Salvation Army International Headquarters",
+      "url": "https://www.salvationarmy.org/ihq/news/inr061017",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 8,
+      "title": "2021 Report on International Religious Freedom: Republic of the Congo",
+      "publisher": "U.S. Department of State (copy read on ecoi.net)",
+      "url": "https://www.ecoi.net/en/document/2074073.html",
+      "accessed": "2026-12-11"
+    }
+  ]
+}

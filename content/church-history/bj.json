@@ -1,0 +1,222 @@
+{
+  "country": "bj",
+  "status": "published",
+  "updated": "2026-12-11",
+  "firstYear": 1843,
+  "title": {
+    "ko": "베냉 개신교 역사",
+    "en": "Protestant history of Benin",
+    "zh-TW": "貝南基督新教歷史"
+  },
+  "summary": {
+    "ko": "1843년 토머스 버치 프리먼의 위다 선교에서 시작해 1947년 포르토노보에서 생긴 하늘그리스도교회, 감리교회의 분열과 2016년 재통합, 2013년 인구조사의 종교 분포까지 베냉 개신교의 흐름을 정리했습니다.",
+    "en": "Benin's Protestant history: Thomas Birch Freeman's Methodist mission at Ouidah in 1843, the Celestial Church of Christ founded at Porto-Novo in 1947, the Methodist church's long split and 2016 reunification, and the religious makeup in the 2013 census.",
+    "zh-TW": "從1843年托馬斯·伯奇·弗里曼在維達的衛理公會宣教、1947年在波多諾伏創立的天上基督教會，到衛理公會的長期分裂與2016年重新合一，以及2013年人口普查的宗教分布，整理貝南基督新教的發展。"
+  },
+  "overview": {
+    "ko": [
+      "베냉(당시 다호메이 왕국의 해안 지대)에 개신교가 들어온 것은 1843년이다. 영국 웨슬리 감리교 선교회 소속의 토머스 버치 프리먼이 그해 1월 1일 위다(와이다)에 상륙해 전도자를 두었고, 3월에는 아보메이 근처에서 게조 왕을 만났다. 프리먼은 1854년에 다시 다호메이를 찾았다. 이 감리교 선교에서 오늘의 베냉개신교감리교회(EPMB)가 이어졌다.",
+      "20세기 중반에는 아프리카 독립교회가 일어났다. 감리교 가정에서 자란 목수 사뮈엘 비레우 오쇼파는 1947년 포르토노보에서 하늘그리스도교회(Celestial Church of Christ)를 시작했고, 1951년 나이지리아 라고스로 옮겨 그곳에서 크게 성장했다. 이 교회는 아프리카 독립교회(아랄라두 계열 오순절·은사 교회)로 분류되며, 베냉 인구조사에서도 별도 항목으로 집계된다.",
+      "2013년 인구조사에서 베냉 인구의 48.5%가 기독교인이었고 가톨릭이 25.5%, 하늘그리스도교회가 6.7%였다. 감리교회는 약 20년간 내분을 겪다 2016년 7월 재통합을 선언했으나 이후에도 규약을 둘러싼 갈등이 보도됐다. 북부의 SIM·침례교 선교 등 다른 개신교 활동은 이 파일에서 출처를 확인하지 못해 다루지 않았다."
+    ],
+    "en": [
+      "Protestantism reached the coast of what was then the kingdom of Dahomey, today's Benin, in 1843. Thomas Birch Freeman of the Wesleyan Methodist Missionary Society landed at Ouidah (Whydah) on 1 January that year, placed a preacher there and in March met King Gezo near Abomey; he returned to Dahomey in 1854. The present Protestant Methodist Church of Benin (EPMB) traces its beginnings to this Methodist mission.",
+      "In the mid-twentieth century an African independent church arose. Samuel Bilewu Oschoffa, a carpenter raised in a Methodist family, began the Celestial Church of Christ at Porto-Novo in 1947 and moved to Lagos, Nigeria, in 1951, where it grew strongly. It is classed as an African-initiated church (in the Aladura, Pentecostal-type tradition) and is counted as a separate category in Benin's census.",
+      "In the 2013 census 48.5% of Benin's population was Christian, with Catholics at 25.5% and the Celestial Church of Christ at 6.7%. The Methodist church was divided for about two decades before proclaiming reunification in July 2016, and disputes over its statutes were reported again in 2019. Other Protestant work, such as SIM and Baptist missions in the north, is not covered here because no source for it was confirmed."
+    ],
+    "zh-TW": [
+      "基督新教傳入貝南（當時達荷美王國的沿海地區）是在1843年。英國衛斯理衛理公會差會的托馬斯·伯奇·弗里曼於當年1月1日登陸維達（Ouidah，舊稱Whydah），並在當地安排一位傳道人，3月在阿波美附近謁見蓋佐王；1854年他再度造訪達荷美。今日的貝南基督新教衛理公會（EPMB）即源於這項衛理公會宣教。",
+      "20世紀中葉，非洲獨立教會興起。成長於衛理公會家庭的木匠薩繆爾·比萊烏·奧肖法（Samuel Bilewu Oschoffa）於1947年在波多諾伏創立天上基督教會（Celestial Church of Christ），1951年遷往奈及利亞拉哥斯，教會在當地快速成長。它被歸類為非洲本土教會（阿拉杜拉〔Aladura〕傳統、屬五旬節型），在貝南人口普查中另列為單獨一項。",
+      "2013年人口普查中，貝南人口的48.5%為基督徒，其中天主教占25.5%，天上基督教會占6.7%。衛理公會內部分裂約二十年，於2016年7月宣告重新合一，2019年又有關於會章的爭議見諸報導。其他基督新教工作（例如北部的SIM與浸信會宣教）因未能確認可靠來源，本檔案未予收錄。"
+    ]
+  },
+  "events": [
+    {
+      "year": "1843",
+      "from": 1843,
+      "tags": ["mission"],
+      "title": {
+        "ko": "프리먼의 위다 선교",
+        "en": "Freeman's mission at Ouidah",
+        "zh-TW": "弗里曼在維達宣教"
+      },
+      "text": {
+        "ko": "영국 감리교 선교사 토머스 버치 프리먼이 1843년 1월 1일 위다에 상륙했다. 3월에는 아보메이 근처 카나에서 다호메이의 게조 왕을 만났고, 왕은 위다에서도 바다그리 선교와 비슷한 일을 해 줄 수 있는지 물었다. 프리먼은 위다에 선교 설립 초청을 받고 케이프코스트로 돌아갔다.",
+        "en": "The British Methodist missionary Thomas Birch Freeman landed at Ouidah on 1 January 1843. In March he had an audience with King Gezo of Dahomey at Kana, near Abomey, where Gezo asked whether he could do work at Ouidah similar to his mission at Badagry. Freeman received an invitation to found a mission at Ouidah and returned to Cape Coast.",
+        "zh-TW": "英國衛理公會宣教士托馬斯·伯奇·弗里曼於1843年1月1日登陸維達。3月他在阿波美附近的卡納謁見達荷美的蓋佐王，蓋佐問他能否在維達進行類似巴達格里（Badagry）宣教站的工作。弗里曼獲邀在維達設立宣教站，隨後返回海岸角。"
+      },
+      "sources": [1, 2]
+    },
+    {
+      "year": "1854",
+      "from": 1854,
+      "tags": ["mission"],
+      "title": {
+        "ko": "프리먼의 다호메이 재방문",
+        "en": "Freeman returns to Dahomey",
+        "zh-TW": "弗里曼再訪達荷美"
+      },
+      "text": {
+        "ko": "프리먼은 1854년 다호메이와 아베오쿠타를 다시 찾았다. 그는 1843년부터 선교를 넓혔지만 지출과 회계 문제로 런던 선교회와 갈등을 빚었고, 1856년 총감독직에서 물러났다.",
+        "en": "Freeman visited Dahomey and Abeokuta again in 1854. He had expanded the missions from 1843 but ran up large deficits, and after an investigation over building churches without London's authority he resigned as general superintendent in 1856.",
+        "zh-TW": "弗里曼於1854年再度造訪達荷美與阿貝奧庫塔。他自1843年起擴展各宣教站，但積欠大量赤字，又因未經倫敦授權而建造教堂受到調查，於1856年辭去總監督一職。"
+      },
+      "sources": [1]
+    },
+    {
+      "year": "1947",
+      "from": 1947,
+      "tags": ["founding", "revival"],
+      "title": {
+        "ko": "포르토노보에서 시작된 하늘그리스도교회",
+        "en": "The Celestial Church of Christ begins at Porto-Novo",
+        "zh-TW": "天上基督教會在波多諾伏創立"
+      },
+      "text": {
+        "ko": "감리교 가정에서 자란 목수 사뮈엘 비레우 오쇼파는 1947년 5월 포르토노보 인근 숲에서 석 달가량 머문 뒤 9월 29일 천사의 방문을 받고 예수 그리스도의 이름으로 병을 고치라는 사명을 받았다고 전했다. 이 체험이 하늘그리스도교회의 시작으로 여겨진다. 이는 오쇼파와 추종자들의 증언에 근거한 기록이다. 교회는 아프리카 독립교회로 분류된다.",
+        "en": "Samuel Bilewu Oschoffa, a carpenter raised in a Methodist family, reported spending about three months in the bush near Porto-Novo from May 1947 and, on 29 September 1947, an angelic visitation commissioning him to heal in the name of Jesus Christ. This is taken as the start of the Celestial Church of Christ; the account rests on Oschoffa's and his followers' testimony. The church is classed as an African independent church.",
+        "zh-TW": "成長於衛理公會家庭的木匠薩繆爾·比萊烏·奧肖法自述，1947年5月起在波多諾伏附近的叢林中度過約三個月，並於9月29日經歷天使顯現，受命奉耶穌基督之名醫治。這被視為天上基督教會的開端；此說法依據奧肖法及其追隨者的見證。該教會被歸類為非洲獨立教會。"
+      },
+      "sources": [3]
+    },
+    {
+      "year": "1951",
+      "from": 1951,
+      "tags": ["mission", "split_union"],
+      "title": {
+        "ko": "하늘그리스도교회, 라고스로 확산",
+        "en": "The Celestial Church spreads to Lagos",
+        "zh-TW": "天上基督教會拓展至拉哥斯"
+      },
+      "text": {
+        "ko": "오쇼파는 1951년 3월 3일 나이지리아 라고스의 마코코로 옮겨 그곳을 교회의 첫 나이지리아 거점으로 삼았다. 다호메이에서는 식민 당국과 선교교회의 반대가 있었고, 다호메이 개신교회 협의회에 대한 등록 문제도 긴장을 더했다. 교회는 1970년대 나이지리아에서 빠르게 성장했다.",
+        "en": "Oschoffa moved to Makoko, Lagos, Nigeria, on 3 March 1951, which became the church's first Nigerian base. In Dahomey the colonial authorities and mission churches opposed the movement, and a dispute over registration with the Council of Protestant Churches in Dahomey added to the tension. The church grew rapidly in Nigeria in the 1970s.",
+        "zh-TW": "奧肖法於1951年3月3日遷往奈及利亞拉哥斯的馬科科，該地成為教會在奈及利亞的第一個據點。在達荷美，殖民當局與傳教會教會反對這項運動，與達荷美基督新教教會協會之間的登記爭議也加深了緊張。教會在1970年代於奈及利亞快速成長。"
+      },
+      "sources": [3]
+    },
+    {
+      "year": "2016",
+      "from": 2016,
+      "tags": ["split_union"],
+      "title": {
+        "ko": "베냉개신교감리교회의 재통합 선언",
+        "en": "Reunification of the Protestant Methodist Church proclaimed",
+        "zh-TW": "貝南基督新教衛理公會宣告重新合一"
+      },
+      "text": {
+        "ko": "약 20년간 이어진 내분 끝에 베냉개신교감리교회(EPMB)는 2016년 7월 3일 코토누 회의궁에서 예배를 열고 두 분파의 화해와 재통합을 선언했다. 탈롱 대통령이 중재자로 참석했고 1년 임기의 15명 과도기구가 구성됐다.",
+        "en": "After an internal crisis about two decades old, the Protestant Methodist Church of Benin (EPMB) proclaimed the reconciliation and reunification of its two wings at a service at the Palais des congrès in Cotonou on 3 July 2016. President Patrice Talon attended as mediator, and a 15-member transition body with a one-year mandate was installed.",
+        "zh-TW": "經過約二十年的內部危機，貝南基督新教衛理公會（EPMB）於2016年7月3日在科托努會議宮舉行禮拜，宣告兩個派系和解並重新合一。總統塔隆以調解人身分出席，並成立任期一年、由15人組成的過渡機構。"
+      },
+      "sources": [4]
+    },
+    {
+      "year": "2019",
+      "from": 2019,
+      "tags": ["split_union"],
+      "title": {
+        "ko": "개정 규약을 둘러싼 새 갈등",
+        "en": "New dispute over revised statutes",
+        "zh-TW": "修訂會章引發新爭議"
+      },
+      "text": {
+        "ko": "2019년 2월 포르토노보 총회가 개정한 규약과 내규를 두고 EPMB는 다시 의견이 갈렸다. 코토누 그베토의 샬롬 교회는 9월 초 총회에서 새 규약을 거부하고 재정 분담금을 중단하기로 했다.",
+        "en": "The EPMB was divided again over amendments to its statutes and internal rules adopted by the General Synod in Porto-Novo in February 2019. In early September 2019 the Shalom parish of Gbéto in Cotonou rejected the new texts at a general assembly and suspended its financial contributions.",
+        "zh-TW": "EPMB因2019年2月波多諾伏總議會通過的會章與內規修訂案再度出現分歧。2019年9月初，科托努格貝托的沙龍教會在全體大會上否決新文本，並暫停繳納財務分擔金。"
+      },
+      "sources": [5]
+    }
+  ],
+  "issues": [
+    {
+      "asOf": "2013",
+      "tags": ["statistics"],
+      "title": {
+        "ko": "2013년 인구조사의 종교 분포",
+        "en": "Religious makeup in the 2013 census",
+        "zh-TW": "2013年人口普查的宗教分布"
+      },
+      "text": {
+        "ko": "미국 국무부 보고서가 인용한 2013년 인구조사에 따르면 기독교인은 48.5%(가톨릭 25.5%, 하늘그리스도교회 6.7%), 무슬림 27.7%, 부두 11.6%, 무종교 5.8%였다. 보고서는 기독교인·무슬림 가운데 상당수가 부두 등 전통 신앙도 함께 실천한다고 적었다. 인구조사에는 개신교 전체의 별도 수치가 없다.",
+        "en": "According to the 2013 census as cited in the US State Department report, 48.5% of the population was Christian (Catholic 25.5%, Celestial Church of Christ 6.7%), 27.7% Muslim, 11.6% Vodun and 5.8% without religious affiliation. The report notes that many Christians and Muslims also practise Vodun or other traditional religions. No separate figure for Protestants as a whole is given.",
+        "zh-TW": "依美國國務院報告引用的2013年人口普查，基督徒占48.5%（天主教25.5%、天上基督教會6.7%），穆斯林27.7%，伏都11.6%，無宗教信仰5.8%。報告指出許多基督徒與穆斯林同時奉行伏都或其他傳統宗教。普查沒有基督新教整體的單獨數字。"
+      },
+      "sources": [6]
+    },
+    {
+      "asOf": "2023",
+      "tags": ["politics"],
+      "title": {
+        "ko": "종교단체 등록과 복음주의 교회",
+        "en": "Registration of religious groups and evangelical churches",
+        "zh-TW": "宗教團體登記與福音派教會"
+      },
+      "text": {
+        "ko": "종교단체는 내무부에 등록해야 하며 수수료는 5만 CFA프랑(약 85달러)이다. 미등록 단체의 시설은 등록 때까지 폐쇄될 수 있다. 미국 국무부는 2023년 6월 아보메칼라비의 복음주의 교회에서 경찰이 2022년 소음 규제령을 근거로 악기를 압수했고 벌금을 낸 뒤 돌려받았다고 보고했다.",
+        "en": "Religious groups must register with the Ministry of Interior for a fee of 50,000 CFA francs (about $85), and the ministry may close the facilities of unregistered groups until they register. The US State Department reported that in June 2023 police entered an evangelical church in Abomey Calavi and seized musical instruments under a 2022 noise-control decree; the instruments were returned after a fine was paid.",
+        "zh-TW": "宗教團體須向內政部登記，費用為5萬西非法郎（約85美元），未登記團體的場所可能被關閉，直到完成登記。美國國務院報告，2023年6月警方依2022年噪音管制法令進入阿波美卡拉維的一間福音派教會並扣押樂器，繳納罰款後樂器發還。"
+      },
+      "sources": [6]
+    },
+    {
+      "asOf": "2026",
+      "tags": ["statistics"],
+      "title": {
+        "ko": "베냉개신교감리교회의 현황",
+        "en": "The Protestant Methodist Church today",
+        "zh-TW": "貝南基督新教衛理公會現況"
+      },
+      "text": {
+        "ko": "세계감리교협의회 회원 소개에 따르면 EPMB는 대서양 연안에서 니제르 국경까지 15개 노회(시노드)에 약 420개 회중, 약 9만 명의 교인이 있다. 연도가 적히지 않은 어림값이다. 같은 페이지는 포르토노보의 서아프리카 개신교대학이 프랑스어권 서아프리카의 목회자를 양성한다고 소개한다.",
+        "en": "According to the World Methodist Council's member page, the EPMB has about 420 congregations in 15 synods from the Atlantic coast to the Niger border, with roughly 90,000 members. The figures are undated approximations. The same page says the Protestant University of West Africa in Porto-Novo trains pastors from across Francophone West Africa.",
+        "zh-TW": "依世界衛理公會理事會的會員教會介紹，EPMB在從大西洋沿岸到尼日河邊界的15個議區（synod）共有約420個會眾、約9萬名信徒。這些數字未標示年份，屬概略估計。同一頁面並提到，波多諾伏的西非基督新教大學為法語系西非培訓牧者。"
+      },
+      "sources": [2]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "Freeman, Thomas Birch (Classic DACB Collection)",
+      "publisher": "Dictionary of African Christian Biography",
+      "url": "https://dacb.org/stories/ghana/freeman-t/",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 2,
+      "title": "Eglise Protestante Methodiste du Benin",
+      "publisher": "World Methodist Council",
+      "url": "https://worldmethodist.org/eglise-protestante-methodiste-du-benin/",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 3,
+      "title": "Oschoffa, Samuel Bilewu Joseph (Classic DACB Collection)",
+      "publisher": "Dictionary of African Christian Biography",
+      "url": "https://dacb.org/stories/nigeria/oschoffa-samuelb/",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 4,
+      "title": "Eglise protestante méthodiste du Bénin : La réconciliation et la réunification proclamées",
+      "publisher": "La Nouvelle Tribune",
+      "url": "https://lanouvelletribune.info/2016/07/epmb-reconciliation-reunification-proclamees/",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 5,
+      "title": "Bénin: de nouvelles brouilles au sein de l’Eglise protestante méthodiste",
+      "publisher": "La Nouvelle Tribune",
+      "url": "https://lanouvelletribune.info/2019/09/benin-de-nouvelles-brouilles-au-sein-de-leglise-protestante-methodiste/",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 6,
+      "title": "2023 Report on International Religious Freedom: Benin",
+      "publisher": "US Department of State (copy read on ecoi.net, Austrian Red Cross)",
+      "url": "https://www.ecoi.net/en/document/2111827.html",
+      "accessed": "2026-12-11"
+    }
+  ]
+}

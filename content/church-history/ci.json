@@ -1,0 +1,341 @@
+{
+  "country": "ci",
+  "status": "published",
+  "updated": "2026-12-11",
+  "firstYear": 1913,
+  "title": {
+    "ko": "코트디부아르 개신교 역사",
+    "en": "Protestant history of Côte d'Ivoire",
+    "zh-TW": "象牙海岸基督新教歷史"
+  },
+  "summary": {
+    "ko": "1913~1915년 리베리아인 설교자 윌리엄 웨이드 해리스의 집단 개종 운동에서 감리교와 해리스교회, 기독교선교연합·하나님의성회 선교, 2021년 인구조사까지 코트디부아르 개신교의 흐름을 정리했습니다.",
+    "en": "Protestant history of Côte d'Ivoire: William Wadé Harris's mass movement of 1913-1915, the Methodists and the Harrist church that grew from it, the Alliance and Assemblies of God missions, and today's census figures and Methodist divisions.",
+    "zh-TW": "從1913至1915年利比里亞傳道人威廉·韋德·哈里斯的群眾歸信運動，到衛理公會與哈里斯教會的形成、宣道會與神召會的宣教，以及2021年人口普查和今日衛理公會的分裂，整理象牙海岸基督新教的發展。"
+  },
+  "overview": {
+    "ko": [
+      "코트디부아르 개신교의 출발점은 리베리아 출신 설교자 윌리엄 웨이드 해리스다. 그는 1913년 7월부터 1915년 1월까지 약 18개월 동안 해안 지대를 돌며 설교했고, 10만 명 이상(연구자에 따라 10만~20만 명)이 세례를 받은 것으로 전해진다. 식민 당국은 그를 추방하고 그의 교회를 허물었지만, 개종자들은 남았다.",
+      "1924년 영국 웨슬리 감리교 선교사들이 들어와 해리스의 신자들을 맡았고, 16개월 만에 교회 명부에 3만 2,000명 넘는 이름이 올랐다. 이 신자들과 별개로 1931년에는 해리스의 뜻을 잇는 해리스교회가 따로 세워졌다. 1930년 무렵에는 기독교선교연합(C&MA)이 부아케에서, 1950년대 후반에는 하나님의성회가 활동을 시작했다. 감리교회는 1964년(1985년이라는 기록도 있다) 자치 교회가 됐고, 2002년 큰 무리가 미국 연합감리교회에 합류하면서 갈라졌다.",
+      "2014년 인구조사에서 기독교인은 33.9%였고 이 가운데 복음주의 11.8%, 감리교 1.7%, 해리스교 0.5%였다. 2021년 인구조사에서는 기독교인이 39.8%이고 감리교 2.3%, 해리스교 0.5%, 복음주의·하나님의성회 등을 포함한 기타 기독교가 20%다. 헌법은 세속 국가를 규정하며, 종교 단체는 내무부 산하 종교단체국에 등록해야 한다."
+    ],
+    "en": [
+      "Protestantism in Côte d'Ivoire starts with William Wadé Harris, a Liberian preacher who worked along the coast for about eighteen months, from July 1913 to January 1915. More than 100,000 people (100,000 to 200,000, depending on the researcher) are said to have been baptised. The colonial authorities expelled him and destroyed his churches, but his converts remained.",
+      "In 1924 British Wesleyan Methodist missionaries arrived and took over Harris's followers; within sixteen months more than 32,000 names stood on their church registers. Separately, a Harrist church loyal to Harris's own instructions was founded in 1931. The Christian and Missionary Alliance began work in Bouaké around 1930 and the Assemblies of God in the late 1950s. The Methodist church became self-governing in 1964 (some sources say 1985) and split in 2002 when a large faction joined the American United Methodist Church.",
+      "In the 2014 census Christians were 33.9% of the population, among them evangelicals 11.8%, Methodists 1.7% and Harrists 0.5%. In the 2021 census Christians were 39.8%, with Methodists at 2.3%, Harrists at 0.5% and other Christians, including evangelicals and the Assemblies of God, at 20%. The constitution makes the state secular, and religious groups must register with the Department of Faith-Based Organizations in the Ministry of Interior."
+    ],
+    "zh-TW": [
+      "象牙海岸基督新教的起點是利比里亞傳道人威廉·韋德·哈里斯（William Wadé Harris）。他從1913年7月到1915年1月，約十八個月沿海岸地帶傳道，據說有10萬人以上（依研究者不同為10萬至20萬人）受洗。殖民當局將他驅逐出境並拆毀他的教會，但歸信者仍留了下來。",
+      "1924年，英國韋斯理衛理公會宣教士抵達並接手哈里斯的信徒，十六個月內教會名冊上就有三萬二千多人。另一方面，忠於哈里斯遺願的哈里斯教會於1931年成立。基督教宣道會（C&MA）約1930年在布瓦凱展開工作，神召會則在1950年代後期開始活動。衛理公會於1964年（也有資料說1985年）成為自治教會，2002年一大批信徒加入美國聯合衛理公會而分裂。",
+      "2014年人口普查中，基督徒占33.9%，其中福音派11.8%、衛理公會1.7%、哈里斯教派0.5%。2021年普查中基督徒占39.8%，衛理公會2.3%、哈里斯教派0.5%，包括福音派與神召會在內的其他基督徒共20%。憲法規定國家為世俗國家，宗教團體須向內政部下設的宗教團體局登記。"
+    ]
+  },
+  "events": [
+    {
+      "year": "1913–1915",
+      "from": 1913,
+      "to": 1915,
+      "tags": ["mission", "revival", "persecution"],
+      "title": {
+        "ko": "해리스의 집단 개종 운동",
+        "en": "Harris's mass conversion movement",
+        "zh-TW": "哈里斯的群眾歸信運動"
+      },
+      "text": {
+        "ko": "리베리아인 설교자 윌리엄 웨이드 해리스는 1913년 7월 케이프 팔마스를 떠나 코트디부아르 해안으로 들어와 1915년 1월까지 설교했다. 약 18개월 동안 10만 명 이상이, 연구자에 따라서는 10만~20만 명이 세례를 받았다고 하며, 식민 당국은 그를 리베리아로 추방하고 그의 교회를 허물었다(추방을 1914년으로 적은 자료도 있다).",
+        "en": "The Liberian preacher William Wadé Harris left Cape Palmas in July 1913, crossed into Côte d'Ivoire and preached there until January 1915. Over about eighteen months more than 100,000 people, or 100,000 to 200,000 by some scholars, are said to have been baptised; the colonial authorities expelled him to Liberia and destroyed his churches (one source dates the expulsion to 1914).",
+        "zh-TW": "利比里亞傳道人威廉·韋德·哈里斯於1913年7月離開帕爾馬斯角進入象牙海岸，傳道至1915年1月。約十八個月內有10萬人以上受洗，也有研究者估計為10萬至20萬人；殖民當局將他驅逐回利比里亞並拆毀他的教會（有資料把驅逐時間記為1914年）。"
+      },
+      "sources": [1, 2, 3, 4]
+    },
+    {
+      "year": "1914–1926",
+      "from": 1914,
+      "to": 1926,
+      "tags": ["mission", "founding"],
+      "title": {
+        "ko": "감리교의 시작과 해리스 신자 인수",
+        "en": "Methodism begins and takes over Harris's followers",
+        "zh-TW": "衛理公會的開端與接手哈里斯的信徒"
+      },
+      "text": {
+        "ko": "1914년 감리교는 골드코스트 감리교회의 선교 순회구로 코트디부아르에 세워졌다. 영국 감리교 선교사 윌리엄 존 플랫이 1923년 도착했고, 영국 웨슬리 감리교 선교사들이 1924년 해리스의 신자들을 맡아 16개월 만에 160여 개 예배당을 정비하고 교회 명부에 3만 2,000명 넘는 이름을 올렸다. 영국 감리교회는 1924년 영국 총회 아래 교회가 인정됐다고 밝힌다.",
+        "en": "Methodism was established in 1914 as a missionary circuit of the Methodist Church in the Gold Coast. The British missionary William John Platt arrived in 1923, and in 1924 British Wesleyan Methodist missionaries took over Harris's followers, reorganising more than 160 chapels and recording over 32,000 names on church registers within sixteen months. The Methodist Church in Britain says the church was recognised under the British Conference in 1924.",
+        "zh-TW": "1914年，衛理公會作為黃金海岸衛理公會的宣教巡迴區在象牙海岸設立。英國宣教士威廉·約翰·普拉特（William John Platt）於1923年抵達；1924年英國韋斯理衛理公會宣教士接手哈里斯的信徒，十六個月內整編了160多間禮拜堂，教會名冊上有三萬二千多個名字。英國衛理公會表示，該教會於1924年在英國年會之下獲得承認。"
+      },
+      "sources": [1, 5, 6]
+    },
+    {
+      "year": "1928–1931",
+      "from": 1928,
+      "to": 1931,
+      "tags": ["founding", "split_union"],
+      "title": {
+        "ko": "해리스교회의 설립",
+        "en": "The Harrist church is founded",
+        "zh-TW": "哈里斯教會成立"
+      },
+      "text": {
+        "ko": "1928년 코트디부아르 대표단이 리베리아의 해리스를 찾아갔고, 그가 직접 임명한 에브리에 사람 요나스(존) 아휘는 돌아와 1931년 해리스교회를 세웠다. 해리스교회는 감리교와 별개의 교회로 이어졌으며 아휘는 1992년 죽을 때까지 영적 지도자였다. 한 연구는 이 교회의 신자를 약 20만 명으로 추산한다.",
+        "en": "In 1928 an Ivorian delegation visited Harris in Liberia, and Jonas (John) Ahui, an Ebrié member chosen by Harris, returned to found the Harrist church in 1931. It continued as a church separate from the Methodists, and Ahui remained its spiritual head until his death in 1992. One study puts its adherents at about 200,000.",
+        "zh-TW": "1928年，一個象牙海岸代表團前往利比里亞拜訪哈里斯；受哈里斯挑選的埃布里人約納斯（約翰）·阿胡伊（Jonas / John Ahui）返國後，於1931年創立哈里斯教會。該教會獨立於衛理公會之外，阿胡伊擔任屬靈領袖直到1992年去世。有一項研究估計其信徒約20萬人。"
+      },
+      "sources": [1, 3, 2]
+    },
+    {
+      "year": "c. 1930",
+      "from": 1930,
+      "tags": ["mission", "founding"],
+      "title": {
+        "ko": "기독교선교연합의 부아케 사역",
+        "en": "The Christian and Missionary Alliance starts work in Bouaké",
+        "zh-TW": "基督教宣道會在布瓦凱開始工作"
+      },
+      "text": {
+        "ko": "기독교선교연합(C&MA)의 첫 선교사 부부인 조지 파월 부부가 중부의 부아케에 들어왔다. 1983년 기사가 '53년 전'이라고 적어 1930년 무렵으로 보이며, 이 선교로 복음주의개신교회(Église Protestante Évangélique)가 자랐다.",
+        "en": "George Powell and his wife, the first Christian and Missionary Alliance (C&MA) missionaries, settled in Bouaké in the centre of the country. A 1983 article says this was 'fifty-three years ago', which points to about 1930; the work grew into the Evangelical Protestant Church (Église Protestante Évangélique).",
+        "zh-TW": "基督教宣道會（C&MA）首批宣教士夫婦喬治·鮑威爾（George Powell）夫婦在中部的布瓦凱落腳。1983年的報導稱此事發生在「五十三年前」，約為1930年；這項工作後來發展為福音派基督教會（Église Protestante Évangélique）。"
+      },
+      "sources": [7]
+    },
+    {
+      "year": "1958–1960",
+      "from": 1958,
+      "to": 1960,
+      "tags": ["founding", "mission"],
+      "title": {
+        "ko": "하나님의성회의 목회자 훈련과 국가 인정",
+        "en": "Assemblies of God: pastor training and state recognition",
+        "zh-TW": "神召會的牧師訓練與國家承認"
+      },
+      "text": {
+        "ko": "하나님의성회 교회(EEADCI)의 공식 소개에 따르면 첫 목회자 훈련 센터가 1958년 카타지에서 문을 열었고, 교회는 독립 직후인 1960년 3월 1일 국가 시행령 303/1 CAB로 인정을 받았다. 지금도 다알로아와 카타지에 두 신학·목회 훈련원이 있다.",
+        "en": "According to the Assemblies of God church (EEADCI), its first pastor training centre opened at Katadji in 1958, and the state recognised the church by decree 303/1 CAB of 1 March 1960, soon after independence. It still runs two theological and pastoral institutes, at Daloa and Katadji.",
+        "zh-TW": "依神召會教會（EEADCI）官方網站，首個牧師訓練中心於1958年在卡塔吉（Katadji）開辦，教會在獨立後不久的1960年3月1日依第303/1 CAB號法令獲得國家承認。該會至今在達洛阿與卡塔吉設有兩所神學及牧養訓練學院。"
+      },
+      "sources": [8, 9]
+    },
+    {
+      "year": "1964–1985",
+      "from": 1964,
+      "to": 1985,
+      "tags": ["founding", "split_union"],
+      "title": {
+        "ko": "감리교회의 자치 교회 승격",
+        "en": "The Methodist church becomes self-governing",
+        "zh-TW": "衛理公會成為自治教會"
+      },
+      "text": {
+        "ko": "영국 감리교회의 협력 교회 소개는 코트디부아르 개신감리교회(EPMCI)의 자치를 1964년으로 적지만, 같은 교회의 다른 소개 기사는 1985년에 자치 연회가 됐다고 적는다. 두 자료가 맞지 않아 두 해를 모두 밝힌다.",
+        "en": "The Methodist Church in Britain's partner-church page dates the autonomy of the Protestant Methodist Church of Côte d'Ivoire (EPMCI) to 1964, while another of its articles says the church became an autonomous Methodist Conference in 1985. The two sources disagree, so both years are given.",
+        "zh-TW": "英國衛理公會的夥伴教會介紹將象牙海岸基督新教衛理公會（EPMCI）的自治時間記為1964年，而同一機構的另一篇報導則說該教會於1985年成為自治的衛理公會年會。兩份資料不一致，因此並列兩個年份。"
+      },
+      "sources": [5, 6]
+    },
+    {
+      "year": "1983",
+      "from": 1983,
+      "tags": ["statistics", "revival"],
+      "title": {
+        "ko": "기독교선교연합 50주년 대집회",
+        "en": "The Alliance's fiftieth anniversary rally",
+        "zh-TW": "宣道會五十週年大聚會"
+      },
+      "text": {
+        "ko": "1983년 12월 부아케에서 열린 C&MA 사역 50주년 행사 주일예배에 약 30만 명이 모였고 우푸에부아니 대통령이 참석했다. 이때 복음주의개신교회는 760개 회중, 신자 10만 명 이상이라고 보도됐다.",
+        "en": "A fiftieth-anniversary celebration of C&MA work in Bouaké in December 1983 drew an estimated 300,000 people to its Sunday service, with President Félix Houphouët-Boigny attending. The Evangelical Protestant Church was reported to have 760 congregations and more than 100,000 members.",
+        "zh-TW": "1983年12月，宣道會工作五十週年的慶典在布瓦凱舉行，主日崇拜估計有30萬人出席，總統烏弗埃-博瓦尼（Félix Houphouët-Boigny）也到場。報導稱福音派基督教會有760個會眾，信徒逾10萬人。"
+      },
+      "sources": [7]
+    },
+    {
+      "year": "1995–2005",
+      "from": 1995,
+      "to": 2005,
+      "tags": ["bible", "social"],
+      "title": {
+        "ko": "지역 언어 성경 번역",
+        "en": "Bible translation into local languages",
+        "zh-TW": "本地語言聖經翻譯"
+      },
+      "text": {
+        "ko": "코트디부아르성서공회는 1995년 아키에(아티에)어 신약을 펴냈고, 감리교회들은 이 언어로 문해 교육을 해 왔다. 2005년 6월 25일에는 해리스교회, 연합감리교회, 가톨릭교회의 협력으로 알라디안어 신약 전체가 자크빌에서 봉헌됐다. 2005년 기준 78개 언어 가운데 성경 전체가 번역된 것은 2개였다.",
+        "en": "The Bible Society of Côte d'Ivoire published the Akyé (Attié) New Testament in 1995, and Methodist churches have run literacy classes in that language. On 25 June 2005 the complete Alladian New Testament was dedicated at Jacqueville, with the support of the Harrist Church, the United Methodist Church and the Catholic Church. In 2005 the whole Bible existed in only two of the country's 78 languages.",
+        "zh-TW": "象牙海岸聖經公會於1995年出版阿基（阿蒂耶）語新約，衛理公會各教會也以該語言開辦識字班。2005年6月25日，在哈里斯教會、聯合衛理公會與天主教會的協助下，完整的阿拉迪安語新約在雅克維爾奉獻。2005年時，全國78種語言中有全本聖經的只有2種。"
+      },
+      "sources": [10, 11]
+    },
+    {
+      "year": "2002–2025",
+      "from": 2002,
+      "to": 2025,
+      "tags": ["split_union"],
+      "title": {
+        "ko": "감리교회의 분열과 연합감리교회 이탈",
+        "en": "The Methodist split and the United Methodist withdrawal",
+        "zh-TW": "衛理公會的分裂與聯合衛理公會的脫離"
+      },
+      "text": {
+        "ko": "영국 감리교회에 따르면 2002년 큰 무리가 떠나 미국 연합감리교회에 합류했고 EPMCI는 합류하지 않았다. 연합감리교회 쪽 교회는 2024년 5월 연합감리교회에서 탈퇴했고 2025년 6월 코트디부아르 감리교회로 이름을 바꿨으며, 두 교회는 대화를 이어가고 있다.",
+        "en": "According to the Methodist Church in Britain, a large faction left in 2002 to join the American United Methodist Church while the EPMCI chose not to. The United Methodist-linked church withdrew from the UMC in May 2024 and in June 2025 renamed itself the Methodist Church of Ivory Coast; the two churches are in dialogue.",
+        "zh-TW": "依英國衛理公會的說法，2002年一大批信徒脫離並加入美國聯合衛理公會，EPMCI則選擇不加入。聯合衛理公會一方的教會於2024年5月退出聯合衛理公會，2025年6月改名為象牙海岸衛理公會；兩個教會正在對話。"
+      },
+      "sources": [5]
+    }
+  ],
+  "issues": [
+    {
+      "asOf": "2021",
+      "tags": ["statistics"],
+      "title": {
+        "ko": "인구조사로 본 기독교인 비율",
+        "en": "Christians in the census",
+        "zh-TW": "人口普查中的基督徒比例"
+      },
+      "text": {
+        "ko": "미국 국무부 보고서는 2021년 인구조사(인구 약 2,940만 명)에서 이슬람 42.5%, 기독교 39.8%, 무종교 12.6%이고, 기독교 안에서 가톨릭 17%, 감리교 2.3%, 해리스교 0.5%, 복음주의·하나님의성회 등 기타 기독교가 20%라고 전한다. 2014년 조사는 기독교 33.9%(복음주의 11.8%, 감리교 1.7%, 해리스교 0.5%, 기타 2.2%)였다. 두 조사의 분류가 달라 개신교 합계를 단순히 비교할 수 없다.",
+        "en": "The US State Department reports that in the 2021 census (population about 29.4 million) 42.5% were Muslim, 39.8% Christian and 12.6% had no religion; within the Christian share, Catholics were 17%, Methodists 2.3%, Harrists 0.5% and other Christians, including evangelicals and the Assemblies of God, 20%. The 2014 census had shown Christians at 33.9% (evangelicals 11.8%, Methodists 1.7%, Harrists 0.5%, others 2.2%). The categories differ between the two counts, so a Protestant total cannot be compared directly.",
+        "zh-TW": "美國國務院報告指出，2021年人口普查（人口約2,940萬）中，穆斯林占42.5%、基督徒39.8%、無宗教12.6%；基督徒中天主教17%、衛理公會2.3%、哈里斯教派0.5%，包括福音派與神召會在內的其他基督徒共20%。2014年普查的基督徒為33.9%（福音派11.8%、衛理公會1.7%、哈里斯教派0.5%、其他2.2%）。兩次普查的分類不同，無法直接比較基督新教的總數。"
+      },
+      "sources": [12, 13]
+    },
+    {
+      "asOf": "2025",
+      "tags": ["split_union"],
+      "title": {
+        "ko": "나뉜 감리교회",
+        "en": "A divided Methodist family",
+        "zh-TW": "分裂的衛理公會"
+      },
+      "text": {
+        "ko": "EPMCI는 영국 감리교회가 '원래의' 코트디부아르 감리교라고 부르는 교회이며 아프리카 감리교협의회 회원이다. 2002년 갈라진 교회가 2024년 연합감리교회를 떠나 2025년 새 이름을 쓰면서 두 교회의 관계가 다시 논의되고 있다. 영국 감리교회는 협력 관계를 새로 맺고 있다고 밝혔다.",
+        "en": "The Methodist Church in Britain calls the EPMCI the 'original' expression of Methodism in Côte d'Ivoire, and it is a member of the Africa Methodist Council. After the church that split in 2002 left the United Methodist Church in 2024 and took a new name in 2025, the relationship between the two churches is under discussion, and the British church says it is renewing its partnership.",
+        "zh-TW": "英國衛理公會稱EPMCI是象牙海岸衛理公會的「原初」表現，並說它是非洲衛理公會議會的成員。2002年分出的教會在2024年離開聯合衛理公會、2025年改用新名稱後，兩個教會的關係正在討論中；英國衛理公會表示正重新建立夥伴關係。"
+      },
+      "sources": [5, 6]
+    },
+    {
+      "asOf": "2023",
+      "tags": ["politics"],
+      "title": {
+        "ko": "종교 단체 등록 제도",
+        "en": "Registration of religious groups",
+        "zh-TW": "宗教團體登記制度"
+      },
+      "text": {
+        "ko": "미국 국무부 보고서에 따르면 헌법은 세속 국가를 규정하며, 국내외 모든 종교 단체는 내무안보부 산하 종교단체국(DGC)에 등록해야 하지만 미등록에 대한 처벌은 없다. 등록하면 국영방송 이용, 예배용품 면세, 예배 장소 재산세 면제를 받고, 미등록 단체는 소송으로 배상을 청구할 수 없다. 2021년에는 186개 종교 단체가 새로 등록됐고, 2023년에는 종교 단체를 규정하는 새 법이 준비 중이었으나 초안은 공개되지 않았다.",
+        "en": "The US State Department report says the constitution establishes a secular state and that all religious groups, local or foreign, must register with the Department of Faith-Based Organizations (DGC) under the Ministry of Interior and Security, though there is no penalty for not registering. Registration brings access to state broadcasting, duty-free import of devotional items and property tax exemption for places of worship, and unregistered groups cannot sue for damages. The DGC registered 186 new groups in 2021, and in 2023 a new law defining religious groups was being drafted but had not been released.",
+        "zh-TW": "美國國務院報告指出，憲法規定國家為世俗國家，國內外所有宗教團體都須向內政與安全部下設的宗教團體局（DGC）登記，但未登記並無罰則。登記後可使用國家廣播、免稅進口宗教用品並免繳禮拜場所財產稅；未登記的團體不能提起索賠訴訟。2021年有186個宗教團體新登記，2023年有一部界定宗教團體的新法律正在起草，但草案未公開。"
+      },
+      "sources": [12, 13]
+    },
+    {
+      "asOf": "2023",
+      "tags": ["politics"],
+      "title": {
+        "ko": "교회와 지역 사회의 갈등, 정부 지원",
+        "en": "Local disputes over churches and state support",
+        "zh-TW": "教會的地方爭議與政府支持"
+      },
+      "text": {
+        "ko": "국무부는 2023년 아냐마 주민들이 복음주의 교회의 건축을 막으려 한 사건이 연말까지 재판 중이었고, 바사와에서는 6월 무슬림 주민들이 교회를 막아 한 달 넘게 닫혔다가 8월 대화 끝에 다시 열렸다고 전한다. 정부는 2023년 기독교인 2,058명의 해외 순례와 3,000명 넘는 국내 순례를 지원했고, 2021년에는 복음주의 기독교인 450여 명의 튀르키예 순례를 지원했다.",
+        "en": "The State Department says that in 2023 residents of Anyama tried to block the construction of an evangelical church, a case still in court at year's end, and that in Bassawa Muslim residents barricaded a church in June, keeping it closed for over a month until it reopened in August after talks. The government funded pilgrimages for 2,058 Christians abroad and more than 3,000 at home in 2023, and in 2021 a trip to Turkey for more than 450 evangelical Christians.",
+        "zh-TW": "美國國務院指出，2023年阿尼亞馬（Anyama）居民試圖阻止一間福音派教會興建，案件至年底仍在法院審理；在巴薩瓦（Bassawa），穆斯林居民6月封鎖一間教會，使其關閉一個多月，8月經協商後重新開放。政府2023年資助2,058名基督徒出國朝聖及3,000多人國內朝聖，2021年也資助450多名福音派基督徒前往土耳其朝聖。"
+      },
+      "sources": [12, 13]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "Classic DACB Collection: the legacy of William Wadé Harris (Dictionary of African Christian Biography)",
+      "publisher": "Dictionary of African Christian Biography (dacb.org)",
+      "url": "https://dacb.org/stories/liberia/legacy-harris/",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 2,
+      "title": "Multilingual Complexities in the Origins and Development of the Harrist Movement and Its Worship Patterns in Ivory Coast (James R. Krabill)",
+      "publisher": "Religions 15(9), 1128, MDPI (2024)",
+      "url": "https://mdpi.com/2077-1444/15/9/1128",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 3,
+      "title": "Harris, William Wade",
+      "publisher": "Encyclopedia.com",
+      "url": "https://encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/harris-william-wade",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 4,
+      "title": "Classic DACB Collection: Harris, William (Dictionary of African Christian Biography)",
+      "publisher": "Dictionary of African Christian Biography (dacb.org)",
+      "url": "https://dacb.org/stories/liberia/harris-william/",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 5,
+      "title": "Ivory Coast (partner church: Eglise Protestante Methodiste de Cote d'Ivoire)",
+      "publisher": "The Methodist Church in Britain",
+      "url": "https://www.methodist.org.uk/for-churches/global-relationships/partner-churches-and-organisations/africa/ivory-coast/",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 6,
+      "title": "Resilience and faith: a renewed partnership in Côte d'Ivoire, West Africa",
+      "publisher": "The Methodist Church in Britain",
+      "url": "https://www.methodist.org.uk/about/our-stories/resilience-and-faith-a-renewed-partnership-in-cote-divoire-west-africa/",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 7,
+      "title": "A Huge Crowd for an Alliance Celebration in West Africa",
+      "publisher": "Christianity Today (1983-02-04)",
+      "url": "https://www.christianitytoday.com/1983/02/huge-crowd-for-alliance-celebration-in-west-africa/",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 8,
+      "title": "Historique",
+      "publisher": "Église évangélique des Assemblées de Dieu de Côte d'Ivoire (EEADCI)",
+      "url": "https://eeadci.org/main.php?rub=historique",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 9,
+      "title": "Implantation",
+      "publisher": "Église évangélique des Assemblées de Dieu de Côte d'Ivoire (EEADCI)",
+      "url": "https://eeadci.org/main.php?rub=implantation",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 10,
+      "title": "Bible translation, literacy development in Ivory Coast go hand in hand",
+      "publisher": "The Christian Post (2005-04-22)",
+      "url": "https://www.christianpost.com/news/bible-translation-literacy-development-in-ivory-coast-go-hand-in-hand.html",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 11,
+      "title": "New Testament Now Available in Côte d'Ivoire for Alladian Speakers",
+      "publisher": "Christian Today (2005-07-16)",
+      "url": "https://christiantoday.com/news/new-testament-now-available-in-cote-divoire-for-alladian-speakers",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 12,
+      "title": "2023 Report on International Religious Freedom: Côte d'Ivoire",
+      "publisher": "US Department of State (copy read on ecoi.net, Austrian Red Cross)",
+      "url": "https://www.ecoi.net/en/document/2111846.html",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 13,
+      "title": "2021 Report on International Religious Freedom: Cote d'Ivoire",
+      "publisher": "US Department of State (copy read on ecoi.net, Austrian Red Cross)",
+      "url": "https://www.ecoi.net/en/document/2073995.html",
+      "accessed": "2026-12-11"
+    }
+  ]
+}

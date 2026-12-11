@@ -1,5 +1,13 @@
 # Work Log
 
+## 2026-12-11 - LukeMap Church: Africa history, part 1 (11 countries)
+
+- Same process as the earlier batches (brief `.omc/research/church-history-brief.md`, progress `.omc/research/church-history-progress.md`); researchers on Sonnet.
+- New: Angola (1878~, 10 events), Burkina Faso (1921~, 8), Burundi (1928~, 9), Benin (1843~, 6), Botswana (1857~, 9), DR Congo (1878~, 7), Central African Republic (1918~, 9), Republic of the Congo (1909~, 8), Côte d'Ivoire (1913~, 9), Cameroon (1843~, 10), Cape Verde (1901~, 8). 3–4 issues each, no photos. 142 countries now have a history.
+- Rule check: DR Congo's Wikipedia-only ordinance number and name period removed; where sources disagree (Angola's Baptist start 1878/1879, Côte d'Ivoire's Methodist autonomy, Cameroon's Duala Bible 1862/1872, Burundi's first Anglican bishop) both are given. The Republic of the Congo's "about 150,000 members" checked against the encyclopedia page. Many State Department reports were read as ecoi.net or hrvoices.org copies, labelled as such. Notes in `.omc/research/church-history-africa/<iso>.md`.
+- Excluded-group scan: Jehovah's Witnesses and Latter-day Saints only as context (Burundi bans, census lists "not Protestant"); 召會 hits are 神召會.
+- Verified: check script, 145 unit tests, build, headless Chrome (11 pages, no CSP blocks or page errors, globe and picker count 142, timeline 1,597 entries). Data only.
+
 ## 2026-12-11 - LukeMap Church: North America history, part 2 (11 countries)
 
 - Same process as the earlier batches (brief `.omc/research/church-history-brief.md`, progress `.omc/research/church-history-progress.md`); researchers on Sonnet.

@@ -1,0 +1,350 @@
+{
+  "country": "cf",
+  "status": "published",
+  "updated": "2026-12-11",
+  "firstYear": 1918,
+  "title": {
+    "ko": "중앙아프리카공화국 개신교 역사",
+    "en": "Protestant history of the Central African Republic",
+    "zh-TW": "中非共和國基督新教歷史"
+  },
+  "summary": {
+    "ko": "1918년 형제교회 선교와 1920~21년 침례교 선교로 시작해 1966년 상고어 성경, 2013년 내전과 종교 지도자들의 연합 활동까지, 인구의 약 61%가 개신교인으로 추산되는 나라의 흐름을 정리했습니다.",
+    "en": "From the Brethren mission of 1918 and Baptist Mid-Missions from 1920–21 to the 1966 Sango Bible and the faith leaders' joint peace work during the conflict that began in 2013, in a country where Protestants are estimated at about 61% of the population.",
+    "zh-TW": "從1918年的弟兄會宣教與1920至21年的浸信會宣教開始，到1966年的桑戈語聖經，以及2013年衝突期間宗教領袖的共同和平行動，整理這個基督新教徒估計約占人口61%的國家的發展。"
+  },
+  "overview": {
+    "ko": [
+      "중앙아프리카공화국의 개신교는 프랑스령 우방기샤리 시절 미국 선교회들에게서 시작됐다. 형제교회 해외선교회(현 인컴패스 월드 파트너스)는 1918년 이 지역에 들어왔고, 침례교 중부선교회(Baptist Mid-Missions)는 1920년 조직되어 1921년 초 내륙으로 들어가 시부, 크람펠, 방가수에 첫 선교지를 세웠다. 스웨덴 외레브로 선교회도 1923년 바니아에서 일을 시작했다.",
+      "선교회들은 공용어에 가까운 상고어를 복음 전달에 썼다. 윌리엄 하스가 1916년부터 찬송과 성경 일부를 상고어로 옮겼고, 침례교 중부선교회와 그레이스 형제교회 선교사들이 1966년 첫 상고어 성경을 봉헌했다. 독립(1960) 뒤 침례교 교회들은 1963년 연합체를 만들었고, 1970년대에는 분열을 겪었다.",
+      "2013년 셀레카 연합의 집권 이후 내전이 이어지는 동안 가톨릭 대주교, 이슬람 공동체 지도자, 복음주의 연맹 대표인 개신교 목사가 함께 종교 간 평화 플랫폼을 이끌었고, 이 플랫폼은 2015년 세르지우 비에이라 지 멜루상을 받았다. 미국 국무부 보고서는 2019년 자료를 인용해 인구의 약 61%를 개신교인, 28%를 가톨릭, 9%를 무슬림으로 소개한다."
+    ],
+    "en": [
+      "Protestantism in the Central African Republic began under French rule, when the country was Ubangi-Shari, with North American missions. The Foreign Missionary Society of the Brethren Church (now Encompass World Partners) entered the region in 1918, while Baptist Mid-Missions, organised in 1920, moved inland in early 1921 to open its first stations at Sibut, Crampel and Bangassou. The Swedish Örebro Mission began work at Bania in 1923.",
+      "The missions used Sango, a widely spoken trade language, to carry their message. William Haas began translating hymns and Scripture portions into Sango in 1916, and Baptist Mid-Missions and Grace Brethren missionaries dedicated the first Sango Bible in 1966. After independence in 1960 the Baptist churches formed an association in 1963 and went through schisms in the 1970s.",
+      "During the conflict that followed the Séléka takeover in 2013, the Catholic archbishop, the head of the Islamic community and a Protestant pastor who led the Evangelical Alliance worked together in an interfaith peace platform that received the Sergio Vieira de Mello prize in 2015. US State Department reports, citing 2019 Pew data, give the population as 61% Protestant, 28% Catholic and 9% Muslim."
+    ],
+    "zh-TW": [
+      "中非共和國的基督新教始於法屬烏班吉沙里時期，由北美的宣教會帶入。弟兄會海外宣教會（今Encompass World Partners）於1918年進入該地區；1920年成立的浸信會中部宣教會（Baptist Mid-Missions）於1921年初深入內陸，在錫布、克蘭佩爾與邦加蘇設立首批據點；瑞典的厄勒布魯宣教會則於1923年在巴尼亞開始工作。",
+      "宣教會以通行廣泛的桑戈語傳福音。哈斯（William Haas）自1916年起把詩歌與部分經文譯成桑戈語，浸信會中部宣教會與恩典弟兄會的宣教士於1966年獻上第一部桑戈語聖經。1960年獨立後，浸信會的教會於1963年組成聯會，1970年代則經歷分裂。",
+      "2013年塞雷卡聯盟奪權後的衝突期間，天主教總主教、伊斯蘭社群領袖與領導福音派聯盟的基督新教牧師共同推動宗教間和平平台，該平台於2015年獲頒塞爾吉奧・維埃拉・德梅洛獎。美國國務院報告引用2019年皮尤資料，指人口約61%為基督新教徒、28%為天主教徒、9%為穆斯林。"
+    ]
+  },
+  "events": [
+    {
+      "year": "1918",
+      "from": 1918,
+      "tags": [
+        "mission"
+      ],
+      "title": {
+        "ko": "형제교회 선교회가 우방기샤리에 들어옴",
+        "en": "The Brethren mission enters Ubangi-Shari",
+        "zh-TW": "弟兄會宣教會進入烏班吉沙里"
+      },
+      "text": {
+        "ko": "형제교회 해외선교회는 1917년 우방기샤리를 선교지로 승인하고 1918년 이 지역에 들어왔다. 1908년 아프리카에 온 제임스 그리블이 초기 사역을 이끌었고, 첫 선교지 바사이 힐은 1921년에, 첫 개종자의 세례는 1922년에 이뤄졌다.",
+        "en": "The Foreign Missionary Society of the Brethren Church approved Ubangi-Shari as a mission field in 1917 and entered the region in 1918. James Gribble, who had come to Africa in 1908, led the early work; the first station, Bassai Hill, was set up in 1921 and the first converts were baptised in 1922.",
+        "zh-TW": "弟兄會海外宣教會於1917年核准烏班吉沙里為宣教區，並於1918年進入該地。1908年來到非洲的格里布（James Gribble）領導早期工作；第一個據點巴賽山（Bassai Hill）設於1921年，首批歸信者於1922年受洗。"
+      },
+      "sources": [
+        1
+      ]
+    },
+    {
+      "year": "1920–1921",
+      "from": 1920,
+      "to": 1921,
+      "tags": [
+        "mission",
+        "founding"
+      ],
+      "title": {
+        "ko": "침례교 중부선교회의 시작",
+        "en": "Baptist Mid-Missions begins work",
+        "zh-TW": "浸信會中部宣教會開始工作"
+      },
+      "text": {
+        "ko": "윌리엄 하스는 1914년 아프리카 중부 내륙(오늘의 중앙아프리카공화국)으로 들어갔고, 1920년 10월 15일 오하이오주 일라이리아에서 침례교 중부선교회의 전신이 조직됐다. 1921년 1월 1일 선교사들이 내륙으로 출발해 시부, 크람펠, 방가수에 첫 세 선교지를 세웠다.",
+        "en": "William Haas moved to what is now the Central African Republic in 1914, and on 15 October 1920 the body that became Baptist Mid-Missions was organised in Elyria, Ohio. On 1 January 1921 missionaries set out inland to found the first three stations, at Sibut, Crampel and Bangassou.",
+        "zh-TW": "哈斯（William Haas）於1914年遷往今日中非共和國一帶，1920年10月15日，後來成為浸信會中部宣教會的組織在俄亥俄州埃利里亞成立。1921年1月1日，宣教士啟程深入內陸，在錫布、克蘭佩爾與邦加蘇設立最初三個據點。"
+      },
+      "sources": [
+        2,
+        3
+      ]
+    },
+    {
+      "year": "1923",
+      "from": 1923,
+      "tags": [
+        "mission",
+        "founding"
+      ],
+      "title": {
+        "ko": "스웨덴 외레브로 선교회의 바니아 사역",
+        "en": "Swedish Örebro Mission at Bania",
+        "zh-TW": "瑞典厄勒布魯宣教會在巴尼亞"
+      },
+      "text": {
+        "ko": "스웨덴 외레브로 선교회가 1923년 맘베레카데이 지역의 바니아에서 선교를 시작했고, 이 사역은 훗날 중앙아프리카복음침례교회로 이어졌다. 이 교회의 공식 설립 연도는 1962년으로 소개되며, 2023년 교단 측은 설립 100주년을 기념했다.",
+        "en": "The Swedish Örebro Mission began work at Bania in Mambéré-Kadéï in 1923, and this work later grew into the Evangelical Baptist Church of the Central African Republic. The church is described as officially founded in 1962, and in 2023 the denomination marked its centenary.",
+        "zh-TW": "瑞典厄勒布魯宣教會於1923年在曼貝雷－卡代省的巴尼亞開始工作，此工作後來發展為中非共和國福音浸信會。該教會的正式成立年份被記為1962年，2023年教會慶祝了百週年。"
+      },
+      "sources": [
+        6
+      ]
+    },
+    {
+      "year": "1963",
+      "from": 1963,
+      "tags": [
+        "founding",
+        "split_union"
+      ],
+      "title": {
+        "ko": "독립 뒤 침례교 연합체 결성과 분열",
+        "en": "Baptist association formed after independence, then schisms",
+        "zh-TW": "獨立後浸信會聯會成立與分裂"
+      },
+      "text": {
+        "ko": "1960년 차드와 중앙아프리카공화국이 독립한 뒤 침례교 중부선교회가 두 선교지를 나누었고, 1963년 중앙아프리카의 침례교 교회 연합체가 결성됐다. 1970년대에 내부 문제로 연합체가 한동안 해체됐으며, 두 차례 분열로 1977년 형제연합침례교회 등이 생겼다고 한다.",
+        "en": "After Chad and the Central African Republic became independent in 1960, Baptist Mid-Missions separated the two fields, and an association of the country's Baptist churches was formed in 1963. Internal problems dissolved it for a time in the 1970s, and two schisms are reported to have produced bodies including the Fraternal Union of Baptist Churches (organised 1977).",
+        "zh-TW": "1960年查德與中非共和國獨立後，浸信會中部宣教會將兩個宣教區分開，1963年該國浸信會教會組成聯會。1970年代聯會因內部問題一度解散，據稱兩次分裂產生了包括1977年成立的弟兄聯合浸信會在內的團體。"
+      },
+      "sources": [
+        5
+      ]
+    },
+    {
+      "year": "1966",
+      "from": 1966,
+      "tags": [
+        "bible"
+      ],
+      "title": {
+        "ko": "첫 상고어 성경 봉헌",
+        "en": "The first Sango Bible is dedicated",
+        "zh-TW": "第一部桑戈語聖經獻堂"
+      },
+      "text": {
+        "ko": "윌리엄 하스는 1916년부터 찬송과 성경 일부를 상고어로 옮기기 시작했다. 침례교 중부선교회와 그레이스 형제교회 선교사들은 1966년 첫 상고어 성경을 봉헌했다. 침례교 중부선교회는 이 번역이 상고어가 나라의 공용어가 되는 데 큰 역할을 했다고 설명한다.",
+        "en": "William Haas began translating hymns and Scripture portions into Sango in 1916. Baptist Mid-Missions and Grace Brethren missionaries dedicated the first Sango Bible in 1966. Baptist Mid-Missions says the translation played a significant role in Sango becoming the country's official language.",
+        "zh-TW": "哈斯（William Haas）自1916年起把詩歌與部分經文譯成桑戈語。浸信會中部宣教會與恩典弟兄會的宣教士於1966年獻上第一部桑戈語聖經。浸信會中部宣教會表示，這項翻譯對桑戈語成為該國官方語言發揮了重要作用。"
+      },
+      "sources": [
+        2,
+        4
+      ]
+    },
+    {
+      "year": "2013–2014",
+      "from": 2013,
+      "to": 2014,
+      "tags": [
+        "politics",
+        "persecution"
+      ],
+      "title": {
+        "ko": "셀레카 집권과 내전",
+        "en": "The Séléka takeover and conflict",
+        "zh-TW": "塞雷卡奪權與衝突"
+      },
+      "text": {
+        "ko": "미국 국무부 보고서는 주로 무슬림으로 이뤄진 무장 연합 셀레카가 2013년 무력으로 집권했고, 이에 맞서 주로 기독교인으로 이뤄진 안티발라카 연합이 나타났다고 기술한다. 보고서는 폭력이 대체로 종교와 겹치는 민족 정체성과 관련이 있지만, 정치·경제 권력 다툼이 핵심 원인이라고 설명한다.",
+        "en": "The US State Department describes the Séléka, a coalition of mostly Muslim armed groups, as taking power by force in 2013, with a predominantly Christian anti-Balaka coalition emerging in response. It says the violence has been mostly, though not exclusively, tied to ethnic identity overlapping with religion, with political and economic power struggles as key drivers.",
+        "zh-TW": "美國國務院報告指出，以穆斯林為主的武裝聯盟塞雷卡於2013年以武力奪權，隨後出現以基督徒為主的反巴拉卡聯盟。報告說，暴力多半（但非全部）與和宗教重疊的族群身分有關，政治與經濟權力之爭才是主要驅動因素。"
+      },
+      "sources": [
+        7
+      ]
+    },
+    {
+      "year": "2015",
+      "from": 2015,
+      "tags": [
+        "split_union",
+        "politics"
+      ],
+      "title": {
+        "ko": "종교 간 평화 플랫폼과 세르지우 비에이라 지 멜루상",
+        "en": "The interfaith platform and the Sergio Vieira de Mello prize",
+        "zh-TW": "宗教間和平平台與德梅洛獎"
+      },
+      "text": {
+        "ko": "가톨릭 대주교 디외도네 은자팔랭가, 이슬람 공동체 지도자 오마르 코빈 라야마, 복음주의 연맹 대표 니콜라 게레코야메네-그방구 목사가 이끈 종교 간 평화 플랫폼이 2015년 제네바에서 세르지우 비에이라 지 멜루상을 받았다. 이 플랫폼은 가톨릭·개신교·정교회·이슬람 고위 지도자를 모으며, 난민·실향민의 귀환 지원과 언론인 교육 등을 해 왔다.",
+        "en": "In 2015 the interfaith peace platform led by Catholic Archbishop Dieudonné Nzapalainga, Imam Oumar Kobine Layama of the Islamic community and Pastor Nicolas Guérékoyaméné-Gbangou, president of the Evangelical Alliance, received the Sergio Vieira de Mello prize in Geneva. The platform brings together senior Catholic, Protestant, Orthodox and Muslim leaders and has supported the return of displaced people and refugees and trained journalists.",
+        "zh-TW": "2015年，由天主教總主教恩扎帕蘭加（Dieudonné Nzapalainga）、伊斯蘭社群領袖拉亞馬（Oumar Kobine Layama）與福音派聯盟主席蓋雷科亞梅內－格班古（Nicolas Guérékoyaméné-Gbangou）牧師共同領導的宗教間和平平台，在日內瓦獲頒塞爾吉奧・維埃拉・德梅洛獎。該平台聚集天主教、基督新教、東正教與伊斯蘭的高階領袖，並協助流離失所者與難民返鄉、培訓新聞工作者。"
+      },
+      "sources": [
+        7,
+        8
+      ]
+    },
+    {
+      "year": "2021",
+      "from": 2021,
+      "tags": [
+        "persecution"
+      ],
+      "title": {
+        "ko": "게레코야메-그방구 목사 일행 차량 습격",
+        "en": "Attack on Pastor Guérékoyamé-Gbangou's convoy",
+        "zh-TW": "蓋雷科亞梅－格班古牧師車隊遇襲"
+      },
+      "text": {
+        "ko": "2021년 6월 방기로 돌아가던 엘림교회 대회 참석자 약 300명의 차량 행렬이 아린도–밤바리 길목에서 무장 민병대의 공격을 받아 차량 7대가 불탔으며 사망자는 없었다. 이끌던 그방구 목사는 이전에 복음주의 연맹 대표를 지냈고 종교 간 평화 플랫폼을 시작한 인물이다. 공격 날짜는 보도마다 6월 4일, 8일 등으로 다르고, 가해 무장 세력도 보도마다 다르다.",
+        "en": "In June 2021 a convoy of about 300 people from an Elim Church convention, returning to Bangui and led by Pastor Gbangou, was attacked by an armed militia on the Alindao–Bambari axis; seven vehicles were torched and no one was killed. Gbangou had earlier presided over the Evangelical Alliance and started the interfaith platform. Reports differ on the date (4 or 8 June) and on which armed group was responsible.",
+        "zh-TW": "2021年6月，一支載著約300名參加艾琳（Elim）教會大會人員、返回班基途中的車隊，在阿林多至班巴里一線遭武裝民兵攻擊，七輛車被燒毀，無人死亡。車隊由格班古牧師帶領，他先前曾擔任福音派聯盟主席並發起宗教間和平平台。各報導對攻擊日期（6月4日或8日）與肇事武裝團體的說法不一。"
+      },
+      "sources": [
+        9
+      ]
+    },
+    {
+      "year": "2023",
+      "from": 2023,
+      "tags": [
+        "bible",
+        "mission"
+      ],
+      "title": {
+        "ko": "상고어 성경 개정판 봉헌",
+        "en": "The revised Sango Bible is dedicated",
+        "zh-TW": "桑戈語聖經修訂版獻堂"
+      },
+      "text": {
+        "ko": "성경국제기구(Bibles International)가 2006년 현지 지도자들과 시작한 상고어 성경 개정 작업이 완성되어 2023년 11월 13~17일 방기에서 봉헌식이 열렸다. 개정판에는 주제별 색인, 상호 참조, 성경 앱이 더해졌고, 침례교 중부선교회는 개막식 참석자를 약 1,000명으로 소개했다.",
+        "en": "The revision of the Sango Bible, begun by Bibles International with local leaders in 2006, was dedicated in Bangui during celebrations on 13–17 November 2023. It adds a topical index, cross-references and a Bible app, and Baptist Mid-Missions put attendance at the opening ceremony at about 1,000.",
+        "zh-TW": "聖經國際（Bibles International）自2006年起與當地領袖進行的桑戈語聖經修訂，於2023年11月13至17日的慶典中在班基獻堂。修訂版新增主題索引、串珠與聖經應用程式，浸信會中部宣教會稱開幕典禮約有1,000人出席。"
+      },
+      "sources": [
+        4
+      ]
+    }
+  ],
+  "issues": [
+    {
+      "asOf": "2019",
+      "tags": [
+        "statistics"
+      ],
+      "title": {
+        "ko": "인구의 약 61%가 개신교인",
+        "en": "About 61% of the population is Protestant",
+        "zh-TW": "約61%人口為基督新教徒"
+      },
+      "text": {
+        "ko": "미국 국무부 2023년 종교자유 보고서는 퓨리서치 2019년 자료를 인용해 인구의 61%가 개신교, 28%가 가톨릭, 9%가 무슬림이라고 기술한다(총인구 2023년 중반 570만 명). 옥스팜은 무슬림이 최대 15%라고 추산한다. 개신교와 가톨릭은 중부·서부·남부에, 이슬람은 북부 국경 지역에 많다.",
+        "en": "The US State Department's 2023 religious freedom report, citing 2019 Pew data, says the population is 61% Protestant, 28% Catholic and 9% Muslim (total 5.7 million in mid-2023). Oxfam estimates Muslims at up to 15%. Protestantism and Catholicism dominate the central, western and southern regions, and Islam the far northern border areas.",
+        "zh-TW": "美國國務院2023年宗教自由報告引用皮尤2019年資料，指人口61%為基督新教徒、28%為天主教徒、9%為穆斯林（2023年年中總人口570萬）。樂施會估計穆斯林最多達15%。基督新教與天主教集中於中部、西部與南部，伊斯蘭則集中於北部邊境地區。"
+      },
+      "sources": [
+        7
+      ]
+    },
+    {
+      "asOf": "2023",
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "종교단체 등록 규정과 특별감시대상국 지정",
+        "en": "Registration rules and the Special Watch List",
+        "zh-TW": "宗教團體登記規定與特別觀察名單"
+      },
+      "text": {
+        "ko": "보고서에 따르면 애니미즘 공동체를 제외한 종교단체는 내무부 등에 등록해야 하며 최소 1,000명의 신자가 필요하다. 미국 국무부는 2023년 12월 29일 중앙아프리카공화국을 특별감시대상국에 올렸는데, 근거는 주로 무슬림에 대한 차별과 군·와그너 그룹의 자의적 체포 보도였고, 같은 보고서는 2023년 개신교인을 겨냥한 사건을 기술하지 않았다.",
+        "en": "According to the report, groups other than animist communities must register with the Ministry of the Interior and others and show at least 1,000 members. The State Department placed the country on its Special Watch List on 29 December 2023, citing mainly discrimination against Muslims and arbitrary arrests by government forces and Wagner Group elements; the report describes no incidents targeting Protestants in 2023.",
+        "zh-TW": "依報告，除萬物有靈論社群外，宗教團體須向內政部等機關登記，並需至少1,000名信徒。美國國務院於2023年12月29日將中非共和國列入特別觀察名單，主要理由是對穆斯林的歧視，以及政府軍與瓦格納集團人員的任意逮捕；同一報告未記載2023年針對基督新教徒的事件。"
+      },
+      "sources": [
+        7
+      ]
+    },
+    {
+      "asOf": "2026",
+      "tags": [
+        "statistics"
+      ],
+      "title": {
+        "ko": "형제교회 계열 교회 수",
+        "en": "Brethren-related churches",
+        "zh-TW": "弟兄會系教會數量"
+      },
+      "text": {
+        "ko": "형제교회 계열 선교회를 이은 인컴패스 월드 파트너스의 누리집은 중앙아프리카공화국에 차리스 연합(Charis Alliance) 교회가 3,875곳, 교회 개척지가 349곳 있다고 소개한다(집계 연도 미표기, 2026년 열람 기준).",
+        "en": "The website of Encompass World Partners, successor to the Brethren mission, says the Central African Republic has 3,875 Charis Alliance churches and 349 church plants (the year of the count is not stated; page read in 2026).",
+        "zh-TW": "弟兄會宣教會的後繼組織Encompass World Partners的網站指出，中非共和國有3,875間恩典聯盟（Charis Alliance）教會與349處植堂點（未註明統計年份，2026年閱覽）。"
+      },
+      "sources": [
+        1
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "How we got started: Central African Republic",
+      "publisher": "Encompass World Partners",
+      "url": "https://encompassworldpartners.org/story/how-we-got-started-central-african-republic",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 2,
+      "title": "Restless Zeal (William Haas)",
+      "publisher": "Baptist Mid-Missions, Advance Magazine",
+      "url": "https://www.bmm.org/advance/articles/restless-zeal",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 3,
+      "title": "Central African Republic",
+      "publisher": "Baptist Mid-Missions",
+      "url": "https://www.bmm.org/serve/where-we-serve/central-african-republic",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 4,
+      "title": "Showers of Blessings",
+      "publisher": "Baptist Mid-Missions",
+      "url": "https://www.bmm.org/news/showers-of-blessings",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 5,
+      "title": "Baptist Churches of the Central African Republic",
+      "publisher": "Wikipedia (citing Brackney, Historical Dictionary of the Baptists, 2009; Melton and Baumann, Religions of the World, 2010)",
+      "url": "https://en.wikipedia.org/wiki/Baptist_Churches_of_the_Central_African_Republic",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 6,
+      "title": "Evangelical Baptist Church of the Central African Republic",
+      "publisher": "Wikipedia (citing Brackney, Historical Dictionary of the Baptists, 2009)",
+      "url": "https://en.wikipedia.org/wiki/Evangelical_Baptist_Church_of_the_Central_African_Republic",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 7,
+      "title": "2023 Report on International Religious Freedom: Central African Republic",
+      "publisher": "US Department of State, copy at ecoi.net (Austrian Red Cross)",
+      "url": "https://www.ecoi.net/en/document/2111840.html",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 8,
+      "title": "Centrafrique : un nouveau prix international décerné à la Plateforme interconfessionnelle",
+      "publisher": "JusticeInfo.net",
+      "url": "https://www.justiceinfo.net/fr/?p=1711",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 9,
+      "title": "Armed militia attack convoy of Central Africa regional evangelical leader",
+      "publisher": "Evangelical Focus",
+      "url": "https://evangelicalfocus.com/world/12033/convoy-of-central-africa-regional-evangelical-leader-attacked-by-armed-militia",
+      "accessed": "2026-12-11"
+    }
+  ]
+}

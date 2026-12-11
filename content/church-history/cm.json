@@ -1,0 +1,425 @@
+{
+  "country": "cm",
+  "status": "published",
+  "updated": "2026-12-11",
+  "firstYear": 1843,
+  "title": {
+    "ko": "카메룬 개신교 역사",
+    "en": "History of Protestantism in Cameroon",
+    "zh-TW": "喀麥隆基督新教歷史"
+  },
+  "summary": {
+    "ko": "1840년대 침례교 선교회의 비림비·두알라 선교에서 1886년 바젤 선교회, 1957년 장로교회·복음교회의 자치, 2016년 이후 영어권 위기 속 교회의 어려움까지 카메룬 개신교의 흐름을 정리했습니다.",
+    "en": "Cameroonian Protestant history: the Baptist missions at Bimbia and Douala in the 1840s, the Basel Mission from 1886, the autonomy of the Presbyterian and Evangelical churches in 1957, and the churches' struggles in the Anglophone crisis since 2016.",
+    "zh-TW": "從1840年代浸信會差會在比姆比亞與杜阿拉的宣教，到1886年巴塞爾差會接手、1957年長老會與福音教會自治，以及2016年起英語區危機中教會面對的困境，整理喀麥隆基督新教的發展。"
+  },
+  "overview": {
+    "ko": [
+      "카메룬 개신교는 1840년대 영국 침례선교회(BMS)가 보낸 자메이카 출신 조지프 메릭과 영국인 앨프리드 세이커가 비림비와 두알라 일대에서 시작했다. 세이커는 1849년 두알라에 벧엘 침례교회를 세웠고, 두알라어 성경 번역을 주도했다. 1884년 독일 보호령이 되자 선교 사업은 1886년 바젤 선교회에 넘어갔으며, 이 과정에서 두알라의 일부 신자들이 토착 침례교회를 따로 세웠다.",
+      "제1차 세계대전 뒤 카메룬이 프랑스와 영국의 위임통치령으로 나뉘면서 독일·스위스 선교사들이 물러났고, 프랑스령 지역에서는 파리 선교회가 바젤 선교회의 사업을 이어받았다. 남부에서는 미국 장로교 선교회의 사업도 있었다. 1950년대에는 침례교 연맹(1954), 카메룬 장로교회와 카메룬복음교회(1957)가 선교회에서 자치권을 넘겨받아 현지 교회로 섰다.",
+      "교회 단체들은 오늘날에도 학교와 병원을 운영하고 있다. CIA 월드 팩트북의 2018년 추정으로는 개신교가 인구의 25.5%다. 한편 2016년 영어권 북서·남서 지역에서 시작된 위기는 장로교회와 침례교회가 운영하는 학교·교회까지 영향을 미치고 있다."
+    ],
+    "en": [
+      "Protestantism in Cameroon began in the 1840s, when the Baptist Missionary Society (BMS) of England sent the Jamaican Joseph Merrick and the Englishman Alfred Saker to Bimbia and Douala. Saker founded Bethel Baptist Church in Douala in 1849 and led the translation of the Bible into Duala. When Cameroon became a German protectorate in 1884, the work passed to the Basel Mission in 1886, and a group of Douala believers formed their own Native Baptist Church in the aftermath.",
+      "After the First World War, Cameroon was divided between French and British mandates, German and Swiss missionaries were recalled, and in the French zone the Paris Mission took over much of the Basel Mission's work. The American Presbyterian Mission was active in the south. In the 1950s the Cameroon Baptist Convention (1954), the Presbyterian Church in Cameroon and the Evangelical Church of Cameroon (both 1957) took over autonomy from the missions as national churches.",
+      "Church bodies still run schools and hospitals. The CIA World Factbook's 2018 estimate puts Protestants at 25.5% of the population. Meanwhile the crisis that began in the English-speaking North-West and South-West regions in 2016 has reached Presbyterian and Baptist schools and congregations."
+    ],
+    "zh-TW": [
+      "喀麥隆的基督新教始於1840年代，英國浸信會差會（BMS）派出牙買加籍的約瑟夫·梅里克（Joseph Merrick）與英國人阿爾弗雷德·薩克（Alfred Saker），到比姆比亞與杜阿拉一帶宣教。薩克1849年在杜阿拉創立伯特利浸信會教會，並主導杜阿拉語聖經的翻譯。1884年喀麥隆成為德國保護地，宣教工作於1886年轉由巴塞爾差會接手，杜阿拉部分信徒隨後另組本地人的浸信會（Native Baptist Church）。",
+      "第一次世界大戰後，喀麥隆被劃分為法國與英國託管地，德國與瑞士宣教士被召回，法屬地區由巴黎福音差會接手巴塞爾差會的大部分工作；南部另有美國長老會差會的事工。1950年代，喀麥隆浸信會聯會（1954年）、喀麥隆長老會與喀麥隆福音教會（均為1957年）先後從差會取得自治，成為本地教會。",
+      "教會團體至今仍經營學校與醫院。美國中央情報局《世界概況》2018年的估計中，基督新教約占人口25.5%。另一方面，2016年起於英語區西北與西南地區爆發的危機，也波及長老會與浸信會的學校和會眾。"
+    ]
+  },
+  "events": [
+    {
+      "year": "1843–1845",
+      "from": 1843,
+      "to": 1845,
+      "tags": [
+        "mission"
+      ],
+      "title": {
+        "ko": "비림비의 메릭과 두알라의 세이커",
+        "en": "Merrick at Bimbia and Saker at Douala",
+        "zh-TW": "比姆比亞的梅里克與杜阿拉的薩克"
+      },
+      "text": {
+        "ko": "카메룬침례교연맹의 연표는 영국 침례선교회(BMS)가 1841년 영국인·자메이카인 선교사들을 보냈다고 적는다. 자메이카 침례교인 조지프 메릭은 1843년 비림비에 이르러 1844년 주빌리 선교소와 학교를 세웠고, 이사부(Isubu)어로 신약 일부를 번역하고 인쇄기를 들여왔다. 앨프리드 세이커는 1843년 페르난도포(비오코)에서 일을 시작해 1845년 두알라에 자리를 잡았다.",
+        "en": "The Cameroon Baptist Convention's timeline says the Baptist Missionary Society (BMS) sent English and Jamaican missionaries in 1841. The Jamaican Baptist Joseph Merrick reached Bimbia in 1843, founded the Jubilee Mission and a school in 1844, translated parts of the New Testament into Isubu and set up a printing press. Alfred Saker began work on Fernando Po (Bioko) in 1843 and settled at Douala in 1845.",
+        "zh-TW": "喀麥隆浸信會聯會的年表記載，英國浸信會差會（BMS）於1841年派出英國與牙買加籍宣教士。牙買加浸信會信徒約瑟夫·梅里克1843年抵達比姆比亞，1844年創辦「禧年佈道所」（Jubilee Mission）與學校，把部分新約譯成伊蘇布語（Isubu）並設置印刷機。阿爾弗雷德·薩克1843年先在費爾南多波（比奧科島）工作，1845年定居杜阿拉。"
+      },
+      "sources": [
+        6,
+        5,
+        4
+      ]
+    },
+    {
+      "year": "1849–1855",
+      "from": 1849,
+      "to": 1855,
+      "tags": [
+        "founding"
+      ],
+      "title": {
+        "ko": "벧엘 침례교회와 첫 세례, 첫 카메룬인 목사",
+        "en": "Bethel Baptist Church, the first baptism and the first Cameroonian pastor",
+        "zh-TW": "伯特利浸信會教會、首次洗禮與首位喀麥隆籍牧師"
+      },
+      "text": {
+        "ko": "세이커는 1849년 두알라에 카메룬 최초의 침례교회인 벧엘 침례교회를 세웠고, 같은 해 첫 개종자가 세례를 받았다. 메릭은 그해 휴가 중 귀국하는 배 위에서 10월 22일 숨졌다. Evangelical Times는 세이커가 1855년 토머스 호턴 존슨을 첫 카메룬인 목사로 안수했다고 적는다.",
+        "en": "In 1849 Saker founded Bethel Baptist Church in Douala, the first Baptist church in Cameroon, and the first convert was baptised that year. Merrick, travelling home on furlough, died at sea on 22 October 1849. Evangelical Times says Saker ordained Thomas Horton Johnson, the first Cameroonian pastor, in 1855.",
+        "zh-TW": "1849年，薩克在杜阿拉創立喀麥隆第一間浸信會教會——伯特利浸信會教會，同年第一位歸信者受洗。梅里克在返國休假的船上，於1849年10月22日過世。《福音時報》（Evangelical Times）記載，薩克在1855年按立湯瑪斯·霍頓·強森（Thomas Horton Johnson）為第一位喀麥隆籍牧師。"
+      },
+      "sources": [
+        6,
+        4,
+        5,
+        7
+      ]
+    },
+    {
+      "year": "1858",
+      "from": 1858,
+      "tags": [
+        "mission",
+        "social"
+      ],
+      "title": {
+        "ko": "빅토리아(림베) 정착촌 건설",
+        "en": "The founding of Victoria (Limbe)",
+        "zh-TW": "創建維多利亞（林貝）"
+      },
+      "text": {
+        "ko": "1858년 스페인 당국이 페르난도포에서 개신교 예배를 금지하자 세이커는 본토에 해방 노예를 위한 새 정착촌을 세웠다. 카메룬침례교연맹은 세이커가 땅을 사서 세운 이곳이 빅토리아, 곧 오늘의 림베라고 설명한다.",
+        "en": "In 1858 the Spanish authorities banned Protestant worship on Fernando Po, and Saker founded a new mainland settlement for freed slaves. The Cameroon Baptist Convention says Saker bought the land for Victoria, now Limbe.",
+        "zh-TW": "1858年，西班牙當局禁止在費爾南多波進行基督新教崇拜，薩克便在大陸上為被解放的奴隸建立新的聚居地。喀麥隆浸信會聯會說明，薩克買下土地創建的就是維多利亞，即今日的林貝。"
+      },
+      "sources": [
+        4,
+        6
+      ]
+    },
+    {
+      "year": "1862 or 1872",
+      "from": 1862,
+      "to": 1872,
+      "tags": [
+        "bible"
+      ],
+      "title": {
+        "ko": "두알라어 성경 완역",
+        "en": "The Duala Bible is completed",
+        "zh-TW": "杜阿拉語聖經譯成"
+      },
+      "text": {
+        "ko": "세이커는 메릭의 앞선 작업을 바탕으로 두알라어 성경을 완성했다. 『선교 인명사전』은 1872년 완성했다고 적고, Evangelical Times는 1862년에 성경 전체의 번역이 끝났다고 적어 두 자료의 연도가 다르다.",
+        "en": "Building on Merrick's earlier work, Saker completed a Bible in the Duala language. The Biographical Dictionary of Christian Missions dates its completion to 1872, while Evangelical Times says the translation of the whole Bible was finished in 1862; the two sources disagree.",
+        "zh-TW": "薩克在梅里克先前工作的基礎上完成了杜阿拉語聖經。《基督教宣教傳記辭典》記為1872年完成，《福音時報》則說1862年已譯完整部聖經，兩份資料的年份不一致。"
+      },
+      "sources": [
+        4,
+        7
+      ]
+    },
+    {
+      "year": "1884–1888",
+      "from": 1884,
+      "to": 1888,
+      "tags": [
+        "split_union",
+        "politics",
+        "founding"
+      ],
+      "title": {
+        "ko": "바젤 선교회의 인수와 토착 침례교회",
+        "en": "The Basel Mission takes over and the Native Baptist Church forms",
+        "zh-TW": "巴塞爾差會接手與本地浸信會成立"
+      },
+      "text": {
+        "ko": "1884년 카메룬이 독일 보호령이 되자 선교사 회의에서 영국 침례교의 사업을 바젤 선교회가 넘겨받기로 했고, 바젤 선교회는 1886년 사업을 인수했다. 위키백과는 이에 항의한 두알라의 신자들이 1888년 토착 침례교회(Native Baptist Church)를 세웠다고 적으며, 롤랑 은딜레는 이 교회를 카메룬 최초의 아프리카 독립교회로 평가한다.",
+        "en": "When Cameroon became a German protectorate in 1884, a conference of missionary societies agreed that the Basel Mission would take over the English Baptists' work, which it did in 1886. Wikipedia says Douala believers who protested founded the Native Baptist Church in 1888, and Roland Ndille describes it as Cameroon's first African Independent Church.",
+        "zh-TW": "1884年喀麥隆成為德國保護地，宣教團體會議決定由巴塞爾差會接手英國浸信會的工作，巴塞爾差會於1886年接手。維基百科記載，表示抗議的杜阿拉信徒於1888年成立本地浸信會（Native Baptist Church）；羅蘭·恩迪勒（Roland Ndille）則把它視為喀麥隆第一個非洲獨立教會。"
+      },
+      "sources": [
+        2,
+        10,
+        11
+      ]
+    },
+    {
+      "year": "1914–1925",
+      "from": 1914,
+      "to": 1925,
+      "tags": [
+        "mission",
+        "politics"
+      ],
+      "title": {
+        "ko": "세계대전과 파리 선교회의 등장",
+        "en": "The First World War and the arrival of the Paris Mission",
+        "zh-TW": "世界大戰與巴黎差會接手"
+      },
+      "text": {
+        "ko": "제1차 세계대전으로 영국이 독일령의 행정을 넘겨받으면서 독일·스위스 선교사들이 소환됐고, 남은 소수 신자들이 사업을 이어가 교회가 크게 토착화됐다. 대전 뒤 프랑스령 지역에서는 파리 선교회가 바젤 선교회의 사업을 이어받았고, 바젤 선교회 선교사들은 1925년부터 돌아오기 시작했다.",
+        "en": "With the First World War Britain took over administration of the German territory and the German and Swiss missionaries were recalled; a small group of believers carried on the work, which made the church largely indigenous. After the war the Paris Mission took over the Basel Mission's work in the French zone, and European missionaries began returning from 1925.",
+        "zh-TW": "第一次世界大戰期間，英國接管了德屬地區的行政，德國與瑞士宣教士被召回，留下的一小群信徒繼續工作，使教會大為本土化。戰後在法屬地區由巴黎福音差會接手巴塞爾差會的工作，歐洲宣教士自1925年起陸續返回。"
+      },
+      "sources": [
+        2,
+        7,
+        3
+      ]
+    },
+    {
+      "year": "1954",
+      "from": 1954,
+      "tags": [
+        "founding",
+        "statistics"
+      ],
+      "title": {
+        "ko": "카메룬침례교연맹의 자치",
+        "en": "The Cameroon Baptist Convention becomes autonomous",
+        "zh-TW": "喀麥隆浸信會聯會取得自治"
+      },
+      "text": {
+        "ko": "1931년 북미침례교연합이 사업을 넘겨받았고, 1947년 은두에 카메룬침례신학교가 세워졌다. 1954년 카메룬침례교연맹이 북미침례교연합에서 자치권을 얻었으며, 당시 신자는 약 1만 6,000명, 회중은 218곳이었다.",
+        "en": "The North American Baptist Conference took over the mission in 1931, and the Cameroon Baptist Theological Seminary opened at Ndu in 1947. In 1954 the Cameroon Baptist Convention gained autonomy from the North American Baptist Conference, with about 16,000 members in 218 congregations.",
+        "zh-TW": "北美浸信會總會於1931年接手宣教工作，1947年喀麥隆浸信會神學院在恩杜（Ndu）創立。1954年，喀麥隆浸信會聯會自北美浸信會總會取得自治，當時約有1萬6,000名信徒、218個會眾。"
+      },
+      "sources": [
+        6
+      ]
+    },
+    {
+      "year": "1957",
+      "from": 1957,
+      "tags": [
+        "founding",
+        "split_union"
+      ],
+      "title": {
+        "ko": "장로교회와 복음교회의 자치",
+        "en": "The Presbyterian and Evangelical churches become autonomous",
+        "zh-TW": "長老會與福音教會取得自治"
+      },
+      "text": {
+        "ko": "1957년 카메룬 장로교회(PCC)가 새 헌법을 채택하고 자치 교회가 됐으며, 미국 장로교 선교회가 자치권을 넘겼다고 Evangelical Times는 적는다. 같은 해 파리 선교회 사업에서 나온 카메룬복음교회(1951년 공식 설립)도 자치권을 얻었다. 장로교회는 1961년, 복음교회는 1958년 세계교회협의회(WCC)에 가입했다.",
+        "en": "In 1957 the Presbyterian Church in Cameroon (PCC) became autonomous and adopted a new constitution, and Evangelical Times says the American Presbyterian Mission handed over authority. The same year the Evangelical Church of Cameroon, which grew out of the Paris Mission's work and was officially established in 1951, also became autonomous. The Evangelical Church joined the World Council of Churches in 1958 and the PCC in 1961.",
+        "zh-TW": "1957年，喀麥隆長老會（PCC）成為自治教會並通過新憲章，《福音時報》記載美國長老會差會將權責移交。同年，源自巴黎福音差會工作、1951年正式成立的喀麥隆福音教會也取得自治。福音教會於1958年、長老會於1961年加入普世教會協會（WCC）。"
+      },
+      "sources": [
+        2,
+        3,
+        7
+      ]
+    },
+    {
+      "year": "2016–2018",
+      "from": 2016,
+      "to": 2018,
+      "tags": [
+        "politics",
+        "persecution"
+      ],
+      "title": {
+        "ko": "영어권 위기의 시작과 교회의 피해",
+        "en": "The Anglophone crisis begins and reaches the churches",
+        "zh-TW": "英語區危機爆發與教會受害"
+      },
+      "text": {
+        "ko": "영어권 북서·남서 지역의 위기는 영어를 쓰지 않는 판사와 교사를 둘러싼 평화적 시위로 시작해, 강경 진압 뒤 분리주의 무장 투쟁으로 번졌다. Christianity Today는 2018년 11월 시점에 민간인 약 400명 사망, 25만 명 이상 피난, 학교 100곳 이상이 불타거나 점거됐다고 전했다. 카메룬개신교회협의회의 구스타브 에바이는 교회 건물 4곳을 군이 차지했고 기독교 계열 학교·병원 최소 50곳이 영향을 받았다고 말했으며, 장로교회 목회자 100명 이상이 두 지역을 떠난 것으로 알려졌다.",
+        "en": "The crisis in the English-speaking North-West and South-West regions began as peaceful protests over non-English-speaking judges and teachers and, after a deadly crackdown, turned into an armed secessionist movement. Christianity Today reported in November 2018 about 400 civilian deaths, more than 250,000 people displaced and more than 100 schools burned or occupied. Gustav Ebai of the Council of Protestant Churches of Cameroon said the military had taken over four church buildings and at least 50 Christian-run schools and hospitals were affected; more than 100 PCC pastors were believed to have fled the two regions.",
+        "zh-TW": "英語區西北與西南地區的危機，起初是針對不會說英語的法官與教師的和平抗議，在遭到強力鎮壓後演變為武裝分離運動。《今日基督教》（Christianity Today）2018年11月報導，約有400名平民死亡、超過25萬人流離失所、100多所學校被燒毀或占據。喀麥隆基督新教教會理事會的古斯塔夫·埃拜（Gustav Ebai）表示，軍方占用了4處教堂建築，至少50所基督教辦的學校與醫院受影響；據信有100多名長老會牧師已離開這兩個地區。"
+      },
+      "sources": [
+        8,
+        9
+      ]
+    },
+    {
+      "year": "2018",
+      "from": 2018,
+      "tags": [
+        "persecution",
+        "social"
+      ],
+      "title": {
+        "ko": "바멘다 장로교 학교 학생 납치",
+        "en": "Kidnapping at a Presbyterian school in Bamenda",
+        "zh-TW": "巴門達長老會學校學生遭綁架"
+      },
+      "text": {
+        "ko": "2018년 11월 북서부 주도 바멘다의 장로교 기숙학교에서 무장 괴한이 80명이 넘는 인질을 붙잡았다가 약 일주일 만에 교장과 사감, 학생 2명까지 모두 풀어줬다. 학교는 추가 공격 위협 때문에 문을 닫았다. 장로교회 총회장 폰키 사무엘 포르바는 영어권 사람들이 고통받는 때에 교회의 기념일을 제대로 지낼 수 없다고 밝혔다.",
+        "en": "In November 2018 gunmen took more than 80 hostages from a Presbyterian-run boarding school in Bamenda, the North-West regional capital, and about a week later freed the last of them, including the principal, a dormitory warden and two students. The school closed after threats of further attacks. PCC Moderator Fonki Samuel Forba said the church could not fully celebrate its Church Day while the Anglophone community was suffering.",
+        "zh-TW": "2018年11月，武裝人士從西北區首府巴門達一所長老會辦的寄宿學校擄走80多名人質，約一週後釋放最後的人質，包括校長、宿舍管理員與兩名學生。學校因受到再度攻擊的威脅而關閉。長老會總會長豐基·薩繆爾·福爾巴（Fonki Samuel Forba）表示，在英語區民眾受苦之際，教會無法完整慶祝長老會日。"
+      },
+      "sources": [
+        8
+      ]
+    }
+  ],
+  "issues": [
+    {
+      "asOf": "2023",
+      "tags": [
+        "statistics"
+      ],
+      "title": {
+        "ko": "개신교 신자 수: 추정과 교단 보고",
+        "en": "Protestant numbers: estimates and church reports",
+        "zh-TW": "基督新教人數：估計與教會自報"
+      },
+      "text": {
+        "ko": "미국 국무부 2023년 보고서는 CIA 월드 팩트북의 2018년 추정을 인용해 가톨릭 38.3%, 개신교 25.5%, 기타 기독교 6.9%, 무슬림 24.4%라고 적는다(인구 약 3,010만 명). 교단이 직접 낸 수치로는 세계교회협의회(WCC) 자료의 카메룬 장로교회 약 200만 명(연도 없음), 카메룬복음교회 약 200만 명(연도 없음)이 있고, 카메룬침례교연맹은 2023년 조사에서 신자 22만 8,507명, 회중 1,535곳이라고 밝혔다. 교단 보고 수치는 기준이 서로 다르다.",
+        "en": "The US State Department's 2023 report cites the CIA World Factbook's 2018 estimate of 38.3% Roman Catholic, 25.5% Protestant, 6.9% other Christian and 24.4% Muslim, for a population of about 30.1 million. Church-reported figures include about 2 million members each for the Presbyterian Church in Cameroon and the Evangelical Church of Cameroon on World Council of Churches pages (no year given), and the Cameroon Baptist Convention reports 228,507 members and 1,535 congregations in its 2023 census. Church-reported figures use differing definitions.",
+        "zh-TW": "美國國務院2023年報告引用美國中央情報局《世界概況》2018年的估計：天主教38.3%、基督新教25.5%、其他基督教6.9%、穆斯林24.4%（人口約3,010萬）。教會自報的數字方面，普世教會協會（WCC）頁面列出喀麥隆長老會與喀麥隆福音教會各約200萬人（未標年份），喀麥隆浸信會聯會則表示2023年統計有22萬8,507名信徒、1,535個會眾。各教會自報數字的計算標準並不一致。"
+      },
+      "sources": [
+        1,
+        2,
+        3,
+        6
+      ]
+    },
+    {
+      "asOf": "2023",
+      "tags": [
+        "persecution",
+        "politics"
+      ],
+      "title": {
+        "ko": "영어권 위기가 예배에 미치는 영향",
+        "en": "The Anglophone conflict and worship",
+        "zh-TW": "英語區衝突對崇拜的影響"
+      },
+      "text": {
+        "ko": "미국 국무부 2023년 보고서는 북서·남서 지역에서 정부군과 분리주의 세력 사이의 폭력이 예배의 자유를 계속 제약했다고 적는다. 4월 은켄의 풀가스펠선교회 교회는 총격 뒤 야간 예배를 멈췄고, 7월 바바 I의 장로교회 시설을 분리주의 세력이 점거해 예배가 2주간 중단됐다. 풀가스펠선교회의 한 목사는 10월에 '많은 교회가 문을 닫고 많은 성직자가 떠났다'고 말했다.",
+        "en": "The US State Department's 2023 report says violence between government forces and separatists in the North-West and South-West continued to limit freedom of worship. In April the Full Gospel Mission church at Mile 4, Nkwen, suspended evening services after shots were fired nearby, and in July separatists occupied PCC premises at Baba I and disrupted worship for two weeks. A Full Gospel Mission pastor said in October that many churches had closed and numerous clergy had fled.",
+        "zh-TW": "美國國務院2023年報告指出，西北與西南地區政府軍與分離主義者之間的暴力持續限制了崇拜自由。4月，恩克文（Nkwen）的完全福音宣教會教會在附近遭槍擊後暫停夜間崇拜；7月，分離主義者占據巴巴一（Baba I）的長老會場所，使崇拜中斷兩週。完全福音宣教會的一位牧師在10月表示，許多教會已關閉，許多神職人員已逃離。"
+      },
+      "sources": [
+        1
+      ]
+    },
+    {
+      "asOf": "2023",
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "종교단체 등록 제도",
+        "en": "Registration of religious groups",
+        "zh-TW": "宗教團體登記制度"
+      },
+      "text": {
+        "ko": "미국 국무부 2023년 보고서에 따르면 종교단체는 정부 승인을 받아야 합법적으로 활동할 수 있고, 등록은 영토행정부가 서류를 검토해 대통령령으로 이뤄진다. 보고서는 일부 신청이 10년 넘게 처리되지 않았으며 지난 14년간 새 종교단체 승인은 한 곳뿐이고 2020년 이후로는 없다고 적었다. 미등록 단체는 '행정적 관용' 아래 예배할 수 있으나 공공질서를 어지럽히면 정지될 수 있다.",
+        "en": "According to the US State Department's 2023 report, religious groups must obtain government approval to operate lawfully, with registration granted by presidential decree after review by the Ministry of Territorial Administration. The report says some applications have been pending for a decade or more, that only one new religious group was approved in the previous 14 years and none since 2020. Unregistered groups may worship under 'administrative tolerance' but can be suspended for disturbing public order.",
+        "zh-TW": "依美國國務院2023年報告，宗教團體須經政府核准才能合法運作，登記由領土行政部審查後以總統令核發。報告指出，部分申請已擱置十年以上，過去14年僅核准一個新宗教團體，2020年以來則一個也沒有。未登記的團體可在「行政容忍」下聚會，但若被認為擾亂公共秩序可能被停止活動。"
+      },
+      "sources": [
+        1
+      ]
+    },
+    {
+      "asOf": "2026",
+      "tags": [
+        "social"
+      ],
+      "title": {
+        "ko": "교회가 운영하는 학교와 병원",
+        "en": "Church-run schools and hospitals",
+        "zh-TW": "教會經營的學校與醫院"
+      },
+      "text": {
+        "ko": "카메룬침례교연맹은 2026년 12월 확인한 자체 웹사이트에서 유치원·초등학교 332곳과 중·고등학교 29곳, 병원 16곳, 통합보건소 27곳, 1차 보건소 54곳을 운영한다고 밝힌다. 장로교회도 영어권 위기 속에서 안전한 지역에 새 학교를 열고 학업 지원 사업을 이어가고 있다고 미국장로교회(PCUSA)는 2019년에 전했다.",
+        "en": "The Cameroon Baptist Convention's own website, checked in December 2026, lists 332 nursery and primary schools, 29 secondary and high schools, 16 hospitals, 27 integrated health centres and 54 primary health centres. The PCUSA reported in 2019 that the PCC had opened a new school in a safer area and was continuing a back-to-school programme during the Anglophone crisis.",
+        "zh-TW": "喀麥隆浸信會聯會在其官方網站（2026年12月查閱）上列出：幼兒園與小學332所、中學與高中29所、醫院16間、綜合保健中心27處、基層保健中心54處。美國長老教會（PCUSA）2019年報導，喀麥隆長老會在英語區危機中於較安全的地區開辦新學校，並持續推動重返校園計畫。"
+      },
+      "sources": [
+        6,
+        9
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "2023 Report on International Religious Freedom: Cameroon",
+      "publisher": "US Department of State (copy read on ecoi.net, 2024-06-26)",
+      "url": "https://www.ecoi.net/de/dokument/2111838.html",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 2,
+      "title": "Presbyterian Church in Cameroon",
+      "publisher": "World Council of Churches",
+      "url": "https://www.oikoumene.org/member-churches/presbyterian-church-in-cameroon",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 3,
+      "title": "Evangelical Church of Cameroon",
+      "publisher": "World Council of Churches",
+      "url": "https://www.oikoumene.org/member-churches/evangelical-church-of-cameroon",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 4,
+      "title": "Saker, Alfred (1814-1880)",
+      "publisher": "Dictionary of African Christian Biography (from Biographical Dictionary of Christian Missions, Eerdmans, 1998)",
+      "url": "https://dacb.org/stories/cameroon/saker-alfred/",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 5,
+      "title": "Joseph Merrick (missionary)",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Joseph_Merrick_(missionary)",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 6,
+      "title": "About us",
+      "publisher": "Cameroon Baptist Convention",
+      "url": "https://cameroonbaptistconvention.org/about-us/",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 7,
+      "title": "Missionary Spotlight – Cameroon (Anatole Dlordon, 2005-08-01)",
+      "publisher": "Evangelical Times",
+      "url": "https://www.evangelical-times.org/missionary-spotlight-37/",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 8,
+      "title": "News article on the November 2018 kidnapping at a Presbyterian school in Bamenda (Kate Shellnutt, 2018-11-15)",
+      "publisher": "Christianity Today",
+      "url": "https://christianitytoday.com/news/2018/november/cameroon-kidnapping-presbyterian-school-bamenda-anglophone.html",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 9,
+      "title": "Crisis is still disrupting lives in Cameroon (2019-08-21)",
+      "publisher": "Presbyterian Church (U.S.A.)",
+      "url": "https://pcusa.org/news-storytelling/news/2019/8/21/crisis-still-disrupting-lives-cameroon",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 10,
+      "title": "Native Baptist Church of Cameroon",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Native_Baptist_Church_of_Cameroon",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 11,
+      "title": "Joshua Dibundu, Lotin Same, and the Native Baptist Church: Resistance and Nationalism in Cameroon's History of Religion (Roland Ndille)",
+      "publisher": "Modern Africa: Politics, History and Society 8(2), 2020",
+      "url": "https://journals.uhk.cz/modernafrica/article/view/194",
+      "accessed": "2026-12-11"
+    }
+  ]
+}
