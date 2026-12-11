@@ -1,0 +1,418 @@
+{
+  "country": "rw",
+  "status": "published",
+  "updated": "2026-12-11",
+  "firstYear": 1907,
+  "title": {
+    "ko": "르완다 개신교 역사",
+    "en": "History of Protestantism in Rwanda",
+    "zh-TW": "盧安達基督新教歷史"
+  },
+  "summary": {
+    "ko": "1907년 독일 베텔선교회의 첫 선교부터 1930년대 가히니 부흥, 1994년 집단학살과 교회, 2018년 수천 곳의 예배처 폐쇄까지 르완다 개신교의 흐름을 정리했습니다.",
+    "en": "Rwandan Protestant history: the German Bethel mission of 1907, the Gahini revival of the 1930s, the churches and the 1994 genocide, and the closure of thousands of places of worship from 2018.",
+    "zh-TW": "從1907年德國貝特爾差會的宣教、1930年代的加希尼復興、1994年種族滅絕與教會，到2018年起數千處禮拜場所遭關閉，整理盧安達基督新教的發展。"
+  },
+  "overview": {
+    "ko": [
+      "르완다의 개신교는 1907년 독일 베텔선교회가 탄자니아 사람들과 함께 선교를 시작하면서 뿌리를 내렸다. 제1차 세계대전 뒤 벨기에가 르완다를 위임통치하자 독일 선교사들이 떠났고, 벨기에와 스위스 선교사들이 그 사역을 이어받았다. 이 사역은 뒤에 르완다장로교회가 됐다. 같은 시기에 제칠일안식일예수재림교회(1921년 기트웨 선교부)와 영국 교회선교회(CMS) 계열의 르완다선교회(성공회)도 활동을 시작했다.",
+      "1930년대에 성공회 가히니 선교부에서 공개적인 죄의 고백을 특징으로 하는 부흥이 일어나 동아프리카 여러 나라로 퍼졌다. 1959년 르완다 혁명 뒤 많은 신자가 난민이 됐고, 1994년 집단학살 때 연구자들은 교회가 정치 권력과 가까워 학살에 도덕적 정당성을 줬다고 보는 한편, 이를 거부하거나 피난처를 제공한 성직자도 있었다고 지적한다. 르완다장로교회는 1996년 데트몰트 고백을 발표했다.",
+      "2022년 인구조사에서 르완다 인구는 가톨릭 40%, 오순절 21%, 그 밖의 개신교 15%, 제칠일안식일예수재림교 12%로 나뉘었다(미 국무부 종교자유보고서). 2018년 종교단체법이 제정된 뒤 정부는 건물 안전·위생·소음 기준과 성직자 학위 요건을 들어 약 9,000곳의 예배처를 폐쇄했고, 2023년 말에도 6,000곳 넘게 닫혀 있었다. 정부는 이것이 예배의 자유를 침해하지 않는다고 밝혔지만 비판하는 이들도 있다."
+    ],
+    "en": [
+      "Protestantism took root in Rwanda in 1907, when the German Bethel Mission began work together with Tanzanians. After the First World War Belgium took over Rwanda as a mandate, the German missionaries left, and Belgian and Swiss missionaries carried on the work, which later became the Presbyterian Church in Rwanda. At around the same time the Seventh-day Adventists (the Gitwe station, 1921) and the Ruanda Mission, an Anglican work linked to the Church Missionary Society (CMS), began their own activity.",
+      "In the 1930s a revival marked by public confession of sin broke out at the Anglican mission station at Gahini and spread across East Africa. After the 1959 Rwandan revolution many believers became refugees, and in the 1994 genocide the churches' role became a subject of dispute. Scholars argue that the churches' closeness to political power left them unable to stop the killing, while also noting clergy who refused to take part or sheltered people. The Presbyterian Church in Rwanda issued the Detmold Confession in 1996.",
+      "In the 2022 census the population was 40% Catholic, 21% Pentecostal, 15% other Protestant and 12% Seventh-day Adventist, according to the US State Department's religious freedom report. After a 2018 law on faith-based organisations the government closed roughly 9,000 places of worship over building safety, hygiene and noise standards and pastors' degree requirements, and more than 6,000 were still closed at the end of 2023. The government said the closures do not infringe on freedom of worship; critics disagree."
+    ],
+    "zh-TW": [
+      "盧安達的基督新教始於1907年，德國貝特爾差會（Bethel Mission）與坦尚尼亞人一同展開宣教。第一次世界大戰後，比利時受託統治盧安達，德國宣教士離開，由比利時與瑞士宣教士接手，這項工作後來成為盧安達長老會。差不多同一時期，基督復臨安息日會（1921年吉特韋［Gitwe］宣教站）與隸屬英國教會差會（CMS）系統的盧安達差會（聖公會）也開始工作。",
+      "1930年代，聖公會加希尼（Gahini）宣教站發生了以公開認罪為特色的復興，並擴散到東非各地。1959年盧安達革命後，許多信徒成為難民；1994年種族滅絕期間，教會的角色引發爭議。研究者指出教會與政治權力關係密切，未能阻止殺戮，同時也有神職人員拒絕參與或庇護他人。盧安達長老會在1996年發表《代特莫爾德告白》。",
+      "依美國國務院宗教自由報告，2022年人口普查中盧安達人口為天主教40%、五旬節派21%、其他基督新教15%、基督復臨安息日會12%。2018年信仰團體法通過後，政府以建築安全、衛生、噪音標準及牧者學歷要求為由關閉約9,000處禮拜場所，至2023年底仍有6,000多處關閉。政府表示關閉並未侵害禮拜自由，也有人持批評意見。"
+    ]
+  },
+  "events": [
+    {
+      "year": "1907",
+      "from": 1907,
+      "tags": [
+        "mission",
+        "founding"
+      ],
+      "title": {
+        "ko": "독일 베텔선교회의 선교, 르완다장로교회의 뿌리",
+        "en": "The German Bethel Mission begins the work behind the Presbyterian Church",
+        "zh-TW": "德國貝特爾差會開始宣教，奠定長老會根基"
+      },
+      "text": {
+        "ko": "세계교회협의회(WCC)에 따르면 1907년 독일 베텔선교회 선교사들이 탄자니아 사람들과 함께 르완다에서 사역을 시작했고, 이것이 뒤에 르완다장로교회가 됐다. 『아프리카 기독교 인명사전』은 독일 루터교 선교사들이 1908년에 시작해 제1차 세계대전 중 추방됐다고 적는다. 전쟁 뒤에는 벨기에와 스위스 선교사들이, 이어 네덜란드 선교사들이 사역을 이었고, 1957년까지 교회는 키린다·루벤게라·레메라 세 선교부를 중심으로 움직였다.",
+        "en": "According to the World Council of Churches, Protestants from the German Bethel Mission, together with Tanzanians, began work in Rwanda in 1907, and this became the Presbyterian Church in Rwanda. The Dictionary of African Christian Biography instead says German Lutheran missionaries began in 1908 and were expelled during the First World War. After the war Belgian and Swiss missionaries, and later Dutch ones, took over, and until 1957 the church centred on three stations: Kirinda, Rubengera and Remera.",
+        "zh-TW": "依世界基督教協進會（WCC）資料，1907年德國貝特爾差會的宣教士與坦尚尼亞人一同在盧安達開始工作，後來發展為盧安達長老會。《非洲基督教人物辭典》則記載德國路德宗宣教士始於1908年，第一次世界大戰期間被驅逐。戰後由比利時與瑞士宣教士接手，後來荷蘭宣教士也加入；直到1957年，教會以基林達（Kirinda）、魯本蓋拉（Rubengera）、雷梅拉（Remera）三個宣教站為中心。"
+      },
+      "sources": [
+        1,
+        2
+      ]
+    },
+    {
+      "year": "1921",
+      "from": 1921,
+      "tags": [
+        "mission",
+        "founding"
+      ],
+      "title": {
+        "ko": "제칠일안식일예수재림교회의 기트웨 선교부",
+        "en": "Seventh-day Adventists found the Gitwe mission",
+        "zh-TW": "基督復臨安息日會建立吉特韋宣教站"
+      },
+      "text": {
+        "ko": "벨기에인 선교사 데이비드 들로브(Delhove)는 전쟁 뒤 벨기에가 위임통치를 맡은 르완다에 들어가 스위스 출신 앙리 모니에(Monnier)와 함께 이전에 독일 개신교 선교회가 운영하던 선교부 3곳을 이어받았다. 1921년 기트웨에 선교부를 열었고, 1922년 르완케리(Rwankeri), 1925년 부간다(나중에 은도라로 이전)에도 선교부를 세웠다.",
+        "en": "After the war the Belgian missionary David Delhove went into Rwanda, now a Belgian mandate, and with Henri Monnier occupied three mission stations that a German Protestant society had run. They opened the Gitwe mission in 1921, followed by Rwankeri in 1922 and Buganda in 1925 (later moved to Ndora).",
+        "zh-TW": "比利時宣教士德爾奧夫（David Delhove）在大戰後進入由比利時受託統治的盧安達，與莫尼耶（Henri Monnier）接手了先前由德國基督新教差會經營的三個宣教站。1921年他們開設吉特韋宣教站，1922年設立盧旺克里（Rwankeri），1925年設立布甘達（後遷至恩多拉［Ndora］）。"
+      },
+      "sources": [
+        3,
+        4
+      ]
+    },
+    {
+      "year": "1927–1933",
+      "from": 1927,
+      "to": 1933,
+      "tags": [
+        "revival",
+        "mission"
+      ],
+      "title": {
+        "ko": "르완다선교회(성공회)와 가히니 부흥",
+        "en": "The Ruanda Mission and the Gahini revival",
+        "zh-TW": "盧安達差會（聖公會）與加希尼復興"
+      },
+      "text": {
+        "ko": "교회선교회(CMS) 르완다선교회의 의료선교사 조 처치(Joe Church)는 1927년 아프리카로 떠나 가히니 병원에서 일했고, 1929년 9월 캄팔라에서 우간다의 시메오니 은시밤비(Nsibambi)와 함께 기도하며 성경을 공부했다. 이 만남이 동아프리카 부흥의 시작으로 널리 여겨진다. 1933년 12월 가히니에서 병원 직원들의 공개적인 죄의 고백으로 첫 대규모 부흥이 나타났고, 이 운동은 1930~1940년대에 벨기에령 콩고, 우간다, 탄자니아, 케냐로 퍼졌다.",
+        "en": "Joe Church, a medical missionary of the Church Missionary Society's Ruanda Mission, sailed for Africa in 1927 and worked at Gahini Hospital; in September 1929 in Kampala he prayed and studied the Bible with the Ugandan Simeon Nsibambi, a meeting widely seen as the start of the East African Revival. The first large-scale outbreak came at Gahini in December 1933, through public confession of hidden sins among hospital staff, and the movement spread to the eastern Belgian Congo, Uganda, Tanganyika and Kenya in the 1930s and 1940s.",
+        "zh-TW": "英國教會差會（CMS）盧安達差會的醫療宣教士約・丘奇（Joe Church）於1927年啟程前往非洲，在加希尼醫院工作；1929年9月，他在坎帕拉與烏干達人西梅昂・恩西班比（Simeon Nsibambi）一同禱告、研讀聖經，這次相遇被廣泛視為東非復興的起點。1933年12月，加希尼醫院的職員公開認罪，帶出第一次大規模的復興，這場運動在1930至1940年代擴散到比屬剛果東部、烏干達、坦干依喀與肯亞。"
+      },
+      "sources": [
+        5,
+        6
+      ]
+    },
+    {
+      "year": "1959",
+      "from": 1959,
+      "tags": [
+        "founding",
+        "politics"
+      ],
+      "title": {
+        "ko": "르완다장로교회의 자치와 1959년 혁명",
+        "en": "Presbyterian autonomy and the 1959 revolution",
+        "zh-TW": "長老會自治與1959年革命"
+      },
+      "text": {
+        "ko": "르완다장로교회(당시 명칭 르완다복음장로교회, EPR)는 1959년 자치 교회가 됐다. 같은 해 르완다 혁명이 일어나자 성공회 부흥 신자들은 투치 족장들에 대한 공격에 가담하기를 거부했고, 투치와 후투를 가리지 않고 많은 부흥 신자가 반혁명 분자로 몰려 난민이 됐다.",
+        "en": "The Presbyterian church, then the Evangelical Presbyterian Church in Rwanda (EPR), became autonomous in 1959. When the Rwandan revolution broke out that year, Anglican revivalists refused to join attacks on Tutsi chiefs, and many revivalists, Tutsi and Hutu, were labelled counter-revolutionaries and became refugees.",
+        "zh-TW": "盧安達長老會（當時名為盧安達福音長老會，EPR）在1959年成為自治教會。同年盧安達革命爆發，聖公會的復興信徒拒絕參與攻擊圖西族酋長，許多復興信徒（不分圖西或胡圖）被指為反革命分子而淪為難民。"
+      },
+      "sources": [
+        1,
+        2
+      ]
+    },
+    {
+      "year": "1992",
+      "from": 1992,
+      "tags": [
+        "politics",
+        "social"
+      ],
+      "title": {
+        "ko": "르완다장로교회의 「건설적인 진실」 소책자",
+        "en": "The Presbyterian booklet \"A Constructive Truth\"",
+        "zh-TW": "長老會小冊子《建設性的真相》"
+      },
+      "text": {
+        "ko": "1992년 2월 르완다장로교회(EPR)는 소책자 『우쿠리 쿠바카 이기후구(건설적인 진실)』를 펴내 민족 갈등에 강하게 맞설 것을 촉구하고, 1959년의 민족 폭력에 교회가 목소리를 내지 못했음을 인정했다.",
+        "en": "In February 1992 the Presbyterian Church in Rwanda issued the booklet Ukuri kubaka igihugu (\"A Constructive Truth\"). It called for a firm stand against ethnic strife and acknowledged the church's failure to speak out against the ethnic violence of 1959.",
+        "zh-TW": "1992年2月，盧安達長老會（EPR）發行小冊子《Ukuri kubaka igihugu（建設性的真相）》，呼籲堅決反對族群衝突，並承認教會當年未能對1959年的族群暴力發聲。"
+      },
+      "sources": [
+        7
+      ]
+    },
+    {
+      "year": "1994",
+      "from": 1994,
+      "tags": [
+        "persecution",
+        "politics"
+      ],
+      "title": {
+        "ko": "1994년 집단학살과 교회",
+        "en": "The 1994 genocide and the churches",
+        "zh-TW": "1994年種族滅絕與教會"
+      },
+      "text": {
+        "ko": "1994년 4월부터 투치를 주 대상으로 한 집단학살이 벌어졌다. 티머시 롱먼은 가톨릭과 개신교 교회가 정치 권력과 가까웠고 도덕적 정당성을 줬다고 주장하지만, 교회가 한결같지는 않았고 학살에 반대하며 목숨을 건 성직자도 있었다. 슐리서(Schliesser)는 대부분의 교회가 대체로 침묵했다고 평가한다. 장로교회는 목사 16명을 잃었다고 WCC 자료가 전하고, 슐리서는 목사와 교회 직원의 절반 넘게 숨졌다고 쓴다.",
+        "en": "From April 1994 a genocide mainly of Tutsi took place. Timothy Longman argues that Catholic and Protestant churches, close to political power, gave it moral sanction, but the churches were not uniform and some clergy opposed the killing at risk to their lives. Christine Schliesser writes that most churches stayed largely silent. The World Council of Churches says the Presbyterian church lost 16 pastors; Schliesser writes that more than half of its pastors and church staff were killed.",
+        "zh-TW": "1994年4月起，發生了以圖西族為主要對象的種族滅絕。蒂莫西・朗曼（Timothy Longman）主張，天主教與基督新教教會與政治權力關係密切，並為殺戮提供了道德上的認可；但教會並非鐵板一塊，也有神職人員冒著生命危險反對殺戮。施利瑟（Christine Schliesser）則認為大多數教會大致保持沉默。世界基督教協進會（WCC）稱長老會失去16位牧師，施利瑟則寫道長老會有超過一半的牧師與教會職員遇害。"
+      },
+      "sources": [
+        7,
+        8,
+        1
+      ]
+    },
+    {
+      "year": "1996",
+      "from": 1996,
+      "tags": [
+        "social",
+        "politics"
+      ],
+      "title": {
+        "ko": "르완다장로교회의 데트몰트 고백",
+        "en": "The Presbyterian Detmold Confession",
+        "zh-TW": "長老會《代特莫爾德告白》"
+      },
+      "text": {
+        "ko": "1996년 르완다장로교회(EPR)는 데트몰트 고백을 발표했다. 슐리서는 이것을 르완다 교회의 첫 공식 죄 고백이라고 평가한다. 교회는 같은 해 훈련·문서센터(Center for Training and Documentation)를 세워 화해 사역을 이어갔다.",
+        "en": "In 1996 the Presbyterian Church in Rwanda issued the Detmold Confession, which Christine Schliesser describes as the first official confession of guilt by a church in Rwanda. The church also founded its Center for Training and Documentation that year and went on to do reconciliation work.",
+        "zh-TW": "1996年，盧安達長老會（EPR）發表《代特莫爾德告白》，施利瑟稱之為盧安達教會首次正式的認罪告白。教會同年成立訓練與文獻中心（Center for Training and Documentation），持續推動和解事工。"
+      },
+      "sources": [
+        7
+      ]
+    },
+    {
+      "year": "2014",
+      "from": 2014,
+      "tags": [
+        "split_union",
+        "politics"
+      ],
+      "title": {
+        "ko": "오순절 ADEPR 지도부 문제와 분립 목회자 체포",
+        "en": "ADEPR leadership dispute and the arrest of breakaway pastors",
+        "zh-TW": "五旬節派ADEPR領導層爭議與分離牧師被捕"
+      },
+      "text": {
+        "ko": "미 국무부 2014년 보고서에 따르면 오순절 계열 ADEPR의 집행위원회는 정부가 지도부 선출에 오래 개입한 끝에 구성됐고, 교인들은 집권 르완다애국전선(RPF)과의 밀접한 관계를 비판했다. 3월 30일 경찰은 ADEPR에서 떨어져 나와 임마누엘오순절교회(EPEMR)를 세운 목회자들을 허가 없는 모임을 이유로 체포했고, 이들은 9일 뒤 기소 없이 풀려났다.",
+        "en": "The US State Department's 2014 report says the executive committee of the Pentecostal body ADEPR was appointed after a lengthy government intervention in its leadership selection, and that members criticised its close ties to the ruling Rwandan Patriotic Front. On 30 March police arrested pastors who had broken away to form the Pentecostal Church of Emmanuel (EPEMR), saying they had held a meeting without prior permission; they were held for nine days and released without charge.",
+        "zh-TW": "依美國國務院2014年報告，五旬節派團體ADEPR的執行委員會是在政府長期介入領導層遴選後才產生，成員批評它與執政的盧安達愛國陣線（RPF）關係過於密切。3月30日，警方以未經許可聚會為由逮捕脫離ADEPR、另組以馬內利五旬節教會（EPEMR）的牧師，他們被拘留九天後未被起訴即獲釋。"
+      },
+      "sources": [
+        9
+      ]
+    },
+    {
+      "year": "2018",
+      "from": 2018,
+      "tags": [
+        "politics",
+        "persecution"
+      ],
+      "title": {
+        "ko": "신앙단체법과 수천 곳의 예배처 폐쇄",
+        "en": "The faith-based organisations law and the mass closures",
+        "zh-TW": "信仰團體法與數千處禮拜場所關閉"
+      },
+      "text": {
+        "ko": "기독교 투데이에 따르면 의회는 2018년 7월 27일 신앙단체 규제 법을 채택했고, 미 국무부 보고서는 법이 2018년 9월 10일 통과된 것으로 적는다. 법은 목회자의 신학 학위, 자금 공개, 건물 기준을 요구한다. 정부는 위생·안전·소음 기준 미달을 이유로 2018년 한 해에 8,760곳의 예배처를 폐쇄했다고 국무부는 전한다(2018년 8월 기사는 교회 약 8,000곳과 모스크 100곳). 오순절교회협회는 3,300곳 가운데 1,381곳이 닫혔다고 밝혔고, 르완다거버넌스위원회(RGB)는 폐쇄가 예배의 자유를 침해하지 않는다고 말했다.",
+        "en": "According to Christianity Today, parliament adopted a law regulating faith-based organisations on 27 July 2018, while the US State Department report dates the law to 10 September 2018. It requires pastors to hold a theology degree, churches to disclose their funding, and buildings to meet standards. The State Department says 8,760 places of worship were closed in 2018 for failing health, safety and noise standards; Christianity Today's August 2018 article counted about 8,000 churches and 100 mosques. The Association of Pentecostal Churches said 1,381 of its 3,300 congregations were closed, and the Rwanda Governance Board (RGB) said the closures do not infringe on freedom of worship.",
+        "zh-TW": "據《今日基督教》報導，國會於2018年7月27日通過規範信仰團體的法律；美國國務院報告則把該法的日期記為2018年9月10日。法律要求牧者具神學學位、教會公開資金來源，建築須符合標準。國務院稱2018年因未達衛生、安全與噪音標準而關閉了8,760處禮拜場所（2018年8月的報導則為約8,000間教會與100間清真寺）。五旬節教會協會表示其3,300個會眾中有1,381個被關閉；盧安達治理委員會（RGB）則表示關閉並未侵害禮拜自由。"
+      },
+      "sources": [
+        10,
+        11
+      ]
+    }
+  ],
+  "issues": [
+    {
+      "asOf": "2022",
+      "tags": [
+        "statistics"
+      ],
+      "title": {
+        "ko": "2022년 인구조사의 종교 구성",
+        "en": "Religious make-up in the 2022 census",
+        "zh-TW": "2022年人口普查的宗教組成"
+      },
+      "text": {
+        "ko": "미 국무부 2023년 종교자유보고서는 2022년 인구조사를 인용해 가톨릭 40%, 오순절 21%, 개신교(성공회·침례·감리·복음주의 등) 15%, 제칠일안식일예수재림교 12%, 기타 기독교 4%, 무슬림 2%라고 전한다. 2012년 조사(2021년 보고서 인용)는 가톨릭 44%, 개신교 38%(오순절 포함), 재림교 12%였다. 오순절을 따로 분류한 2022년 조사와 묶어서 센 2012년 조사는 분류 방식이 다르다.",
+        "en": "The US State Department's 2023 religious freedom report, citing the 2022 census, gives 40% Roman Catholic, 21% Pentecostal, 15% Protestant (Anglican, Baptist, Methodist, Episcopalian, evangelical), 12% Seventh-day Adventist, 4% other Christian and 2% Muslim. The 2012 census, as cited in the 2021 report, showed 44% Catholic, 38% Protestant (Pentecostals included) and 12% Adventist. The two are not directly comparable because 2022 lists Pentecostals separately.",
+        "zh-TW": "美國國務院2023年宗教自由報告引用2022年人口普查，列出天主教40%、五旬節派21%、基督新教（聖公會、浸信會、衛理公會、福音派等）15%、基督復臨安息日會12%、其他基督教4%、穆斯林2%。2021年報告所引的2012年普查則為天主教44%、基督新教38%（含五旬節派）、復臨安息日會12%。2022年把五旬節派單獨列出，兩次分類方式不同，不能直接比較。"
+      },
+      "sources": [
+        12,
+        11
+      ]
+    },
+    {
+      "asOf": "2023",
+      "tags": [
+        "persecution",
+        "politics"
+      ],
+      "title": {
+        "ko": "폐쇄된 예배처의 현황",
+        "en": "How many places of worship remain closed",
+        "zh-TW": "禮拜場所關閉的現況"
+      },
+      "text": {
+        "ko": "국무부는 2020년 12월까지 2,231곳이 개선을 마치고 다시 열었다고 전했고(2021년 보고서), 2023년 보고서는 2018년 첫 단속에서 약 9,000곳이 닫혔으며 2023년 말에도 6,000곳 넘게 닫혀 있었다고 적는다. 일부 폐쇄된 단체는 기준을 맞추려고 더 큰 단체로 합쳤다. 2025년 12월 RFI는 약 1만 곳이 폐쇄됐다고 보도했고, 이 수치는 이 보도 한 곳에만 근거한다.",
+        "en": "The State Department said 2,231 had reopened after improvements by December 2020 (2021 report); its 2023 report says almost 9,000 places of worship were closed in the initial 2018 enforcement and more than 6,000 remained closed at the end of 2023. Some closed groups merged into larger bodies to meet the standards. In December 2025 Radio France Internationale reported that about 10,000 churches had been closed; that figure rests on this one report.",
+        "zh-TW": "美國國務院表示，截至2020年12月已有2,231處改善後重新開放（2021年報告）；2023年報告則稱2018年首輪執法關閉了近9,000處禮拜場所，到2023年底仍有6,000多處關閉。部分被關閉的團體為了達標而併入較大的團體。2025年12月法國國際廣播電台（RFI）報導約有1萬間教會被關閉，此數字僅出自這一則報導。"
+      },
+      "sources": [
+        12,
+        11,
+        13
+      ]
+    },
+    {
+      "asOf": "2023",
+      "tags": [
+        "politics",
+        "social"
+      ],
+      "title": {
+        "ko": "성직자 학위 요건과 교단의 준비 부족",
+        "en": "Clergy degree requirements and denominations' capacity",
+        "zh-TW": "神職學歷要求與教派的準備能力"
+      },
+      "text": {
+        "ko": "국무부 2023년 보고서에 따르면 법적 대표자는 대학 학위가, 감독 역할의 설교자는 종교학 학위 또는 인정되는 동등한 자격이 필요하며 법 제정 뒤 5년의 유예기간이 주어졌다. 2018년 르완다루터교회 에발리스트 무가보 주교는 대부분의 목사가 지역 성경학교의 수료증만 갖고 있다고 말했다. 새 법이 강제하는 조건에 많은 교단이 자원이 부족하다는 지적이다.",
+        "en": "Under the 2023 State Department report, legal representatives need a university degree and supervising preachers a religious studies degree or a recognised equivalent, with a five-year window to comply after enactment. In 2018 Bishop Evalister Mugabo of the Lutheran Church in Rwanda said most pastors hold only certificates from local Bible schools. Many denominations, critics say, lack the resources to meet what the law requires.",
+        "zh-TW": "依美國國務院2023年報告，法定代表人須具大學學位，擔任監督角色的傳道人須具宗教學學位或獲認可的同等資格，法律施行後有五年的期限達標。2018年，盧安達路德會主教埃瓦利斯特・穆加博（Evalister Mugabo）表示，多數牧師只有地方聖經學校的結業證書。有批評者指出，許多教派缺乏達到法律要求的資源。"
+      },
+      "sources": [
+        12,
+        10
+      ]
+    },
+    {
+      "asOf": "2018",
+      "tags": [
+        "social",
+        "revival"
+      ],
+      "title": {
+        "ko": "화해 사역과 부흥의 귀환",
+        "en": "Reconciliation work and the Revival's return",
+        "zh-TW": "和解事工與復興運動的回歸"
+      },
+      "text": {
+        "ko": "슐리서(2018)는 르완다장로교회의 화해 사역을 신학·제도·관계·기억의 네 측면에서 분석하고, 평화와 자비에 비해 진실과 정의를 덜 강조한다고 평가한다. 캔트렐(2014)은 투치 망명자들 사이에서 이어진 동아프리카 부흥이 1994년 이후 귀환자와 함께 돌아와 성공회 안에서 다시 일어나고 있으며, 귀환자들이 고난을 설명하고 치유하는 길이 된다고 썼다.",
+        "en": "Schliesser (2018) analyses the Presbyterian church's reconciliation work in four dimensions (theology, institutions, relationships and remembrance) and argues it stresses peace and mercy more than truth and justice. Cantrell (2014) writes that the East African Revival, which survived among Tutsi exiles, returned with them after 1994 and is reawakening in the Anglican church, giving returnees a way to explain and heal their suffering.",
+        "zh-TW": "施利瑟（2018）從神學、制度、關係與記憶四個面向分析長老會的和解事工，並認為它強調和平與憐憫多於真相與正義。坎特雷爾（Cantrell，2014）則指出，在圖西族流亡者之間延續下來的東非復興運動，在1994年後隨著返鄉者回到盧安達，正在聖公會內重新興起，成為返鄉者解釋並療癒苦難的途徑。"
+      },
+      "sources": [
+        7,
+        14
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "Presbyterian Church in Rwanda",
+      "publisher": "World Council of Churches",
+      "url": "https://www.oikoumene.org/member-churches/presbyterian-church-in-rwanda",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 2,
+      "title": "A Brief History of the Church in Rwanda",
+      "publisher": "Dictionary of African Christian Biography",
+      "url": "https://dacb.org/histories/rwanda-brief/",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 3,
+      "title": "Delhove, David E.",
+      "publisher": "Dictionary of African Christian Biography (reprinted from the Seventh-Day Adventist Encyclopedia, Review and Herald)",
+      "url": "https://dacb.org/stories/rwanda/delhove-david/",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 4,
+      "title": "Monnier, Henri",
+      "publisher": "Dictionary of African Christian Biography (reprinted from the Seventh-Day Adventist Encyclopedia, Review and Herald)",
+      "url": "https://dacb.org/stories/rwanda/monnier-henri/",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 5,
+      "title": "Church, John Edward (1899-1989)",
+      "publisher": "History of Missiology, School of Theology, Boston University",
+      "url": "https://www.bu.edu/missiology/missionary-biography/c-d/church-john-edward-1899-1989/",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 6,
+      "title": "East African Revival",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/East_African_Revival",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 7,
+      "title": "From 'a Theology of Genocide' to a 'Theology of Reconciliation'? On the Role of Christian Churches in the Nexus of Religion and Genocide in Rwanda (Christine Schliesser)",
+      "publisher": "Religions 9(2), 34, MDPI (2018)",
+      "url": "https://www.mdpi.com/2077-1444/9/2/34",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 8,
+      "title": "Christianity in Rwanda",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Christianity_in_Rwanda",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 9,
+      "title": "2014 Report on International Religious Freedom - Rwanda",
+      "publisher": "US Department of State (copy read at ecoi.net)",
+      "url": "https://www.ecoi.net/en/document/1081612.html",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 10,
+      "title": "Rwanda Restricts Fasting as 8,000 Churches Closed",
+      "publisher": "Christianity Today (2018-08-07)",
+      "url": "https://www.christianitytoday.com/news/2018/august/rwanda-churches-closed-fasting-restricted-rgb-religion-law.html",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 11,
+      "title": "2021 Report on International Religious Freedom: Rwanda",
+      "publisher": "US Department of State (copy read at ecoi.net)",
+      "url": "https://www.ecoi.net/en/document/2074108.html",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 12,
+      "title": "2023 Report on International Religious Freedom: Rwanda",
+      "publisher": "US Department of State (copy read at ecoi.net)",
+      "url": "https://www.ecoi.net/en/document/2111947.html",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 13,
+      "title": "Rwanda Shuts 10,000 Churches Under Tough Worship Regulations",
+      "publisher": "Radio France Internationale/AFP, via allAfrica (2025-12-24)",
+      "url": "https://allafrica.com/stories/202512240265.html",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 14,
+      "title": "'We Were a Chosen People': The East African Revival and Its Return To Post-Genocide Rwanda (Phillip A. Cantrell II)",
+      "publisher": "Church History 83(2), Cambridge University Press (2014)",
+      "url": "https://www.cambridge.org/core/journals/church-history/article/we-were-a-chosen-people-the-east-african-revival-and-its-return-to-postgenocide-rwanda/4390AC11FED67F7EAD0EFAD5D8B58FAE",
+      "accessed": "2026-12-11"
+    }
+  ]
+}

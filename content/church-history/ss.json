@@ -1,0 +1,379 @@
+{
+  "country": "ss",
+  "status": "published",
+  "updated": "2026-12-11",
+  "firstYear": 1902,
+  "title": {
+    "ko": "남수단 개신교 역사",
+    "en": "History of Protestantism in South Sudan",
+    "zh-TW": "南蘇丹基督新教歷史"
+  },
+  "summary": {
+    "ko": "1902년 미국 장로교의 돌레이브 힐 선교와 1906년 교회선교회(CMS)의 남부 진출부터 1964년 선교사 추방, 두 차례 내전과 교회협의회의 평화 중재, 2011년 독립과 2013년 이후 전쟁, 오늘의 종교 현황까지 남수단 개신교의 흐름을 정리했습니다.",
+    "en": "Protestant history in South Sudan from the American Presbyterians at Doleib Hill in 1902 and the Church Missionary Society's move south in 1906, through the 1964 expulsion of missionaries, two civil wars and the councils of churches' peace work, to independence in 2011, the war since 2013 and the religious picture today.",
+    "zh-TW": "從1902年美國長老會在多雷布山的宣教、1906年英國聖公會差會（CMS）南下，到1964年宣教士被驅逐、兩次內戰與教會協會的和平斡旋、2011年獨立、2013年起的戰爭及當前宗教概況，整理南蘇丹基督新教的發展。"
+  },
+  "overview": {
+    "ko": [
+      "남수단 지역의 개신교는 1900년대 초 영국·미국 선교회가 영국-이집트 공동통치(Anglo-Egyptian Sudan) 아래에서 활동 구역을 나눠 받으면서 시작됐다. 미국 장로교는 1902년 상부 나일의 돌레이브 힐에 자리를 잡았고, 영국 성공회 계열 교회선교회(CMS)는 1906년 말렉을 거점으로 적도 지방과 바르엘가잘로 들어갔다. 이후 아프리카내지선교회(AIM) 등이 가세했고, 선교회는 학교와 병원을 운영하며 각 부족의 언어로 교회를 세웠다.",
+      "1957년 선교 학교가 국유화되고 1964년 남부의 외국인 선교사가 추방된 뒤에도 교회는 현지인 지도자 아래 계속 이어졌다. 1963년부터 1972년까지의 제1차 내전, 1983년부터 2005년까지의 제2차 내전 동안 성공회(수단 성공회), 장로교, 아프리카내지교회 등은 피난민과 함께 움직였고, 1989~1990년 결성된 신수단교회협의회(NSCC)는 1999년 윈리트(Wunlit) 회담 같은 부족 간 화해를 중재했다.",
+      "2011년 7월 9일 독립 뒤에도 2013년 말 내전이 일어나 교회는 평화 협상 참관과 중재에 계속 나서고 있다. 미국 국무부 보고서는 2020년 퓨-템플턴 추정으로 기독교인을 인구의 60.5%로 소개하지만, 개신교만의 별도 수치는 제시하지 않는다."
+    ],
+    "en": [
+      "Protestantism in what is now South Sudan began in the early 1900s, when British and American missions were assigned areas of work under the Anglo-Egyptian condominium. The American Presbyterians settled at Doleib Hill on the upper Nile in 1902, and the Anglican Church Missionary Society (CMS) moved south in 1906 and made Malek its base for Equatoria and Bahr el Ghazal. The Africa Inland Mission (AIM) and others followed, and the missions ran schools and clinics and built churches in the local languages.",
+      "After mission schools were nationalised in 1957 and foreign missionaries were expelled from the south in 1964, the churches continued under local leaders. During the first civil war (1963-1972) and the second (1983-2005), the Episcopal Church of the Sudan, the Presbyterians, the Africa Inland Church and others moved with displaced communities, and the New Sudan Council of Churches, formed in 1989-1990, mediated between ethnic groups, notably at Wunlit in 1999.",
+      "After independence on 9 July 2011 a new civil war broke out in December 2013, and church leaders have kept taking part in peace talks and mediation. The US State Department's 2023 report cites a 2020 Pew-Templeton estimate of 60.5% Christian but gives no separate figure for Protestants."
+    ],
+    "zh-TW": [
+      "今日南蘇丹地區的基督新教始於1900年代初，當時英國與美國差會在英埃共管的蘇丹被劃分各自的工作區域。美國長老會於1902年在上尼羅河的多雷布山（Doleib Hill）立足；英國聖公會差會（CMS）則於1906年南下，以馬萊克（Malek）為據點進入赤道省與加札勒河省。非洲內地會（AIM）等其後加入，各差會辦學校與診所，並用當地語言建立教會。",
+      "1957年教會學校被收歸國有，1964年南部的外國宣教士被驅逐，但教會由本地領袖延續下去。在1963至1972年的第一次內戰與1983至2005年的第二次內戰期間，蘇丹聖公會、長老會、非洲內地教會等隨流離失所的群眾遷移；1989至1990年成立的新蘇丹教會協會（NSCC）則調停族群間的衝突，其中以1999年的文里特（Wunlit）會談最為人所知。",
+      "2011年7月9日獨立後，2013年底再度爆發內戰，教會領袖持續參與和平談判與調停。美國國務院2023年報告引述皮尤—譚柏頓2020年的估計，基督徒占人口60.5%，但未另列新教徒的數字。"
+    ]
+  },
+  "events": [
+    {
+      "year": "1902–1903",
+      "from": 1902,
+      "to": 1903,
+      "tags": ["mission", "founding"],
+      "title": {
+        "ko": "미국 장로교의 돌레이브 힐 선교",
+        "en": "American Presbyterians settle at Doleib Hill",
+        "zh-TW": "美國長老會在多雷布山建立宣教站"
+      },
+      "text": {
+        "ko": "미국 장로교 선교사 J. 켈리 기펜 등이 1901년 상부 나일의 소밧강 어귀 근처 돌레이브 힐을 골랐고, 1902년 정착 허가를 받았다. 1903년 문을 연 학교는 정부 승인을 얻었으며, 같은 해 영국-이집트 정부의 구역 정책으로 장로교는 상부 나일 동안, CMS는 적도 지방을 맡게 됐다.",
+        "en": "The American Presbyterian missionary J. Kelly Giffen and others chose Doleib Hill near the mouth of the Sobat River on the upper Nile in 1901 and were allowed to settle there in 1902. A school opened in 1903 and won government approval, and the same year the government's spheres policy gave the Presbyterians the east bank of the upper Nile and the CMS Equatoria.",
+        "zh-TW": "美國長老會宣教士基芬（J. Kelly Giffen）等人於1901年選定上尼羅河索巴特河口附近的多雷布山，1902年獲准定居。1903年開辦的學校獲得政府認可；同年，政府的勢力範圍政策把上尼羅河東岸劃給長老會，赤道省劃給CMS。"
+      },
+      "sources": [1]
+    },
+    {
+      "year": "1905–1906",
+      "from": 1905,
+      "to": 1906,
+      "tags": ["mission"],
+      "title": {
+        "ko": "교회선교회(CMS)의 남부 진출과 말렉 본부",
+        "en": "The CMS moves south and makes Malek its base",
+        "zh-TW": "CMS南下並以馬萊克為總部"
+      },
+      "text": {
+        "ko": "1905년 12월 르웰린 귄(Llewellyn Gwynne)이 이끄는 CMS 일행 6명이 하르툼을 떠나 남쪽으로 향했고, 1906년 1월 몽갈라에 닿았다. 처음 보르에 연 거점은 말렉으로 옮겨져 오랫동안 CMS 본부가 됐다. 1905년 정부 선교 규정은 북부에서의 전도를 막았다.",
+        "en": "In December 1905 a CMS party of six led by Llewellyn Gwynne left Khartoum for the south and reached Mongalla in January 1906. A station first opened at Bor was moved to Malek, which served as the CMS headquarters for many years. The 1905 government missionary regulations barred evangelism in northern Sudan.",
+        "zh-TW": "1905年12月，由格溫（Llewellyn Gwynne）率領的六人CMS小組離開喀土木南下，1906年1月抵達蒙加拉（Mongalla）。最初設在博爾（Bor）的據點後來遷到馬萊克，長期作為CMS的總部。1905年的政府宣教規則則禁止在北部傳教。"
+      },
+      "sources": [1]
+    },
+    {
+      "year": "1913–1920",
+      "from": 1913,
+      "to": 1920,
+      "tags": ["mission", "social"],
+      "title": {
+        "ko": "적도 지방으로의 확장과 첫 세례",
+        "en": "Expansion into Equatoria and the first CMS baptism",
+        "zh-TW": "擴展至赤道省與首次CMS洗禮"
+      },
+      "text": {
+        "ko": "CMS는 1913년 얌비오에서 사역을 시작했고, 1916년 9월 17일 존 아루오르(Jon Aruor)가 첫 CMS 세례를 받았다. 1917년 카쿠와인이 사는 예이에 선교사를 보냈고, 1920년 주바에 학교를, 카조카지에서 교육 사업을 열었다.",
+        "en": "The CMS opened work at Yambio in 1913, and on 17 September 1916 Jon Aruor received the first CMS baptism. In 1917 it sent a missionary to Yei among the Kakwa, and in 1920 it opened a school at Juba and began educational work at Kajo-Kaji.",
+        "zh-TW": "CMS於1913年在延比奧（Yambio）開展工作；1916年9月17日，約恩·阿魯奧爾（Jon Aruor）受洗，是首位CMS受洗者。1917年差遣宣教士到卡誇族居住的葉伊（Yei），1920年在朱巴開辦學校，並在卡久卡吉（Kajo-Kaji）展開教育工作。"
+      },
+      "sources": [1]
+    },
+    {
+      "year": "1938",
+      "from": 1938,
+      "tags": ["revival"],
+      "title": {
+        "ko": "얌비오 지역의 수단 부흥",
+        "en": "The Sudan Revival around Yambio",
+        "zh-TW": "延比奧一帶的蘇丹復興"
+      },
+      "text": {
+        "ko": "1938년 얌비오 주변에서 리처드 존스의 사역 아래 부흥이 일어났다. 존스는 석 달이 채 안 되어 그곳을 떠났다.",
+        "en": "In 1938 a revival took place around Yambio under Richard Jones, who left the area after less than three months.",
+        "zh-TW": "1938年，延比奧一帶在理查德·瓊斯（Richard Jones）的事工下出現復興；瓊斯在不到三個月後便離開。"
+      },
+      "sources": [1]
+    },
+    {
+      "year": "1949–1972",
+      "from": 1949,
+      "to": 1972,
+      "tags": ["mission", "founding"],
+      "title": {
+        "ko": "아프리카내지선교회와 아프리카내지교회",
+        "en": "Africa Inland Mission and the Africa Inland Church",
+        "zh-TW": "非洲內地會與非洲內地教會"
+      },
+      "text": {
+        "ko": "아프리카내지선교회(AIM)는 1949년 수단에서 사역을 시작했고, 수단 성공회와의 합의에 따라 동적도 지방을 맡았다. 1956년 첫 수단인 목사가 안수를 받았고, 이 교단은 1972년 완전히 자치 교단이 됐다.",
+        "en": "The Africa Inland Mission (AIM) began work in Sudan in 1949 and, by agreement with the Anglican church, took responsibility for eastern Equatoria. The first Sudanese pastor was ordained in 1956, and the denomination became fully autonomous in 1972.",
+        "zh-TW": "非洲內地會（AIM）於1949年開始在蘇丹工作，並依與聖公會的協議負責東赤道省。1956年出現第一位蘇丹籍牧師，該教會於1972年完全自治。"
+      },
+      "sources": [5]
+    },
+    {
+      "year": "1957–1964",
+      "from": 1957,
+      "to": 1964,
+      "tags": ["persecution", "politics", "social"],
+      "title": {
+        "ko": "선교 학교 국유화와 1964년 선교사 추방",
+        "en": "Nationalised mission schools and the 1964 expulsion of missionaries",
+        "zh-TW": "教會學校國有化與1964年驅逐宣教士"
+      },
+      "text": {
+        "ko": "1957년 선교 학교가 국유화됐고 1962년 선교단체법으로 선교 활동에 규제가 더해졌다. 1964년 3월 정부는 남부의 외국인 선교사 약 300명(가톨릭 272명, 개신교 28명)에게 퇴거를 명령했다. 크리스채너티 투데이는 개신교 쪽으로 수단내지선교회(SIM) 25명, CMS 8명 등을 전했다. 내무장관은 남부의 소요에 선교사의 책임이 있다고 말했다.",
+        "en": "Mission schools were nationalised in 1957 and the 1962 Missionary Societies Act added controls on mission work. In March 1964 the government ordered about 300 foreign missionaries out of the south (272 Roman Catholics and 28 Protestants, according to Christianity Today), among them 25 of the Sudan Interior Mission (SIM) and eight CMS missionaries on furlough. The interior minister said missionaries were responsible for recent disorders in the south.",
+        "zh-TW": "1957年教會學校被收歸國有，1962年的《宣教團體法》進一步管制宣教活動。1964年3月，政府命令南部約300名外國宣教士離境（據《今日基督教》報導，天主教272人、新教28人），其中包括蘇丹內地會（SIM）25人及休假中的CMS宣教士8人。內政部長表示，宣教士須為南部近來的動亂負責。"
+      },
+      "sources": [1, 2]
+    },
+    {
+      "year": "1965",
+      "from": 1965,
+      "tags": ["split_union", "persecution"],
+      "title": {
+        "ko": "수단교회협의회 설립과 귄 신학교 파괴",
+        "en": "The Sudan Council of Churches is formed and Gwynne College is destroyed",
+        "zh-TW": "蘇丹教會協會成立與格溫神學院被毀"
+      },
+      "text": {
+        "ko": "수단교회협의회는 1965년 북수단기독교협의회의 후신으로 세워졌고 가톨릭, 정교회, 개신교 교회를 아울렀다. 같은 해 6~8월 북부 군대가 남부의 마을, 교회, 학교를 공격해 귄 신학교(Bishop Gwynne College)가 파괴됐고, 교직원과 학생들은 걸어서 우간다로 갔다.",
+        "en": "The Sudan Council of Churches was established in 1965 as the successor to the Northern Sudan Christian Council, bringing together Catholic, Orthodox and Protestant churches. Between June and August of that year northern troops attacked villages, churches and schools in the south, destroying Bishop Gwynne College; its staff and students walked to Uganda.",
+        "zh-TW": "蘇丹教會協會於1965年成立，承接北蘇丹基督教協會，匯集天主教、東正教與新教教會。同年6至8月，北方軍隊攻擊南部的村莊、教堂與學校，格溫主教神學院（Bishop Gwynne College）被毀，師生徒步前往烏干達。"
+      },
+      "sources": [1]
+    },
+    {
+      "year": "1972–1989",
+      "from": 1972,
+      "to": 1989,
+      "tags": ["politics", "social"],
+      "title": {
+        "ko": "아디스아바바 협정과 1983년 샤리아 도입",
+        "en": "The Addis Ababa Agreement and the 1983 introduction of sharia",
+        "zh-TW": "《阿迪斯阿貝巴協議》與1983年實施伊斯蘭教法"
+      },
+      "text": {
+        "ko": "1972년 2월 27일 아디스아바바 협정이 서명됐고 1972~1983년 수단교회협의회는 북부와 남부에서 많은 개발 사업을 이끌었다. 1983년 9월 샤리아가 전국에 도입되자 가톨릭과 성공회 지도자들은 가혹한 형벌을 거부하는 성명을 냈고, 이 시기 남부 지방의 기독교 여론은 정부에서 멀어졌다.",
+        "en": "The Addis Ababa Agreement was signed on 27 February 1972, and from 1972 to 1983 the Sudan Council of Churches ran many development projects in the north and the south. When sharia was imposed across Sudan in September 1983, Catholic and Episcopal leaders issued statements rejecting harsh punishments, and southern and Christian opinion turned away from the government.",
+        "zh-TW": "《阿迪斯阿貝巴協議》於1972年2月27日簽署；1972至1983年間，蘇丹教會協會在南北方推動許多發展計畫。1983年9月全國實施伊斯蘭教法後，天主教與聖公會領袖發表聲明反對嚴苛刑罰，南部與基督徒輿論自此與政府疏離。"
+      },
+      "sources": [1]
+    },
+    {
+      "year": "1976",
+      "from": 1976,
+      "tags": ["founding", "split_union"],
+      "title": {
+        "ko": "수단 성공회의 독립 관구 설립",
+        "en": "The Episcopal Church of the Sudan becomes a province",
+        "zh-TW": "蘇丹聖公會成為獨立教省"
+      },
+      "text": {
+        "ko": "1976년 10월 수단 성공회는 성공회 공동체의 독립 관구가 됐다. 이 교회는 지역·부족 언어별로 조직되어 있어 힘이 됐지만, 내전기에는 분열에도 취약했다.",
+        "en": "In October 1976 the Episcopal Church of the Sudan became an independent province of the Anglican Communion. The church was organised along tribal and vernacular lines, which gave it strength but also left it exposed to the divisions of the war years.",
+        "zh-TW": "1976年10月，蘇丹聖公會成為聖公宗的獨立教省。該教會依部族與地方語言組織，既是力量，也使它在戰爭年代容易受到分裂的影響。"
+      },
+      "sources": [1]
+    },
+    {
+      "year": "1989–1999",
+      "from": 1989,
+      "to": 1999,
+      "tags": ["split_union", "politics"],
+      "title": {
+        "ko": "신수단교회협의회와 윈리트 회담",
+        "en": "The New Sudan Council of Churches and the Wunlit talks",
+        "zh-TW": "新蘇丹教會協會與文里特會談"
+      },
+      "text": {
+        "ko": "신수단교회협의회(NSCC)는 1989~1990년 파리데 타반 주교 아래 결성돼 가톨릭, 성공회, 장로교, 아프리카내지교회, 수단오순절교회, 수단내지교회 여섯 교회를 아울렀다. 제2차 내전 중 평화 협상의 조력자로 활동했으며 1999년 윈리트 협상으로 부족 간 싸움을 끝내는 데 기여했다.",
+        "en": "The New Sudan Council of Churches (NSCC), formed in 1989-1990 under Bishop Paride Taban, brought together six churches: the Roman Catholic, Episcopal, Presbyterian, Africa Inland, Sudan Pentecostal and Sudan Interior churches. It facilitated peace talks during the second civil war and helped end inter-ethnic fighting through the Wunlit negotiations in 1999.",
+        "zh-TW": "新蘇丹教會協會（NSCC）於1989至1990年在帕里德·塔班（Paride Taban）主教帶領下成立，包括天主教、聖公會、長老會、非洲內地教會、蘇丹五旬節教會與蘇丹內地教會六個教會。第二次內戰期間，它擔任和談的促成者，並於1999年透過文里特談判協助終止族群間的衝突。"
+      },
+      "sources": [6]
+    },
+    {
+      "year": "2005–2011",
+      "from": 2005,
+      "to": 2011,
+      "tags": ["politics"],
+      "title": {
+        "ko": "포괄적 평화협정과 독립",
+        "en": "The Comprehensive Peace Agreement and independence",
+        "zh-TW": "《全面和平協議》與獨立"
+      },
+      "text": {
+        "ko": "세계교회협의회(WCC)는 교회의 평화 활동을 포괄적 평화협정 체결 때부터 국민투표와 남수단 독립에 이르기까지 지원했다고 밝혔다. 남수단은 2011년 7월 9일 독립했다.",
+        "en": "The World Council of Churches (WCC) said it supported the churches' peace work from the signing of the Comprehensive Peace Agreement through the referendum and South Sudan's independence. South Sudan became independent on 9 July 2011.",
+        "zh-TW": "普世教會協會（WCC）表示，其對教會和平工作的支持從《全面和平協議》簽署時起，延續至公投與南蘇丹獨立。南蘇丹於2011年7月9日獨立。"
+      },
+      "sources": [8, 9]
+    },
+    {
+      "year": "2013–2015",
+      "from": 2013,
+      "to": 2015,
+      "tags": ["politics"],
+      "title": {
+        "ko": "2013년 내전과 교회의 중재",
+        "en": "The 2013 war and the churches' mediation",
+        "zh-TW": "2013年戰爭與教會的調停"
+      },
+      "text": {
+        "ko": "2013년 12월 주바에서 대통령 경호대 소속 딩카와 누에르 사이에 싸움이 시작돼 전국으로 퍼졌다. 교회 지도자들은 이가드(IGAD) 주도의 아디스아바바 평화 협상 곁에서 종교 지도자 모임으로 초청됐다. 2015년 3월 남수단교회협의회는 양측이 신뢰를 쌓을 수 있는 중립 포럼을 만들겠다고 밝혔다.",
+        "en": "Fighting began in Juba in December 2013 between Dinka and Nuer members of the presidential guard and spread across the country. Church leaders were invited by IGAD to a faith-based group at the edge of the Addis Ababa peace talks. In March 2015 the South Sudan Council of Churches said it would create a neutral forum to help the sides build trust.",
+        "zh-TW": "2013年12月，朱巴的總統衛隊中丁卡與努爾成員爆發衝突並擴及全國。教會領袖受政府間發展組織（IGAD）邀請，在亞的斯亞貝巴和談外圍加入信仰團體。2015年3月，南蘇丹教會協會表示將設立中立論壇，協助雙方建立互信。"
+      },
+      "sources": [7]
+    },
+    {
+      "year": "2017",
+      "from": 2017,
+      "tags": ["founding", "split_union"],
+      "title": {
+        "ko": "남수단 성공회 관구의 출범",
+        "en": "The Province of the Episcopal Church of South Sudan",
+        "zh-TW": "南蘇丹聖公會教省成立"
+      },
+      "text": {
+        "ko": "2017년 성공회 자문회의는 수단 내부 관구를 성공회 공동체의 관구로 승인했다. 남부 부분은 이후 남수단 성공회 관구라는 이름을 쓴다.",
+        "en": "In 2017 the Anglican Consultative Council approved the internal province of Sudan as a province of the Anglican Communion. The southern part then took the name Province of the Episcopal Church of South Sudan.",
+        "zh-TW": "2017年，聖公宗諮議會批准蘇丹內部教省為聖公宗的一個教省。南部部分此後使用「南蘇丹聖公會教省」之名。"
+      },
+      "sources": [4]
+    }
+  ],
+  "issues": [
+    {
+      "asOf": "2020",
+      "tags": ["statistics"],
+      "title": {
+        "ko": "기독교인 비율과 주요 교단",
+        "en": "Christian share and main denominations",
+        "zh-TW": "基督徒比例與主要教派"
+      },
+      "text": {
+        "ko": "미국 국무부 2023년 보고서는 2020년 퓨-템플턴 추정으로 기독교인 60.5%, 토착(애니미즘) 종교 32.9%, 무슬림 6.2%라고 전한다. 남수단교회협의회와 종교부가 꼽은 주요 교단은 가톨릭, 성공회, 장로교, 오순절, 수단내지교회, 장로교복음교회, 아프리카내지교회 등이다. 보고서는 개신교만의 별도 비율은 제시하지 않았고 피난과 유목 이동으로 정확한 추정이 어렵다고 밝혔다.",
+        "en": "The US State Department's 2023 report cites the 2020 Pew-Templeton estimate of 60.5% Christian, 32.9% followers of indigenous (animist) religions and 6.2% Muslim. Citing the South Sudan Council of Churches and the government's Bureau of Religious Affairs, it lists the main denominations as Roman Catholic, Episcopal, Presbyterian, Pentecostal, Sudan Interior, Presbyterian Evangelical and Africa Inland churches. It gives no separate Protestant share and notes that displacement and pastoralist movement make estimates difficult.",
+        "zh-TW": "美國國務院2023年報告引述皮尤—譚柏頓2020年的估計：基督徒60.5%、本土（萬物有靈）宗教32.9%、穆斯林6.2%。報告並援引南蘇丹教會協會與政府宗教事務局，列出主要教派為天主教、聖公會、長老會、五旬節派、蘇丹內地教會、長老福音教會與非洲內地教會。報告未另列新教比例，並指出流離失所與遊牧遷徙使估算困難。"
+      },
+      "sources": [3]
+    },
+    {
+      "asOf": "2023",
+      "tags": ["politics"],
+      "title": {
+        "ko": "종교 단체 등록 제도",
+        "en": "Registration of religious groups",
+        "zh-TW": "宗教團體的登記制度"
+      },
+      "text": {
+        "ko": "종교 단체는 활동하는 주 정부에 등록해야 하며, 신앙 기반 인도주의·개발 단체는 인도주의부 산하 구호재활위원회에도 등록해야 한다. 수수료는 3,500 남수단 파운드(약 3달러)다. 국무부 보고서는 이 요건이 엄격히 집행되지 않으며 등록 없이 활동하는 단체가 많다고 밝혔다.",
+        "en": "Religious groups must register with the state government where they operate, and faith-based humanitarian or development organisations must also register with the Relief and Rehabilitation Commission under the Ministry of Humanitarian Affairs. The fee is 3,500 South Sudanese pounds (about 3 US dollars). The State Department report says the requirements are not strictly enforced and many groups operate unregistered.",
+        "zh-TW": "宗教團體須向其所在州政府登記，以信仰為基礎的人道與發展組織還須向人道事務部下的救濟與重建委員會登記，費用為3,500南蘇丹鎊（約3美元）。美國國務院報告指出，這些規定並未嚴格執行，許多團體未登記即運作。"
+      },
+      "sources": [3]
+    },
+    {
+      "asOf": "2023",
+      "tags": ["persecution", "politics"],
+      "title": {
+        "ko": "2023년 교회 관련 사건",
+        "en": "Church-related incidents in 2023",
+        "zh-TW": "2023年與教會相關的事件"
+      },
+      "text": {
+        "ko": "국무부 보고서에 따르면 2023년 8월 중앙 적도주의 교회 지도자들은 남수단 국방군(SSPDF)이 예이강 군의 교회를 약탈하고 성직자를 폭행·구금했다고 주장했다. 보르(종글레이주)에서는 성공회 내 경쟁 분파와 연결된 무장 청년들이 성베드로교회를 폐쇄시켰고 연말까지 기소된 사람이 없었다. 같은 해 2월 교황, 캔터베리 대주교, 스코틀랜드 교회 의장이 함께 방문했다.",
+        "en": "According to the State Department report, in August 2023 church leaders in Central Equatoria accused the South Sudan People's Defence Forces (SSPDF) of looting a church and assaulting and detaining clergy in Yei River County. In Bor, Jonglei State, armed youth linked to a rival Episcopal faction forced St. Peter Church to close, and no one had been charged by year's end. In February the Pope, the Archbishop of Canterbury and the Moderator of the Church of Scotland made a joint ecumenical visit.",
+        "zh-TW": "據美國國務院報告，2023年8月中赤道州的教會領袖指控南蘇丹人民防衛軍（SSPDF）在耶伊河縣洗劫教堂並毆打、拘留神職人員。在瓊萊州博爾，與聖公會內部對立派別有關的武裝青年迫使聖彼得教堂關閉，截至年底無人被起訴。同年2月，教宗、坎特伯里大主教與蘇格蘭教會議長共同訪問。"
+      },
+      "sources": [3]
+    },
+    {
+      "asOf": "2021",
+      "tags": ["politics", "split_union"],
+      "title": {
+        "ko": "남수단교회협의회와 평화 이행",
+        "en": "The South Sudan Council of Churches and the peace process",
+        "zh-TW": "南蘇丹教會協會與和平進程"
+      },
+      "text": {
+        "ko": "남수단교회협의회에는 성공회, 정교회, 오순절, 개신교, 가톨릭이 함께한다. 2021년 사무총장은 인구의 3분의 2가 교회에 속한다고 말했고, 독립 10주년에 “축하할 것이 별로 없다”고 했다. 협의회는 2018년 9월의 활성화 협정을 최선의 틀로 보면서 이행이 더디다고 지적했다. 국무부 보고서는 협의회 지도자들이 이 협정의 국가과도위원회(National Transitional Committee) 등에 참여했다고 전한다.",
+        "en": "The South Sudan Council of Churches includes Anglican, Orthodox, Pentecostal, Protestant and Roman Catholic churches. In 2021 its general secretary said two-thirds of the population belong to churches and that there was \"little to celebrate\" ten years after independence. The council regards the September 2018 Revitalized Agreement as the best framework for peace but says implementation is slow; the State Department report says council leaders took part in bodies such as the National Transitional Committee that implement the 2018 agreement.",
+        "zh-TW": "南蘇丹教會協會成員包括聖公會、東正教、五旬節派、新教與天主教。2021年其總幹事表示，三分之二的人口屬於教會，並稱獨立十年後「沒有多少值得慶祝」。協會認為2018年9月的《重振協議》是最好的和平框架，但指出落實緩慢；美國國務院報告則指出協會領袖參與了落實2018年協議的機構，如全國過渡委員會。"
+      },
+      "sources": [3, 9]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "Christianity in Sudan (Andrew C. Wheeler)",
+      "publisher": "Dictionary of African Christian Biography",
+      "url": "https://dacb.org/histories/sudan-christianity/",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 2,
+      "title": "The Isolationism of Islam",
+      "publisher": "Christianity Today, 27 March 1964",
+      "url": "https://www.christianitytoday.com/1964/03/isolationism-of-islam",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 3,
+      "title": "2023 Report on International Religious Freedom: South Sudan",
+      "publisher": "US Department of State (copy read on ecoi.net, Austrian Red Cross)",
+      "url": "https://www.ecoi.net/en/document/2111958.html",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 4,
+      "title": "Episcopal Church of South Sudan",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Episcopal_Church_of_South_Sudan",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 5,
+      "title": "Africa Inland Church Sudan",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Africa_Inland_Church_Sudan",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 6,
+      "title": "Sudan Council of Churches",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Sudan_Council_of_Churches",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 7,
+      "title": "Church leaders in South Sudan push alternative peace process",
+      "publisher": "America Magazine, 8 April 2015",
+      "url": "https://www.americamagazine.org/news/2015/04/08/church-leaders-south-sudan-push-alternative-peace-process/",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 8,
+      "title": "Sudan and South Sudan ecumenical bodies hear of churches' role in regional peace",
+      "publisher": "World Council of Churches, 15 October 2015",
+      "url": "https://www.oikoumene.org/news/sudan-and-south-sudan-ecumenical-bodies-hear-of-churches-role-in-regional-peace",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 9,
+      "title": "World's newest nation has little to celebrate ten years after independence, says South Sudan Council of Churches head",
+      "publisher": "World Council of Churches, 15 July 2021",
+      "url": "https://www.oikoumene.org/news/worlds-newest-nation-has-little-to-celebrate-ten-years-after-independence-says-south-sudan-council-of-churches-head",
+      "accessed": "2026-12-11"
+    }
+  ]
+}

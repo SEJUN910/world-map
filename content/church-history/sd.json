@@ -1,0 +1,320 @@
+{
+  "country": "sd",
+  "status": "published",
+  "updated": "2026-12-11",
+  "firstYear": 1899,
+  "title": {
+    "ko": "수단 개신교 역사",
+    "en": "Protestant history of Sudan",
+    "zh-TW": "蘇丹基督新教歷史"
+  },
+  "summary": {
+    "ko": "1899~1900년 영국 교회선교회와 미국 장로교의 입국부터 1964년 선교사 추방, 1983년 샤리아 도입, 2019~2020년 개혁, 2023년 이후 전쟁 속 교회 피해까지 수단 개신교의 흐름을 정리했습니다.",
+    "en": "Sudanese Protestant history: the CMS and American Presbyterian arrivals of 1899-1900, the 1964 expulsion of missionaries, Sharia in 1983, the 2019-2020 reforms and the damage to churches in the war since 2023.",
+    "zh-TW": "從1899至1900年英國教會傳道會與美國長老會入境，到1964年宣教士被驅逐、1983年實施伊斯蘭教法、2019至2020年改革，以及2023年戰爭以來教會受損的情況，整理蘇丹基督新教的發展。"
+  },
+  "overview": {
+    "ko": [
+      "수단 개신교는 영국과 이집트의 공동 통치(콘도미니엄)가 시작된 직후인 1899~1900년에 들어왔다. 성공회 계열 영국 교회선교회(CMS)의 귄은 카르툼에서 군목으로 일하며 아랍어를 배웠고, 미국 장로교 선교사들은 이집트에서 올라와 남부 상나일 지역 돌레이브 힐(1902년)과 카르툼에 학교와 교회를 세웠다. 이후 수단연합선교회(1911년 창립)도 누바 산악 지역에서 활동했다. 북부 무슬림 지역에서는 전도가 제한되어 선교는 주로 남부와 학교 교육을 통해 이루어졌다.",
+      "1950년대 이후 정부의 통제가 커졌다. 1957년 선교학교가 국유화되고, 1962년 선교단체법이 제정되고, 1964년 선교사들이 남부에서 추방되었다. 1976년 수단성공회가 독립 관구가 되었고, 1983년 9월 샤리아가 전국에 도입되며 제2차 내전이 격화되었다. 2016~2018년에는 카르툼에서 교회 건물 철거가 이어졌다.",
+      "2019년 8월 헌법 선언은 신앙과 예배의 자유를 보장했고, 2020년에는 배교죄의 사형 규정이 폐지되었다. 그러나 2023년 4월 정규군(SAF)과 신속지원군(RSF)의 전쟁이 시작된 뒤 카르툼의 성공회 성당이 점거되는 등 여러 교회 건물이 점거·파괴되었다. 미국 국무부 보고서는 퓨리서치 2020년 자료로 기독교인을 인구의 5.4%로 소개하며, 수단교회협의회는 기독교 교단 36개(등록 24개)를 보고했다."
+    ],
+    "en": [
+      "Protestantism reached Sudan in 1899-1900, just after the Anglo-Egyptian Condominium began. Llewellyn Gwynne of the Anglican Church Missionary Society (CMS) worked in Khartoum as a chaplain and learned Arabic, while American Presbyterians came up from Egypt and set up schools and churches at Doleib Hill in the south (1902) and in Khartoum. The Sudan United Mission, founded in 1911, later worked in the Nuba Mountains. Preaching to Muslims in the north was restricted, so mission work went mainly through the south and through schools.",
+      "State control grew from the 1950s. Mission schools were nationalised in 1957, the Missionary Societies Act of 1962 added controls, and in 1964 missionaries were expelled from the south. The Episcopal Church of the Sudan became an independent province in 1976, and in September 1983 Sharia was imposed across the country as the second civil war intensified. In 2016-2018 church buildings were demolished in Khartoum.",
+      "A constitutional declaration in August 2019 protected freedom of belief and worship, and in 2020 the death penalty for apostasy was repealed. After the war between the army (SAF) and the Rapid Support Forces (RSF) began in April 2023, however, a number of church buildings were occupied or destroyed, including the Anglican cathedral in Khartoum. The US State Department report cites Pew Research Center's 2020 figure of 5.4% Christians and quotes the Sudan Council of Churches as counting 36 Christian denominations, 24 of them registered."
+    ],
+    "zh-TW": [
+      "基督新教在英埃共管統治剛開始不久的1899至1900年傳入蘇丹。聖公會的英國教會傳道會（CMS）的格溫（Llewellyn Gwynne）在喀土穆擔任隨軍牧師並學習阿拉伯語；美國長老會宣教士則從埃及北上，在南部的多萊布山（Doleib Hill，1902年）和喀土穆開設學校與教會。1911年成立的蘇丹聯合宣教會其後也在努巴山區工作。北部穆斯林地區的傳道受到限制，因此宣教工作主要透過南部與學校教育進行。",
+      "1950年代以後政府的管制日益加強：1957年教會學校收歸國有，1962年《宣教團體法》增加管制，1964年宣教士被逐出南部。1976年蘇丹聖公會成為獨立教省，1983年9月伊斯蘭教法在全國實施，第二次內戰隨之升溫。2016至2018年，喀土穆多間教堂建物遭拆除。",
+      "2019年8月的憲法聲明保障信仰與禮拜自由，2020年廢除叛教罪的死刑。然而2023年4月政府軍（SAF）與快速支援部隊（RSF）開戰後，包括喀土穆聖公會座堂在內的多處教堂建物被占用或摧毀。美國國務院報告引用皮尤研究中心2020年的數據，指基督徒占人口5.4%，並引述蘇丹教會協進會的統計：基督教宗派共36個，其中24個已登記。"
+    ]
+  },
+  "events": [
+    {
+      "year": "1899–1900",
+      "from": 1899,
+      "to": 1900,
+      "tags": ["mission"],
+      "title": {
+        "ko": "영국 교회선교회와 미국 장로교의 입국",
+        "en": "The CMS and the American Presbyterians arrive",
+        "zh-TW": "英國教會傳道會與美國長老會入境"
+      },
+      "text": {
+        "ko": "1899년 영국 교회선교회의 귄(Llewellyn Gwynne)이 콘도미니엄 정부로부터 카르툼 입국 허가를 얻었다. 전도가 금지되어 있어 군목으로 일하며 아랍어를 배웠다. 1900년에는 미국 장로교의 기펀(J. Kelly Giffen)이 옴두르만을 찾았다.",
+        "en": "In 1899 Llewellyn Gwynne of the Church Missionary Society obtained permission to go to Khartoum under the new Condominium government. Evangelism was forbidden, so he served as a chaplain and learned Arabic. In 1900 the American Presbyterian J. Kelly Giffen visited Omdurman.",
+        "zh-TW": "1899年，英國教會傳道會的格溫（Llewellyn Gwynne）在共管政府接管後獲准前往喀土穆。當時禁止傳福音，他便擔任隨軍牧師並學習阿拉伯語。1900年，美國長老會的基芬（J. Kelly Giffen）造訪了恩圖曼。"
+      },
+      "sources": [1]
+    },
+    {
+      "year": "1902–1923",
+      "from": 1902,
+      "to": 1923,
+      "tags": ["founding", "social"],
+      "title": {
+        "ko": "장로교 선교: 돌레이브 힐과 카르툼의 학교",
+        "en": "Presbyterian work at Doleib Hill and the Khartoum schools",
+        "zh-TW": "長老會在多萊布山與喀土穆的工作"
+      },
+      "text": {
+        "ko": "미국 장로교 선교부는 1902년 돌레이브 힐에 자리를 잡았고, 1903년 학교를 열어 정부 인가를 받았다. 1905년 카르툼에 남학교, 1909년 카르툼 북부(바흐리)에 여학교를 열었다. 첫 세례는 1913년에 있었고, 1923년까지 약 200명이 세례를 받았다. 위키백과는 북부 교회들이 이집트 복음주의자들에게 맡겨져 수단복음주의장로교회가 되었다고 설명한다.",
+        "en": "The American Presbyterian mission established itself at Doleib Hill in 1902 and opened a school in 1903 that quickly won government approval. A boys' school followed in Khartoum in 1905 and a girls' school in Khartoum North in 1909. The first baptism took place in 1913, and about 200 people had been baptised by 1923. Wikipedia says the northern congregations were left to Egyptian evangelicals and became the Sudan Evangelical Presbyterian Church.",
+        "zh-TW": "美國長老會宣教站於1902年在多萊布山落腳，1903年開辦學校並很快獲得政府認可；1905年在喀土穆開設男校，1909年在喀土穆北區開設女校。首次受洗在1913年，到1923年約有200人受洗。維基百科說，北部的教會交由埃及福音派信徒照管，後來成為蘇丹福音長老教會。"
+      },
+      "sources": [1, 5]
+    },
+    {
+      "year": "1905–1916",
+      "from": 1905,
+      "to": 1916,
+      "tags": ["mission"],
+      "title": {
+        "ko": "교회선교회의 남부 진출",
+        "en": "The CMS moves into the south",
+        "zh-TW": "教會傳道會進入南部"
+      },
+      "text": {
+        "ko": "교회선교회 팀은 1905년 12월 카르툼을 떠나 1906년 1월 몽갈라에 이르러 남부에서 사역을 시작했고 말렉을 본부로 삼았다. 1910년 라도 지역이 앵글로-이집트 행정 아래 들어가자 사역을 넓혔고, 1913년 얌비오에 거점을 열었다. 남부의 첫 CMS 세례는 1916년 9월 17일 욘 아루오르가 받았다.",
+        "en": "The CMS team left Khartoum in December 1905 and reached Mongalla in January 1906, beginning work in the south with Malek as its headquarters. It extended its work when the Lado Enclave came under Anglo-Egyptian administration in 1910 and opened Yambio in 1913. The first CMS baptism in the south, of Jon Aruor, took place on 17 September 1916.",
+        "zh-TW": "教會傳道會的團隊於1905年12月離開喀土穆，1906年1月抵達蒙加拉，開始在南部工作，以馬萊克（Malek）為總部。1910年拉多飛地歸入英埃行政管轄後，工作範圍擴大，1913年在揚比奧設立據點。南部第一位受洗者是1916年9月17日受洗的約恩・阿魯奧爾（Jon Aruor）。"
+      },
+      "sources": [1]
+    },
+    {
+      "year": "1911–1920",
+      "from": 1911,
+      "to": 1920,
+      "tags": ["mission", "founding"],
+      "title": {
+        "ko": "수단연합선교회와 누바 산악 지역",
+        "en": "The Sudan United Mission and the Nuba Mountains",
+        "zh-TW": "蘇丹聯合宣教會與努巴山區"
+      },
+      "text": {
+        "ko": "수단연합선교회는 1911년 카를 쿰(Karl Kumm)이 세웠다. 1920년 정부는 이 선교회를 동부 누바 산악 지역에 초청했고, 같은 해 교회선교회는 라도 지역의 주바와 루이 등에서 학교와 의료 사업을 시작했다.",
+        "en": "The Sudan United Mission was founded by Karl Kumm in 1911. In 1920 the government invited it to the eastern Nuba Mountains, and in the same year the CMS opened schools and medical work in the Lado Enclave, including at Juba and Lui.",
+        "zh-TW": "蘇丹聯合宣教會由庫姆（Karl Kumm）於1911年創立。1920年政府邀請該會前往努巴山區東部；同年，教會傳道會在拉多飛地（包括朱巴與盧伊）開辦學校和醫療事工。"
+      },
+      "sources": [1]
+    },
+    {
+      "year": "1938",
+      "from": 1938,
+      "tags": ["revival"],
+      "title": {
+        "ko": "얌비오의 수단 부흥",
+        "en": "The Sudan Revival at Yambio",
+        "zh-TW": "揚比奧的蘇丹復興"
+      },
+      "text": {
+        "ko": "1938년 선교사 리처드 존스 아래 얌비오에서 수단 부흥이 시작됐다. 존스는 석 달이 채 안 되어 그곳을 떠났다.",
+        "en": "The Sudan Revival began at Yambio in 1938 under the missionary Richard Jones, who left after less than three months.",
+        "zh-TW": "1938年，在宣教士理查・瓊斯（Richard Jones）任內，蘇丹復興運動在揚比奧展開；瓊斯在不到三個月後便離開。"
+      },
+      "sources": [1]
+    },
+    {
+      "year": "1955–1976",
+      "from": 1955,
+      "to": 1976,
+      "tags": ["founding"],
+      "title": {
+        "ko": "첫 수단인 성공회 주교와 수단성공회의 독립",
+        "en": "The first Sudanese Anglican bishop and an independent Episcopal Church",
+        "zh-TW": "首位蘇丹籍聖公會主教與蘇丹聖公會獨立"
+      },
+      "text": {
+        "ko": "1955년 다니엘 뎅 아통이 수단인으로는 처음 성공회 주교가 되었다. 1976년 수단성공회는 성공회 공동체 안에서 독립 관구가 되었고 엘리나나 응갈라무가 초대 대주교를 맡았다. 1984년에는 존 말루가 와우교구의 첫 주교가 되었으나 1986년 5월 헬리콥터가 격추되어 숨졌다.",
+        "en": "In 1955 Daniel Deng Athong became the first Sudanese Anglican bishop. In 1976 the Episcopal Church of the Sudan became an independent province of the Anglican Communion, with Elinana Ngalamu as its first Archbishop. John Malou became the first bishop of Wau in 1984 and was killed in May 1986 when his helicopter was shot down.",
+        "zh-TW": "1955年，丹尼爾・登・阿通（Daniel Deng Athong）成為第一位蘇丹籍聖公會主教。1976年，蘇丹聖公會成為聖公宗內的獨立教省，埃利納納・恩加拉穆（Elinana Ngalamu）出任首任大主教。1984年約翰・馬盧（John Malou）成為瓦烏教區首任主教，1986年5月因直升機遭擊落身亡。"
+      },
+      "sources": [1]
+    },
+    {
+      "year": "1957–1965",
+      "from": 1957,
+      "to": 1965,
+      "tags": ["politics", "persecution"],
+      "title": {
+        "ko": "선교학교 국유화와 1964년 선교사 추방",
+        "en": "Nationalised mission schools and the 1964 expulsion",
+        "zh-TW": "教會學校國有化與1964年驅逐宣教士"
+      },
+      "text": {
+        "ko": "1957년 선교학교가 국유화되었고, 1962년 선교단체법이 선교 활동에 대한 통제를 더했다. 1964년 선교사들은 남부에서 추방되었으며, 1965년에는 비숍 귄 신학교가 북부 군대의 공격으로 파괴되었다. 장로교 쪽 자료는 선교사들이 1962년에 떠났으나 교회가 빠르게 퍼졌다고 적는다.",
+        "en": "Mission schools were nationalised in 1957 and the Missionary Societies Act of 1962 added controls on missionary activity. Missionaries were expelled from the south in 1964, and in 1965 Bishop Gwynne College was attacked and destroyed by northern troops. A Presbyterian account says the missionaries left in 1962 and that the church nevertheless spread rapidly.",
+        "zh-TW": "1957年教會學校收歸國有，1962年《宣教團體法》加強對宣教活動的管制；1964年宣教士被逐出南部，1965年主教格溫神學院遭北方軍隊攻擊並被毀。長老會方面的資料則說，宣教士於1962年離開，但教會仍迅速擴展。"
+      },
+      "sources": [1, 5]
+    },
+    {
+      "year": "1965",
+      "from": 1965,
+      "tags": ["split_union"],
+      "title": {
+        "ko": "수단교회협의회 설립",
+        "en": "The Sudan Council of Churches is established",
+        "zh-TW": "蘇丹教會協進會成立"
+      },
+      "text": {
+        "ko": "수단교회협의회는 1965년 북수단기독교협의회의 후신으로 세워졌다. 가톨릭, 정교회, 개신교 교회가 함께했고, 1970년대 이후 남북에서 여러 개발 사업을 벌였다.",
+        "en": "The Sudan Council of Churches was established in 1965 as successor to the Northern Sudan Christian Council, bringing together Catholic, Orthodox and Protestant bodies. From the 1970s it ran many development projects in the north and the south.",
+        "zh-TW": "蘇丹教會協進會於1965年成立，承接北蘇丹基督教協進會，成員包括天主教、東正教與基督新教教會；1970年代以後，它在南北各地推動多項發展計畫。"
+      },
+      "sources": [1]
+    },
+    {
+      "year": "1983",
+      "from": 1983,
+      "tags": ["politics"],
+      "title": {
+        "ko": "샤리아 도입과 제2차 내전",
+        "en": "Sharia imposed and the second civil war",
+        "zh-TW": "實施伊斯蘭教法與第二次內戰"
+      },
+      "text": {
+        "ko": "1983년 5월 보르에서 반란이 일어나 내전이 시작되었고, 9월 샤리아가 전국에 도입되었다. 이는 남부와 기독교 여론이 니메이리 정권에서 멀어지는 계기가 되었다. 가톨릭과 성공회 지도자들은 가혹한 처벌을 거부하는 성명을 냈다.",
+        "en": "A mutiny at Bor in May 1983 began the revolt, and in September Sharia law was imposed across Sudan, which alienated southern and Christian opinion from the Nimeiri regime. Catholic and Episcopal leaders issued statements rejecting harsh punishments.",
+        "zh-TW": "1983年5月博爾發生兵變，引發叛亂；同年9月伊斯蘭教法在全國實施，使南部與基督徒輿論與尼邁里政權疏遠。天主教與聖公會領袖發表聲明，反對嚴厲的刑罰。"
+      },
+      "sources": [1]
+    },
+    {
+      "year": "2016–2018",
+      "from": 2016,
+      "to": 2018,
+      "tags": ["persecution"],
+      "title": {
+        "ko": "카르툼의 교회 철거 명령과 철거",
+        "en": "Demolition orders and church demolitions in Khartoum",
+        "zh-TW": "喀土穆的拆除令與教會拆除"
+      },
+      "text": {
+        "ko": "2016년 6월 서명된 공식 명령은 25개 교회를 철거 대상으로 올렸다. 영국의 기독교 인권단체 CSW에 따르면 2017년 5월 소바 아라디의 마지막 목록 교회가, 2018년 2월 11일 하지 유시프의 수단복음주의장로교회 건물이 철거됐다. 교회는 1989년부터 그곳에서 예배했고 토지·건물을 합법적으로 소유한다고 주장했다. CSW는 정부 기관이 교회 지도부 선출에 개입했다고도 주장했다.",
+        "en": "An official order signed in June 2016 listed 25 churches for demolition. According to the Christian rights group CSW, the last remaining listed church in Soba Aradi was demolished in May 2017, and on 11 February 2018 the Sudanese Evangelical Presbyterian Church building in El Haj Yousif was demolished; the church said it had worshipped there since 1989 and legally owned the land and building. CSW also alleged that government bodies interfered in the choice of church leadership committees.",
+        "zh-TW": "2016年6月簽署的一份官方命令把25間教會列入拆除名單。據基督徒人權組織CSW表示，2017年5月，索巴阿拉迪最後一間列名教會被拆除；2018年2月11日，哈吉優素夫的蘇丹福音長老教會建物遭拆除。該教會表示自1989年起便在當地聚會，並合法擁有土地與建物。CSW另指控政府部門介入教會領導委員會的產生。"
+      },
+      "sources": [3]
+    },
+    {
+      "year": "2019–2020",
+      "from": 2019,
+      "to": 2020,
+      "tags": ["politics"],
+      "title": {
+        "ko": "헌법 선언과 배교죄 사형 폐지",
+        "en": "The constitutional declaration and the end of the death penalty for apostasy",
+        "zh-TW": "憲法聲明與廢除叛教罪死刑"
+      },
+      "text": {
+        "ko": "2019년 4월 이후 과도정부 아래 2019년 8월 헌법 선언은 신앙과 예배의 자유를 보장했고 샤리아를 언급하지 않았다. 2020년 잡다한 개정법(Miscellaneous Amendments Act)은 배교죄의 사형을 없애고 최대 10년 징역의 '타크피르'(이단 선언) 범죄로 바꿨다. 미국 국무부는 2020년 주바 평화협정이 종교자유위원회 설립을 약속했으나 2023년 말까지 헌법재판소는 세워지지 않았다고 적었다.",
+        "en": "Under the transitional government that took over in April 2019, an August 2019 constitutional declaration protected freedom of belief and worship and did not mention Sharia. The 2020 Miscellaneous Amendments Act repealed the death penalty for apostasy and replaced it with an offence of takfir punishable by up to 10 years in prison. The US State Department adds that the 2020 Juba Peace Agreement committed the government to set up a National Commission for Religious Freedom, and that the Constitutional Court had still not been established at the end of 2023.",
+        "zh-TW": "2019年4月起的過渡政府於同年8月頒布憲法聲明，保障信仰與禮拜自由，且未提及伊斯蘭教法。2020年《雜項修正法》廢除叛教罪的死刑，改為最高可處10年徒刑的「takfir」（宣告他人為異端）罪。美國國務院指出，2020年的朱巴和平協議承諾設立國家宗教自由委員會，但直到2023年底憲法法院仍未成立。"
+      },
+      "sources": [2, 4]
+    },
+    {
+      "year": "2023–2024",
+      "from": 2023,
+      "to": 2024,
+      "tags": ["persecution", "politics"],
+      "title": {
+        "ko": "전쟁 속 교회 점거와 파괴",
+        "en": "Churches occupied and destroyed in the war",
+        "zh-TW": "戰爭中教堂被占用與摧毀"
+      },
+      "text": {
+        "ko": "2023년 4월 17일 신속지원군(RSF)이 카르툼의 올세인츠 성공회 성당을 점거했다. 같은 해 11월 1일 정부군(SAF)의 포격으로 옴두르만의 수단장로교복음주의 교회 건물이 파괴되었다고 미국 국무부는 적었고, CSW는 같은 날 포격으로 20세기 초에 지은 옴두르만 최대 교회(성공회·복음주의 회중이 사용)가 파괴되었다고 전한다. 2024년 1월 12일 와드마다니에서는 1939년에 지은 게지라주 최대 복음주의 교회가 RSF에 의해 불탔다고 CSW는 전했다.",
+        "en": "On 17 April 2023 the Rapid Support Forces (RSF) raided and occupied All Saints Cathedral, the Anglican cathedral in Khartoum. On 1 November 2023 army (SAF) shelling destroyed a Sudanese Presbyterian Evangelical Church building in Omdurman, according to the State Department; CSW reports that shelling on the same date destroyed Omdurman's largest church, built in the early 1900s and used by Episcopal and Evangelical congregations. CSW reports that on 12 January 2024 RSF members set fire to the Evangelical Church in Wad Madani, the largest in Gezira State, built in 1939.",
+        "zh-TW": "2023年4月17日，快速支援部隊（RSF）襲擊並占用喀土穆的聖公會座堂（All Saints Cathedral）。同年11月1日，據美國國務院報告，政府軍（SAF）的砲擊摧毀了恩圖曼的一間蘇丹長老福音教會建物；CSW則報導同日的砲擊毀掉恩圖曼最大的教堂，建於20世紀初，由聖公會與福音派會眾共用。CSW並報導，2024年1月12日，RSF人員在瓦德邁達尼縱火焚燒1939年建成、為傑濟拉州最大的福音教會。"
+      },
+      "sources": [2, 4]
+    }
+  ],
+  "issues": [
+    {
+      "asOf": "2023",
+      "tags": ["statistics"],
+      "title": {
+        "ko": "기독교 인구와 교단 수",
+        "en": "Christian share and number of denominations",
+        "zh-TW": "基督徒比例與宗派數"
+      },
+      "text": {
+        "ko": "미국 국무부는 퓨리서치센터 2020년 자료로 기독교인을 인구의 5.4%, 무슬림을 91%로 소개했고, 일부 종교 옹호단체는 비무슬림이 13% 넘는다고 본다고 적었다. 수단교회협의회는 기독교 교단 36개를 보고했고 그중 24개가 등록되어 있다. 개신교계에서는 성공회, 수단그리스도교회, 수단복음주의장로교회, 수단장로교회, 아프리카내지교회, 수단내지교회, 오순절교회 등이 있다.",
+        "en": "The US State Department cites Pew Research Center's 2020 figures of 5.4% Christians and 91% Muslims, and notes that some religious advocacy groups put non-Muslims at more than 13%. The Sudan Council of Churches reports 36 Christian denominations, 24 of them registered. Protestant bodies named include the Episcopal Anglican Church, the Sudanese Church of Christ, the Sudanese Presbyterian Evangelical Church, the Presbyterian Church of Sudan, the Africa Inland Church, the Sudan Interior Church and the Sudan Pentecostal Church.",
+        "zh-TW": "美國國務院引用皮尤研究中心2020年的數據，基督徒占人口5.4%、穆斯林占91%，並指出部分宗教倡議團體認為非穆斯林超過13%。蘇丹教會協進會報告基督教宗派共36個，其中24個已登記。報告列出的基督新教團體包括聖公會、蘇丹基督教會、蘇丹長老福音教會、蘇丹長老會、非洲內地教會、蘇丹內地教會與蘇丹五旬節教會。"
+      },
+      "sources": [2]
+    },
+    {
+      "asOf": "2023",
+      "tags": ["politics"],
+      "title": {
+        "ko": "등록, 허가와 가족법상의 제약",
+        "en": "Registration, permits and family-law limits",
+        "zh-TW": "登記、許可與家庭法上的限制"
+      },
+      "text": {
+        "ko": "종교단체는 종교부에 주 단위로 등록해야 하고, 새 예배당은 종교부와 주 토지·계획 당국의 허가가 필요하다. 인도주의·개발 사업을 하는 단체는 인도주의지원위원회(HAC)에 NGO로 등록해야 토지 소유, 면세, 취업 허가를 받을 수 있다. 무슬림 여성은 무슬림 남성과만 혼인할 수 있고, 기독교인은 무슬림에게서 상속받을 수 없다. 공립학교는 기독교 학생이 15명 이상이면 기독교 종교 수업을 제공해야 하나 교사가 대부분 부족하다.",
+        "en": "Religious groups must register at state level with the Ministry of Religious Affairs, and new houses of worship need permits from the ministry and state land and planning bodies. Groups doing humanitarian or development work must register as NGOs with the Humanitarian Aid Commission (HAC) to own land, claim tax exemptions or obtain work permits. A Muslim woman may marry only a Muslim man, and Christians may not inherit from Muslims. Public schools must provide Christian religious instruction when a class has at least 15 Christian students, but the required number of teachers was not reached in most schools.",
+        "zh-TW": "宗教團體須在州一級向宗教事務部登記，新建禮拜場所須取得該部及州土地規劃機關的許可。從事人道或發展工作的團體須向人道援助委員會（HAC）登記為非營利組織，才能取得土地所有權、免稅或工作許可。穆斯林女性只能與穆斯林男性結婚，基督徒不能繼承穆斯林的遺產。公立學校在班上有15名以上基督徒學生時必須提供基督教宗教課，但多數學校的教師人數不足。"
+      },
+      "sources": [2]
+    },
+    {
+      "asOf": "2024",
+      "tags": ["persecution"],
+      "title": {
+        "ko": "2021년 쿠데타 이후의 압박과 전쟁 중 신자들의 처지",
+        "en": "Pressure after the 2021 coup and believers in the war",
+        "zh-TW": "2021年政變後的壓力與戰爭中的信徒"
+      },
+      "text": {
+        "ko": "CSW는 2021년 10월 SAF와 RSF가 함께 일으킨 쿠데타 뒤 개종자에 대한 괴롭힘·체포·기소와 교회 재산의 압류·철거가 이어졌다고 주장한다. 2022년 12월 게다레프의 수단그리스도교회 예배당이 불탔고, 같은 해 수단복음주의장로교회 목회자 한 명이 주술 혐의로 체포됐다가 기소 없이 풀려났다. CSW는 전쟁 중 SAF가 RSF 지역을 빠져나온 기독교인을 체포했고, RSF 지역에서는 강제 개종이나 구금을 당했다는 신자들의 증언이 있다고 전한다. 미국 국무부 보고서는 교회 건물 피해의 총수를 제시하지 않았다.",
+        "en": "CSW says the October 2021 coup, jointly staged by the SAF and RSF, was followed by harassment, arrests and prosecutions of converts and by seizures and demolitions of church-owned property. In December 2022 the Dawka Church, a Sudanese Church of Christ congregation in Gedaref, was burned, and in the same year a Sudanese Presbyterian Evangelical Church pastor was arrested on a witchcraft charge and released without charge. CSW reports that during the war the SAF has arrested Christians who fled RSF-controlled areas, while in RSF areas Christians reported forced conversion or detention if they tried to flee. The US State Department report gives no total for damaged church buildings.",
+        "zh-TW": "CSW表示，2021年10月SAF與RSF聯手發動政變後，改信者遭騷擾、逮捕與起訴，教會產業也被扣押或拆除。2022年12月，位於蓋達里夫的蘇丹基督教會道卡（Dawka）教堂被焚毀；同年蘇丹長老福音教會一名牧師因巫術罪名被捕，後未被起訴即獲釋。CSW指出，戰爭期間SAF逮捕了從RSF控制區逃出的基督徒，而在RSF控制區，基督徒說他們試圖逃離時會遭強迫改宗或拘留。美國國務院報告並未提供受損教堂建物的總數。"
+      },
+      "sources": [2, 4]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "Christianity in Sudan (Andrew C. Wheeler)",
+      "publisher": "Dictionary of African Christian Biography (dacb.org)",
+      "url": "https://dacb.org/histories/sudan-christianity/",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 2,
+      "title": "2023 Report on International Religious Freedom: Sudan",
+      "publisher": "U.S. Department of State (copy read at ecoi.net, Austrian Red Cross)",
+      "url": "https://www.ecoi.net/en/document/2111963.html",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 3,
+      "title": "Sudanese Government Demolishes Church",
+      "publisher": "Christian Solidarity Worldwide (CSW), 2018-02-14",
+      "url": "https://www.csw.org.uk/2018/02/14/press/3841/article.htm",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 4,
+      "title": "General Briefing: Sudan",
+      "publisher": "Christian Solidarity Worldwide (CSW), 2024-11-25",
+      "url": "https://www.csw.org.uk/2024/11/25/report/6365/article.htm",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 5,
+      "title": "Presbyterian Church in Sudan",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Presbyterian_Church_in_Sudan",
+      "accessed": "2026-12-11"
+    }
+  ]
+}

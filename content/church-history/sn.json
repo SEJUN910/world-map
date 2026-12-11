@@ -1,0 +1,245 @@
+{
+  "country": "sn",
+  "status": "published",
+  "updated": "2026-12-11",
+  "firstYear": 1863,
+  "title": {
+    "ko": "세네갈 개신교 역사",
+    "en": "Protestant history of Senegal",
+    "zh-TW": "塞內加爾基督新教歷史"
+  },
+  "summary": {
+    "ko": "1863년 파리복음선교회가 세네갈에 들어온 때부터 생루이의 교회, 월로프어 성경 번역, 세네갈 개신교회(EPS)와 장로교회의 설립, 이슬람이 압도적인 나라에서의 현재 상황까지 정리했다.",
+    "en": "Protestantism in Senegal: the Paris Evangelical Missionary Society from 1863, the church at Saint-Louis, Wolof Bible translation, the Protestant Church in Senegal and the Presbyterian Church of Senegal, and a small Christian minority in a Muslim-majority country.",
+    "zh-TW": "整理塞內加爾基督新教的歷史：1863年巴黎福音宣教會入境、聖路易的教會、沃洛夫語聖經翻譯、塞內加爾基督新教教會與長老教會的成立，以及穆斯林占絕大多數國家中的少數基督徒處境。"
+  },
+  "overview": {
+    "ko": [
+      "세네갈은 인구의 약 96%가 무슬림인 나라이며, 개신교는 아주 작은 소수다. 개신교 선교는 1863년 파리복음선교회(SMEP)가 총독 쥐레기베리의 도움으로 선교사들을 보내면서 시작됐다. 선교사들은 카사망스에 정착했으나 다섯 명 가운데 둘이 곧 숨지고 둘이 건강 문제로 돌아갔으며, 남은 한 명이 생루이로 옮겨 가 프랑스 통치 아래 그곳으로 온 해방 노예 밤바라인들 사이에서 교회가 자랐다.",
+      "월로프어 성경 번역은 1963년 형제교회(Open Brethren) 선교사 에릭 처치가 현지인 마가테 팔과 함께 시작했고, 1972년 월드벤처의 매릴린 에셔가 합류했다. 번역은 세네갈 침례선교회가 2020년 펴낸 『카둑 얄라 기』로 이어졌다. 개혁교회 계통으로는 세네갈 개신교회(EPS)가 1972년 세워졌다고 알려졌고, 세네갈 장로교회는 2004년 설립됐다.",
+      "미국 국무부는 2021년 기독교인을 인구의 약 3.6%로 추산했고, 기독교인에는 가톨릭, 개신교, 기독교와 토착 신앙을 섞은 집단이 포함된다고 적었다. 개신교만의 별도 통계는 확인하지 못했다."
+    ],
+    "en": [
+      "About 96% of Senegal's population is Muslim, and Protestants are a very small minority. Protestant mission began in 1863, when the Paris Evangelical Missionary Society (SMEP) sent missionaries with the help of Governor Jauréguiberry. They settled in Casamance, but of five missionaries two died soon after arrival and two returned home for health reasons; the last moved to Saint-Louis, where a church grew among Bambara freed slaves who had come under French protection.",
+      "Wolof Bible translation began in 1963 when Eric Church of the Open Brethren started work with Magatte Fall, a local farmer, and Marilyn Escher of WorldVenture joined in 1972. The work led to Kàddug Yàlla gi, published by La Mission Baptiste du Sénégal in 2020. In the Reformed tradition, the Protestant Church in Senegal (EPS) is said to have been founded in 1972, and the Presbyterian Church of Senegal was founded in 2004.",
+      "The US State Department estimated in 2021 that about 3.6% of the population is Christian, a category that includes Catholics, Protestants and groups combining Christian and indigenous beliefs. No separate Protestant figure was found."
+    ],
+    "zh-TW": [
+      "塞內加爾約96%的人口是穆斯林，基督新教是極小的少數。新教宣教始於1863年，巴黎福音宣教會（SMEP）在總督儒雷吉貝里（Jauréguiberry）的協助下派出宣教士。他們在卡薩芒斯定居，但五位宣教士中有兩位不久病逝、兩位因健康問題返國，最後一位轉往聖路易，在法國統治下來到當地尋求庇護的巴姆巴拉族獲釋奴隸之間，教會逐漸成長。",
+      "沃洛夫語聖經翻譯於1963年由弟兄會（Open Brethren）的艾瑞克・邱奇（Eric Church）與當地農夫馬加特・法爾（Magatte Fall）開始，1972年世界冒險會（WorldVenture）的瑪麗蓮・埃舍爾（Marilyn Escher）加入。成果是塞內加爾浸信會宣教團於2020年出版的《Kàddug Yàlla gi》。改革宗系統方面，據稱塞內加爾基督新教教會（EPS）成立於1972年，塞內加爾長老教會則成立於2004年。",
+      "美國國務院估計2021年基督徒約占人口3.6%，其中包括天主教徒、新教徒，以及混合基督教與本土信仰的團體。未找到僅涵蓋基督新教的統計。"
+    ]
+  },
+  "events": [
+    {
+      "year": "1863",
+      "from": 1863,
+      "tags": [
+        "mission"
+      ],
+      "title": {
+        "ko": "파리복음선교회의 세네갈 선교 시작",
+        "en": "The Paris mission begins work in Senegal",
+        "zh-TW": "巴黎福音宣教會開始在塞內加爾宣教"
+      },
+      "text": {
+        "ko": "1863년 개신교 신자인 총독 쥐레기베리의 개입으로 개신교 선교가 시작됐다. 총독은 선교사들을 해군 군목처럼 꾸며 가톨릭 선교의 본부가 있던 생루이를 피해 카사망스에 정착하게 했다. 다섯 선교사 가운데 둘은 곧 숨지고 둘은 건강 문제로 돌아갔다. 위키백과는 이 선교회가 이슬람교도 사이에서 선교하려고 세네갈로 들어왔다고 적는다.",
+        "en": "A Protestant mission began in 1863 through the intervention of Governor Jauréguiberry, himself a Protestant. According to the Musée protestant, he presented the missionaries as navy chaplains and had them settle in Casamance, away from Saint-Louis, the headquarters of the Catholic missions. Of the five missionaries, two died soon after arrival and two returned home for health reasons. Wikipedia says the society moved to Senegal to do mission among Muslims.",
+        "zh-TW": "1863年，在身為新教徒的總督儒雷吉貝里的介入下，新教宣教開始。據新教博物館說明，他把宣教士說成海軍隨軍牧師，讓他們在卡薩芒斯定居，避開天主教宣教總部所在的聖路易。五位宣教士中有兩位不久病逝，兩位因健康問題返國。維基百科則稱該宣教會是為了向穆斯林宣教而進入塞內加爾。"
+      },
+      "sources": [
+        1,
+        2
+      ]
+    },
+    {
+      "year": "1863–1900",
+      "from": 1863,
+      "to": 1900,
+      "tags": [
+        "founding",
+        "social"
+      ],
+      "title": {
+        "ko": "생루이의 교회와 해방 노예",
+        "en": "The church in Saint-Louis and fugitive slaves",
+        "zh-TW": "聖路易的教會與逃亡奴隸"
+      },
+      "text": {
+        "ko": "남은 선교사 한 명이 생루이로 옮겨 갔고, 선교는 프랑스 통치 아래 보호를 구해 그곳에 온 해방 노예 밤바라인들 사이에서 자랐다. 도망쳐 온 사람들이 계속 오면서 19세기 내내 개신교회가 이들을 돌봤다고 박물관은 설명한다.",
+        "en": "The last missionary moved to Saint-Louis, and the mission grew there among the Bambara, freed slaves who had come to the capital seeking protection under French rule. The Musée protestant says the Protestant church cared for this population throughout the nineteenth century as fugitives kept arriving.",
+        "zh-TW": "最後一位宣教士轉往聖路易，宣教工作在當地的巴姆巴拉族之間成長，他們是在法國統治下來到首都尋求庇護的獲釋奴隸。新教博物館說明，隨著逃亡者持續抵達，新教教會在整個19世紀都照顧這群人。"
+      },
+      "sources": [
+        1,
+        2
+      ]
+    },
+    {
+      "year": "1963–2020",
+      "from": 1963,
+      "to": 2020,
+      "tags": [
+        "bible"
+      ],
+      "title": {
+        "ko": "월로프어 성경 번역",
+        "en": "Wolof Bible translation",
+        "zh-TW": "沃洛夫語聖經翻譯"
+      },
+      "text": {
+        "ko": "번역은 1963년 형제교회의 에릭 처치와 현지 농부 마가테 팔이 시작했고, 1972년 월드벤처의 매릴린 에셔가 합류했다. 마가테의 아들과 세네갈 학자 마마두 디오프(2021년 사망)도 참여했다. 세네갈 침례선교회가 『카둑 얄라 기』의 2020년 저작권자이며, 한 목록은 이를 56권의 부분 성경으로, 다른 글은 66권 전체가 온라인에 있다고 적는다.",
+        "en": "Work began in 1963 with Eric Church of the Open Brethren and Magatte Fall, a local farmer; Marilyn Escher of WorldVenture joined in 1972. Magatte's son and the Senegalese scholar Mamadou Diop (died 2021) also took part. La Mission Baptiste du Sénégal holds the 2020 copyright for Kàddug Yàlla gi. One listing calls the text a partial Bible of 56 books, while another source says all 66 books are available online.",
+        "zh-TW": "翻譯工作於1963年由弟兄會的艾瑞克・邱奇與當地農夫馬加特・法爾開始，1972年世界冒險會的瑪麗蓮・埃舍爾加入。馬加特的兒子與塞內加爾學者馬馬杜・迪奧普（2021年去世）也參與其中。塞內加爾浸信會宣教團持有《Kàddug Yàlla gi》的2020年版權。有一處書目稱該文本是56卷的部分聖經，另一來源則說全部66卷已在網路上提供。"
+      },
+      "sources": [
+        3,
+        4
+      ]
+    },
+    {
+      "year": "1972",
+      "from": 1972,
+      "tags": [
+        "founding"
+      ],
+      "title": {
+        "ko": "세네갈 개신교회(EPS) 설립",
+        "en": "The Protestant Church in Senegal is founded",
+        "zh-TW": "塞內加爾基督新教教會成立"
+      },
+      "text": {
+        "ko": "위키백과는 개혁교회 계통의 세네갈 개신교회(EPS)가 1972년 세워졌다고 적는다. 이 교회는 세계개혁교회공동체 회원이며 본부는 다카르에 있다. 연도는 위키백과 한 곳에서만 확인했고, 다른 자료에는 1974년으로 적혀 있다는 말도 있으나 열어 보지 못했다.",
+        "en": "Wikipedia says the Reformed-tradition Protestant Church in Senegal (EPS) was founded in 1972. It is a member of the World Communion of Reformed Churches and is headquartered in Dakar. The year rests on Wikipedia alone; a search summary mentioned 1974 in another source, which could not be opened.",
+        "zh-TW": "維基百科稱，改革宗傳統的塞內加爾基督新教教會（EPS）成立於1972年。該教會是普世改革宗教會共同體的成員，總部在達喀爾。此年份僅見於維基百科；搜尋摘要提到另一來源為1974年，但未能開啟查證。"
+      },
+      "sources": [
+        2
+      ]
+    },
+    {
+      "year": "2004",
+      "from": 2004,
+      "tags": [
+        "founding",
+        "split_union"
+      ],
+      "title": {
+        "ko": "세네갈 장로교회 설립",
+        "en": "The Presbyterian Church of Senegal is founded",
+        "zh-TW": "塞內加爾長老教會成立"
+      },
+      "text": {
+        "ko": "위키백과에 따르면 개혁 신학과 장로교 정치를 따르는 세네갈 장로교회가 2004년 마마두 디오프 목사에 의해 설립됐다. 이후 한 목사가 분리해 세네갈 복음장로교회를 세웠다. 위키백과의 이 설명은 한 곳의 자료에만 기댄다.",
+        "en": "According to Wikipedia, the Presbyterian Church of Senegal, Reformed in theology and Presbyterian in polity, was founded in 2004 by Pastor Mamadou Diop. Another pastor later separated from it and founded the Evangelical Presbyterian Church of Senegal. This account rests on Wikipedia alone.",
+        "zh-TW": "據維基百科，採改革宗神學與長老制的塞內加爾長老教會於2004年由馬馬杜・迪奧普牧師創立，後來另一位牧師脫離並成立塞內加爾福音長老教會。此說明僅依據維基百科。"
+      },
+      "sources": [
+        5
+      ]
+    }
+  ],
+  "issues": [
+    {
+      "asOf": "2021",
+      "tags": [
+        "statistics"
+      ],
+      "title": {
+        "ko": "기독교인은 인구의 약 3.6%",
+        "en": "Christians: about 3.6% of the population",
+        "zh-TW": "基督徒約占人口3.6%"
+      },
+      "text": {
+        "ko": "미국 국무부는 2021년 정부 통계를 인용해 인구 약 1,610만 명 가운데 95.9%가 무슬림이고 기독교인은 약 3.6%라고 적었다. 기독교인에는 가톨릭, 개신교, 기독교와 토착 신앙을 섞은 집단이 포함되며 대부분 서부와 남부의 도시에 산다. 개신교만의 별도 통계는 확인하지 못했다.",
+        "en": "Citing government statistics, the US State Department reported in 2021 that of about 16.1 million people 95.9% were Muslim and about 3.6% Christian. Christians include Catholics, Protestants and groups combining Christian and indigenous beliefs, and most live in towns in the west and south. No separate figure for Protestants was found.",
+        "zh-TW": "美國國務院引用政府統計指出，2021年約1,610萬人口中穆斯林占95.9%，基督徒約占3.6%。基督徒包括天主教徒、新教徒及混合基督教與本土信仰的團體，多數住在西部與南部的城鎮。未找到僅涵蓋基督新教的統計。"
+      },
+      "sources": [
+        6
+      ]
+    },
+    {
+      "asOf": "2021",
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "종교 단체 등록 제도",
+        "en": "Registration of faith-based organizations",
+        "zh-TW": "宗教團體的登記制度"
+      },
+      "text": {
+        "ko": "국무부 보고서에 따르면 신앙 기반 단체는 법적 지위를 얻으려면 내무부에 협회로 등록해야 한다. 등록하면 재산 소유, 은행 계좌 개설, 세금 면제를 누릴 수 있고, 등록하지 않아도 이런 혜택을 잃는 것 외에 공식 처벌은 없다. 같은 보고서는 한 가톨릭 중심 지역에서 이슬람 성직자의 개종 시도를 둘러싼 충돌에 헌병대가 개입했다고 적었다.",
+        "en": "According to the State Department report, faith-based organizations must register with the Ministry of Interior as associations to obtain legal status. Registration allows them to own property, open bank accounts and receive tax exemptions; there is no formal penalty for not registering beyond losing these benefits. The same report says the gendarmerie intervened in clashes in a predominantly Catholic community over an alleged attempt by a Muslim cleric to convert residents.",
+        "zh-TW": "據美國國務院報告，信仰團體須向內政部登記為協會才能取得法律地位。登記後可擁有財產、開設銀行帳戶並享有免稅；不登記除了失去這些權益外並無正式處罰。同一份報告還說，在一個以天主教徒為主的社區，因一名穆斯林神職人員被指試圖使居民改信而發生衝突，憲兵出面介入。"
+      },
+      "sources": [
+        6
+      ]
+    },
+    {
+      "asOf": "2025",
+      "tags": [
+        "bible"
+      ],
+      "title": {
+        "ko": "월로프어 성경 인쇄본 보급",
+        "en": "Printing and distribution of the Wolof Bible",
+        "zh-TW": "沃洛夫語聖經印刷與發送"
+      },
+      "text": {
+        "ko": "월드벤처의 소개 글에 따르면 월로프어 성경 전체가 온라인에 공개돼 있고, 인쇄본이 2025년까지 세네갈에 도착할 예정이었으며, 후원자들이 1만 부 넘는 인쇄 비용을 모았다. 글은 월로프인 약 500만 명이 대부분 무슬림이고 월로프인 사이에는 아직 자리 잡은 교회가 없다고 쓴다. 이는 선교단체의 자체 설명이다.",
+        "en": "A WorldVenture-linked article says the whole Wolof Bible is available online, that the first printed Bibles were scheduled to reach Senegal by 2025, and that supporters raised funds for over 10,000 copies. It puts the Wolof at about 5 million, predominantly Muslim, and says there is still no viable church among them. This is the mission organization's own account.",
+        "zh-TW": "一篇與世界冒險會相關的文章指出，整本沃洛夫語聖經已在網路上提供，首批印刷本預定於2025年前送抵塞內加爾，支持者籌得逾一萬本的印刷經費。文章稱沃洛夫人約500萬，多數為穆斯林，且他們之間尚無站穩腳跟的教會。這是宣教機構自己的說法。"
+      },
+      "sources": [
+        3
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "The first missions",
+      "publisher": "Musée protestant",
+      "url": "https://museeprotestant.org/en/notice/the-first-missions/",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 2,
+      "title": "Protestant Church in Senegal",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Protestant_Church_in_Senegal",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 3,
+      "title": "Bible Translator Nears Completion of Decades-long Wolof Translation Project",
+      "publisher": "Western Seminary (WorldVenture story)",
+      "url": "https://westernseminary.edu/transformation-stories/marilyn-escher",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 4,
+      "title": "The Bible in Wolof (WOLKYG)",
+      "publisher": "find.bible",
+      "url": "https://find.bible/bibles/WOLKYG/",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 5,
+      "title": "Presbyterian Church of Senegal",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Presbyterian_Church_of_Senegal",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 6,
+      "title": "2021 Report on International Religious Freedom: Senegal",
+      "publisher": "US Department of State (archived at ecoi.net)",
+      "url": "https://www.ecoi.net/en/document/2074008.html",
+      "accessed": "2026-12-11"
+    }
+  ]
+}

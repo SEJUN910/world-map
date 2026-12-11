@@ -1,5 +1,13 @@
 # Work Log
 
+## 2026-12-11 - LukeMap Church: Africa history, part 4 (11 countries)
+
+- Same process as the earlier batches (brief `.omc/research/church-history-brief.md`, progress `.omc/research/church-history-progress.md`); researchers on Sonnet.
+- New: Namibia (1842~, 11 events), Niger (1924~, 7), Rwanda (1907~, 9), Seychelles (no first year, 6), Sudan (1899~, 12), Sierra Leone (1792~, 10; 1 photo credited), Senegal (1863~, 5), Somalia (1896~, 12), South Sudan (1902~, 13), São Tomé and Príncipe (1930~, 9), Eswatini (1844~, 8). 2–4 issues each. 174 countries now have a history.
+- Rule check: South Sudan's Wikipedia-only "39th province" and constitution date removed; Somalia's unconfirmed "over 1,000 killed" web-history claim removed; Senegal's 1863–1900 event now cites the Musée protestant as well as Wikipedia. Where sources disagree (Rwanda's mission start 1907/1908 and closure counts, Sudan's missionary expulsion 1962/1964, Namibia, Eswatini's Allison 1844/1845) both are given. Senegal and Seychelles rest on few sources; their Wikipedia-only items are dates, marked as such in the text. Notes in `.omc/research/church-history-africa/<iso>.md`.
+- Excluded-group scan: Jehovah's Witnesses and Latter-day Saints only as survey or census categories; 召會 hits are 神召會.
+- Verified: check script, 145 unit tests, build, headless Chrome (11 pages, one photo loaded, no CSP blocks or page errors, globe and picker count 174, timeline 1,885 entries). Data only.
+
 ## 2026-12-11 - LukeMap Church: Africa history, part 3 (10 countries)
 
 - Same process as the earlier batches (brief `.omc/research/church-history-brief.md`, progress `.omc/research/church-history-progress.md`); researchers on Sonnet.

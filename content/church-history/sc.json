@@ -1,0 +1,262 @@
+{
+  "country": "sc",
+  "status": "published",
+  "updated": "2026-12-11",
+  "firstYear": null,
+  "title": {
+    "ko": "세이셸 개신교 역사",
+    "en": "Protestant history of Seychelles",
+    "zh-TW": "塞席爾基督新教歷史"
+  },
+  "summary": {
+    "ko": "1832년 영국성공회 목사 파송 시도부터 1973년 성공회 세이셸 교구, 크레올어 성경 번역과 2010년 인구조사까지 가톨릭이 다수인 세이셸의 개신교 흐름을 정리했습니다.",
+    "en": "Protestantism in Catholic-majority Seychelles: an Anglican chaplain in 1832, the Anglican Diocese in 1973, Adventist and Pentecostal churches, the Creole Bible and the 2010 census.",
+    "zh-TW": "整理天主教占多數的塞席爾的基督新教發展：1832年聖公會牧師來訪、1973年聖公會塞席爾教區、克里奧爾語聖經與2010年人口普查。"
+  },
+  "overview": {
+    "ko": [
+      "세이셸은 18세기 후반 프랑스인 정착민이 들어오며 형성된 섬나라로, 1811년 영국령이 됐다. 선교와 교육을 주도한 쪽은 가톨릭이었으며, 개신교는 영국 식민 통치와 함께 소수로 자리 잡았다.",
+      "자료에서 확인되는 가장 이른 개신교 시도는 1832년 모리셔스 총독이 영국성공회 목사를 보낸 일이다. 이후 성공회는 1973년 독립된 세이셸 교구가 되었고, 안식교와 오순절 계통 교회도 활동하고 있다. 1970년대 말에는 성공회 주교가 성공회·가톨릭·안식교 신자를 모아 복음서의 크레올어(크레올 세셀르와) 번역을 시작했고, 전체 성경은 2015년에 완성돼 봉헌됐다.",
+      "2010년 인구조사 보도에 따르면 성공회는 약 6.1%였다. 다만 개신교 각 교단의 상세한 역사와 최신 수치는 이 파일에서 출처로 확인하지 못했다."
+    ],
+    "en": [
+      "Seychelles was settled by French colonists from the late eighteenth century and became a British colony in 1811. Catholicism led mission and education, and Protestants remained a minority that took root under British rule.",
+      "The earliest Protestant effort found in the sources is the dispatch of an Anglican clergyman by the governor of Mauritius in 1832. The Anglican Church later became its own Diocese of Seychelles in 1973, and Seventh-day Adventist and Pentecostal churches are also active. In the late 1970s an Anglican bishop brought together members of the Anglican, Catholic and Adventist churches to translate the Gospels into Seychellois Creole (Kreol Seselwa), and the complete Bible was finished and launched in 2015.",
+      "According to a Seychelles Nation report on the 2010 census, about 6.1% were Anglican. Detailed histories of the individual Protestant bodies and up-to-date figures could not be confirmed from the sources opened for this file."
+    ],
+    "zh-TW": [
+      "塞席爾自18世紀後期起由法國移民開墾，1811年成為英國殖民地。宣教與教育以天主教為主導，基督新教在英國統治下成為少數群體並逐漸扎根。",
+      "所查資料中最早的新教嘗試，是1832年模里西斯總督派遣一名聖公會牧師前往。聖公會後於1973年成為獨立的塞席爾教區，基督復臨安息日會與五旬節派教會亦在當地活動。1970年代後期，聖公會主教召集聖公會、天主教與復臨安息日會信徒，開始把福音書譯成塞席爾克里奧爾語（Kreol Seselwa），整部聖經於2015年完成並舉行獻呈。",
+      "據《塞席爾國家報》對2010年人口普查的報導，聖公會約占6.1%。至於各新教宗派的詳細歷史與最新數字，本檔案所開啟的資料中無法確認。"
+    ]
+  },
+  "events": [
+    {
+      "year": "1832",
+      "from": 1832,
+      "tags": [
+        "mission",
+        "politics"
+      ],
+      "title": {
+        "ko": "모리셔스 총독이 성공회 목사를 파송",
+        "en": "Anglican clergyman sent from Mauritius",
+        "zh-TW": "模里西斯總督派遣聖公會牧師"
+      },
+      "text": {
+        "ko": "1832년 모리셔스 총독이 성공회 목사 노턴을 세이셸에 보내 성공회를 세우게 했으나, 그는 몇 달 뒤 섬을 떠났다. 가톨릭 세이셸 교구 누리집이 전하는 내용으로, 다른 자료로는 확인하지 못했다.",
+        "en": "In 1832 the governor of Mauritius sent an Anglican pastor named Norton to establish the Anglican Church in Seychelles, but he left a few months later. This is recorded on the Catholic Diocese of Port Victoria's website and was not confirmed in a second source.",
+        "zh-TW": "1832年，模里西斯總督派遣聖公會牧師諾頓（Norton）前往塞席爾建立聖公會，但他數月後便離開。此事見於天主教維多利亞港教區的網站，未能由第二份資料證實。"
+      },
+      "sources": [
+        1
+      ]
+    },
+    {
+      "year": "1933",
+      "from": 1933,
+      "tags": [
+        "founding"
+      ],
+      "title": {
+        "ko": "안식교 신앙을 받아들이는 가정들",
+        "en": "Families embrace the Adventist faith",
+        "zh-TW": "家庭接受復臨安息日會信仰"
+      },
+      "text": {
+        "ko": "세이셸 뉴스 매체 네이션에 따르면 개신교 집안이던 아완 가족이 1933년 안식교 신앙을 받아들였으며, 이때 안식교는 이미 섬에 들어와 있었다. 교회 자체 누리집은 선교 시작을 1930년으로 적지만, 이 파일에서는 그 페이지를 열어 보지 못했다.",
+        "en": "According to the Seychelles Nation, the Ah-Wan family, previously Protestant, adopted the Seventh-day Adventist faith in 1933, by which time the church had already reached the islands. The church's own website is reported to date its mission to 1930, but that page could not be opened for this file.",
+        "zh-TW": "據《塞席爾國家報》，原屬新教的阿旺（Ah-Wan）一家於1933年接受基督復臨安息日會信仰，當時該教會已進入群島。該會自己的網站據稱將宣教起點定為1930年，但本檔案未能開啟該頁面。"
+      },
+      "sources": [
+        2
+      ]
+    },
+    {
+      "year": "1970–1979",
+      "from": 1970,
+      "to": 1979,
+      "tags": [
+        "bible",
+        "split_union"
+      ],
+      "title": {
+        "ko": "교파를 넘은 크레올어 복음서 번역",
+        "en": "Interchurch translation of the Gospels into Creole",
+        "zh-TW": "跨教會的克里奧爾語福音書翻譯"
+      },
+      "text": {
+        "ko": "1970년대 말 성공회 주교 프렌치 창힘이 성공회, 가톨릭, 안식교 신자를 모아 복음서를 크레올 세셀르와로 번역하기 시작했고, 이것이 세이셸 성서공회의 출발이 됐다.",
+        "en": "In the late 1970s Anglican Bishop French Chang-Him brought together people from the Anglican, Roman Catholic and Seventh-day Adventist churches to translate the Gospels into Kreol Seselwa, the start of the Seychelles Bible Society.",
+        "zh-TW": "1970年代後期，聖公會主教弗倫奇·昌欣召集聖公會、天主教與復臨安息日會的信徒，著手將福音書譯成塞席爾克里奧爾語（Kreol Seselwa），成為塞席爾聖經公會的開端。"
+      },
+      "sources": [
+        4
+      ]
+    },
+    {
+      "year": "1973",
+      "from": 1973,
+      "tags": [
+        "founding",
+        "split_union"
+      ],
+      "title": {
+        "ko": "성공회 세이셸 교구 설립",
+        "en": "Anglican Diocese of Seychelles established",
+        "zh-TW": "聖公會塞席爾教區成立"
+      },
+      "text": {
+        "ko": "1973년 성공회 세이셸 교구가 설립돼 조지 브릭스가 초대 주교로 1979년까지 재임했다. 이후 프렌치 창힘(1979~2004)이 주교를 맡았다.",
+        "en": "The Anglican Diocese of Seychelles was founded in 1973, with George Briggs as first bishop until 1979, followed by French Chang-Him (1979–2004).",
+        "zh-TW": "聖公會塞席爾教區於1973年成立，首任主教為喬治·布里格斯（George Briggs），任至1979年，之後由弗倫奇·昌欣（French Chang-Him）接任（1979至2004年）。"
+      },
+      "sources": [
+        3
+      ]
+    },
+    {
+      "year": "2015",
+      "from": 2015,
+      "tags": [
+        "bible"
+      ],
+      "title": {
+        "ko": "크레올어 전체 성경 완성과 봉헌",
+        "en": "Complete Creole Bible completed and launched",
+        "zh-TW": "克里奧爾語全本聖經完成並獻呈"
+      },
+      "text": {
+        "ko": "세이셸 성서공회는 크레올 세셀르와 전체 성경이 2015년에 완성됐다고 밝혔고, 10월 27일 빅토리아의 성 바오로 성당에서 봉헌식이 열렸다. 성공회 제임스 웡 주교와 가톨릭 드니 위에 주교가 참석했다. 번역에는 약 10년이 걸렸고, 번역 검토에 성공회·가톨릭·안식교·오순절 총회 대표가 참여했다고 전해진다.",
+        "en": "The Seychelles Bible Society said the complete Bible in Kreol Seselwa was finished in 2015, and a launch took place on 27 October at St Paul's Cathedral in Victoria, attended by Anglican Bishop James Wong and Catholic Bishop Denis Wiehe. The translation reportedly took about ten years, with reviewers from the Anglican, Catholic, Seventh-day Adventist and Pentecostal Assembly churches.",
+        "zh-TW": "塞席爾聖經公會表示，克里奧爾語全本聖經於2015年完成，並於10月27日在維多利亞市的聖保羅座堂舉行獻呈禮，聖公會主教詹姆斯·黃（James Wong）與天主教主教德尼·維厄（Denis Wiehe）出席。據報翻譯歷時約十年，聖公會、天主教、復臨安息日會與五旬節會的代表參與審閱。"
+      },
+      "sources": [
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "year": "2019",
+      "from": 2019,
+      "tags": [
+        "social",
+        "founding"
+      ],
+      "title": {
+        "ko": "오순절 총회 지도자 졸업과 목사 안수",
+        "en": "Pentecostal Assemblies leaders graduate and pastors ordained",
+        "zh-TW": "五旬節會領袖結業與牧師按立"
+      },
+      "text": {
+        "ko": "2019년 세이셸 오순절 총회의 선임 목사들이 가르친 지도력 과정을 20명이 마치고 나이로비 범아프리카기독교대학의 디플로마를 받았다. 이튿날 목사 6명(오순절 총회 5명, 리빙 락 교회 1명)이 안수를 받았다.",
+        "en": "In 2019, 20 church leaders completed a leadership course taught by senior pastors of the Pentecostal Assemblies of Seychelles and received diplomas from Pan African Christian University in Nairobi; the next day six pastors were ordained, five from the Assemblies and one from Living Rock Church.",
+        "zh-TW": "2019年，20位教會領袖修畢由塞席爾五旬節會資深牧師授課的領導力課程，獲內羅畢泛非基督教大學頒發文憑；翌日六位牧師受按立，其中五位屬五旬節會，一位屬活石教會（Living Rock Church）。"
+      },
+      "sources": [
+        7
+      ]
+    }
+  ],
+  "issues": [
+    {
+      "asOf": "2010",
+      "tags": [
+        "statistics"
+      ],
+      "title": {
+        "ko": "2010년 인구조사의 종교 분포",
+        "en": "Religion in the 2010 census",
+        "zh-TW": "2010年人口普查的宗教分布"
+      },
+      "text": {
+        "ko": "세이셸 네이션이 보도한 2010년 인구조사에서 기독교인은 88.4%, 성공회는 6.1%, 기타 기독교는 6.1%였다. 이 기사는 가톨릭을 80.0으로 적었으나 하위 항목의 합이 총계와 맞지 않아 수치 해석에 주의가 필요하다. 개신교 전체 비율은 이 파일에서 확인하지 못했다.",
+        "en": "A Seychelles Nation report on the 2010 census gave 88.4% Christians, 6.1% Anglican and 6.1% other Christians. The article printed Catholics as 80.0, but its sub-totals do not add up to its total, so the figures should be read with caution. The overall Protestant share could not be confirmed for this file.",
+        "zh-TW": "《塞席爾國家報》報導的2010年人口普查顯示：基督徒占88.4%，聖公會6.1%，其他基督徒6.1%。該文把天主教寫成80.0，但各分項加總與總數不符，數字須審慎解讀。基督新教整體比例本檔案無法確認。"
+      },
+      "sources": [
+        8
+      ]
+    },
+    {
+      "asOf": "2020",
+      "tags": [
+        "bible",
+        "social"
+      ],
+      "title": {
+        "ko": "교파 협력과 성서공회 사업",
+        "en": "Interchurch cooperation through the Bible Society",
+        "zh-TW": "透過聖經公會的教會合作"
+      },
+      "text": {
+        "ko": "2020년 7월 세이셸 성서공회는 대통령에게 2018~2022 전략 계획을 보고했고, 청소년 트라우마 치유 프로그램과 복음서 CD 제작 등을 소개했다. 성서공회는 성공회, 가톨릭, 안식교, 오순절 총회와 협력해 번역을 진행했다고 알려져 있다.",
+        "en": "In July 2020 the Seychelles Bible Society briefed the President on its 2018–2022 strategic plan, a trauma-healing programme for young people and a CD of the four Gospels. It is reported to have worked with the Anglican, Catholic, Seventh-day Adventist and Pentecostal Assembly churches on the translation.",
+        "zh-TW": "2020年7月，塞席爾聖經公會向總統簡報其2018至2022年策略計畫、青少年創傷療癒計畫與四福音書CD。據報該會與聖公會、天主教、復臨安息日會及五旬節會合作進行翻譯。"
+      },
+      "sources": [
+        4,
+        6
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "Seychelles and the Diocese (history page)",
+      "publisher": "Roman Catholic Diocese of Port Victoria",
+      "url": "https://dioceseportvictoria.org/",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 2,
+      "title": "Adventist missionary turns 100",
+      "publisher": "Seychelles Nation",
+      "url": "https://nation.sc/articles/6159/adventist-missionary-turns-100",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 3,
+      "title": "Bishop of Seychelles",
+      "publisher": "Wikipedia (cites Crockford's Clerical Directory 1975–76)",
+      "url": "https://en.wikipedia.org/wiki/Bishop_of_Seychelles",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 4,
+      "title": "Seychelles Bible Society briefs President Faure on achievements, future projects",
+      "publisher": "Seychelles Nation",
+      "url": "https://nation.sc/articles/5478/seychelles-bible-society-briefs-president-faure-on-achievements-future-projects",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 5,
+      "title": "Bible totally in Seychellois Creole launched",
+      "publisher": "eTurboNews",
+      "url": "https://eturbonews.com/bible-totally-seychellois-creole-launched/",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 6,
+      "title": "Bible translation project completed",
+      "publisher": "seychelles.hu (repost of a Seychelles Nation item; original not opened)",
+      "url": "https://seychelles.hu/blog/2020/09/17/bible-translation-project-completed",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 7,
+      "title": "Spiritual leaders of Pentecostal Assemblies of Seychelles empowered",
+      "publisher": "Seychelles Nation",
+      "url": "https://www.nation.sc/articles/1386/spiritual-leaders-of-pentecostal-assemblies-of-seychelles-empowered",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 8,
+      "title": "Latest national census reveals interesting facts",
+      "publisher": "Seychelles Nation",
+      "url": "https://www.nation.sc/archive/117779/latest-national-census-reveals-interesting-facts",
+      "accessed": "2026-12-11"
+    }
+  ]
+}

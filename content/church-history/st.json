@@ -1,0 +1,273 @@
+{
+  "country": "st",
+  "status": "published",
+  "updated": "2026-12-11",
+  "firstYear": 1930,
+  "title": {
+    "ko": "상투메 프린시페 개신교 역사",
+    "en": "Protestant history of São Tomé and Príncipe",
+    "zh-TW": "聖多美普林西比基督新教歷史"
+  },
+  "summary": {
+    "ko": "1930년대 개신교 선교와 1936년 재림교 전도부터 독립 이후 오순절·신사도교회의 성장, 가톨릭이 압도적인 나라에서 개신교가 차지하는 오늘의 위치까지 정리했습니다.",
+    "en": "Protestant history of São Tomé and Príncipe: the missions of the 1930s, the Adventist beginnings in 1936, growth after independence, and the churches' place in an overwhelmingly Catholic country today.",
+    "zh-TW": "從1930年代的基督新教宣教、1936年安息日會的開端，到獨立後五旬節派與新使徒教會的成長，以及在天主教占絕大多數的國家中基督新教今日的處境，整理聖多美普林西比基督新教的發展。"
+  },
+  "overview": {
+    "ko": [
+      "상투메 프린시페는 15세기 말 포르투갈이 식민지로 삼은 섬나라이며, 오랫동안 가톨릭이 사실상 유일한 공인 교회였다. 19세기에 카카오 농장(로사)으로 데려온 계약 노동자 가운데 개신교 신자가 있었지만, 선교회 설립은 1930년대로 거슬러 올라간다. 앙골라에서 온 망명 기독교인이 세운 복음교회와 포르투갈 재림교 선교사들의 활동이 이 시기에 시작됐다.",
+      "식민 정부와 가톨릭 선교사들은 개신교를 경계했고, 1960년대 초 개신교인은 약 2,800명에 그쳤다. 1975년 독립 이후 사회주의 단일 정당 체제는 주로 가톨릭과 주술을 겨냥했고 개신교 교회는 대체로 그대로 두었다. 이후 하나님의성회와 신사도교회 같은 교회가 크게 늘었고, 1990년 대의민주주의 도입 이후에는 교회가 정치·시민 영역에서도 목소리를 냈다.",
+      "2012년 인구조사에서 가톨릭은 55.7%였고, 재림교 4.1%, 하나님의성회 3.4%, 신사도교회 2.9% 등이 뒤를 이었다. 미국 국무부는 2019년 가톨릭 주교청 추산으로 가톨릭 85% 이상, 개신교 약 12%라고 전했다. 자료마다 수치가 달라 개신교의 정확한 비중은 단정하기 어렵다."
+    ],
+    "en": [
+      "São Tomé and Príncipe was colonised by Portugal from the late fifteenth century, and Catholicism was for a long time effectively the only recognised church. Some of the contract workers brought to the cocoa plantations (roças) in the nineteenth century were Protestants, but Protestant missions date from the 1930s, when the Evangelical Church, started by an exiled Angolan Christian, and Portuguese Seventh-day Adventist work both began.",
+      "The colonial authorities and Catholic missionaries viewed Protestantism with suspicion, and in the early 1960s Protestants numbered only about 2,800. After independence in 1975 the one-party socialist state mainly targeted witchcraft and the Catholic Church and left the Protestant churches largely alone. The Assemblies of God and the New Apostolic Church then grew markedly, and after the move to representative democracy in 1990 the churches also took up civic and political roles.",
+      "In the 2012 census 55.7 percent of the population said they were Catholic, followed by Seventh-day Adventists at 4.1 percent, the Assemblies of God at 3.4 percent and the New Apostolic Church at 2.9 percent. The US State Department reported in 2019 that the Catholic bishop's office put Catholics at over 85 percent and Protestants at about 12 percent. The figures differ by source, so the exact Protestant share cannot be fixed."
+    ],
+    "zh-TW": [
+      "聖多美普林西比自15世紀末起成為葡萄牙殖民地，天主教長期是實際上唯一被承認的教會。19世紀被帶到可可莊園（roça）的契約勞工中雖有基督新教徒，但新教差會的設立要到1930年代：一位流亡的安哥拉基督徒創立福音教會，葡萄牙的安息日會也在此時開始工作。",
+      "殖民政府與天主教宣教士對基督新教抱持戒心，1960年代初新教徒僅約2,800人。1975年獨立後，一黨制的社會主義政權主要針對巫術與天主教會，對基督新教教會大致未加干涉。其後神召會與新使徒教會明顯成長，1990年改採代議民主制後，教會也在公民與政治領域發聲。",
+      "2012年人口普查中，55.7%的人自稱天主教徒，其次是安息日會4.1%、神召會3.4%、新使徒教會2.9%等。美國國務院2019年轉述天主教主教辦公室的估計：天主教徒逾85%，基督新教約12%。各來源數字不一，難以確定基督新教的確切比例。"
+    ]
+  },
+  "events": [
+    {
+      "year": "1930–1939",
+      "from": 1930,
+      "to": 1939,
+      "tags": ["mission", "founding"],
+      "title": {
+        "ko": "1930년대 개신교 선교회 설립과 복음교회",
+        "en": "Protestant missions and the Evangelical Church of the 1930s",
+        "zh-TW": "1930年代的基督新教差會與福音教會"
+      },
+      "text": {
+        "ko": "역사학자 아우구스투 나시멘투는 개신교 선교회의 설립이 1930년대로 거슬러 올라간다고 설명하며, 복음교회 창립과 농장 노동자 사이의 전도를 이 시기에 둔다. 『세계 종교 관행 백과』는 앙골라에서 망명해 온 한 기독교인이 1930년대에 복음교회를 시작했다고 전한다.",
+        "en": "The historian Augusto Nascimento dates the creation of Protestant missions to the 1930s, placing the founding of the Evangelical Church and evangelisation among plantation workers in this period. The Worldmark Encyclopedia of Religious Practices says an exiled Angolan Christian started the Evangelical Church in the 1930s.",
+        "zh-TW": "歷史學者奧古斯圖·納西門托（Augusto Nascimento）指出，基督新教差會的設立可追溯到1930年代，福音教會的創立與在莊園勞工中的傳道都屬這個時期。《世界宗教實踐百科》（Worldmark Encyclopedia of Religious Practices）則記載，一位流亡的安哥拉基督徒在1930年代開創了福音教會。"
+      },
+      "sources": [1, 2]
+    },
+    {
+      "year": "1936",
+      "from": 1936,
+      "tags": ["mission"],
+      "title": {
+        "ko": "포르투갈 출신 문서 전도자와 재림교의 시작",
+        "en": "A Portuguese colporteur and the start of Adventist work",
+        "zh-TW": "葡萄牙書報員與安息日會工作的開端"
+      },
+      "text": {
+        "ko": "재림교 계열 단체 라이트베어러스에 따르면 1936년 포르투갈의 문서 전도자 조제 프레이가 도착해 한 복음주의 모임에서 안식일 교리를 소개했고, 모임의 절반가량이 받아들이면서 교회가 갈라져 최초의 재림교 그룹이 생겼다. 포르투갈 목사들은 1974년까지 3년에 한 번 방문했다. 나시멘투에 따르면 재림교 선교회는 1959년까지 포르투갈연합회에 속했다가 앙골라연합회로 옮겨 갔다.",
+        "en": "According to the Adventist-linked ministry Light Bearers, the Portuguese colporteur Jose Frei arrived in 1936 and introduced the Sabbath teaching to an evangelical group; about half the congregation accepted it and the church divided, forming the first Adventist group. Pastors from Portugal visited every three years until 1974. Nascimento writes that the Adventist mission belonged to the Portuguese Union until 1959, when it passed to the Angolan Union.",
+        "zh-TW": "據安息日會相關機構「光明使者」（Light Bearers）記載，葡萄牙書報員荷西·弗雷（Jose Frei）於1936年抵達，向一個福音派聚會介紹安息日教義，約半數會眾接受，教會因此分裂，形成最早的安息日會團體。葡萄牙的牧師直到1974年為止每三年來訪一次。納西門托指出，該差會到1959年前隸屬葡萄牙聯合會，之後改隸安哥拉聯合會。"
+      },
+      "sources": [4, 1]
+    },
+    {
+      "year": "1938",
+      "from": 1938,
+      "tags": ["politics"],
+      "title": {
+        "ko": "신국가(에스타두 노부) 체제 아래 가톨릭의 반(反)개신교 운동",
+        "en": "Catholic campaign against Protestants under the Estado Novo",
+        "zh-TW": "新國家體制下天主教的反新教行動"
+      },
+      "text": {
+        "ko": "나시멘투에 따르면 1930년대 말부터 가톨릭 선교사들은 포르투갈 신국가(Estado Novo)의 구호를 앞세워 개신교를 공격했다. 개신교에는 반포르투갈적이고 무신론·공산주의의 전 단계라는 낙인이 찍혔다. 그는 이 싸움이 신앙보다 교회의 영향력 주장에 가까웠다고 해석한다.",
+        "en": "Nascimento writes that from the late 1930s Catholic missionaries fought Protestants using the maxims of Portugal's Estado Novo, and that Protestantism was labelled anti-Portuguese and an antechamber to atheism and communism. He interprets the campaign as being more about asserting the Church's power than about the salvation of souls.",
+        "zh-TW": "納西門托指出，自1930年代末起，天主教宣教士以葡萄牙「新國家」（Estado Novo）體制的口號攻擊基督新教，並把新教貼上反葡萄牙、無神論與共產主義前奏的標籤。他認為這場鬥爭與其說是為了靈魂得救，不如說是要彰顯教會的權力。"
+      },
+      "sources": [1]
+    },
+    {
+      "year": "Early 1960s",
+      "from": 1960,
+      "tags": ["statistics"],
+      "title": {
+        "ko": "1960년대 초 개신교인 약 2,800명",
+        "en": "About 2,800 Protestants in the early 1960s",
+        "zh-TW": "1960年代初約2,800名新教徒"
+      },
+      "text": {
+        "ko": "나시멘투가 1962년 지도서(Atlas)를 인용해 밝힌 바로는 1960년대 초 군도에 개신교인 2,788명, 이른바 이교도 9,888명, 가톨릭 약 5만 6천 명이 있었다. 그는 이 수치를 어림값으로 보아야 한다고 덧붙이며, 정치적 통제 때문에 개신교가 사회적 상승의 발판이 되기 어려웠다고 설명한다.",
+        "en": "Citing a 1962 atlas, Nascimento gives 2,788 Protestants, 9,888 so-called pagans and about 56,000 Catholics in the archipelago in the early 1960s, and notes the figure should be treated as approximate. He adds that political control kept Protestantism from becoming a platform for social advancement, although Protestant schools on São Tomé played a significant social role.",
+        "zh-TW": "納西門托引用1962年的地圖集指出，1960年代初群島有2,788名基督新教徒、9,888名所謂異教徒與約5萬6千名天主教徒，並說明此數字僅屬約數。他並指出，政治管控使新教難以成為社會晉升的平台，不過聖多美島上的新教學校仍發揮了重要的社會作用。"
+      },
+      "sources": [1]
+    },
+    {
+      "year": "1975",
+      "from": 1975,
+      "tags": ["politics", "split_union"],
+      "title": {
+        "ko": "독립과 재림교의 일시적 분열",
+        "en": "Independence and a temporary Adventist split",
+        "zh-TW": "獨立與安息日會的暫時分裂"
+      },
+      "text": {
+        "ko": "1975년 독립 뒤 일당 체제는 주술사와 가톨릭교회를 겨냥했고 개신교 교회는 사실상 그대로 두었다고 나시멘투는 쓴다. 같은 해 재림교는 사무엘 바티스타가 이끄는 상투메 재림교연합회 선포파와 코스메 다 모타 목사 아래 상급 지침에 충성한 파로 갈라졌으며, 몇 해 뒤 다시 화해했다.",
+        "en": "Nascimento writes that after independence in 1975 the one-party regime went after sorcerers and the Catholic Church while leaving the Protestant churches practically untouched. In the same year the Adventists split: a group led by Samuel Batista proclaimed a Santomean Union of Seventh-day Adventists, while Pastor Cosme da Mota's group stayed loyal to the higher church bodies; the two reconciled some years later.",
+        "zh-TW": "納西門托寫道，1975年獨立後，一黨體制針對巫師與天主教會，而基督新教教會幾乎未受波及。同年安息日會分裂：由薩繆爾·巴蒂斯塔（Samuel Batista）領導的一派宣布成立聖多美安息日會聯合會，科斯梅·達·莫塔（Cosme da Mota）牧師一派則效忠上級機構；數年後雙方和解。"
+      },
+      "sources": [1]
+    },
+    {
+      "year": "1975",
+      "from": 1975,
+      "tags": ["revival"],
+      "title": {
+        "ko": "독립 이후 하나님의성회와 신사도교회의 성장",
+        "en": "Growth of the Assemblies of God and the New Apostolic Church",
+        "zh-TW": "獨立後神召會與新使徒教會的成長"
+      },
+      "text": {
+        "ko": "『세계 종교 관행 백과』는 독립 이후 하나님의성회, 특히 신사도교회의 교인이 크게 늘었다고 적었다. 신사도교회 측은 2014년 7월 지역 사도의 방문 때 자신들이 군도에서 두 번째로 큰 교회이며 인구의 10% 넘게 신자라고 밝혔으나, 2012년 인구조사 수치(2.9%)와는 맞지 않는다.",
+        "en": "The Worldmark Encyclopedia of Religious Practices says membership of the Assemblies of God, and especially of the New Apostolic Church, rose significantly after independence. During a visit by the district apostle in July 2014 the New Apostolic Church said it was the second-largest Christian church in the archipelago with over ten percent of the population, a claim the 2012 census (2.9 percent) did not bear out.",
+        "zh-TW": "《世界宗教實踐百科》記載，獨立後神召會、尤其是新使徒教會的信徒大幅增加。2014年7月地區使徒訪問時，新使徒教會稱自己是群島第二大基督教會，信徒逾人口一成，但這與2012年人口普查的2.9%不符。"
+      },
+      "sources": [2, 1]
+    },
+    {
+      "year": "1990",
+      "from": 1990,
+      "tags": ["mission"],
+      "title": {
+        "ko": "브라질 단기선교팀의 활동 시작",
+        "en": "Brazilian missionaries begin work",
+        "zh-TW": "巴西宣教士開始傳道"
+      },
+      "text": {
+        "ko": "1990년 초교파 선교단체 예수전도단(Youth with a Mission)의 브라질 선교사들이 군도에서 전도를 시작했다고 『세계 종교 관행 백과』는 기록한다. 같은 해 나라는 일당 체제를 끝내고 대의민주주의를 채택했다.",
+        "en": "The Worldmark Encyclopedia of Religious Practices records that Brazilian missionaries of the interdenominational Youth with a Mission began evangelising on the islands in 1990. The same year the country moved from one-party rule to representative democracy.",
+        "zh-TW": "《世界宗教實踐百科》記載，1990年跨宗派機構「耶穌基督青年使命團」（Youth with a Mission）的巴西宣教士開始在群島傳道。同一年，國家結束一黨制，改採代議民主制。"
+      },
+      "sources": [2, 1]
+    },
+    {
+      "year": "2004–2010",
+      "from": 2004,
+      "to": 2010,
+      "tags": ["politics"],
+      "title": {
+        "ko": "교회가 정치·시민 영역에 나서다",
+        "en": "Churches take on civic and political roles",
+        "zh-TW": "教會進入公民與政治領域"
+      },
+      "text": {
+        "ko": "2004년 재림교 목사가 국민통합포럼 의장직을 맡도록 초청받았고, 2010년 6월에는 하나님의성회가 수도 광장에서 선거를 앞두고 '옳은 결정'이라는 주제로 예배를 열어 대통령·국회의장·총리가 참석했다. 나시멘투는 개신교 교회가 이처럼 분명한 시민·정치적 메시지를 낸 것은 처음이라고 본다.",
+        "en": "In 2004 an Adventist pastor was invited to chair the National Unity Forum, and in June 2010 the Assemblies of God held a service titled 'The Right Decision' in a central square of the capital ahead of elections, attended by the president, the speaker of parliament and the prime minister. Nascimento calls it the first time a Protestant church had taken such a clear political and civic initiative.",
+        "zh-TW": "2004年，一位安息日會牧師受邀主持全國團結論壇；2010年6月，神召會在選舉前夕於首都中央廣場舉辦以「正確的決定」為主題的崇拜，總統、國會議長與總理皆出席。納西門托認為，這是基督新教教會首次提出如此明確的公民與政治呼籲。"
+      },
+      "sources": [1]
+    },
+    {
+      "year": "2014",
+      "from": 2014,
+      "tags": ["revival", "statistics"],
+      "title": {
+        "ko": "재림교 전도집회에서 968명 세례",
+        "en": "968 baptised in an Adventist campaign",
+        "zh-TW": "安息日會佈道會中968人受洗"
+      },
+      "text": {
+        "ko": "라이트베어러스에 따르면 2014년 6월 재림교 전도집회에서 968명이 세례를 받았다. 같은 글은 2019년 현재 공식 교인이 7,000명이 넘고 현지에서는 8,000명 가까이로 본다고 전한다.",
+        "en": "Light Bearers reports that 968 people were baptised during an Adventist evangelistic campaign in June 2014. The same article says that, as of 2019, the church officially reported more than 7,000 members, while locals estimated nearly 8,000.",
+        "zh-TW": "光明使者（Light Bearers）報導，2014年6月一場安息日會佈道會上有968人受洗。同一篇文章指出，截至2019年，教會官方統計信徒逾7,000人，當地人估計近8,000人。"
+      },
+      "sources": [4]
+    }
+  ],
+  "issues": [
+    {
+      "asOf": "2012",
+      "tags": ["statistics"],
+      "title": {
+        "ko": "2012년 인구조사의 교파별 비율",
+        "en": "Denominational shares in the 2012 census",
+        "zh-TW": "2012年人口普查的教派比例"
+      },
+      "text": {
+        "ko": "나시멘투가 인용한 2012년 인구조사(인구 178,379명)에서 55.7%가 가톨릭, 21.2%가 무종교였다. 재림교 4.1%, 하나님의성회 3.4%, 신사도교회 2.9%, 마나교회 2.3%, 세계하나님의나라 보편교회 2%, 여호와의 증인 1.2%였다. 필자는 이 수치를 어림값으로 보아야 한다고 덧붙인다.",
+        "en": "In the 2012 census as cited by Nascimento (population 178,379), 55.7 percent said they were Catholic and 21.2 percent had no religion. Seventh-day Adventists were 4.1 percent, the Assemblies of God 3.4, the New Apostolic Church 2.9, the Maná Church 2.3, the Universal Church of the Kingdom of God 2 and Jehovah's Witnesses 1.2. He adds that the figures are indicative only.",
+        "zh-TW": "據納西門托引用的2012年人口普查（人口178,379人），55.7%為天主教徒，21.2%無宗教；安息日會4.1%、神召會3.4%、新使徒教會2.9%、瑪納教會（Maná）2.3%、普世神國教會2%、耶和華見證人1.2%。作者補充說，這些數字只具參考性質。"
+      },
+      "sources": [1]
+    },
+    {
+      "asOf": "2019",
+      "tags": ["statistics"],
+      "title": {
+        "ko": "미국 국무부가 전한 개신교 비율과 교단",
+        "en": "Protestant share and groups reported by the US State Department",
+        "zh-TW": "美國國務院報告的新教比例與團體"
+      },
+      "text": {
+        "ko": "미국 국무부 2019년 종교자유 보고서는 가톨릭 주교청 추산으로 가톨릭 85% 이상, 개신교 약 12%, 무슬림 2% 미만이라고 전했다. 개신교 단체로는 재림교, 감리교, 복음회중(Evangelic Assembly of Christ), 보편그리스도교회, 토코교회 등이 꼽혔다. 2012년 인구조사 수치와 크게 달라, 출처를 구분해 볼 필요가 있다.",
+        "en": "The US State Department's 2019 religious freedom report said the Catholic bishop's office estimated more than 85 percent Catholic, about 12 percent Protestant and under 2 percent Muslim. Protestant groups named include Seventh-day Adventists, Methodists, the Evangelic Assembly of Christ, the Universal Church of Christ and the Thokoist Church. The figures differ widely from the 2012 census, so the sources should be read separately.",
+        "zh-TW": "美國國務院2019年宗教自由報告轉述天主教主教辦公室的估計：天主教徒逾85%、基督新教約12%、穆斯林不到2%。所列新教團體包括安息日會、衛理公會、福音基督會（Evangelic Assembly of Christ）、普世基督教會與托科派教會（Thokoist）等。數字與2012年人口普查差距很大，需分開看待。"
+      },
+      "sources": [3, 1]
+    },
+    {
+      "asOf": "2019",
+      "tags": ["politics"],
+      "title": {
+        "ko": "종교단체 등록 요건과 헌법상 종교의 자유",
+        "en": "Registration of religious groups and constitutional freedom",
+        "zh-TW": "宗教團體登記與憲法保障的信仰自由"
+      },
+      "text": {
+        "ko": "국무부 보고서에 따르면 헌법은 세속 국가와 양심·종교·예배의 자유를 규정한다. 종교단체는 정부에 등록해야 하며 외국 단체가 등록하지 않으면 벌금과 추방을 당할 수 있다. 등록하려면 단체 대표 500명 이상이 참석한 회의의 회의록 등을 공증인에게 제출해야 하고, 등록 단체는 비영리단체와 같은 세제 혜택을 받는다.",
+        "en": "According to the State Department report, the constitution establishes a secular state and provides for freedom of conscience, religion and worship. Religious groups must register with the government, and an unregistered foreign group can face fines and expulsion. Registration requires, among other documents, minutes of a meeting attended by at least 500 representatives of the group, and registered groups receive the same tax benefits as nonprofit organisations.",
+        "zh-TW": "依美國國務院報告，憲法確立世俗國家，並保障良心、宗教與崇拜自由。宗教團體須向政府登記，未登記的外國團體可能被罰款乃至驅逐。登記時須向公證人提交包括至少500名團體代表出席之會議紀錄在內的文件，登記後可享有與非營利組織相同的稅務優惠。"
+      },
+      "sources": [3]
+    },
+    {
+      "asOf": "2019",
+      "tags": ["statistics"],
+      "title": {
+        "ko": "재림교의 규모와 예배당 부족",
+        "en": "Adventist numbers and a shortage of church buildings",
+        "zh-TW": "安息日會的規模與禮拜堂不足"
+      },
+      "text": {
+        "ko": "라이트베어러스는 2019년 재림교가 공식 7,000명 이상, 현지 추산 8,000명 가까이이며 약 100개의 그룹·교회 가운데 상설 예배당이 있는 곳은 20곳뿐이라고 전했다. 이 수치는 교회와 가까운 단체 한 곳의 글에 근거한다.",
+        "en": "Light Bearers reported in 2019 that the Adventist church officially had more than 7,000 members (locals estimated nearly 8,000) and about 100 groups and congregations, only 20 of which had a permanent place of worship. The figures rest on a single source close to the church.",
+        "zh-TW": "光明使者2019年報導，安息日會官方信徒逾7,000人（當地估計近8,000人），約有100個團體與會堂，其中僅20處有固定禮拜場所。這些數字僅出自一個與教會關係密切的來源。"
+      },
+      "sources": [4]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "As dimensões políticas das religiosidades em São Tomé e Príncipe (Augusto Nascimento)",
+      "publisher": "Revista Tempo, Espaço, Linguagem, v. 5, n. 3, 2014 (read via ISCTE-IUL institutional repository)",
+      "url": "https://repositorio.iscte-iul.pt/bitstream/10071/9650/1/7081-27224-1-PB.pdf",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 2,
+      "title": "São Tomé and Príncipe (John Cinnamon), Worldmark Encyclopedia of Religious Practices",
+      "publisher": "Encyclopedia.com",
+      "url": "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/sao-tome-and-principe",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 3,
+      "title": "Sao Tome and Principe 2019 International Religious Freedom Report",
+      "publisher": "US Department of State, Office of International Religious Freedom (copy read on hrvoices.org)",
+      "url": "https://hrvoices.org/assets/attachments/documents/SAO-TOME-AND-PRINCIPE-2019-INTERNATIONAL-RELIGIOUS-FREEDOM-REPORT.pdf",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 4,
+      "title": "Boost for São Tomé and Príncipe (4 December 2019)",
+      "publisher": "Light Bearers Ministry blog",
+      "url": "https://lightbearers.org/blog/wp-json/wp/v2/posts/13097",
+      "accessed": "2026-12-11"
+    }
+  ]
+}

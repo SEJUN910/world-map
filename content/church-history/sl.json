@@ -1,0 +1,430 @@
+{
+  "country": "sl",
+  "status": "published",
+  "updated": "2026-12-11",
+  "firstYear": 1792,
+  "title": {
+    "ko": "시에라리온 개신교 역사",
+    "en": "Protestant history of Sierra Leone",
+    "zh-TW": "獅子山基督新教歷史"
+  },
+  "summary": {
+    "ko": "1792년 노바스코샤에서 온 흑인 정착민의 교회와 1804년 교회선교회(CMS) 선교, 1827년 포라베이 대학, 1855년 연합형제교회 선교를 거쳐 내전기의 종교 간 평화 활동과 오늘날 인구의 22%를 차지하는 기독교까지 정리했습니다.",
+    "en": "Protestant history in Sierra Leone: the Nova Scotian settlers' churches of 1792, the Church Missionary Society from 1804, Fourah Bay College, the United Brethren from 1855, interfaith peace work in the civil war, and a Christian minority of about 22%.",
+    "zh-TW": "從1792年諾瓦斯科舍黑人移民建立的教會、1804年起的聖公會差會（CMS）、福拉灣學院、1855年的聯合弟兄會宣教，到內戰時期的跨宗教和平工作，以及約占人口22%的基督徒現況，整理獅子山基督新教的發展。"
+  },
+  "overview": {
+    "ko": [
+      "시에라리온의 개신교는 1792년 영국 시에라리온 회사의 식민지에 정착한 노바스코샤 출신 흑인 충성파(블랙 로열리스트)에게서 시작됐다. 이들은 캐나다에서 침례교, 감리교, 헌팅던 백작부인 연합(Countess of Huntingdon's Connexion) 교회에서 활동했고, 프리타운에 사실상 열대 아프리카 최초의 흑인 교회들을 세웠다. 1804년에는 영국 교회선교회(CMS)가 독일 루터교 출신 선교사 두 명을 보냈고, 1811년에는 영국 웨슬리 감리교 선교사가 도착했다.",
+      "19세기에는 영국 해군이 나포한 노예선에서 풀려난 사람들이 프리타운에 정착하면서 교회와 학교가 커졌다. 그 가운데 한 사람인 새뮤얼 아자이 크라우더는 1827년 세워진 포라베이 학교의 첫 학생이 되어 1864년 영국 성공회 최초의 아프리카인 주교가 됐다. 1855년에는 미국 연합형제교회가 남부에서 선교를 시작했고, 1861년에는 CMS가 현지인 목회자 중심의 '원주민 목회(Native Pastorate)'를 세웠다. 1898년 오두막세 전쟁 때는 연합형제교회 선교사들이 로티풍크 등에서 살해됐다.",
+      "오늘날 미국 국무부 종교자유 보고서는 인구의 77%가 무슬림, 22%가 기독교인이며 기독교인 대부분이 개신교라고 적는다. 가장 큰 교파는 웨슬리 감리교와 오순절교회다. 1991~2002년 내전 동안 교회와 이슬람 지도자들이 함께한 시에라리온 종교간위원회(IRCSL)는 평화 협상에서 중재 역할을 맡았다."
+    ],
+    "en": [
+      "Protestantism in Sierra Leone began in 1792 with the Black Loyalists from Nova Scotia who settled in the Sierra Leone Company's colony. In Canada they had belonged to Baptist, Methodist and Countess of Huntingdon's Connexion congregations, and in Freetown they founded what were effectively the first Black churches in tropical Africa. In 1804 the Church Missionary Society (CMS) sent two German Lutheran missionaries, and in 1811 a British Wesleyan Methodist missionary arrived.",
+      "In the nineteenth century people freed from slave ships seized by the Royal Navy settled in Freetown, and churches and schools grew. One of them, Samuel Ajayi Crowther, became the first student of the Fourah Bay institution founded in 1827 and in 1864 the first African bishop of the Church of England. The American United Brethren began work in the south in 1855, the CMS set up an African-led Native Pastorate in 1861, and in the Hut Tax War of 1898 United Brethren missionaries were killed at Rotifunk and elsewhere.",
+      "The US State Department's religious freedom report today puts Muslims at 77% of the population and Christians at 22%, most of them Protestant, with Wesleyan Methodists and Pentecostals the largest groups. During the 1991–2002 civil war the Inter-Religious Council of Sierra Leone, which brought Christian and Muslim leaders together, acted as a mediator in the peace talks."
+    ],
+    "zh-TW": [
+      "獅子山的基督新教始於1792年，從諾瓦斯科舍來的黑人效忠派（Black Loyalists）定居於英國獅子山公司的殖民地。他們在加拿大曾屬浸信會、衛理公會與杭廷頓伯爵夫人連會（Countess of Huntingdon's Connexion）的會眾，並在自由城建立了實質上熱帶非洲第一批黑人教會。1804年，英國聖公會差會（CMS）派出兩位德國路德會背景的宣教士；1811年，英國衛斯理衛理公會宣教士抵達。",
+      "19世紀，英國海軍截獲的奴隸船上獲釋的人們定居自由城，教會與學校隨之成長。其中的撒母耳·阿雅伊·克勞瑟（Samuel Ajayi Crowther）成為1827年設立的福拉灣學院（Fourah Bay）首批學生，並於1864年成為英國聖公會第一位非洲裔主教。1855年美國聯合弟兄會在南部開始宣教，1861年CMS設立由本地牧者主導的「本地牧區」（Native Pastorate）；1898年茅屋稅戰爭期間，聯合弟兄會宣教士在羅蒂方克（Rotifunk）等地遇害。",
+      "美國國務院的宗教自由報告今日指出，人口的77%為穆斯林、22%為基督徒，基督徒多數為新教徒，最大的宗派是衛斯理衛理公會與五旬節派教會。1991至2002年內戰期間，聚集基督教與伊斯蘭領袖的獅子山跨宗教理事會（IRCSL）在和平談判中扮演斡旋角色。"
+    ]
+  },
+  "events": [
+    {
+      "year": "1792",
+      "from": 1792,
+      "tags": [
+        "founding",
+        "mission"
+      ],
+      "title": {
+        "ko": "노바스코샤 정착민과 프리타운의 첫 교회들",
+        "en": "The Nova Scotian settlers and Freetown's first churches",
+        "zh-TW": "諾瓦斯科舍移民與自由城最初的教會"
+      },
+      "text": {
+        "ko": "1792년 노바스코샤와 뉴브런즈윅의 흑인 자유민 약 3,500명 가운데 1,196명이 시에라리온으로 떠났고, 보스턴 킹, 모세스 윌킨슨, 데이비드 조지 같은 설교자들이 함께했다. 이들 대부분은 감리교도이거나 헌팅던 백작부인 연합 소속이었고 일부는 침례교도였다. 한 연구는 이들이 세운 교회를 사실상 열대 아프리카 최초의 흑인 교회로 본다.",
+        "en": "In 1792, 1,196 of an estimated 3,500 free Black people in Nova Scotia and New Brunswick left for Sierra Leone, among them the preachers Boston King, Moses Wilkinson and David George. Most of the settlers were Methodists or belonged to the Countess of Huntingdon's Connexion, and a smaller number were Baptists. One study regards the churches they founded as effectively the first Black churches in tropical Africa.",
+        "zh-TW": "1792年，諾瓦斯科舍與新不倫瑞克約3,500名自由黑人中，有1,196人前往獅子山，同行的傳道人包括波士頓·金（Boston King）、摩西·威爾金森（Moses Wilkinson）與大衛·喬治（David George）。多數移民是衛理公會信徒或屬杭廷頓伯爵夫人連會，少數是浸信會信徒。一項研究認為，他們建立的教會實質上是熱帶非洲第一批黑人教會。"
+      },
+      "sources": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "year": "1804",
+      "from": 1804,
+      "tags": [
+        "mission"
+      ],
+      "title": {
+        "ko": "교회선교회(CMS)의 첫 선교사들",
+        "en": "The first Church Missionary Society missionaries",
+        "zh-TW": "聖公會差會（CMS）首批宣教士"
+      },
+      "text": {
+        "ko": "1804년 독일 루터교 목사 안수를 받은 멜히오르 렌너와 페터 하르트비히가 영국 교회선교회(CMS)의 첫 서아프리카 선교사로 프리타운에 도착했다. 렌너는 1808년 리오퐁가스의 수수족 사이에 선교 거점을 세웠으나 실패로 평가됐고, 1815년 프리타운으로 돌아와 반도의 교회들을 섬겼다. CMS는 1808년 이후 나포된 노예선에서 풀려난 사람들을 위한 교육과 학교 사업도 시작했다.",
+        "en": "In 1804 Melchior Renner and Peter Hartwig, Lutheran-ordained Germans, reached Freetown as the first missionaries of the Church Missionary Society (CMS) in West Africa. Renner founded a station among the Susu on the Rio Pongas in 1808, which was judged a failure, and in 1815 returned to Freetown to serve churches on the peninsula. After 1808 the CMS also began instruction and schooling for people freed from captured slave ships.",
+        "zh-TW": "1804年，受路德會按立的德國人雷納（Melchior Renner）與哈特維希（Peter Hartwig）作為聖公會差會（CMS）在西非的首批宣教士抵達自由城。雷納於1808年在蓬加斯河畔的蘇蘇人中設立據點，後被評為失敗，1815年返回自由城，在半島上服事教會。1808年之後，CMS也開始為被截獲奴隸船上獲釋的人提供教育與學校。"
+      },
+      "sources": [
+        4,
+        3
+      ]
+    },
+    {
+      "year": "1811",
+      "from": 1811,
+      "tags": [
+        "mission",
+        "founding"
+      ],
+      "title": {
+        "ko": "웨슬리 감리교 선교사 조지 워런의 도착",
+        "en": "Wesleyan missionary George Warren arrives",
+        "zh-TW": "衛斯理衛理公會宣教士華倫抵達"
+      },
+      "text": {
+        "ko": "노바스코샤 출신 신자들의 요청으로 1792년 영국 감리교의 돌봄 아래 시작된 감리교 사역에, 1811년 11월 조지 워런이 첫 웨슬리 감리교 선교사로 프리타운에 들어왔다. 감리교회는 1967년 영국 감리교회에서 자치권을 얻었다.",
+        "en": "The Methodist work begun in 1792 at the request of the Nova Scotian believers, under the care of British Methodists, received its first Wesleyan missionary when George Warren landed in Freetown in November 1811. The church became autonomous from British Methodism in 1967.",
+        "zh-TW": "1792年應諾瓦斯科舍信徒請求、由英國衛理公會照顧的衛理公會工作，在1811年11月迎來第一位衛斯理衛理公會宣教士華倫（George Warren）抵達自由城。該教會於1967年脫離英國衛理公會而自治。"
+      },
+      "sources": [
+        5,
+        6
+      ]
+    },
+    {
+      "year": "1827",
+      "from": 1827,
+      "tags": [
+        "social",
+        "founding"
+      ],
+      "title": {
+        "ko": "포라베이 학교(대학)의 설립",
+        "en": "Fourah Bay College is founded",
+        "zh-TW": "福拉灣學院創立"
+      },
+      "text": {
+        "ko": "1827년 2월 교회선교회(CMS)가 성공회 선교학교로 포라베이 학교를 세웠고, 크라우더가 첫 학생으로 등록했다. 에드워드 존스가 건물 건축을 감독하고 초대 교장이 됐다. 이 학교는 1876년부터 1967년까지 영국 더럼대학교와 제휴했고 지금은 시에라리온대학교의 구성 대학이다.",
+        "en": "In February 1827 the CMS founded Fourah Bay as an Anglican missionary school, and Crowther was the first student enrolled. Edward Jones supervised the building and became the first principal. The college was affiliated with Durham University from 1876 to 1967 and is now a constituent college of the University of Sierra Leone.",
+        "zh-TW": "1827年2月，CMS創辦福拉灣（Fourah Bay）作為聖公會宣教學校，克勞瑟是首位註冊的學生。愛德華·瓊斯（Edward Jones）監督校舍興建，並成為首任校長。該校1876至1967年與英國杜倫大學建立隸屬關係，現為獅子山大學的成員學院。"
+      },
+      "sources": [
+        7,
+        8
+      ]
+    },
+    {
+      "year": "1843–1864",
+      "from": 1843,
+      "to": 1864,
+      "tags": [
+        "mission",
+        "bible"
+      ],
+      "title": {
+        "ko": "새뮤얼 아자이 크라우더: 풀려난 소년에서 주교로",
+        "en": "Samuel Ajayi Crowther: from freed boy to bishop",
+        "zh-TW": "克勞瑟：從獲釋少年到主教"
+      },
+      "text": {
+        "ko": "요루바 출신으로 13세 무렵 노예로 팔렸다가 영국 해군에 구조되어 프리타운에서 기독교인이 된 크라우더는 1843년 런던의 CMS 학교에서 공부한 뒤 안수를 받았다. 요루바어 성경 번역에 힘썼고, 1857년 아프리카인으로만 꾸린 니제르 선교를 맡았으며, 1864년 영국 성공회의 서아프리카 주교로 성별됐다. 그는 영국 영토 바깥 지역을 맡았고, 1880년대에 그의 선교는 유럽인 선교사들에 의해 점차 해체됐다.",
+        "en": "Crowther, a Yoruba taken as a slave at about thirteen and freed by a British patrol, became a Christian in Freetown. He was ordained in 1843 after study at the CMS college in London, worked on the Yoruba Bible, took charge in 1857 of a Niger mission staffed entirely by Africans, and in 1864 was consecrated bishop for the countries of Western Africa beyond the Queen's dominions. In the 1880s European missionaries gradually dismantled his mission.",
+        "zh-TW": "克勞瑟是約魯巴人，約13歲時被擄為奴，後被英國巡邏艦解救，在自由城成為基督徒。他在倫敦的CMS學院研讀後，於1843年受按立，致力於約魯巴語聖經，1857年主持全由非洲人組成的尼日河宣教，1864年受封為女王領土以外西非地區的主教。1880年代，他的宣教工作逐漸被歐洲宣教士拆解。"
+      },
+      "sources": [
+        8,
+        3
+      ],
+      "image": {
+        "file": "File:Bishop Samuel Ajayi Crowther 1867.png",
+        "alt": {
+          "ko": "1867년 람베스 회의 때의 새뮤얼 아자이 크라우더 주교 초상",
+          "en": "Portrait of Bishop Samuel Ajayi Crowther at the 1867 Lambeth Conference",
+          "zh-TW": "1867年蘭貝斯會議時克勞瑟主教的肖像"
+        },
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Bishop_Samuel_Ajayi_Crowther_1867.png/960px-Bishop_Samuel_Ajayi_Crowther_1867.png",
+        "page": "https://commons.wikimedia.org/wiki/File:Bishop_Samuel_Ajayi_Crowther_1867.png",
+        "width": 640,
+        "height": 1130,
+        "author": "Unknown author",
+        "license": "Public domain"
+      }
+    },
+    {
+      "year": "1855",
+      "from": 1855,
+      "tags": [
+        "mission"
+      ],
+      "title": {
+        "ko": "미국 연합형제교회의 선교 시작",
+        "en": "The United Brethren in Christ begin their mission",
+        "zh-TW": "美國聯合弟兄會開始宣教"
+      },
+      "text": {
+        "ko": "1855년 2월 26일 미국 오하이오의 연합형제교회 목회자 W. J. 슈이, D. C. 쿰러, 다니엘 플릭잉거가 선교지를 찾으러 프리타운에 도착했다. 플릭잉거는 1856년 4월 미국에 갔다가 8개월쯤 뒤 돌아와 셴게(Shenge)를 선교 거점으로 삼았다. 이 교회가 오늘의 시에라리온 연합감리교회로 이어진다.",
+        "en": "On 26 February 1855 three Ohio ministers of the United Brethren in Christ, W. J. Shuey, D. C. Kumler and Daniel Flickinger, landed in Freetown to look for a mission site. Flickinger left in April 1856, returned about eight months later and settled on Shenge as the station. The work is the root of today's United Methodist Church in Sierra Leone.",
+        "zh-TW": "1855年2月26日，俄亥俄州聯合弟兄會的三位牧者舒伊（W. J. Shuey）、庫姆勒（D. C. Kumler）與弗利金格（Daniel Flickinger）抵達自由城尋找宣教地點。弗利金格於1856年4月離開，約八個月後返回，選定申格（Shenge）作為據點。這項工作是今日獅子山聯合衛理公會的源頭。"
+      },
+      "sources": [
+        9,
+        5
+      ]
+    },
+    {
+      "year": "1861",
+      "from": 1861,
+      "tags": [
+        "founding",
+        "split_union"
+      ],
+      "title": {
+        "ko": "성공회 원주민 목회(Native Pastorate) 설립",
+        "en": "The Anglican Native Pastorate is established",
+        "zh-TW": "聖公會「本地牧區」成立"
+      },
+      "text": {
+        "ko": "CMS 총무 헨리 벤이 구상한 자립·자치 교회 모델은 세 번의 실패 끝에 1861년 시에라리온에서 원주민 목회로 출범했다. 30년 뒤 이 교회는 상당 부분 자립·자치를 이뤘지만 아프리카인 주교는 나오지 않았고, 자체 전도 확장도 이루지 못했다.",
+        "en": "The self-supporting, self-governing church model devised by CMS secretary Henry Venn was launched in Sierra Leone as the Native Pastorate in 1861 after three failed attempts. After thirty years it was largely self-supporting and to a significant degree self-governing, but an African bishop remained elusive and self-propagation was not achieved.",
+        "zh-TW": "CMS總幹事文恩（Henry Venn）構想的自養、自治教會模式，在三次失敗後，於1861年以「本地牧區」之名在獅子山啟動。三十年後，這個教會大致達到自養並在相當程度上自治，但仍未出現非洲裔主教，也未能做到自行傳播。"
+      },
+      "sources": [
+        10,
+        3
+      ]
+    },
+    {
+      "year": "1898",
+      "from": 1898,
+      "tags": [
+        "persecution",
+        "politics"
+      ],
+      "title": {
+        "ko": "오두막세 전쟁과 연합형제교회 선교사 피살",
+        "en": "The Hut Tax War and the killing of United Brethren missionaries",
+        "zh-TW": "茅屋稅戰爭與聯合弟兄會宣教士遇害"
+      },
+      "text": {
+        "ko": "총독 카르듀가 1898년 1월 1일 도입한 오두막세에 반발한 봉기가 일어났고, 남동부에서는 멘데족 봉기가 외부인을 겨냥했다. 1898년 5월 3일 로티풍크 선교지에서 연합형제교회 선교사 5명이 살해됐고, 곧 다른 곳에서 2명이 더 숨져 여성선교회가 후원하던 선교사 8명 중 7명이 사망했다. 다른 거점의 선교사들은 목숨을 건졌으나 모미라기와 그방가이아의 선교 건물은 파괴됐다.",
+        "en": "A rising against the hut tax that Governor Cardew introduced on 1 January 1898 spread to a Mende rebellion in the southeast that targeted outsiders. On 3 May 1898 five United Brethren missionaries were killed at the Rotifunk station, and two more were murdered elsewhere soon after, so that seven of the eight missionaries supported by the Women's Missionary Association died. Missionaries at other stations survived, but the mission buildings at Momaligi and Gbangbaia were destroyed.",
+        "zh-TW": "總督卡迪（Cardew）於1898年1月1日開徵茅屋稅，引發反抗，東南部的門德人起事並針對外來者。1898年5月3日，聯合弟兄會的五位宣教士在羅蒂方克（Rotifunk）據點遇害，不久另有兩人在他處被殺，婦女宣教會支持的八位宣教士中有七位身亡。其他據點的宣教士倖免，但莫馬利吉（Momaligi）與格班蓋亞（Gbangbaia）的宣教建築遭毀。"
+      },
+      "sources": [
+        11,
+        12
+      ]
+    },
+    {
+      "year": "1967–1973",
+      "from": 1967,
+      "to": 1973,
+      "tags": [
+        "founding",
+        "split_union"
+      ],
+      "title": {
+        "ko": "감리교회들의 자치와 첫 현지인 주교",
+        "en": "Methodist autonomy and the first indigenous bishop",
+        "zh-TW": "衛理公會自治與首位本地主教"
+      },
+      "text": {
+        "ko": "1967년 웨슬리 계통 감리교회가 영국 감리교회에서 자치권을 얻었고, 연합형제교회에서 비롯한 연합감리교회도 같은 해 자치 교회가 됐다. 1973년에는 벤저민 A. 캐루 박사가 연합감리교회 최초의 현지인 상주 감독이 됐다.",
+        "en": "In 1967 the Wesleyan-line Methodist church became autonomous from British Methodism, and the United Methodist church that grew out of the United Brethren also became autonomous that year. In 1973 Dr Benjamin A. Carew became its first indigenous resident bishop.",
+        "zh-TW": "1967年，衛斯理系統的衛理公會脫離英國衛理公會而自治；源自聯合弟兄會的聯合衛理公會也在同年自治。1973年，卡魯（Benjamin A. Carew）博士成為該教會第一位本地常駐主教。"
+      },
+      "sources": [
+        5,
+        6
+      ]
+    },
+    {
+      "year": "1991–2002",
+      "from": 1991,
+      "to": 2002,
+      "tags": [
+        "politics",
+        "social"
+      ],
+      "title": {
+        "ko": "내전과 종교간위원회(IRCSL)의 평화 중재",
+        "en": "Civil war and the Inter-Religious Council's peace role",
+        "zh-TW": "內戰與跨宗教理事會的和平斡旋"
+      },
+      "text": {
+        "ko": "1991~2002년 내전 동안 기독교와 이슬람 지도자들이 1989년 가을부터 모임을 시작했고 1997년 시에라리온 종교간위원회(IRCSL)로 공식화했다. 가톨릭, 루터교, 감리교, 웨슬리교 등 기독교 지도자와 이맘, 전통 추장이 참여했다. 한 연구에 따르면 위원회는 롬 평화협정의 '도덕적 보증인' 역할을 했고, 1999년 5~7월 6주간의 협상에 참석했다.",
+        "en": "During the 1991–2002 civil war, Christian and Muslim leaders, who had begun meeting in the fall of 1989, formalised the Inter-Religious Council of Sierra Leone (IRCSL) in 1997. Its members included Catholic, Lutheran, Methodist and Wesleyan leaders alongside imams and traditional chiefs. According to one study the council acted as a moral guarantor of the Lomé Peace Accord and attended six weeks of talks between May and July 1999.",
+        "zh-TW": "在1991至2002年內戰期間，基督教與伊斯蘭領袖自1989年秋天起開始聚會，並於1997年正式成立獅子山跨宗教理事會（IRCSL），成員包括天主教、路德會、衛理公會、衛斯理會等基督教領袖，以及伊瑪目與傳統酋長。一項研究指出，理事會擔任《洛美和平協定》的「道德保證人」，並出席1999年5至7月為期六週的談判。"
+      },
+      "sources": [
+        13
+      ]
+    }
+  ],
+  "issues": [
+    {
+      "asOf": "2023",
+      "tags": [
+        "statistics"
+      ],
+      "title": {
+        "ko": "인구의 22%가 기독교인",
+        "en": "Christians: about 22% of the population",
+        "zh-TW": "基督徒約占人口22%"
+      },
+      "text": {
+        "ko": "미국 국무부의 2023년 종교자유 보고서는 정부 통계를 근거로 인구의 77%가 무슬림, 22%가 기독교인, 약 2%가 애니미즘 등 전통 종교를 따른다고 적었다. 보고서는 2021년 정부 인구조사의 인구를 750만 명으로, 미국 정부의 2023년 중반 추정 인구를 890만 명으로 함께 제시하며, 기독교인 대부분이 개신교라고 밝혔다.",
+        "en": "The US State Department's 2023 religious freedom report, citing government statistics, says 77% of the population is Muslim, 22% Christian and about 2% follow animism or another traditional religion. It gives the population as 7.5 million according to the 2021 government census and 8.9 million by a mid-2023 US government estimate, and says most Christians are Protestant.",
+        "zh-TW": "美國國務院2023年宗教自由報告引用政府統計，指出人口的77%為穆斯林、22%為基督徒、約2%信奉泛靈論或其他傳統宗教。報告同時列出2021年政府人口普查的人口為750萬、美國政府2023年年中的估計為890萬，並指出基督徒多數為新教徒。"
+      },
+      "sources": [
+        14
+      ]
+    },
+    {
+      "asOf": "2023",
+      "tags": [
+        "statistics",
+        "founding"
+      ],
+      "title": {
+        "ko": "가장 큰 개신교 교파들",
+        "en": "The largest Protestant groups",
+        "zh-TW": "最大的新教宗派"
+      },
+      "text": {
+        "ko": "2023년 미국 국무부 보고서에 따르면 가장 큰 개신교 집단은 웨슬리 감리교와 오순절교회이며, 장로교, 침례교, 제7일안식일예수재림교, 성공회, 연합감리교회, 루터교도 있다. 같은 보고서는 가톨릭, 마론파 가톨릭, 그리스 정교회, 여호와의 증인, 말일성도예수그리스도교회도 함께 적었는데, 이 가운데 여호와의 증인과 말일성도는 개신교가 아니다.",
+        "en": "According to the US State Department's 2023 report, the largest Protestant groups are the Wesleyan Methodists and the Pentecostals, with Presbyterians, Baptists, Seventh-day Adventists, Anglicans, United Methodists and Lutherans also present. The report also lists Roman Catholics, Maronite Catholics, Greek Orthodox, Jehovah's Witnesses and the Latter-day Saints, of whom the last two are not Protestant.",
+        "zh-TW": "依美國國務院2023年報告，最大的新教群體是衛斯理衛理公會與五旬節派，另有長老會、浸信會、基督復臨安息日會、聖公會、聯合衛理公會與路德會。報告也列出羅馬天主教、馬龍派天主教、希臘正教、耶和華見證人與耶穌基督後期聖徒教會，其中後兩者並非新教。"
+      },
+      "sources": [
+        14
+      ]
+    },
+    {
+      "asOf": "2023",
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "종교단체 등록과 종교간위원회",
+        "en": "Registration of religious groups and the Inter-Religious Council",
+        "zh-TW": "宗教團體登記與跨宗教理事會"
+      },
+      "text": {
+        "ko": "2023년 미국 국무부 보고서에 따르면 종교단체는 사회복지부에 등록하고 해마다 갱신해야 한다. 등록은 면세와 수입 관세 면제를 받을 때 필요하지만 등록하지 않아도 처벌은 없다. 시에라리온 종교간위원회(IRCSL)에는 기독교 6곳과 이슬람 7곳, 모두 13개 단체가 참여한다.",
+        "en": "According to the US State Department's 2023 report, religious groups register with the Ministry of Social Welfare and must renew annually. Registration is required for tax exemptions and import duty waivers, but there is no penalty for not registering. The Inter-Religious Council of Sierra Leone has 13 member groups, six Christian and seven Muslim.",
+        "zh-TW": "依美國國務院2023年報告，宗教團體須向社會福利部登記並每年更新。登記是取得免稅與免進口關稅所必需，但未登記並無處罰。獅子山跨宗教理事會（IRCSL）共有13個成員團體，其中基督教6個、伊斯蘭7個。"
+      },
+      "sources": [
+        14
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "Black Migrations to Sierra Leone (1792 and 1800) National Historic Event",
+      "publisher": "Parks Canada",
+      "url": "https://www.parks.canada.ca/culture/designation/evenement-event/migrations-sierra-leone",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 2,
+      "title": "Nova Scotian Settlers",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Nova_Scotian_Settlers",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 3,
+      "title": "Development of Krio Christianity in Sierra Leone 1792-1861 (thesis abstract)",
+      "publisher": "Edinburgh Research Archive, University of Edinburgh",
+      "url": "https://era.ed.ac.uk/items/4ea5c6df-8762-4134-8d51-3292042d4c28",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 4,
+      "title": "Renner, Melchior",
+      "publisher": "Dictionary of African Christian Biography",
+      "url": "https://dacb.org/stories/sierra-leone/renner-melchior/",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 5,
+      "title": "Sierra Leone (African Methodism research guide)",
+      "publisher": "Drew University Library",
+      "url": "https://libguides.drew.edu/africanmethodism/sierraleone",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 6,
+      "title": "United Methodist Church in Sierra Leone",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/United_Methodist_Church_in_Sierra_Leone",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 7,
+      "title": "Fourah Bay College",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Fourah_Bay_College",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 8,
+      "title": "Crowther, Samuel Adjai [or Ajayi] (c. 1807-1891)",
+      "publisher": "Boston University School of Theology, Missionary Biographies",
+      "url": "https://www.bu.edu/missiology/missionary-biography/c-d/crowther-samuel-adjai-or-ajayi-c-1807-1891",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 9,
+      "title": "On This Day in UB History: February 26 (Investigating Sierra Leone)",
+      "publisher": "United Brethren Central",
+      "url": "https://ubcentral.org/2017/02/26/on-this-day-in-ub-history-february-26/",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 10,
+      "title": "The Sierra Leone Native Pastorate Church (1850-1890): an experiment in ecclesiastical independence (Jehu J. Hanciles, PhD thesis abstract)",
+      "publisher": "Edinburgh Research Archive, University of Edinburgh",
+      "url": "https://era.ed.ac.uk/items/f16ff44b-7e6d-418d-9cde-d5c301162341/full",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 11,
+      "title": "On This Day in UB History: May 3 (Turmoil in Sierra Leone)",
+      "publisher": "United Brethren Central",
+      "url": "https://ubcentral.org/?p=24276",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 12,
+      "title": "Hut Tax War of 1898",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Hut_Tax_War_of_1898",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 13,
+      "title": "Everyday Practices of Toleration: The Interfaith Foundations of Peace Accords in Sierra Leone (Joel Day)",
+      "publisher": "Politics and Religion 14(1), Cambridge University Press (2021)",
+      "url": "https://www.cambridge.org/core/journals/politics-and-religion/article/everyday-practices-of-toleration-the-interfaith-foundations-of-peace-accords-in-sierra-leone/33669921C74D2BBFEFD5387CCA0F1573",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 14,
+      "title": "2023 Report on International Religious Freedom: Sierra Leone",
+      "publisher": "US Department of State (copy read on ecoi.net)",
+      "url": "https://www.ecoi.net/en/document/2111951.html",
+      "accessed": "2026-12-11"
+    }
+  ]
+}

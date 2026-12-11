@@ -1,0 +1,225 @@
+{
+  "country": "ne",
+  "status": "published",
+  "updated": "2026-12-11",
+  "firstYear": 1924,
+  "title": {
+    "ko": "니제르 개신교 역사",
+    "en": "Protestant history of Niger",
+    "zh-TW": "尼日基督新教歷史"
+  },
+  "summary": {
+    "ko": "1924년 수단내지선교회(SIM)의 선교 시작부터 마라디 지역 교회 성장, 2015년 교회 방화와 2016~2023년 선교사 납치까지, 인구의 2% 미만인 니제르 개신교의 흐름을 정리했습니다.",
+    "en": "Protestant history in Niger: the Sudan Interior Mission from 1924, church growth around Maradi, the January 2015 church burnings and the 2016–2023 kidnapping of an American missionary, in a country where non-Muslims are under 2% of the population.",
+    "zh-TW": "從1924年內地蘇丹差會（SIM）開始傳教、馬拉迪地區教會的成長，到2015年教會遭焚毀與2016至2023年美籍宣教士遭綁架，整理非穆斯林不到人口2%的尼日基督新教歷史。"
+  },
+  "overview": {
+    "ko": [
+      "니제르의 개신교는 영국·미국·캐나다 등지 출신이 모인 초교파 신앙선교단체 수단내지선교회(SIM)가 1924년경 활동을 시작하면서 자리를 잡았다. 활동 무대는 주로 하우사어를 쓰는 남부 지역(마라디, 진데르 일대)이었고, 성경 번역과 의료 사역, 공개 전도가 중심이었다. 2차 세계대전 중에는 프랑스 식민 당국이 선교회를 의심해 책임자를 구금하기도 했다.",
+      "이 선교에서 니제르복음교회(EERN)가 성장했다. 미국장로교(PC(USA))는 EERN을 니제르에서 가장 큰 개신교 교단으로 소개하며 2019년 교인을 약 1만 2천 명으로 적었다. 오순절·은사 계열 교회들도 늘어, 연구자 바버라 쿠퍼는 SIM의 후계 교회들과 '오순절의 폭발'을 따로 다룬다. 교단별 정확한 설립 연도와 교인 수는 출처마다 달라 이 문서에서는 확인된 내용만 적었다.",
+      "니제르는 인구의 98% 넘게 무슬림이고, 미국 국무부는 가톨릭·개신교 등 다른 종교를 합쳐 2% 미만으로 본다. 2015년 1월 샤를리 에브도 만평에 항의하는 시위 중 교회 수십 곳이 불탔고, 2016년 선교사 제프리 우드키가 납치돼 2023년 풀려났다. 서부 국경 지역의 무장 세력도 교회에 위협이 되고 있다."
+    ],
+    "en": [
+      "Protestantism took hold in Niger when the Sudan Interior Mission (SIM), an interdenominational faith mission staffed from Britain, the United States, Canada and elsewhere, began work around 1924. It operated mainly in the Hausa-speaking south, around Maradi and Zinder, with Bible translation, medical work and public preaching at the centre. During the Second World War the French colonial administration grew suspicious of the mission and detained its head.",
+      "The Evangelical Church of the Republic of Niger (EERN) grew out of this mission. The Presbyterian Church (U.S.A.) describes it as the largest Protestant denomination in Niger and gave about 12,000 members in 2019. Pentecostal and charismatic churches also grew; the scholar Barbara Cooper devotes a closing chapter to SIM's successors and what she calls the Pentecostal explosion. Sources differ on the exact founding date and membership of individual bodies, so this page records only what could be confirmed.",
+      "More than 98% of Niger's people are Muslim, and the US State Department puts Catholics, Protestants and other groups together at under 2%. In January 2015, protests over the Charlie Hebdo cartoons ended with dozens of churches burned. The American missionary Jeffrey Woodke was kidnapped in 2016 and freed in 2023, and armed groups near the western border have since threatened congregations."
+    ],
+    "zh-TW": [
+      "尼日的基督新教是在內地蘇丹差會（SIM）約於1924年開始工作後扎根的。SIM是一個由英國、美國、加拿大等地人士組成的跨宗派信心差會，工作地區主要在說豪薩語的南部（馬拉迪、津德爾一帶），以翻譯聖經、醫療服務和公開傳道為主。第二次世界大戰期間，法國殖民當局對差會起疑，並拘留了差會負責人。",
+      "尼日共和國福音教會（EERN）由這項宣教工作發展而來。美國長老教會（PC(USA)）稱其為尼日最大的基督新教宗派，並在2019年報導會友約1萬2千人。五旬節與靈恩派教會也有成長；學者芭芭拉・庫珀（Barbara Cooper）在書末專章討論SIM的後繼教會與所謂的「五旬節爆發」。各教會組織確切的成立年份與會友人數，各來源不一，因此本頁只記錄已能確認的內容。",
+      "尼日98%以上的人口是穆斯林，美國國務院估計天主教、基督新教與其他宗教合計不到2%。2015年1月，抗議《查理週刊》漫畫的示威演變成數十間教會被焚毀。美籍宣教士傑佛瑞・伍德克（Jeffrey Woodke）2016年遭綁架，2023年獲釋；西部邊境一帶的武裝團體此後也威脅著當地教會。"
+    ]
+  },
+  "events": [
+    {
+      "year": "1924",
+      "from": 1924,
+      "tags": ["mission"],
+      "title": {
+        "ko": "수단내지선교회, 니제르 선교 시작",
+        "en": "Sudan Interior Mission begins work in Niger",
+        "zh-TW": "內地蘇丹差會開始在尼日傳教"
+      },
+      "text": {
+        "ko": "수단내지선교회(SIM)는 2024년을 니제르 복음 사역 100주년으로 기념했고, 백과사전 항목은 첫 개신교 선교사들이 1924년 진데르에 들어왔다고 적는다. 도곤두치, 갈미, 마라디, 진데르 등이 오랫동안 SIM의 활동 거점으로 꼽힌다. 일부 자료가 1923년을 말하지만 열어 본 자료에서는 확인하지 못했다.",
+        "en": "SIM marked 2024 as the centenary of its gospel work in Niger, and an encyclopedia article says the first Protestant missionaries arrived in Zinder in 1924. Dogondoutchi, Galmi, Maradi and Zinder are named among the towns where SIM has long worked. Some accounts give 1923, which none of the sources consulted confirmed.",
+        "zh-TW": "SIM將2024年訂為在尼日傳福音100週年；百科條目記載，第一批基督新教宣教士於1924年抵達津德爾。多貢杜奇、加爾米、馬拉迪、津德爾等地被列為SIM長期工作的城鎮。部分說法指為1923年，但所查閱的資料均未證實。"
+      },
+      "sources": [1, 2, 3]
+    },
+    {
+      "year": "1927–1960",
+      "from": 1927,
+      "to": 1960,
+      "tags": ["founding"],
+      "title": {
+        "ko": "마라디 지역 교회의 성장",
+        "en": "Growth of the church in the Maradi region",
+        "zh-TW": "馬拉迪地區教會的成長"
+      },
+      "text": {
+        "ko": "인류학자 바버라 쿠퍼의 연구는 1927~1960년 마라디 지역에서 아프리카인 신자들이 맡은 역할과 교회의 성장을 한 장으로 다룬다. 같은 책은 1933~1955년의 장로 직분과 기독교 혼인 규율, 1945~1995년의 현지어 교육 문제도 따로 다룬다.",
+        "en": "The anthropologist Barbara Cooper's study devotes a chapter to African agency and the growth of the church in the Maradi region from 1927 to 1960. The same book treats church elderhood and Christian marriage discipline in 1933–1955 and vernacular education in 1945–1995.",
+        "zh-TW": "人類學者芭芭拉・庫珀（Barbara Cooper）的研究以專章探討1927至1960年馬拉迪地區非洲信徒的作用與教會的成長；同書另有章節討論1933至1955年的長老職分與基督徒婚姻規範，以及1945至1995年的本土語言教育問題。"
+      },
+      "sources": [4]
+    },
+    {
+      "year": "1940–1945",
+      "from": 1940,
+      "to": 1945,
+      "tags": ["politics"],
+      "title": {
+        "ko": "전쟁 중 프랑스 식민 당국과의 갈등",
+        "en": "Wartime tension with the French colonial administration",
+        "zh-TW": "戰時與法國殖民當局的緊張關係"
+      },
+      "text": {
+        "ko": "1940년 SIM은 전쟁 중에도 마라디에 땅과 집을 사는 등 거점 확대를 추진했다. 그러나 프랑스 식민 당국은 선교회를 '영국 소속'으로 보고 의심했고, 책임자 데이비드 오즈번이 구금됐다. 전후에는 선교회를 '미국 소속'으로 부르며 프랑스의 이익에 맞게 이끌려 했다고 쿠퍼는 적는다.",
+        "en": "In 1940 SIM planned to expand its stations despite the war, including buying a plot and house in Maradi. The French colonial administration, however, labelled the mission 'British' and treated it as suspect, and its head David Osborne was detained. After the war, Cooper writes, the French began calling it 'American' and hoped to steer its work toward French interests.",
+        "zh-TW": "1940年，SIM在戰爭期間仍計畫擴充據點，包括在馬拉迪購置土地與房屋。但法國殖民當局把差會視為「英國的」而心生懷疑，差會負責人大衛・奧斯本（David Osborne）遭拘留。庫珀寫道，戰後法國改稱差會為「美國的」，並希望引導其工作配合法國利益。"
+      },
+      "sources": [5]
+    },
+    {
+      "year": "1944–1975",
+      "from": 1944,
+      "to": 1975,
+      "tags": ["social"],
+      "title": {
+        "ko": "SIM의 의료 사역",
+        "en": "SIM's medical work",
+        "zh-TW": "SIM的醫療服務"
+      },
+      "text": {
+        "ko": "쿠퍼의 책은 1944~1975년 SIM의 의료 사역을 별도의 장으로 다룬다. 오늘날에도 SIM은 갈미병원과 단자 의료센터를 니제르의 지역사회 서비스로 소개한다.",
+        "en": "Cooper's book gives SIM's medical work in Niger from 1944 to 1975 its own chapter. SIM today lists Galmi Hospital and the Danja Medical Centre among its community services in Niger.",
+        "zh-TW": "庫珀的著作以專章討論1944至1975年SIM在尼日的醫療工作。SIM今日仍將加爾米醫院與丹賈醫療中心列為在尼日的社區服務項目。"
+      },
+      "sources": [4, 1]
+    },
+    {
+      "year": "2000",
+      "from": 2000,
+      "tags": ["bible"],
+      "title": {
+        "ko": "하우사어 성경 교재와 아자미 문자 누가복음",
+        "en": "Hausa Bible courses and an ajami Gospel of Luke",
+        "zh-TW": "豪薩語聖經課程與阿加米文路加福音"
+      },
+      "text": {
+        "ko": "SIM 선교사 조너선 버츠는 2000년 아랍 문자로 쓴 하우사어(아자미) 누가복음을 편집했고, 성경 통신 과정도 하우사어로 옮겨졌다. 이후 그는 니제르 남부 도곤두치와 디운디우 일대에서 문해 교육과 통신·신학 교육을 이어 갔다.",
+        "en": "The SIM worker Jonathan Burts edited an ajami (Arabic-script) version of the Gospel of Luke in Hausa in 2000, and a Bible correspondence course was translated into Hausa. He later continued literacy and theological education around Dogon Doutchi and Dioundiou in southern Niger.",
+        "zh-TW": "SIM工作者強納森・伯茨（Jonathan Burts）於2000年編輯了以阿拉伯字母書寫的豪薩語（阿加米）路加福音，並將聖經函授課程譯成豪薩語。他後來在尼日南部的多貢杜奇與迪翁迪烏一帶持續從事識字與神學教育。"
+      },
+      "sources": [6]
+    },
+    {
+      "year": "2015",
+      "from": 2015,
+      "tags": ["persecution"],
+      "title": {
+        "ko": "샤를리 에브도 시위와 교회 방화",
+        "en": "Church burnings after the Charlie Hebdo protests",
+        "zh-TW": "《查理週刊》抗議後教會遭焚毀"
+      },
+      "text": {
+        "ko": "2015년 1월 16~17일 진데르에서 시작해 니아메로 번진 시위로 교회들이 불탔다. 경찰은 사망 10명, 교회 45곳 소실을 발표했고, 월드워치모니터는 70곳 넘는 교회가 파괴됐다고 전했다. EERN 회장은 무슬림 이웃들이 시위대 앞을 막아섰다고 밝혔고, 교회들은 다음 주일 천막에서 예배했다.",
+        "en": "Protests that began in Zinder on 16 January 2015 and spread to Niamey the next day left churches in flames. Police reported 10 dead and 45 churches burned, while World Watch Monitor counted more than 70 churches destroyed. The EERN president said Muslim neighbours stood in front of protesters to protect churches, and congregations met in tents the following Sunday.",
+        "zh-TW": "2015年1月16日自津德爾開始、翌日蔓延至尼亞美的示威，造成多間教會被焚毀。警方公布10人死亡、45間教會被燒；World Watch Monitor則統計超過70間教會被毀。EERN會長表示，穆斯林鄰居曾擋在示威者面前保護教會，信徒在隔週主日於帳篷中聚會。"
+      },
+      "sources": [7, 8]
+    },
+    {
+      "year": "2016–2023",
+      "from": 2016,
+      "to": 2023,
+      "tags": ["persecution"],
+      "title": {
+        "ko": "선교사 제프리 우드키 납치와 석방",
+        "en": "Kidnapping and release of Jeffrey Woodke",
+        "zh-TW": "傑佛瑞・伍德克遭綁架與獲釋"
+      },
+      "text": {
+        "ko": "2016년 10월 무장 괴한들이 아발락의 집을 습격해 경호원들을 살해하고 미국인 구호 활동가 제프리 우드키를 납치해 말리 국경 쪽으로 끌고 갔다. 그는 2023년 3월 20일 6년 넘게 억류된 끝에 풀려났다. 미 당국은 몸값은 지불하지 않았다고 밝혔다.",
+        "en": "In October 2016 gunmen attacked the home of the American aid worker Jeffrey Woodke in Abalak, killed his guards and drove him north toward the Mali border. He was freed on 20 March 2023 after more than six years in captivity; US officials said no ransom was paid.",
+        "zh-TW": "2016年10月，武裝分子襲擊美籍援助人員傑佛瑞・伍德克位於阿巴拉克的住處，殺害其護衛並將他載往北方的馬利邊境。他在被囚禁六年多後，於2023年3月20日獲釋；美方表示未支付贖金。"
+      },
+      "sources": [9]
+    }
+  ],
+  "issues": [
+    {
+      "asOf": "2023",
+      "tags": ["statistics"],
+      "title": {
+        "ko": "인구의 2% 미만인 비무슬림",
+        "en": "Non-Muslims under 2% of the population",
+        "zh-TW": "非穆斯林不到人口2%"
+      },
+      "text": {
+        "ko": "미국 국무부 2023년 보고서는 인구 약 2,540만 명 중 98% 넘게가 무슬림이고 가톨릭·개신교 등 나머지를 합쳐 2% 미만이라고 적었다. PC(USA)는 2019년 EERN을 니제르 최대 개신교 교단으로 소개하며 교인을 약 1만 2천 명으로 적었다.",
+        "en": "The US State Department's 2023 report puts the population at about 25.4 million, more than 98% Muslim, with Catholics, Protestants and others together under 2%. In 2019 the Presbyterian Church (U.S.A.) described the EERN as Niger's largest Protestant denomination, with about 12,000 members.",
+        "zh-TW": "美國國務院2023年報告估計人口約2,540萬，其中98%以上為穆斯林，天主教、基督新教與其他宗教合計不到2%。PC(USA)於2019年稱EERN為尼日最大的基督新教宗派，會友約1萬2千人。"
+      },
+      "sources": [10, 11]
+    },
+    {
+      "asOf": "2023",
+      "tags": ["politics"],
+      "title": {
+        "ko": "종교 단체 등록과 공개 전도 금지",
+        "en": "Registration of religious groups and the ban on public proselytising",
+        "zh-TW": "宗教團體登記與公開傳教禁令"
+      },
+      "text": {
+        "ko": "미국 국무부 2023년 보고서에 따르면 종교 단체는 내무부에 등록해야 법적 지위를 얻고, 영구 지위를 원하면 3년의 시험 기간을 거친다. 정부는 국가 안보를 이유로 모든 종교의 야외 공개 전도 행사를 금지했으며, 등록된 단체의 사적이고 평화로운 전도는 법으로 제한되지 않는다.",
+        "en": "According to the US State Department's 2023 report, religious groups must register with the Ministry of Interior to be legally recognised, and those seeking permanent status face a three-year probationary review. The government maintained a ban on open-air public proselytising events by all religious groups, citing national security; private, peaceful proselytising by registered groups is not legally restricted.",
+        "zh-TW": "依美國國務院2023年報告，宗教團體須向內政部登記才具法律地位，欲取得永久地位者須經三年試用審查。政府以國家安全為由，禁止所有宗教舉辦戶外公開傳教活動；已登記團體私下和平的傳教則不受法律限制。"
+      },
+      "sources": [10]
+    },
+    {
+      "asOf": "2023",
+      "tags": ["persecution"],
+      "title": {
+        "ko": "서부 국경 지역의 무장 세력과 교회",
+        "en": "Armed extremists and churches near the western border",
+        "zh-TW": "西部邊境武裝分子與教會"
+      },
+      "text": {
+        "ko": "미국 국무부 2023년 보고서는 오픈도어즈를 인용해, 그해 8월 중순 신원 미상의 폭력적 극단주의자들이 부르키나파소 국경 근처 마을의 교회 두 곳을 습격해 예배 금지를 어긴 신자들을 구타했다고 적었다. 같은 보고서는 이슬람에서 개종한 신자들이 가족의 압력을 받는다는 오픈도어즈의 보고도 전한다.",
+        "en": "Citing Open Doors, the US State Department's 2023 report says that in mid-August unknown violent extremists stormed two churches in a village near the Burkina Faso border and beat worshippers for disobeying a ban on Christian worship. The report also relays Open Doors' account that converts from Islam face family pressure to renounce their faith.",
+        "zh-TW": "美國國務院2023年報告引述Open Doors指出，當年8月中旬，身分不明的暴力極端分子闖入布吉納法索邊境附近某村的兩間教會，毆打違反禁止基督教崇拜命令的信徒。報告亦轉述Open Doors所述，由伊斯蘭改信基督教者承受來自家庭的壓力。"
+      },
+      "sources": [10]
+    },
+    {
+      "asOf": "2016",
+      "tags": ["social"],
+      "title": {
+        "ko": "무슬림 이웃을 맞는 EERN의 '자비의 집'",
+        "en": "EERN churches as places of refuge for Muslim neighbours",
+        "zh-TW": "EERN教會成為穆斯林鄰人的庇護所"
+      },
+      "text": {
+        "ko": "PC(USA)의 2016년 글에 따르면 EERN은 이슬람 목축민과 상인이 사헬을 오가며 며칠씩 묵을 수 있도록 교회를 '미제리코르드(자비의 집)'로 개방해 왔다. 글은 2015년 방화 뒤 목회자들이 용서를 설교했다고 전한다.",
+        "en": "A 2016 Presbyterian Church (U.S.A.) article says the EERN hosts Muslim herders and traders crossing the Sahel for several days at its churches, known as 'misericorde', places of refuge. It reports that pastors preached forgiveness after the 2015 burnings.",
+        "zh-TW": "PC(USA)2016年的報導指出，EERN讓穿越薩赫爾地區的穆斯林牧民與商人在教會（稱為「misericorde」，即庇護所）停留數日；文中並說，2015年教會遭焚毀後，牧者宣講饒恕。"
+      },
+      "sources": [8]
+    }
+  ],
+  "sources": [
+    { "id": 1, "title": "Niger", "publisher": "SIM (sim.org)", "url": "https://www.sim.org/locations/niger", "accessed": "2026-12-11" },
+    { "id": 2, "title": "Joyous celebrations mark 100 years of SIM in Niger", "publisher": "SIM (sim.org)", "url": "https://www.sim.org/stories/celebrating-100-years-sim-niger/", "accessed": "2026-12-11" },
+    { "id": 3, "title": "Christianity in Niger", "publisher": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Christianity_in_Niger", "accessed": "2026-12-11" },
+    { "id": 4, "title": "Evangelical Christians in the Muslim Sahel (Barbara M. Cooper, 2006), contents and description", "publisher": "Indiana University Press, via Project MUSE", "url": "https://muse.jhu.edu/book/151", "accessed": "2026-12-11" },
+    { "id": 5, "title": "American missions in wartime French West Africa: travails of the Sudan Interior Mission in Niger (Barbara M. Cooper), abstract", "publisher": "Cambridge University Press (Africa and World War II)", "url": "https://cambridge.org/core/books/africa-and-world-war-ii/american-missions-in-wartime-french-west-africa-travails-of-the-sudan-interior-mission-in-niger/1516B304896ACDD2E369B19B480C51FC", "accessed": "2026-12-11" },
+    { "id": 6, "title": "Passing on the baton (Jonathan and Elaine Burts, SIM Niger)", "publisher": "SIM UK (sim.co.uk)", "url": "https://sim.co.uk/passing-on-the-baton/", "accessed": "2026-12-11" },
+    { "id": 7, "title": "Scores of Churches Destroyed by Charlie Hebdo Protests in Niger", "publisher": "Christianity Today (reprinted from World Watch Monitor)", "url": "https://www.christianitytoday.com/2015/01/scores-of-churches-destroyed-charlie-hebdo-protests-niger/", "accessed": "2026-12-11" },
+    { "id": 8, "title": "Niger", "publisher": "Presbyterian Church (U.S.A.), Presbyterian Mission Agency", "url": "https://pcusa.org/news-storytelling/news/2016/5/12/niger", "accessed": "2026-12-11" },
+    { "id": 9, "title": "Kidnapped U.S. aid worker and French journalist freed in West Africa", "publisher": "PBS NewsHour (Associated Press)", "url": "https://www.pbs.org/newshour/world/kidnapped-u-s-aid-worker-french-journalist-freed-in-west-africa", "accessed": "2026-12-11" },
+    { "id": 10, "title": "2023 Report on International Religious Freedom: Niger", "publisher": "US Department of State (copy read on ecoi.net)", "url": "https://www.ecoi.net/en/document/2111932.html", "accessed": "2026-12-11" },
+    { "id": 11, "title": "Beautiful feet carry good news", "publisher": "Presbyterian Church (U.S.A.), Presbyterian Mission Agency", "url": "https://pcusa.org/news-storytelling/news/2019/4/15/beautiful-feet-carry-good-news", "accessed": "2026-12-11" }  ]
+}

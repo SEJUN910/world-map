@@ -1,0 +1,367 @@
+{
+  "country": "so",
+  "status": "published",
+  "updated": "2026-12-11",
+  "firstYear": 1896,
+  "title": {
+    "ko": "소말리아 개신교 역사",
+    "en": "Protestant history of Somalia",
+    "zh-TW": "索馬利亞基督新教歷史"
+  },
+  "summary": {
+    "ko": "1896년 스웨덴 루터교 선교에서 1950년대 메노나이트·수단내지선교회의 학교와 병원, 1970년대 재산 몰수와 추방, 2012년 임시 헌법과 알샤바브의 위협까지, 이슬람이 국교인 나라의 매우 작은 개신교 공동체를 정리했다.",
+    "en": "Somalia's very small Protestant community: Swedish Lutheran mission from 1896, Mennonite and Sudan Interior Mission schools and hospitals from the 1950s, the confiscation of mission property and expulsions of the 1970s, and life under the 2012 provisional constitution and al-Shabaab in a state where Islam is the religion of the state.",
+    "zh-TW": "從1896年瑞典路德會宣教、1950年代門諾會與蘇丹內地會的學校和醫院、1970年代教會財產遭沒收與宣教士被逐，到2012年臨時憲法與青年黨威脅，整理伊斯蘭為國教的索馬利亞境內規模極小的基督新教群體。"
+  },
+  "overview": {
+    "ko": [
+      "소말리아에서 확인되는 가장 이른 개신교 사역은 스웨덴 해외 루터교 선교회(SOLC)가 1896년 당시 이탈리아령 소말릴란드의 남부 항구 키스마요에 선교지를 연 일이다. 이 선교는 1935년 이탈리아 식민 당국에 의해 끝났고, 이후 약 20년 동안 개신교 선교의 공백이 있었다. 1953년 메노나이트 선교회, 1954년 수단내지선교회(SIM)가 들어와 학교와 진료소, 병원을 세웠다.",
+      "1960년대에는 1962년 메노나이트 선교사 머린 그로브가 모가디슈에서 피살됐고, 1963년 정부가 이슬람 외 종교 교육을 금지하자 메노나이트 학교는 이슬람 교육을 하는 조건으로 남았다. 1969년 군사 정부가 들어선 뒤 선교 재산이 몰수됐고, 한 연구는 메노나이트와 SIM이 1976년 추방됐다고 적는다. 소말리아어 성경(Kitaabka Quduuska Ah)은 SIM을 통해 1979년 판권으로 나왔다.",
+      "1991년 중앙 정부가 무너진 뒤 개신교 신자는 내전과 이슬람 무장 세력의 위협을 함께 겪었다. 2012년 임시 연방 헌법은 이슬람을 국교로 하고 이슬람 외 종교의 전파를 금지한다. 미국 국무부는 2023년 기준 기독교 공동체를 약 1,000명으로 인용했고, 오픈도어는 2025년 세계 감시 목록에서 소말리아를 2위에 올렸다. 신자 수와 교파별 통계는 공식 자료가 없고 추정치만 있다."
+    ],
+    "en": [
+      "The earliest Protestant work that can be confirmed is the Swedish Overseas Lutheran Church (SOLC) mission opened in 1896 at the southern port of Kismayo, then in Italian Somaliland. Italian colonial authorities ended it in 1935, leaving a gap of about two decades. The Mennonite Mission arrived in 1953 and the Sudan Interior Mission (SIM) in 1954, and both opened schools, clinics and hospitals.",
+      "In 1962 the Mennonite missionary Merlin Grove was killed in Mogadishu, and in 1963 the government banned the teaching of any religion other than Islam; Mennonite schools stayed open by teaching Islam. After the military government took power in 1969, mission property was confiscated, and one study says the Mennonites and SIM were expelled in 1976. The Somali Bible (Kitaabka Quduuska Ah) carries a 1979 copyright held by SIM.",
+      "After the central government collapsed in 1991, the small Protestant community faced both civil war and threats from Islamist armed groups. The 2012 Provisional Federal Constitution makes Islam the state religion and prohibits the propagation of any other religion. The US State Department cited a Christian community of about 1,000 in its 2023 report, and Open Doors ranked Somalia second on its 2025 World Watch List. No official count of believers or denominations exists; only estimates."
+    ],
+    "zh-TW": [
+      "目前可確認最早的基督新教事工，是瑞典海外路德會（SOLC）於1896年在當時義屬索馬利蘭南部港口基斯馬尤設立的宣教站。義大利殖民當局於1935年終止該事工，其後約二十年出現空白。門諾會於1953年、蘇丹內地會（SIM）於1954年進入，開辦學校、診所與醫院。",
+      "1962年，門諾會宣教士格羅夫（Merlin Grove）在摩加迪休遇害；1963年政府禁止教授伊斯蘭以外的宗教，門諾會學校改教伊斯蘭課程後得以續辦。1969年軍事政府掌權後，宣教機構的財產被沒收，一項研究指出門諾會與SIM於1976年被驅逐。索馬利語聖經（Kitaabka Quduuska Ah）的版權年份為1979年，由SIM持有。",
+      "1991年中央政府瓦解後，規模很小的基督新教群體同時面對內戰與伊斯蘭武裝組織的威脅。2012年臨時聯邦憲法規定伊斯蘭為國教，並禁止傳播伊斯蘭以外的宗教。美國國務院2023年報告引述基督徒社群約1,000人；開放之門在2025年世界觀察榜將索馬利亞列為第2名。官方並無信徒或宗派的統計，只有估計值。"
+    ]
+  },
+  "events": [
+    {
+      "year": "1896",
+      "from": 1896,
+      "tags": ["mission"],
+      "title": {
+        "ko": "스웨덴 루터교 선교회, 키스마요에 선교지 개설",
+        "en": "Swedish Lutheran mission opens at Kismayo",
+        "zh-TW": "瑞典路德會在基斯馬尤設立宣教站"
+      },
+      "text": {
+        "ko": "스웨덴 해외 루터교 선교회(SOLC)가 당시 이탈리아령 소말릴란드의 남부 항구 키스마요에 첫 개신교 선교지를 열었다. 선교는 이후 질립, 자마아메, 무가암보로 넓어져 학교와 진료소, 교회를 세웠다. 한 소개 글은 키스마요 도착을 1880년대로 적어 연도가 엇갈린다.",
+        "en": "The Swedish Overseas Lutheran Church (SOLC) opened the first Protestant mission at the southern port of Kismayo, then in Italian Somaliland. It later spread to Jilib, Jamaame and Mugaambo, with schools, clinics and churches. One web history dates the arrival at Kismayo to the 1880s, so the sources differ on the year.",
+        "zh-TW": "瑞典海外路德會（SOLC）在當時義屬索馬利蘭的南部港口基斯馬尤設立第一個基督新教宣教站，後來擴及吉利卜、賈馬梅與穆加安博，興辦學校、診所與教會。有一篇網路簡史把抵達基斯馬尤的時間寫成1880年代，兩種說法的年份不一致。"
+      },
+      "sources": [1, 3]
+    },
+    {
+      "year": "1935",
+      "from": 1935,
+      "tags": ["persecution", "politics"],
+      "title": {
+        "ko": "이탈리아 식민 당국, 스웨덴 선교회 추방",
+        "en": "Italian authorities expel the Swedish mission",
+        "zh-TW": "義大利當局驅逐瑞典宣教會"
+      },
+      "text": {
+        "ko": "이탈리아 식민 당국이 스웨덴 해외 루터교 선교회를 소말리아에서 추방했다. 한 소개 글에 따르면 교회 재산은 가톨릭교회가 넘겨받거나 파괴됐다. 이후 개신교 선교는 1950년대까지 공백이 이어졌다.",
+        "en": "Italian colonial authorities expelled the Swedish Overseas Lutheran Church from Somalia. According to one web history, church property was taken over by the Catholic Church or destroyed. Protestant mission work then lapsed until the 1950s.",
+        "zh-TW": "義大利殖民當局將瑞典海外路德會逐出索馬利亞。依一篇網路簡史，教會財產被天主教會接收或遭毀。此後基督新教宣教事工中斷，直到1950年代。"
+      },
+      "sources": [1, 3]
+    },
+    {
+      "year": "1953–1954",
+      "from": 1953,
+      "to": 1954,
+      "tags": ["mission"],
+      "title": {
+        "ko": "메노나이트 선교회와 수단내지선교회 입국",
+        "en": "Mennonite Mission and Sudan Interior Mission arrive",
+        "zh-TW": "門諾會與蘇丹內地會進入索馬利亞"
+      },
+      "text": {
+        "ko": "메노나이트 선교회가 1953년, 수단내지선교회(SIM)가 1954년 남부 소말리아에 들어와 학교와 진료소, 병원을 열었다. 한 소개 글은 스웨덴 루터교, 메노나이트, SIM 세 선교회만이 소말리아인 사이에 지속적인 흔적을 남겼다고 적는다.",
+        "en": "The Mennonite Mission entered southern Somalia in 1953 and the Sudan Interior Mission (SIM) in 1954, opening schools, clinics and hospitals. One web history says only three missions, the Swedish Lutheran, the Mennonite and SIM, left a lasting mark among Somalis.",
+        "zh-TW": "門諾會於1953年、蘇丹內地會（SIM）於1954年進入索馬利亞南部，開辦學校、診所與醫院。一篇網路簡史指出，只有瑞典路德會、門諾會與SIM三個宣教會在索馬利人之間留下長久的影響。"
+      },
+      "sources": [1, 3]
+    },
+    {
+      "year": "1953–1976",
+      "from": 1953,
+      "to": 1976,
+      "tags": ["social"],
+      "title": {
+        "ko": "선교 학교와 병원",
+        "en": "Mission schools and hospitals",
+        "zh-TW": "宣教學校與醫院"
+      },
+      "text": {
+        "ko": "한 소개 글에 따르면 모가디슈, 조와르, 키스마요, 베르베라, 자마아메 등에 있던 선교 학교는 SIM, 루터교, 메노나이트가 운영했고 1세대 소말리아 신자 대부분이 이 학교에 다녔다. 메노나이트는 1960년대부터 학교에서 영어를 가르쳤으며, 의사 제럴드 밀러는 자마아메의 메노나이트 병원을 맡았다.",
+        "en": "One web history says mission schools in Mogadishu, Jowhar, Kismayo, Berbera, Jamame and other towns were run by SIM, the Lutherans or the Mennonites, and that most first-generation Somali believers attended them. The Mennonites taught English in their schools from the 1960s, and the physician Gerald Miller ran the Mennonite hospital at Jamama.",
+        "zh-TW": "一篇網路簡史指出，摩加迪休、焦哈爾、基斯馬尤、貝爾貝拉與賈馬梅等地的宣教學校由SIM、路德會或門諾會經營，第一代索馬利信徒多半就讀於這些學校。門諾會自1960年代起在學校教授英語，醫師傑拉德·米勒主持賈馬梅的門諾會醫院。"
+      },
+      "sources": [3, 4]
+    },
+    {
+      "year": "1962–1963",
+      "from": 1962,
+      "to": 1963,
+      "tags": ["persecution", "politics"],
+      "title": {
+        "ko": "머린 그로브 피살과 이슬람 외 종교 교육 금지",
+        "en": "Merlin Grove killed; teaching of other religions banned",
+        "zh-TW": "格羅夫遇害與禁止教授其他宗教"
+      },
+      "text": {
+        "ko": "1962년 메노나이트 선교사 머린 그로브가 모가디슈에서 이슬람 극단주의자에게 살해됐다. 1963년 정부가 이슬람 외 종교 교육을 금지하면서 대부분의 다른 선교회가 떠났고, 메노나이트는 쿠란 교육을 학교에 넣는 조건으로 남았다.",
+        "en": "In 1962 the Mennonite missionary Merlin Grove was killed in Mogadishu by a Muslim extremist. In 1963 the government banned teaching any religion other than Islam, after which most other missions left; the Mennonites stayed on by teaching Islam in their schools.",
+        "zh-TW": "1962年門諾會宣教士格羅夫在摩加迪休被伊斯蘭極端分子殺害。1963年政府禁止教授伊斯蘭以外的宗教，多數其他宣教會因而離開，門諾會則在學校開設伊斯蘭課程後留了下來。"
+      },
+      "sources": [1, 2, 4]
+    },
+    {
+      "year": "1966",
+      "from": 1966,
+      "tags": ["founding", "split_union"],
+      "title": {
+        "ko": "소말리아 신자들, 메노나이트 교회에 합류",
+        "en": "Somali believers join the Mennonite church",
+        "zh-TW": "索馬利信徒加入門諾會"
+      },
+      "text": {
+        "ko": "SIM과 메노나이트는 소말리아인 교단을 따로 세우지 않기로 합의했으나, 1966년 모가디슈, 불로부르데, 벨레트웨인의 소말리아 신자 집단들이 메노나이트 교회에 들어가기로 하면서 두 선교회 사이에 긴장이 생겼다.",
+        "en": "SIM and the Mennonite Mission had agreed not to found a Somali denomination, but in 1966 groups of Somali believers in Mogadishu, Bulo Burde and Belet Weyne chose to join the Mennonite church, which strained relations between the two missions.",
+        "zh-TW": "SIM與門諾會原本約定不另立索馬利人的宗派，但1966年摩加迪休、布洛布德與貝萊特文的索馬利信徒群體決定加入門諾會，使兩個宣教會之間出現摩擦。"
+      },
+      "sources": [1]
+    },
+    {
+      "year": "1969–1976",
+      "from": 1969,
+      "to": 1976,
+      "tags": ["politics", "persecution"],
+      "title": {
+        "ko": "선교 재산 몰수와 선교사 추방",
+        "en": "Mission property confiscated; missionaries expelled",
+        "zh-TW": "宣教財產遭沒收與宣教士被逐"
+      },
+      "text": {
+        "ko": "한 소개 글은 1969년 시아드 바레의 군사 정부가 집권한 뒤 학교와 진료소를 포함한 선교·교회 재산을 몰수했다고 적는다. 다른 연구는 메노나이트와 SIM이 1976년 추방됐다고 적는다. 재산이 국유화되자 모가디슈 가톨릭 대성당이 두 선교회와 소말리아 신자들의 예배를 받아 주었다.",
+        "en": "One web history says that after Siad Barre's military government took power in 1969 it confiscated mission and church property, including schools and clinics. Another study says the Mennonites and SIM were expelled in 1976. After their property was nationalised, the Catholic cathedral in Mogadishu let the two missions and their Somali Christians worship there.",
+        "zh-TW": "一篇網路簡史指出，1969年西亞德·巴雷的軍事政府掌權後，沒收了包括學校與診所在內的宣教與教會財產。另一項研究則說門諾會與SIM於1976年被驅逐。財產被收歸國有後，摩加迪休天主教主座教堂讓兩個宣教會及索馬利信徒在此聚會。"
+      },
+      "sources": [1, 3]
+    },
+    {
+      "year": "1979",
+      "from": 1979,
+      "tags": ["bible"],
+      "title": {
+        "ko": "소말리아어 성경 『키탑카 쿠두스 아』",
+        "en": "Somali Bible, Kitaabka Quduuska Ah",
+        "zh-TW": "索馬利語聖經《Kitaabka Quduuska Ah》"
+      },
+      "text": {
+        "ko": "아단 짐알레 역(Adan Jim'ale Version)으로 알려진 소말리아어 성경 『키탑카 쿠두스 아』의 판권 연도는 1979년이며, 권리는 SIM 케냐가 가진다. 같은 쪽은 이 번역이 2008년에 출간됐다고도 적어 두 연도의 관계는 확인되지 않는다.",
+        "en": "The Somali Bible Kitaabka Quduuska Ah, known as the Adan Jim'ale Version, carries a 1979 copyright held by SIM Kenya. The same page also says the translation was published in 2008, and how the two dates relate is not explained.",
+        "zh-TW": "索馬利語聖經《Kitaabka Quduuska Ah》（稱為Adan Jim'ale譯本）的版權年份為1979年，權利歸SIM肯亞所有。同一頁面也寫到該譯本於2008年出版，兩個年份的關係並未說明。"
+      },
+      "sources": [5]
+    },
+    {
+      "year": "1991",
+      "from": 1991,
+      "tags": ["persecution", "politics"],
+      "title": {
+        "ko": "중앙 정부 붕괴와 소말리아 기독교인의 피해",
+        "en": "State collapse and harm to Somali Christians",
+        "zh-TW": "中央政府瓦解與索馬利基督徒受害"
+      },
+      "text": {
+        "ko": "1991년 중앙 정부가 무너진 뒤 내전이 이어졌고, 한 학술 논문은 소말리아 기독교인이 차별, 재산 몰수, 살해의 표적이 됐다고 적는다.",
+        "en": "After the central government collapsed in 1991, civil war followed, and a scholarly paper says Somali Christians became targets of discrimination, dispossession and killings.",
+        "zh-TW": "1991年中央政府瓦解後陷入內戰，一篇學術論文指出索馬利基督徒成為歧視、財產被奪與殺害的目標。"
+      },
+      "sources": [1, 3]
+    },
+    {
+      "year": "2003–2009",
+      "from": 2003,
+      "to": 2009,
+      "tags": ["persecution", "politics"],
+      "title": {
+        "ko": "기독교인 살해 촉구 성명과 샤리아 도입",
+        "en": "Calls to kill Christians and the adoption of sharia",
+        "zh-TW": "要求處死基督徒的聲明與採行伊斯蘭教法"
+      },
+      "text": {
+        "ko": "2003년 셰이크 누르 바루드 등 이슬람 학자 모임이 소말리아 기독교인을 이슬람법에 따라 처형해야 한다고 선언했다고 한 논문과 웹 글이 전한다. 같은 논문에 따르면 2008년 국제기독교연대(ICC)는 6개월 사이 네 번째 기독교인 순교자가 나왔다고 보도했고, 소말리아 의회는 2009년 샤리아를 전국에 도입했다.",
+        "en": "A paper and a web history report that in 2003 a group of Islamic scholars including Sheikh Nur Barud declared that Somali Christians must be killed under Islamic law. The same paper says International Christian Concern reported in 2008 the fourth Christian killed in six months, and that the Somali parliament adopted sharia nationwide in 2009.",
+        "zh-TW": "一篇論文與一篇網路簡史指出，2003年包括謝赫努爾·巴魯德在內的伊斯蘭學者團體宣稱索馬利基督徒應依伊斯蘭法處死。同一論文並稱，2008年國際基督徒關懷組織（ICC）報導六個月內第四名基督徒遇害，索馬利國會於2009年在全國採行伊斯蘭教法。"
+      },
+      "sources": [1, 3]
+    },
+    {
+      "year": "2012",
+      "from": 2012,
+      "tags": ["politics"],
+      "title": {
+        "ko": "임시 연방 헌법: 이슬람 국교와 타 종교 전파 금지",
+        "en": "Provisional Federal Constitution: Islam as state religion",
+        "zh-TW": "臨時聯邦憲法：伊斯蘭為國教"
+      },
+      "text": {
+        "ko": "2012년 임시 연방 헌법은 이슬람을 국가 종교로 하고 이슬람 외 종교의 전파를 금지하며(제2조, 제17조), 모든 사람이 자신의 종교를 실천할 자유가 있다고 정한다. 미국 국무부는 이 헌법이 무슬림의 개종을 명시적으로 금하지는 않는다고 설명했다.",
+        "en": "The 2012 Provisional Federal Constitution makes Islam the religion of the state and prohibits the propagation of any other religion (Articles 2 and 17), while stating that every person is free to practice his or her religion. The US State Department noted that it does not explicitly bar Muslims from converting.",
+        "zh-TW": "2012年臨時聯邦憲法規定伊斯蘭為國教，禁止傳播伊斯蘭以外的宗教（第2條與第17條），同時規定人人有實踐自己宗教的自由。美國國務院指出，該憲法並未明文禁止穆斯林改信。"
+      },
+      "sources": [6, 7]
+    },
+    {
+      "year": "2013–2017",
+      "from": 2013,
+      "to": 2017,
+      "tags": ["persecution"],
+      "title": {
+        "ko": "알샤바브의 개종 의심자 처형",
+        "en": "Al-Shabaab executions of suspected converts",
+        "zh-TW": "青年黨處決疑似改信者"
+      },
+      "text": {
+        "ko": "미국 국무부 보고서에 따르면 알샤바브는 통제 지역의 소수 기독교인을 박해했고, 2013년 6월 자마아메에서 하산 후르셰를 기독교 개종 혐의로 처형했다고 전해진다. 2017년 2월에는 은밀한 개종자 파두마 오스만과 11세 아들이 살해됐다는 보도가 있었다.",
+        "en": "US State Department reports say al-Shabaab persecuted minority Somali Christians in areas it controlled, and reportedly executed Hassan Hurshe in Jamaame in June 2013 on suspicion of having converted to Christianity. In February 2017 a secret convert, Faduma Osman, and her 11-year-old son were reportedly killed.",
+        "zh-TW": "美國國務院報告指出，青年黨迫害其控制地區的少數索馬利基督徒，並據報於2013年6月在賈馬梅以疑似改信基督教為由處決哈桑·胡爾舍。2017年2月，據報一名秘密改信者法杜瑪·奧斯曼及其11歲兒子遇害。"
+      },
+      "sources": [7, 8]
+    }
+  ],
+  "issues": [
+    {
+      "asOf": "2023",
+      "tags": ["politics"],
+      "title": {
+        "ko": "법적 지위: 이슬람 국교, 배교·신성모독 처벌",
+        "en": "Legal position: state religion, blasphemy and apostasy",
+        "zh-TW": "法律地位：國教、褻瀆與叛教"
+      },
+      "text": {
+        "ko": "2023년 미국 국무부 보고서에 따르면 연방 임시 헌법은 이슬람 외 종교의 전파를 금지하고, 형법은 신성모독과 이슬람 모독을 최대 2년 징역으로 처벌한다. 소말릴란드 헌법은 무슬림의 개종을 금지하며, 2022년 신성모독·배교·기독교 전파 혐의로 5년형을 받은 여성의 사건은 2023년 10월 대법원 두 번째 항소심에서 다뤄졌다.",
+        "en": "According to the US State Department's 2023 report, the federal provisional constitution prohibits the propagation of religions other than Islam, and the penal code punishes blasphemy and defamation of Islam with up to two years in prison. Somaliland's constitution bars Muslims from converting, and the case of a woman sentenced in 2022 to five years for blasphemy, apostasy and spreading Christianity went to a second appeal at the Supreme Court in October 2023.",
+        "zh-TW": "依美國國務院2023年報告，聯邦臨時憲法禁止傳播伊斯蘭以外的宗教，刑法對褻瀆與誹謗伊斯蘭最高處兩年徒刑。索馬利蘭憲法禁止穆斯林改信；一名女子於2022年因褻瀆、叛教與傳播基督教被判五年，案件在2023年10月進入最高法院第二次上訴。"
+      },
+      "sources": [9]
+    },
+    {
+      "asOf": "2023",
+      "tags": ["statistics"],
+      "title": {
+        "ko": "신자 수 추정: 인구의 1% 미만",
+        "en": "Number of believers: under 1 percent",
+        "zh-TW": "信徒人數：不到人口1%"
+      },
+      "text": {
+        "ko": "연방 종교부는 인구의 99% 이상이 수니파 무슬림이라고 밝혔다. 미국 국무부는 기독교 공동체가 약 1,000명이라는 월드 아틀라스의 추정을 인용했고, 공항 구역을 빼면 비무슬림의 공공 예배 장소는 없다고 적었다. 오픈도어는 2024년 인구 약 1,870만 명 가운데 기독교인이 '수백 명'이라고 추산했다.",
+        "en": "The Federal Ministry of Endowments and Religious Affairs says more than 99 percent of the population is Sunni Muslim. The US State Department cited a World Atlas estimate of about 1,000 Christians and said there were no public places of worship for non-Muslims outside the airport compound. Open Doors estimated that Christians number 'hundreds' in a population of about 18.7 million (2024).",
+        "zh-TW": "聯邦宗教事務部表示，超過99%的人口為遜尼派穆斯林。美國國務院引述World Atlas的估計，基督徒社群約1,000人，並指出除機場園區外沒有非穆斯林的公開禮拜場所。開放之門估計，在約1,870萬人口（2024年）中基督徒為「數百人」。"
+      },
+      "sources": [9, 10]
+    },
+    {
+      "asOf": "2024",
+      "tags": ["persecution"],
+      "title": {
+        "ko": "오픈도어 세계 감시 목록 2위와 알샤바브의 위협",
+        "en": "Open Doors ranking second; al-Shabaab threats",
+        "zh-TW": "開放之門世界觀察榜第2名與青年黨威脅"
+      },
+      "text": {
+        "ko": "오픈도어는 2023년 10월부터 2024년 9월까지를 대상으로 한 2025년 세계 감시 목록에서 소말리아를 2위에 올렸고, 종교를 바꾼 사람이 가장 큰 위험에 놓인다고 평가했다. 미국 국무부는 2023년 알샤바브가 개종이 의심되는 사람을 처형하겠다고 위협했고 이들을 '고가치 표적'으로 취급했다고 전했다.",
+        "en": "Open Doors ranked Somalia second on its 2025 World Watch List, covering October 2023 to September 2024, and said Christians with a Muslim background face the most severe risk. The US State Department reported that in 2023 al-Shabaab threatened to execute anyone suspected of converting to Christianity and treated converts as 'high-value targets'.",
+        "zh-TW": "開放之門在涵蓋2023年10月至2024年9月的2025年世界觀察榜中把索馬利亞列為第2名，並指穆斯林背景的信徒面臨最嚴重的風險。美國國務院報告稱，2023年青年黨威脅處決任何疑似改信基督教者，並將改信者視為「高價值目標」。"
+      },
+      "sources": [9, 10]
+    },
+    {
+      "asOf": "2020",
+      "tags": ["statistics", "founding"],
+      "title": {
+        "ko": "가정 교회 중심의 소말리아인 교회",
+        "en": "A house-church community led by Somalis",
+        "zh-TW": "以家庭教會為主、由索馬利人帶領的教會"
+      },
+      "text": {
+        "ko": "2020년 한 논문은 소말리아 안의 가정 교회 수를 '수십 곳 안팎'으로 추정했을 뿐 정확한 수는 알 수 없다고 했다. 같은 논문은 1990년대 말부터 성결 전통의 한 교단이 소말리아인 목회자 양성에 힘써 소말리아인이 이끄는 가정 교회 수십 곳이 생겼다고 적는다.",
+        "en": "A 2020 paper estimated the number of house churches in Somalia only as a few dozen to several dozen, saying the exact figure cannot be known. It adds that since the late 1990s a denomination from the holiness tradition has trained mainly Somali ministers, resulting in dozens of Somali-led house churches.",
+        "zh-TW": "2020年一篇論文僅估計索馬利亞境內家庭教會約為數十間，並指出確切數字無從得知。論文並稱，自1990年代末起，一個聖潔傳統的宗派培訓以索馬利人為主的牧者，催生出數十間由索馬利人帶領的家庭教會。"
+      },
+      "sources": [1]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "A Brief History of Christian Missions in Somalia (Aweis A. Ali), African Research Journal of Education and Social Sciences 7(1), 2020",
+      "publisher": "African Research Journal of Education and Social Sciences (arjess.org); copy read on the Somali Bible Society website",
+      "url": "https://www.somalibiblesociety.org/download/a-brief-history.pdf",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 2,
+      "title": "Mennonite Interfaith Peacebuilding in East Africa: An Analysis of Current Involvement (Peter M. Sensenig), The Conrad Grebel Review 35(3), 2017",
+      "publisher": "Conrad Grebel University College, University of Waterloo",
+      "url": "https://uwaterloo.ca/grebel/sites/default/files/uploads/documents/cgr_35-3_sensenig-1.pdf",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 3,
+      "title": "A Brief History of the Church in Somalia",
+      "publisher": "Living Word (ህያው ቃል) website, no author named",
+      "url": "https://sites.google.com/site/hiyawkal/%C2%A0briefhistory:%C2%A0somalia",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 4,
+      "title": "Gerald Miller (missionary)",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Gerald_Miller_(missionary)",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 5,
+      "title": "Kitaabka Quduuska Ah (The Holy Bible in the Somali language of Somalia, Adan Jim'ale Version)",
+      "publisher": "eBible.org / Society for International Ministries (SIM) Kenya",
+      "url": "https://ebible.org/study/content/texts/som/about.html",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 6,
+      "title": "Somalia's Constitution of 2012 (as amended)",
+      "publisher": "Constitute Project",
+      "url": "https://www.constituteproject.org/constitution/Somalia_2012",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 7,
+      "title": "2013 International Religious Freedom Report - Somalia",
+      "publisher": "US Department of State (copy read on ecoi.net, Austrian Red Cross)",
+      "url": "https://www.ecoi.net/en/document/281999",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 8,
+      "title": "2017 Report on International Religious Freedom: Somalia",
+      "publisher": "US Department of State (copy read on ecoi.net, Austrian Red Cross)",
+      "url": "https://www.ecoi.net/de/dokument/1436809.html",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 9,
+      "title": "2023 Report on International Religious Freedom: Somalia",
+      "publisher": "US Department of State (copy read on ecoi.net, Austrian Red Cross)",
+      "url": "https://www.ecoi.net/en/document/2111587.html",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 10,
+      "title": "Somalia: Persecution Dynamics (World Watch List 2025), December 2024",
+      "publisher": "Open Doors International / World Watch Research",
+      "url": "https://www.opendoors.org/persecution/reports/somalia-full_country_dossier-odi-2025.pdf",
+      "accessed": "2026-12-11"
+    }
+  ]
+}

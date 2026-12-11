@@ -1,0 +1,297 @@
+{
+  "country": "na",
+  "status": "published",
+  "updated": "2026-12-11",
+  "firstYear": 1842,
+  "title": {
+    "ko": "나미비아 개신교 역사",
+    "en": "History of Protestantism in Namibia",
+    "zh-TW": "納米比亞基督新教歷史"
+  },
+  "summary": {
+    "ko": "1842년 라인 선교회와 1870년 핀란드 선교회의 입국부터 두 루터교회의 형성, 독립 투쟁기의 공개서한과 교회협의회, 오늘날 인구 대다수가 기독교인인 나라의 현황까지 나미비아 개신교의 흐름을 정리했습니다.",
+    "en": "Namibian Protestant history: the Rhenish mission from 1842 and the Finnish mission from 1870, the two Lutheran churches, the churches' stand during the independence struggle, and today's overwhelmingly Christian society.",
+    "zh-TW": "從1842年萊茵宣教會與1870年芬蘭宣教會入境、兩個路德會的形成、獨立鬥爭時期的公開信與教會協會，到今日基督徒占絕大多數的現況，整理納米比亞基督新教的發展。"
+  },
+  "overview": {
+    "ko": [
+      "나미비아의 개신교는 독일 라인 선교회가 1842년 나마·헤레로·다마라 사람들 사이에서 일을 시작하면서 뿌리를 내렸다. 1870년에는 핀란드 선교회가 북쪽 오밤보(오방고)와 카방고 지역에서 선교를 시작했고, 마르티 라우타넨이 오시은동가어 성경 번역에 큰 역할을 했다. 두 선교의 열매는 각각 지금의 나미비아공화국복음루터교회(ELCRN)와 나미비아복음루터교회(ELCIN)가 됐다.",
+      "독일령 남서아프리카에서 1904~1908년 헤레로·나마 학살이 일어났을 때 선교사들의 반응은 식민 통치에 협력한 쪽부터 현지인을 돕는 쪽까지 갈렸다. 남아프리카가 이 지역을 통치하던 1970년대에는 루터교회 지도자들이 1971년 공개서한으로 남아공의 점령에 반대했고, 성공회 다마랄란드 교구의 콜린 윈터 주교는 1972년 추방됐다. 1978년에는 여러 교단이 나미비아교회협의회(CCN)를 세웠다.",
+      "독립 이후에도 교회는 사회에서 큰 자리를 차지한다. 미국 국무부 2023년 보고서는 인구의 약 97%가 기독교인이고 루터교가 약 50%, 가톨릭이 약 20%라고 적었으며, 오순절·은사주의 교회가 늘고 있다고 했다. 2007년 두 루터교회와 독일어권 루터교회는 하나의 교회를 목표로 연합교회협의회를 만들었다."
+    ],
+    "en": [
+      "Protestantism took root in Namibia when the German Rhenish Missionary Society began work in 1842 among the Nama, Herero and Damara. In 1870 the Finnish Missionary Society began among the Ovambo and Kavango peoples in the north, and Martti Rautanen became central to the Oshindonga Bible translation. The two missions grew into today's Evangelical Lutheran Church in the Republic of Namibia (ELCRN) and the Evangelical Lutheran Church in Namibia (ELCIN).",
+      "When the Herero and Nama genocide took place in German South West Africa in 1904–1908, missionaries' reactions ranged from support for the colonial authorities to help for the local people. Under South African rule, Lutheran leaders opposed the occupation in an open letter in 1971, the Anglican Bishop of Damaraland, Colin Winter, was expelled in 1972, and in 1978 several denominations founded the Council of Churches in Namibia (CCN).",
+      "After independence the churches still hold a large place in society. The US State Department's 2023 report gave about 97% of the population as Christian, with about 50% Lutheran and about 20% Catholic, and said Pentecostal and charismatic churches were growing. In 2007 the two Lutheran churches and the German-speaking Lutheran church formed the United Church Council with the aim of becoming one church."
+    ],
+    "zh-TW": [
+      "納米比亞的基督新教始於德國萊茵宣教會1842年在納馬、赫雷羅與達馬拉人之間開展的工作。1870年，芬蘭宣教會在北部的奧萬博與卡萬戈人中開始宣教，馬爾蒂．勞塔寧在翻譯奧希恩東加語聖經上扮演重要角色。這兩支宣教工作分別成為今日的納米比亞共和國福音路德教會（ELCRN）與納米比亞福音路德教會（ELCIN）。",
+      "1904至1908年德屬西南非洲發生赫雷羅與納馬人大屠殺時，宣教士的反應從支持殖民當局到協助當地人不等。南非統治時期，路德會領袖在1971年發表公開信反對南非占領，聖公會達馬拉蘭教區主教柯林．溫特於1972年被驅逐出境，1978年多個宗派成立納米比亞教會協會（CCN）。",
+      "獨立後教會在社會中仍占重要地位。美國國務院2023年報告指出，約97%人口為基督徒，其中路德宗約50%、天主教約20%，五旬節與靈恩派教會持續增長。2007年，兩個路德教會與德語路德教會成立聯合教會議會，目標是合為一個教會。"
+    ]
+  },
+  "events": [
+    {
+      "year": "1842",
+      "from": 1842,
+      "tags": ["mission", "founding"],
+      "title": {
+        "ko": "라인 선교회의 활동 시작",
+        "en": "The Rhenish Missionary Society begins work",
+        "zh-TW": "萊茵宣教會開始工作"
+      },
+      "text": {
+        "ko": "독일 라인 선교회가 1842년 지금의 나미비아 지역에서 활동을 시작했다. 선교사들은 나마, 헤레로, 다마라 사람들 사이를 오가며 부족 간 전쟁을 중재하려 했다. 이 선교의 교회는 1957년 남서아프리카복음루터교회로 조직됐고, 독립 후 지금의 나미비아공화국복음루터교회(ELCRN)가 됐다.",
+        "en": "The German Rhenish Missionary Society began work in what is now Namibia in 1842. Its missionaries moved among the Nama, Herero and Damara and tried to broker peace in their frequent wars. The mission's church was constituted in 1957 as the Evangelical Lutheran Church in South-West Africa and, after independence, became the Evangelical Lutheran Church in the Republic of Namibia (ELCRN).",
+        "zh-TW": "德國萊茵宣教會於1842年在今日納米比亞一帶開始工作。宣教士往來於納馬、赫雷羅與達馬拉人之間，並試圖調停他們之間頻繁的戰爭。這支宣教工作的教會於1957年組成「西南非洲福音路德教會」，獨立後改稱納米比亞共和國福音路德教會（ELCRN）。"
+      },
+      "sources": [2, 7, 4]
+    },
+    {
+      "year": "1870",
+      "from": 1870,
+      "tags": ["mission"],
+      "title": {
+        "ko": "핀란드 선교회의 오밤보 선교",
+        "en": "The Finnish mission reaches Ovamboland",
+        "zh-TW": "芬蘭宣教會進入奧萬博"
+      },
+      "text": {
+        "ko": "핀란드 복음루터교 선교회가 1870년 북부의 오밤보와 카방고 사람들 사이에서 선교를 시작했다. 마르티 라우타넨은 첫 선교사 일행의 한 사람으로 1870년 들어와 1926년 숨질 때까지 일했다. 이 선교의 열매가 지금의 나미비아복음루터교회(ELCIN)다.",
+        "en": "The Finnish Evangelical Lutheran Mission began work among the Ovambo and Kavango peoples of the north in 1870. Martti Rautanen arrived in 1870 as one of the first group of missionaries and worked there until his death in 1926. The mission's church is today's Evangelical Lutheran Church in Namibia (ELCIN).",
+        "zh-TW": "芬蘭福音路德宣教會於1870年在北部的奧萬博與卡萬戈人中開始宣教。馬爾蒂．勞塔寧是首批宣教士之一，1870年抵達，工作至1926年去世。這支宣教工作的教會即今日的納米比亞福音路德教會（ELCIN）。"
+      },
+      "sources": [1, 5, 4]
+    },
+    {
+      "year": "1904–1908",
+      "from": 1904,
+      "to": 1908,
+      "tags": ["politics", "persecution"],
+      "title": {
+        "ko": "헤레로·나마 학살과 선교사들",
+        "en": "The Herero and Nama genocide and the missionaries",
+        "zh-TW": "赫雷羅與納馬人大屠殺與宣教士"
+      },
+      "text": {
+        "ko": "1904~1908년 독일령 남서아프리카에서 헤레로와 나마 사람들에 대한 학살이 일어났다. 라인 선교회 선교사들의 반응은 식민 당국에 대한 애국적 지지부터 현지인에 대한 동정과 도움까지 다양했다. 1904년 스와코프문트의 포로수용소에서 선교회는 민간 행정당국의 요청으로 수감자를 돌보며 옷을 모으고 임시 예배소를 마련했다.",
+        "en": "In 1904–1908 German South West Africa saw the genocide of the Herero and Nama. Rhenish missionaries reacted in different ways, from patriotic support for the colonial authorities to compassion and help for the local people. In 1904 the mission was tasked by the civil administration with caring for prisoners at the Swakopmund camp, where it collected clothing and set up makeshift chapels.",
+        "zh-TW": "1904至1908年，德屬西南非洲發生針對赫雷羅與納馬人的大屠殺。萊茵宣教會宣教士的反應不一，從愛國式地支持殖民當局，到同情並幫助當地人都有。1904年，宣教會受民政當局委託在斯瓦科普蒙德的戰俘營照顧囚犯，募集衣物並設置臨時禮拜處。"
+      },
+      "sources": [7, 8, 10]
+    },
+    {
+      "year": "1920",
+      "from": 1920,
+      "tags": ["bible"],
+      "title": {
+        "ko": "라우타넨의 오시은동가어 성경 번역 완성",
+        "en": "Rautanen completes the Oshindonga Bible translation",
+        "zh-TW": "勞塔寧完成奧希恩東加語聖經翻譯"
+      },
+      "text": {
+        "ko": "마르티 라우타넨은 1920년 말까지 성경 전체를 오시은동가어로 번역해 마쳤고, 신약은 1912년 이전에 이미 출간돼 있었다. 1921년 핀란드 신문들이 번역 완성을 보도했고 같은 해 찬송가도 인쇄됐다. 구약이 인쇄된 해는 위키백과가 1954년이라고 하지만 이 기록은 확인하지 못했다.",
+        "en": "Martti Rautanen had translated the whole Bible into Oshindonga by the end of 1920, and the New Testament had already been published before 1912. Finnish newspapers reported the completed translation in 1921, and an Oshindonga hymnal was in print by July of that year. Wikipedia gives 1954 as the year the Old Testament was printed, which this file could not confirm.",
+        "zh-TW": "馬爾蒂．勞塔寧至1920年底已將整部聖經譯成奧希恩東加語，新約則早在1912年前出版。1921年芬蘭報紙報導翻譯完成，同年7月已有奧希恩東加語聖詩集付印。維基百科稱舊約於1954年印行，本檔案未能證實這一點。"
+      },
+      "sources": [5, 6]
+    },
+    {
+      "year": "1957",
+      "from": 1957,
+      "tags": ["founding"],
+      "title": {
+        "ko": "남서아프리카복음루터교회 조직",
+        "en": "The Evangelical Lutheran Church in South-West Africa is constituted",
+        "zh-TW": "西南非洲福音路德教會成立"
+      },
+      "text": {
+        "ko": "라인 선교회의 사역은 1957년 남서아프리카복음루터교회(라인 선교회)로 조직됐다. 독립 뒤 이름이 나미비아공화국복음루터교회(ELCRN)로 바뀌었고, 1992년 세계교회협의회에 가입했다.",
+        "en": "The work of the Rhenish mission was constituted in 1957 as the Evangelical Lutheran Church in South-West Africa (Rheinische Mission). After independence it took the name Evangelical Lutheran Church in the Republic of Namibia (ELCRN), and it has been a World Council of Churches member since 1992.",
+        "zh-TW": "萊茵宣教會的工作於1957年組成「西南非洲福音路德教會（萊茵宣教會）」。獨立後改稱納米比亞共和國福音路德教會（ELCRN），並自1992年起為普世教會協會會員。"
+      },
+      "sources": [2]
+    },
+    {
+      "year": "1962–1963",
+      "from": 1962,
+      "to": 1963,
+      "tags": ["split_union", "founding"],
+      "title": {
+        "ko": "루터교회 협의회와 오카방고교회 첫 감독",
+        "en": "A Lutheran conference and the first bishop of the Ovambokavango church",
+        "zh-TW": "路德教會會議與奧卡萬戈教會首任主教"
+      },
+      "text": {
+        "ko": "1962년 8월 오니파에서 남서아프리카 복음루터교회 협의회가 세워졌다. 핀란드 선교회에서 비롯한 교회(당시 오밤보카방고 복음루터교회)의 레오나르드 아우알라는 1960년 총회 의장에 선출된 뒤 1963년 이 교회의 첫 감독이 됐다. 이 교회는 1984년 지금의 이름인 ELCIN이 됐다.",
+        "en": "The Conference of Evangelical Lutheran Churches in South West Africa was founded at Oniipa in August 1962. Leonard Auala of the church that grew out of the Finnish mission (then the Evangelical Lutheran Ovambokavango Church), elected moderator of its synod in 1960, became its first bishop in 1963. The church took its present name, ELCIN, in 1984.",
+        "zh-TW": "1962年8月，西南非洲福音路德教會會議在奧尼帕成立。源自芬蘭宣教會的教會（當時稱奧萬博卡萬戈福音路德教會）的萊昂納德．奧阿拉於1960年當選議會主席，1963年成為該教會的首任主教。該教會於1984年改稱今名ELCIN。"
+      },
+      "sources": [20, 11, 1, 3]
+    },
+    {
+      "year": "1971",
+      "from": 1971,
+      "tags": ["politics"],
+      "title": {
+        "ko": "루터교회 지도자들의 공개서한",
+        "en": "The Lutheran leaders' Open Letter",
+        "zh-TW": "路德會領袖的公開信"
+      },
+      "text": {
+        "ko": "1971년 6월 30일 루터교회 지도자 레오나르드 아우알라와 파울루스 고바제브는 남아공 총리 포르스터에게 보낸 공개서한에서 계약 노동과 아파르트헤이트를 비난했다. 가톨릭 주교들이 지지했고, 독일어권 루터교회(DELK)는 거부했다. 두 지도자는 8월 18일 빈트후크에서 포르스터를 만났다.",
+        "en": "On 30 June 1971 the Lutheran church leaders Leonard Auala and Paulus Gowaseb condemned contract labour and apartheid in an open letter to South African Prime Minister Vorster. Catholic bishops supported the protest, while the German-speaking Lutheran church (DELK) rejected it. The two leaders met Vorster in Windhoek on 18 August.",
+        "zh-TW": "1971年6月30日，路德會領袖萊昂納德．奧阿拉與保羅斯．戈瓦澤布在致南非總理福斯特的公開信中譴責契約勞動與種族隔離。天主教主教表示支持，德語路德教會（DELK）則加以拒絕。兩位領袖於8月18日在溫荷克會見福斯特。"
+      },
+      "sources": [12, 11, 3]
+    },
+    {
+      "year": "1972",
+      "from": 1972,
+      "tags": ["persecution", "politics"],
+      "title": {
+        "ko": "콜린 윈터 주교 추방",
+        "en": "Bishop Colin Winter is expelled",
+        "zh-TW": "主教柯林．溫特被驅逐"
+      },
+      "text": {
+        "ko": "1968년부터 성공회 다마랄란드 교구를 이끌던 콜린 윈터 주교는 1972년 2월 말 남아공 정부가 추방령 법을 고쳐 적용해 3월 4일 정오까지 떠나라는 명령을 받았다. 정부는 그가 남아공 정책을 줄곧 비판하고 오밤보 파업 노동자를 지지했다고 말했으나 그에게 혐의가 제기되지는 않았다. 윈터는 교구 총회의 요청으로 망명 주교로 남았고 1981년 런던에서 숨졌다.",
+        "en": "Colin Winter, Anglican Bishop of Damaraland since 1968, was served with an order in late February 1972, after the South African government amended and applied the 1920 removal law, to leave by noon on 4 March. The government called him a consistently vociferous critic of its policies who had spoken in favour of the Ovambo strike and helped finance the defence of 12 strikers; no offence was alleged. At the diocesan synod's request he remained bishop in exile and died in London in 1981.",
+        "zh-TW": "1968年起擔任聖公會達馬拉蘭教區主教的柯林．溫特，在1972年2月底南非政府修訂並援用1920年驅逐法令後，接到須於3月4日中午前離境的命令。政府稱他一貫強烈批評其政策、公開支持奧萬博罷工並協助資助12名罷工者的辯護，但並未指控他有任何罪行。應教區議會之請，他仍以流亡主教的身分任職，1981年在倫敦去世。"
+      },
+      "sources": [13, 14, 15, 16]
+    },
+    {
+      "year": "1978",
+      "from": 1978,
+      "tags": ["split_union", "politics"],
+      "title": {
+        "ko": "나미비아교회협의회(CCN) 창립",
+        "en": "The Council of Churches in Namibia is formed",
+        "zh-TW": "納米比亞教會協會成立"
+      },
+      "text": {
+        "ko": "나미비아교회협의회(CCN)는 1970년대 초 교회들의 느슨한 연합이던 기독교센터에서 비롯해 1978년 세워졌다. 협의회는 아파르트헤이트 아래의 탄압과 인종차별에 맞서 목소리를 냈고, 독립 뒤에는 정치범 지원과 기근 대응 같은 구호 활동을 했다. 위키백과는 창립 회원으로 AME, 성공회, ELCIN, 감리교, 가톨릭을 든다.",
+        "en": "The Council of Churches in Namibia (CCN) was formed in 1978, growing out of the Christian Centre, a loose alliance of churches from the early 1970s. It spoke out against repression and racism under apartheid and, after independence, took on humanitarian work such as helping political prisoners and responding to hunger. Wikipedia lists the African Methodist Episcopal, Anglican, Lutheran (ELCIN), Methodist and Roman Catholic churches as founding members.",
+        "zh-TW": "納米比亞教會協會（CCN）成立於1978年，前身是1970年代初教會間鬆散聯盟「基督教中心」。協會在種族隔離時期反對鎮壓與種族主義，獨立後則從事援助政治犯、因應飢荒等人道工作。維基百科列出非洲衛理公會、聖公會、ELCIN、衛理公會與天主教為創始成員。"
+      },
+      "sources": [17, 18, 1]
+    },
+    {
+      "year": "2007",
+      "from": 2007,
+      "tags": ["split_union"],
+      "title": {
+        "ko": "세 루터교회의 연합교회협의회",
+        "en": "The three Lutheran churches form the United Church Council",
+        "zh-TW": "三個路德教會組成聯合教會議會"
+      },
+      "text": {
+        "ko": "2007년 3월 ELCIN과 ELCRN, 독일어권 복음루터교회(GELC)는 하나의 교회가 되는 것을 목표로 나미비아루터교회 연합교회협의회를 만들었다. 두 교회는 빈트후크의 연합루터신학교(파울리눔)를 함께 운영한다.",
+        "en": "In March 2007 the ELCIN, the ELCRN and the German-speaking Evangelical Lutheran Church (GELC) formed the United Church Council of the Lutheran Churches in Namibia, with the aim of becoming one church. ELCIN and ELCRN jointly own the theological seminary in Windhoek.",
+        "zh-TW": "2007年3月，ELCIN、ELCRN與德語福音路德教會（GELC）組成納米比亞路德教會聯合教會議會，目標是合而為一個教會。ELCIN與ELCRN共同擁有位於溫荷克的神學院。"
+      },
+      "sources": [1, 2, 4]
+    },
+    {
+      "year": "2017",
+      "from": 2017,
+      "tags": ["politics"],
+      "title": {
+        "ko": "독일 복음교회(EKD)의 용서 요청",
+        "en": "The Evangelical Church in Germany asks forgiveness",
+        "zh-TW": "德國福音教會請求寬恕"
+      },
+      "text": {
+        "ko": "독일 복음교회(EKD)는 2017년 4월 헤레로·나마 학살 희생자 후손에게 공식적으로 용서를 구했다. 부주교 페트라 보세후버는 교회가 식민주의에 깊이 관여했고 라인 선교회도 관련되었다고 말했으며, 기념비 건립과 유해 반환을 제안하되 배상은 교회의 문제가 아니라고 했다. 일부 나미비아 측은 이 사과가 독일에서 이뤄졌다고 비판했다.",
+        "en": "In April 2017 the Evangelical Church in Germany (EKD) formally asked the descendants of the Herero and Nama genocide victims for forgiveness. Its vice president Petra Bosse-Huber said the church had been heavily involved in colonialism and that the Rhine Mission was also involved; it proposed memorials and the return of remains and ruled out reparations as a church matter. Some critics in Namibia said the apology was made in Germany.",
+        "zh-TW": "2017年4月，德國福音教會（EKD）正式向赫雷羅與納馬人大屠殺受害者的後代請求寬恕。副主席彼得拉．博瑟－胡貝爾表示教會深度參與殖民主義，萊茵宣教會亦牽涉其中；教會提議設立紀念設施並歸還遺骸，但表示賠償不是教會的議題。納米比亞也有人批評這項道歉是在德國發表的。"
+      },
+      "sources": [10, 9]
+    }
+  ],
+  "issues": [
+    {
+      "asOf": "2023",
+      "tags": ["statistics"],
+      "title": {
+        "ko": "인구의 약 97%가 기독교인",
+        "en": "About 97% of the population is Christian",
+        "zh-TW": "約97%人口為基督徒"
+      },
+      "text": {
+        "ko": "미국 국무부 2023년 종교자유 보고서는 2015년 퓨 조사에 따라 인구의 약 97%가 기독교인이라고 적었다. 교회 통계와 2013년 인구보건조사에 따르면 루터교가 약 50%, 가톨릭이 약 20%이고, 나머지 27%에는 성공회, 개혁교회, 안식교, 침례교, 감리교, 오순절·복음주의·은사주의 교회와 말일성도가 들어 있다. 보고서는 오순절·은사주의 교회가 늘고 있다고 했다. 세계교회협의회 쪽 자료는 ELCIN 교인 609,093명, ELCRN 교인 35만 명(둘 다 연도 불명)으로 소개한다.",
+        "en": "The US State Department's 2023 religious freedom report, citing a 2015 Pew survey, put Christians at about 97% of the population. According to church statistics and the 2013 Demographic and Health Survey, about 50% are Lutheran and about 20% Catholic; the remaining 27% include Anglican, Reformed, Adventist, Baptist, Methodist, Pentecostal, evangelical and charismatic members and Latter-day Saints. The report said Pentecostal and charismatic churches are growing. World Council of Churches pages give ELCIN as 609,093 members and ELCRN as 350,000 (neither figure is dated).",
+        "zh-TW": "美國國務院2023年宗教自由報告引用2015年皮尤調查，指約97%人口為基督徒。依教會統計與2013年人口與健康調查，約50%為路德宗、約20%為天主教，其餘27%包括聖公會、改革宗、基督復臨安息日會、浸信會、衛理公會、五旬節派、福音派、靈恩派信徒與後期聖徒教會。報告指五旬節與靈恩派教會持續增長。普世教會協會頁面載明ELCIN信徒609,093人、ELCRN信徒35萬人（兩者均未註明年份）。"
+      },
+      "sources": [19, 1, 2]
+    },
+    {
+      "asOf": "2023",
+      "tags": ["politics"],
+      "title": {
+        "ko": "비영리단체 재정 규정과 교회",
+        "en": "New financial rules for nonprofits and churches",
+        "zh-TW": "非營利組織財務新規與教會"
+      },
+      "text": {
+        "ko": "헌법은 나미비아를 세속 국가로 규정하고 종교 차별을 금지한다. 2023년 9월부터 비영리단체는 창립자와 실소유자, 이사, 5,000나미비아달러 넘게 낸 기부자의 재정 정보를 밝혀야 하며, 규정은 종교·비종교 단체에 똑같이 적용된다. 한 신앙 단체 지도자는 규정을 지키지 못한 일부 작은 교회의 계좌가 동결됐다고 말했다. 2022년 경찰이 닫은 일부 교회는 다시 문을 열었고, 2023년 새로 폐쇄된 사례는 보고되지 않았다.",
+        "en": "The constitution describes Namibia as a secular state and bars religious discrimination. Since September 2023 nonprofits must disclose financial details of founders, beneficial owners, board members and donors giving more than N$5,000, under rules that apply equally to religious and nonreligious groups. A faith-based organization leader said some small member churches had bank accounts frozen for failing to comply. Some churches closed by police in 2022 reopened, and no new closures were reported in 2023.",
+        "zh-TW": "憲法將納米比亞定位為世俗國家並禁止宗教歧視。自2023年9月起，非營利組織須揭露創辦人、實質受益人、董事與捐款逾5,000納米比亞元之捐款人的財務資料，規定對宗教與非宗教團體一體適用。一位信仰組織領袖表示，部分小型教會因未遵守規定而帳戶遭凍結。2022年被警方關閉的部分教會已重新開放，2023年未再有新的關閉案例。"
+      },
+      "sources": [19]
+    },
+    {
+      "asOf": "2021",
+      "tags": ["politics"],
+      "title": {
+        "ko": "학살 인정과 교회의 책임 논의",
+        "en": "Recognition of the genocide and the churches' responsibility",
+        "zh-TW": "承認大屠殺與教會的責任討論"
+      },
+      "text": {
+        "ko": "2021년 5월 31일 독일 복음교회(EKD)와 연합복음선교회(UEM)는 독일 외무장관이 이 학살을 학살로 부른 것을 두고 공동 보도자료를 냈다. UEM은 라인 선교회의 법적 승계 단체다.",
+        "en": "On 31 May 2021 the Evangelical Church in Germany (EKD) and the United Evangelical Mission (UEM), the legal successor of the Rhenish Missionary Society, issued a joint press release after Germany's foreign minister referred to the killings as genocide.",
+        "zh-TW": "2021年5月31日，德國福音教會（EKD）與聯合福音宣教會（UEM，萊茵宣教會的法定繼承者）在德國外交部長直稱此事為大屠殺後發表聯合新聞稿。赫雷羅／姆班德魯與納馬人大屠殺研究所的傑夫塔．恩古赫里莫則批評教會是共犯，且至今仍只發表含糊的聲明。"
+      },
+      "sources": [8]
+    },
+    {
+      "asOf": "2026",
+      "tags": ["social"],
+      "title": {
+        "ko": "교회가 운영하는 병원과 학교",
+        "en": "Church-run hospitals and schools",
+        "zh-TW": "教會經營的醫院與學校"
+      },
+      "text": {
+        "ko": "세계교회협의회 소개에 따르면 ELCIN 감독 아래의 루터교의료봉사회는 일차 진료와 대형 병원 두 곳을 운영하며 직원과 자원봉사자가 5,000명을 넘는다. ELCIN은 고등학교 두 곳과 인쇄소, 도서관, 박물관도 갖고 있다. ELCRN은 마르틴 루터 고등학교와 여성 훈련센터를 운영하고 1999년 에이즈 프로그램을 시작했다.",
+        "en": "According to its World Council of Churches profile, Lutheran Medical Services, under ELCIN supervision, runs primary health care and two large hospitals with over 5,000 staff and volunteers. ELCIN also has two high schools, a printing press, a public library and a museum. ELCRN runs the Martin Luther High School and a women's training centre, and set up an AIDS programme in 1999.",
+        "zh-TW": "依普世教會協會的簡介，ELCIN監督下的路德會醫療服務處提供初級醫療並經營兩所大型醫院，員工與志工逾5,000人。ELCIN另有兩所高中、一間印刷廠、公共圖書館與博物館。ELCRN經營馬丁路德高中與婦女培訓中心，並於1999年設立愛滋病方案。"
+      },
+      "sources": [1, 2]
+    }
+  ],
+  "sources": [
+    { "id": 1, "title": "Evangelical Lutheran Church in Namibia", "publisher": "World Council of Churches", "url": "https://www.oikoumene.org/member-churches/evangelical-lutheran-church-in-namibia", "accessed": "2026-12-11" },
+    { "id": 2, "title": "Evangelical Lutheran Church in the Republic of Namibia", "publisher": "World Council of Churches", "url": "https://www.oikoumene.org/member-churches/evangelical-lutheran-church-in-the-republic-of-namibia", "accessed": "2026-12-11" },
+    { "id": 3, "title": "Evangelical Lutheran Church in Namibia", "publisher": "Wikipedia (English)", "url": "https://en.wikipedia.org/wiki/Evangelical_Lutheran_Church_in_Namibia", "accessed": "2026-12-11" },
+    { "id": 4, "title": "Christianity in Namibia", "publisher": "Wikipedia (English)", "url": "https://en.wikipedia.org/wiki/Christianity_in_Namibia", "accessed": "2026-12-11" },
+    { "id": 5, "title": "Martti Rautanen as the Agricola of Owambo", "publisher": "University of Turku, Intertwined Histories project", "url": "https://sites.utu.fi/intertwined-histories/martti-rautanen-as-the-agricola-of-owambo/", "accessed": "2026-12-11" },
+    { "id": 6, "title": "Martti Rautanen", "publisher": "Wikipedia (English)", "url": "https://en.wikipedia.org/wiki/Martti_Rautanen", "accessed": "2026-12-11" },
+    { "id": 7, "title": "Rhenish Missionary Society", "publisher": "Wikipedia (English)", "url": "https://en.wikipedia.org/wiki/Rhenish_Missionary_Society", "accessed": "2026-12-11" },
+    { "id": 8, "title": "Recognition of the genocide in Namibia", "publisher": "United Evangelical Mission (UEM)", "url": "https://www.vemission.org/en/details/recognition-of-the-genocide-in-namibia", "accessed": "2026-12-11" },
+    { "id": 9, "title": "\"Forgive us our sins\" (Matthew 6:12)", "publisher": "Evangelical Church in Germany (EKD)", "url": "https://www.ekd.de/en/Forgive-us-our-sins-Matthew-6-12-808.htm", "accessed": "2026-12-11" },
+    { "id": 10, "title": "Germany's Evangelical Church asks forgiveness over Namibia genocide", "publisher": "New Era (Namibia), 2017-04-27", "url": "https://neweralive.na/?p=36195", "accessed": "2026-12-11" },
+    { "id": 11, "title": "Auala, Leonard", "publisher": "Dictionary of African Christian Biography", "url": "https://dacb.org/stories/namibia/auala-leonard", "accessed": "2026-12-11" },
+    { "id": 12, "title": "Chronology of Namibia 1970-1980", "publisher": "Klaus Dierks", "url": "https://klausdierks.com/Chronology/113.htm", "accessed": "2026-12-11" },
+    { "id": 13, "title": "Namibia (Bishop Winter), HC Deb 16 March 1972 vol 833 cc924-32", "publisher": "UK Parliament, Hansard", "url": "https://api.parliament.uk/historic-hansard/commons/1972/mar/16/namibia-bishop-winter", "accessed": "2026-12-11" },
+    { "id": 14, "title": "South Africa: Deportation of Bishop Winter, HL Deb 08 March 1972 vol 329 cc106-8", "publisher": "UK Parliament, Hansard", "url": "https://api.parliament.uk/historic-hansard/lords/1972/mar/08/south-africa-deportation-of-bishop-winter", "accessed": "2026-12-11" },
+    { "id": 15, "title": "Diocese of Namibia", "publisher": "Wikipedia (English)", "url": "https://en.wikipedia.org/wiki/Diocese_of_Namibia", "accessed": "2026-12-11" },
+    { "id": 16, "title": "Colin Winter", "publisher": "Wikipedia (English)", "url": "https://en.wikipedia.org/wiki/Colin_Winter", "accessed": "2026-12-11" },
+    { "id": 17, "title": "Council of Churches in Namibia", "publisher": "Global Ministries (Christian Church (Disciples of Christ) and United Church of Christ)", "url": "https://www.globalministries.org/partner/africa_partners_founded/", "accessed": "2026-12-11" },
+    { "id": 18, "title": "Council of Churches in Namibia", "publisher": "Wikipedia (English)", "url": "https://en.wikipedia.org/wiki/Council_of_Churches_in_Namibia", "accessed": "2026-12-11" },
+    { "id": 19, "title": "2023 Report on International Religious Freedom: Namibia", "publisher": "US Department of State (copy read on ecoi.net)", "url": "https://www.ecoi.net/en/document/2111927.html", "accessed": "2026-12-11" },
+    { "id": 20, "title": "Former Mission Churches Cooperated Against Apartheid", "publisher": "University of Turku, Intertwined Histories project", "url": "https://sites.utu.fi/intertwined-histories/former-mission-churches-cooperated-against-apartheid/", "accessed": "2026-12-11" }
+  ]
+}
