@@ -1,0 +1,235 @@
+{
+  "country": "gn",
+  "status": "published",
+  "updated": "2026-12-11",
+  "firstYear": 1918,
+  "title": {
+    "ko": "기니 개신교 역사",
+    "en": "Protestant history of Guinea",
+    "zh-TW": "幾內亞基督新教歷史"
+  },
+  "summary": {
+    "ko": "1918년 기독교선교동맹(CMA)의 입국과 1919년 바로의 첫 교회부터 1967년 선교사 추방, 1984년 선교 재개, 무슬림이 압도적인 나라의 작은 소수 교회가 마주한 오늘의 과제까지 기니 개신교의 흐름을 정리했습니다.",
+    "en": "Guinean Protestant history: the Christian and Missionary Alliance in 1918, the church founded at Baro in 1919, the 1967 expulsion of missions, the reopening in 1984, and the small minority church of today.",
+    "zh-TW": "從1918年基督教宣道會（CMA）進入、1919年巴羅（Baro）成立教會，到1967年宣教差會被驅逐、1984年重新開放宣教，以及穆斯林占壓倒多數的國家中小型少數教會今日面對的課題，整理幾內亞基督新教的發展。"
+  },
+  "overview": {
+    "ko": [
+      "기니의 개신교는 프랑스 식민지 시절인 1918년, 식민 당국의 허가를 받은 기독교선교동맹(CMA)과 함께 시작됐다. 선교동맹은 상기니의 바로에 첫 선교 거점을 두었고, 1919년 1월에 교회가 태어났다고 오늘의 기니 복음주의개신교회(EPEG)는 설명한다. 이후 키시두구, 은제레코레 등 내륙과 삼림 지역으로 거점을 넓히고 1934년 첫 기니인 목사를 세웠으며, 1945년에는 텔레코로에 성경학교를 열었다.",
+      "1958년 독립을 전후해 교회는 자치를 준비했고 1962년 '조직 교회'로 선언돼 기니인이 지도부를 맡기 시작했다. 그러나 세쿠 투레 정권의 마르크스주의 정부는 1967년 선교 단체들을 예외 없이 추방했다. 선교동맹은 직원 8명만 남아 활동에 제한을 받았고, 1984년 정권이 바뀔 때까지 새 선교사의 입국이 막혔다. 1984년 이후에는 여러 복음주의 선교 단체가 들어와 기니복음주의교회·선교단체협회를 이루었다.",
+      "오늘날 기니는 인구의 대부분이 무슬림이며, 종교부는 기독교인을 약 11%(2023)로 추산한다. 기독교인은 코나크리 같은 대도시, 남부 해안, 동부 삼림 지역에 모여 있다. 종교 단체는 종교부 승인을 받아 등록해야 하고, 2021년 쿠데타 뒤 기독교계는 신학 교육 지원 같은 문제를 제기했다. 교단과 교회 수에 대한 통계는 출처마다 다르고 최신 수치를 확인하기 어렵다."
+    ],
+    "en": [
+      "Protestantism in Guinea began under French colonial rule in 1918 with the Christian and Missionary Alliance (CMA), the first evangelical mission authorised to enter the country. The Alliance placed its first mission post at Baro in Upper Guinea, and the Evangelical Protestant Church of Guinea (EPEG) dates the birth of the church to January 1919. The work then spread to Kissidougou, N'Zérékoré and other regions, the first Guinean pastors were consecrated in 1934, and a Bible school opened at Telekoro in 1945.",
+      "Around independence in 1958 the church prepared for self-government, and in 1962 it was declared an 'organised church' with Guineans taking the leadership. In 1967, however, the Marxist government of Sékou Touré expelled the missions without exception; only eight CMA personnel were allowed to stay, with restricted activities, and the country stayed closed to new missionaries until the change of government in 1984. After 1984 several evangelical missions entered and, with the CMA and Mission Philafricaine, formed the Association of Evangelical Churches and Missions in Guinea.",
+      "Guinea today is overwhelmingly Muslim; the Secretariat General of Religious Affairs estimated Christians at about 11% in 2023, concentrated in Conakry and other large cities, the southern coast and the eastern Forest Region. Religious groups must be approved and registered by the state, and after the 2021 coup church leaders raised issues such as government funding for theological education. Figures for Protestant members and churches differ by source and recent counts are hard to confirm."
+    ],
+    "zh-TW": [
+      "幾內亞的基督新教始於法國殖民時期的1918年，由首個獲准入境的福音派差會「基督教宣道會」（CMA）帶入。宣道會在上幾內亞的巴羅（Baro）設立第一個據點，幾內亞福音派基督新教會（EPEG）將教會誕生的時間定在1919年1月。工作隨後擴及基西杜古（Kissidougou）、恩澤雷科雷（N'Zérékoré）等地，1934年按立第一批幾內亞籍牧師，1945年在泰萊科羅（Telekoro）開設聖經學院。",
+      "1958年獨立前後，教會預備自治，1962年被宣告為「自立教會」，由幾內亞人出任領導。然而1967年，塞古·杜爾（Sékou Touré）的馬克思主義政府毫無例外地驅逐各差會；宣道會僅有8名人員獲准留下，活動受到限制，直到1984年政權更替前，新宣教士都無法入境。1984年之後，多個福音派差會進入，與宣道會及非洲聯合差會（Mission Philafricaine）組成「幾內亞福音派教會與差會協會」。",
+      "今日幾內亞絕大多數人口是穆斯林；宗教事務秘書處估計2023年基督徒約占11%，集中在柯那克里等大城市、南部沿海與東部森林地區。宗教團體須經國家核准登記，2021年政變後，教會領袖提出了政府補助神學教育等訴求。基督新教信徒與教會數目因來源而異，近年統計難以確認。"
+    ]
+  },
+  "events": [
+    {
+      "year": "1918",
+      "from": 1918,
+      "tags": ["mission"],
+      "title": {
+        "ko": "기독교선교동맹의 입국",
+        "en": "The Christian and Missionary Alliance enters Guinea",
+        "zh-TW": "基督教宣道會進入幾內亞"
+      },
+      "text": {
+        "ko": "미국 선교사들이 1880년경부터 서아프리카 선교에 나섰지만 프랑스 식민 당국은 기니 입국을 허가하지 않았다. 1918년 기독교선교동맹(CMA)이 기니에 들어오도록 허가받은 첫 복음주의 선교 단체가 됐다. 선교동맹 쪽 연표는 선교사들이 전도를 허가받고 첫 방문을 한 해를 1917년으로 적는다.",
+        "en": "American missionaries had set out for West Africa from about 1880, but the French colonial authorities did not let them into Guinea. In 1918 the Christian and Missionary Alliance (CMA) became the first evangelical mission authorised to enter the country. The Alliance's own chronology gives 1917 as the year missionaries were authorised to evangelise and made a first visit.",
+        "zh-TW": "美國宣教士自1880年前後起前往西非，但法國殖民當局不准他們進入幾內亞。1918年，基督教宣道會（CMA）成為第一個獲准進入幾內亞的福音派差會。宣道會一方的年表則把宣教士獲准傳福音並初次訪問的年份記為1917年。"
+      },
+      "sources": [1, 2, 3]
+    },
+    {
+      "year": "1919",
+      "from": 1919,
+      "tags": ["founding"],
+      "title": {
+        "ko": "바로의 첫 선교 거점과 교회의 탄생",
+        "en": "The first mission post and the church at Baro",
+        "zh-TW": "巴羅的第一個宣教據點與教會誕生"
+      },
+      "text": {
+        "ko": "기니 복음주의개신교회(EPEG)는 1919년 1월 19일 상기니의 바로에서 태어났다고 설명하며, 바로는 기독교선교동맹이 기니에 처음 세운 선교 거점이었다. 선교동맹 연표도 1919년 바로 선교 거점의 개설을 기록한다. 이후 시기리, 칸칸, 라베 등으로 넓어졌다.",
+        "en": "The Evangelical Protestant Church of Guinea (EPEG) says it was born on 19 January 1919 at Baro in Upper Guinea, the site of the CMA's first mission post in the country. The Alliance's chronology likewise records the opening of the Baro station in 1919. The work spread to Siguiri, Kankan, Labé and elsewhere.",
+        "zh-TW": "幾內亞福音派基督新教會（EPEG）表示，教會於1919年1月19日誕生於上幾內亞的巴羅，那裡是宣道會在幾內亞的第一個宣教據點；宣道會的年表同樣記載1919年巴羅據點開設。工作後來擴及錫吉里（Siguiri）、康康（Kankan）、拉貝（Labé）等地。"
+      },
+      "sources": [4, 2]
+    },
+    {
+      "year": "1926–1945",
+      "from": 1926,
+      "to": 1945,
+      "tags": ["mission", "social"],
+      "title": {
+        "ko": "삼림 지역 확장, 첫 기니인 목사, 텔레코로 성경학교",
+        "en": "Expansion south, the first Guinean pastors and the Telekoro Bible school",
+        "zh-TW": "向南擴展、首批幾內亞籍牧師與泰萊科羅聖經學院"
+      },
+      "text": {
+        "ko": "1926년 키시두구에 선교 거점이 세워졌고, 1934년 쿨레 거점에서 폴 케이타와 폴 코이코이 그로보귀가 첫 기니인 목사로 안수받았다. 1938년에는 은제레코레에 거점이 생겼고, 1945년 텔레코로에 성경학교(I.B.T.)가 설립됐다.",
+        "en": "A mission post was installed at Kissidougou in 1926, and in 1934, at the Koulé post, Paul Keita and Paul Koikoï Grovogui were consecrated as the first Guinean pastors. A post followed at N'Zérékoré in 1938, and the Telekoro Biblical Institute (I.B.T.) was founded in 1945.",
+        "zh-TW": "1926年在基西杜古設立宣教據點；1934年在庫雷（Koulé）據點，保羅·凱塔（Paul Keita）與保羅·科伊科伊·格羅沃吉（Paul Koikoï Grovogui）被按立為第一批幾內亞籍牧師。1938年恩澤雷科雷設立據點，1945年泰萊科羅聖經學院（I.B.T.）成立。"
+      },
+      "sources": [2]
+    },
+    {
+      "year": "1958–1962",
+      "from": 1958,
+      "to": 1962,
+      "tags": ["founding", "politics"],
+      "title": {
+        "ko": "독립과 '조직 교회' 선언",
+        "en": "Independence and the 'organised church'",
+        "zh-TW": "獨立與「自立教會」宣告"
+      },
+      "text": {
+        "ko": "1958년 기니가 공화국이 된 뒤 칸칸에서 열린 협의회는 교회의 자치 문제를 다뤄 3년의 과도기 운영을 정했다. 1962년 교회는 '조직 교회'로 선언됐고, 이때 처음으로 기니인이 전국집행위원회 의장에 올랐다. 그 전까지는 선교사들이 교회를 이끌었다.",
+        "en": "After Guinea became a republic in 1958, a conference at Kankan took up self-management of the church and set a three-year transitional period. In 1962 the church was declared an 'organised church' and a Guinean was first named president of its National Executive Committee; until then missionaries had led it.",
+        "zh-TW": "1958年幾內亞成為共和國後，在康康召開的會議討論教會自治，並訂下三年過渡管理期。1962年教會被宣告為「自立教會」，首度由幾內亞人出任全國執行委員會主席；在此之前由宣教士領導。"
+      },
+      "sources": [4, 2]
+    },
+    {
+      "year": "1967",
+      "from": 1967,
+      "tags": ["persecution", "politics"],
+      "title": {
+        "ko": "선교 단체 추방",
+        "en": "Missions expelled",
+        "zh-TW": "差會被驅逐"
+      },
+      "text": {
+        "ko": "마르크스주의 정부는 1967년 선교 단체들을 예외 없이 추방했다. 기독교선교동맹은 직원 8명만 남을 수 있었고 활동은 제한됐다. 선교동맹 연표는 1964년 본부가 코나크리로 옮겨졌고 1968년 코나크리의 콜레아 교회가 봉헌됐다고 적는다. 크리스채너티 투데이는 이 추방이 교회의 신학 발전을 가로막았다고 전한다.",
+        "en": "The Marxist government expelled the missions without exception in 1967. Only eight CMA personnel were allowed to stay, with restricted activities. The Alliance's chronology records that its headquarters had moved to Conakry in 1964 and that the Coleah church in Conakry was consecrated in 1968. Christianity Today reports that the expulsion hindered the church's theological development.",
+        "zh-TW": "1967年，馬克思主義政府毫無例外地驅逐各差會，宣道會僅8名人員獲准留下，活動受到限制。宣道會的年表記載其總部1964年遷至柯那克里，1968年柯那克里的科雷亞（Coleah）教會獻堂。《今日基督教》報導，這次驅逐妨礙了教會的神學發展。"
+      },
+      "sources": [1, 5, 2]
+    },
+    {
+      "year": "1984–",
+      "from": 1984,
+      "tags": ["mission", "split_union"],
+      "title": {
+        "ko": "선교 재개와 복음주의 협의체",
+        "en": "Missions reopen and an evangelical association forms",
+        "zh-TW": "重新開放宣教與福音派協會成立"
+      },
+      "text": {
+        "ko": "1984년 새 정부가 들어서면서 나라가 다시 선교에 열렸다. 그때까지 기독교선교동맹 외에 들어온 곳은 의료 사역의 필아프리카선교회(1981년 입국으로 기록)뿐이었다. 이후 미국 기독개혁교회, 프랑스 하나님의성회, 세계복음화십자군, SIM 등이 들어와 선교동맹·필아프리카선교회와 함께 기니복음주의교회·선교단체협회를 구성했다.",
+        "en": "A new government opened the country to missions again in 1984. Until then the only other ministry allowed in was Mission Philafricaine, a medical centre (recorded as arriving in 1981). The Christian Reformed Church, French Assemblies of God, Worldwide Evangelisation Crusade and SIM then entered, and with the CMA and Mission Philafricaine formed the Association of Evangelical Churches and Missions in Guinea.",
+        "zh-TW": "1984年新政府上台，國家重新向宣教開放。在此之前，除宣道會外只有醫療事工的非洲聯合差會（Mission Philafricaine，記載為1981年抵達）獲准進入。其後基督教改革宗教會（Christian Reformed Church）、法國神召會、普世福音十字軍（WEC）、SIM等相繼進入，與宣道會及非洲聯合差會組成「幾內亞福音派教會與差會協會」。"
+      },
+      "sources": [1, 2]
+    },
+    {
+      "year": "2019",
+      "from": 2019,
+      "tags": ["statistics", "founding"],
+      "title": {
+        "ko": "복음주의개신교회 100주년",
+        "en": "Centenary of the Evangelical Protestant Church",
+        "zh-TW": "福音派基督新教會百週年"
+      },
+      "text": {
+        "ko": "기니 복음주의개신교회는 2019년 1월 19일 바로에서 100주년 행사를 시작했고 1월 23일 코나크리 인민궁전에서 기념식을 열었다. 대통령실과 총리, 여러 장관 등에게 초청장을 보냈으나 정부 인사는 참석하지 않았고 종교부는 대표 한 명을 보냈다. 선교동맹 쪽 2018년 글은 기니인이 운영하는 자립 교회로서 목회자 320명 이상을 길렀고 약 7만 7,709명이 회심했으며 그중 2만 2,251명이 침례를 받았다고 추산했다.",
+        "en": "The EPEG opened its centenary festivities at Baro on 19 January 2019 and held a ceremony at the Palais du peuple in Conakry on 23 January. Invitations went to the Presidency, the Prime Minister and several ministers, but government officials did not attend; the Secretariat General of Religious Affairs sent one representative. A 2018 Alliance article described a self-governing church run by Guineans that had trained more than 320 pastors, with an estimated 77,709 conversions, 22,251 of them baptised by immersion.",
+        "zh-TW": "EPEG於2019年1月19日在巴羅開始百週年慶典，並於1月23日在柯那克里人民宮（Palais du peuple）舉行典禮。邀請函寄給總統府、總理與多位部長，但政府官員未出席，宗教事務秘書處派出一名代表。宣道會一方2018年的文章稱，這是由幾內亞人管理的自立教會，已培訓320名以上牧者，估計有77,709人信主，其中22,251人受浸。"
+      },
+      "sources": [4, 3]
+    }
+  ],
+  "issues": [
+    {
+      "asOf": "2023",
+      "tags": ["statistics"],
+      "title": {
+        "ko": "무슬림이 압도적인 나라의 기독교 비율",
+        "en": "Christians in an overwhelmingly Muslim country",
+        "zh-TW": "穆斯林占絕大多數國家中的基督徒比例"
+      },
+      "text": {
+        "ko": "미 국무부 2023년 보고서는 종교부(SRA)의 추산을 인용해 인구의 약 84%가 무슬림, 11%가 기독교인, 5%가 토착 신앙 등이라고 전한다. 같은 기관의 앞선 추산은 무슬림 85%, 기독교 8%, 토착 신앙 7%였다. 기독교인은 코나크리 등 대도시, 남부 해안, 동부 삼림 지역에 모여 있으며, 보고서는 개신교 신자 수를 따로 제시하지 않는다.",
+        "en": "The US State Department's 2023 report, citing the Secretariat General of Religious Affairs (SRA), says about 84% of the population is Muslim, 11% Christian and 5% follow indigenous or other beliefs. An earlier SRA estimate cited in its 2020 report was 85% Muslim, 8% Christian and 7% indigenous beliefs. Christians are concentrated in Conakry and other large cities, the southern coast and the eastern Forest Region; the report gives no separate Protestant figure.",
+        "zh-TW": "美國國務院2023年報告引述宗教事務秘書處（SRA）的估計，約84%人口為穆斯林、11%為基督徒、5%信奉傳統或其他信仰；其2020年報告所引的較早估計則為穆斯林85%、基督徒8%、傳統信仰7%。基督徒集中在柯那克里等大城市、南部沿海與東部森林地區；報告未另列基督新教人數。"
+      },
+      "sources": [6, 7]
+    },
+    {
+      "asOf": "2021",
+      "tags": ["statistics"],
+      "title": {
+        "ko": "선교동맹 계열 교회의 규모",
+        "en": "Size of the Alliance-linked church",
+        "zh-TW": "宣道會體系教會的規模"
+      },
+      "text": {
+        "ko": "크리스채너티 투데이(2021)는 기독교선교동맹 계열이 교회 437곳과 비공식 모임 154곳을 두고 있다고 전했다. 같은 글은 기독교인이 주로 크펠레족과 소수 민족 출신이지만 모든 부족에서 개종이 있었다고 쓴다. 이 숫자는 한 계열의 집계이며 기니 개신교 전체의 수치가 아니다.",
+        "en": "Christianity Today (2021) reported that the Christian and Missionary Alliance had 437 churches and 154 unofficial fellowships. The article says Christians are mostly from the Kpelle and smaller ethnic groups, though conversions have occurred across all tribes. The figure covers one family of churches, not all Guinean Protestants.",
+        "zh-TW": "《今日基督教》（2021）報導，基督教宣道會體系有437間教會與154個非正式聚會。該文指出，基督徒多來自克佩勒（Kpelle）族與較小的族群，但各族群都有人歸信。這個數字只涵蓋單一教會體系，並非幾內亞基督新教的整體數字。"
+      },
+      "sources": [5]
+    },
+    {
+      "asOf": "2023",
+      "tags": ["politics"],
+      "title": {
+        "ko": "종교 단체 승인·등록 제도",
+        "en": "Approval and registration of religious groups",
+        "zh-TW": "宗教團體的核准與登記制度"
+      },
+      "text": {
+        "ko": "2021년 과도헌장은 기니를 세속 국가로 규정한다. 미 국무부 2023년 보고서에 따르면 모든 종교 단체는 종교부의 승인을 받아야 하며, 정관과 신청서, 25만 프랑의 수수료를 내고, 등록 단체는 6개월마다 활동을 보고한다. 등록하면 수입품 부가세 면제 등을 받고, 정부는 미등록 단체를 폐쇄하고 지도자를 추방할 수 있다.",
+        "en": "The 2021 Transition Charter describes Guinea as a secular state. According to the US State Department's 2023 report, all religious groups must be approved by the SRA, submitting a constitution, an application and a 250,000-franc fee, and registered groups report their activities every six months. Registration brings a VAT exemption on imported shipments, and the government may shut down unregistered groups and expel their leaders.",
+        "zh-TW": "2021年《過渡憲章》規定幾內亞為世俗國家。依美國國務院2023年報告，所有宗教團體都須經宗教事務秘書處核准，須提交章程、申請書並繳納25萬幾內亞法郎，登記團體每六個月須報告活動；登記後可免進口貨物加值稅，政府則可關閉未登記團體並驅逐其領袖。"
+      },
+      "sources": [6]
+    },
+    {
+      "asOf": "2023",
+      "tags": ["persecution"],
+      "title": {
+        "ko": "콜라크파타 복음주의 교회 공격 사건",
+        "en": "The Kolakpata attack on an evangelical church",
+        "zh-TW": "科拉克帕塔福音派教會遭攻擊事件"
+      },
+      "text": {
+        "ko": "미 국무부 2023년 보고서에 따르면 2022년 1월 콜라크파타에서 토착 신앙을 따르는 주민들이 복음주의 교회와 목사·교인의 집을 공격했다. 사건은 2023년 11월 기준 은제레코레 법원에 계류 중이었다.",
+        "en": "The US State Department's 2023 report says that in January 2022 animist residents of Kolakpata attacked an evangelical church and the homes of its pastor and members. The case was still pending before the N'Zérékoré court as of November 2023.",
+        "zh-TW": "美國國務院2023年報告指出，2022年1月，科拉克帕塔（Kolakpata）信奉傳統信仰的居民攻擊一間福音派教會及其牧師與會友的住家；截至2023年11月，案件仍在恩澤雷科雷法院審理中。"
+      },
+      "sources": [6]
+    },
+    {
+      "asOf": "2021",
+      "tags": ["politics"],
+      "title": {
+        "ko": "2021년 쿠데타 이후 기독교계의 요구",
+        "en": "Church leaders after the 2021 coup",
+        "zh-TW": "2021年政變後的教會訴求"
+      },
+      "text": {
+        "ko": "2021년 9월 5일 쿠데타로 알파 콩데 대통령이 물러난 뒤 기니복음주의교회·선교단체협회(AEMEG)는 닷새 만에 새 당국을 인정했다. 크리스채너티 투데이에 따르면 기독교인들은 이맘에게 주는 것처럼 신학 교육에 정부 지원을 해 달라고 요구했고, 행정부에 기독교인이 더 있어야 하며 대도시에서 주거 차별을 겪는다고 말했다.",
+        "en": "After the 5 September 2021 coup that ousted President Alpha Condé, the Association of Evangelical Churches and Missions of Guinea (AEMEG) recognised the new authorities five days later. Christianity Today reports that Christians asked for government funding of theological education, as is provided for imams, and for more Christians in the administration, and reported housing discrimination in larger cities.",
+        "zh-TW": "2021年9月5日政變推翻總統阿爾法·孔戴（Alpha Condé）後，幾內亞福音派教會與差會協會（AEMEG）五天後承認新當局。據《今日基督教》報導，基督徒要求政府比照對伊瑪目的做法補助神學教育、在行政部門有更多基督徒，並表示在大城市遭遇租屋歧視。"
+      },
+      "sources": [5]
+    }
+  ],
+  "sources": [
+    { "id": 1, "title": "Missionary Spotlight – Church history", "publisher": "Evangelical Times", "url": "https://www.evangelical-times.org/missionary-spotlight-church-history/", "accessed": "2026-12-11" },
+    { "id": 2, "title": "Guinea (country description and chronology)", "publisher": "Alliance World Fellowship", "url": "https://awf.world/?p=27228", "accessed": "2026-12-11" },
+    { "id": 3, "title": "100 Years of God's Light Shining in Guinea", "publisher": "Alliance World Fellowship", "url": "https://awf.world/awf-news/100-years-of-gods-light-shining-in-guinea/", "accessed": "2026-12-11" },
+    { "id": 4, "title": "100 ans de l'Église protestante évangélique de Guinée : les autorités ont-elles boudé les festivités ?", "publisher": "Guinéenews", "url": "https://www.guineenews.org/100-ans-de-leglise-protestante-evangelique-de-guinee-les-autorites-ont-elles-boude-les-festivites/", "accessed": "2026-12-11" },
+    { "id": 5, "title": "Guinea coup: Christians, Muslims, Alpha Condé, Mamady Doumbouya", "publisher": "Christianity Today", "url": "https://www.christianitytoday.com/2021/10/guinea-coup-christians-muslims-alpha-conde-mamady-doumbouya", "accessed": "2026-12-11" },
+    { "id": 6, "title": "2023 Report on International Religious Freedom: Guinea", "publisher": "US Department of State (copy read at ecoi.net)", "url": "https://www.ecoi.net/en/document/2111874.html", "accessed": "2026-12-11" },
+    { "id": 7, "title": "2020 Report on International Religious Freedom: Guinea", "publisher": "US Department of State (copy read at ecoi.net)", "url": "https://www.ecoi.net/en/document/2051567.html", "accessed": "2026-12-11" }
+  ]
+}

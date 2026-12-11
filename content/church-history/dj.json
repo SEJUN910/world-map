@@ -1,0 +1,226 @@
+{
+  "country": "dj",
+  "status": "published",
+  "updated": "2026-12-11",
+  "firstYear": 1960,
+  "title": {
+    "ko": "지부티 개신교 역사",
+    "en": "Protestant history of Djibouti",
+    "zh-TW": "吉布地基督新教歷史"
+  },
+  "summary": {
+    "ko": "1960년 프랑스군 군목들이 세운 지부티 복음주의 개신교회에서 2017년 성전 재봉헌, 종교단체 등록 제도와 공개 전도 금지까지, 무슬림이 약 94%인 나라의 작은 개신교 공동체를 정리했습니다.",
+    "en": "Djibouti's small Protestant community: the 1960 founding of the Evangelical Protestant Church by French army chaplains, the 2017 reopening of its temple, and today's registration rules in a country that is about 94 percent Muslim.",
+    "zh-TW": "從1960年法軍隨軍牧師創立吉布地福音派基督新教教會、2017年聖殿重新奉獻，到以穆斯林約占94%的國家今日的宗教團體登記制度與公開傳教禁令，整理當地小型基督新教群體的發展。"
+  },
+  "overview": {
+    "ko": [
+      "지부티의 개신교 역사는 비교적 짧고 기록도 적다. 확인되는 가장 이른 개신교 공동체는 1960년 프랑스 식민지 아래에서 프랑스군 군목들이 세운 지부티 복음주의 개신교회(EPED)다. 이 교회는 하나의 교구로 출발해 예배와 성경 공부, 어학·직업 학교, 난민 지원 사업을 이어 갔다.",
+      "1977년 독립으로 프랑스군이 공식적으로 떠난 뒤 교회 건물은 프랑스 개신교 교회 연맹과 관련된 위원회 소유가 됐고, 프랑스 개신교 선교 기관 데파프(Défap)가 이 교구를 맡았다. 교인은 여러 나라 출신의 단기 체류자가 많아 대부분 2~3년 안팎만 머문다고 한다. 2013년부터 2017년까지 성전 대규모 보수가 이뤄졌고 2017년 11월 6일 재봉헌 예배가 열렸다.",
+      "미국 국무부 보고서에 따르면 지부티 인구의 약 94%가 수니파 무슬림이고, 개신교인을 포함한 나머지 약 6%는 주로 지부티시에 모여 산다. 헌법은 이슬람을 국교로 하며, 모든 종교단체는 내무부에 등록해야 하고 등록 전에는 활동할 수 없다. 공개 장소에서의 전도는 모든 종교에 금지되고, 등록되지 않은 에티오피아계 개신교 회중은 정부의 인정 없이 모임을 이어 가고 있다."
+    ],
+    "en": [
+      "Protestant history in Djibouti is short and thinly documented. The earliest Protestant community that can be confirmed is the Evangelical Protestant Church of Djibouti (EPED), founded in 1960, under French rule, by the army chaplains of the French troops. It began as a single parish and carried on worship and Bible study, language and vocational schools, and work with refugees.",
+      "After independence in 1977 and the official departure of the French troops, the church's buildings passed to a commission linked to the Federation of Protestant Churches, and Défap, the mission department of the French Protestant churches, took responsibility for the parish. Its members are largely foreign residents from many countries who usually stay only two or three years. The temple was heavily renovated between 2013 and 2017 and was inaugurated on 6 November 2017.",
+      "According to US State Department reports, about 94 percent of Djibouti's people are Sunni Muslim, and the remaining roughly 6 percent, which includes Protestants, live mostly in Djibouti City. The constitution makes Islam the state religion; every religious group must register with the Ministry of Interior and may not operate while awaiting registration. Proselytizing in public is illegal for all faiths, and unregistered Ethiopian Protestant congregations continue to meet without government recognition."
+    ],
+    "zh-TW": [
+      "吉布地的基督新教歷史不長，留存的紀錄也有限。目前能確認最早的新教群體，是1960年在法國統治下由法軍隨軍牧師創立的吉布地福音派基督新教教會（EPED）。教會以單一堂區起步，持續舉辦崇拜與查經、語言及職業學校，並從事難民服務。",
+      "1977年獨立、法軍正式撤離後，教會建物轉由與法國基督新教教會聯盟相關的委員會持有，法國新教教會的宣教部門Défap則負責這個堂區。會友多為來自各國的外籍居民，通常只停留兩、三年。聖殿於2013年至2017年間大幅整修，並在2017年11月6日舉行重新奉獻禮拜。",
+      "根據美國國務院報告，吉布地約94%的人口為遜尼派穆斯林，其餘約6%（包含新教徒）主要居住在吉布地市。憲法規定伊斯蘭為國教；所有宗教團體都必須向內政部登記，登記期間不得活動。所有信仰皆不得在公共場所傳教，未登記的衣索比亞裔新教會眾則在未獲政府承認的情況下持續聚會。"
+    ]
+  },
+  "events": [
+    {
+      "year": "1960",
+      "from": 1960,
+      "tags": [
+        "founding",
+        "mission"
+      ],
+      "title": {
+        "ko": "지부티 복음주의 개신교회 설립",
+        "en": "Evangelical Protestant Church of Djibouti founded",
+        "zh-TW": "吉布地福音派基督新教教會成立"
+      },
+      "text": {
+        "ko": "1960년 프랑스령 소말릴란드에서 주둔 프랑스군의 군목들이 지부티 복음주의 개신교회(EPED)를 세웠다. 개혁교회 계통의 이 교회는 하나의 교구로 시작했다.",
+        "en": "In 1960, in French Somaliland, the army chaplains of the French troops stationed there founded the Evangelical Protestant Church of Djibouti (EPED), a Reformed church that began as a single parish.",
+        "zh-TW": "1960年，駐守法屬索馬利蘭的法軍隨軍牧師創立吉布地福音派基督新教教會（EPED）。這間改革宗教會以單一堂區起步。"
+      },
+      "sources": [
+        4,
+        5
+      ]
+    },
+    {
+      "year": "1962",
+      "from": 1962,
+      "tags": [
+        "founding"
+      ],
+      "title": {
+        "ko": "첫 성전 봉헌",
+        "en": "First temple inaugurated",
+        "zh-TW": "第一座聖殿落成"
+      },
+      "text": {
+        "ko": "지부티 복음주의 개신교회의 성전이 1962년에 봉헌됐다. 이 성전은 이후 2017년에 보수된 건물로 이어진다.",
+        "en": "The temple of the Evangelical Protestant Church of Djibouti was inaugurated in 1962; it is the building that was renovated in 2017.",
+        "zh-TW": "吉布地福音派基督新教教會的聖殿於1962年落成，也就是2017年整修的那座建築。"
+      },
+      "sources": [
+        4
+      ]
+    },
+    {
+      "year": "1977",
+      "from": 1977,
+      "tags": [
+        "politics",
+        "social"
+      ],
+      "title": {
+        "ko": "독립과 교회 재산·선교 지원 체계의 전환",
+        "en": "Independence and a new footing for the church's property and support",
+        "zh-TW": "獨立與教會產業及支援體制的轉換"
+      },
+      "text": {
+        "ko": "1977년 6월 27일 지부티가 프랑스에서 독립하고 프랑스군이 공식적으로 철수하자, 교회 건물은 프랑스 개신교 교회 연맹과 관련된 위원회 소유가 됐고 데파프가 이 교구를 맡았다. 교회는 예배와 성경 학교, 어학·직업 학교, 유엔난민기구(UNHCR)의 현지 대행 기관으로서의 난민 사업을 운영했다.",
+        "en": "When Djibouti became independent from France on 27 June 1977 and the French troops officially left, the church's buildings passed to a commission linked to the Federation of Protestant Churches and Défap took responsibility for the parish. The church ran worship and a Bible school, language and vocational schools, and refugee work as a local agent of the UNHCR.",
+        "zh-TW": "1977年6月27日吉布地脫離法國獨立、法軍正式撤離後，教會建物轉由與法國基督新教教會聯盟相關的委員會持有，Défap負責這個堂區。教會經營崇拜與聖經學校、語言及職業學校，並擔任聯合國難民署（UNHCR）的當地代理機構從事難民服務。"
+      },
+      "sources": [
+        5,
+        6
+      ]
+    },
+    {
+      "year": "2013–2017",
+      "from": 2013,
+      "to": 2017,
+      "tags": [
+        "social",
+        "founding"
+      ],
+      "title": {
+        "ko": "성전 보수와 재봉헌",
+        "en": "Temple renovation and inauguration",
+        "zh-TW": "聖殿整修與重新奉獻"
+      },
+      "text": {
+        "ko": "2013년 10월부터 2017년 11월까지 성전 대규모 보수가 이뤄졌고, 9년에 걸친 전체 사업에서 관리인 숙소, 사제관, 교회 회관도 새로 지어졌다. 2017년 11월 6일 재봉헌 예배에는 지부티 관리, 프랑스 대사, 가톨릭교회 대표 등이 참석했다.",
+        "en": "The temple was heavily renovated from October 2013 to November 2017; the wider nine-year project also rebuilt the administrator's residence, the presbytery and the parish hall. At the inauguration service on 6 November 2017, guests included Djiboutian officials, the French ambassador and representatives of the Catholic Church.",
+        "zh-TW": "聖殿自2013年10月至2017年11月大幅整修；為期九年的整體計畫也重建了管理員住所、牧師館與教會禮堂。2017年11月6日的奉獻禮拜有吉布地官員、法國大使及天主教會代表出席。"
+      },
+      "sources": [
+        3
+      ]
+    }
+  ],
+  "issues": [
+    {
+      "asOf": "2023",
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "종교단체 등록 제도",
+        "en": "Registration of religious groups",
+        "zh-TW": "宗教團體登記制度"
+      },
+      "text": {
+        "ko": "미국 국무부 2023년 보고서에 따르면 국내외 모든 종교단체는 내무부에 신청해야 하며, 지도부·자금·목적에 대한 조사를 거치고 등록 전에는 활동할 수 없다. 등록된 개신교 단체는 자유롭게 활동하는 것으로 기독교 지도자들이 전했고, 정부는 그해 새 단체를 등록하지 않았다.",
+        "en": "The US State Department's 2023 report says all foreign and domestic religious groups must apply to the Ministry of Interior, undergo a review of leadership, funding and objectives, and may not operate while awaiting registration. Christian leaders said registered Protestant groups operated freely, and the government registered no new groups that year.",
+        "zh-TW": "美國國務院2023年報告指出，國內外所有宗教團體都須向內政部申請，接受對領導層、資金與目的的審查，且登記期間不得活動。基督教領袖表示已登記的新教團體可自由運作，該年政府未登記任何新團體。"
+      },
+      "sources": [
+        1
+      ]
+    },
+    {
+      "asOf": "2023",
+      "tags": [
+        "persecution",
+        "politics"
+      ],
+      "title": {
+        "ko": "공개 전도 금지와 미등록 에티오피아계 개신교",
+        "en": "Public proselytizing ban and unregistered Ethiopian Protestants",
+        "zh-TW": "公開傳教禁令與未登記的衣索比亞裔新教會眾"
+      },
+      "text": {
+        "ko": "등록된 비이슬람 단체는 사유지에서만 행사와 전도를 할 수 있고, 공개 장소 전도는 모든 종교에 금지된다. 에티오피아계 개신교 회중은 등록하지 못한 채 정부 승인 없이 활동하며, 2020년 보고서는 이들이 주로 밤에 가정집에서 모인다고 전했다.",
+        "en": "Registered non-Islamic groups may hold events and proselytize only on their private property, and public proselytizing is illegal for every faith. Ethiopian Protestant congregations are not registered and operate without government sanction; the 2020 report said observers described them as meeting in private homes, usually at night.",
+        "zh-TW": "已登記的非伊斯蘭團體僅能在其私有土地上舉辦活動與傳教，所有信仰皆不得在公共場所傳教。衣索比亞裔新教會眾未獲登記，在未經政府認可下運作；2020年報告稱觀察者指出他們多在夜間於私人住宅聚會。"
+      },
+      "sources": [
+        1,
+        2
+      ]
+    },
+    {
+      "asOf": "2023",
+      "tags": [
+        "statistics"
+      ],
+      "title": {
+        "ko": "인구 구성과 개신교의 규모",
+        "en": "Population makeup and the size of the Protestant community",
+        "zh-TW": "人口組成與新教群體規模"
+      },
+      "text": {
+        "ko": "미국 정부 추정으로 2023년 중반 인구는 약 95만 6천 명이며 94%가 수니파 무슬림이다. 이슬람부는 나머지 6%에 시아파, 가톨릭, 개신교, 에티오피아 정교회, 그리스 정교회 등이 있다고 밝혔고, 개신교만의 별도 수치는 이 보고서에 없다.",
+        "en": "The US government estimated the population at 956,000 in mid-2023, 94 percent of it Sunni Muslim. The Ministry of Islamic Affairs said the other 6 percent includes Shia Muslims, Roman Catholics, Protestants, Ethiopian Orthodox and Greek Orthodox; the report gives no separate figure for Protestants.",
+        "zh-TW": "美國政府估計2023年中旬人口約95萬6千人，其中94%為遜尼派穆斯林。伊斯蘭事務部表示，其餘6%包括什葉派、天主教徒、新教徒、衣索比亞正教與希臘正教等；該報告未單獨列出新教徒人數。"
+      },
+      "sources": [
+        1
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "2023 Report on International Religious Freedom: Djibouti",
+      "publisher": "US Department of State (copy on ecoi.net, Austrian Red Cross)",
+      "url": "https://www.ecoi.net/en/document/2111853.html",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 2,
+      "title": "2020 Report on International Religious Freedom: Djibouti",
+      "publisher": "US Department of State (copy on ecoi.net, Austrian Red Cross)",
+      "url": "https://www.ecoi.net/en/document/2051543.html",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 3,
+      "title": "L'Église de Djibouti célèbre son nouveau temple",
+      "publisher": "Regards protestants (Défap)",
+      "url": "https://regardsprotestants.com/actualites/francophonie/leglise-de-djibouti-celebre-son-nouveau-temple/",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 4,
+      "title": "Evangelical Protestant Church of Djibouti",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Evangelical_Protestant_Church_of_Djibouti",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 5,
+      "title": "Djibouti: the body of Christ",
+      "publisher": "sites.google.com/site/hiyawkal (personal page that cites the Reformed directory reformiert-online.net; original not opened)",
+      "url": "https://sites.google.com/site/hiyawkal/djiboutithebodyofchrist",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 6,
+      "title": "Djibouti",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Djibouti",
+      "accessed": "2026-12-11"
+    }
+  ]
+}

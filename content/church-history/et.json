@@ -1,0 +1,468 @@
+{
+  "country": "et",
+  "status": "published",
+  "updated": "2026-12-11",
+  "firstYear": 1866,
+  "title": {
+    "ko": "에티오피아 개신교 역사",
+    "en": "History of Protestantism in Ethiopia",
+    "zh-TW": "衣索比亞基督新教歷史"
+  },
+  "summary": {
+    "ko": "1866년 스웨덴 복음주의선교회의 활동과 1959년 메카네 예수스 교회 설립, 1974~1991년 데르그 정권의 탄압을 거쳐 2007년 센서스 기준 인구의 약 19%로 자란 에티오피아 개신교의 흐름을 정리했습니다.",
+    "en": "Ethiopian Protestant history: the Swedish mission of 1866, the Kale Heywet and Mekane Yesus churches, persecution under the Derg (1974–1991), and growth to about 19% of the population in the 2007 census.",
+    "zh-TW": "從1866年瑞典福音宣道會的工作、1959年梅卡內耶穌教會成立，到1974至1991年德爾格政權時期的迫害，以及2007年人口普查中約占人口19%的成長，整理衣索比亞基督新教的發展。"
+  },
+  "overview": {
+    "ko": [
+      "에티오피아는 정교회(테와히도) 전통이 오래된 나라이며, 개신교는 19세기 후반 북쪽 홍해 연안 마사와에 들어온 스웨덴 복음주의선교회의 활동에서 본격적으로 시작됐다. 오로모어 성경을 번역한 오네시모스 네시브 같은 이들이 남서부 오로모 지역 선교의 길을 열었고, 1927년 무렵에는 수단내지선교회(SIM)가 남부에서 사역을 시작해 오늘의 칼레 헤이웻 교회로 이어졌다. 1937년 이탈리아 점령 정부가 개신교 선교사를 추방했지만 현지 신자는 오히려 늘었다는 기록이 있다.",
+      "1959년 루터교 계통 교회들이 에티오피아 복음주의 메카네 예수스 교회(EECMY)로 하나가 되었고, 1960년대에는 오순절 계열의 풀 가스펠 신자 교회(물루 웬겔)도 생겨났다. 1974년 혁명으로 들어선 군사정권 데르그는 복음주의 교회를 특히 의심했고, 1978~1991년 사이 교회 2,500곳 이상이 문을 닫았으며 1979년에는 EECMY 총무 구디나 툼사가 살해됐다. 그러나 지하 가정교회가 늘어, 1991년 정권이 무너진 뒤 종교 활동이 자유로워지면서 개신교는 빠르게 성장했다.",
+      "2007년 센서스를 인용한 미국 국무부 종교자유 보고서는 정교회 44%, 수니파 무슬림 34%, 복음주의·오순절 19%로 적는다. 세계기독교데이터베이스는 1970년 복음주의자를 약 90만 명(3%), 2015년을 약 1,900만 명(19%)으로 추산했다. 오늘날 EECMY와 칼레 헤이웻이 최대 교단이며, 2023~2025년에는 오로미아 지역을 중심으로 한 교회 방화와 납치가 보고되고 있다."
+    ],
+    "en": [
+      "Ethiopia has an ancient Orthodox Tewahedo tradition, and Protestantism took hold in the later nineteenth century through the Swedish Evangelical Mission, which arrived on the Red Sea coast at Massawa. Translators such as Onesimos Nesib, who rendered the Bible into Oromo, opened the way for mission among the Oromo of the south-west, and around 1927 the Sudan Interior Mission (SIM) began work in the south, which led to today's Kale Heywet Church. In 1937 the Italian occupation expelled Protestant missionaries, yet accounts say the number of local believers grew rather than shrank.",
+      "In 1959 Lutheran-rooted congregations became the Ethiopian Evangelical Church Mekane Yesus (EECMY), and in the 1960s a Pentecostal body, the Full Gospel Believers Church (Mulu Wengel), appeared. The military regime known as the Derg, which took power after the 1974 revolution, treated evangelical churches with particular suspicion: from 1978 to 1991 more than 2,500 churches were closed, and in 1979 the EECMY's general secretary, Gudina Tumsa, was killed. Underground house churches multiplied, and after the regime fell in 1991 and religious activity became free, Protestant growth was rapid.",
+      "US State Department religious freedom reports, citing the 2007 census, give 44% Ethiopian Orthodox, 34% Sunni Muslim and 19% evangelical and Pentecostal. The World Christian Database estimated about 900,000 evangelicals (3%) in 1970 and almost 19 million (19%) in 2015. The EECMY and Kale Heywet are the largest bodies today, and church burnings and kidnappings, mainly in Oromia, have been reported in 2023–2025."
+    ],
+    "zh-TW": [
+      "衣索比亞擁有悠久的正教會（Tewahedo）傳統，基督新教則在19世紀後半透過抵達紅海沿岸馬薩瓦（Massawa）的瑞典福音宣道會真正扎根。將聖經譯成奧羅莫語的奧內西莫斯．內西布（Onesimos Nesib）等人，為西南部奧羅莫人的宣教開了路；1927年前後，蘇丹內地會（SIM）在南部開始工作，後來發展為今日的卡萊．赫耶特教會。1937年，義大利占領當局驅逐了基督新教宣教士，但有紀錄指出當地信徒反而增加。",
+      "1959年，路德宗背景的教會合併為衣索比亞福音派梅卡內耶穌教會（EECMY）；1960年代，五旬節派的「全備福音信徒教會」（Mulu Wengel）也出現。1974年革命後上台的軍政府德爾格（Derg）對福音派教會特別猜疑：1978至1991年間有2,500間以上教會被關閉，1979年EECMY總幹事古迪納．通薩（Gudina Tumsa）遭殺害。地下家庭教會因而增加；1991年政權垮台、宗教活動恢復自由後，基督新教快速成長。",
+      "美國國務院的宗教自由報告引用2007年人口普查，指衣索比亞正教會占44%、遜尼派穆斯林占34%、福音派與五旬節派占19%。世界基督教資料庫估計，福音派信徒在1970年約90萬人（3%），2015年近1,900萬人（19%）。今天EECMY與卡萊．赫耶特是最大的宗派；2023至2025年間，主要在奧羅米亞地區有教會遭縱火、信徒遭綁架的報導。"
+    ]
+  },
+  "events": [
+    {
+      "year": "1866",
+      "from": 1866,
+      "tags": [
+        "mission"
+      ],
+      "title": {
+        "ko": "스웨덴 복음주의선교회, 마사와에서 활동 시작",
+        "en": "The Swedish Evangelical Mission begins work at Massawa",
+        "zh-TW": "瑞典福音宣道會在馬薩瓦開始工作"
+      },
+      "text": {
+        "ko": "루터교 계통의 스웨덴 복음주의선교회가 1866년 홍해 연안의 마사와에 들어와 에리트레아에서 일하며 에티오피아 선교를 준비했다. 1877년 현지인 두 명이 남부 에티오피아로 위험한 여정을 떠났고, 1884년 선교회는 카파 지방의 짐마에 땅을 얻어 학교를 세웠으며, 1904년에는 카를 세데르크비스트가 아디스아바바에서 학교를 시작했다.",
+        "en": "The Swedish Evangelical Mission reached Massawa on the Red Sea coast in 1866 and worked in Eritrea to prepare for mission in Ethiopia. In 1877 two local men made a dangerous journey to southern Ethiopia; in 1884 the mission acquired land and opened a school at Jima in Kefa province, and in 1904 Carl Cederqvist began work and a school in Addis Ababa.",
+        "zh-TW": "瑞典福音宣道會於1866年抵達紅海沿岸的馬薩瓦，在厄利垂亞工作，為進入衣索比亞預作準備。1877年，兩位當地人冒險前往衣索比亞南部；1884年，該會在卡法省的吉馬取得土地並設立學校；1904年，塞德奎斯特（Carl Cederqvist）在阿迪斯阿貝巴開始工作並創辦學校。"
+      },
+      "sources": [
+        4,
+        5
+      ]
+    },
+    {
+      "year": "1893–1899",
+      "from": 1893,
+      "to": 1899,
+      "tags": [
+        "bible"
+      ],
+      "title": {
+        "ko": "오네시모스 네시브의 오로모어 성경",
+        "en": "Onesimos Nesib's Oromo Bible",
+        "zh-TW": "奧內西莫斯．內西布的奧羅莫語聖經"
+      },
+      "text": {
+        "ko": "어린 시절 노예로 팔렸다가 풀려나 1872년 3월 31일 부활절에 세례를 받은 오로모 사람 오네시모스 네시브가 오로모어 신약을 번역해 1893년 임쿨루 출판소에서 펴냈다. 구약 번역은 1897년 6월 끝났고, 성경 전체의 인쇄는 1899년 6월 스위스 크리스코나에서 마무리됐다. 그는 1904년 3월 아디스아바바를 떠나 4월 15일 서부 웰레가의 나케므테에 닿았고 1931년 6월 21일 세상을 떠났다.",
+        "en": "Onesimos Nesib, an Oromo who had been enslaved as a child, freed, and baptised on Easter Sunday, 31 March 1872, translated the Oromo New Testament, published by the Imkullu Press in 1893. The Old Testament translation was finished in June 1897 and printing of the whole Bible was completed at St. Chrischona in June 1899. He left Addis Ababa in March 1904, reached Naqamte in Wellega on 15 April, and died on 21 June 1931.",
+        "zh-TW": "奧羅莫人奧內西莫斯．內西布幼年被賣為奴、後獲釋，1872年3月31日復活節受洗。他翻譯的奧羅莫語新約於1893年由因庫魯（Imkullu）出版社出版；舊約譯稿1897年6月完成，整部聖經於1899年6月在聖克里斯寇納（St. Chrischona）印製完畢。他於1904年3月離開阿迪斯阿貝巴，4月15日抵達西部韋萊加的納克姆特，1931年6月21日逝世。"
+      },
+      "sources": [
+        5,
+        4
+      ]
+    },
+    {
+      "year": "1927–1928",
+      "from": 1927,
+      "to": 1928,
+      "tags": [
+        "mission",
+        "founding"
+      ],
+      "title": {
+        "ko": "수단내지선교회(SIM)와 칼레 헤이웻 교회의 시작",
+        "en": "Sudan Interior Mission and the beginnings of the Kale Heywet Church",
+        "zh-TW": "蘇丹內地會與卡萊．赫耶特教會的開端"
+      },
+      "text": {
+        "ko": "위키백과는 에티오피아 칼레 헤이웻 교회가 1927년 수단내지선교회(SIM)와 토머스 램비 박사에 의해 남부에서 세워졌다고 적는다(다른 자료는 SIM의 남부 도착을 1928년으로 본다). 선교사들은 원래 서쪽으로 가려 했으나 남중부로 방향을 바꿔 월라이타, 캄바타, 하디야, 시다마 사람들에게 다가갔다. 약 10년 뒤 선교사가 추방될 무렵 교인은 약 150명이었다.",
+        "en": "Wikipedia says the Ethiopian Kale Heywet Church was founded in southern Ethiopia in 1927 by the Sudan Interior Mission (SIM) and Dr. Thomas Lambie (another account dates SIM's arrival in the south to 1928). The missionaries had meant to go west but turned to the south-central region, among the Wolaita, Kambaata, Hadiya and Sidama peoples. When the missionaries were expelled less than ten years later the church had about 150 members.",
+        "zh-TW": "維基百科記載，衣索比亞卡萊．赫耶特教會於1927年由蘇丹內地會（SIM）與蘭比（Thomas Lambie）醫師在南部創立（另有資料把SIM抵達南部的時間定為1928年）。宣教士原本打算往西，後來轉向中南部，接觸沃萊塔、坎巴塔、哈迪亞與西達馬等族群。不到十年後宣教士被驅逐時，教會約有150名信徒。"
+      },
+      "sources": [
+        6,
+        7
+      ]
+    },
+    {
+      "year": "1937–1941",
+      "from": 1937,
+      "to": 1941,
+      "tags": [
+        "persecution",
+        "politics"
+      ],
+      "title": {
+        "ko": "이탈리아 점령과 선교사 추방",
+        "en": "Italian occupation and the expulsion of missionaries",
+        "zh-TW": "義大利占領與宣教士被驅逐"
+      },
+      "text": {
+        "ko": "무솔리니의 군대가 1936년 아디스아바바를 점령한 뒤 이탈리아 정부는 1937년 SIM을 포함한 모든 개신교 선교사를 추방했고, 교회를 체제 전복 세력으로 의심해 탄압했다. 1941년 영국군과 함께 돌아온 전 SIM 선교사 로리 데이비드슨은 교인이 약 1만 명으로 늘었다고 보고했으며, 1945년에는 월라이타 교회에 세례 교인이 약 1만 5,000명이라고 전했다.",
+        "en": "After Mussolini's army captured Addis Ababa in 1936, the Italian government expelled all Protestant missionaries, SIM's included, in 1937 and persecuted a church it saw as potentially subversive. Laurie Davidson, a former SIM missionary who returned with the British army in 1941, reported that the church had grown to about 10,000 believers, and in 1945 he reported about 15,000 baptised believers in the Walamo congregation.",
+        "zh-TW": "墨索里尼的軍隊1936年占領阿迪斯阿貝巴後，義大利當局於1937年驅逐包括SIM在內的所有基督新教宣教士，並因視教會為潛在的顛覆力量而加以迫害。1941年隨英軍返回的前SIM宣教士戴維森（Laurie Davidson）報告，信徒已增至約1萬人；1945年他又報告沃萊塔教會有約1萬5,000名受洗信徒。"
+      },
+      "sources": [
+        7
+      ]
+    },
+    {
+      "year": "1951–1967",
+      "from": 1951,
+      "to": 1967,
+      "tags": [
+        "mission",
+        "founding"
+      ],
+      "title": {
+        "ko": "오순절 선교의 시작과 풀 가스펠 신자 교회",
+        "en": "Pentecostal missions and the Full Gospel Believers Church",
+        "zh-TW": "五旬節派宣教與全備福音信徒教會"
+      },
+      "text": {
+        "ko": "위키백과에 따르면 핀란드의 안나리사와 산프리드 마트슨 부부가 1951년 아디스아바바에 오순절 선교를 세웠고, 1960년에는 스웨덴 필라델피아 교회 선교가 아와사에 들어왔다. 1967년에는 첫 독립 오순절 교회로 꼽히는 풀 가스펠 신자 교회(물루 웬겔)가 세워졌으나 등록은 거부됐다. 1985년 크리스채니티 투데이는 오순절 교회가 1974년 혁명 이전부터 금지되어 많은 회중이 흩어졌다고 전했다.",
+        "en": "According to Wikipedia, Anna-Liisa and Sanfrid Mattson of Finland established a Pentecostal mission in Addis Ababa in 1951, and the Swedish Philadelphia Church Mission opened work in Awasa in 1960. In 1967 the Full Gospel Believers Church (Mulu Wengel), described as the first independent Pentecostal church, was founded, though its registration was refused. Christianity Today reported in 1985 that Pentecostal churches had been banned before the 1974 revolution and that many congregations had disbanded.",
+        "zh-TW": "據維基百科，芬蘭的馬特森夫婦（Anna-Liisa與Sanfrid Mattson）於1951年在阿迪斯阿貝巴設立五旬節派宣教站，1960年瑞典費城教會宣道會在阿瓦薩開展工作。1967年，被視為第一個獨立五旬節派教會的全備福音信徒教會（Mulu Wengel）成立，但登記遭拒。《今日基督教》1985年報導，五旬節派教會在1974年革命前就已被禁，許多會眾因而解散。"
+      },
+      "sources": [
+        9,
+        8
+      ]
+    },
+    {
+      "year": "1959",
+      "from": 1959,
+      "tags": [
+        "founding",
+        "split_union"
+      ],
+      "title": {
+        "ko": "에티오피아 복음주의 메카네 예수스 교회 설립",
+        "en": "The Ethiopian Evangelical Church Mekane Yesus is founded",
+        "zh-TW": "衣索比亞福音派梅卡內耶穌教會成立"
+      },
+      "text": {
+        "ko": "1958년 4월 복음주의 회중들이 모여 헌법 초안을 논의한 끝에 1959년 1월 21일 에티오피아 복음주의 메카네 예수스 교회(EECMY)가 전국 교회로 세워졌다. 이름은 아디스아바바의 첫 회중 '메카네 예수스(예수의 처소)'에서 따왔고, 북유럽 선교사들의 사역에서 비롯된 교회다. 이후 1979년 세계교회협의회에 가입했다.",
+        "en": "After evangelical congregations met in April 1958 to discuss a draft constitution, the Ethiopian Evangelical Church Mekane Yesus (EECMY) was instituted as a national church on 21 January 1959. It is named after its first congregation in Addis Ababa, Mekane Yesus (\"Place of Jesus\"), and grew out of the work of northern European missionaries. It joined the World Council of Churches in 1979.",
+        "zh-TW": "1958年4月福音派會眾聚會討論憲章草案後，衣索比亞福音派梅卡內耶穌教會（EECMY）於1959年1月21日成立為全國性教會。教會名稱取自阿迪斯阿貝巴的第一個會眾「梅卡內耶穌」（意為「耶穌的處所」），源於北歐宣教士的工作。1979年加入普世教會協會。"
+      },
+      "sources": [
+        1,
+        2
+      ]
+    },
+    {
+      "year": "1970–2015",
+      "from": 1970,
+      "to": 2015,
+      "tags": [
+        "statistics",
+        "revival"
+      ],
+      "title": {
+        "ko": "복음주의자 3%에서 19%로",
+        "en": "Evangelicals from about 3% to 19%",
+        "zh-TW": "福音派由約3%增至19%"
+      },
+      "text": {
+        "ko": "세계기독교데이터베이스에 따르면 스스로 복음주의자라고 밝힌 에티오피아인은 1970년 약 90만 명(인구의 약 3%)에서 2015년 거의 1,900만 명(19%)으로 늘었다. 같은 기간 EECMY는 700,000명 안팎(1985년 기준)에서 900만 명 이상(2019년 기사 기준)으로 커졌다.",
+        "en": "According to the World Christian Database, self-identifying evangelicals in Ethiopia grew from about 900,000 (roughly 3% of the population) in 1970 to almost 19 million (19%) in 2015. The EECMY, reported at about 700,000 members in 1985, was said to have more than 9 million by 2019.",
+        "zh-TW": "依世界基督教資料庫，自稱福音派的衣索比亞人由1970年的約90萬人（約占人口3%）增至2015年的近1,900萬人（19%）。EECMY在1985年報導中約有70萬名會友，2019年的報導則稱已逾900萬人。"
+      },
+      "sources": [
+        11,
+        8
+      ]
+    },
+    {
+      "year": "1974–1991",
+      "from": 1974,
+      "to": 1991,
+      "tags": [
+        "persecution",
+        "politics"
+      ],
+      "title": {
+        "ko": "데르그 정권 아래의 교회 폐쇄와 지하 교회",
+        "en": "Church closures and the underground church under the Derg",
+        "zh-TW": "德爾格政權下的教會關閉與地下教會"
+      },
+      "text": {
+        "ko": "1974년 하일레 셀라시에를 무너뜨린 군사정권 데르그는 복음주의 교인을 스파이나 비애국자로 몰았다. 구디나 툼사 전기에 따르면 1978~1991년 복음주의 교회 2,500곳 이상이 문을 닫았고 EECMY 540곳, 칼레 헤이웻 1,700곳이 포함된다. 1985년 크리스채니티 투데이는 칼레 헤이웻 약 2,500곳 가운데 1,800곳, EECMY 약 2,000곳 가운데 500곳이 닫혔다고 달리 집계했다. 정부는 개신교 학교와 병원 대부분을 접수했고, 지하 가정교회는 오히려 늘었다.",
+        "en": "The Derg, the military junta that overthrew Haile Selassie in 1974, labelled evangelical Christians spies and unpatriotic. A biography of Gudina Tumsa says more than 2,500 evangelical churches were closed between 1978 and 1991, among them 540 of the EECMY and 1,700 of the Kale Hiwot church; Christianity Today in 1985 counted differently, reporting nearly 1,800 of about 2,500 Word of Life (Kale Heywet) churches and some 500 of about 2,000 Mekane Yesus churches closed. The government took over most Protestant schools and hospitals, and underground house churches grew.",
+        "zh-TW": "1974年推翻海爾．塞拉西的軍政府德爾格，把福音派信徒指為間諜與不愛國者。古迪納．通薩的傳記資料指出，1978至1991年間有2,500間以上福音派教會被關閉，其中包括EECMY的540間與卡萊．赫耶特的1,700間；《今日基督教》1985年的統計則不同，稱卡萊．赫耶特（Word of Life）約2,500間教會中近1,800間、梅卡內耶穌約2,000間中約500間被關閉。政府接管了大部分基督新教的學校與醫院，而地下家庭教會反而增加。"
+      },
+      "sources": [
+        3,
+        8,
+        10
+      ]
+    },
+    {
+      "year": "1979",
+      "from": 1979,
+      "tags": [
+        "persecution"
+      ],
+      "title": {
+        "ko": "구디나 툼사의 순교",
+        "en": "The killing of Gudina Tumsa",
+        "zh-TW": "古迪納．通薩殉道"
+      },
+      "text": {
+        "ko": "오로모 출신 신학자 구디나 툼사(1929~1979)는 1966년부터 EECMY 총무로 일했고 에티오피아 교회협력회의(CCCE)의 초대 의장을 맡았다. 1978년 10월 처음 체포됐고, 1979년 6월 다시 체포되어 7월 28일 납치·살해됐다. 탄자니아의 니에레레 대통령이 도피를 권했으나 교회와 함께 남겠다며 거절했다고 전해진다.",
+        "en": "Gudina Tumsa (1929–1979), an Oromo theologian, served as general secretary of the EECMY from 1966 and was the first chairman of the Council for Cooperation of Churches in Ethiopia. He was first arrested in October 1978 and again in June 1979, and was abducted and killed on 28 July 1979. He is reported to have declined an offer of escape from Tanzania's president Julius Nyerere, saying he would stay with his church.",
+        "zh-TW": "奧羅莫神學家古迪納．通薩（1929–1979）自1966年起擔任EECMY總幹事，並出任衣索比亞教會合作委員會（CCCE）首任主席。他於1978年10月首次被捕，1979年6月再度被捕，7月28日遭綁架殺害。據說坦尚尼亞總統尼雷爾曾提議協助他出走，他以要與教會同在為由婉拒。"
+      },
+      "sources": [
+        3,
+        10
+      ]
+    },
+    {
+      "year": "1991",
+      "from": 1991,
+      "tags": [
+        "politics",
+        "revival"
+      ],
+      "title": {
+        "ko": "데르그 붕괴와 종교 활동의 자유",
+        "en": "The Derg falls and religious activity is freed",
+        "zh-TW": "德爾格垮台與宗教活動恢復自由"
+      },
+      "text": {
+        "ko": "1991년 데르그 정권이 무너지면서 종교 제한이 풀렸다. 위키백과는 정부가 바뀐 뒤 예배와 교회 건축을 포함한 종교적 평등이 회복됐다고 적고, 크리스채니티 투데이는 1991년 이후 교회가 밖으로 눈을 돌려 선교 활동을 키웠다고 전한다.",
+        "en": "When the Derg fell in 1991 the restrictions on religion were lifted. Wikipedia says religious equality, including the right to worship and build churches, was restored after the change of government, and Christianity Today links the end of the restrictions after 1991 to the churches' growing outward focus on mission.",
+        "zh-TW": "1991年德爾格政權垮台，宗教限制隨之解除。維基百科記載，政權更替後，包括敬拜與興建教堂在內的宗教平等得以恢復；《今日基督教》則指出，1991年限制解除後，教會逐漸把目光轉向對外宣教。"
+      },
+      "sources": [
+        11,
+        15
+      ]
+    }
+  ],
+  "issues": [
+    {
+      "asOf": "2007",
+      "tags": [
+        "statistics"
+      ],
+      "title": {
+        "ko": "2007년 센서스: 복음주의·오순절 19%",
+        "en": "The 2007 census: evangelical and Pentecostal 19%",
+        "zh-TW": "2007年人口普查：福音派與五旬節派19%"
+      },
+      "text": {
+        "ko": "미국 국무부 2023년 종교자유 보고서는 가장 최근인 2007년 센서스를 인용해 인구 약 1억 1,580만 명(2023년 중반 추정) 가운데 에티오피아 정교회 44%, 수니파 무슬림 34%, 복음주의·오순절 19%라고 적는다. 이 19%에는 재림교, 칼레 헤이웻, EECMY가 함께 들어 있다. 보고서는 많은 관찰자가 그 뒤 무슬림과 복음주의·오순절 비율이 늘었다고 본다고 덧붙이지만 새 수치는 제시하지 않는다.",
+        "en": "The US State Department's 2023 religious freedom report cites the 2007 census, the most recent available, for a population of about 115.8 million (mid-2023 estimate): 44% Ethiopian Orthodox, 34% Sunni Muslim and 19% evangelical and Pentecostal. The 19% is a combined figure that includes the Seventh-day Adventist Church, the Ethiopian Kale Hiwot Church and the EECMY. The report adds that many observers believe the Muslim and evangelical-Pentecostal shares have risen since, but gives no updated figures.",
+        "zh-TW": "美國國務院2023年宗教自由報告引用最近一次的2007年人口普查，在人口約1億1,580萬（2023年年中估計）中，衣索比亞正教會占44%、遜尼派穆斯林占34%、福音派與五旬節派占19%。這19%是合併數字，包括基督復臨安息日會、卡萊．赫耶特教會與EECMY。報告補充說，許多觀察者認為此後穆斯林與福音派、五旬節派的比例都已上升，但未提供新的數字。"
+      },
+      "sources": [
+        12,
+        13
+      ]
+    },
+    {
+      "asOf": "2019",
+      "tags": [
+        "statistics"
+      ],
+      "title": {
+        "ko": "최대 교단: 메카네 예수스와 칼레 헤이웻",
+        "en": "The largest bodies: Mekane Yesus and Kale Heywet",
+        "zh-TW": "最大宗派：梅卡內耶穌與卡萊．赫耶特"
+      },
+      "text": {
+        "ko": "2019년 크리스채니티 투데이는 메카네 예수스가 900만 명 이상, 칼레 헤이웻이 700만 명 이상의 교인을 주장한다고 전했다. 세계교회협의회의 EECMY 회원교회 소개 쪽은 교인 8,310,129명, 목회자 3,976명, 회중 8,564곳을 싣지만 연도를 밝히지 않았다. 1985년에는 두 교회가 각각 약 70만 명(메카네 예수스), 약 100만 명(칼레 헤이웻)으로 보도됐다.",
+        "en": "Christianity Today reported in 2019 that Mekane Yesus claims more than 9 million members and Kale Heywet more than 7 million. The World Council of Churches' member page on the EECMY lists 8,310,129 members, 3,976 pastors and 8,564 congregations without giving a year. In 1985 the two churches had been reported at about 700,000 (Mekane Yesus) and about 1 million (Kale Heywet).",
+        "zh-TW": "《今日基督教》2019年報導，梅卡內耶穌宣稱有900萬以上會友，卡萊．赫耶特宣稱有700萬以上。普世教會協會介紹EECMY的會員教會頁面列出會友8,310,129人、牧師3,976人、會眾8,564處，但未註明年份。1985年的報導則稱兩者分別約有70萬人（梅卡內耶穌）與約100萬人（卡萊．赫耶特）。"
+      },
+      "sources": [
+        11,
+        2,
+        8
+      ]
+    },
+    {
+      "asOf": "2023",
+      "tags": [
+        "persecution",
+        "politics"
+      ],
+      "title": {
+        "ko": "2023년 오로미아의 교회 방화와 디레다와 이전 요구",
+        "en": "2023: church burnings in Oromia and the Dire Dawa relocation order",
+        "zh-TW": "2023年：奧羅米亞的教會縱火與迪雷達瓦遷移令"
+      },
+      "text": {
+        "ko": "미국 국무부 2023년 보고서는 오로모해방군(OLA) 구성원이 오로미아 서부에서 개신교·EECMY 교회를 불태우고 EECMY 교인을 살해했다는 보도가 있다고 적었다. 또 10월 6일 디레다와 시 당국이 호텔 건설을 이유로 EECMY에 한 달 안에 교회를 옮기라고 통보했고, 10월 31일 메카네 예수스 중앙사무국이 항의했다. 2017년 보고서도 개신교인이 지방 관리로부터 종교 등록과 교회·묘지 부지 배정에서 차별을 받았다고 보고했다.",
+        "en": "The US State Department's 2023 report cites reports that members of the Oromo Liberation Army (OLA) burned Protestant and EECMY churches in western Oromia and killed EECMY members. On 6 October the Dire Dawa city administration told the EECMY to relocate a church within a month to make way for a hotel project, and on 31 October the Mekane Yesus Central Office protested. The 2017 report had likewise recorded Protestants reporting discrimination by local officials over religious registration and land for churches and cemeteries.",
+        "zh-TW": "美國國務院2023年報告提到，有報導指奧羅莫解放軍（OLA）成員在奧羅米亞西部焚燒基督新教與EECMY教會，並殺害EECMY信徒。另外，10月6日迪雷達瓦市政府以興建飯店為由，通知EECMY須在一個月內遷移一間教會，10月31日梅卡內耶穌總部提出抗議。2017年的報告也記載，基督新教徒反映地方官員在宗教登記與教堂、墓地用地分配上對他們有所歧視。"
+      },
+      "sources": [
+        12,
+        13
+      ]
+    },
+    {
+      "asOf": "2025",
+      "tags": [
+        "persecution",
+        "statistics"
+      ],
+      "title": {
+        "ko": "오픈도어 2026 세계감시목록 36위",
+        "en": "Open Doors World Watch List 2026: rank 36",
+        "zh-TW": "Open Doors 2026世界守望榜第36名"
+      },
+      "text": {
+        "ko": "선교단체 오픈도어는 2026 세계감시목록에서 에티오피아를 36위(전년보다 3계단 하락, 점수는 변동 없음)에 올렸다. 기독교인은 8,140만 명(인구의 61.2%)으로 집계했고, 2025년 한 해 동안 교회 25곳 이상이 불타거나 파괴되거나 습격받았다고 밝혔다. 주요 요인으로 교파 보호주의, 이슬람 억압, 정교회의 오랜 영향력, 불안정한 치안을 꼽았다.",
+        "en": "Open Doors ranks Ethiopia 36th on its 2026 World Watch List, down three places with its score unchanged. It counts 81.4 million Christians (61.2% of the population) and says at least 25 churches were burned, destroyed or raided during 2025, mainly in Oromia. It names Christian denominational protectionism, Islamic oppression, the long influence of the Ethiopian Orthodox Church on national identity and a fragile security situation as drivers.",
+        "zh-TW": "Open Doors在2026年世界守望榜中把衣索比亞列為第36名（較上年下降三名，分數未變）。該組織統計基督徒為8,140萬人（占人口61.2%），並指出2025年間至少有25間教會遭焚毀、破壞或襲擊，主要在奧羅米亞地區。它列出的主因包括教派保護主義、伊斯蘭壓迫、正教會對國族認同的長期影響，以及脆弱的治安情勢。"
+      },
+      "sources": [
+        14
+      ]
+    },
+    {
+      "asOf": "2019",
+      "tags": [
+        "mission"
+      ],
+      "title": {
+        "ko": "선교사를 받던 교회에서 보내는 교회로",
+        "en": "From a mission field to a sending church",
+        "zh-TW": "由接受宣教到差派宣教士"
+      },
+      "text": {
+        "ko": "크리스채니티 투데이(2019)에 따르면 메카네 예수스는 2009년 국제선교회를 만들어 그 뒤 선교사 21가정을 해외로 보냈고, 주일 선교 헌금은 2012년 1만 2,000비르에서 2017년 300만 비르 이상으로 늘었다. 칼레 헤이웻은 SIM 사무소를 통해 37가정을 보냈고 국내에서도 1,500명 넘는 타문화 선교사가 일한다. SIM은 2012년 아디스아바바에 동아프리카 파송 사무소를 열었다.",
+        "en": "According to Christianity Today (2019), Mekane Yesus formed an International Mission Society in 2009 and has since sent 21 missionary families abroad, with Mission Sunday giving rising from 12,000 birr in 2012 to over 3 million birr in 2017. Kale Heywet has sent 37 families through the SIM office and has more than 1,500 cross-cultural missionaries working within Ethiopia. SIM opened an East Africa sending office in Addis Ababa in 2012.",
+        "zh-TW": "據《今日基督教》（2019）報導，梅卡內耶穌於2009年成立國際宣教會，此後已差派21個宣教家庭到海外，主日宣教奉獻由2012年的1.2萬比爾增至2017年的300萬比爾以上。卡萊．赫耶特透過SIM辦公室差派了37個家庭，國內另有1,500多名跨文化宣教士。SIM於2012年在阿迪斯阿貝巴設立東非差派辦公室。"
+      },
+      "sources": [
+        11
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "Ethiopian Evangelical Church Mekane Yesus",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Ethiopian_Evangelical_Church_Mekane_Yesus",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 2,
+      "title": "Ethiopian Evangelical Church Mekane Yesus",
+      "publisher": "World Council of Churches (member churches)",
+      "url": "https://www.oikoumene.org/member-churches/ethiopian-evangelical-church-mekane-yesus",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 3,
+      "title": "Tumsa, Gudina",
+      "publisher": "Dictionary of African Christian Biography (DACB)",
+      "url": "https://dacb.org/stories/ethiopia/gudina-tumsa/",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 4,
+      "title": "Ethiopia and Eritrea | Reformation 2017",
+      "publisher": "Lutheran World Federation",
+      "url": "https://2017.lutheranworld.org/node/4551",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 5,
+      "title": "Nesib, Onesimus (Hika)",
+      "publisher": "Dictionary of African Christian Biography (DACB)",
+      "url": "https://dacb.org/stories/ethiopia/onesimus-nesib/",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 6,
+      "title": "Ethiopian Kale Heywet Church",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Ethiopian_Kale_Heywet_Church",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 7,
+      "title": "Ethiopia: \"The Country Blessed of God\"",
+      "publisher": "Christian History Institute (Christian History magazine)",
+      "url": "https://christianhistoryinstitute.org/magazine/article/ethiopia-the-country-blessed-of-god",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 8,
+      "title": "Ethiopia Continues to Impose Restrictions on the Church",
+      "publisher": "Christianity Today (1985-10-04)",
+      "url": "https://www.christianitytoday.com/ct/1985/october-4/ethiopia-continues-to-impose-restrictions-on-church.html",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 9,
+      "title": "Pentecostalism in Ethiopia",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Pentecostalism_in_Ethiopia",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 10,
+      "title": "Hard pressed but not crushed",
+      "publisher": "Christian History Institute (Christian History magazine)",
+      "url": "https://christianhistoryinstitute.org/magazine/article/hard-pressed-but-not-crushed",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 11,
+      "title": "Church Life (Ethiopia and missions)",
+      "publisher": "Christianity Today (July/August 2019)",
+      "url": "https://www.christianitytoday.com/ct/2019/july-august/ethiopia-missions.html",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 12,
+      "title": "2023 Report on International Religious Freedom: Ethiopia",
+      "publisher": "US Department of State (copy read on ecoi.net)",
+      "url": "https://www.ecoi.net/de/dokument/2111862.html",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 13,
+      "title": "2017 Report on International Religious Freedom: Ethiopia",
+      "publisher": "US Department of State (copy read on ecoi.net, published 2018-05-29)",
+      "url": "https://www.ecoi.net/de/dokument/1436810.html",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 14,
+      "title": "Ethiopia (World Watch List)",
+      "publisher": "Open Doors UK",
+      "url": "https://www.opendoorsuk.org/countries-watch/ethiopia/",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 15,
+      "title": "P'ent'ay",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Pentay",
+      "accessed": "2026-12-11"
+    }
+  ]
+}

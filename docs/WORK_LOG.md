@@ -1,5 +1,13 @@
 # Work Log
 
+## 2026-12-11 - LukeMap Church: Africa history, part 2 (11 countries)
+
+- Same process as the earlier batches (brief `.omc/research/church-history-brief.md`, progress `.omc/research/church-history-progress.md`); researchers on Sonnet.
+- New: Djibouti (1960~, 4 events), Algeria (1843~, 11), Egypt (1854~, 9), Eritrea (1866~, 8), Ethiopia (1866~, 10), Gabon (1842~, 7), Ghana (1828~, 12), The Gambia (1821~, 8), Guinea (1918~, 7), Equatorial Guinea (1843~, 10), Guinea-Bissau (1940~, 7). 3–5 issues each, no photos. 153 countries now have a history.
+- Rule check: Gabon's WCC membership figure has no date, so its asOf was changed from a Wikipedia-borrowed 2016 to 2026. Where sources disagree (Algeria's church closures and believer counts, Ghana's Harris converts, Gambia's Christian share, Guinea's CMA entry year) both versions are given. Djibouti and Guinea-Bissau rest on few sources (Wikipedia and a personal site for some Djibouti dates; one biography for most Guinea-Bissau events); kept because the claims are dates, attributed in the text. Notes in `.omc/research/church-history-africa/<iso>.md`.
+- Excluded-group scan: Jehovah's Witnesses and Mormons only as "not recognised"; 召會 hits are 神召會.
+- Verified: check script, 145 unit tests, build, headless Chrome (11 pages, no CSP blocks or page errors, globe and picker count 153, timeline 1,690 entries). Data only.
+
 ## 2026-12-11 - LukeMap Church: Africa history, part 1 (11 countries)
 
 - Same process as the earlier batches (brief `.omc/research/church-history-brief.md`, progress `.omc/research/church-history-progress.md`); researchers on Sonnet.

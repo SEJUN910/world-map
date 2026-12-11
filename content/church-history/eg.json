@@ -1,0 +1,330 @@
+{
+  "country": "eg",
+  "status": "published",
+  "updated": "2026-12-11",
+  "firstYear": 1854,
+  "title": {
+    "ko": "이집트 개신교 역사",
+    "en": "History of Protestantism in Egypt",
+    "zh-TW": "埃及基督新教歷史"
+  },
+  "summary": {
+    "ko": "1825년 영국 교회선교회의 콥트 교회 선교, 1854년 미국 연합장로교 선교와 나일 노회, 교회 건축법(2016)과 법적 지위 확보 과정까지, 콥트 정교회가 다수인 땅에서 걸어온 이집트 개신교의 흐름을 정리했습니다.",
+    "en": "Egyptian Protestant history: the 1825 CMS mission, the American Presbyterian mission from 1854 and the Synod of the Nile, and the 2016 church-building law, in a country where Coptic Orthodox Christians are the great majority.",
+    "zh-TW": "整理埃及基督新教的發展：從1825年英國教會差會的宣教、1854年起美國長老會的工作與尼羅河議會，到2016年教堂建築法，以及在科普特正教徒占絕大多數的土地上的處境。"
+  },
+  "overview": {
+    "ko": [
+      "이집트 개신교는 기독교 인구의 대다수를 차지하는 콥트 정교회 안에서 출발했다. 유럽 개신교 선교는 모라비아 형제단과 루터교 선교로 시작됐다고 전해지며, 19세기 초에는 영국 성공회 계열의 교회선교회(CMS)가 1825년 선교사를 보내 콥트 교회를 개혁하는 데 힘썼다. 1854년에는 미국 연합장로교(UPCNA)의 선교사들이 카이로에 들어와 학교와 전도로 터를 닦았고, 이들의 선교는 오늘날 이집트 최대의 개신교 교단인 나일 노회(복음주의 교회)로 이어졌다.",
+      "선교회는 20세기에 들어 학교, 병원, 신학교를 세웠고 1919년에는 카이로 아메리칸 대학교가 설립됐다. 나일 노회는 1957년 이집트인이 운영하는 교회가 되고 1958년 독립했다. 1960년대 후반 선교 병원은 정부에 넘겨졌다. 개신교 교단 대부분은 '이집트 개신교회'(복음주의 총회)라는 우산 조직에 속해 정부와 교섭한다.",
+      "오늘날 이집트 인구의 약 10%가 기독교인이고 그중 약 90%가 콥트 정교회 신자이며, 개신교·가톨릭 등 나머지 공동체를 모두 합쳐도 인구의 2% 미만이다. 새 교회를 짓고 기존 건물을 합법화하는 문제가 오랜 과제였으며, 2016년 교회 건축법이 만들어져 허가 권한이 지사들에게 넘어갔고 위원회가 미등록 교회를 차례로 합법화하고 있다."
+    ],
+    "en": [
+      "Protestantism in Egypt grew up beside the Coptic Orthodox Church, to which most Egyptian Christians belong. European Protestant mission is said to have begun with Moravian and Lutheran efforts; in the nineteenth century the Anglican Church Missionary Society (CMS) sent missionaries in 1825 to work with the Coptic Church, and in 1854 missionaries of the United Presbyterian Church of North America reached Cairo and began schools and evangelism. That work grew into the Synod of the Nile, today the largest Protestant church in Egypt.",
+      "In the twentieth century the missions founded schools, hospitals and seminaries, and in 1919 the American University in Cairo. The Synod of the Nile became an Egyptian-run church in 1957 and independent in 1958; in the late 1960s the mission hospital in Assiut was sold to the government. Most Protestant denominations belong to an umbrella body, the Protestant Churches of Egypt (the General Evangelical Council), which deals with the state on their behalf.",
+      "Today about 10% of Egyptians are Christian, around 90% of them Coptic Orthodox, and all other Christian communities together, Catholic and Protestant among them, make up under 2% of the population. Building new churches and legalising existing ones has long been a problem. A 2016 church-building law moved permit authority to provincial governors, and a government committee has since been legalising unlicensed churches in batches."
+    ],
+    "zh-TW": [
+      "埃及基督新教是在科普特正教會旁成長起來的，多數埃及基督徒屬於科普特正教會。據說歐洲新教的宣教最初來自摩拉維亞弟兄會與信義宗；19世紀英國聖公會的教會差會（CMS）於1825年派遣宣教士，向科普特教會工作；1854年，北美聯合長老會的宣教士抵達開羅，開辦學校並傳福音，這項工作後來發展成今日埃及最大的新教教會「尼羅河議會」。",
+      "20世紀，各差會創辦了學校、醫院與神學院，並於1919年創立開羅美國大學。尼羅河議會在1957年成為由埃及人自行管理的教會，1958年獨立；1960年代後期，阿西尤特的宣教醫院轉讓給政府。多數新教宗派加入名為「埃及新教教會」（福音派總議會）的傘狀組織，由它代表各宗派與政府交涉。",
+      "今天約有10%的埃及人是基督徒，其中約90%屬科普特正教會，天主教與新教等其他基督教群體合計不到人口的2%。興建新教堂與將既有教堂合法化，長期是難題。2016年的教堂建築法把核發許可的權力交給各省省長，其後政府委員會分批使未經登記的教堂合法化。"
+    ]
+  },
+  "events": [
+    {
+      "year": "1825",
+      "from": 1825,
+      "tags": ["mission"],
+      "title": {
+        "ko": "영국 교회선교회, 콥트 교회를 향한 선교 시작",
+        "en": "The Church Missionary Society sends missionaries",
+        "zh-TW": "英國教會差會派遣宣教士"
+      },
+      "text": {
+        "ko": "영국 성공회 계열의 교회선교회(CMS)는 1825년 이집트에 선교사 5명을 보냈다. 지중해 선교의 일환으로 콥트 교회에 초점을 맞췄고, 카이로에 남학교와 여학교를 열었다. 이집트 선교는 1862년 중단됐다가 1882년 프레더릭 클라인이 다시 일으켰으며, 콥트·복음주의 교인에게는 전도하지 않는 방침 때문에 성공회로 온 개종자는 적었다. 위키백과의 다른 글은 윌리엄 조윗트가 이미 1818년에 활동을 시작했다고 적는다.",
+        "en": "The Church Missionary Society (CMS) sent five missionaries to Egypt in 1825 as part of its Mediterranean Mission, concentrating on the Coptic Church and opening boys' and girls' schools in Cairo. The Egyptian mission was abandoned in 1862 and revived in 1882 by Frederick Augustus Klein; because CMS did not seek converts among Coptic or Evangelical Christians, few people joined the Anglican Church. Another Wikipedia article dates William Jowett's work to 1818.",
+        "zh-TW": "英國聖公會的教會差會（CMS）於1825年派遣五名宣教士前往埃及，作為其地中海宣教的一部分，以科普特教會為工作重點，並在開羅開辦男校與女校。埃及的宣教在1862年中止，1882年由克萊因（Frederick Augustus Klein）重啟；由於CMS不向科普特或福音派信徒傳教，加入聖公會的人不多。維基百科的另一篇文章則記載，焦伊特（William Jowett）在1818年已開始工作。"
+      },
+      "sources": [4, 5]
+    },
+    {
+      "year": "1854",
+      "from": 1854,
+      "tags": ["mission", "founding"],
+      "title": {
+        "ko": "미국 연합장로교 선교사들의 카이로 입국",
+        "en": "The American Mission arrives in Cairo",
+        "zh-TW": "美國長老會宣教士抵達開羅"
+      },
+      "text": {
+        "ko": "1854년 연합장로교(당시 연합개혁교회 선교회)의 토머스 매캐그와 제임스 바넷이 카이로에 도착했다. 1860년대 중반에는 학교가 최소 6곳, 그중 3곳은 여학교였다. 이 '아메리칸 미션'은 훗날 이집트 최대의 개신교 교단과 카이로 아메리칸 대학교로 이어졌다.",
+        "en": "In 1854 Thomas McCague and James Barnett, commissioned by the Associate Reformed Church (later the United Presbyterian Church of North America), reached Cairo. By the mid-1860s the American Mission had at least six schools, three of them for girls. It later led to the largest Protestant church in Egypt and to the American University in Cairo.",
+        "zh-TW": "1854年，受聯合長老會前身（聯合改革教會）差派的麥卡格（Thomas McCague）與巴奈特（James Barnett）抵達開羅。到1860年代中期，這個「美國差會」至少已有六所學校，其中三所是女校。它後來發展出埃及最大的新教教會，並促成了開羅美國大學。"
+      },
+      "sources": [1, 6, 7]
+    },
+    {
+      "year": "1860–1871",
+      "from": 1860,
+      "to": 1871,
+      "tags": ["founding", "social"],
+      "title": {
+        "ko": "장로교 노회 설립과 복음주의 신학교의 출발",
+        "en": "The Presbyterian synod and the first theological class",
+        "zh-TW": "長老會議會成立與神學班開課"
+      },
+      "text": {
+        "ko": "1860년 아메리칸 미션이 이집트 장로교 노회를 세웠으나 처음에는 외국인 회원뿐이었다. 1863년 노회가 이집트인 교회 지도자를 위한 신학 교육을 결정했고 1864년 카이로에서 학생 11명으로 첫 수업이 시작됐으며, 1871년 첫 졸업생 2명이 나왔다. PC(USA)에 따르면 첫 수업은 나일 강 위의 배에서 열렸고, 신학교는 1926년 카이로에 상설 건물을 얻었다.",
+        "en": "The American Mission founded the Egyptian Presbyterian Synod in 1860, at first with only foreign members. In 1863 the synod decided to give theological training to Egyptian church leaders; the first class began in Cairo in 1864 with eleven students and the first two graduates were celebrated in 1871. According to the PC(USA), the first classes met on a houseboat on the Nile; the seminary has had its own building in Cairo since 1926.",
+        "zh-TW": "1860年，美國差會成立埃及長老會議會，起初成員全是外國人。1863年議會決定為埃及教會領袖提供神學教育，1864年在開羅以11名學生開課，1871年迎來首批兩名畢業生。據美國長老教會（PC(USA)）說明，最初的課程在尼羅河的船屋上進行；神學院自1926年起在開羅有了自己的校舍。"
+      },
+      "sources": [3, 2]
+    },
+    {
+      "year": "1900",
+      "from": 1900,
+      "tags": ["statistics"],
+      "title": {
+        "ko": "1900년 인구조사의 개신교 신자 수",
+        "en": "The 1900 census counts Protestants",
+        "zh-TW": "1900年人口普查的新教徒人數"
+      },
+      "text": {
+        "ko": "한 에세이에 따르면 1900년 이집트 인구조사는 콥트 인구 61만 2천 명 가운데 개신교인을 1만 2,500명으로 집계했다.",
+        "en": "According to one essay, the 1900 Egyptian census counted 12,500 Protestants alongside a Coptic population of 612,000.",
+        "zh-TW": "根據一篇文章，1900年埃及人口普查在61萬2千名科普特人之外，統計出1萬2,500名新教徒。"
+      },
+      "sources": [6]
+    },
+    {
+      "year": "1919",
+      "from": 1919,
+      "tags": ["social"],
+      "title": {
+        "ko": "선교회의 학교·병원과 카이로 아메리칸 대학교",
+        "en": "Mission schools, hospitals and the American University in Cairo",
+        "zh-TW": "差會的學校、醫院與開羅美國大學"
+      },
+      "text": {
+        "ko": "장로교 선교회는 초·중등학교 수십 곳(여학교가 많았다), 아시우트와 탄타의 병원, 아시우트 칼리지를 세웠고 1919년에는 카이로 아메리칸 대학교를 설립했다. 1923~1956년 헬렌 마틴이 교장을 지낸 미국인 여학교는 오늘날 람세스 칼리지다. 아시우트 병원은 1960년대 후반 정부에 상징적인 금액으로 팔렸고, 아시우트 칼리지는 더는 장로교의 감독을 받지 않는다.",
+        "en": "Presbyterian mission personnel founded dozens of primary and secondary schools, many of them for girls, hospitals in Assiut and Tanta, and Assiut College; in 1919 the mission created the American University in Cairo. The American School for Girls, whose principal from 1923 to 1956 was Helen T. Martin, is now Ramses College. The Assiut hospital was sold to the government for a nominal sum in the late 1960s, and Assiut College is no longer under Presbyterian supervision.",
+        "zh-TW": "長老會宣教人員創辦了數十所中小學（多為女校）、阿西尤特與坦塔的醫院，以及阿西尤特學院；1919年，差會創辦開羅美國大學。1923至1956年由海倫·馬丁（Helen T. Martin）擔任校長的美國女校，就是今天的拉美西斯學院。阿西尤特醫院於1960年代後期以象徵性的價格售予政府，阿西尤特學院則已不再受長老會監督。"
+      },
+      "sources": [1, 7]
+    },
+    {
+      "year": "1957–1958",
+      "from": 1957,
+      "to": 1958,
+      "tags": ["founding", "politics"],
+      "title": {
+        "ko": "나일 노회의 자치와 독립",
+        "en": "The Synod of the Nile becomes autonomous and independent",
+        "zh-TW": "尼羅河議會自治並獨立"
+      },
+      "text": {
+        "ko": "나일 노회는 이집트가 영국에서 독립한 1952년까지 미국 장로교 안에서 성장했고, 1957년 자치 교회가 됐으며 1958년 완전히 독립했다. 이때부터 이집트인이 전적으로 운영하는 복음주의 교회가 됐다.",
+        "en": "The Synod of the Nile grew within the American Presbyterian church until Egypt's independence from Britain in 1952; it became autonomous in 1957 and fully independent in 1958, an Egyptian-run Evangelical church.",
+        "zh-TW": "尼羅河議會在美國長老教會之下成長，直到埃及1952年脫離英國獨立；1957年成為自治教會，1958年完全獨立，成為由埃及人自行管理的福音派教會。"
+      },
+      "sources": [2, 7, 8]
+    },
+    {
+      "year": "2006",
+      "from": 2006,
+      "tags": ["politics"],
+      "title": {
+        "ko": "내무부, 국가복음주의교회를 '이집트' 교회로 인정",
+        "en": "The Interior Ministry recognises the National Evangelical Church",
+        "zh-TW": "內政部承認全國福音教會為「埃及」教會"
+      },
+      "text": {
+        "ko": "2006년 내무부는 콥트 가톨릭 교회와 국가복음주의교회를 '이집트' 교회로 인정하고, 다른 18곳은 '외국' 교회로 승인했으며, 복음주의 우산 아래 있는 개신교 교단 17곳은 따로 언급하지 않았다. 성공회는 외국 교단으로 분류됐고, 이에 반발해 독립된 이집트 교회로 인정받으려 했다.",
+        "en": "A 2006 Interior Ministry statement recognised the Coptic Catholic Church and the National Evangelical Church as 'Egyptian' churches, approved 18 others as 'foreign' and did not specifically mention 17 further Protestant denominations, which fall under the Evangelical umbrella. The Anglicans, listed as a foreign denomination, rejected that arrangement and sought recognition as an independent Egyptian church.",
+        "zh-TW": "2006年，內政部聲明承認科普特天主教會與全國福音教會為「埃及」教會，另核准18個「外國」教會，並未特別提及隸屬福音派傘狀組織的另外17個新教宗派。被列為外國宗派的聖公會不接受此安排，並尋求被承認為獨立的埃及教會。"
+      },
+      "sources": [11]
+    },
+    {
+      "year": "2013",
+      "from": 2013,
+      "tags": ["split_union"],
+      "title": {
+        "ko": "이집트 교회협의회 출범",
+        "en": "The Egypt Council of Churches is formed",
+        "zh-TW": "埃及教會協進會成立"
+      },
+      "text": {
+        "ko": "2013년 2월 이집트 교회협의회가 출범했으며, 나일 노회는 이 협의회와 중동교회협의회, 세계개혁교회공동체의 회원이다.",
+        "en": "The Egypt Council of Churches was formed in February 2013; the Synod of the Nile is a member of it, of the Middle East Council of Churches and of the World Communion of Reformed Churches.",
+        "zh-TW": "埃及教會協進會於2013年2月成立；尼羅河議會是該協進會、中東基督教協進會與世界歸正教會共融的會員。"
+      },
+      "sources": [8]
+    },
+    {
+      "year": "2016–2018",
+      "from": 2016,
+      "to": 2018,
+      "tags": ["politics"],
+      "title": {
+        "ko": "교회 건축법과 미등록 교회의 합법화",
+        "en": "The church-building law and the legalisation of churches",
+        "zh-TW": "教堂建築法與教堂合法化"
+      },
+      "text": {
+        "ko": "2016년 8월 의회가 통과한 법은 교회 건축·수리 허가를 대통령에서 지사로 넘기고 미등록 교회를 합법화할 위원회를 두었다. 위원회는 2017년 1월 처음 모였고 2017년 2월 첫 53건을 승인했으며, 2018년 11월 30일까지 총 508건을 승인했다. 개신교 교회는 건물 1,070곳의 신청서를 냈고 이때까지 80곳 넘게 승인됐다. 인권 단체들은 지사가 이유 없이 거부할 수 있다고 비판했다.",
+        "en": "A law passed in August 2016 moved church building and renovation permits from the president to provincial governors and set up a committee to legalise existing unlicensed churches. The committee first met in January 2017, approved its first 53 buildings in February 2017 and, by 30 November 2018, a total of 508, according to the government. Protestant churches had filed requests for 1,070 buildings, with more than 80 approved by then. Rights groups criticised the law because governors may refuse requests without recourse.",
+        "zh-TW": "2016年8月國會通過的法律，把教堂興建與整修的許可權從總統移交給各省省長，並設立委員會，讓既有的未登記教堂合法化。委員會於2017年1月首次開會，2017年2月核准首批53處建物，政府表示至2018年11月30日累計核准508處。新教教會申請了1,070處建物，到當時已有80多處獲准。人權團體批評省長可駁回申請，且缺乏救濟途徑。"
+      },
+      "sources": [10, 9, 11]
+    }
+  ],
+  "issues": [
+    {
+      "asOf": "2022",
+      "tags": ["statistics"],
+      "title": {
+        "ko": "기독교 인구와 개신교의 비중",
+        "en": "Christian population and the Protestant share",
+        "zh-TW": "基督徒人口與新教的比例"
+      },
+      "text": {
+        "ko": "미국 국무부는 2022년 인구를 약 1억 780만 명으로 추산하고, 약 10%가 기독교인이며 그중 약 90%가 콥트 정교회라고 전했다. 개신교와 가톨릭 등 나머지 기독교 공동체는 합쳐서 인구의 2% 미만이다. 국무부 보고서에는 개신교만의 숫자가 없다. PC(USA)는 나일 노회가 50만 명 넘는 교인을 가졌다고 소개하는데, 이 쪽은 연도가 명시되지 않았고 최신 소식이 2016년이다.",
+        "en": "The US State Department put Egypt's 2022 population at about 107.8 million, with around 10% Christian and about 90% of Christians Coptic Orthodox; all other Christian communities, Catholic and Protestant among them, together make up under 2%. The report gives no separate Protestant figure. The PC(USA) describes the Synod of the Nile as having more than half a million members, on an undated page whose latest news item is from 2016.",
+        "zh-TW": "美國國務院估計2022年埃及人口約1億780萬，約10%是基督徒，其中約90%屬科普特正教會；天主教與新教等其他基督教群體合計不到人口的2%。報告並未單獨列出新教人數。美國長老教會（PC(USA)）介紹尼羅河議會有五十多萬會友，但該頁面未標明年份，最新消息為2016年。"
+      },
+      "sources": [9, 2]
+    },
+    {
+      "asOf": "2026",
+      "tags": ["politics"],
+      "title": {
+        "ko": "교회 합법화의 진행 상황",
+        "en": "Progress of church legalisation",
+        "zh-TW": "教堂合法化的進度"
+      },
+      "text": {
+        "ko": "국무부에 따르면 2017년 이후 내각 위원회는 3,730건의 신청 중 2,526곳의 교회와 부속 건물에 법적 지위를 주었고 2022년 말 1,204건이 남아 있었으며, 신청을 거부한 사례는 보고되지 않았다. 기독교 권리 단체 CSW는 2026년 5월 19일 191곳이 추가로 합법화돼 2016년 이후 누계가 3,804곳이라고 전했다(단일 출처).",
+        "en": "The State Department reported that since 2017 a cabinet committee had granted legal status to 2,526 churches and service buildings out of 3,730 requests, with 1,204 still pending at the end of 2022 and no reported rejection of any request. The rights group CSW said that on 19 May 2026 a further 191 were legalised, bringing the total since 2016 to 3,804 (a single source).",
+        "zh-TW": "美國國務院報告指出，2017年以來內閣委員會已讓2,526處教堂及附屬建物取得合法地位，申請共3,730件，2022年底仍有1,204件待審，且未見駁回任何申請的報告。人權團體CSW表示，2026年5月19日又有191處合法化，2016年以來累計達3,804處（僅此單一來源）。"
+      },
+      "sources": [9, 12]
+    },
+    {
+      "asOf": "2022",
+      "tags": ["persecution"],
+      "title": {
+        "ko": "교회 화재와 공격",
+        "en": "Church fires and attacks",
+        "zh-TW": "教堂火災與攻擊"
+      },
+      "text": {
+        "ko": "국무부 보고서는 2022년 8월 13일 기자의 아부 세페인 교회(콥트 정교회) 화재로 41명이 숨졌다고 전했다. 당국은 방화 의심 사례를 알렉산드리아의 경미한 화재 한 건뿐이라고 밝혔고, 일부 성직자와 평신도는 건축·등록이 막혀 건물이 과밀하고 배선이 나빴다며 정부에 일부 책임이 있다고 말했다. 같은 보고서는 2017년 종려주일 알렉산드리아 성 마가 대성당 자폭 테러로 18명이 숨졌다고도 언급한다.",
+        "en": "The State Department report records that a fire on 13 August 2022 at the Abu Sefein Church in Giza, a Coptic Orthodox church, killed 41 people. Authorities suspected arson in only one minor fire, in Alexandria; some clergy and laypeople said the government bore partial responsibility because blocked renovations and registrations had left buildings overcrowded with poor wiring. The report also mentions the 2017 Palm Sunday suicide bombing at St. Mark's Cathedral in Alexandria, which killed 18 worshippers.",
+        "zh-TW": "美國國務院報告記載，2022年8月13日吉薩阿布塞芬教堂（科普特正教會）發生火災，造成41人死亡。當局僅懷疑亞歷山卓一起輕微火災為縱火；部分神職人員與平信徒認為，政府因先前阻擋整修與登記而須負部分責任，導致建物擁擠、電線不良。報告亦提到2017年棕枝主日亞歷山卓聖馬可主教座堂的自殺炸彈攻擊，造成18名信徒死亡。"
+      },
+      "sources": [9]
+    },
+    {
+      "asOf": "2016",
+      "tags": ["politics"],
+      "title": {
+        "ko": "개신교 우산 조직과 비인정 집단",
+        "en": "The Protestant umbrella body and groups left out",
+        "zh-TW": "新教傘狀組織與未受承認的團體"
+      },
+      "text": {
+        "ko": "개신교는 국가복음주의교회(이집트 개신교회)라는 우산 조직 아래 모여 있고, 가장 큰 회원은 나일 노회이며 그 밖에 형제교회, 감리교, 오순절, 침례교 등 16개 교단이 속한다. 건축 허가 신청은 이 조직의 대표(앙드레아 자키)가 지사에게 내고 허가는 이 이름으로 나온다. 모르몬교와 여호와의 증인은 정부와 승인된 교단에 의해 기독교로 인정받지 못하며 이 법에 따른 법적 지위가 없다(이들은 개신교가 아니다).",
+        "en": "Protestants are grouped under the National Evangelical Church (the Protestant Churches of Egypt). Its largest member is the Synod of the Nile, joined by 16 other denominations including the Brethren, Methodists, Pentecostals and Baptists. Building requests go to the governor through the umbrella body's president, then Rev. Dr Andrea Zaki, and any licence is issued in its name. Mormons and Jehovah's Witnesses are not recognised as Christian by the government or the approved denominations and have no standing under the law (they are not Protestant).",
+        "zh-TW": "新教徒聚集在全國福音教會（埃及新教教會）這個傘狀組織之下，最大的會員是尼羅河議會，另有弟兄會、衛理公會、五旬節派、浸信會等16個宗派。興建教堂的申請由該組織的會長（當時為安德烈亞·扎基）向省長提出，核准的許可證以該組織名義核發。摩門教與耶和華見證人未被政府與獲承認的宗派視為基督教，在該法下沒有法律地位（它們不屬新教）。"
+      },
+      "sources": [11]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "Egypt history",
+      "publisher": "Presbyterian Mission Agency, PC(USA)",
+      "url": "https://pma.pcusa.org/ministries/global/egypt-history/",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 2,
+      "title": "Egypt",
+      "publisher": "Presbyterian Mission Agency, PC(USA)",
+      "url": "https://pma.pcusa.org/ministries/global/egypt/",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 3,
+      "title": "ETSC in 150 Years",
+      "publisher": "Evangelical Theological Seminary in Cairo",
+      "url": "https://etsc.org/etsc-in-150-years/",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 4,
+      "title": "Church Missionary Society in the Middle East and North Africa",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Church_Missionary_Society_in_the_Middle_East_and_North_Africa",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 5,
+      "title": "Protestantism in Egypt",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Protestantism_in_Egypt",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 6,
+      "title": "Presbyterians in Egypt",
+      "publisher": "Mere Orthodoxy",
+      "url": "https://www.mereorthodoxy.com/presbyterians-in-egypt",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 7,
+      "title": "American Mission in Egypt",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/American_Mission_in_Egypt",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 8,
+      "title": "Evangelical Church of Egypt (Synod of the Nile)",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Evangelical_Church_of_Egypt_(Synod_of_the_Nile)",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 9,
+      "title": "2022 Report on International Religious Freedom: Egypt",
+      "publisher": "US Department of State (copy read on ecoi.net)",
+      "url": "https://www.ecoi.net/de/dokument/2091890.html",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 10,
+      "title": "Egypt Legalizes 168 More Churches Under Registration Law",
+      "publisher": "Christianity Today",
+      "url": "https://www.christianitytoday.com/2018/12/egypt-legalizes-168-churches-registration-law/",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 11,
+      "title": "Egypt's Other Churches: Smaller Denominations React to New Construction Law",
+      "publisher": "Tahrir Institute for Middle East Policy (TIMEP)",
+      "url": "https://timep.org/2016/10/12/egypts-other-churches-smaller-denominations-react-to-new-construction-law/",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 12,
+      "title": "Government legalises 191 churches and affiliated buildings",
+      "publisher": "Christian Solidarity Worldwide",
+      "url": "https://www.csw.org.uk/2026/05/26/press/6811/article.htm",
+      "accessed": "2026-12-11"
+    }
+  ]
+}

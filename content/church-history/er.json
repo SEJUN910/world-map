@@ -1,0 +1,374 @@
+{
+  "country": "er",
+  "status": "published",
+  "updated": "2026-12-11",
+  "firstYear": 1866,
+  "title": {
+    "ko": "에리트레아 개신교 역사",
+    "en": "Protestant history of Eritrea",
+    "zh-TW": "厄利垂亞基督新教歷史"
+  },
+  "summary": {
+    "ko": "1866년 스웨덴복음선교회의 마사와 상륙과 루터교 복음교회의 출발부터 2002년 미등록 교회 폐쇄 명령 이후 오순절·복음주의 신자들의 장기 구금까지 에리트레아 개신교의 흐름을 정리했습니다.",
+    "en": "Eritrean Protestant history: the Swedish Evangelical Mission's landing at Massawa in 1866, the Lutheran Evangelical Church, and the long detentions of Pentecostal and evangelical Christians after the 2002 closure of unregistered churches.",
+    "zh-TW": "從1866年瑞典福音宣道會在馬薩瓦登陸、路德宗福音教會的起步，到2002年關閉未登記教會後五旬節派與福音派信徒的長期羈押，整理厄利垂亞基督新教的發展。"
+  },
+  "overview": {
+    "ko": [
+      "에리트레아의 개신교는 1866년 봄 스웨덴복음선교회(SEM) 선교사 세 명이 홍해 항구 마사와에 상륙하면서 시작됐다. 이들은 에티오피아의 오로모 지역으로 가려 했으나 정세 불안으로 만류를 받아 서남부 저지대의 쿠나마 지역에서 첫 선교 거점을 세웠다. 선교회는 병원과 학교, 인쇄소를 세웠고 티그레어·티그리냐어·쿠나마어로 성경 일부와 찬송가를 펴냈다. 오늘의 에리트레아복음루터교회는 이 선교에서 이어진 교회로, 루터세계연맹은 설립 연도를 1866년으로 적는다.",
+      "1935년 12월 이탈리아 식민 당국이 스웨덴 선교사들을 추방했고, 2차 대전 뒤 영국 통치 아래에서 선교사들이 돌아와 농업·의료·교육, 청각장애 학교 사업을 이어갔다. 이 교회는 1963년 루터세계연맹에 가입했다. 이후 20년가량 에티오피아령 에리트레아에서 에리트레아복음교회와 협력하던 스웨덴 교회는 에티오피아 데르그 정권의 탄압과 폭격으로 철수했다.",
+      "2002년 5월 정부는 모든 종교 단체에 등록을 요구하고 정교회·가톨릭·수니파 이슬람·복음루터교회 네 곳 외의 예배 장소를 닫게 했다. 이후 새로 승인된 단체는 없다. 2003년 이후 풀 가스펠(물루 웽겔)교회 등 비등록 교회 지도자와 신자의 체포가 이어졌고, 미국 국무부와 인권단체는 지금도 수백 명에서 최대 1,000명가량의 기독교인이 재판 없이 구금된 것으로 전한다. 그 대부분은 오순절·복음주의 신자로 알려져 있다."
+    ],
+    "en": [
+      "Protestantism in Eritrea began in spring 1866 when three missionaries of the Swedish Evangelical Mission (SEM) landed at the Red Sea port of Massawa. They had meant to reach the Oromo in Ethiopia but were advised against it because of unrest, and instead founded their first station among the Kunama in the south-western lowlands. The mission built hospitals, schools and a printing press and published Bible portions and hymn books in Tigre, Tigrinya and Kunama. The Evangelical Lutheran Church of Eritrea descends from this work, and the Lutheran World Federation dates its establishment to 1866.",
+      "In December 1935 the Italian colonial authorities expelled the Swedish missionaries; after the Second World War they returned under British rule and resumed agricultural, medical, educational and deaf-school work. The church joined the Lutheran World Federation in 1963. For some twenty years the Church of Sweden worked with the Evangelical Church of Eritrea inside the Eritrean province of Ethiopia, until oppression and bombing by the Ethiopian Derg regime forced the Swedes to leave.",
+      "In May 2002 the government ordered all religious groups to register and had places of worship outside four groups, the Orthodox, Catholic, Sunni Islamic and Evangelical Lutheran communities, closed. No new group has been approved since. From 2003 the leaders and members of unregistered churches, among them the Full Gospel (Mulu Wongel) Church, were repeatedly arrested, and the US State Department and human rights groups report that from several hundred up to about 1,000 Christians are still held without trial, most of them believed to be Pentecostal or evangelical."
+    ],
+    "zh-TW": [
+      "厄利垂亞的基督新教始於1866年春天，瑞典福音宣道會（SEM）的三位宣教士在紅海港口馬薩瓦登陸。他們原打算前往衣索比亞的奧羅莫人地區，但因局勢不穩而被勸阻，轉而在西南低地的庫納馬人地區設立第一個據點。宣道會陸續興辦醫院、學校和印刷所，並以提格雷語、提格利尼亞語和庫納馬語出版聖經選段與詩歌本。今日的厄利垂亞福音路德教會承接這項宣教工作，路德宗世界聯盟將其創立年份記為1866年。",
+      "1935年12月，義大利殖民當局驅逐瑞典宣教士；二戰後，他們在英國統治下重返，繼續農業、醫療、教育與聽障學校的工作。該教會於1963年加入路德宗世界聯盟。其後約二十年，瑞典教會在衣索比亞轄下的厄利垂亞省與厄利垂亞福音教會合作，直到衣索比亞軍政府德爾格的壓迫與轟炸迫使瑞典人離開。",
+      "2002年5月，政府要求所有宗教團體登記，並讓正教會、天主教、遜尼派伊斯蘭與福音路德教會這四個團體以外的禮拜場所關閉，此後再沒有新團體獲准。自2003年起，未登記教會（包括「滿福音」Mulu Wongel教會）的領袖與信徒屢遭逮捕；美國國務院與人權團體指出，至今仍有數百人至約1,000名基督徒未經審判被關押，其中多數被認為是五旬節派或福音派信徒。"
+    ]
+  },
+  "events": [
+    {
+      "year": "1866",
+      "from": 1866,
+      "tags": [
+        "mission",
+        "founding"
+      ],
+      "title": {
+        "ko": "스웨덴복음선교회, 마사와에 상륙",
+        "en": "The Swedish Evangelical Mission lands at Massawa",
+        "zh-TW": "瑞典福音宣道會在馬薩瓦登陸"
+      },
+      "text": {
+        "ko": "1866년 봄 스웨덴복음선교회의 카를손, 랑에, 셸베리 세 사람이 마사와에 상륙했다. 에티오피아의 오로모 지역으로 가려 했으나 정세 불안으로 만류를 받아 서남부 저지대의 쿠나마 지역에서 선교를 시작했다. 스웨덴 대사관 자료에 따르면 처음 4년 동안 신앙을 바꾼 현지인은 거의 없었다. 루터세계연맹은 에리트레아복음루터교회의 설립을 1866년으로 적는다.",
+        "en": "In spring 1866 three Swedish Evangelical Mission men, Carlsson, Lange and Kjellberg, landed at Massawa. They had meant to go to the Oromo in Ethiopia but were advised against it because of unrest and began work among the Kunama in the south-western lowlands. A Swedish embassy account says there was scarce evidence that any locals changed their faith in the first four years. The Lutheran World Federation dates the establishment of the Evangelical Lutheran Church of Eritrea to 1866.",
+        "zh-TW": "1866年春，瑞典福音宣道會的卡爾森（Carlsson）、蘭厄（Lange）與謝爾貝里（Kjellberg）三人在馬薩瓦登陸。他們原打算前往衣索比亞的奧羅莫人地區，卻因局勢不穩被勸阻，轉而在西南低地的庫納馬人當中開始工作。瑞典大使館的資料指出，最初四年幾乎沒有證據顯示有當地人改變信仰。路德宗世界聯盟將厄利垂亞福音路德教會的創立年份記為1866年。"
+      },
+      "sources": [
+        1,
+        2
+      ]
+    },
+    {
+      "year": "1870–1879",
+      "from": 1870,
+      "to": 1879,
+      "tags": [
+        "social"
+      ],
+      "title": {
+        "ko": "선교회의 병원과 학교",
+        "en": "Mission hospitals and schools",
+        "zh-TW": "宣道會的醫院與學校"
+      },
+      "text": {
+        "ko": "선교회는 1870년 마사와와 아스마라 사이 온천 지대 마이 우위에 병원을 열었고, 1872년 마사와에 목공·농업·금속 기술을 가르치는 학교를 세웠다. 학교는 학생 5명으로 시작해 1889년 84명까지 늘었다. 1876~1879년에는 마사와에 여성 직업학교를 운영한 뒤 임쿨루로 옮겼다. 1890년 베레자를 시작으로 아스마라, 체아제가 등 여러 곳에 선교 거점과 교회가 이어서 세워졌다.",
+        "en": "The mission opened a hospital at the hot springs of Mai Wuuy, between Massawa and Asmara, in 1870, and in 1872 a school in Massawa teaching carpentry, agriculture and metalwork. It began with five students and had 84 by 1889. From 1876 to 1879 it ran a vocational school for women in Massawa before moving it to Imkullu. More stations and churches followed, beginning with Beleza in 1890 and including Asmara and Tseazega in 1891.",
+        "zh-TW": "宣道會於1870年在馬薩瓦與阿斯馬拉之間的溫泉地帶邁烏伊（Mai Wuuy）開設醫院，1872年在馬薩瓦創辦教授木工、農業與金工的學校。學校起初只有5名學生，到1889年增至84人。1876至1879年，宣道會在馬薩瓦辦理女子職業學校，之後遷至因庫盧（Imkullu）。自1890年的貝萊扎（Beleza）起，阿斯馬拉、采阿澤加（Tseazega，1891年）等地也陸續設立據點與教會。"
+      },
+      "sources": [
+        1
+      ]
+    },
+    {
+      "year": "1886–1909",
+      "from": 1886,
+      "to": 1909,
+      "tags": [
+        "bible"
+      ],
+      "title": {
+        "ko": "티그레어·티그리냐어 성경 번역과 인쇄",
+        "en": "Printing and translating the Bible into Tigre and Tigrinya",
+        "zh-TW": "提格雷語與提格利尼亞語聖經的翻譯與印刷"
+      },
+      "text": {
+        "ko": "1886년부터 선교회는 인쇄기로 교과서와 성경 일부, 찬송가를 티그레어·티그리냐어·쿠나마어로 펴냈다. 티그레어는 다윗 아마누엘과 에리트레아인 목사 테월데메딘 게브레메딘이 번역한 마가복음이 1889년 나왔고, 신약전서는 1902년 아스마라 선교회 인쇄소에서 간행됐다. 티그리냐어 신약전서는 1909년 출간된 것으로 전한다.",
+        "en": "From 1886 the mission used a printing press to produce primers, Bible portions and hymn books in Tigre, Tigrinya and Kunama. In Tigre, the Gospel of Mark, translated by Dawit Amanuel with the Eritrean pastor Tewolde-Medhin Gebre-Medhin, appeared in 1889, and the New Testament was printed at the mission press in Asmara in 1902. A Tigrinya New Testament is reported to have been published in 1909.",
+        "zh-TW": "自1886年起，宣道會用印刷機以提格雷語、提格利尼亞語和庫納馬語印製識字課本、聖經選段與詩歌本。提格雷語方面，由達威特·阿馬努埃爾（Dawit Amanuel）與厄利垂亞牧師特沃爾德梅丁·格布雷梅丁（Tewolde-Medhin Gebre-Medhin）翻譯的馬可福音於1889年出版，新約全書於1902年在阿斯馬拉的宣道會印刷所印行。據載，提格利尼亞語新約於1909年出版。"
+      },
+      "sources": [
+        1,
+        3,
+        4
+      ]
+    },
+    {
+      "year": "1935",
+      "from": 1935,
+      "tags": [
+        "persecution",
+        "politics"
+      ],
+      "title": {
+        "ko": "이탈리아 당국의 스웨덴 선교사 추방",
+        "en": "Italian authorities expel the Swedish missionaries",
+        "zh-TW": "義大利當局驅逐瑞典宣教士"
+      },
+      "text": {
+        "ko": "1935년 12월 이탈리아 총독은 가톨릭교회의 지지를 받아 스웨덴 선교사들을 추방하고 재산을 이탈리아 선교사에게 넘기라고 요구했다. 선교사들은 70년 가까이 일군 사업을 두고 떠나야 했다.",
+        "en": "In December 1935 the Italian governor, with the support of the Catholic Church, expelled the Swedish missionaries and asked them to hand over all property to an Italian missionary for safekeeping. They had to leave behind the work of almost seventy years.",
+        "zh-TW": "1935年12月，義大利總督在天主教會的支持下驅逐瑞典宣教士，並要求他們把所有財產交由一位義大利宣教士保管。他們不得不離開經營近七十年的事工。"
+      },
+      "sources": [
+        1
+      ]
+    },
+    {
+      "year": "1955",
+      "from": 1955,
+      "tags": [
+        "social",
+        "mission"
+      ],
+      "title": {
+        "ko": "선교사의 복귀와 케렌 청각장애 학교",
+        "en": "Missionaries return and the Keren school for the deaf",
+        "zh-TW": "宣教士重返與克倫聽障學校"
+      },
+      "text": {
+        "ko": "2차 대전 뒤 에리트레아복음교회가 영국 통치 당국과 합의해 스웨덴 선교사들이 돌아왔다. 1955년 9월 이들은 핀란드·독일 선교사와 함께 케렌에 청각장애 어린이 학교를 열었고, 학교는 최대 80명을 받았다. 이 학교는 1979년 아스마라로 옮겨 교회 예배당이었던 건물에 다시 문을 열었다.",
+        "en": "After the Second World War the Evangelical Church of Eritrea agreed with the British rulers to let the Swedish missionaries return. In September 1955 they opened a school for deaf children in Keren together with Finnish and German missionaries, which could take up to 80 pupils. In 1979 the school moved to Asmara and reopened in a former chapel of the church.",
+        "zh-TW": "二戰後，厄利垂亞福音教會與英國統治當局達成協議，讓瑞典宣教士得以回來。1955年9月，他們與芬蘭、德國宣教士在克倫（Keren）開辦聽障兒童學校，最多可收80名學生。1979年學校遷往阿斯馬拉，在教會原有的一間禮拜堂重新開辦。"
+      },
+      "sources": [
+        1
+      ]
+    },
+    {
+      "year": "1963",
+      "from": 1963,
+      "tags": [
+        "split_union"
+      ],
+      "title": {
+        "ko": "루터세계연맹 가입",
+        "en": "Joining the Lutheran World Federation",
+        "zh-TW": "加入路德宗世界聯盟"
+      },
+      "text": {
+        "ko": "에리트레아복음루터교회는 1963년 두 전신 루터교 단체를 통해 루터세계연맹에 가입했다.",
+        "en": "The Evangelical Lutheran Church of Eritrea joined the Lutheran World Federation in 1963 through its two predecessor Lutheran bodies.",
+        "zh-TW": "厄利垂亞福音路德教會於1963年透過其兩個前身的路德宗團體加入路德宗世界聯盟。"
+      },
+      "sources": [
+        2
+      ]
+    },
+    {
+      "year": "2002",
+      "from": 2002,
+      "tags": [
+        "persecution",
+        "politics"
+      ],
+      "title": {
+        "ko": "종교 단체 등록령과 미등록 교회 폐쇄",
+        "en": "Registration decree and closure of unregistered churches",
+        "zh-TW": "宗教團體登記令與未登記教會遭關閉"
+      },
+      "text": {
+        "ko": "2002년 5월 정부는 정교회·가톨릭·수니파 이슬람·복음루터교회를 뺀 모든 종교 단체에 등록을 명했고, 풀 가스펠(물루 웽겔)교회 등 이들 밖의 교회는 폐쇄하라는 명령을 받았다. 미국 국무부는 정부가 2002년 이후 새 종교 단체를 승인한 적이 없고 2023년에도 승인하지 않았다고 적는다.",
+        "en": "In May 2002 the government ordered all religious groups other than the Orthodox, Catholic, Sunni Islamic and Evangelical Lutheran communities to register, and churches outside those four, such as the Full Gospel (Mulu Wongel) Church, were ordered to close. The US State Department says the government has approved no new religious group since 2002, and none in 2023.",
+        "zh-TW": "2002年5月，政府命令正教會、天主教、遜尼派伊斯蘭與福音路德教會以外的宗教團體登記，「滿福音」（Mulu Wongel）教會等這四個團體以外的教會被令關閉。美國國務院指出，政府自2002年以來未核准任何新的宗教團體，2023年也沒有。"
+      },
+      "sources": [
+        5,
+        6
+      ]
+    },
+    {
+      "year": "2003–2006",
+      "from": 2003,
+      "to": 2006,
+      "tags": [
+        "persecution"
+      ],
+      "title": {
+        "ko": "풀 가스펠교회 폐쇄와 목회자 체포",
+        "en": "Full Gospel complex sealed and pastors arrested",
+        "zh-TW": "滿福音教會被查封與牧者遭逮捕"
+      },
+      "text": {
+        "ko": "2003년 10월 당국은 아스마라의 풀 가스펠교회 건물을 몰수해 봉인했다. 2004년 5월 하일레 나이지 목사와 키플루 게브레메스켈 박사가 체포됐고, 2005년에는 가정 기도 모임 참석자 45명이 붙잡혔다. 2006년에는 금지된 교회의 목회자·장로·평신도 지도자 40명 이상이 체포된 것으로 전해진다. 두 목회자는 미국 국무부 2023년 보고서에서도 기소 없이 구금 중이라고 적혀 있다.",
+        "en": "In October 2003 the authorities confiscated and sealed the Full Gospel Church complex in Asmara. Rev. Haile Naizgi and Dr Kiflu Gebremeskel were arrested in May 2004, and 45 people were seized at a house prayer meeting in 2005. In 2006 at least 40 pastors, elders and lay leaders of banned churches were reportedly arrested. The US State Department's 2023 report says the two pastors were still held without charge.",
+        "zh-TW": "2003年10月，當局沒收並查封阿斯馬拉的滿福音教會建築。2004年5月，海萊·奈茲吉（Haile Naizgi）牧師與基夫盧·格布雷梅斯克爾（Kiflu Gebremeskel）博士被捕；2005年，45人在家庭禱告聚會中被抓。據報導，2006年至少有40名被禁教會的牧師、長老與平信徒領袖被捕。美國國務院2023年的報告指出，這兩位牧者仍在未被起訴的情況下遭關押。"
+      },
+      "sources": [
+        5,
+        6
+      ]
+    }
+  ],
+  "issues": [
+    {
+      "asOf": "2023",
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "공인된 네 종교와 닫힌 예배 장소",
+        "en": "Four recognized groups and closed places of worship",
+        "zh-TW": "四個獲承認的宗教與關閉的禮拜場所"
+      },
+      "text": {
+        "ko": "정부가 인정하는 종교는 에리트레아 정교회, 수니파 이슬람, 가톨릭, 복음루터교회 넷뿐이다. 미국 국무부에 따르면 2023년에도 새 단체는 승인되지 않았고, 네 단체와 무관한 예배 장소 대부분이 계속 닫혀 있었다. 건물 다수는 온전히 남아 있었다. 복음루터교회는 루터세계연맹 회원이다.",
+        "en": "The government recognizes only four religious groups: the Eritrean Orthodox Tewahedo Church, Sunni Islam, the Catholic Church and the Evangelical Lutheran Church of Eritrea. The US State Department says no new group was approved in 2023 and most places of worship unaffiliated with the four stayed closed, though many buildings were intact. The Lutheran church is affiliated with the Lutheran World Federation.",
+        "zh-TW": "政府只承認四個宗教團體：厄利垂亞正教會、遜尼派伊斯蘭、天主教與福音路德教會。美國國務院指出，2023年沒有新團體獲准，與這四者無關的禮拜場所多數仍關閉，但許多建築完好保存。福音路德教會隸屬路德宗世界聯盟。"
+      },
+      "sources": [
+        6
+      ]
+    },
+    {
+      "asOf": "2023",
+      "tags": [
+        "persecution",
+        "statistics"
+      ],
+      "title": {
+        "ko": "구금된 기독교인 수",
+        "en": "Number of Christians in detention",
+        "zh-TW": "被關押的基督徒人數"
+      },
+      "text": {
+        "ko": "미국 국무부 2023년 보고서에 따르면 릴리스 인터내셔널은 2023년 1~4월에만 미등록 기독교 단체 신자 177명이 체포됐고 연말 기준 500명 넘는 기독교인이 구금 중이라고 전했다. 다른 NGO는 최대 1,000명이라고 했다. 기독교인 수감자 대부분은 오순절·복음주의 신자로 여겨진다.",
+        "en": "According to the US State Department's 2023 report, Release International said 177 members of unregistered Christian groups were arrested between January and April 2023 and that more than 500 Christians were in detention at year's end; other NGOs gave figures of up to 1,000. Most Christian prisoners are believed to be Pentecostal or evangelical.",
+        "zh-TW": "美國國務院2023年報告引述Release International的說法：2023年1至4月有177名未登記基督教團體成員被捕，年底仍有500多名基督徒被關押；其他非政府組織則稱多達1,000人。基督徒囚犯多半被認為是五旬節派或福音派信徒。"
+      },
+      "sources": [
+        6
+      ]
+    },
+    {
+      "asOf": "2025",
+      "tags": [
+        "persecution"
+      ],
+      "title": {
+        "ko": "20년 넘게 구금된 목회자들과 일부 석방",
+        "en": "Pastors held for over 20 years and some releases",
+        "zh-TW": "被關押逾20年的牧者與部分獲釋"
+      },
+      "text": {
+        "ko": "오픈도어는 2025년 8월 재판 없이 최소 20년 구금된 교회 지도자 7명(그중 3명은 정교회 사제)의 석방을 촉구했다. 2025년 12월에는 기독교인 여러 명이 풀려났으나 그 7명은 포함되지 않았고, 오픈도어는 약 1,000명의 신자가 기소 없이 수감 중일 것으로 추산한다. 오픈도어는 2024년 1~5월에도 120명 넘는 기독교인이 기소 없이 구금됐다고 전했다.",
+        "en": "In August 2025 Open Doors called for the release of seven church leaders, three of them Orthodox priests, held without charge or trial for at least 20 years. In December 2025 several Christians were freed, but none of those seven, and Open Doors estimates about 1,000 believers remain imprisoned without charge. Open Doors also reported more than 120 Christians detained without charge between January and May 2024.",
+        "zh-TW": "2025年8月，Open Doors呼籲釋放七名未經起訴、未受審判而被關押至少20年的教會領袖，其中三人是正教會司祭。2025年12月有數名基督徒獲釋，但不包括這七人；Open Doors估計仍有約1,000名信徒未被起訴而遭監禁。Open Doors另指，2024年1至5月有120多名基督徒未經起訴被拘留。"
+      },
+      "sources": [
+        7,
+        8
+      ]
+    },
+    {
+      "asOf": "2026",
+      "tags": [
+        "statistics"
+      ],
+      "title": {
+        "ko": "기독교인 수와 박해 순위",
+        "en": "Christian numbers and the persecution ranking",
+        "zh-TW": "基督徒人數與迫害排名"
+      },
+      "text": {
+        "ko": "오픈도어 세계감시목록은 에리트레아를 5위(90점)로 두고 기독교인을 171만 3,000명으로 추산한다. 오픈도어는 복음주의·오순절·침례교 계열이 가장 심한 탄압을 받는다고 한다. 세계종교데이터베이스는 2020년 인구의 52%가 무슬림, 47%가 기독교인이라고 추정했고, 캐나다 이민난민위원회는 오순절을 포함한 개신교가 인구의 약 1%라는 2010년 퓨 추정치를 인용했다.",
+        "en": "Open Doors' World Watch List ranks Eritrea fifth (score 90) and puts the number of Christians at 1,713,000, saying evangelical, Pentecostal and Baptist groups face the harshest repression. The World Religion Database estimated that in 2020 the population was 52% Muslim and 47% Christian, and the Immigration and Refugee Board of Canada cited a 2010 Pew figure putting Protestants, Pentecostals included, at about 1% of the population.",
+        "zh-TW": "Open Doors的「世界觀察名單」將厄利垂亞列為第5名（90分），估計基督徒有171萬3,000人，並指福音派、五旬節派與浸信會團體受到最嚴厲的壓制。世界宗教資料庫估計2020年人口中52%為穆斯林、47%為基督徒；加拿大移民與難民委員會則引用2010年皮尤的數字，稱包括五旬節派在內的基督新教徒約占人口1%。"
+      },
+      "sources": [
+        9,
+        6,
+        5
+      ]
+    },
+    {
+      "asOf": "2016",
+      "tags": [
+        "statistics",
+        "social"
+      ],
+      "title": {
+        "ko": "복음루터교회의 규모와 유아교육 사업",
+        "en": "Size of the Evangelical Lutheran Church and its kindergartens",
+        "zh-TW": "福音路德教會的規模與幼兒教育"
+      },
+      "text": {
+        "ko": "루터세계연맹이 2016년 전한 바로는 에리트레아복음루터교회에는 46개 교회와 18개 설교소, 안수받은 목사 43명이 있다. 아스마라 등지의 유치원·유아원 학생은 모두 600명 가까이 된다. 루터세계연맹은 루터교와 가톨릭 신자를 합쳐 인구의 약 3%로 적었다.",
+        "en": "According to the Lutheran World Federation in 2016, the Evangelical Lutheran Church of Eritrea has 46 congregations, 18 preaching centres and 43 ordained pastors, and its kindergartens and pre-schools in Asmara and elsewhere have nearly 600 children. The federation put Lutherans and Catholics together at about 3% of the population.",
+        "zh-TW": "路德宗世界聯盟2016年指出，厄利垂亞福音路德教會有46個堂會、18個傳道點與43位按立牧師，其在阿斯馬拉等地的幼稚園與托兒所共有近600名孩童。該聯盟估計路德宗與天主教徒合計約占人口3%。"
+      },
+      "sources": [
+        2
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "Sweden in Eritrea 1866-1993",
+      "publisher": "Embassy of Sweden in Asmara (swedenabroad.se)",
+      "url": "https://www.swedenabroad.se/globalassets/ambassader/eritrea/sweden-in-eritrea.pdf",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 2,
+      "title": "Many faiths under one roof in Eritrean church kindergartens",
+      "publisher": "The Lutheran World Federation (25 April 2016)",
+      "url": "https://lutheranworld.org/news/many-faiths-under-one-roof-eritrean-church-kindergartens",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 3,
+      "title": "Bible texts in Tigre",
+      "publisher": "ethiopiangospelmusic.net (bibliography of Ethiopian and Eritrean Bible editions)",
+      "url": "https://ethiopiangospelmusic.net/src/bible-tigre",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 4,
+      "title": "Tewolde-Medhin Gebre-Medhin",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Tewolde-Medhin_Gebre-Medhin",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 5,
+      "title": "Eritrea: Treatment of Evangelical and Pentecostal Christians by authorities; including members of the Mulu Wongel [Full Gospel] Church; incidents of arrests and detention of Mulu Wongel Church members in Asmara (2002-October 2014) [ERI104987.E]",
+      "publisher": "Immigration and Refugee Board of Canada, via ecoi.net",
+      "url": "https://www.ecoi.net/en/document/1338424.html",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 6,
+      "title": "2023 Report on International Religious Freedom: Eritrea",
+      "publisher": "US Department of State, via ecoi.net",
+      "url": "https://www.ecoi.net/en/document/2120690.html",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 7,
+      "title": "Open Doors calls for the release of seven pastors imprisoned in Eritrea for 21 years",
+      "publisher": "Open Doors UK & Ireland (20 August 2025)",
+      "url": "https://www.opendoorsuk.org/?p=110398",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 8,
+      "title": "Christians amongst prisoners released in Eritrea",
+      "publisher": "Open Doors UK & Ireland (16 December 2025)",
+      "url": "https://www.opendoorsuk.org/?p=115925",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 9,
+      "title": "World Watch List: Eritrea",
+      "publisher": "Open Doors Australia",
+      "url": "https://www.opendoors.org.au/world-watch-list/eritrea/",
+      "accessed": "2026-12-11"
+    }
+  ]
+}

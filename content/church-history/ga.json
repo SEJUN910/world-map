@@ -1,0 +1,326 @@
+{
+  "country": "ga",
+  "status": "published",
+  "updated": "2026-12-11",
+  "firstYear": 1842,
+  "title": {
+    "ko": "가봉 개신교 역사",
+    "en": "Protestant history of Gabon",
+    "zh-TW": "加彭基督新教歷史"
+  },
+  "summary": {
+    "ko": "1842년 미국 아메리칸 보드의 바라카 선교부터 슈바이처의 랑바레네 병원, 1961년 가봉복음교회의 자치, 오늘 인구의 약 3분의 1로 추산되는 개신교까지 가봉 개신교의 흐름을 정리했습니다.",
+    "en": "Gabonese Protestant history: the American Board's Baraka mission of 1842, Albert Schweitzer's hospital at Lambaréné, the Evangelical Church of Gabon's autonomy in 1961, and a Protestant share estimated at about a third of Christians today.",
+    "zh-TW": "從1842年美國公理會海外宣道部在巴拉卡開設宣教站、史懷哲的蘭巴雷內醫院、1961年加彭福音教會自立，到今天約占基督徒三分之一的基督新教，整理加彭基督新教的發展。"
+  },
+  "overview": {
+    "ko": [
+      "가봉 개신교는 1842년 6월 미국 아메리칸 보드(ABCFM)의 존 레이턴 윌슨 일행이 지금의 리브르빌 근처 바라카에 선교부를 세우면서 시작됐다. 이들은 음퐁궤어 문자를 만들고 사전과 문법서를 펴냈으며 신약 일부를 번역했고, 하구 일대에 학교를 세웠다. 1870년부터는 미국 장로교 해외선교부가, 1889년부터는 파리복음선교회가 사업을 이어받았다.",
+      "1913년에는 의사 알베르트 슈바이처가 파리복음선교회의 후원을 받아 랑바레네에 병원을 열었다. 선교회가 맡아 온 교회는 1961년 가봉복음교회로 자치를 선언하고 세계교회협의회(WCC) 회원이 됐다. 이 교회는 1970년대부터 1997년까지 파벌로 나뉘었다가 합쳤고, 2004년부터 여성 안수를 받아들였다.",
+      "미국 국무부 종교자유 보고서(2022)는 가봉 인구의 약 80%를 그리스도인으로 추산하며, 그 가운데 약 3분의 2가 가톨릭, 약 3분의 1이 복음주의 교회를 포함한 개신교라고 전한다. 많은 사람이 기독교와 전통 신앙을 섞은 부이티(Bwiti) 같은 혼합 신앙을 실천하고 있다고도 기록한다."
+    ],
+    "en": [
+      "Protestantism in Gabon began in June 1842, when John Leighton Wilson and colleagues of the American Board of Commissioners for Foreign Missions (ABCFM) founded a station at Baraka, near present-day Libreville. They devised a written form of Mpongwe, produced a dictionary and grammar, translated parts of the New Testament and opened schools around the estuary. From 1870 the Presbyterian Church (USA) board took over the work, and from 1889 the Paris Evangelical Missionary Society (Paris Mission).",
+      "In 1913 the physician Albert Schweitzer opened a hospital at Lambaréné with the backing of the Paris Mission. The church that mission had nurtured declared its autonomy in 1961 as the Evangelical Church of Gabon and became a member of the World Council of Churches. It was divided by factions from the 1970s until 1997, when the two main groups reunited, and has ordained women since 2004.",
+      "The US State Department's 2022 religious freedom report cites an estimate that about 80 percent of Gabonese are Christian, roughly two-thirds of them Catholic and one-third Protestant, a share that includes evangelical churches. The same report notes that many people practise a syncretic faith such as Bwiti, which combines Christian elements with traditional indigenous beliefs."
+    ],
+    "zh-TW": [
+      "加彭的基督新教始於1842年6月，美國公理會海外宣道部（ABCFM）的約翰·萊頓·威爾遜（John Leighton Wilson）等人在今日自由市附近的巴拉卡設立宣教站。他們為姆蓬圭語創制文字、編纂辭典與文法書、翻譯部分新約，並在河口一帶開辦學校。1870年起由美國長老會海外宣道部接手，1889年起由巴黎福音宣教會（Paris Mission）承接。",
+      "1913年，醫師史懷哲（Albert Schweitzer）在巴黎福音宣教會的支持下於蘭巴雷內（Lambaréné）開設醫院。該宣教會栽培的教會於1961年宣布自立，成為加彭福音教會，並加入普世教會協會。教會自1970年代起因派系而分裂，1997年兩大派系重新合一，2004年起按立女性牧職。",
+      "美國國務院2022年宗教自由報告引述估計，加彭約八成人口為基督徒，其中約三分之二是天主教徒、約三分之一是基督新教（含福音派教會）。報告也指出，許多人實踐結合基督教元素與傳統信仰的混合信仰，例如布維提（Bwiti）。"
+    ]
+  },
+  "events": [
+    {
+      "year": "1842",
+      "from": 1842,
+      "tags": [
+        "mission",
+        "founding"
+      ],
+      "title": {
+        "ko": "바라카 선교부 설립",
+        "en": "The Baraka mission is founded",
+        "zh-TW": "巴拉卡宣教站成立"
+      },
+      "text": {
+        "ko": "1842년 6월 22일 미국인 선교사 존 레이턴 윌슨 일행이 가봉 하구의 바라카(지금의 리브르빌 근처)에 상륙해 선교부를 세웠다. 가봉 신문 가봉리뷰가 소개한 로사탕가-리니오의 역사서는 이때 가봉 최초의 개신교회가 세워졌다고 적는다. 윌슨 일행은 리베리아의 케이프팔머스 사업을 인근 성공회 선교부에 넘기고 옮겨 온 길이었다.",
+        "en": "On 22 June 1842 the American missionary John Leighton Wilson and his colleagues landed at Baraka on the Gabon estuary, near present-day Libreville, and founded a station. A history by Guy Rossatanga-Rignault, presented in the Gabonese outlet Gabonreview, says the first Protestant church in Gabon was founded then. Wilson's party had handed their Cape Palmas work in Liberia to a nearby Episcopal mission before moving.",
+        "zh-TW": "1842年6月22日，美國宣教士約翰·萊頓·威爾遜（John Leighton Wilson）一行在加彭河口的巴拉卡（今自由市附近）登陸並設立宣教站。加彭媒體Gabonreview介紹的羅薩坦加－里尼奧（Guy Rossatanga-Rignault）歷史著作指出，加彭第一間基督新教教會即成立於這一年。威爾遜一行是把賴比瑞亞開普帕爾馬斯的工作交給附近的聖公會宣教站後遷來的。"
+      },
+      "sources": [
+        2,
+        3,
+        1
+      ]
+    },
+    {
+      "year": "1842–1870",
+      "from": 1842,
+      "to": 1870,
+      "tags": [
+        "bible",
+        "social"
+      ],
+      "title": {
+        "ko": "음퐁궤어 문자, 사전, 학교",
+        "en": "Mpongwe writing, a dictionary and schools",
+        "zh-TW": "姆蓬圭語文字、辭典與學校"
+      },
+      "text": {
+        "ko": "아메리칸 보드의 선교사들은 하구 일대 마을에 학교를 빠르게 세웠다. 윌슨은 음퐁궤어 문자를 만들고 이 언어의 사전과 문법서를 썼으며 신약 일부를 번역했다. 윌슨 일행은 프랑스가 하구를 점령해 가는 과정에서 음퐁궤 사람들의 저항을 지지했고, 프랑스 군함이 바라카 선교부를 포격한 일도 있었다. 아메리칸 보드는 1842년부터 1870년까지 이곳에서 활동했다.",
+        "en": "The American Board missionaries quickly opened schools in towns and villages around the estuary. Wilson developed an alphabet for Mpongwe, wrote a dictionary and grammar of the language and translated portions of the New Testament. As France occupied the estuary, the missionaries supported Mpongwe resistance, and a French naval vessel bombarded the Baraka mission at one point. The American Board worked in Gabon from 1842 to 1870.",
+        "zh-TW": "公理會海外宣道部的宣教士很快在河口一帶的城鎮與村莊開辦學校。威爾遜為姆蓬圭語創制了字母，撰寫該語言的辭典與文法書，並翻譯部分新約。法國占領河口地區的過程中，宣教士支持姆蓬圭人的抵抗，一艘法國軍艦曾砲轟巴拉卡宣教站。公理會海外宣道部自1842年至1870年在加彭工作。"
+      },
+      "sources": [
+        3,
+        1
+      ]
+    },
+    {
+      "year": "1870–1913",
+      "from": 1870,
+      "to": 1913,
+      "tags": [
+        "mission",
+        "split_union"
+      ],
+      "title": {
+        "ko": "미국 장로교에서 파리복음선교회로",
+        "en": "From the Presbyterians to the Paris Mission",
+        "zh-TW": "由美國長老會轉到巴黎福音宣教會"
+      },
+      "text": {
+        "ko": "세계교회협의회의 소개에 따르면 1870년부터 1913년까지 미국 장로교 해외선교부가 선교를 맡았고, 파리복음선교회는 1889년부터 교회가 자치를 얻은 1961년까지 사역했다. 두 선교회의 활동 시기는 일부 겹친다. 미국 장로교 선교사 로버트 해밀 내소는 랑바레네에도 선교부를 세웠다.",
+        "en": "According to the World Council of Churches, the Presbyterian Church (USA) board was responsible for the mission from 1870 to 1913, and the Paris Mission worked from 1889 until the church became autonomous in 1961; the two periods overlap. The Presbyterian missionary Robert Hamill Nassau also established a station at Lambaréné.",
+        "zh-TW": "依普世教會協會的介紹，1870至1913年由美國長老會海外宣道部負責宣教工作，巴黎福音宣教會則自1889年起工作，直到1961年教會自立；兩者的時期有所重疊。美國長老會宣教士納索（Robert Hamill Nassau）也在蘭巴雷內設立了宣教站。"
+      },
+      "sources": [
+        1,
+        8
+      ]
+    },
+    {
+      "year": "1913",
+      "from": 1913,
+      "tags": [
+        "social"
+      ],
+      "title": {
+        "ko": "슈바이처의 랑바레네 병원",
+        "en": "Albert Schweitzer's hospital at Lambaréné",
+        "zh-TW": "史懷哲的蘭巴雷內醫院"
+      },
+      "text": {
+        "ko": "알베르트 슈바이처와 아내 헬레네는 1913년 3월 21일 군스바흐를 떠나 4월 16일 랑바레네에 도착했고, 파리복음선교회의 안데데 선교부에서 환영을 받았다. 슈바이처는 선교회와 공생 관계에서 일하되 교파를 초월한 국제적 사업을 목표로 했다. 처음에는 닭장을 수술실로 썼고, 이후 선교회가 오고웨 강변의 부지에 병원을 짓도록 허락했다. 그는 1965년 랑바레네에서 죽었다.",
+        "en": "Albert Schweitzer and his wife Hélène left Gunsbach on 21 March 1913 and reached Lambaréné on 16 April, where missionaries of the Paris Mission welcomed them at the Andendé station. Schweitzer worked in symbiosis with the Mission but wanted his work to be supra-denominational and international. He first used an old chicken coop as an operating theatre, and the Mission later allowed him to build on a cleared site by the Ogooué River. He died at Lambaréné in 1965.",
+        "zh-TW": "1913年3月21日，史懷哲（Albert Schweitzer）與妻子海倫娜離開貢斯巴赫，4月16日抵達蘭巴雷內，在巴黎福音宣教會的安登代（Andendé）宣教站受到歡迎。史懷哲與宣教會形同共生，但希望自己的事工超越宗派、具有國際性。他起初把舊雞舍當作手術室，宣教會後來允許他在奧果韋河畔一塊清出的土地上興建醫院。他於1965年在蘭巴雷內去世。"
+      },
+      "sources": [
+        4,
+        5
+      ]
+    },
+    {
+      "year": "1961",
+      "from": 1961,
+      "tags": [
+        "founding",
+        "split_union"
+      ],
+      "title": {
+        "ko": "가봉복음교회의 자치와 WCC 가입",
+        "en": "The Evangelical Church of Gabon becomes autonomous",
+        "zh-TW": "加彭福音教會自立並加入普世教會協會"
+      },
+      "text": {
+        "ko": "1961년 파리복음선교회 아래 있던 교회가 가봉복음교회(Église évangélique du Gabon)로 자치를 선포했다. 같은 해 세계교회협의회(WCC)에 가입했고, 개혁교회 계열이다. 가봉리뷰가 소개한 로사탕가-리니오의 책은 1842년부터 1961년까지의 개신교 역사를 '보스턴에서 바라카까지'라는 제목으로 다룬다.",
+        "en": "In 1961 the church that had grown under the Paris Mission proclaimed its autonomy as the Evangelical Church of Gabon (Église évangélique du Gabon). It became a member of the World Council of Churches the same year and belongs to the Reformed family. Rossatanga-Rignault's book, presented by Gabonreview, covers the period 1842 to 1961 under the title 'From Boston to Baraka'.",
+        "zh-TW": "1961年，在巴黎福音宣教會之下成長的教會宣布自立，成為加彭福音教會（Église évangélique du Gabon），同年加入普世教會協會，屬改革宗體系。Gabonreview介紹的羅薩坦加－里尼奧著作，以「從波士頓到巴拉卡」為題，涵蓋1842至1961年的基督新教歷史。"
+      },
+      "sources": [
+        1,
+        2
+      ]
+    },
+    {
+      "year": "1970–2005",
+      "from": 1970,
+      "to": 2005,
+      "tags": [
+        "split_union"
+      ],
+      "title": {
+        "ko": "파벌 분열과 재통합",
+        "en": "Factions and reunification",
+        "zh-TW": "派系分裂與重新合一"
+      },
+      "text": {
+        "ko": "세계교회협의회에 따르면 1970년부터 1997년까지 파벌이 가봉복음교회를 갈라놓았다. 1997년 두 주요 파벌이 합쳐 공동 지도부를 선출했고, 2005년 4월에는 이탈했던 단체들도 재통합을 받아들였다.",
+        "en": "According to the World Council of Churches, factions divided the Evangelical Church of Gabon from 1970 to 1997. In 1997 the two main factions reunited and elected a joint leadership, and in April 2005 dissident groups accepted the reunification.",
+        "zh-TW": "依普世教會協會，1970至1997年間派系使加彭福音教會分裂。1997年兩大派系重新合一並選出共同領導層，2005年4月，脫離的團體也接受了重新合一。"
+      },
+      "sources": [
+        1
+      ]
+    },
+    {
+      "year": "2004",
+      "from": 2004,
+      "tags": [
+        "founding",
+        "social"
+      ],
+      "title": {
+        "ko": "여성 안수 허용",
+        "en": "Women admitted to the ministry",
+        "zh-TW": "開放女性按立"
+      },
+      "text": {
+        "ko": "세계교회협의회의 교회 소개는 가봉복음교회가 2004년부터 여성을 안수하고 있으며, 소개 시점에 여성 목사가 한 명 있다고 적는다.",
+        "en": "The World Council of Churches profile says the Evangelical Church of Gabon has ordained women since 2004 and that one woman pastor was serving at the time of the profile.",
+        "zh-TW": "普世教會協會的教會簡介指出，加彭福音教會自2004年起按立女性，簡介撰寫時有一位女性牧師在任。"
+      },
+      "sources": [
+        1
+      ]
+    }
+  ],
+  "issues": [
+    {
+      "asOf": "2022",
+      "tags": [
+        "statistics"
+      ],
+      "title": {
+        "ko": "그리스도인 약 80%, 그 3분의 1이 개신교",
+        "en": "About 80% Christian, a third of them Protestant",
+        "zh-TW": "約八成為基督徒，其中三分之一為基督新教"
+      },
+      "text": {
+        "ko": "미국 국무부 2022년 보고서는 가봉 인구를 약 230만 명(2022년 중반 추정)으로 보고, 가봉주교회의가 인구의 약 80%를 그리스도인으로 추산한다고 전한다. 그리스도인의 약 3분의 2는 가톨릭, 약 3분의 1은 복음주의 교회를 포함한 개신교다. 이슬람최고협의회는 무슬림을 약 12%로 추산하며, 나머지 8%는 정령신앙을 따르거나 종교가 없다고 한다. 퓨리서치센터는 2020년 그리스도인을 83.7%(약 194만 명)로 추정했으나 개신교를 따로 나누지 않았다.",
+        "en": "The US State Department's 2022 report puts the population at about 2.3 million (mid-2022 estimate) and cites the Episcopal Conference of Gabon's estimate that about 80 percent are Christian, roughly two-thirds Catholic and one-third Protestant, including evangelical churches. The High Council of Islamic Affairs estimates about 12 percent are Muslim, and the remaining 8 percent follow animism or have no religious affiliation. Pew Research Center estimated Christians at 83.7% (about 1.94 million) in 2020 without separating out Protestants.",
+        "zh-TW": "美國國務院2022年報告估計加彭人口約230萬（2022年年中），並引述加彭主教團的估計：約80%人口為基督徒，其中約三分之二為天主教徒、約三分之一為基督新教（含福音派教會）。伊斯蘭事務最高委員會估計穆斯林約占12%，其餘8%信奉泛靈信仰或無宗教歸屬。皮尤研究中心估計2020年基督徒占83.7%（約194萬人），但未單獨列出基督新教。"
+      },
+      "sources": [
+        6,
+        7
+      ]
+    },
+    {
+      "asOf": "2022",
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "세속 국가와 종교단체 등록",
+        "en": "A secular state and registration of religious groups",
+        "zh-TW": "世俗國家與宗教團體登記"
+      },
+      "text": {
+        "ko": "국무부 보고서에 따르면 헌법은 국가를 세속 국가로 규정하고 종교와 국가의 분리를 정한다. 법은 종교단체를 포함한 모든 단체가 내무부에 등록하도록 요구하며, 등록 수수료는 1만 CFA프랑(약 16달러)이다. 2022년 내무부는 서류 미비와 '진정성' 부족을 이유로 일부 신청을 거부했고, 대부분 1인 운영 단체인 몇몇 단체를 사기 혐의로 기소했다고 밝혔다. 보고서는 그해 종교의 자유에 영향을 준 중대한 사회적 행위는 없었다고 적었다.",
+        "en": "According to the State Department report, the constitution defines the state as secular and provides for the separation of religion and state. The law requires all associations, religious groups included, to register with the Ministry of Interior, for a fee of 10,000 CFA francs (about $16). In 2022 the Ministry rejected some applications for lack of documentation and 'authenticity' and reported charging several groups, mostly one-man operations, with fraud. The report recorded no significant societal actions affecting religious freedom that year.",
+        "zh-TW": "依美國國務院報告，憲法將國家定義為世俗國家，並規定政教分離。法律要求包括宗教團體在內的所有社團向內政部登記，登記費為1萬中非法郎（約16美元）。2022年內政部因文件不全及缺乏「真實性」駁回部分申請，並表示以詐欺罪名起訴數個團體，多為一人經營。報告稱當年沒有影響宗教自由的重大社會行為。"
+      },
+      "sources": [
+        6
+      ]
+    },
+    {
+      "asOf": "2022",
+      "tags": [
+        "statistics"
+      ],
+      "title": {
+        "ko": "부이티 등 혼합 신앙",
+        "en": "Bwiti and other syncretic faiths",
+        "zh-TW": "布維提等混合信仰"
+      },
+      "text": {
+        "ko": "국무부 2022년 보고서는 많은 사람이 부이티 같은 혼합 신앙을 실천하며, 이 신앙이 기독교 요소와 전통 토착 신앙을 결합한 것이라고 설명한다. 보고서는 이 신앙을 믿는 사람의 수는 제시하지 않았다.",
+        "en": "The State Department's 2022 report says many people practise a syncretic faith such as Bwiti, which combines elements of Christianity with traditional indigenous faiths. The report gives no count of its followers.",
+        "zh-TW": "美國國務院2022年報告指出，許多人實踐布維提（Bwiti）等混合信仰，結合基督教元素與傳統本土信仰。報告未提供信徒人數。"
+      },
+      "sources": [
+        6
+      ]
+    },
+    {
+      "asOf": "2026",
+      "tags": [
+        "statistics"
+      ],
+      "title": {
+        "ko": "가봉복음교회의 규모",
+        "en": "Size of the Evangelical Church of Gabon",
+        "zh-TW": "加彭福音教會的規模"
+      },
+      "text": {
+        "ko": "세계교회협의회의 교회 소개는 가봉복음교회의 교인을 2만 500명, 목회자를 153명, 교회를 108곳으로 기록한다. 소개문에 기준 연도는 적혀 있지 않다.",
+        "en": "The World Council of Churches profile lists the Evangelical Church of Gabon with 20,500 members, 153 pastors and 108 congregations. The profile page itself gives no reference year.",
+        "zh-TW": "普世教會協會的教會簡介列出加彭福音教會有2萬500名會友、153位牧師、108間堂會。簡介頁面本身未註明統計年份。"
+      },
+      "sources": [
+        1
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "Evangelical Church of Gabon",
+      "publisher": "World Council of Churches",
+      "url": "https://www.oikoumene.org/member-churches/evangelical-church-of-gabon",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 2,
+      "title": "« De Boston à Baraka », l'histoire de la foi protestante au Gabon par Rossatanga-Rignault",
+      "publisher": "Gabonreview (30 August 2020)",
+      "url": "https://www.gabonreview.com/de-boston-a-baraka-lhistoire-de-la-foi-protestante-au-gabon-par-rossatanga-rignault/",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 3,
+      "title": "John Leighton Wilson",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/J._Leighton_Wilson",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 4,
+      "title": "1913 first hospital",
+      "publisher": "Albert Schweitzer Foundation (schweitzer.org)",
+      "url": "https://www.schweitzer.org/en/discover/timeline/1913-first-hospital/",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 5,
+      "title": "Schweitzer, Albert (Classic DACB Collection)",
+      "publisher": "Dictionary of African Christian Biography",
+      "url": "https://dacb.org/stories/gabon/schweitzer1-albert/",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 6,
+      "title": "2022 Report on International Religious Freedom: Gabon (US Department of State, read at ecoi.net)",
+      "publisher": "ecoi.net (Austrian Red Cross), copy of the US Department of State report",
+      "url": "https://www.ecoi.net/de/dokument/2092209.html",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 7,
+      "title": "Gabon: religious composition (Future of World Religions)",
+      "publisher": "Pew Research Center",
+      "url": "https://www.pewresearch.org/future-of-world-religions/country/gabon/markdown",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 8,
+      "title": "Robert Hamill Nassau",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Robert_Hamill_Nassau",
+      "accessed": "2026-12-11"
+    }
+  ]
+}

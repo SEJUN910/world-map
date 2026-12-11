@@ -1,0 +1,290 @@
+{
+  "country": "gw",
+  "status": "published",
+  "updated": "2026-12-11",
+  "firstYear": 1940,
+  "title": {
+    "ko": "기니비사우 개신교 역사",
+    "en": "History of Protestantism in Guinea-Bissau",
+    "zh-TW": "幾內亞比索基督新教歷史"
+  },
+  "summary": {
+    "ko": "포르투갈령 기니의 선교 허가 거절(1884)과 1940년 베시 프리커의 입국부터 크리올어 성경, 2009년 인구조사와 오늘의 종교 자유 상황까지 기니비사우 개신교의 흐름을 정리했습니다.",
+    "en": "Protestant history in Guinea-Bissau: the refused mission permit of 1884, Bessie Fricker's arrival in 1940, the Creole Bible, the 2009 census and religious freedom today.",
+    "zh-TW": "從1884年葡屬幾內亞拒絕宣教許可、1940年貝西·弗里克抵達，到克里奧爾語聖經、2009年人口普查與今日的宗教自由狀況，整理幾內亞比索基督新教的發展。"
+  },
+  "overview": {
+    "ko": [
+      "기니비사우의 개신교는 영국 출신 선교사들이 포르투갈령 기니에 들어가려 한 20세기 중반에 시작됐다. 1884년에 개신교 선교회가 허가를 요청했으나 포르투갈 당국은 사제가 충분하다는 이유로 거절했다. 세계복음화십자군(WEC)의 베시 프리커가 1940년 비사우에 들어와 모임을 시작했고, 1945년 레슬리·베시 브리얼리 부부가 입국 허가를 받아 선교를 이어 갔다.",
+      "식민 당국은 선교 활동을 제한했다. 1943년에는 대표자가 공식 인정을 받지 못했다는 이유로 모임이 금지됐고, 신자들은 가정에서 모였다. 선교사들은 1950년 비사우에 성경학교를 열고 비자후스 제도와 남부로 활동을 넓혔으며, 1971년에는 이슬람권 사역을 공식 목표로 삼았다. 크리올어(기니비사우 크리올) 신약성경은 1979년, 전체 성경은 1989년에 나온 것으로 알려져 있다.",
+      "2009년 인구조사에서 기독교인은 22.1%였고 이슬람은 45.1%였으며, 개신교는 따로 집계되지 않았다. 미국 국무부는 2023년 보고서에서 가톨릭이 기독교인의 절반 이상이며 브라질 개신교 교단 등이 여러 교회와 선교 기관을 운영한다고 적었다. 헌법은 정교분리와 신앙의 자유를 보장하지만, 종교 단체는 법무부 등록 절차를 거쳐야 한다."
+    ],
+    "en": [
+      "Protestantism in Guinea-Bissau began in the mid-twentieth century with British missionaries seeking entry to Portuguese Guinea. A Protestant mission asked for permission in 1884 and was refused on the grounds that the colony already had enough priests. Bessie Fricker of the World Evangelical Crusade (WEC) reached Bissau in 1940 and began meetings, and in 1945 Leslie and Bessie Brierley were granted visas and continued the work.",
+      "The colonial authorities restricted the mission. In 1943 its meetings were banned because its leader was not officially recognised, and believers met in homes. The missionaries opened a Bible school in Bissau in 1950, spread to the Bijagós Islands and the south, and in 1971 made work among Muslim peoples an official goal. A Guinea-Bissau Creole New Testament is dated 1979 and a complete Bible 1989.",
+      "In the 2009 census Christians were 22.1% and Muslims 45.1%; Protestants were not counted separately. The US State Department's 2023 report says Catholics are more than half of Christians and that Brazilian Protestant and other Protestant denominations run a significant number of congregations and missions. The constitution separates state and religion and protects freedom of religion, while religious groups are required to register with the Ministry of Justice."
+    ],
+    "zh-TW": [
+      "幾內亞比索的基督新教始於20世紀中葉，當時英國宣教士設法進入葡屬幾內亞。1884年有基督新教差會申請許可，葡萄牙當局以神父已足夠為由拒絕。世界福音十字軍（WEC）的貝西·弗里克於1940年抵達比紹並開始聚會；1945年，萊斯利與貝西·布里爾利夫婦取得簽證，繼續宣教工作。",
+      "殖民當局限制宣教活動。1943年，因負責人未獲官方承認，聚會被禁止，信徒改在家中聚會。宣教士1950年在比紹開設聖經學校，並將工作擴展到比熱戈斯群島與南部；1971年，向穆斯林族群傳福音被列為正式目標。幾內亞比索克里奧爾語新約聖經的出版時間為1979年，全本聖經為1989年。",
+      "2009年人口普查中，基督徒占22.1%，穆斯林占45.1%，基督新教未單獨統計。美國國務院2023年報告指出，天主教徒占基督徒一半以上，巴西的基督新教宗派及其他新教團體設有為數不少的教會與宣教機構。憲法規定政教分離並保障信仰自由，宗教團體須向司法部登記。"
+    ]
+  },
+  "events": [
+    {
+      "year": "1884",
+      "from": 1884,
+      "tags": [
+        "mission",
+        "politics"
+      ],
+      "title": {
+        "ko": "개신교 선교회의 입국 허가 요청이 거절됨",
+        "en": "A Protestant mission's request to enter is refused",
+        "zh-TW": "基督新教差會的入境申請遭拒"
+      },
+      "text": {
+        "ko": "1884년 한 개신교 선교회가 포르투갈 정부에 기니에서 활동할 허가를 요청했으나, 정부는 주민의 영적 필요를 채울 사제가 이미 충분하다고 답하며 거절했다. 이후 개신교 선교는 20세기 중반까지 시작되지 못했다.",
+        "en": "In 1884 a Protestant mission asked the Portuguese government for permission to work in Guinea and was refused, the reply being that there were already enough priests for the people's spiritual needs. Protestant work did not begin until the mid-twentieth century.",
+        "zh-TW": "1884年，一個基督新教差會向葡萄牙政府申請在幾內亞工作，政府答覆說神父已足以滿足居民的屬靈需要，予以拒絕。基督新教的宣教工作直到20世紀中葉才開始。"
+      },
+      "sources": [
+        1
+      ]
+    },
+    {
+      "year": "1940",
+      "from": 1940,
+      "tags": [
+        "mission",
+        "founding"
+      ],
+      "title": {
+        "ko": "베시 프리커가 비사우에서 선교를 시작함",
+        "en": "Bessie Fricker begins work in Bissau",
+        "zh-TW": "貝西·弗里克在比紹開始宣教"
+      },
+      "text": {
+        "ko": "1939년 세계복음화십자군(WEC) 선교사들이 현지를 조사했으나 제2차 세계대전과 건축 규정, 재정 문제로 물러났다. 영국인 베시 프리커는 1940년 5월 20일 혼자 비사우에 도착해 모임을 열었고, 첫 개종자 기예르미나 바르보자(미미)를 포함해 16명이 신앙을 갖게 됐다.",
+        "en": "In 1939 missionaries of the World Evangelical Crusade (WEC) surveyed the territory but withdrew because of the Second World War, building regulations and funding limits. The British missionary Bessie Fricker reached Bissau alone on 20 May 1940 and began meetings; sixteen people came to faith, the first being Guilhermina Barbosa (Mimi).",
+        "zh-TW": "1939年，世界福音十字軍（WEC）的宣教士前來勘察，但因第二次世界大戰、建築規定與經費限制而撤離。英國宣教士貝西·弗里克於1940年5月20日獨自抵達比紹並開始聚會，有16人信主，第一位是吉爾赫米納·巴爾博薩（Mimi）。"
+      },
+      "sources": [
+        1
+      ]
+    },
+    {
+      "year": "1943",
+      "from": 1943,
+      "tags": [
+        "persecution",
+        "politics"
+      ],
+      "title": {
+        "ko": "포르투갈 당국이 선교 모임을 금지함",
+        "en": "Portuguese authorities ban the mission's meetings",
+        "zh-TW": "葡萄牙當局禁止宣教聚會"
+      },
+      "text": {
+        "ko": "1943년 포르투갈 당국은 모임의 대표자가 공식 인정을 받지 못했다는 이유로 베시가 빌린 집에서의 모임을 금지했다. 신자들은 이후 가정에서 모임을 이어 갔다.",
+        "en": "In 1943 the Portuguese authorities banned meetings in the house Bessie had rented, because the leader was not officially recognised. The believers went on meeting in homes.",
+        "zh-TW": "1943年，葡萄牙當局以負責人未獲官方承認為由，禁止在貝西租用的房屋內聚會。信徒其後改在家中繼續聚會。"
+      },
+      "sources": [
+        1
+      ]
+    },
+    {
+      "year": "1945",
+      "from": 1945,
+      "tags": [
+        "mission",
+        "founding"
+      ],
+      "title": {
+        "ko": "브리얼리 부부가 입국해 비사우 사역을 이어 감",
+        "en": "The Brierleys enter and continue the work in Bissau",
+        "zh-TW": "布里爾利夫婦入境，延續比紹的工作"
+      },
+      "text": {
+        "ko": "레슬리 브리얼리는 여러 차례 비자가 거절된 끝에, 새 총독 사르멘투 호드리게스가 비자를 내주자 1945년 7월 6일 아내 베시와 함께 기니에 들어가 비사우에서 사역을 시작했다. 첫 주일 예배에는 20명이 모였고, 13명이 새로 신앙을 고백했다.",
+        "en": "After repeated visa refusals, Leslie Brierley and his wife Bessie entered Guinea on 6 July 1945 once the new governor, Sarmento Rodrigues, granted visas, and began work in Bissau. Twenty people attended the first Sunday, and thirteen new converts followed.",
+        "zh-TW": "萊斯利·布里爾利多次被拒發簽證，直到新任總督薩爾門托·羅德里格斯批准後，他與妻子貝西於1945年7月6日進入幾內亞，在比紹展開工作。第一個主日有20人出席，隨後有13人新近歸信。"
+      },
+      "sources": [
+        1
+      ]
+    },
+    {
+      "year": "1950",
+      "from": 1950,
+      "tags": [
+        "social",
+        "founding"
+      ],
+      "title": {
+        "ko": "비사우 노부에 성경학교와 모임의 확장",
+        "en": "A Bible school and spreading meetings in Bissau",
+        "zh-TW": "比紹諾沃聖經學校與聚會的擴展"
+      },
+      "text": {
+        "ko": "1950년 선교회는 비사우 노부(Bissau Novo)에 집을 사고 학생 6명으로 첫 성경학교를 열었으나, 화재로 건물이 불타 학교는 문을 닫았다. 모임은 감비아파다, 반딤, 샹 드 파펠 등으로 퍼졌고, 비자후스 제도에는 1949년 선교사가 배치됐다.",
+        "en": "In 1950 the mission bought a house in Bissau Novo and opened its first Bible school with six students; a fire destroyed the building and the school closed. Meetings spread to Gambiafada, Bandim and Chão de Papel, and missionaries were placed in the Bijagós Islands in 1949.",
+        "zh-TW": "1950年，差會在比紹諾沃（Bissau Novo）購置房屋，開辦第一所聖經學校，有6名學生，但建築毀於大火，學校隨之關閉。聚會擴展到甘比亞法達、班迪姆與尚德帕佩爾等地；1949年起有宣教士駐於比熱戈斯群島。"
+      },
+      "sources": [
+        1
+      ]
+    },
+    {
+      "year": "1971",
+      "from": 1971,
+      "tags": [
+        "mission"
+      ],
+      "title": {
+        "ko": "이슬람권 사역이 공식 선교 목표가 됨",
+        "en": "Work among Muslim peoples becomes an official goal",
+        "zh-TW": "向穆斯林族群宣教成為正式目標"
+      },
+      "text": {
+        "ko": "1971년 무슬림 민족을 대상으로 한 사역이 선교회의 공식 목표가 됐고, 1976년 데이비드 스미스 가족이 바파타로 이주해 이 사역을 시작했다. 자료는 1958년까지 날루족이 거의 전부 무슬림이 되었다고도 적고 있다.",
+        "en": "In 1971 ministry among Muslim peoples became an official goal of the mission, and in 1976 David Smith and his family moved to Bafatá to begin it. By 1958, the account notes, the Nalu people had become almost entirely Muslim.",
+        "zh-TW": "1971年，向穆斯林民族傳福音成為差會的正式目標；1976年，大衛·史密斯一家遷往巴法塔展開這項工作。資料指出，到1958年，那魯族（Nalu）已幾乎全數成為穆斯林。"
+      },
+      "sources": [
+        1
+      ]
+    },
+    {
+      "year": "1979–1989",
+      "from": 1979,
+      "to": 1989,
+      "tags": [
+        "bible"
+      ],
+      "title": {
+        "ko": "기니비사우 크리올어 성경",
+        "en": "The Guinea-Bissau Creole Bible",
+        "zh-TW": "幾內亞比索克里奧爾語聖經"
+      },
+      "text": {
+        "ko": "월드바이블스(Worldbibles)는 기니비사우 크리올어의 신약성경을 1979년, 전체 성경을 1989년으로 기록한다. 번역 기관은 이 자료에 나오지 않으며, 다른 목록에는 신약성경을 1989년으로 적은 곳도 있다.",
+        "en": "The Worldbibles listing dates the Guinea-Bissau Creole New Testament to 1979 and the complete Bible to 1989. The page does not name the translating organisation, and other catalogues are reported to give 1989 for the New Testament.",
+        "zh-TW": "Worldbibles 的資料將幾內亞比索克里奧爾語新約聖經列為1979年、全本聖經列為1989年。該頁面未註明翻譯機構；另有目錄據稱將新約列為1989年。"
+      },
+      "sources": [
+        2
+      ]
+    }
+  ],
+  "issues": [
+    {
+      "asOf": "2009",
+      "tags": [
+        "statistics"
+      ],
+      "title": {
+        "ko": "2009년 인구조사의 종교 분포",
+        "en": "Religion in the 2009 census",
+        "zh-TW": "2009年人口普查中的宗教分布"
+      },
+      "text": {
+        "ko": "국가통계청의 제3차 인구·주택 총조사(2009)에서 이슬람은 45.1%, 기독교는 22.1%, 애니미즘은 14.9%였다. 응답하지 않은 비율이 15.9%였고 두 가지 종교를 믿는 사람은 집계되지 않아 결과를 조심해서 써야 한다고 보고서가 밝혔다. 개신교는 따로 나뉘지 않았다.",
+        "en": "In the National Institute of Statistics' third general census (2009), 45.1% of Guinean nationals were Muslim, 22.1% Christian and 14.9% animist. The report says 15.9% did not answer and that people practising two religions were not counted, so results should be used with care. Protestants were not reported separately.",
+        "zh-TW": "在國家統計局的第三次人口與住房普查（2009年）中，幾內亞比索國民有45.1%為穆斯林、22.1%為基督徒、14.9%為泛靈信仰。報告指出，有15.9%的受訪者未回答，信奉兩種宗教者也未計入，因此結果須謹慎使用。基督新教未單獨列出。"
+      },
+      "sources": [
+        3
+      ]
+    },
+    {
+      "asOf": "2023",
+      "tags": [
+        "statistics"
+      ],
+      "title": {
+        "ko": "인구 구성과 개신교 교단",
+        "en": "Population makeup and Protestant denominations",
+        "zh-TW": "人口組成與新教宗派"
+      },
+      "text": {
+        "ko": "미국 정부는 2023년 인구를 약 210만 명으로 추정했고, 퓨-템플턴 2020년 자료로 무슬림 약 46%, 토착 신앙 약 31%, 기독교 약 19%라고 적었다. 보고서에 따르면 가톨릭이 기독교인의 절반 이상이며, 브라질 개신교 교단 등이 상당수의 교회와 선교 기관을 두고 있다.",
+        "en": "The US government estimated the population at 2.1 million in 2023 and cited Pew-Templeton figures for 2020 of about 46% Muslim, 31% indigenous religious practices and 19% Christian. According to the report, Catholics are more than half of Christians, and Brazilian Protestant and other Protestant denominations maintain a significant number of congregations and missions.",
+        "zh-TW": "美國政府估計2023年人口約210萬，並引用皮尤—譚柏頓2020年資料：穆斯林約46%、本土宗教約31%、基督徒約19%。報告指出，天主教徒占基督徒一半以上，巴西的基督新教宗派及其他新教團體設有為數不少的教會與宣教機構。"
+      },
+      "sources": [
+        4
+      ]
+    },
+    {
+      "asOf": "2023",
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "종교의 자유와 단체 등록",
+        "en": "Religious freedom and registration",
+        "zh-TW": "宗教自由與團體登記"
+      },
+      "text": {
+        "ko": "미국 국무부 2023년 보고서에 따르면 헌법은 국가와 종교의 분리를 정하고 양심과 종교의 자유를 불가침으로 규정한다. 종교 단체는 이름·위치·유형·규모를 법무부에 제출해 허가를 받아야 하지만 이 절차는 자주 지켜지지 않는다. 공립학교에서는 종교 교육이 허용되지 않는다.",
+        "en": "According to the US State Department's 2023 report, the constitution separates state and religion and calls freedom of conscience and religion inviolable. Religious groups must obtain licences by submitting their name, location, type and size to the Ministry of Justice, but the process is often not followed. Religious instruction is not allowed in public schools.",
+        "zh-TW": "依美國國務院2023年報告，憲法規定政教分離，並稱良心與宗教自由不可侵犯。宗教團體須向司法部提交名稱、地點、類型與規模以取得許可，但這項程序常未被遵守。公立學校不得進行宗教教學。"
+      },
+      "sources": [
+        4
+      ]
+    },
+    {
+      "asOf": "2023",
+      "tags": [
+        "persecution",
+        "politics"
+      ],
+      "title": {
+        "ko": "칸충구 교회 폐쇄와 오순절 교회 라디오 문제",
+        "en": "A closed church in Canchungo and a Pentecostal radio dispute",
+        "zh-TW": "坎春戈的教會停止活動與五旬節教會電台爭議"
+      },
+      "text": {
+        "ko": "국무부 2023년 보고서에 따르면 1월 칸충구의 코비아나 공동체는 조상 애니미즘 관습에 대한 우려를 이유로 한 복음주의 개신교 교회의 활동을 중단시켰고, 교회와 학교는 연말까지 닫혀 있었다. 또 오순절 교단 아셈블레이아 지 데우스는 2022년 교통통신부가 정한 반경 60km를 넘어 방송을 계속했으나 불이익은 보고되지 않았다.",
+        "en": "The State Department's 2023 report says that in January the Cobiana community in Canchungo suspended an evangelical Protestant church's activities over concerns about ancestral animist practices, and the church and its school were still closed at year's end. It also says the Pentecostal Igreja Assembleia de Deus kept broadcasting beyond the 60-kilometre radius ordered by the Ministry of Transportation and Communications in 2022, with no repercussions reported.",
+        "zh-TW": "美國國務院2023年報告指出，1月坎春戈的科比亞納（Cobiana）社群因擔憂祖先泛靈習俗，中止了一間福音派基督新教教會的活動，該教會及其學校到年底仍關閉。報告並稱，五旬節派的上帝大會（Igreja Assembleia de Deus）在運輸與通訊部2022年規定的60公里半徑外繼續播送廣播，未見任何後果。"
+      },
+      "sources": [
+        4
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "Brierley, Bessie and Leslie",
+      "publisher": "Dictionary of African Christian Biography (DACB)",
+      "url": "https://dacb.org/stories/guinea-bissau/brierley-bessie-leslie/",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 2,
+      "title": "The Bible in Guinea-Bissau Creole",
+      "publisher": "Worldbibles",
+      "url": "https://worldbibles.org/language_detail/eng/pov/Guinea-Bissau+Creole",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 3,
+      "title": "Terceiro Recenseamento Geral da População e Habitação 2009: Características socioculturais",
+      "publisher": "Instituto Nacional de Estatística (Guiné-Bissau)",
+      "url": "https://stat-guinebissau.com/Menu_principal/IV_RGPH/rgph1/caracteristicas_socio_cultural.pdf",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 4,
+      "title": "2023 Report on International Religious Freedom: Guinea-Bissau",
+      "publisher": "US Department of State (copy read on ecoi.net)",
+      "url": "https://www.ecoi.net/en/document/2111875.html",
+      "accessed": "2026-12-11"
+    }
+  ]
+}
