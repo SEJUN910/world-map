@@ -1,0 +1,567 @@
+{
+  "country": "pe",
+  "status": "published",
+  "updated": "2026-12-09",
+  "firstYear": 1889,
+  "title": {
+    "ko": "페루 개신교 역사",
+    "en": "Protestant history of Peru",
+    "zh-TW": "秘魯基督新教歷史"
+  },
+  "summary": {
+    "ko": "1822년 디에고 톰슨의 학교와 성경 보급, 펜소티 투옥과 1915년 헌법 개정, 장로교·오순절 선교, 내전기의 박해와 저항부터 인구 14%의 복음주의 교회가 마주한 오늘의 과제까지 페루 개신교의 흐름을 정리했습니다.",
+    "en": "Peruvian Protestant history: Diego Thomson's schools and Bibles in 1822, Penzotti's imprisonment and the 1915 amendment, Presbyterian and Pentecostal missions, persecution in the internal war, and today's evangelical 14%.",
+    "zh-TW": "從1822年湯姆森的學校與聖經發行、彭佐蒂入獄與1915年修憲、長老會與五旬節宣教、內戰時期的迫害與抵抗，到占人口14%的福音派教會今日面對的課題，整理秘魯基督新教的發展。"
+  },
+  "overview": {
+    "ko": [
+      "페루는 독립 뒤에도 오랫동안 가톨릭만을 국가 종교로 인정했다. 1860년 헌법 제4조는 다른 종교의 공적 예배를 금지했고, 개신교는 외국인 거주자들의 예배와 성경 배포 정도로만 존재했다. 1822년 산마르틴의 초청을 받은 스코틀랜드인 디에고(제임스) 톰슨이 랭커스터식 학교를 세우고 성경을 보급한 것이 첫 자취로 꼽힌다. 스페인어를 쓰는 페루인 회중은 1888년 카야오에 온 미국성서공회 권서인 프란시스코 펜소티와 함께 시작됐고, 그가 1890~1891년 투옥된 사건은 종교의 자유 논쟁에 불을 붙였다.",
+      "1915년 의회가 헌법 제4조에서 다른 종교의 공적 예배 금지 문구를 지우자 선교가 넓어졌다. 남미복음주의연합과 함께 세워진 페루복음교회(IEP), 존 A. 매케이가 세운 리마의 콜레히오 앙글로페루아노(지금의 산안드레스 학교), 스코틀랜드 자유교회의 의료 선교, 1919년에 들어온 하나님의 성회 등이 뒤를 이었고, 1940년에는 여러 교단이 모여 페루복음주의협의회(CONEP)를 만들었다. 1940년대 이후에는 오순절 교회들의 성장이 빨라졌다.",
+      "1980~1990년대 내전 동안 아야쿠초 등 안데스 농촌의 복음주의 신자들은 '빛나는 길'과 군 양쪽의 폭력에 희생됐고, 진실화해위원회는 이들의 저항과 피해를 기록했다. 같은 시기 신자들은 정치에도 나서 1990년 후지모리의 '캄비오 90'으로 여러 명이 의회에 들어갔다. 2010년 종교자유법이 제정됐지만 가톨릭과의 법적 차이는 여전히 논쟁거리다. 2017년 인구조사에서 12세 이상 인구의 14.1%가 복음주의(개신교)라고 답했다."
+    ],
+    "en": [
+      "For a long time after independence Peru recognised only Catholicism as the state religion. Article 4 of the 1860 Constitution banned the public worship of any other faith, and Protestantism existed mainly as services for foreign residents and the distribution of Bibles. The first trace is usually traced to the Scotsman Diego (James) Thomson, who came at San Martín's invitation in 1822 to open Lancasterian schools and circulate Scripture. Spanish-speaking Peruvian congregations began with Francisco Penzotti, an American Bible Society colporteur who reached Callao in 1888; his imprisonment in 1890–1891 set off a debate on religious freedom.",
+      "In 1915 Congress removed the ban on other public worship from Article 4, and missions spread. The Peruvian Evangelical Church (IEP), formed with the Evangelical Union of South America; John A. Mackay's Colegio Anglo-Peruano in Lima, today's Colegio San Andrés; the Free Church of Scotland's medical work; and the Assemblies of God, which arrived in 1919, followed. In 1940 the denominations formed the National Evangelical Council of Peru (CONEP). After 1940 Pentecostal churches grew quickly.",
+      "During the internal armed conflict of the 1980s and 1990s, evangelical believers in Ayacucho and other Andean rural areas were killed both by the Shining Path and by the armed forces; the Truth and Reconciliation Commission recorded their losses and their resistance. In the same years evangelicals entered politics, and in 1990 several were elected to Congress with Alberto Fujimori's Cambio 90. A religious freedom law was passed in 2010, but the legal gap with the Catholic Church remains disputed. In the 2017 census 14.1% of people aged 12 and over said they were evangelical (Protestant)."
+    ],
+    "zh-TW": [
+      "秘魯獨立後很長一段時間只承認天主教為國教。1860年憲法第4條禁止其他宗教公開禮拜，基督新教主要只以外國僑民的禮拜和聖經發行的形式存在。一般把最早的足跡追溯到1822年應聖馬丁之邀前來、開辦蘭卡斯特式學校並發行聖經的蘇格蘭人湯姆森（Diego／James Thomson）。說西班牙語的秘魯人會眾，則始於1888年抵達卡亞俄的美國聖經公會售經員彭佐蒂（Francisco Penzotti）；他在1890至1891年入獄一事，引發了宗教自由的論戰。",
+      "1915年國會從憲法第4條刪除禁止其他宗教公開禮拜的文字後，宣教工作隨之擴展。與南美福音聯會合作成立的秘魯福音教會（IEP）、麥凱（John A. Mackay）在利馬創辦的英秘學校（今聖安德烈學校）、蘇格蘭自由教會的醫療宣教，以及1919年進入秘魯的神召會相繼出現；1940年各宗派組成秘魯全國福音派協會（CONEP）。1940年代以後，五旬節教會迅速成長。",
+      "在1980至1990年代的內戰中，阿亞庫喬等安地斯山區農村的福音派信徒同時遭受「光明之路」與軍方的暴力，真相與和解委員會記錄了他們的傷亡與抵抗。同一時期信徒也投入政治，1990年有多人隨藤森謙也的「改變90」當選國會議員。2010年制定了宗教自由法，但與天主教之間的法律差別至今仍有爭議。2017年人口普查中，12歲以上人口有14.1%自稱福音派（基督新教）。"
+    ]
+  },
+  "events": [
+    {
+      "year": "1822–1824",
+      "from": 1822,
+      "to": 1824,
+      "tags": [
+        "mission",
+        "social",
+        "bible"
+      ],
+      "title": {
+        "ko": "디에고 톰슨의 학교와 성경 보급",
+        "en": "Diego Thomson's schools and Bibles",
+        "zh-TW": "湯姆森的學校與聖經發行"
+      },
+      "text": {
+        "ko": "스코틀랜드 출신 목사 제임스(디에고) 톰슨은 1822년 호세 데 산마르틴 장군의 초청으로 리마에 와서 영국외국학교협회의 랭커스터식(상호교수법) 학교를 세웠고, 영국외국성서공회와 함께 성경을 보급했다. 볼리바르도 그를 그 자리에 유임시켰다. 그는 페루 인구의 절반 이상이 스페인어를 쓰지 않는다는 것을 보고 신약을 케추아어와 아이마라어로 옮기는 일에 나섰으며, 1824년 9월 페루를 떠났다.",
+        "en": "The Scottish minister James (Diego) Thomson came to Lima in 1822 at the invitation of General José de San Martín to set up Lancasterian (monitorial) schools for the British and Foreign School Society, and he distributed Bibles with the British and Foreign Bible Society. Bolívar kept him in the post. Seeing that more than half of Peru's people did not speak Spanish, he began work on translating the New Testament into Quechua and Aymara. He left Peru in September 1824.",
+        "zh-TW": "蘇格蘭牧師湯姆森（James／Diego Thomson）於1822年應聖馬丁將軍（José de San Martín）之邀來到利馬，為英國與海外學校協會開辦蘭卡斯特式（導生制）學校，並與英國與海外聖經公會一同發行聖經。玻利瓦也讓他留任原職。他看到秘魯一半以上的人口不說西班牙語，便著手把新約譯成克丘亞語和艾馬拉語。1824年9月他離開秘魯。"
+      },
+      "sources": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "year": "1888–1889",
+      "from": 1888,
+      "to": 1889,
+      "tags": [
+        "mission",
+        "founding"
+      ],
+      "title": {
+        "ko": "펜소티와 카야오의 첫 감리교회",
+        "en": "Penzotti and the first Methodist church in Callao",
+        "zh-TW": "彭佐蒂與卡亞俄第一間衛理公會"
+      },
+      "text": {
+        "ko": "우루과이에서 회심한 이탈리아 출신 감리교 평신도 프란시스코 펜소티가 미국성서공회 권서인으로 1888년 7월 카야오에 도착해 페루성서공회를 세웠다. 1889년 1월 10일 카야오 감리교회가 조직됐는데, 감리교 측 기록은 이를 페루에서 세워진 첫 개신교 교회로 본다(1890년 교인 31명, 학습인 95명으로 조직됐다는 자료도 있다). 1891년 미국 감리교 해외선교부가 토머스 B. 우드를 보내 사역을 이었고, 1914년 페루의 감리교회는 12곳, 교인과 학습인은 1,072명이었다.",
+        "en": "Francisco Penzotti, an Italian-born Methodist layman converted in Uruguay, reached Callao in July 1888 as an American Bible Society colporteur and set up a Peruvian Bible Society. On 10 January 1889 the Methodist church of Callao was constituted; Methodist records call it the first Protestant church founded in Peru (another account dates its organisation to 1890, with 31 members and 95 probationers). In 1891 the Methodist Episcopal mission board sent Thomas B. Wood to take over the work, and by 1914 Peru had 12 Methodist churches with 1,072 members and probationers.",
+        "zh-TW": "在烏拉圭歸信、出生於義大利的衛理公會平信徒彭佐蒂（Francisco Penzotti），以美國聖經公會售經員身分於1888年7月抵達卡亞俄，成立秘魯聖經公會。1889年1月10日卡亞俄衛理公會組成，衛理公會的紀錄視之為秘魯第一間基督新教教會（另有資料說它在1890年以31名會友、95名慕道者組成）。1891年美國衛理公會差會派伍德（Thomas B. Wood）接手；到1914年，秘魯有12間衛理公會教會，會友與慕道者共1,072人。"
+      },
+      "sources": [
+        4,
+        2,
+        3
+      ]
+    },
+    {
+      "year": "1890–1891",
+      "from": 1890,
+      "to": 1891,
+      "tags": [
+        "persecution",
+        "politics"
+      ],
+      "title": {
+        "ko": "펜소티의 카야오 투옥과 종교 자유 논쟁",
+        "en": "Penzotti imprisoned in Callao",
+        "zh-TW": "彭佐蒂在卡亞俄入獄"
+      },
+      "text": {
+        "ko": "1890년 1월 아레키파에서 19일 동안 갇혔다가 카세레스 대통령의 명령으로 풀려난 펜소티는 같은 해 7월 26일(25일로 적는 연구도 있다) 카야오에서 다시 체포되어 레알 펠리페 요새에 갇혔다. 다른 종교의 공적 예배를 금지한 1860년 헌법 제4조 위반 혐의였고, 리마 대주교의 압력 속에 사제이자 변호사인 호세 마누엘 카스트로가 고발했다. 재판은 대법원에서도 결론이 나지 않았고, 자유주의자들과 외국 영사관들의 압력 끝에 그는 1891년 3월 28일 풀려났다. 이 사건은 종교의 자유 논쟁에 불을 붙였다.",
+        "en": "After 19 days in jail in Arequipa in January 1890, ended by President Cáceres's order, Penzotti was arrested again in Callao on 26 July 1890 (one study gives the 25th) and held in the Real Felipe fortress. He was charged with breaking Article 4 of the 1860 Constitution, which banned other public worship; the complaint was brought by José Manuel Castro, a priest and lawyer, amid pressure from the Archbishop of Lima. The Supreme Court could not reach a decision, and after pressure from liberals and foreign consulates he was released on 28 March 1891. The case fuelled the debate on religious freedom.",
+        "zh-TW": "1890年1月彭佐蒂在阿雷基帕被關19天，經卡塞雷斯總統下令獲釋；同年7月26日（也有研究作25日）他在卡亞俄再度被捕，囚禁於皇家費利佩要塞。罪名是違反禁止其他宗教公開禮拜的1860年憲法第4條，控告者是身兼神父與律師的卡斯特羅（José Manuel Castro），背後有利馬總主教的壓力。最高法院也未能作出判決，在自由派人士與多國領事館施壓下，他於1891年3月28日獲釋。此案引發了宗教自由的論戰。"
+      },
+      "sources": [
+        4,
+        5,
+        2
+      ],
+      "image": {
+        "file": "File:Fortaleza Real Felipe Callao 2.jpg",
+        "alt": {
+          "ko": "펜소티가 갇혔던 카야오의 레알 펠리페 요새 (2016년)",
+          "en": "The Real Felipe fortress in Callao, where Penzotti was held (2016)",
+          "zh-TW": "彭佐蒂被囚禁的卡亞俄皇家費利佩要塞（2016年）"
+        },
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Fortaleza_Real_Felipe_Callao_2.jpg/960px-Fortaleza_Real_Felipe_Callao_2.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Fortaleza_Real_Felipe_Callao_2.jpg",
+        "width": 640,
+        "height": 480,
+        "author": "Ibrehaut",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    },
+    {
+      "year": "1896–1922",
+      "from": 1896,
+      "to": 1922,
+      "tags": [
+        "founding",
+        "mission"
+      ],
+      "title": {
+        "ko": "네그레이로스 거리 교회와 페루복음교회(IEP)",
+        "en": "The Calle Negreiros church and the Peruvian Evangelical Church",
+        "zh-TW": "內格雷羅斯街教會與秘魯福音教會"
+      },
+      "text": {
+        "ko": "1896년 4월 영국 플리머스 형제단 평신도 찰스 H. 브라이트가 리마 네그레이로스 거리에 회중을 세웠고, 이곳은 페루복음교회(IEP)의 출발점으로 여겨진다. 1906년 남미복음주의연합(EUSA) 소속 스코틀랜드 장로교인 존 리치가 와서 이 교회를 이끌었고, 리치와 페루인 동역자들은 장로교 정치를 본뜬 전국 교회 IEP를 세웠다. 창립 시점은 첫 대회가 열린 1919년(엘비블리오테) 또는 1922년(PROLADES)으로 자료마다 다르다. IEP는 EUSA, 기독교선교연맹, 장로교의 협력 교회로 출발했다.",
+        "en": "In April 1896 Charles H. Bright, an English Plymouth Brethren layman, gathered a congregation on Calle Negreiros in Lima, regarded as the birthplace of the Peruvian Evangelical Church (IEP). John Ritchie, a Scottish Presbyterian with the Evangelical Union of South America (EUSA), arrived in 1906 and came to lead it; he and Peruvian colleagues formed the IEP, a national church with a Presbyterian-style polity. Sources date its founding to its first synod in 1919 (ElBibliote) or to 1922 (PROLADES). The IEP began as a cooperative venture of the EUSA, the Christian and Missionary Alliance and the Presbyterians.",
+        "zh-TW": "1896年4月，英國普利茅斯弟兄會平信徒布萊特（Charles H. Bright）在利馬內格雷羅斯街建立會眾，這裡被視為秘魯福音教會（IEP）的發源地。1906年南美福音聯會（EUSA）的蘇格蘭長老會信徒李奇（John Ritchie）來到並帶領該教會；他和秘魯同工建立了採長老會體制的全國性教會IEP。創立時間各資料不同，有以1919年第一次大會為準者（ElBibliote），也有作1922年者（PROLADES）。IEP起初是EUSA、宣道會與長老會的合作教會。"
+      },
+      "sources": [
+        2,
+        3
+      ]
+    },
+    {
+      "year": "1915",
+      "from": 1915,
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "헌법 제4조 개정, 다른 종교의 공적 예배 허용",
+        "en": "Article 4 amended: other public worship allowed",
+        "zh-TW": "修改憲法第4條，允許其他宗教公開禮拜"
+      },
+      "text": {
+        "ko": "1860년 헌법 제4조는 국가가 가톨릭을 보호하며 '다른 어떤 종교의 공적 행사도 허용하지 않는다'고 규정했다. 여러 회기에 걸친 논쟁 끝에 1915년 11월 11일 법률 제2193호가 공포되어 이 금지 문구가 삭제됐고, 조문은 '국민은 가톨릭을 신봉하며 국가는 이를 보호한다'로 바뀌었다. 다른 종교의 예배 자유를 명시한 조항(제232조)은 1933년 헌법에 들어갔다.",
+        "en": "Article 4 of the 1860 Constitution said the state protected the Catholic religion 'and does not permit the public exercise of any other'. After a debate spanning several sessions, Law No. 2193 of 11 November 1915 struck out the ban, leaving the article as 'The Nation professes the Catholic, Apostolic and Roman religion and the State protects it.' An explicit guarantee that other religions may practise their worship came with Article 232 of the 1933 Constitution.",
+        "zh-TW": "1860年憲法第4條規定國家保護天主教，「不允許任何其他宗教公開舉行」。經過數個會期的辯論，1915年11月11日公布的第2193號法律刪除了這項禁令，條文改為「國民信奉羅馬天主教，國家予以保護」。明文保障其他宗教自由禮拜的條款（第232條）則到1933年憲法才寫入。"
+      },
+      "sources": [
+        6,
+        5,
+        2
+      ]
+    },
+    {
+      "year": "1917",
+      "from": 1917,
+      "tags": [
+        "social",
+        "mission"
+      ],
+      "title": {
+        "ko": "존 A. 매케이와 콜레히오 앙글로페루아노",
+        "en": "John A. Mackay and the Anglo-Peruvian School",
+        "zh-TW": "麥凱與英秘學校"
+      },
+      "text": {
+        "ko": "스코틀랜드 자유교회 선교사 존 A. 매케이는 1916년 페루에 와서 1917년 7월 13일 리마에 학교를 세웠다(1916년을 설립 연도로 적는 자료도 있다). 1919년 중등과정을 더하며 콜레히오 앙글로페루아노가 됐고 교사 7명, 학생 271명이었다. 정치가 아야 데 라 토레도 이곳에서 가르쳤다. 자유교회는 모요밤바와 카하마르카에서 의료 선교를 했고, 학교는 1942년 산안드레스 학교로 이름을 바꿨다. 매케이는 1926년 페루를 떠나 뒤에 프린스턴 신학교 총장이 됐다.",
+        "en": "John A. Mackay, a Free Church of Scotland missionary, came to Peru in 1916 and founded a school in Lima on 13 July 1917 (some sources give 1916). It added secondary classes in 1919 and became the Colegio Anglo-Peruano, with 7 teachers and 271 pupils; the politician Víctor Raúl Haya de la Torre taught there. The Free Church also ran medical work in Moyobamba and Cajamarca. The school was renamed Colegio San Andrés in 1942. Mackay left Peru in 1926 and later became president of Princeton Theological Seminary.",
+        "zh-TW": "蘇格蘭自由教會宣教士麥凱（John A. Mackay）於1916年來到秘魯，1917年7月13日在利馬創辦學校（也有資料作1916年）。1919年增設中學部，改名英秘學校（Colegio Anglo-Peruano），當時有教師7人、學生271人；政治人物阿亞·德拉托雷（Víctor Raúl Haya de la Torre）也曾在此任教。自由教會另在莫約班巴和卡哈馬卡從事醫療宣教。學校於1942年改名聖安德烈學校。麥凱在1926年離開秘魯，後來出任普林斯頓神學院院長。"
+      },
+      "sources": [
+        7,
+        8,
+        9,
+        3
+      ],
+      "image": {
+        "file": "File:John Alexander Mackay (1889-1983) portrait.jpg",
+        "alt": {
+          "ko": "존 A. 매케이의 초상 (1940년 무렵)",
+          "en": "Portrait of John A. Mackay (around 1940)",
+          "zh-TW": "麥凱肖像（約1940年）"
+        },
+        "src": "https://upload.wikimedia.org/wikipedia/commons/6/6b/John_Alexander_Mackay_%281889-1983%29_portrait.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:John_Alexander_Mackay_(1889-1983)_portrait.jpg",
+        "width": 640,
+        "height": 733,
+        "author": "Anonymous",
+        "license": "Public domain"
+      }
+    },
+    {
+      "year": "1919–1928",
+      "from": 1919,
+      "to": 1928,
+      "tags": [
+        "mission",
+        "revival"
+      ],
+      "title": {
+        "ko": "하나님의 성회와 오순절 운동의 시작",
+        "en": "The Assemblies of God and the first Pentecostal revival",
+        "zh-TW": "神召會與五旬節運動的開始"
+      },
+      "text": {
+        "ko": "1919년 미국 하나님의 성회 선교사 포레스트 바커 부부와 J. R. 헐버트가 페루에 들어와 앙카시 지역에서 사역을 시작했다. 1928년 앙카시의 카라스에서 페루 최초의 오순절 부흥이 보고됐다. 하나님의 성회는 1960년 교회 322곳·교인 6,947명, 1970년 교회 522곳·세례교인 약 1만 3,050명, 1991년 교회 1,511곳·교인 7만 5,833명(출석자 20만 4,750명)으로 늘어 가장 큰 개신교 교단 가운데 하나가 됐다.",
+        "en": "In 1919 the US Assemblies of God sent its first missionaries to Peru, Forrest Barker and his wife and J. R. Hurlburt, who began work in the Ancash region. In 1928 the first Pentecostal revival in Peru was reported at Caraz in Ancash. The Assemblies of God grew from 322 churches and 6,947 members in 1960 to 522 churches and about 13,050 baptised members in 1970, and to 1,511 churches with 75,833 members and 204,750 adherents in 1991, one of the largest Protestant bodies in the country.",
+        "zh-TW": "1919年美國神召會首批宣教士巴克夫婦（Forrest Barker）與赫爾伯特（J. R. Hurlburt）進入秘魯，在安卡什地區展開工作。1928年，安卡什的卡拉斯傳出秘魯第一次五旬節復興。神召會從1960年的322間教會、6,947名會友，成長到1970年的522間教會、約13,050名受洗會友，1991年更有1,511間教會、75,833名會友與204,750名聚會者，成為國內最大的基督新教團體之一。"
+      },
+      "sources": [
+        2,
+        3
+      ]
+    },
+    {
+      "year": "1940",
+      "from": 1940,
+      "tags": [
+        "founding",
+        "split_union"
+      ],
+      "title": {
+        "ko": "페루복음주의협의회(CONEP) 창립",
+        "en": "The National Evangelical Council of Peru (CONEP) is formed",
+        "zh-TW": "秘魯全國福音派協會（CONEP）成立"
+      },
+      "text": {
+        "ko": "1940년 여러 개신교 교단과 선교 단체가 모여 페루복음주의협의회(CONEP)를 세웠다. 진실화해위원회 보고서에 따르면 CONEP는 국가에 대해 복음주의 공동체를 대표하려고 만들어졌고, 그 역사적 과제는 종교의 자유를 얻는 것이었다. 회원으로는 페루복음교회, 감리교회, 스코틀랜드 자유교회, 나사렛교회, 남미복음주의연합 등이 있었다.",
+        "en": "In 1940 Protestant denominations and mission agencies formed the National Evangelical Council of Peru (CONEP). According to the Truth and Reconciliation Commission's report, it was created among other aims to represent the evangelical community before the state, and its historic cause was winning religious freedom. Its members included the Peruvian Evangelical Church, the Methodist Church, the Free Church of Scotland, the Church of the Nazarene and the Evangelical Union of South America.",
+        "zh-TW": "1940年，多個基督新教宗派與差會組成秘魯全國福音派協會（CONEP）。據真相與和解委員會的報告，CONEP成立的目的之一是代表福音派群體與國家交涉，其歷史使命是爭取宗教自由。成員包括秘魯福音教會、衛理公會、蘇格蘭自由教會、拿撒勒人會與南美福音聯會等。"
+      },
+      "sources": [
+        10,
+        3,
+        2
+      ]
+    },
+    {
+      "year": "1983–1984",
+      "from": 1983,
+      "to": 1984,
+      "tags": [
+        "persecution"
+      ],
+      "title": {
+        "ko": "아야쿠초의 학살: 산타로사와 칼키",
+        "en": "Killings in Ayacucho: Santa Rosa and Callqui",
+        "zh-TW": "阿亞庫喬的殺戮：聖羅莎與卡爾基"
+      },
+      "text": {
+        "ko": "진실화해위원회에 따르면 1983~1984년 아야쿠초 농촌에서 주로 장로교와 페루오순절교회 소속 목회자 12명이 살해됐는데, 많은 이가 마을 지도자로서 '빛나는 길'의 선전에 맞섰기 때문으로 추정된다. 1984년 7월 27일 '빛나는 길' 대원 약 60명이 산타로사의 오순절 교회를 공격해 신자 6명이 죽고 14명이 다쳤다. 8월 1일에는 우안타 근처 칼키의 장로교회에 해병대가 기도회 중 들이닥쳐 청년 6명을 끌어내 살해했다.",
+        "en": "According to the Truth and Reconciliation Commission, 12 rural pastors, mostly of the Presbyterian Church and the Pentecostal Church of Peru, were killed in Ayacucho in 1983–1984, presumably by the Shining Path because many were local authorities who openly opposed it. On 27 July 1984 about 60 Shining Path members attacked a Pentecostal church at Santa Rosa, killing six believers and wounding 14. On 1 August marines burst into a prayer service at the Presbyterian church of Callqui near Huanta, took six young men outside and killed them.",
+        "zh-TW": "根據真相與和解委員會，1983至1984年間阿亞庫喬農村有12名牧者遇害，多屬長老會與秘魯五旬節教會；一般推測是「光明之路」所為，因為其中許多人是地方領袖並公開反對該組織。1984年7月27日，約60名「光明之路」成員襲擊聖羅莎的一間五旬節教會，6名信徒死亡、14人受傷。8月1日，海軍陸戰隊闖入萬塔附近卡爾基長老會的禱告會，把6名青年帶出殺害。"
+      },
+      "sources": [
+        10
+      ]
+    },
+    {
+      "year": "1984–1996",
+      "from": 1984,
+      "to": 1996,
+      "tags": [
+        "social",
+        "revival"
+      ],
+      "title": {
+        "ko": "'평화와 희망' 활동과 농촌 교회의 성장",
+        "en": "Peace and Hope, and growth amid the violence",
+        "zh-TW": "「和平與希望」的工作與農村教會的成長"
+      },
+      "text": {
+        "ko": "칼키 사건 뒤 CONEP는 1984년 8월 '평화와 희망 위원회'를 만들어 피해 신자와 실향민을 돕고, 테러 혐의로 억울하게 갇힌 이들을 변호했다. 1996년 CONEP가 이 부서를 닫자 평화와희망협회가 일을 이어받았다. 진실화해위원회는 농촌 교회들이 해체되지 않고 남은 몇 안 되는 조직이었고 일부 목회자가 자경단을 이끌었다고 적었으며, 아야쿠초의 복음주의 신자 비율이 1981년 3.7%에서 1993년 10.15%로, 우안타에서는 4.1%에서 14.95%로 늘었다는 연구를 인용했다.",
+        "en": "After Callqui, CONEP set up a Peace and Hope commission in August 1984 to help evangelical victims and displaced families and to defend people wrongly jailed on terrorism charges; when CONEP closed the department in 1996, the Peace and Hope Association took over the work. The Truth and Reconciliation Commission noted that rural churches were among the few organisations that did not dissolve, that some pastors led self-defence committees, and cited a study showing the evangelical share in Ayacucho rising from 3.7% in 1981 to 10.15% in 1993, and in Huanta from 4.1% to 14.95%.",
+        "zh-TW": "卡爾基事件後，CONEP於1984年8月成立「和平與希望委員會」，援助受害信徒與流離失所的家庭，並為被冤枉以恐怖主義罪名入獄的人辯護；1996年CONEP關閉該部門後，由「和平與希望協會」接續。真相與和解委員會指出，農村教會是少數沒有瓦解的組織之一，部分牧者還領導了自衛委員會；報告並引用研究指出，阿亞庫喬的福音派比例由1981年的3.7%增至1993年的10.15%，萬塔則由4.1%增至14.95%。"
+      },
+      "sources": [
+        10
+      ]
+    },
+    {
+      "year": "1987–1992",
+      "from": 1987,
+      "to": 1992,
+      "tags": [
+        "bible",
+        "persecution"
+      ],
+      "title": {
+        "ko": "아야쿠초 케추아어 성경과 로물로 사우녜",
+        "en": "The Ayacucho Quechua Bible and Rómulo Sauñe",
+        "zh-TW": "阿亞庫喬克丘亞語聖經與紹涅"
+      },
+      "text": {
+        "ko": "아야쿠초 근처 마을 출신의 케추아인 목사 로물로 사우녜 키카냐(1953~1992)는 위클리프 성경번역선교회와 장로교회와 함께 일하며 구약 번역을 위해 이스라엘에서 히브리어를 공부했다. 그가 참여한 아야쿠초 케추아어 성경 전권(Ch'uya Qillqa)은 1987년 9월 3일 완성되어 페루성서공회를 통해 나왔다. 사우녜는 1992년 우아망가로 돌아가던 길에 '빛나는 길' 대원들에게 살해됐다.",
+        "en": "Rómulo Sauñe Quicaña (1953–1992), a Quechua pastor from a village near Ayacucho, worked with Wycliffe Bible Translators and the Presbyterian Church and studied Hebrew in Israel for the Old Testament. The complete Ayacucho Quechua Bible (Ch'uya Qillqa) he helped translate was completed on 3 September 1987 and published through the Peruvian Bible Society. In 1992 Sauñe was killed by Shining Path members as he travelled back to Huamanga.",
+        "zh-TW": "出身阿亞庫喬附近村落的克丘亞族牧師紹涅（Rómulo Sauñe Quicaña，1953–1992）與威克理夫聖經翻譯會及長老會合作，並為翻譯舊約赴以色列學習希伯來文。他參與翻譯的阿亞庫喬克丘亞語聖經全書（Ch'uya Qillqa）於1987年9月3日完成，由秘魯聖經公會出版。1992年紹涅在返回瓦曼加途中遭「光明之路」成員殺害。"
+      },
+      "sources": [
+        11,
+        10
+      ]
+    },
+    {
+      "year": "1990–1992",
+      "from": 1990,
+      "to": 1992,
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "후지모리 정권과 복음주의 정치인",
+        "en": "Evangelicals and the Fujimori government",
+        "zh-TW": "福音派與藤森政府"
+      },
+      "text": {
+        "ko": "1990년 선거에서 알베르토 후지모리는 복음주의 지도자들을 끌어들였고, CONEP 회장이던 침례교 목사이자 변호사 카를로스 가르시아가 제2부통령이 됐다. 『크리스채너티 투데이』는 개신교인 22명이 하원·상원 의원으로 뽑혔다고 보도했다(2001년 기사는 '복음주의 의원 17명'으로 적었다). 이들은 1년 남짓 만에 대부분 당에서 쫓겨나거나 떠났다. 1992년 4월 5일 후지모리가 의회를 해산하자 CONEP는 4월 9일 민주주의 회복을 요구하는 성명을 냈다.",
+        "en": "In the 1990 election Alberto Fujimori drew in evangelical leaders, and Carlos García, a Baptist pastor and lawyer who had been CONEP's president, became second vice-president. Christianity Today reported that 22 Protestants were elected as deputies and senators (a 2001 article speaks of 17 evangelical congressmen), most for Fujimori's Cambio 90; within about a year nearly all had been expelled from the party or had left. When Fujimori dissolved Congress on 5 April 1992, CONEP issued a statement on 9 April calling for a return to democratic government.",
+        "zh-TW": "1990年大選中，藤森謙也（Alberto Fujimori）拉攏福音派領袖，曾任CONEP主席的浸信會牧師兼律師加西亞（Carlos García）出任第二副總統。《今日基督教》報導有22名基督新教徒當選眾議員或參議員（2001年的報導則說是17名福音派議員），多數屬「改變90」；約一年內幾乎全被逐出該黨或自行退出。1992年4月5日藤森解散國會後，CONEP於4月9日發表聲明，呼籲恢復民主政府。"
+      },
+      "sources": [
+        12,
+        13
+      ]
+    },
+    {
+      "year": "2010",
+      "from": 2010,
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "종교자유법(법률 제29635호) 제정",
+        "en": "The Religious Freedom Law (Law 29635)",
+        "zh-TW": "宗教自由法（第29635號法律）"
+      },
+      "text": {
+        "ko": "2010년 12월 의회가 통과시키고 20일 알란 가르시아 대통령이 공포한 종교자유법은 종교를 이유로 한 차별을 금지하고, 양심적 거부와 학생의 종교 수업 면제를 인정했다. 법무부의 등록부는 '종교단체 등록부(RER)'가 되어 등록한 단체에 민법상 법인격을 주며, 등록은 자율이다. 2016년 새로 만든 시행령은 2021년 개정되어 등록에 필요한 최소 신자 수 요건이 없어졌다.",
+        "en": "Passed by Congress in December 2010 and promulgated by President Alan García on 20 December, the Religious Freedom Law bans discrimination on religious grounds and recognises conscientious objection and pupils' right to be excused from religion classes. The Ministry of Justice's register became the Register of Religious Entities (RER), which grants civil legal personality; registration is voluntary. Its implementing regulation, reissued in 2016, was amended in 2021 to drop the minimum number of members required to register.",
+        "zh-TW": "宗教自由法於2010年12月經國會通過，20日由賈西亞（Alan García）總統公布，禁止因宗教而歧視，並承認良心拒絕以及學生免修宗教課的權利。司法部的登記簿改為「宗教團體登記簿」（RER），賦予登記團體民法上的法人資格，登記採自願制。2016年重新發布的施行細則在2021年修訂，取消了登記所需的最低信徒人數。"
+      },
+      "sources": [
+        14,
+        15
+      ]
+    }
+  ],
+  "issues": [
+    {
+      "asOf": "2017",
+      "tags": [
+        "statistics"
+      ],
+      "title": {
+        "ko": "인구의 14%가 복음주의 신자",
+        "en": "Evangelicals: 14% of the population",
+        "zh-TW": "福音派約占人口14%"
+      },
+      "text": {
+        "ko": "가장 최근 종교 문항이 들어간 2017년 인구조사에서 12세 이상 인구의 76%가 가톨릭, 14.1%가 복음주의(개신교), 5.1%(118만 361명)가 무종교라고 답했다. 2007년에는 가톨릭 81%, 개신교 13%였다(미 국무부). 복음주의 신자 비율이 가장 높은 곳은 우아누코와 우카얄리로 30%에 가깝다.",
+        "en": "In the 2017 census, the latest with a religion question, 76% of people aged 12 and over said they were Catholic, 14.1% evangelical (Protestant) and 5.1% (1,180,361 people) of no religion. In 2007 the figures had been 81% Catholic and 13% Protestant (US State Department). The evangelical share is highest in Huánuco and Ucayali, at nearly 30%.",
+        "zh-TW": "在最近一次設有宗教題目的2017年人口普查中，12歲以上人口有76%自稱天主教徒，14.1%為福音派（基督新教），5.1%（1,180,361人）無宗教。2007年時天主教為81%、基督新教為13%（美國國務院）。福音派比例最高的是瓦努科和烏卡亞利，接近30%。"
+      },
+      "sources": [
+        16,
+        17,
+        18
+      ]
+    },
+    {
+      "asOf": "2025",
+      "tags": [
+        "statistics",
+        "politics"
+      ],
+      "title": {
+        "ko": "2025년 인구조사에서 빠진 종교 문항",
+        "en": "No religion question in the 2025 census",
+        "zh-TW": "2025年普查刪除宗教題目"
+      },
+      "text": {
+        "ko": "2025년 8월 4일부터 10월 31일까지 진행된 인구조사의 67개 문항에는 종교 문항이 없었다. 앞서 헌법재판소는 2024년 2017년 조사의 종교 문항이 답하지 않을 선택지를 주지 않아 신념을 밝히지 않을 권리를 침해했다고 판단했다. 종교학자들은 2017년 자료와 비교할 수 없게 됐다고 비판했다.",
+        "en": "The 67 questions of the census held from 4 August to 31 October 2025 did not include religion. In 2024 the Constitutional Court had ruled that the 2017 religion question violated the right not to disclose one's convictions because it offered no option to decline. Scholars of religion criticised the change because comparison with 2017 would be lost.",
+        "zh-TW": "2025年8月4日至10月31日進行的人口普查共67題，其中沒有宗教題目。此前憲法法院在2024年裁定，2017年普查的宗教題目沒有提供不作答的選項，侵害了不公開個人信念的權利。宗教學者批評此舉使數據無法再與2017年比較。"
+      },
+      "sources": [
+        18,
+        19
+      ]
+    },
+    {
+      "asOf": "2023",
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "등록 제도와 가톨릭과의 차이",
+        "en": "Registration and the gap with the Catholic Church",
+        "zh-TW": "登記制度與天主教的差別"
+      },
+      "text": {
+        "ko": "미 국무부 2023년 보고서에 따르면 그해 정부에 등록된 비가톨릭 종교단체는 168곳(2022년 174곳)이었고, 20여 개 교회를 대표하는 페루복음주의교회연합이 처음 등록했다. 가톨릭은 교황청과의 협약에 따라 세금 면제, 성직자 비자, 연간 약 260만 솔의 보조금을 받고 군·교도소 사목도 독점하지만, 개신교 단체는 이런 혜택을 따로 신청해야 한다. 선교사들은 비자 처리 지연과 교회가 '협회'로 취급되는 점을 문제로 꼽았다.",
+        "en": "According to the US State Department's 2023 report, 168 non-Catholic religious groups were registered that year (174 in 2022), including, for the first time, the Union of Evangelical Christian Churches of Peru, which represents more than 20 churches. Under its agreement with the Holy See the Catholic Church receives tax exemptions, visas for clergy and an annual grant of about 2.6 million soles, and only its clergy serve as military and prison chaplains; Protestant groups must apply for such benefits. Evangelical missionaries cited visa delays and being treated as associations rather than churches.",
+        "zh-TW": "根據美國國務院2023年報告，當年向政府登記的非天主教宗教團體有168個（2022年為174個），代表20多間教會的秘魯福音派基督教會聯合會首次登記。天主教依與教廷的協定享有免稅、神職人員簽證與每年約260萬索爾的補助，並獨占軍中與監獄的牧靈工作；基督新教團體則須另行申請這些待遇。福音派宣教士指出簽證處理延宕，以及教會被當作「協會」而非教會看待等問題。"
+      },
+      "sources": [
+        20,
+        15
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "Diego Thomson in the Americas (1818-1844): Monitorial Schools, Nation-building, and the Kingdom of God",
+      "publisher": "Bill Mitchell, Scottish Bulletin of Evangelical Theology 34.1 (Theology on the Web)",
+      "url": "https://www.gospelstudies.org.uk/biblicalstudies/pdf/sbet/34-1_035.pdf",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 2,
+      "title": "Perú – Religión: El movimiento protestante",
+      "publisher": "ElBibliote.com",
+      "url": "https://elbibliote.com/resources/Temas/paises/426_431_peru_movimiento_protestante.pdf",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 3,
+      "title": "A Chronology of Protestant Beginnings: Peru",
+      "publisher": "Clifton L. Holland, PROLADES (revised 2003)",
+      "url": "https://www.ranchocolibri.net/prolades/encyclopedia/historical/per-chron.pdf",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 4,
+      "title": "Penzotti, Francisco G. (1851-1925)",
+      "publisher": "History of Missiology, Boston University School of Theology (2020)",
+      "url": "https://www.bu.edu/missiology/2020/02/28/penzotti-francisco-g-1851-1925",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 5,
+      "title": "Incredulidad y disidencia religiosa en el Perú de entresiglos, 1880-1904",
+      "publisher": "Magdalena Chocano, Jahrbuch für Geschichte Lateinamerikas 57 (2020)",
+      "url": "https://doi.org/10.15460/jbla.57.195",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 6,
+      "title": "Constitución Política de la República Peruana 1860",
+      "publisher": "Congreso de la República del Perú",
+      "url": "https://www3.congreso.gob.pe/Docs/sites/webs/constitucion/constituciones/Constitucion-1860.pdf",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 7,
+      "title": "Colegio San Andrés",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Colegio_San_Andr%C3%A9s",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 8,
+      "title": "John A. Mackay",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/John_A._Mackay",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 9,
+      "title": "Evangelical Presbyterian and Reformed Church in Peru",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Evangelical_Presbyterian_and_Reformed_Church_in_Peru",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 10,
+      "title": "Informe Final, Tomo III, 3.3: La Iglesia Católica y las iglesias evangélicas",
+      "publisher": "Comisión de la Verdad y Reconciliación (2003)",
+      "url": "https://www.cverdad.org.pe/ifinal/pdf/TOMO%20III/CAPITULO%203%20-%20Org%20Sociales%20frente%20al%20conflicto/3.3.LA%20IGLESIA%20CATOLICA%20Y%20LA%20IGLESIA%20EVANGELICA.pdf",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 11,
+      "title": "Ayacucho Quechua Bible (QUYWBT)",
+      "publisher": "Find.Bible",
+      "url": "https://find.bible/bibles/QUYWBT/",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 12,
+      "title": "Evangelicals Call for Return to Democracy",
+      "publisher": "Christianity Today (1992-05-18)",
+      "url": "https://www.christianitytoday.com/ct/1992/may-18/peru-evangelicals-call-for-return-to-democracy.html",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 13,
+      "title": "Divorcing a Dictator",
+      "publisher": "Christianity Today (2001-02-05)",
+      "url": "https://www.christianitytoday.com/2001/02/divorcing-dictator",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 14,
+      "title": "Ley N° 29635, Ley de Libertad Religiosa",
+      "publisher": "vLex Perú",
+      "url": "https://vlex.com.pe/vid/233770383",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 15,
+      "title": "Ejecutivo modifica reglamento de Ley de Libertad Religiosa",
+      "publisher": "El Peruano (2021-07-20)",
+      "url": "https://elperuano.pe/noticia/125039-ejecutivo-modifica-reglamento-de-ley-de-libertad-religiosa",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 16,
+      "title": "Más de un millón de peruanos no profesan ninguna religión",
+      "publisher": "El Comercio (2018-10-27)",
+      "url": "https://elcomercio.pe/peru/millon-peruanos-sigue-religion-noticia-571715-noticia/",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 17,
+      "title": "2021 Report on International Religious Freedom: Peru",
+      "publisher": "US Department of State, via ecoi.net",
+      "url": "https://www.ecoi.net/en/document/2074041.html",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 18,
+      "title": "¿Por qué invisibilizar la religión en el censo?",
+      "publisher": "Eduardo Romero, La República (2025-08-03)",
+      "url": "https://larepublica.pe/opinion/2025/08/03/por-que-invisibilizar-la-religion-en-el-censo-por-eduardo-romero-hnews-84138",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 19,
+      "title": "Censos 2025: 67 preguntas para conocer mejor al Perú",
+      "publisher": "El Peruano (2025-08-03)",
+      "url": "https://elperuano.pe/noticia/275992-censos-2025-67-preguntas-para-conocer-mejor-al-peru",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 20,
+      "title": "2023 Report on International Religious Freedom: Peru",
+      "publisher": "US Department of State, via ecoi.net",
+      "url": "https://www.ecoi.net/en/document/2111940.html",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

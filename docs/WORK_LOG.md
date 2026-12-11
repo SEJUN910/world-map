@@ -1,5 +1,13 @@
 # Work Log
 
+## 2026-12-11 - LukeMap Church: South America history (11 countries)
+
+- Same process as the earlier batches (brief `.omc/research/church-history-brief.md`, progress `.omc/research/church-history-progress.md`).
+- New: Argentina (1818~, 13 events), Bolivia (1898~, 12), Chile (1836~, 14), Colombia (1844~, 12), Ecuador (1896~, 12), Guyana (1743~, 11; Jonestown only as context), Peru (1889~, 13), Paraguay (1886~, 11), Suriname (1667~, 11), Uruguay (1844~, 11), Venezuela (1832~, 11). 3–4 issues each, 28 photos credited. 109 countries now have a history.
+- Rule check: Guyana's three Library of Congress links were guessed addresses; replaced with the countrystudies.us pages actually read, labelled as a reproduction. The PROLADES chronology is cited where it now lives (ranchocolibri.net) because prolades.com returns 404. Notes in `.omc/research/church-history-south_america/<iso>.md`.
+- Excluded-group scan: Jehovah's Witnesses and Latter-day Saints only as "counted separately" or "category also includes"; 召會 hits are 神召會.
+- Verified: check script, 145 unit tests, build, headless Chrome (11 pages, photos, no CSP blocks or page errors, globe and picker count 109, timeline 1,275 entries). Data only.
+
 ## 2026-12-09 - LukeMap Church: Europe history, last batch (8 countries; Europe complete)
 
 - Same process as the earlier batches (brief `.omc/research/church-history-brief.md`, progress `.omc/research/church-history-progress.md`).

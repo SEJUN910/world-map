@@ -1,0 +1,526 @@
+{
+  "country": "ve",
+  "status": "published",
+  "updated": "2026-12-09",
+  "firstYear": 1832,
+  "title": {
+    "ko": "베네수엘라 개신교 역사",
+    "en": "Protestant history of Venezuela",
+    "zh-TW": "委內瑞拉基督新教歷史"
+  },
+  "summary": {
+    "ko": "19세기 성서공회의 성경 반포와 1834년 카라카스의 영국 국교회 예배당에서 시작해, 1890년대 이후 북미 선교회들의 선교, 오순절 교회의 성장, 2005년 뉴트라이브스선교회 추방, 경제 위기와 이민이 교회에 남긴 영향까지 베네수엘라 개신교의 흐름을 정리했습니다.",
+    "en": "Venezuelan Protestant history: Bible Society work and the 1834 Anglican chapel in Caracas, North American missions from the 1890s, Pentecostal growth, the 2005 expulsion of New Tribes Mission, and churches shaped by crisis and emigration.",
+    "zh-TW": "從19世紀聖經公會發送聖經與1834年卡拉卡斯的英國國教會禮拜堂，到1890年代起的北美宣教、五旬節教會的成長、2005年新部落宣教會遭驅逐，以及經濟危機與移民潮對教會的影響，整理委內瑞拉基督新教的發展。"
+  },
+  "overview": {
+    "ko": [
+      "베네수엘라는 스페인 식민 통치 아래 가톨릭 국가로 형성됐고, 독립 뒤에도 가톨릭이 압도적인 다수 종교로 남았다. 개신교의 첫 흔적은 1819년부터 성경을 들여온 영국성서공회와, 카라카스·라과이라에 살던 영국인·독일인 거류민의 교회였다. 1834년 카라카스에서 영국 국교회 예배당과 묘지가 봉헌됐고, 1860년대 이후에는 독일어를 쓰는 루터교회가 자리를 잡았다. 1870~1880년대에는 미국성서공회 권서인, 감리교회, 철도 공사에 온 플리머스 형제단 평신도들이 스페인어로 전도하기 시작했다.",
+      "1890년대부터 북미 선교회들이 잇달아 들어왔다. 1897년 미국 장로교회가 카라카스에 선교를 시작해 엘 레덴토르 교회와 콜레히오 아메리카노를 세웠고, 크리스천앤드미셔너리얼라이언스, 스웨덴계 자유교회, 스칸디나비아얼라이언스선교회(TEAM), 오리노코강선교회 등이 지역을 나누어 일했다. 1919년 바르키시메토에서 시작된 오순절 운동은 1940년대 하나님의성회로 이어졌고, 침례교 연맹(1951)과 베네수엘라복음주의협의회(1959)도 이 무렵 생겼다. 오늘날 개신교인 가운데 가장 큰 흐름은 오순절 계열이다.",
+      "2005년 차베스 대통령은 원주민 지역에서 일하던 미국의 뉴트라이브스선교회를 추방하겠다고 발표했고, 선교사들은 2006년 초 원주민 지역을 떠났다. 퓨리서치센터의 2014년 조사에서 개신교인은 성인의 17%였고, 베네수엘라복음주의협의회는 인구의 17~20%로 추산한다. 2015년 이후 약 800만 명이 나라를 떠나면서 많은 교회가 교인과 지도자를 잃었고, 마두로 정부가 일부 복음주의 목회자에게 지원금을 주는 일을 두고 교계 안에서도 평가가 갈렸다."
+    ],
+    "en": [
+      "Venezuela took shape as a Catholic country under Spanish rule, and Catholicism remained the overwhelming majority religion after independence. The first traces of Protestantism were the British and Foreign Bible Society, which brought in Bibles from 1819, and the churches of British and German residents in Caracas and La Guaira. An Anglican chapel and burial ground were consecrated in Caracas in 1834, and a German-speaking Lutheran congregation took root from the 1860s. In the 1870s and 1880s American Bible Society colporteurs, a Methodist church and Plymouth Brethren laymen working on the railway began evangelising in Spanish.",
+      "From the 1890s North American missions arrived one after another. The Presbyterian Church in the USA began work in Caracas in 1897, founding the El Redentor church and the Colegio Americano, while the Christian and Missionary Alliance, Swedish Free Church missions, the Scandinavian Alliance Mission (TEAM) and the Orinoco River Mission each worked in different regions. A Pentecostal movement begun in Barquisimeto in 1919 led on to the Assemblies of God in the 1940s, and a Baptist convention (1951) and the Evangelical Council of Venezuela (1959) were formed in the same period. Pentecostals are today the largest current among Protestants.",
+      "In 2005 President Hugo Chávez announced the expulsion of the US-based New Tribes Mission, which worked among indigenous peoples, and its missionaries left the indigenous areas in early 2006. In Pew Research Center's 2014 survey 17% of adults were Protestant; the Evangelical Council of Venezuela estimates 17–20% of the population. Since 2015 close to eight million people have left the country, and many churches have lost members and leaders, while government payments to some evangelical pastors under Nicolás Maduro have divided opinion among the churches."
+    ],
+    "zh-TW": [
+      "委內瑞拉在西班牙殖民統治下形成天主教國家，獨立後天主教仍是壓倒性的多數宗教。基督新教最早的足跡，是自1819年起運入聖經的英國與海外聖經公會，以及卡拉卡斯和拉瓜伊拉英國、德國僑民的教會。1834年，英國國教會在卡拉卡斯祝聖了一座禮拜堂和墓地；1860年代以後，說德語的信義會也站穩腳步。1870至1880年代，美國聖經公會的售經員、衛理公會，以及來修築鐵路的普利茅斯弟兄會平信徒開始用西班牙語傳福音。",
+      "1890年代起，北美宣教機構陸續進入。美國長老會於1897年在卡拉卡斯展開宣教，建立救贖主（El Redentor）教會和美國學校（Colegio Americano）；宣道會、瑞典裔自由教會、斯堪地那維亞聯合宣教會（TEAM）和奧里諾科河宣教會等則分區工作。1919年在巴基西梅托開始的五旬節運動，在1940年代發展為神召會；浸信會聯會（1951年）與委內瑞拉福音派協會（1959年）也在這時期成立。今天，五旬節派是基督新教中最大的一支。",
+      "2005年，查維茲總統宣布驅逐在原住民地區工作的美國新部落宣教會，宣教士於2006年初撤離原住民地區。皮尤研究中心2014年的調查顯示，成年人中有17%是基督新教徒；委內瑞拉福音派協會則估計占人口的17%至20%。2015年以來近八百萬人離開委內瑞拉，許多教會失去信徒與領袖；馬杜洛政府向部分福音派牧師發放補助，在教會內部也引起不同評價。"
+    ]
+  },
+  "events": [
+    {
+      "year": "1819",
+      "from": 1819,
+      "tags": [
+        "bible"
+      ],
+      "title": {
+        "ko": "성서공회의 성경 반포 시작",
+        "en": "Bible Societies begin distributing Scripture",
+        "zh-TW": "聖經公會開始發送聖經"
+      },
+      "text": {
+        "ko": "영국성서공회(BFBS)는 1819년 베네수엘라에서 성경 반포를 시작했고, 1825년과 1854년에도 사람을 보냈다. 이어 미국성서공회도 권서인을 보냈는데, 1876년의 J. 데 팔마에 이어 1886년에 온 프란시스코 펜소티는 1887년부터 상주하며 일했다. 영국성서공회는 1911년 카라카스에 상설 사무소를 열었다.",
+        "en": "The British and Foreign Bible Society began distributing Scripture in Venezuela in 1819, with further visits in 1825 and 1854. The American Bible Society followed with colporteurs: J. de Palma in 1876 and Francisco Penzotti, who came in 1886 and worked there permanently from 1887. The British and Foreign Bible Society opened a permanent office in Caracas in 1911.",
+        "zh-TW": "英國與海外聖經公會於1819年開始在委內瑞拉發送聖經，1825年和1854年又再派人前往。美國聖經公會隨後派出售經員：1876年的德帕爾馬（J. de Palma），以及1886年到來、自1887年起常駐工作的彭佐蒂（Francisco Penzotti）。英國與海外聖經公會於1911年在卡拉卡斯設立常設辦事處。"
+      },
+      "sources": [
+        1
+      ]
+    },
+    {
+      "year": "1832–1834",
+      "from": 1832,
+      "to": 1834,
+      "tags": [
+        "founding"
+      ],
+      "title": {
+        "ko": "카라카스의 영국 국교회 예배당과 묘지",
+        "en": "The Anglican chapel and burial ground in Caracas",
+        "zh-TW": "卡拉卡斯的英國國教會禮拜堂與墓地"
+      },
+      "text": {
+        "ko": "1832년 카라카스·라과이라의 영국인 거류민을 위한 영국 국교회 예배가 시작됐고, 1833년 라과이라에 첫 예배당이 생겼다. 1834년 2월 26일 바베이도스 주교 W. H. 콜리지가 카라카스 남서쪽 교외에서 영국 교회 신자를 위한 예배당과 묘지를 봉헌했으며, 영국 정부와 거류민들이 비용을 댔고 파에스 대통령도 참석했다. 오늘날의 베네수엘라 성공회 교구는 1972년에 세워졌고 2003년 미국 성공회(제9관구)에 들어갔다.",
+        "en": "Anglican services for British residents of Caracas and La Guaira began in 1832, and a first chapel opened in La Guaira in 1833. On 26 February 1834 William Hart Coleridge, Bishop of Barbados, consecrated a chapel and burial ground for members of the English Church in the south-western suburbs of Caracas, paid for by the British government and residents' subscriptions, with President José Antonio Páez in attendance. Today's Episcopal Diocese of Venezuela was established in 1972 and joined the Episcopal Church (Province IX) in 2003.",
+        "zh-TW": "1832年，為卡拉卡斯與拉瓜伊拉英國僑民舉行的英國國教會禮拜開始，1833年拉瓜伊拉有了第一座禮拜堂。1834年2月26日，巴貝多主教柯勒律治（William Hart Coleridge）在卡拉卡斯西南郊為英國教會信徒祝聖禮拜堂與墓地，經費來自英國政府和僑民捐款，派斯（José Antonio Páez）總統也出席。今天的委內瑞拉聖公會教區成立於1972年，2003年加入美國聖公會（第九教省）。"
+      },
+      "sources": [
+        1,
+        2,
+        13
+      ],
+      "image": {
+        "file": "File:Thomas Phillips (1770-1845) - William Hart Coleridge (1789–1849), Bishop of Barbados - LP 260 - Christ Church.jpg",
+        "alt": {
+          "ko": "1834년 카라카스의 영국 국교회 예배당을 봉헌한 바베이도스 주교 윌리엄 하트 콜리지의 초상 (토머스 필립스 그림)",
+          "en": "Portrait of William Hart Coleridge, Bishop of Barbados, who consecrated the Anglican chapel in Caracas in 1834 (painting by Thomas Phillips)",
+          "zh-TW": "1834年祝聖卡拉卡斯英國國教會禮拜堂的巴貝多主教柯勒律治肖像（湯瑪斯·菲利普斯繪）"
+        },
+        "src": "https://upload.wikimedia.org/wikipedia/commons/1/16/Thomas_Phillips_%281770-1845%29_-_William_Hart_Coleridge_%281789%E2%80%931849%29%2C_Bishop_of_Barbados_-_LP_260_-_Christ_Church.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Thomas_Phillips_(1770-1845)_-_William_Hart_Coleridge_(1789%E2%80%931849),_Bishop_of_Barbados_-_LP_260_-_Christ_Church.jpg",
+        "width": 640,
+        "height": 762,
+        "author": "Thomas Phillips",
+        "license": "Public domain"
+      }
+    },
+    {
+      "year": "1865–1893",
+      "from": 1865,
+      "to": 1893,
+      "tags": [
+        "founding"
+      ],
+      "title": {
+        "ko": "독일인 거류민의 루터교회",
+        "en": "A Lutheran church for German residents",
+        "zh-TW": "德國僑民的信義會"
+      },
+      "text": {
+        "ko": "1865년 첫 루터교 목사가 베네수엘라에 왔고, 1870년에는 주로 독일인과 영국인으로 이루어진 외국인 거류민들이 개신교 협의회를 만들었다. 1893년 라민 벨리츠 목사 아래 독일 복음주의 루터교회가 세워졌으며, 1904년 하인리히 포이크트 목사가 뒤를 이었다.",
+        "en": "The first Lutheran pastor arrived in 1865, and in 1870 foreign residents, mainly Germans and Englishmen, formed a Protestant council. In 1893 the Evangelical German Lutheran Church was established under Pastor Ramin Beelitz, who was followed by Pastor Heinrich Voigt in 1904.",
+        "zh-TW": "1865年第一位信義會牧師來到委內瑞拉；1870年，以德國人和英國人為主的外國僑民組成了基督新教協會。1893年，德國福音信義會在貝利茨（Ramin Beelitz）牧師帶領下成立，1904年由福伊特（Heinrich Voigt）牧師接任。"
+      },
+      "sources": [
+        1
+      ]
+    },
+    {
+      "year": "1878–1890",
+      "from": 1878,
+      "to": 1890,
+      "tags": [
+        "mission",
+        "founding"
+      ],
+      "title": {
+        "ko": "감리교회와 형제단의 스페인어 전도",
+        "en": "Methodists and Brethren preach in Spanish",
+        "zh-TW": "衛理公會與弟兄會的西班牙語傳道"
+      },
+      "text": {
+        "ko": "1878년 카라카스에 메시아 감리교회가 세워졌고, 이 교회는 뒤에 장로교 사역과 합쳐졌다. 1883년 무렵 카라카스와 라과이라 항을 잇는 철도 공사에 온 플리머스 형제단 평신도들이 전도를 시작했고, 1889년 영국에서 온 찰스 브라이트 부부가 첫 형제단 선교사로 들어와 1890년 카라카스 미라시엘로스에 첫 모임을 세웠다.",
+        "en": "The Messiah Methodist Church was established in Caracas in 1878 and was later joined to the Presbyterian work. From around 1883 Plymouth Brethren laymen who had come to build the railway between Caracas and the port of La Guaira began evangelising, and in 1889 Charles Bright and his wife arrived from England as the first Brethren missionaries, forming the first assembly at Miracielos in Caracas in 1890.",
+        "zh-TW": "1878年，彌賽亞衛理公會在卡拉卡斯成立，後來併入長老會的工作。約自1883年起，來修建卡拉卡斯至拉瓜伊拉港鐵路的普利茅斯弟兄會平信徒開始傳福音；1889年，來自英國的布萊特（Charles Bright）夫婦成為首批弟兄會宣教士，1890年在卡拉卡斯米拉謝洛斯（Miracielos）建立第一個聚會。"
+      },
+      "sources": [
+        1,
+        4
+      ]
+    },
+    {
+      "year": "1895–1906",
+      "from": 1895,
+      "to": 1906,
+      "tags": [
+        "mission"
+      ],
+      "title": {
+        "ko": "북미·스칸디나비아계 선교회의 진출",
+        "en": "North American and Scandinavian missions arrive",
+        "zh-TW": "北美與斯堪地那維亞宣教機構進入"
+      },
+      "text": {
+        "ko": "1895년 크리스천앤드미셔너리얼라이언스의 여성 선교사 두 명이 카라카스에 왔고, 1897년 제럴드 베일리 부부가 카라카스 근교 산지에 현지인 사역자 양성소를 세웠다. 1898년 미국 스웨덴복음주의자유교회, 1899년 데이비드 핀스트롬의 남미복음선교회(1920년 자유교회에 편입)가 들어왔고, 1906년 스칸디나비아얼라이언스선교회(뒤의 TEAM)의 토머스 바크와 존 크리스티안센이 서부 안데스·술리아 지역에서 일을 시작했다. 이들 선교회에서 뒤에 ADIEL(1953)과 OVICE(1966) 같은 전국 교단이 나왔다.",
+        "en": "Two women missionaries of the Christian and Missionary Alliance reached Caracas in 1895, and in 1897 Gerald Bailly and his wife founded a training institute for national workers in the mountains near Caracas. The Swedish Evangelical Free Church of the USA came in 1898 and David Finstrom's Evangelical Mission of South America (joined to the Free Church in 1920) in 1899, and in 1906 Thomas Bach and John Christiansen of the Scandinavian Alliance Mission (later TEAM) began work in the western Andes and Zulia. These missions later gave rise to national bodies such as ADIEL (1953) and OVICE (1966).",
+        "zh-TW": "1895年，宣道會的兩位女宣教士來到卡拉卡斯；1897年，貝利（Gerald Bailly）夫婦在卡拉卡斯附近山區創辦本地同工培訓學院。1898年美國瑞典福音自由教會、1899年芬斯特倫（David Finstrom）的南美福音宣教會（1920年併入自由教會）相繼進入；1906年，斯堪地那維亞聯合宣教會（後來的TEAM）的巴赫（Thomas Bach）與克里斯蒂安森（John Christiansen）開始在西部安地斯與蘇利亞地區工作。這些宣教會後來發展出ADIEL（1953年）和OVICE（1966年）等全國性教會團體。"
+      },
+      "sources": [
+        1,
+        4
+      ],
+      "image": {
+        "file": "File:Iglesia Cristiana Evangélica de Maracay (ICEM).jpg",
+        "alt": {
+          "ko": "마라카이 기독교복음교회(ICEM)의 건물 (2021년 사진)",
+          "en": "The Iglesia Cristiana Evangélica de Maracay (ICEM) (photo from 2021)",
+          "zh-TW": "馬拉凱基督福音教會（ICEM）的建築（2021年照片）"
+        },
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Iglesia_Cristiana_Evang%C3%A9lica_de_Maracay_%28ICEM%29.jpg/960px-Iglesia_Cristiana_Evang%C3%A9lica_de_Maracay_%28ICEM%29.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Iglesia_Cristiana_Evang%C3%A9lica_de_Maracay_(ICEM).jpg",
+        "width": 640,
+        "height": 480,
+        "author": "Muago",
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+      }
+    },
+    {
+      "year": "1897–1900",
+      "from": 1897,
+      "to": 1900,
+      "tags": [
+        "mission",
+        "founding",
+        "social"
+      ],
+      "title": {
+        "ko": "장로교 선교와 엘 레덴토르 교회",
+        "en": "The Presbyterian mission and El Redentor church",
+        "zh-TW": "長老會宣教與救贖主教會"
+      },
+      "text": {
+        "ko": "1897년 미국 장로교회(PCUSA)는 시리아와 콜롬비아에서 일하던 시어도어·줄리아 폰드 부부를 베네수엘라에 보냈고, 이들은 1900년까지 카라카스에 엘 레덴토르(구속자) 장로교회를 세웠다(1898년을 창립 연도로 드는 자료도 있다). 1896년 콜롬비아 장로교인 오수나 가족이 세운 여학교 콜레히오 아메리카노는 1921년 선교회가 운영을 맡았다. 선교회는 1961년 활동과 재산을 베네수엘라 노회에 넘기고 끝났다.",
+        "en": "In 1897 the Presbyterian Church in the USA sent Theodore and Julia Pond, veterans of Syria and Colombia, to Venezuela; by 1900 they had established the Church of the Redeemer (El Redentor) in Caracas (some accounts date the congregation to 1898). The Colegio Americano, a girls' school founded in 1896 by the Osunas, a Colombian Presbyterian family, was taken over by the mission in 1921. The mission ended in 1961, handing its work and property to the Presbytery of Venezuela.",
+        "zh-TW": "1897年，美國長老會（PCUSA）派曾在敘利亞與哥倫比亞服事的龐德（Theodore and Julia Pond）夫婦前往委內瑞拉；到1900年，他們在卡拉卡斯建立了救贖主（El Redentor）長老會（也有資料把建會年份定為1898年）。1896年由哥倫比亞長老會信徒歐蘇納（Osuna）家族創辦的女校美國學校（Colegio Americano），於1921年由宣教會接辦。宣教會於1961年把工作與財產移交委內瑞拉中會後結束。"
+      },
+      "sources": [
+        3,
+        1,
+        4
+      ],
+      "image": {
+        "file": "File:Iglesia Presbiteriana EL Redentor Caracas.jpg",
+        "alt": {
+          "ko": "카라카스의 엘 레덴토르 장로교회 (2022년 사진)",
+          "en": "El Redentor Presbyterian Evangelical Church in Caracas (photo from 2022)",
+          "zh-TW": "卡拉卡斯的救贖主長老會（2022年照片）"
+        },
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Iglesia_Presbiteriana_EL_Redentor_Caracas.jpg/960px-Iglesia_Presbiteriana_EL_Redentor_Caracas.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Iglesia_Presbiteriana_EL_Redentor_Caracas.jpg",
+        "width": 640,
+        "height": 853,
+        "author": "DZankell",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    },
+    {
+      "year": "1919–1921",
+      "from": 1919,
+      "to": 1921,
+      "tags": [
+        "mission",
+        "revival"
+      ],
+      "title": {
+        "ko": "바르키시메토에서 시작된 오순절 운동",
+        "en": "Pentecostal beginnings in Barquisimeto",
+        "zh-TW": "五旬節運動在巴基西梅托開始"
+      },
+      "text": {
+        "ko": "1919년 고트프리트 F. 벤더 부부가 바르키시메토에서 독립 오순절 사역을 시작했고, 1921년 9월 그곳에 벧엘 오순절 교회가 세워졌다. 1929년에는 야코프 포이어슈타인이 엘토쿠요에서 오순절 사역을 시작했다. 1947년 이들 교회 일부가 유나이티드월드미션으로 묶였고, 벤더는 1937년 하나님의성회에 합류했다.",
+        "en": "In 1919 Gottfried F. Bender and his wife began independent Pentecostal work in Barquisimeto, where the Bethel Pentecostal Assembly was established in September 1921. Jacob Feuerstein began Pentecostal work in El Tocuyo in 1929. In 1947 some of these churches were united under the United World Mission, and Bender himself joined the Assemblies of God in 1937.",
+        "zh-TW": "1919年，班德（Gottfried F. Bender）夫婦在巴基西梅托展開獨立的五旬節事工，1921年9月在當地成立伯特利五旬節教會。1929年，福伊爾斯坦（Jacob Feuerstein）在埃爾托庫約開始五旬節事工。1947年，其中部分教會聯合歸入聯合世界宣教會（United World Mission）；班德本人則在1937年加入神召會。"
+      },
+      "sources": [
+        1
+      ]
+    },
+    {
+      "year": "1940–1957",
+      "from": 1940,
+      "to": 1957,
+      "tags": [
+        "founding",
+        "split_union",
+        "revival"
+      ],
+      "title": {
+        "ko": "하나님의성회와 첫 자립 오순절 교단",
+        "en": "The Assemblies of God and the first autonomous Pentecostal body",
+        "zh-TW": "神召會與第一個自主五旬節教團"
+      },
+      "text": {
+        "ko": "1940년 미국 하나님의성회 선교사 어빈 올슨이 벤더 등의 사역을 이어받아 일을 시작했고, 1942년 카라카스에 세운 교회는 베네수엘라 하나님의성회의 '어머니 교회'로 불렸다. 1948년 하나님의성회 총회가 조직됐다. 1957년 엑세아리오 소사 등 목사 11명이 하나님의성회에서 나와 자립 교단인 베네수엘라복음주의오순절연합(UEPV)을 세웠는데, 미국 선교사들의 온정주의에 대한 반발로 설명된다. 오늘날 개신교인 가운데 가장 큰 흐름은 하나님의성회를 비롯한 오순절 계열이다.",
+        "en": "In 1940 Irvin Olson of the US Assemblies of God began work building on that of Bender and others; the church he founded in Caracas in 1942 became known as the 'mother church' of the Assemblies of God in Venezuela, whose General Council was organised in 1948. In 1957 Exeario Sosa and ten other pastors left to found the autonomous Evangelical Pentecostal Union of Venezuela (UEPV), described as a reaction against US missionary paternalism. The Assemblies of God and other Pentecostals are today the largest current among Protestants.",
+        "zh-TW": "1940年，美國神召會宣教士奧爾森（Irvin Olson）承接班德等人的工作展開事工；他1942年在卡拉卡斯建立的教會被稱為委內瑞拉神召會的「母會」。1948年神召會總會成立。1957年，索薩（Exeario Sosa）等11位牧師脫離神召會，成立自主的委內瑞拉福音五旬節聯會（UEPV），被視為對美國宣教士家長作風的反彈。今天，神召會等五旬節派是基督新教中最大的一支。"
+      },
+      "sources": [
+        1,
+        4
+      ],
+      "image": {
+        "file": "File:20170525 183458 IGLESIA ASAMBLEA DE DIOS MISIONERA.jpg",
+        "alt": {
+          "ko": "베네수엘라의 한 하나님의성회 교회 (2017년 사진)",
+          "en": "An Assemblies of God church in Venezuela (photo from 2017)",
+          "zh-TW": "委內瑞拉一間神召會教會（2017年照片）"
+        },
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/20170525_183458_IGLESIA_ASAMBLEA_DE_DIOS_MISIONERA.jpg/960px-20170525_183458_IGLESIA_ASAMBLEA_DE_DIOS_MISIONERA.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:20170525_183458_IGLESIA_ASAMBLEA_DE_DIOS_MISIONERA.jpg",
+        "width": 640,
+        "height": 480,
+        "author": "Joseangelvenezuela",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    },
+    {
+      "year": "1946–1956",
+      "from": 1946,
+      "to": 1956,
+      "tags": [
+        "mission",
+        "founding"
+      ],
+      "title": {
+        "ko": "남침례교 선교와 전국침례교연맹",
+        "en": "Southern Baptist mission and the National Baptist Convention",
+        "zh-TW": "美南浸信會宣教與全國浸信會聯會"
+      },
+      "text": {
+        "ko": "1926~1947년 미국 북침례교 선교사들이 카루파노에서 일했고, 미국 남침례교 해외선교부가 1940년대에 선교를 시작했다(1946년설과 1949년설이 있다). 1951년 6개 교회가 베네수엘라 전국침례교연맹을 세웠고, 1956년 로스테케스에 베네수엘라침례신학교가 문을 열었다.",
+        "en": "Northern Baptist missionaries worked in Carúpano from 1926 to 1947, and the Southern Baptist Foreign Mission Board began its mission in the 1940s (sources give 1946 or 1949). In 1951 six churches founded the National Baptist Convention of Venezuela, and the Venezuela Baptist Theological Seminary opened in Los Teques in 1956.",
+        "zh-TW": "1926至1947年，美國北方浸信會宣教士在卡魯帕諾工作；美南浸信會海外宣教部則在1940年代展開宣教（資料有1946年與1949年兩說）。1951年，六間教會成立委內瑞拉全國浸信會聯會；1956年，委內瑞拉浸信會神學院在洛斯特克斯開辦。"
+      },
+      "sources": [
+        12,
+        1
+      ]
+    },
+    {
+      "year": "1959",
+      "from": 1959,
+      "tags": [
+        "split_union"
+      ],
+      "title": {
+        "ko": "베네수엘라복음주의협의회 창립",
+        "en": "The Evangelical Council of Venezuela is formed",
+        "zh-TW": "委內瑞拉福音派協會成立"
+      },
+      "text": {
+        "ko": "1959년 여러 복음주의 교단과 선교 단체가 함께하는 베네수엘라복음주의협의회(CEV)가 세워졌고, 같은 해 루터교세계연맹에 가입한 베네수엘라 루터교협의회도 생겼다. CEV는 이후 정교 관계 같은 문제에서 회원 교회들을 대신해 입장을 밝혀 왔다.",
+        "en": "In 1959 the Evangelical Council of Venezuela (CEV), bringing together evangelical denominations and mission agencies, was formed, and in the same year the Lutheran Council of Venezuela, affiliated with the Lutheran World Federation, was founded. The CEV has since issued statements for its member churches on matters such as church–state relations.",
+        "zh-TW": "1959年，集合各福音派教派與宣教機構的委內瑞拉福音派協會（CEV）成立；同年，加入信義宗世界聯會的委內瑞拉信義會協會也告成立。此後CEV在政教關係等議題上代表會員教會發表立場。"
+      },
+      "sources": [
+        1,
+        14,
+        9
+      ]
+    },
+    {
+      "year": "2005–2006",
+      "from": 2005,
+      "to": 2006,
+      "tags": [
+        "persecution",
+        "politics",
+        "mission"
+      ],
+      "title": {
+        "ko": "차베스 정부의 뉴트라이브스선교회 추방",
+        "en": "Chávez expels New Tribes Mission",
+        "zh-TW": "查維茲政府驅逐新部落宣教會"
+      },
+      "text": {
+        "ko": "2005년 10월 차베스 대통령은 아푸레주의 원주민 마을 행사에서 원주민 사이에서 일하던 미국 플로리다의 뉴트라이브스선교회(약 160명)를 내보내겠다고 발표하며, 이 단체가 '제국주의적 침투'를 하고 미국 중앙정보국(CIA)과 연결돼 있다고 주장했다. 선교회는 이를 부인했고 원주민 수백 명이 반대 시위를 벌였으며, 베네수엘라복음주의협의회도 선교회를 옹호했다. 2006년 2월 기한을 앞두고 선교사 약 40명이 원주민 지역의 거점을 떠났고, 선교회는 대법원에 명령 취소를 청구했다.",
+        "en": "In October 2005, at a ceremony in an indigenous village in Apure state, President Chávez announced the expulsion of the Florida-based New Tribes Mission (about 160 missionaries), which worked among indigenous peoples, accusing it of 'imperialist infiltration' and links to the CIA. The mission denied the charges, hundreds of indigenous people marched in protest and the Evangelical Council of Venezuela defended the group. Ahead of a February 2006 deadline about 40 missionaries left their remote outposts, and the mission asked the Supreme Court to overturn the order.",
+        "zh-TW": "2005年10月，查維茲總統在阿普雷州一個原住民村落的典禮上，宣布驅逐在原住民中工作、總部位於美國佛羅里達的新部落宣教會（約160名宣教士），指該會進行「帝國主義滲透」並與美國中央情報局（CIA）有關。宣教會否認指控，數百名原住民上街抗議，委內瑞拉福音派協會也為其辯護。在2006年2月期限前，約40名宣教士撤離偏遠據點，宣教會則向最高法院請求撤銷命令。"
+      },
+      "sources": [
+        5,
+        6,
+        7,
+        14
+      ]
+    }
+  ],
+  "issues": [
+    {
+      "asOf": "2023",
+      "tags": [
+        "statistics"
+      ],
+      "title": {
+        "ko": "인구의 17~20%로 추산되는 개신교인",
+        "en": "Protestants: an estimated 17–20% of the population",
+        "zh-TW": "基督新教徒估計占人口17%至20%"
+      },
+      "text": {
+        "ko": "퓨리서치센터의 2014년 조사에서 베네수엘라 성인의 73%가 가톨릭, 17%가 개신교, 7%가 무종교라고 답했고, 가톨릭 신자로 자랐다는 사람은 86%였다. 미국 국무부 2023년 종교자유 보고서에 따르면 베네수엘라복음주의협의회는 개신교인을 인구의 17~20%로 추산한다. 정부의 공식 종교 통계는 없다.",
+        "en": "In Pew Research Center's 2014 survey, 73% of Venezuelan adults identified as Catholic, 17% as Protestant and 7% as unaffiliated, while 86% said they had been raised Catholic. According to the US State Department's 2023 religious freedom report, the Evangelical Council of Venezuela estimates Protestants at 17–20% of the population. There are no official government statistics on religion.",
+        "zh-TW": "皮尤研究中心2014年的調查中，委內瑞拉成年人有73%自認天主教徒、17%為基督新教徒、7%無宗教信仰，而86%表示自己在天主教家庭中長大。據美國國務院2023年宗教自由報告，委內瑞拉福音派協會估計基督新教徒占人口17%至20%。政府沒有官方宗教統計。"
+      },
+      "sources": [
+        8,
+        9
+      ]
+    },
+    {
+      "asOf": "2024",
+      "tags": [
+        "social"
+      ],
+      "title": {
+        "ko": "대규모 이민과 줄어든 교회",
+        "en": "Mass emigration and shrinking congregations",
+        "zh-TW": "大規模移民與縮小的教會"
+      },
+      "text": {
+        "ko": "경제 위기 속에 2015년 이후 약 800만 명이 나라를 떠났고(유엔 추산 2024년 국외 거주 770만 명), 교회들도 교인과 지도자를 잃었다. 크리스채너티투데이는 2024년 교인이 떠나 문을 닫은 마라카이보의 50명 규모 교회 사례를 전했고, 미주리 루터교회는 2019년 베네수엘라 루터교회의 한 회중에서만 75명이 나라를 떠났다고 보도했다. 일부 목회자는 해외로 나간 교인들과 연락하며 돌보고 있다.",
+        "en": "Amid the economic crisis close to eight million people have left the country since 2015 (the UN counted 7.7 million Venezuelans abroad in 2024), and churches have lost members and leaders with them. Christianity Today reported in 2024 on a 50-member church in Maracaibo that had closed after its members left, and the Lutheran Church–Missouri Synod reported in 2019 that 75 members had already left one congregation of the Lutheran Church of Venezuela. Some pastors keep in touch with and care for members abroad.",
+        "zh-TW": "在經濟危機中，2015年以來近八百萬人離開委內瑞拉（聯合國統計2024年有770萬委內瑞拉人在國外），教會也隨之失去信徒與領袖。《今日基督教》2024年報導了馬拉開波一間50人教會在信徒離去後關閉的例子；密蘇里信義會則在2019年報導，委內瑞拉信義會單一個堂會就已有75名會友出國。有些牧師持續與海外會友聯絡、牧養他們。"
+      },
+      "sources": [
+        10,
+        11,
+        9
+      ]
+    },
+    {
+      "asOf": "2023",
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "마두로 정부의 목회자 지원금과 교계의 시각 차",
+        "en": "Government payments to pastors divide evangelicals",
+        "zh-TW": "政府發給牧師的補助引發福音派分歧"
+      },
+      "text": {
+        "ko": "미국 국무부 2023년 보고서에 따르면 마두로 정부는 정부 플랫폼을 통해 일부 복음주의 목회자에게 '선한 목자' 보조금을 지급했고(약 1만 3,915명), 교회 보수와 사회 서비스를 위한 '잘 갖춰진 나의 교회' 프로그램을 발표했다. 베네수엘라복음주의협의회는 이런 지원을 '당파적·정치적 행위'라 부르며 정교분리를 요구했고, 정부를 지지하는 복음주의 운동이 모든 복음주의자를 대표하지 않는다고 밝혔다. 모든 종교 단체는 법적 지위를 얻으려면 정부에 등록해야 한다.",
+        "en": "According to the US State Department's 2023 report, the Maduro government paid a 'Good Pastor' bonus to some evangelical pastors through its Patria platform (an estimated 13,915 recipients) and announced a 'My Well-Equipped Church' programme to repair churches and provide social services. The Evangelical Council of Venezuela called such support 'partisan, political actions', urged separation of church and state and said the pro-government evangelical movement did not represent all evangelicals. Every religious group must register with the government to obtain legal status.",
+        "zh-TW": "據美國國務院2023年報告，馬杜洛政府透過「祖國」（Patria）平台向部分福音派牧師發放「好牧人」補助（估計約13,915人受惠），並宣布「我裝備齊全的教會」計畫，用於修繕教會和提供社會服務。委內瑞拉福音派協會稱這類支持為「黨派性的政治行動」，呼籲政教分離，並表示支持政府的福音派運動不能代表所有福音派信徒。所有宗教團體都必須向政府登記才能取得法律地位。"
+      },
+      "sources": [
+        9
+      ]
+    },
+    {
+      "asOf": "2024",
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "2024년 대선 분쟁과 교회",
+        "en": "The disputed 2024 election and the churches",
+        "zh-TW": "2024年具爭議的總統選舉與教會"
+      },
+      "text": {
+        "ko": "2024년 7월 대선 결과를 두고 분쟁이 일자 베네수엘라복음주의협의회 회장 세사르 메르메호는 신자들의 안전을 위해 지역 교회들에 당분간 예배를 취소하도록 권하고, 개표 집계표 검토를 투명하게 하라고 요구했다. 크리스채너티투데이에 따르면 많은 복음주의 교회가 공식 결과를 받아들이지 않은 반면, 일부 교회는 교회에 자원을 제공한 마두로를 지지했다.",
+        "en": "When the result of the July 2024 presidential election was disputed, César Mermejo, president of the Evangelical Council of Venezuela, advised local churches to cancel services for the time being for their members' safety and called for the tally sheets to be reviewed transparently. According to Christianity Today, many evangelical churches rejected the official result, while some supported Maduro for providing resources to congregations.",
+        "zh-TW": "2024年7月總統選舉結果引發爭議時，委內瑞拉福音派協會會長梅爾梅霍（César Mermejo）為信徒安全建議各地教會暫停聚會，並要求以透明程序審查計票單。據《今日基督教》報導，許多福音派教會不接受官方結果，但也有教會因馬杜洛向教會提供資源而支持他。"
+      },
+      "sources": [
+        10
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "A Chronology of Protestant Beginnings: Venezuela (rev. 2009)",
+      "publisher": "PROLADES (Clifton L. Holland)",
+      "url": "https://www.ranchocolibri.net/prolades/encyclopedia/historical/chron-ven.pdf",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 2,
+      "title": "An Address Delivered at the City of Caracas, on the 26th February, 1834, at the Consecration of a Chapel and Burial Ground",
+      "publisher": "W. H. Coleridge (1834), Project Canterbury",
+      "url": "https://anglicanhistory.org/wi/whcoleridge/caracas1834.html",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 3,
+      "title": "Presbyterian Mission to Venezuela: A Brief History",
+      "publisher": "Presbyterian Historical Society (2019-05-02)",
+      "url": "https://pcusa.org/news-storytelling/blogs/historical-society-blog/mission-venezuela-brief-history",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 4,
+      "title": "Protestantism in Venezuela",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Protestantism_in_Venezuela",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 5,
+      "title": "Chavez ousts US missionary group",
+      "publisher": "Al Jazeera (2005-10-13)",
+      "url": "https://www.aljazeera.com/news/2005/10/13/chavez-ousts-us-missionary-group",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 6,
+      "title": "Venezuelans protest Chavez missionary threat",
+      "publisher": "NBC News / Associated Press (2005-10-28)",
+      "url": "https://www.nbcnews.com/id/wbna9853894",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 7,
+      "title": "Missionaries forced to leave tribes",
+      "publisher": "Deseret News (2006-02-13)",
+      "url": "https://www.deseret.com/2006/2/13/19937974/missionaries-forced-to-leave-tribes/",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 8,
+      "title": "Religion in Latin America: Widespread Change in a Historically Catholic Region",
+      "publisher": "Pew Research Center (2014-11-13)",
+      "url": "https://www.pewresearch.org/wp-content/uploads/sites/7/2014/11/Religion-in-Latin-America-11-12-PM-full-PDF.pdf",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 9,
+      "title": "2023 Report on International Religious Freedom: Venezuela",
+      "publisher": "US Department of State (via ecoi.net)",
+      "url": "https://www.ecoi.net/de/dokument/2111984.html",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 10,
+      "title": "Venezuelan Churches Brace for Migration Wave After Disputed Maduro Election",
+      "publisher": "Christianity Today (Franco Iacomini, 2024-08-02)",
+      "url": "https://www.christianitytoday.com/2024/08/venezuela-maduro-election-mission/",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 11,
+      "title": "For the good of the church",
+      "publisher": "The Lutheran Witness, LCMS (Megan K. Mertz, 2019-08-15)",
+      "url": "https://witness.lcms.org/2019/for-the-good-of-the-church/",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 12,
+      "title": "National Baptist Convention of Venezuela",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/National_Baptist_Convention_of_Venezuela",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 13,
+      "title": "Episcopal Diocese of Venezuela",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Episcopal_Diocese_of_Venezuela",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 14,
+      "title": "Evangelical Council of Venezuela",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Evangelical_Council_of_Venezuela",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

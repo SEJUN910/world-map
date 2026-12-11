@@ -1,0 +1,552 @@
+{
+  "country": "py",
+  "status": "published",
+  "updated": "2026-12-09",
+  "firstYear": 1886,
+  "title": {
+    "ko": "파라과이 개신교 역사",
+    "en": "History of Protestantism in Paraguay",
+    "zh-TW": "巴拉圭基督新教歷史"
+  },
+  "summary": {
+    "ko": "1886년 감리교 선교와 1888년 차코의 성공회 선교부터 메노나이트 정착촌과 원주민 교회, 과라니어 성경, 15세 이상 인구의 11.4%가 복음주의라고 답한 오늘까지 파라과이 개신교의 흐름을 정리했습니다.",
+    "en": "Paraguayan Protestant history: the 1886 Methodist mission, the Anglican Chaco mission from 1888, the Mennonite colonies and Indigenous churches, the Guaraní Bible, and today's evangelical minority of about 11%.",
+    "zh-TW": "從1886年衛理公會宣教、1888年起的查科聖公會宣教，到門諾會墾殖區與原住民教會、瓜拉尼語聖經，以及15歲以上人口約11.4%自稱福音派的今天，整理巴拉圭基督新教的發展。"
+  },
+  "overview": {
+    "ko": [
+      "파라과이는 오랫동안 가톨릭이 압도적인 나라였다. 개신교 선교는 1886년 미국 감리교 감독교회 선교사들이 아순시온에 들어오면서 시작됐고, 1888년에는 영국의 남미선교회(SAMS)가 파라과이강 서쪽 차코 지방의 엥셋(렝과) 사람들에게 성공회 선교를 열었다. 20세기 초에는 신약교회, 형제단, 그리스도의 제자회, 침례교회가 차례로 들어와 학교와 교회를 세웠고, 1913년에는 과라니어 신약성경이 나왔다.",
+      "파라과이 개신교의 가장 큰 특징은 메노나이트다. 1921년 의회가 병역 면제와 독일어 학교를 보장하는 법 514호를 만들자, 1927년 캐나다에서, 1930년과 1947년에는 소련을 떠난 피난민이 차코와 동부에 정착촌을 세웠다. 이들의 이웃이던 엔렛과 니바클레 등 원주민 가운데 1947년 첫 세례 이후 큰 메노나이트 교회가 자랐고, 1950년대부터는 스페인어를 쓰는 파라과이인 교회도 생겼다.",
+      "1944년 하나님의성회 선교사가 들어온 뒤 오순절 교회가 늘었고, 1996년에는 과라니어 성경 전체가 출간됐다. 2022년 인구조사는 종교를 묻지 않았지만, 국립통계청 가구조사(2026년 3분기)에서 15세 이상 인구의 11.4%가 복음주의라고 답했다. 메노나이트는 2022년 약 3만 9천 명으로 집계됐다."
+    ],
+    "en": [
+      "Paraguay has long been an overwhelmingly Catholic country. Protestant mission work began when missionaries of the US Methodist Episcopal Church reached Asunción in 1886, and in 1888 Britain's South American Missionary Society (SAMS) opened an Anglican mission among the Enxet (Lengua) people of the Chaco, west of the Paraguay River. In the early twentieth century the New Testament Church, the Brethren, the Disciples of Christ and the Baptists arrived in turn and founded churches and schools, and a Guaraní New Testament appeared in 1913.",
+      "The most distinctive feature of Paraguayan Protestantism is its Mennonites. After Congress passed Law 514 in 1921, guaranteeing exemption from military service and German-language schools, Mennonites from Canada arrived in 1927, followed in 1930 and 1947 by refugees from the Soviet Union, who founded colonies in the Chaco and in eastern Paraguay. Among their Indigenous neighbours, the Enlhet and Nivaclé, large Mennonite churches grew after the first baptisms in 1947, and from the 1950s Spanish-speaking Paraguayan Mennonite churches formed as well.",
+      "Pentecostal churches grew after Assemblies of God missionaries arrived in 1944, and the complete Bible in Guaraní was published in 1996. The 2022 census did not ask about religion, but in the national statistics institute's household survey for the third quarter of 2026, 11.4% of people aged 15 and over said they were evangelical. Mennonites were counted at about 39,000 in 2022."
+    ],
+    "zh-TW": [
+      "巴拉圭長期是天主教占絕對多數的國家。基督新教宣教始於1886年美國美以美會（衛理公會）宣教士抵達亞松森；1888年，英國的南美宣教會（SAMS）在巴拉圭河以西的查科地區，向恩塞特（倫瓜）人展開聖公會宣教。20世紀初，新約教會、弟兄會、基督門徒會和浸信會相繼進入，建立教會與學校；1913年出版了瓜拉尼語新約聖經。",
+      "巴拉圭基督新教最大的特色是門諾會。1921年國會通過保障免服兵役與德語學校的第514號法律後，門諾會信徒於1927年從加拿大移入，1930年和1947年又有逃離蘇聯的難民到來，在查科與東部建立墾殖區。在他們的原住民鄰居恩列特人與尼瓦克列人當中，自1947年首批受洗後發展出規模可觀的門諾會教會；1950年代起也出現了說西班牙語的巴拉圭人門諾會教會。",
+      "1944年神召會宣教士抵達後，五旬節派教會逐漸增加；1996年出版了瓜拉尼語全本聖經。2022年人口普查沒有詢問宗教，但在國家統計局2026年第三季的家戶調查中，15歲以上人口有11.4%自稱福音派。門諾會信徒在2022年約有3萬9千人。"
+    ]
+  },
+  "events": [
+    {
+      "year": "1886",
+      "from": 1886,
+      "tags": [
+        "mission",
+        "politics"
+      ],
+      "title": {
+        "ko": "감리교 선교사들의 아순시온 도착",
+        "en": "Methodist missionaries reach Asunción",
+        "zh-TW": "衛理公會宣教士抵達亞松森"
+      },
+      "text": {
+        "ko": "1886년 미국 감리교 감독교회의 토머스 B. 우드와 후안 비야누에바가 아순시온에 와서 학교 두 곳을 열었다. 이들은 공식적으로 복음 전도를 목적으로 파견된 첫 선교사로 꼽힌다. 남미 선교 감독이던 우드는 의회에 개신교인의 혼인을 법적으로 인정해 달라고 요청했고, 1898년 12월 민법상 혼인이 법이 되었다. 첫 공개 전도 집회는 1898년에 열렸다고 하며, 개신교 공동체의 시작을 1881년으로 보는 글도 있다.",
+        "en": "In 1886 Thomas B. Wood and Juan Villanueva of the US Methodist Episcopal Church came to Asunción and opened two schools; they are regarded as the first missionaries sent officially to evangelise in Paraguay. Wood, superintendent of the church's South American missions, asked Congress to recognise Protestant marriages, and civil marriage became law in December 1898. The first public evangelistic meetings are dated to 1898, and some writers place the start of a Protestant community as early as 1881.",
+        "zh-TW": "1886年，美國美以美會（衛理公會）的伍德（Thomas B. Wood）與比亞努埃瓦（Juan Villanueva）來到亞松森，開辦了兩所學校，被視為首批正式以傳福音為目的派到巴拉圭的宣教士。身為南美宣教監督的伍德請求國會承認新教徒的婚姻，1898年12月民事婚姻正式成為法律。首次公開佈道會據說在1898年舉行，也有文章把新教群體的起點定在1881年。"
+      },
+      "sources": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "year": "1888–1902",
+      "from": 1888,
+      "to": 1902,
+      "tags": [
+        "mission",
+        "founding"
+      ],
+      "title": {
+        "ko": "차코의 성공회 선교와 엥셋 교회",
+        "en": "The Anglican mission in the Chaco and the Enxet church",
+        "zh-TW": "查科的聖公會宣教與恩塞特人教會"
+      },
+      "text": {
+        "ko": "1888년 영국 남미선교회(SAMS)의 헨릭센, 바틀릿, 로빈스가 파라과이강 가의 리아초 페르난데스에 자리를 잡았고, 1889년 스코틀랜드 출신 윌프리드 바브룩 그럽이 합류해 차코 내륙의 엥셋(렝과) 사람들 사이에 선교 거점을 세웠다. 정부는 그럽에게 '차코 총감독관이자 원주민 평정자'라는 칭호를 주었다. 1899년 무렵 첫 세례와 교회 건물, 현지어 학교가 생겼고, 1902년에는 세례받은 개종자 6명으로 원주민 교회 협의회가 꾸려졌다.",
+        "en": "In 1888 Henriksen, Bartlett and Robins of Britain's South American Missionary Society (SAMS) settled at Riacho Fernández on the Paraguay River. Wilfrid Barbrooke Grubb, a Scot, joined in 1889 and built mission stations among the Enxet (Lengua) of the inner Chaco; the government named him 'commissioner general of the Chaco and pacifier of the Indians'. Around 1899 came the first baptisms, a church building and a school in the local language, and in 1902 a Native Church Council was formed from the six baptised converts.",
+        "zh-TW": "1888年，英國南美宣教會（SAMS）的亨里克森、巴特利特和羅賓斯在巴拉圭河畔的里亞喬費爾南德斯落腳；1889年，蘇格蘭人格拉布（Wilfrid Barbrooke Grubb）加入，在查科內陸的恩塞特（倫瓜）人當中建立宣教據點，政府授予他「查科總專員暨印第安人安撫者」的稱號。約1899年出現了首批受洗者、教堂和以當地語言授課的學校；1902年，由已受洗的六名信徒組成了本地教會議會。"
+      },
+      "sources": [
+        4,
+        5,
+        6
+      ],
+      "image": {
+        "file": "File:First Enxet school.jpg",
+        "alt": {
+          "ko": "차코 마크틀라와이야 선교 거점의 첫 엥셋 학교 (1914년 책에 실린 사진)",
+          "en": "The first Enxet school at the Makthlawaiya mission station in the Chaco (photo published in 1914)",
+          "zh-TW": "查科馬克特拉瓦亞宣教站的第一所恩塞特人學校（1914年出版的照片）"
+        },
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/First_Enxet_school.jpg/960px-First_Enxet_school.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:First_Enxet_school.jpg",
+        "width": 640,
+        "height": 391,
+        "author": "Wilfred Barbrooke Grubb (1865–1930)",
+        "license": "Public domain"
+      }
+    },
+    {
+      "year": "1902–1920",
+      "from": 1902,
+      "to": 1920,
+      "tags": [
+        "founding",
+        "social"
+      ],
+      "title": {
+        "ko": "새 교파들과 국제학교",
+        "en": "New denominations and the Colegio Internacional",
+        "zh-TW": "新宗派與國際學院"
+      },
+      "text": {
+        "ko": "1902년 신약교회(Iglesia Neotestamentaria)가 비야리카를 중심으로 사역을 시작해 성경학교를 세웠고, 1908년에는 형제단(Hermanos Libres)이 수도와 지방에서 활동을 시작했다. 1918년 들어온 그리스도의 제자회는 1920년 아순시온에 국제학교(Colegio Internacional)를 세웠다. 이 학교는 지금도 운영되고 있다.",
+        "en": "In 1902 the New Testament Church (Iglesia Neotestamentaria) began work centred on Villarrica, where it founded a Bible institute, and in 1908 the Brethren (Hermanos Libres) started work in the capital and the interior. The Disciples of Christ, who arrived in 1918, founded the Colegio Internacional in Asunción in 1920, a school that still operates.",
+        "zh-TW": "1902年，新約教會（Iglesia Neotestamentaria）以比亞里卡為中心展開事工，並設立聖經學院；1908年，弟兄會（Hermanos Libres）開始在首都和內地工作。1918年進入的基督門徒會於1920年在亞松森創辦國際學院（Colegio Internacional），這所學校至今仍在運作。"
+      },
+      "sources": [
+        3
+      ],
+      "image": {
+        "file": "File:Colegio Internacional.jpg",
+        "alt": {
+          "ko": "아순시온 국제학교의 앨런 스톤 건물 (2011년 사진)",
+          "en": "The Allen-Stone Building of the Colegio Internacional in Asunción (photo from 2011)",
+          "zh-TW": "亞松森國際學院的艾倫史東大樓（2011年照片）"
+        },
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Colegio_Internacional.jpg/960px-Colegio_Internacional.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Colegio_Internacional.jpg",
+        "width": 640,
+        "height": 853,
+        "author": "RodrigoAyalaMiret",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
+    },
+    {
+      "year": "1913",
+      "from": 1913,
+      "tags": [
+        "bible"
+      ],
+      "title": {
+        "ko": "과라니어 신약성경 출간",
+        "en": "The Guaraní New Testament",
+        "zh-TW": "瓜拉尼語新約聖經出版"
+      },
+      "text": {
+        "ko": "파라과이 사람 대다수가 쓰는 과라니어로 된 첫 성경 부분은 1905년에 나왔다. 파라과이 벨렌에 살던 스코틀랜드 의료선교사 존 윌리엄 린지(1875~1946)가 그리스어 원문에서 번역한 신약성경은 1913년 영국성서공회가 런던에서 펴냈다. 파라과이성서공회는 2013년 이 번역을 디지털로 옮겼다.",
+        "en": "The first portion of Scripture in Guaraní, the language spoken by most Paraguayans, appeared in 1905. A New Testament translated from the Greek by John William Lindsay (1875–1946), a Scottish medical missionary living in Belén, Paraguay, was published in London by the British and Foreign Bible Society in 1913. The Bible Society of Paraguay digitised the text in 2013.",
+        "zh-TW": "以大多數巴拉圭人使用的瓜拉尼語譯成的第一部分經卷於1905年問世。住在巴拉圭貝倫的蘇格蘭醫療宣教士林賽（John William Lindsay，1875–1946）從希臘文原文翻譯的新約聖經，於1913年由英國聖經公會在倫敦出版。巴拉圭聖經公會在2013年將這個譯本數位化。"
+      },
+      "sources": [
+        7,
+        8
+      ]
+    },
+    {
+      "year": "1919–1956",
+      "from": 1919,
+      "to": 1956,
+      "tags": [
+        "founding"
+      ],
+      "title": {
+        "ko": "침례교의 시작과 침례교 총회",
+        "en": "Baptist beginnings and the Baptist Convention",
+        "zh-TW": "浸信會的開始與浸信會聯會"
+      },
+      "text": {
+        "ko": "침례교는 1919년 아르헨티나 복음주의침례교총회의 선교로 파라과이에 들어왔다. 1947년 첫 예배당을 봉헌했고, 1956년 파라과이 복음주의침례교총회가 공식 설립되어 아순시온에 본부를 두었다.",
+        "en": "Baptists arrived in 1919 through a mission of the Evangelical Baptist Convention of Argentina. They dedicated their first church building in 1947, and the Baptist Evangelical Convention of Paraguay was formally founded in 1956, with its headquarters in Asunción.",
+        "zh-TW": "浸信會於1919年透過阿根廷福音浸信會聯會的宣教進入巴拉圭，1947年獻堂啟用第一座禮拜堂，1956年巴拉圭福音浸信會聯會正式成立，總部設在亞松森。"
+      },
+      "sources": [
+        3,
+        16
+      ]
+    },
+    {
+      "year": "1921–1927",
+      "from": 1921,
+      "to": 1927,
+      "tags": [
+        "politics",
+        "founding"
+      ],
+      "title": {
+        "ko": "법 514호와 메노 정착촌",
+        "en": "Law 514 and the Menno Colony",
+        "zh-TW": "第514號法律與門諾墾殖區"
+      },
+      "text": {
+        "ko": "1921년 파라과이 의회는 메노나이트 이민을 위해 법 514호를 만들어 신앙의 자유, 독일어 종교 학교, 평시·전시 병역 면제, 선서 대신 '예/아니오'로 하는 확약, 10년간 면세 등을 보장했다. 1927년 캐나다의 보수적 메노나이트 266가구 1,753명이 길을 떠났고, 도중에 168명이 죽고 335명이 돌아가 약 1,250명이 차코 중부에 메노 정착촌을 세웠다.",
+        "en": "In 1921 Paraguay's Congress passed Law 514 for Mennonite immigration, guaranteeing freedom of religion, church schools in German, exemption from military service in peace and war, a simple yes or no in place of an oath, and ten years free of taxes. In 1927, 266 families (1,753 people) of conservative Mennonites left Canada; 168 died on the way and 335 went back, and about 1,250 founded the Menno Colony in the central Chaco.",
+        "zh-TW": "1921年，巴拉圭國會為門諾會移民通過第514號法律，保障宗教自由、以德語授課的宗教學校、平時與戰時免服兵役、以「是或否」代替宣誓，以及十年免稅。1927年，加拿大保守派門諾會信徒266戶共1,753人啟程，途中有168人死亡、335人折返，約1,250人在查科中部建立門諾墾殖區。"
+      },
+      "sources": [
+        10,
+        11
+      ]
+    },
+    {
+      "year": "1930–1947",
+      "from": 1930,
+      "to": 1947,
+      "tags": [
+        "founding",
+        "persecution"
+      ],
+      "title": {
+        "ko": "소련을 떠난 메노나이트 피난민의 정착",
+        "en": "Mennonite refugees from the Soviet Union",
+        "zh-TW": "逃離蘇聯的門諾會難民定居"
+      },
+      "text": {
+        "ko": "1929년 말 모스크바로 몰려든 소련 메노나이트 가운데 약 5,000명이 독일 정부의 개입으로 출국했고, 그중 일부가 메노나이트중앙위원회(MCC)의 도움으로 1930년 차코에 페른하임 정착촌을 세웠다. 1937년에는 프리슬란트가 생겼다. 제2차 세계대전 뒤인 1947년에는 남편을 잃은 여성과 아이들이 많은 소련 출신 피난민이 차코에 노이란트, 동부에 폴렌담 정착촌을 세웠다.",
+        "en": "Of the Soviet Mennonites who gathered in Moscow at the end of 1929, about 5,000 were allowed to leave after the German government intervened; with help from the Mennonite Central Committee (MCC) some of them founded the Fernheim Colony in the Chaco in 1930. Friesland followed in 1937. In 1947, after the Second World War, refugees from the Soviet Union, many of them widows and children, founded Neuland in the Chaco and Volendam in eastern Paraguay.",
+        "zh-TW": "1929年底湧入莫斯科的蘇聯門諾會信徒中，約5,000人在德國政府介入後獲准出境，其中一部分在門諾會中央委員會（MCC）協助下，於1930年在查科建立費恩海姆墾殖區；1937年又建立了弗里斯蘭。第二次世界大戰後的1947年，以寡婦和孩童居多的蘇聯難民在查科建立新蘭，在東部建立沃倫丹墾殖區。"
+      },
+      "sources": [
+        10,
+        11
+      ],
+      "image": {
+        "file": "File:Portal de la Libertad memorial in Filadelfia, Paraguay.jpg",
+        "alt": {
+          "ko": "필라델피아에 있는 페른하임 정착촌 창립자들의 도착 기념물 '자유의 문'",
+          "en": "The Portal de la Libertad in Filadelfia, a memorial to the arrival of the Fernheim Colony's founders",
+          "zh-TW": "費拉德爾菲亞紀念費恩海姆墾殖區創建者到來的「自由之門」"
+        },
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Portal_de_la_Libertad_memorial_in_Filadelfia%2C_Paraguay.jpg/960px-Portal_de_la_Libertad_memorial_in_Filadelfia%2C_Paraguay.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Portal_de_la_Libertad_memorial_in_Filadelfia,_Paraguay.jpg",
+        "width": 640,
+        "height": 964,
+        "author": "Josep M. Gracia",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    },
+    {
+      "year": "1935–1947",
+      "from": 1935,
+      "to": 1947,
+      "tags": [
+        "mission"
+      ],
+      "title": {
+        "ko": "'인디언에게 빛을' 선교와 엔렛 교회",
+        "en": "Light to the Indians and the Enlhet church",
+        "zh-TW": "「給印第安人的光」宣教與恩列特人教會"
+      },
+      "text": {
+        "ko": "차코 전쟁(1932~1935) 동안 메노나이트 이주민은 양쪽 군대에게 쫓기던 엔렛 사람들을 숨겨 주기도 했다. 1935년 이주민들은 원주민 선교 기관 '인디언에게 빛을(Licht den Indianern)'을 세웠고, 1947년 엔렛 남성 7명이 처음 세례를 받았다. 이후 엔렛과 니바클레 사이에 원주민 메노나이트 교회가 자랐다. 니바클레 가운데서는 1960년 선교사들이 한 무리에게 세례를 주었고, 니바클레 메노나이트형제단 총회는 2018년 무렵 12개 교회에 세례 교인 2,600명을 보고했다.",
+        "en": "During the Chaco War (1932–1935), Mennonite settlers at times hid Enlhet people who were being hunted by both armies. In 1935 the settlers founded a mission agency, Licht den Indianern (Light to the Indians), and in 1947 seven Enlhet men were the first to be baptised. Indigenous Mennonite churches then grew among the Enlhet and the Nivaclé. Among the Nivaclé, missionaries baptised a group in 1960, and around 2018 the Nivaclé Mennonite Brethren convention reported 2,600 baptised members in 12 congregations.",
+        "zh-TW": "查科戰爭（1932–1935）期間，門諾會移民有時會藏匿遭兩軍追捕的恩列特人。1935年，移民們成立原住民宣教機構「給印第安人的光」（Licht den Indianern），1947年七名恩列特男子首先受洗。此後，原住民門諾會教會在恩列特人和尼瓦克列人當中成長起來。在尼瓦克列人當中，宣教士於1960年為一批人施洗；約2018年，尼瓦克列門諾弟兄會聯會報告有12間教會、2,600名受洗會友。"
+      },
+      "sources": [
+        10,
+        12,
+        14
+      ]
+    },
+    {
+      "year": "1944",
+      "from": 1944,
+      "tags": [
+        "mission",
+        "revival"
+      ],
+      "title": {
+        "ko": "하나님의성회 선교사 도착",
+        "en": "Assemblies of God missionaries arrive",
+        "zh-TW": "神召會宣教士抵達"
+      },
+      "text": {
+        "ko": "1944년 미국 하나님의성회 선교사들이 파라과이에 들어왔다. 하나님의성회는 파라과이에서 가장 큰 오순절 교단의 하나로 자랐고, 2018년 교단 자료에 따르면 교회 468곳에 약 1만 4,500명이 출석했다.",
+        "en": "The first Assemblies of God missionaries from the United States arrived in 1944. The Assemblies of God grew into one of Paraguay's largest Pentecostal bodies; a 2018 denominational publication gave about 14,500 people attending 468 churches.",
+        "zh-TW": "1944年，美國神召會的首批宣教士抵達巴拉圭。神召會發展成巴拉圭最大的五旬節宗派之一；根據該宗派2018年的資料，全國有468間教會，約1萬4,500人參加聚會。"
+      },
+      "sources": [
+        15
+      ]
+    },
+    {
+      "year": "1950–1955",
+      "from": 1950,
+      "to": 1955,
+      "tags": [
+        "social",
+        "mission"
+      ],
+      "title": {
+        "ko": "나병 병원과 스페인어 메노나이트 교회",
+        "en": "The leprosy hospital and Spanish-speaking Mennonite churches",
+        "zh-TW": "痲瘋病醫院與說西班牙語的門諾會教會"
+      },
+      "text": {
+        "ko": "1950년 MCC의 의사 존 슈미트가 이타쿠루비 데 라 코르디예라에 메노나이트 나병 병원(Km 81 병원)을 세웠고, 처음부터 봉사와 함께 교회 개척을 했다. 1955년 앨버트 엔스가 아순시온에서 전도와 교회 개척을 시작했다. 2009년 무렵 스페인어를 쓰는 파라과이 메노나이트 총회 두 곳에는 교회 100곳 이상, 세례 교인 약 5,000명이 있었다.",
+        "en": "In 1950 John Schmidt, a doctor with MCC, began building a Mennonite leprosy hospital (Hospital Km 81) at Itacurubí de la Cordillera, pairing medical service with church planting from the start. In 1955 Albert Enns began evangelism and church planting in Asunción. By about 2009 two Spanish-speaking Paraguayan Mennonite conferences had over 100 congregations and almost 5,000 baptised members.",
+        "zh-TW": "1950年，MCC的醫師施密特（John Schmidt）在伊塔庫魯比德拉科迪耶拉興建門諾會痲瘋病醫院（81公里醫院），從一開始就把醫療服務與植堂結合。1955年，恩斯（Albert Enns）在亞松森展開佈道與植堂。到2009年左右，兩個說西班牙語的巴拉圭門諾會聯會共有100多間教會、近5,000名受洗會友。"
+      },
+      "sources": [
+        10
+      ]
+    },
+    {
+      "year": "1996",
+      "from": 1996,
+      "tags": [
+        "bible"
+      ],
+      "title": {
+        "ko": "과라니어 성경 전권 출간",
+        "en": "The complete Bible in Guaraní",
+        "zh-TW": "瓜拉尼語全本聖經出版"
+      },
+      "text": {
+        "ko": "1996년 파라과이성서공회가 과라니어 성경 전권 '냔데하라 녜에(Ñandejára Ñe'ẽ, 주님의 말씀)'를 펴냈다. 1905년 첫 성경 부분, 1913년 신약에 이어 파라과이 국민 다수가 쓰는 말로 성경 전체를 읽을 수 있게 됐다.",
+        "en": "In 1996 the Bible Society of Paraguay published the complete Bible in Guaraní, Ñandejára Ñe'ẽ ('the Word of the Lord'). After the first portion in 1905 and the New Testament in 1913, the whole Bible was now available in the language most Paraguayans speak.",
+        "zh-TW": "1996年，巴拉圭聖經公會出版瓜拉尼語全本聖經《Ñandejára Ñe'ẽ》（主的話語）。繼1905年第一部分經卷和1913年新約之後，大多數巴拉圭人使用的語言終於有了完整的聖經。"
+      },
+      "sources": [
+        8,
+        9
+      ]
+    }
+  ],
+  "issues": [
+    {
+      "asOf": "2026",
+      "tags": [
+        "statistics"
+      ],
+      "title": {
+        "ko": "15세 이상 인구의 11.4%가 복음주의",
+        "en": "11.4% of people aged 15 and over are evangelical",
+        "zh-TW": "15歲以上人口11.4%為福音派"
+      },
+      "text": {
+        "ko": "2022년 인구조사는 종교를 묻지 않았다. 국립통계청(INE)의 2026년 3분기 상시가구조사에서 15세 이상 인구(470만 565명)의 81.1%가 가톨릭, 11.4%가 복음주의, 7.0%가 종교 없음이라고 답했다(보케론·알토파라과이주, 원주민 공동체는 조사에서 빠졌다). 미 국무부 2023년 보고서는 종교부 차관실 추정 복음주의 개신교 6%와 파라과이 복음주의목회자협회 추정 9.6%를 함께 소개했다.",
+        "en": "The 2022 census did not ask about religion. In the National Statistics Institute's (INE) continuous household survey for the third quarter of 2026, 81.1% of people aged 15 and over (4,700,565) said they were Catholic, 11.4% evangelical and 7.0% without religion; Boquerón and Alto Paraguay departments and Indigenous communities were not surveyed. The US State Department's 2023 report cited estimates of 6% evangelical Protestant from the Vice Ministry of Worship and 9.6% from the Association of Evangelical Ministers of Paraguay.",
+        "zh-TW": "2022年人口普查沒有詢問宗教。在國家統計局（INE）2026年第三季的常態家戶調查中，15歲以上人口（470萬565人）有81.1%自稱天主教徒、11.4%為福音派、7.0%無宗教信仰（博克龍省、上巴拉圭省和原住民社區不在調查範圍內）。美國國務院2023年報告同時引用了宗教事務副部估計的福音派新教徒6%，以及巴拉圭福音派牧者協會估計的9.6%。"
+      },
+      "sources": [
+        18,
+        19,
+        20
+      ]
+    },
+    {
+      "asOf": "2022",
+      "tags": [
+        "statistics"
+      ],
+      "title": {
+        "ko": "메노나이트와 원주민 메노나이트 교회",
+        "en": "Mennonites and Indigenous Mennonite churches",
+        "zh-TW": "門諾會與原住民門諾會教會"
+      },
+      "text": {
+        "ko": "메노나이트 대표기구(ACOMEPA)는 2022년 메노나이트 배경을 가진 사람을 3만 8,731명(메노 정착촌 1만 700명)으로 집계했고, 미 국무부 2023년 보고서는 교회 지도자들의 추정치 4만 6,000명을 인용했다. 2009년 보도에 따르면 엔렛·니바클레의 원주민 메노나이트 총회 세 곳에 약 8,300명의 교인이 있었고, 같은 해 다른 글은 원주민 총회의 세례 교인을 1만 명 가까이로 적었다. 2009년 7월 아순시온에서 열린 제15차 메노나이트세계협의회 총회에는 62개국에서 6,200명이 등록했다.",
+        "en": "The Mennonite umbrella body ACOMEPA counted 38,731 people of Mennonite background in 2022 (10,700 in the Menno Colony), while the US State Department's 2023 report cited church leaders' estimate of 46,000. A 2009 report put membership of the three Indigenous Mennonite conferences of the Enlhet and Nivaclé at about 8,300, and another 2009 text gave close to 10,000 baptised members in the Indigenous conferences. The 15th Mennonite World Conference assembly, held in Asunción in July 2009, registered 6,200 people from 62 countries.",
+        "zh-TW": "門諾會代表機構ACOMEPA在2022年統計具門諾會背景者有3萬8,731人（門諾墾殖區1萬700人），美國國務院2023年報告則引用教會領袖估計的4萬6,000人。2009年的報導指出，恩列特人與尼瓦克列人的三個原住民門諾會聯會約有8,300名會友；同年另一篇文章則寫原住民聯會的受洗會友接近1萬人。2009年7月在亞松森舉行的第15屆門諾會世界大會，有來自62國的6,200人報名參加。"
+      },
+      "sources": [
+        11,
+        20,
+        12,
+        10,
+        13
+      ]
+    },
+    {
+      "asOf": "2023",
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "종교 단체 등록제와 메노나이트 학교",
+        "en": "Registration of religious groups and Mennonite schools",
+        "zh-TW": "宗教團體登記制度與門諾會學校"
+      },
+      "text": {
+        "ko": "헌법은 종교 선택과 변경의 자유를 보장하고, 국가와 가톨릭교회의 관계를 '독립·협력·자율'로 규정한다. 모든 종교 단체는 종교부 차관실에 등록하고 해마다 보고해야 하며, 2023년 등록 단체는 670곳이었다. 공립학교의 종교 교육은 금지되지만, 메노나이트는 법에 따라 자체 교육과 병역 면제를 인정받고 정부는 차코의 메노나이트 학교를 지원하고 있다.",
+        "en": "The constitution guarantees the freedom to choose and change one's religion and describes relations between the state and the Catholic Church as 'independence, cooperation and autonomy'. All religious groups must register with the Vice Ministry of Worship and report every year; 670 groups were registered in 2023. Religious instruction is barred in public schools, but a law lets Mennonites run their own education and exempts them from military service, and the government subsidises Mennonite schools in the Chaco.",
+        "zh-TW": "憲法保障選擇和改變宗教的自由，並把國家與天主教會的關係定為「獨立、合作與自主」。所有宗教團體都必須向宗教事務副部登記並每年提交報告，2023年登記的團體有670個。公立學校禁止宗教教育，但法律允許門諾會自辦教育並免服兵役，政府也補助查科的門諾會學校。"
+      },
+      "sources": [
+        20
+      ]
+    },
+    {
+      "asOf": "2023",
+      "tags": [
+        "statistics"
+      ],
+      "title": {
+        "ko": "주요 교단의 규모",
+        "en": "Size of the main denominations",
+        "zh-TW": "主要宗派的規模"
+      },
+      "text": {
+        "ko": "세계침례교연맹 자료에 따르면 파라과이 복음주의침례교총회는 교회 290곳, 교인 2만 1,500명이다. 하나님의성회는 2018년 교단 자료에서 교회 468곳에 약 1만 4,500명이 출석한다고 밝혔다.",
+        "en": "According to the Baptist World Alliance, the Baptist Evangelical Convention of Paraguay has 290 churches and 21,500 members. The Assemblies of God reported in a 2018 publication about 14,500 people attending 468 churches.",
+        "zh-TW": "根據浸信會世界聯盟的資料，巴拉圭福音浸信會聯會有290間教會、2萬1,500名會友。神召會在2018年的資料中表示，全國468間教會約有1萬4,500人參加聚會。"
+      },
+      "sources": [
+        17,
+        16,
+        15
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "La historia detrás del matrimonio civil en Paraguay",
+      "publisher": "Prensa Mercosur (2021-12-03)",
+      "url": "https://prensamercosur.org/2021/12/03/la-historia-detras-del-matrimonio-civil-en-paraguay/",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 2,
+      "title": "Wood, Thomas B. (1844-1922)",
+      "publisher": "Boston University School of Theology, History of Missiology (Jorge Bravo C., 2020)",
+      "url": "https://www.bu.edu/missiology/2020/03/20/wood-thomas-b-1844-1922/",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 3,
+      "title": "Reseña de la historia del cristianismo evangélico en el Paraguay",
+      "publisher": "Prensa Mercosur (2021-12-03), after Flavio Florentín, Universidad Evangélica del Paraguay",
+      "url": "https://prensamercosur.org/2021/12/03/resena-de-la-historia-del-cristianismo-evangelico-en-el-paraguay/",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 4,
+      "title": "Los dilemas del misionero antropólogo: Wilfrid Barbrooke Grubb en Paraguay (1889-1910)",
+      "publisher": "Paula Seiguer, Boletín Americanista 85 (Universitat de Barcelona, 2022)",
+      "url": "https://doi.org/10.1344/BA2022.85.1020",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 5,
+      "title": "W. Barbrooke Grubb",
+      "publisher": "Boston University School of Theology, History of Missiology (Morgan Crago)",
+      "url": "https://www.bu.edu/missiology/w-barbrooke-grubb",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 6,
+      "title": "The Anglican Church in South America: The South American Missionary Society",
+      "publisher": "Edward Francis Every (SPCK, 1915), Project Canterbury",
+      "url": "https://www.anglicanhistory.org/sa/every1915/sams.html",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 7,
+      "title": "Tûpâ Ñandeyára 1913 (GRN1913)",
+      "publisher": "YouVersion / Sociedad Bíblica Paraguaya",
+      "url": "https://www.bible.com/versions/805",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 8,
+      "title": "The Bible in Guarani, Paraguayan",
+      "publisher": "worldbibles.org",
+      "url": "https://worldbibles.org/language_detail/eng/gug/Guarani,+Paraguayan",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 9,
+      "title": "The New Testament in Paraguayan Guarani (Ñandejára Ñe'ẽ)",
+      "publisher": "Find a Bible (© Sociedad Bíblica Paraguaya, 1996)",
+      "url": "https://find.bible/bibles/GUGPBS/",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 10,
+      "title": "The Mennonite Experience in Paraguay (2008 Bechtel Lectures)",
+      "publisher": "Alfred Neufeld, The Conrad Grebel Review 27:1 (2009)",
+      "url": "https://uwaterloo.ca/grebel/sites/default/files/uploads/documents/cgr-27-1-w2009-1.pdf",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 11,
+      "title": "Neue Zahlen: In Paraguay leben 38.731 Mennoniten",
+      "publisher": "Menno-Welt (2023-04-20)",
+      "url": "https://www.menno-welt.net/?p=30440",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 12,
+      "title": "Paraguay's lessons in diversity",
+      "publisher": "Paul Schrag, Meetinghouse / Christian Leader (2009-10-01)",
+      "url": "https://christianleadermag.com/paraguays-lessons-in-diversity/",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 13,
+      "title": "Global church gathers in Paraguay",
+      "publisher": "Paul Schrag, Meetinghouse / Christian Leader (2009-10-01)",
+      "url": "https://christianleadermag.com/global-church-gathers-in-paraguay/",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 14,
+      "title": "Convención Evangélica Hermanos Menonitas Nivaclé in Paraguay",
+      "publisher": "Mennonite World Conference",
+      "url": "https://mwc-cmm.org/en/stories/convencion-evangelica-hermanos-menonitas-nivacle-in-paraguay/",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 15,
+      "title": "Lección 9: Paraguay (Manual misionero BGMC 2018)",
+      "publisher": "Assemblies of God, Gospel Publishing House (2018)",
+      "url": "https://bgmc.ag.org/-/media/BGMC/Spanish-Lessons/09-Paraguay.pdf",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 16,
+      "title": "Baptist Evangelical Convention of Paraguay",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Baptist_Evangelical_Convention_of_Paraguay",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 17,
+      "title": "Baptist Evangelical Convention of Paraguay",
+      "publisher": "Baptist World Alliance",
+      "url": "https://baptistworld.org/member/baptist-evangelical-convention-of-paraguay",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 18,
+      "title": "Más del 80 % de la población de 15 años y más profesa la religión católica en Paraguay",
+      "publisher": "1000 Noticias (2026-12-08), on INE EPHC data",
+      "url": "https://1000noticias.com.py/2026/12/08/mas-del-80-de-la-poblacion-de-15-anos-y-mas-profesa-la-religion-catolica-en-paraguay/",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 19,
+      "title": "Censo no tiene preguntas sobre ideología de género",
+      "publisher": "Última Hora (2022-11-05)",
+      "url": "https://www.ultimahora.com/censo-no-tiene-preguntas-ideologia-genero-n3032455",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 20,
+      "title": "2023 Report on International Religious Freedom: Paraguay",
+      "publisher": "US Department of State, via ecoi.net",
+      "url": "https://www.ecoi.net/en/document/2111939.html",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

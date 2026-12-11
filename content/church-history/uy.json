@@ -1,0 +1,528 @@
+{
+  "country": "uy",
+  "status": "published",
+  "updated": "2026-12-09",
+  "firstYear": 1844,
+  "title": {
+    "ko": "우루과이 개신교 역사",
+    "en": "History of Protestantism in Uruguay",
+    "zh-TW": "烏拉圭基督新教歷史"
+  },
+  "summary": {
+    "ko": "1844년 몬테비데오 영국인 교회와 1857년 발도파 이민, 감리교 선교부터 1918년 정교분리 헌법, 메노나이트 이주와 오순절·신오순절 교회의 성장까지, 라틴아메리카에서 가장 세속적인 나라의 개신교 흐름을 정리했습니다.",
+    "en": "Protestantism in Uruguay: the 1844 English church in Montevideo, Waldensian settlers from 1857, Methodist missions, the secular 1918 constitution, Mennonite refugees and Pentecostal growth in Latin America's most secular country.",
+    "zh-TW": "從1844年蒙特維多的英國人教會、1857年起的瓦勒度派移民與衛理公會宣教，到1918年政教分離憲法、門諾會難民移入及五旬節派與新五旬節派的成長，整理拉丁美洲最世俗化國家的基督新教發展。"
+  },
+  "overview": {
+    "ko": [
+      "우루과이의 개신교는 선교보다 이민과 함께 들어왔다. 독립 직후 몬테비데오에 자리 잡은 영국 상인 공동체가 1844년 성공회 교회(템플로 잉글레스)의 주춧돌을 놓았고, 1857년부터는 이탈리아 피에몬테의 발도파 농민들이 건너와 콜로니아주에 정착촌을 세웠다. 감리교는 1830년대 말 영어 사용자들 사이에서 시작했다가 중단된 뒤 1860~1870년대에 스페인어 전도로 다시 시작해 1878년 교회를 조직했다. 독일어권 이민자의 복음주의 교회와 구세군, 침례교 등도 뒤를 이었다.",
+      "우루과이는 19세기 후반부터 묘지의 세속화, 민사 혼인, 공립학교 종교 교육 금지를 차례로 시행했고, 1917년 국민투표로 채택된 헌법(1918년 공포)으로 국가와 가톨릭교회를 완전히 분리했다. 이듬해에는 성탄절과 성주간 같은 공휴일에도 '가족의 날', '관광 주간' 같은 세속 이름을 붙였다. 이런 세속적 환경에서 개신교는 오랫동안 인구의 몇 퍼센트에 머무는 작은 소수였다.",
+      "20세기에는 1930~1940년대 오순절 선교, 1948년 이후 독일계 메노나이트 난민의 이주가 이어졌고, 1970년대 이후 브라질과 아르헨티나에서 신오순절 교회가 들어오면서 개신교의 중심이 오순절 계열로 옮겨 갔다. 오늘날 개신교 비율은 조사에 따라 6~15%로 크게 다르며, 가톨릭은 줄고 무종교 인구가 늘어나는 가운데 복음주의 정치인들이 의회에 진출하기도 했다."
+    ],
+    "en": [
+      "Protestantism reached Uruguay through immigration more than through missions. The British merchant community that settled in Montevideo after independence laid the cornerstone of an Anglican church, the Templo Inglés, in 1844, and from 1857 Waldensian farmers from Piedmont in Italy arrived and founded settlements in the department of Colonia. Methodism began among English speakers in the late 1830s, lapsed, and was restarted with Spanish-language preaching in the 1860s and 1870s, organising a church in 1878. German-speaking Evangelicals, the Salvation Army, Baptists and others followed.",
+      "From the later nineteenth century Uruguay secularised cemeteries, introduced civil marriage and banned religious teaching in state schools, and the constitution approved by plebiscite in 1917 and promulgated in 1918 fully separated the state from the Catholic Church. The following year even public holidays such as Christmas and Holy Week were given secular names, 'Family Day' and 'Tourism Week'. In this secular setting Protestants long remained a small minority of a few per cent.",
+      "In the twentieth century Pentecostal missions arrived in the 1930s and 1940s, German-speaking Mennonite refugees came from 1948, and from the 1970s neo-Pentecostal churches from Brazil and Argentina shifted the weight of Uruguayan Protestantism towards Pentecostalism. Estimates of today's Protestant share range from about 6% to 15% depending on the survey; Catholicism is shrinking, the non-religious population is growing, and evangelical politicians have won seats in parliament."
+    ],
+    "zh-TW": [
+      "烏拉圭的基督新教主要隨移民而來，而非透過宣教。獨立後定居蒙特維多的英國商人社群在1844年為聖公會教堂「英國教堂」（Templo Inglés）奠基；1857年起，義大利皮埃蒙特的瓦勒度派農民陸續移入，在科洛尼亞省建立聚落。衛理公會於1830年代末在說英語的人群中開始，一度中斷，1860至1870年代以西班牙語傳道重新展開，並在1878年組成教會。說德語移民的福音教會、救世軍、浸信會等也相繼到來。",
+      "烏拉圭自19世紀後半起陸續推動墓地世俗化、民事婚姻及禁止公立學校宗教教育；1917年經公民投票通過、1918年公布的憲法使國家與天主教會完全分離。次年連聖誕節和聖週等假日也改用「家庭日」、「觀光週」等世俗名稱。在這樣世俗的環境中，基督新教長期只占人口的幾個百分點。",
+      "20世紀，五旬節派宣教在1930至1940年代到來，說德語的門諾會難民自1948年移入；1970年代以後，來自巴西和阿根廷的新五旬節派教會使烏拉圭基督新教的重心移向五旬節派。如今基督新教所占比例因調查而異，約在6%到15%之間；天主教人數減少、無宗教人口增加，也有福音派政治人物進入國會。"
+    ]
+  },
+  "events": [
+    {
+      "year": "1838",
+      "from": 1838,
+      "tags": [
+        "mission"
+      ],
+      "title": {
+        "ko": "첫 감리교 선교와 중단",
+        "en": "The first Methodist mission, soon interrupted",
+        "zh-TW": "最早的衛理公會宣教與中斷"
+      },
+      "text": {
+        "ko": "세계교회협의회(WCC)에 따르면 감리교는 1838년 영국에서 온 선교로 우루과이에 들어왔으나 1842년 중단됐고, 1870년 미국 감리교 선교회가 다시 시작했다. 첫 선교의 연도와 주체는 자료마다 달라, 우루과이 사회학자 소텔로는 미국 감리교인이 1839년 몬테비데오에 자리 잡았다고 쓰고, 크리스채니티 투데이는 1835년으로 적는다.",
+        "en": "According to the World Council of Churches, Methodism came to Uruguay in 1838 through a mission from England, was interrupted in 1842 and was restarted by the Methodist missionary society from the United States in 1870. Sources differ on the first date and sponsor: the Uruguayan sociologist Victoria Sotelo says American Methodists settled in Montevideo in 1839, and Christianity Today gives 1835.",
+        "zh-TW": "根據普世教會協會（WCC），衛理公會於1838年經由英國的宣教傳入烏拉圭，1842年中斷，1870年由美國的衛理公會差會重新開始。首次宣教的年份與差派者說法不一：烏拉圭社會學者索特洛（Victoria Sotelo）寫的是美國衛理公會於1839年在蒙特維多立足，《今日基督教》（Christianity Today）則記為1835年。"
+      },
+      "sources": [
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "year": "1844",
+      "from": 1844,
+      "tags": [
+        "founding"
+      ],
+      "title": {
+        "ko": "몬테비데오의 영국인 교회, 템플로 잉글레스",
+        "en": "The Templo Inglés, Montevideo's English church",
+        "zh-TW": "蒙特維多的英國教堂"
+      },
+      "text": {
+        "ko": "1844년 1월 1일 영국 함대 사령관 존 브렛 퍼비스가 호아킨 수아레스 대통령이 지켜보는 가운데 몬테비데오 성공회 교회의 주춧돌을 놓았다. 사업가 새뮤얼 라폰의 기부로 지은 이 교회는 1845년 문을 열었다. 1934년 해안도로(람블라 수르) 건설로 헐린 뒤 1936년 6월 6일 옛 설계를 따라 새 건물이 봉헌됐으며, 지금은 우루과이 성공회 교구의 성삼위일체 대성당이다.",
+        "en": "On 1 January 1844 Commodore John Brett Purvis of the British squadron laid the cornerstone of an Anglican church in Montevideo in the presence of President Joaquín Suárez. Built with a donation from the businessman Samuel Lafone, it opened in 1845. Demolished in August 1934 to make way for the Rambla Sur coastal road, it was rebuilt to the old design and opened on 6 June 1936; today it is the Cathedral of the Most Holy Trinity of the Anglican diocese of Uruguay.",
+        "zh-TW": "1844年1月1日，英國艦隊指揮官珀維斯（John Brett Purvis）在總統蘇亞雷斯（Joaquín Suárez）見證下，為蒙特維多的聖公會教堂奠基。教堂由商人拉方（Samuel Lafone）捐建，1845年啟用。1934年8月因興建濱海大道（Rambla Sur）而拆除，依原設計重建後於1936年6月6日啟用，現為烏拉圭聖公會教區的至聖三一座堂。"
+      },
+      "sources": [
+        1,
+        2
+      ],
+      "image": {
+        "file": "File:Templo Inglés Montevideo 1890.jpg",
+        "alt": {
+          "ko": "1890년 무렵 몬테비데오 해안에 서 있던 옛 템플로 잉글레스",
+          "en": "The original Templo Inglés on the Montevideo waterfront, around 1890",
+          "zh-TW": "約1890年蒙特維多海岸邊的舊英國教堂"
+        },
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Templo_Ingl%C3%A9s_Montevideo_1890.jpg/960px-Templo_Ingl%C3%A9s_Montevideo_1890.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Templo_Ingl%C3%A9s_Montevideo_1890.jpg",
+        "width": 640,
+        "height": 526,
+        "author": "Unknown author",
+        "license": "Public domain"
+      }
+    },
+    {
+      "year": "1857–1858",
+      "from": 1857,
+      "to": 1858,
+      "tags": [
+        "founding",
+        "mission"
+      ],
+      "title": {
+        "ko": "피에몬테 발도파 이민과 콜로니아 발덴세",
+        "en": "Waldensian settlers from Piedmont and Colonia Valdense",
+        "zh-TW": "皮埃蒙特瓦勒度派移民與瓦勒度殖民地"
+      },
+      "text": {
+        "ko": "발도파가 사르데냐 왕국에서 시민권을 얻은 뒤인 1857년 1월, 이탈리아 피에몬테의 발도파 가족들이 몬테비데오에 도착해 플로리다주로 옮겨 갔다. 그곳 정착이 어려워지자 1858년 몬테비데오 서쪽 약 120km의 콜로니아주(오늘날 라파스와 콜로니아 발덴세)로 옮겨 정착촌을 세웠다. 이들이 라플라타 발도파 복음교회의 출발점이 됐으며, 미국장로교 자료는 창립 연도를 1856년으로 적는다.",
+        "en": "After the Waldensians gained civil rights in the Kingdom of Sardinia, the first group of Waldensian families from Piedmont reached Montevideo in January 1857 and were sent on to the department of Florida. When settlement there failed, they moved in 1858 to the department of Colonia, about 120 km west of Montevideo, around today's La Paz and Colonia Valdense. They were the beginning of the Waldensian Evangelical Church of the River Plate; a Presbyterian Church (USA) page gives 1856 as its founding year.",
+        "zh-TW": "瓦勒度派在薩丁尼亞王國取得公民權後，1857年1月首批來自義大利皮埃蒙特的瓦勒度派家庭抵達蒙特維多，被安置到佛羅里達省。由於在當地難以立足，他們在1858年遷往蒙特維多以西約120公里的科洛尼亞省（今拉巴斯與瓦勒度殖民地一帶）建立聚落，成為拉普拉塔河瓦勒度福音教會的起點；美國長老會（PCUSA）的資料則把建立年份記為1856年。"
+      },
+      "sources": [
+        6,
+        7,
+        16
+      ],
+      "image": {
+        "file": "File:Templo Colonia Valdense.jpg",
+        "alt": {
+          "ko": "콜로니아 발덴세의 발도파 복음교회 예배당",
+          "en": "The Waldensian Evangelical church in Colonia Valdense",
+          "zh-TW": "瓦勒度殖民地的瓦勒度福音教會禮拜堂"
+        },
+        "src": "https://upload.wikimedia.org/wikipedia/commons/1/14/Templo_Colonia_Valdense.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Templo_Colonia_Valdense.jpg",
+        "width": 640,
+        "height": 481,
+        "author": "Alfredobi",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
+    },
+    {
+      "year": "1868–1878",
+      "from": 1868,
+      "to": 1878,
+      "tags": [
+        "mission",
+        "founding"
+      ],
+      "title": {
+        "ko": "스페인어 전도와 감리교회 조직",
+        "en": "Spanish-language preaching and the Methodist Church",
+        "zh-TW": "西班牙語傳道與衛理公會成立"
+      },
+      "text": {
+        "ko": "우루과이 감리교회에 따르면 스페인어 감리교 설교는 1868년 시작됐다. 1869년 12월 2일 영국인 존 로스가 선교부를 위해 몬테비데오 트레인타이트레스 거리의 옛 극장 건물을 사들였고, 톰슨과 우드 목사가 오면서 교세가 커져 1878년 6월 19일 우루과이 복음주의 감리교회가 조직됐다. 감리교는 뒤에 명문 크랜던 학교도 세웠다.",
+        "en": "According to the Methodist Church in Uruguay, Methodist preaching in Spanish began in 1868. On 2 December 1869 an Englishman, John Lawes, bought a former theatre on Treinta y Tres street in Montevideo for the mission; with the arrival of the pastors Thomson and Wood the work grew, and on 19 June 1878 the Evangelical Methodist Church in Uruguay was constituted. The Methodists later founded the Crandon Institute, one of the country's best-known schools.",
+        "zh-TW": "根據烏拉圭衛理公會，西班牙語的衛理公會講道始於1868年。1869年12月2日，英國人勞斯（John Lawes）為宣教會買下蒙特維多三十三街（Treinta y Tres）的一座舊劇院；隨著湯姆森（Thomson）與伍德（Wood）兩位牧師到來，事工擴展，1878年6月19日烏拉圭福音衛理公會正式成立。衛理公會後來還創辦了知名的克蘭登學院（Instituto Crandon）。"
+      },
+      "sources": [
+        10,
+        11,
+        3
+      ]
+    },
+    {
+      "year": "1918",
+      "from": 1918,
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "정교분리 헌법과 세속 국가",
+        "en": "The separation of church and state",
+        "zh-TW": "政教分離憲法與世俗國家"
+      },
+      "text": {
+        "ko": "1917년 11월 25일 국민투표로 승인되고 1918년 공포된 헌법(1919년 시행) 제5조는 '모든 종교 의식은 자유롭다', '국가는 어떤 종교도 지원하지 않는다'고 정했다. 이는 1861년 묘지 세속화, 1879년 민적 등록, 1885년 의무 민사 혼인, 1909년 공립학교 종교 교육 금지에 이은 조치였다. 1919년에는 성탄절을 '가족의 날', 성주간을 '관광 주간'으로 이름 붙였다.",
+        "en": "Article 5 of the constitution approved by plebiscite on 25 November 1917, promulgated in 1918 and in force from 1919, declared that 'all religious cults are free in Uruguay' and that 'the State supports no religion'. It followed the secularisation of cemeteries (1861), the civil registry (1879), compulsory civil marriage (1885) and the ban on religious teaching in state schools (1909). In 1919 Christmas was renamed 'Family Day' and Holy Week 'Tourism Week'.",
+        "zh-TW": "1917年11月25日經公民投票通過、1918年公布（1919年施行）的憲法第5條規定「一切宗教信仰在烏拉圭均屬自由」、「國家不支持任何宗教」。在此之前已有1861年墓地世俗化、1879年民事登記、1885年強制民事婚姻及1909年禁止公立學校宗教教育等措施。1919年，聖誕節改稱「家庭日」，聖週改稱「觀光週」。"
+      },
+      "sources": [
+        8,
+        9,
+        5
+      ]
+    },
+    {
+      "year": "1930–1957",
+      "from": 1930,
+      "to": 1957,
+      "tags": [
+        "mission",
+        "founding"
+      ],
+      "title": {
+        "ko": "오순절 선교의 시작",
+        "en": "The beginnings of Pentecostalism",
+        "zh-TW": "五旬節派宣教的開始"
+      },
+      "text": {
+        "ko": "소텔로에 따르면 우루과이 오순절 운동은 1930년 미국 연합오순절교회 선교사들의 입국으로 시작됐고, 1938년 스웨덴 하나님의성회, 1946년 미국 하나님의성회, 1957년 예언의하나님의교회가 뒤를 이었다. 1946년 미국 선교사 레이먼드 드비토가 세운 하나님의성회 첫 교회는 몬테비데오 하이메 시빌스 거리에서 지금도 모인다. 1980년 무렵에는 오순절 교단이 약 70개였고, 오순절 신자 수가 비오순절 교단 신자 수를 넘었다.",
+        "en": "According to Sotelo, Uruguayan Pentecostalism began in 1930 with missionaries of the United Pentecostal Church from the United States, followed by the Swedish Assemblies of God in 1938, the US Assemblies of God in 1946 and the Church of God of Prophecy in 1957. The first Assemblies of God church, founded by the American missionary Raymond De Vito in 1946 on Jaime Cibils street in Montevideo, still meets. By 1980 there were about 70 Pentecostal denominations, and Pentecostal believers outnumbered those of the other Protestant churches.",
+        "zh-TW": "根據索特洛，烏拉圭的五旬節運動始於1930年美國聯合五旬節教會宣教士的到來，之後有1938年的瑞典神召會、1946年的美國神召會和1957年的預言之神的教會。1946年美國宣教士德維托（Raymond De Vito）在蒙特維多海梅·西比爾斯街（Jaime Cibils）創立的第一間神召會至今仍在聚會。到1980年左右，五旬節派宗派約有70個，信徒人數已超過非五旬節派宗派。"
+      },
+      "sources": [
+        4
+      ]
+    },
+    {
+      "year": "1948–1955",
+      "from": 1948,
+      "to": 1955,
+      "tags": [
+        "mission",
+        "founding"
+      ],
+      "title": {
+        "ko": "독일계 메노나이트 난민의 정착",
+        "en": "German-speaking Mennonite refugees settle",
+        "zh-TW": "說德語的門諾會難民定居"
+      },
+      "text": {
+        "ko": "제2차 세계대전 뒤 단치히와 서프로이센에서 온 독일어권 메노나이트 약 750명이 1948년 10월 27일 우루과이에 도착했다. 이들은 1950년 리오네그로주의 엘옴부, 1951년 도착한 429명은 1952년 가르텐탈, 1955년 델타 정착촌을 세우고 '메노나이트 교회 협의회(Konferenz)'를 이뤘다. 몬테비데오에는 1956~1974년 메노나이트 신학교가 있었고, 스페인어권 교회들은 1972년 우루과이 메노나이트 교회 연맹을 조직했다.",
+        "en": "After the Second World War about 750 German-speaking Mennonites from Danzig and West Prussia reached Uruguay on 27 October 1948. They founded El Ombú in the department of Río Negro in 1950; a second group of 429 arrived in 1951 and founded Gartental in 1952, and Delta followed in 1955, together forming the Konferenz der Mennonitengemeinden. A Mennonite seminary operated in Montevideo from 1956 to 1974, and Spanish-speaking congregations formed the Convention of Mennonite Churches in Uruguay in 1972.",
+        "zh-TW": "第二次世界大戰後，約750名來自但澤與西普魯士、說德語的門諾會信徒於1948年10月27日抵達烏拉圭。他們在1950年於內格羅河省建立埃爾翁布（El Ombú）；1951年抵達的第二批429人於1952年建立加滕塔爾（Gartental），1955年再建立德爾塔（Delta），共同組成門諾會眾協會（Konferenz）。1956至1974年間蒙特維多設有門諾會神學院，說西班牙語的教會則在1972年組成烏拉圭門諾會教會聯會。"
+      },
+      "sources": [
+        12,
+        13
+      ],
+      "image": {
+        "file": "File:Zentralhaus Gartental.jpg",
+        "alt": {
+          "ko": "메노나이트 정착촌 가르텐탈의 중앙 건물과 상점 (2010년)",
+          "en": "The central building and store of the Mennonite colony of Gartental (2010)",
+          "zh-TW": "門諾會聚落加滕塔爾的中心建築與商店（2010年）"
+        },
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Zentralhaus_Gartental.jpg/960px-Zentralhaus_Gartental.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Zentralhaus_Gartental.jpg",
+        "width": 640,
+        "height": 284,
+        "author": "Hohenloher Franke",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
+    },
+    {
+      "year": "1952–1968",
+      "from": 1952,
+      "to": 1968,
+      "tags": [
+        "founding",
+        "split_union"
+      ],
+      "title": {
+        "ko": "우루과이 감리교회의 자치",
+        "en": "The Methodist Church in Uruguay becomes autonomous",
+        "zh-TW": "烏拉圭衛理公會自治"
+      },
+      "text": {
+        "ko": "1893년 남아메리카 연회가 만들어질 때 한 지방회였던 우루과이 감리교는 1952년 아르헨티나와 분리된 임시 연회가 됐고, 1968년 미국 연합감리교회 총회의 승인을 받아 자치 교회가 됐다. 1971년 세계교회협의회에 가입했으며, WCC는 교인을 약 1,000명, 회중 21곳, 목회자 12명으로 적는다.",
+        "en": "A district of the South American annual conference formed in 1893, Uruguayan Methodism became a provisional conference separate from Argentina in 1952, and in 1968 the General Conference of the United Methodist Church authorised it to become an autonomous church. It joined the World Council of Churches in 1971; the WCC lists about 1,000 members, 21 congregations and 12 pastors.",
+        "zh-TW": "1893年南美年議會成立時，烏拉圭衛理公會是其中一個教區；1952年成為與阿根廷分開的臨時年議會，1968年經美國聯合衛理公會總議會批准成為自治教會。該會於1971年加入普世教會協會，WCC記載其約有1,000名會友、21個會眾、12位牧師。"
+      },
+      "sources": [
+        3
+      ]
+    },
+    {
+      "year": "1960–1985",
+      "from": 1960,
+      "to": 1985,
+      "tags": [
+        "statistics",
+        "revival"
+      ],
+      "title": {
+        "ko": "작지만 커진 개신교",
+        "en": "A small but growing Protestant minority",
+        "zh-TW": "人數不多但持續成長的基督新教"
+      },
+      "text": {
+        "ko": "미국 의회도서관의 국가 연구서(1990)는 1960년부터 1985년까지 개신교인이 60% 늘었다고 추산하면서도, 1980년대 말 개신교인은 인구의 2% 또는 조금 넘는 수준이라고 적었다. 같은 시기 오순절 교단이 빠르게 늘어 비오순절 교회보다 신자가 많아졌다.",
+        "en": "The Library of Congress country study (1990) estimated that the number of Protestants grew by 60% between 1960 and 1985, while still putting them at about 2% of the population or a little more in the late 1980s. In the same period Pentecostal denominations multiplied and came to outnumber the other Protestant churches.",
+        "zh-TW": "美國國會圖書館的國別研究（1990年）估計，1960至1985年間基督新教信徒人數增加了60%，但到1980年代末仍只占人口約2%或略多。同一時期五旬節派宗派迅速增加，信徒人數超過了其他基督新教教會。"
+      },
+      "sources": [
+        9,
+        4
+      ]
+    },
+    {
+      "year": "1989–1991",
+      "from": 1989,
+      "to": 1991,
+      "tags": [
+        "mission",
+        "revival"
+      ],
+      "title": {
+        "ko": "신오순절 교회의 진출",
+        "en": "Neo-Pentecostal churches arrive",
+        "zh-TW": "新五旬節派教會進入"
+      },
+      "text": {
+        "ko": "신오순절 교회들은 1970년대 브라질과 아르헨티나에서 들어와 1980~1990년대에 눈에 띄기 시작했다. 브라질의 하나님나라 보편교회(IURD)는 1989년 국경 도시 리베라에 들어와 2000년 이후 방송을 통해 빠르게 퍼졌고, 2021년 기준 지방에 39곳, 몬테비데오에 10곳의 예배당을 두었다. 1991년 아르헨티나에서 들어온 '미시온 비다 파라 라스 나시오네스'(호르헤 마르케스 목사)는 옛 영화관을 예배당으로 쓰는 대형 교회로 자랐다.",
+        "en": "Neo-Pentecostal churches entered Uruguay from Brazil and Argentina in the 1970s and became highly visible in the 1980s and 1990s. The Brazilian Universal Church of the Kingdom of God (IURD) arrived in 1989 in the border city of Rivera and spread quickly after 2000 through radio and television; by 2021 it had 39 temples in the interior and 10 in Montevideo. Misión Vida para las Naciones, led by pastor Jorge Márquez, came from Argentina in 1991 and grew into a megachurch housed in a former cinema in Montevideo.",
+        "zh-TW": "新五旬節派教會在1970年代從巴西和阿根廷進入烏拉圭，1980至1990年代開始引人注目。巴西的上帝國度普世教會（IURD）於1989年進入邊境城市里韋拉，2000年後藉廣播與電視迅速擴展，到2021年在內陸各地有39座、在蒙特維多有10座聚會所。1991年從阿根廷傳入、由馬奎斯（Jorge Márquez）牧師帶領的「萬國生命宣教會」（Misión Vida para las Naciones）則以蒙特維多一座舊電影院為會堂，發展成大型教會。"
+      },
+      "sources": [
+        4,
+        15
+      ]
+    },
+    {
+      "year": "2006–2008",
+      "from": 2006,
+      "to": 2008,
+      "tags": [
+        "statistics"
+      ],
+      "title": {
+        "ko": "국가 가구조사의 종교 문항",
+        "en": "Religion in the national household survey",
+        "zh-TW": "全國家戶調查中的宗教題目"
+      },
+      "text": {
+        "ko": "국립통계청(INE)은 2006~2008년 연속가구조사에 종교 문항을 넣었고, 이후 공식 종교 통계는 없다. '가톨릭이 아닌 그리스도인'은 약 10%(2006년 10.1%, 2007년 10.5%, 2008년 9.5%)였고, 이 분류에는 재림교인, 여호와의 증인, 후기성도 등도 들어 있다. 브라질과 맞닿은 북부에서 비율이 높아 리베라주 30.9%, 아르티가스주 20.5%였다.",
+        "en": "The National Statistics Institute (INE) asked about religion in its continuous household survey from 2006 to 2008; there have been no official religious statistics since. 'Non-Catholic Christians' were about 10% (10.1% in 2006, 10.5% in 2007, 9.5% in 2008), a category that also includes Adventists, Jehovah's Witnesses and Latter-day Saints. The share was highest in the north along the Brazilian border: 30.9% in Rivera and 20.5% in Artigas.",
+        "zh-TW": "國家統計局（INE）在2006至2008年的連續家戶調查中加入宗教題目，此後再無官方宗教統計。「非天主教基督徒」約占10%（2006年10.1%、2007年10.5%、2008年9.5%），這一類別也包括復臨信徒、耶和華見證人和後期聖徒等。比例最高的是與巴西接壤的北部：里韋拉省30.9%，阿蒂加斯省20.5%。"
+      },
+      "sources": [
+        4,
+        17
+      ]
+    }
+  ],
+  "issues": [
+    {
+      "asOf": "2021",
+      "tags": [
+        "statistics"
+      ],
+      "title": {
+        "ko": "조사마다 다른 개신교 비율",
+        "en": "Protestant numbers vary by survey",
+        "zh-TW": "各項調查的基督新教比例差異大"
+      },
+      "text": {
+        "ko": "공식 통계가 없어 수치는 조사마다 크게 다르다. 퓨리서치센터의 2014년 조사는 개신교(성공회·발도파 포함) 15%, 가톨릭 42%, 무종교 37%였다. 반면 라티노바로메트로는 복음주의자를 1995년 5%, 2018년 6%로 보았고(같은 기간 가톨릭 60%→32%, 무종교 18%→47%), 2021년에는 8.1%(2019년 4.6%)였다.",
+        "en": "With no official statistics, figures vary widely. A 2014 Pew Research Center survey found 15% Protestant (including Anglicans and Waldensians), 42% Catholic and 37% unaffiliated. Latinobarómetro, by contrast, put evangelicals at 5% in 1995 and 6% in 2018 (Catholics falling from 60% to 32% and the non-religious rising from 18% to 47%), and at 8.1% in 2021, up from 4.6% in 2019.",
+        "zh-TW": "由於缺乏官方統計，各項數字差異很大。皮尤研究中心2014年的調查顯示基督新教（含聖公會與瓦勒度派）占15%，天主教42%，無宗教歸屬37%。拉丁美洲民調（Latinobarómetro）則估計福音派在1995年占5%、2018年占6%（同期天主教由60%降至32%，無宗教由18%升至47%），2021年為8.1%（2019年為4.6%）。"
+      },
+      "sources": [
+        14,
+        4,
+        5
+      ]
+    },
+    {
+      "asOf": "2023",
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "세속 국가와 종교 자유",
+        "en": "A secular state with religious freedom",
+        "zh-TW": "世俗國家與宗教自由"
+      },
+      "text": {
+        "ko": "미국 국무부의 2023년 종교자유 보고서에 따르면 헌법은 종교 자유를 보장하고 국가는 어떤 종교도 지원하지 않으며, 법은 매년 3월 19일을 세속주의(라이시다드) 기념일로 정했다. 종교 단체는 교육문화부에 등록하면 예배당 재산세 면제 등의 혜택을 받는다. 정부는 공휴일을 기독교 이름으로 부르지 않아 성탄절은 공식적으로 '가족의 날', 성주간은 흔히 '관광 주간'으로 불린다.",
+        "en": "According to the US State Department's 2023 religious freedom report, the constitution guarantees freedom of religion and the state supports no religion, and the law sets 19 March as an annual commemoration of secularism (laicidad). Religious groups that register with the Ministry of Education and Culture receive benefits such as property-tax exemption for places of worship. The government does not use Christian names for holidays: Christmas is officially 'Family Day' and Holy Week is widely called 'Tourism Week'.",
+        "zh-TW": "根據美國國務院2023年宗教自由報告，憲法保障宗教自由，國家不支持任何宗教，法律並訂每年3月19日為世俗主義（laicidad）紀念日。宗教團體向教育文化部登記後，可享有禮拜場所免繳財產稅等優惠。政府不以基督教名稱稱呼假日：聖誕節正式稱為「家庭日」，聖週則普遍稱為「觀光週」。"
+      },
+      "sources": [
+        14
+      ]
+    },
+    {
+      "asOf": "2019",
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "의회에 진출한 복음주의 정치인",
+        "en": "Evangelical politicians in parliament",
+        "zh-TW": "進入國會的福音派政治人物"
+      },
+      "text": {
+        "ko": "2014~2019년 국민당에는 공개적으로 복음주의자인 하원의원 헤라르도 아마리야, 알바로 다스투게, 벤하민 이라사발 세 명이 있었고, 2019년 선거 뒤에도 같은 세 명이 의석을 지켰다. 다스투게는 오순절 계열 목사이자 미시온 비다를 이끄는 호르헤 마르케스의 사위다. 신학자 미겔 파스토리노는 복음주의자가 인구의 15%를 넘지 않으며 그 약 75%가 오순절·신오순절 신자라고 썼다.",
+        "en": "In 2014–2019 the National Party had three openly evangelical deputies, Gerardo Amarilla, Álvaro Dastugue and Benjamín Irazábal, and the same three kept their seats after the 2019 election. Dastugue is a pastor of Pentecostal background and the son-in-law of Jorge Márquez, leader of the Misión Vida megachurch. The theologian Miguel Pastorino wrote that evangelicals are no more than 15% of the population, about 75% of them Pentecostal or neo-Pentecostal.",
+        "zh-TW": "2014至2019年間，國家黨有三位公開表明福音派信仰的眾議員：阿馬里亞（Gerardo Amarilla）、達斯圖格（Álvaro Dastugue）和伊拉薩瓦爾（Benjamín Irazábal），2019年大選後三人都保住席次。達斯圖格是五旬節背景的牧師，也是萬國生命宣教會領袖馬奎斯（Jorge Márquez）的女婿。神學家帕斯托里諾（Miguel Pastorino）寫道，福音派不超過人口的15%，其中約75%屬五旬節派或新五旬節派。"
+      },
+      "sources": [
+        15
+      ]
+    },
+    {
+      "asOf": "2024",
+      "tags": [
+        "statistics"
+      ],
+      "title": {
+        "ko": "작은 교회들과 세속 사회 속 전도",
+        "en": "Small congregations in a secular society",
+        "zh-TW": "世俗社會中的小型教會"
+      },
+      "text": {
+        "ko": "크리스채니티 투데이(2024)에 따르면 우루과이인의 38%가 스스로 무신론자나 불가지론자라고 밝힌다. 라스피에드라스의 한 침례교 목사는 교회 평균 교인이 약 50명이며, 다른 라틴아메리카 나라에서는 작은 교회인 100명 규모가 우루과이에서는 큰 교회라고 말했다. 교회들은 '관광 주간'으로 불리는 성주간에 특별 예배와 캠프, 헌혈 운동 같은 지역 봉사를 연다.",
+        "en": "According to Christianity Today (2024), 38% of Uruguayans define themselves as atheist or agnostic. A Baptist pastor in Las Piedras said the average congregation has about 50 members, and that a church of 100, small elsewhere in Latin America, counts as big in Uruguay. Churches mark Holy Week, officially 'Tourism Week', with special services, youth camps and community service such as blood-donation drives.",
+        "zh-TW": "根據《今日基督教》（2024年），38%的烏拉圭人自認是無神論者或不可知論者。拉斯彼德拉斯（Las Piedras）一位浸信會牧師表示，教會平均約有50名會友；在拉丁美洲其他地方算小型的百人教會，在烏拉圭已算大教會。各教會在被稱為「觀光週」的聖週舉辦特別聚會、青年營會，以及捐血等社區服務。"
+      },
+      "sources": [
+        5
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "La influyente comunidad británica en Uruguay (El nacimiento del Uruguay moderno, cap. 28)",
+      "publisher": "Montevideo Portal (Miguel Arregui, 2024-10-31)",
+      "url": "https://www.montevideo.com.uy/El-nacimiento-del-Uruguay-moderno/La-influyente-comunidad-britanica-en-Uruguay-uc905034",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 2,
+      "title": "Cathedral of The Most Holy Trinity, Montevideo",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Cathedral_of_The_Most_Holy_Trinity,_Montevideo",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 3,
+      "title": "Methodist Church of Uruguay",
+      "publisher": "World Council of Churches",
+      "url": "https://www.oikoumene.org/member-churches/methodist-church-of-uruguay",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 4,
+      "title": "Sociología del pentecostalismo en Uruguay",
+      "publisher": "Victoria Sotelo, Protesta & Carisma vol. 1 no. 2 (2021), Universidad Arturo Prat",
+      "url": "https://www.unap.cl/prontus_unap/site/docs/20220129/20220129224907/2021_vol1_n2_5_sociologia_del_pentecostalismo_en_uruguay.pdf",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 5,
+      "title": "How the Gaucho Stole Easter in Uruguay",
+      "publisher": "Christianity Today (Franco Iacomini, 2024-03-26)",
+      "url": "https://www.christianitytoday.com/2024/03/evangelism-holy-week-uruguay-secularism/",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 6,
+      "title": "The Waldensian Migration in South America",
+      "publisher": "American Waldensian Society",
+      "url": "https://www.waldensian.org/history/the-waldensian-migration-in-south-america/",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 7,
+      "title": "Waldensian Evangelical Church of the River Plate",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Waldensian_Evangelical_Church_of_the_River_Plate",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 8,
+      "title": "A cien años de la instauración del Estado laico en el Uruguay",
+      "publisher": "Diálogo Político, Fundación Konrad Adenauer (Ope Pasquet, 2017-11-14)",
+      "url": "https://dialogopolitico.org/debates/a-cien-anos-de-la-instauracion-del-estado-laico-en-el-uruguay/",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 9,
+      "title": "Uruguay: A Country Study — Religion",
+      "publisher": "Library of Congress, Federal Research Division (1990), via countrystudies.us",
+      "url": "https://countrystudies.us/uruguay/43.htm",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 10,
+      "title": "145 años de presencia metodista en el Uruguay",
+      "publisher": "Iglesia Metodista en el Uruguay",
+      "url": "https://www.imu.org.uy/145-anos-de-presencia-metodista-en-el-uruguay/",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 11,
+      "title": "El primer templo metodista en Uruguay",
+      "publisher": "Iglesia Metodista en el Uruguay",
+      "url": "https://www.imu.org.uy/el-primer-templo-metodista-en-uruguay/",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 12,
+      "title": "Mennonites in Uruguay",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Mennonites_in_Uruguay",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 13,
+      "title": "About Uruguay",
+      "publisher": "Mennonite Mission Network",
+      "url": "https://www.mennonitemission.net/about/global-impact/latin-america/uruguay/",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 14,
+      "title": "2023 Report on International Religious Freedom: Uruguay",
+      "publisher": "US Department of State, via ecoi.net",
+      "url": "https://www.ecoi.net/en/document/2111981.html",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 15,
+      "title": "Evangélicos y política en el Uruguay después de las elecciones",
+      "publisher": "Diálogo Político, Fundación Konrad Adenauer (Miguel Pastorino, 2019-12-09)",
+      "url": "https://dialogopolitico.org/agenda/evangelicos-y-politica-en-el-uruguay-despues-de-las-elecciones/",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 16,
+      "title": "Uruguay",
+      "publisher": "Presbyterian Mission Agency, Presbyterian Church (USA)",
+      "url": "https://pma.pcusa.org/ministries/global/uruguay/",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 17,
+      "title": "Religion in Uruguay",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Religion_in_Uruguay",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

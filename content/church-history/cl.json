@@ -1,0 +1,667 @@
+{
+  "country": "cl",
+  "status": "published",
+  "updated": "2026-12-09",
+  "firstYear": 1836,
+  "title": {
+    "ko": "칠레 개신교 역사",
+    "en": "History of Protestantism in Chile",
+    "zh-TW": "智利基督新教歷史"
+  },
+  "summary": {
+    "ko": "1840년대 발파라이소의 유니언 교회와 남부의 독일 루터교인에서 시작해 1909년 오순절 부흥, 1925년 정교분리, 1999년 종교단체법을 거쳐 국민의 16%가 복음주의자라고 답하는 오늘까지 칠레 개신교의 흐름을 정리했습니다.",
+    "en": "Chilean Protestant history: Valparaíso's Union Church and German Lutherans in the south in the 1840s, the 1909 Pentecostal revival, the 1925 separation of church and state, the 1999 law on religious bodies, and today's 16% evangelical minority.",
+    "zh-TW": "從1840年代瓦爾帕萊索的聯合教會與南部的德國路德宗移民，經過1909年五旬節復興、1925年政教分離、1999年宗教團體法，到今天約16%國民自認為福音派，整理智利基督新教的發展。"
+  },
+  "overview": {
+    "ko": [
+      "칠레의 개신교는 19세기 초 항구 도시 발파라이소에 머문 영국·미국 상인과 선원에게서 시작됐다. 가톨릭이 국교였던 독립 초기에 개신교인은 따로 묘지를 얻는 데서 출발했고, 1840년대에는 미국인 목사 데이비드 트럼불이 발파라이소에 유니언 교회를 세웠으며 남부에는 독일 루터교 이주민이 정착했다. 1865년 해석법으로 개인 건물 안의 예배와 사립학교가 허용되자 장로교·감리교 선교가 이어졌고, 1895년부터는 영국 성공회 선교회가 아라우카니아의 마푸체 사람들 사이에서 학교를 운영했다.",
+      "칠레 개신교의 모습을 크게 바꾼 것은 1909년 발파라이소에서 일어난 오순절 부흥이었다. 감리교 선교사 윌리스 후버와 신자들이 감리교회를 떠나 세운 감리교오순절교회는 여러 차례 분열하면서도 도시 서민층과 농촌으로 퍼져 칠레 개신교의 가장 큰 흐름이 됐다. 1925년 국가와 교회가 분리된 뒤 개신교인 비율은 1930년 1.5%에서 1970년 6.2%로 늘었고, 피노체트 군사정권 시기에는 인권 활동에 나선 교회 지도자와 정권과 가까워진 교회가 함께 있었다.",
+      "민주화 뒤 1999년 종교단체법으로 개신교회도 공법상 법인 지위를 얻을 수 있게 됐고, 2008년부터 10월 31일은 '복음주의·개신교회의 날' 공휴일이다. 2024년 인구조사에서 15세 이상 인구의 16.3%가 복음주의 또는 개신교인이라고 답해 가톨릭(54%)에 이어 두 번째로 큰 종교 집단이지만, 성장이 정체 단계에 들어섰다는 분석이 나온다. 아라우카니아에서 이어지는 교회 방화도 과제로 남아 있다."
+    ],
+    "en": [
+      "Protestantism in Chile began with the British and American merchants and sailors of the port of Valparaíso in the early nineteenth century. In the first decades of independence, when Catholicism was the state religion, Protestants started by obtaining a cemetery of their own; in the 1840s the American minister David Trumbull founded the Union Church in Valparaíso, and German Lutheran settlers arrived in the south. After an interpretive law of 1865 allowed worship in private buildings and private schools, Presbyterian and Methodist missions followed, and from 1895 an English Anglican mission ran schools among the Mapuche of Araucanía.",
+      "What changed Chilean Protestantism most was the Pentecostal revival that broke out in Valparaíso in 1909. The Methodist Pentecostal Church, founded when the missionary Willis Hoover and his followers left the Methodist Church, split several times yet spread through the urban poor and the countryside, becoming the largest current in Chilean Protestantism. After church and state were separated in 1925, the Protestant share of the population rose from 1.5% in 1930 to 6.2% in 1970; under the Pinochet military regime some church leaders took up human-rights work while other churches drew close to the government.",
+      "After the return to democracy, a 1999 law allowed Protestant churches to become public-law bodies, and since 2008 31 October has been a public holiday, the Day of the Evangelical and Protestant Churches. In the 2024 census 16.3% of people aged 15 and over called themselves evangelical or Protestant, the second-largest group after Catholics (54%), though analysts describe the growth as having levelled off. Arson attacks on churches in Araucanía remain a concern."
+    ],
+    "zh-TW": [
+      "智利的基督新教始於19世紀初停留在港口城市瓦爾帕萊索的英美商人和水手。獨立初期天主教是國教，新教徒最先爭取到的是自己的墓地；1840年代，美國牧師特倫布爾（David Trumbull）在瓦爾帕萊索建立聯合教會（Union Church），南部也迎來了德國路德宗移民。1865年的解釋法允許在私人建築內禮拜並開辦私立學校後，長老會與衛理公會的宣教相繼展開；1895年起，英國聖公會的差會在阿勞卡尼亞的馬普切人中開辦學校。",
+      "真正改變智利基督新教面貌的，是1909年在瓦爾帕萊索爆發的五旬節復興。衛理公會宣教士胡佛（Willis Hoover）和信徒離開衛理公會後成立的衛理五旬節教會，雖然多次分裂，卻在城市平民和農村中擴展，成為智利新教最大的一支。1925年政教分離後，新教徒占人口的比例從1930年的1.5%增加到1970年的6.2%；皮諾契特軍政府時期，有教會領袖投入人權工作，也有教會與政權走得很近。",
+      "民主化後，1999年的宗教團體法讓新教教會也能取得公法人地位；自2008年起，10月31日成為「福音派與新教教會日」國定假日。2024年人口普查中，15歲以上人口有16.3%自認為福音派或新教徒，是僅次於天主教（54%）的第二大宗教群體，但也有分析指出其成長已進入停滯。阿勞卡尼亞地區接連發生的教堂縱火案仍是待解的課題。"
+    ]
+  },
+  "events": [
+    {
+      "year": "1819–1858",
+      "from": 1819,
+      "to": 1858,
+      "tags": [
+        "founding",
+        "politics"
+      ],
+      "title": {
+        "ko": "발파라이소의 외국인 개신교인과 성공회",
+        "en": "Protestant foreigners and Anglicans in Valparaíso",
+        "zh-TW": "瓦爾帕萊索的外國新教徒與聖公會"
+      },
+      "text": {
+        "ko": "독립 직후 칠레는 가톨릭을 국교로 삼았지만 무역항 발파라이소에는 영국·미국 상인과 선원이 모여들었다. 1819년 베르나르도 오이긴스는 발파라이소에 비가톨릭 신자(디시덴테)를 위한 묘지를 허가했고, 1823년부터 개신교인을 묻을 수 있는 유일한 곳이던 디시덴테 묘지가 조성됐다. 메모리아 칠레나는 칠레 성공회의 시작을 1836년으로 잡으며, 칠레 최초의 성공회 예배당은 1855년 세로 알레그레에, 성 바울 교회는 1858년 세로 콘셉시온에 세워졌다.",
+        "en": "Newly independent Chile made Catholicism the state religion, but British and American merchants and sailors gathered in the trading port of Valparaíso. In 1819 Bernardo O'Higgins authorised a cemetery there for non-Catholics (dissidents), and from 1823 the Dissidents' Cemetery was built, for years the only place in Chile where Protestants could be buried. Memoria Chilena dates the start of the Anglican Church in Chile to 1836; the first Anglican church opened on Cerro Alegre in 1855, and St Paul's on Cerro Concepción was completed in 1858.",
+        "zh-TW": "獨立後的智利以天主教為國教，但貿易港瓦爾帕萊索聚集了許多英美商人和水手。1819年，奧希金斯（Bernardo O'Higgins）批准在瓦爾帕萊索設立非天主教徒（異議者）墓地；1823年起興建的「異議者墓地」，長期是智利唯一能安葬新教徒的地方。智利國家圖書館的Memoria Chilena把智利聖公會的開端定在1836年；第一間聖公會禮拜堂1855年在阿勒格雷山（Cerro Alegre）落成，聖保羅教堂則於1858年在康塞普西翁山（Cerro Concepción）建成。"
+      },
+      "sources": [
+        1,
+        2,
+        6,
+        16
+      ],
+      "image": {
+        "file": "File:Valparaíso, Iglesia anglicana de Saint Paul - Rafael Castro - 1863.jpg",
+        "alt": {
+          "ko": "1863년 발파라이소의 성 바울 성공회 교회 (라파엘 카스트로 촬영)",
+          "en": "St Paul's Anglican church in Valparaíso in 1863, photographed by Rafael Castro",
+          "zh-TW": "1863年瓦爾帕萊索的聖保羅聖公會教堂（拉斐爾・卡斯楚攝）"
+        },
+        "src": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Valpara%C3%ADso%2C_Iglesia_anglicana_de_Saint_Paul_-_Rafael_Castro_-_1863.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Valpara%C3%ADso,_Iglesia_anglicana_de_Saint_Paul_-_Rafael_Castro_-_1863.jpg",
+        "width": 640,
+        "height": 421,
+        "author": "Unknown author",
+        "license": "Public domain"
+      }
+    },
+    {
+      "year": "1845–1856",
+      "from": 1845,
+      "to": 1856,
+      "tags": [
+        "mission",
+        "founding"
+      ],
+      "title": {
+        "ko": "데이비드 트럼불과 유니언 교회",
+        "en": "David Trumbull and the Union Church",
+        "zh-TW": "特倫布爾與聯合教會"
+      },
+      "text": {
+        "ko": "예일대와 프린스턴 신학교에서 공부한 미국 회중교회 목사 데이비드 트럼불은 1845년 12월 25일 발파라이소에 도착해 영어를 쓰는 선원과 거류민을 상대로 사역했다. 1847년 그가 모은 회중은 뒤에 유니언 교회가 됐고, 1856년 그는 남태평양 연안 최초의 개신교 예배당을 발파라이소에 봉헌했다. 그는 칠레 장로교회의 창립자로 꼽히며 1889년 칠레에서 세상을 떠났다.",
+        "en": "David Trumbull, an American Congregational minister trained at Yale and Princeton Theological Seminary, landed at Valparaíso on 25 December 1845 and worked among English-speaking sailors and residents. The congregation he gathered in 1847 became the Union Church, and in 1856 he opened in Valparaíso the first Protestant chapel on the South Pacific coast. He is regarded as the founder of the Presbyterian Church in Chile and died in Chile in 1889.",
+        "zh-TW": "曾在耶魯大學和普林斯頓神學院就讀的美國公理會牧師特倫布爾（David Trumbull），於1845年12月25日抵達瓦爾帕萊索，在說英語的水手和僑民中工作。他在1847年聚集的會眾後來成為聯合教會；1856年，他在瓦爾帕萊索啟用南太平洋沿岸第一間新教禮拜堂。他被視為智利長老會的創立者，1889年在智利去世。"
+      },
+      "sources": [
+        7,
+        6,
+        1
+      ]
+    },
+    {
+      "year": "1846–1851",
+      "from": 1846,
+      "to": 1851,
+      "tags": [
+        "founding"
+      ],
+      "title": {
+        "ko": "남부의 독일 루터교 이주민",
+        "en": "German Lutheran settlers in the south",
+        "zh-TW": "南部的德國路德宗移民"
+      },
+      "text": {
+        "ko": "1845년 11월 18일 제정된 식민법에 따라 남부 개척이 시작되자, 1846년 8월 25일 헤센-카셀 출신 독일인 34명이 코랄 항에 도착해 오소르노 평원에 정착했다. 1850년과 1851년에는 발디비아와 양키우에 호수 일대로 이주민이 잇따라 들어왔다. 이들 가운데 루터교인이 많아 남부에 독일어 개신교 공동체가 생겼고, 메모리아 칠레나 연표는 칠레 루터교회의 시작을 1846년으로 적는다. 오늘날의 칠레 복음주의 루터교회(IELCH)는 1937년 '칠레 독일 복음주의 교회'로 세워졌다가 1959년 지금 이름으로 바꿨다.",
+        "en": "When a colonisation law of 18 November 1845 opened the south to settlement, 34 Germans from Hesse-Kassel landed at Corral on 25 August 1846 and settled on the plains of Osorno; more settlers followed to Valdivia and Lake Llanquihue in 1850 and 1851. Many were Lutherans, and German-speaking Protestant congregations grew up in the south; Memoria Chilena's chronology dates the start of the Lutheran Church in Chile to 1846. Today's Evangelical Lutheran Church in Chile (IELCH) was founded in 1937 as the German Evangelical Church in Chile and took its present name in 1959.",
+        "zh-TW": "1845年11月18日的殖民法開放南部墾殖後，1846年8月25日，34名來自黑森－卡塞爾的德國人在科拉爾港上岸，定居於奧索爾諾平原；1850年和1851年又有移民陸續來到瓦爾迪維亞和揚基韋湖一帶。他們多是路德宗信徒，南部因此出現德語新教會眾；Memoria Chilena的年表把智利路德宗的開端定在1846年。今天的智利福音路德會（IELCH）於1937年以「智利德國福音教會」之名成立，1959年改為現名。"
+      },
+      "sources": [
+        5,
+        1,
+        9
+      ]
+    },
+    {
+      "year": "1865",
+      "from": 1865,
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "비가톨릭 사적 예배를 허용한 해석법",
+        "en": "The interpretive law allowing private non-Catholic worship",
+        "zh-TW": "允許非天主教私人禮拜的解釋法"
+      },
+      "text": {
+        "ko": "1865년 칠레 의회는 가톨릭을 국교로 정한 1833년 헌법 제5조를 해석하는 법을 만들어, 가톨릭을 믿지 않는 사람들이 개인 소유의 건물이나 예배당 안에서 예배하고 자녀에게 자기 신앙을 가르치는 사립학교를 세워 운영할 수 있게 했다. 메모리아 칠레나는 이 법이 이미 이루어지던 일을 법으로 인정한 것이라고 설명한다. 공적 예배는 여전히 금지됐고, 1883~1884년에는 국공립 묘지를 세속화하는 법과 민사혼법이 뒤를 이었다.",
+        "en": "In 1865 Congress passed a law interpreting Article 5 of the 1833 Constitution, which made Catholicism the state religion: non-Catholics could now worship inside privately owned buildings and chapels and found and run private schools to teach their children their own faith. Memoria Chilena notes that the law only legalised what was already happening. Public worship remained barred; laws secularising state and municipal cemeteries (1883) and introducing civil marriage (1884) followed.",
+        "zh-TW": "1865年，智利國會通過解釋1833年憲法第5條（以天主教為國教）的法律，允許非天主教徒在私人擁有的建築或禮拜堂內禮拜，並可開辦、經營私立學校，以自己的信仰教育子女。Memoria Chilena指出，這部法律只是把既有的做法合法化。公開禮拜仍受禁止；之後在1883年和1884年又通過了公立墓地世俗化法與民事婚姻法。"
+      },
+      "sources": [
+        4,
+        1,
+        6
+      ]
+    },
+    {
+      "year": "1868–1883",
+      "from": 1868,
+      "to": 1883,
+      "tags": [
+        "founding"
+      ],
+      "title": {
+        "ko": "칠레 장로교회의 형성",
+        "en": "The Presbyterian Church takes shape",
+        "zh-TW": "智利長老會的形成"
+      },
+      "text": {
+        "ko": "트럼불이 미국 장로교회와 함께 이끈 선교에서 1868년 6월 7일 산티아고에 장로교회가 세워졌다(메모리아 칠레나 연표는 칠레 장로교회의 출발을 1872년으로 적는다). 1883년 6월 13일 칠레 첫 노회가 조직됐고, 교회는 1963년까지 미국 장로교회의 뉴욕 대회에 속해 있다가 1964년 1월 노회를 셋 더 만들어 독립했다.",
+        "en": "From the mission Trumbull coordinated with the United Presbyterian Church in the USA, a Presbyterian church was founded in Santiago on 7 June 1868 (Memoria Chilena's chronology dates the birth of the Presbyterian Church of Chile to 1872). The first presbytery in Chile was organised on 13 June 1883; the church depended on the Synod of New York until 1963 and became independent in January 1964, after three more presbyteries were formed.",
+        "zh-TW": "在特倫布爾與美國聯合長老會合作推動的宣教中，1868年6月7日於聖地牙哥成立了一間長老會教會（Memoria Chilena的年表則把智利長老會的誕生定在1872年）。1883年6月13日，智利第一個中會成立；教會在1963年前隸屬美國長老會紐約大會，1964年1月再成立三個中會後獨立。"
+      },
+      "sources": [
+        8,
+        1
+      ]
+    },
+    {
+      "year": "1877–1878",
+      "from": 1877,
+      "to": 1878,
+      "tags": [
+        "mission",
+        "founding"
+      ],
+      "title": {
+        "ko": "윌리엄 테일러와 감리교의 시작",
+        "en": "William Taylor and the beginnings of Methodism",
+        "zh-TW": "泰勒與衛理公會的開端"
+      },
+      "text": {
+        "ko": "미국 감리교의 윌리엄 테일러 목사가 페루를 거쳐 칠레에 들어와 주요 지방을 돌아보았고(메모리아 칠레나는 도착을 1877년, 다른 글에서는 1878년 2월로 적는다), 1878년 칠레 감리교회가 시작됐다. 그 뒤로 다른 교파도 들어와 1897년 기독교선교연맹(C&MA) 교회가, 1908년 테무코에서 칠레 침례교회가 생겼다.",
+        "en": "The American Methodist William Taylor came to Chile from Peru and toured the main provinces (Memoria Chilena gives his arrival as 1877 in one place and February 1878 in another), and the Methodist Church in Chile began in 1878. Other denominations followed: the Christian and Missionary Alliance churches in 1897 and the Baptist Church of Chile, born in Temuco, in 1908.",
+        "zh-TW": "美國衛理公會的泰勒（William Taylor）牧師經秘魯來到智利，巡訪各主要省份（Memoria Chilena一處記他1877年抵達，另一處記為1878年2月）；1878年，智利衛理公會誕生。其後其他宗派也陸續進入：1897年宣道會（C&MA）教會成立，1908年智利浸信會在特木科誕生。"
+      },
+      "sources": [
+        1,
+        3
+      ]
+    },
+    {
+      "year": "1895–1916",
+      "from": 1895,
+      "to": 1916,
+      "tags": [
+        "mission",
+        "social",
+        "bible"
+      ],
+      "title": {
+        "ko": "마푸체 사람들 사이의 아라우카니아 선교",
+        "en": "The Anglican mission among the Mapuche",
+        "zh-TW": "馬普切人中的阿勞卡尼亞宣教"
+      },
+      "text": {
+        "ko": "1895년 남미선교회(SAMS)의 선교사 4명이 1881년 군사적 패배로 땅을 잃어 가던 마푸체 사람들의 땅 아라우카니아에 들어와 키노를 거쳐 케페에 자리 잡았고, 1896년 촐촐로 사역을 넓혔다. 이 '아라우카나 선교회'는 학교를 열어 추장의 아들들을 가르쳤고, 이곳에서 배운 마누엘 만킬레프와 베난시오 코뉴에판은 뒷날 하원의원이 됐다. 토론토 위클리프 신학교 출신 찰스 새들리어는 마푸둥군을 익혀 토지 소송을 도왔고, 1916년부터는 성경과 찬송가를 마푸둥군으로 옮기는 데 힘을 쏟았다. 촐촐에는 1918년 교회가 세워졌고, 1939년 첫 칠레인 성공회 성직자 후안 안티나오가 서품을 받았다.",
+        "en": "In 1895 four missionaries of the South American Missionary Society (SAMS) arrived in Araucanía, among the Mapuche who had been defeated militarily in 1881 and were losing their land; they stopped at Quino, settled at Quepe and in 1896 extended the work to Chol Chol. This Araucanian Mission ran schools for the sons of chiefs, and former pupils such as Manuel Manquilef and Venancio Coñoepán later sat in the Chamber of Deputies. Charles Sadleir, a graduate of Wycliffe College in Toronto, learned Mapudungun, helped the Mapuche in land disputes and from 1916 devoted himself to translating the Bible and hymns into Mapudungun. A church was founded at Chol Chol in 1918, and in 1939 Juan Antinao became the first Chilean ordained in the Anglican Church.",
+        "zh-TW": "1895年，南美差會（SAMS）的四名宣教士進入阿勞卡尼亞，來到在1881年軍事失敗後土地不斷流失的馬普切人中間；他們先停留在基諾（Quino），後定居於克佩（Quepe），1896年再擴展到喬爾喬爾（Chol Chol）。這個「阿勞卡尼亞差會」開辦學校教育酋長的兒子，曾在此就學的曼基列夫（Manuel Manquilef）和科紐埃潘（Venancio Coñoepán）後來都當選眾議員。畢業於多倫多威克里夫學院的沙德利爾（Charles Sadleir）學會馬普切語，協助馬普切人打土地官司，並自1916年起專心把聖經和詩歌譯成馬普切語。喬爾喬爾於1918年建立教堂，1939年胡安・安蒂瑙（Juan Antinao）成為第一位受按立的智利籍聖公會聖職人員。"
+      },
+      "sources": [
+        11,
+        2
+      ]
+    },
+    {
+      "year": "1909–1910",
+      "from": 1909,
+      "to": 1910,
+      "tags": [
+        "revival",
+        "founding"
+      ],
+      "title": {
+        "ko": "발파라이소의 오순절 부흥과 감리교오순절교회",
+        "en": "The Valparaíso revival and the Methodist Pentecostal Church",
+        "zh-TW": "瓦爾帕萊索五旬節復興與衛理五旬節教會"
+      },
+      "text": {
+        "ko": "1889년 이키케에 온 미국 감리교 선교사 윌리스 후버는 발파라이소 감리교회를 맡고 있었다. 1909~1910년 그가 신자들에게 성령의 은사를 구하라고 권하면서 발파라이소와 산티아고의 교회에서 노래하고 외치며 방언하는 부흥이 일어났다. 1909년 2월 발파라이소 연회에서 후버에 대한 고발이 나오자 그와 지지자들은 4월 감리교회를 떠났고, 9월 12일 감리교오순절교회를 세웠다(퓨 리서치 센터는 분리를 1910년으로 적는다). 교회는 1929년 법인격을 얻었고 칠레 개신교의 중심이 된 오순절 운동의 출발점이 됐다.",
+        "en": "Willis Hoover, an American Methodist missionary who had come to Iquique in 1889, was pastor of the Methodist church in Valparaíso. In 1909–1910 he urged his people to seek the gifts of the Spirit, and congregations in Valparaíso and Santiago began to sing, shout and speak in tongues. After accusations against Hoover were raised at the Methodist annual conference in Valparaíso in February 1909, he and his supporters left the Methodist Church in April and founded the Methodist Pentecostal Church on 12 September (the Pew Research Center dates the break to 1910). The church gained legal personality in 1929 and became the starting point of the Pentecostal movement that now dominates Chilean Protestantism.",
+        "zh-TW": "1889年來到伊基克的美國衛理公會宣教士胡佛（Willis Hoover），後來牧養瓦爾帕萊索的衛理公會教會。1909至1910年間，他勸信徒追求聖靈的恩賜，瓦爾帕萊索和聖地牙哥的會眾開始唱詩、呼喊並說方言。1909年2月，瓦爾帕萊索年議會上有人對胡佛提出指控，他和支持者在4月離開衛理公會，於9月12日成立衛理五旬節教會（皮尤研究中心則把分裂記在1910年）。這間教會於1929年取得法人資格，成為日後主導智利新教的五旬節運動的起點。"
+      },
+      "sources": [
+        3,
+        10,
+        1
+      ],
+      "image": {
+        "file": "File:Willis Hoover, ca. 1920.jpg",
+        "alt": {
+          "ko": "1920년 무렵의 윌리스 후버",
+          "en": "Willis Hoover, around 1920",
+          "zh-TW": "約1920年的胡佛（Willis Hoover）"
+        },
+        "src": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Willis_Hoover%2C_ca._1920.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Willis_Hoover,_ca._1920.jpg",
+        "width": 640,
+        "height": 1074,
+        "author": "Biblioteca Nacional",
+        "license": "Public domain"
+      }
+    },
+    {
+      "year": "1925",
+      "from": 1925,
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "국가와 교회의 분리",
+        "en": "Separation of church and state",
+        "zh-TW": "政教分離"
+      },
+      "text": {
+        "ko": "1925년 헌법은 국가와 교회를 분리하고 신앙의 자유를 보장했다. 퓨 리서치 센터는 그 전까지 오순절 신자들이 가톨릭교회의 요구에 따른 정부의 박해를 받았다고 쓰고, 메모리아 칠레나도 감리교오순절교회 신자들이 조롱과 박해를 겪었다고 적는다.",
+        "en": "The 1925 Constitution separated church and state and guaranteed freedom of worship. According to the Pew Research Center, Pentecostals had until then faced government persecution at the behest of the Catholic Church; Memoria Chilena likewise records that members of the Methodist Pentecostal Church had suffered ridicule and persecution.",
+        "zh-TW": "1925年憲法實行政教分離並保障信仰自由。皮尤研究中心指出，在此之前五旬節信徒曾因天主教會的要求而遭政府迫害；Memoria Chilena也記載衛理五旬節教會的信徒曾受嘲弄與迫害。"
+      },
+      "sources": [
+        3,
+        10,
+        6
+      ]
+    },
+    {
+      "year": "1930–2002",
+      "from": 1930,
+      "to": 2002,
+      "tags": [
+        "statistics",
+        "revival"
+      ],
+      "title": {
+        "ko": "1.5%에서 15%로: 복음주의 인구의 성장",
+        "en": "From 1.5% to 15%: evangelical growth",
+        "zh-TW": "從1.5%到15%：福音派人口的成長"
+      },
+      "text": {
+        "ko": "인구조사에서 개신교인 비율은 1930년 1.5%에서 1960년 5.6%, 1970년 6.2%로 늘었다(퓨 리서치 센터). 1940년대부터 하나님의 성회 같은 외국 오순절 교단도 들어왔고, 오순절교회는 중부 계곡과 산티아고·발파라이소의 서민 지역에서 빠르게 자랐다. 국립통계청(INE) 인구조사에서 복음주의 또는 개신교라고 답한 사람은 1992년 13.2%, 2002년 15.1%였고, 2002년에 복음주의자는 가톨릭에 이은 두 번째 종교 집단이 됐다.",
+        "en": "In the censuses the Protestant share rose from 1.5% in 1930 to 5.6% in 1960 and 6.2% in 1970 (Pew Research Center). From the 1940s foreign Pentecostal bodies such as the Assemblies of God also arrived, and Pentecostal churches grew fast in the Central Valley and the poorer districts of Santiago and Valparaíso. In the National Statistics Institute (INE) censuses, those answering evangelical or Protestant were 13.2% in 1992 and 15.1% in 2002, by then the second-largest religious group after Catholics.",
+        "zh-TW": "人口普查中新教徒的比例從1930年的1.5%增加到1960年的5.6%和1970年的6.2%（皮尤研究中心）。1940年代起，神召會等外國五旬節宗派也進入智利，五旬節教會在中部谷地以及聖地牙哥、瓦爾帕萊索的平民區迅速成長。國家統計局（INE）的普查中，回答「福音派或新教」的人在1992年占13.2%，2002年占15.1%，成為僅次於天主教的第二大宗教群體。"
+      },
+      "sources": [
+        10,
+        18,
+        1
+      ]
+    },
+    {
+      "year": "1932–1961",
+      "from": 1932,
+      "to": 1961,
+      "tags": [
+        "split_union"
+      ],
+      "title": {
+        "ko": "오순절교회의 분열과 세계교회협의회 가입",
+        "en": "Pentecostal splits and WCC membership",
+        "zh-TW": "五旬節教會的分裂與加入普世教協"
+      },
+      "text": {
+        "ko": "감리교오순절교회는 1932년 지도부 갈등으로 첫 분열을 겪어 복음주의오순절교회(Iglesia Evangélica Pentecostal)가 갈라져 나왔고, 다수는 마누엘 우마냐 살리나스를 따랐다. 우마냐는 1950년 칠레 최초의 오순절 감독이 됐다. 1947년에는 칠레오순절교회가 감리교오순절교회에서, 1952년에는 오순절선교교회가 복음주의오순절교회에서 갈라져 나왔고, 이 두 교회는 1961년 세계교회협의회(WCC)에 가입했다.",
+        "en": "In 1932 a leadership dispute caused the first split in the Methodist Pentecostal Church, producing the Evangelical Pentecostal Church, while the majority stayed with Manuel Umaña Salinas, who in 1950 became Chile's first Pentecostal bishop. The Pentecostal Church of Chile broke away from the Methodist Pentecostal Church in 1947, and the Pentecostal Mission Church from the Evangelical Pentecostal Church in 1952; both joined the World Council of Churches in 1961.",
+        "zh-TW": "1932年，衛理五旬節教會因領導層衝突首次分裂，分出福音五旬節教會（Iglesia Evangélica Pentecostal），多數信徒則跟隨烏馬尼亞（Manuel Umaña Salinas），他在1950年成為智利第一位五旬節會監督。1947年智利五旬節教會從衛理五旬節教會分出，1952年五旬節宣教教會從福音五旬節教會分出，兩者都在1961年加入普世教會協會（WCC）。"
+      },
+      "sources": [
+        3,
+        10,
+        1
+      ]
+    },
+    {
+      "year": "1973–1975",
+      "from": 1973,
+      "to": 1975,
+      "tags": [
+        "politics",
+        "split_union"
+      ],
+      "title": {
+        "ko": "군사정권과 갈라진 교회들",
+        "en": "The military regime and divided churches",
+        "zh-TW": "軍政府與分歧的教會"
+      },
+      "text": {
+        "ko": "1973년 9월 쿠데타 뒤 루터교 감독 헬무트 프렌츠는 가톨릭의 라울 실바 엔리케스 추기경과 함께 인권 단체 평화협력위원회를 세웠고, 1975년 10월 3일 칠레에서 추방됐다. 루터교회는 군사정권을 보는 목회자들의 견해 차이로 1975년 둘로 갈라졌다. 한편 감리교오순절교회는 1974년 12월 군사정권을 지지하는 개신교인 2,500명의 모임을 조직하는 데 참여했고, 12월 15일 산티아고에 복음주의 대성당을 봉헌했다. 1975년 9월부터 이곳에서 해마다 복음주의 테데움(감사 예배)이 열린다.",
+        "en": "After the coup of September 1973 the Lutheran bishop Helmut Frenz co-founded the Committee of Cooperation for Peace, a human-rights body, with the Catholic Cardinal Raúl Silva Henríquez; he was expelled from Chile on 3 October 1975. Differences among pastors over the military regime split the Lutheran church in two in 1975. Meanwhile, in December 1974 the Methodist Pentecostal Church helped organise a gathering of 2,500 Protestants in support of the junta and on 15 December dedicated its Evangelical Cathedral in Santiago, where an evangelical Te Deum has been held every year since September 1975.",
+        "zh-TW": "1973年9月政變後，路德會監督弗倫茨（Helmut Frenz）與天主教席爾瓦・恩里克斯（Raúl Silva Henríquez）樞機共同創立人權組織「和平合作委員會」，他於1975年10月3日被逐出智利。路德會因牧者對軍政府看法不同，於1975年分裂為二。另一方面，衛理五旬節教會在1974年12月參與籌辦支持軍政府的2,500名新教徒聚會，並於12月15日在聖地牙哥奉獻福音派主教座堂；自1975年9月起，每年都在此舉行福音派感恩讚美禮拜（Te Deum）。"
+      },
+      "sources": [
+        12,
+        13,
+        10,
+        3
+      ],
+      "image": {
+        "file": "File:Catedral Evangélica, Estación Central, Santiago 20230327.jpg",
+        "alt": {
+          "ko": "산티아고 에스타시온 센트랄의 복음주의 대성당 (2023년)",
+          "en": "The Evangelical Cathedral in Estación Central, Santiago, in 2023",
+          "zh-TW": "聖地牙哥中央車站區的福音派主教座堂（2023年）"
+        },
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Catedral_Evang%C3%A9lica%2C_Estaci%C3%B3n_Central%2C_Santiago_20230327.jpg/960px-Catedral_Evang%C3%A9lica%2C_Estaci%C3%B3n_Central%2C_Santiago_20230327.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Catedral_Evang%C3%A9lica,_Estaci%C3%B3n_Central,_Santiago_20230327.jpg",
+        "width": 640,
+        "height": 427,
+        "author": "Carlos Figueroa Rojas",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    },
+    {
+      "year": "1999–2008",
+      "from": 1999,
+      "to": 2008,
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "종교단체법과 10월 31일 '복음주의·개신교회의 날'",
+        "en": "The 1999 law on religious bodies and 31 October",
+        "zh-TW": "宗教團體法與10月31日「福音派與新教教會日」"
+      },
+      "text": {
+        "ko": "종교 간 평등을 위해 1994년 의회에 제출된 종교단체법(법률 제19.638호)은 상원에서 지체되다가 1999년 10월 에두아르도 프레이 대통령이 서명해 10월 14일 공포됐다. 이 법으로 교회들은 해마다 법무부의 허가를 받아야 하던 사법상 법인에서 국가가 존재를 인정하는 공법상 법인이 될 수 있게 됐고, 이후 병원·군·교도소에 개신교 원목이 들어갈 길이 열렸다. 2005년 12월 리카르도 라고스 대통령은 10월 31일을 복음주의 교회의 날로 정했고, 2008년 법률 제20.299호로 이날은 마르틴 루터의 95개 논제를 기념하는 공휴일 '복음주의·개신교회의 날'이 됐다.",
+        "en": "A bill to give religions equal standing, sent to Congress in 1994, stalled in the Senate until President Eduardo Frei Ruiz-Tagle signed it in October 1999; Law 19.638 was published on 14 October. Churches, previously private-law corporations whose existence the Ministry of Justice had to renew, could now become public-law bodies whose existence the state recognises, and later regulations opened chaplaincies in hospitals, the armed forces and prisons to evangelical clergy. In December 2005 President Ricardo Lagos made 31 October the National Day of the Evangelical Churches, and Law 20.299 of 2008 made it a public holiday, the Day of the Evangelical and Protestant Churches, marking Luther's 95 Theses.",
+        "zh-TW": "為使各宗教地位平等而於1994年送交國會的宗教團體法（第19.638號法律），在參議院延宕多年，1999年10月由總統弗雷（Eduardo Frei Ruiz-Tagle）簽署，10月14日公布。教會從過去須由司法部定期更新的私法法人，變成可由國家承認其存在的公法法人；其後的施行規則也讓福音派牧者得以在醫院、軍隊和監獄擔任院牧。2005年12月，總統拉戈斯（Ricardo Lagos）把10月31日定為「福音派教會日」；2008年第20.299號法律使這一天成為紀念路德九十五條論綱的國定假日「福音派與新教教會日」。"
+      },
+      "sources": [
+        14,
+        10,
+        1,
+        15
+      ]
+    },
+    {
+      "year": "2018",
+      "from": 2018,
+      "tags": [
+        "founding"
+      ],
+      "title": {
+        "ko": "세계성공회의 40번째 관구, 칠레 성공회",
+        "en": "The Anglican Church of Chile becomes the 40th province",
+        "zh-TW": "智利聖公會成為普世聖公宗第40個教省"
+      },
+      "text": {
+        "ko": "남미 성공회 관구에 속해 있던 칠레 성공회는 2015년부터 자치를 추진했다. 2018년 산티아고·발파라이소·콘셉시온·테무코의 4개 교구로 나뉜 뒤, 11월 4일 산티아고에서 캔터베리 대주교 저스틴 웰비가 주재한 예식으로 세계성공회의 40번째 관구로 출범했고, 엑토르(티토) 사발라 감독이 초대 대주교가 됐다.",
+        "en": "Part of the Anglican province of South America, the Chilean church began seeking autonomy in 2015. After being divided in 2018 into four dioceses (Santiago, Valparaíso, Concepción and Temuco), it was inaugurated as the Anglican Communion's 40th province on 4 November 2018 at a service in Santiago presided over by Archbishop Justin Welby of Canterbury, and Bishop Héctor (Tito) Zavala became its first archbishop.",
+        "zh-TW": "原屬南美洲聖公會教省的智利聖公會，自2015年起尋求自治。2018年分為聖地牙哥、瓦爾帕萊索、康塞普西翁、特木科四個教區後，於11月4日在聖地牙哥由坎特伯里大主教韋爾比（Justin Welby）主持的禮拜中，成為普世聖公宗第40個教省，薩瓦拉（Héctor「Tito」Zavala）監督出任首任大主教。"
+      },
+      "sources": [
+        17,
+        16
+      ]
+    }
+  ],
+  "issues": [
+    {
+      "asOf": "2024",
+      "tags": [
+        "statistics"
+      ],
+      "title": {
+        "ko": "2024년 인구조사: 16.3%, 성장은 정체",
+        "en": "2024 census: 16.3%, growth levelling off",
+        "zh-TW": "2024年人口普查：16.3%，成長趨緩"
+      },
+      "text": {
+        "ko": "2024년 인구조사(15세 이상)에서 복음주의 또는 개신교라고 답한 사람은 246만 6,607명(16.3%)으로 2002년 15.1%보다 조금 늘었다. 가톨릭은 1992년 76.9%, 2002년 70%에서 54%로 줄었고, 종교가 없다는 사람은 2002년 8.3%에서 25.8%로 늘었다. 2017년 인구조사는 축약형이어서 종교를 묻지 않았고, 2012년 인구조사 결과로는 복음주의자 16.62%가 보도됐다. 국가종교청(ONAR)은 2021년 복음주의자를 인구의 18%로 추산했다. 칠레대학의 종교학자 루이스 바아몬데스는 복음주의 인구가 오랜 성장 끝에 정체 단계에 들어섰다고 분석했다.",
+        "en": "In the 2024 census (population aged 15 and over) 2,466,607 people (16.3%) called themselves evangelical or Protestant, slightly up from 15.1% in 2002. Catholics fell from 76.9% in 1992 and 70% in 2002 to 54%, and those with no religion rose from 8.3% in 2002 to 25.8%. The abbreviated 2017 census did not ask about religion, and 16.62% evangelicals was reported from the 2012 census. The government religious affairs office (ONAR) estimated evangelicals at 18% of the population in 2021. Luis Bahamondes, a scholar of religion at the University of Chile, describes the evangelical population as having levelled off after long growth.",
+        "zh-TW": "2024年人口普查（15歲以上人口）中，自認為福音派或新教徒者有246萬6,607人（16.3%），略高於2002年的15.1%。天主教徒從1992年的76.9%、2002年的70%降至54%，無宗教者則從2002年的8.3%增至25.8%。2017年普查為簡化版，未問宗教；2012年普查報導的福音派比例為16.62%。政府宗教事務辦公室（ONAR）估計2021年福音派占人口18%。智利大學宗教學者巴阿蒙德斯（Luis Bahamondes）認為，福音派人口在長期成長後已進入停滯階段。"
+      },
+      "sources": [
+        18,
+        19,
+        20,
+        21,
+        22
+      ]
+    },
+    {
+      "asOf": "2023",
+      "tags": [
+        "persecution"
+      ],
+      "title": {
+        "ko": "아라우카니아의 교회 방화",
+        "en": "Church arson in Araucanía",
+        "zh-TW": "阿勞卡尼亞的教堂縱火案"
+      },
+      "text": {
+        "ko": "미국 국무부의 2023년 종교자유 보고서에 따르면, 국가종교청(ONAR)은 아라우카니아 지역에서 가톨릭과 복음주의 교회를 겨냥한 방화가 8년째 이어졌다고 밝혔고, 언론은 그해 23개 교회가 방화 위협을 받았다고 보도했다. 8월 15일에는 '말레코 마푸체 저항'이라는 단체가 에르시야에서 복음주의 교회 한 곳과 주택, 차량을 불태웠으며, 연말까지 수사가 끝나지 않았다.",
+        "en": "According to the US State Department's 2023 religious freedom report, ONAR said arson attacks on Catholic and evangelical churches in Araucanía continued for an eighth consecutive year, and media reported that 23 churches received arson threats during the year. On 15 August a group calling itself the Malleco Mapuche Resistance burned an evangelical church, a house and a vehicle in Ercilla; police investigations were still pending at year's end.",
+        "zh-TW": "根據美國國務院2023年宗教自由報告，宗教事務辦公室（ONAR）表示，阿勞卡尼亞地區針對天主教和福音派教堂的縱火已連續第八年發生，媒體報導當年有23間教堂收到縱火威脅。8月15日，自稱「馬耶科馬普切抵抗」的團體在埃爾西亞（Ercilla）燒毀一間福音派教堂、一棟住宅和一輛車，至年底調查仍未結束。"
+      },
+      "sources": [
+        22
+      ]
+    },
+    {
+      "asOf": "2024",
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "종교단체법 25년",
+        "en": "Twenty-five years of the law on religious bodies",
+        "zh-TW": "宗教團體法二十五年"
+      },
+      "text": {
+        "ko": "종교단체법 공포 25주년인 2024년, 침례교 목사로 입법 과정에 참여한 빅토르 기예르모 올리바레스는 이 법이 교회를 공법상 법인으로 인정하고 원목 활동과 학교·요양원 같은 사회사업의 길을 열었다고 평가했다. 미국 국무부 보고서에 따르면 2023년 ONAR가 법인으로 파악한 종교단체는 5,957곳이 넘고, 등록 단체는 군과 경찰에 원목을 둘 수 있다.",
+        "en": "On the law's 25th anniversary in 2024, Víctor Guillermo Olivares, a Baptist pastor who took part in the legislative process, wrote that it gave churches public-law status and opened the way to chaplaincies and to social work such as schools and care homes. According to the US State Department, in 2023 ONAR counted more than 5,957 religious organisations with legal personality, and registered groups may appoint chaplains to the armed forces and police.",
+        "zh-TW": "2024年宗教團體法公布滿25週年，曾參與立法過程的浸信會牧師奧利瓦雷斯（Víctor Guillermo Olivares）指出，這部法律讓教會取得公法人地位，也為院牧工作以及學校、養老院等社會事工開了路。根據美國國務院報告，2023年ONAR登錄的具法人資格宗教團體超過5,957個，登記團體可向軍隊和警察派駐院牧。"
+      },
+      "sources": [
+        14,
+        22
+      ]
+    },
+    {
+      "asOf": "2026",
+      "tags": [
+        "social"
+      ],
+      "title": {
+        "ko": "발파라이소 성 바울 성당, 박물관으로",
+        "en": "Valparaíso's St Paul's to become a museum",
+        "zh-TW": "瓦爾帕萊索聖保羅座堂將成博物館"
+      },
+      "text": {
+        "ko": "1858년 세워져 1979년 국가 기념물로 지정되고 2016년 대성당이 된 발파라이소 성 바울 성공회 성당의 관리권을 발파라이소 성공회 법인이 문화단체 데스티노 발파라이소에 50년 동안 넘기기로 했다. 11월 30일 발효되는 협약에 따라 지붕, 바닥, 장의자, 스테인드글라스를 복원한 뒤 박물관으로 쓴다고 2026년 11월 보도됐다.",
+        "en": "The Anglican Episcopal Church Corporation of Valparaíso agreed to hand management of St Paul's, built in 1858, declared a national monument in 1979 and made a cathedral in 2016, to the cultural centre Destino Valparaíso under a 50-year lease. Under the agreement, effective from 30 November, the roof, floors, pews and stained glass will be restored and the building used as a museum, it was reported in November 2026.",
+        "zh-TW": "瓦爾帕萊索聖公會法人同意把聖保羅座堂（1858年建成、1979年列為國定古蹟、2016年升格為主教座堂）的管理權以50年租約交給文化機構「命運瓦爾帕萊索」（Destino Valparaíso）。據2026年11月報導，協議自11月30日生效，屋頂、地板、長椅和彩繪玻璃修復後將作為博物館使用。"
+      },
+      "sources": [
+        6
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "Las iglesias evangélicas en Chile (1819-2002)",
+      "publisher": "Memoria Chilena, Biblioteca Nacional de Chile",
+      "url": "https://www.memoriachilena.gob.cl/602/w3-article-712.html",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 2,
+      "title": "Iglesia anglicana",
+      "publisher": "Memoria Chilena, Biblioteca Nacional de Chile",
+      "url": "https://www.memoriachilena.gob.cl/602/w3-article-95447.html",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 3,
+      "title": "Fundación de la Iglesia Metodista Pentecostal en Chile (1909)",
+      "publisher": "Memoria Chilena, Biblioteca Nacional de Chile",
+      "url": "https://www.memoriachilena.gob.cl/602/w3-article-95452.html",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 4,
+      "title": "Ley interpretativa de libertad de cultos (1865)",
+      "publisher": "Memoria Chilena, Biblioteca Nacional de Chile",
+      "url": "https://www.memoriachilena.gob.cl/602/w3-article-94949.html",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 5,
+      "title": "Colonización alemana en Valdivia, Osorno y Llanquihue (1823-1910)",
+      "publisher": "Memoria Chilena, Biblioteca Nacional de Chile",
+      "url": "https://www.memoriachilena.gob.cl/602/w3-article-676.html",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 6,
+      "title": "Anglican Church That Witnessed Religious Tolerance In Chile To Become A Museum (Graciela Ibáñez)",
+      "publisher": "Religion Unplugged (The Media Project), November 2026",
+      "url": "https://religionunplugged.com/news/2026/11/6/anglican-church-that-witnessed-religious-tolerance-in-chile-to-become-a-museum-mn7ll",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 7,
+      "title": "David Trumbull",
+      "publisher": {
+        "ko": "Wikipedia (영어)",
+        "en": "Wikipedia (English)",
+        "zh-TW": "Wikipedia（英文）"
+      },
+      "url": "https://en.wikipedia.org/wiki/David_Trumbull",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 8,
+      "title": "Presbyterian Church in Chile",
+      "publisher": {
+        "ko": "Wikipedia (영어)",
+        "en": "Wikipedia (English)",
+        "zh-TW": "Wikipedia（英文）"
+      },
+      "url": "https://en.wikipedia.org/wiki/Presbyterian_Church_in_Chile",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 9,
+      "title": "Evangelical Lutheran Church in Chile",
+      "publisher": {
+        "ko": "Wikipedia (영어)",
+        "en": "Wikipedia (English)",
+        "zh-TW": "Wikipedia（英文）"
+      },
+      "url": "https://en.wikipedia.org/wiki/Evangelical_Lutheran_Church_in_Chile",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 10,
+      "title": "Historical Overview of Pentecostalism in Chile",
+      "publisher": "Pew Research Center (Spirit and Power, 5 October 2006)",
+      "url": "https://www.pewresearch.org/religion/2006/10/05/historical-overview-of-pentecostalism-in-chile/",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 11,
+      "title": "El influjo anglicano en el mundo mapuche (1895-1960). Charles Sadleir en los albores del liderazgo mapuche post-reduccional (Miguel Ángel Mansilla, Nanette Liberona, Carlos Piñones)",
+      "publisher": "Estudos Ibero-Americanos 42 (2), 2016, PUCRS",
+      "url": "https://revistaseletronicas.pucrs.br/iberoamericana/article/download/22806/14715/101368",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 12,
+      "title": "Helmut Frenz",
+      "publisher": {
+        "ko": "Wikipedia (영어)",
+        "en": "Wikipedia (English)",
+        "zh-TW": "Wikipedia（英文）"
+      },
+      "url": "https://en.wikipedia.org/wiki/Helmut_Frenz",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 13,
+      "title": "Lutheran Church in Chile",
+      "publisher": {
+        "ko": "Wikipedia (영어)",
+        "en": "Wikipedia (English)",
+        "zh-TW": "Wikipedia（英文）"
+      },
+      "url": "https://en.wikipedia.org/wiki/Lutheran_Church_in_Chile",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 14,
+      "title": "A 25 años de la promulgación de la Ley de Culto: una mirada desde el mundo evangélico (Víctor Guillermo Olivares)",
+      "publisher": "CIPER Chile, 14 October 2024",
+      "url": "https://www.ciperchile.cl/2024/10/14/a-25-anos-de-la-promulgacion-de-la-ley-de-culto-una-mirada-desde-el-mundo-evangelico/",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 15,
+      "title": "Este martes se conmemora el Día de las Iglesias Evangélicas y Protestantes",
+      "publisher": "Pauta, 31 October 2023",
+      "url": "https://www.pauta.cl/dato-en-pauta/2023/10/31/este-martes-se-conmemora-el-dia-de-las-iglesias-evangelicas-y-protestantes.html",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 16,
+      "title": "Anglican Church of Chile",
+      "publisher": {
+        "ko": "Wikipedia (영어)",
+        "en": "Wikipedia (English)",
+        "zh-TW": "Wikipedia（英文）"
+      },
+      "url": "https://en.wikipedia.org/wiki/Anglican_Church_of_Chile",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 17,
+      "title": "Birth of a new mission as 'shining light' Chile becomes Anglican Communion's 40th province",
+      "publisher": "Anglican Communion News Service, 5 November 2018",
+      "url": "https://anglicannews.org/news/2018/11/birth-of-a-new-mission-as-shining-light-chile-becomes-anglican-communions-40th-province.aspx",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 18,
+      "title": "Censo 2024 aumenta la escolaridad a 12,1 años, superando el umbral de educación obligatoria en Chile",
+      "publisher": "Instituto Nacional de Estadísticas (INE), 30 June 2025",
+      "url": "https://www.ine.gob.cl/sala-de-prensa/prensa/general/noticia/2025/06/30/censo-2024-aumenta-la-escolaridad-a-12-1-años-superando-el-umbral-de-educación-obligatoria-en-chile",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 19,
+      "title": "Representantes de organizaciones religiosas y comunidades de fe de Chile llaman a participar en el Censo 2024",
+      "publisher": "Instituto Nacional de Estadísticas (INE), 1 March 2024",
+      "url": "https://www.ine.gob.cl/sala-de-prensa/prensa/general/noticia/2024/03/01/representantes-de-organizaciones-religiosas-y-comunidades-de-fe-de-chile-llaman-a-participar-en-el-censo-2024",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 20,
+      "title": "Más que números: Un retrato religioso de los chilenos a partir del Censo 2024 (Luis Bahamondes González)",
+      "publisher": "Revista Mensaje 741, August 2025 (Universidad de Chile)",
+      "url": "https://uchile.cl/dam/jcr:423fdd84-8382-403a-8b4f-e0b60dc7f6e6/BAHAMONDES,%20L.%20(2025)%20M&aacute;s%20que%20n&uacute;meros...%20R.%20Mensaje%20741%20Agosto%202025.pdf",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 21,
+      "title": "O Deus dos chilenos (Álvaro Ramis; from Punto Final, 30 April 2014)",
+      "publisher": "Instituto Humanitas Unisinos (IHU), 2 May 2014",
+      "url": "https://www.ihu.unisinos.br/categorias/170-noticias-2014/530856-o-deus-dos-chilenos",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 22,
+      "title": "2023 Report on International Religious Freedom: Chile",
+      "publisher": "US Department of State, via ecoi.net (Austrian Red Cross)",
+      "url": "https://www.ecoi.net/en/document/2111842.html",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

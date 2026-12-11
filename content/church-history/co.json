@@ -1,0 +1,559 @@
+{
+  "country": "co",
+  "status": "published",
+  "updated": "2026-12-09",
+  "firstYear": 1844,
+  "title": {
+    "ko": "콜롬비아 개신교 역사",
+    "en": "History of Protestantism in Colombia",
+    "zh-TW": "哥倫比亞基督新教歷史"
+  },
+  "summary": {
+    "ko": "1825년 성서공회와 산안드레스섬의 침례교회, 1856년 프랫의 장로교 선교부터 '라 비올렌시아' 시기의 박해, 1991년 헌법과 1994년 종교자유법, 오순절 교회의 성장과 무장 분쟁 속 교회 지도자 피살까지 콜롬비아 개신교의 흐름을 정리했습니다.",
+    "en": "Colombian Protestant history: the 1825 Bible Society, Baptists on San Andrés, Pratt's Presbyterian mission from 1856, persecution during La Violencia, the 1991 constitution and 1994 religious freedom law, Pentecostal growth and violence against church leaders.",
+    "zh-TW": "從1825年的聖經公會、聖安德烈斯島的浸信會與1856年普拉特的長老會宣教，到「暴力時期」的迫害、1991年憲法與1994年宗教自由法，以及五旬節教會的成長和武裝衝突中遇害的教會領袖，整理哥倫比亞基督新教的發展。"
+  },
+  "overview": {
+    "ko": [
+      "콜롬비아는 스페인 식민 지배 아래 300년 가까이 가톨릭만 허용된 나라였다. 독립 직후인 1825년 영국성서공회의 제임스(디에고) 톰슨이 성서공회를 세웠으나 오래가지 못했고, 지속적인 개신교 공동체는 1840년대 카리브해의 산안드레스·프로비덴시아섬에서 영어를 쓰는 주민 사이에 생긴 침례교회와, 1856년 보고타에 온 미국 장로교 선교사 헨리 배링턴 프랫의 사역에서 시작됐다. 프랫은 보고타에 첫 장로교회를 세우고 부카라망가에서 직접 성경을 인쇄했으며, 그가 번역한 스페인어 성경 '현대역'(Versión Moderna)은 1893년 미국성서공회에서 나왔다.",
+      "1886년 헌법과 1887년 바티칸과의 정교협약으로 가톨릭이 국가 통합의 기초로 인정되고 교육을 맡게 되면서 개신교는 오랫동안 소수로 남았다. 20세기 전반 여러 북미·유럽 선교회와 오순절 교회가 들어왔지만, 자유당과 보수당이 맞선 '라 비올렌시아'(1948~1958) 동안 개신교인은 살해와 교회 방화, 학교 폐쇄를 겪었고, 1953년 협약은 국토의 넓은 지역을 가톨릭 전용 '선교 지역'으로 정했다.",
+      "1991년 헌법은 종교의 자유와 모든 교회의 법 앞 평등을 보장했고, 1994년 종교자유법과 1997년 비가톨릭 기독교 단체들과의 협약이 뒤따랐다. 그 사이 개신교는 오순절 교회를 중심으로 크게 늘어, 조사에 따라 성인의 약 10%에서 17%가 개신교인으로 집계된다. 한편 무장 단체가 장악한 지역에서는 목회자와 교인이 위협받거나 살해되는 일이 계속되고 있다."
+    ],
+    "en": [
+      "Under Spanish rule Colombia allowed only Catholicism for nearly three centuries. Shortly after independence, in 1825, James (Diego) Thomson of the British and Foreign Bible Society founded a Colombian Bible Society that did not last. Lasting Protestant communities began in the 1840s among the English-speaking people of the Caribbean islands of San Andrés and Providencia, where Baptist churches arose, and with the American Presbyterian missionary Henry Barrington Pratt, who arrived in Bogotá in 1856. Pratt formed the first Presbyterian church in Bogotá, printed Scripture on his own press in Bucaramanga, and produced the Spanish 'Versión Moderna' Bible published by the American Bible Society in 1893.",
+      "The 1886 constitution and the 1887 concordat with the Holy See made Catholicism the basis of national unity and gave the Church charge of education, and Protestants long remained a small minority. In the first half of the twentieth century many North American and European missions and the first Pentecostal churches arrived, but during La Violencia (1948–1958), the conflict between Liberals and Conservatives, Protestants suffered killings, church burnings and school closures, and a 1953 agreement reserved large parts of the country as Catholic 'mission territories'.",
+      "The 1991 constitution guaranteed freedom of religion and the equality of all churches before the law, followed by the 1994 religious freedom law and a 1997 agreement with non-Catholic Christian bodies. Meanwhile Protestantism, mostly Pentecostal, grew strongly: surveys put Protestants at roughly 10% to 17% of adults. In areas held by armed groups, pastors and church members continue to be threatened and killed."
+    ],
+    "zh-TW": [
+      "在西班牙殖民統治下，哥倫比亞將近三百年只容許天主教。獨立後不久的1825年，英國及海外聖經公會的湯姆森（James「Diego」Thomson）成立了哥倫比亞聖經公會，但未能持久。持續存在的基督新教群體始於1840年代加勒比海聖安德烈斯島與普羅維登西亞島上講英語的居民所建立的浸信會，以及1856年抵達波哥大的美國長老會宣教士普拉特（Henry Barrington Pratt）。普拉特在波哥大建立第一間長老會教會，在布卡拉曼加以自己的印刷機印行經文，他翻譯的西班牙文聖經「現代譯本」（Versión Moderna）於1893年由美國聖經公會出版。",
+      "1886年憲法與1887年和教廷簽訂的政教協約，確認天主教為國家統一的基礎並交由教會主導教育，基督新教因此長期只是少數。20世紀上半葉，許多北美與歐洲差會以及最早的五旬節教會陸續進入；但在自由黨與保守黨對抗的「暴力時期」（La Violencia，1948–1958）中，基督新教徒遭到殺害、教堂被焚、學校被關閉，1953年的協定更把國土的廣大地區劃為只許天主教活動的「宣教區」。",
+      "1991年憲法保障宗教自由及所有教會在法律前一律平等，隨後有1994年的宗教自由法與1997年和非天主教基督教團體簽訂的協約。這段期間基督新教以五旬節教會為主大幅成長，依不同調查約占成年人口的10%至17%。然而在武裝團體控制的地區，牧師與信徒遭威脅、殺害的事件仍不斷發生。"
+    ]
+  },
+  "events": [
+    {
+      "year": "1825",
+      "from": 1825,
+      "tags": [
+        "bible",
+        "mission"
+      ],
+      "title": {
+        "ko": "톰슨과 콜롬비아 성서공회",
+        "en": "James Thomson and the Colombian Bible Society",
+        "zh-TW": "湯姆森與哥倫比亞聖經公會"
+      },
+      "text": {
+        "ko": "영국성서공회(BFBS)의 제임스 톰슨이 보고타를 찾아 콜롬비아 성서공회를 조직했다(피터 로웬은 1825년, PROLADES 연표는 1824년으로 적는다). 이 성서공회는 오래가지 못했지만, 이후 영국성서공회는 1837년 카르타헤나, 1856년 보고타에 사무소를 두고 성경을 보급했으며 1921년 이 일을 미국성서공회에 넘겼다.",
+        "en": "James Thomson of the British and Foreign Bible Society (BFBS) visited and organised a Colombian Bible Society (Peter Loewen gives 1825; the PROLADES chronology gives 1824). It was short-lived, but the BFBS later opened offices in Cartagena (1837) and Bogotá (1856) to distribute Bibles, handing the work over to the American Bible Society in 1921.",
+        "zh-TW": "英國及海外聖經公會（BFBS）的湯姆森到訪並組織了哥倫比亞聖經公會（洛文〔Peter Loewen〕記為1825年，PROLADES年表記為1824年）。這個聖經公會為時不長，但BFBS其後於1837年在卡塔赫納、1856年在波哥大設立辦事處推廣聖經，並於1921年把這項工作移交美國聖經公會。"
+      },
+      "sources": [
+        1,
+        2
+      ]
+    },
+    {
+      "year": "1844",
+      "from": 1844,
+      "tags": [
+        "founding"
+      ],
+      "title": {
+        "ko": "산안드레스섬의 침례교회",
+        "en": "Baptist churches on San Andrés",
+        "zh-TW": "聖安德烈斯島的浸信會"
+      },
+      "text": {
+        "ko": "PROLADES 연표에 따르면 1844년 미국 남부의 침례교인들이 카리브해의 산안드레스·프로비덴시아섬에 와서 크리올(영어 사용) 주민 사이에 침례교회를 세웠다. 이 섬들은 17세기에 영국 청교도가 정착했던 곳이다. 프로비덴시아 출신으로 미국에서 회심해 침례교 목사가 된 필립 벡먼 리빙스턴이 이끈 산안드레스의 첫 침례교회(1847년 설립으로 소개된다)는 남미 최초의 침례교회로 꼽힌다. 1860년에는 자메이카 침례교 선교회도 들어왔다.",
+        "en": "According to the PROLADES chronology, Baptists from the southern United States arrived on the Caribbean islands of San Andrés and Providencia in 1844 and founded Baptist churches among the English-speaking Creole population; the islands had been settled by English Puritans in the seventeenth century. The First Baptist Church of San Andrés, led by Philip Beekman Livingston, a Providencia-born convert ordained as a Baptist minister in the United States, is described as founded in 1847 and as the first Baptist church in South America. The Jamaica Baptist Missionary Society followed in 1860.",
+        "zh-TW": "根據PROLADES年表，1844年美國南方的浸信會信徒來到加勒比海的聖安德烈斯島與普羅維登西亞島，在講英語的克里奧爾居民中建立浸信會；這些島嶼在17世紀曾有英國清教徒定居。由生於普羅維登西亞、在美國歸主並按立為浸信會牧師的利文斯頓（Philip Beekman Livingston）帶領的聖安德烈斯第一浸信會，一般記為1847年建立，被視為南美洲第一間浸信會教會。1860年牙買加浸信會差會也開始在此工作。"
+      },
+      "sources": [
+        1,
+        2,
+        11
+      ],
+      "image": {
+        "file": "File:Iglesia Bautista de San Andrés2.JPG",
+        "alt": {
+          "ko": "산안드레스섬 침례교회의 내부 (2013년 사진)",
+          "en": "Interior of the Baptist church on San Andrés (2013 photo)",
+          "zh-TW": "聖安德烈斯島浸信會教堂內部（2013年照片）"
+        },
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Iglesia_Bautista_de_San_Andr%C3%A9s2.JPG/960px-Iglesia_Bautista_de_San_Andr%C3%A9s2.JPG",
+        "page": "https://commons.wikimedia.org/wiki/File:Iglesia_Bautista_de_San_Andr%C3%A9s2.JPG",
+        "width": 640,
+        "height": 480,
+        "author": "Aliman5040",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
+    },
+    {
+      "year": "1856–1861",
+      "from": 1856,
+      "to": 1861,
+      "tags": [
+        "mission",
+        "founding"
+      ],
+      "title": {
+        "ko": "프랫의 장로교 선교와 보고타의 첫 교회",
+        "en": "Pratt's Presbyterian mission and the first church in Bogotá",
+        "zh-TW": "普拉特的長老會宣教與波哥大第一間教會"
+      },
+      "text": {
+        "ko": "1855년 라몬 몬살바체가 카르타헤나에서 복음 전도를 시작했고, 1856년 미국 장로교 해외선교부가 헨리 배링턴 프랫을 보고타에 보냈다. 처음에는 외국인을 위해 영어로 예배했으나 1859년부터 스페인어 예배를 시작했고, 1861년 보고타에 첫 장로교회가 세워졌다. 이는 콜롬비아 본토의 첫 개신교회로 평가된다. 보고타는 32년 동안 선교의 유일한 중심이었고, 이후 바랑키야(1888)·메데인(1889) 등으로 선교지가 넓어졌다.",
+        "en": "Ramón Montsalvatge began evangelical work in Cartagena in 1855, and in 1856 the Presbyterian Board of Foreign Missions (USA) sent Henry Barrington Pratt to Bogotá. Services were first held in English for foreigners, in Spanish from 1859, and in 1861 the first Presbyterian church was organised in Bogotá, regarded as the first Protestant church on the Colombian mainland. Bogotá remained the mission's centre for 32 years before stations opened in Barranquilla (1888) and Medellín (1889).",
+        "zh-TW": "1855年蒙薩爾瓦赫（Ramón Montsalvatge）開始在卡塔赫納傳福音；1856年美國長老會海外宣教部派普拉特前往波哥大。起初為外國人以英語聚會，1859年起改用西班牙語，1861年波哥大第一間長老會教會成立，被視為哥倫比亞本土第一間基督新教教會。此後32年間波哥大是宣教的唯一中心，之後才在巴蘭基亞（1888年）、麥德林（1889年）等地設立宣教站。"
+      },
+      "sources": [
+        2,
+        3,
+        4,
+        6
+      ],
+      "image": {
+        "file": "File:Primera Iglesia Presbiteriana.jpg",
+        "alt": {
+          "ko": "보고타 제일장로교회 (2011년 사진)",
+          "en": "The First Presbyterian Church of Bogotá (2011 photo)",
+          "zh-TW": "波哥大第一長老會教堂（2011年照片）"
+        },
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Primera_Iglesia_Presbiteriana.jpg/960px-Primera_Iglesia_Presbiteriana.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Primera_Iglesia_Presbiteriana.jpg",
+        "width": 640,
+        "height": 853,
+        "author": "Peter Angritt",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    },
+    {
+      "year": "1875–1893",
+      "from": 1875,
+      "to": 1893,
+      "tags": [
+        "bible"
+      ],
+      "title": {
+        "ko": "프랫의 인쇄 사역과 '현대역' 성경",
+        "en": "Pratt's printing work and the Versión Moderna",
+        "zh-TW": "普拉特的印刷事工與「現代譯本」聖經"
+      },
+      "text": {
+        "ko": "프랫은 1875~1878년 장로교 신문 '라 프렌사 에반헬리카'를 펴냈고, 부카라망가에 세운 자신의 인쇄소에서 시편(1876)과 마태복음(1877)을 새로 옮겨 찍었다. 그가 번역한 신구약 전서 '현대역'(Versión Moderna)은 1893년 뉴욕의 미국성서공회에서 출간됐으며, 프랫은 이 번역을 바탕으로 한 성경 주석도 1902년부터 펴냈다.",
+        "en": "Pratt edited the Presbyterian paper La Prensa Evangélica from 1875 to 1878 and printed new translations of the Psalms (1876) and Matthew (1877) on his own press in Bucaramanga. His complete Bible, the 'Versión Moderna', was published by the American Bible Society in New York in 1893, and from 1902 he published commentaries based on it.",
+        "zh-TW": "普拉特在1875至1878年主編長老會報紙《福音報》（La Prensa Evangélica），並在布卡拉曼加自設的印刷所印行新譯的詩篇（1876年）和馬太福音（1877年）。他翻譯的新舊約全書「現代譯本」（Versión Moderna）於1893年由紐約的美國聖經公會出版，1902年起他又出版了以此譯本為基礎的聖經註釋。"
+      },
+      "sources": [
+        3,
+        7,
+        8
+      ]
+    },
+    {
+      "year": "1908–1945",
+      "from": 1908,
+      "to": 1945,
+      "tags": [
+        "mission",
+        "founding"
+      ],
+      "title": {
+        "ko": "선교회들의 진출과 콜롬비아 장로교회",
+        "en": "New missions and the Presbyterian Church of Colombia",
+        "zh-TW": "各差會進入與哥倫比亞長老會"
+      },
+      "text": {
+        "ko": "1908년 가스펠 선교연합(GMU)이 부에나벤투라와 칼리에서 사역을 시작한 뒤, 기독교선교연맹(1923), 컴벌랜드 장로교회(1927, 칼리), WEC(1933), 루터교(1936), 라틴아메리카선교회(1937), 남침례교(1941), 메노나이트(1945) 등이 잇따라 들어왔다. 장로교는 1937년 세 노회로 이루어진 콜롬비아 장로교회 대회를 조직해 자립을 향해 나아갔고, 1959년 선교부가 이 교회에 통합됐다.",
+        "en": "After the Gospel Missionary Union began work in Buenaventura and Cali in 1908, others followed: the Christian and Missionary Alliance (1923), the Cumberland Presbyterian Church (Cali, 1927), WEC (1933), Lutherans (1936), the Latin America Mission (1937), Southern Baptists (1941) and Mennonites (1945). The Presbyterians organised the Presbyterian Church of Colombia as a synod of three presbyteries in 1937, and in 1959 the US mission was integrated into it.",
+        "zh-TW": "1908年福音宣教聯會（Gospel Missionary Union）開始在布埃納文圖拉和卡利工作，此後宣道會（1923年）、坎伯蘭長老會（1927年，卡利）、WEC（1933年）、信義會（1936年）、拉丁美洲差會（1937年）、美南浸信會（1941年）、門諾會（1945年）等相繼進入。長老會於1937年組成由三個中會構成的哥倫比亞長老會大會，邁向自立；1959年美國差會併入該教會。"
+      },
+      "sources": [
+        1,
+        2,
+        4,
+        5
+      ]
+    },
+    {
+      "year": "1932–1945",
+      "from": 1932,
+      "to": 1945,
+      "tags": [
+        "mission",
+        "founding"
+      ],
+      "title": {
+        "ko": "오순절 교회의 시작",
+        "en": "The beginnings of Pentecostalism",
+        "zh-TW": "五旬節教會的開端"
+      },
+      "text": {
+        "ko": "1932년 에드워드·아다 웨그너 부부가 소가모소에서 오순절 사역을 시작했고 이 사역은 1942년 미국 하나님의성회에 합류했다. 1938년에는 덴마크 출신 캐나다인 베르네르 라르센 부부가 부카라망가에서 '오직 예수'(일체론) 계열의 사역을 시작해 1945년 연합오순절교회에 흡수됐고, 1969년 콜롬비아 연합오순절교회(IPUC)가 미국 본부와 갈라섰다. 1942년 바랑카베르메하에는 포스퀘어 교회가 세워졌다.",
+        "en": "In 1932 Edward and Adah Wegner began Pentecostal work in Sogamoso, which joined the US Assemblies of God in 1942. In 1938 the Danish-born Canadian Verner Larsen and his wife began Oneness ('Jesus only') Pentecostal work in Bucaramanga, absorbed in 1945 by the United Pentecostal Church; in 1969 the national body, the Iglesia Pentecostal Unida de Colombia (IPUC), split from the US church. The Foursquare Church was established in Barrancabermeja in 1942.",
+        "zh-TW": "1932年韋格納夫婦（Edward and Adah Wegner）在索加莫索展開五旬節事工，1942年併入美國神召會。1938年生於丹麥的加拿大人拉森（Verner Larsen）夫婦在布卡拉曼加開始「獨一神論」（唯獨耶穌）五旬節事工，1945年併入聯合五旬節教會；1969年本地的哥倫比亞聯合五旬節教會（IPUC）與美國總會分立。1942年四方福音會在巴蘭卡韋梅哈建立。"
+      },
+      "sources": [
+        1,
+        11
+      ]
+    },
+    {
+      "year": "1948–1958",
+      "from": 1948,
+      "to": 1958,
+      "tags": [
+        "persecution"
+      ],
+      "title": {
+        "ko": "'라 비올렌시아'와 개신교 박해",
+        "en": "La Violencia and the persecution of Protestants",
+        "zh-TW": "「暴力時期」與對基督新教的迫害"
+      },
+      "text": {
+        "ko": "1948년 자유당과 보수당 사이의 내전이 다시 일어나고 보수당이 집권하면서 개신교 박해가 시작됐다. 글로버와 케인(1960)은 이 시기 개신교 교회·예배처 47곳 이상이 불타거나 폭파됐고, 초등학교 200곳 이상이 주로 정부 명령으로 문을 닫았으며, 개신교인 79명이 살해됐다고 집계했다. 콜롬비아 복음주의연맹(CEDEC)은 700건이 넘는 폭력 사례를 기록했고, 1957년 미국 복음주의협회(NAE)는 교회 49곳이 전부 또는 일부 파괴되고 34곳이 몰수됐다고 보고했다.",
+        "en": "When civil war between Liberals and Conservatives returned in 1948 and the Conservatives won power, a new era of Protestant persecution began. Glover and Kane (1960) counted more than 47 Protestant churches and chapels destroyed by fire or dynamite, over 200 primary schools closed, mostly by government order, and 79 Protestants killed. The Evangelical Confederation of Colombia (CEDEC) documented over 700 cases of violence, and in 1957 the US National Association of Evangelicals reported 49 churches wholly or partly destroyed and 34 confiscated.",
+        "zh-TW": "1948年自由黨與保守黨之間的內戰再起，保守黨掌權後，對基督新教的迫害隨之展開。格洛弗與凱恩（Glover and Kane，1960）統計，這段期間有47間以上的基督新教教堂與聚會所被焚燒或炸毀，200多所小學主要因政府命令而關閉，79名基督新教徒遇害。哥倫比亞福音派聯會（CEDEC）記錄了700多起暴力事件；1957年美國全國福音派協會（NAE）報告有49間教堂全部或部分被毀、34間被沒收。"
+      },
+      "sources": [
+        1,
+        4,
+        9
+      ]
+    },
+    {
+      "year": "1950",
+      "from": 1950,
+      "tags": [
+        "split_union"
+      ],
+      "title": {
+        "ko": "콜롬비아 복음주의연맹(CEDEC) 창설",
+        "en": "The Evangelical Confederation of Colombia (CEDEC) is founded",
+        "zh-TW": "哥倫比亞福音派聯會（CEDEC）成立"
+      },
+      "text": {
+        "ko": "1950년 교단과 선교 단체들이 모여 콜롬비아 복음주의연맹(CEDEC)을 만들었고, 이 단체는 박해 사례를 모아 국내외에 알렸다. 1989년 CEDEC은 은사주의 계열 연합체인 콜롬비아 복음주의협회(ACECOL)와 합쳐 콜롬비아 복음주의협의회(CEDECOL)가 됐다.",
+        "en": "In 1950 denominations and mission agencies formed the Evangelical Confederation of Colombia (CEDEC), which collected and publicised cases of persecution. In 1989 CEDEC merged with the charismatic-oriented Evangelical Association of Colombia (ACECOL) to form CEDECOL.",
+        "zh-TW": "1950年，各宗派與差會組成哥倫比亞福音派聯會（CEDEC），收集並向國內外公布迫害事例。1989年CEDEC與靈恩派取向的哥倫比亞福音派協會（ACECOL）合併為CEDECOL。"
+      },
+      "sources": [
+        1,
+        9
+      ]
+    },
+    {
+      "year": "1953–1957",
+      "from": 1953,
+      "to": 1957,
+      "tags": [
+        "politics",
+        "persecution"
+      ],
+      "title": {
+        "ko": "'선교 지역' 협약과 교회 폐쇄",
+        "en": "The mission territories agreement and church closures",
+        "zh-TW": "「宣教區」協定與教會關閉"
+      },
+      "text": {
+        "ko": "1953년 콜롬비아 정부와 교황청의 협약으로 가톨릭 교회만 종교·교육 활동을 할 수 있는 '선교 지역'이 정해졌다. 그 범위를 '크리스채너티 투데이'(1957)는 국토의 약 5분의 3, '타임'(1957)은 18개 지역에 걸친 약 3분의 2로 전했다. 로하스 피니야 정부는 이 지역의 개신교회 30곳 가까이를 닫았고, 1957년 그가 물러난 뒤 군사 평의회가 바랑카베르메하의 포스퀘어 교회(신자 1,500명) 재개를 허용하는 등 압박이 다소 누그러졌다.",
+        "en": "A 1953 agreement between the Colombian government and the Holy See created 'mission territories' where only the Catholic Church could carry on religious and educational work: about three-fifths of the country according to Christianity Today (1957), or about two-thirds in 18 territories according to Time (1957). The Rojas Pinilla government closed close to 30 Protestant churches there; after his fall in 1957 the military junta eased the pressure, allowing the 1,500-member Foursquare church in Barrancabermeja to reopen.",
+        "zh-TW": "1953年哥倫比亞政府與教廷的協定劃定了只許天主教會從事宗教與教育活動的「宣教區」：《今日基督教》（1957）稱約占國土五分之三，《時代》雜誌（1957）則稱分為18區、約占三分之二。羅哈斯・皮尼利亞政府關閉了這些地區近30間基督新教教會；1957年他下台後，軍政府放寬壓力，准許巴蘭卡韋梅哈有1,500名信徒的四方福音會教會重新開放。"
+      },
+      "sources": [
+        9,
+        10
+      ]
+    },
+    {
+      "year": "1983–1990",
+      "from": 1983,
+      "to": 1990,
+      "tags": [
+        "revival"
+      ],
+      "title": {
+        "ko": "신오순절 대형 교회의 등장",
+        "en": "The rise of neo-Pentecostal megachurches",
+        "zh-TW": "新五旬節大型教會興起"
+      },
+      "text": {
+        "ko": "1983년 세사르·클라우디아 카스테야노스 부부가 보고타에 국제은사선교회(MCI)를 세우고 'G12' 셀 모임 방식을 개발했으며, 1990년에는 MCI에서 갈라져 나온 리카르도 로드리게스가 세계부흥센터(Centro Mundial de Avivamiento)를 세웠다. 1970~1990년대에 오늘날의 복음주의 교단과 대형 교회 대부분이 생겨났다.",
+        "en": "In 1983 César and Claudia Castellanos founded the International Charismatic Mission (MCI) in Bogotá and developed its 'G12' cell-group model; in 1990 Ricardo Rodríguez, breaking away from MCI, founded the Worldwide Revival Centre (Centro Mundial de Avivamiento). Most of today's evangelical denominations and megachurches emerged between the 1970s and 1990s.",
+        "zh-TW": "1983年卡斯特亞諾斯夫婦（César and Claudia Castellanos）在波哥大創立國際靈恩宣教會（MCI），發展出「G12」小組模式；1990年從MCI分出的羅德里格斯（Ricardo Rodríguez）創立世界復興中心（Centro Mundial de Avivamiento）。今日大多數福音派宗派與大型教會都在1970至1990年代出現。"
+      },
+      "sources": [
+        1,
+        11
+      ]
+    },
+    {
+      "year": "1991–1994",
+      "from": 1991,
+      "to": 1994,
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "1991년 헌법과 종교자유법",
+        "en": "The 1991 constitution and the religious freedom law",
+        "zh-TW": "1991年憲法與宗教自由法"
+      },
+      "text": {
+        "ko": "1991년 헌법 제19조는 종교의 자유를 보장하고 모든 교회와 종교 단체가 법 앞에 똑같이 자유롭다고 규정했다. 이를 구체화한 1994년 5월 23일의 법률 제133호는 어떤 교회도 국가 교회가 아니라고 밝히고, 내무부(당시 정부부)의 등록으로 교회에 법인격을 주며, 국가가 교회와 협약을 맺을 수 있게 했다. 헌법 제정 뒤 복음주의 정당들이 생겨 의회와 지방의회에 진출했다.",
+        "en": "Article 19 of the 1991 constitution guaranteed freedom of religion and declared all churches and religious bodies equally free before the law. Law 133 of 23 May 1994, which develops it, states that no church is or will be official or established, grants legal personality to churches registered with the Ministry of Government (now Interior), and allows the state to sign agreements with them. After 1991 evangelical parties formed and won seats in Congress and local councils.",
+        "zh-TW": "1991年憲法第19條保障宗教自由，並規定所有教會與宗教團體在法律前同樣自由。落實此條的1994年5月23日第133號法律宣布沒有任何教會是官方或國家教會，由政府部（今內政部）登記賦予教會法人資格，並准許國家與教會簽訂協約。1991年後，福音派政黨陸續成立，並在國會與地方議會取得席次。"
+      },
+      "sources": [
+        11,
+        12
+      ]
+    },
+    {
+      "year": "1997–1998",
+      "from": 1997,
+      "to": 1998,
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "비가톨릭 기독교 단체들과의 공법 협약",
+        "en": "The public-law agreement with non-Catholic Christian churches",
+        "zh-TW": "與非天主教基督教團體的公法協約"
+      },
+      "text": {
+        "ko": "1997년 12월 2일 정부는 하나님의성회 총회, 포스퀘어 교회, 콜롬비아 연합오순절교회, 웨슬리언교회, 콜롬비아 복음주의협의회(CEDECOL) 등 비가톨릭 기독교 단체 12곳과 '국내 공법 협약 제1호'를 맺었고, 1998년 2월 법령 제354호로 이를 승인했다. 협약은 이들 교회가 집례한 혼인의 민사 효력, 공립학교의 비가톨릭 기독교 교육, 군·교도소·병원에서의 목회 돌봄을 인정했다.",
+        "en": "On 2 December 1997 the government signed 'Internal Public Law Agreement No. 1' with 12 non-Catholic Christian bodies, among them the Assemblies of God, the Foursquare Church, the United Pentecostal Church of Colombia, the Wesleyan Church and the Evangelical Council of Colombia (CEDECOL); Decree 354 of February 1998 approved it. It gave civil effect to marriages performed by their ministers, provided for non-Catholic Christian religious education in public schools, and for chaplaincy in the armed forces, prisons and hospitals.",
+        "zh-TW": "1997年12月2日，政府與神召會、四方福音會、哥倫比亞聯合五旬節教會、衛斯理會、哥倫比亞福音派協議會（CEDECOL）等12個非天主教基督教團體簽訂「第1號國內公法協約」，並以1998年2月的第354號法令核准。協約承認這些教會牧師主持的婚禮具民事效力，並規定公立學校的非天主教基督教宗教教育，以及軍隊、監獄、醫院中的牧靈關懷。"
+      },
+      "sources": [
+        13,
+        14
+      ]
+    }
+  ],
+  "issues": [
+    {
+      "asOf": "2023",
+      "tags": [
+        "statistics"
+      ],
+      "title": {
+        "ko": "조사마다 다른 개신교인 비율: 약 10~17%",
+        "en": "Protestant share varies by survey: about 10–17%",
+        "zh-TW": "各調查的基督新教比例不一：約10%至17%"
+      },
+      "text": {
+        "ko": "공식 종교 통계는 따로 없다. 통계청(DANE)의 2021년 정치문화조사에서 18세 이상 가운데 '복음주의·오순절'은 5.5%, '개신교(전통·비복음주의)'는 4.1%로 합계 9.6%였다(2019년 10.6%). 미국 국무부 보고서가 인용한 라티노바로메트로 2023년 조사는 개신교인을 17%로, 가톨릭을 64%로 집계했다. 2010년 주요 도시 등의 성인 3,853명을 조사한 윌리엄 베르트란의 연구는 개신교·복음주의 16.7%를 보고하며, 콜롬비아 개신교는 대부분 오순절 계열이고 장로교·루터교 같은 역사적 개신교라고 답한 사람은 0.4%에 그쳤다고 밝혔다.",
+        "en": "There are no official religious statistics. In the national statistics office (DANE) Political Culture Survey 2021, 5.5% of adults identified as 'Evangelical and Pentecostal' and 4.1% as 'Protestant (traditional or non-evangelical)', 9.6% in all (10.6% in 2019). Latinobarómetro's 2023 survey, cited by the US State Department, put Protestants at 17% and Catholics at 64%. William Beltrán's 2010 survey of 3,853 adults in the main cities and other areas found 16.7% Protestant or evangelical, overwhelmingly Pentecostal; only 0.4% of respondents named a historic Protestant church such as Presbyterian or Lutheran.",
+        "zh-TW": "哥倫比亞沒有官方的宗教統計。國家統計局（DANE）2021年政治文化調查中，18歲以上者有5.5%自認「福音派與五旬節派」，4.1%自認「基督新教（傳統或非福音派）」，合計9.6%（2019年為10.6%）。美國國務院報告引用的拉美晴雨表（Latinobarómetro）2023年調查則顯示基督新教徒占17%、天主教徒占64%。貝爾特蘭（William Beltrán）2010年對主要城市等地3,853名成人的調查得出基督新教與福音派占16.7%，其中絕大多數屬五旬節派，自認長老會、信義會等歷史性基督新教者僅占0.4%。"
+      },
+      "sources": [
+        11,
+        14,
+        15,
+        16
+      ]
+    },
+    {
+      "asOf": "2025",
+      "tags": [
+        "persecution"
+      ],
+      "title": {
+        "ko": "무장 분쟁 속 목회자와 교인 피살",
+        "en": "Pastors and church members killed amid armed conflict",
+        "zh-TW": "武裝衝突中遇害的牧師與信徒"
+      },
+      "text": {
+        "ko": "미국 국무부 보고서에 따르면 콜롬비아 검찰은 2023년 비국가 무장 세력에게 살해된 종교 지도자를 4명(2022년 3명)으로 집계했다. 영국의 인권 단체 CSW는 2024~2025년 무장 단체 영향 지역에서 목회자와 교회 지도자가 적어도 5명 살해됐다고 밝혔다. 2025년 4월 과비아레주 칼라마르에서 개신교회 지도자들이 무장 단체의 소환을 받고 실종됐다가 7월 집단 매장지에서 발견됐는데, '크리스채너티 투데이'는 목사를 포함한 8명, 오픈도어는 7명으로 전했고, 현지 검찰은 FARC 이탈파 '제1전선'이 이들을 ELN 대원으로 오인한 것으로 보았다.",
+        "en": "According to the US State Department, Colombia's Attorney General's Office reported four religious leaders killed by non-state armed actors in 2023 (three in 2022). The UK group CSW says at least five pastors and church leaders were murdered in 2024 and 2025 in areas controlled or influenced by armed groups. In April 2025 Protestant church leaders summoned by an armed group disappeared near Calamar, Guaviare, and were found in a mass grave in July: eight people including a pastor according to Christianity Today, seven according to Open Doors. The local prosecutor said the FARC dissident Frente Primero had taken them for ELN members.",
+        "zh-TW": "根據美國國務院報告，哥倫比亞檢察總署統計2023年有4名宗教領袖遭非國家武裝人員殺害（2022年為3名）。英國人權組織CSW指出，2024至2025年在武裝團體控制或影響的地區，至少有5名牧師與教會領袖遇害。2025年4月，數名基督新教教會領袖在瓜維亞雷省卡拉馬爾附近應武裝團體傳喚後失蹤，7月在亂葬坑中被尋獲：《今日基督教》稱包括一名牧師在內共8人，敞開的門（Open Doors）則稱7人。當地檢方表示，FARC分裂團體「第一陣線」把他們誤認為ELN成員。"
+      },
+      "sources": [
+        14,
+        17,
+        18,
+        19
+      ]
+    },
+    {
+      "asOf": "2026",
+      "tags": [
+        "persecution"
+      ],
+      "title": {
+        "ko": "오픈도어 47위와 원주민 보호구역의 개종자",
+        "en": "Open Doors rank 47 and converts on indigenous reserves",
+        "zh-TW": "敞開的門排名第47與原住民保留區的歸信者"
+      },
+      "text": {
+        "ko": "오픈도어의 2026년 세계 기독교 박해 순위에서 콜롬비아는 47위(2025년 46위)였고, 주요 요인으로 조직범죄와 부족 공동체의 압박이 꼽혔다. CSW와 미국 국무부 보고서에 따르면 1998년 헌법재판소 판결로 원주민 보호구역의 전통 당국이 종교 생활을 규율할 수 있어, 일부 지역에서는 개신교로 개종한 주민이 구금·처벌되거나 혜택에서 배제되거나 쫓겨났다. CSW는 2016년 이후 종교 문제로 쫓겨난 가족을 46가구로 집계했다(2022년 보고).",
+        "en": "Colombia ranked 47th on Open Doors' 2026 World Watch List (46th in 2025), which names organised crime and clan oppression as the main drivers. According to CSW and the US State Department, a 1998 Constitutional Court ruling lets traditional authorities on indigenous reserves regulate religious practice, and in some places converts to Protestant churches have been detained, punished, excluded from benefits or expelled; CSW counted 46 families displaced over religious freedom since 2016 (December 2022 report).",
+        "zh-TW": "在敞開的門2026年全球迫害基督徒國家排名中，哥倫比亞列第47名（2025年第46名），主要因素為組織犯罪與部族壓迫。根據CSW與美國國務院報告，1998年憲法法院的判決允許原住民保留區的傳統當局規範宗教活動，部分地區歸信基督新教的居民因此遭拘禁、處罰、被排除於福利之外或被驅逐；CSW統計自2016年以來有46個家庭因宗教自由問題被迫遷離（2022年12月報告）。"
+      },
+      "sources": [
+        14,
+        18,
+        19
+      ]
+    },
+    {
+      "asOf": "2023",
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "협약 교회와 미가입 교회의 차이",
+        "en": "Signatory and non-signatory churches",
+        "zh-TW": "簽約教會與未簽約教會的差別"
+      },
+      "text": {
+        "ko": "미국 국무부 보고서에 따르면 2023년 법령 제922호는 가톨릭 교회, 유대교 공동체, 그리고 1997년 공법 협약에 서명한 비가톨릭 기독교 교단 20곳이 집례한 혼인을 인정했다. 협약에 서명하지 않았거나 서명 단체에 속하지 않은 교회의 교인은 민사 혼인을 해야 하고, 이런 교회는 군·교도소 등에서 목회 돌봄을 제공할 수 없다. 2023년 내무부에 들어온 종교 단체 인가 신청의 99.7%가 복음주의 교회에서 나왔다.",
+        "en": "According to the US State Department, Decree 922 of 2023 recognises marriages performed by the Catholic Church, the Jewish community and 20 non-Catholic Christian denominations that are signatories to the 1997 public-law agreement. Members of churches that are not signatories or affiliated with one must marry in a civil ceremony, and such churches cannot provide chaplaincy. In 2023, 99.7% of applications for recognition received by the Interior Ministry came from evangelical churches.",
+        "zh-TW": "根據美國國務院報告，2023年第922號法令承認天主教會、猶太社群，以及簽署1997年公法協約的20個非天主教基督教宗派所主持的婚禮。未簽署協約、也不隸屬簽約團體的教會，其信徒須辦理民事婚禮，這些教會也不能提供隨軍等牧靈關懷。2023年內政部收到的宗教團體認可申請中，有99.7%來自福音派教會。"
+      },
+      "sources": [
+        14
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "A Chronology of Protestant Beginnings in Colombia: 1629–1996",
+      "publisher": "PROLADES (Clifton L. Holland, rev. 2009)",
+      "url": "https://www.ranchocolibri.net/prolades/encyclopedia/historical/chron-col.pdf",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 2,
+      "title": "Evangelicalism in Colombia: Stressful Times, Then and Now",
+      "publisher": "Direction 20, no. 1 (Peter J. Loewen, 1991)",
+      "url": "https://directionjournal.org/20/1/evangelicalism-in-colombia-stressful.html",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 3,
+      "title": "Redes comunicativas y tácticas distributivas del periódico presbiteriano El Evangelista Colombiano, 1912-1945",
+      "publisher": "Historia y Espacio 18, no. 59, Universidad del Valle (Daniel Andrés Zambrano Pinargote, 2022)",
+      "url": "https://historiayespacio.univalle.edu.co/index.php/historia_y_espacio/article/download/12464/15283/47486",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 4,
+      "title": "RG 88: Colombia Mission records",
+      "publisher": "Presbyterian Historical Society (PC(USA))",
+      "url": "https://pcusa.org/historical-society/collections/research-tools/guides-archival-collections/rg-88",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 5,
+      "title": "Presbyterian Church of Colombia",
+      "publisher": "World Council of Churches",
+      "url": "https://www.oikoumene.org/member-churches/presbyterian-church-of-colombia",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 6,
+      "title": "Iglesia Presbiteriana de Colombia",
+      "publisher": "Wikipedia (español)",
+      "url": "https://es.wikipedia.org/wiki/Iglesia_Presbiteriana_de_Colombia",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 7,
+      "title": "Online books by H. B. Pratt (Henry Barrington), 1832-1912",
+      "publisher": "The Online Books Page, University of Pennsylvania",
+      "url": "https://onlinebooks.library.upenn.edu/webbin/who/Pratt%2c%20H%2e%20B%2e%20%28Henry%20Barrington%29%2c%201832%2d1912",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 8,
+      "title": "La Santa Biblia: constando del antiguo y del nuevo testamento (New York: Sociedad Bíblica Americana, 1893)",
+      "publisher": "Atla Digital Library (Princeton Theological Seminary Library)",
+      "url": "https://dl.atla.com/concern/works/9c67wr095?locale=en",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 9,
+      "title": "The Fate of Protestants in Colombia",
+      "publisher": "Christianity Today (Clyde W. Taylor, 1957-10-28)",
+      "url": "https://www.christianitytoday.com/ct/1957/october-28/fate-of-protestants-in-colombia.html",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 10,
+      "title": "Colombia: Armistice for Protestants",
+      "publisher": "TIME (1957-09-23)",
+      "url": "https://time.com/archive/6828733/colombia-armistice-for-protestants/",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 11,
+      "title": "Religión en Colombia",
+      "publisher": "Wikipedia (español)",
+      "url": "https://es.wikipedia.org/wiki/Protestantismo_en_Colombia",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 12,
+      "title": "Ley 133 de 1994, por la cual se desarrolla el Derecho de Libertad Religiosa y de Cultos",
+      "publisher": "Cancillería de Colombia (Normograma)",
+      "url": "https://cancilleria.gov.co/sites/default/files/Normograma/docs/ley_0133_1994.htm",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 13,
+      "title": "Decreto 354 de 1998 (Convenio de Derecho Público Interno número 1 de 1997)",
+      "publisher": "Función Pública, Gestor Normativo",
+      "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=3278",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 14,
+      "title": "2023 Report on International Religious Freedom: Colombia",
+      "publisher": "US Department of State, via ecoi.net",
+      "url": "https://www.ecoi.net/en/document/2111844.html",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 15,
+      "title": "Encuesta de Cultura Política (ECP) 2021: presentación de resultados",
+      "publisher": "DANE (Departamento Administrativo Nacional de Estadística)",
+      "url": "https://www.dane.gov.co/files/investigaciones/ecpolitica/Presen_rueda_de_prensa_ECP_21.pdf",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 16,
+      "title": "Descripción cuantitativa de la pluralización religiosa en Colombia",
+      "publisher": "Universitas Humanística no. 73, Pontificia Universidad Javeriana (William Mauricio Beltrán, 2012)",
+      "url": "https://revistas.javeriana.edu.co/index.php/univhumanistica/article/download/3636/4883/0",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 17,
+      "title": "Evangelicals Murdered as Armed Groups Reclaim Territory in Colombia",
+      "publisher": "Christianity Today (Hernán Restrepo, 2025-07-08)",
+      "url": "https://www.christianitytoday.com/2025/07/evangelicals-murdered-colombia-guerrila/",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 18,
+      "title": "Colombia: World Watch List 2026",
+      "publisher": "Open Doors Australia",
+      "url": "https://www.opendoors.org.au/world-watch-list/colombia/",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 19,
+      "title": "General Briefing: Colombia",
+      "publisher": "CSW (Christian Solidarity Worldwide, 2025-05-29)",
+      "url": "https://www.csw.org.uk/2025/05/29/report/6516/article.htm",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

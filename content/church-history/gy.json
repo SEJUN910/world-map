@@ -1,0 +1,517 @@
+{
+  "country": "gy",
+  "status": "published",
+  "updated": "2026-12-09",
+  "firstYear": 1743,
+  "title": {
+    "ko": "가이아나 개신교 역사",
+    "en": "History of Protestantism in Guyana",
+    "zh-TW": "蓋亞那基督新教歷史"
+  },
+  "summary": {
+    "ko": "1738년 모라비아 선교사와 1743년 버비스의 루터교회, 1823년 데머라라 노예 봉기와 선교사 존 스미스의 옥사, 영국 식민지의 국교였던 성공회부터 인구 4분의 1에 가까운 오순절파가 자리 잡은 오늘까지 가이아나 개신교의 흐름을 정리했습니다.",
+    "en": "Guyanese Protestant history: Moravians in 1738, the Lutherans of Berbice in 1743, the 1823 Demerara rebellion and the missionary John Smith, the Anglican colonial establishment, and today's large Pentecostal share.",
+    "zh-TW": "從1738年的摩拉維亞宣教士、1743年伯比斯的路德宗教會，到1823年德梅拉拉奴隸起義與宣教士約翰．史密斯死於獄中、英屬殖民地國教聖公會，以及今日接近人口四分之一的五旬節派，整理蓋亞那基督新教的發展。"
+  },
+  "overview": {
+    "ko": [
+      "가이아나의 개신교는 네덜란드 식민지 시대에 시작됐다. 17세기부터 네덜란드 개혁교회가 정착민을 돌봤고, 1738년 모라비아 형제단 선교사들이 노예와 아라와크 원주민에게 전도했지만 이 사역은 약 70년 뒤 끊겼다. 1743년 버비스의 루터교인들이 세운 에벤에셀 교회는 지금의 가이아나 복음주의 루터교회로 이어져, 이 나라에서 가장 오래 이어진 개신교회가 됐다.",
+      "1803년 영국이 이 지역을 차지한 뒤 런던선교회(1808), 감리교, 성공회 선교가 노예와 해방민 사이에서 자랐다. 1823년 데머라라 노예 봉기 때 런던선교회 선교사 존 스미스가 주동자로 몰려 사형 선고를 받고 옥중에서 숨진 사건은 영국의 노예제 폐지 여론에 영향을 끼쳤다. 1842년 성공회 교구가 세워졌고, 성공회는 1966년 독립 때까지 국교였다. 1838년부터 들어온 인도인 계약 노동자들 사이에서는 캐나다 장로교회와 루터교회가 선교했다.",
+      "독립 뒤 교회들은 자치 교단이 되고 1967년 가이아나 교회협의회를 만들었지만, 1976년 교회 학교가 국가로 넘어가고 1980년대에는 정부와 갈등을 겪었다. 1950년대에 들어온 오순절 교단들은 크게 자라 2012년 인구조사에서 인구의 약 23%를 차지해 가장 큰 기독교 집단이 됐고, 성공회와 감리교 같은 역사적 교단은 줄었다. 오늘날 기독교인은 인구의 약 64%이며 힌두교인과 무슬림이 그 뒤를 잇는다."
+    ],
+    "en": [
+      "Protestantism in Guyana began in the Dutch colonial period. From the seventeenth century the Dutch Reformed Church served the settlers, and in 1738 Moravian missionaries began preaching to enslaved Africans and Arawak people, though their work ended about seventy years later. The Ebenezer church founded by Lutherans in Berbice in 1743 continues today as the Evangelical Lutheran Church in Guyana, the country's longest-lasting Protestant church.",
+      "After Britain took the colonies in 1803, the London Missionary Society (from 1808), the Methodists and the Anglicans grew among the enslaved and, later, the freed population. In the Demerara slave rebellion of 1823 the LMS missionary John Smith was blamed as an instigator, sentenced to death and died in prison, a case that fed British opinion against slavery. An Anglican diocese was created in 1842, and Anglicanism remained the state religion until independence in 1966. Canadian Presbyterians and Lutherans worked among the Indian indentured labourers who arrived from 1838.",
+      "After independence the churches became self-governing and in 1967 formed the Guyana Council of Churches, but church schools were taken over by the state in 1976 and the churches clashed with the government in the 1980s. Pentecostal denominations that arrived in the 1950s grew until, in the 2012 census, about 23% of the population called themselves Pentecostal, the largest Christian group, while historic churches such as the Anglicans and Methodists shrank. Christians make up about 64% of the population today, followed by Hindus and Muslims."
+    ],
+    "zh-TW": [
+      "蓋亞那的基督新教始於荷蘭殖民時期。17世紀起荷蘭歸正會牧養殖民者；1738年摩拉維亞弟兄會宣教士開始向奴隸和阿拉瓦克原住民傳道，但約70年後中斷。1743年伯比斯的路德宗信徒建立的以便以謝教會，延續為今日的蓋亞那福音信義會，是該國延續最久的基督新教教會。",
+      "1803年英國取得這些殖民地後，倫敦傳道會（1808年起）、衛理公會和聖公會在奴隸及後來的自由民中成長。1823年德梅拉拉奴隸起義時，倫敦傳道會宣教士約翰．史密斯被指為煽動者，被判死刑後死於獄中，此事影響了英國廢除奴隸制的輿論。1842年成立聖公會教區，聖公會在1966年獨立前一直是國教。加拿大長老會和路德宗則在1838年起到來的印度契約勞工中宣教。",
+      "獨立後各教會成為自治教會，並於1967年組成蓋亞那教會協會；但1976年教會學校被收歸國家管理，1980年代教會也與政府發生衝突。1950年代傳入的五旬節派大幅成長，在2012年人口普查中約占人口23%，成為最大的基督教群體，聖公會、衛理公會等歷史教會則逐漸縮小。今日基督徒約占人口64%，其次是印度教徒和穆斯林。"
+    ]
+  },
+  "events": [
+    {
+      "year": "1738",
+      "from": 1738,
+      "tags": [
+        "mission"
+      ],
+      "title": {
+        "ko": "모라비아 형제단 선교사들의 도착",
+        "en": "Moravian missionaries arrive",
+        "zh-TW": "摩拉維亞弟兄會宣教士抵達"
+      },
+      "text": {
+        "ko": "17세기부터 네덜란드 개혁교회가 네덜란드인 정착민을 돌봤지만 아프리카 노예와 원주민에게는 거의 손을 쓰지 않았다. 1738년 모라비아 형제단 선교사들이 네덜란드령 버비스에 와서 농장 노예들에게 전도하기 시작했고, 곧 아라와크 원주민에게로 사역을 넓혔다. 모라비아교회 자료에 따르면 이들은 영구적인 선교지를 세우지 못했고, 사역은 약 70년 뒤 중단됐다.",
+        "en": "From the seventeenth century the Dutch Reformed Church served the Dutch settlers but did little for enslaved Africans or Amerindians. In 1738 Moravian missionaries arrived in Dutch-ruled Berbice and began preaching to plantation slaves, soon extending the work to the Arawak people. According to Moravian sources they never established a permanent mission, and the work was abandoned after about seventy years.",
+        "zh-TW": "17世紀起荷蘭歸正會牧養荷蘭殖民者，但幾乎沒有照顧非洲奴隸和原住民。1738年摩拉維亞弟兄會宣教士來到荷屬伯比斯，開始向農園奴隸傳道，不久把工作擴展到阿拉瓦克原住民。根據摩拉維亞教會的資料，他們未能建立永久的宣教站，這項工作約70年後中斷。"
+      },
+      "sources": [
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "year": "1743",
+      "from": 1743,
+      "tags": [
+        "founding"
+      ],
+      "title": {
+        "ko": "버비스의 에벤에셀 루터교회",
+        "en": "Ebenezer Lutheran Church in Berbice",
+        "zh-TW": "伯比斯的以便以謝路德會"
+      },
+      "text": {
+        "ko": "1743년 10월 버비스강 상류 약 85마일 지점의 한 농장에서 아우크스부르크 신앙고백을 따르는 루터교인들이 모여, 네덜란드 개혁교회와 별도로 '루터교 신앙의 자유로운 실천'을 허락해 달라고 요청했다. 이 모임이 에벤에셀 루터교회의 시작으로 여겨지며, 첫 목사 J. H. 패르케니우스는 1752년에야 도착했다. 교회는 1795년 새 도시 뉴암스테르담에 땅을 얻었고, 1803년 그곳에 예배당을 다시 세웠다.",
+        "en": "In October 1743 Lutherans of the Augsburg Confession met on a plantation about 85 miles up the Berbice River and asked for the 'free exercise of the Lutheran religion' apart from the Dutch Reformed Church. The meeting is regarded as the birth of Ebenezer Lutheran Church, whose first pastor, J. H. Faerkenius, did not arrive until 1752. The church was granted land in the new town of New Amsterdam in 1795 and re-erected its building there in 1803.",
+        "zh-TW": "1743年10月，遵守《奧格斯堡信條》的路德宗信徒在伯比斯河上游約85英里處的一座農園聚會，請求在荷蘭歸正會之外「自由實踐路德宗信仰」。這次聚會被視為以便以謝路德會的開端，第一位牧師法爾克尼烏斯（J. H. Faerkenius）直到1752年才抵達。教會在1795年於新建的新阿姆斯特丹取得土地，並於1803年在那裡重建禮拜堂。"
+      },
+      "sources": [
+        1,
+        3
+      ]
+    },
+    {
+      "year": "1802–1814",
+      "from": 1802,
+      "to": 1814,
+      "tags": [
+        "mission",
+        "persecution"
+      ],
+      "title": {
+        "ko": "감리교의 시작과 선교사 추방",
+        "en": "Methodism begins and a missionary is expelled",
+        "zh-TW": "衛理公會的開始與宣教士遭驅逐"
+      },
+      "text": {
+        "ko": "1802년 네비스섬에서 온 해방 노예 윌리엄 클랙스턴과 윌리엄 파월이 조지타운에서 설교를 시작했다. 1805년 토머스 코크가 영국에서 보낸 첫 감리교 목사 존 핵쇼가 도착했지만, 그가 노예와 해방민에게 설교하고 글을 가르칠 것을 우려한 보존(Beaujon) 총독이 그를 추방했다. 영국 감리교 목사가 다시 들어올 수 있게 된 것은 1814년이었다(미국 선교 기관 연표는 웨슬리 감리교 선교회의 시작을 1815년으로 적는다).",
+        "en": "In 1802 two freed slaves from Nevis, William Claxton and William Powell, began preaching in Georgetown. In 1805 John Hackshaw, sent from England by Thomas Coke as the first Methodist minister, arrived, but Governor Beaujon deported him for fear that he would preach to and educate enslaved and freed people. A British Methodist minister was allowed in again only in 1814 (a mission-agency chronology dates the Wesleyan Methodist Missionary Society's work to 1815).",
+        "zh-TW": "1802年，來自尼維斯島的兩位獲釋奴隸威廉．克拉克斯頓和威廉．鮑威爾開始在喬治城講道。1805年，湯瑪斯．科克從英國差派的第一位衛理公會牧師約翰．哈克肖抵達，但總督博容（Beaujon）擔心他向奴隸和自由民講道、施教，把他驅逐出境。英國衛理公會牧師直到1814年才再獲准入境（一份宣教機構年表則把衛斯理宗宣教會的工作記為1815年開始）。"
+      },
+      "sources": [
+        7,
+        6
+      ]
+    },
+    {
+      "year": "1808",
+      "from": 1808,
+      "tags": [
+        "mission",
+        "social"
+      ],
+      "title": {
+        "ko": "런던선교회와 존 레이",
+        "en": "The London Missionary Society and John Wray",
+        "zh-TW": "倫敦傳道會與約翰．雷"
+      },
+      "text": {
+        "ko": "1808년 2월 6일 런던선교회(LMS)의 존 레이 목사가 농장주 헤르마뉘스 포스트의 요청으로 데머라라에 도착해, 그의 농장 르 수브니르의 노예들에게 설교하고 읽기와 쓰기를 가르쳤다. 이후 르 수브니르, 뉴암스테르담, 스타브룩, 프로비던스에 예배당이 섰고 데머라라와 버비스에 첫 학교들이 세워졌다. 이 회중교회들은 1883년 영국령 기아나 회중교회연합(지금의 가이아나 회중교회연합)으로 묶였다.",
+        "en": "On 6 February 1808 the Rev. John Wray of the London Missionary Society arrived in Demerara at the request of the planter Hermanus Post, preaching to the enslaved people on Post's plantation Le Ressouvenir and teaching them to read and write. Chapels followed at Le Ressouvenir, New Amsterdam, Stabroek and Providence, along with the first schools in Demerara and Berbice. In 1883 these Congregational churches united as the British Guiana Congregational Union, today the Guyana Congregational Union.",
+        "zh-TW": "1808年2月6日，倫敦傳道會的約翰．雷（John Wray）牧師應農園主赫爾曼努斯．波斯特之請抵達德梅拉拉，在波斯特的勒蘇弗尼爾農園向奴隸講道，並教他們讀書寫字。隨後在勒蘇弗尼爾、新阿姆斯特丹、斯塔布魯克和普羅維登斯建立禮拜堂，並在德梅拉拉和伯比斯創辦最早的學校。這些公理會教會於1883年聯合為英屬圭亞那公理會聯會，即今日的蓋亞那公理會聯會。"
+      },
+      "sources": [
+        8,
+        9
+      ]
+    },
+    {
+      "year": "1823–1824",
+      "from": 1823,
+      "to": 1824,
+      "tags": [
+        "persecution",
+        "politics"
+      ],
+      "title": {
+        "ko": "데머라라 노예 봉기와 선교사 존 스미스",
+        "en": "The Demerara rebellion and the missionary John Smith",
+        "zh-TW": "德梅拉拉奴隸起義與宣教士約翰．史密斯"
+      },
+      "text": {
+        "ko": "1823년 8월 18일 데머라라 동해안의 약 55개 농장에서 노예 약 1만 1천~1만 2천 명이 봉기했고, 런던선교회 베델 예배당(르 수브니르 농장)의 집사와 교인들이 깊이 관여했다. 농장주들은 1817년부터 이 예배당을 맡은 선교사 존 스미스를 주동자로 몰았고, 군사재판은 감형을 건의하면서도 그에게 사형을 선고했다. 스미스는 감형 소식이 도착하기 전인 1824년 2월 6일 옥중에서 숨져 '데머라라의 순교자'로 불렸고, 그의 죽음은 영국에서 큰 분노를 일으켜 노예제 폐지 운동에 힘을 보탰다.",
+        "en": "On 18 August 1823 some 11,000 to 12,000 enslaved people on about 55 plantations on the East Coast of Demerara rose up, and deacons and members of the LMS Bethel Chapel at Le Ressouvenir were deeply involved. Planters blamed John Smith, the missionary in charge of the chapel since 1817, and a court-martial sentenced him to death with a recommendation for mercy. Smith died in prison on 6 February 1824, before his reprieve arrived, and became known as the 'Demerara Martyr'; his death caused outrage in Britain and gave impetus to the campaign against slavery.",
+        "zh-TW": "1823年8月18日，德梅拉拉東海岸約55座農園的奴隸約1萬1千至1萬2千人起義，倫敦傳道會伯特利禮拜堂（勒蘇弗尼爾農園）的執事和會友深涉其中。農園主指控自1817年起主持該禮拜堂的宣教士約翰．史密斯是主謀，軍事法庭判他死刑，同時建議減刑。史密斯在減刑令送達前，於1824年2月6日死於獄中，被稱為「德梅拉拉的殉道者」；他的死在英國引起強烈憤慨，推動了廢除奴隸制運動。"
+      },
+      "sources": [
+        10,
+        9,
+        11
+      ],
+      "image": {
+        "file": "File:Demerara 1823.jpg",
+        "alt": {
+          "ko": "1823년 데머라라 노예 봉기를 기록한 조슈아 브라이언트의 1824년 책에 실린 데머라라 식민지 지도",
+          "en": "Map of the colony of Demerara from Joshua Bryant's 1824 account of the 1823 slave insurrection",
+          "zh-TW": "約書亞．布萊恩特1824年記述1823年奴隸起義一書中的德梅拉拉殖民地地圖"
+        },
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Demerara_1823.jpg/960px-Demerara_1823.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Demerara_1823.jpg",
+        "width": 640,
+        "height": 613,
+        "author": "Bryant, Joshua, active 1795-1810",
+        "license": "Public domain"
+      }
+    },
+    {
+      "year": "1842",
+      "from": 1842,
+      "tags": [
+        "founding",
+        "politics"
+      ],
+      "title": {
+        "ko": "성공회 기아나 교구 설립",
+        "en": "The Anglican Diocese of Guiana is created",
+        "zh-TW": "聖公會圭亞那教區成立"
+      },
+      "text": {
+        "ko": "1842년 8월 24일 윌리엄 오스틴이 초대 주교로 서품되면서 데머라라·에세키보·버비스를 관할하는 성공회 기아나 교구가 생겼다. 성공회는 1966년 독립 때까지 영국령 기아나의 국교였고, 1986년에도 신자 약 12만 5천 명으로 가장 큰 교단이었다. 교구는 오늘날 서인도 관구의 8개 교구 가운데 하나로 수리남과 프랑스령 기아나도 관할한다.",
+        "en": "On 24 August 1842 William Austin was consecrated as first bishop of the new Anglican Diocese of Guiana, covering Demerara, Essequibo and Berbice. Anglicanism was the state religion of British Guiana until independence in 1966, and in 1986 the Anglican Church was still the largest denomination, with about 125,000 adherents. The diocese is today one of eight in the Church in the Province of the West Indies and also covers Suriname and French Guiana.",
+        "zh-TW": "1842年8月24日，威廉．奧斯汀受祝聖為首任主教，管轄德梅拉拉、埃塞奎博和伯比斯的聖公會圭亞那教區隨之成立。聖公會在1966年獨立前一直是英屬圭亞那的國教，1986年仍以約12萬5千名信徒為最大教派。該教區今日是西印度群島教省的八個教區之一，也管轄蘇利南和法屬圭亞那。"
+      },
+      "sources": [
+        12,
+        13
+      ],
+      "image": {
+        "file": "File:Cathedral, Georgetown.jpg",
+        "alt": {
+          "ko": "가이아나 성공회 교구의 주교좌인 조지타운의 세인트조지 대성당 (2024년 사진)",
+          "en": "St George's Cathedral in Georgetown, seat of the Anglican Diocese of Guyana (photo from 2024)",
+          "zh-TW": "聖公會蓋亞那教區的主教座堂：喬治城聖喬治座堂（2024年攝）"
+        },
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Cathedral%2C_Georgetown.jpg/960px-Cathedral%2C_Georgetown.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Cathedral,_Georgetown.jpg",
+        "width": 640,
+        "height": 852,
+        "author": "Spiralwidget",
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+      }
+    },
+    {
+      "year": "1878",
+      "from": 1878,
+      "tags": [
+        "founding",
+        "mission"
+      ],
+      "title": {
+        "ko": "루터교회의 재건과 모라비아교회의 귀환",
+        "en": "Lutheran renewal and the Moravians' return",
+        "zh-TW": "路德會的重建與摩拉維亞教會回歸"
+      },
+      "text": {
+        "ko": "1841년 네덜란드 루터교회가 관계를 끊은 뒤 버비스 루터교회는 여러 교파 목회자에게 기댔고, 한동안 웨슬리 감리교의 관리 아래 있기도 했다. 1878년 가이아나 출신 첫 루터교 목사 존 로버트 미텔홀저가 사역을 시작해 1913년 숨질 때까지 교회를 다시 일으켰고, 교회는 1890년대 미국 동펜실베이니아 대회와 손잡은 뒤 1915년 미국 루터교 선교부의 선교지가 됐다. 같은 해 모라비아교회도 지주 퀸틴 호그의 초청으로(다른 자료는 바베이도스 모라비아교회의 지원으로 적는다) 그레이엄스홀 농장에서 해방 노예들을 위한 사역을 다시 시작했다.",
+        "en": "After the Dutch Lutherans cut their ties in 1841, the Berbice Lutherans relied on clergy of various churches and for some years were under Wesleyan control. In 1878 John Robert Mittelholzer, the first Guyanese Lutheran pastor, began a ministry that rebuilt the church until his death in 1913; it joined the East Pennsylvania Synod in the 1890s and in 1915 became a mission of the American Lutheran board. In the same year the Moravians returned at the invitation of the landowner Quintin Hogg (another account credits help from the Moravian Church in Barbados), starting a mission for former slaves at Graham's Hall.",
+        "zh-TW": "1841年荷蘭路德會斷絕關係後，伯比斯的路德會依靠各宗派的牧者，一度由衛斯理宗管理。1878年，第一位蓋亞那本地路德會牧師約翰．羅伯特．米特爾霍爾策開始牧會，直到1913年去世為止重建了教會；教會在1890年代加入美國東賓夕法尼亞大會，1915年成為美國路德會差會的宣教區。同年，摩拉維亞教會應地主昆廷．霍格之邀（另一說是得到巴貝多摩拉維亞教會的支援）重返，在格雷厄姆斯霍爾農園為獲釋奴隸展開宣教。"
+      },
+      "sources": [
+        1,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "year": "1885",
+      "from": 1885,
+      "tags": [
+        "mission",
+        "founding"
+      ],
+      "title": {
+        "ko": "인도인 계약 노동자 선교와 장로교회",
+        "en": "Missions among Indian indentured labourers and the Presbyterian Church",
+        "zh-TW": "印度契約勞工宣教與長老會"
+      },
+      "text": {
+        "ko": "1838년부터 1917년까지 인도에서 계약 노동자가 들어오자, 트리니다드에서 활동하던 캐나다 장로교 선교사 존 모턴이 1880년 이곳을 방문해 선교를 권했고 1885년 조지타운에 인도인을 위한 첫 회중인 번스 기념 장로교회가 섰다(미국 선교 기관 연표는 캐나다 장로교 선교의 시작을 1896년으로 적는다). 이 교회는 1945년 노회를 이루고 1961년 가이아나 장로교회로 이름을 바꿨으며, 미국 의회도서관 국가 연구에 따르면 1980년 장로교인은 약 3만 9천 명으로 세 번째로 큰 교단이었다. 루터교회도 1915년 무렵부터 인도인 전도에 나섰다.",
+        "en": "Indian indentured labourers arrived from 1838 to 1917. After a visit in 1880 by John Morton, a Canadian Presbyterian missionary in Trinidad, the first congregation for Indians, Burns Memorial Presbyterian Church, was founded in Georgetown in 1885 (a mission-agency chronology dates the Presbyterian Church in Canada's work to 1896). The church formed a presbytery in 1945 and took the name Guyana Presbyterian Church in 1961; according to the Library of Congress country study, Presbyterians numbered nearly 39,000 in 1980, the third-largest denomination. The Lutherans also began serious work among Indians around 1915.",
+        "zh-TW": "1838年至1917年間，印度契約勞工陸續到來。在千里達工作的加拿大長老會宣教士約翰．莫頓於1880年來訪後，1885年喬治城成立了第一個為印度人設立的會眾：伯恩斯紀念長老會（一份宣教機構年表則把加拿大長老會的工作記為1896年開始）。該教會於1945年組成中會，1961年改名為蓋亞那長老會；根據美國國會圖書館的國家研究，1980年長老會信徒近3萬9千人，是第三大教派。路德會也約從1915年起正式向印度人傳道。"
+      },
+      "sources": [
+        1,
+        16,
+        6,
+        13
+      ]
+    },
+    {
+      "year": "1956–1957",
+      "from": 1956,
+      "to": 1957,
+      "tags": [
+        "mission",
+        "revival"
+      ],
+      "title": {
+        "ko": "오순절 교단들의 도착과 성장",
+        "en": "Pentecostal denominations arrive and grow",
+        "zh-TW": "五旬節派宗派傳入並成長"
+      },
+      "text": {
+        "ko": "1956년 예언의 하나님의 교회, 1957년 하나님의 성회와 하나님의 교회(클리블랜드) 등 북미 오순절 교단들이 가이아나 선교를 시작했다. 미국 의회도서관 국가 연구는 1980년 오순절 신자를 약 2만 명으로 추산했지만, 2012년 인구조사에서는 인구의 약 23%(22.8%)가 오순절파라고 답해 가장 큰 기독교 집단이 됐다.",
+        "en": "North American Pentecostal denominations began work in Guyana in the mid-1950s: the Church of God of Prophecy in 1956, and the Assemblies of God and the Church of God (Cleveland, Tennessee) in 1957. The Library of Congress country study put Pentecostals at about 20,000 in 1980, but in the 2012 census about 23% of the population (22.8%) identified as Pentecostal, making it the largest Christian group.",
+        "zh-TW": "1950年代中期，北美的五旬節派宗派開始在蓋亞那宣教：1956年的預言神的教會，以及1957年的神召會和神的教會（田納西州克里夫蘭）。美國國會圖書館的國家研究估計1980年五旬節派信徒約2萬人，但在2012年人口普查中，約23%（22.8%）的人口自認屬五旬節派，成為最大的基督教群體。"
+      },
+      "sources": [
+        6,
+        13,
+        17,
+        19
+      ]
+    },
+    {
+      "year": "1967–1985",
+      "from": 1967,
+      "to": 1985,
+      "tags": [
+        "split_union",
+        "politics",
+        "social"
+      ],
+      "title": {
+        "ko": "교회협의회 결성과 정부와의 갈등",
+        "en": "The Council of Churches and conflict with the government",
+        "zh-TW": "教會協會成立與政教衝突"
+      },
+      "text": {
+        "ko": "독립 직후인 1967년 가이아나 교회협의회가 결성됐고, 같은 해 감리교는 영국 감리교회에서 자치 교단인 카리브·아메리카 감리교회로 옮겨 갔다. 1976년 정부가 교회 학교를 국가 관리로 넘기자 성공회와 가톨릭이 함께 반대했으나 막지 못했고, 16개 주요 교단을 대표하는 교회협의회는 1970~80년대 정부를 점점 더 공개적으로 비판했다. 1985년에는 집권 인민국가회의(PNC)의 영향 아래 있던 '이스라엘의 집' 단원들이 교회협의회 연례 총회를 물리적으로 막았고, 그해 경찰이 주요 교회 지도자들의 집을 수색했다.",
+        "en": "In 1967, soon after independence, the Guyana Council of Churches was formed, and in the same year Guyanese Methodism passed from the British Methodist Church to the autonomous Methodist Church in the Caribbean and the Americas. When the government took over church schools in 1976, the Anglican and Catholic churches jointly opposed it without success, and the council, representing sixteen major denominations, became an increasingly vocal critic of the government in the 1970s and 1980s. In 1985 members of the House of Israel, a group influenced by the ruling People's National Congress, physically prevented the council from holding its annual meeting, and later that year police searched the homes of leading church figures.",
+        "zh-TW": "獨立後不久的1967年，蓋亞那教會協會成立；同年，蓋亞那的衛理公會由英國衛理公會轉入自治的加勒比海與美洲衛理公會。1976年政府把教會學校收歸國家管理，聖公會和天主教共同反對但未能阻止；代表16個主要教派的教會協會在1970至80年代愈來愈公開地批評政府。1985年，受執政黨人民國家大會（PNC）影響的「以色列之家」成員以肢體阻止教會協會召開年會，同年警方搜查了主要教會領袖的住所。"
+      },
+      "sources": [
+        2,
+        7,
+        15
+      ]
+    },
+    {
+      "year": "1978",
+      "from": 1978,
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "존스타운 참사",
+        "en": "The Jonestown tragedy",
+        "zh-TW": "瓊斯鎮慘案"
+      },
+      "text": {
+        "ko": "미국인 짐 존스가 이끄는 인민사원(Peoples Temple)은 1974년 정부의 환영 속에 포트카이투마 부근에 정착했다. 1978년 학대 의혹을 조사하러 온 미국 하원의원 리오 라이언이 총격으로 숨진 뒤, 존스는 900명이 넘는 신도를 살해와 자살로 몰아넣었다. 미국 의회도서관 국가 연구는 이 단체를 가이아나 교회들과 구별해 '컬트' 항목에서 다룬다.",
+        "en": "The Peoples Temple, led by the American Jim Jones, settled near Port Kaituma in 1974 with the government's welcome. In 1978, after US Congressman Leo Ryan was shot while investigating allegations of abuse, Jones coerced more than 900 members into murder and suicide. The Library of Congress country study treats the group under 'cults', separately from Guyana's churches.",
+        "zh-TW": "由美國人吉姆．瓊斯領導的人民聖殿教（Peoples Temple）於1974年在政府歡迎下定居於凱圖馬港附近。1978年，前來調查虐待指控的美國眾議員李奧．萊恩遭槍殺後，瓊斯迫使900多名成員集體被殺與自殺。美國國會圖書館的國家研究把這個團體放在「邪教」項目下，與蓋亞那的教會分開處理。"
+      },
+      "sources": [
+        14
+      ]
+    }
+  ],
+  "issues": [
+    {
+      "asOf": "2012",
+      "tags": [
+        "statistics"
+      ],
+      "title": {
+        "ko": "인구의 약 64%가 기독교인, 오순절파가 최대",
+        "en": "About 64% Christian, with Pentecostals the largest group",
+        "zh-TW": "約64%為基督徒，五旬節派最多"
+      },
+      "text": {
+        "ko": "가장 최근 종교 통계인 2012년 인구조사에서 기독교인은 인구의 약 64%, 힌두교인 25%, 무슬림 7%였다. 기독교인 가운데 오순절파가 23%(22.8%)로 가장 많고 가톨릭 7%, 성공회 5%, 재림교 5%, 감리교 1%였으며, 특정 교단에 속하지 않은 '기타 기독교인'도 21%였다. 미국 국무부는 2023년 중반 인구를 약 79만 2천 명으로 추정했다.",
+        "en": "In the 2012 census, the most recent religious count, about 64% of the population identified as Christian, 25% as Hindu and 7% as Muslim. Among Christian groups, Pentecostals were the largest at 23% (22.8%), followed by Roman Catholics 7%, Anglicans 5%, Seventh-day Adventists 5% and Methodists 1%, while 21% were 'other Christians' outside these groups. The US State Department estimated the population at about 792,000 in mid-2023.",
+        "zh-TW": "在最近一次有宗教統計的2012年人口普查中，約64%的人口自認為基督徒，25%為印度教徒，7%為穆斯林。基督教群體中以五旬節派最多，占23%（22.8%），其次是天主教7%、聖公會5%、基督復臨安息日會5%、衛理公會1%，另有21%屬於不在上述群體中的「其他基督徒」。美國國務院估計2023年年中人口約79萬2千人。"
+      },
+      "sources": [
+        17,
+        18,
+        19
+      ]
+    },
+    {
+      "asOf": "2018",
+      "tags": [
+        "statistics"
+      ],
+      "title": {
+        "ko": "역사적 교단의 감소",
+        "en": "The decline of the historic churches",
+        "zh-TW": "歷史教會的縮小"
+      },
+      "text": {
+        "ko": "성공회는 1986년 신자 약 12만 5천 명으로 가장 큰 교단이었지만 2012년 인구조사에서는 인구의 약 5%로 줄었다. 가장 오래된 개신교회인 루터교회는 1992년 52개 회중과 세례교인 1만 2천 명을 보고했고, 2018년 자료로는 44개 회중에 성찬 교인 1,332명이다(두 수치는 집계 기준이 다르다). 모라비아교회는 8개 회중에 성찬 교인 약 700명이라고 밝힌다.",
+        "en": "The Anglican Church was the largest denomination in 1986 with about 125,000 adherents, but in the 2012 census only about 5% of the population identified as Anglican. The Lutheran Church, the oldest Protestant body, reported 52 congregations and 12,000 baptised members in 1992, and 2018 figures give 44 congregations with 1,332 communicant members (the two counts measure different things). The Moravian Church reports eight congregations with about 700 communicant members.",
+        "zh-TW": "聖公會在1986年以約12萬5千名信徒為最大教派，但在2012年人口普查中只有約5%的人口自認屬聖公會。歷史最久的基督新教教會路德會在1992年報告有52個會眾、1萬2千名受洗會友，2018年的資料則為44個會眾、1,332名領聖餐會友（兩者統計標準不同）。摩拉維亞教會表示有8個會眾、約700名領聖餐會友。"
+      },
+      "sources": [
+        13,
+        17,
+        1,
+        3,
+        4
+      ]
+    },
+    {
+      "asOf": "2023",
+      "tags": [
+        "politics",
+        "social"
+      ],
+      "title": {
+        "ko": "종교 자유와 교회 학교",
+        "en": "Religious freedom and church schools",
+        "zh-TW": "宗教自由與教會學校"
+      },
+      "text": {
+        "ko": "미국 국무부 2023년 보고서에 따르면 헌법은 개종할 권리를 포함한 종교의 자유를 보장하며, 종교 단체 등록 제도는 없지만 예배 장소는 정부 인정을 받으려면 등기소에 등록해야 하고, 원주민 마을에서 전도하려면 마을 의회의 허락이 필요하다. 공립학교에서는 종교 교육을 하지 않으며, 종교와 연계된 공립학교는 대부분 성공회나 감리교 계열이다. 부활절과 함께 디왈리, 홀리, 이드 알아드하가 국경일이고, 기독교·힌두교·이슬람 등 약 40개 단체가 가이아나 종교간기구에 참여한다.",
+        "en": "According to the US State Department's 2023 report, the constitution protects freedom of religion, including the right to change one's religion. There is no registration system for religious groups, but places of worship must register with the Deeds Registry for government recognition, and groups wishing to proselytise in an Indigenous village need the village council's permission. Public schools give no religious education, and most religiously affiliated public schools are Anglican or Methodist; Easter, Diwali, Holi and Eid al-Adha are national holidays, and about 40 Christian, Hindu, Muslim and other bodies belong to the Inter-Religious Organization of Guyana.",
+        "zh-TW": "根據美國國務院2023年報告，憲法保障宗教自由，包括改變信仰的權利。宗教團體沒有登記制度，但禮拜場所須向契據登記處登記才能獲得政府承認；想在原住民村落傳教的團體須取得村議會許可。公立學校不實施宗教教育，與宗教有關聯的公立學校多屬聖公會或衛理公會；復活節、排燈節、侯麗節和宰牲節都是國定假日，約40個基督教、印度教、伊斯蘭教等團體參加蓋亞那跨宗教組織。"
+      },
+      "sources": [
+        17
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "A Brief History of the ELCG 1743 – 1993: Birth Pangs of a New Church",
+      "publisher": "Evangelical Lutheran Church in Guyana",
+      "url": "https://elcguyana.org/history.php",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 2,
+      "title": "Partners",
+      "publisher": "Evangelical Lutheran Church in Guyana",
+      "url": "https://elcguyana.org/partners.php",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 3,
+      "title": "Evangelical Lutheran Church in Guyana",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Evangelical_Lutheran_Church_in_Guyana",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 4,
+      "title": "Guyana",
+      "publisher": "Board of World Mission, Moravian Church",
+      "url": "https://www.moravian.org/mission/?p=503",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 5,
+      "title": "Moravian Moment # 79",
+      "publisher": "Moravian Church, Eastern West Indies Province (2008-08-03)",
+      "url": "https://moravians.net/en/about-us/34-moravian-moments/190-moravian-moment-79",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 6,
+      "title": "A Chronology of Protestant Beginnings: Guyana",
+      "publisher": "PROLADES (Daryl L. Platt and Clifton L. Holland, rev. 2003)",
+      "url": "https://www.ranchocolibri.net/prolades/encyclopedia/historical/guy-chron.pdf",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 7,
+      "title": "Guyana District",
+      "publisher": "Methodist Church in the Caribbean and the Americas",
+      "url": "https://mccaconference.org/?p=76",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 8,
+      "title": "Member Church Feature: Guyana Congregational Union (GCU)",
+      "publisher": "Council for World Mission (2017-12-21)",
+      "url": "https://www.cwmission.org/?p=1769",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 9,
+      "title": "The Congregational Church and its History of Upliftment",
+      "publisher": "Kaieteur News (Pat Dial, 2023-09-03)",
+      "url": "https://kaieteurnewsonline.com/2023/09/03/the-congregational-church-and-its-history-of-upliftment",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 10,
+      "title": "History this week",
+      "publisher": "Stabroek News (Winston McGowan, 2008-09-04)",
+      "url": "https://stabroeknews.com/2008/09/04/features/history-this-week-23",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 11,
+      "title": "Demerara rebellion of 1823",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Demerara_rebellion_of_1823",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 12,
+      "title": "Diocese of Guyana",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Diocese_of_Guyana",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 13,
+      "title": "Guyana: A Country Study – Christianity",
+      "publisher": "Library of Congress, Federal Research Division (1992), reproduced by countrystudies.us",
+      "url": "https://countrystudies.us/guyana/38.htm",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 14,
+      "title": "Guyana: A Country Study – Cults",
+      "publisher": "Library of Congress, Federal Research Division (1992), reproduced by countrystudies.us",
+      "url": "https://countrystudies.us/guyana/42.htm",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 15,
+      "title": "Guyana: A Country Study – Religion and Politics",
+      "publisher": "Library of Congress, Federal Research Division (1992), reproduced by countrystudies.us",
+      "url": "https://countrystudies.us/guyana/43.htm",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 16,
+      "title": "Guyana Presbyterian Church",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Guyana_Presbyterian_Church",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 17,
+      "title": "2023 Report on International Religious Freedom: Guyana",
+      "publisher": "US Department of State (2024-06-26), via ecoi.net",
+      "url": "https://www.ecoi.net/en/document/2111876.html",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 18,
+      "title": "2017 Report on International Religious Freedom - Guyana",
+      "publisher": "US Department of State (2018-05-29), via ecoi.net",
+      "url": "https://www.ecoi.net/en/document/2000962.html",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 19,
+      "title": "Religion in Guyana",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Religion_in_Guyana",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

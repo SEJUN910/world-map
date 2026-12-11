@@ -1,0 +1,654 @@
+{
+  "country": "ar",
+  "status": "published",
+  "updated": "2026-12-09",
+  "firstYear": 1818,
+  "title": {
+    "ko": "아르헨티나 개신교 역사",
+    "en": "History of Protestantism in Argentina",
+    "zh-TW": "阿根廷基督新教歷史"
+  },
+  "summary": {
+    "ko": "1818년 제임스 톰슨의 학교 사업과 1825년 영국과의 조약, 부에노스아이레스의 첫 이민자 교회들에서 1954년 토미 힉스와 1980년대 아나콘디아 집회를 거쳐 인구의 15%에 이른 오늘의 복음주의까지 아르헨티나 개신교의 흐름을 정리했습니다.",
+    "en": "Argentine Protestant history: James Thomson's schools (1818), the 1825 treaty with Britain, the immigrant churches of Buenos Aires and Chubut, the Hicks and Annacondia campaigns, and evangelicals at 15% of the population today.",
+    "zh-TW": "從1818年湯姆森的學校事業、1825年與英國的條約、布宜諾斯艾利斯的早期移民教會，到1954年希克斯與1980年代安納孔迪亞的佈道會，以及今天約占人口15%的福音派，整理阿根廷基督新教的發展。"
+  },
+  "overview": {
+    "ko": [
+      "아르헨티나의 개신교는 독립 직후 부에노스아이레스에 들어온 영국인 상인들과, 1818년 영국성서공회의 파송으로 와서 랭커스터식 학교를 세운 스코틀랜드인 제임스 톰슨에게서 시작됐다. 1825년 영국과 맺은 조약은 영국 신민에게 양심의 자유와 교회를 지을 권리를 보장했고, 이를 바탕으로 성공회(1825년 회중, 1831년 세례 요한 교회)와 스코틀랜드 장로교(1829년)가 부에노스아이레스에 섰다. 이어 감리교(1836년), 독일 복음교회(1843년), 추부트의 웨일스 예배당(1865년)이 세워졌지만, 오랫동안 이들은 주로 이민자 공동체의 교회였고 스페인어 전도는 1867년까지 금지됐다.",
+      "19세기 말부터는 스페인어 선교가 자랐다. 스위스 출신 침례교 목사 파블로 베송이 1883년 첫 침례교회를 세웠고, 1909년에는 이탈리아계 오순절 선교사들이 들어왔다. 1954년 토미 힉스의 경기장 집회와 1980년대 카를로스 아나콘디아의 전도 집회는 오순절 교회 성장의 이정표로 꼽힌다. 한편 헌법은 국가가 가톨릭을 지원한다고 정하고 있고, 1978년 군사정부가 만든 국가종교등록부(법률 21.745호)는 비가톨릭 단체에 등록을 요구했다. 1990년대부터 복음주의 연합체들은 종교적 평등을 요구하며 함께 움직였다.",
+      "국가과학기술연구위원회(CONICET) 조사에서 복음주의자는 2008년 인구의 9%에서 2019년 15.3%로 늘었고, 그 성장은 주로 오순절 계열 교회에서 일어났다. 반면 라플라타복음교회(약 2만 명)나 복음감리교회(8,940명) 같은 역사적 개신교회는 규모가 작다. 2024년에는 10월 31일을 복음주의·개신교회의 날로 정하는 법률이 제정됐지만, 1978년의 등록 제도는 여전히 유지되고 있다."
+    ],
+    "en": [
+      "Protestantism in Argentina began soon after independence with British merchants in Buenos Aires and with the Scot James Thomson, who came in 1818 for the British and Foreign Bible Society to set up Lancasterian schools. The 1825 treaty with Britain guaranteed British subjects freedom of conscience and the right to build churches; on that basis Anglican (congregation 1825, St John's church 1831) and Scots Presbyterian (1829) congregations were formed in Buenos Aires. Methodists (1836), German Evangelicals (1843) and the Welsh chapels of Chubut (1865) followed, but for decades these were mainly immigrant churches, and preaching in Spanish was forbidden until 1867.",
+      "From the late nineteenth century Spanish-speaking missions grew. The Swiss Baptist Pablo Besson founded the first Baptist church in 1883, and Italian Pentecostal missionaries arrived in 1909. Tommy Hicks's stadium meetings in 1954 and Carlos Annacondia's crusades in the 1980s are counted among the landmarks of Pentecostal growth. The constitution, meanwhile, says the state supports the Catholic faith, and the National Register of Religions created by the military government in 1978 (Law 21.745) required non-Catholic groups to register. From the 1990s the evangelical federations acted together to demand religious equality.",
+      "In surveys by the national research council CONICET, evangelicals rose from 9% of the population in 2008 to 15.3% in 2019, with the growth mostly in Pentecostal churches, while historic Protestant churches such as the Evangelical Church of the River Plate (about 20,000 members) and the Evangelical Methodist Church (8,940) remain small. A 2024 law made 31 October the Day of Evangelical and Protestant Churches, but the 1978 registration system is still in place."
+    ],
+    "zh-TW": [
+      "阿根廷的基督新教始於獨立後不久：布宜諾斯艾利斯的英國商人，以及1818年受英國及海外聖經公會差派、前來創辦蘭開斯特式學校的蘇格蘭人湯姆森（James Thomson）。1825年與英國簽訂的條約保障英國臣民的良心自由與建堂權利，聖公會（1825年成立會眾，1831年建成施洗約翰堂）與蘇格蘭長老會（1829年）因而在布宜諾斯艾利斯成立。隨後又有衛理宗（1836年）、德語福音教會（1843年）與丘布特的威爾斯禮拜堂（1865年），但這些教會長期以移民社群為主，以西班牙語傳道直到1867年都遭禁止。",
+      "19世紀末起，西班牙語宣教逐漸成長。瑞士浸信會牧師貝松（Pablo Besson）於1883年創立第一間浸信會教會，1909年義大利裔五旬節宣教士來到阿根廷。1954年希克斯（Tommy Hicks）的體育場聚會與1980年代安納孔迪亞（Carlos Annacondia）的佈道會，被視為五旬節教會成長的里程碑。另一方面，憲法規定國家支持天主教，1978年軍政府設立的全國宗教登記處（第21.745號法律）要求非天主教團體登記。1990年代起，各福音派聯合會開始聯手爭取宗教平等。",
+      "根據國家科學技術研究委員會（CONICET）的調查，福音派從2008年占人口的9%增加到2019年的15.3%，成長主要來自五旬節派教會；拉普拉塔福音教會（約2萬人）、福音衛理公會（8,940人）等歷史悠久的新教教會則規模不大。2024年的法律將10月31日定為福音派暨基督新教教會日，但1978年的登記制度至今仍然存在。"
+    ]
+  },
+  "events": [
+    {
+      "year": "1818–1821",
+      "from": 1818,
+      "to": 1821,
+      "tags": [
+        "social",
+        "mission"
+      ],
+      "title": {
+        "ko": "제임스 톰슨과 랭커스터식 학교",
+        "en": "James Thomson and the Lancasterian schools",
+        "zh-TW": "湯姆森與蘭開斯特式學校"
+      },
+      "text": {
+        "ko": "스코틀랜드 출신 침례교 목사이자 교육자 제임스 톰슨은 1818년 영국성서공회의 파송을 받아 조지프 랭커스터의 조교식(monitorial) 교육법을 보급하려고 부에노스아이레스에 왔다. 정부는 그를 지원하며 성경 번역본을 읽기 교재로 쓰도록 허락했고, 그는 1819~1821년 시의 학교 책임자로 일했다. 1818~1820년에는 이곳에 사는 개신교인들을 위해 첫 복음주의 예배를 열었으며, 1821년 칠레 정부의 초빙을 받아 떠났다.",
+        "en": "The Scottish Baptist pastor and educator James Thomson arrived in Buenos Aires in 1818, sent by the British and Foreign Bible Society to introduce Joseph Lancaster's monitorial school system. The government backed him and allowed Bible translations to be used to teach reading; he served as director of the city's schools from 1819 to 1821. Between 1818 and 1820 he held the first evangelical services for the Protestants living there, and in 1821 he left, hired by the government of Chile.",
+        "zh-TW": "蘇格蘭浸信會牧師暨教育家湯姆森（James Thomson）於1818年受英國及海外聖經公會差派抵達布宜諾斯艾利斯，推廣蘭開斯特（Joseph Lancaster）的導生制教學法。政府支持他的工作，並允許以聖經譯本作為識字教材；他在1819至1821年擔任該市學校督導。1818至1820年間，他為當地的基督新教徒舉行了最早的福音派禮拜，1821年受智利政府聘請離開。"
+      },
+      "sources": [
+        1,
+        2
+      ]
+    },
+    {
+      "year": "1825",
+      "from": 1825,
+      "tags": [
+        "politics",
+        "founding"
+      ],
+      "title": {
+        "ko": "영국과의 조약과 성공회 회중",
+        "en": "The 1825 treaty with Britain and the Anglican chaplaincy",
+        "zh-TW": "與英國的條約和聖公會會眾"
+      },
+      "text": {
+        "ko": "1825년 2월 2일 부에노스아이레스에서 영국 총영사 우드바인 패리시와 마누엘 호세 가르시아 장관이 서명한 우호·통상·항해 조약은 제12조에서 영국 신민에게 완전한 양심의 자유와, 정부가 승인한 곳에 교회와 예배당을 짓고 유지할 권리를 보장했다. 같은 해 기독교지식진흥회(SPCK)가 보낸 존 암스트롱이 영국인 거류민의 담당 사제가 되면서 성공회 회중이 세워졌고, 비용은 영국 정부와 신자들의 헌금이 절반씩 맡았다. 부에노스아이레스는 이렇게 멕시코나 칠레보다 이르게, 처음에는 외국인에게 한해 신앙의 자유를 인정했다.",
+        "en": "The Treaty of Friendship, Commerce and Navigation, signed in Buenos Aires on 2 February 1825 by the British consul-general Woodbine Parish and the minister Manuel José García, guaranteed British subjects full freedom of conscience in its Article XII, with the right to build and maintain churches and chapels in places the government approved. That year John Armstrong, sent by the Society for Promoting Christian Knowledge, became chaplain to the British residents and the Anglican congregation was formed, funded half by the British government and half by members' subscriptions. Buenos Aires thus recognised freedom of worship earlier than Mexico or Chile, at first for foreigners only.",
+        "zh-TW": "1825年2月2日，英國總領事帕里什（Woodbine Parish）與部長加西亞（Manuel José García）在布宜諾斯艾利斯簽署《友好通商航海條約》，第12條保障英國臣民享有完全的良心自由，並可在政府核准的地點興建、維護教堂與禮拜堂。同年，基督教知識促進會（SPCK）差派的阿姆斯壯（John Armstrong）出任英僑的駐堂牧師，聖公會會眾就此成立，經費由英國政府與信徒捐款各負擔一半。布宜諾斯艾利斯因而比墨西哥、智利更早承認宗教自由，起初僅限於外國人。"
+      },
+      "sources": [
+        3,
+        4,
+        1,
+        5
+      ]
+    },
+    {
+      "year": "1829",
+      "from": 1829,
+      "tags": [
+        "founding"
+      ],
+      "title": {
+        "ko": "스코틀랜드 장로교회, 성 앤드루 교회",
+        "en": "St Andrew's Scots Presbyterian Church",
+        "zh-TW": "蘇格蘭長老會聖安德烈教會"
+      },
+      "text": {
+        "ko": "1825년 5월 시메트리호가 스코틀랜드 정착민 약 250명을 싣고 리스 항을 떠나, 부에노스아이레스에서 약 20km 떨어진 몬테그란데에 공동 농업 정착지를 세웠지만 오래가지 못했다. 이들을 따라온 윌리엄 브라운 목사는 시내로 옮겨 1829년 3월 첫 스코틀랜드 교회 예배를 드렸고, 이것이 성 앤드루 장로교회의 시작이 됐다. 브라운은 1850년까지 목회했으며, 영사 지원금을 둘러싸고 성공회 측과 갈등을 겪은 끝에 1838년에야 영국 정부의 인정과 목사 사례비를 받아 냈다.",
+        "en": "In May 1825 the ship Symmetry left Leith with about 250 Scottish settlers for a communal farming colony at Monte Grande, some twenty kilometres from Buenos Aires; the colony did not last long. Their minister, William Brown, moved into the city and held the first Scots Church service in March 1829, the beginning of St Andrew's Presbyterian Church. Brown served until 1850; after a dispute with the Anglicans over consular funding, the Scots church won British government recognition and a chaplain's salary only in 1838.",
+        "zh-TW": "1825年5月，「對稱號」（Symmetry）載著約250名蘇格蘭移民從利斯港出發，在距布宜諾斯艾利斯約20公里的蒙特格蘭德建立共同經營的農業墾殖區，但未能長久維持。隨行的布朗牧師（William Brown）遷入市區，於1829年3月舉行第一場蘇格蘭教會禮拜，聖安德烈長老教會由此開始。布朗牧會至1850年；由於領事經費問題與聖公會發生爭執，蘇格蘭教會直到1838年才獲得英國政府承認並由其支付牧師薪俸。"
+      },
+      "sources": [
+        6,
+        1
+      ]
+    },
+    {
+      "year": "1830–1831",
+      "from": 1830,
+      "to": 1831,
+      "tags": [
+        "founding"
+      ],
+      "title": {
+        "ko": "성공회 세례 요한 교회 건축",
+        "en": "St John's Anglican church is built",
+        "zh-TW": "聖公會施洗約翰堂落成"
+      },
+      "text": {
+        "ko": "성공회 회중은 1829년부터 상설 교회 건축을 추진했고, 메르세드회 수도원의 옛 묘지였던 땅을 후안 마누엘 데 로사스 총독에게서 기증받아 1830~1831년 세례 요한 교회를 지었다. 설계는 스코틀랜드 건축가 리처드 애덤스가 맡았고, 당시 이 도시에 새로웠던 신고전주의 양식으로 지어졌다. 이 건물은 지금 아르헨티나 성공회 교구의 주교좌성당이며, 2000년 국가 역사기념물로 지정됐다.",
+        "en": "The Anglican congregation began working towards a permanent church in 1829 and, on land donated by the governor Juan Manuel de Rosas that had been the burial ground of a Mercedarian convent, built the church of St John the Baptist in 1830–1831. It was designed by the Scottish architect Richard Adams in a neoclassical style then new to the city. The building is now the cathedral of the Anglican Diocese of Argentina and was declared a National Historic Monument in 2000.",
+        "zh-TW": "聖公會會眾自1829年起籌建永久教堂，獲總督羅薩斯（Juan Manuel de Rosas）捐贈原屬梅瑟德會修道院墓地的土地，於1830至1831年建成施洗約翰堂。教堂由蘇格蘭建築師亞當斯（Richard Adams）設計，採用當時在該市仍屬新穎的新古典風格。這座建築今天是阿根廷聖公會教區的主教座堂，並於2000年被列為國家歷史古蹟。"
+      },
+      "sources": [
+        7,
+        1
+      ],
+      "image": {
+        "file": "File:Catedral San Juan Bautista (Buenos Aires).JPG",
+        "alt": {
+          "ko": "부에노스아이레스 성공회 세례 요한 주교좌성당의 신고전주의 정면",
+          "en": "The neoclassical front of the Anglican Cathedral of St John the Baptist in Buenos Aires",
+          "zh-TW": "布宜諾斯艾利斯聖公會施洗約翰主教座堂的新古典式正面"
+        },
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Catedral_San_Juan_Bautista_%28Buenos_Aires%29.JPG/960px-Catedral_San_Juan_Bautista_%28Buenos_Aires%29.JPG",
+        "page": "https://commons.wikimedia.org/wiki/File:Catedral_San_Juan_Bautista_(Buenos_Aires).JPG",
+        "width": 640,
+        "height": 480,
+        "author": "Elsapucai",
+        "license": "Public domain"
+      }
+    },
+    {
+      "year": "1836–1867",
+      "from": 1836,
+      "to": 1867,
+      "tags": [
+        "mission"
+      ],
+      "title": {
+        "ko": "감리교 선교와 스페인어 예배",
+        "en": "The Methodist mission and preaching in Spanish",
+        "zh-TW": "衛理宗宣教與西班牙語禮拜"
+      },
+      "text": {
+        "ko": "1836년 미국 감리교감독교회 총회는 부에노스아이레스와 리우데자네이루에서 선교를 시작하도록 권고했고, 뉴욕에서 온 존 뎀프스터 목사가 이끈 부에노스아이레스 회중은 미국·영국·독일 출신 개신교인들을 돌봤다. 지역 법규가 1867년까지 스페인어로 복음을 전하는 것을 금했기 때문에 스페인어 예배는 그 뒤에야 시작됐다. 회중은 1874년(1875년이라는 기록도 있다) 코리엔테스 거리의 새 예배당으로 옮겼고, 1969년 아르헨티나와 파타고니아의 연회가 아르헨티나 복음감리교회를 이뤘다.",
+        "en": "In 1836 the General Conference of the Methodist Episcopal Church in the United States recommended starting work in Buenos Aires and Rio de Janeiro; the Buenos Aires congregation, led by the Reverend John Dempster of New York, served American, British and German Protestants. Local regulations forbade preaching the gospel in Spanish until 1867, and services in Spanish began only after that. The congregation moved into a new church on Calle Corrientes in 1874 (1875 in some accounts), and in 1969 the Argentina and Patagonia conferences became the Evangelical Methodist Church of Argentina.",
+        "zh-TW": "1836年，美國美以美會總議會建議在布宜諾斯艾利斯與里約熱內盧展開宣教；由紐約來的鄧普斯特（John Dempster）牧師帶領的布宜諾斯艾利斯會眾，服事美國、英國與德國籍的基督新教徒。當地法規直到1867年都禁止以西班牙語傳福音，西語禮拜在此之後才開始。會眾於1874年（另有1875年之說）遷入科連特斯街的新禮拜堂；1969年，阿根廷與巴塔哥尼亞兩個年議會組成阿根廷福音衛理公會。"
+      },
+      "sources": [
+        8,
+        27,
+        9
+      ],
+      "image": {
+        "file": "File:Primera Iglesia Metodista (Witcomb).JPG",
+        "alt": {
+          "ko": "부에노스아이레스 제일감리교회. 알렉산더 윗컴이 1880년 무렵 찍은 사진",
+          "en": "The First Methodist Church in Buenos Aires, photographed by Alexander Witcomb around 1880",
+          "zh-TW": "布宜諾斯艾利斯第一衛理公會教堂，威特康（Alexander Witcomb）約1880年攝"
+        },
+        "src": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Primera_Iglesia_Metodista_%28Witcomb%29.JPG",
+        "page": "https://commons.wikimedia.org/wiki/File:Primera_Iglesia_Metodista_(Witcomb).JPG",
+        "width": 640,
+        "height": 826,
+        "author": "Alexander Witcomb",
+        "license": "Public domain"
+      }
+    },
+    {
+      "year": "1843–1899",
+      "from": 1843,
+      "to": 1899,
+      "tags": [
+        "founding"
+      ],
+      "title": {
+        "ko": "독일 복음교회 회중과 라플라타 대회",
+        "en": "The German Evangelical congregation and the La Plata Synod",
+        "zh-TW": "德語福音會眾與拉普拉塔總會"
+      },
+      "text": {
+        "ko": "독일 이민자들은 1840년 무렵부터 들어왔고, 1843년 부에노스아이레스에 라플라타 지역 최초의 독일어 개신교 교구인 독일복음교회 회중이 세워져 내륙 각지 회중의 모교회가 됐다. 1899년 10월 1일 독일 복음주의 회중 대표들이 부에노스아이레스에 모여 독일복음주의 라플라타 대회(시노드)를 만들었다. 대회는 1934년 독일복음교회에 가입했고, 1965년 라플라타복음교회(IERP)로 이름을 바꿨으며, 세계교회협의회는 이때 교회가 독일개신교회(EKD)에서 독립했다고 설명한다.",
+        "en": "German immigrants began arriving around 1840, and in 1843 the German Evangelical Congregation was founded in Buenos Aires, the first German-speaking Protestant parish in the River Plate region and the mother church of later congregations in the interior. On 1 October 1899 representatives of the German evangelical congregations met in Buenos Aires and formed the German Evangelical La Plata Synod. It joined the German Evangelical Church in 1934 and in 1965 took its present name, Evangelical Church of the River Plate (IERP); the World Council of Churches describes it as becoming independent of the EKD at that point.",
+        "zh-TW": "德國移民約自1840年起陸續到來，1843年布宜諾斯艾利斯成立德語福音會眾，是拉普拉塔地區第一個德語基督新教堂區，也成為內陸各地會眾的母會。1899年10月1日，各德語福音派會眾的代表在布宜諾斯艾利斯集會，成立拉普拉塔德語福音總會。總會於1934年加入德國福音教會，1965年改用現名拉普拉塔福音教會（IERP）；普世教會協會指出，教會在此時脫離德國福音教會（EKD）而獨立。"
+      },
+      "sources": [
+        10,
+        11
+      ]
+    },
+    {
+      "year": "1865",
+      "from": 1865,
+      "tags": [
+        "founding",
+        "mission"
+      ],
+      "title": {
+        "ko": "추부트의 웨일스 정착민과 예배당",
+        "en": "Welsh settlers and chapels in Chubut",
+        "zh-TW": "丘布特的威爾斯移民與禮拜堂"
+      },
+      "text": {
+        "ko": "1865년 7월 28일 웨일스 정착민 153명이 쾌속 범선 미모사호를 타고 파타고니아에 내렸다. 잉글랜드의 영향에서 벗어난 웨일스어 공동체를 세우자는 비국교도 목사 마이클 D. 존스의 구상에 따른 이주였다. 주일을 엄격히 지키던 정착민들은 일요일에 군사 훈련을 받으라는 정부 지시와 마찰을 빚기도 했다. 이들이 세운 예배당은 공동체 생활의 중심이 됐고, 추부트주 관광 당국은 개신교 예배당 18곳을 소개한다. 웨일스계 교회는 주로 감리교와 장로교 계열이다.",
+        "en": "On 28 July 1865, 153 Welsh settlers landed in Patagonia from the clipper Mimosa, under a plan promoted by the Nonconformist minister Michael D. Jones for a Welsh-speaking colony free of English influence. The settlers' strict Sabbath observance clashed with a government order for men of military age to drill on Sundays. The chapels they built became the centres of community life; Chubut's provincial tourism office lists 18 Protestant chapels, and the Welsh churches are mostly Methodist and Presbyterian.",
+        "zh-TW": "1865年7月28日，153名威爾斯移民搭乘快速帆船「含羞草號」（Mimosa）在巴塔哥尼亞登陸。這次移民源於非國教派牧師瓊斯（Michael D. Jones）的構想：建立一個遠離英格蘭影響、說威爾斯語的聚落。嚴守主日的移民曾與政府要求適齡男子在星期日操練的命令發生衝突。他們興建的禮拜堂成為社區生活的中心，丘布特省觀光單位介紹的基督新教禮拜堂共有18座；威爾斯人的教會多屬衛理宗與長老宗。"
+      },
+      "sources": [
+        12,
+        13
+      ],
+      "image": {
+        "file": "File:Capilla Bethel, Gaiman, Chubut.jpg",
+        "alt": {
+          "ko": "추부트주 가이만에 있는 웨일스계 베델 예배당",
+          "en": "Bethel, a Welsh chapel in Gaiman, Chubut",
+          "zh-TW": "丘布特省加伊曼的威爾斯禮拜堂伯特利堂"
+        },
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Capilla_Bethel%2C_Gaiman%2C_Chubut.jpg/960px-Capilla_Bethel%2C_Gaiman%2C_Chubut.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Capilla_Bethel,_Gaiman,_Chubut.jpg",
+        "width": 640,
+        "height": 480,
+        "author": "Ministerio de Cultura de la Nación",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+      }
+    },
+    {
+      "year": "1881–1883",
+      "from": 1881,
+      "to": 1883,
+      "tags": [
+        "founding",
+        "bible"
+      ],
+      "title": {
+        "ko": "파블로 베송과 첫 침례교회",
+        "en": "Pablo Besson and the first Baptist church",
+        "zh-TW": "貝松與第一間浸信會教會"
+      },
+      "text": {
+        "ko": "스위스 출신 목사 파울(파블로) 베송은 1881년 7월 25일 아르헨티나에 도착해 산타페에 머물다가 1882년 말 부에노스아이레스로 옮겼고, 1883년 이 나라 최초의 침례교회(오늘날의 중앙교회)를 세웠다. 그는 가톨릭교회가 개신교인의 출생·혼인·장례를 기록해 주지 않던 시절 종교 자유를 위해 싸웠고, 신약성경을 그리스어에서 스페인어로 번역했다. 침례교회들은 1908년(1909년이라는 자료도 있다) 아르헨티나 복음침례교총회를 결성했다.",
+        "en": "The Swiss pastor Paul (Pablo) Besson arrived in Argentina on 25 July 1881, settled first in Santa Fe and moved to Buenos Aires at the end of 1882, where in 1883 he founded the country's first Baptist church, today's Iglesia del Centro. At a time when the Catholic Church did not record Protestants' births, marriages and burials, Besson campaigned for religious freedom, and he translated the New Testament from Greek into Spanish. The Baptist churches formed the Evangelical Baptist Convention of Argentina in 1908 (1909 in some sources).",
+        "zh-TW": "瑞士牧師貝松（Paul／Pablo Besson）於1881年7月25日抵達阿根廷，先住在聖大非，1882年底遷往布宜諾斯艾利斯，並於1883年創立該國第一間浸信會教會，即今天的中心教會（Iglesia del Centro）。當時天主教會不為基督新教徒登記出生、婚姻與喪葬，貝松為宗教自由奔走，也將新約聖經從希臘文譯成西班牙文。各浸信會教會於1908年（另有1909年之說）組成阿根廷福音浸信會聯會。"
+      },
+      "sources": [
+        14,
+        16,
+        15
+      ]
+    },
+    {
+      "year": "1909–1910",
+      "from": 1909,
+      "to": 1910,
+      "tags": [
+        "mission"
+      ],
+      "title": {
+        "ko": "첫 오순절 선교사들",
+        "en": "The first Pentecostal missionaries",
+        "zh-TW": "最早的五旬節宣教士"
+      },
+      "text": {
+        "ko": "1909년 10월 시카고의 이탈리아계 오순절 선교회에서 루이지 프란체스콘, 자코모 롬바르디, 루치아 멘나가 부에노스아이레스에 와서 친척과 이탈리아 이민자들에게 전도했다. 엘티그레와 트레스아로요스에서 시작한 이 사역은 뒤에 기독교회중(Asamblea Cristiana)으로 자랐다. 1910년 무렵에는 캐나다의 독립 선교사 앨리스 C. 우드가 엔트레리오스주 괄레과이추에서 사역을 시작했고, 뒤에 미국 하나님의성회에 소속됐다.",
+        "en": "In October 1909 Luigi Francescon, Giacomo Lombardi and Lucia Menna of the Italian Pentecostal mission in Chicago arrived in Buenos Aires to preach to relatives and Italian immigrants; their work, begun in El Tigre and Tres Arroyos, later grew into the Christian Assembly (Asamblea Cristiana). Around 1910 the independent Canadian missionary Alice C. Wood began work in Gualeguaychú, Entre Ríos, later affiliating with the Assemblies of God of the United States.",
+        "zh-TW": "1909年10月，芝加哥義大利裔五旬節宣教團的弗朗切斯孔（Luigi Francescon）、隆巴迪（Giacomo Lombardi）與門納（Lucia Menna）抵達布宜諾斯艾利斯，向親友與義大利移民傳道；這項從埃爾蒂格雷與特雷斯阿羅尤斯開始的工作，後來發展為基督徒會（Asamblea Cristiana）。約在1910年，加拿大獨立宣教士伍德（Alice C. Wood）在恩特雷里奧斯省的瓜萊瓜伊丘展開工作，後來加入美國神召會。"
+      },
+      "sources": [
+        17,
+        9
+      ]
+    },
+    {
+      "year": "1954",
+      "from": 1954,
+      "tags": [
+        "revival"
+      ],
+      "title": {
+        "ko": "토미 힉스의 1954년 경기장 집회",
+        "en": "Tommy Hicks's 1954 stadium campaign",
+        "zh-TW": "希克斯1954年的體育場佈道會"
+      },
+      "text": {
+        "ko": "미국 오순절 전도자 토미 힉스는 복음주의자들의 초청으로(크리스천 히스토리는 하나님의성회 계열 교회들이 후원했다고 쓴다) 아르헨티나에 와서 후안 페론 대통령을 만났고, 경기장 사용 허가와 복음주의자들에 대한 규제 완화를 얻어 냈다. 집회는 1954년 4월 14일 아틀란타 축구장에서 시작해 5월 22일 더 큰 우라칸 경기장으로 옮겨졌다. 크리스천 히스토리 인스티튜트는 결신 카드에 서명한 사람이 적어도 10만 명, 교회에 들어간 사람이 약 2만 명이라고 쓰지만 기록마다 숫자가 크게 다르다. 기존 선교 교회 대부분은 신유 집회를 비판했다.",
+        "en": "The American Pentecostal evangelist Tommy Hicks, invited by evangelicals (Christian History names a group of Assemblies of God churches as sponsors), met President Juan Perón and obtained the use of a stadium and an easing of restrictions on evangelicals. The meetings began on 14 April 1954 at the Atlanta football stadium and moved on 22 May to the larger Huracán stadium. The Christian History Institute writes that at least 100,000 people signed decision cards and some 20,000 joined churches, though accounts of the campaign vary widely; most of the older mission churches criticised its faith healing.",
+        "zh-TW": "美國五旬節佈道家希克斯（Tommy Hicks）應福音派邀請來到阿根廷（《基督教歷史》雜誌指出主辦者是一群神召會教會），他會見裴隆（Juan Perón）總統，取得體育場使用權，並使政府放寬對福音派的限制。聚會於1954年4月14日在亞特蘭大足球場開始，5月22日移至更大的颶風體育場。基督教歷史協會指出至少有10萬人簽署決志卡、約2萬人加入教會，但各方記載差異很大；多數老牌宣教教會則批評其中的醫治聚會。"
+      },
+      "sources": [
+        18,
+        19,
+        5
+      ]
+    },
+    {
+      "year": "1978",
+      "from": 1978,
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "법률 21.745호와 국가종교등록부",
+        "en": "Law 21.745 and the National Register of Religions",
+        "zh-TW": "第21.745號法律與全國宗教登記處"
+      },
+      "text": {
+        "ko": "1978년 군사정부는 법률 21.745호를 제정해 외무부 안에 국가종교등록부(Registro Nacional de Cultos)를 만들었다. 가톨릭이 아닌 종교 단체는 이곳에 등록하고 신앙·관행·역사·지도자 정보를 제출해야 했으며, 등록부는 공공질서나 국가 안보에 해롭다고 보면 등록을 거부하거나 취소할 수 있었고 이는 국내 활동 금지를 뜻했다. 1979년 시행령이 예배 장소, 정관, 성직자 서류 같은 요건을 정했다. 가르시아 보시오는 이 등록부가 처음에는 경찰적 성격을 띠었다고 설명한다. 이보다 앞서 1946년의 한 시행령도 비가톨릭 종교를 통제했다.",
+        "en": "In 1978 the military government issued Law 21.745, which created the National Register of Religions (Registro Nacional de Cultos) in the foreign ministry. Religious organisations other than the Catholic Church had to register and report their beliefs, practices, history and leaders, and the register could refuse or cancel registration of groups judged harmful to public order or national security, which meant a ban on operating in the country. A 1979 decree set requirements such as a place of worship, statutes and clergy credentials. García Bossio describes the register as having a police character at first; a 1946 decree had already imposed controls on non-Catholic religions.",
+        "zh-TW": "1978年軍政府頒布第21.745號法律，在外交部下設立全國宗教登記處（Registro Nacional de Cultos）。天主教以外的宗教團體必須登記，申報其信仰、儀式、歷史與領袖資料；登記處若認定團體危害公共秩序或國家安全，可拒絕或撤銷登記，而這意味著禁止在國內活動。1979年的施行命令訂定了禮拜場所、章程、神職證明等要件。加西亞‧博西奧（María Pilar García Bossio）指出該登記處起初帶有警察性質；更早的1946年一項命令也已對非天主教宗教施加管控。"
+      },
+      "sources": [
+        20,
+        5
+      ]
+    },
+    {
+      "year": "1981–1984",
+      "from": 1981,
+      "to": 1984,
+      "tags": [
+        "revival"
+      ],
+      "title": {
+        "ko": "카를로스 아나콘디아의 전도 집회",
+        "en": "Carlos Annacondia's crusades",
+        "zh-TW": "安納孔迪亞的佈道會"
+      },
+      "text": {
+        "ko": "1944년에 태어나 1979년 회심한 카를로스 아나콘디아는 1981년 대부에노스아이레스의 가난한 지역 베르날에서 첫 전도 집회를 열었다. 1983년까지 그는 약 6,000명이 회심했다고 밝혔고, 1984년 라플라타 집회에서는 8개월 동안 약 5만 명이 결신했다. 포클랜드(말비나스) 전쟁과 1983년 민주화를 전후한 그의 집회는 대형 교회가 생겨나기 시작한 신오순절 갱신과 함께 거론된다. 크리스천 히스토리는 1980년 복음주의자를 인구의 약 2%로 본다.",
+        "en": "Carlos Annacondia, born in 1944 and converted in 1979, held his first crusade in 1981 in Bernal, a poor district of Greater Buenos Aires. By 1983 he reported about 6,000 conversions, and his 1984 crusade in La Plata recorded about 50,000 decisions over eight months. His campaigns, around the Falklands War and the return to democracy in 1983, are linked with the neo-Pentecostal renewal of the 1980s, when megachurches began to be built. Christian History puts evangelicals at about 2% of the population in 1980.",
+        "zh-TW": "生於1944年、1979年歸信的安納孔迪亞（Carlos Annacondia）於1981年在大布宜諾斯艾利斯的貧窮地區貝爾納爾舉行第一場佈道會；到1983年，他自稱約有6,000人歸信，1984年的拉普拉塔佈道會在八個月內約有5萬人決志。他的佈道會正值福克蘭（馬爾維納斯）戰爭與1983年恢復民主前後，常與1980年代的新五旬節復興相提並論，大型教會也從此時開始興建。《基督教歷史》估計1980年福音派約占人口2%。"
+      },
+      "sources": [
+        19,
+        5
+      ]
+    },
+    {
+      "year": "1996–1999",
+      "from": 1996,
+      "to": 1999,
+      "tags": [
+        "split_union",
+        "politics"
+      ],
+      "title": {
+        "ko": "복음주의 연합체와 종교적 평등 요구",
+        "en": "Evangelical federations and the demand for religious equality",
+        "zh-TW": "福音派聯合會與宗教平等訴求"
+      },
+      "text": {
+        "ko": "1983년 민주화 이후 복음주의자들은 사회·정치 운동으로 조직되었고, 헌법상 국가의 지원을 받는 가톨릭교회와의 종교적 평등이 핵심 요구가 됐다. 1993년 이른바 센테노 법안이 많은 오순절 교회가 갖추기 어려운 등록 요건을 내놓자 연합체들은 신자 6,000명과 함께 국회로 행진했다. 1996년 세 주요 연합체인 ACIERA, 오순절 계열 FECEP, 주로 역사가 오랜 개신교회들이 모인 FAIE가 전국기독교복음주의협의회(CNCE)를 만들었고, 1999년 9월 부에노스아이레스 도심 오벨리스코에서 첫 대규모 복음주의 집회를 열었다.",
+        "en": "After the return to democracy in 1983, evangelicals organised as a social and political movement, and their central demand became religious equality with the Catholic Church, which the constitution says the state supports. When a 1993 bill, the Centeno project, proposed registration requirements that many Pentecostal churches could not meet, the federations marched to Congress with six thousand believers. In 1996 the three main federations, ACIERA, the Pentecostal FECEP and FAIE (which gathers mostly older Protestant churches), formed the National Christian Evangelical Council (CNCE), which held the first mass evangelical rally at the Obelisco in central Buenos Aires in September 1999.",
+        "zh-TW": "1983年恢復民主後，福音派逐漸組成社會與政治運動，核心訴求是與憲法規定由國家支持的天主教會享有宗教平等。1993年所謂的「森特諾法案」提出許多五旬節教會難以符合的登記條件，各聯合會便帶領6,000名信徒遊行到國會。1996年，三大聯合會ACIERA、五旬節派的FECEP，以及主要由歷史較久的新教教會組成的FAIE，共同成立全國基督福音協會（CNCE），並於1999年9月在布宜諾斯艾利斯市中心的方尖碑舉行第一次大型福音派集會。"
+      },
+      "sources": [
+        20,
+        5
+      ]
+    }
+  ],
+  "issues": [
+    {
+      "asOf": "2019",
+      "tags": [
+        "statistics"
+      ],
+      "title": {
+        "ko": "9%에서 15.3%로 늘어난 복음주의자",
+        "en": "Evangelicals up from 9% to 15.3%",
+        "zh-TW": "福音派從9%增至15.3%"
+      },
+      "text": {
+        "ko": "CONICET의 전국 종교 신념 조사에서 복음주의자는 2008년 인구의 9%에서 2019년 15.3%로 늘었고, 같은 기간 가톨릭은 76.5%에서 62.9%로 줄었으며 무종교는 11.3%에서 18.9%로 늘었다(2019년 표본 2,421가구). 복음주의자는 학교를 다니지 않은 사람 가운데 26.5%를 차지하는 등 교육 수준이 낮은 층에서 많았고, 지역으로는 파타고니아와 북동부에서 비율이 가장 높았다. 라나시온은 2019년 비율을 약 650만 명으로 환산했다. 미국 국무부가 인용한 퓨리서치센터의 2014년 연구는 개신교인을 15%로 보았다.",
+        "en": "CONICET's national surveys of religious beliefs found evangelicals rising from 9% of the population in 2008 to 15.3% in 2019, while Catholics fell from 76.5% to 62.9% and people with no religion rose from 11.3% to 18.9% (2019 sample: 2,421 households). Evangelicals were most common among people with little schooling, 26.5% of those with none, and in Patagonia and the Northeast. La Nación put the 2019 share at about 6.5 million people. A 2014 Pew Research Center study, cited by the US State Department, gave Protestants 15%.",
+        "zh-TW": "CONICET的全國宗教信仰調查顯示，福音派從2008年占人口的9%增至2019年的15.3%；同期天主教徒從76.5%降至62.9%，無宗教者從11.3%增至18.9%（2019年樣本2,421戶）。福音派在教育程度較低者中比例較高，在未受學校教育者中占26.5%，地區上則以巴塔哥尼亞與東北部最多。《民族報》（La Nación）將2019年的比例換算為約650萬人。美國國務院引用的皮尤研究中心2014年研究，則估計基督新教徒占15%。"
+      },
+      "sources": [
+        21,
+        22,
+        23,
+        25
+      ]
+    },
+    {
+      "asOf": "2024",
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "10월 31일, 복음주의·개신교회의 날",
+        "en": "31 October: a national day for evangelical churches",
+        "zh-TW": "10月31日：福音派暨基督新教教會日"
+      },
+      "text": {
+        "ko": "라나시온에 따르면 2024년 4월 18일 제정된 법률 27.741호는 1517년 루터가 종교개혁을 시작한 날인 10월 31일을 복음주의·개신교회의 날로 정했고, 이 날은 2024년 처음 기념됐다. 미국 국무부의 2023년 보고서는 국회가 2023년 9월 20일 이 법을 통과시켰다고 적고 있다. 복음주의 연합체 가운데 하나인 ACIERA는 전국의 복음주의 교회가 2만 5,000곳이 넘는다고 밝혔다.",
+        "en": "According to La Nación, Law 27.741, passed on 18 April 2024, made 31 October, the day Luther began the Reformation in 1517, the Day of Evangelical and Protestant Churches, first observed in 2024. The US State Department's 2023 report gives 20 September 2023 as the date Congress passed it. ACIERA, one of the evangelical federations, reported more than 25,000 evangelical churches in the country.",
+        "zh-TW": "據《民族報》報導，2024年4月18日通過的第27.741號法律，將1517年路德發起宗教改革的10月31日定為福音派暨基督新教教會日，並於2024年首次紀念。美國國務院2023年報告則記載國會於2023年9月20日通過此法。福音派聯合會之一的ACIERA表示，全國福音派教會超過2萬5,000間。"
+      },
+      "sources": [
+        23,
+        24
+      ]
+    },
+    {
+      "asOf": "2025",
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "아직 남아 있는 1978년 등록 제도",
+        "en": "The 1978 register is still in force",
+        "zh-TW": "1978年的登記制度至今仍在"
+      },
+      "text": {
+        "ko": "가톨릭이 아닌 종교 단체는 여전히 법률 21.745호에 따라 국가종교등록부에 등록하며, 법인격을 얻으려면 민간 단체나 재단으로도 등록해야 했다. 카르보넬리와 존스는 이 등록이 의무라고 보지만, 미국 국무부는 의무는 아니고 면세나 종교인 비자 같은 혜택을 받는 데 필요하다고 설명한다. 1993년 이후 등록을 자율로 바꾸려는 법안이 여러 차례 나왔으나 2010년까지 통과된 것은 없었다. 2025년 7월 시행령 486/2025호는 민상법전(법률 26.994호)이 교회를 사법인으로 인정한 점을 들어, 등록된 교회가 회계장부를 인증받고 원하는 조직 형태로 바꿀 수 있게 하라고 관계 기관에 촉구했다.",
+        "en": "Non-Catholic religious groups still register with the National Register of Religions under Law 21.745, and to obtain legal personality they have also had to register as civil associations or foundations. Carbonelli and Jones describe registration as compulsory; the US State Department says it is not compulsory but is needed for benefits such as tax exemption and visas for religious workers. Bills to make registration voluntary were drafted from 1993 on, but none had passed by 2010. In July 2025 Decree 486/2025, noting that the Civil and Commercial Code (Law 26.994) recognises churches as private legal persons, urged registries to let registered churches have their account books stamped and reorganise in forms their members choose.",
+        "zh-TW": "非天主教宗教團體至今仍依第21.745號法律向全國宗教登記處登記，若要取得法人資格，還須另以民間社團或基金會身分登記。卡博內利（Carbonelli）與瓊斯（Jones）認為這項登記是強制的；美國國務院則說登記並非強制，但要享有免稅、宗教人員簽證等待遇就必須登記。1993年起陸續有將登記改為自願的法案草案，但到2010年都未通過。2025年7月的第486/2025號命令指出《民商法典》（第26.994號法律）承認教會為私法人，敦促各登記機關讓已登記的教會得以認證帳冊，並改組為成員自選的組織形式。"
+      },
+      "sources": [
+        26,
+        20,
+        25,
+        24
+      ]
+    },
+    {
+      "asOf": "2025",
+      "tags": [
+        "statistics"
+      ],
+      "title": {
+        "ko": "작은 역사적 교회, 커지는 오순절 교회",
+        "en": "Small historic churches, growing Pentecostal churches",
+        "zh-TW": "規模不大的歷史教會與成長中的五旬節教會"
+      },
+      "text": {
+        "ko": "역사적 개신교회는 규모가 작다. 라플라타복음교회는 아르헨티나·우루과이·파라과이에 걸쳐 45개 회중, 약 2만 명의 교인이 있다고 밝히며, 세계교회협의회는 아르헨티나 복음감리교회를 교인 8,940명, 회중 123곳으로 소개한다. 성장은 주로 오순절 계열과 독립 복음주의 교회에서 일어났고, 처음에 주로 서민층에서 퍼진 오순절 교회는 점점 도시 중산층으로 넓어지고 있다.",
+        "en": "The historic Protestant churches are small: the Evangelical Church of the River Plate reports about 20,000 members in 45 congregations across Argentina, Uruguay and Paraguay, and the World Council of Churches lists the Evangelical Methodist Church of Argentina with 8,940 members in 123 congregations. Growth has come mainly in Pentecostal and independent evangelical churches, which first spread among poorer people and increasingly reach the urban middle class.",
+        "zh-TW": "歷史悠久的新教教會規模不大：拉普拉塔福音教會表示其在阿根廷、烏拉圭與巴拉圭共有45個會眾、約2萬名信徒；普世教會協會列出阿根廷福音衛理公會有8,940名信徒、123個會眾。成長主要來自五旬節派與獨立福音派教會，這些教會起初多在中下階層傳開，如今也日益擴及城市中產階級。"
+      },
+      "sources": [
+        10,
+        8,
+        28
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "«Fervor por Dios». Construyendo una identidad en común. Las iglesias Anglicana y Presbiteriana en Buenos Aires (1825-1876)",
+      "publisher": "Alina Silveira, Sociedad y Religión vol. XXVII, núm. 48 (CEIL-CONICET, 2017)",
+      "url": "https://www.redalyc.org/pdf/3872/387253374003.pdf",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 2,
+      "title": "James Thomson (pastor)",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/James_Thomson_(pastor)",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 3,
+      "title": "Tratado de Paz, Comercio y Navegación entre las Provincias Unidas del Río de la Plata y Su Majestad Británica (1825)",
+      "publisher": "Wikisource (texto del tratado)",
+      "url": "https://es.wikisource.org/wiki/Tratado_de_Paz,_Comercio_y_Navegaci%C3%B3n_entre_las_Provincias_Unidas_del_R%C3%ADo_de_la_Plata_y_Su_Majestad_Brit%C3%A1nica",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 4,
+      "title": "Treaty of Friendship, Commerce and Navigation Between Argentina and the United Kingdom",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Friendship,_Commerce_and_Navigation_Between_Argentina_and_the_United_Kingdom",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 5,
+      "title": "Pentecostalismo y política en Argentina",
+      "publisher": "María Pilar García Bossio, Nueva Sociedad 280 (2019)",
+      "url": "https://www.nuso.org/articulo/pentecostalismo-y-politica-en-argentina/",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 6,
+      "title": "The Story of St. Andrew's, Buenos Aires (Other Lands, October 1932)",
+      "publisher": "Electric Scotland",
+      "url": "https://electricscotland.com/history/argentina/lecture5.htm",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 7,
+      "title": "Anglican Cathedral of St. John the Baptist",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Anglican_Cathedral_of_St._John_the_Baptist",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 8,
+      "title": "Evangelical Methodist Church of Argentina",
+      "publisher": "World Council of Churches",
+      "url": "https://www.oikoumene.org/member-churches/evangelical-methodist-church-of-argentina",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 9,
+      "title": "A Chronology of Protestant Beginnings: Argentina",
+      "publisher": "Daryl Platt and Clifton L. Holland, PROLADES (rev. 2013)",
+      "url": "https://www.ranchocolibri.net/prolades/encyclopedia/historical/arg-chron.pdf",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 10,
+      "title": "Quiénes somos",
+      "publisher": "Iglesia Evangélica del Río de la Plata",
+      "url": "https://ierp.org.ar/quienes-somos/",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 11,
+      "title": "Evangelical Church of the River Plate",
+      "publisher": "World Council of Churches",
+      "url": "https://www.oikoumene.org/member-churches/evangelical-church-of-the-river-plate",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 12,
+      "title": "Y Wladfa",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Y_Wladfa",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 13,
+      "title": "Galeses en Chubut: una cultura que se mantiene desde el siglo XIX",
+      "publisher": "Chubut Patagonia (Gobierno del Chubut, turismo)",
+      "url": "https://chubutpatagonia.gob.ar/en/experiencia/galeses-en-chubut-una-cultura-que-se-mantienen-desde-el-siglo-xix/",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 14,
+      "title": "La Iglesia del Centro cumple 140 años: la historia del fundador que trajo la prédica bautista a la Argentina",
+      "publisher": "Infobae (Franco Fafasuli, 2023-12-03)",
+      "url": "https://www.infobae.com/sociedad/2023/12/04/la-iglesia-del-centro-cumple-140-anos-la-historia-del-fundador-que-trajo-la-predica-bautista-a-la-argentina/",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 15,
+      "title": "Evangelical Baptist Convention of Argentina",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Evangelical_Baptist_Convention_of_Argentina",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 16,
+      "title": "Pablo Besson",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Pablo_Besson",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 17,
+      "title": "Francescon, Luigi (1866–1964)",
+      "publisher": "Paul J. Palma, Explorations in Italian Protestantism",
+      "url": "https://sites.google.com/view/explorations-in-italian-protes/f-j/francescon-luigi-1866-1964",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 18,
+      "title": "Tommy Hicks Astonished Argentina with Hope and Healing",
+      "publisher": "Christian History Institute (Dan Graves)",
+      "url": "https://christianhistoryinstitute.org/dailystory/permalink/tommy-hicks-and-argentina",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 19,
+      "title": "God in the villa miseria",
+      "publisher": "Mark Shaw, Christian History 153 (Christian History Institute, 2024)",
+      "url": "https://christianhistoryinstitute.org/magazine/article/ch153-latin-american-revival",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 20,
+      "title": "Igualdad religiosa y reconocimiento estatal: instituciones y líderes evangélicos en los debates sobre la regulación de las actividades religiosas en Argentina, 2002-2010",
+      "publisher": "Marcos Carbonelli y Daniel Eduardo Jones, Revista Mexicana de Ciencias Políticas y Sociales 225 (UNAM, 2015)",
+      "url": "https://www.scielo.org.mx/pdf/rmcps/v60n225/0185-1918-rmcps-60-225-00133.pdf",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 21,
+      "title": "Creencias, valores y actitudes en la sociedad argentina",
+      "publisher": "CONICET (2020-01-29)",
+      "url": "https://www.conicet.gov.ar/creencias-valores-y-actitudes-en-la-sociedad-argentina/",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 22,
+      "title": "Creencias en Argentina 2019: Segunda encuesta nacional sobre creencias y actitudes religiosas (infografía)",
+      "publisher": "Programa Sociedad, Cultura y Religión, CEIL-CONICET",
+      "url": "https://www.conicet.gov.ar/wp-content/uploads/Infografi%CC%81a-Encuesta-Religi%C3%B3n-1.pdf",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 23,
+      "title": "Por qué se celebra por primera vez el Día de las Iglesias Evangélicas y cuántas hay en el país",
+      "publisher": "La Nación (Evangelina Himitian, 2024-10-28)",
+      "url": "https://www.lanacion.com.ar/sociedad/por-que-se-celebra-por-primera-vez-el-dia-de-las-iglesias-evangelicas-y-cuantas-hay-en-el-pais-nid28102024/",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 24,
+      "title": "2023 Report on International Religious Freedom: Argentina",
+      "publisher": "US Department of State (via ecoi.net)",
+      "url": "https://www.ecoi.net/en/document/2111637.html",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 25,
+      "title": "2018 Report on International Religious Freedom: Argentina",
+      "publisher": "US Department of State (via ecoi.net)",
+      "url": "https://www.ecoi.net/en/document/2011008.html",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 26,
+      "title": "Decreto 486/2025",
+      "publisher": "Boletín Oficial de la República Argentina (2025-07-22)",
+      "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/328661/20250722",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 27,
+      "title": "Primera Iglesia Evangélica Metodista Buenos Aires",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Primera_Iglesia_Evang%C3%A9lica_Metodista_Buenos_Aires",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 28,
+      "title": "Religion in Argentina",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Religion_in_Argentina",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

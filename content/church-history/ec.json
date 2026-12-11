@@ -1,0 +1,506 @@
+{
+  "country": "ec",
+  "status": "published",
+  "updated": "2026-12-09",
+  "firstYear": 1896,
+  "title": {
+    "ko": "에콰도르 개신교 역사",
+    "en": "History of Protestantism in Ecuador",
+    "zh-TW": "厄瓜多基督新教歷史"
+  },
+  "summary": {
+    "ko": "1824년 성서공회 권서인의 성경 반입과 자유주의 혁명 뒤 1896년 첫 선교회 입국, 1931년 HCJB 방송, 1956년 와오라니족의 선교사 살해, 침보라소 키추아 원주민 교회의 성장까지 에콰도르 개신교의 흐름을 정리했습니다.",
+    "en": "Ecuador's Protestant history: Bible colporteurs from 1824, the first mission after the 1895 Liberal Revolution, radio HCJB, the 1956 Waorani killings and the growth of Kichwa evangelical churches.",
+    "zh-TW": "從1824年聖經公會售經員帶來聖經、自由派革命後1896年第一個差會抵達、1931年HCJB電台、1956年瓦奧拉尼人殺害宣教士，到欽博拉索省克丘亞原住民教會的成長，整理厄瓜多基督新教的發展。"
+  },
+  "overview": {
+    "ko": [
+      "에콰도르는 독립 뒤에도 오랫동안 가톨릭만을 국교로 인정했고, 1869년 헌법은 가톨릭 신자만 시민이 될 수 있게 했다. 1824년부터 성서공회 권서인들이 성경을 들여왔지만 자리 잡지는 못했다. 1895년 엘로이 알파로의 자유주의 혁명이 길을 열어, 1896년 복음선교연합(GMU)이 첫 선교회로 들어왔고 기독교선교연맹(C&MA)과 감리교가 뒤따랐다. 1906년 헌법은 교회와 국가를 분리했다. 그래도 1920년까지 개신교 개종자는 100명이 채 안 됐다.",
+      "1931년 키토에서 문을 연 선교 방송국 HCJB는 에콰도르의 대표적인 개신교 기관으로 자랐다. 1956년 아마존 쿠라라이강에서 미국 선교사 다섯 명이 와오라니족에게 살해된 사건은 세계 복음주의권에 큰 영향을 남겼고, 뒤에 와오라니족 가운데 교회가 생겼다. 1960년대부터는 과야킬의 대규모 전도 집회를 계기로 오순절 교회가 빠르게 늘었다.",
+      "가장 눈에 띄는 성장은 안데스 고원의 키추아 원주민 사이에서 일어났다. 침보라소주에서는 1950년대 첫 개종자 이후 개종이 대규모로 일어났고, 원주민 교회들이 스스로 조직을 꾸려 1980년 전국 조직인 에콰도르 원주민복음주의연맹(FEINE)이 법인격을 얻었다. 2008년 헌법은 세속 국가와 종교 자유를 명시했다. 국가 통계청의 2012년 조사에서 종교가 있는 사람의 11.3%가 복음주의(개신교) 신자였고, 2022년 인구센서스는 종교를 묻지 않았다."
+    ],
+    "en": [
+      "For decades after independence Ecuador recognised Catholicism alone, and the 1869 constitution made being Catholic a condition of citizenship. Bible Society colporteurs brought Scriptures from 1824 but left no lasting church. Eloy Alfaro's Liberal Revolution of 1895 opened the way: the Gospel Missionary Union arrived in 1896 as the first Protestant mission, followed by the Christian and Missionary Alliance and the Methodists, and the 1906 constitution separated church and state. Even so, there were fewer than a hundred evangelical converts by 1920.",
+      "Radio station HCJB, opened in Quito in 1931, grew into one of Ecuador's major Protestant institutions. The killing of five American missionaries by Waorani men on the Curaray River in 1956 made a deep impression on evangelicals worldwide, and a Waorani church later took shape. From the 1960s, beginning with a large campaign in Guayaquil, Pentecostal churches grew quickly.",
+      "The most striking growth came among the Kichwa (Quichua) people of the Andean highlands. In Chimborazo province mass conversion followed the first converts of the 1950s; the Indigenous churches built their own organisations, and in 1980 the national Federation of Indigenous Evangelicals of Ecuador (FEINE) gained legal status. The 2008 constitution declares a secular state and guarantees freedom of religion. In the statistics office's 2012 survey, 11.3% of those with a religion were evangelical (Protestant); the 2022 census did not ask about religion."
+    ],
+    "zh-TW": [
+      "厄瓜多獨立後長期只承認天主教，1869年憲法甚至規定必須是天主教徒才能取得公民身分。1824年起已有聖經公會的售經員帶來聖經，但沒有留下延續的教會。1895年埃洛伊·阿爾法羅（Eloy Alfaro）領導的自由派革命打開了門路：1896年福音宣教聯會（Gospel Missionary Union）成為第一個進入的基督新教差會，宣道會（C&MA）與衛理公會隨後抵達，1906年憲法實行政教分離。即使如此，到1920年福音派信徒仍不到一百人。",
+      "1931年在基多開播的宣教電台HCJB，後來成為厄瓜多最重要的基督新教機構之一。1956年五名美國宣教士在亞馬遜地區的庫拉賴河畔遭瓦奧拉尼（Waorani）男子殺害，深深影響了全球福音派，後來瓦奧拉尼人當中也建立了教會。1960年代起，以瓜亞基爾的大型佈道會為開端，五旬節派教會迅速增長。",
+      "最顯著的成長發生在安地斯高原的克丘亞（基奇瓦，Kichwa）原住民之間。欽博拉索省在1950年代出現第一批信徒後掀起大規模歸信，原住民教會自行組織，1980年全國性的厄瓜多原住民福音派聯合會（FEINE）取得法人資格。2008年憲法明定世俗國家並保障宗教自由。在國家統計局2012年的調查中，有宗教信仰者有11.3%屬福音派（基督新教）；2022年人口普查則沒有詢問宗教。"
+    ]
+  },
+  "events": [
+    {
+      "year": "1824",
+      "from": 1824,
+      "tags": [
+        "bible"
+      ],
+      "title": {
+        "ko": "디에고 톰슨, 첫 성경을 들여오다",
+        "en": "Diego Thomson brings the first Bibles",
+        "zh-TW": "湯姆森帶來第一批聖經"
+      },
+      "text": {
+        "ko": "스코틀랜드 장로교인으로 영국해외성서공회 권서인이던 제임스(디에고) 톰슨이 1824년 9월 30일 과야킬에 도착했다. 그는 신약 800권과 성경 1권을 가지고 와 과야킬·바바오요·과란다·리오밤바·암바토·라타쿵가·키토에서 주로 수도원에 나눠 주었다. 1828년 또 다른 권서인 루커스 매슈스가 왔으나, 1829년 대콜롬비아의 볼리바르 정부가 성경 반포를 금지했다.",
+        "en": "James (Diego) Thomson, a Scottish Presbyterian and colporteur of the British and Foreign Bible Society, reached Guayaquil on 30 September 1824 with 800 New Testaments and one Bible, which he distributed mainly to convents in Guayaquil, Babahoyo, Guaranda, Riobamba, Ambato, Latacunga and Quito. Another colporteur, Lucas Matthews, followed in 1828, but in 1829 Bolívar's government of Gran Colombia banned the distribution of the Bible.",
+        "zh-TW": "蘇格蘭長老會信徒、英國及海外聖經公會售經員詹姆斯（迪耶戈）·湯姆森（James \"Diego\" Thomson）於1824年9月30日抵達瓜亞基爾，帶來800本新約和1本聖經，主要分送給瓜亞基爾、巴巴奧約、瓜蘭達、里奧班巴、安巴托、拉塔昆加和基多的修道院。1828年另一位售經員盧卡斯·馬修斯（Lucas Matthews）前來，但1829年大哥倫比亞的玻利瓦爾政府禁止散發聖經。"
+      },
+      "sources": [
+        1,
+        2
+      ]
+    },
+    {
+      "year": "1896",
+      "from": 1896,
+      "tags": [
+        "mission"
+      ],
+      "title": {
+        "ko": "자유주의 혁명과 첫 선교회의 입국",
+        "en": "The Liberal Revolution and the first mission",
+        "zh-TW": "自由派革命與第一個差會抵達"
+      },
+      "text": {
+        "ko": "1895년 엘로이 알파로의 자유주의 혁명이 성공한 뒤, 1896년 7월 7일 복음선교연합(GMU) 선교사 J. A. 스트레인, F. W. 판올, 조지 피셔가 에콰도르에 들어왔다. 이들은 1892년 과야킬에서 성경을 반포한 프란시스코 펜조티 같은 권서인들의 활동으로 생긴 소수의 신자를 만났다. 기독교역사연구소는 이들이 이듬해에야 비자를 받았다고 전한다. 1897년에는 기독교선교연맹(C&MA)의 첫 선교사 윌리엄 프리츠가 왔지만, 1920년까지 개신교 개종자는 100명이 되지 않았다.",
+        "en": "After Eloy Alfaro's Liberal Revolution triumphed in 1895, three Gospel Missionary Union missionaries, J. A. Strain, F. W. Farnol and George Fisher, entered Ecuador on 7 July 1896. They found a few believers from the work of colporteurs such as Francisco Penzotti, who had distributed Bibles in Guayaquil in 1892. According to the Christian History Institute they received their visas only the following year. William Fritz, the first missionary of the Christian and Missionary Alliance, arrived in 1897, yet there were still fewer than a hundred evangelical converts by 1920.",
+        "zh-TW": "1895年埃洛伊·阿爾法羅的自由派革命成功後，福音宣教聯會（GMU）的宣教士斯特蘭（J. A. Strain）、法諾爾（F. W. Farnol）和費雪（George Fisher）於1896年7月7日進入厄瓜多。他們遇到少數信徒，是彭佐提（Francisco Penzotti，1892年曾在瓜亞基爾散發聖經）等售經員工作的成果。據基督教歷史研究所記載，他們到第二年才拿到簽證。1897年宣道會（C&MA）第一位宣教士弗里茨（William Fritz）抵達，但到1920年福音派信徒仍不到一百人。"
+      },
+      "sources": [
+        1,
+        3,
+        2
+      ]
+    },
+    {
+      "year": "1900–1901",
+      "from": 1900,
+      "to": 1901,
+      "tags": [
+        "social"
+      ],
+      "title": {
+        "ko": "감리교 교사들이 이끈 사범학교",
+        "en": "Methodist teachers head the new normal schools",
+        "zh-TW": "衛理公會教師主持新設師範學校"
+      },
+      "text": {
+        "ko": "알파로 정부가 새 사범학교의 교사를 요청하자, 1900년 칠레에서 감리교 교사 헨리 윌리엄스, 앨리스 피셔, 로지나 킹스먼이 왔다. 1901년 문을 연 후안 몬탈보 사범학교와 마누엘라 카녜사레스 사범학교에서 이들 감리교 교사들이 교장과 부교장을 맡았고, 1905년 첫 졸업생으로 남자 교사 5명과 여자 교사 7명이 나왔다.",
+        "en": "When Alfaro's government asked for teachers for its planned normal schools, the Methodist teachers Henry Williams, Alice Fisher and Rosina Kingsman came from Chile in 1900. At the Juan Montalvo and Manuela Cañizares normal schools, opened in 1901, Methodist teachers served as directors and deputy directors, and the first five male and seven female teachers graduated in 1905.",
+        "zh-TW": "阿爾法羅政府為即將開辦的師範學校徵求教師，1900年衛理公會教師亨利·威廉斯（Henry Williams）、愛麗絲·費雪（Alice Fisher）和羅西娜·金斯曼（Rosina Kingsman）從智利前來。1901年胡安·蒙塔爾沃師範學校和曼努埃拉·卡涅薩雷斯師範學校開辦，由衛理公會教師擔任校長和副校長，1905年第一批畢業生為男教師5人、女教師7人。"
+      },
+      "sources": [
+        1
+      ]
+    },
+    {
+      "year": "1906",
+      "from": 1906,
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "1906년 헌법과 정교분리",
+        "en": "The 1906 constitution separates church and state",
+        "zh-TW": "1906年憲法實行政教分離"
+      },
+      "text": {
+        "ko": "1897년 헌법은 도덕에 어긋나지 않는 한 다른 종교의 신앙 행위를 허용했고, 1904년 종교법(Ley de Cultos)에 이어 1906년 헌법이 교회와 국가의 분리를 공식화했다. 가톨릭교회는 국교이자 공법인의 지위를 잃었다. 1913년 마나비주 후닌에 에콰도르 첫 개신교 예배당이 세워졌다.",
+        "en": "The 1897 constitution allowed the practice of other religions as long as it did not offend morality; after the 1904 Law of Worship (Ley de Cultos), the 1906 constitution made the separation of church and state official, and the Catholic Church lost its status as the state religion and as a public-law body. In 1913 Ecuador's first Protestant church building was opened in Junín, Manabí province.",
+        "zh-TW": "1897年憲法允許其他宗教活動，只要不違背道德；繼1904年《宗教法》（Ley de Cultos）之後，1906年憲法正式確立政教分離，天主教會失去國教及公法人的地位。1913年，厄瓜多第一座基督新教禮拜堂在馬納比省胡寧落成。"
+      },
+      "sources": [
+        2,
+        1
+      ]
+    },
+    {
+      "year": "1931",
+      "from": 1931,
+      "tags": [
+        "mission",
+        "social"
+      ],
+      "title": {
+        "ko": "키토의 선교 방송국 HCJB",
+        "en": "Radio HCJB goes on air in Quito",
+        "zh-TW": "基多的宣教電台HCJB開播"
+      },
+      "text": {
+        "ko": "1931년 성탄절, 시카고 가스펠 태버너클에서 방송을 맡았던 클래런스 존스와 에콰도르의 기독교선교연맹 선교사 루벤 라슨이 키토의 양 우리를 고친 건물에서 방송을 시작했다. 호출부호 HCJB는 스페인어로 '오늘 그리스도 예수께서 복 주신다(Hoy Cristo Jesús Bendice)'를 뜻했고, 1932년부터는 키추아어 방송도 했다. HCJB와 그 모체인 세계라디오선교회(뒤의 Reach Beyond)는 에콰도르의 대표적인 개신교 기관이 되어 선교와 원주민 교회를 지원했다.",
+        "en": "On Christmas Day 1931 Clarence Jones, who had run the radio department of the Chicago Gospel Tabernacle, and Reuben Larson, a Christian and Missionary Alliance missionary in Ecuador, began broadcasting from a converted sheep shed in Quito. The call letters HCJB stood for 'Hoy Cristo Jesús Bendice' ('Today Christ Jesus Blesses'), and Kichwa-language programmes began in 1932. HCJB and its parent body, the World Radio Missionary Fellowship (later Reach Beyond), became one of Ecuador's major Protestant institutions, supporting missions and Indigenous churches.",
+        "zh-TW": "1931年聖誕節，曾主持芝加哥福音會幕廣播部的克拉倫斯·瓊斯（Clarence Jones）和在厄瓜多服事的宣道會宣教士魯本·拉森（Reuben Larson），在基多一間改建的羊棚裡開始廣播。呼號HCJB在西班牙語中意為「今日基督耶穌賜福」（Hoy Cristo Jesús Bendice），1932年起也有克丘亞語節目。HCJB及其母機構世界廣播宣教團契（後來的Reach Beyond）成為厄瓜多最重要的基督新教機構之一，支援宣教工作和原住民教會。"
+      },
+      "sources": [
+        4,
+        2,
+        1
+      ],
+      "image": {
+        "file": "File:Hcjb envelope 1938.jpg",
+        "alt": {
+          "ko": "키토의 HCJB 방송국에서 보낸 1938년 봉투",
+          "en": "A 1938 envelope sent from radio station HCJB in Quito",
+          "zh-TW": "基多HCJB電台1938年寄出的信封"
+        },
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Hcjb_envelope_1938.jpg/960px-Hcjb_envelope_1938.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Hcjb_envelope_1938.jpg",
+        "width": 640,
+        "height": 393,
+        "author": "SkagitRiverQueen ( talk ) 02:48, 14 October 2009 (UTC)",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
+    },
+    {
+      "year": "1954",
+      "from": 1954,
+      "tags": [
+        "bible"
+      ],
+      "title": {
+        "ko": "첫 키추아어 신약",
+        "en": "The first Kichwa New Testament",
+        "zh-TW": "第一部克丘亞語新約"
+      },
+      "text": {
+        "ko": "1954년 에콰도르 고원 원주민의 언어인 키추아어(케추아어의 한 갈래)로 된 첫 신약이 나왔다. 1973년에는 두 번째 키추아어 신약 번역본이 출간됐고, 훌리안 과만의 연표는 첫 키추아어 성경 전권 출간을 1989년으로 적고 있다.",
+        "en": "In 1954 the first New Testament in Kichwa (Quichua), the Quechuan language of Ecuador's highland Indigenous peoples, was published. A second Kichwa version of the New Testament appeared in 1973, and Julián Guamán's chronology dates the first complete Kichwa Bible to 1989.",
+        "zh-TW": "1954年，第一部以厄瓜多高原原住民語言克丘亞語（基奇瓦語，Kichwa）譯成的新約出版。1973年出版了第二個克丘亞語新約譯本，胡利安·瓜曼（Julián Guamán）的年表則把第一部克丘亞語全本聖經的出版定在1989年。"
+      },
+      "sources": [
+        1,
+        2
+      ]
+    },
+    {
+      "year": "1956",
+      "from": 1956,
+      "tags": [
+        "persecution",
+        "mission"
+      ],
+      "title": {
+        "ko": "와오라니족에게 살해된 선교사 다섯 명",
+        "en": "Five missionaries killed by Waorani men",
+        "zh-TW": "五名宣教士遭瓦奧拉尼人殺害"
+      },
+      "text": {
+        "ko": "'아우카 작전'이라 부른 접촉 시도 끝에, 1956년 1월 8일 미국 선교사 짐 엘리엇, 네이트 세인트, 피트 플레밍, 에드 매컬리, 로저 유더리언이 쿠라라이강 모래톱('팜 비치')에서 와오라니족 남자들의 창에 맞아 숨졌다. HCJB가 실종 소식을 방송했고, 라이프지가 사진 기사를 실었다. 매컬리의 시신은 끝내 찾지 못했다. 1957년 엘리자베스 엘리엇이 펴낸 『영광의 문』은 이 사건을 세계 복음주의권에 널리 알렸다.",
+        "en": "After a contact effort they called 'Operation Auca', the American missionaries Jim Elliot, Nate Saint, Pete Fleming, Ed McCully and Roger Youderian were speared to death by Waorani men on 8 January 1956 on a sandbar of the Curaray River they had named 'Palm Beach'. HCJB broadcast news of the missing men and Life magazine ran a photo essay; McCully's body was never recovered. Elisabeth Elliot's Through Gates of Splendor (1957) made the story widely known among evangelicals worldwide.",
+        "zh-TW": "在一次被稱為「奧卡行動」的接觸行動之後，美國宣教士吉姆·艾略特（Jim Elliot）、內特·聖特（Nate Saint）、彼得·弗萊明（Pete Fleming）、艾德·麥卡利（Ed McCully）和羅傑·尤德里安（Roger Youderian）於1956年1月8日在庫拉賴河一處他們稱為「棕櫚灘」的沙洲上，遭瓦奧拉尼男子用長矛殺害。HCJB播出了他們失蹤的消息，《生活》雜誌刊登了圖片報導；麥卡利的遺體始終沒有找到。伊莉莎白·艾略特1957年出版的《穿越榮耀之門》使這件事在全球福音派中廣為人知。"
+      },
+      "sources": [
+        5,
+        6,
+        1
+      ],
+      "image": {
+        "file": "File:Nate Saint Plane.jpg",
+        "alt": {
+          "ko": "아우카 작전에 쓰인 네이트 세인트의 비행기 동체를 복원한 모습 (선교항공협회 본부 전시)",
+          "en": "The reconstructed frame of Nate Saint's plane used in Operation Auca, on display at Mission Aviation Fellowship headquarters",
+          "zh-TW": "奧卡行動中使用的內特·聖特飛機骨架復原品，展示於宣教航空團契總部"
+        },
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Nate_Saint_Plane.jpg/960px-Nate_Saint_Plane.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Nate_Saint_Plane.jpg",
+        "width": 640,
+        "height": 354,
+        "author": "Mission Aviation Fellowship",
+        "license": "CC BY-SA 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5"
+      }
+    },
+    {
+      "year": "1958",
+      "from": 1958,
+      "tags": [
+        "mission",
+        "revival"
+      ],
+      "title": {
+        "ko": "와오라니족 가운데 생긴 교회",
+        "en": "A church among the Waorani",
+        "zh-TW": "瓦奧拉尼人當中的教會"
+      },
+      "text": {
+        "ko": "1958년 네이트 세인트의 누나 레이철 세인트와 짐 엘리엇의 아내 엘리자베스 엘리엇이 와오라니족 여성 다유마와 함께 와오라니족 마을 테웨노에 들어가 살았다. 1961년 팜 비치에서 창을 든 다섯 명 가운데 한 사람인 요웨를 비롯한 남자들이 세례를 받았고, 1965년 와오라니어 마가복음이 봉헌되고 테웨노 교회가 세워졌으며, 1992년 와오라니어 신약이 나왔다. 인류학자 제임스 보스터는 개종이 보복 살인을 멈추게 했다고 보았지만, 선교가 문화 동화와 강제 이주, 석유 개발로 이어졌다는 비판도 있다.",
+        "en": "In 1958 Rachel Saint, Nate Saint's sister, and Elisabeth Elliot, Jim Elliot's widow, went to live at the Waorani settlement of Tewæno together with Dayuma, a Waorani woman. In 1961 several men were baptised, among them Yowe, one of the five spearmen at Palm Beach; the Wao Gospel of Mark was dedicated and the Tewæno church built in 1965, and the Wao New Testament followed in 1992. The anthropologist James Boster concluded that conversion ended the cycle of revenge killings, while critics point to cultural assimilation, relocation and the opening of Waorani land to oil exploration.",
+        "zh-TW": "1958年，內特·聖特的姊姊瑞秋·聖特（Rachel Saint）和吉姆·艾略特的遺孀伊莉莎白·艾略特，與瓦奧拉尼婦女達尤瑪（Dayuma）一同住進瓦奧拉尼人的聚落特維諾（Tewæno）。1961年幾名男子受洗，其中包括在棕櫚灘持矛的五人之一約威（Yowe）；1965年瓦奧拉尼語馬可福音奉獻、特維諾教會建成，1992年瓦奧拉尼語新約出版。人類學家博斯特（James Boster）認為歸信終止了冤冤相報的仇殺，但也有人批評宣教帶來文化同化、遷居，並使瓦奧拉尼土地向石油開發敞開。"
+      },
+      "sources": [
+        16,
+        7,
+        6
+      ]
+    },
+    {
+      "year": "1962",
+      "from": 1962,
+      "tags": [
+        "revival"
+      ],
+      "title": {
+        "ko": "과야킬 집회와 오순절 교회의 급성장",
+        "en": "The Guayaquil campaign and Pentecostal growth",
+        "zh-TW": "瓜亞基爾佈道會與五旬節派快速增長"
+      },
+      "text": {
+        "ko": "1962년 포스퀘어 복음교회가 과야킬에서 연 전도 집회에는 밤마다 평균 2만 명이 모였고, 끝에 1,500명이 세례를 받았다. PROLADES 연표는 이 집회를 에콰도르 '오순절 폭발'의 시작으로 본다. 1959년 이에안헤수스(IEANJESÚS), 1962년 하나님의성회가 활동을 시작했고, 1964년 에콰도르 복음주의 연합체 콘프라테르니다드 에반헬리카 에콰토리아나가 생겼다.",
+        "en": "A 1962 evangelistic campaign of the Foursquare Church in Guayaquil drew an average of 20,000 people a night and ended with 1,500 baptisms; the PROLADES chronology calls it the start of Ecuador's 'Pentecostal explosion'. The Evangelical Apostolic Church in the Name of Jesus had begun in 1959 and the Assemblies of God started in 1962, and in 1964 the Ecuadorian Evangelical Fellowship (Confraternidad Evangélica Ecuatoriana) was formed.",
+        "zh-TW": "1962年四方福音會在瓜亞基爾舉行佈道會，每晚平均有2萬人參加，最後有1,500人受洗；PROLADES年表把它視為厄瓜多「五旬節派爆發」的開端。奉耶穌名使徒福音教會於1959年開始，神召會於1962年開始工作，1964年成立了厄瓜多福音派聯誼會（Confraternidad Evangélica Ecuatoriana）。"
+      },
+      "sources": [
+        1,
+        2
+      ]
+    },
+    {
+      "year": "1966",
+      "from": 1966,
+      "tags": [
+        "revival",
+        "founding"
+      ],
+      "title": {
+        "ko": "침보라소 키추아 교회의 성장과 AIECH",
+        "en": "Kichwa churches in Chimborazo and the AIECH",
+        "zh-TW": "欽博拉索的克丘亞教會與AIECH"
+      },
+      "text": {
+        "ko": "복음선교연합은 1902년부터 침보라소주 칼리아타에 선교 거점을 두었으나 첫 원주민 개종자는 1952년에야 나왔다. 1960년대에 대규모 개종이 일어나 1966년 11월 9일 침보라소 원주민복음주의협회(AIECH)가 결성됐고, 1967년 선교사들은 교회와 신학교, 라디오 콜타를 이 협회에 넘겼다. 평신도 목회를 중심으로 1976년까지 침보라소에만 329개 회중이 생겼고, 인류학자 수사나 안드라데는 침보라소를 원주민 복음주의자 비율이 가장 높은 곳(65%)으로 꼽았다.",
+        "en": "The Gospel Missionary Union had a station at Caliata in Chimborazo province from 1902, but its first Indigenous converts came only in 1952. Mass conversion followed in the 1960s; the Indigenous Evangelical Association of Chimborazo (AIECH) was constituted on 9 November 1966, and in 1967 the missionaries handed over the churches, seminaries and Radio Colta to it. Led largely by lay pastors, the churches numbered 329 congregations in Chimborazo alone by 1976, and the anthropologist Susana Andrade describes the province as having the highest share of Indigenous evangelicals in the country (65%).",
+        "zh-TW": "福音宣教聯會自1902年起在欽博拉索省卡利亞塔設立宣教站，但第一批原住民信徒直到1952年才出現。1960年代掀起大規模歸信，1966年11月9日成立欽博拉索原住民福音派協會（AIECH），1967年宣教士把教會、神學院和科爾塔電台移交給該協會。教會以平信徒牧養為主，到1976年單是欽博拉索就有329個會眾；人類學家蘇珊娜·安德拉德（Susana Andrade）指出，該省是全國原住民福音派比例最高的地區（65%）。"
+      },
+      "sources": [
+        2,
+        8,
+        1
+      ]
+    },
+    {
+      "year": "1980",
+      "from": 1980,
+      "tags": [
+        "founding",
+        "politics"
+      ],
+      "title": {
+        "ko": "원주민 복음주의 전국 조직 FEINE",
+        "en": "FEINE, the national body of Indigenous evangelicals",
+        "zh-TW": "原住民福音派全國組織FEINE"
+      },
+      "text": {
+        "ko": "1980년 11월 26일 정부가 에콰도르 원주민복음주의연맹(FEINE)을 법인으로 인정했다. 침보라소의 AIECH 등 주 단위 협회 7곳이 세운 이 연맹은 1990년대 원주민 봉기에 참여했고, 2001년 2월에는 처음으로 원주민연맹(CONAIE)과 함께 정부의 경제 조치에 맞섰다. 1998년부터는 정치 운동 아마우타 하타리(뒤의 아마우타 유야이)를 통해 선거에 나서 콜타 시장직 등을 얻었다.",
+        "en": "On 26 November 1980 the government granted legal status to the Federation of Indigenous Evangelicals of Ecuador (FEINE), founded by seven provincial associations including Chimborazo's AIECH. FEINE took part in the Indigenous uprisings of the 1990s and in February 2001 joined the Indigenous confederation CONAIE for the first time in protests against the government's economic measures. From 1998 its political movement, Amauta Jatari (later Amauta Yuyay), contested elections and won offices including the mayoralty of Colta.",
+        "zh-TW": "1980年11月26日，政府承認厄瓜多原住民福音派聯合會（FEINE）的法人資格；該會由欽博拉索的AIECH等七個省級協會創立。FEINE參與了1990年代的原住民起義，2001年2月首次與原住民聯合會（CONAIE）一同抗議政府的經濟措施。1998年起，它的政治運動「阿毛塔·哈塔里」（Amauta Jatari，後改名Amauta Yuyay）參加選舉，贏得科爾塔市長等職位。"
+      },
+      "sources": [
+        2,
+        8
+      ]
+    },
+    {
+      "year": "2008",
+      "from": 2008,
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "2008년 헌법: 세속 국가와 종교 자유",
+        "en": "The 2008 constitution: a secular state and religious freedom",
+        "zh-TW": "2008年憲法：世俗國家與宗教自由"
+      },
+      "text": {
+        "ko": "2008년 헌법은 제1조에서 에콰도르를 세속 국가로 규정하고, 제66조 8항에서 종교와 신념을 공적·사적으로 실천하고 바꿀 자유를, 제11조 2항에서 종교에 따른 차별 금지를 정했다. 다만 가톨릭교회는 1937년 바티칸과 맺은 협정으로 법적 지위를 갖는 반면, 개신교회를 비롯한 다른 종교 단체는 별도의 종교법에 따라 법인으로 등록해야 한다.",
+        "en": "The 2008 constitution defines Ecuador as a secular state (Article 1), guarantees the freedom to practise, keep, change and profess one's religion or beliefs in public or private (Article 66.8) and bans discrimination on grounds of religion (Article 11.2). The Catholic Church, however, has legal status under a 1937 agreement with the Vatican, while Protestant churches and other religious groups must register as legal entities under a separate religion law.",
+        "zh-TW": "2008年憲法第1條把厄瓜多定為世俗國家，第66條第8項保障在公開或私下實踐、保有、改變及宣示宗教或信念的自由，第11條第2項禁止基於宗教的歧視。不過，天主教會依1937年與梵蒂岡的協定享有法律地位，基督新教教會等其他宗教團體則必須依另一部宗教法登記為法人。"
+      },
+      "sources": [
+        9,
+        13
+      ]
+    }
+  ],
+  "issues": [
+    {
+      "asOf": "2023",
+      "tags": [
+        "statistics"
+      ],
+      "title": {
+        "ko": "개신교인 규모: 10%대 초반",
+        "en": "How many Protestants: low teens per cent",
+        "zh-TW": "基督新教人口約一成多"
+      },
+      "text": {
+        "ko": "국가통계청(INEC)이 2012년 키토·과야킬·쿠엥카·마찰라·암바토 5개 도시의 16세 이상 13,211명을 조사한 결과, 91.95%가 종교가 있다고 답했고 그 가운데 80.4%가 가톨릭, 11.3%가 복음주의(개신교), 1.29%가 여호와의 증인(개신교로 치지 않음)이었다. 2022년 인구센서스 설문에는 종교 문항이 없었다. 미국 국무부가 인용한 밴더빌트대 아메리카스바로미터 2023 조사에서는 가톨릭 68%, 복음주의·개신교 12%, 오순절 2%였고, 퓨리서치센터 2014년 조사는 개신교를 13%로 보았다.",
+        "en": "In a 2012 survey of 13,211 people aged 16 and over in five cities (Quito, Guayaquil, Cuenca, Machala and Ambato), the national statistics office INEC found that 91.95% had a religion; of these, 80.4% were Catholic, 11.3% evangelical (Protestant) and 1.29% Jehovah's Witnesses, who are not counted as Protestant here. The 2022 census questionnaire had no question on religion. Vanderbilt University's AmericasBarometer 2023, cited by the US State Department, found 68% Catholic, 12% evangelical or Protestant and 2% Pentecostal; the Pew Research Center's 2014 survey put Protestants at 13%.",
+        "zh-TW": "國家統計局（INEC）2012年在基多、瓜亞基爾、昆卡、馬查拉和安巴托五個城市調查13,211名16歲以上民眾，91.95%表示有宗教信仰，其中80.4%為天主教、11.3%為福音派（基督新教）、1.29%為耶和華見證人（此處不算作基督新教）。2022年人口普查問卷沒有宗教題目。美國國務院引用的范德堡大學「美洲晴雨表」2023年調查顯示，天主教68%、福音派或基督新教12%、五旬節派2%；皮尤研究中心2014年調查則估計基督新教占13%。"
+      },
+      "sources": [
+        10,
+        11,
+        12,
+        13,
+        15
+      ]
+    },
+    {
+      "asOf": "2025",
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "1937년 종교법과 개정 논의",
+        "en": "The 1937 religion law and attempts to replace it",
+        "zh-TW": "1937年宗教法與修法爭議"
+      },
+      "text": {
+        "ko": "가톨릭 외 종교 단체의 등록은 여전히 1937년 종교법(Ley de Cultos)을 따른다. 미국 국무부 2023년 보고서에 따르면 종교자유·평등 전국협의회(CONALIR)가 추진한 종교자유 기본법안은 2023년 5월 3일 국회 토론에 올랐으나, 5월 17일 라소 대통령이 국회를 해산하면서 논의되지 못했다. 2025년 4월 국회 본회의는 또 다른 '종교 자유와 평등에 관한 기본법' 안이 헌법에 어긋나고 공공 지출을 늘린다며 97표로 폐기했다.",
+        "en": "Religious groups other than the Catholic Church still register under the 1937 Law of Worship (Ley de Cultos). According to the US State Department's 2023 report, an Organic Law for Religious Freedom backed by the National Council for Religious Freedom and Equality (CONALIR) was introduced for debate on 3 May 2023, but President Lasso dissolved the National Assembly on 17 May before it was discussed. In April 2025 the Assembly plenary, by 97 votes, archived another bill, an Organic Law on Religious Freedom and Equality, saying it contradicted the constitution and would raise public spending.",
+        "zh-TW": "天主教以外的宗教團體至今仍依1937年《宗教法》（Ley de Cultos）登記。根據美國國務院2023年報告，宗教自由與平等全國委員會（CONALIR）推動的宗教自由組織法草案於2023年5月3日提交國會辯論，但拉索總統在5月17日解散國會，草案未獲討論。2025年4月，國會全體會議以97票將另一部《宗教自由與平等組織法》草案歸檔，理由是它違反憲法並會增加公共支出。"
+      },
+      "sources": [
+        13,
+        14
+      ]
+    },
+    {
+      "asOf": "2023",
+      "tags": [
+        "persecution",
+        "social"
+      ],
+      "title": {
+        "ko": "갱단의 갈취와 교회",
+        "en": "Gang extortion and the churches",
+        "zh-TW": "幫派勒索與教會"
+      },
+      "text": {
+        "ko": "미국 국무부 2023년 보고서에 따르면, 복음주의 지도자들은 과야킬에서 범죄 조직의 갈취 때문에 교회 10여 곳이 문을 닫았다고 밝혔다. 에스메랄다스주에서는 목사가 납치됐다가 풀려났고, 과야킬에서는 몸값을 내지 못한 목사의 20세 아들이 살해됐다. 우범 지역에서는 출석이 줄고 저녁 예배를 취소한 교회도 있었으며, 9월 16일 복음주의 목회자연맹은 20개 도시에서 평화와 치안을 위한 기도 행진을 열었다.",
+        "en": "According to the US State Department's 2023 report, evangelical leaders said about a dozen churches in Guayaquil had closed because of extortion by criminal gangs. A pastor in Esmeraldas province was kidnapped and later freed, and in Guayaquil kidnappers killed the 20-year-old son of a pastor who could not pay the ransom. Attendance fell in high-crime areas and some churches cancelled night services; on 16 September the Evangelical Pastors Federation held marches in 20 cities to pray for peace and security.",
+        "zh-TW": "根據美國國務院2023年報告，福音派領袖表示瓜亞基爾約有十幾間教會因犯罪集團勒索而關閉。埃斯梅拉達斯省一名牧師遭綁架後獲釋；在瓜亞基爾，一名牧師因付不出贖金，20歲的兒子遭綁匪殺害。高犯罪地區的聚會人數下降，有些教會取消了晚間聚會；9月16日，福音派牧師聯合會在20個城市舉行遊行，為和平與治安禱告。"
+      },
+      "sources": [
+        13
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "Resumen cronológico de la historia de la Iglesia Evangélica en el Ecuador (1824-1998)",
+      "publisher": "PROLADES (Clifton L. Holland)",
+      "url": "https://www.ranchocolibri.net/prolades/cra/regions/sam/ecu/ecu_cronologia_evangelica.pdf",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 2,
+      "title": "FEINE, la organización de los indígenas evangélicos en Ecuador",
+      "publisher": "Julián Guamán, Universidad Andina Simón Bolívar / Abya-Yala / Corporación Editora Nacional (2006)",
+      "url": "https://repositorio.uasb.edu.ec/bitstream/10644/193/1/SM72-Guam%c3%a1n-FEINE%2c%20la%20organizaci%c3%b3n%20de%20los%20ind%c3%adgenas%20evang%c3%a9licos%20en%20el%20Ecuador.pdf",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 3,
+      "title": "Ecuador's Evangelicals Celebrated Their Origins",
+      "publisher": "Christian History Institute",
+      "url": "https://christianhistoryinstitute.org/dailystory/permalink/ecuadors-evangelicals-celebrated-their-origins",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 4,
+      "title": "May HCJB Be Your…",
+      "publisher": "Wheaton College Archives & Special Collections, From the Vault (Emily Banas, 2022-10-01)",
+      "url": "https://fromthevault.wheaton.edu/2022/10/01/may-hcjb-be-your/",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 5,
+      "title": "Aftermath — To Carry the Light Further",
+      "publisher": "Wheaton College Archives & Special Collections",
+      "url": "https://exhibits.archives.wheaton.edu/to-carry-the-light-further/sections/aftermath.html",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 6,
+      "title": "Operation Auca",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Operation_Auca",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 7,
+      "title": "Ecuadoran tribe transformed after killing of 5 missionaries",
+      "publisher": "Pittsburgh Post-Gazette (Ann Rodgers, 2006-01-08)",
+      "url": "https://www.post-gazette.com/ae/movies/2006/01/08/Ecuadoran-tribe-transformed-after-killing-of-5-missionaries/stories/200601080177",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 8,
+      "title": "El despertar político de los indígenas evangélicos en Ecuador",
+      "publisher": "Susana Andrade, Íconos. Revista de Ciencias Sociales no. 22 (FLACSO Ecuador, 2005)",
+      "url": "https://www.redalyc.org/pdf/509/50902204.pdf",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 9,
+      "title": "Ecuador's Constitution of 2008 with Amendments through 2021",
+      "publisher": "Constitute Project",
+      "url": "https://www.constituteproject.org/constitution/Ecuador_2021",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 10,
+      "title": "INEC presenta por primera vez estadísticas sobre religión",
+      "publisher": "Instituto Nacional de Estadística y Censos (INEC), 2012-08-15",
+      "url": "https://www.ecuadorencifras.gob.ec/inec-presenta-por-primera-vez-estadisticas-sobre-religion/",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 11,
+      "title": "Cuestionario censal (muestra), Censo de Población y Vivienda 2022",
+      "publisher": "Instituto Nacional de Estadística y Censos (INEC)",
+      "url": "https://www.ecuadorencifras.gob.ec/documentos/web-inec/CPV_2022/Cuestionario%20censal%20MUESTRA%20WEB.pdf",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 12,
+      "title": "¿Qué preguntas no le deben realizar en el censo en Ecuador?",
+      "publisher": "El Comercio (Quito, 2022-11-12)",
+      "url": "https://www.elcomercio.com/actualidad/ecuador/que-preguntas-no-deben-realizar-censo-ecuador/",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 13,
+      "title": "2023 Report on International Religious Freedom: Ecuador",
+      "publisher": "US Department of State (via ecoi.net)",
+      "url": "https://www.ecoi.net/en/document/2111855.html",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 14,
+      "title": "Pleno archivó el proyecto de Ley Orgánica de Libertad e Igualdad Religiosa, porque contradice la Constitución",
+      "publisher": "Asamblea Nacional del Ecuador (2025)",
+      "url": "https://www.asambleanacional.gob.ec/es/noticia/105308-pleno-archivo-el-proyecto-de-ley-organica-de-libertad-e",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 15,
+      "title": "Protestantism in Ecuador",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Protestantism_in_Ecuador",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 16,
+      "title": "New Marching Orders — To Carry the Light Further",
+      "publisher": "Wheaton College Archives & Special Collections",
+      "url": "https://exhibits.archives.wheaton.edu/to-carry-the-light-further/sections/new-marching-orders.html",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

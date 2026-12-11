@@ -1,0 +1,563 @@
+{
+  "country": "bo",
+  "status": "published",
+  "updated": "2026-12-09",
+  "firstYear": 1898,
+  "title": {
+    "ko": "볼리비아 개신교 역사",
+    "en": "History of Protestantism in Bolivia",
+    "zh-TW": "玻利維亞基督新教歷史"
+  },
+  "summary": {
+    "ko": "성서공회 권서인과 1898년 캐나다 침례교 선교, 1906년 신앙 자유 개헌과 감리교 학교, 아이마라어·케추아어 성경, 오순절 교회의 성장과 메노나이트 정착촌, 2009년 헌법과 2019년 종교자유법까지 볼리비아 개신교의 흐름을 정리했습니다.",
+    "en": "Bolivian Protestant history: Bible-society colporteurs, the Canadian Baptists of 1898, the 1906 freedom-of-worship amendment, Methodist schools, Aymara and Quechua Bibles, Pentecostal growth, Mennonite colonies and the 2019 religious freedom law.",
+    "zh-TW": "從聖經公會的售經員、1898年加拿大浸信會宣教、1906年准許公開禮拜的修憲與衛理公會學校，到艾馬拉語與蓋丘亞語聖經、五旬節教會的成長、門諾會移民村，以及2009年憲法與2019年宗教自由法，整理玻利維亞基督新教的發展。"
+  },
+  "overview": {
+    "ko": [
+      "볼리비아의 개신교는 다른 남미 나라들보다 늦게 자리를 잡았다. 1827년부터 영국성서공회와 미국성서공회의 권서인들이 성경을 팔며 다녔고, 1877년에는 권서인 몬자르디노가 목숨을 잃었다. 1829년 런던에서는 볼리비아 출신 비센테 파소스 칸키가 아이마라어로 옮긴 누가복음이 나왔다. 지속적인 선교는 1895년 플리머스 형제단, 1898년 캐나다 침례교, 1901년 미국 감리교회가 들어오면서 시작됐다.",
+      "가톨릭이 국교였던 볼리비아에서 1906년 개헌으로 다른 종교의 공개 예배가 허용되자 감리교는 1907년 라파스에 아메리칸 인스티튜트를 세웠고, 같은 해 조지 앨런은 케추아족 등 원주민을 위한 볼리비아 인디언 선교회를 열었다. 1920년대부터 스웨덴 오순절 선교회, 하나님의성회, 퀘이커 등 여러 선교 단체가 들어와 원주민 사이에서 교회가 자랐지만, 지주와 일부 성직자가 부추긴 공격도 잇따라 1949년에는 캐나다 침례교 선교사 노먼 댑스와 볼리비아인 신자 7명이 살해됐다.",
+      "1954년부터 산타크루스 저지대에는 독일어를 쓰는 메노나이트 정착촌이 들어섰다. 1970년대 이후 오순절·침례교·안식교 계열 교회가 크게 늘어, 퓨 리서치센터 조사(2014)에서 개신교인은 성인의 16%였고, 2022년 한 민간 여론조사에서는 복음주의 개신교인이 20%로 나왔다. 2009년 헌법은 국가가 종교에서 독립한다고 정했고, 2019년 제정된 종교자유법(법률 1161호)은 개신교 교회를 비롯한 종교 단체의 등록과 권리를 규정한다."
+    ],
+    "en": [
+      "Protestantism took root in Bolivia later than in most of South America. From 1827 colporteurs of the British and Foreign Bible Society and later the American Bible Society travelled the country selling Scriptures, and in 1877 the colporteur Joseph Mongiardino lost his life. In 1829 a Gospel of Luke in Aymara, translated by the Bolivian-born Vicente Pazos Kanki, was printed in London. Lasting mission work began with the Plymouth Brethren in 1895, the Canadian Baptists in 1898 and the American Methodists in 1901.",
+      "Catholicism was the state religion, but a 1906 constitutional amendment allowed other faiths to worship in public. The Methodists opened the American Institute in La Paz in 1907, and in the same year George Allan founded the Bolivian Indian Mission among the Quechua and other Indigenous peoples. From the 1920s Swedish Pentecostals, the Assemblies of God, Quakers and many other missions arrived and churches grew among Indigenous people, though converts and missionaries also met violence, often blamed on landowners and local clergy; in 1949 the Canadian Baptist missionary Norman Dabbs and seven Bolivian Baptists were killed by a mob.",
+      "From 1954 German-speaking Mennonite colonies were founded in the lowlands of Santa Cruz. Pentecostal, Baptist and Adventist churches grew strongly from the 1970s: Pew Research Center found 16% of adults Protestant in 2014, and a private poll in 2022 put evangelicals at 20%. The 2009 constitution declares the state independent of religion, and the 2019 religious freedom law (Law 1161) sets out the rights and the registration of religious organizations, Protestant churches among them."
+    ],
+    "zh-TW": [
+      "基督新教在玻利維亞扎根的時間比南美多數國家晚。1827年起，英國聖經公會、後來還有美國聖經公會的售經員在各地推銷聖經，1877年售經員蒙賈迪諾（Joseph Mongiardino）喪命。1829年，玻利維亞出身的帕索斯．坎基（Vicente Pazos Kanki）譯成艾馬拉語的路加福音在倫敦出版。持續的宣教工作始於1895年的普利茅斯弟兄會、1898年的加拿大浸信會和1901年的美國衛理公會。",
+      "天主教原是國教，1906年的修憲准許其他宗教公開禮拜。衛理公會於1907年在拉巴斯創辦美國學院（Instituto Americano），同年喬治．艾倫（George Allan）創立以蓋丘亞族等原住民為對象的玻利維亞印第安宣教會。1920年代起，瑞典五旬節宣教會、神召會、貴格會等許多差會陸續進入，教會在原住民之間成長；但信徒和宣教士也屢遭暴力，常被歸咎於地主和地方神職人員。1949年，加拿大浸信會宣教士諾曼．達布斯（Norman Dabbs）和七名玻利維亞浸信會信徒被群眾殺害。",
+      "1954年起，說德語的門諾會移民在聖克魯斯低地建立村落。1970年代以後，五旬節、浸信會和基督復臨安息日會等教會大幅成長：皮尤研究中心2014年的調查顯示成年人中基督新教徒占16%，2022年一項民間民調則顯示福音派占20%。2009年憲法規定國家獨立於宗教，2019年制定的宗教自由法（第1161號法律）規範包括基督新教教會在內的宗教團體的權利與登記。"
+    ]
+  },
+  "events": [
+    {
+      "year": "1827–1890",
+      "from": 1827,
+      "to": 1890,
+      "tags": [
+        "mission",
+        "bible",
+        "persecution"
+      ],
+      "title": {
+        "ko": "성서공회 권서인들의 활동",
+        "en": "Bible-society colporteurs",
+        "zh-TW": "聖經公會售經員的足跡"
+      },
+      "text": {
+        "ko": "볼리비아에 처음 들어온 개신교 일꾼은 성경을 팔며 다니는 성서공회 권서인이었다. 1827년 영국성서공회의 루크 매슈스가 첫 권서인으로 왔고, 1877년 영국성서공회 권서인 조지프 몬자르디노가 목숨을 잃어 볼리비아 개신교의 첫 순교자로 기록됐다. 1883년에는 미국성서공회의 앤드루 밀른과 이탈리아 출신 감리교인 프란시스코 펜조티가 볼리비아를 돌며 선교 거점을 마련했고(펜조티의 스페인어 연보는 그해 그가 칠레로 갔다고 적는다), 1890년에는 미국성서공회 상주 권서인 J. B. 아란세트가 가정 교회를 열었다.",
+        "en": "The first Protestant workers in Bolivia were Bible-society colporteurs who sold Scriptures on the road. Luke Matthews of the British and Foreign Bible Society came as the first colporteur in 1827, and in 1877 the BFBS colporteur Joseph Mongiardino lost his life, remembered as the first Protestant martyr in Bolivia. In 1883 Andrew M. Milne of the American Bible Society and the Italian-born Methodist Francisco Penzotti travelled through Bolivia setting up mission posts (a Spanish timeline of Penzotti's life places him in Chile that year), and in 1890 J. B. Arancet, a resident colporteur of the American Bible Society, started a house church.",
+        "zh-TW": "最早進入玻利維亞的基督新教工作者，是沿途販售聖經的聖經公會售經員。1827年，英國聖經公會的馬修斯（Luke Matthews）成為第一位售經員；1877年，英國聖經公會售經員蒙賈迪諾（Joseph Mongiardino）喪命，被記為玻利維亞基督新教的第一位殉道者。1883年，美國聖經公會的米爾恩（Andrew M. Milne）與義大利出身的衛理公會信徒彭佐蒂（Francisco Penzotti）走遍玻利維亞、設立宣教據點（不過彭佐蒂的西班牙文年表記載他當年前往智利）；1890年，美國聖經公會常駐售經員阿蘭塞特（J. B. Arancet）開設了家庭教會。"
+      },
+      "sources": [
+        1,
+        2
+      ]
+    },
+    {
+      "year": "1829",
+      "from": 1829,
+      "tags": [
+        "bible"
+      ],
+      "title": {
+        "ko": "아이마라어 누가복음 출간",
+        "en": "The Gospel of Luke in Aymara",
+        "zh-TW": "艾馬拉語路加福音出版"
+      },
+      "text": {
+        "ko": "티티카카호 부근에서 태어나 어머니에게서 아이마라어를 배운 비센테 파소스 칸키(1779~1851)가 라틴어 성경을 아이마라어로 옮긴 누가복음이 아이마라어·스페인어 대역본으로 런던에서 나왔다. 미국 남감리교대학교(SMU) 브리드웰 도서관은 이 책을 1829년판으로 소개하며 남미 원주민 언어로 나온 첫 성경 인쇄본이라고 설명한다. 영국성서공회와 함께 일한 스코틀랜드 침례교인 제임스 톰슨이 번역을 도왔고, 1828년에 나왔다고 적는 자료도 있다.",
+        "en": "A Gospel of Luke in Aymara and Spanish was printed in London, the Aymara translated from the Latin by Vicente Pazos Kanki (1779–1851), whose mother spoke the language. The Bridwell Library at Southern Methodist University dates the edition to 1829 and calls it the first edition of the Scriptures in any South American Indigenous language. The Scottish Baptist James Thompson, who worked with the British and Foreign Bible Society, assisted the translation; some sources give the year as 1828.",
+        "zh-TW": "帕索斯．坎基（Vicente Pazos Kanki，1779～1851）的母親說艾馬拉語，他從拉丁文譯成的艾馬拉語路加福音，以艾馬拉語與西班牙語對照本在倫敦出版。美國南方衛理公會大學的布里德威爾圖書館將此書標為1829年版，並稱之為南美原住民語言的第一部聖經印本。與英國聖經公會合作的蘇格蘭浸信會信徒湯普森（James Thompson）協助了翻譯；也有資料記為1828年出版。"
+      },
+      "sources": [
+        3,
+        4
+      ],
+      "image": {
+        "file": "File:Acta de Independencia de las Provincias Unidas en Sud América - Español - Aymara.jpg",
+        "alt": {
+          "ko": "비센테 파소스 칸키가 아이마라어로 옮긴 1816년 남미연합주 독립선언서(스페인어·아이마라어)",
+          "en": "The 1816 Declaration of Independence of the United Provinces of South America in Spanish and Aymara, the Aymara by Vicente Pazos Kanki",
+          "zh-TW": "帕索斯．坎基譯成艾馬拉語的1816年南美聯合省獨立宣言（西班牙語與艾馬拉語對照）"
+        },
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Acta_de_Independencia_de_las_Provincias_Unidas_en_Sud_Am%C3%A9rica_-_Espa%C3%B1ol_-_Aymara.jpg/960px-Acta_de_Independencia_de_las_Provincias_Unidas_en_Sud_Am%C3%A9rica_-_Espa%C3%B1ol_-_Aymara.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Acta_de_Independencia_de_las_Provincias_Unidas_en_Sud_Am%C3%A9rica_-_Espa%C3%B1ol_-_Aymara.jpg",
+        "width": 640,
+        "height": 979,
+        "author": "Original in Spanish: Congress of Tucumán's representatives: Francisco N. de Laprida (president); Mariano Boero (vice-president); José Serrano; Juan J. Paso (secretaries); among others Translated to Ay",
+        "license": "Public domain"
+      }
+    },
+    {
+      "year": "1895–1907",
+      "from": 1895,
+      "to": 1907,
+      "tags": [
+        "mission",
+        "founding"
+      ],
+      "title": {
+        "ko": "형제단·침례교·감리교 선교의 시작",
+        "en": "Brethren, Baptist and Methodist missions begin",
+        "zh-TW": "弟兄會、浸信會與衛理公會開始宣教"
+      },
+      "text": {
+        "ko": "1895년 플리머스 형제단의 윌리엄 페인이 들어왔고(형제단의 상설 사역은 1911년부터), 1898년 캐나다 침례교 총회가 A. B. 리키를 보내 캐나다 침례교 선교를 시작했다. 1901년에는 미국 감리교회(감리교감독교회) 해외선교부가 선교를 시작했다. 1902년 무렵부터 케추아족 선교를 하던 뉴질랜드 출신 조지 앨런은 1907년 볼리비아 인디언 선교회(뒤의 안데스복음선교회, 1982년 SIM에 합류)를 세웠다. 같은 해 제칠일안식일예수재림교회도 들어왔다.",
+        "en": "William Payne of the Plymouth Brethren arrived in 1895 (permanent Brethren work dates from 1911), and in 1898 the Canadian Baptist Convention sent A. B. Reekie to begin a Canadian Baptist mission. The Board of Foreign Missions of the Methodist Episcopal Church began work in 1901. George Allan, a New Zealander who had begun working among the Quechua in the early 1900s, founded the Bolivian Indian Mission in 1907 (later the Andes Evangelical Mission, which joined SIM in 1982). The Seventh-day Adventists also arrived in 1907.",
+        "zh-TW": "1895年，普利茅斯弟兄會的佩恩（William Payne）抵達（弟兄會的常設工作始於1911年）；1898年，加拿大浸信會總會差派里基（A. B. Reekie），展開加拿大浸信會的宣教。1901年，美以美會（衛理公會）海外宣道部開始工作。1900年代初已在蓋丘亞族中工作的紐西蘭人喬治．艾倫（George Allan），於1907年創立玻利維亞印第安宣教會（後來的安地斯福音差會，1982年併入SIM）。基督復臨安息日會也在同年進入。"
+      },
+      "sources": [
+        1,
+        5,
+        8
+      ]
+    },
+    {
+      "year": "1906",
+      "from": 1906,
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "다른 종교의 공개 예배를 허용한 개헌",
+        "en": "Constitutional amendment allows public worship",
+        "zh-TW": "修憲准許其他宗教公開禮拜"
+      },
+      "text": {
+        "ko": "자유당 정부 아래에서 1906년 8월 20일, 가톨릭 외 다른 종교의 공개 예배를 허용하는 헌법 개정안이 공포됐다. 가톨릭은 여전히 국가의 공식 종교로 남았지만, 이로써 개신교회가 법적으로 인정받는 길이 열렸다. 세계교회협의회(WCC)의 볼리비아 복음감리교회 소개는 이 개헌을 계기로 미국 감리교 선교가 본격적으로 시작됐다고 적는다.",
+        "en": "On 20 August 1906, under a Liberal government, a constitutional amendment allowing the public exercise of other forms of worship was promulgated. Catholicism remained the official religion, but Protestant churches could now be legally recognized. The World Council of Churches' profile of the Evangelical Methodist Church in Bolivia dates the start of the US Methodist mission to this change.",
+        "zh-TW": "1906年8月20日，在自由黨政府主政下，准許天主教以外宗教公開禮拜的修憲案公布。天主教仍是官方宗教，但基督新教教會從此可以獲得法律承認。世界基督教協進會（WCC）對玻利維亞福音衛理公會的介紹，也把美國衛理公會宣教的正式展開與這次修憲連在一起。"
+      },
+      "sources": [
+        6,
+        7
+      ]
+    },
+    {
+      "year": "1907",
+      "from": 1907,
+      "tags": [
+        "social"
+      ],
+      "title": {
+        "ko": "라파스 아메리칸 인스티튜트 개교",
+        "en": "The American Institute opens in La Paz",
+        "zh-TW": "拉巴斯美國學院創立"
+      },
+      "text": {
+        "ko": "개헌 뒤 정부는 감리교 선교사 프랜시스 해링턴에게 국가 지원으로 학교를 운영해 달라고 제안했고, 해링턴은 라파스와 오루로의 학교 두 곳을 3년 동안 맡는 계약을 맺었다. 그 결과 1907년 라파스에 아메리칸 인스티튜트(Instituto Americano)가 문을 열었고, 1912년에는 코차밤바에도 같은 이름의 학교가 세워졌다. 감리교 목사 구스타보 로사는 초기 학생 대부분이 상류층 자녀였다고 지적한다.",
+        "en": "After the amendment the government offered the Methodist missionary Francis Harrington state funding to run schools, and Harrington signed a three-year contract to direct two colleges, in La Paz and Oruro. The American Institute (Instituto Americano) opened in La Paz in 1907, followed by a school of the same name in Cochabamba in 1912. The Bolivian Methodist pastor Gustavo Loza notes that the early pupils came mostly from the small upper class.",
+        "zh-TW": "修憲之後，政府提議由衛理公會宣教士哈林頓（Francis Harrington）以國家經費辦學，哈林頓簽下三年合約，主持拉巴斯和奧魯羅兩所學校。1907年，美國學院（Instituto Americano）在拉巴斯開學，1912年科恰班巴也成立了同名學校。玻利維亞衛理公會牧師洛薩（Gustavo Loza）指出，早期學生大多來自人數不多的上層家庭。"
+      },
+      "sources": [
+        6
+      ]
+    },
+    {
+      "year": "1919–1946",
+      "from": 1919,
+      "to": 1946,
+      "tags": [
+        "mission",
+        "revival"
+      ],
+      "title": {
+        "ko": "오순절·퀘이커 선교와 원주민 교회의 성장",
+        "en": "Pentecostal and Quaker missions, and churches among Indigenous people",
+        "zh-TW": "五旬節與貴格會宣教，原住民教會成長"
+      },
+      "text": {
+        "ko": "1919년 무렵 퀘이커가 라파스와 북부 안데스의 아이마라족 사이에 들어왔고, 1920년에는 스웨덴 오순절 선교회와 구세군이 왔다. 같은 해 미국 하나님의성회 선교사 토머스 앤더슨 부부가 코차밤바에서 일을 시작했다가 1928년 포스퀘어복음교회로 소속을 옮겼고, 하나님의성회는 1946년 다시 선교사를 보냈다. 이후 오순절 교회는 특히 원주민과 가난한 계층 사이에서 자랐다. 퓨 리서치센터의 추정으로 가톨릭 신자 비율은 1970년 89%에서 2014년 77%로 줄었고, 그사이 오순절·침례교·안식교 계열이 늘었다.",
+        "en": "Around 1919 Quakers began work in La Paz and among the Aymara of the northern Andes, and in 1920 the Swedish Pentecostal Mission and the Salvation Army arrived. In the same year the American Assemblies of God missionaries Thomas and Fannie Anderson began work in Cochabamba; they joined the Foursquare Gospel Church in 1928, and the Assemblies of God sent missionaries again in 1946. Pentecostal churches went on to grow especially among Indigenous and poorer Bolivians. Pew Research Center estimates that the Catholic share fell from 89% in 1970 to 77% in 2014, as Pentecostal, Baptist and Adventist churches grew.",
+        "zh-TW": "1919年前後，貴格會進入拉巴斯和北部安地斯的艾馬拉族地區；1920年，瑞典五旬節宣教會和救世軍來到玻利維亞。同年，美國神召會宣教士安德森夫婦（Thomas and Fannie Anderson）在科恰班巴展開工作，1928年改屬四方福音會；神召會則在1946年再度差派宣教士。此後五旬節教會特別在原住民和貧困階層中成長。根據皮尤研究中心的估計，天主教徒比例從1970年的89%降到2014年的77%，同一時期五旬節、浸信會和復臨教會不斷增長。"
+      },
+      "sources": [
+        1,
+        5,
+        18
+      ]
+    },
+    {
+      "year": "1922–1986",
+      "from": 1922,
+      "to": 1986,
+      "tags": [
+        "bible"
+      ],
+      "title": {
+        "ko": "케추아어·아이마라어 성경",
+        "en": "Bibles in Quechua and Aymara",
+        "zh-TW": "蓋丘亞語與艾馬拉語聖經"
+      },
+      "text": {
+        "ko": "1922년 미국성서공회와 영국성서공회가 볼리비아 케추아어·스페인어 대역 신약을 냈다. 다른 기록은 볼리비아 인디언 선교회의 조지 앨런이 볼리비아인들의 도움을 받아 케추아어 신약을 번역해 1923년에 펴냈다고 적는다. 아이마라어 신약은 1954년에 처음 나왔다. 1986년에는 케추아어 성경 전서(편집 헨리 스펜스트)와 아이마라어 성경 전서가 처음 출간됐고, 두 번역 모두 1997년 무렵 볼리비아성서공회가 개정판을 냈다.",
+        "en": "In 1922 the American Bible Society and the British and Foreign Bible Society published a bilingual Bolivian Quechua–Spanish New Testament; another account credits George Allan of the Bolivian Indian Mission with translating and publishing the Quechua New Testament, with Bolivian helpers, in 1923. The first Aymara New Testament followed in 1954. In 1986 the first complete Bibles appeared in Quechua (edited by Henry Spenst) and in Aymara, and the Bible Society of Bolivia issued revised editions of both around 1997.",
+        "zh-TW": "1922年，美國聖經公會和英國聖經公會出版玻利維亞蓋丘亞語與西班牙語對照新約；另一份記載則說，玻利維亞印第安宣教會的喬治．艾倫在玻利維亞同工協助下翻譯蓋丘亞語新約，於1923年出版。第一部艾馬拉語新約在1954年問世。1986年，蓋丘亞語聖經全書（斯彭斯特〔Henry Spenst〕編）和艾馬拉語聖經全書首次出版，玻利維亞聖經公會在1997年前後出版了兩者的修訂版。"
+      },
+      "sources": [
+        4,
+        5,
+        19
+      ]
+    },
+    {
+      "year": "1924–1928",
+      "from": 1924,
+      "to": 1928,
+      "tags": [
+        "founding",
+        "persecution",
+        "social"
+      ],
+      "title": {
+        "ko": "첫 아이마라 감리교회와 마을 학교 습격",
+        "en": "The first Aymara Methodist church and attacks on village schools",
+        "zh-TW": "第一間艾馬拉語衛理公會與鄉村學校遇襲"
+      },
+      "text": {
+        "ko": "1924년 올덤 감독이 라파스를 찾았을 때 아이마라족 신자들로 이루어진 첫 감리교회인 '로스안데스 교회'가 조직됐고, 아이마라족 목사 네스토르 페냐란다가 이끌었다. 1928년 티티카카호 부근 포코포코(산티아고 데 우아타)에 첫 감리교 마을 학교가 문을 열자, 페냐란다의 증언에 따르면 지역 사제의 부추김을 받은 주민들이 교사 마리아노 몰리나 등 신자 6명을 몽둥이와 주먹으로 때리며 5km 밖으로 쫓아냈다. 지주들이 원주민 교육을 막던 시대였고, 감리교 학교는 다른 마을에서도 위협 속에 운영됐다.",
+        "en": "When Bishop Oldham visited La Paz in 1924, the first Methodist congregation of Aymara believers, the Los Andes church, was organized under the Aymara pastor Néstor Peñaranda. In 1928 the first Methodist village school opened at Pocopoco (Santiago de Huata) near Lake Titicaca; according to Peñaranda's testimony, villagers urged on by the local priest beat six believers, among them the teacher Mariano Molina, and drove them five kilometres out of the area. Landowners at the time opposed schooling for Indigenous people, and Methodist schools in other villages also worked under threat.",
+        "zh-TW": "1924年奧德姆會督（Bishop Oldham）訪問拉巴斯時，由艾馬拉族信徒組成的第一間衛理公會「洛斯安第斯教會」成立，由艾馬拉族牧師佩尼亞蘭達（Néstor Peñaranda）帶領。1928年，第一所衛理公會鄉村學校在的的喀喀湖附近的波科波科（聖地牙哥德瓦塔）開辦；根據佩尼亞蘭達的證詞，受當地神父煽動的村民用棍棒和拳腳毆打包括教師莫利納（Mariano Molina）在內的六名信徒，把他們趕出五公里外。當時地主反對原住民受教育，其他村莊的衛理公會學校也在威脅中運作。"
+      },
+      "sources": [
+        6
+      ]
+    },
+    {
+      "year": "1949",
+      "from": 1949,
+      "tags": [
+        "persecution"
+      ],
+      "title": {
+        "ko": "캐나다 침례교 선교사 노먼 댑스 피살",
+        "en": "Canadian Baptist missionary Norman Dabbs killed",
+        "zh-TW": "加拿大浸信會宣教士達布斯遇害"
+      },
+      "text": {
+        "ko": "1949년 8월 알티플라노의 산골 마을 멜카마야에서 한 개종자의 집에 모여 성경 공부를 하던 캐나다 침례교 선교사 노먼 댑스와 신자들을 약 300명의 군중이 돌로 공격했다. 트럭을 타고 피하려던 일행은 길목에서 붙잡혀 몽둥이와 돌에 맞았고, 댑스와 볼리비아인 침례교인 7명이 숨졌다. 당시 『타임』은 캐나다 침례교 선교회가 알티플라노에서 일꾼 20명을 두고 광부들을 위한 학교와 병원을 운영했으며, 가톨릭 성직자들이 이를 침범으로 여겼다고 보도했다.",
+        "en": "In August 1949, in the mountain village of Melcamaya on the Altiplano, a crowd of about 300 stoned a convert's home where the Canadian Baptist missionary Norman Dabbs had been holding a Bible class. Dabbs and some 40 believers tried to flee by truck but were cut off and beaten with sticks and stones; Dabbs and seven Bolivian Baptists died. Time reported that the Canadian Baptist Mission had 20 workers on the Altiplano running schools and hospitals for tin miners, and that the Catholic clergy regarded the work as an intrusion.",
+        "zh-TW": "1949年8月，在高原山村梅爾卡馬亞，約300名群眾用石頭攻擊一名信徒的家，加拿大浸信會宣教士達布斯（Norman Dabbs）當時正在那裡帶領查經。達布斯和約40名信徒乘卡車逃離，卻在途中被攔下，遭棍棒和石塊毆打，達布斯和七名玻利維亞浸信會信徒身亡。《時代》雜誌報導，加拿大浸信會差會在高原有20名同工，為錫礦工人開辦學校和醫院，而天主教神職人員把這些工作視為入侵。"
+      },
+      "sources": [
+        9
+      ]
+    },
+    {
+      "year": "1954",
+      "from": 1954,
+      "tags": [
+        "founding",
+        "politics"
+      ],
+      "title": {
+        "ko": "산타크루스의 첫 메노나이트 정착촌",
+        "en": "The first Mennonite colony in Santa Cruz",
+        "zh-TW": "聖克魯斯第一個門諾會移民村"
+      },
+      "text": {
+        "ko": "1954년 파라과이 페른하임 정착촌에서 온 메노나이트 15가구가 산타크루스데라시에라 북동쪽에 볼리비아 첫 메노나이트 정착촌 트레스팔마스를 세웠다. 볼리비아 정부는 1930년대에 이미 메노나이트 이주민에게 신앙의 자유, 자체 학교, 병역 면제를 약속해 두었다. 1967년부터는 멕시코와 벨리즈에서, 1968년부터는 캐나다에서 이주민이 들어왔고, 대부분 독일어를 쓰며 전통을 지키는 보수적인 올드 콜로니 계열이었다. 정착촌은 산타크루스 저지대를 중심으로 계속 늘었다.",
+        "en": "In 1954 fifteen Mennonite families from the Fernheim colony in Paraguay founded Tres Palmas, northeast of Santa Cruz de la Sierra, the first Mennonite colony in Bolivia. Already in the 1930s the Bolivian government had promised Mennonite immigrants freedom of religion, their own schools and exemption from military service. Settlers followed from Mexico and Belize from 1967 and from Canada from 1968, most of them German-speaking, conservative Old Colony Mennonites, and colonies kept spreading across the Santa Cruz lowlands.",
+        "zh-TW": "1954年，來自巴拉圭費恩海姆（Fernheim）移民村的15戶門諾會家庭，在聖克魯斯德拉謝拉東北方建立玻利維亞第一個門諾會移民村特雷斯帕爾馬斯。玻利維亞政府早在1930年代就承諾給予門諾會移民信仰自由、自辦學校和免服兵役。1967年起有來自墨西哥和貝里斯、1968年起有來自加拿大的移民，大多是說德語、謹守傳統的保守派「老殖民地」門諾會，移民村在聖克魯斯低地不斷擴展。"
+      },
+      "sources": [
+        10,
+        11,
+        12
+      ]
+    },
+    {
+      "year": "1966–1971",
+      "from": 1966,
+      "to": 1971,
+      "tags": [
+        "split_union",
+        "founding"
+      ],
+      "title": {
+        "ko": "복음주의 연합회 창립과 감리교회의 자치",
+        "en": "An evangelical association and an autonomous Methodist church",
+        "zh-TW": "福音派協會成立與衛理公會自治"
+      },
+      "text": {
+        "ko": "주요 개신교 교단을 아우르며 정부에 대해 교회를 대표하는 볼리비아 전국복음주의자협회(ANDEB)가 세워졌다. 창립 연도를 ANDEB와 세계복음연맹의 2024년 공동 보고서는 1966년, 라틴아메리카 사회종교연구프로그램(PROLADES)의 연표는 1969년으로 적는다. 1969년에는 미국 감리교 선교에서 나온 볼리비아 복음감리교회가 자치 교회가 되어 첫 볼리비아인 감독을 뽑았고, 1971년 세계교회협의회에 가입했다. WCC는 이 교회의 교인을 9,053명, 회중을 188곳으로 적는다.",
+        "en": "The National Association of Evangelicals of Bolivia (ANDEB) was founded to bring together the main Protestant denominations and represent them before the government; a 2024 report co-written by ANDEB and the World Evangelical Alliance gives 1966, while the PROLADES chronology gives 1969. In 1969 the Evangelical Methodist Church in Bolivia, which grew out of the American Methodist mission, became autonomous and elected its first national bishop, and in 1971 it joined the World Council of Churches, which lists it with 9,053 members in 188 congregations.",
+        "zh-TW": "玻利維亞全國福音派協會（ANDEB）成立，聯合主要基督新教宗派，代表教會與政府交涉；ANDEB與世界福音聯盟2024年的聯合報告記為1966年，拉丁美洲社會宗教研究計畫（PROLADES）的年表則記為1969年。1969年，源自美國衛理公會宣教的玻利維亞福音衛理公會成為自治教會，選出第一位本國會督，並於1971年加入世界基督教協進會；WCC列出該會有信徒9,053人、會眾188處。"
+      },
+      "sources": [
+        1,
+        7,
+        13
+      ]
+    },
+    {
+      "year": "2009–2019",
+      "from": 2009,
+      "to": 2019,
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "새 헌법과 종교자유법",
+        "en": "A new constitution and a religious freedom law",
+        "zh-TW": "新憲法與宗教自由法"
+      },
+      "text": {
+        "ko": "2009년 헌법은 국가가 종교에서 독립한다고 정하고 종교와 영적 신념의 자유를 보장했다. 그러나 2013년 법률 351호가 정부에 종교 단체 등록과 내부 운영에 대한 넓은 권한을 주자 ANDEB는 소송을 냈고, 다섯 도시에서 약 2만 명이 행진했다. 2018년 1월에는 종교 단체에 참여시키려고 사람을 '모집'하면 5~12년형에 처한다는 새 형법 조항에 복음주의자들이 금식 기도와 거리 집회로 반대했고, 모랄레스 대통령은 형법 전체를 폐지하겠다고 밝혔다. 2019년 4월 11일 ANDEB 법률고문 루스 몬타뇨가 설계에 참여한 '종교 자유와 종교·영적 신념 단체에 관한 법'(법률 1161호)이 공포됐다.",
+        "en": "The 2009 constitution declared the state independent of religion and guaranteed freedom of religion and spiritual belief. When Law 351 of 2013 gave the government broad power over the registration and internal affairs of religious groups, ANDEB challenged it in court and some 20,000 people marched in five cities. In January 2018 evangelicals fasted, prayed and protested in the streets against a new penal code article punishing the 'recruitment' of people into religious organizations with 5 to 12 years in prison, and President Evo Morales announced the repeal of the whole code. Law 1161 on religious freedom and religious and spiritual-belief organizations, shaped by ANDEB's lawyer Ruth Montaño, was promulgated on 11 April 2019.",
+        "zh-TW": "2009年憲法規定國家獨立於宗教，並保障宗教與靈性信仰的自由。2013年第351號法律賦予政府對宗教團體登記與內部事務的廣泛權力，ANDEB提起訴訟，約2萬人在五個城市遊行。2018年1月，新刑法條文規定「招募」他人加入宗教組織者處5至12年徒刑，福音派以禁食禱告和街頭集會表示反對，莫拉萊斯總統隨後宣布廢除整部刑法。2019年4月11日，由ANDEB法律顧問蒙塔尼奧（Ruth Montaño）參與設計的《宗教自由及宗教與靈性信仰組織法》（第1161號法律）公布。"
+      },
+      "sources": [
+        13,
+        14,
+        15,
+        16,
+        17
+      ]
+    }
+  ],
+  "issues": [
+    {
+      "asOf": "2023",
+      "tags": [
+        "statistics"
+      ],
+      "title": {
+        "ko": "개신교인은 인구의 15~20%",
+        "en": "Protestants: roughly 15–20% of the population",
+        "zh-TW": "基督新教徒約占人口15～20%"
+      },
+      "text": {
+        "ko": "볼리비아 인구조사는 종교를 묻지 않아 수치는 조사마다 다르다. 퓨 리서치센터의 2013~2014년 대면 조사에서는 성인의 77%가 가톨릭, 16%가 개신교였다(가톨릭 가정에서 자란 사람은 88%). 미국 국무부 2023년 종교자유 보고서는 미국 정부 추정으로 복음주의 개신교 14.5%, 제칠일안식일예수재림교 2.5%로 적었다. 여론조사기관 디아그노시스의 2022년 조사에서는 가톨릭이 58%, 복음주의 개신교가 20%, 무종교가 13%였다.",
+        "en": "Bolivia's census does not ask about religion, so figures vary by survey. In Pew Research Center's face-to-face survey of 2013–14, 77% of adults were Catholic and 16% Protestant (88% had been raised Catholic). The US State Department's 2023 religious freedom report, citing US government estimates, gives 14.5% evangelical Protestant and 2.5% Seventh-day Adventist. A 2022 poll by the firm Diagnosis found 58% Catholic, 20% evangelical and 13% with no religion.",
+        "zh-TW": "玻利維亞的人口普查不問宗教，因此數字因調查而異。皮尤研究中心2013～2014年的面訪調查顯示，成年人中77%為天主教徒、16%為基督新教徒（88%在天主教家庭長大）。美國國務院2023年宗教自由報告引用美國政府估計，列出福音派新教徒14.5%、基督復臨安息日會2.5%。民調公司Diagnosis在2022年的調查則顯示天主教58%、福音派20%、無宗教13%。"
+      },
+      "sources": [
+        14,
+        18,
+        20
+      ]
+    },
+    {
+      "asOf": "2024",
+      "tags": [
+        "statistics",
+        "politics"
+      ],
+      "title": {
+        "ko": "인구조사에서 빠진 종교 문항",
+        "en": "No religion question in the census",
+        "zh-TW": "人口普查沒有宗教題目"
+      },
+      "text": {
+        "ko": "2022년 복음주의 교회 대표들은 다음 인구·주택 총조사에 종교 문항을 넣어 달라고 기획부 장관에게 면담을 요청했고, 가톨릭 주교회의도 같은 뜻을 밝혔지만 국가통계청(INE)은 받아들이지 않았다. 2024년 3월 23일 실시된 인구조사에도 종교 문항은 없었고, 가톨릭교회는 자체 표본 조사를 하겠다고 발표했다. 그래서 개신교 인구는 여전히 민간·외국 기관의 조사에 기대고 있다.",
+        "en": "In 2022 representatives of the evangelical churches sought a meeting with the planning minister to have a religion question added to the next population and housing census, and the Catholic bishops' conference backed the idea, but the National Statistics Institute (INE) declined. The census held on 23 March 2024 had no religion question, and the Catholic Church announced a sample survey of its own. Protestant numbers therefore still rest on private and foreign surveys.",
+        "zh-TW": "2022年，福音派教會代表要求與計畫部長會面，希望在下一次人口與住宅普查中加入宗教題目，天主教主教團也表示支持，但國家統計局（INE）沒有採納。2024年3月23日舉行的普查同樣沒有宗教題目，天主教會宣布將自行進行抽樣調查。因此，基督新教人口至今仍只能依靠民間和外國機構的調查。"
+      },
+      "sources": [
+        21,
+        22
+      ]
+    },
+    {
+      "asOf": "2024",
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "종교 단체 등록을 둘러싼 부담",
+        "en": "The burden of registering churches",
+        "zh-TW": "宗教團體登記的負擔"
+      },
+      "text": {
+        "ko": "법률 1161호에 따라 가톨릭이 아닌 종교 단체는 외교부에 법인격을 신청해야 하며, 미국 국무부에 따르면 서류 요건이 14가지다. 국무부 2023년 보고서는 그해 12월 등록 명단에 오른 단체가 338곳으로 2022년의 680곳보다 적었다고 적었다. ANDEB 등이 2024년 유엔 보편적정례검토(UPR)에 낸 보고서는 재정과 내부 규정까지 요구하는 절차가 지나친 행정 부담이며, 그래서 일부 교회는 등록하지 않고 비공식적으로 모인다고 지적했다.",
+        "en": "Under Law 1161, religious organizations other than the Catholic Church must apply to the Foreign Ministry for legal personality, and the US State Department counts 14 documentary requirements. Its 2023 report says 338 groups were listed under the law in December 2023, down from 680 in 2022. A 2024 submission by ANDEB and partners to the UN Universal Periodic Review called the demands for financial and internal details an excessive administrative burden and said some churches meet informally rather than register.",
+        "zh-TW": "依照第1161號法律，天主教以外的宗教團體必須向外交部申請法人資格，美國國務院指出共有14項文件要求。國務院2023年報告記載，當年12月列入登記名單的團體有338個，少於2022年的680個。ANDEB等團體2024年提交聯合國普遍定期審議（UPR）的報告指出，要求提供財務與內部規章的程序造成過度的行政負擔，因此部分教會選擇不登記、以非正式方式聚會。"
+      },
+      "sources": [
+        13,
+        14,
+        15
+      ]
+    },
+    {
+      "asOf": "2023",
+      "tags": [
+        "statistics",
+        "social"
+      ],
+      "title": {
+        "ko": "커지는 메노나이트 공동체",
+        "en": "A growing Mennonite community",
+        "zh-TW": "日益壯大的門諾會社群"
+      },
+      "text": {
+        "ko": "메노나이트 인구 추정은 출처마다 크게 다르다. 미국 국무부 2023년 보고서는 공동체 지도자들의 말을 빌려 산타크루스에 약 7만 명이 산다고 적었고, 몽가베이(2023)는 약 15만 명, 정착촌은 100곳이 넘는다고 보도했다. 대부분 콩을 비롯한 기계화 농업에 종사하며, 몽가베이는 정착촌 농지 확장이 원주민 토지를 잠식한다는 비판을 전했다.",
+        "en": "Estimates of the Mennonite population differ widely. The US State Department's 2023 report, citing community leaders, gives about 70,000 in Santa Cruz, while Mongabay (2023) reports around 150,000 people in more than 100 colonies. Most farm soybeans and other crops on a mechanized scale, and Mongabay reported criticism that the expansion of colony farmland encroaches on Indigenous land.",
+        "zh-TW": "門諾會人口的估計差異很大。美國國務院2023年報告引述社群領袖的說法，稱聖克魯斯約有7萬人；Mongabay（2023）則報導約15萬人，分布在100多個移民村。他們大多以機械化方式種植大豆等作物，Mongabay也報導了移民村農地擴張侵蝕原住民土地的批評。"
+      },
+      "sources": [
+        12,
+        14
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "A Chronology of Protestant Beginnings: Bolivia",
+      "publisher": "PROLADES (Daryl Platt and Clifton L. Holland, 2016)",
+      "url": "https://www.ranchocolibri.net/prolades/historical/bol-chron.pdf",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 2,
+      "title": "Penzotti, Francisco G. (1851-1925)",
+      "publisher": "Boston University School of Theology, History of Missiology",
+      "url": "https://www.bu.edu/missiology/2020/02/28/penzotti-francisco-g-1851-1925",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 3,
+      "title": "Aymara Gospel of Luke",
+      "publisher": "Bridwell Library, Southern Methodist University",
+      "url": "https://bridwell.omeka.net/exhibits/show/eightcenturies/america/aymara",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 4,
+      "title": "Bible translations into Native South American languages",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Bible_translations_into_Native_South_American_languages",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 5,
+      "title": "Protestantism in Bolivia",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Protestantism_in_Bolivia",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 6,
+      "title": "La misión de la Iglesia Metodista se hace parte del tejido histórico en Bolivia",
+      "publisher": "Gustavo Loza, Oxford Institute of Methodist Theological Studies (2007)",
+      "url": "https://oxford-institute.org/wp-content/uploads/2013/04/2007-3-loza-spanish.pdf",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 7,
+      "title": "Evangelical Methodist Church in Bolivia",
+      "publisher": "World Council of Churches",
+      "url": "https://www.oikoumene.org/member-churches/evangelical-methodist-church-in-bolivia",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 8,
+      "title": "From Otago to the Andes: the Allan missionary journey",
+      "publisher": "SIM New Zealand",
+      "url": "https://sim.org.nz/from-otago-to-the-andes-the-allan-missionary-journey/",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 9,
+      "title": "Bolivia: Murder in the Vineyard",
+      "publisher": "TIME (1949-08-22)",
+      "url": "https://time.com/archive/6602960/bolivia-murder-in-the-vineyard",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 10,
+      "title": "Mennonite Colonies in Bolivia (p. 204)",
+      "publisher": "Mennonite Heritage Archives (William Schroeder and Helmut Huebert, Mennonite Historical Atlas)",
+      "url": "https://www.mharchives.ca/holdings/Schroeder_maps/204.htm",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 11,
+      "title": "Mennonites in Bolivia",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Mennonites_in_Bolivia",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 12,
+      "title": "Expansion of Mennonite farmland in Bolivia encroaches on Indigenous land",
+      "publisher": "Mongabay (Iván Paredes Tamayo, 2023-04-03)",
+      "url": "https://news.mongabay.com/2023/04/expansion-of-mennonite-farmland-in-bolivia-encroaches-on-indigenous-land/",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 13,
+      "title": "Joint Submission to the Universal Periodic Review of the Plurinational State of Bolivia (48th session)",
+      "publisher": "OLIRE, IIRF, World Evangelical Alliance and ANDEB (2024-07-12)",
+      "url": "https://un.worldea.org/wp-content/uploads/2024/07/WEAGVA_OLIRE_IIRF_ANDEB_UN_20240712_UPR48_BOL_FoRB_Report_Final_ENG.pdf",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 14,
+      "title": "2023 Report on International Religious Freedom: Bolivia",
+      "publisher": "US Department of State, via ecoi.net (2024-06-26)",
+      "url": "https://www.ecoi.net/en/document/2111829.html",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 15,
+      "title": "Bolivia: Ley Nº 1161, 11 de abril de 2019 (Ley de libertad religiosa, organizaciones religiosas y de creencias espirituales)",
+      "publisher": "Lexivox",
+      "url": "https://www.lexivox.org/norms/BO-L-N1161.html",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 16,
+      "title": "Died: Ruth Montaño, Religious Freedom Fighter for Non-Catholic Bolivians",
+      "publisher": "Christianity Today (2021-03-22)",
+      "url": "https://www.christianitytoday.com/?p=30163",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 17,
+      "title": "Bolivia's President Revokes Evangelism Ban in Criminal Code",
+      "publisher": "Christianity Today (Morgan Lee, 2018-01-22)",
+      "url": "https://www.christianitytoday.com/news/2018/january/bolivia-evo-morales-revokes-evangelism-ban-criminal-code.html",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 18,
+      "title": "Religion in Latin America: Widespread Change in a Historically Catholic Region (full report)",
+      "publisher": "Pew Research Center (2014-11-13)",
+      "url": "https://www.pewresearch.org/wp-content/uploads/sites/7/2014/11/Religion-in-Latin-America-11-12-PM-full-PDF.pdf",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 19,
+      "title": "Scripture Resources: Aymara, Central",
+      "publisher": "Scripture Earth",
+      "url": "https://www.scriptureearth.org/00eng.php?iso=ayr",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 20,
+      "title": "Encuesta: Solo el 58% de los encuestados dice ser católico en Bolivia",
+      "publisher": "eju.tv (from Brújula Digital, 2022-09-09)",
+      "url": "https://eju.tv/?p=3048421",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 21,
+      "title": "Evangélicos insisten en incluir pregunta sobre religión en el censo",
+      "publisher": "Los Tiempos (ANF, 2022-06-20)",
+      "url": "https://www.lostiempos.com/actualidad/pais/20220620/evangelicos-insisten-incluir-pregunta-religion-censo",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 22,
+      "title": "Como el tema de la religión no entró en el Censo, la Iglesia Católica anuncia su propio sondeo",
+      "publisher": "Los Tiempos (2024-03-20)",
+      "url": "https://www.lostiempos.com/node/626705",
+      "accessed": "2026-12-09"
+    }
+  ]
+}
