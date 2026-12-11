@@ -1,0 +1,343 @@
+{
+  "country": "tn",
+  "status": "published",
+  "updated": "2026-12-11",
+  "firstYear": 1877,
+  "title": {
+    "ko": "튀니지 개신교 역사",
+    "en": "History of Protestantism in Tunisia",
+    "zh-TW": "突尼西亞基督新教歷史"
+  },
+  "summary": {
+    "ko": "1877년 튀니스의 성공회 예배당과 1889년 프랑스 개혁교회 성전, 1901년 성조지 교회부터 2014년 헌법의 양심의 자유 조항과 오늘의 법적 지위 문제까지 튀니지 개신교의 흐름을 정리했습니다.",
+    "en": "Protestantism in Tunisia: the Anglican chapel of 1877, the French Reformed temple of 1889, St George's Church in 1901, the 2014 constitution's freedom of conscience clause, and the legal limits churches face today.",
+    "zh-TW": "從1877年突尼斯的聖公會禮拜堂、1889年法國歸正教會聖殿、1901年聖喬治教堂，到2014年憲法的良心自由條款與今日教會面對的法律限制，整理突尼西亞基督新教的發展。"
+  },
+  "overview": {
+    "ko": [
+      "튀니지에서 확인되는 개신교의 시작은 튀니스에 살던 영국인과 프랑스인 공동체다. 영국 성공회 신자들은 1877년 튀니스의 에스파냐 거리에 소박한 예배당을 짓고 모였고, 1882년에는 프랑스 원정군 군종 목사 뒤르메예가 튀니스에 도착해 프랑스 개신교 공동체를 모았다. 이 공동체는 1889년 성전을 봉헌했고, 성공회는 1899년부터 성조지 교회를 지어 1901년 문을 열었다.",
+      "독립 이후 외국인 공동체가 줄면서 프랑스 개혁교회 성전은 1970년대 말 복음주의 공동체의 손으로 넘어갔다. 튀니지 국민 가운데 개신교 신자는 오랫동안 소수였다. 미국 국무부 종교자유보고서는 2019년과 2021년 기독교인 국민을 약 7,000명(대부분 성공회 또는 개신교), 2023년에는 약 5,000명(대부분 성공회 또는 복음주의)으로 전하는데, 모두 교계 지도자들의 추산이다.",
+      "2014년 헌법 제6조는 국가가 종교의 수호자이면서 양심과 신앙의 자유를 보장한다고 정했다. 2022년 헌법도 신앙·양심의 자유와 예배의 자유를 보장하지만 예배가 공공 안전을 해치지 않아야 한다는 조건을 둔다. 국무부 보고서에 따르면 가톨릭을 뺀 기독교 단체는 교회를 세울 수 있는 법인 자격을 얻지 못했고, 이슬람에서 개종한 신자들은 가족과 사회의 압력 때문에 신앙을 숨기는 경우가 많다."
+    ],
+    "en": [
+      "The first Protestant presence that can be documented in Tunisia was among British and French residents of Tunis. Anglicans worshipped in a plain chapel built on rue d'Espagne in 1877; in 1882 the army chaplain Pastor Durmeyer arrived in Tunis and began to gather the French Protestant community, which dedicated its temple in 1889. The Anglicans began building St George's Church in 1899 and opened it in 1901.",
+      "After independence the foreign communities shrank, and by the late 1970s the French Reformed temple had passed to evangelical congregations. Protestants among Tunisian citizens have long been few. The US State Department's religious freedom reports put Christian citizens at about 7,000 in 2019 and 2021 (most of them Anglicans or other Protestants) and at about 5,000 in 2023 (most of them Anglicans or evangelicals); all are community-leader estimates.",
+      "Article 6 of the 2014 constitution made the state the guardian of religion while guaranteeing freedom of conscience and belief. The 2022 constitution also guarantees freedom of belief, conscience and worship, provided worship does not compromise public security. According to the State Department, Christian bodies other than the Catholic Church have been denied a legal entity that would let them found a church, and converts from Islam often hide their faith because of family and social pressure."
+    ],
+    "zh-TW": [
+      "突尼西亞可查考的基督新教，最初是居住在突尼斯的英國人與法國人社群。英國聖公會信徒1877年在突尼斯西班牙街建了一間簡樸的禮拜堂聚會；1882年，法軍隨軍牧師杜爾梅耶（Durmeyer）抵達突尼斯，開始聚集法國新教徒社群，該社群於1889年奉獻聖殿。聖公會則自1899年起興建聖喬治教堂，1901年落成啟用。",
+      "獨立後外籍社群縮小，法國歸正教會的聖殿在1970年代末轉到福音派團體手中。突尼西亞公民中的基督新教徒長期是少數。美國國務院宗教自由報告在2019與2021年指出基督徒公民約7,000人（多數為聖公會或其他基督新教徒），2023年則為約5,000人（多數為聖公會或福音派），均為教會社群領袖的估計。",
+      "2014年憲法第6條規定國家是宗教的守護者，同時保障良心與信仰自由。2022年憲法同樣保障信仰、良心與禮拜自由，但附加禮拜不得危害公共安全的條件。依美國國務院的報告，天主教以外的基督教團體一直無法取得可成立教會的法人資格，而由伊斯蘭改信的信徒常因家庭與社會壓力而隱藏信仰。"
+    ]
+  },
+  "events": [
+    {
+      "year": "1877",
+      "from": 1877,
+      "tags": [
+        "founding"
+      ],
+      "title": {
+        "ko": "튀니스의 성공회 예배당",
+        "en": "The Anglican chapel in Tunis",
+        "zh-TW": "突尼斯的聖公會禮拜堂"
+      },
+      "text": {
+        "ko": "튀니스의 영국 성공회 공동체는 1877년 에스파냐 거리에 지은 소박한 예배당에서 처음 예배를 드렸다. 이 예배당은 뒤이어 도착한 프랑스 개신교 공동체도 빌려 썼다.",
+        "en": "The Anglican community in Tunis first worshipped in a fairly basic chapel built in 1877 on rue d'Espagne. The French Protestant community that arrived afterwards also used it.",
+        "zh-TW": "突尼斯的英國聖公會社群最早在1877年建於西班牙街的簡樸禮拜堂聚會。隨後到來的法國新教社群也借用這間禮拜堂。"
+      },
+      "sources": [
+        1,
+        2
+      ]
+    },
+    {
+      "year": "1882–1889",
+      "from": 1882,
+      "to": 1889,
+      "tags": [
+        "founding"
+      ],
+      "title": {
+        "ko": "프랑스 개신교 공동체와 개혁교회 성전",
+        "en": "The French Protestant community and its temple",
+        "zh-TW": "法國新教社群與歸正教會聖殿"
+      },
+      "text": {
+        "ko": "뒤르메예 목사는 1882년 프랑스 원정군의 군종 목사로 튀니스에 도착해 자택에서 예배를 시작했고, 공동체가 커지자 성공회 예배당을 빌려 썼다. 1885년경 프랑스 개신교 교구가 만들어졌고 영사 폴 캉봉이 토지 마련을 도왔으며, 성전은 1889년 12월 12일 봉헌됐다.",
+        "en": "Pastor Durmeyer arrived in Tunis in 1882 as a chaplain to the French expeditionary corps, held services at his home and then in the Anglican chapel as the community grew. A French Protestant parish was formed around 1885, with the help of the consul Paul Cambon in obtaining land, and the temple was inaugurated on 12 December 1889.",
+        "zh-TW": "杜爾梅耶牧師1882年以法國遠征軍隨軍牧師的身分抵達突尼斯，先在自己家中舉行禮拜，社群擴大後改借聖公會禮拜堂。約1885年成立法國新教教區，領事保羅·康朋（Paul Cambon）協助取得土地，聖殿於1889年12月12日落成啟用。"
+      },
+      "sources": [
+        2
+      ]
+    },
+    {
+      "year": "1899–1901",
+      "from": 1899,
+      "to": 1901,
+      "tags": [
+        "founding"
+      ],
+      "title": {
+        "ko": "성조지 교회 건립",
+        "en": "St George's Church is built",
+        "zh-TW": "聖喬治教堂落成"
+      },
+      "text": {
+        "ko": "성공회는 1894년부터 설계하고 1899년 착공해, 옛 영국인 묘지 터에 성조지 교회를 지어 1901년 문을 열었다. 영국 교민, 특히 두 차례 세계대전 때의 군인들을 위해 세워진 교회다.",
+        "en": "Planned from 1894 and begun in 1899, St George's Church was built on the site of the old Anglican cemetery and opened in 1901. It was founded to serve British expatriates, especially members of the armed forces during the two World Wars.",
+        "zh-TW": "聖公會自1894年起規劃，1899年動工，在舊英國人墓園的原址興建聖喬治教堂，1901年啟用。教堂是為英國僑民，特別是兩次世界大戰期間的軍人而設。"
+      },
+      "sources": [
+        1,
+        3
+      ]
+    },
+    {
+      "year": "1970–1979",
+      "from": 1970,
+      "to": 1979,
+      "tags": [
+        "founding"
+      ],
+      "title": {
+        "ko": "개혁교회 성전이 복음주의 공동체로 넘어감",
+        "en": "The Reformed temple passes to evangelical congregations",
+        "zh-TW": "歸正教會聖殿轉由福音派團體使用"
+      },
+      "text": {
+        "ko": "독립 이후 신자가 줄어든 프랑스 개혁교회는 랑베르 목사가 10년쯤 맡다가 1970년대 말에 떠났다. 성전 건물은 이후 복음주의 공동체의 소유가 되어 예배 장소로 쓰이고 있다.",
+        "en": "After independence the French Reformed congregation shrank; Pastor Lambert led the temple for about a decade, until the late 1970s. The building then became the property of evangelical communities, who hold worship there.",
+        "zh-TW": "獨立後法國歸正教會的會眾減少，朗貝爾（Lambert）牧師帶領聖殿約十年，於1970年代末離開。此後建築歸福音派團體所有，並作為聚會敬拜之用。"
+      },
+      "sources": [
+        2
+      ]
+    },
+    {
+      "year": "2012–2013",
+      "from": 2012,
+      "to": 2013,
+      "tags": [
+        "social",
+        "mission"
+      ],
+      "title": {
+        "ko": "성조지 교회의 '레거시 프로젝트'",
+        "en": "St George's \"Legacy Project\"",
+        "zh-TW": "聖喬治教堂的「傳承計畫」"
+      },
+      "text": {
+        "ko": "예루살렘·중동 성공회 수석 주교 무니르 하나 아니스가 2012년 12월 북아프리카 성공회와 다른 교회 공동체의 지도자를 키우는 '레거시 프로젝트'를 출범시켰다. 2013년 7월 보도 당시 교인 300명 이상의 이 교회는 모금액 10만 달러를 모았고, 총비용은 최소 30만 달러로 추산됐다. 주교 빌 머스크는 튀니지 기독교인들이 새 정부에 의해 인정받고 자문을 받고 있다고 말했다.",
+        "en": "In December 2012 Mouneer Hanna Anis, presiding bishop of the Episcopal Church in Jerusalem and the Middle East, launched the Legacy Project to train leaders for North African Anglican and other church communities. When the Anglican Journal reported in July 2013, the church, with more than 300 members, had raised $100,000 of an estimated total of at least $300,000. Bishop Bill Musk said Tunisian Christians were being recognised and consulted by the new government.",
+        "zh-TW": "2012年12月，耶路撒冷與中東聖公會主席主教穆尼爾·哈納·阿尼斯（Mouneer Hanna Anis）啟動「傳承計畫」，要為北非聖公會與其他教會社群培訓領袖。2013年7月《聖公會期刊》報導時，擁有300多名會友的該教會已籌得10萬美元，預估總經費至少30萬美元。主教比爾·馬斯克（Bill Musk）表示，突尼西亞基督徒正受到新政府的承認與諮詢。"
+      },
+      "sources": [
+        3
+      ]
+    },
+    {
+      "year": "2014",
+      "from": 2014,
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "2014년 헌법 제6조: 양심과 신앙의 자유",
+        "en": "Article 6 of the 2014 constitution: freedom of conscience and belief",
+        "zh-TW": "2014年憲法第6條：良心與信仰自由"
+      },
+      "text": {
+        "ko": "2014년 1월 제헌의회는 제6조를 152 대 15(기권 16)로 통과시켰다. 이 조항은 국가를 종교의 수호자로 규정하면서 양심과 신앙의 자유, 종교 의식의 자유로운 실천을 보장하고 '성스러운 것의 보호'를 함께 명시한다. 휴먼라이츠워치는 이 문구가 해석에 따라 양심의 자유를 제한할 수 있다고 우려했다.",
+        "en": "In January 2014 the constituent assembly passed Article 6 by 152 votes to 15, with 16 abstentions. It makes the state the guardian of religion and guarantees freedom of conscience and belief and the free exercise of religious practices, while also providing for \"the protection of the sacred\". Human Rights Watch said the wording could be interpreted in ways that restrict freedom of conscience.",
+        "zh-TW": "2014年1月，制憲議會以152票對15票（16票棄權）通過第6條。該條規定國家是宗教的守護者，保障良心與信仰自由和宗教儀式的自由實踐，同時也列有「保護神聖事物」。人權觀察擔心這項措辭可能被解釋成限制良心自由。"
+      },
+      "sources": [
+        4,
+        5
+      ]
+    },
+    {
+      "year": "2021",
+      "from": 2021,
+      "tags": [
+        "persecution",
+        "politics"
+      ],
+      "title": {
+        "ko": "가정·호텔 모임 금지와 법인 설립 노력의 중단",
+        "en": "Bans on hotel and home gatherings; the legal-entity effort stalls",
+        "zh-TW": "禁止旅館與家庭聚會，成立法人的努力停擺"
+      },
+      "text": {
+        "ko": "미국 국무부 보고서에 따르면 2021년 3월 경찰이 나블에서 기독교 학생 모임을 집에서 연 캐나다인 목사를 붙잡아 종교 모임을 열지 않겠다는 서류에 서명하게 했고, 9월에는 함마메트의 호텔에서 열린 기독교인 25명의 모임이 금지됐다. 7월 25일 카이스 사이에드 대통령이 의회를 정지시키면서, 아랍어 교회 허가와 기독교 묘지를 얻으려던 아탈라키 협회의 노력도 멈췄다.",
+        "en": "According to the US State Department, in March 2021 police in Nabeul detained a Canadian pastor who had hosted a gathering of Christian students at his home and made him sign a pledge not to hold religious gatherings; in September a meeting of 25 Christians at a hotel in Hammamet was banned. President Kais Saied's suspension of Parliament on 25 July halted the Attalaki Association's efforts to obtain a licence for an Arabic-language church and a Christian cemetery.",
+        "zh-TW": "依美國國務院報告，2021年3月，納布勒警方拘留一位在家中接待基督徒學生聚會的加拿大牧師，要他簽署不再舉行宗教聚會的文件；9月，哈馬馬特一間旅館內25名基督徒的聚會遭禁止。7月25日總統凱斯·薩伊德（Kais Saied）凍結國會，使阿塔拉基協會爭取阿拉伯語教會許可與基督徒墓地的努力中斷。"
+      },
+      "sources": [
+        6
+      ]
+    },
+    {
+      "year": "2023",
+      "from": 2023,
+      "tags": [
+        "persecution"
+      ],
+      "title": {
+        "ko": "복음주의·개신교·오순절 교회연맹 지도자 구금",
+        "en": "Leaders of the evangelical, Protestant and Pentecostal federation detained",
+        "zh-TW": "福音派、基督新教與五旬節教會聯盟領袖遭拘留"
+      },
+      "text": {
+        "ko": "2023년 2월 22일 경찰은 복음주의·개신교·오순절 기독교 교회연맹의 회장과 부회장을 구금했다. 한 지역 방송이 사하라 이남 이주민이 예배한다는 연맹 관련 '가정교회'를 다룬 방송을 내보낸 뒤였다. 한 현지 NGO에 따르면 두 사람은 3월 10일 기소 없이 풀려났다.",
+        "en": "On 22 February 2023 police detained the president and vice-president of the Federation of Evangelical, Protestant, and Pentecostal Christian Churches, after a local television programme on \"house churches\" linked to the federation, described as places where sub-Saharan migrants worshipped. Both were released without charge on 10 March, the State Department report said.",
+        "zh-TW": "2023年2月22日，在一家地方電視台播出有關該聯盟「house churches」（家庭教會，被描述為撒哈拉以南非洲移民聚會之處）的節目後，警方拘留了福音派、基督新教與五旬節基督教會聯盟的會長與副會長。兩人於3月10日未被起訴即獲釋。"
+      },
+      "sources": [
+        7
+      ]
+    }
+  ],
+  "issues": [
+    {
+      "asOf": "2023",
+      "tags": [
+        "statistics"
+      ],
+      "title": {
+        "ko": "소수의 기독교인 국민",
+        "en": "A very small community of Christian citizens",
+        "zh-TW": "人數極少的基督徒公民"
+      },
+      "text": {
+        "ko": "미국 국무부 2023년 보고서에 따르면 인구 약 1,200만 명의 약 99%가 수니파 무슬림이다. 종교부는 기독교 거주자를 약 3만 명(대부분 외국인, 그중 80%가 가톨릭)으로, 교계 지도자들은 기독교인 국민을 약 5,000명(대부분 성공회나 복음주의)으로 추산한다. 2019년 보고서는 기독교인 국민을 약 7,000명이라는 교계의 추산으로 전했다.",
+        "en": "In the US State Department's 2023 report, about 99% of the roughly 12 million people are Sunni Muslim. The Ministry of Religious Affairs estimates about 30,000 Christian residents, mostly foreigners and 80% of them Roman Catholic; community leaders estimate about 5,000 Christian citizens, most of them Anglicans or evangelicals. The 2019 report had cited a community estimate of about 7,000 Christian citizens.",
+        "zh-TW": "依美國國務院2023年報告，約1,200萬人口中約99%為遜尼派穆斯林。宗教事務部估計基督徒居民約3萬人（多為外國人，其中80%是天主教徒）；教會社群領袖估計基督徒公民約5,000人，多數為聖公會或福音派。2019年報告則引述社群估計的基督徒公民約7,000人。"
+      },
+      "sources": [
+        7,
+        8
+      ]
+    },
+    {
+      "asOf": "2023",
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "교회의 법적 지위",
+        "en": "The legal status of churches",
+        "zh-TW": "教會的法律地位"
+      },
+      "text": {
+        "ko": "국무부 보고서에 따르면 가톨릭교회는 1964년 교황청과의 잠정 협정으로 공식 인정을 받았지만, 다른 기독교 단체는 교회를 세울 수 있는 법인 자격을 얻지 못했다고 보고했다. 기독교인 국민은 아랍어 교회와 묘지를 위한 협회도 허가받지 못했다. 신자들은 교회가 정해진 지침 안에서 운영될 수 있고 정부가 예배 때 보안을 제공한다고도 말했다.",
+        "en": "According to the State Department, the Catholic Church is officially recognised under a 1964 modus vivendi with the Holy See, while other Christian bodies reported being denied a legal entity that would allow a church to be established. Christian citizens were also denied an association for an Arabic-language church or a cemetery. Christians also said churches could operate within set guidelines and that the government provided security for services.",
+        "zh-TW": "依美國國務院報告，天主教會依1964年與教廷的臨時協定（modus vivendi）取得官方承認，其他基督教團體則表示無法取得可設立教會的法人資格。基督徒公民也無法成立為阿拉伯語教會或墓地而設的協會。信徒同時表示，教會可在既定準則內運作，政府也在禮拜時提供安全保護。"
+      },
+      "sources": [
+        7,
+        6
+      ]
+    },
+    {
+      "asOf": "2023",
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "2022년 헌법과 예배의 자유",
+        "en": "The 2022 constitution and freedom of worship",
+        "zh-TW": "2022年憲法與禮拜自由"
+      },
+      "text": {
+        "ko": "2022년 헌법은 튀니지가 '이슬람 움마의 일부'라고 밝히고 신앙·양심의 자유와 예배의 자유를 보장하되, 예배가 공공 안전을 해치지 않아야 한다는 조건을 둔다. 대통령은 무슬림이어야 한다.",
+        "en": "The 2022 constitution states that Tunisia is part of the Islamic Umma and guarantees freedom of belief, conscience and worship, provided worship does not compromise public security. The president must be Muslim.",
+        "zh-TW": "2022年憲法規定突尼西亞是「伊斯蘭烏瑪（Umma）的一部分」，並保障信仰、良心與禮拜自由，但禮拜不得危害公共安全。總統必須是穆斯林。"
+      },
+      "sources": [
+        7
+      ]
+    },
+    {
+      "asOf": "2023",
+      "tags": [
+        "persecution"
+      ],
+      "title": {
+        "ko": "이슬람에서 개종한 신자들의 처지",
+        "en": "Converts from Islam",
+        "zh-TW": "由伊斯蘭改信者的處境"
+      },
+      "text": {
+        "ko": "국무부 보고서는 시민사회 단체들이 이슬람에서 기독교로 개종하는 사람이 늘고 있다고 전했지만, 이들은 사회적 낙인 때문에 대체로 개종을 숨긴다고 밝혔다. 일부 개종자는 가족의 거부와 위협, 폭력, 집에서의 추방을 겪었다고 보고했다. 2019년 보고서에도 개종자가 가족의 협박을 받고 폭행당하거나 집에서 쫓겨났다는 내용이 있다.",
+        "en": "The State Department report said civil society groups reported a growing number of Muslim converts to Christianity, who generally keep their conversion secret because of social stigma. Some converts reported rejection by their families, threats, violence and banishment from their homes. The 2019 report likewise described converts threatened by family members, beaten or forced out of their homes.",
+        "zh-TW": "美國國務院報告指出，公民社會團體回報由伊斯蘭改信基督教的人數增加，但因社會汙名，多半隱藏改信的事實。部分改信者表示遭家人排斥、威脅、暴力對待，或被逐出家門。2019年報告也有改信者受家人威脅、遭毆打或被趕出家門的記載。"
+      },
+      "sources": [
+        7,
+        8
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "Petite histoire de l'église anglicane de Tunis (Hatem Bourial)",
+      "publisher": "Webdo",
+      "url": "https://www.webdo.tn/fr/actualite/les-billets-de-hatem-bourial/petite-histoire-de-leglise-anglicane-de-tunis/187902",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 2,
+      "title": "Connaissez-vous l'ancien temple protestant de Tunis ?",
+      "publisher": "Webdo",
+      "url": "https://www.webdo.tn/fr/actualite/chroniques/connaissez-vous-lancien-temple-protestant-de-tunis/187876/",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 3,
+      "title": "Church in Tunisia invests in the future (Bellah Zulu, 2013-07-19)",
+      "publisher": "Anglican Journal",
+      "url": "https://anglicanjournal.com/church-in-tunisia-invests-in-the-future/",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 4,
+      "title": "The Problem with Tunisia's New Constitution (2014-02-03)",
+      "publisher": "Human Rights Watch",
+      "url": "https://www.hrw.org/news/2014/02/03/problem-tunisias-new-constitution",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 5,
+      "title": "Tunisia 2014 (constitution, English translation)",
+      "publisher": "Constitute Project",
+      "url": "https://www.constituteproject.org/constitution/Tunisia_2014.html",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 6,
+      "title": "2021 Report on International Religious Freedom: Tunisia (US Department of State; copy on ecoi.net)",
+      "publisher": "ecoi.net (Austrian Red Cross), copy of the US State Department report",
+      "url": "https://www.ecoi.net/en/document/2074048.html",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 7,
+      "title": "2023 Report on International Religious Freedom: Tunisia (US Department of State; copy on ecoi.net)",
+      "publisher": "ecoi.net (Austrian Red Cross), copy of the US State Department report",
+      "url": "https://www.ecoi.net/de/dokument/2111975.html",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 8,
+      "title": "2019 Report on International Religious Freedom: Tunisia (US Department of State; copy on ecoi.net)",
+      "publisher": "ecoi.net (Austrian Red Cross), copy of the US State Department report",
+      "url": "https://www.ecoi.net/en/document/2031218.html",
+      "accessed": "2026-12-11"
+    }
+  ]
+}

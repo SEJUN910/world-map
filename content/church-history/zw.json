@@ -1,0 +1,313 @@
+{
+  "country": "zw",
+  "status": "published",
+  "updated": "2026-12-11",
+  "firstYear": 1859,
+  "title": {
+    "ko": "짐바브웨 개신교 역사",
+    "en": "History of Protestantism in Zimbabwe",
+    "zh-TW": "辛巴威基督新教歷史"
+  },
+  "summary": {
+    "ko": "1859년 이냐티의 런던선교회 선교부터 1891년 감리교·개혁교회 선교, 아프리카 토착 사도교회와 오순절 교회의 성장, 해방전쟁과 독립 이후 교회와 국가의 관계까지 짐바브웨 개신교의 흐름을 정리했습니다.",
+    "en": "Zimbabwean Protestant history: the London Missionary Society at Inyati in 1859, the Methodist and Reformed missions of 1891, the rise of Apostolic and Pentecostal churches, and church-state relations from the liberation war to today.",
+    "zh-TW": "從1859年倫敦傳道會在伊尼亞蒂（Inyati）設站、1891年衛理公會與改革宗差會入境，到使徒教會與五旬節教會的成長，以及解放戰爭至今的教會與國家關係，整理辛巴威基督新教的發展。"
+  },
+  "overview": {
+    "ko": [
+      "짐바브웨 개신교는 1859년 12월 런던선교회(LMS)가 은데벨레 왕 므질리카지의 허락을 얻어 오늘날의 마타벨레랜드 이냐티에 선교부를 세우면서 시작됐다. 이 선교부는 오랫동안 개종자가 거의 없어 실패로 여겨졌다. 1890년 이후 백인 정착이 이루어지자 1891년 감리교와 남아프리카 네덜란드개혁교회 선교회가 마쇼날랜드에 들어왔고, 성공회도 같은 시기에 자리를 잡았다. 선교부들은 학교와 교사 양성, 병원, 성경 번역으로 이어졌다.",
+      "20세기에는 선교 교회에서 갈라져 나온 아프리카 토착 교회가 빠르게 늘었다. 감리교 배경의 요하네 마랑게는 1932년 사도교회를 열었고, 1960년에는 에제키엘 구티가 짐바브웨 하나님의 성회(ZAOGA)를 세웠다. 1960~70년대 해방전쟁 동안 교회들의 입장은 교파마다 갈렸고, 1980년 독립 뒤에는 대체로 정부와 협력하는 관계를 유지하면서도 1980년대 마타벨레랜드 사태와 1997~2000년 헌법 논쟁에서 갈등이 드러났다.",
+      "2022년 인구조사에 따르면 인구의 85.3%가 기독교인이며, 사도교회 계열이 40.3%, 오순절 계열이 17.0%, 그 밖의 개신교가 13.8%였다. 오늘날 교회는 정치와 선거에서 여전히 중요한 사회 세력이다."
+    ],
+    "en": [
+      "Protestantism in Zimbabwe began in December 1859, when the London Missionary Society (LMS), with the consent of the Ndebele king Mzilikazi, founded a station at Inyati in what is now Matabeleland. For many years it was regarded as a failure because it made almost no converts. After white settlement began in 1890, Methodist and South African Dutch Reformed missions entered Mashonaland in 1891, and the Anglicans also took root in those years. The mission stations grew into schools, teacher training, hospitals and Bible translation.",
+      "In the twentieth century African-initiated churches that broke away from the mission churches multiplied quickly. Johane Marange, raised in a Methodist setting, began the Apostolic church in 1932, and in 1960 Ezekiel Guti founded Zimbabwe Assemblies of God Africa (ZAOGA). During the liberation war of the 1960s and 1970s the denominations took different positions, and after independence in 1980 the churches mostly stayed on cooperative terms with the state, although tensions showed in the Matabeleland crisis of the 1980s and in the constitutional debate of 1997 to 2000.",
+      "In the 2022 census 85.3 percent of the population was Christian: 40.3 percent Apostolic, 17.0 percent Pentecostal and 13.8 percent other Protestant. Churches remain an important force in politics and elections today."
+    ],
+    "zh-TW": [
+      "辛巴威的基督新教始於1859年12月：倫敦傳道會（LMS）經恩德貝萊國王姆濟利卡濟（Mzilikazi）同意，在今日馬塔貝萊蘭的伊尼亞蒂（Inyati）設立宣教站。這個宣教站因幾乎沒有歸信者，長年被視為失敗。1890年白人移民進入後，衛理公會與南非荷蘭改革宗教會的差會於1891年進入馬紹納蘭，聖公會也在同一時期落腳。各宣教站陸續發展出學校、師資培訓、醫院與聖經翻譯。",
+      "進入20世紀，脫離差會教會的非洲本土教會迅速增加。出身衛理公會環境的約哈內·馬朗格（Johane Marange）於1932年創立使徒教會，1960年埃澤基爾·古提（Ezekiel Guti）創立辛巴威非洲神召會（ZAOGA）。1960至70年代的解放戰爭期間，各宗派立場不一；1980年獨立後，教會大致與政府維持合作關係，但1980年代的馬塔貝萊蘭事件與1997至2000年的憲法爭論中，雙方的緊張關係浮上檯面。",
+      "依2022年人口普查，85.3%的人口為基督徒，其中使徒教會系統占40.3%、五旬節系統占17.0%、其他基督新教占13.8%。教會至今仍是政治與選舉中的重要力量。"
+    ]
+  },
+  "events": [
+    {
+      "year": "1859",
+      "from": 1859,
+      "tags": ["mission", "founding"],
+      "title": {
+        "ko": "이냐티 선교부 설립",
+        "en": "The London Missionary Society founds Inyati",
+        "zh-TW": "倫敦傳道會設立伊尼亞蒂宣教站"
+      },
+      "text": {
+        "ko": "런던선교회 소속 로버트 모팻은 1854년, 1857년, 1859년에 은데벨레 왕 므질리카지를 방문해 선교를 청했고, 1859년 12월 선교사들이 이냐티에 도착했다. 이냐티는 짐바브웨에서 가장 오래된 선교부로 꼽히며 주민에게 교육을 제공한 첫 선교부였지만, 런던선교회는 개종자가 없어 오랫동안 이 사업을 실패로 보았다.",
+        "en": "Robert Moffat of the London Missionary Society visited the Ndebele king Mzilikazi in 1854, 1857 and 1859 to ask for a mission, and missionaries reached Inyati in December 1859. Inyati is described as the oldest mission in Zimbabwe and the first to offer education to local people, but the LMS regarded it as a failure for many years because it made no converts.",
+        "zh-TW": "倫敦傳道會的羅伯特·莫法特（Robert Moffat）在1854、1857與1859年三度拜訪恩德貝萊國王姆濟利卡濟請求設立宣教站，1859年12月宣教士抵達伊尼亞蒂。伊尼亞蒂被視為辛巴威最古老的宣教站，也是第一個向當地人提供教育的宣教站，但倫敦傳道會因沒有歸信者，長期視其為失敗。"
+      },
+      "sources": [1, 2]
+    },
+    {
+      "year": "1870–1896",
+      "from": 1870,
+      "to": 1896,
+      "tags": ["mission", "social"],
+      "title": {
+        "ko": "호프 파운틴 선교부와 학교",
+        "en": "Hope Fountain mission and its schools",
+        "zh-TW": "霍普泉宣教站與學校"
+      },
+      "text": {
+        "ko": "1870년 11월 런던선교회는 로벤굴라 왕에게서 불라와요 인근 호프 파운틴의 터를 받았고, 1875년 12월 찰스 헬름 부부가 도착해 은데벨레 언어와 문화를 익히며 오랫동안 일했다. 1896년에는 산업학교가 문을 열었으나 같은 해 마타벨레 봉기 때 선교부는 약탈당하고 불탔다.",
+        "en": "In November 1870 the LMS received a site at Hope Fountain near Bulawayo from King Lobengula, and Charles and Elsbeth Helm arrived in December 1875 and stayed for decades, learning the Ndebele language and culture. The Hope Fountain Industrial Institute opened in 1896, the same year the mission was looted and burnt in the Matabele uprising.",
+        "zh-TW": "1870年11月，倫敦傳道會從洛本古拉國王手中取得布拉瓦約附近霍普泉（Hope Fountain）的土地；1875年12月，查爾斯·赫爾姆（Charles Helm）夫婦抵達並長期駐留，學習恩德貝萊語言與文化。霍普泉工業學院於1896年開辦，但同年宣教站在馬塔貝萊起義中遭洗劫焚毀。"
+      },
+      "sources": [2]
+    },
+    {
+      "year": "1891",
+      "from": 1891,
+      "tags": ["mission", "founding"],
+      "title": {
+        "ko": "감리교 선교 시작",
+        "en": "Methodist mission begins in Mashonaland",
+        "zh-TW": "衛理公會在馬紹納蘭開始宣教"
+      },
+      "text": {
+        "ko": "1891년 9월 29일 런던 감리교선교회가 보낸 오언 왓킨스와 아이작 시민이 아프리카인 전도자들과 함께 마쇼날랜드에 도착했고, 솔즈베리(오늘의 하라레) 사역이 시작됐다. 1892년에는 하틀리턴, 엡워스, 넹궤 등으로 선교지가 넓어졌고, 선교사들이 교회를 이끄는 체제는 1965년까지 이어졌다.",
+        "en": "On 29 September 1891 Owen Watkins and Isaac Shimmin, sent by the Methodist Missionary Society in London, arrived in Mashonaland with African evangelists, and work began at Salisbury (now Harare). Stations at Hartleyton, Epworth, Nenguwo and Kwenda followed in 1892, and missionaries led the church until 1965.",
+        "zh-TW": "1891年9月29日，倫敦衛理公會差會派出的歐文·沃特金斯（Owen Watkins）與艾薩克·希明（Isaac Shimmin）偕同非洲傳道人抵達馬紹納蘭，在索爾茲伯里（今哈拉雷）展開工作。1892年又增設哈特利頓、埃普沃思、嫩古沃與昆達等宣教站，教會由宣教士領導，直到1965年。"
+      },
+      "sources": [3]
+    },
+    {
+      "year": "1891",
+      "from": 1891,
+      "tags": ["mission", "founding"],
+      "title": {
+        "ko": "모르겐스테르 개혁교회 선교",
+        "en": "Dutch Reformed mission at Morgenster",
+        "zh-TW": "改革宗差會設立莫根斯特宣教站"
+      },
+      "text": {
+        "ko": "1891년 9월 9일 남아프리카 네덜란드개혁교회 선교사 앤드루 루가 마스빙고 인근 그레이트 짐바브웨 유적 부근의 모르겐스테르에서 카랑가 사람들에게 선교를 시작했다. 이 교회는 남아프리카의 관할을 받다가 아프리카개혁교회로 자립했고, 학교와 교사 양성 학교를 선교와 함께 운영했다.",
+        "en": "On 9 September 1891 the Dutch Reformed Church missionary Andrew Louw began work among the Karanga at Morgenster near the Great Zimbabwe ruins, close to Masvingo. The church was first run from South Africa and later became the independent African Reformed Church, and it ran schools and a teacher-training college alongside its evangelism.",
+        "zh-TW": "1891年9月9日，南非荷蘭改革宗教會的宣教士安德魯·盧（Andrew Louw）在馬斯溫戈附近、大辛巴威遺址旁的莫根斯特（Morgenster），向卡朗加人展開宣教。該教會起初由南非管理，後來成為獨立的非洲改革宗教會，並在傳道之外開辦學校與師資培訓學院。"
+      },
+      "sources": [4, 5]
+    },
+    {
+      "year": "1932",
+      "from": 1932,
+      "tags": ["founding", "revival"],
+      "title": {
+        "ko": "마랑게 사도교회 설립",
+        "en": "Johane Marange founds the Apostolic church",
+        "zh-TW": "約哈內·馬朗格創立使徒教會"
+      },
+      "text": {
+        "ko": "1912년생으로 감리교 학교와 세례를 거친 무차바야 모멤베루메(요하네 마랑게)는 1932년 7월 환상 속에서 그리스도의 사도로 부름을 받았다고 하며 마랑게 보호구역에서 교회를 세웠다. 치유와 방언을 강조한 이 교회는 가족과 친족을 통해 퍼져 오늘날 짐바브웨에서 가장 큰 개신교 계열인 사도교회 흐름의 한 축이 됐다.",
+        "en": "Muchabaya Momberume (Johane Marange), born in 1912 and educated at Methodist schools, reported a vision in July 1932 calling him as Christ's apostle and founded a church in the Marange area. Stressing healing and speaking in tongues, it spread through family networks and became one strand of the Apostolic movement that is now the largest Protestant grouping in Zimbabwe.",
+        "zh-TW": "1912年出生、曾就讀衛理公會學校的穆查巴亞·莫姆貝魯梅（約哈內·馬朗格）自述於1932年7月在異象中蒙召為基督的使徒，並在馬朗格地區創立教會。這個教會強調醫治與方言，藉家族網絡擴散，成為今日辛巴威最大的基督新教群體——使徒教會系統的一支。"
+      },
+      "sources": [6, 7]
+    },
+    {
+      "year": "1949",
+      "from": 1949,
+      "tags": ["bible"],
+      "title": {
+        "ko": "쇼나어 연합 성경 출간",
+        "en": "The Shona Union Bible is published",
+        "zh-TW": "修納語聯合聖經出版"
+      },
+      "text": {
+        "ko": "네덜란드개혁교회 선교부의 앤드루 아드리안 루가 이끈 번역으로 1949년 쇼나어 연합 성경이 도케 철자법으로 나왔다. 도케 철자법은 1955년 표준 철자법으로 바뀌었고, 일부 자료는 완간을 1950년으로 적는다.",
+        "en": "The Shona Union Bible appeared in 1949 in Doke orthography, in a project led by Andries Adriaan Louw of the Dutch Reformed Church Mission. Standard Orthography replaced Doke orthography in 1955, and some sources date the completed Bible to 1950.",
+        "zh-TW": "1949年，由荷蘭改革宗教會差會的安德里斯·阿德里安·盧（Andries Adriaan Louw）領導翻譯的修納語聯合聖經以多克拼寫法出版。1955年標準拼寫法取代多克拼寫法；也有資料把全本完成的時間記為1950年。"
+      },
+      "sources": [5]
+    },
+    {
+      "year": "1960",
+      "from": 1960,
+      "tags": ["founding", "mission"],
+      "title": {
+        "ko": "짐바브웨 하나님의 성회(ZAOGA) 설립",
+        "en": "Ezekiel Guti founds ZAOGA",
+        "zh-TW": "埃澤基爾·古提創立ZAOGA"
+      },
+      "text": {
+        "ko": "1960년 5월 12일 에제키엘 구티가 빈두라에서 짐바브웨 하나님의 성회(ZAOGA, Forward in Faith Ministries International)를 시작했다. 교회 쪽은 현재 160여 나라에 사역이 있다고 밝힌다.",
+        "en": "On 12 May 1960 Ezekiel Guti began Zimbabwe Assemblies of God Africa (ZAOGA, now Forward in Faith Ministries International) at Bindura. The church says it now works in more than 160 countries.",
+        "zh-TW": "1960年5月12日，埃澤基爾·古提在賓杜拉（Bindura）創立辛巴威非洲神召會（ZAOGA，今稱Forward in Faith Ministries International）。該教會自稱目前已在160多個國家工作。"
+      },
+      "sources": [8, 9]
+    },
+    {
+      "year": "1964–1967",
+      "from": 1964,
+      "to": 1967,
+      "tags": ["split_union", "social"],
+      "title": {
+        "ko": "교회협의회와 크리스천 케어",
+        "en": "The council of churches and Christian Care",
+        "zh-TW": "教會協進會與基督徒關懷會"
+      },
+      "text": {
+        "ko": "개신교 교단들의 협의체인 짐바브웨교회협의회(ZCC)는 1964년에 설립된 것으로 소개된다. 로디지아교회협의회(이후 ZCC)는 1967년 내부 긴장 속에서도 억류자와 그 가족을 돕는 기구 크리스천 케어를 만들었다.",
+        "en": "The Zimbabwe Council of Churches, the ecumenical body of the Protestant denominations, is described as founded in 1964. In 1967, despite internal tensions, the Rhodesian Council of Churches (later the ZCC) created Christian Care to help detainees and their families.",
+        "zh-TW": "基督新教各宗派的合作組織「辛巴威教會協進會」（ZCC）被記載成立於1964年。1967年，羅德西亞教會協進會（後來的ZCC）在內部有分歧的情況下，成立「基督徒關懷會」（Christian Care）援助被拘留者及其家屬。"
+      },
+      "sources": [10, 11]
+    },
+    {
+      "year": "1972–1980",
+      "from": 1972,
+      "to": 1980,
+      "tags": ["politics"],
+      "title": {
+        "ko": "해방전쟁 속 교회들의 엇갈린 입장",
+        "en": "Divided church positions in the liberation war",
+        "zh-TW": "解放戰爭中教會的不同立場"
+      },
+      "text": {
+        "ko": "1965년 일방적 독립 선언 이후 교회들의 태도는 교파와 시기에 따라 달랐다. 성공회의 스켈턴 주교와 가톨릭의 라몬트 주교는 게릴라 전쟁을 지지했고, 감리교는 무장투쟁을 거부한 아벨 무조레와 주교의 UANC가 추진한 국내 협정을 지지하는 쪽에 섰다. 가톨릭은 1972년 정의평화위원회(CCJP)를 만들어 인권 침해를 기록했다.",
+        "en": "Church attitudes after the 1965 unilateral declaration of independence varied by denomination and over time. Bishops Skelton (Anglican) and Lamont (Catholic) supported the guerrilla war, while the Methodist church backed the internal settlement advanced by Bishop Abel Muzorewa's UANC, which rejected armed struggle. In 1972 the Catholic bishops created the Commission for Justice and Peace (CCJP) to document abuses.",
+        "zh-TW": "1965年片面宣布獨立後，各教會的態度因宗派與時期而異。聖公會的斯凱爾頓（Skelton）主教與天主教的拉蒙特（Lamont）主教支持游擊戰；衛理公會則支持拒絕武裝鬥爭的穆佐雷瓦（Abel Muzorewa）主教所屬UANC推動的國內協議。天主教主教團於1972年成立正義與和平委員會（CCJP），記錄人權侵害。"
+      },
+      "sources": [10]
+    },
+    {
+      "year": "1977",
+      "from": 1977,
+      "tags": ["founding"],
+      "title": {
+        "ko": "감리교와 개혁교회의 자립",
+        "en": "Methodist and Reformed churches become autonomous",
+        "zh-TW": "衛理公會與改革宗教會自治"
+      },
+      "text": {
+        "ko": "1977년 감리교회가 자치 교회가 되어 안드루 마조니 은들렐라가 첫 총회장(President of Conference)으로 1980년까지 섬겼다. 같은 해 개혁교회도 완전한 자치를 얻었으며, 독립 후 짐바브웨개혁교회(RCZ)라는 이름을 쓰게 됐다.",
+        "en": "In 1977 the Methodist church became autonomous, with Andrew Majoni Ndhlela as first President of the Conference until 1980. The Reformed church also gained full autonomy that year and took the name Reformed Church in Zimbabwe after independence.",
+        "zh-TW": "1977年衛理公會成為自治教會，安德魯·馬喬尼·恩德萊拉（Andrew Majoni Ndhlela）出任首任議會會長，任期至1980年。改革宗教會同年也取得完全自治，獨立後改稱辛巴威改革宗教會（RCZ）。"
+      },
+      "sources": [3, 4]
+    },
+    {
+      "year": "1983–1987",
+      "from": 1983,
+      "to": 1987,
+      "tags": ["politics", "persecution"],
+      "title": {
+        "ko": "마타벨레랜드 사태와 교회의 대응",
+        "en": "The Matabeleland crisis and the churches",
+        "zh-TW": "馬塔貝萊蘭事件與教會的回應"
+      },
+      "text": {
+        "ko": "1983년 1월 3일부터 1987년 12월 22일 통합협정까지 군이 마타벨레랜드에 투입돼 주민에게 폭력이 가해졌다(구쿠라훈디). 가톨릭 정의평화위원회는 이를 기록하다 책임자 둘이 체포됐고 1997년 보고서를 냈다. 연구자 도먼에 따르면 감리교회는 이 사태에 침묵했다.",
+        "en": "From 3 January 1983 until the Unity Accord of 22 December 1987, troops were deployed in Matabeleland and violence was inflicted on civilians (Gukurahundi). The Catholic CCJP documented it, two of its officers were arrested, and it published a report in 1997. According to the researcher Sara Dorman, the Methodist church kept silent on the massacres.",
+        "zh-TW": "自1983年1月3日起至1987年12月22日《團結協定》為止，軍隊進駐馬塔貝萊蘭並對平民施暴（Gukurahundi）。天主教正義與和平委員會記錄此事，兩名負責人曾被逮捕，並於1997年發表報告。依研究者多爾曼（Sara Dorman）的說法，衛理公會對這些屠殺保持沉默。"
+      },
+      "sources": [10, 12]
+    },
+    {
+      "year": "1997–2000",
+      "from": 1997,
+      "to": 2000,
+      "tags": ["politics", "split_union"],
+      "title": {
+        "ko": "교회협의회가 시작한 헌법 논쟁",
+        "en": "The council of churches starts the constitutional debate",
+        "zh-TW": "教會協進會發起的憲法論辯"
+      },
+      "text": {
+        "ko": "1997년 ZCC가 헌법에 관심 있는 NGO, 교회, 노조를 모은 모임이 1998년 1월 출범한 전국헌법회의(NCA)의 핵이 됐다. 이는 2000년 2월 첫 독립 후 국민투표에서 정부안이 부결되는 배경이 됐고, NCA가 힘을 얻자 ZCC는 이탈했다.",
+        "en": "In 1997 the ZCC called a meeting of NGOs, churches and unions interested in the constitution, which became the nucleus of the National Constitutional Assembly (NCA) launched in January 1998. This led to the government's defeat in the first post-independence referendum in February 2000, and as the NCA gained strength the ZCC withdrew.",
+        "zh-TW": "1997年，ZCC召集關心憲法的非政府組織、教會與工會開會，成為1998年1月成立的「全國憲法會議」（NCA）的核心。這場運動促成政府在2000年2月獨立後首次公投中落敗；隨著NCA壯大，ZCC退出。"
+      },
+      "sources": [10]
+    },
+    {
+      "year": "2007–2012",
+      "from": 2007,
+      "to": 2012,
+      "tags": ["split_union", "politics"],
+      "title": {
+        "ko": "성공회 하라레 교구 분열과 대법원 판결",
+        "en": "The Anglican split in Harare and the Supreme Court ruling",
+        "zh-TW": "聖公會哈拉雷教區分裂與最高法院判決"
+      },
+      "text": {
+        "ko": "2007년 놀버트 쿠농가 주교와 추종자들은 동성애 문제를 이유로 중앙아프리카관구(CPCA)를 떠나 새 성공회 조직을 세웠고, 2008년 5월 파문됐다. 2012년 11월 19일 대법원은 쿠농가가 하라레 교구의 주교가 아니라며 CPCA의 손을 들어 주었다.",
+        "en": "In 2007 Bishop Nolbert Kunonga and his followers left the Church of the Province of Central Africa (CPCA) over homosexuality and formed a separate Anglican body; he was excommunicated in May 2008. On 19 November 2012 the Supreme Court ruled for the CPCA and held that Kunonga was not the bishop of the Diocese of Harare.",
+        "zh-TW": "2007年，諾伯特·庫農加（Nolbert Kunonga）主教與追隨者因同性戀議題脫離中非教省（CPCA），另組聖公會團體，2008年5月被開除教籍。2012年11月19日，最高法院判決CPCA勝訴，認定庫農加並非哈拉雷教區主教。"
+      },
+      "sources": [13]
+    }
+  ],
+  "issues": [
+    {
+      "asOf": "2022",
+      "tags": ["statistics"],
+      "title": {
+        "ko": "2022년 인구조사의 종교 분포",
+        "en": "Religion in the 2022 census",
+        "zh-TW": "2022年人口普查的宗教分布"
+      },
+      "text": {
+        "ko": "짐바브웨 통계청의 2022년 조사에서 기독교인은 85.3%였고, 사도교회 40.3%, 오순절 17.0%, 그 밖의 개신교 13.8%, 가톨릭 6.4%였다. 종교가 없다는 응답은 8.3%, 전통 신앙만 믿는다는 응답은 5.0%였다. 미 국무부 보고서는 기독교인 가운데 전통 관습을 함께 지키는 사람이 늘고 있다고 전한다.",
+        "en": "In the 2022 survey of the Zimbabwe National Statistics Agency, 85.3 percent were Christian: 40.3 percent Apostolic, 17.0 percent Pentecostal, 13.8 percent other Protestant and 6.4 percent Roman Catholic. 8.3 percent had no religion and 5.0 percent followed traditional beliefs only. The US State Department report says a growing share of Christians combine traditional practices with Christianity.",
+        "zh-TW": "辛巴威國家統計局2022年的調查顯示，85.3%為基督徒：使徒教會系統40.3%、五旬節系統17.0%、其他基督新教13.8%、天主教6.4%；無宗教者8.3%，僅信傳統信仰者5.0%。美國國務院報告指出，兼行傳統習俗的基督徒比例正在上升。"
+      },
+      "sources": [14, 15]
+    },
+    {
+      "asOf": "2023",
+      "tags": ["politics"],
+      "title": {
+        "ko": "교회와 선거 정치",
+        "en": "Churches and election politics",
+        "zh-TW": "教會與選舉政治"
+      },
+      "text": {
+        "ko": "BTI 2026 보고서에 따르면 집권 ZANU-PF는 오래전부터 교회를 통제하려 했고, 흰 옷의 토착 교회 ‘바포스토리’가 선거운동에 동원됐다. 2023년 선거에는 ‘ED를 위한 바포스토리’라는 지도자 모임이 200만 표 이상을 약속했다. 종교계와 시민사회는 정부의 기도 집회·예배 감시가 늘었다고 보고했다.",
+        "en": "According to the BTI 2026 report, the ruling ZANU-PF has long tried to control churches, and the white-robed indigenous Vapostori are drawn into election campaigns. In the 2023 elections a group of church leaders called Vapostori for ED promised more than 2 million votes. Religious actors and civil society groups reported more government monitoring of prayer rallies and congregations.",
+        "zh-TW": "依BTI 2026報告，執政的ZANU-PF長期試圖控制教會，身穿白袍的本土使徒教會（Vapostori）常被捲入競選活動；2023年選舉中，一個名為「Vapostori for ED」的教會領袖團體承諾提供200萬張以上選票。宗教界與公民社會也回報政府對祈禱聚會與教會的監控增加。"
+      },
+      "sources": [14]
+    },
+    {
+      "asOf": "2024",
+      "tags": ["politics"],
+      "title": {
+        "ko": "구쿠라훈디 지역 대화 프로그램",
+        "en": "Gukurahundi community engagement programme",
+        "zh-TW": "Gukurahundi社區對話計畫"
+      },
+      "text": {
+        "ko": "정부는 2024년 7월 중순 구쿠라훈디 지역사회 참여 프로그램을 시작했다. 전통 지도자들이 이끄는 마을 단위 청문이며 여성 대표와 종교 지도자들이 돕는다. 생존자와 활동가들은 공식적인 책임 인정이 없다며 회의적이다.",
+        "en": "In mid-July 2024 the government launched the Gukurahundi Community Engagement Programme: village-level hearings led by traditional chiefs, supported by women's representatives and religious leaders. Survivors and activists are sceptical, saying the process lacks official acknowledgement and accountability.",
+        "zh-TW": "政府於2024年7月中旬啟動「Gukurahundi社區參與計畫」，由傳統酋長主持村級聽證，婦女代表與宗教領袖協助。倖存者與行動人士抱持懷疑，認為此過程缺乏官方承認與問責。"
+      },
+      "sources": [12]
+    }
+  ],
+  "sources": [
+    { "id": 1, "title": "Inyathi", "publisher": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Inyathi", "accessed": "2026-12-11" },
+    { "id": 2, "title": "Hope Fountain Mission", "publisher": "Zimbabwe Field Guide", "url": "https://zimfieldguide.com/matabeleland-south/hope-fountain-mission", "accessed": "2026-12-11" },
+    { "id": 3, "title": "About Us", "publisher": "The Methodist Church in Zimbabwe", "url": "https://www.methodistchurchinzimbabwe.org/about-us/index.html", "accessed": "2026-12-11" },
+    { "id": 4, "title": "Reformed Church in Zimbabwe", "publisher": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Reformed_Church_in_Zimbabwe", "accessed": "2026-12-11" },
+    { "id": 5, "title": "Baiberi Magwaro Matȿene aMŋari 1949 (Doke)", "publisher": "Bible.com (YouVersion), copyright British and Foreign Bible Society", "url": "https://www.bible.com/versions/1931-SUB1949-baiberi-magwaro-mat-ene-a-m-ari-1949-doke", "accessed": "2026-12-11" },
+    { "id": 6, "title": "The African Independent Apostolic Church's Doctrine under Threat: The Emerging Power of Faith-based Organisations' Interventions and the Johanne Marange Apostolic Church in Zimbabwe", "publisher": "SciELO South Africa", "url": "https://www.scielo.org.za/scielo.php?script=sci_arttext&pid=S1011-76012017000200009", "accessed": "2026-12-11" },
+    { "id": 7, "title": "Johane Maranke", "publisher": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Johane_Maranke", "accessed": "2026-12-11" },
+    { "id": 8, "title": "Ezekiel Guti", "publisher": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Ezekiel_Guti", "accessed": "2026-12-11" },
+    { "id": 9, "title": "Forward In Faith Ministries International (ZAOGA FIFMI)", "publisher": "Forward In Faith Ministries International", "url": "https://fifmi.org/", "accessed": "2026-12-11" },
+    { "id": 10, "title": "'Rocking the Boat?' Church-NGOs and Democratization in Zimbabwe (Sara Rich Dorman)", "publisher": "Edinburgh Research Archive, University of Edinburgh", "url": "https://era.ed.ac.uk/server/api/core/bitstreams/57623df1-beb8-4bdc-bc09-41417438f012/content", "accessed": "2026-12-11" },
+    { "id": 11, "title": "Zimbabwe Council of Churches", "publisher": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Zimbabwe_Council_of_Churches", "accessed": "2026-12-11" },
+    { "id": 12, "title": "Gukurahundi", "publisher": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Gukurahundi", "accessed": "2026-12-11" },
+    { "id": 13, "title": "Renegade Anglican Bishop Bites The Dust", "publisher": "VOA Zimbabwe", "url": "https://www.voazimbabwe.com/a/zimbabwe-anglican-church-harare-diocese/1549238.html", "accessed": "2026-12-11" },
+    { "id": 14, "title": "BTI 2026 Country Report: Zimbabwe", "publisher": "Bertelsmann Stiftung", "url": "https://bti-project.org/fileadmin/api/content/en/downloads/reports/country_report_2026_ZWE.pdf", "accessed": "2026-12-11" },
+    { "id": 15, "title": "Religion in Zimbabwe: Churches and Ancestors", "publisher": "Cultural Atlas (Mosaica)", "url": "https://theculturalatlas.org/zimbabwean-culture/zimbabwean-culture-religion", "accessed": "2026-12-11" }
+  ]
+}

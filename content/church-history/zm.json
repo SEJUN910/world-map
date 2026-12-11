@@ -1,0 +1,486 @@
+{
+  "country": "zm",
+  "status": "published",
+  "updated": "2026-12-11",
+  "firstYear": 1885,
+  "title": {
+    "ko": "잠비아 개신교 역사",
+    "en": "Protestant history of Zambia",
+    "zh-TW": "尚比亞基督新教歷史"
+  },
+  "summary": {
+    "ko": "리빙스턴의 탐험과 1880년대 파리복음선교회·런던선교회의 첫 선교지, 1965년 잠비아연합교회, 1964년 룸파교회 사태, 1991년 '기독교 국가' 선언과 1996년 헌법 전문까지 잠비아 개신교의 흐름을 정리했습니다.",
+    "en": "Zambian Protestant history: Livingstone's travels, the first mission stations of the 1880s, the United Church of Zambia of 1965, the Lumpa Church conflict of 1964 and the 1991 'Christian nation' declaration written into the 1996 constitution.",
+    "zh-TW": "從利文斯頓的探險、1880年代巴黎福音傳道會與倫敦傳道會的第一批宣教站，到1964年盧姆帕教會衝突、1965年尚比亞聯合教會，以及1991年宣告「基督教國家」並於1996年寫入憲法序言，整理尚比亞基督新教的發展。"
+  },
+  "overview": {
+    "ko": [
+      "잠비아에 서구 선교사가 들어온 것은 비교적 늦은 19세기 후반이다. 스코틀랜드 선교사이자 탐험가 데이비드 리빙스턴이 1852~1856년 이 지역을 지나간 뒤, 1880년대에 파리복음선교회가 남서부 로지 지역에, 런던선교회가 북동부 탕가니카 호숫가에 첫 영구 선교지를 세웠다. 형제단의 프레더릭 아르노트도 1882년 로지 왕국의 수도에 이르렀다. 그 뒤 장로교, 감리교, 성공회 선교가 이어졌고, 교육과 의료가 선교의 중심 수단이 됐다.",
+      "1953년 앨리스 렌시나가 환시를 겪고 시작한 룸파교회는 가장 유명한 잠비아 독립교회로 자랐으나, 1964년 독립을 앞두고 집권 통합민족독립당(UNIP)·보안군과 무력 충돌해 금지됐다. 이듬해인 1965년 런던선교회, 스코틀랜드교회, 감리교회 계통의 선교 교회들이 합쳐 잠비아연합교회가 세워졌고, 이 교회는 지금도 나라에서 가장 큰 개신교 교단으로 꼽힌다. 1960년대에는 잠비아기독교협의회(1945년 창설 때는 북로디지아기독교협의회)와 복음주의협회가 자리 잡았고, 1967년 빌리 그레이엄의 키트웨 집회 이후 오순절·은사주의 운동이 커졌다.",
+      "1991년 다당제 선거로 당선된 프레더릭 칠루바 대통령은 잠비아를 '기독교 국가'로 선포했고, 이 표현은 1996년 헌법 전문에 들어갔다. 복음주의·오순절 교회는 환영했지만 가톨릭교회와 기독교협의회는 유보적이었고, 삭제 논의는 지금까지 이어진다. 국가통계청(ZamStats) 추정으로 주민의 95.5%가 기독교인이며 그중 75.3%가 개신교, 20.2%가 가톨릭이라고 미국 국무부 보고서는 전한다. 2019년부터 새 교회·종교단체 등록이 중단된 상태라는 점도 오늘의 쟁점이다."
+    ],
+    "en": [
+      "Western missionaries reached Zambia relatively late, in the second half of the nineteenth century. After the Scottish missionary-explorer David Livingstone travelled through the area in 1852–1856, the Paris Evangelical Mission set up the first permanent stations among the Lozi in the south-west and the London Missionary Society near Lake Tanganyika in the north-east during the 1880s. The Brethren missionary Frederick Arnot had already reached the Lozi capital in 1882. Presbyterian, Methodist and Anglican missions followed, and schools and clinics became the main instruments of mission.",
+      "The Lumpa Church, which began with Alice Lenshina's visions in 1953, grew into the best-known Zambian independent church but was banned in 1964 after a violent clash with the governing United National Independence Party (UNIP) and security forces. In 1965 mission churches from the London Missionary Society, Church of Scotland and Methodist traditions united as the United Church of Zambia, still counted the country's largest Protestant denomination. The Christian Council (founded in 1945 as the Christian Council of Northern Rhodesia) and the Evangelical Fellowship became the main church bodies in the 1960s, and Pentecostal and charismatic movements grew after Billy Graham's 1967 crusade in Kitwe.",
+      "President Frederick Chiluba, elected in the multiparty vote of 1991, declared Zambia a Christian nation, and the wording was written into the preamble of the 1996 constitution. Evangelical and Pentecostal churches welcomed it, while the Catholic Church and the Council of Churches were more reserved, and attempts to remove it have failed so far. The US State Department reports that, according to Zambia Statistics Agency estimates, 95.5% of the population is Christian, of whom 75.3% are Protestant and 20.2% Catholic. A moratorium on registering new churches and religious bodies, in place since 2019, is among today's issues."
+    ],
+    "zh-TW": [
+      "西方宣教士進入尚比亞相對較晚，已是19世紀後半。蘇格蘭宣教士兼探險家大衛·利文斯頓於1852至1856年行經這片土地後，1880年代巴黎福音傳道會在西南部的洛齊人地區、倫敦傳道會在東北部坦干依喀湖畔，各自設立了第一批長期宣教站。弟兄會的阿諾特（Frederick Arnot）早在1882年就抵達洛齊王國的首都。其後長老會、衛理公會與聖公會相繼入境，學校與診所成為宣教的主要途徑。",
+      "1953年愛麗絲·倫申娜（Alice Lenshina）看見異象後開始的盧姆帕教會，成長為尚比亞最知名的本土獨立教會，卻在1964年與執政的聯合民族獨立黨（UNIP）及安全部隊爆發武裝衝突後被取締。1965年，源自倫敦傳道會、蘇格蘭教會與衛理公會的宣教教會合併成立尚比亞聯合教會，至今仍被視為全國最大的基督新教宗派。1960年代，基督教協進會（1945年創立時稱北羅得西亞基督教協進會）與福音派團契成為主要的教會機構；1967年葛培理在基特韋的佈道會之後，五旬節派與靈恩運動日益壯大。",
+      "1991年多黨選舉中當選的弗雷德里克·奇盧巴（Frederick Chiluba）總統宣告尚比亞為「基督教國家」，這一用語在1996年被寫入憲法序言。福音派與五旬節派教會表示歡迎，天主教會與教會協進會則較為保留，要求刪除的嘗試至今未成功。美國國務院報告指出，依尚比亞統計局（ZamStats）的估計，95.5%的人口是基督徒，其中基督新教75.3%、天主教20.2%。自2019年起暫停登記新教會與宗教團體，也是今日的課題之一。"
+    ]
+  },
+  "events": [
+    {
+      "year": "1852–1856",
+      "from": 1852,
+      "to": 1856,
+      "tags": [
+        "mission"
+      ],
+      "title": {
+        "ko": "리빙스턴의 중앙아프리카 횡단",
+        "en": "Livingstone travels through central Africa",
+        "zh-TW": "利文斯頓橫越中非"
+      },
+      "text": {
+        "ko": "스코틀랜드 선교사이자 탐험가 데이비드 리빙스턴은 1852년부터 1856년까지 지금의 잠비아를 포함한 남부·중앙아프리카를 지나갔다. 귀국 뒤 그가 한 강연은 영국 대학들의 연합으로 성공회 선교단체인 '중앙아프리카 대학선교회(UMCA)'가 세워지는 계기가 됐고, 이 선교회는 뒤에 북로디지아에서도 활동했다.",
+        "en": "The Scottish missionary-explorer David Livingstone travelled through southern and central Africa, including the area now called Zambia, in 1852–1856. The lectures he gave after returning to Britain inspired the founding of the Universities' Mission to Central Africa, an Anglican society that later also worked in Northern Rhodesia.",
+        "zh-TW": "蘇格蘭宣教士兼探險家大衛·利文斯頓於1852至1856年行經南部與中部非洲，包括今日的尚比亞一帶。他回國後的演講促成了英國各大學合辦的聖公會宣教團體「中非大學宣教會」（UMCA）成立，該會後來也在北羅得西亞工作。"
+      },
+      "sources": [
+        1,
+        12
+      ]
+    },
+    {
+      "year": "1882–1884",
+      "from": 1882,
+      "to": 1884,
+      "tags": [
+        "mission"
+      ],
+      "title": {
+        "ko": "형제단 아르노트가 로지 왕국에 오다",
+        "en": "The Brethren missionary Arnot among the Lozi",
+        "zh-TW": "弟兄會宣教士阿諾特來到洛齊王國"
+      },
+      "text": {
+        "ko": "리빙스턴에게 영향을 받은 글래스고 출신 형제단 선교사 프레더릭 스탠리 아르노트는 1882년 12월 로지 왕 레와니카의 수도 레알루이에 이르렀다. 그는 왕에게 약 18개월 동안 붙들려 있으면서 왕의 자녀들에게 글을 가르치고 전도했으며, 1884년 말 앙골라 해안의 벵겔라에 닿았다. 이후 그는 카탕가 가렌간제로 선교지를 옮겼다.",
+        "en": "Frederick Stanley Arnot, a Glasgow-born Brethren missionary inspired by Livingstone, reached Lealui, the capital of the Lozi king Lewanika, in December 1882. The king kept him there for about eighteen months, during which Arnot taught the royal children to read and did some evangelism; he reached Benguela on the Angolan coast in late 1884 and later moved his work to Garenganze in Katanga.",
+        "zh-TW": "受利文斯頓影響、出身格拉斯哥的弟兄會宣教士阿諾特（Frederick Stanley Arnot），於1882年12月抵達洛齊王盧瓦尼卡（Lewanika）的首都萊阿魯伊（Lealui）。國王把他留住約18個月，期間他教王室子女讀書並做了一些傳道；1884年底他抵達安哥拉海岸的本格拉，後來把工作轉往加蘭甘澤（Garenganze，今加丹加）。"
+      },
+      "sources": [
+        3
+      ]
+    },
+    {
+      "year": "1883",
+      "from": 1883,
+      "tags": [
+        "mission"
+      ],
+      "title": {
+        "ko": "런던선교회가 북동부에 들어오다",
+        "en": "The London Missionary Society enters the north-east",
+        "zh-TW": "倫敦傳道會進入東北部"
+      },
+      "text": {
+        "ko": "1857년 마콜롤로 사이에서 일을 시작했던 런던선교회는 1883년 잠비아로 활동을 넓혔고, 1880년대에 탕가니카 호수 가까운 북동부에 영구 선교 정착지를 세웠다. 반 클링켄은 이를 같은 때 로지 지역에 들어간 파리복음선교회와 함께 잠비아 최초의 영구 선교 정착지로 꼽는다.",
+        "en": "The London Missionary Society, which had worked among the Makololo since 1857, extended its work into Zambia in 1883 and in the 1880s established a permanent settlement near Lake Tanganyika in the north-east. Adriaan van Klinken counts it, with the Paris Evangelical Mission among the Lozi, as one of Zambia's first permanent missionary settlements.",
+        "zh-TW": "自1857年起在馬柯洛洛人當中工作的倫敦傳道會，於1883年把工作擴展到尚比亞，並在1880年代於靠近坦干依喀湖的東北部建立長期的宣教據點。范克林肯（Adriaan van Klinken）把它與同時進入洛齊地區的巴黎福音傳道會並列為尚比亞最早的長期宣教據點。"
+      },
+      "sources": [
+        4,
+        1
+      ]
+    },
+    {
+      "year": "1885",
+      "from": 1885,
+      "tags": [
+        "mission",
+        "social"
+      ],
+      "title": {
+        "ko": "쿠야르와 파리복음선교회, 로지 왕국으로",
+        "en": "Coillard and the Paris Mission return to the Lozi kingdom",
+        "zh-TW": "科亞爾與巴黎福音傳道會回到洛齊王國"
+      },
+      "text": {
+        "ko": "파리복음선교회의 프랑수아 쿠야르(1834~1904)는 1857~1877년 레소토에서 일한 뒤 짐바브웨의 응데벨레 왕에게 추방됐고, 로지 왕국으로 가려던 첫 시도도 내전 때문에 돌아서야 했다. 그는 1885년 로지 왕 레와니카의 초청으로 돌아와 선교지를 세웠다. 레와니카는 세례를 받지 않았으나 선교의 교육·사회 사업을 지원했고, 덕분에 로지인은 다른 잠비아 민족보다 일찍 교육을 받았다.",
+        "en": "François Coillard (1834–1904) of the Paris Evangelical Mission served in Lesotho in 1857–1877, was expelled from what is now Zimbabwe by the Ndebele king Lobengula, and had to turn back from a first attempt to reach the Lozi because of civil strife. In 1885 he returned at the invitation of the Lozi king Lewanika and the mission took root. Lewanika never accepted baptism but supported the mission's secular work, which gave the Lozi a head start in education over other Zambian peoples.",
+        "zh-TW": "巴黎福音傳道會的弗朗索瓦·科亞爾（François Coillard，1834–1904）1857至1877年在賴索托工作，後來被辛巴威的恩德貝萊王洛本古拉驅逐，首次嘗試前往洛齊王國時又因內亂而折返。1885年，他應洛齊王盧瓦尼卡之邀回來，宣教工作在此扎根。盧瓦尼卡始終沒有受洗，卻支持宣教事工中的世俗部分，使洛齊人在教育上比尚比亞其他族群起步得早。"
+      },
+      "sources": [
+        2,
+        1
+      ]
+    },
+    {
+      "year": "1945",
+      "from": 1945,
+      "tags": [
+        "founding",
+        "split_union"
+      ],
+      "title": {
+        "ko": "북로디지아기독교협의회 창설",
+        "en": "The Christian Council of Northern Rhodesia is founded",
+        "zh-TW": "北羅得西亞基督教協進會成立"
+      },
+      "text": {
+        "ko": "1945년 개신교 교회들의 연합 기구인 북로디지아기독교협의회가 창설됐다. 1964년 잠비아기독교협의회로, 2003년 지금의 잠비아교회협의회(CCZ)로 이름이 바뀌었으며, 현재 20여 개 주로 개신교 교단이 참여한다.",
+        "en": "The Christian Council of Northern Rhodesia, a body of Protestant churches, was founded in 1945. It became the Christian Council of Zambia in 1964 and took its present name, the Council of Churches in Zambia (CCZ), in 2003; more than twenty mainly Protestant denominations take part.",
+        "zh-TW": "1945年，基督新教教會的聯合組織「北羅得西亞基督教協進會」成立。1964年改稱尚比亞基督教協進會，2003年採用現名尚比亞教會協進會（CCZ），目前有二十多個以基督新教為主的宗派參加。"
+      },
+      "sources": [
+        1
+      ]
+    },
+    {
+      "year": "1953–1955",
+      "from": 1953,
+      "to": 1955,
+      "tags": [
+        "founding",
+        "revival"
+      ],
+      "title": {
+        "ko": "앨리스 렌시나와 룸파교회의 시작",
+        "en": "Alice Lenshina and the beginning of the Lumpa Church",
+        "zh-TW": "愛麗絲·倫申娜與盧姆帕教會的開始"
+      },
+      "text": {
+        "ko": "장로교 루브와 선교지(친살리)에 다니던 앨리스 렌시나 물렌가는 1953년 거의 죽음에 이르는 체험 속에서 예수를 만났다고 했고, 마술 퇴치를 내세운 운동이 북동부 벰바 지역에 퍼졌다. 선교지가 그의 소명을 인정하지 않자 그는 벰바어로 '모두보다 낫다'는 뜻의 룸파교회를 세웠다(시기는 자료마다 1954년경~1955년이며, 장로교와의 결별을 1963년으로 적은 자료도 있다). 신자는 1960년께 약 6만 명, 또는 1957년 5만 명에서 1961년 그 두 배로 알려졌다.",
+        "en": "Alice Lenshina Mulenga, who attended the Presbyterian Lubwa Mission in Chinsali, said she met Jesus in a near-death experience in 1953, and a movement against witchcraft spread across the Bemba lands of the north-east. When the mission did not recognise her calling she started her own church, Lumpa (Bemba for 'better than all others'); sources date this to about 1954 or 1955, and one dates her break with the Presbyterians to 1963. Membership is given as about 60,000 by 1960, or 50,000 in 1957 and about twice that by 1961.",
+        "zh-TW": "常到長老會盧布瓦宣教站（欽薩利）的愛麗絲·倫申娜·穆倫加（Alice Lenshina Mulenga），自稱在1953年的瀕死經驗中遇見耶穌，一場反巫術的運動隨即在東北部的本巴人地區蔓延。宣教站不承認她的呼召，她便成立了盧姆帕教會（本巴語意為「勝過一切」）；各資料把時間定在1954年前後或1955年，也有資料說她在1963年才與長老會決裂。信徒人數說法不一：1960年約6萬人，或1957年5萬人、1961年約為其兩倍。"
+      },
+      "sources": [
+        1,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "year": "1958–1965",
+      "from": 1958,
+      "to": 1965,
+      "tags": [
+        "founding",
+        "split_union"
+      ],
+      "title": {
+        "ko": "잠비아연합교회 설립",
+        "en": "The United Church of Zambia is formed",
+        "zh-TW": "尚比亞聯合教會成立"
+      },
+      "text": {
+        "ko": "1958년 7월 26일 중앙아프리카로디지아연합교회(UCCAR)가 민돌로에서 조직됐고, 독립 직후인 1965년 1월 16일 민돌로 선교교회에서 잠비아연합교회가 세워졌다. 스코틀랜드교회, 감리교회, 런던선교회 계통의 교회들이 참여했으며, 반 클링켄은 이를 '아프리카에서 거의 유일한 놀라운 교회 일치 사업'이라 한 폴 기퍼드의 말을 인용한다. 영국 감리교회는 지금도 이 교회를 나라에서 가장 큰 개신교 교단이라 부른다.",
+        "en": "The United Church of Central Africa in Rhodesia (UCCAR) was formed at Mindolo on 26 July 1958, and the United Church of Zambia was established at Mindolo Mission Church on 16 January 1965, shortly after independence. Churches from the Church of Scotland, Methodist and London Missionary Society traditions took part; van Klinken quotes Paul Gifford's description of it as 'a remarkable ecumenical venture that is almost unique in Africa'. The Methodist Church in Britain still calls it the largest Protestant denomination in Zambia.",
+        "zh-TW": "1958年7月26日，中非羅得西亞聯合教會（UCCAR）在明多洛組成；獨立後不久的1965年1月16日，尚比亞聯合教會在明多洛宣教教會正式成立。參與者包括蘇格蘭教會、衛理公會與倫敦傳道會系統的教會；范克林肯引用吉福德（Paul Gifford）的話，稱之為「在非洲幾乎獨一無二的卓越合一事業」。英國衛理公會至今仍稱它是尚比亞最大的基督新教宗派。"
+      },
+      "sources": [
+        4,
+        5,
+        1
+      ]
+    },
+    {
+      "year": "1963–1967",
+      "from": 1963,
+      "to": 1967,
+      "tags": [
+        "founding",
+        "revival"
+      ],
+      "title": {
+        "ko": "복음주의 기구의 출범과 빌리 그레이엄 집회",
+        "en": "Evangelical bodies and the Billy Graham crusade",
+        "zh-TW": "福音派機構的成立與葛培理佈道會"
+      },
+      "text": {
+        "ko": "성경연맹(Scripture Union)이 1963년, 복음주의협회(EFZ)가 1964년에 잠비아에서 세워졌다. 1967년에는 빌리 그레이엄이 키트웨에서 7일간 집회를 열어 약 2만 8,000명이 모였고, 연구자들은 이를 잠비아 오순절·은사주의 운동의 씨앗이라 평가한다. 복음주의협회는 지금 200여 개 복음주의·오순절 교회와 단체를 아우른다.",
+        "en": "Scripture Union Zambia was founded in 1963 and the Evangelical Fellowship of Zambia (EFZ) in 1964. In 1967 Billy Graham held a seven-day crusade in Kitwe that drew about 28,000 people, described by researchers as sowing the seed of the Pentecostal-charismatic movement in Zambia. The EFZ now brings together more than 200 evangelical and Pentecostal churches and organisations.",
+        "zh-TW": "「聖經聯會」（Scripture Union）於1963年在尚比亞成立，福音派團契（EFZ）於1964年成立。1967年，葛培理在基特韋舉行為期七天的佈道會，吸引約2萬8,000人，研究者認為這為尚比亞的五旬節派與靈恩運動播下了種子。福音派團契目前聯合了兩百多個福音派與五旬節派教會及機構。"
+      },
+      "sources": [
+        1
+      ]
+    },
+    {
+      "year": "1964",
+      "from": 1964,
+      "tags": [
+        "persecution",
+        "politics"
+      ],
+      "title": {
+        "ko": "룸파교회와 정부의 충돌, 교회 금지",
+        "en": "The Lumpa Church clashes with the state and is banned",
+        "zh-TW": "盧姆帕教會與政府衝突並被取締"
+      },
+      "text": {
+        "ko": "룸파교회는 세속 권위를 인정하지 않고 세금을 거부하며 마을을 요새화했고, 1964년 독립을 맞은 케네스 카운다 정부의 통합민족독립당(UNIP)과 폭력적으로 충돌했다. 카운다가 보안군을 투입해 약 1,000명(다른 자료는 700명 이상의 신자)이 숨졌고 교회는 금지됐다. 렌시나는 투옥됐다가 1975년 풀려났으며 1978년 가택 연금 중 숨졌다고 전해진다.",
+        "en": "The Lumpa Church rejected earthly authority, refused to pay taxes and fortified its villages, and in 1964, the year of independence, it clashed violently with Kenneth Kaunda's governing United National Independence Party (UNIP). Kaunda sent in security forces; about 1,000 people died (another source says more than 700 church members), and the church was banned. Lenshina was jailed and released in 1975, and is reported to have died in 1978 while under house arrest.",
+        "zh-TW": "盧姆帕教會不承認世俗權威、拒絕納稅並把村莊築成防禦據點，1964年獨立之年與肯尼斯·卡翁達（Kenneth Kaunda）領導的執政黨聯合民族獨立黨（UNIP）爆發暴力衝突。卡翁達派出安全部隊，約1,000人喪生（另一資料說有700名以上信徒死亡），教會被取締。倫申娜入獄，1975年獲釋，據載1978年在軟禁中去世。"
+      },
+      "sources": [
+        1,
+        6,
+        7
+      ]
+    },
+    {
+      "year": "1970",
+      "from": 1970,
+      "tags": [
+        "social"
+      ],
+      "title": {
+        "ko": "잠비아교회보건협회(CHAZ) 창설",
+        "en": "The Churches Health Association of Zambia is founded",
+        "zh-TW": "尚比亞教會衛生協會成立"
+      },
+      "text": {
+        "ko": "1970년 가톨릭과 개신교의 교회 의료기관들이 모여 잠비아교회보건협회(CHAZ)를 만들었다. 2018년 기준으로 병원·보건소·지역 의료단체 150곳 이상이 참여하며, 농촌에서 일하는 나라 최대의 비정부 의료 제공자로 소개된다.",
+        "en": "In 1970 Catholic and Protestant church health institutions formed the Churches Health Association of Zambia (CHAZ). As of 2018 it united over 150 hospitals, health centres and community health organisations, mainly in rural areas, and was described as the country's largest non-governmental health care provider.",
+        "zh-TW": "1970年，天主教與基督新教的教會醫療機構共同成立尚比亞教會衛生協會（CHAZ）。截至2018年，它聯合了150多間醫院、衛生中心與社區醫療組織，主要服務農村地區，被描述為全國最大的非政府醫療提供者。"
+      },
+      "sources": [
+        1
+      ]
+    },
+    {
+      "year": "1991",
+      "from": 1991,
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "칠루바 대통령의 '기독교 국가' 선언",
+        "en": "President Chiluba declares Zambia a Christian nation",
+        "zh-TW": "奇盧巴總統宣告尚比亞為基督教國家"
+      },
+      "text": {
+        "ko": "1991년 첫 다당제 선거에서 교회들은 거듭난 그리스도인을 자처한 프레더릭 칠루바 후보를 대체로 지지했고, 취임 두 달 뒤인 1991년 12월 29일(크리스채니티 투데이는 12월 30일) 그는 잠비아를 '하나님 말씀의 의로운 원칙에 따라 다스려지려는 기독교 국가'로 선포했다. 복음주의·오순절 교회는 환영했고 가톨릭교회와 교회협의회는 유보적이거나 비판적이었다.",
+        "en": "In the first multiparty election of 1991 the churches generally backed Frederick Chiluba, who identified as a born-again Christian. Two months after his inauguration, on 29 December 1991 (Christianity Today gives 30 December), he proclaimed Zambia a Christian nation that would seek to be governed 'by the righteous principles of the Word of God'. Evangelical and Pentecostal churches welcomed it, while the Catholic Church and the Council of Churches were reserved or critical.",
+        "zh-TW": "在1991年首次多黨選舉中，教會大多支持自稱重生基督徒的弗雷德里克·奇盧巴（Frederick Chiluba）。就職兩個月後的1991年12月29日（《今日基督教》記為12月30日），他宣告尚比亞是一個將「依神話語的公義原則」治理的基督教國家。福音派與五旬節派教會表示歡迎，天主教會與教會協進會則較為保留或批評。"
+      },
+      "sources": [
+        1,
+        9,
+        10
+      ]
+    },
+    {
+      "year": "1996",
+      "from": 1996,
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "헌법 전문에 들어간 '기독교 국가'",
+        "en": "'Christian nation' written into the constitution's preamble",
+        "zh-TW": "「基督教國家」寫入憲法序言"
+      },
+      "text": {
+        "ko": "1996년 6월 헌법개정법(제18호)으로 '기독교 국가' 선언이 헌법 전문에 들어갔고, 양심·종교의 자유를 보장한다는 문구가 함께 놓였다. 2006년 6월 문방가 헌법검토위원회는 초안에서 삭제를 권고했고 가톨릭교회도 2013년까지 삭제를 요구했으나 받아들여지지 않았다. 미국 국무부는 2023년 보고서에서 헌법이 여전히 잠비아를 기독교 국가로 선언한다고 적었다.",
+        "en": "In June 1996 the Constitution of Zambia Amendment Act (No. 18) wrote the declaration of a Christian nation into the preamble, alongside a guarantee of freedom of conscience and religion. The Mung'omba review commission recommended removing it in a draft of June 2006, and the Catholic Church pressed for removal as late as 2013, without success. The US State Department's 2023 report says the constitution still declares the country a Christian nation.",
+        "zh-TW": "1996年6月，《憲法修正法》（第18號）把「基督教國家」的宣告寫入憲法序言，同時保障良心與宗教自由。2006年6月，蒙古姆巴（Mung'omba）憲法檢討委員會在草案中建議刪除，天主教會直到2013年仍力主刪除，均未成功。美國國務院2023年報告指出，憲法仍宣告尚比亞為基督教國家。"
+      },
+      "sources": [
+        9,
+        1,
+        11
+      ]
+    }
+  ],
+  "issues": [
+    {
+      "asOf": "2023",
+      "tags": [
+        "statistics"
+      ],
+      "title": {
+        "ko": "인구의 95% 이상이 기독교인, 대부분 개신교",
+        "en": "Over 95% Christian, mostly Protestant",
+        "zh-TW": "逾95%為基督徒，多數屬基督新教"
+      },
+      "text": {
+        "ko": "미국 국무부의 2023년 종교자유 보고서는 잠비아 통계청(ZamStats) 추정으로 인구의 95.5%가 기독교인이며 그중 75.3%가 개신교, 20.2%가 가톨릭이라고 전한다(조사 연도는 밝히지 않았다). 2010년 인구조사를 인용한 반 클링켄은 개신교 75.5%, 가톨릭 20.2%, 무슬림 0.5%, 무종교 1.8%(인구 약 1,309만 명)로 적었고, 세계기독교데이터베이스(2015)는 기독교인 85.5%, 성공회·개신교 33.5%, 독립교회 18%, 가톨릭 33%로 추정했다. 자료마다 분류와 수치가 달라 서로 맞추기 어렵다.",
+        "en": "The US State Department's 2023 religious freedom report says that, according to Zambia Statistics Agency (ZamStats) estimates, 95.5% of the population is Christian, of whom 75.3% are Protestant and 20.2% Roman Catholic (it names no census year). Adriaan van Klinken, citing the 2010 census, gives 75.5% Protestant, 20.2% Catholic, 0.5% Muslim and 1.8% none (population about 13.09 million), while the World Christian Database for 2015 estimates 85.5% Christian, with Anglican and Protestant 33.5%, independent 18% and Catholic 33%. The sources classify people differently and the figures do not match.",
+        "zh-TW": "美國國務院2023年宗教自由報告指出，依尚比亞統計局（ZamStats）估計，人口的95.5%為基督徒，其中基督新教75.3%、天主教20.2%（報告未註明調查年份）。范克林肯引用2010年人口普查，記為基督新教75.5%、天主教20.2%、穆斯林0.5%、無宗教1.8%（人口約1,309萬）；世界基督教資料庫（2015年）則估計基督徒占85.5%，其中聖公會與基督新教33.5%、獨立教會18%、天主教33%。各資料分類不同，數字無法互相對照。"
+      },
+      "sources": [
+        11,
+        1
+      ]
+    },
+    {
+      "asOf": "2023",
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "기독교 국가 조항과 정부–교회 관계",
+        "en": "The Christian nation clause and church–state relations",
+        "zh-TW": "基督教國家條款與政教關係"
+      },
+      "text": {
+        "ko": "2023년 보고서에 따르면 대통령과 장관들은 잠비아가 기독교 국가라는 입장을 거듭 확인했다. 정부와 가톨릭교회의 긴장은 7월 회동 뒤 누그러졌고, 7월 26일 국회는 폐지된 종교·국가지도부 장관직을 되살리자는 동의안을 부결했다. 정치인이 공개적으로 신앙을 내세우는 일이 흔하며, 2015년에는 10월 18일이 '국가 기도의 날' 공휴일이 됐다.",
+        "en": "According to the 2023 report, the president and government ministers reaffirmed Zambia's position as a Christian nation. Tension between the government and the Catholic Church eased after a meeting in July, and on 26 July the National Assembly rejected a motion to reinstate the Ministry of National Guidance and Religious Affairs. Politicians commonly profile their faith in public, and in 2015 18 October became a public holiday, National Prayer Day.",
+        "zh-TW": "依2023年報告，總統與各部長一再確認尚比亞是基督教國家。政府與天主教會之間的緊張關係在7月會面後緩和；7月26日，國會否決了恢復「國家指引與宗教事務部」的動議。政治人物公開表明信仰十分普遍，2015年更把10月18日定為公共假日「全國祈禱日」。"
+      },
+      "sources": [
+        11,
+        1
+      ]
+    },
+    {
+      "asOf": "2023",
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "새 교회 등록 중단과 등록 요건",
+        "en": "The moratorium on registering new churches",
+        "zh-TW": "暫停登記新教會與登記規定"
+      },
+      "text": {
+        "ko": "내무부 장관이 재량으로 종교단체를 등록하는데, 신청자는 고유한 이름, 상위 연합체(mother body)의 추천, '공인된 평판 있는' 신학교의 목회자 자격이 필요하고 등록비는 3,000콰차(약 120달러)에 해마다 100콰차를 낸다. 2019년에 시작된 새 교회·종교단체 등록 중단은 2023년에도 이어졌고, 그해 새로 등록된 연합체는 없었다. 미등록 단체는 벌금과 최대 7년 징역에 처할 수 있다.",
+        "en": "The Minister of Home Affairs and Internal Security has discretion over registering religious groups; applicants need a unique name, a recommendation from a mother body and clergy qualifications from a 'recognized and reputable' theological school, with a one-time fee of 3,000 kwacha (about $120) and 100 kwacha a year. A moratorium on registering new churches and religious groups begun in 2019 remained in force through 2023, and no new mother bodies were registered that year. Unregistered groups face fines and up to seven years' imprisonment.",
+        "zh-TW": "宗教團體由內政與國內安全部長裁量登記；申請者須有獨特的名稱、上級聯合組織（mother body）的推薦，以及來自「公認且信譽良好」神學院的聖職資格，並繳交一次性登記費3,000克瓦查（約120美元）與每年100克瓦查。自2019年起暫停登記新教會與宗教團體的措施到2023年仍有效，該年沒有新的聯合組織獲得登記。未登記的團體可被處以罰款及最高七年徒刑。"
+      },
+      "sources": [
+        11
+      ]
+    },
+    {
+      "asOf": "2018",
+      "tags": [
+        "revival",
+        "split_union"
+      ],
+      "title": {
+        "ko": "오순절·은사주의의 성장과 교회 연합 기구",
+        "en": "Pentecostal growth and the church mother bodies",
+        "zh-TW": "五旬節派的成長與教會聯合組織"
+      },
+      "text": {
+        "ko": "반 클링켄(2018)에 따르면 1990년대부터 오순절 계열이 대중문화와 공공 영역에서 두드러졌고, 윈너스 채플(나이지리아 기원)이나 하나님나라 보편교회(브라질 기원) 같은 번영·축사 중심의 신오순절 교회가 루사카에 큰 지부를 두고 있다. 주류 교회들은 청년을 지키려고 오순절·은사주의 요소를 일부 받아들였다. 정부와의 대화는 잠비아교회협의회, 복음주의협회, 가톨릭 주교회의의 세 '모체 기구'를 통해 이뤄지며, 이 기구들에 속하지 않는 교단도 있다.",
+        "en": "According to van Klinken (2018), Pentecostal Christianity became increasingly prominent in public life and popular culture from the 1990s, and neo-Pentecostal churches stressing prosperity and deliverance, such as the originally Nigerian Winners' Chapel and the originally Brazilian Universal Church of the Kingdom of God, have large branches in Lusaka. Mainline churches have taken in some Pentecostal-charismatic elements to keep their youth. Church–state relations run mainly through three 'mother bodies', the Council of Churches in Zambia, the Evangelical Fellowship of Zambia and the Zambia Episcopal Conference, which do not represent every denomination.",
+        "zh-TW": "依范克林肯（2018）的說法，1990年代以來五旬節派在公共生活與流行文化中日益顯眼；強調繁榮與釋放的新五旬節派教會，如源自奈及利亞的「勝利教堂」（Winners' Chapel）和源自巴西的「神國普世教會」，在首都盧薩卡設有大型分會。主流教會為了留住青年，也吸收了部分五旬節與靈恩元素。教會與政府的溝通主要透過三個「母體組織」——尚比亞教會協進會、福音派團契與尚比亞天主教主教團，並非所有宗派都由它們代表。"
+      },
+      "sources": [
+        1
+      ]
+    },
+    {
+      "asOf": "2025",
+      "tags": [
+        "statistics"
+      ],
+      "title": {
+        "ko": "잠비아연합교회 60주년",
+        "en": "The United Church of Zambia at sixty",
+        "zh-TW": "尚比亞聯合教會六十週年"
+      },
+      "text": {
+        "ko": "잠비아연합교회는 2025년 1월 16일 북부 키트웨의 민돌로에서 창립 60주년을 기념했다. 영국 감리교회는 이 교회를 잠비아 최대의 개신교 교단이라 소개하며, 지역사회 개발, 보건, 교육, 영성 형성, 기독교 교육, 사회 정의 사역을 하고 있다고 전한다.",
+        "en": "The United Church of Zambia marked its 60th anniversary on 16 January 2025 at Mindolo, Kitwe. The Methodist Church in Britain describes it as the largest Protestant denomination in Zambia, with ministries in community development, health, education, spiritual formation, Christian education and social justice.",
+        "zh-TW": "尚比亞聯合教會於2025年1月16日在基特韋的明多洛慶祝創立六十週年。英國衛理公會稱它是尚比亞最大的基督新教宗派，事工包括社區發展、衛生、教育、靈命塑造、基督教教育與社會公義。"
+      },
+      "sources": [
+        5
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "Zambia (Adriaan van Klinken), in Encyclopedia of Christianity in the Global South, ed. Mark A. Lamport, pp. 873–876",
+      "publisher": "Rowman & Littlefield (2018); author's accepted version read on White Rose Research Online, Universities of Leeds, Sheffield and York",
+      "url": "https://eprints.whiterose.ac.uk/148625/3/Zambia%20%282%29.pdf",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 2,
+      "title": "Coillard, François (Dictionary of African Christian Biography, Lesotho)",
+      "publisher": "Dictionary of African Christian Biography (DACB)",
+      "url": "https://dacb.org/stories/lesotho/coillardfrancois/",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 3,
+      "title": "Arnot, Frederick Stanley (J. Keir Howard)",
+      "publisher": "Dictionary of African Christian Biography (DACB)",
+      "url": "https://dacb.org/stories/democratic-republic-of-congo/arnot-stanley/",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 4,
+      "title": "The Goodhall-Nielsen report and the formation of the United Church of Zambia Theological College",
+      "publisher": "Studia Historiae Ecclesiasticae (SciELO South Africa)",
+      "url": "https://www.scielo.org.za/j/she/a/XPx3pHyGQXgc76DZwM6MnVj/?lang=en",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 5,
+      "title": "Celebrating 60 years of the United Church of Zambia (2025-01-28)",
+      "publisher": "The Methodist Church in Britain",
+      "url": "https://www.methodist.org.uk/about/our-stories/celebrating-60-years-of-the-united-church-of-zambia/",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 6,
+      "title": "Lenshina Mulenga Mubisha, Alice (A) (1924–1978)",
+      "publisher": "Dictionary of African Christian Biography (DACB)",
+      "url": "https://dacb.org/stories/zambia/lenshina-alice/",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 7,
+      "title": "Lenshina Mulenga Mubisha, Alice (B) (Norbert C. Brockman, An African Biographical Dictionary, 1994)",
+      "publisher": "Dictionary of African Christian Biography (DACB)",
+      "url": "https://dacb.org/stories/zambia/lenshina1-alice/",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 8,
+      "title": "Lumpa Church (The Concise Oxford Dictionary of World Religions)",
+      "publisher": "Oxford University Press, as hosted on Encyclopedia.com",
+      "url": "https://www.encyclopedia.com/religion/dictionaries-thesauruses-pictures-and-press-releases/lumpa-church",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 9,
+      "title": "A scriptural, theological and historical analysis of the concept of the Zambian Christian nationhood (Simon Muwowo, Johan Buitendag)",
+      "publisher": "HTS Teologiese Studies/Theological Studies 66(1), a327 (2010), University of Pretoria",
+      "url": "https://hts.org.za/index.php/hts/article/view/327/772",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 10,
+      "title": "Eight years after Zambia became a Christian nation the title is not convincing (Ecumenical News International, Anthony Kunda)",
+      "publisher": "Christianity Today (2000-01-01)",
+      "url": "https://www.christianitytoday.com/ct/2000/januaryweb-only/24.0b.html",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 11,
+      "title": "2023 Report on International Religious Freedom: Zambia",
+      "publisher": "U.S. Department of State (published 2024-06-26); read as a copy on ecoi.net, Austrian Red Cross",
+      "url": "https://www.ecoi.net/en/document/2111987.html",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 12,
+      "title": "Universities' Mission to Central Africa",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Universities%27_Mission_to_Central_Africa",
+      "accessed": "2026-12-11"
+    }
+  ]
+}

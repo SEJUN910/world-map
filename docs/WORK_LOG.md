@@ -1,5 +1,13 @@
 # Work Log
 
+## 2026-12-11 - LukeMap Church: Africa history, part 5 (8 countries)
+
+- Same process as the earlier batches (brief `.omc/research/church-history-brief.md`, progress `.omc/research/church-history-progress.md`); researchers on Sonnet.
+- New: Chad (1925~, 7 events), Togo (1843~, 9), Tunisia (1877~, 8), Tanzania (1864~, 11), Uganda (1877~, 8), South Africa (1652~, 13), Zambia (1885~, 12), Zimbabwe (1859~, 13). 3–5 issues each. 182 countries now have a history. Africa is complete.
+- Rule check: Togo's Wikipedia-only counts (staff interned, 1914 church size) removed. Where sources disagree (Genadendal 1737/1738, Schmidt expulsion 1743/1744, Zambia's Christian-nation declaration date, Lumpa start, 1964 death toll) both are given. Wikipedia-only items left are dates only (South Africa's Groote Kerk, Tanzania's UMCA move, Zimbabwe's ZAOGA founding day and Gukurahundi dates), marked as such in the text. Notes in `.omc/research/church-history-africa/<iso>.md`.
+- Excluded-group scan: 召會 hits are 神召會 (Assemblies of God).
+- Verified: check script, 145 unit tests, build, headless Chrome (8 pages in ko/en/zh-TW, no CSP blocks or page errors, globe and picker count 182, timeline 1,966 entries). Data only.
+
 ## 2026-12-11 - LukeMap Church: Africa history, part 4 (11 countries)
 
 - Same process as the earlier batches (brief `.omc/research/church-history-brief.md`, progress `.omc/research/church-history-progress.md`); researchers on Sonnet.

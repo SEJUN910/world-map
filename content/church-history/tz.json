@@ -1,0 +1,443 @@
+{
+  "country": "tz",
+  "status": "published",
+  "updated": "2026-12-11",
+  "firstYear": 1864,
+  "title": {
+    "ko": "탄자니아 개신교 역사",
+    "en": "History of Protestantism in Tanzania",
+    "zh-TW": "坦尚尼亞基督新教歷史"
+  },
+  "summary": {
+    "ko": "1848년 킬리만자로를 처음 본 레프만과 1864년 잔지바르의 대학선교회, 독일 루터교 선교회와 모라비아 교회를 거쳐 1963년 탄자니아복음루터교회가 세워지기까지, 그리고 무슬림 다수 지역과 공존하는 오늘의 교회를 정리했다.",
+    "en": "Protestantism in Tanzania, from Rebmann's 1848 sighting of Kilimanjaro and the Universities' Mission in Zanzibar in 1864, through the German Lutheran and Moravian missions to the Evangelical Lutheran Church in Tanzania in 1963, to the church today beside a Muslim-majority Zanzibar.",
+    "zh-TW": "從1848年雷布曼初見吉力馬札羅山、1864年大學宣教會進入桑吉巴，經德國路德會與摩拉維亞教會的宣教，到1963年坦尚尼亞福音路德教會成立，以及與穆斯林為主的桑吉巴並存的今日教會，整理坦尚尼亞基督新教的發展。"
+  },
+  "overview": {
+    "ko": [
+      "탄자니아 개신교는 두 갈래로 시작됐다. 하나는 영국 교회선교회(CMS) 소속 독일인 선교사 요하네스 레프만이 케냐 해안의 라바이를 거점으로 1848년 킬리만자로 지역을 찾은 일이고, 다른 하나는 1864년 영국 성공회의 대학선교회(UMCA)가 기지를 잔지바르로 옮겨 정착한 일이다. 1873년 잔지바르의 노예시장이 폐쇄된 자리에는 성공회 대성당이 세워졌다.",
+      "독일 식민지 시기인 1880~90년대에는 베를린·베델·라이프치히 선교회 등 독일 루터교 선교 단체와 헤른후트(모라비아) 선교회가 들어와 각지에 교회를 세웠다. 이 교회들은 1938년 루터교회 연합회를 거쳐 1963년 탄자니아복음루터교회로 합쳤고, 모라비아 교회의 각 관구는 1986년 전국 조직인 탄자니아 모라비아 교회로 묶였다. 1939년에는 동아프리카 부흥운동이 탕가니카에 들어왔고, 아프리카내지교회(AIC)는 1960년 첫 아프리카인 책임자를 세웠다.",
+      "미국 국무부 종교자유 보고서(2023년판)는 2020년 퓨(Pew) 조사를 인용해 인구의 약 63%가 기독교인, 약 34%가 무슬림이라고 적는다. 기독교인은 가톨릭과 개신교로 대략 나뉘며, 잔지바르 주민 약 150만 명은 99%가 무슬림이라는 것이 미국 정부의 추산이다. 최근에는 교회 등록 제도가 신앙 단체 운영의 쟁점으로 떠올랐다."
+    ],
+    "en": [
+      "Protestantism in Tanzania began along two lines. One was the work of Johannes Rebmann, a German missionary of the Church Missionary Society (CMS), who from Rabai on the Kenyan coast reached the Kilimanjaro region and in 1848 became the first European to sight its snows. The other was the move in 1864 of the Anglican Universities' Mission to Central Africa (UMCA) to Zanzibar, where an Anglican cathedral was later built on the site of the slave market closed in 1873.",
+      "Under German rule in the 1880s and 1890s German Lutheran societies, among them the Berlin, Bethel and Leipzig missions, and the Moravian (Herrnhut) mission opened work in several regions. The Lutheran churches formed a federation in 1938 and merged as the Evangelical Lutheran Church in Tanzania in 1963, while the Moravian provinces were joined in 1986 in a national body, the Moravian Church in Tanzania. The East African Revival reached Tanganyika in 1939, and the Africa Inland Church appointed its first African director in 1960.",
+      "The US State Department's 2023 religious freedom report, citing a 2020 Pew survey, gives about 63% of the population as Christian and about 34% as Muslim. Christians are roughly divided between Catholics and Protestants, and Zanzibar's 1.5 million residents are put by a US government estimate at 99% Muslim. In recent years the registration of religious bodies has become a point of friction for congregations."
+    ],
+    "zh-TW": [
+      "坦尚尼亞的基督新教有兩條源頭。其一是英國教會宣教會（CMS）的德籍宣教士雷布曼（Johannes Rebmann），他以肯亞海岸的拉拜（Rabai）為據點前往吉力馬札羅山一帶，1848年成為第一位見到山頂積雪的歐洲人；其二是英國聖公會的中非大學宣教會（UMCA）在1864年把基地遷到桑吉巴，並在1873年關閉的奴隸市場原址上建起聖公會座堂。",
+      "德國殖民時期的1880至1890年代，柏林、貝特爾（Bethel）、萊比錫等德國路德會差會，以及赫恩胡特（摩拉維亞）差會陸續進入，在各地建立教會。路德會各教會於1938年組成聯合會，1963年合併為坦尚尼亞福音路德教會；摩拉維亞教會各教區則在1986年合為全國性組織「坦尚尼亞摩拉維亞教會」。1939年東非復興運動傳入坦干伊喀，非洲內地教會在1960年選出第一位非洲籍負責人。",
+      "美國國務院2023年宗教自由報告援引2020年皮尤（Pew）調查，指出約63%人口為基督徒、約34%為穆斯林；基督徒大致分屬天主教與基督新教，而桑吉巴約150萬居民依美國政府估計有99%是穆斯林。近年來，宗教團體的登記制度成為教會運作上的爭議點。"
+    ]
+  },
+  "events": [
+    {
+      "year": "1848",
+      "from": 1848,
+      "tags": [
+        "mission"
+      ],
+      "title": {
+        "ko": "레프만이 킬리만자로를 처음 보다",
+        "en": "Rebmann sights Kilimanjaro",
+        "zh-TW": "雷布曼初見吉力馬札羅山"
+      },
+      "text": {
+        "ko": "독일 출신으로 영국 교회선교회(CMS)에서 일한 요하네스 레프만은 1846년 먼저 와 있던 크라프와 합류했고, 1848년 유럽인으로는 처음 눈 덮인 킬리만자로를 보았다고 보고했다. 그는 이후 킬리만자로 주변 차가(Chagga) 지역을 세 차례 방문했다. 이들의 거점은 오늘의 케냐에 있는 라바이였다.",
+        "en": "Johannes Rebmann, a German working for the Church Missionary Society (CMS), joined Johann Ludwig Krapf in 1846 and in 1848 became the first European to sight, and report as snow-covered, Mount Kilimanjaro. He visited the Chagga country around the mountain three times. The mission's base was Rabai, in present-day Kenya.",
+        "zh-TW": "在英國教會宣教會（CMS）工作的德國人雷布曼（Johannes Rebmann）於1846年與先到的克拉普夫（Johann Ludwig Krapf）會合，1848年成為第一位見到並報告吉力馬札羅山覆有積雪的歐洲人。他後來三度造訪山周圍的查加（Chagga）人地區。他們的據點是位於今日肯亞的拉拜（Rabai）。"
+      },
+      "sources": [
+        1,
+        2,
+        8
+      ]
+    },
+    {
+      "year": "1864",
+      "from": 1864,
+      "tags": [
+        "mission",
+        "founding"
+      ],
+      "title": {
+        "ko": "대학선교회가 잔지바르에 자리 잡다",
+        "en": "The Universities' Mission settles in Zanzibar",
+        "zh-TW": "大學宣教會在桑吉巴落腳"
+      },
+      "text": {
+        "ko": "리빙스턴의 강연에 자극받아 세워진 영국 성공회의 대학선교회(UMCA)는 1861~62년 잠베지강 유역에서 매켄지 주교를 잃는 등 어려움을 겪은 뒤, 1864년 토저 주교가 기지를 잔지바르로 옮기자 훨씬 큰 성과를 거두었다. 이 선교회가 오늘날 탄자니아 성공회의 뿌리다.",
+        "en": "The Anglican Universities' Mission to Central Africa (UMCA), founded after David Livingstone's lectures, lost Bishop Mackenzie on the Zambezi in 1862 and withdrew; in 1864 Bishop Tozer moved its base to Zanzibar, where it had far greater success. The mission is the root of the Anglican Church in Tanzania.",
+        "zh-TW": "受李文斯頓演講感召而成立的英國聖公會中非大學宣教會（UMCA），1861至1862年在贊比西河一帶失去麥肯齊（Mackenzie）主教後撤退；1864年托澤（Tozer）主教把基地遷到桑吉巴，工作才取得大得多的成果。這個宣教會是今日坦尚尼亞聖公會的源頭。"
+      },
+      "sources": [
+        3,
+        5
+      ]
+    },
+    {
+      "year": "1873–1880",
+      "from": 1873,
+      "to": 1880,
+      "tags": [
+        "social",
+        "politics"
+      ],
+      "title": {
+        "ko": "노예시장 터에 세운 잔지바르 성공회 대성당",
+        "en": "The Zanzibar cathedral on the slave market site",
+        "zh-TW": "桑吉巴奴隸市場舊址上的聖公會座堂"
+      },
+      "text": {
+        "ko": "잔지바르 은쿤자지(Mkunazini)의 노예시장은 1873년 6월 문을 닫았고, 그해 6월 6일 조약으로 노예무역이 금지됐다. 선교회는 9월에 시장 터를 얻어 12월 스티어(Steere) 주교 아래 대성당 공사를 시작했고 1880년까지 이어졌다.",
+        "en": "The slave market at Mkunazini in Zanzibar closed in June 1873, and a treaty of 6 June that year abolished the slave trade. The mission acquired the market land in September, and under Bishop Steere work on the cathedral began in December 1873 and ran until 1880.",
+        "zh-TW": "桑吉巴姆庫納齊尼（Mkunazini）的奴隸市場於1873年6月關閉，同年6月6日的條約禁止奴隸貿易。宣教會9月取得市場用地，並在斯蒂爾（Steere）主教主持下於12月動工興建座堂，工程持續到1880年。"
+      },
+      "sources": [
+        4,
+        3
+      ]
+    },
+    {
+      "year": "1887–1893",
+      "from": 1887,
+      "to": 1893,
+      "tags": [
+        "mission"
+      ],
+      "title": {
+        "ko": "독일 루터교 선교회들의 진출",
+        "en": "German Lutheran missions begin work",
+        "zh-TW": "德國路德會差會進入"
+      },
+      "text": {
+        "ko": "독일령 동아프리카에서는 1887년 베를린의 동아프리카복음선교회(EMS)가 다르에스살람 근처 키감보니에 기지를 세운 것이 첫 루터교 선교로 꼽힌다. 1886년 창립된 베델 선교회는 처음엔 해안에서만 활동하다 1891년 본델슈빙 1세가 이끌게 됐고, 라이프치히 선교회는 1893년 킬리만자로 산비탈에 첫 기지를 세웠다.",
+        "en": "The first Lutheran work in German East Africa is dated to 1887, when the Berlin-based Evangelical Missionary Society for East Africa (EMS) set up a station at Kigamboni near Dar es Salaam. The Bethel Mission, founded in 1886, worked only on the coast at first and came under Friedrich von Bodelschwingh the Elder in 1891; the Leipzig Mission founded its first station on the slopes of Kilimanjaro in 1893.",
+        "zh-TW": "德屬東非最早的路德會工作，一般追溯到1887年柏林的東非福音宣教會（EMS）在三蘭港附近的奇甘伯尼（Kigamboni）設立據點。1886年成立的貝特爾差會起初只在海岸活動，1891年由老波德史文（Friedrich von Bodelschwingh）接手領導；萊比錫差會則在1893年於吉力馬札羅山坡設立第一個據點。"
+      },
+      "sources": [
+        6,
+        9,
+        7,
+        8
+      ]
+    },
+    {
+      "year": "1891–1897",
+      "from": 1891,
+      "to": 1897,
+      "tags": [
+        "mission",
+        "founding"
+      ],
+      "title": {
+        "ko": "모라비아 교회의 룽궤와 서부 기지",
+        "en": "The Moravians at Rungwe and in the west",
+        "zh-TW": "摩拉維亞教會在倫圭與西部設站"
+      },
+      "text": {
+        "ko": "헤른후트의 모라비아 선교회는 1891년 남부 탄자니아의 룽궤에 첫 선교 기지를 세웠다. 1897년에는 서부의 기지를 런던선교회(LMS)에서 넘겨받았다. 두 기지는 큰 교회로 자라 각각 남부와 서부 관구가 됐다.",
+        "en": "The Moravian mission from Herrnhut established its first station at Rungwe in southern Tanzania in 1891. In 1897 the London Missionary Society handed a western station over to the Moravian Board in Herrnhut. Both stations grew into large churches and became the Southern and Western provinces.",
+        "zh-TW": "赫恩胡特的摩拉維亞差會於1891年在坦尚尼亞南部的倫圭（Rungwe）設立第一個宣教據點；1897年，倫敦會（LMS）把西部的一個據點移交給赫恩胡特的摩拉維亞差會。這兩處據點後來發展為大型教會，分別成為南部與西部教區。"
+      },
+      "sources": [
+        10
+      ]
+    },
+    {
+      "year": "1938–1963",
+      "from": 1938,
+      "to": 1963,
+      "tags": [
+        "split_union",
+        "founding"
+      ],
+      "title": {
+        "ko": "탄자니아복음루터교회의 성립",
+        "en": "Formation of the Evangelical Lutheran Church in Tanzania",
+        "zh-TW": "坦尚尼亞福音路德教會成立"
+      },
+      "text": {
+        "ko": "1938년 루터교회 일곱 곳이 탕가니카루터교회연합회를 만들었고, 1963년 6월 19일 이 교회들이 하나로 합쳐 탄자니아복음루터교회(ELCT)가 됐다. 초대 의장 주교는 1964년 스테파노 모시가 맡았다. 라이프치히 선교회가 시작한 킬리만자로 교회는 1939년까지 차가 주민의 절반이 개종할 만큼 자랐다.",
+        "en": "In 1938 seven Lutheran churches formed the Federation of Lutheran Churches in Tanganyika, and on 19 June 1963 they merged as the Evangelical Lutheran Church in Tanzania (ELCT). Stefano Moshi became its first presiding bishop in 1964. The church that grew out of the Leipzig mission on Kilimanjaro had by 1939 converted about half of the Chagga people, according to one account.",
+        "zh-TW": "1938年，七個路德會教會組成坦干伊喀路德教會聯合會；1963年6月19日，這些教會合併為坦尚尼亞福音路德教會（ELCT）。莫希（Stefano Moshi）於1964年出任首任主席主教。據一份資料，萊比錫差會在吉力馬札羅山創立的教會，到1939年已使約一半的查加人信主。"
+      },
+      "sources": [
+        6,
+        7
+      ]
+    },
+    {
+      "year": "1939",
+      "from": 1939,
+      "tags": [
+        "revival"
+      ],
+      "title": {
+        "ko": "동아프리카 부흥운동이 탕가니카에 들어오다",
+        "en": "The East African Revival reaches Tanganyika",
+        "zh-TW": "東非復興運動傳入坦干伊喀"
+      },
+      "text": {
+        "ko": "1929년 르완다 가히니에서 시작된 동아프리카 부흥운동은 1930~40년대에 탕가니카로 퍼졌다. 1939년 윌리엄 나겐다와 조 처치의 팀이 탕가니카로 파송됐고, 서북부 하야(Haya) 지역에서는 카토케 모임을 부흥의 출발점으로 본다. 이 부흥 운동의 신자들은 대개 기존 선교교회 안에 남았다.",
+        "en": "The East African Revival, which began at Gahini in Ruanda in 1929, spread to Tanganyika in the 1930s and 1940s. In 1939 a team with William Nagenda and Joe Church was sent to Tanganyika, and among the Haya of the north-west a meeting at Katoke is taken as the start of the revival. Its adherents largely remained within the existing mission churches.",
+        "zh-TW": "1929年始於盧安達加希尼（Gahini）的東非復興運動，在1930至1940年代傳到坦干伊喀。1939年，納根達（William Nagenda）與丘奇（Joe Church）的團隊被派往坦干伊喀；在西北部的哈雅（Haya）人地區，卡托克（Katoke）的聚會被視為復興的起點。復興運動的信徒大多仍留在既有的差會教會內。"
+      },
+      "sources": [
+        11,
+        12,
+        13
+      ]
+    },
+    {
+      "year": "1960",
+      "from": 1960,
+      "tags": [
+        "founding"
+      ],
+      "title": {
+        "ko": "아프리카내지교회, 첫 아프리카인 책임자",
+        "en": "The Africa Inland Church appoints its first African director",
+        "zh-TW": "非洲內地教會首位非洲籍負責人"
+      },
+      "text": {
+        "ko": "므완자 지역의 제레미아 키술라는 1920년 개종하고 1921년 아프리카내지선교회 선교사에게 세례를 받았으며 1939년 목사 안수를 받았다. 1960년 8월 그는 아프리카내지교회 탄자니아(AICT)의 첫 아프리카인 책임자(Director)가 됐고, 1965년 본부가 있는 므완자로 옮겼다.",
+        "en": "Jeremiah Kisula of the Mwanza region was converted in 1920, baptised in 1921 by a missionary of the Africa Inland Mission, and ordained in 1939. In August 1960 he became the first African Director of the Africa Inland Church of Tanzania (AICT), and in 1965 he moved to its headquarters at Mwanza.",
+        "zh-TW": "姆萬札（Mwanza）地區的基蘇拉（Jeremiah Kisula）1920年信主，1921年由非洲內地差會（Africa Inland Mission）的宣教士施洗，1939年按立為牧師。1960年8月，他成為坦尚尼亞非洲內地教會（AICT）第一位非洲籍負責人（Director），1965年遷往位於姆萬札的總部。"
+      },
+      "sources": [
+        14
+      ]
+    },
+    {
+      "year": "1961–1984",
+      "from": 1961,
+      "to": 1984,
+      "tags": [
+        "split_union"
+      ],
+      "title": {
+        "ko": "키비라 주교와 세계 교회 협력",
+        "en": "Bishop Kibira and the worldwide ecumenical bodies",
+        "zh-TW": "基比拉主教與普世教會合作"
+      },
+      "text": {
+        "ko": "부카바 지역의 복음교회(Evangelical Church of Buhaya)는 1961년 뉴델리 총회에서 세계교회협의회(WCC)에 가입했다. 이 교회의 요시아 키비라는 1964년 첫 아프리카인 보조 주교로 선출됐고, 1977년 다르에스살람 총회에서 아프리카인 최초로 루터교세계연맹(LWF) 총재에 선출되어 1984년까지 일했다.",
+        "en": "The Evangelical Church of Buhaya, in the Bukoba area, joined the World Council of Churches at its 1961 New Delhi assembly. Its Josiah Kibira was elected assistant bishop in 1964, the first African elected bishop of that church, and at the 1977 General Assembly in Dar es Salaam he became the first African president of the Lutheran World Federation (LWF), serving until 1984.",
+        "zh-TW": "布科巴（Bukoba）一帶的哈雅福音教會（Evangelical Church of Buhaya）在1961年新德里大會加入普世教會協會（WCC）。該教會的基比拉（Josiah Kibira）1964年獲選為助理主教，是該教會第一位非洲籍當選主教；1977年在三蘭港舉行的大會上，他成為路德宗世界聯會（LWF）第一位非洲籍主席，任期至1984年。"
+      },
+      "sources": [
+        13
+      ]
+    },
+    {
+      "year": "1970",
+      "from": 1970,
+      "tags": [
+        "founding",
+        "split_union"
+      ],
+      "title": {
+        "ko": "탄자니아 성공회 관구 설립",
+        "en": "The Anglican Province of Tanzania is formed",
+        "zh-TW": "坦尚尼亞聖公會教省成立"
+      },
+      "text": {
+        "ko": "1970년 동아프리카 관구가 케냐와 탄자니아 관구로 나뉘면서 존 세페쿠가 탄자니아 관구의 첫 대주교가 됐다. 1970년부터 1997년까지 이 교회의 이름은 탄자니아관구교회였다. 잔지바르 교구는 1996년 시노드 결정에 따라 탕가 교구에서 분리되어 2001년 1월 14일 출범했다.",
+        "en": "In 1970 the Province of East Africa was divided into Kenyan and Tanzanian provinces, and John Sepeku became the first archbishop of the Tanzanian province, known from 1970 to 1997 as the Church of the Province of Tanzania. The Diocese of Zanzibar, separated from Tanga by a synod decision of 1996, was inaugurated on 14 January 2001.",
+        "zh-TW": "1970年，東非教省分為肯亞與坦尚尼亞兩個教省，賽佩庫（John Sepeku）成為坦尚尼亞教省的首任大主教；1970至1997年，該教會稱為坦尚尼亞教省教會。桑吉巴教區依1996年的議會決議自坦噶（Tanga）教區分出，於2001年1月14日成立。"
+      },
+      "sources": [
+        5,
+        4
+      ]
+    },
+    {
+      "year": "1986",
+      "from": 1986,
+      "tags": [
+        "split_union",
+        "founding"
+      ],
+      "title": {
+        "ko": "탄자니아 모라비아 교회 출범",
+        "en": "The Moravian Church in Tanzania is inaugurated",
+        "zh-TW": "坦尚尼亞摩拉維亞教會成立"
+      },
+      "text": {
+        "ko": "남부와 서부 등 모라비아 관구들은 1899년부터 서로 소식을 나눴고 1965년 공동 이사회를 세웠다. 1986년 8월 4일 시콩게에서 대표자들이 모였고, 11월 23일 전국 조직인 탄자니아 모라비아 교회(MCT)가 정식 출범했다. 정부는 1987년 4월 등록했고 1988년 모라비아 일치총회가 인정했으며, 지금은 7개 관구가 협력한다.",
+        "en": "The Moravian provinces had corresponded since 1899 and formed a joint board in 1965. Delegates met at Sikonge on 4 August 1986, and the Moravian Church in Tanzania (MCT) was inaugurated as a national body on 23 November 1986. The government registered it in April 1987 and the Unity Synod recognised it in 1988; seven provinces now cooperate.",
+        "zh-TW": "摩拉維亞各教區自1899年起互相通信，1965年成立聯合理事會。1986年8月4日各地代表在錫貢蓋（Sikonge）集會，11月23日全國性組織「坦尚尼亞摩拉維亞教會」（MCT）正式成立；政府於1987年4月登記，1988年獲合一會議（Unity Synod）承認，現有七個教區合作。"
+      },
+      "sources": [
+        10
+      ]
+    }
+  ],
+  "issues": [
+    {
+      "asOf": "2023",
+      "tags": [
+        "statistics"
+      ],
+      "title": {
+        "ko": "인구의 약 63%가 기독교인",
+        "en": "About 63% of the population is Christian",
+        "zh-TW": "約63%人口為基督徒"
+      },
+      "text": {
+        "ko": "미국 국무부 2023년 종교자유 보고서는 2020년 퓨(Pew) 조사를 인용해 총인구(2023년 중반 약 6,560만 명 추산)의 약 63%가 기독교인, 약 34%가 무슬림이라고 적었다. 버클리센터는 기독교인이 가톨릭과 개신교로 대략 나뉜다고 하고, 현지 관찰자들은 가톨릭이 기독교인의 다수이며 루터교가 두 번째로 큰 교파라고 말한다. 보고서는 2010년 퓨 조사를 들어 절반 넘는 인구가 아프리카 전통 종교의 요소를 실천한다고도 적었다.",
+        "en": "The US State Department's 2023 religious freedom report, citing a 2020 Pew survey, says about 63% of the population (about 65.6 million at mid-2023) is Christian and about 34% Muslim. The Berkley Center says Christians are roughly split between Roman Catholics and Protestants, while local observers say Catholics are the majority of Christians and Lutherans the second-largest denomination. The report also cites a 2010 Pew report that more than half of the population practises elements of African traditional religions.",
+        "zh-TW": "美國國務院2023年宗教自由報告援引2020年皮尤（Pew）調查，指出約63%的人口（2023年中約6,560萬人）為基督徒、約34%為穆斯林。伯克利中心（Berkley Center）表示基督徒大致分屬天主教與基督新教；當地觀察者則說天主教徒占基督徒多數，路德宗為第二大宗派。報告也引用2010年皮尤報告，指出超過半數人口實踐非洲傳統宗教的某些成分。"
+      },
+      "sources": [
+        15
+      ]
+    },
+    {
+      "asOf": "2023",
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "신앙 단체 재등록과 미등록 교회 단속",
+        "en": "Re-registration of faith groups and action against unregistered churches",
+        "zh-TW": "宗教團體重新登記與取締未登記教會"
+      },
+      "text": {
+        "ko": "2023년 보고서에 따르면 신앙 단체는 2022년 도입된 5년 유효 등록 제도에 따라 재등록해야 하며, 그해 등록 취소는 없었다. 6월 네노교회의 헤르만 마기기타 목사가 미등록 운영과 허위 교리 전파 혐의로 체포되어 교회가 문을 닫았고, 9월에는 음바리키와 므와키페실레 목사가 미등록 교회 운영으로 징역 3년 14일을 선고받았다. 일부 소셜미디어에서는 이 판결이 두바이 DP월드 항만 협정에 대한 비판과 관련 있다고 주장했다. 3월에는 동성 관계를 다룬 영상으로 논란이 된 영혼세계사역교회가 등록청에서 정지 처분을 받았다.",
+        "en": "According to the 2023 report, faith groups must re-register under a five-year registration introduced in 2022, and no deregistrations were reported that year. In June Pastor Herman Magigita of Neno Church was arrested for operating without registration and preaching false doctrine, and his church was closed; in September Pastor Mbarikiwa Mwakipesile was sentenced to three years and 14 days for running an unregistered church, and some social media comments alleged the sentence was linked to his criticism of the DP World port agreement. In March the Registrar of Societies suspended Spirit World Ministry Church after a video on same-sex relationships went viral.",
+        "zh-TW": "依2023年報告，宗教團體須依2022年起實施、效期五年的登記制度重新登記，當年未傳出撤銷登記的案例。6月，尼諾教會（Neno Church）的馬吉吉塔（Herman Magigita）牧師因未登記經營與傳講錯誤教義被捕，教會遭關閉；9月，姆瓦基佩西勒（Mbarikiwa Mwakipesile）牧師因經營未登記教會被判處三年又14天徒刑，部分社群媒體留言指稱判決與他批評DP World港口協議有關。3月，因同性關係影片廣傳，靈界事工教會（Spirit World Ministry Church）被社團登記官暫停。"
+      },
+      "sources": [
+        15
+      ]
+    },
+    {
+      "asOf": "2023",
+      "tags": [
+        "persecution"
+      ],
+      "title": {
+        "ko": "잔지바르의 기독교인",
+        "en": "Christians in Zanzibar",
+        "zh-TW": "桑吉巴的基督徒"
+      },
+      "text": {
+        "ko": "미국 정부는 잔지바르의 주민 약 150만 명 가운데 99%가 무슬림이라고 추산하며, 2012년 퓨 보고서는 이 가운데 약 3분의 2가 수니파라고 했다. 2023년 보고서에 따르면 릴리즈 인터내셔널(Release International)은 잔지바르에서 가족의 압력부터 교회 방화까지 기독교인에 대한 상당한 반대가 있다고 전했다. 9월에는 기도 시간 알림(아잔) 중에 들리는 기독교 쪽 소음을 불평하는 무슬림 남성의 영상이 퍼져 무슬림들의 분노를 샀다.",
+        "en": "A US government estimate puts Zanzibar's roughly 1.5 million residents at 99% Muslim, about two-thirds of them Sunni according to a 2012 Pew report. The 2023 report says Release International described significant opposition to Christians there, ranging from family pressure to church burnings. In September a viral video of a Muslim man complaining about Christian 'noises' during the call to prayer stoked anger among Muslims.",
+        "zh-TW": "依美國政府估計，桑吉巴約150萬居民有99%是穆斯林，2012年皮尤報告指其中約三分之二為遜尼派。2023年報告稱，Release International 表示當地基督徒面對相當大的反對，從家人施壓到教堂遭縱火都有。9月，一段穆斯林男子抱怨宣禮時傳來基督教「噪音」的影片廣傳，引發穆斯林的憤怒。"
+      },
+      "sources": [
+        15
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "Rebmann, Johannes (1820-1876)",
+      "publisher": "Dictionary of African Christian Biography",
+      "url": "https://dacb.org/stories/kenya/rebmann-johannes/",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 2,
+      "title": "Johann Ludwig Krapf",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Johann_Ludwig_Krapf",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 3,
+      "title": "Universities' Mission to Central Africa",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Universities%27_Mission_to_Central_Africa",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 4,
+      "title": "Heritage",
+      "publisher": "Anglican Diocese of Zanzibar",
+      "url": "https://www.zanzibaranglican.or.tz/heritage/",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 5,
+      "title": "Anglican Church of Tanzania",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Anglican_Church_of_Tanzania",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 6,
+      "title": "Evangelical Lutheran Church in Tanzania",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Evangelical_Lutheran_Church_in_Tanzania",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 7,
+      "title": "Leipzig Mission",
+      "publisher": "ntz.info (Leipzig Mission archive project note)",
+      "url": "https://ntz.info/gen/n02512.html",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 8,
+      "title": "Evangelical Lutheran Church in Tanzania (member church page)",
+      "publisher": "Lutheran World Federation",
+      "url": "https://2017.lutheranworld.org/node/4526",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 9,
+      "title": "Bethel Mission, German East Africa",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Bethel_Mission,_German_East_Africa",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 10,
+      "title": "Who we are: History",
+      "publisher": "Moravian Church in Tanzania, South Province",
+      "url": "https://mctsp.voog.com/who-we-are/history",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 11,
+      "title": "East African Revival",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/East_African_Revival",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 12,
+      "title": "Haya Women's Response to Revival (Birgitta Larsson), in The East African Revival (abstract)",
+      "publisher": "Taylor & Francis (Routledge)",
+      "url": "https://www.taylorfrancis.com/books/9781317034841/chapters/10.4324/9781315615837-13",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 13,
+      "title": "Kibira, Josiah Mutabuzi Isaya (1925-1988)",
+      "publisher": "Boston University School of Theology, Missiology Project",
+      "url": "https://www.bu.edu/missiology/missionary-biography/i-k/kibira-josiah-mutabuzi-isaya-1925-1988/",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 14,
+      "title": "Kisula, Jeremiah (1902-1984)",
+      "publisher": "Dictionary of African Christian Biography",
+      "url": "https://dacb.org/stories/tanzania/kisula-jeremiah/",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 15,
+      "title": "2023 Report on International Religious Freedom: Tanzania",
+      "publisher": "US Department of State (read as a copy on ecoi.net)",
+      "url": "https://www.ecoi.net/de/dokument/2111970.html",
+      "accessed": "2026-12-11"
+    }
+  ]
+}

@@ -1,0 +1,372 @@
+{
+  "country": "ug",
+  "status": "published",
+  "updated": "2026-12-11",
+  "firstYear": 1877,
+  "title": {
+    "ko": "우간다 개신교 역사",
+    "en": "Protestant history of Uganda",
+    "zh-TW": "烏干達基督新教歷史"
+  },
+  "summary": {
+    "ko": "1877년 영국 교회선교회(CMS) 선교사들이 부간다 왕궁에 도착한 때부터 부간다 순교, 동아프리카 부흥, 자나니 루웜 대주교의 죽음, 급성장하는 오순절 교회까지 우간다 개신교의 흐름을 정리했습니다.",
+    "en": "Ugandan Protestant history: the CMS missionaries at the court of Buganda in 1877, the martyrs of the 1880s, the East African Revival, Archbishop Janani Luwum's death in 1977 and the rise of Pentecostal churches.",
+    "zh-TW": "從1877年英國教會宣教會（CMS）宣教士抵達布干達王宮，到布干達殉道者、東非大復興、賈南尼·盧武姆大主教之死，以及五旬節派教會的興起，整理烏干達基督新教的發展。"
+  },
+  "overview": {
+    "ko": [
+      "우간다의 개신교는 1877년 영국 성공회 계열의 교회선교회(CMS) 선교사들이 부간다 왕국 무테사 1세의 궁정에 도착하면서 시작됐다. 1880년대 중반 새 왕 무왕가 2세 아래에서 개신교와 가톨릭 신자 수십 명이 처형됐고, 1888년부터 1892년까지 기독교·이슬람 세력 사이의 권력 다툼이 이어졌다. 1890년대에는 앨프리드 터커 주교가 현지인 성직자를 세우고 교회 헌법을 마련해 우간다 성공회의 틀을 만들었다.",
+      "1929년 이후 르완다 가히니에서 시작된 부흥 운동이 우간다로 퍼져, 스스로 '구원받은 사람들'(발로콜레)이라 부른 신자들이 성공회 안에서 공개 죄 고백과 회개를 강조했다. 1961년 우간다 성공회는 독립된 관구가 됐고, 1966년 첫 우간다인 대주교가 취임했다. 이디 아민 정권(1971~1979) 아래에서 1974년 대주교가 된 자나니 루웜은 정권의 인권 침해를 비판하다 1977년 2월 16일 숨졌다.",
+      "2014년 인구·가구 총조사에서 가톨릭 39.3%, 성공회(우간다 교회) 32.0%, 오순절·거듭난·복음주의 계열 11.1%였다. 오순절·복음주의 계열은 2002년 4.7%에서 크게 늘었고, 2024년 10월 통계청 잠정 발표에서는 14.7%로 나타났다. 새로 생긴 교회들의 등록과 소음 단속 문제는 오늘날 복음주의 교회들이 제기하는 쟁점이다."
+    ],
+    "en": [
+      "Protestantism in Uganda began in 1877, when missionaries of the Church Missionary Society (CMS), an Anglican body, reached the court of Kabaka Mutesa I of Buganda. In the mid-1880s, under his successor Mwanga II, Protestant and Catholic converts were put to death, and from 1888 to 1892 rival Christian and Muslim factions fought for power. In the 1890s Bishop Alfred Tucker ordained the first African clergy and drew up a church constitution that shaped the Anglican Church in Uganda.",
+      "From 1929 a revival that had begun at Gahini in Rwanda spread into Uganda; its adherents, who called themselves Balokole ('the saved ones'), stressed public confession and repentance within the Anglican Church. In 1961 the Anglican Church became its own province, and in 1966 its first Ugandan archbishop took office. Under Idi Amin (1971-1979), Archbishop Janani Luwum, who had taken office in 1974, criticised the regime's abuses and died on 16 February 1977.",
+      "The 2014 census recorded Catholics at 39.3%, Anglicans (Church of Uganda) at 32.0% and Pentecostal/Born Again/Evangelical Christians at 11.1%. The Pentecostal group has grown from 4.7% in 2002, and preliminary October 2024 figures from the statistics bureau put it at 14.7%. The registration and noise regulation of newer churches is among the issues evangelical churches raise today."
+    ],
+    "zh-TW": [
+      "烏干達的基督新教始於1877年，英國聖公會系統的教會宣教會（CMS）宣教士抵達布干達王國穆特薩一世（Mutesa I）的宮廷。1880年代中期，在繼位的姆旺加二世（Mwanga II）治下，新教與天主教信徒遭到處死；1888至1892年間，基督徒與穆斯林各派勢力互爭權力。1890年代，塔克（Alfred Tucker）主教按立首批非洲籍神職，並擬定教會憲章，奠定了烏干達聖公會的架構。",
+      "1929年起，始於盧安達加希尼（Gahini）的復興運動傳入烏干達，自稱「巴洛科萊」（Balokole，意為「得救的人」）的信徒在聖公會內強調公開認罪與悔改。1961年烏干達聖公會成為獨立教省，1966年出現首位烏干達籍大主教。伊迪·阿敏（Idi Amin）執政期間（1971至1979年），1974年就任大主教的賈南尼·盧武姆（Janani Luwum）批評政權侵犯人權，1977年2月16日身亡。",
+      "2014年人口普查中，天主教占39.3%，聖公會（烏干達教會）占32.0%，五旬節派、重生派與福音派占11.1%。五旬節系統的比例從2002年的4.7%大幅上升，統計局2024年10月的初步數字為14.7%。新興教會的登記與噪音管制，是今日福音派教會提出的課題之一。"
+    ]
+  },
+  "events": [
+    {
+      "year": "1877",
+      "from": 1877,
+      "tags": [
+        "mission"
+      ],
+      "title": {
+        "ko": "CMS 선교사들이 부간다 궁정에 도착",
+        "en": "CMS missionaries reach the court of Buganda",
+        "zh-TW": "CMS宣教士抵達布干達宮廷"
+      },
+      "text": {
+        "ko": "영국 교회선교회(CMS)의 두 선교사가 잔지바르에서 출발해 1877년 6월 30일 카바카(왕) 무테사의 궁정에 도착했다. 엔지니어 출신 선교사 알렉산더 맥케이는 1878년 11월 부간다에 들어와 무테사와 오랜 대화를 나눴다. 가톨릭 백인 신부회는 1879년 2월 17일 도착했다.",
+        "en": "Two missionaries of the Church Missionary Society (CMS) travelled from Zanzibar and reached the court of Kabaka Mutesa on 30 June 1877. Alexander Mackay, the engineer-missionary, arrived in Buganda in November 1878 and held long conversations with Mutesa. The Catholic White Fathers followed on 17 February 1879.",
+        "zh-TW": "英國教會宣教會（CMS）的兩位宣教士自桑吉巴出發，於1877年6月30日抵達卡巴卡（國王）穆特薩的宮廷。工程師出身的宣教士馬凱（Alexander Mackay）在1878年11月進入布干達，與穆特薩有過多次長談。天主教白衣神父會則於1879年2月17日抵達。"
+      },
+      "sources": [
+        1,
+        2,
+        13
+      ]
+    },
+    {
+      "year": "1885–1887",
+      "from": 1885,
+      "to": 1887,
+      "tags": [
+        "persecution"
+      ],
+      "title": {
+        "ko": "부간다 순교와 해닝턴 주교의 죽음",
+        "en": "The Buganda martyrs and the killing of Bishop Hannington",
+        "zh-TW": "布干達殉道者與漢寧頓主教被殺"
+      },
+      "text": {
+        "ko": "1885년 1월 31일 개신교 청년 세 명이 처형됐고, 10월 29일 성공회 제임스 해닝턴 주교가 부간다 동쪽 변경(부소가)에서 무왕가 2세의 명령으로 살해됐다. 1886년 5~6월에는 개신교와 가톨릭 신자들이 다수 처형됐고, 6월 3일 나무공고에서만 가톨릭 신자 13명이 화형당했다. 영국 성공회는 6월 3일 성공회 순교자 23명을 기념하며, 우간다 가톨릭은 22명을 기린다. 1887년까지 희생자는 약 200명으로 추산된다.",
+        "en": "Three young Protestant converts were put to death on 31 January 1885, and on 29 October 1885 the Anglican bishop James Hannington was killed on Mwanga II's orders on Buganda's eastern border (in Busoga). In May and June 1886 many Protestant and Catholic converts were executed, with 13 Catholics burned alive at Namugongo on 3 June alone. The Church of England commemorates 23 Anglican martyrs on 3 June, and Ugandan Catholics honour 22; one historian estimates about 200 Christians had died by 1887.",
+        "zh-TW": "1885年1月31日，三名新教青年被處死；10月29日，聖公會主教詹姆斯·漢寧頓（James Hannington）在布干達東部邊境（布索加）依姆旺加二世之命遭殺害。1886年5至6月，大批新教與天主教信徒被處決，僅6月3日一天就有13名天主教徒在納穆貢戈（Namugongo）被活活燒死。英國聖公會在6月3日紀念23位聖公會殉道者，烏干達天主教則紀念22位；有歷史學者估計到1887年為止約有200名基督徒喪生。"
+      },
+      "sources": [
+        1,
+        3
+      ]
+    },
+    {
+      "year": "1888–1892",
+      "from": 1888,
+      "to": 1892,
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "종교 전쟁과 영국의 보호령",
+        "en": "The religious wars and the British protectorate",
+        "zh-TW": "宗教戰爭與英國保護國"
+      },
+      "text": {
+        "ko": "1888년 4월 새 종교 신자들의 연합 세력이 무왕가를 몰아냈지만, 같은 해 10월 이슬람 세력이 정권을 잡았고 1889년 말 기독교 세력이 이들을 일시 격퇴했다. 1892년에는 개신교와 가톨릭 사이에 무력 충돌이 벌어졌고 루가드가 개신교 편에 섰으며, 3월 30일 협정으로 땅이 개신교, 가톨릭, 무슬림에게 나뉘었다. 영국은 1894년 우간다를 보호령으로 삼았다.",
+        "en": "In April 1888 a coalition of the new religions drove out Mwanga, but in October Muslims seized power; Christian forces briefly defeated them at the end of 1889. In 1892 open fighting broke out between Protestants and Catholics, with Lugard backing the Protestants, and a treaty of 30 March divided land among Protestants, Catholics and Muslims. Britain declared a protectorate over Uganda in 1894.",
+        "zh-TW": "1888年4月，新宗教信徒的聯盟推翻了姆旺加，但同年10月穆斯林奪得政權，1889年底基督徒勢力一度擊敗他們。1892年，新教徒與天主教徒爆發武裝衝突，盧加德（Lugard）站在新教一方；3月30日簽訂的條約將土地分給新教徒、天主教徒與穆斯林。英國於1894年宣布烏干達為其保護國。"
+      },
+      "sources": [
+        1,
+        3
+      ]
+    },
+    {
+      "year": "1890–1909",
+      "from": 1890,
+      "to": 1909,
+      "tags": [
+        "founding"
+      ],
+      "title": {
+        "ko": "터커 주교와 현지인 성직자, 교회 헌법",
+        "en": "Bishop Tucker, the first African clergy and the church constitution",
+        "zh-TW": "塔克主教、首批非洲籍神職與教會憲章"
+      },
+      "text": {
+        "ko": "앨프리드 터커는 1890년 동적도아프리카 주교로 성별되어 그해 12월 27일 멩고에 도착했고, 1893년 첫 아프리카인 부제 6명을 세웠다. 1897년 교구가 나뉘면서 우간다 주교가 됐고(교구 창설을 1899년으로 적는 자료도 있다), 그가 1898년 제안한 헌법은 1909년 4월 대표 총회에서 채택됐다.",
+        "en": "Alfred Tucker was consecrated bishop of Eastern Equatorial Africa in 1890 and reached Mengo on 27 December; in 1893 he ordained the first six African deacons. The diocese was divided in 1897 and he became bishop of Uganda (another source dates the creation of the Diocese of Uganda to 1899); the constitution he proposed in 1898 was adopted by a representative synod in April 1909.",
+        "zh-TW": "塔克（Alfred Tucker）於1890年被祝聖為東赤道非洲主教，同年12月27日抵達門戈（Mengo），1893年按立首批六名非洲籍執事。1897年教區分立後他出任烏干達主教（也有資料將烏干達教區的設立記為1899年）；他在1898年提出的憲章，於1909年4月的代表大會中通過。"
+      },
+      "sources": [
+        4,
+        2,
+        1
+      ]
+    },
+    {
+      "year": "1897–1913",
+      "from": 1897,
+      "to": 1913,
+      "tags": [
+        "social"
+      ],
+      "title": {
+        "ko": "멩고 병원과 교회 학교, 신학교",
+        "en": "Mengo Hospital, mission schools and a theological college",
+        "zh-TW": "門戈醫院、教會學校與神學院"
+      },
+      "text": {
+        "ko": "CMS는 1897년 멩고 병원을 시작했고, 음위리, 냐카수라, 나부말리, 가야자(여학교), 킹스 칼리지 부도 같은 주요 고등학교를 세웠다. 1913년에는 무코노에 주교 터커 신학교가 설립됐는데, 이 학교는 뒤에 우간다 기독교 대학이 됐다.",
+        "en": "The CMS began Mengo Hospital in 1897 and founded major secondary schools including Mwiri, Nyakasura, Nabumali, Gayaza (for girls) and King's College Budo. Bishop Tucker Theological College was founded at Mukono in 1913 and later became Uganda Christian University.",
+        "zh-TW": "CMS於1897年開辦門戈醫院，並創辦穆維里（Mwiri）、尼亞卡蘇拉（Nyakasura）、納布馬利（Nabumali）、加雅札（Gayaza，女校）、布多國王學院（King's College Budo）等主要中學。1913年在穆科諾（Mukono）成立塔克主教神學院，後來發展為烏干達基督教大學。"
+      },
+      "sources": [
+        1,
+        2
+      ]
+    },
+    {
+      "year": "1929–1941",
+      "from": 1929,
+      "to": 1941,
+      "tags": [
+        "revival"
+      ],
+      "title": {
+        "ko": "동아프리카 부흥과 발로콜레",
+        "en": "The East African Revival and the Balokole",
+        "zh-TW": "東非大復興與巴洛科萊"
+      },
+      "text": {
+        "ko": "1929년 9월 르완다 가히니의 선교사 조 처치는 캄팔라에서 시메오니 은시밤비를 만나 이틀 동안 성경을 읽고 기도했고, 이후 가히니에서 회개와 고백이 퍼지며 부흥이 우간다와 케냐로 번졌다. 신자들은 루간다어로 '구원받은 사람들'을 뜻하는 발로콜레로 불렸으며, 지도자들은 분열을 반대해 성공회 안에 머물렀다. 1941년에는 발로콜레 26명이 주교 터커 신학교에서 퇴학당했고, 1950년대가 이 운동의 절정기로 꼽힌다.",
+        "en": "In September 1929 the missionary Joe Church of Gahini, Rwanda, met Simeoni Nsibambi in Kampala and spent two days with him studying the Bible and praying; confession and repentance then spread at Gahini, and the revival moved into Uganda and Kenya. Its adherents were called Balokole, Luganda for 'the saved people', and its leaders opposed schism and stayed within the Anglican Church. In 1941 twenty-six Balokole were expelled from Bishop Tucker Theological College, and the 1950s are regarded as the movement's high point.",
+        "zh-TW": "1929年9月，盧安達加希尼（Gahini）的宣教士喬·丘奇（Joe Church）在坎帕拉遇見西梅奧尼·恩西班比（Simeoni Nsibambi），兩人花兩天讀經禱告；此後悔改與認罪在加希尼擴散，復興運動傳入烏干達與肯亞。信徒被稱為巴洛科萊（Balokole，盧干達語「得救的人」），領袖們反對分裂，留在聖公會內。1941年有26名巴洛科萊被逐出塔克主教神學院，1950年代被視為這場運動的高峰。"
+      },
+      "sources": [
+        8,
+        1,
+        9
+      ]
+    },
+    {
+      "year": "1961–1966",
+      "from": 1961,
+      "to": 1966,
+      "tags": [
+        "founding",
+        "split_union"
+      ],
+      "title": {
+        "ko": "우간다 성공회 관구 설립과 첫 우간다인 대주교",
+        "en": "The Anglican Province is founded and a Ugandan archbishop takes office",
+        "zh-TW": "聖公會教省成立與首位烏干達籍大主教"
+      },
+      "text": {
+        "ko": "1961년 4월 16일 나미렘베 대성당에서 우간다·르완다-우룬디 관구가 출범했고, 레슬리 브라운이 초대 수석 주교가 됐다. 1966년에는 에리카 사비티가 첫 우간다인 대주교가 됐다. 1963년에는 개신교와 가톨릭 등이 참여하는 우간다 합동 기독교 협의회가 만들어졌다.",
+        "en": "The Province of Uganda and Ruanda-Urundi was inaugurated at Namirembe Cathedral on 16 April 1961, with Leslie Brown as its first primate; in 1966 Erica Sabiti became the first Ugandan archbishop. The Uganda Joint Christian Council, bringing together the main churches including Protestant and Catholic bodies, was formed in 1963.",
+        "zh-TW": "烏干達與盧安達—布隆迪教省於1961年4月16日在納米倫貝（Namirembe）大教堂成立，萊斯利·布朗（Leslie Brown）出任首任首席主教；1966年，埃里卡·薩比提（Erica Sabiti）成為首位烏干達籍大主教。1963年，結合新教與天主教等主要教會的烏干達聯合基督教協會成立。"
+      },
+      "sources": [
+        2,
+        1
+      ]
+    },
+    {
+      "year": "1974–1977",
+      "from": 1974,
+      "to": 1977,
+      "tags": [
+        "persecution",
+        "politics"
+      ],
+      "title": {
+        "ko": "아민 정권과 자나니 루웜 대주교의 죽음",
+        "en": "Idi Amin and the death of Archbishop Janani Luwum",
+        "zh-TW": "阿敏政權與賈南尼·盧武姆大主教之死"
+      },
+      "text": {
+        "ko": "1969년 북우간다 주교가 된 자나니 루웜은 1974년 우간다·르완다·부룬디·보가자이르 관구 대주교로 선출됐고, 1976년 성탄 방송이 검열당하는 등 아민 정권과 맞섰다. 1977년 2월 16일 캄팔라에서 숨졌으며, 당국은 교통사고라고 발표했으나 이후 정권의 명령으로 각료 두 명과 함께 총살된 것으로 알려졌다. 같은 해 아민은 독립 교회들을 금지했다. 1998년 7월 웨스트민스터 사원에 루웜의 조각상이 세워졌다.",
+        "en": "Janani Luwum, bishop of Northern Uganda from 1969, was chosen archbishop of Uganda, Rwanda, Burundi and Boga-Zaire in 1974 and confronted the Amin regime, including over a Christmas 1976 broadcast that was censored. He died in Kampala on 16 February 1977; the official account was a car crash, but it was later reported that he and two government ministers had been shot on Amin's orders. In 1977 Amin also banned independent churches, and in July 1998 a statue of Luwum was unveiled at Westminster Abbey.",
+        "zh-TW": "賈南尼·盧武姆（Janani Luwum）1969年出任北烏干達主教，1974年當選烏干達、盧安達、布隆迪與博加—薩伊大主教，並與阿敏政權對抗，1976年聖誕節的廣播講話曾遭審查。他於1977年2月16日在坎帕拉身亡；官方說法是車禍，但後來外界指出他與兩名部長是依阿敏的命令被槍殺。同一年阿敏禁止獨立教會的活動；1998年7月，盧武姆的雕像在西敏寺揭幕。"
+      },
+      "sources": [
+        5,
+        6,
+        1,
+        7
+      ]
+    }
+  ],
+  "issues": [
+    {
+      "asOf": "2014",
+      "tags": [
+        "statistics"
+      ],
+      "title": {
+        "ko": "2014년 총조사: 성공회 32%, 오순절·복음주의 11%",
+        "en": "2014 census: Anglicans 32%, Pentecostal/Evangelical 11%",
+        "zh-TW": "2014年人口普查：聖公會32%、五旬節派與福音派11%"
+      },
+      "text": {
+        "ko": "2014년 인구·가구 총조사(인구 약 3,460만 명)에서 가톨릭 39.3%, 성공회 32.0%, 이슬람 13.7%, 오순절·거듭난·복음주의 11.1%, 제7일안식일예수재림교 1.7%, 침례교 0.3%였다. 2002년에는 성공회가 36.7%, 오순절 계열이 4.7%였다(침례교는 2002년에 따로 집계되지 않았다). 미국 국무부의 2023년 종교자유 보고서도 같은 2014년 총조사를 근거로 든다.",
+        "en": "In the 2014 census (population about 34.6 million), Catholics were 39.3%, Anglicans 32.0%, Muslims 13.7%, Pentecostal/Born Again/Evangelical 11.1%, Seventh-day Adventists 1.7% and Baptists 0.3%. In 2002 Anglicans had been 36.7% and the Pentecostal group 4.7% (Baptists were not counted separately in 2002). The US State Department's 2023 religious freedom report relies on the same 2014 census.",
+        "zh-TW": "2014年人口與住宅普查（人口約3,460萬）中，天主教占39.3%，聖公會32.0%，伊斯蘭教13.7%，五旬節派、重生派與福音派11.1%，基督復臨安息日會1.7%，浸信會0.3%。2002年聖公會為36.7%，五旬節系統為4.7%（2002年浸信會未單獨統計）。美國國務院2023年宗教自由報告也以同一次2014年普查為依據。"
+      },
+      "sources": [
+        10,
+        11
+      ]
+    },
+    {
+      "asOf": "2024",
+      "tags": [
+        "revival",
+        "statistics"
+      ],
+      "title": {
+        "ko": "오순절 계열의 성장",
+        "en": "Growth of the Pentecostal churches",
+        "zh-TW": "五旬節派教會的成長"
+      },
+      "text": {
+        "ko": "통계청(UBOS)의 조사에서 오순절·거듭난·복음주의 계열은 2002년 4.7%에서 2014년 11.1%로 늘었다. 2024년 10월 통계청 담당자가 밝힌 인구·가구 총조사 잠정 수치는 가톨릭 37.4%, 성공회 30.0%, 오순절 14.7%였다. 이 수치는 잠정 발표이며 최종 보고서의 값과 다를 수 있다.",
+        "en": "In Uganda Bureau of Statistics (UBOS) data, the Pentecostal/Born Again/Evangelical group rose from 4.7% in 2002 to 11.1% in 2014. Preliminary 2024 census figures given by a UBOS official in October 2024 were Catholics 37.4%, Anglicans 30.0% and Pentecostals 14.7%. These are preliminary numbers and may differ from the final report.",
+        "zh-TW": "據烏干達統計局（UBOS）資料，五旬節派、重生派與福音派從2002年的4.7%增至2014年的11.1%。統計局官員在2024年10月公布的2024年普查初步數字為：天主教37.4%，聖公會30.0%，五旬節派14.7%。這些是初步數字，可能與最終報告不同。"
+      },
+      "sources": [
+        10,
+        12
+      ]
+    },
+    {
+      "asOf": "2023",
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "교회 등록과 복음주의 교회 단속 논란",
+        "en": "Church registration and complaints from evangelical churches",
+        "zh-TW": "教會登記與福音派教會的投訴"
+      },
+      "text": {
+        "ko": "미국 국무부 2023년 보고서에 따르면 종교 단체는 우간다등록서비스국에 등록하고 내무부의 5년 운영 허가를 받아야 한다. 관찰자들은 정부가 새 종교 단체에는 이 규정을 자주 적용하지만 가톨릭, 성공회 같은 큰 교회에는 엄격히 적용하지 않는다고 말했다. 복음주의 교회 연합인 거듭난신앙우간다(BAFU)는 소음 규정이 복음주의 교회와 길거리 전도자에게 불균형하게 적용된다고 주장했고, 2023년 8월 리얀톤데 지역 지침이 복음주의 교회만 BAFU의 추천서를 받도록 했다고 지적했다.",
+        "en": "According to the US State Department's 2023 report, religious groups must register with the Uganda Registration Services Bureau and obtain a five-year operating licence from the Ministry of Internal Affairs. Observers said the rules were often enforced on new groups but not strictly on large, established churches such as the Catholic and Anglican churches. The evangelical umbrella body Born Again Faith Uganda (BAFU) said noise rules were applied unevenly against evangelical churches and street preachers, and it called an August 2023 Lyantonde district guideline, which required evangelical churches to obtain a BAFU letter of recommendation, discriminatory.",
+        "zh-TW": "依美國國務院2023年報告，宗教團體須向烏干達登記服務局登記，並取得內政部的五年營運許可。觀察人士表示，政府常對新興團體執行這些規定，對天主教、聖公會等歷史悠久的大教會則不嚴格。福音派聯合組織「重生信仰烏干達」（BAFU）表示，噪音規定被不均衡地用來對付福音派教會與街頭傳道人，並批評2023年8月利揚通德（Lyantonde）地區要求福音派教會取得BAFU推薦信的指引具有歧視性。"
+      },
+      "sources": [
+        11
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "A History of Christianity in Uganda (Kevin Ward)",
+      "publisher": "Dictionary of African Christian Biography (dacb.org); first published in From Mission to Church, Uzima Press, 1991",
+      "url": "https://dacb.org/histories/uganda-history-christianity/",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 2,
+      "title": "Church of Uganda",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Church_of_Uganda",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 3,
+      "title": "Uganda Martyrs",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Uganda_Martyrs",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 4,
+      "title": "Tucker, Alfred Robert",
+      "publisher": "Dictionary of African Christian Biography (dacb.org)",
+      "url": "https://dacb.org/stories/uganda/tucker-alfred/",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 5,
+      "title": "Luwum, Janani",
+      "publisher": "Dictionary of African Christian Biography (dacb.org)",
+      "url": "https://dacb.org/stories/uganda/luwum-janani/",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 6,
+      "title": "Archbishop Janani Luwum: a martyr of hope and healing",
+      "publisher": "Daily Monitor (Uganda), 2021-02-16",
+      "url": "https://www.monitor.co.ug/uganda/news/national/archbishop-janani-luwum-a-martyr-of-hope-and-healing-3292888",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 7,
+      "title": "Janani Luwum",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Janani_Luwum",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 8,
+      "title": "New Dawn in East Africa (Michael Harper)",
+      "publisher": "Christian History, Christianity Today (1986)",
+      "url": "https://www.christianitytoday.com/history/issues/issue-9/new-dawn-in-east-africa-east-african-revival.html",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 9,
+      "title": "East African Revival",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/East_African_Revival",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 10,
+      "title": "National Population and Housing Census 2014, Main Report (Table 4.1)",
+      "publisher": "Uganda Bureau of Statistics (UBOS)",
+      "url": "https://www.ubos.org/wp-content/uploads/publications/03_20182014_National_Census_Main_Report.pdf",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 11,
+      "title": "2023 Report on International Religious Freedom: Uganda",
+      "publisher": "US Department of State (published 2024-06-26); read as the copy on ecoi.net, Austrian Red Cross",
+      "url": "https://www.ecoi.net/en/document/2111977.html",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 12,
+      "title": "Catholics, Anglicans Top Faiths in Uganda",
+      "publisher": "Nile Post (2024-10-04)",
+      "url": "https://nilepost.co.ug/uncategorized/219881/catholics-anglicans-top-faiths-in-uganda",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 13,
+      "title": "Alexander Murdoch Mackay",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Alexander_Murdoch_Mackay",
+      "accessed": "2026-12-11"
+    }
+  ]
+}
