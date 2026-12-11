@@ -1,5 +1,13 @@
 # Work Log
 
+## 2026-12-11 - LukeMap Church: North America history, part 2 (11 countries)
+
+- Same process as the earlier batches (brief `.omc/research/church-history-brief.md`, progress `.omc/research/church-history-progress.md`); researchers on Sonnet.
+- New: Antigua and Barbuda (1756~, 7 events), Barbados (1627~, 9), The Bahamas (1648~, 11), Belize (1812~, 11), Dominica (1787~, 7), Grenada (1784~, 10), Saint Kitts and Nevis (1625~, 9), Saint Lucia (1809~, 6), Panama (1851~, 11), Trinidad and Tobago (1790~, 11), Saint Vincent and the Grenadines (1780~, 8). 2–5 issues each, no photos. 131 countries now have a history; North America is complete.
+- Rule check: Trinidad and Tobago's Wikipedia-only "33.4% Protestant" removed. Barbados's Codrington estate figures (119–152 enslaved, 410 in the compensation claim, 1703 transfer) checked against the UCL Legacies of British Slavery page. State Department reports were often blocked, so several islands use census figures via local news, Pew, PROLADES or older State Department copies, each labelled. Notes in `.omc/research/church-history-north_america/<iso>.md`.
+- Excluded-group scan: Jehovah's Witnesses only as "not Protestant" in census lists; 召會 hits are 神召會.
+- Verified: check script, 145 unit tests, build, headless Chrome (11 pages, no CSP blocks or page errors, globe and picker count 131, timeline 1,504 entries). Data only.
+
 ## 2026-12-11 - LukeMap Church: North America history, part 1 (11 countries)
 
 - Same process as the earlier batches (brief `.omc/research/church-history-brief.md`, progress `.omc/research/church-history-progress.md`). Researchers for this batch ran on Sonnet after the usage limit stopped the first attempt; partial files were checked and finished.

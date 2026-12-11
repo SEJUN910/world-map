@@ -1,0 +1,308 @@
+{
+  "country": "vc",
+  "status": "published",
+  "updated": "2026-12-11",
+  "firstYear": 1780,
+  "title": {
+    "ko": "세인트빈센트 그레나딘 개신교 역사",
+    "en": "Protestant history of Saint Vincent and the Grenadines",
+    "zh-TW": "聖文森及格瑞那丁基督新教歷史"
+  },
+  "summary": {
+    "ko": "영국 식민 통치 아래의 성공회와 1787년의 감리교, 1912~1965년 셰이커(영적 침례교) 금지법, 오순절교회의 급성장까지 세인트빈센트 그레나딘 개신교의 흐름을 정리했습니다.",
+    "en": "Protestantism in Saint Vincent and the Grenadines: colonial Anglicanism, Methodism from 1787, the 1912-1965 ban on the Shakers (Spiritual Baptists), and the rise of Pentecostalism.",
+    "zh-TW": "整理聖文森及格瑞那丁基督新教的發展：英國殖民統治下的聖公會、1787年傳入的衛理公會、1912至1965年對震顫派（屬靈浸信會）的禁令，以及五旬節派的快速成長。"
+  },
+  "overview": {
+    "ko": [
+      "세인트빈센트 그레나딘의 개신교는 영국 식민 통치와 함께 자리 잡았다. 1763년 파리 조약으로 섬이 영국에 넘어간 뒤 1770년대 후반부터 성공회가 들어섰고, 킹스타운의 성조지 성당은 1820년에 봉헌됐다. 1787년에는 영국 선교사 토머스 코크의 방문과 함께 감리교가 전해졌다. 성공회 교구는 1877년 바베이도스 교구에서 갈라져 나왔고, 1927년 처음으로 전임 주교를 두었다.",
+      "19세기 후반 노예 해방 뒤의 농장 사회에서는 아프리카계 주민의 신앙이 기독교와 섞여 '셰이커'라 불린 신앙이 생겨났고, 훗날 영적 침례교(Spiritual Baptists)로 불리게 됐다. 식민 정부는 1912년 셰이커금지조례로 이를 금지했다. 조례는 1951년 법정 판결 이후 사실상 적용되지 않았고 1965년에 폐지됐다. 20세기 초에는 안식교(재림교)가 선교사를 보냈고, 20세기 후반에는 오순절교회가 빠르게 성장했다.",
+      "2012년 인구·주택 총조사에서 가장 큰 개신교 계열은 오순절교회(약 3만 108명, 27.57%)였고, 성공회(1만 5,175명), 안식교(1만 2,710명), 영적 침례교(9,675명), 감리교(9,458명)가 뒤를 이었다. 2002년 5월 21일은 영적 침례교의 예배 자유를 기념하는 날로 법에 정해졌고, 2024년 의회는 이날을 공휴일로 지정하는 법안을 통과시켰다."
+    ],
+    "en": [
+      "Protestantism in Saint Vincent and the Grenadines took root under British rule. After the island passed to Britain in 1763, Anglicanism established itself from the late 1770s, and St George's in Kingstown was dedicated in 1820. Methodism arrived in 1787 with a visit by the English missionary Thomas Coke. The Anglican diocese was split from Barbados in 1877 and had its own full-time bishop for the first time in 1927.",
+      "In the plantation society after emancipation, African-rooted worship mixed with Christianity in a faith called Shakerism, later known as the Spiritual Baptists. The colonial government banned it with the Shakerism Prohibition Ordinance of 1912. After a court ruling in 1951 the law was in practice no longer enforced, and it was repealed in 1965. Seventh-day Adventist missionaries arrived in the early twentieth century, and Pentecostal churches grew quickly in the later twentieth century.",
+      "In the 2012 census the largest Protestant tradition was Pentecostal (30,108 people, 27.57%), followed by Anglican (15,175), Seventh-day Adventist (12,710), Spiritual Baptist (9,675) and Methodist (9,458). A 2002 law set 21 May as a day recognising the Spiritual Baptists' freedom to worship, and in 2024 Parliament passed a bill making the day a public holiday."
+    ],
+    "zh-TW": [
+      "聖文森及格瑞那丁的基督新教是隨英國殖民統治而扎根的。1763年該島割讓給英國後，聖公會自1770年代後期起建立，京士敦的聖喬治座堂於1820年奉獻。1787年，英國宣教士托馬斯·科克造訪，衛理公會隨之傳入。聖公會教區於1877年從巴貝多教區分出，1927年首次有專任主教。",
+      "廢奴後的農園社會裡，帶有非洲色彩的敬拜與基督教融合，形成被稱為「震顫派」（Shakers）的信仰，後來改稱屬靈浸信會（Spiritual Baptists）。殖民政府於1912年以《震顫派禁止條例》加以禁止。1951年一宗法院判決後，該法事實上不再被執行，並於1965年廢止。二十世紀初，基督復臨安息日會派來宣教士，二十世紀後半則由五旬節派教會快速成長。",
+      "在2012年人口普查中，最大的基督新教傳統是五旬節派（30,108人，27.57%），其次是聖公會（15,175人）、基督復臨安息日會（12,710人）、屬靈浸信會（9,675人）和衛理公會（9,458人）。2002年的法律把5月21日定為紀念屬靈浸信會敬拜自由的日子，2024年國會又通過法案，將這一天定為公共假日。"
+    ]
+  },
+  "events": [
+    {
+      "year": "1780–1820",
+      "from": 1780,
+      "to": 1820,
+      "tags": ["founding"],
+      "title": {
+        "ko": "성공회와 킹스타운 성조지 성당",
+        "en": "Anglicanism and St George's in Kingstown",
+        "zh-TW": "聖公會與京士敦聖喬治堂"
+      },
+      "text": {
+        "ko": "영국이 1763년 파리 조약으로 섬을 차지한 뒤 성공회가 1770년대 후반부터 자리 잡았다고 한다. 킹스타운의 옛 성공회 교회가 1780년 허리케인으로 무너진 자리에 지금의 성조지 성당이 1820년 9월에 봉헌됐다(교구 자료는 9월 1일 봉헌, 지역 언론은 9월 6일 축성으로 적는다). 건축비 4만 7,000파운드 가운데 5,000파운드는 카리브인 땅을 판 돈에서 정부가 댔다.",
+        "en": "According to Encyclopedia.com, Anglicanism took hold from the late 1770s, after Britain gained the island in 1763. An earlier Anglican church in Kingstown was destroyed by a hurricane in 1780, and the present St George's was completed on the site in September 1820 (the diocese says dedicated on 1 September; a local news report says consecrated on 6 September). It cost 47,000 pounds, of which the government paid 5,000 from the sale of Carib lands.",
+        "zh-TW": "據Encyclopedia.com，英國1763年取得該島後，聖公會自1770年代後期起建立。京士敦原有的聖公會教堂於1780年毀於颶風，現今的聖喬治堂於1820年9月在原址落成（教區網站稱9月1日奉獻，當地新聞則稱9月6日祝聖）。建築費4萬7,000英鎊，其中5,000英鎊由政府從出售加勒比人土地的收入支付。"
+      },
+      "sources": [1, 2, 3, 5]
+    },
+    {
+      "year": "1787",
+      "from": 1787,
+      "tags": ["mission"],
+      "title": {
+        "ko": "토머스 코크의 방문과 감리교의 전래",
+        "en": "Thomas Coke's visit and the arrival of Methodism",
+        "zh-TW": "托馬斯·科克來訪與衛理公會傳入"
+      },
+      "text": {
+        "ko": "Encyclopedia.com은 감리교가 1787년 영국 선교사 토머스 코크의 방문으로 들어왔다고 적는다. 코펜하겐대학교의 한 연구 문서는 코크가 폭풍 때문에 앤티가에 먼저 상륙한 뒤 도미니카, 세인트빈센트, 세인트키츠 등을 돌았다고 쓴다.",
+        "en": "Encyclopedia.com dates the arrival of Methodism to 1787, when the English missionary Thomas Coke visited the island. A University of Copenhagen working paper says that after reaching Antigua, Coke went on to visit Dominica, St Vincent, St Christopher, Nevis and St Eustatius.",
+        "zh-TW": "Encyclopedia.com指衛理公會於1787年隨英國宣教士托馬斯·科克來訪而傳入。哥本哈根大學的一份工作論文則說，科克先抵達安地卡，之後陸續造訪多米尼克、聖文森、聖克里斯多福、尼維斯和聖尤斯特歇斯。"
+      },
+      "sources": [1, 6]
+    },
+    {
+      "year": "1877–1927",
+      "from": 1877,
+      "to": 1927,
+      "tags": ["founding"],
+      "title": {
+        "ko": "윈드워드 제도 성공회 교구의 설립",
+        "en": "The Anglican Diocese of the Windward Islands",
+        "zh-TW": "向風群島聖公會教區成立"
+      },
+      "text": {
+        "ko": "1877년 11월 8일 세인트빈센트 그레나딘, 그레나다, 토바고가 바베이도스 교구에서 갈라져 윈드워드 제도 교구가 세워졌다. 이후 1927년까지는 바베이도스 주교가 이 교구도 맡았고, 1927년 은퇴하는 바베이도스 주교 앨프리드 버클리가 처음으로 전임 주교에 선출됐다.",
+        "en": "On 8 November 1877 the Diocese of the Windward Islands was created from St Vincent and the Grenadines, Grenada and Tobago, separated from the Diocese of Barbados. The bishop of Barbados also served it until 1927, when Alfred Berkeley, the retiring Bishop of Barbados, was elected its first full-time bishop.",
+        "zh-TW": "1877年11月8日，聖文森及格瑞那丁、格瑞那達和多巴哥自巴貝多教區分出，成立向風群島教區。1927年以前由巴貝多主教兼管；1927年，卸任的巴貝多主教阿爾弗雷德·伯克利（Alfred Berkeley）被選為首任專任主教。"
+      },
+      "sources": [4]
+    },
+    {
+      "year": "1901–1903",
+      "from": 1901,
+      "to": 1903,
+      "tags": ["mission", "founding"],
+      "title": {
+        "ko": "안식교 선교사의 도착과 첫 예배당",
+        "en": "Seventh-day Adventist missionaries and the first chapel",
+        "zh-TW": "基督復臨安息日會宣教士抵達與第一座禮拜堂"
+      },
+      "text": {
+        "ko": "1901년 10월 16일 미국 미시간 출신의 E. 반 듀슨 부부가 섬에 도착했고, 이들이 첫 안식교 외국인 선교사로 기록된다. 이들이 몬트로즈에 지은 목조 예배당은 1903년 7월 12일 봉헌됐다.",
+        "en": "On 16 October 1901 Elder E. van Deusen and his wife arrived from Michigan, recorded as the first Seventh-day Adventist foreign missionaries on the island. The wooden chapel they built at Montrose was dedicated on 12 July 1903.",
+        "zh-TW": "1901年10月16日，來自美國密西根州的E. 范杜森（van Deusen）夫婦抵達該島，被記為首批來島的基督復臨安息日會外國宣教士。他們在蒙特羅斯興建的木造禮拜堂於1903年7月12日奉獻。"
+      },
+      "sources": [11, 1]
+    },
+    {
+      "year": "1912",
+      "from": 1912,
+      "tags": ["persecution", "politics"],
+      "title": {
+        "ko": "셰이커금지조례",
+        "en": "The Shakerism Prohibition Ordinance",
+        "zh-TW": "《震顫派禁止條例》"
+      },
+      "text": {
+        "ko": "노예 해방 뒤 농장 사회에서 생겨난 셰이커 신앙은 공식 인정을 받지 못했고, 1901년 10월 11일 신문 『센트리』의 기사가 반대 운동의 첫 신호로 꼽힌다. 식민 정부는 1912년 10월 1일 셰이커금지조례를 통과시켜 이 신앙을 불법으로 만들었다. 이 신앙은 이후 영적 침례교라는 이름으로 알려졌다.",
+        "en": "The Shaker faith, which arose in the plantation society after emancipation, was never officially recognised, and a Sentry newspaper article of 11 October 1901 is cited as the first public sign of a campaign against it. The colonial government passed the Shakerism Prohibition Ordinance on 1 October 1912, making the faith illegal. It later became known as the Spiritual Baptists.",
+        "zh-TW": "廢奴後在農園社會中興起的震顫派信仰一直未獲官方承認，1901年10月11日《哨兵報》（Sentry）的一篇文章被視為反對運動的第一個公開信號。殖民政府於1912年10月1日通過《震顫派禁止條例》，使這一信仰成為非法，此後它才以屬靈浸信會之名為人所知。"
+      },
+      "sources": [7, 9, 1]
+    },
+    {
+      "year": "1937–1951",
+      "from": 1937,
+      "to": 1951,
+      "tags": ["persecution", "politics"],
+      "title": {
+        "ko": "셰이커 재판과 폐지 운동",
+        "en": "Trials and the campaign for repeal",
+        "zh-TW": "審判與廢除法令的運動"
+      },
+      "text": {
+        "ko": "1937년 입법회의에 들어간 조지 매킨토시는 1939~1950년 조례 폐지 동의안을 거듭 냈다. 1940년 바루알리 치안법원에 약 40명의 셰이커가 기소됐으나 경고만 받고 풀려났다. 1951년 변호사 밀턴 케이토가 마리아쿠아에서 셰이커 사건을 승소로 이끌었고, 이 판결로 사실상 기소가 끝났다.",
+        "en": "George McIntosh, who entered the Legislative Council in 1937, moved repeatedly in 1939-1950 to repeal the ordinance. In 1940 about 40 Shakers were brought before the Barrouallie magistrate's court and were cautioned and dismissed. In 1951 the lawyer Milton Cato won a Shaker case at Marriaqua, and that decision is described as effectively ending prosecutions.",
+        "zh-TW": "1937年進入立法會議的喬治·麥金托什（George McIntosh）在1939至1950年間多次提案廢除該條例。1940年約40名震顫派信徒被帶到巴魯阿利（Barrouallie）治安法庭，結果僅被告誡後釋放。1951年律師米爾頓·凱托（Milton Cato）在馬里亞誇（Marriaqua）勝訴，這項判決被認為使檢控事實上告終。"
+      },
+      "sources": [8, 7]
+    },
+    {
+      "year": "1965",
+      "from": 1965,
+      "tags": ["politics"],
+      "title": {
+        "ko": "셰이커금지조례의 폐지",
+        "en": "Repeal of the Shakerism Prohibition Ordinance",
+        "zh-TW": "廢除《震顫派禁止條例》"
+      },
+      "text": {
+        "ko": "1965년 3월 22일 에버니저 조슈아 수석장관이 이끄는 입법회의가 1912년 조례를 폐지했다. 조례가 효력을 가진 지 53년 만이었고, 야당 지도자 밀턴 케이토가 폐지안을 지지했다. 폐지는 1965년 제7호 조례로 이뤄졌다고 한다.",
+        "en": "On 22 March 1965 the Legislative Council under Chief Minister Ebenezer Joshua repealed the 1912 ordinance, 53 years after it was passed; the Opposition leader Milton Cato supported the motion. The repeal is reported to have been made by Ordinance No. 7 of 1965.",
+        "zh-TW": "1965年3月22日，在首席部長埃本尼澤·約書亞（Ebenezer Joshua）領導下，立法會議廢除了1912年的條例，距其通過已53年；反對黨領袖米爾頓·凱托支持該動議。據報導，廢除是以1965年第7號條例完成的。"
+      },
+      "sources": [9, 10, 8, 7]
+    },
+    {
+      "year": "1980–2001",
+      "from": 1980,
+      "to": 2001,
+      "tags": ["revival", "statistics"],
+      "title": {
+        "ko": "오순절교회의 급성장",
+        "en": "Rapid growth of Pentecostal churches",
+        "zh-TW": "五旬節派教會快速成長"
+      },
+      "text": {
+        "ko": "Encyclopedia.com에 따르면 오순절교회 신도는 1980년 3,941명에서 1991년 1만 1,000명 이상, 2001년 1만 8,708명으로 늘었다. 이 사전은 오순절교회의 기원 자체는 기록이 없다고 적는다.",
+        "en": "According to Encyclopedia.com, Pentecostal membership grew from 3,941 in 1980 to over 11,000 in 1991 and 18,708 in 2001. The same entry notes that the origins of Pentecostalism on the islands are undocumented.",
+        "zh-TW": "據Encyclopedia.com，五旬節派信徒人數從1980年的3,941人增至1991年的逾11,000人，2001年達18,708人。該條目也指出，五旬節派在當地的起源並無文獻記載。"
+      },
+      "sources": [1]
+    }
+  ],
+  "issues": [
+    {
+      "asOf": "2012",
+      "tags": ["statistics"],
+      "title": {
+        "ko": "2012년 총조사의 교파별 신자 수",
+        "en": "Denominations in the 2012 census",
+        "zh-TW": "2012年人口普查的宗派人數"
+      },
+      "text": {
+        "ko": "2012년 총조사에서 오순절교회는 3만 108명(27.57%)으로 2001년의 17.61%에서 크게 늘었다. 성공회는 1만 5,175명(13.9%)으로 17.75%에서 줄었고, 안식교는 1만 2,710명, 영적 침례교는 9,675명, 감리교는 9,458명, 복음주의는 4,118명, 로마 가톨릭은 6,877명이었다. 무종교는 8,147명이었다.",
+        "en": "In the 2012 census Pentecostals numbered 30,108 (27.57%), up from 17.61% in 2001. Anglicans numbered 15,175 (13.9%), down from 17.75%. Seventh-day Adventists were 12,710, Spiritual Baptists 9,675, Methodists 9,458, Evangelicals 4,118 and Roman Catholics 6,877; 8,147 reported no religion.",
+        "zh-TW": "2012年人口普查中，五旬節派有30,108人（27.57%），高於2001年的17.61%；聖公會有15,175人（13.9%），低於2001年的17.75%。基督復臨安息日會12,710人、屬靈浸信會9,675人、衛理公會9,458人、福音派4,118人、羅馬天主教6,877人；無宗教者8,147人。"
+      },
+      "sources": [13]
+    },
+    {
+      "asOf": "2024",
+      "tags": ["politics"],
+      "title": {
+        "ko": "영적 침례교 해방의 날 공휴일",
+        "en": "Spiritual Baptist Liberation Day as a public holiday",
+        "zh-TW": "屬靈浸信會解放日成為公共假日"
+      },
+      "text": {
+        "ko": "2002년 3월 28일 의회는 5월 21일을 영적 침례교 예배 자유 공식 인정의 날로 정하는 두 조항짜리 법을 통과시켰고, 이 법은 2002년 4월 16일 발효됐다. 2024년 8월 의회는 공휴일법 개정안(Public Holiday (Amendment) Bill, 2024)을 만장일치로 통과시켜 5월 21일을 영적 침례교의 공휴일로 삼았다. 영적 침례교는 1951년 5월 21일 법정 승리를 기념해 이날을 지켜 왔다.",
+        "en": "On 28 March 2002 Parliament passed a two-clause law naming 21 May the Spiritual Baptist Official Recognition of Freedom to Worship Day, in force from 16 April 2002. In August 2024 Parliament unanimously passed the Public Holiday (Amendment) Bill, 2024, making 21 May a public holiday. Spiritual Baptists have observed the date in memory of their court victory of 21 May 1951.",
+        "zh-TW": "2002年3月28日，國會通過一項兩條條文的法律，將5月21日定為屬靈浸信會正式承認敬拜自由日，自2002年4月16日起生效。2024年8月，國會一致通過《公共假日（修正）法案2024》，把5月21日定為公共假日。屬靈浸信會長期以來是為紀念1951年5月21日的法庭勝訴而守這一天。"
+      },
+      "sources": [10, 9]
+    },
+    {
+      "asOf": "2012",
+      "tags": ["founding", "statistics"],
+      "title": {
+        "ko": "안식교 세인트빈센트 그레나딘 선교회 승격",
+        "en": "Adventists become a mission in their own right",
+        "zh-TW": "復臨安息日會升格為當地差會"
+      },
+      "text": {
+        "ko": "안식교의 세인트빈센트 그레나딘 조직은 2012년 5월 8일 카리브 연합회의 만장일치 표결로 선교회(Mission) 지위를 얻었고, 11월 7일 리치랜드파크 교회에서 수여식이 열렸다. 카리브 연합회에서 세 번째로 이 지위를 얻은 지역이었고, 초대 회장은 더머스 뱁티스트 목사였다.",
+        "en": "The Seventh-day Adventist church in Saint Vincent and the Grenadines was granted mission status by a unanimous vote of the Caribbean Union on 8 May 2012, and the status was conferred at a ceremony at the Richland Park church on 7 November 2012. It was the third territory in the Caribbean Union to receive that status, with Pastor Dermoth Baptiste as its first president.",
+        "zh-TW": "基督復臨安息日會在聖文森及格瑞那丁的組織，於2012年5月8日經加勒比聯合會一致表決取得差會（Mission）地位，並於11月7日在里奇蘭公園教會舉行授予典禮。這是加勒比聯合會中第三個獲此地位的地區，首任會長為德莫斯·巴蒂斯特（Dermoth Baptiste）牧師。"
+      },
+      "sources": [12]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "Saint Vincent and Grenadines",
+      "publisher": "Encyclopedia.com",
+      "url": "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/saint-vincent-and-grenadines",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 2,
+      "title": "About St. George's Cathedral",
+      "publisher": "Anglican Diocese of the Windward Islands",
+      "url": "https://www.anglicanswi.org/?p=21527",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 3,
+      "title": "200-year milestone for St. George's Cathedral",
+      "publisher": "One News St Vincent (2020-09-06)",
+      "url": "https://onenewsstvincent.com/2020/09/06/200-year-milestone-for-st-georges-cathedral/",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 4,
+      "title": "About our Diocese",
+      "publisher": "Anglican Diocese of the Windward Islands",
+      "url": "https://www.anglicanswi.org/?p=21411",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 5,
+      "title": "St George's Cathedral is 185",
+      "publisher": "Searchlight (2005-09-09)",
+      "url": "https://www.searchlight.vc/news/2005/09/09/st-georges-cathedral-is-185/",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 6,
+      "title": "Working paper 3 (In the Same Sea)",
+      "publisher": "University of Copenhagen, inthesamesea.ku.dk (2022-01-19)",
+      "url": "https://inthesamesea.ku.dk/blog/working-paper-3/",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 7,
+      "title": "To Spiritual Baptists of SVG (Dr. Adrian Fraser)",
+      "publisher": "Searchlight (2009-05-22)",
+      "url": "https://searchlight.vc/searchlight/dr-fraser/2009/05/22/to-spiritual-baptists-of-svg",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 8,
+      "title": "George McIntosh and the struggle for the liberation of the Shakers (Spiritual Baptists) (Dr. Adrian Fraser)",
+      "publisher": "Searchlight (2024-08-30)",
+      "url": "https://www.searchlight.vc/dr-fraser/2024/08/30/george-mcintosh-struggle-liberation-shakers-spiritual-baptists",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 9,
+      "title": "Spiritual Baptist Liberation Day (article on the May 21 holiday)",
+      "publisher": "St Vincent Times",
+      "url": "https://www.stvincenttimes.com/?p=224965",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 10,
+      "title": "Spiritual Baptist Day now a public holiday in St Vincent",
+      "publisher": "Caribbean National Weekly (2024-08-28)",
+      "url": "https://www.caribbeannationalweekly.com/uncategorized/spiritual-baptist-day-now-a-public-holiday-in-st-vincent/",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 11,
+      "title": "Celebrations for the 65th anniversary of the Kingstown SDA church continue this weekend",
+      "publisher": "Searchlight (2019-08-09)",
+      "url": "https://www.searchlight.vc/news/2019/08/09/celebrations-for-the-65th-anniversary-of-the-kingstown-sda-church-continue-this-weekend",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 12,
+      "title": "Local SDA church now responsible for its own governance",
+      "publisher": "Searchlight (2012-11-16)",
+      "url": "https://www.searchlight.vc/front-page/2012/11/16/local-sda-church-now-responsible-for-its-own-governance",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 13,
+      "title": "Majority of Vincentians belong to Pentecostal faith - 2012 census",
+      "publisher": "Searchlight (2015-02-06)",
+      "url": "https://www.searchlight.vc/news/2015/02/06/majority-of-vincentians-belong-to-pentecostal-faith-2012-census",
+      "accessed": "2026-12-11"
+    }
+  ]
+}

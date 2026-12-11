@@ -1,0 +1,293 @@
+{
+  "country": "dm",
+  "status": "published",
+  "updated": "2026-12-11",
+  "firstYear": 1787,
+  "title": {
+    "ko": "도미니카 연방 개신교 역사",
+    "en": "Protestant history of Dominica",
+    "zh-TW": "多米尼克基督新教歷史"
+  },
+  "summary": {
+    "ko": "1787년 토머스 코크의 방문으로 시작된 감리교 선교, 영국 식민 통치 아래의 성공회, 1904년에 들어온 재림교와 2017년 허리케인 마리아의 피해까지, 가톨릭이 다수인 섬나라 도미니카 연방의 개신교 흐름을 정리했다.",
+    "en": "Protestantism in Catholic-majority Dominica: Thomas Coke's 1787 Methodist visit, Anglicanism under British rule, the Adventist message of 1904 and the damage of Hurricane Maria in 2017.",
+    "zh-TW": "整理以天主教為多數的島國多米尼克的基督新教發展：1787年柯克（Thomas Coke）來訪開啟的衛理公會宣教、英國統治下的聖公會、1904年傳入的復臨派，以及2017年颶風瑪麗亞造成的損害。"
+  },
+  "overview": {
+    "ko": [
+      "도미니카 연방(카리브해의 도미니카)은 프랑스 식민 시기의 영향으로 가톨릭이 다수인 나라다. 개신교는 영국 지배기에 들어왔다. 감리교 선교는 1787년 1월 토머스 코크 박사의 방문에서 시작된 것으로 알려져 있고, 로조의 성조지 성공회 교회는 1820년대에 세워졌으며, 성공회 교구(안티과 교구)는 1842년 도미니카를 관할 구역에 포함했다.",
+      "19세기 중반 로조에서는 감리교 공동체가 자라 1865년 무렵 영향력 있는 인물들을 얻었고, 베데스다 감리교회는 1893년에 완공됐다. 재림교 메시지는 1904년에 섬에 도착했다. 이후 오순절, 침례, 나사렛 등 여러 복음주의 교회가 늘었다.",
+      "2001년 인구조사에서 가톨릭은 61.4%였고, 개신교 가운데 재림교(약 6%), 오순절(약 5.6%), 침례(약 4.1%), 감리교(약 3.7%)가 큰 비중을 차지했다. 2017년 9월 허리케인 마리아는 섬의 교회 건물에 큰 피해를 입혔고, 재림교만 해도 34개 교회 중 28개가 피해를 입거나 파괴됐다. 프리덤하우스는 종교의 자유가 헌법으로 보호되며 대체로 지켜진다고 평가한다."
+    ],
+    "en": [
+      "Dominica, the Caribbean island nation, is Catholic-majority because of its French colonial past, and Protestantism arrived under British rule. Methodist work is traced to a visit by Dr Thomas Coke in January 1787, St George's Anglican Church in Roseau was built in the 1820s, and the Anglican Diocese of Antigua, created in 1842, included Dominica in its territory.",
+      "By the mid-nineteenth century a Methodist community was growing in Roseau and had gained influential supporters by 1865; the Bethesda Methodist Church was completed in 1893. The Adventist message reached the island in 1904. Pentecostal, Baptist, Nazarene and other evangelical churches grew later.",
+      "In the 2001 census Catholics were 61.4% of the population, and among Protestants the Seventh-day Adventists (about 6%), Pentecostals (5.6%), Baptists (4.1%) and Methodists (3.7%) were the largest groups. Hurricane Maria in September 2017 badly damaged church buildings across the island; 28 of the 34 Adventist churches alone were damaged or destroyed. Freedom House rates freedom of religion as protected by the constitution and generally respected."
+    ],
+    "zh-TW": [
+      "加勒比海島國多米尼克因法國殖民歷史而以天主教為多數，基督新教則是在英國統治時期傳入。衛理公會的工作可追溯到1787年1月柯克博士（Thomas Coke）的來訪；羅梭的聖喬治聖公會教堂建於1820年代；1842年成立的聖公會安提瓜教區，轄區包括多米尼克。",
+      "19世紀中葉，衛理公會社群在羅梭逐漸壯大，到1865年前後已有具影響力的支持者，伯特斯達衛理公會教堂於1893年落成。復臨派的信息在1904年傳到島上。其後五旬節派、浸信會、拿撒勒會等福音派教會陸續增長。",
+      "2001年人口普查中，天主教徒占61.4%；基督新教中，基督復臨安息日會（約6%）、五旬節派（5.6%）、浸信會（4.1%）與衛理公會（3.7%）占比較大。2017年9月的颶風瑪麗亞重創全島教堂建築，僅復臨派就有34間教會中的28間受損或被摧毀。自由之家（Freedom House）評估，宗教自由受憲法保障，大致獲得尊重。"
+    ]
+  },
+  "events": [
+    {
+      "year": "1787",
+      "from": 1787,
+      "tags": [
+        "mission"
+      ],
+      "title": {
+        "ko": "토머스 코크의 방문과 감리교 선교의 시작",
+        "en": "Thomas Coke's visit and the start of Methodist work",
+        "zh-TW": "柯克來訪與衛理公會宣教的開端"
+      },
+      "text": {
+        "ko": "역사가 레녹스 호니처치에 따르면 도미니카의 감리교 선교 활동은 1787년 1월 토머스 코크 박사가 섬을 방문하면서 시작됐다. 코크는 '감리교 선교의 아버지'로 불리며, 웨블리 부인의 집에서 설교했다고 전해진다. 일부 자료는 도미니카 선교의 설립을 1788년으로 적는다.",
+        "en": "According to the historian Lennox Honychurch, Methodist missionary activity in Dominica dates from January 1787, when Dr Thomas Coke visited the island. Coke, known as the 'Father of Methodist Missions', is said to have preached in the house of Mrs Webley. Some accounts date the founding of the Dominica mission to 1788.",
+        "zh-TW": "據歷史學者萊諾克斯·霍尼丘奇（Lennox Honychurch）所述，多米尼克的衛理公會宣教活動始於1787年1月柯克博士（Thomas Coke）造訪該島。柯克被稱為「衛理公會宣教之父」，相傳他曾在韋伯利夫人（Mrs Webley）家中講道。也有資料把多米尼克宣教站的設立定在1788年。"
+      },
+      "sources": [
+        1
+      ]
+    },
+    {
+      "year": "1820s",
+      "from": 1820,
+      "tags": [
+        "founding"
+      ],
+      "title": {
+        "ko": "로조의 성조지 성공회 교회",
+        "en": "St George's Anglican Church in Roseau",
+        "zh-TW": "羅梭的聖喬治聖公會教堂"
+      },
+      "text": {
+        "ko": "수도 로조의 성조지 성공회 교회는 1820년대에 세워졌고, 1899년 제단 부분이 새로 설계됐으며 1902년에는 영국 투자자들의 영향력이 클 때 확장됐다. 작가 진 리스가 이곳에서 세례를 받았다.",
+        "en": "St George's Anglican Church in the capital, Roseau, was built in the 1820s; its chancel was redesigned in 1899 and the church was enlarged in 1902, when British investors were prominent in Dominica. The writer Jean Rhys was christened there.",
+        "zh-TW": "首都羅梭的聖喬治聖公會教堂建於1820年代，1899年重新設計了聖壇部分，1902年在英國投資者活躍於多米尼克之際擴建。作家珍·瑞絲（Jean Rhys）曾在此受洗。"
+      },
+      "sources": [
+        2
+      ]
+    },
+    {
+      "year": "1842",
+      "from": 1842,
+      "tags": [
+        "founding",
+        "politics"
+      ],
+      "title": {
+        "ko": "안티과 교구 설치와 영국 성공회의 지위",
+        "en": "The Diocese of Antigua and Anglican establishment",
+        "zh-TW": "安提瓜教區成立與聖公會的地位"
+      },
+      "text": {
+        "ko": "도미니카를 관할하는 성공회 교구는 1842년 바베이도스 교구가 나뉘면서 안티과 및 리워드 제도 교구로 세워졌고, 첫 주교는 다니엘 데이비스였다. 오늘의 북동카리브·아루바 교구에 이르는 이 교구는 영국령 카리브 지역의 '국교회'로서 1969년 국교 지위가 폐지될 때까지 공적 자금을 받았다고 위키백과는 설명한다.",
+        "en": "The Anglican diocese covering Dominica was founded in 1842 as the Diocese of Antigua and the Leeward Islands, split from the Diocese of Barbados, with Daniel Davis as its first bishop. Wikipedia states that this diocese, now the Diocese of the North East Caribbean and Aruba, was the 'Established Church' in the British Caribbean territories and received public funds until disestablishment in 1969.",
+        "zh-TW": "涵蓋多米尼克的聖公會教區於1842年從巴貝多教區分出，成立為安提瓜與背風群島教區，首任主教為丹尼爾·戴維斯（Daniel Davis）。維基百科指出，這個今日稱為東北加勒比及阿魯巴教區的教區，曾是英屬加勒比領地的「國教會」，並領取公費，直到1969年國教地位廢除。"
+      },
+      "sources": [
+        3
+      ]
+    },
+    {
+      "year": "1865–1893",
+      "from": 1865,
+      "to": 1893,
+      "tags": [
+        "founding",
+        "social"
+      ],
+      "title": {
+        "ko": "로조 감리교 공동체의 성장과 베데스다 교회",
+        "en": "Roseau's Methodist community grows; Bethesda Church",
+        "zh-TW": "羅梭衛理公會社群成長與伯特斯達教堂"
+      },
+      "text": {
+        "ko": "레녹스 호니처치에 따르면 1865년 무렵 감리교는 교사·설교자·신문 편집자·정치인인 조지 찰스 팔코너와 옛 프랑스계 가문 출신 개종자(벨로, 파델) 등 영향력 있는 인물을 얻었다. 감리교 공동체가 자라면서 베데스다 감리교회가 세워지기 시작해 1893년에 완공됐고, 오늘날 로조 대성당 옆에 서 있다.",
+        "en": "According to Honychurch, by 1865 the Methodists had influential men on their side, notably the teacher, preacher, newspaper editor and politician George Charles Falconer and converted descendants of old French families such as the Bellots and Fadelles. As the community grew, the Bethesda Methodist Church was begun and completed in 1893; it stands beside Roseau Cathedral.",
+        "zh-TW": "據霍尼丘奇所述，到1865年前後，衛理公會已獲得有影響力的人物支持，包括集教師、傳道人、報紙編輯與政治人物於一身的喬治·查爾斯·法爾科納（George Charles Falconer），以及貝洛（Bellot）、法德爾（Fadelle）等舊法國家族皈信的後裔。隨著社群成長，伯特斯達衛理公會教堂動工並於1893年完工，今日與羅梭主教座堂相鄰。"
+      },
+      "sources": [
+        1
+      ]
+    },
+    {
+      "year": "1904",
+      "from": 1904,
+      "tags": [
+        "mission"
+      ],
+      "title": {
+        "ko": "재림교 메시지의 도착",
+        "en": "The Adventist message arrives",
+        "zh-TW": "復臨信息傳入"
+      },
+      "text": {
+        "ko": "재림교 단체 마라나타 볼런티어스 인터내셔널의 안내 자료에 따르면 재림교 메시지는 1904년 도미니카에 도착했다. 같은 자료는 2017년 기준 재림교 신자를 약 7,000명으로 적는다.",
+        "en": "According to an information sheet from the Adventist volunteer organisation Maranatha Volunteers International, the Adventist message arrived on the island in 1904. The same sheet gives Adventist membership as about 7,000 (c. 2017).",
+        "zh-TW": "據復臨派志工組織「瑪拉那他志工國際」（Maranatha Volunteers International）的資料頁所載，復臨信息於1904年傳到多米尼克。同一資料頁列出復臨派信徒約7,000人（約2017年）。"
+      },
+      "sources": [
+        4
+      ]
+    },
+    {
+      "year": "1979",
+      "from": 1979,
+      "tags": [
+        "social"
+      ],
+      "title": {
+        "ko": "허리케인 데이비드와 성조지 교회의 재건",
+        "en": "Hurricane David and the rebuilding of St George's",
+        "zh-TW": "颶風大衛與聖喬治教堂重建"
+      },
+      "text": {
+        "ko": "1979년 허리케인 데이비드로 성조지 성공회 교회가 크게 파손돼 재건과 함께 확장됐다. 마라나타는 1980년대에 이 허리케인으로 입은 피해를 복구하는 데 건물 재건 사업을 했다고 밝힌다.",
+        "en": "Hurricane David in 1979 considerably damaged St George's Anglican Church, which was then rebuilt and enlarged. Maranatha says it rebuilt structures in the 1980s after the hurricane devastated Dominica.",
+        "zh-TW": "1979年颶風大衛嚴重損壞聖喬治聖公會教堂，教堂隨後重建並擴大。瑪拉那他表示，颶風重創多米尼克後，該組織於1980年代協助重建了一些建築。"
+      },
+      "sources": [
+        2,
+        4
+      ]
+    },
+    {
+      "year": "2017",
+      "from": 2017,
+      "tags": [
+        "social",
+        "statistics"
+      ],
+      "title": {
+        "ko": "허리케인 마리아와 교회 건물의 피해",
+        "en": "Hurricane Maria and the damage to church buildings",
+        "zh-TW": "颶風瑪麗亞與教會建築受損"
+      },
+      "text": {
+        "ko": "2017년 9월 18일 허리케인 마리아가 덮치면서 성조지 성공회 교회의 지붕이 무너졌다. 마라나타는 재림교 교회 34곳 중 28곳이 피해를 입거나 파괴됐다고 밝혔고, 자메이카 연합회가 전한 보도는 29곳이 완전히 파괴되고 5곳만 쓸 수 있다고 전했다. 보도마다 수치가 다르다.",
+        "en": "When Hurricane Maria struck on 18 September 2017, the roof of St George's Anglican Church was destroyed. Maranatha says 28 of the 34 Adventist churches were damaged or destroyed, while a report carried by the Jamaica Union Conference spoke of 29 completely destroyed and only five able to operate; the figures differ between reports.",
+        "zh-TW": "2017年9月18日颶風瑪麗亞襲擊，聖喬治聖公會教堂的屋頂被摧毀。瑪拉那他表示復臨派34間教會中有28間受損或被毀；牙買加聯合會轉載的報導則稱有29間完全被毀、僅5間可使用，各報導的數字不一。"
+      },
+      "sources": [
+        2,
+        4,
+        5
+      ]
+    }
+  ],
+  "issues": [
+    {
+      "asOf": "2001",
+      "tags": [
+        "statistics"
+      ],
+      "title": {
+        "ko": "2001년 인구조사의 교파 분포",
+        "en": "Denominations in the 2001 census",
+        "zh-TW": "2001年人口普查的宗派分布"
+      },
+      "text": {
+        "ko": "파테오스 종교 도서관이 인용한 2001년 인구조사에서 가톨릭은 61.4%, 재림교 6%, 오순절 5.6%, 침례 4.1%, 감리교 3.7%, 하나님의교회(Church of God) 1.2%, 기타 기독교 7.7%였고 종교가 없다는 응답은 6.1%였다. 성공회, 형제교회, 그리스도의교회, 나사렛교회도 있다고 하지만 비율은 제시되지 않았다.",
+        "en": "In the 2001 census as cited by the Patheos Religion Library, Catholics were 61.4%, Seventh-day Adventists 6%, Pentecostals 5.6%, Baptists 4.1%, Methodists 3.7%, Church of God 1.2% and other Christians 7.7%, with 6.1% reporting no religion. Anglicans, Christian Brethren, Churches of Christ and Nazarenes are also present, but no percentages are given.",
+        "zh-TW": "據Patheos宗教圖書館引用的2001年人口普查，天主教徒占61.4%，復臨派6%、五旬節派5.6%、浸信會4.1%、衛理公會3.7%、神的教會（Church of God）1.2%、其他基督徒7.7%，另有6.1%無宗教信仰。聖公會、弟兄會、基督教會與拿撒勒會也存在，但未提供比例。"
+      },
+      "sources": [
+        6
+      ]
+    },
+    {
+      "asOf": "2017",
+      "tags": [
+        "statistics"
+      ],
+      "title": {
+        "ko": "재림교 신자 약 7,000명",
+        "en": "About 7,000 Adventist members",
+        "zh-TW": "復臨派信徒約7,000人"
+      },
+      "text": {
+        "ko": "마라나타는 도미니카의 재림교 신자를 약 7,000명으로 적고, 같은 자료에서 종교 분포를 가톨릭 61.4%, 개신교 28.6%, 기타 10%로 제시한다(연도는 밝히지 않음). 허리케인 마리아 직후 자메이카 연합회 보도도 영향받은 신자를 7,000명 넘게 전했다.",
+        "en": "Maranatha puts Adventist membership in Dominica at about 7,000 and, in the same sheet, gives the religious breakdown as Roman Catholic 61.4%, Protestant 28.6% and other 10% (no year stated). A Jamaica Union Conference report after Hurricane Maria likewise spoke of more than 7,000 members affected.",
+        "zh-TW": "瑪拉那他把多米尼克的復臨派信徒數列為約7,000人，並在同一資料頁列出宗教分布：天主教61.4%、基督新教28.6%、其他10%（未註明年份）。颶風瑪麗亞後，牙買加聯合會的報導也提到受影響的信徒超過7,000人。"
+      },
+      "sources": [
+        4,
+        5
+      ]
+    },
+    {
+      "asOf": "2024",
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "종교의 자유와 라스타파리 신자 문제",
+        "en": "Freedom of religion and Rastafarian concerns",
+        "zh-TW": "宗教自由與拉斯塔法裡信徒問題"
+      },
+      "text": {
+        "ko": "프리덤하우스의 2024년 보고서는 도미니카에 종교의 자유를 보장하는 헌법과 법률이 있고 대체로 지켜진다며 이 항목에 4점 만점을 줬다. 같은 보고서는 라스타파리 신자들이 경찰의 차별과 프로파일링을 겪었다고 보고했다고 적는다.",
+        "en": "Freedom House's 2024 report says freedom of religion is protected under the constitution and other laws and gives Dominica 4 out of 4 on the question. The same report notes that Rastafarians have reported discrimination and profiling by police.",
+        "zh-TW": "自由之家（Freedom House）2024年報告指出，憲法與其他法律保障宗教自由，並在此項給予多米尼克滿分4分。同一報告也提到，拉斯塔法裡信徒曾反映遭警方歧視與盯梢。"
+      },
+      "sources": [
+        7
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "The Roseau Cathedral and the Methodists (Bernard Lauwyck)",
+      "publisher": "A Virtual Dominica (newsletter, quoting Lennox Honychurch's The Dominica Story and Historic Roseau)",
+      "url": "https://avirtualdominica.com/wp-content/uploads/2015/06/newsletteCathedral_and_the_Methodists.pdf",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 2,
+      "title": "Saint George Anglican Church",
+      "publisher": "Commonwealth Walkway",
+      "url": "https://commonwealthwalkway.info/place/saint-george-anglican-church/",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 3,
+      "title": "Diocese of the North East Caribbean and Aruba",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Diocese_of_the_North_East_Caribbean_and_Aruba",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 4,
+      "title": "Dominica (information sheet)",
+      "publisher": "Maranatha Volunteers International (2018)",
+      "url": "https://maranatha.org/wp-content/uploads/2018/04/Info_Dominica.pdf",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 5,
+      "title": "29 Adventist Churches, 4 Schools Flattened in Dominica",
+      "publisher": "Jamaica Union Conference of Seventh-day Adventists (copy of an Adventist Review / Inter-American Division News report, 2017)",
+      "url": "https://jmunion.org/?p=3829",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 6,
+      "title": "Dominica (Religion Library country profile)",
+      "publisher": "Patheos",
+      "url": "https://www.patheos.com/library/country-profiles/central-america/dominica",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 7,
+      "title": "Dominica: Freedom in the World 2024 Country Report",
+      "publisher": "Freedom House",
+      "url": "https://freedomhouse.org/country/dominica/freedom-world/2024",
+      "accessed": "2026-12-11"
+    }
+  ]
+}

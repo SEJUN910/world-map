@@ -1,0 +1,380 @@
+{
+  "country": "bb",
+  "status": "published",
+  "updated": "2026-12-11",
+  "firstYear": 1627,
+  "title": {
+    "ko": "바베이도스 개신교 역사",
+    "en": "Protestant history of Barbados",
+    "zh-TW": "巴貝多基督新教歷史"
+  },
+  "summary": {
+    "ko": "1627년 영국 정착민과 함께 들어온 성공회, 모라비아·감리교의 노예 선교, 1969년 국교 폐지, 오순절 교회의 성장까지 바베이도스 개신교의 흐름을 정리했습니다.",
+    "en": "Barbadian Protestant history: the Church of England arriving with the 1627 settlers, Moravian and Methodist work among the enslaved, disestablishment in 1969 and Pentecostal growth.",
+    "zh-TW": "從1627年隨英國移民而來的聖公會、摩拉維亞與衛理公會對奴隸的宣教、1969年取消國教地位，到五旬節派的成長，整理巴貝多基督新教的發展。"
+  },
+  "overview": {
+    "ko": [
+      "바베이도스의 개신교는 1627년 영국인 정착민과 함께 들어온 영국 국교회에서 시작됐다. 성공회는 섬의 첫 공식 종교가 되었고 교구 교회와 교구 평의회를 통해 지방 행정과도 얽혔다. 18세기 초에는 코드링턴의 농장이 복음전파협회에 넘어가 신학교 재원이 되었는데, 그 농장에서도 노예 노동이 이어졌다.",
+      "1765년 모라비아 교회, 1789년 감리교가 노예 인구를 대상으로 선교를 시작했다. 초기 개종자는 적었고 감리교는 예배당 파괴와 금지 시도를 겪었다. 1824년 바베이도스 교구가 설치되었고, 19세기말에는 제칠일안식일예수재림교회가, 20세기에는 하나님의 새언약교회 같은 오순절 교회가 들어와 자랐다.",
+      "1966년 독립 뒤 1969년 성공회는 국교 지위와 국가 재정 지원을 잃었다. 퓨리서치센터는 2020년 바베이도스의 기독교인을 인구의 77.3%, 종교 무소속을 20.1%로 추정하며, 2021년 인구조사에서는 종교 무소속 응답이 논쟁이 되었다."
+    ],
+    "en": [
+      "Protestantism in Barbados began with the Church of England, which arrived with the English settlers in 1627. It became the island's first official religion and, through the parish church and vestry, was intertwined with local government. In the early eighteenth century the Codrington estates passed to the Society for the Propagation of the Gospel to fund a college, and enslaved labour continued on them.",
+      "The Moravians (1765) and the Methodists (1789) began work among the enslaved population. Early converts were few, and the Methodists faced the destruction of a chapel and attempts to outlaw them. The Diocese of Barbados was created in 1824; Seventh-day Adventists arrived in the 1890s and Pentecostal bodies such as the New Testament Church of God took root and grew in the twentieth century.",
+      "After independence in 1966 the Anglican Church was disestablished and disendowed in 1969. Pew Research Center estimates that in 2020 Christians were 77.3% of the population and the religiously unaffiliated 20.1%, and the no-religion responses in the 2021 census became a matter of dispute."
+    ],
+    "zh-TW": [
+      "巴貝多的基督新教始於1627年隨英國移民而來的英國國教會（聖公會）。它成為島上第一個官方宗教，並透過教區教堂與教區議事會和地方行政交織在一起。18世紀初，科德林頓的莊園轉交福音傳播會作為神學院經費，莊園上也持續使用奴隸勞動。",
+      "1765年的摩拉維亞教會與1789年的衛理公會開始向奴隸人口宣教。早期歸信者不多，衛理公會還遭遇禮拜堂被毀和被企圖禁止。1824年設立巴貝多教區；19世紀末基督復臨安息日會傳入，20世紀新約神的教會等五旬節派教會扎根成長。",
+      "1966年獨立後，聖公會於1969年取消國教地位並停止國家撥款。皮尤研究中心估計2020年基督徒占人口77.3%，無宗教者占20.1%；2021年人口普查中的無宗教回答則引起爭議。"
+    ]
+  },
+  "events": [
+    {
+      "year": "1627",
+      "from": 1627,
+      "tags": [
+        "founding",
+        "politics"
+      ],
+      "title": {
+        "ko": "영국 국교회와 함께 시작된 바베이도스 식민",
+        "en": "English settlement and the Church of England arrive",
+        "zh-TW": "英國國教會隨殖民而來"
+      },
+      "text": {
+        "ko": "1627년 첫 영구 영국인 정착민이 들어왔고, 이들은 영국 국교회(성공회) 신자였다. 성공회는 섬의 첫 공식 종교가 되었고 각 교구에 교구 교회가 세워졌다. 1675년 런던 주교가 식민지 교회를 공식 관할했고, 1681년 성직자가 처음으로 교구 평의회(베스트리)에 참여했다.",
+        "en": "The first permanent English settlers arrived in 1627 and were Anglicans; the Church of England became the island's first official religion, and each parish has an Anglican parish church. In 1675 the Bishop of London formally took oversight of the colonial churches, and in 1681 clergy became part of the parish vestries for the first time.",
+        "zh-TW": "1627年首批永久定居的英國移民抵達，他們是聖公會（英國國教會）信徒。聖公會成為島上第一個官方宗教，各教區都有教區教堂。1675年倫敦主教正式接管殖民地教會，1681年神職人員首次加入教區議事會（vestry）。"
+      },
+      "sources": [
+        1,
+        2
+      ]
+    },
+    {
+      "year": "1703–1710",
+      "from": 1703,
+      "to": 1710,
+      "tags": [
+        "social",
+        "founding"
+      ],
+      "title": {
+        "ko": "코드링턴 유산과 복음전파협회의 농장",
+        "en": "The Codrington bequest and the SPG estates",
+        "zh-TW": "科德林頓遺贈與福音傳播會的莊園"
+      },
+      "text": {
+        "ko": "크리스토퍼 코드링턴이 신학교 설립을 위해 남긴 바베이도스의 두 농장이 영국 국교회 선교단체인 복음전파협회(SPG)에 넘어갔다. 위키백과는 1710년 그의 사망 뒤로, 영국 식민지 노예제 유산 데이터베이스(LBS)는 1703년으로 적는다. 농장에서는 노예 노동이 이어졌고, 1817~1832년 신고된 노예는 119~152명이었으며 1830년대 보상 청구는 410명을 기록했다.",
+        "en": "Two Barbados estates left by Christopher Codrington to fund a theological college passed to the Society for the Propagation of the Gospel (SPG), the Church of England's mission society. Wikipedia places the transfer after his death in 1710, while the UCL Legacies of British Slavery database says 1703. Enslaved labour continued on the estates: returns from 1817 to 1832 list 119 to 152 enslaved people, and the compensation claim of the 1830s notes 410.",
+        "zh-TW": "克里斯多福·科德林頓為設立神學院而留下的巴貝多兩處莊園，轉交英國國教會的宣教團體福音傳播會（SPG）。維基百科記為1710年他去世之後，倫敦大學學院的「英國奴隸制遺產」資料庫（LBS）則記為1703年。莊園持續使用奴隸勞動：1817至1832年的申報列有119至152名奴隸，1830年代的賠償申請則記載410人。"
+      },
+      "sources": [
+        3,
+        4
+      ]
+    },
+    {
+      "year": "1765",
+      "from": 1765,
+      "tags": [
+        "mission",
+        "social"
+      ],
+      "title": {
+        "ko": "모라비아 교회의 도착",
+        "en": "The Moravians arrive",
+        "zh-TW": "摩拉維亞教會抵達"
+      },
+      "text": {
+        "ko": "1765년 독일에서 온 모라비아 선교사들이 노예 인구를 기독교화하고 교육하겠다는 목표로 바베이도스에 들어왔다. 노예를 교인으로 받아들인 첫 선교단체라는 평가가 있다. 초기 진전은 느려 1790년까지 개종자가 40명에 그쳤고, 1799년 샤론 교회를 지은 뒤 1812년 샤론 한 곳의 회중이 200명을 넘었다. 샤론 교회 측 기록은 샤론 회중이 1768년 번커스 힐에서 시작됐고 1795년 현 위치로 옮겼다고 적는다.",
+        "en": "Moravian missionaries from Germany reached Barbados in 1765 with the aim of Christianising and educating the enslaved population, and are described as the first missionaries to admit enslaved people into their congregations. Progress was slow, with only 40 conversions by 1790; after Sharon church was built in 1799, Sharon alone had a congregation of over 200 in 1812. The Sharon congregation's own account says it began in 1768 at Bunker's Hill and moved to its present site in 1795.",
+        "zh-TW": "1765年，來自德國的摩拉維亞宣教士抵達巴貝多，目標是使奴隸人口信主並接受教育，被認為是最早接納奴隸加入會眾的宣教團體。初期進展緩慢，到1790年只有40人歸信；1799年興建沙龍教會後，1812年僅沙龍一處的會眾就超過200人。沙龍教會自己的記述指出，該會眾1768年在邦克山（Bunker's Hill）成立，1795年遷到現址。"
+      },
+      "sources": [
+        5,
+        6
+      ]
+    },
+    {
+      "year": "1789–1824",
+      "from": 1789,
+      "to": 1824,
+      "tags": [
+        "mission",
+        "persecution"
+      ],
+      "title": {
+        "ko": "감리교의 도착과 예배당 파괴",
+        "en": "Methodism arrives and a chapel is torn down",
+        "zh-TW": "衛理公會抵達與禮拜堂遭毀"
+      },
+      "text": {
+        "ko": "감리교는 1789년 노예 인구를 대상으로 바베이도스에 들어왔으나 약 20년 뒤에도 개종자는 30명 정도였다. 농장주들은 이들을 반노예제 세력으로 여겨 박해했고, 브리지타운의 감리교 예배당이 폭도에게 철거됐다. 이 사건은 한 자료가 1823년, 다른 자료가 1824년 10월 19일로 적는다. 앤 길은 불법 예배 혐의로 치안판사 앞에 끌려가면서도 모임을 이어 갔고 새 예배당 부지를 내놓았다. 감리교를 금지하려는 시도는 여러 번 있었으나 실패했다.",
+        "en": "Methodism reached Barbados in 1789, aimed at the enslaved population, but after about 20 years it had only around 30 converts. Planters, who saw the Methodists as anti-slavery, persecuted them, and a mob pulled down the Methodist chapel in Bridgetown; one source dates this to 1823, another to 19 October 1824. Ann Gill, hauled before magistrates for holding illegal services, kept the class meetings going and gave land for a new chapel. Several attempts to outlaw Methodism failed.",
+        "zh-TW": "衛理公會於1789年來到巴貝多，以奴隸人口為對象，但約20年後歸信者仍只有約30人。種植園主視其為反奴隸制勢力而加以迫害，布里奇敦的衛理公會禮拜堂被暴徒拆毀；一份資料記為1823年，另一份記為1824年10月19日。安・吉爾（Ann Gill）因舉行非法聚會被帶到治安官面前，仍堅持維持小組聚會，並捐出土地興建新禮拜堂。多次禁止衛理公會的企圖都未成功。"
+      },
+      "sources": [
+        7,
+        8
+      ]
+    },
+    {
+      "year": "1824–1825",
+      "from": 1824,
+      "to": 1825,
+      "tags": [
+        "founding",
+        "social"
+      ],
+      "title": {
+        "ko": "바베이도스 교구 설치",
+        "en": "The Diocese of Barbados is created",
+        "zh-TW": "巴貝多教區設立"
+      },
+      "text": {
+        "ko": "1824년 윌리엄 하트 콜리지가 초대 바베이도스 주교로 임명되어 1825년 1월 29일 도착했다. 그 전까지 이 지역 교회는 런던 주교의 관할 아래 있었다. 그의 재임 중 교회가 운영하는 학교는 8곳에서 83곳으로 늘었다고 한다.",
+        "en": "William Hart Coleridge was appointed the first Bishop of Barbados in 1824 and arrived on 29 January 1825; until then the colonial churches had been under the Bishop of London. During his episcopate the number of schools is said to have risen from eight to eighty-three.",
+        "zh-TW": "1824年威廉・哈特・柯立芝（William Hart Coleridge）被任命為首任巴貝多主教，1825年1月29日抵達；此前殖民地教會由倫敦主教管轄。據稱在他任內，教會學校由8所增至83所。"
+      },
+      "sources": [
+        2
+      ]
+    },
+    {
+      "year": "1891–1933",
+      "from": 1891,
+      "to": 1933,
+      "tags": [
+        "mission",
+        "founding"
+      ],
+      "title": {
+        "ko": "제칠일안식일예수재림교회의 도입",
+        "en": "Seventh-day Adventists arrive",
+        "zh-TW": "基督復臨安息日會傳入"
+      },
+      "text": {
+        "ko": "제칠일안식일예수재림교회의 첫 선교사가 1891년 바베이도스에 도착했고, 이 교단은 1933년 법인으로 등록한 뒤 교세가 늘었다.",
+        "en": "The first Seventh-day Adventist missionary arrived in Barbados in 1891, and the denomination was incorporated in 1933 and has since multiplied.",
+        "zh-TW": "基督復臨安息日會的第一位宣教士於1891年抵達巴貝多，該教會1933年完成法人登記，此後信徒增加。"
+      },
+      "sources": [
+        1
+      ]
+    },
+    {
+      "year": "1936",
+      "from": 1936,
+      "tags": [
+        "founding",
+        "revival"
+      ],
+      "title": {
+        "ko": "하나님의 새언약교회와 오순절 교회의 확산",
+        "en": "The New Testament Church of God and Pentecostal growth",
+        "zh-TW": "新約神的教會與五旬節派的擴展"
+      },
+      "text": {
+        "ko": "1936년 미국 하나님의 교회(Church of God)의 J. H. 잉그램이 바베이도스의 오순절 목사 J. H. 마셜을 교단에 받아들이면서 바베이도스의 하나님의 새언약교회(New Testament Church of God)가 시작됐다. 2년 안에 지역 교회가 15곳이 되었고, 1965년 바베이도스 성경대학이 일꾼 양성을 시작했으며 1972년부터 현지인이 감독을 맡았다.",
+        "en": "The New Testament Church of God began in Barbados in 1936, when J. H. Ingram of the Church of God received J. H. Marshall, a Barbadian Pentecostal pastor, into that body. Within two years it had 15 local congregations; the Barbados Bible College began training workers in 1965, and from 1972 Barbadians served as overseers.",
+        "zh-TW": "1936年，美國神的教會（Church of God）的英格拉姆（J. H. Ingram）接納巴貝多五旬節派牧師馬歇爾（J. H. Marshall）加入該會，新約神的教會在巴貝多就此展開。兩年內地方教會增至15間；1965年巴貝多聖經學院開始訓練工人，1972年起由本地人擔任監督。"
+      },
+      "sources": [
+        9
+      ]
+    },
+    {
+      "year": "1951–1993",
+      "from": 1951,
+      "to": 1993,
+      "tags": [
+        "founding",
+        "politics"
+      ],
+      "title": {
+        "ko": "성공회 주교직의 현지화",
+        "en": "Local leadership in the Anglican bishopric",
+        "zh-TW": "聖公會主教職位本地化"
+      },
+      "text": {
+        "ko": "한 자료는 1951년 교구가 첫 현지 출신 주교 게이 라일 G. 맨더빌을 선출했다고 적고, 다른 자료는 영국이 임명한 마지막 주교 휴스가 1951년 섬을 떠났으며 흑인 주교는 1993년에야 나왔다고 적는다.",
+        "en": "One source says the diocese elected its first native bishop, Gay Lisle G. Mandeville, in 1951; another says the last England-appointed bishop, Hughes, left the island in 1951 and that the Anglican Church had no Black bishop until 1993.",
+        "zh-TW": "一份資料記載教區於1951年選出首位本地出身的主教曼德維爾（Gay Lisle G. Mandeville）；另一份資料則說，英國派任的最後一任主教休斯（Hughes）1951年離島，直到1993年才有黑人主教。"
+      },
+      "sources": [
+        2,
+        10
+      ]
+    },
+    {
+      "year": "1969",
+      "from": 1969,
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "성공회 국교 폐지",
+        "en": "Disestablishment of the Anglican Church",
+        "zh-TW": "聖公會政教分離（取消國教地位）"
+      },
+      "text": {
+        "ko": "독립(1966) 3년 뒤인 1969년 4월 1일 성공회 교회법(Anglican Church Act 1969)으로 성공회가 국교의 지위와 국가 재정 지원을 잃었다. 그때까지 성직자의 봉급은 국고에서 나왔고, 이후 교회가 건물과 성직자 급여 등 모든 운영을 스스로 책임지게 됐다.",
+        "en": "On 1 April 1969, three years after independence, the Anglican Church Act 1969 disestablished and disendowed the Church. Until then clergy had been paid from the national treasury; the church became responsible for its own buildings, clergy pay and affairs.",
+        "zh-TW": "獨立（1966年）三年後的1969年4月1日，《1969年聖公會法》使聖公會不再是國教並停止國家撥款。在此之前神職人員薪俸由國庫支付，此後教會須自行負責建築、神職薪資與一切事務。"
+      },
+      "sources": [
+        2,
+        10
+      ]
+    }
+  ],
+  "issues": [
+    {
+      "asOf": "2021",
+      "tags": [
+        "statistics"
+      ],
+      "title": {
+        "ko": "종교 무소속 응답과 2021년 인구조사 논란",
+        "en": "No-religion responses and the 2021 census dispute",
+        "zh-TW": "無宗教回答與2021年人口普查爭議"
+      },
+      "text": {
+        "ko": "성공회 마이클 맥스웰 주교는 2021년 인구조사에서 무신론자가 6만 2,000명이라고 말했고, 이 숫자는 종교 질문 응답자 13만 6,365명 가운데 나온 것으로 전해졌다. 통계청(BSS)은 자료가 정확하지만 조사에 '무신론자'라는 항목은 없었으며 '종교 소속 없음'으로 써야 했다고 바로잡았다. 퓨리서치센터는 2020년 바베이도스의 기독교인을 77.3%, 종교 무소속을 20.1%로 추정한다.",
+        "en": "Anglican Bishop Michael Maxwell said the 2021 census showed 62,000 declared atheists, a figure said to come from 136,365 people who answered the religion question. The Barbados Statistical Service said the data was correct but that the census did not use the term 'atheist' and the category should have read 'no religious affiliation'. Pew Research Center estimates that in 2020 Christians were 77.3% of Barbados's population and the religiously unaffiliated 20.1%.",
+        "zh-TW": "聖公會主教邁克爾・麥斯威爾（Michael Maxwell）表示，2021年人口普查顯示有6萬2,000名無神論者，這個數字據稱出自13萬6,365名回答宗教問題的人。巴貝多統計局（BSS）澄清資料正確，但普查並未使用「無神論者」一詞，該類別應稱為「無宗教隸屬」。皮尤研究中心估計，2020年巴貝多的基督徒占人口77.3%，無宗教者占20.1%。"
+      },
+      "sources": [
+        11,
+        12
+      ]
+    },
+    {
+      "asOf": "2019",
+      "tags": [
+        "social"
+      ],
+      "title": {
+        "ko": "성공회의 변화와 여성 교구 지도자",
+        "en": "Change in the Anglican Church and women parish leaders",
+        "zh-TW": "聖公會的轉變與女性教區領袖"
+      },
+      "text": {
+        "ko": "2019년 칼럼은 전 서인도대학 강사 트레버 마셜의 말을 인용해 성공회 교구 지도자 가운데 여성이 20명가량이며, 교회가 젊은 층을 끌어들이지 못하면 존립이 위태롭다고 전했다. 같은 글은 1969년 이후 주교의 직함이 '바베이도스 주교'에서 교회의 주교로 바뀌었다고 적는다.",
+        "en": "A 2019 column quoted the retired University of the West Indies lecturer Trevor Marshall as saying that about 20 women lead Anglican parishes, and warning that the church must engage young people or risk its survival. The same piece says that after 1969 the Anglican leader lost the title 'Bishop of Barbados' and became bishop of the church.",
+        "zh-TW": "2019年的一篇專欄引述退休的西印度大學講師特雷弗・馬歇爾（Trevor Marshall）的話，指約有20名女性擔任聖公會教區領袖，並警告教會若不能吸引年輕人，存續將有危機。該文並指出，1969年後聖公會的領袖不再冠以「巴貝多主教」的頭銜，而是教會的主教。"
+      },
+      "sources": [
+        10
+      ]
+    },
+    {
+      "asOf": "2011",
+      "tags": [
+        "statistics"
+      ],
+      "title": {
+        "ko": "새언약 하나님의 교회의 규모",
+        "en": "Scale of the New Testament Church of God",
+        "zh-TW": "新約神的教會的規模"
+      },
+      "text": {
+        "ko": "2011년경 교단 소식지에 따르면 하나님의 새언약교회는 바베이도스에 지역 교회 44곳과 신자 약 5,000명을 두었고, 75주년 행사에는 2,000명 넘게 모였다. 아프리카와 다른 카리브해 섬에 선교사를 보내고 있다고 한다.",
+        "en": "According to a church news report from around 2011, the New Testament Church of God had 44 local congregations and about 5,000 members in Barbados, and over 2,000 people attended its 75th anniversary. It was said to support missions in Africa and on other Caribbean islands.",
+        "zh-TW": "依約2011年的教會新聞報導，新約神的教會在巴貝多有44間地方教會、約5,000名會友，75週年活動有逾2,000人參加，並支持在非洲和其他加勒比海島嶼的宣教。"
+      },
+      "sources": [
+        9
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "Religion in Barbados",
+      "publisher": "Totally Barbados",
+      "url": "https://totallybarbados.com/articles/about-barbados/religion-in-barbados",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 2,
+      "title": "Anglican (history of the Anglican Church in Barbados)",
+      "publisher": "Barbados Pocket Guide",
+      "url": "https://www.barbadospocketguide.com/our-island-barbados/religion/anglican.html",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 3,
+      "title": "Codrington Plantations",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Codrington_Plantations",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 4,
+      "title": "College (Codrington), St John",
+      "publisher": "Legacies of British Slavery, University College London",
+      "url": "https://lbs.ucl.ac.uk/lbs/estate/view/8595",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 5,
+      "title": "Sharon Moravian Church: the Sharon story",
+      "publisher": "Sharon Moravian Church",
+      "url": "https://sharonmoravian.info/sharon-story",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 6,
+      "title": "Moravian Church",
+      "publisher": "Barbados.org",
+      "url": "https://barbados.org/churches/moravian.htm",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 7,
+      "title": "Methodist Church",
+      "publisher": "Barbados.org",
+      "url": "https://barbados.org/methodists.htm",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 8,
+      "title": "\"In the beginning...\" Gender, Ethnicity and the Methodist Missionary Enterprise (John Neal, 2011)",
+      "publisher": "Methodist Heritage, Methodist Church in Britain (copy read at media.methodist.org.uk)",
+      "url": "https://media.methodist.org.uk/media/documents/missionary-history-neal-in-the-beginning-2011.pdf",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 9,
+      "title": "75th Anniversary Celebrated in Barbados",
+      "publisher": "Faith News Network (Church of God World Missions, c. 2011)",
+      "url": "https://faithnews.cc/?p=10789",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 10,
+      "title": "Barbados Anglican church: change, adapt or die (George Alleyne, 2019-04-04)",
+      "publisher": "Caribbean Life",
+      "url": "https://caribbeanlifenews.com/barbados-anglican-church-change-adapt-or-die",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 11,
+      "title": "BSS clears air on 2021 census data",
+      "publisher": "Barbados Today (2024-05-28)",
+      "url": "https://barbadostoday.bb/2024/05/28/bss-clears-air-on-2021-census-data/",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 12,
+      "title": "Religious composition of Barbados: Future of World Religions",
+      "publisher": "Pew Research Center",
+      "url": "https://www.pewresearch.org/future-of-world-religions/country/barbados/",
+      "accessed": "2026-12-11"
+    }
+  ]
+}

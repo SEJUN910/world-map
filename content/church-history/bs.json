@@ -1,0 +1,415 @@
+{
+  "country": "bs",
+  "status": "published",
+  "updated": "2026-12-11",
+  "firstYear": 1648,
+  "title": {
+    "ko": "바하마 개신교 역사",
+    "en": "Protestant history of The Bahamas",
+    "zh-TW": "巴哈馬基督新教歷史"
+  },
+  "summary": {
+    "ko": "1648년 엘레우세라 섬에 온 청교도 이주민부터 국교회 체제와 1869년의 국교 폐지, 침례교·감리교의 성장, 인구의 절반 가까이를 헤아리는 오늘의 침례교까지 바하마 개신교의 흐름을 정리했다.",
+    "en": "Bahamian Protestant history: the Puritan settlers of Eleuthera in 1648, Anglican establishment and its 1869 end, the growth of Baptists and Methodists, and today's Baptist-led Christian majority.",
+    "zh-TW": "從1648年抵達伊柳塞拉島的清教徒移民、聖公會國教體制與1869年廢除國教，到浸信會與衛理公會的成長，以及今日以浸信會為最大宗的基督教社會，整理巴哈馬基督新教的發展。"
+  },
+  "overview": {
+    "ko": [
+      "바하마 개신교의 시작은 1648년경 버뮤다를 거쳐 엘레우세라 섬(현재의 엘레우세라)에 들어온 영국인 청교도 이주민으로 거슬러 올라간다. 영국 국교회는 1729년 법으로 국교가 됐고, 18세기 말 미국 독립전쟁 뒤 왕당파 이주민과 그들의 노예, 해방 노예가 들어오면서 침례교와 장로교, 감리교의 뿌리가 생겼다.",
+      "19세기에는 영국 침례선교회와 웨슬리 감리교 선교회가 들어왔고, 1860년대 허리케인 피해 복구비를 정부가 국교회 재산에만 지원하자 비국교도들이 반발해 1869년 국교제가 폐지됐다. 20세기에는 침례교 연합체가 조직되고 안식교, 오순절 계열, 구세군 등이 들어와 교단이 다양해졌다.",
+      "오늘날 바하마 인구의 압도적 다수가 기독교인이며, 침례교가 가장 큰 교파다. 2022년 인구조사에서 침례교 신자는 13만 5,874명, 성공회 신자는 4만 7,454명으로 집계됐다."
+    ],
+    "en": [
+      "Protestantism in The Bahamas goes back to English Puritan settlers who came by way of Bermuda to the island they called Eleutheria, now Eleuthera, around 1648. The Church of England was established by law in 1729, and after the American Revolution Loyalist settlers, their slaves and freed slaves arrived in the late eighteenth century, laying the roots of the Baptist, Presbyterian and Methodist churches.",
+      "In the nineteenth century the Baptist Missionary Society and the Wesleyan Methodist Missionary Society sent workers. After the state paid to repair only Anglican property following a hurricane in the 1860s, other Protestants objected, and the Church of England was disestablished in 1869. In the twentieth century Baptist unions were organised and Seventh-day Adventists, Pentecostal bodies and the Salvation Army arrived, widening the range of denominations.",
+      "Today an overwhelming majority of Bahamians are Christian and the Baptists are the largest denomination. The 2022 census counted 135,874 Baptists and 47,454 Anglicans."
+    ],
+    "zh-TW": [
+      "巴哈馬的基督新教可追溯到約1648年，英國清教徒移民經百慕達來到他們稱為「伊柳塞里亞」（Eleutheria，即今日伊柳塞拉島）的島嶼。英國國教會於1729年依法成為國教；美國獨立戰爭後，效忠派移民及其奴隸與自由黑人在18世紀末來到，為浸信會、長老會和衛理公會奠下根基。",
+      "19世紀，英國浸信會宣教會與衛斯理衛理宗宣教會相繼派人前來。1860年代颶風之後，政府只出資修復聖公會的產業，其他新教徒表示不滿，國教制度於1869年被廢除。20世紀，浸信會聯會相繼組成，基督復臨安息日會、五旬節派團體和救世軍也陸續進入，宗派更加多元。",
+      "今天巴哈馬絕大多數居民是基督徒，浸信會是最大宗派。2022年人口普查統計浸信會信徒13萬5,874人，聖公會信徒4萬7,454人。"
+    ]
+  },
+  "events": [
+    {
+      "year": "1648",
+      "from": 1648,
+      "tags": [
+        "mission",
+        "founding"
+      ],
+      "title": {
+        "ko": "엘레우세라 섬의 청교도 이주민",
+        "en": "Puritan settlers on Eleuthera",
+        "zh-TW": "清教徒移民抵達伊柳塞拉島"
+      },
+      "text": {
+        "ko": "영국 청교도와 독립파 이주민이 버뮤다를 거쳐 섬에 들어와 '자유'를 뜻하는 그리스어에서 따 엘레우세리아라고 불렀다. 1647년의 규약은 종교와 의견의 자유를 규정했다. 정착 시기는 자료에 따라 1646년 또는 1648년으로 나뉜다.",
+        "en": "English Puritan and Independent settlers reached the island by way of Bermuda and named it Eleutheria, from the Greek for freedom; the colony's articles of 1647 provided for freedom of religion and opinion. Sources date the settlement to 1646 or to 1648.",
+        "zh-TW": "英國清教徒與獨立派移民經百慕達抵達該島，取希臘語「自由」之意稱之為伊柳塞里亞；1647年的殖民地條款規定宗教與意見自由。各資料將這次移民定在1646年或1648年。"
+      },
+      "sources": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "year": "1729–1869",
+      "from": 1729,
+      "to": 1869,
+      "tags": [
+        "politics",
+        "founding"
+      ],
+      "title": {
+        "ko": "영국 국교회의 국교 체제",
+        "en": "The Church of England as the established church",
+        "zh-TW": "英國國教會的國教體制"
+      },
+      "text": {
+        "ko": "1729년 총독 우즈 로저스 아래에서 영국 국교회가 법으로 국교가 되어 런던 주교의 관할을 받았다. 다른 자료는 영국 점령과 함께 1724년 성공회 사제가 들어왔다고 적고, 국교 체제는 1869년까지 이어졌다.",
+        "en": "In 1729, under Governor Woodes Rogers, the Church of England was established by law and placed under the Bishop of London. Another chronology dates the arrival of Anglican chaplains to 1724, with the British occupation; establishment lasted until 1869.",
+        "zh-TW": "1729年，在總督伍茲·羅傑斯任內，英國國教會依法成為國教，受倫敦主教管轄。另一份年表則記載聖公會牧師在1724年隨英國占領而來；國教體制一直持續到1869年。"
+      },
+      "sources": [
+        1,
+        2,
+        4
+      ]
+    },
+    {
+      "year": "1783–1810",
+      "from": 1783,
+      "to": 1810,
+      "tags": [
+        "founding",
+        "mission"
+      ],
+      "title": {
+        "ko": "왕당파 이주민과 장로교회",
+        "en": "Loyalist settlers and the Presbyterians",
+        "zh-TW": "效忠派移民與長老會"
+      },
+      "text": {
+        "ko": "미국 독립전쟁 뒤인 1783년 영국계 왕당파 이주민이 들어왔고, 이들 가운데 스코틀랜드 장로교인이 많았다. 이들은 1798년 성 앤드루스 협회를 만들었고 1810년 나소에 스코틀랜드 교회 소속 성 앤드루스 장로교회가 세워졌다.",
+        "en": "Loyalist British colonists, many of them Scottish Presbyterians, arrived in 1783 after the American Revolutionary War. They formed the St. Andrew's Society in 1798, and St. Andrew's Presbyterian Church, affiliated with the Church of Scotland, was founded in Nassau in 1810.",
+        "zh-TW": "美國獨立戰爭後的1783年，英國效忠派移民抵達，其中許多是蘇格蘭長老會信徒。他們於1798年組成聖安德魯協會，1810年在拿索成立隸屬蘇格蘭教會的聖安德魯長老會。"
+      },
+      "sources": [
+        2
+      ]
+    },
+    {
+      "year": "1786–1848",
+      "from": 1786,
+      "to": 1848,
+      "tags": [
+        "mission",
+        "founding"
+      ],
+      "title": {
+        "ko": "감리교의 도입",
+        "en": "Methodism arrives",
+        "zh-TW": "衛理公會傳入"
+      },
+      "text": {
+        "ko": "한 연표는 영국 감리교회의 사역이 1786년 캐롤라이나 출신 옛 노예 조지프 폴을 통해 시작됐고, 1848년 웨슬리 감리교 선교회가 사역을 시작했다고 적는다. 다른 자료는 감리교가 19세기 초에 들어왔다고만 쓴다.",
+        "en": "One chronology says the British Methodist Church began work in 1786 under Joseph Paul, a former slave from the Carolinas, and that the Wesleyan Methodist Missionary Society began work in 1848. Another source says only that Methodists arrived in the early nineteenth century.",
+        "zh-TW": "一份年表記載，英國衛理公會在1786年透過來自卡羅來納的前奴隸約瑟夫·保羅（Joseph Paul）開始工作，衛斯理衛理宗宣教會則於1848年開始事工。另一份資料只說衛理公會在19世紀初傳入。"
+      },
+      "sources": [
+        2,
+        1
+      ]
+    },
+    {
+      "year": "1790",
+      "from": 1790,
+      "tags": [
+        "founding"
+      ],
+      "title": {
+        "ko": "베델 침례 예배당",
+        "en": "Bethel Baptist Chapel",
+        "zh-TW": "伯特利浸信會禮拜堂"
+      },
+      "text": {
+        "ko": "1790년 미국에서 온 해방 노예 프린스 윌리엄스와 샤퍼 모리스가 뉴프로비던스 섬에 베델 침례 예배당을 세웠다. 한 연표는 이보다 앞선 1780년 프랭크 스펜스의 전도로 미국 출신 옛 노예들 사이에서 침례교 사역이 시작됐다고 적는다.",
+        "en": "In 1790 the freed slaves Prince Williams and Sharper Morris built Bethel Baptist Chapel on New Providence. One chronology dates the start of Baptist work among former slaves from the United States earlier, to 1780, through the preaching of Frank Spence.",
+        "zh-TW": "1790年，自由黑人普林斯·威廉斯（Prince Williams）與沙珀·莫里斯（Sharper Morris）在新普羅維登斯島建造了伯特利浸信會禮拜堂。有一份年表則把浸信會在來自美國的前奴隸之間的工作提前到1780年，歸因於法蘭克·斯彭斯（Frank Spence）的傳道。"
+      },
+      "sources": [
+        1,
+        2,
+        5
+      ]
+    },
+    {
+      "year": "1833–1835",
+      "from": 1833,
+      "to": 1835,
+      "tags": [
+        "mission",
+        "founding"
+      ],
+      "title": {
+        "ko": "영국 침례선교회와 시온 예배당",
+        "en": "The Baptist Missionary Society and Zion Chapel",
+        "zh-TW": "英國浸信會宣教會與錫安禮拜堂"
+      },
+      "text": {
+        "ko": "1833년 영국 침례선교회가 들어왔고, 선교사 조지프 버턴과 킬너 피어슨이 1833~1835년 사이 사역해 1835년 시온 침례 예배당이 지어졌다.",
+        "en": "The Baptist Missionary Society of Great Britain arrived in 1833; its missionaries Joseph Burton and Kilner Pearson worked there between 1833 and 1835, and Zion Baptist Chapel was built in 1835.",
+        "zh-TW": "英國浸信會宣教會於1833年抵達；宣教士約瑟夫·伯頓（Joseph Burton）與基爾納·皮爾森（Kilner Pearson）在1833至1835年間工作，並於1835年建成錫安浸信會禮拜堂。"
+      },
+      "sources": [
+        1,
+        2
+      ]
+    },
+    {
+      "year": "1861",
+      "from": 1861,
+      "tags": [
+        "founding"
+      ],
+      "title": {
+        "ko": "나소 교구 설립",
+        "en": "The Diocese of Nassau is created",
+        "zh-TW": "拿索教區成立"
+      },
+      "text": {
+        "ko": "1861년 11월 4일 바하마와 터크스케이커스 제도가 자메이카에서 분리돼 별도의 성공회 교구(처음 이름은 나소 교구)가 됐고, 나소의 크라이스트처치가 대성당이 됐다. 이 교구는 서인도 관구에 속한다.",
+        "en": "On 4 November 1861 The Bahamas and the Turks and Caicos became a separate Anglican diocese, at first the Diocese of Nassau, separate from Jamaica, with Christ Church in Nassau as its cathedral. It belongs to the Church in the Province of the West Indies.",
+        "zh-TW": "1861年11月4日，巴哈馬與特克斯和凱科斯群島脫離牙買加，成為獨立的聖公會教區（起初稱拿索教區），拿索的基督教堂成為主教座堂。該教區隸屬西印度省教會。"
+      },
+      "sources": [
+        1,
+        4
+      ]
+    },
+    {
+      "year": "1866–1869",
+      "from": 1866,
+      "to": 1869,
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "국교제 폐지",
+        "en": "Disestablishment of the Church of England",
+        "zh-TW": "廢除國教制度"
+      },
+      "text": {
+        "ko": "1866년 허리케인으로 교회 건물이 파손되자 국가는 성공회 재산의 수리비만 부담했고, 다른 개신교인들은 이를 불공정하다고 여겼다. 침례교·감리교·장로교인들의 운동으로 1869년 영국 국교회는 국교에서 해제되고 국가의 재산 지원도 끊겼다.",
+        "en": "After a hurricane damaged church property in 1866, the state paid to repair Anglican buildings only, which other Protestants considered unfair. Baptists, Methodists and Presbyterians campaigned, and in 1869 the Church of England was disestablished and disendowed.",
+        "zh-TW": "1866年颶風損毀教會產業後，國家只出資修復聖公會的建築，其他新教徒認為不公平。浸信會、衛理公會與長老會信徒發起運動，1869年英國國教會被廢除國教地位並停止國家撥款。"
+      },
+      "sources": [
+        1,
+        4
+      ]
+    },
+    {
+      "year": "1892–1935",
+      "from": 1892,
+      "to": 1935,
+      "tags": [
+        "split_union"
+      ],
+      "title": {
+        "ko": "바하마 침례교 연합과 연맹",
+        "en": "The Bahamas Baptist Union and the Baptist convention",
+        "zh-TW": "巴哈馬浸信會聯會與聯合大會"
+      },
+      "text": {
+        "ko": "1892년 바하마 침례교 연합이 세워졌고, 1935년 이 연합과 다른 침례교 연합들이 바하마 전국 침례교 선교·교육 연맹을 결성했다.",
+        "en": "The Bahamas Baptist Union was founded in 1892, and in 1935 it joined other Baptist unions in forming the Bahamas National Baptist Missionary and Educational Convention.",
+        "zh-TW": "巴哈馬浸信會聯會於1892年成立；1935年，該聯會與其他浸信會聯會共同組成巴哈馬全國浸信會宣教與教育聯合大會。"
+      },
+      "sources": [
+        5,
+        1
+      ]
+    },
+    {
+      "year": "1893–1935",
+      "from": 1893,
+      "to": 1935,
+      "tags": [
+        "mission"
+      ],
+      "title": {
+        "ko": "안식교·오순절·구세군의 도입",
+        "en": "Adventists, Pentecostals and the Salvation Army arrive",
+        "zh-TW": "安息日會、五旬節派與救世軍傳入"
+      },
+      "text": {
+        "ko": "1893년 안식교가 들어왔고, 1909~1910년에는 플로리다에서 회심한 바하마인 부부의 사역 등으로 오순절 계열이 시작되어 뒤에 클리블랜드 하나님의교회와 연결됐다. 구세군은 1931년, 하나님의성회는 1935년 자료에 나온다.",
+        "en": "Seventh-day Adventists arrived in 1893. Pentecostal work began in 1909 or 1910, through a Bahamian couple converted in Florida, and later affiliated with the Church of God (Cleveland, Tennessee). The Salvation Army is recorded from 1931 and the Assemblies of God from 1935 (an independent Nassau church of 1928 later joined it).",
+        "zh-TW": "基督復臨安息日會於1893年傳入。五旬節派工作始於1909或1910年，由一對在佛羅里達悔改的巴哈馬夫婦開始，後來加入克里夫蘭神的教會（Church of God）。救世軍見於1931年，神召會見於1935年（1928年拿索的一間獨立教會後來加入神召會）。"
+      },
+      "sources": [
+        1,
+        2
+      ]
+    },
+    {
+      "year": "1972",
+      "from": 1972,
+      "tags": [
+        "politics",
+        "founding"
+      ],
+      "title": {
+        "ko": "바하마 출신 첫 성공회 주교",
+        "en": "The first Bahamian-born Anglican bishop",
+        "zh-TW": "首位巴哈馬出生的聖公會主教"
+      },
+      "text": {
+        "ko": "백과사전은 1972년 마이클 H. 엘던이 교구 최초의 바하마 출신 주교가 됐다고 적는다. 교구 주교 명단에는 그의 재임이 1971년부터로 나온다.",
+        "en": "The Worldmark encyclopedia says Michael H. Eldon became the diocese's first Bahamian-born bishop in 1972; the diocese's bishop list shows his tenure beginning in 1971. The Bahamas became independent in 1973.",
+        "zh-TW": "《世界宗教實踐百科》記載，邁克爾·H·埃爾登（Michael H. Eldon）於1972年成為該教區首位巴哈馬出生的主教；教區主教名單則顯示他的任期自1971年起。巴哈馬於1973年獨立。"
+      },
+      "sources": [
+        1,
+        4
+      ]
+    }
+  ],
+  "issues": [
+    {
+      "asOf": "2022",
+      "tags": [
+        "statistics"
+      ],
+      "title": {
+        "ko": "2022년 인구조사의 교파별 신자 수",
+        "en": "Denominations in the 2022 census",
+        "zh-TW": "2022年人口普查的宗派人數"
+      },
+      "text": {
+        "ko": "바하마 국가통계원(BNSI)의 2022년 인구조사 결과로 침례교는 13만 5,874명으로 2010년의 12만 2,500명보다 늘었고, 성공회는 4만 7,454명으로 2010년의 4만 8,006명보다 조금 줄었다. 결과는 2024년 10월 22일 발표됐다. 가톨릭과 무교파의 수는 두 보도가 서로 달라 적지 않는다.",
+        "en": "In the Bahamas National Statistical Institute's 2022 census, Baptists numbered 135,874, up from 122,500 in 2010, and Anglicans 47,454, slightly down from 48,006. Results were released on 22 October 2024. Figures for Roman Catholics and non-denominational Christians differ between the two news reports and are not given here.",
+        "zh-TW": "據巴哈馬國家統計局（BNSI）2022年人口普查，浸信會信徒13萬5,874人，較2010年的12萬2,500人增加；聖公會4萬7,454人，較2010年的4萬8,006人略減。結果於2024年10月22日公布。天主教與無宗派基督徒的數字，兩則報導不一致，故不列出。"
+      },
+      "sources": [
+        7,
+        8
+      ]
+    },
+    {
+      "asOf": "2020",
+      "tags": [
+        "statistics"
+      ],
+      "title": {
+        "ko": "기독교인이 압도적 다수",
+        "en": "An overwhelming Christian majority",
+        "zh-TW": "基督徒占絕大多數"
+      },
+      "text": {
+        "ko": "퓨리서치센터는 2020년 바하마 인구의 97.6%를 기독교인, 1.9%를 무종교로 추산했다. 《월드마크 종교 관행 백과사전》(연도 미표기)은 침례교 35.4%, 성공회 15.2%, 오순절 12.9%, 감리교 4.3%, 안식교 3.6%로 적는다.",
+        "en": "Pew Research Center estimated that 97.6% of Bahamians were Christian and 1.9% unaffiliated in 2020. The Worldmark Encyclopedia of Religious Practices (year not stated) gives Baptists 35.4%, Anglicans 15.2%, Pentecostals 12.9%, Methodists 4.3% and Seventh-day Adventists 3.6%.",
+        "zh-TW": "皮尤研究中心估計，2020年巴哈馬人口中基督徒占97.6%、無宗教者占1.9%。《世界宗教實踐百科》（未標示年份）列出浸信會35.4%、聖公會15.2%、五旬節派12.9%、衛理公會4.3%、安息日會3.6%。"
+      },
+      "sources": [
+        9,
+        1
+      ]
+    },
+    {
+      "asOf": "2022",
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "국교 없는 헌법과 교회 협의체",
+        "en": "No state religion, and an ecumenical council",
+        "zh-TW": "無國教的憲法與教會協會"
+      },
+      "text": {
+        "ko": "헌법은 신앙의 자유를 보장하고 국교를 두지 않지만 전문에서 '기독교적 가치'를 언급하며, 오베아(Obeah)는 불법이나 전통적으로 단속하지 않는다고 소개된다. 세계교회협의회는 성공회, 감리교, 침례교 연합 등이 있고 개신교·가톨릭·정교회·오순절 교회를 아우르는 바하마기독교협의회가 있다고 적는다.",
+        "en": "The constitution provides for religious freedom and has no state religion, though its preamble mentions Christian values; Obeah is described as illegal but traditionally unenforced. The World Council of Churches lists Anglican, Methodist and Baptist bodies among others, and notes the Bahamas Christian Council, whose membership spans Protestant, Catholic, Orthodox and Pentecostal churches.",
+        "zh-TW": "憲法保障宗教自由、沒有國教，但序言提及「基督教價值」；巴哈馬的奧比巫術（Obeah）被描述為違法但傳統上不執行。普世教會協會（WCC）列出聖公會、衛理公會與浸信會聯會等，並提到成員涵蓋基督新教、天主教、東正教與五旬節派教會的巴哈馬基督教協會。"
+      },
+      "sources": [
+        10,
+        6
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "The Bahamas (Worldmark Encyclopedia of Religious Practices, by Canon Kirkley C. Sands)",
+      "publisher": "Encyclopedia.com (Gale)",
+      "url": "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/bahamas",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 2,
+      "title": "A Chronology of Protestant Beginnings: Bahamas (Clifton L. Holland, rev. 2003)",
+      "publisher": "PROLADES (Latin American Socio-religious Studies Program)",
+      "url": "https://ranchocolibri.net/prolades/cra/regions/caribe/bah/bah-chron.htm",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 3,
+      "title": "Eleutheran Adventurers",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Eleutheran_Adventurers",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 4,
+      "title": "Diocese of the Bahamas and the Turks and Caicos Islands",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Diocese_of_the_Bahamas",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 5,
+      "title": "Bahamas National Baptist Missionary and Educational Convention",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Bahamas_National_Baptist_Missionary_and_Educational_Convention",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 6,
+      "title": "Bahamas",
+      "publisher": "World Council of Churches",
+      "url": "https://www.oikoumene.org/countries/bahamas",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 7,
+      "title": "2022 census change in religious preference",
+      "publisher": "ZNS Bahamas (reporting a presentation by the Bahamas National Statistical Institute)",
+      "url": "https://znsbahamas.com/2022-census-change-in-religious-preference",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 8,
+      "title": "2022 Census of Population and Housing, released",
+      "publisher": "Bahamas Press (2024-10-23)",
+      "url": "https://www.bahamaspress.com/?p=149839",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 9,
+      "title": "Bahamas (Future of World Religions)",
+      "publisher": "Pew Research Center",
+      "url": "https://www.pewresearch.org/future-of-world-religions/country/bahamas/",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 10,
+      "title": "Religion in the Bahamas",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Religion_in_the_Bahamas",
+      "accessed": "2026-12-11"
+    }
+  ]
+}

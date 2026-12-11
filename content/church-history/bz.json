@@ -1,0 +1,371 @@
+{
+  "country": "bz",
+  "status": "published",
+  "updated": "2026-12-11",
+  "firstYear": 1812,
+  "title": {
+    "ko": "벨리즈 개신교 역사",
+    "en": "Protestant history of Belize",
+    "zh-TW": "貝里斯基督新教歷史"
+  },
+  "summary": {
+    "ko": "영국령 온두라스 시절의 성공회 세인트존스 교회(1812~1820)와 1820년대 침례교·감리교 선교에서 1958년 메노나이트 정착, 오순절 교회의 성장, 2022년 인구총조사에 나타난 오늘의 교세까지 벨리즈 개신교의 흐름을 정리했습니다.",
+    "en": "Protestant history of Belize: St John's Anglican church built from 1812, the Baptist and Methodist missions of the 1820s, the Mennonite settlement from 1958, Pentecostal growth, and the picture in the 2022 census.",
+    "zh-TW": "從英屬宏都拉斯時期1812年起興建的聖公會聖約翰教堂、1820年代的浸信會與衛理公會宣教，到1958年門諾會移居、五旬節派的成長，以及2022年人口普查呈現的今日教勢，整理貝里斯基督新教的發展。"
+  },
+  "overview": {
+    "ko": [
+      "벨리즈의 개신교는 영국 식민지였던 영국령 온두라스에서 시작됐다. 1770년대부터 영국 복음전파협회(SPG)가 군목을 보냈고, 1812년부터 1820년까지 벨리즈시티에 세인트존스 교회가 세워졌다. 1820년대에는 런던 침례선교회와 웨슬리안 감리교 선교회가 선교사를 보냈고, 스코틀랜드 장로교도 벨리즈시티에서 활동을 시작했다. 감리교의 리처드 플레처는 유카텍 마야어 복음서 번역에도 참여했다.",
+      "20세기에는 선교의 폭이 넓어졌다. 안식교(1922)와 나사렛교회(1934), 오순절 계열의 하나님의교회(1944)·하나님의성회(1951) 등이 차례로 들어왔고, 1958년에는 멕시코에서 온 저지대 독일어권 메노나이트들이 정착해 농업 공동체를 이루었다. 1961년 허리케인 해티 뒤에는 여러 메노나이트 구호 기관이 들어왔다. 1978년에는 교회들의 연합체 벨리즈기독교협의회(1981년 벨리즈교회협의회로 개칭)가 만들어졌다.",
+      "2022년 인구총조사에서 오순절은 9.2%로 개신교 계열 가운데 가장 큰 단일 교파였고, 안식교 4.7%, 성공회 4.0%, 메노나이트 3.9%, 침례교 3.5%가 뒤를 이었다. 로마 가톨릭은 2010년 40.1%에서 31.8%로 줄었고 '종교 없음'은 31.0%로 거의 두 배가 됐다. 교회가 공립학교 상당수를 운영하고 교회협의회와 복음주의교회협회가 상원 의원 한 명을 함께 추천하는 등 교회와 국가의 관계도 이어지고 있다."
+    ],
+    "en": [
+      "Protestantism in Belize began in British Honduras, a British colony. The Society for the Propagation of the Gospel sent chaplains from the 1770s, and St John's church in Belize City was built between 1812 and 1820. In the 1820s the London Baptist Missionary Society and the Wesleyan Methodist Missionary Society sent missionaries, and Scottish Presbyterians began work in Belize City. The Methodist Richard Fletcher later worked on a translation of the Gospels into Yucatec Maya.",
+      "The twentieth century widened the field. Seventh-day Adventists (1922), the Church of the Nazarene (1934) and the Pentecostal Church of God (1944) and Assemblies of God (1951) arrived in turn, and in 1958 Low German-speaking Mennonites from Mexico began settling as farming colonies. After Hurricane Hattie in 1961 several Mennonite relief agencies came. In 1978 the churches formed the Belize Christian Council, renamed the Belize Council of Churches in 1981.",
+      "In the 2022 census Pentecostals, at 9.2%, were the largest single Protestant grouping, followed by Seventh-day Adventists (4.7%), Anglicans (4.0%), Mennonites (3.9%) and Baptists (3.5%). Roman Catholics fell from 40.1% in 2010 to 31.8%, and those with no religion roughly doubled to 31.0%. Church and state remain closely linked: churches manage much of the public school system, and the Council of Churches and the Belize Association of Evangelical Churches jointly appoint one senator."
+    ],
+    "zh-TW": [
+      "貝里斯的基督新教始於英國殖民地英屬宏都拉斯。自1770年代起，福音傳播會（SPG）派遣隨軍牧師前來，貝里斯城的聖約翰教堂在1812至1820年間建成。1820年代，倫敦浸信會差會與衛斯理衛理公會差會相繼派來宣教士，蘇格蘭長老會也在貝里斯城展開工作。衛理公會的弗萊徹（Richard Fletcher）後來也參與把福音書譯成猶加敦馬雅語。",
+      "進入20世紀，宣教的範圍擴大：基督復臨安息日會（1922年）、拿撒勒人會（1934年）、五旬節派的神的教會（1944年）與神召會（1951年）陸續進入；1958年，來自墨西哥、說低地德語的門諾會信徒開始在此定居，建立農業聚落。1961年颶風哈蒂過後，多個門諾會救援機構前來。1978年各教會成立貝里斯基督教協進會，1981年改名為貝里斯教會協進會。",
+      "2022年人口普查中，五旬節派占9.2%，是基督新教系統中最大的單一宗派，其後是基督復臨安息日會（4.7%）、聖公會（4.0%）、門諾會（3.9%）與浸信會（3.5%）。天主教由2010年的40.1%降至31.8%，「無宗教」者則約增加一倍，達31.0%。教會與國家的關係依然緊密：教會管理許多公立學校，教會協進會與貝里斯福音派教會協會並共同推舉一名參議員。"
+    ]
+  },
+  "events": [
+    {
+      "year": "1812–1820",
+      "from": 1812,
+      "to": 1820,
+      "tags": ["founding", "bible"],
+      "title": {
+        "ko": "세인트존스 교회 건립과 영국령 온두라스 성서공회",
+        "en": "St John's church built and the British Honduras Bible Society",
+        "zh-TW": "聖約翰教堂興建與英屬宏都拉斯聖經公會"
+      },
+      "text": {
+        "ko": "영국 복음전파협회는 1770년대부터 영국령 온두라스에 군목을 보냈고, 벨리즈시티의 성공회 세인트존스 교회는 1812년에 짓기 시작해 1820년에 완공됐다(홀런드는 1815년에 세워졌다고 적는다). 식민지에서 처음 지어진 교회로 알려졌고, 중미에서 가장 오래된 성공회 교회로 소개된다. 1818년에는 성공회 군목 암스트롱이 영국령 온두라스 성서공회를 세웠다.",
+        "en": "The Society for the Propagation of the Gospel sent chaplains to British Honduras from the 1770s. The Anglican St John's church in Belize City was built from 1812 to 1820 (Holland gives 1815 as the year it was built); it is described as the first church built in the colony and the oldest Anglican church in Central America. In 1818 the Anglican chaplain Armstrong founded the British Honduras Bible Society.",
+        "zh-TW": "福音傳播會自1770年代起派遣隨軍牧師到英屬宏都拉斯。貝里斯城的聖公會聖約翰教堂自1812年動工，1820年完工（霍蘭德〔Clifton Holland〕則記為1815年建成），被稱為殖民地的第一間教堂，也被介紹為中美洲最古老的聖公會教堂。1818年，聖公會牧師阿姆斯特朗（Armstrong）創立英屬宏都拉斯聖經公會。"
+      },
+      "sources": [2, 10, 1]
+    },
+    {
+      "year": "1822–1825",
+      "from": 1822,
+      "to": 1825,
+      "tags": ["mission", "founding"],
+      "title": {
+        "ko": "침례교 선교의 시작",
+        "en": "The Baptist mission begins",
+        "zh-TW": "浸信會宣教開始"
+      },
+      "text": {
+        "ko": "1822년 런던 침례선교회 소속 조지프 본 부부가 벨리즈에 도착했고, 1825년 본이 첫 침례교회를 조직했다. 1835년에는 침례교 학교에 학생 200명이 다녔다. 벨리즈침례교연합은 이 1822년 영국 선교에 뿌리를 두며 1976년에 공식 출범했고, 자체 집계로 교회 52곳과 교인 4,000명(2023년)을 밝혔다.",
+        "en": "In 1822 Joseph Bourne and his wife arrived for the London Baptist Missionary Society, and in 1825 Bourne organised the first Baptist church. By 1835 a Baptist school had 200 children enrolled. The Baptist Association of Belize traces its origins to this British mission of 1822, was officially founded in 1976, and in its own 2023 count claimed 52 churches and 4,000 members.",
+        "zh-TW": "1822年，倫敦浸信會差會的伯恩（Joseph Bourne）夫婦抵達貝里斯，1825年伯恩組成第一間浸信會教會。1835年，浸信會學校有200名學童就讀。貝里斯浸信會協會的源頭可追溯到1822年的這項英國宣教，1976年正式成立，並在自行公布的2023年統計中表示擁有52間教會、4,000名會友。"
+      },
+      "sources": [1, 4]
+    },
+    {
+      "year": "1825–1832",
+      "from": 1825,
+      "to": 1832,
+      "tags": ["mission"],
+      "title": {
+        "ko": "웨슬리안 감리교 선교",
+        "en": "The Wesleyan Methodist mission",
+        "zh-TW": "衛斯理衛理公會宣教"
+      },
+      "text": {
+        "ko": "1824년 윌리엄 제켈이 영국 웨슬리안 감리교 선교회에 도움을 청했고, 1825년부터 윌킨슨, 존스턴, 웨드록이 차례로 도착했다. 윌킨슨과 존스턴은 말라리아로 숨졌고, 1832년 웨드록이 떠날 때 남은 신도는 36명이었다. 같은 해 제임스 에드니가 사역을 시작해 1850년까지 이었다.",
+        "en": "In 1824 William Jeckel asked the Wesleyan Methodist Missionary Society in England for help, and Wilkinson, Johnston and Wedlock arrived from 1825. Wilkinson and Johnston died of malaria; when Wedlock left in 1832 the congregation numbered 36. James Edney began his ministry that year and served until 1850.",
+        "zh-TW": "1824年，傑克爾（William Jeckel）向英國衛斯理衛理公會差會求援，威爾金森（Wilkinson）、約翰斯頓（Johnston）與韋德洛克（Wedlock）自1825年起相繼抵達。威爾金森與約翰斯頓死於瘧疾；1832年韋德洛克離開時，會眾有36人。同年，埃德尼（James Edney）開始服事，直到1850年。"
+      },
+      "sources": [1]
+    },
+    {
+      "year": "1825–1987",
+      "from": 1825,
+      "to": 1987,
+      "tags": ["mission", "founding"],
+      "title": {
+        "ko": "장로교: 스코틀랜드 선교에서 벨리즈장로교회까지",
+        "en": "Presbyterians: from Scottish mission to the Presbyterian Church of Belize",
+        "zh-TW": "長老會：從蘇格蘭宣教到貝里斯長老教會"
+      },
+      "text": {
+        "ko": "1825년 스코틀랜드 장로교도들이 벨리즈시티에서 활동을 시작했고, 1850년 스코틀랜드자유교회가 데이비드 아서 목사를 보내 세인트앤드루스 장로교회에 공공 자금이 배정됐다. 1958년 멕시코 장로교회가 마야인 사이에서 선교를 시작했고, 1985년 세인트앤드루스와 마야어·스페인어 회중이 임시 노회를 이룬 뒤 1987년 6월 7일 벨리즈장로교회가 세워졌다.",
+        "en": "Scottish Presbyterians began work in Belize City in 1825, and in 1850 the Free Church of Scotland sent Rev. David Arthur and public funds were allotted for St Andrew's Presbyterian Church. In 1958 the National Presbyterian Church in Mexico began mission work among the Maya; in 1985 St Andrew's and the Mayan and Spanish-speaking congregations formed a provisional presbytery, and the Presbyterian Church of Belize was established on 7 June 1987.",
+        "zh-TW": "1825年，蘇格蘭長老會信徒開始在貝里斯城工作；1850年蘇格蘭自由教會派來亞瑟（David Arthur）牧師，聖安德烈長老教會並獲撥公款。1958年，墨西哥全國長老教會開始在馬雅人當中宣教；1985年聖安德烈教會與馬雅語、西班牙語會眾組成臨時中會，1987年6月7日貝里斯長老教會成立。"
+      },
+      "sources": [1]
+    },
+    {
+      "year": "1855–1880",
+      "from": 1855,
+      "to": 1880,
+      "tags": ["bible"],
+      "title": {
+        "ko": "플레처와 유카텍 마야어 복음서",
+        "en": "Fletcher and the Gospels in Yucatec Maya",
+        "zh-TW": "弗萊徹與猶加敦馬雅語福音書"
+      },
+      "text": {
+        "ko": "감리교 선교사 리처드 플레처는 1855년부터 1880년까지 사역하며 복음서를 유카텍 마야어로 옮겼고, 이 번역은 1860년대부터 출간됐다.",
+        "en": "The Methodist missionary Richard Fletcher, who served from 1855 to 1880, translated the Gospels into Yucatec Maya; the translation was published from the 1860s.",
+        "zh-TW": "衛理公會宣教士弗萊徹（Richard Fletcher）在1855至1880年間服事，把福音書譯成猶加敦馬雅語，譯本自1860年代起陸續出版。"
+      },
+      "sources": [1]
+    },
+    {
+      "year": "1883–1891",
+      "from": 1883,
+      "to": 1891,
+      "tags": ["founding"],
+      "title": {
+        "ko": "성공회 벨리즈(영국령 온두라스) 교구 설립",
+        "en": "The Anglican diocese is constituted and St John's becomes a cathedral",
+        "zh-TW": "聖公會教區成立，聖約翰堂升格為座堂"
+      },
+      "text": {
+        "ko": "1883년 8월 10일 캔터베리 대주교 벤슨의 문서로 벨리즈의 성공회가 독립 교구가 됐다. 1891년 첫 주교 헨리 홈이 성별됐고, 세인트존스 교회는 이해에 대성당이 됐다. 교구는 서인도제도 교회 관구에 속한다.",
+        "en": "On 10 August 1883 an instrument issued by Archbishop Benson of Canterbury made the Anglican church in Belize a separate diocese. Its first bishop, Henry Holme, was consecrated in 1891, the year St John's church became a cathedral. The diocese belongs to the Church in the Province of the West Indies.",
+        "zh-TW": "1883年8月10日，坎特伯里大主教本森（Benson）簽發文件，貝里斯的聖公會成為獨立教區。首任主教霍姆（Henry Holme）於1891年受任聖職，聖約翰教堂也在這一年升格為座堂。該教區隸屬西印度群島教省。"
+      },
+      "sources": [3, 2]
+    },
+    {
+      "year": "1922–1934",
+      "from": 1922,
+      "to": 1934,
+      "tags": ["mission", "social"],
+      "title": {
+        "ko": "안식교와 나사렛교회의 진출",
+        "en": "Seventh-day Adventists and the Nazarenes arrive",
+        "zh-TW": "基督復臨安息日會與拿撒勒人會進入"
+      },
+      "text": {
+        "ko": "20세기 초 온두라스에서 들어온 안식교는 1922년 영국령 온두라스 선교부를 정식으로 조직했다. 2000년에는 48개 회중, 신자 1만 700명으로 신자 수 기준 최대 개신교 교단이었다. 나사렛교회는 1931년 진출을 결정해 1934년 벤케비에호에서 일을 시작했으며, 1955년에는 선교사 11명과 조직교회 10곳, 학교 6곳을 두었다.",
+        "en": "Seventh-day Adventist work entered from Honduras in the early 1900s, and the mission in British Honduras was officially organised in 1922. By 2000 it had 48 congregations and 10,700 members, the largest Protestant denomination by membership. The Church of the Nazarene decided to enter in 1931 and began work in Benque Viejo in 1934; by 1955 it had 11 missionaries, 10 organised churches and six schools.",
+        "zh-TW": "基督復臨安息日會在20世紀初由宏都拉斯傳入，1922年正式組成英屬宏都拉斯宣教區；到2000年有48個會眾、10,700名會友，是以會友數計最大的基督新教宗派。拿撒勒人會1931年決定進入，1934年在本克別霍（Benque Viejo）開始工作；至1955年已有11名宣教士、10間已組織教會和6所學校。"
+      },
+      "sources": [1]
+    },
+    {
+      "year": "1944–1968",
+      "from": 1944,
+      "to": 1968,
+      "tags": ["mission", "revival"],
+      "title": {
+        "ko": "오순절 교회의 진출과 성장",
+        "en": "Pentecostal churches arrive and grow",
+        "zh-TW": "五旬節派教會進入與成長"
+      },
+      "text": {
+        "ko": "오순절 계열은 1944년 하나님의교회(클리블랜드), 1951년 하나님의성회, 1953년 그리스도안의하나님의교회가 차례로 들어오며 시작됐다. 1960년대에 성장이 빨라져 1960년 5곳이던 교회가 1978년에는 67개 회중으로 늘었고, 1968년에는 케치어·마야 교회가 세워졌다.",
+        "en": "Pentecostal work began with the Church of God (Cleveland, Tennessee) in 1944, the Assemblies of God in 1951 and the Church of God in Christ in 1953. Growth accelerated in the 1960s, from five churches in 1960 to 67 congregations by 1978, and in 1968 the Kekchi and Mayan Churches of Belize were founded.",
+        "zh-TW": "五旬節派的工作由1944年的神的教會（克里夫蘭）開始，1951年神召會、1953年基督內神的教會相繼進入。1960年代增長加速，教會由1960年的5間增加到1978年的67個會眾；1968年並成立了凱克其與馬雅教會。"
+      },
+      "sources": [1]
+    },
+    {
+      "year": "1957–1959",
+      "from": 1957,
+      "to": 1959,
+      "tags": ["mission", "politics"],
+      "title": {
+        "ko": "메노나이트의 정착",
+        "en": "Mennonite settlement begins",
+        "zh-TW": "門諾會開始移居"
+      },
+      "text": {
+        "ko": "멕시코의 저지대 독일어권 올드콜로니 메노나이트는 사회보장제도 도입 논의에 반발해 이주를 준비했고, 1957년 12월 18일 영국령 온두라스 정부와 치와와·두랑고 라인란트 메노나이트교회 사이에 협정이 체결됐다. 1958년 3월부터 정착이 시작돼 블루크리크 등에 마을이 생겼고(셰이프야드는 이듬해), 클라이네 게마인데 계열은 스패니시 룩아웃에 자리 잡았다. 1950년대 후반 이주자는 약 3,500명이었으며, 올드콜로니 275가구 가운데 약 125가구가 5년 안에 멕시코로 돌아갔다.",
+        "en": "Old Colony Mennonites in Mexico, who objected to a proposed national social-security system, prepared to emigrate, and on 18 December 1957 an agreement was signed between the government of British Honduras and the Reinland Mennonite Church of Chihuahua and Durango. Settlement began in March 1958, with villages such as Blue Creek (Shipyard followed the next year), while Kleine Gemeinde Mennonites settled at Spanish Lookout. About 3,500 Mennonites migrated in the late 1950s, and about 125 of the 275 Old Colony families returned to Mexico within five years.",
+        "zh-TW": "墨西哥的老殖民地（Old Colony）低地德語門諾會因反對擬議中的全國社會安全制度而準備移居，1957年12月18日，英屬宏都拉斯政府與奇瓦瓦與杜蘭戈的賴因蘭門諾教會簽訂協議。1958年3月起開始定居，建立藍溪（Blue Creek）等聚落（希普亞德〔Shipyard〕次年成立），小教會（Kleine Gemeinde）派則定居於西班牙瞭望（Spanish Lookout）。1950年代後期移居者約3,500人，老殖民地的275戶中約有125戶在五年內返回墨西哥。"
+      },
+      "sources": [5, 1]
+    },
+    {
+      "year": "1961–1978",
+      "from": 1961,
+      "to": 1978,
+      "tags": ["social", "founding"],
+      "title": {
+        "ko": "허리케인 해티 구호와 메노나이트 기관들",
+        "en": "Hurricane Hattie relief and the Mennonite agencies",
+        "zh-TW": "颶風哈蒂救援與門諾會機構"
+      },
+      "text": {
+        "ko": "1961년 허리케인 해티 뒤 여러 메노나이트 기관이 구호를 위해 들어왔다. 1964년 동부메노나이트선교회가 첫 선교사 폴·엘라 마틴 부부를 보냈고, 1969년 메노나이트중앙위원회(MCC)가 벨리즈시티에 센터를 열었으며, 1978년에는 벨리즈복음주의메노나이트교회가 5개 회중으로 조직됐다. 당시 정착촌의 메노나이트는 약 5,000명이었다.",
+        "en": "After Hurricane Hattie in 1961 a number of Mennonite agencies arrived to provide disaster relief. The Eastern Mennonite Board sent its first missionaries, Paul and Ella Martin, in 1964; the Mennonite Central Committee opened a centre in Belize City in 1969; and in 1978 the Belize Evangelical Mennonite Church was organised with five congregations. About 5,000 Mennonites then lived in the colonies.",
+        "zh-TW": "1961年颶風哈蒂過後，多個門諾會機構前來提供救災。1964年東部門諾會差會派出首批宣教士馬丁（Paul與Ella Martin）夫婦；1969年門諾中央委員會（MCC）在貝里斯城設立中心；1978年貝里斯福音派門諾教會以五個會眾組成。當時住在聚落裡的門諾會信徒約有5,000人。"
+      },
+      "sources": [1]
+    },
+    {
+      "year": "1967–1981",
+      "from": 1967,
+      "to": 1981,
+      "tags": ["split_union"],
+      "title": {
+        "ko": "감리교 관구 편입과 벨리즈교회협의회",
+        "en": "Methodist province and the Belize Council of Churches",
+        "zh-TW": "衛理公會教區與貝里斯教會協進會"
+      },
+      "text": {
+        "ko": "1967년 벨리즈·온두라스 감리교 지방회는 카리브·아메리카 감리교회의 창립 회원이 됐다(1932~1952년에는 자메이카 감리교회 아래 있었다). 1978년에는 교회 연합체인 벨리즈기독교협의회가 만들어졌고 1981년 벨리즈교회협의회로 이름을 바꿨다. 세계교회협의회(WCC) 소개 페이지에는 성공회, 감리교, 장로교, 퀘이커, 구세군, 가톨릭 등이 회원으로 올라 있다.",
+        "en": "In 1967 the Belize-Honduras District became a founding member of the Methodist Church in the Caribbean and the Americas (it had been under the Methodist Church in Jamaica from 1932 to 1952). In 1978 the churches formed the Belize Christian Council, renamed the Belize Council of Churches in 1981. The World Council of Churches' page lists Anglican, Methodist, Presbyterian, Quaker, Salvation Army and Roman Catholic bodies among its members.",
+        "zh-TW": "1967年，貝里斯—宏都拉斯教區成為加勒比與美洲衛理公會的創始成員（1932至1952年曾隸屬牙買加衛理公會）。1978年各教會組成貝里斯基督教協進會，1981年改名為貝里斯教會協進會。普世教會協會（WCC）的介紹頁列出的成員包括聖公會、衛理公會、長老會、貴格會、救世軍與天主教等。"
+      },
+      "sources": [1, 8]
+    }
+  ],
+  "issues": [
+    {
+      "asOf": "2022",
+      "tags": ["statistics"],
+      "title": {
+        "ko": "2022년 인구총조사의 개신교 교파별 비율",
+        "en": "The 2022 census: shares of the Protestant denominations",
+        "zh-TW": "2022年人口普查中的基督新教各宗派比例"
+      },
+      "text": {
+        "ko": "벨리즈 통계청의 2022년 인구주택총조사(총 397,483명)에서 오순절은 36,460명(9.2%), 안식교 4.7%, 성공회 4.0%, 메노나이트 3.9%, 침례교 3.5%, 감리교 1.7%, 나사렛교회 1.7%였다. 조사는 종교를 12개 범주로 나눴으며 '기타'(6.3%)에 들어간 교단은 따로 집계되지 않았다.",
+        "en": "In the Statistical Institute of Belize's 2022 Population and Housing Census (397,483 people) Pentecostals numbered 36,460 (9.2%), Seventh-day Adventists 4.7%, Anglicans 4.0%, Mennonites 3.9%, Baptists 3.5%, Methodists 1.7% and Nazarenes 1.7%. The census used twelve religion categories; denominations placed under 'Other' (6.3%) are not counted separately.",
+        "zh-TW": "貝里斯統計局2022年人口與住宅普查（共397,483人）顯示，五旬節派有36,460人（9.2%），基督復臨安息日會4.7%、聖公會4.0%、門諾會3.9%、浸信會3.5%、衛理公會1.7%、拿撒勒人會1.7%。普查把宗教分為12類，歸入「其他」（6.3%）的宗派沒有分開統計。"
+      },
+      "sources": [6]
+    },
+    {
+      "asOf": "2022",
+      "tags": ["statistics"],
+      "title": {
+        "ko": "가톨릭 감소와 '종교 없음'의 증가",
+        "en": "Catholic decline and the rise of 'no religion'",
+        "zh-TW": "天主教減少與「無宗教」增加"
+      },
+      "text": {
+        "ko": "통계청 보고서는 2010~2022년 사이 로마 가톨릭이 40.1%에서 31.8%로 줄고, 종교가 없는 사람이 15.5%에서 31.0%로 거의 두 배가 됐다고 적었다(같은 보고서의 그림에는 2010년 값이 다르게 표시돼 있다). 오순절은 8.4%에서 9.2%로 늘었고, 성공회와 안식교 등은 소폭 줄었다.",
+        "en": "The statistics office's report says that between 2010 and 2022 Roman Catholics fell from 40.1% to 31.8% while those with no religion nearly doubled from 15.5% to 31.0% (a figure in the same report shows a different 2010 value). Pentecostals rose from 8.4% to 9.2%, while Anglicans, Seventh-day Adventists and some others declined slightly.",
+        "zh-TW": "統計局報告指出，2010至2022年間，羅馬天主教由40.1%降到31.8%，無宗教者則由15.5%增至31.0%，幾乎增加一倍（同一報告的圖表所示2010年數字略有不同）。五旬節派由8.4%增至9.2%，聖公會、基督復臨安息日會等則小幅下降。"
+      },
+      "sources": [6]
+    },
+    {
+      "asOf": "2019",
+      "tags": ["politics", "social"],
+      "title": {
+        "ko": "교회와 국가: 교회 상원 의원과 교회 운영 학교",
+        "en": "Church and state: the church senator and church-run schools",
+        "zh-TW": "教會與國家：教會參議員與教會辦學"
+      },
+      "text": {
+        "ko": "미 국무부의 2019년 종교자유 보고서에 따르면 헌법은 종교의 자유를 보장하며, 법에 따라 교회협의회와 벨리즈복음주의교회협회가 총독의 동의를 얻어 '교회 상원 의원' 한 명을 함께 추천한다. 모든 종교단체는 법무부 회사등기소에 등록해야 하고, 정부 재원이 부족해 기독교 교회들이 공립 초·중등학교 대부분과 일부 대학을 운영한다. 같은 보고서는 공립학교에서 특정 교파에 속하지 않는 '영성' 수업을 가르친다고 적었다.",
+        "en": "According to the US State Department's 2019 religious freedom report, the constitution guarantees freedom of religion, and by law the Council of Churches and the Belize Association of Evangelical Churches together appoint one 'church senator', with the governor general's concurrence. All religious groups must register with the Companies Registry, and because government funds are short Christian churches manage most public elementary and high schools and some colleges. The report adds that public schools teach nondenominational 'spirituality' classes.",
+        "zh-TW": "依美國國務院2019年宗教自由報告，憲法保障宗教自由，依法由教會協進會與貝里斯福音派教會協會經總督同意後共同推舉一名「教會參議員」。所有宗教團體須向總檢察長部的公司登記處登記；由於政府經費不足，基督教會管理大多數公立小學與中學，以及部分學院。報告並指出，公立學校開設不分宗派的「靈性」課程。"
+      },
+      "sources": [7]
+    },
+    {
+      "asOf": "2022",
+      "tags": ["statistics"],
+      "title": {
+        "ko": "메노나이트 공동체의 현재",
+        "en": "The Mennonite community today",
+        "zh-TW": "門諾會社群的現況"
+      },
+      "text": {
+        "ko": "2022년 인구총조사에서 종교가 메노나이트라고 답한 사람은 15,440명(3.9%)이었고, 민족 구분에서도 메노나이트가 인구의 약 4%였다. 남성이 여성보다 약간 많은 드문 집단이다. 미 국무부 보고서(2019)는 메노나이트와 오순절 신자가 주로 카요와 오렌지워크 지구의 농촌에 산다고 적었다.",
+        "en": "In the 2022 census 15,440 people (3.9%) gave their religion as Mennonite, and Mennonites were also about 4% of the population by ethnic classification; the group has slightly more men than women. The US State Department's 2019 report said Mennonites and Pentecostals live mostly in the rural parts of the Cayo and Orange Walk districts.",
+        "zh-TW": "2022年人口普查中，宗教填為門諾會者有15,440人（3.9%），以族群分類計，門諾人也約占人口4%；該群體男性略多於女性。美國國務院2019年報告指出，門諾會與五旬節派信徒多住在卡約與橘園（Orange Walk）兩區的農村。"
+      },
+      "sources": [6, 7]
+    },
+    {
+      "asOf": "2025",
+      "tags": ["split_union"],
+      "title": {
+        "ko": "벨리즈 주교가 서인도제도 대주교로 선출",
+        "en": "Belize's bishop elected Archbishop of the West Indies",
+        "zh-TW": "貝里斯主教當選西印度群島大主教"
+      },
+      "text": {
+        "ko": "2025년 11월, 벨리즈 성공회 교구의 필립 라이트 주교가 바하마 나소에서 열린 제42차 3년 주기 관구 총회에서 서인도제도 교회 관구의 대주교로 선출됐다고 성공회 소식통이 전했다. 벨리즈(옛 영국령 온두라스) 출신 주교로는 두 번째다.",
+        "en": "In November 2025 Bishop Philip Wright of the Anglican Diocese of Belize was elected Archbishop of the Church in the Province of the West Indies at its 42nd Triennial Provincial Synod in Nassau, the Bahamas, according to Anglican news reports. He is the second bishop from Belize (formerly British Honduras) to hold the office.",
+        "zh-TW": "據聖公會新聞報導，2025年11月，聖公會貝里斯教區主教賴特（Philip Wright）在巴哈馬拿索舉行的第42屆三年一度教省大會上，當選西印度群島教省大主教。他是第二位出身貝里斯（舊英屬宏都拉斯）的主教出任此職。"
+      },
+      "sources": [9]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "An Historical Profile of Religion in Belize (Clifton L. Holland, last revised 20 July 2001)",
+      "publisher": "PROLADES (Clifton L. Holland); copy read at ranchocolibri.net",
+      "url": "https://ranchocolibri.net/prolades/cra/regions/cam/bel/belize.html",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 2,
+      "title": "St. John's Cathedral (Belize City)",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/St._John%27s_Cathedral_(Belize_City)",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 3,
+      "title": "Anglican Diocese of Belize",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Anglican_Diocese_of_Belize",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 4,
+      "title": "Baptist Association of Belize",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Baptist_Association_of_Belize",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 5,
+      "title": "\"At first it was hard\" / \"There was simply nothing there\": Low German-Speaking Mennonite Women's Narratives of Migration between Mexico and Belize (Doreen Helen Klassen)",
+      "publisher": "Journal of Mennonite Studies 41(2), University of Winnipeg (2023)",
+      "url": "https://jms.uwinnipeg.ca/index.php/jms/article/download/2241/2205/3814",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 6,
+      "title": "Key Findings Report: Population and Housing Census, Belize, 2022",
+      "publisher": "Statistical Institute of Belize (prepared by Godfrey St. Bernard, February 2026)",
+      "url": "https://sib.org.bz/wp-content/uploads/CensusKeyFindingsReport_2022.pdf",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 7,
+      "title": "Belize 2019 International Religious Freedom Report",
+      "publisher": "US Department of State, Office of International Religious Freedom (copy read at hrvoices.org; the state.gov original could not be opened)",
+      "url": "https://hrvoices.org/assets/attachments/documents/BELIZE-2019-INTERNATIONAL-RELIGIOUS-FREEDOM-REPORT.pdf",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 8,
+      "title": "Belize Council of Churches",
+      "publisher": "World Council of Churches",
+      "url": "https://www.oikoumene.org/de/member-churches/caribbean/belize/",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 9,
+      "title": "Belize bishop elected West Indies archbishop",
+      "publisher": "Episcopal News Service (2025-11-13, from Anglican Communion News Service)",
+      "url": "https://episcopalnewsservice.org/2025/11/13/belize-bishop-elected-west-indies-archbishop/",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 10,
+      "title": "St. John's Cathedral: 213 Years of Faith and History",
+      "publisher": "Greater Belize Media / News Five (2025-12-11)",
+      "url": "https://www.greaterbelize.com/st-johns-cathedral-213-years-of-faith-and-history/",
+      "accessed": "2026-12-11"
+    }
+  ]
+}

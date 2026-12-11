@@ -1,0 +1,395 @@
+{
+  "country": "pa",
+  "status": "published",
+  "updated": "2026-12-11",
+  "firstYear": 1851,
+  "title": {
+    "ko": "파나마 개신교 역사",
+    "en": "Protestant history of Panama",
+    "zh-TW": "巴拿馬基督新教歷史"
+  },
+  "summary": {
+    "ko": "1850년대 철도 공사와 함께 들어온 성공회, 서인도 제도 노동자들의 교회, 운하 지대의 선교, 1928년 포스퀘어 교회 이후의 오순절 성장, 인구의 약 22%에 이르는 오늘의 복음주의 교회까지 파나마 개신교의 흐름을 정리했습니다.",
+    "en": "Panama's Protestant history: Anglican work arriving with the 1850s railway, West Indian workers' churches, missions in the Canal Zone, Pentecostal growth after the Foursquare church arrived in 1928, and an evangelical share of about 22% today.",
+    "zh-TW": "整理巴拿馬基督新教的發展：1850年代鐵路興建帶來的聖公會、西印度群島勞工的教會、運河區的宣教、1928年四方福音教會之後的五旬節派成長，以及今日約占人口22%的福音派教會。"
+  },
+  "overview": {
+    "ko": [
+      "파나마의 개신교는 지협을 가로지르는 철도(1850년 착공)와 운하 공사로 들어온 외국인 노동자와 함께 시작됐다. 1850년대에 성공회 예배가 시작됐고 1865년 무렵 콜론(당시 아스핀월)에 철도회사 후원으로 교회가 세워졌으며, 1870~1880년대에는 영국 감리교 계열과 자메이카 침례교·웨슬리 감리교가 서인도 제도 이민자들 사이에서 일을 시작했다.",
+      "1904년 미국이 운하 건설을 시작하면서 운하 지대에서는 성공회, 침례교, 감리교, 안식일교, 구세군과 여러 연합교회가 영어 사용 주민을 섬겼다. 스페인어권 주민 사이에서는 1928년 국제포스퀘어복음교회의 아서 에드워즈 가족이 들어오면서 오순절 계열의 활동이 본격화됐고, 이후 하나님의성회 등 여러 오순절 교단이 자랐다.",
+      "정부 통계청의 2022년 조사에서 응답자의 22%가 복음주의자로 답했다. 헌법은 가톨릭을 다수 국민의 종교로 인정하되 국교로 정하지 않으며, 신앙의 자유는 '기독교 도덕과 공공질서'를 존중하는 한도에서 보장된다. 복음주의 교회는 1980년대 말 이후 늘었고 정치 참여도 모색해 왔다."
+    ],
+    "en": [
+      "Protestantism in Panama began with the foreign workers who came for the railway across the isthmus, begun in 1850, and later the canal. Anglican services started in the 1850s, a church backed by the railway company was built at Colón (then Aspinwall) around 1865, and in the 1870s and 1880s a British Methodist body, Jamaican Baptists and Jamaican Wesleyan Methodists began work among West Indian immigrants.",
+      "When the United States began building the canal in 1904, Episcopal, Baptist, Methodist, Adventist and Salvation Army congregations and several union churches served the English-speaking population of the Canal Zone. Among Spanish speakers, Pentecostal work took off after the Arthur Edwards family arrived in 1928 from the International Church of the Foursquare Gospel, and further Pentecostal bodies such as the Assemblies of God grew in later decades.",
+      "In a 2022 survey by the national statistics institute, 22% of respondents identified as evangelical. The constitution recognises Catholicism as the religion of most citizens without making it the state religion, and freedom of religion is guaranteed so long as Christian morality and public order are respected. Evangelical churches have grown since the late 1980s and have also sought a role in politics."
+    ],
+    "zh-TW": [
+      "巴拿馬的基督新教，始於1850年動工的橫貫地峽鐵路，以及後來的運河工程所帶來的外國勞工。1850年代開始有聖公會的禮拜，1865年前後鐵路公司資助的教會在科隆（當時稱阿斯平沃爾）落成；1870至1880年代，英國的循道派團體、牙買加浸信會與牙買加衛斯理循道會開始在西印度群島移民中工作。",
+      "1904年美國開始興建運河後，運河區內的聖公會、浸信會、循道會、安息日會、救世軍及多間聯合教會服事講英語的居民。在講西班牙語的居民中，1928年國際四方福音教會派來的亞瑟．愛德華茲（Arthur Edwards）一家抵達後，五旬節派的工作全面展開，其後神召會等多個五旬節派宗派相繼成長。",
+      "在國家統計與人口普查局2022年的調查中，22%的受訪者自認為福音派。憲法承認天主教是多數國民的宗教，但不定為國教；宗教自由以尊重「基督教道德與公共秩序」為前提受到保障。福音派教會自1980年代末以來持續成長，也開始尋求在政治上發聲。"
+    ]
+  },
+  "events": [
+    {
+      "year": "1849–1853",
+      "from": 1849,
+      "to": 1853,
+      "tags": [
+        "mission",
+        "founding"
+      ],
+      "title": {
+        "ko": "성공회의 시작과 이스트미안 선교회",
+        "en": "Anglican beginnings and the Isthmian Mission",
+        "zh-TW": "聖公會的開端與地峽宣教會"
+      },
+      "text": {
+        "ko": "1849년 캘리포니아 골드러시로 지협을 지나던 성직자들이 성공회 예배를 간헐적으로 드리기 시작했고, 1851년 타보가 섬에 첫 성공회(감독교회) 회중이 세워졌다. 1853년에는 공식 '이스트미안 선교회'가 설립됐으나, 1883년까지 활동은 드물었다. 홀랜드(PROLADES)는 성공회가 1850년대 파나마 철도 공사와 함께 들어왔다고 정리한다.",
+        "en": "From 1849, clergy travelling to the California gold fields held occasional Anglican-Episcopal services on the isthmus, and in 1851 the first Episcopal congregation was formed on Taboga island. An official Anglican 'Isthmian Mission' was set up in 1853, though work was sparse until 1883. Clifton Holland's PROLADES profile places the arrival of the Anglican Church in the 1850s, during construction of the Panama Railroad.",
+        "zh-TW": "1849年起，前往加州淘金地的神職人員在地峽間歇舉行聖公會（聖公宗）禮拜；1851年，塔沃加島成立了第一個聖公會（美國聖公會）會眾。1853年設立了官方的聖公會「地峽宣教會」，但直到1883年工作都相當零星。霍蘭（Clifton Holland）的PROLADES資料指出，聖公會於1850年代隨巴拿馬鐵路興建而傳入。"
+      },
+      "sources": [
+        1
+      ]
+    },
+    {
+      "year": "1864–1865",
+      "from": 1864,
+      "to": 1865,
+      "tags": [
+        "founding"
+      ],
+      "title": {
+        "ko": "콜론의 '바다 곁 그리스도 교회'",
+        "en": "Christ Church by the Sea in Colón",
+        "zh-TW": "科隆的「海濱基督堂」"
+      },
+      "text": {
+        "ko": "아스핀월(지금의 콜론)에 철도회사와 선교 단체의 후원으로 그리스도 교회(Christ's Church-by-the-Sea)가 1864~1865년에 세워졌다. 홀랜드는 이를 중앙아메리카에서 두 번째로 오래된 상설 개신교 교회로 본다. 한 옛 자료는 헌당을 1865년으로, 관할은 1883년 영국 성공회로, 1907년 미국 감독교회로 넘어갔다고 전한다.",
+        "en": "Christ's Church-by-the-Sea was built at Aspinwall (now Colón) in 1864–1865 with funds from the Panama Railroad Company and missionary societies. Holland counts it the second-oldest permanent Protestant church in Central America. An older source quoted by the University of Florida's Panama Canal Museum blog gives its dedication as 1865 and says its jurisdiction passed to the Anglican Church in 1883 and to the American Episcopal Church in 1907.",
+        "zh-TW": "阿斯平沃爾（今科隆）的基督堂（Christ's Church-by-the-Sea）於1864至1865年間在巴拿馬鐵路公司與宣教團體的資助下建成。霍蘭認為這是中美洲第二古老的長久性基督新教教堂。佛羅里達大學巴拿馬運河博物館部落格引用的舊資料指出，教堂於1865年奉獻，管轄權1883年移交英國聖公會，1907年又移交美國聖公會。"
+      },
+      "sources": [
+        1,
+        2
+      ]
+    },
+    {
+      "year": "1870–1889",
+      "from": 1870,
+      "to": 1889,
+      "tags": [
+        "mission",
+        "founding"
+      ],
+      "title": {
+        "ko": "서인도 제도 이민자들 사이의 감리교와 침례교",
+        "en": "Methodists and Baptists among West Indian immigrants",
+        "zh-TW": "西印度群島移民中的循道會與浸信會"
+      },
+      "text": {
+        "ko": "홀랜드에 따르면 웨슬리 감리교는 이미 1820년대에 보카스델토로 지역의 아프로카리브 이민자들 사이에 들어왔다. 1870년대에는 영국 연합감리자유교회가, 1880년대에는 자메이카 침례교와 자메이카 웨슬리 감리교가 서인도 제도 이민자들 사이에서 일을 시작했다.",
+        "en": "According to Holland, Wesleyan Methodists had reached Afro-Caribbean immigrants in the Bocas del Toro region as early as the 1820s. In the 1870s the United Methodist Free Church of England began work among West Indian immigrants, and in the 1880s Jamaican Baptists and Jamaican Wesleyan Methodists did the same.",
+        "zh-TW": "據霍蘭所述，衛斯理循道會早在1820年代就已在博卡斯德爾托羅一帶的非裔加勒比移民中出現。1870年代，英國的聯合循道自由教會開始在西印度群島移民中工作；1880年代，牙買加浸信會與牙買加衛斯理循道會也展開了同樣的工作。"
+      },
+      "sources": [
+        1
+      ]
+    },
+    {
+      "year": "1904–1914",
+      "from": 1904,
+      "to": 1914,
+      "tags": [
+        "mission",
+        "founding"
+      ],
+      "title": {
+        "ko": "운하 건설과 새 선교회들",
+        "en": "Canal construction brings new missions",
+        "zh-TW": "運河興建帶來新的宣教會"
+      },
+      "text": {
+        "ko": "1904년 구세군과 안식일교가, 1905년 남침례회가 활동을 시작했고, 1906년에는 북감리교(감독감리교회)와 하나님의교회(앤더슨)가 들어왔다. 1913년에는 미국 자유감리교회가, 1914년에는 바베이도스 기독교 선교회가 들어왔고, 같은 해 운하 지대에서 교파를 넘는 공동체 교회인 연합교회들이 조직됐다.",
+        "en": "The Salvation Army and the Adventists began work in 1904 and the Southern Baptists in 1905; in 1906 the Methodist Episcopal Church (North) and the Church of God (Anderson) arrived. The Free Methodist Church of North America followed in 1913 and the Christian Mission of Barbados in 1914, the year the Union Churches of the Canal Zone were organised as interdenominational community churches.",
+        "zh-TW": "1904年救世軍與安息日會開始工作，1905年南方浸信會入境；1906年北方循道監督會與神的教會（安德森）到來。1913年北美自由循道會、1914年巴貝多基督教宣教會相繼入境，同年運河區也組成了跨宗派的社區教會——聯合教會（Union Churches）。"
+      },
+      "sources": [
+        1
+      ]
+    },
+    {
+      "year": "1904–1908",
+      "from": 1904,
+      "to": 1908,
+      "tags": [
+        "founding",
+        "social"
+      ],
+      "title": {
+        "ko": "파나마 시의 첫 감리교회와 파나마 칼리지",
+        "en": "The first Methodist church in Panama City and Panama College",
+        "zh-TW": "巴拿馬城第一間循道會教會與巴拿馬學院"
+      },
+      "text": {
+        "ko": "감리교 목사 토머스 우드가 1904년 도착해 2년간 지협에서 전도하며 엘 말레콘을 교회와 학교 터로 정했고, 1906년 존 엘킨스가 건축 승인을 받았다. 1908년 엘 말레콘의 새 시설로 옮기면서 파나마 최초의 감리교회와 파나마 칼리지가 시작됐고, 사역은 운하 지대의 영어권 주민과 스페인어권 전도의 두 축으로 나뉘었다. 이 내용은 파나마복음감리교회가 낸 홍보성 기사에 의한 것이다.",
+        "en": "The Methodist minister Thomas Wood arrived in 1904, preached across the isthmus for two years and chose El Malecón as the site for a church and school; John Elkins won approval to build in 1906. In 1908 the work moved to new premises at El Malecón, forming the first Methodist Church of Panama and Panama College, and the ministry developed along two lines: the English-speaking residents of the Canal Zone and evangelisation in Spanish. This account comes from a sponsored article placed by the Evangelical Methodist Church of Panama.",
+        "zh-TW": "循道會牧師湯瑪斯．伍德（Thomas Wood）於1904年抵達，兩年間在地峽各地傳道，並選定埃爾馬萊孔（El Malecón）作為教會與學校用地；1906年約翰．艾金斯（John Elkins）取得興建許可。1908年工作遷入埃爾馬萊孔的新設施，成立巴拿馬第一間循道會教會與巴拿馬學院，事工分為服事運河區講英語居民與以西班牙語傳福音兩條線。以上內容出自巴拿馬福音循道會刊登的宣傳性文章。"
+      },
+      "sources": [
+        3
+      ]
+    },
+    {
+      "year": "1911",
+      "from": 1911,
+      "tags": [
+        "statistics"
+      ],
+      "title": {
+        "ko": "운하 지대의 교회 39곳",
+        "en": "Thirty-nine churches in the Canal Zone",
+        "zh-TW": "運河區的39間教會"
+      },
+      "text": {
+        "ko": "홀랜드에 따르면 1911년 운하 지대 주민 약 1만 명이 교회 39곳의 섬김을 받았다. 성공회 13곳, 초교파 8곳, 가톨릭 7곳, 침례교 7곳, 감리교 3곳, 안식일교 1곳이었다. 1935년에는 인구 14,816명에 회중 54곳이 있었다.",
+        "en": "Holland reports that in 1911 about 10,000 residents of the Canal Zone were served by 39 churches: Episcopal 13, non-denominational 8, Roman Catholic 7, Baptist 7, Methodist 3 and Adventist 1. By 1935 the zone's population of 14,816 was served by 54 congregations.",
+        "zh-TW": "據霍蘭記載，1911年運河區約1萬名居民由39間教會服事：聖公會13間、無宗派8間、天主教7間、浸信會7間、循道會3間、安息日會1間。到1935年，運河區人口14,816人，共有54個會眾。"
+      },
+      "sources": [
+        1
+      ]
+    },
+    {
+      "year": "1928",
+      "from": 1928,
+      "tags": [
+        "mission"
+      ],
+      "title": {
+        "ko": "포스퀘어 교회의 선교와 오순절 운동의 시작",
+        "en": "The Foursquare mission and the start of Pentecostalism",
+        "zh-TW": "四方福音教會的宣教與五旬節運動的開端"
+      },
+      "text": {
+        "ko": "1928년 로스앤젤레스의 국제포스퀘어복음교회가 파송한 아서 에드워즈 가족이 파나마에 도착했다. 스페인어권 주민 사이의 초기 활동은 성과가 있었다고 한다. 1935년에는 하나님의교회(클리블랜드, 테네시)도 들어왔다.",
+        "en": "In 1928 the Arthur Edwards family arrived, sent by the International Church of the Foursquare Gospel of Los Angeles. Early work among Spanish speakers was reported to be successful. The Church of God (Cleveland, Tennessee) followed in 1935.",
+        "zh-TW": "1928年，洛杉磯國際四方福音教會派遣的亞瑟．愛德華茲一家抵達巴拿馬。資料指出，他們在講西班牙語居民中的初期工作相當成功。1935年，神的教會（田納西州克里夫蘭）也進入巴拿馬。"
+      },
+      "sources": [
+        1
+      ]
+    },
+    {
+      "year": "1937–1938",
+      "from": 1937,
+      "to": 1938,
+      "tags": [
+        "founding",
+        "social"
+      ],
+      "title": {
+        "ko": "칼레 Q 포스퀘어 교회와 성경학교",
+        "en": "The Calle Q Foursquare church and Bible school",
+        "zh-TW": "Calle Q四方福音教會與聖經學校"
+      },
+      "text": {
+        "ko": "1937년 파나마 시에 칼레 Q 포스퀘어 교회가 이 운동의 어머니 교회로 세워졌고, 1938년 포스퀘어 성경학교가 문을 열었다. 홀랜드는 1981년 포스퀘어가 세례교인 약 21,700명, 회중 206곳(전도처 201곳)을 가진 당시 파나마 최대의 오순절·개신교 교단이었다고 적었다.",
+        "en": "The Calle Q Foursquare Church was founded in Panama City in 1937 as the movement's mother church, and a Foursquare Bible School opened in 1938. Holland records that in 1981 the Foursquare church had about 21,700 baptised members, 206 congregations and 201 preaching points, and was then the largest Pentecostal and the largest Protestant denomination in Panama.",
+        "zh-TW": "1937年，Calle Q四方福音教會在巴拿馬城成立，作為這個宗派的母會；1938年設立四方福音聖經學校。霍蘭記載，1981年四方福音教會有約21,700名受洗會友、206個會眾與201個佈道點，是當時巴拿馬最大的五旬節派宗派，也是最大的基督新教宗派。"
+      },
+      "sources": [
+        1
+      ]
+    },
+    {
+      "year": "1960–2000",
+      "from": 1960,
+      "to": 2000,
+      "tags": [
+        "split_union",
+        "revival"
+      ],
+      "title": {
+        "ko": "오순절 교단의 다양화와 하나님의성회",
+        "en": "Pentecostal diversification and the Assemblies of God",
+        "zh-TW": "五旬節派宗派的多元化與神召會"
+      },
+      "text": {
+        "ko": "1960년대에 사도적 믿음의 집회(1960)와 하나님의 교회(그리스도 안)(1964)가 세워졌고, 1967년에는 치리키의 포스퀘어에서 갈라진 새생명복음교회와 하나님의성회가 설립됐다. 홀랜드에 따르면 하나님의성회는 약 20년의 교회 개척 끝에 2000년 파나마 최대 교단이 됐다.",
+        "en": "In the 1960s the Apostolic Assembly of Faith in Jesus Christ (1960) and the Church of God in Christ (1964) were founded, and in 1967 the New Life Evangelical Church, a split from Foursquare in Chiriquí, and the Assemblies of God were established. According to Holland, after about twenty years of church planting the Assemblies of God had become the largest denomination in Panama by 2000.",
+        "zh-TW": "1960年代，耶穌基督信仰使徒會（1960）與基督裡的神的教會（1964）成立；1967年，從奇里基四方福音教會分出的新生命福音教會，以及神召會相繼成立。據霍蘭記載，神召會經過約20年的植堂，到2000年已成為巴拿馬最大的宗派。"
+      },
+      "sources": [
+        1
+      ]
+    },
+    {
+      "year": "1993–1994",
+      "from": 1993,
+      "to": 1994,
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "복음주의 계열 정당의 첫 선거 참여",
+        "en": "An evangelical-leaning party enters its first election",
+        "zh-TW": "福音派色彩政黨首次參選"
+      },
+      "text": {
+        "ko": "복음주의 성향의 국민연합선교(MUN)가 1993년 창당돼 1994년 대선에서 9,120표(0.85%)를 얻었고 이후 정치 집단으로서는 사라졌다. 연구자 클레르 네바슈에 따르면 2004년 선거에서는 복음주의자들이 기존 정당 안에서 출마해 의원 3명을 당선시켰다.",
+        "en": "The evangelical-leaning Misión de Unidad Nacional (MUN), founded in 1993, won 9,120 votes (0.85%) in the 1994 presidential election and then disappeared as a political bloc. According to the researcher Claire Nevache, in the 2004 elections evangelicals instead ran within existing parties and elected three legislators.",
+        "zh-TW": "具福音派色彩的國家團結使命黨（MUN）於1993年成立，在1994年總統大選中得到9,120票（0.85%），之後不再以政治團體的形式存在。據研究者克萊爾．內瓦什（Claire Nevache）所述，2004年選舉中福音派改而在既有政黨內參選，選出3名議員。"
+      },
+      "sources": [
+        5
+      ]
+    },
+    {
+      "year": "2004",
+      "from": 2004,
+      "tags": [
+        "bible"
+      ],
+      "title": {
+        "ko": "응게베레어 신약성경",
+        "en": "The Ngäbere New Testament",
+        "zh-TW": "恩加貝雷語新約聖經"
+      },
+      "text": {
+        "ko": "파나마의 원주민 언어 응게베레어로 된 신약성경 『Kukwe kuin ngöbökwe』가 2004년 위클리프 성경번역회의 이름으로 출판됐다(저작권 표기 연도). 온라인 성경 사이트 eBible.org는 이 판을 파나마에서 쓰이는 응게베레어 신약으로 소개한다.",
+        "en": "The New Testament in Ngäbere, an Indigenous language of Panama, titled Kukwe kuin ngöbökwe, carries a 2004 copyright in the name of Wycliffe Bible Translators. The online Bible site eBible.org lists it as the Ngäbere New Testament used in Panama.",
+        "zh-TW": "巴拿馬原住民語言恩加貝雷語（Ngäbere）的新約聖經《Kukwe kuin ngöbökwe》，版權標示為2004年，屬威克理夫聖經翻譯會。線上聖經網站eBible.org將其列為在巴拿馬使用的恩加貝雷語新約。"
+      },
+      "sources": [
+        6
+      ]
+    }
+  ],
+  "issues": [
+    {
+      "asOf": "2022",
+      "tags": [
+        "statistics"
+      ],
+      "title": {
+        "ko": "인구의 약 22%가 복음주의자",
+        "en": "About 22% of the population is evangelical",
+        "zh-TW": "約22%人口為福音派"
+      },
+      "text": {
+        "ko": "미국 국무부 2023년 종교자유 보고서는 파나마 통계인구조사청의 2022년 조사를 인용해 가톨릭 65%, 복음주의 22%, 무종교 6%, 기타 종교 4%라고 전한다. 수치는 조사마다 크게 다르다. 1996년 CID-갤럽 조사는 개신교를 7.3%로 보았고 복음주의 측은 약 15%로 추산했으며, 네바슈는 2014년까지 인구의 19%로 정리했다.",
+        "en": "The US State Department's 2023 religious freedom report, citing a 2022 survey by Panama's national statistics institute, gives Catholic 65%, evangelical 22%, no religion 6% and other religion 4%. Figures vary widely: a January 1996 CID-Gallup poll put Protestants at 7.3% while evangelical sources estimated about 15%, and Nevache puts evangelicals at 19% of the population by 2014.",
+        "zh-TW": "美國國務院2023年宗教自由報告引用巴拿馬國家統計與人口普查局2022年的調查，天主教占65%、福音派22%、無宗教6%、其他宗教4%。各項數字落差很大：1996年1月的CID-蓋洛普民調將基督新教定為7.3%，福音派方面估計約15%，內瓦什則指出到2014年福音派約占人口19%。"
+      },
+      "sources": [
+        4,
+        1,
+        5
+      ]
+    },
+    {
+      "asOf": "2023",
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "종교 등록 절차와 공립학교 가톨릭 교육",
+        "en": "Registration rules and Catholic instruction in schools",
+        "zh-TW": "宗教登記規定與公立學校的天主教教學"
+      },
+      "text": {
+        "ko": "국무부 2023년 보고서에 따르면 헌법은 가톨릭을 다수 국민의 종교로 인정하되 국교로 정하지 않으며, 공립학교에서 가톨릭 교육을 하도록 하고 부모는 자녀를 면제시킬 수 있다. 신앙의 자유는 '기독교 도덕과 공공질서'를 존중하는 한도에서 보장된다. 종교 단체는 정관 등을 정부부(Ministry of Government)에 내고 처리 수수료 4달러를 내 등록할 수 있으며, 등록하지 않으면 보조금이나 지원금을 신청할 수 없다.",
+        "en": "According to the State Department's 2023 report, the constitution recognises Catholicism as the religion of most citizens without making it the state religion, and requires Catholic instruction in public schools, from which parents may exempt their children. Freedom of religion is provided so long as 'Christian morality and public order' are respected. Religious groups register by submitting their charter and related papers to the Ministry of Government with a $4 processing fee; groups that decline to register cannot apply for grants or subsidies.",
+        "zh-TW": "依美國國務院2023年報告，憲法承認天主教是多數國民的宗教但不定為國教，並規定公立學校須有天主教教學，家長可讓子女免修。宗教自由以尊重「基督教道德與公共秩序」為前提。宗教團體須向政府部（Ministry of Government）提交章程等文件並繳納4美元處理費才能登記；不登記的團體不得申請補助或津貼。"
+      },
+      "sources": [
+        4
+      ]
+    },
+    {
+      "asOf": "2023",
+      "tags": [
+        "founding"
+      ],
+      "title": {
+        "ko": "다양한 개신교 단체",
+        "en": "A varied field of Protestant bodies",
+        "zh-TW": "多元的基督新教團體"
+      },
+      "text": {
+        "ko": "국무부 2023년 보고서는 파나마의 개신교 단체로 감독(성공회)교회, 감리교회와 복음감리교회, 루터교회, 침례교회, 오순절 교회, 안식일교와 여러 독립 복음주의 교회를 든다. 홀랜드는 1980년 당시 최대 개신교 단체로 포스퀘어, 성공회, 안식일교, 침례교연맹을 꼽았다.",
+        "en": "The State Department's 2023 report names the Episcopal, Methodist and Evangelical Methodist, Lutheran, Baptist, Pentecostal and Seventh-day Adventist churches and a range of independent evangelical churches among Panama's Protestant bodies. Holland listed Foursquare, the Episcopal Church, the Adventists and the Baptist Convention as the largest Protestant bodies in 1980.",
+        "zh-TW": "美國國務院2023年報告列出的巴拿馬基督新教團體包括聖公會（監督教會）、循道會與福音循道會、路德會、浸信會、五旬節派教會、安息日會，以及多間獨立福音派教會。霍蘭則指出1980年最大的基督新教團體是四方福音教會、聖公會、安息日會與浸信會聯盟。"
+      },
+      "sources": [
+        4,
+        1
+      ]
+    },
+    {
+      "asOf": "2017",
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "복음주의 교회의 정치 참여",
+        "en": "Evangelical churches and politics",
+        "zh-TW": "福音派教會與政治"
+      },
+      "text": {
+        "ko": "민주주의 이니셔티브센터(CIDEM) 연구자 네바슈의 연구(2017년 보도)는 복음주의 교회가 가톨릭교회와 동등한 위치를 구하며 정치에 들어왔다고 설명한다. 2010~2014년 조사에서 복음주의 교회에 대한 신뢰는 정당과 입법부에 대한 신뢰보다 높았다. 신당 '독립사회대안(PAIS)'은 개혁행동운동(MAR)과 관계가 깊다고 한다.",
+        "en": "A study by Claire Nevache of the Centro de Iniciativas Democráticas (CIDEM), reported in 2017, says evangelicals entered politics seeking parity with the Catholic Church. In 2010–2014 surveys trust in evangelical churches exceeded trust in political parties and the Legislature. A new party in formation, Partido Alternativa Independiente Social (PAIS), was reported to have strong ties to the Movimiento de Acción Reformadora (MAR).",
+        "zh-TW": "民主倡議中心（CIDEM）研究者內瓦什的研究（2017年報導）指出，福音派進入政治是為了與天主教會取得對等地位。2010至2014年的調查顯示，人們對福音派教會的信任高於對政黨與立法機關的信任。當時籌組中的新政黨「獨立社會替代黨」（PAIS）據稱與改革行動運動（MAR）關係密切。"
+      },
+      "sources": [
+        5
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "An Historical Profile of Religion in Panama (Clifton L. Holland, rev. 2001-07-20)",
+      "publisher": "PROLADES (read on the ranchocolibri.net copy)",
+      "url": "https://ranchocolibri.net/prolades/cra/regions/cam/pan/panama.html",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 2,
+      "title": "P.R.R. Co.'s Church – Aspinwall (2013-09-19)",
+      "publisher": "Panama Canal Museum Collection Blog, University of Florida Smathers Libraries",
+      "url": "https://pcmc.domains.uflib.ufl.edu/?p=341",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 3,
+      "title": "Una chispa de la historia (sponsored article of the Iglesia Evangélica Metodista de Panamá)",
+      "publisher": "La Prensa (Panamá), Notas de prensa corporativas (2026-08-16)",
+      "url": "https://www.prensa.com/notas-de-prensa/un-siglo-y-dos-decadas-unidos-por-la-verdad/",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 4,
+      "title": "2023 Report on International Religious Freedom: Panama",
+      "publisher": "US Department of State (copy on ecoi.net, Austrian Red Cross)",
+      "url": "https://www.ecoi.net/en/document/2111937.html",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 5,
+      "title": "Analizan nuevos actores políticos (Andrea Gallo, 2017-09-15)",
+      "publisher": "La Prensa (Panamá)",
+      "url": "https://www.prensa.com/impresa/panorama/Analizan-nuevos-actores-politicos_0_4849015198.html",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 6,
+      "title": "Kukwe kuin ngöbökwe (Ngäbere New Testament, gym)",
+      "publisher": "eBible.org (text © 2004 Wycliffe Bible Translators, Inc.)",
+      "url": "https://ebible.org/study/content/texts/gymNT/about.html",
+      "accessed": "2026-12-11"
+    }
+  ]
+}

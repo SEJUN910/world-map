@@ -1,0 +1,349 @@
+{
+  "country": "kn",
+  "status": "published",
+  "updated": "2026-12-11",
+  "firstYear": 1625,
+  "title": {
+    "ko": "세인트키츠 네비스 개신교 역사",
+    "en": "Protestant history of Saint Kitts and Nevis",
+    "zh-TW": "聖克里斯多福及尼維斯基督新教歷史"
+  },
+  "summary": {
+    "ko": "1625년 영국 이주민과 함께 들어온 성공회 사제에서 1777년 모라비아 교회, 1787년 코크의 감리교 선교, 20세기 하나님의 교회와 침례교 선교까지, 영국령 카리브 작은 섬나라의 개신교 흐름을 정리했습니다.",
+    "en": "Protestant history of a small Caribbean island nation: the Anglican minister who came with English settlers in 1625, the Moravian mission of 1777, Thomas Coke and the Methodists in 1787, and the Church of God and Baptist missions of the twentieth century.",
+    "zh-TW": "從1625年隨英國移民抵達的聖公會牧師、1777年的摩拉維亞宣教、1787年科克帶來的衛理公會，到20世紀神的教會與浸信會的宣教，整理這個加勒比小島國的基督新教發展。"
+  },
+  "overview": {
+    "ko": [
+      "세인트키츠 네비스의 개신교는 영국 식민 정착과 함께 시작됐다. 1625년 토머스 워너가 이주민을 이끌고 돌아올 때 성공회 사제 존 페틀리가 동행한 것으로 전해지며, 미들아일랜드의 세인트토머스 성당 터는 서인도제도 최초의 성공회 교회 자리로 알려져 있다. 그러나 성공회는 오랫동안 영국계 주민의 교회였고, 노예로 끌려온 아프리카계 사람들이 성공회에 받아들여진 것은 18세기 말 모라비아와 감리교 선교사들이 자극한 뒤의 일이었다.",
+      "모라비아 교회는 1777년 바세테르에서 선교를 시작했고, 감리교는 1787년 토머스 코크의 방문과 함께 뿌리내렸다. 두 교회는 노예 신분의 주민들 사이에서 빠르게 성장했다. 감리교 신도는 1789년 700명에서 1807년 2,587명으로 늘었고, 1807년 세인트키츠에서 카리브 해 최초의 감리교 지방회(District) 모임이 열렸다. 모라비아 교회는 19세기 초 주일학교와 학교를 세워 노예의 자녀까지 글을 가르쳤다.",
+      "20세기에는 하나님의 교회(클리블랜드·앤더슨), 침례교 등 미국계 교단이 들어왔고, 오늘날에는 성공회·감리교·오순절·하나님의 교회·모라비아·침례교 등이 함께 있다. 2011년 인구조사에서 성공회 17%, 감리교 16%, 오순절 11%였고, 헌법은 종교의 자유를 보장한다."
+    ],
+    "en": [
+      "Protestantism in Saint Kitts and Nevis began with English colonial settlement. When Thomas Warner returned with more settlers in 1625 he was accompanied, according to the Historic St Kitts site, by the Anglican minister John Featly, and the site of St Thomas church at Middle Island is described as that of the first Anglican church in the West Indies. For a long time, though, the Anglican church was the church of the English settlers; enslaved Africans were not welcomed into it until the late eighteenth century, after Methodist and Moravian missionaries pressed the established church to act.",
+      "The Moravians began work in Basseterre in 1777 and Methodism took root with Thomas Coke's visit in 1787. Both churches grew quickly among the enslaved population: Methodist membership rose from 700 in 1789 to 2,587 in 1807, and in 1807 St Kitts hosted the first Methodist District meeting in the Caribbean. The Moravians opened Sunday schools and a day school in the early nineteenth century in which the children of enslaved people were taught to read.",
+      "In the twentieth century American bodies such as the Church of God (Cleveland and Anderson) and Baptist missions arrived. Today Anglican, Methodist, Pentecostal, Church of God, Moravian and Baptist congregations all exist side by side; in the 2011 census 17 percent were Anglican, 16 percent Methodist and 11 percent Pentecostal, and the constitution guarantees freedom of religion."
+    ],
+    "zh-TW": [
+      "聖克里斯多福及尼維斯的基督新教隨英國殖民拓居而開始。據「歷史聖基茨」網站，1625年湯瑪斯·華納帶著更多移民返回時，聖公會牧師約翰·費特利（John Featly）隨行；中島（Middle Island）聖多馬教堂所在地被稱為西印度群島第一間聖公會教堂的所在。然而聖公會長期是英國移民的教會，被奴役的非洲人直到18世紀末，在衛理公會與摩拉維亞宣教士的推動下，才被接納進入聖公會。",
+      "摩拉維亞教會1777年在巴斯特爾開始工作，衛理公會則在1787年隨湯瑪斯·科克（Thomas Coke）來訪而紮根。兩個教會都在被奴役的居民中迅速成長：衛理公會會友從1789年的700人增加到1807年的2,587人，1807年聖基茨還舉行了加勒比地區第一次衛理公會區會議。摩拉維亞教會在19世紀初開辦主日學與學校，連奴隸的孩子也教他們讀書。",
+      "20世紀，神的教會（克里夫蘭與安德森）、浸信會等美國差會陸續進入。今天聖公會、衛理公會、五旬節派、神的教會、摩拉維亞教會與浸信會並存；2011年人口普查中，聖公會占17%、衛理公會16%、五旬節派11%，憲法保障宗教自由。"
+    ]
+  },
+  "events": [
+    {
+      "year": "1625",
+      "from": 1625,
+      "tags": [
+        "founding"
+      ],
+      "title": {
+        "ko": "영국 이주민과 함께 온 성공회 사제",
+        "en": "An Anglican minister arrives with the English settlers",
+        "zh-TW": "聖公會牧師隨英國移民抵達"
+      },
+      "text": {
+        "ko": "1625년 토머스 워너가 더 많은 이주민을 이끌고 돌아올 때 성공회 사제 존 페틀리가 동행했고, 그는 세인트키츠와 동카리브의 첫 성공회 사제였을 것으로 전해진다. 미들아일랜드의 세인트토머스 성당 터는 서인도제도 최초의 성공회 교회 자리로 알려져 있으나 첫 건물의 건립 연도는 확인되지 않는다. 다른 연표는 영국의 점령과 함께 1634년 성공회 사제들이 들어왔다고 적는다. 지금의 성당은 1860년에 지은 것이며 1974년 지진으로 탑이 무너졌다가 2000년에 다시 봉헌됐다.",
+        "en": "In 1625 Thomas Warner returned with more settlers accompanied by the Anglican minister John Featly, who would have been the first Anglican minister on St Kitts and in the eastern Caribbean. The site of St Thomas church at Middle Island is described as that of the first Anglican church in the West Indies, though no date is given for the first building. Another chronology dates the arrival of Anglican chaplains to the British occupation, in 1634. The present church dates from 1860; its tower fell in the earthquake of 1974 and it was reconsecrated in 2000.",
+        "zh-TW": "1625年，湯瑪斯·華納帶著更多移民返回時，聖公會牧師約翰·費特利（John Featly）隨行，他應是聖基茨與東加勒比地區的第一位聖公會牧師。中島的聖多馬教堂所在地被稱為西印度群島第一間聖公會教堂的所在，但第一座建築的建造年份並無記載。另一份年表則把聖公會牧師的到來訂在英國占領時期的1634年。現在的教堂建於1860年，鐘塔在1974年地震中倒塌，2000年重新奉獻。"
+      },
+      "sources": [
+        1,
+        2
+      ]
+    },
+    {
+      "year": "1777",
+      "from": 1777,
+      "tags": [
+        "mission"
+      ],
+      "title": {
+        "ko": "모라비아 교회의 선교 시작",
+        "en": "The Moravian mission begins",
+        "zh-TW": "摩拉維亞教會開始宣教"
+      },
+      "text": {
+        "ko": "농장주 존 가디너가 1774년 영국에서 모라비아 대표들에게 선교를 요청한 뒤, 1777년 6월 14일 존 고트발트와 제임스 버크비(연표에는 커크비로 적힘)가 안티가 선교지의 피터 브라운과 함께 도착했다. 첫 세례는 1779년 11월 14일에 있었다. 1788년 신도가 200명이 되었고, 1789년 10월 11일 첫 예배당이 봉헌됐다. 모라비아 교회는 1756년 안티가에서 시작된 사역이 퍼진 것이다.",
+        "en": "After the planter John Gardiner asked Moravian representatives in England in 1774 to consider a mission, John Daniel Gottwalt and James Birkby (spelled Kirkby in one timeline) arrived on 14 June 1777 with Peter Browne from the Antigua mission. The first baptisms took place on 14 November 1779. The congregation numbered 200 in 1788 and its first church was consecrated on 11 October 1789. The work spread from the Moravian mission that had begun in Antigua in 1756.",
+        "zh-TW": "種植園主約翰·加德納（John Gardiner）1774年在英國向摩拉維亞代表請求考慮在此開展宣教後，約翰·哥特瓦特（John Daniel Gottwalt）與詹姆斯·伯克比（James Birkby，另一份年表作Kirkby）於1777年6月14日與安提瓜宣教區的彼得·布朗一同抵達。首次洗禮在1779年11月14日舉行。1788年會眾達200人，1789年10月11日第一間禮拜堂奉獻。這項工作是由1756年在安提瓜開始的摩拉維亞宣教擴展而來。"
+      },
+      "sources": [
+        3,
+        4,
+        2
+      ]
+    },
+    {
+      "year": "1784",
+      "from": 1784,
+      "tags": [
+        "social"
+      ],
+      "title": {
+        "ko": "램지의 논고와 성공회의 노예 선교",
+        "en": "Ramsay's essay and the Anglican church's slow turn to the enslaved",
+        "zh-TW": "拉姆齊的論文與聖公會對奴隸的遲來關注"
+      },
+      "text": {
+        "ko": "세인트키츠에서 15년을 보낸 성공회 사제 제임스 램지는 1784년 노예가 된 아프리카인의 처우와 개종에 관한 논고를 펴냈다. 성공회는 영국계 주민의 교회였고 노예가 된 아프리카인은 18세기 말 감리교와 모라비아 선교사들이 자극하기 전까지 환영받지 못했다고 한 역사 안내문은 전한다.",
+        "en": "James Ramsay, an Anglican minister who spent 15 years on St Kitts, published his essay on the treatment and conversion of enslaved Africans in 1784. A heritage page states that the congregation of the Anglican church was English and that enslaved Africans were not welcomed into it until the late eighteenth century, when Methodist and Moravian missionaries pushed the established church to act.",
+        "zh-TW": "在聖基茨住了15年的聖公會牧師詹姆斯·拉姆齊（James Ramsay），於1784年發表了關於被奴役非洲人的待遇與歸信的論文。一份歷史導覽資料指出，聖公會的會眾原是英國人，直到18世紀末，在衛理公會與摩拉維亞宣教士推動建制教會有所作為之前，被奴役的非洲人並不被接納。"
+      },
+      "sources": [
+        4,
+        1
+      ]
+    },
+    {
+      "year": "1787",
+      "from": 1787,
+      "tags": [
+        "mission"
+      ],
+      "title": {
+        "ko": "토머스 코크와 감리교의 도착",
+        "en": "Thomas Coke and the arrival of Methodism",
+        "zh-TW": "湯瑪斯·科克與衛理公會的到來"
+      },
+      "text": {
+        "ko": "1787년 1월 18일 토머스 코크 박사가 선교사 세 명과 함께 도미니카에서 세인트키츠에 도착했다. 동행한 선교사는 한 자료에는 백스터·해밋·클라크, 다른 자료에는 클라크·해밋·워리너로 적혀 있다. 윌리엄 해밋이 섬에 남아 그해 예배당 터를 샀고, 올드로드에 9명의 신도회를 조직했다고 한다.",
+        "en": "On 18 January 1787 Dr Thomas Coke arrived on St Kitts from Dominica with three other missionaries; one source names them Baxter, Hammett and Clarke, another Clarke, Hammett and Warrener. William Hammett stayed on the island, bought the land for the chapel that year and, according to a local timeline, organised a society of nine members at Old Road.",
+        "zh-TW": "1787年1月18日，湯瑪斯·科克博士偕同三位宣教士從多米尼克抵達聖基茨；一份資料記為巴克斯特、哈梅特與克拉克，另一份則記為克拉克、哈梅特與沃里納（Warrener）。威廉·哈梅特（William Hammett）留在島上，當年購下禮拜堂用地，據當地年表，他在老路（Old Road）組成了一個九人的會社。"
+      },
+      "sources": [
+        5,
+        6,
+        4,
+        2
+      ]
+    },
+    {
+      "year": "1789–1825",
+      "from": 1789,
+      "to": 1825,
+      "tags": [
+        "revival",
+        "split_union"
+      ],
+      "title": {
+        "ko": "감리교의 성장과 카리브 최초의 지방회",
+        "en": "Methodist growth and the first District meeting in the Caribbean",
+        "zh-TW": "衛理公會成長與加勒比首次區會議"
+      },
+      "text": {
+        "ko": "세인트키츠 감리교 신도는 1789년 700명, 1793년 1,554명, 1807년 2,587명으로 늘었고 대부분 아프리카계나 혼혈이었다. 1807년 4월 15일 세인트키츠에서 카리브 해 최초의 감리교 지방회 모임이 열렸다. 나무 예배당은 1803년 확장됐고, 바세테르의 돌 예배당(1,500석)은 한 자료에 1822년, 다른 연표에 1825년 지금 자리에 세워진 것으로 나온다.",
+        "en": "Methodist membership on St Kitts grew from 700 in 1789 to 1,554 in 1793 and 2,587 in 1807, most of the members being of African descent or mixed race. On 15 April 1807 the first Methodist District meeting in the Caribbean was held on St Kitts. The wooden chapel was enlarged in 1803; the stone chapel in Basseterre, seating 1,500, is dated 1822 in one source, while another timeline has the Basseterre Methodist church erected on its present site in 1825.",
+        "zh-TW": "聖基茨的衛理公會會友從1789年的700人增加到1793年的1,554人、1807年的2,587人，多數為非洲裔或混血。1807年4月15日，加勒比地區第一次衛理公會區會議在聖基茨舉行。木造禮拜堂1803年擴建；巴斯特爾可容納1,500人的石造禮拜堂，一份資料記為1822年，另一份年表則記為1825年在現址建成。"
+      },
+      "sources": [
+        5,
+        6,
+        4
+      ]
+    },
+    {
+      "year": "1824–1842",
+      "from": 1824,
+      "to": 1842,
+      "tags": [
+        "founding"
+      ],
+      "title": {
+        "ko": "성공회 교구 체계의 정비",
+        "en": "Anglican diocesan structure takes shape",
+        "zh-TW": "聖公會教區架構成形"
+      },
+      "text": {
+        "ko": "1824년 세인트키츠는 바베이도스 교구에 속하게 되었고 윌리엄 하트 콜리지가 초대 주교가 됐다. 1842년 설치된 안티가 주교구는 세인트키츠와 네비스를 관할했다.",
+        "en": "In 1824 St Kitts was placed in the See of Barbados, with William Hart Coleridge as its first bishop. The Bishopric of Antigua, established in 1842, covered St Kitts and Nevis.",
+        "zh-TW": "1824年，聖基茨被劃入巴貝多教區，威廉·哈特·柯勒律治（William Hart Coleridge）出任首任主教。1842年設立的安提瓜主教區涵蓋聖基茨與尼維斯。"
+      },
+      "sources": [
+        4,
+        2
+      ]
+    },
+    {
+      "year": "1825–1838",
+      "from": 1825,
+      "to": 1838,
+      "tags": [
+        "social"
+      ],
+      "title": {
+        "ko": "모라비아 교회의 주일학교와 학교",
+        "en": "Moravian Sunday schools and a day school",
+        "zh-TW": "摩拉維亞教會的主日學與學校"
+      },
+      "text": {
+        "ko": "모라비아 교회는 1825년 바세테르와 카용에서 노예의 자녀를 포함한 아이들에게 글을 가르치는 주일학교를 시작했다. 바세테르의 새 학교는 1837년 12월 4일 설립이 결정되어 1838년 10월 16일 문을 열었다.",
+        "en": "In 1825 the Moravians began Sunday schools in Basseterre and Cayon in which children, including those of enslaved people, were taught to read. A new school in Basseterre was founded on 4 December 1837 and opened on 16 October 1838.",
+        "zh-TW": "1825年，摩拉維亞教會在巴斯特爾與卡永（Cayon）開辦主日學，教包括奴隸子女在內的孩子讀書。巴斯特爾的新學校於1837年12月4日創立，1838年10月16日開學。"
+      },
+      "sources": [
+        3
+      ]
+    },
+    {
+      "year": "1920",
+      "from": 1920,
+      "tags": [
+        "founding"
+      ],
+      "title": {
+        "ko": "자이언 모라비아 교회의 첫 카리브계 목회자",
+        "en": "The first Afro-Caribbean pastor at Zion Moravian Church",
+        "zh-TW": "錫安摩拉維亞教會首位加勒比非裔牧師"
+      },
+      "text": {
+        "ko": "1920년 아치볼드 시어도어 킹 목사가 바세테르 자이언 모라비아 교회의 첫 아프리카계 카리브인 목회자가 되었고, 1922년 월터 맨스필드 윌리엄스 목사가 뒤를 이었다. 1953년에는 E. 모드 구비가 이 교회에서 예배를 인도한 첫 여성이 됐다.",
+        "en": "In 1920 the Rev. Archibald Theodore King became the first Afro-Caribbean pastor of Zion Moravian Church in Basseterre, and he was succeeded in 1922 by the Rev. Walter Mansfield Williams. In 1953 Mrs E. Maud Gubi became the first woman to conduct a service at Zion.",
+        "zh-TW": "1920年，阿奇博爾德·西奧多·金（Archibald Theodore King）牧師成為巴斯特爾錫安摩拉維亞教會第一位非洲裔加勒比牧師，1922年由沃爾特·曼斯菲爾德·威廉斯（Walter Mansfield Williams）牧師接任。1953年，E.莫德·古比（E. Maud Gubi）成為第一位在錫安主持崇拜的女性。"
+      },
+      "sources": [
+        3
+      ]
+    },
+    {
+      "year": "1943–1964",
+      "from": 1943,
+      "to": 1964,
+      "tags": [
+        "mission"
+      ],
+      "title": {
+        "ko": "하나님의 교회·침례교 등 미국계 선교",
+        "en": "American Church of God and Baptist missions",
+        "zh-TW": "美國神的教會與浸信會的宣教"
+      },
+      "text": {
+        "ko": "홀랜드의 카리브 개신교 연표에 따르면 하나님의 교회 세계선교부(테네시 클리블랜드)가 1943년, 하나님의 교회(인디애나 앤더슨)가 1946년, 남침례회가 1964년에 세인트키츠에서 사역을 시작했다. 안식교는 1944년 안티가 등지에서 일한 뒤 나중에 세인트키츠 네비스에 들어왔다고 하나 연도는 적혀 있지 않다.",
+        "en": "According to Clifton Holland's chronology of Protestant beginnings in the Leeward Islands, Church of God World Missions (Cleveland, Tennessee) began work in St Kitts in 1943, the Church of God (Anderson, Indiana) in St Kitts and Nevis in 1946, and the Southern Baptist Convention in St Kitts in 1964. The Seventh-day Adventists, who started in Antigua in 1944, later entered St Kitts-Nevis, but the chronology gives no year.",
+        "zh-TW": "據克利夫頓·霍蘭（Clifton Holland）整理的背風群島基督新教開端年表，神的教會世界差傳部（田納西州克里夫蘭）於1943年、神的教會（印第安納州安德森）於1946年在聖基茨尼維斯開始工作，南浸信會則在1964年於聖基茨開始工作。安息日會1944年起在安提瓜工作，之後也進入聖基茨尼維斯，但年表未載年份。"
+      },
+      "sources": [
+        2
+      ]
+    }
+  ],
+  "issues": [
+    {
+      "asOf": "2011",
+      "tags": [
+        "statistics"
+      ],
+      "title": {
+        "ko": "2011년 인구조사의 교파별 분포",
+        "en": "Denominations in the 2011 census",
+        "zh-TW": "2011年人口普查的宗派分布"
+      },
+      "text": {
+        "ko": "미국 국무부 2018년 보고서가 인용한 2011년 인구조사에 따르면 성공회 17%, 감리교 16%, 오순절 11%, 하나님의 교회 7%, 가톨릭 6%, 침례교·모라비아·안식교·웨슬리안 홀리니스 각 5%, 형제교회·복음주의 기독교 각 2%였다. 여호와의 증인(1%)은 개신교가 아니며, 종교가 없다는 응답은 9%였다. 같은 보고서는 2018년 7월 인구를 약 5만 3,000명으로 추산했다. 휴머니스트 인터내셔널의 보고서는 2011년 인구 약 4만 7,000명 중 기독교인이 83%이며 대부분 성공회, 다음이 감리교라고 적는다.",
+        "en": "According to the 2011 census as cited in the US State Department's 2018 report, 17 percent of the population was Anglican, 16 percent Methodist, 11 percent Pentecostal, 7 percent Church of God, 6 percent Roman Catholic, 5 percent each Baptist, Moravian, Seventh-day Adventist and Wesleyan Holiness, and 2 percent each Brethren and evangelical Christian; Jehovah's Witnesses (1 percent) are not Protestant, and 9 percent stated no religion. The same report put the population at about 53,000 (July 2018 estimate). Humanists International gives 83 percent Christian of about 47,000 people in 2011, mostly Anglican and then Methodist.",
+        "zh-TW": "依美國國務院2018年報告引用的2011年人口普查，聖公會占17%、衛理公會16%、五旬節派11%、神的教會7%、天主教6%，浸信會、摩拉維亞、安息日會與衛斯理聖潔派各5%，弟兄會與福音派基督徒各2%；耶和華見證人（1%）不屬基督新教，另有9%表示沒有宗教。同一報告估計2018年7月人口約5萬3,000人。國際人道主義者組織（Humanists International）則記載，2011年約4萬7,000人口中基督徒占83%，以聖公會居多，其次是衛理公會。"
+      },
+      "sources": [
+        7,
+        8
+      ]
+    },
+    {
+      "asOf": "2018",
+      "tags": [
+        "politics",
+        "social"
+      ],
+      "title": {
+        "ko": "종교의 자유와 학교 종교교육",
+        "en": "Religious freedom and religion in schools",
+        "zh-TW": "宗教自由與學校的宗教教育"
+      },
+      "text": {
+        "ko": "미국 국무부 2018년 보고서에 따르면 헌법은 종교의 자유와 개종의 자유를 보장하고 종교에 따른 차별을 금지한다. 종교단체의 등록은 의무가 아니며 네비스 사무·노동·사회보장·교회 담당부가 맡는다. 등록하면 자선단체 활동과 종교용품의 면세 수입이 가능하다. 헌법은 종교단체의 학교 설립을 허용하고, 공립학교는 기독교 종교교육과 기도를 제공하되 원하지 않는 학생은 빠질 수 있다.",
+        "en": "According to the US State Department's 2018 report, the constitution provides for freedom of religion, including the freedom to change one's religion, and prohibits discrimination on grounds of religious belief. Registration of religious groups is not required and is handled by the Ministry of Nevis Affairs, Labor, Social Security and Ecclesiastical Affairs; registered groups can act as charities and import religious items duty-free. The constitution allows religious groups to run schools, and public schools offer Christian religious instruction and daily prayers, from which students may opt out.",
+        "zh-TW": "依美國國務院2018年報告，憲法保障宗教自由（含改變宗教的自由），並禁止因宗教信仰而歧視。宗教團體不強制登記，登記由尼維斯事務、勞工、社會安全及教會事務部辦理；登記後可作為慈善機構運作，並免稅進口宗教用品。憲法允許宗教團體辦學，公立學校提供基督教宗教教育與每日禱告，不願參加的學生可以免除。"
+      },
+      "sources": [
+        7
+      ]
+    },
+    {
+      "asOf": "2018",
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "교회 지도자와의 협력, 라스타파리 대마 문제",
+        "en": "Cooperation with church leaders; the Rastafari and marijuana",
+        "zh-TW": "與教會領袖合作及拉斯塔法里的大麻問題"
+      },
+      "text": {
+        "ko": "미국 국무부 2018년 보고서에 따르면 정부는 2018년 8월 21일 기독교 지도자들과 만나 청소년 범죄·갱 문제 대책을 논의했고, 기독교·무슬림·라스타파리 지도자들과 정기적으로 협력했다. 종교 목적을 포함해 대마 사용은 금지되어 있어, 라스타파리 단체는 경찰의 단속이 종교가 아니라 법적 이유에서 이루어진다고 말했다.",
+        "en": "According to the US State Department's 2018 report, the government met Christian religious leaders on 21 August 2018 to discuss youth crime, gangs and other social problems, and regularly collaborated with Christian, Muslim and Rastafarian leaders. The use of marijuana is banned, including for religious purposes; Rastafarian representatives said police stops were on legal rather than religious grounds.",
+        "zh-TW": "依美國國務院2018年報告，政府於2018年8月21日與基督教領袖會面，討論青少年犯罪、幫派等社會問題，並定期與基督教、穆斯林及拉斯塔法里的領袖合作。大麻（包括宗教用途）仍被禁止；拉斯塔法里代表表示，警方的盤查是基於法律而非宗教理由。"
+      },
+      "sources": [
+        7
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "St Thomas Anglican Church",
+      "publisher": "Historic St Kitts (historicstkitts.kn)",
+      "url": "https://historicstkitts.kn/places/st-thomas-anglican-church",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 2,
+      "title": "A Chronology of Protestant Beginnings: Leeward Islands (Clifton L. Holland, rev. 2003-06-12)",
+      "publisher": "PROLADES (ranchocolibri.net)",
+      "url": "https://ranchocolibri.net/prolades/cra/regions/caribe/lee-chron.htm",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 3,
+      "title": "The Zion Moravian Church",
+      "publisher": "Historic St Kitts (historicstkitts.kn)",
+      "url": "https://historicstkitts.kn/places/the-zion-moravian-church",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 4,
+      "title": "Timeline History of St Kitts",
+      "publisher": "Historic St Kitts (historicstkitts.kn)",
+      "url": "https://historicstkitts.kn/timeline-history-of-st-kitts",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 5,
+      "title": "The Westley Chapel",
+      "publisher": "Historic St Kitts (historicstkitts.kn)",
+      "url": "https://historicstkitts.kn/places/the-westley-chapel",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 6,
+      "title": "Methodism in St. Kitts 1787-2006 (Sir Probyn Inniss)",
+      "publisher": "Independence 40 SKN digital exhibit, Clarence Fitzroy Bryant College Library Services",
+      "url": "https://cfbcworks.github.io/Independence40SKN/items/SKN40Book33.html",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 7,
+      "title": "Saint Kitts and Nevis 2018 International Religious Freedom Report",
+      "publisher": "U.S. Department of State (copy read at hrvoices.org; the state.gov original was not opened)",
+      "url": "https://hrvoices.org/assets/attachments/documents/SAINT-KITTS-AND-NEVIS-2018-INTERNATIONAL-RELIGIOUS-FREEDOM-REPORT.pdf",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 8,
+      "title": "Saint Kitts and Nevis (Freedom of Thought Report, updated 2023-05-30)",
+      "publisher": "Humanists International",
+      "url": "https://fot.humanists.international/Saint-Kitts-and-Nevis/",
+      "accessed": "2026-12-11"
+    }
+  ]
+}
