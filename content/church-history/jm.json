@@ -1,0 +1,311 @@
+{
+  "country": "jm",
+  "status": "published",
+  "updated": "2026-12-11",
+  "firstYear": 1664,
+  "title": {
+    "ko": "자메이카 개신교 역사",
+    "en": "History of Protestantism in Jamaica",
+    "zh-TW": "牙買加基督新教歷史"
+  },
+  "summary": {
+    "ko": "1664년 영국 국교회의 도입과 모라비아·침례·감리교 선교, 1831년 침례 전쟁과 1838년 노예 해방, 1870년 국교 폐지를 거쳐 오늘날 하나님의 교회와 오순절 교회가 중심이 된 자메이카 개신교의 흐름을 정리했습니다.",
+    "en": "Jamaican Protestant history: Anglicanism from 1664, the Moravian, Baptist and Methodist missions, the 1831 Baptist War and emancipation, the 1870 disestablishment, and today's Church of God and Pentecostal majority.",
+    "zh-TW": "從1664年英國國教會傳入、摩拉維亞、浸信會與衛理公會的宣教，到1831年浸信會戰爭與1838年解放奴隸、1870年國教地位廢除，以及今日以神的教會與五旬節派為主的牙買加基督新教發展。"
+  },
+  "overview": {
+    "ko": [
+      "자메이카의 개신교는 1655년 영국이 스페인에게서 섬을 빼앗은 뒤 영국 국교회가 들어오면서 시작됐다. 국교회는 식민지의 국교로서 정부의 지원을 받았지만 노예들에게는 거의 다가가지 않았다. 노예에 대한 선교는 1754년 모라비아 교회, 1783년 무렵 해방 노예 조지 리엘이 세운 침례교 공동체, 1789년 감리교가 차례로 시작했고, 1814년부터는 영국 침례선교회가 선교사를 보냈다.",
+      "침례교 신자와 집사들은 노예제 폐지 투쟁의 중심에 있었다. 침례교 집사 샘 샤프가 이끈 1831~32년 침례 전쟁은 영국의 노예제 폐지를 앞당긴 사건으로 평가되며, 선교사 윌리엄 닙은 폐지 운동과 해방 뒤 자유 마을 조성에 앞장섰다. 1865년 모란트 베이 봉기를 이끈 폴 보글도 침례교 집사였고, 이 봉기가 진압된 뒤 자메이카는 직할 식민지가 됐다. 1870년에는 재정 문제 등으로 정부가 국교회의 국교 지위를 폐지했다.",
+      "20세기에는 미국에서 들어온 하나님의 교회와 오순절 계열이 노동자층을 중심으로 빠르게 성장했다. 2011년 인구조사에서 하나님의 교회 계열이 약 26%, 안식일교회 12%, 오순절 11%, 침례교 7%, 성공회 3%였고, 종교가 없다는 응답은 21%였다."
+    ],
+    "en": [
+      "Protestantism came to Jamaica after England seized the island from Spain in 1655, bringing the Church of England, which was supported by the colonial state but reached few of the enslaved. Missions to the enslaved began with the Moravians in 1754, a Baptist congregation founded around 1783 by the freed African American George Liele, and the Methodists in 1789; from 1814 the English Baptist Missionary Society sent its own missionaries.",
+      "Baptist members and deacons stood at the centre of the struggle against slavery. The 1831-32 Baptist War, led by the Baptist deacon Sam Sharpe, is credited by historians with hastening abolition, and the missionary William Knibb campaigned for abolition and helped settle former slaves in free villages. Paul Bogle, who led the 1865 Morant Bay rebellion, was also a Baptist deacon; after it was put down Jamaica became a Crown Colony. In 1870 the government ended the Church of England's established status, citing cost among other reasons.",
+      "In the twentieth century the Church of God and Pentecostal churches, many with American roots, grew rapidly, especially among working-class Jamaicans. In the 2011 census the Church of God bodies were about 26% of the population, Seventh-day Adventists 12%, Pentecostals 11%, Baptists 7% and Anglicans 3%; 21% reported no religious affiliation."
+    ],
+    "zh-TW": [
+      "1655年英國從西班牙手中奪取牙買加後，英國國教會隨之傳入。國教會受殖民政府支持，卻很少接觸奴隸。向奴隸傳教的工作先後由1754年的摩拉維亞教會、約1783年獲釋的非裔美籍黑人喬治．利勒（George Liele）建立的浸信會群體，以及1789年的衛理公會展開；自1814年起，英國浸信會差會也派出宣教士。",
+      "浸信會信徒與執事站在反奴隸制鬥爭的中心。由浸信會執事山姆．夏普（Sam Sharpe）領導的1831至1832年浸信會戰爭，被認為加速了英國廢除奴隸制；宣教士威廉．尼布（William Knibb）則推動廢奴，並協助被解放的奴隸建立自由村。領導1865年莫蘭特灣起義的保羅．博格爾（Paul Bogle）同樣是浸信會執事，起義被鎮壓後，牙買加成為直轄殖民地。1870年，政府（其理由包括財政負擔）廢除了英國國教會的國教地位。",
+      "20世紀，許多源自美國的神的教會與五旬節派迅速成長，尤其是在勞工階層之間。2011年人口普查中，神的教會系統約占26%，基督復臨安息日會12%，五旬節派11%，浸信會7%，聖公會3%；另有21%表示沒有宗教信仰。"
+    ]
+  },
+  "events": [
+    {
+      "year": "1655–1664",
+      "from": 1655,
+      "to": 1664,
+      "tags": ["politics", "founding"],
+      "title": {
+        "ko": "영국 정복과 영국 국교회의 도입",
+        "en": "English conquest and the arrival of the Church of England",
+        "zh-TW": "英國征服與英國國教會的傳入"
+      },
+      "text": {
+        "ko": "1655년 영국군이 스페인령 자메이카를 점령하면서 가톨릭이 물러나고 개신교가 들어왔다. 군대와 함께 온 성직자 7명은 열병으로 숨졌고, 1661년 초대 총독은 영국 국교회 성직자를 장려하라는 훈령을 받았으며, 국교회는 1664년부터 식민지에 도입된 것으로 서술된다. 성직자는 형식상 런던 주교 아래에 있었지만 실제로는 교구 평의회의 통제를 받았다.",
+        "en": "When an English force took Spanish Jamaica in 1655, Catholicism was displaced and Protestantism arrived. Seven clergymen who came with the army died of fever; in 1661 the first governor was instructed to encourage Church of England ministers, and the Church is described as introduced to the colony in 1664. The clergy were nominally under the Bishop of London but in practice controlled by their parish vestries.",
+        "zh-TW": "1655年英軍佔領西屬牙買加，天主教隨之退出，基督新教傳入。隨軍而來的七位牧師死於熱病；1661年首任總督奉令鼓勵英國國教會聖職人員，國教會則被描述為於1664年傳入殖民地。聖職人員名義上隸屬倫敦主教，實際上受教區議會（vestry）控制。"
+      },
+      "sources": [14, 1]
+    },
+    {
+      "year": "1754",
+      "from": 1754,
+      "tags": ["mission"],
+      "title": {
+        "ko": "모라비아 교회 선교사 도착",
+        "en": "Moravian missionaries arrive",
+        "zh-TW": "摩拉維亞教會宣教士抵達"
+      },
+      "text": {
+        "ko": "1754년 12월 모라비아 교회의 자카리아스 카리스 등 3명이 세인트엘리자베스의 블랙리버에 도착해 농장 노예들에게 복음을 전하기 시작했다. 영국의 농장주 가문의 초청을 받은 것으로, 1755년 산타크루스 근처에 기증받은 약 283헥타르(700에이커)에 카멜 선교지를 세웠다. 1756년에는 노예 77명이 세례를 받았다.",
+        "en": "In December 1754 three Moravian missionaries, including Zacharias Caries, landed at Black River in St Elizabeth to teach the enslaved on plantations, at the invitation of absentee estate-owning families in England. In 1755 they received 700 acres near Santa Cruz, where the Carmel mission was built, and in 1756 77 enslaved Africans were baptised.",
+        "zh-TW": "1754年12月，摩拉維亞教會的卡里斯（Zacharias Caries）等三位宣教士在聖伊麗莎白教區的黑河登陸，應英國莊園主家族之邀向種植園的奴隸傳教。1755年他們在聖克魯斯附近獲贈700英畝土地，建立了卡梅爾（Carmel）佈道所；1756年有77名奴隸受洗。"
+      },
+      "sources": [9, 1]
+    },
+    {
+      "year": "1783",
+      "from": 1783,
+      "tags": ["mission", "founding"],
+      "title": {
+        "ko": "조지 리엘과 흑인 침례교의 시작",
+        "en": "George Liele and the first Black Baptists",
+        "zh-TW": "喬治．利勒與黑人浸信會的開端"
+      },
+      "text": {
+        "ko": "미국 조지아에서 노예였다가 해방된 침례교 목사 조지 리엘은 영국군과 함께 섬을 떠나 자메이카로 왔고(1782년 또는 1783년으로 서술된다), 계약 노동을 마친 1784년경부터 자유롭게 설교했다. 킹스턴의 그의 회중은 곧 약 350명이 됐고 대부분 해방 노예였으며, 첫 예배당은 1793년에 완공됐다. 그는 신자들을 '에티오피아 침례교인'이라 불렀고, 1801년 선동 혐의로 투옥됐다가 증거 부족으로 풀려났다.",
+        "en": "George Liele, a Baptist preacher freed from slavery in Georgia, left Savannah with the departing British troops and reached Jamaica (dated 1782 or 1783). Having worked off his indenture, he could preach freely by about 1784, and his Kingston congregation soon numbered about 350, mostly former slaves; the first sanctuary was completed in 1793. He called his members 'Ethiopian Baptists' and was jailed in 1801 on a charge of sedition but released for lack of evidence.",
+        "zh-TW": "在喬治亞州獲釋的浸信會傳道人喬治．利勒隨撤離的英軍來到牙買加（年份有1782年與1783年兩種說法），約1784年還清契約後即可自由講道。他在金斯敦的會眾很快達到約350人，多為前奴隸，第一座禮拜堂於1793年落成。他稱信徒為「衣索比亞浸信會」，1801年曾因煽動罪名入獄，後因證據不足獲釋。"
+      },
+      "sources": [3, 1, 12]
+    },
+    {
+      "year": "1789",
+      "from": 1789,
+      "tags": ["mission"],
+      "title": {
+        "ko": "감리교 선교의 시작",
+        "en": "The Methodist mission begins",
+        "zh-TW": "衛理公會宣教開始"
+      },
+      "text": {
+        "ko": "1789년 웨슬리파 감리교가 들어와 섬의 두 번째 개신교 선교 단체가 됐다. 토머스 코크 박사가 여러 곳에서 설교한 뒤 킹스턴에 영구 거점을 두고 해밋을 책임자로 세웠다. 백인 사회의 법과 반대로 선교가 자주 막혔지만, 1817년 몬테고베이에 예배당이 열렸고 1824년에는 선교 거점이 8곳이 됐다.",
+        "en": "Wesleyan Methodists arrived in 1789, becoming the island's second Protestant missionary group. After preaching in several places, Dr Thomas Coke set up a permanent base in Kingston and appointed Mr Hammett to lead it. Laws and hostility from white Jamaicans often halted the work, but a chapel opened in Montego Bay in 1817 and by 1824 the Wesleyans had eight stations.",
+        "zh-TW": "1789年衛斯理派衛理公會抵達，成為島上第二個基督新教宣教團體。柯克（Thomas Coke）博士在多處講道後，在金斯敦設立長期據點，並指派哈米特（Hammett）負責。白人社會的法律與敵意常使宣教中斷，但1817年蒙特哥灣開設了禮拜堂，到1824年衛理公會已有八個據點。"
+      },
+      "sources": [15]
+    },
+    {
+      "year": "1814",
+      "from": 1814,
+      "tags": ["mission", "social"],
+      "title": {
+        "ko": "영국 침례선교회 선교사 파송",
+        "en": "The Baptist Missionary Society sends its first missionary",
+        "zh-TW": "英國浸信會差會派出首位宣教士"
+      },
+      "text": {
+        "ko": "1814년 영국 침례선교회가 첫 선교사를 보내 트릴로니 교구 팔머스에 노예 자녀를 위한 학교를 열었다. 이후 선교사들이 리엘 등 흑인 지도자들이 이미 세운 침례교 회중과 협력했다. 윌리엄 닙은 1824년 21세에 교사로 건너와 1830년부터 팔머스에서 목회했다.",
+        "en": "In 1814 the English Baptist Missionary Society sent its first missionary, who opened a school for enslaved people's children at Falmouth in Trelawny. Missionaries then worked alongside Baptist congregations already led by Black leaders in the line of Liele. William Knibb arrived as a schoolmaster in 1824, aged 21, and was minister at Falmouth from 1830.",
+        "zh-TW": "1814年英國浸信會差會派出首位宣教士，在特里勞尼教區的法爾茅斯為奴隸子女開辦學校。此後宣教士與利勒等黑人領袖已建立的浸信會群體合作。威廉．尼布於1824年以21歲的教師身分來到牙買加，1830年起在法爾茅斯牧會。"
+      },
+      "sources": [12, 6]
+    },
+    {
+      "year": "1831–1832",
+      "from": 1831,
+      "to": 1832,
+      "tags": ["persecution", "politics"],
+      "title": {
+        "ko": "침례 전쟁(샘 샤프의 반란)",
+        "en": "The Baptist War (Sam Sharpe's rebellion)",
+        "zh-TW": "浸信會戰爭（山姆．夏普起義）"
+      },
+      "text": {
+        "ko": "1831년 12월 25일부터 1832년 1월 5일까지 침례교 집사 샘 샤프가 이끈 노예 봉기가 일어나 영국령 서인도 제도 최대 규모의 노예 반란이 됐다. 봉기가 진압된 뒤 샤프는 처형됐고, 백인 폭도들이 흑인 신자들의 예배당을 부쉈으며, 윌리엄 닙 등 침례교 선교사들은 봉기를 부추겼다는 혐의를 받았다. 역사가들은 농장주들의 가혹한 보복이 노예제 폐지를 앞당겼다고 본다.",
+        "en": "From 25 December 1831 to 5 January 1832 an uprising led by the Baptist deacon Sam Sharpe, the largest slave revolt in the British West Indies,. After it was put down Sharpe was executed, white mobs destroyed chapels built for Black congregations, and Baptist missionaries including William Knibb were accused of inciting it; Knibb was arrested and later released. Historians argue that the planters' harsh reprisals hastened abolition.",
+        "zh-TW": "1831年12月25日至1832年1月5日，由浸信會執事山姆．夏普領導的奴隸起義爆發，是英屬西印度群島規模最大的奴隸叛亂。起義被鎮壓後，夏普遭處決，白人暴民搗毀黑人會眾的禮拜堂，包括威廉．尼布在內的浸信會宣教士被指煽動起義，尼布被捕後獲釋。歷史學家認為，種植園主的殘酷報復加速了奴隸制的廢除。"
+      },
+      "sources": [5, 6]
+    },
+    {
+      "year": "1834–1838",
+      "from": 1834,
+      "to": 1838,
+      "tags": ["politics", "social"],
+      "title": {
+        "ko": "노예 해방과 도제 제도의 종료",
+        "en": "Emancipation and the end of apprenticeship",
+        "zh-TW": "解放奴隸與學徒制結束"
+      },
+      "text": {
+        "ko": "영국 의회는 1833년 노예제폐지법을 통과시켰고, 1834년 시행으로 6세 이하 어린이는 즉시 자유를 얻고 나머지는 도제 기간에 들어갔다. 윌리엄 닙은 도제 제도의 폐해에 반대했고, 완전한 자유는 1840년에서 1838년으로 앞당겨졌다. 해방 뒤 침례교 신자가 크게 늘어난 이른바 자메이카 각성(1838~45)이 이어졌다.",
+        "en": "Parliament passed the Slavery Abolition Act in 1833; from 1834 children aged six and under were freed outright and the rest entered a period of apprenticeship. William Knibb opposed the abuses of apprenticeship, and full freedom came in 1838 instead of 1840. A period of rapid Baptist growth, called the Jamaican Awakening (1838-45), followed.",
+        "zh-TW": "英國國會於1833年通過《廢除奴隸制法》，1834年起六歲以下兒童立即獲得自由，其餘人進入學徒期。威廉．尼布反對學徒制的弊端，完全自由因而由1840年提前至1838年。其後出現浸信會快速成長的「牙買加覺醒」（1838–45）。"
+      },
+      "sources": [5, 6]
+    },
+    {
+      "year": "1835",
+      "from": 1835,
+      "tags": ["social"],
+      "title": {
+        "ko": "자유 마을의 조성",
+        "en": "The free villages",
+        "zh-TW": "自由村的建立"
+      },
+      "text": {
+        "ko": "1835년 7월 침례교 목사 제임스 필리포가 스패니시타운 근처에 25에이커를 사서 4분의 1에이커 단위로 해방 노예에게 3파운드에 팔았고, 이것이 서인도 제도 최초의 자유 마을로 불린다. 같은 방식의 마을이 침례교 등 선교사들의 주도로 섬 곳곳에 생겼으며, 마을마다 학교와 침례교회가 세워졌다. 닙은 땅을 사서 그레인빌 마을을 세웠다.",
+        "en": "In July 1835 the Baptist minister James Phillippo bought 25 acres near Spanish Town and sold quarter-acre lots to freed people at £3 each, in what is called the first free village in the West Indies. Similar villages, mostly set up by missionaries and ministers, spread across the island, with a school and a Baptist church in each; Knibb founded the village of Granville.",
+        "zh-TW": "1835年7月，浸信會牧師詹姆斯．菲利波（James Phillippo）在西班牙城附近購入25英畝土地，分成四分之一英畝的地塊，以每塊3英鎊賣給獲得自由的人，被稱為西印度群島第一個「自由村」。類似的村莊在宣教士與牧師主導下遍及全島，每村有學校和浸信會教會；尼布也創建了格蘭維爾村。"
+      },
+      "sources": [13, 12, 6]
+    },
+    {
+      "year": "1843–1849",
+      "from": 1843,
+      "to": 1849,
+      "tags": ["founding", "social"],
+      "title": {
+        "ko": "칼라바르 신학교와 자메이카 침례교연합",
+        "en": "Calabar College and the Jamaica Baptist Union",
+        "zh-TW": "卡拉巴神學院與牙買加浸信會聯合會"
+      },
+      "text": {
+        "ko": "1843년 침례교는 목회자 양성을 위해 칼라바르 신학교를 세웠고, 1849년 자메이카 침례교연합이 공식 출범했다. 칼라바르는 1966년 서인도 연합신학대학에 합류했다. 샘 샤프, 폴 보글, 조지 윌리엄 고든은 모두 침례교인이었으며 훗날 국가 영웅이 됐다.",
+        "en": "In 1843 the Baptists founded Calabar Theological College to train ministers, and in 1849 the Jamaica Baptist Union was formally established. Calabar joined the United Theological College of the West Indies in 1966. Sam Sharpe, Paul Bogle and George William Gordon were all Baptists and were later named National Heroes.",
+        "zh-TW": "1843年浸信會創辦卡拉巴神學院以培訓牧者，1849年牙買加浸信會聯合會正式成立。卡拉巴於1966年併入西印度聯合神學院。山姆．夏普、保羅．博格爾與喬治．威廉．戈登都是浸信會信徒，後來被尊為國家英雄。"
+      },
+      "sources": [12]
+    },
+    {
+      "year": "1865",
+      "from": 1865,
+      "tags": ["politics", "persecution"],
+      "title": {
+        "ko": "모란트 베이 봉기",
+        "en": "The Morant Bay rebellion",
+        "zh-TW": "莫蘭特灣起義"
+      },
+      "text": {
+        "ko": "1865년 10월 11일 세인트토머스인더이스트 교구의 모란트 베이에서 침례교 집사 폴 보글이 이끈 행진이 법원 앞에서 민병대와 충돌해 봉기로 번졌다. 에어 총독은 계엄령을 선포해 봉기를 진압했고, 보글은 10월 25일 교수형을 당했으며 조지 윌리엄 고든도 처형됐다. 이후 의회가 헌장을 반납해 자메이카는 영국 직할 식민지가 됐다.",
+        "en": "On 11 October 1865 a march led by the Baptist deacon Paul Bogle clashed with the volunteer militia at the courthouse in Morant Bay, St Thomas-in-the-East, and became a rebellion. Governor Eyre declared martial law and suppressed it; Bogle was hanged on 25 October and George William Gordon was also executed. The Assembly then surrendered its charter and Jamaica became a Crown Colony under direct British rule.",
+        "zh-TW": "1865年10月11日，由浸信會執事保羅．博格爾率領的遊行隊伍在聖托馬斯東區的莫蘭特灣法院前與志願民兵衝突，演變成起義。總督艾爾宣布戒嚴並鎮壓，博格爾於10月25日被處以絞刑，喬治．威廉．戈登也遭處決。其後議會交還憲章，牙買加成為英國直接統治的直轄殖民地。"
+      },
+      "sources": [4, 12]
+    },
+    {
+      "year": "1870",
+      "from": 1870,
+      "tags": ["politics", "split_union"],
+      "title": {
+        "ko": "국교회 지위 폐지",
+        "en": "Disestablishment of the Church of England",
+        "zh-TW": "英國國教會國教地位的廢除"
+      },
+      "text": {
+        "ko": "1870년 6월 15일 입법부는 법률 제30호로 자메이카 영국 국교회의 단계적 재정 지원 중단을 정했다. 정부가 재정을 감당하기 어려웠고 국교회가 교회에 다니는 이들 중 소수였다는 점이 배경이며, 교회가 요청한 것은 아니었다. 1865년 추산으로 인구 약 40만 명 가운데 국교회 신자는 48,824명이었고, 교회는 평신도 법인을 두고 자치 교회가 됐다.",
+        "en": "On 15 June 1870 the legislature passed Law 30 of 1870 to regulate the gradual disendowment of the Church of England in Jamaica. The government could no longer afford to maintain the Church and it represented a minority of churchgoers; the Church had not asked for the change. In 1865 only 48,824 of about 400,000 people identified as Anglicans, and the Church became self-governing under an Incorporated Lay Body.",
+        "zh-TW": "1870年6月15日，立法機關通過1870年第30號法律，規定逐步停止對牙買加英國國教會的資助。當時政府財政難以負擔，且國教會信徒只占上教堂者的少數，這項變革並非教會所要求。1865年估計約40萬人口中僅有48,824人自認為聖公會信徒，教會其後透過「註冊平信徒法人」成為自治教會。"
+      },
+      "sources": [8, 7]
+    },
+    {
+      "year": "1925",
+      "from": 1925,
+      "tags": ["revival", "founding"],
+      "title": {
+        "ko": "하나님의 교회와 오순절 교회의 성장",
+        "en": "Growth of the Church of God and Pentecostal churches",
+        "zh-TW": "神的教會與五旬節派的成長"
+      },
+      "text": {
+        "ko": "미국 테네시주 클리블랜드 본부의 하나님의 교회(Church of God)가 보낸 선교사들이 세운 뉴 테스타먼트 하나님의 교회는 2025년 자메이카 설립 100주년을 기념했다. 오순절 교회는 1930년대 중반 이후 특히 눈에 띄게 성장했는데, 기성 교회를 떠난 지도자들이 세운 예배당이 노동자 계층 흑인 사이에서 대형 교회로 자랐다.",
+        "en": "The New Testament Church of God, founded by missionaries from the Church of God headquartered in Cleveland, Tennessee, marked its 100th anniversary in Jamaica in 2025. Pentecostalism has grown most noticeably since the mid-1930s, as chapels started largely by leaders who had left established churches grew into large congregations among working-class Black Jamaicans.",
+        "zh-TW": "由總部設在美國田納西州克利夫蘭的神的教會（Church of God）派來的宣教士所建立的新約神的教會，在2025年慶祝來到牙買加100週年。五旬節派自1930年代中期以來成長尤其明顯，多由離開既有教會的領袖創立的禮拜堂，在勞工階層的黑人之間發展成大型教會。"
+      },
+      "sources": [11, 10]
+    },
+    {
+      "year": "1966",
+      "from": 1966,
+      "tags": ["split_union", "social"],
+      "title": {
+        "ko": "서인도 연합신학대학 설립",
+        "en": "United Theological College of the West Indies",
+        "zh-TW": "西印度聯合神學院成立"
+      },
+      "text": {
+        "ko": "1966년 서인도 연합신학대학이 세워졌고, 침례교의 칼라바르 신학교도 이곳에 합류했다. 개신교 교단들이 목회자 양성에서 협력하는 계기가 됐다.",
+        "en": "The United Theological College of the West Indies was established in 1966, and the Baptists' Calabar Theological College joined it that year. It marked cooperation among Protestant denominations in training ministers.",
+        "zh-TW": "1966年西印度聯合神學院成立，浸信會的卡拉巴神學院也併入其中，成為各基督新教宗派在培訓牧者上合作的開端。"
+      },
+      "sources": [7, 12]
+    }
+  ],
+  "issues": [
+    {
+      "asOf": "2011",
+      "tags": ["statistics"],
+      "title": {
+        "ko": "2011년 인구조사의 교단 분포",
+        "en": "Denominations in the 2011 census",
+        "zh-TW": "2011年人口普查的宗派分布"
+      },
+      "text": {
+        "ko": "미국 국무부 보고서가 인용한 2011년 인구조사(가장 최근)에서는 하나님의 교회 계열 26%, 안식일교회 12%, 오순절 11%, 침례교 7%, 성공회 3%였고, 종교가 없다는 응답은 21%였다.",
+        "en": "In the 2011 census, the most recent, as cited by the US State Department, Church of God bodies were 26%, Seventh-day Adventists 12%, Pentecostals 11%, Baptists 7% and Anglicans 3%, while 21% reported no religious affiliation.",
+        "zh-TW": "根據美國國務院報告引用的2011年人口普查（最新一次），神的教會系統占26%，基督復臨安息日會12%，五旬節派11%，浸信會7%，聖公會3%，另有21%表示沒有宗教信仰。"
+      },
+      "sources": [2]
+    },
+    {
+      "asOf": "2023",
+      "tags": ["politics"],
+      "title": {
+        "ko": "종교의 자유와 법·학교",
+        "en": "Religious freedom, law and schools",
+        "zh-TW": "宗教自由、法律與學校"
+      },
+      "text": {
+        "ko": "헌법은 사상과 종교의 자유를 보장하고 신앙에 따른 차별을 금지한다. 종교 단체의 정부 등록은 의무가 아니다. 공립학교의 종교 교육은 초교파적이며 학생이 빠질 수 없고, 식민지 시대에 만들어진 오베아·미얼리즘 처벌법이 남아 있으나 집행되지 않는다고 국무부는 보고했다. 2023년 9월 교육부는 학교 조회(devotions) 지침을 발표했고 교계는 정부 간섭을 경계했다.",
+        "en": "The constitution provides for freedom of thought and religion and prohibits discrimination based on belief, and registration with the government is not mandatory for religious groups. According to the US State Department, public school religious education is nondenominational and students may not opt out, and a colonial-era law criminalising Obeah and Myalism remains but is not enforced. In September 2023 the Ministry of Education issued guidelines on school devotions, and church officials warned against government interference.",
+        "zh-TW": "憲法保障思想與宗教自由，並禁止因信仰而歧視；宗教團體無須向政府登記。美國國務院報告指出，公立學校的宗教教育為不分宗派，學生不得拒絕參加；殖民時期制定的懲處歐比（Obeah）與米亞爾（Myalism）的法律仍在，但未被執行。2023年9月教育部發布學校早會（devotions）指引，教會人士提醒政府不應干預。"
+      },
+      "sources": [2]
+    },
+    {
+      "asOf": "2025",
+      "tags": ["statistics"],
+      "title": {
+        "ko": "새 하나님의 교회: 섬에서 두 번째로 큰 교단",
+        "en": "New Testament Church of God, the island's second-largest denomination",
+        "zh-TW": "新約神的教會：島上第二大宗派"
+      },
+      "text": {
+        "ko": "2025년 7월 자메이카 옵서버는 뉴 테스타먼트 하나님의 교회가 360여 개 교회에 약 11만 9천 명의 신자를 둔 섬에서 두 번째로 큰 교단이라고 보도했다.",
+        "en": "In July 2025 the Jamaica Observer reported that the New Testament Church of God, with more than 360 churches and about 119,000 members, is the island's second-largest denomination.",
+        "zh-TW": "2025年7月《牙買加觀察家報》報導，新約神的教會擁有360多間教會、約11萬9千名會友，是島上第二大宗派。"
+      },
+      "sources": [11]
+    }
+  ],
+  "sources": [
+    { "id": 1, "title": "Christianity in Jamaica", "publisher": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Christianity_in_Jamaica", "accessed": "2026-12-11" },
+    { "id": 2, "title": "2023 Report on International Religious Freedom: Jamaica", "publisher": "US Department of State (copy on ecoi.net, Austrian Red Cross)", "url": "https://www.ecoi.net/de/dokument/2111892.html", "accessed": "2026-12-11" },
+    { "id": 3, "title": "Liele, George", "publisher": "Encyclopedia.com", "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/liele-george", "accessed": "2026-12-11" },
+    { "id": 4, "title": "Morant Bay rebellion", "publisher": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Morant_Bay_rebellion", "accessed": "2026-12-11" },
+    { "id": 5, "title": "Baptist War", "publisher": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Baptist_War", "accessed": "2026-12-11" },
+    { "id": 6, "title": "William Knibb", "publisher": "Wikipedia", "url": "https://en.wikipedia.org/wiki/William_Knibb", "accessed": "2026-12-11" },
+    { "id": 7, "title": "History", "publisher": "Anglican Diocese of Jamaica and the Cayman Islands", "url": "https://www.anglicandioceseja.org/about-us/history/", "accessed": "2026-12-11" },
+    { "id": 8, "title": "150 Years of 'Independence' – the Anglican Church Since 1870", "publisher": "Anglican Diocese of Jamaica and the Cayman Islands", "url": "https://www.anglicandioceseja.org/?p=19210", "accessed": "2026-12-11" },
+    { "id": 9, "title": "Moravians in Jamaica 1754-1834, Part 1: Growth and decline", "publisher": "The Gleaner (Jamaica)", "url": "https://past.jamaica-gleaner.com/article/news/20160618/moravians-jamaica-1754-1834-part-1-growth-and-decline", "accessed": "2026-12-11" },
+    { "id": 10, "title": "Pentecostal movement Part III: Jamaican evolution", "publisher": "The Gleaner (Jamaica)", "url": "https://past.jamaica-gleaner.com/article/news/20161029/pentecostal-movement-part-111-jamaican-evolution", "accessed": "2026-12-11" },
+    { "id": 11, "title": "New Testament Church of God celebrates 100 years in Jamaica", "publisher": "Jamaica Observer", "url": "https://www.jamaicaobserver.com/2025/07/12/new-testament-church-god-celebrates-100-years-jamaica/", "accessed": "2026-12-11" },
+    { "id": 12, "title": "Jamaica Baptist Union", "publisher": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Jamaica_Baptist_Union", "accessed": "2026-12-11" },
+    { "id": 13, "title": "Sligoville", "publisher": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Sligoville", "accessed": "2026-12-11" },
+    { "id": 14, "title": "History of Anglicanism in Jamaica", "publisher": "Wikipedia", "url": "https://en.wikipedia.org/wiki/History_of_Anglicanism_in_Jamaica", "accessed": "2026-12-11" },
+    { "id": 15, "title": "Methodist theme (Cockpit Country heritage)", "publisher": "cockpitcountry.com", "url": "https://cockpitcountry.com/methodisttheme.html", "accessed": "2026-12-11" }
+  ]
+}

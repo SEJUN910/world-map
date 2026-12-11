@@ -1,0 +1,374 @@
+{
+  "country": "cu",
+  "status": "published",
+  "updated": "2026-12-11",
+  "firstYear": 1871,
+  "title": {
+    "ko": "쿠바 개신교 역사",
+    "en": "History of Protestantism in Cuba",
+    "zh-TW": "古巴基督新教歷史"
+  },
+  "summary": {
+    "ko": "플로리다에서 돌아온 쿠바 망명자들의 1880년대 개척, 1898년 이후 미국 선교, 1959년 혁명과 UMAP 수용소, 1992년 세속국가 헌법 개정, 가정교회 성장, 2019년 헌법과 최근 목회자 체포까지 쿠바 개신교의 흐름을 정리했습니다.",
+    "en": "Cuban Protestant history: exiles returning from Florida in the 1880s, US missions after 1898, the 1959 revolution and the UMAP camps, the 1992 secular-state amendment, house-church growth, the 2019 constitution and recent arrests of pastors.",
+    "zh-TW": "從1880年代自佛羅里達返國的古巴流亡者開拓教會、1898年後的美國宣教，到1959年革命與UMAP勞動營、1992年改為世俗國家的修憲、家庭教會的成長、2019年憲法與近年牧者被捕，整理古巴基督新教的發展。"
+  },
+  "overview": {
+    "ko": [
+      "쿠바의 개신교는 에스파냐 식민 통치 아래에서 외국인에게만 허용된 소규모 활동으로 시작했다. 1870~80년대에는 미국으로 망명한 쿠바인들이 성공회·침례교·감리교 활동을 접하고 돌아와 성경을 보급하며 교회를 세웠고, 1898년 미국의 개입으로 종교의 평등이 보장되자 미국 선교부가 학교와 병원, 신학교를 세우며 교단 조직을 갖췄다.",
+      "1959년 혁명 뒤 개신교는 법적으로 존속했지만 학교 폐쇄, 성직자 감소, 감시를 겪었고, 1965~68년 UMAP 노동수용소에는 개신교 목회자와 신학생도 수용됐다. 성공회(1966)와 감리교(1968)는 미국 교회로부터 독립했다. 1991~92년 공산당이 신자의 입당을 허용하고 헌법이 '무신론 국가'를 '세속 국가'로 바꾼 뒤 개신교, 특히 오순절·침례 계열과 가정교회가 빠르게 늘었다.",
+      "오늘날 개신교인은 인구의 5% 안팎(5~10%라는 추산도 있음)으로 거론된다. 2019년 헌법은 신앙의 자유와 정교분리를 명시하지만, 정부 등록 없이 모이는 교회는 불법으로 취급될 수 있고, 미국 국무부는 2023년 쿠바를 '특별우려국'으로 지정했다. 2021년 이후 여러 목회자가 체포·소환·출국 압박을 겪었다고 국제 인권단체들은 보고하며, 쿠바 정부는 이를 정치적 활동에 대한 법 집행이라는 입장으로 알려져 있다."
+    ],
+    "en": [
+      "Protestantism in Cuba began under Spanish rule as small-scale activity permitted only for foreigners. In the 1870s and 1880s Cubans exiled in the United States met Episcopal, Baptist and Methodist work, returned to distribute Bibles and found congregations, and after the US intervention of 1898 brought religious equality, American mission boards built schools, hospitals and seminaries and the denominations took organised shape.",
+      "After the 1959 revolution Protestant churches were legally allowed to continue but faced school closures, a sharp fall in clergy numbers and surveillance, and the UMAP labour camps of 1965 to 1968 held Protestant ministers and seminarians among their internees. The Episcopal Church (1966) and the Methodist Church (1968) separated from their American mothers. After the Communist Party admitted believers in 1991 and the 1992 amendment changed the constitution from an atheist to a secular state, Protestant churches, notably Pentecostal and Baptist ones and house churches, grew quickly.",
+      "Protestants are commonly put at around 5% of the population today, with some estimates of 5 to 10% for evangelicals. The 2019 constitution guarantees religious liberty and separation of church and state, but churches that meet without government registration can be treated as illegal, and in 2023 the US State Department designated Cuba a Country of Particular Concern. International rights groups report that since 2021 several pastors have been arrested, summoned or pressed to leave the country; the government is generally reported to describe such cases as law enforcement against political activity."
+    ],
+    "zh-TW": [
+      "古巴的基督新教在西班牙殖民統治下，起初只是限於外國人的小規模活動。1870至1880年代，流亡美國的古巴人接觸到聖公會、浸信會與衛理公會的事工後返國分發聖經、建立教會；1898年美國介入、宗教平等獲得保障後，美國差會設立學校、醫院與神學院，各宗派也逐漸成形。",
+      "1959年革命後，基督新教教會在法律上得以延續，但面臨學校關閉、牧者人數銳減與監控；1965至1968年的UMAP勞動營也關押了基督新教的牧師與神學生。聖公會（1966）與衛理公會（1968）先後脫離美國母會。1991年共產黨開放信徒入黨、1992年修憲將「無神論國家」改為「世俗國家」後，基督新教，尤其是五旬節派、浸信會與家庭教會迅速成長。",
+      "今天基督新教徒常被估計約占人口5%（福音派也有5至10%的估計）。2019年憲法明載宗教自由與政教分離，但未向政府登記而聚會的教會可能被視為非法；2023年美國國務院將古巴列為「特別關注國」。國際人權團體指出，2021年以來多名牧者遭逮捕、傳訊或被迫離境；一般報導指古巴政府將這類案件說成是對政治活動的執法。"
+    ]
+  },
+  "events": [
+    {
+      "year": "1871",
+      "from": 1871,
+      "tags": ["mission"],
+      "title": {
+        "ko": "첫 성공회 선교와 쿠바인 망명자들",
+        "en": "The first Episcopal mission and the Cuban exiles",
+        "zh-TW": "第一個聖公會宣教與古巴流亡者"
+      },
+      "text": {
+        "ko": "1871년 미국에서 온 에드워드 케니(Edward Kenney) 목사가 쿠바에 첫 성공회 선교를 조직했으나 외국인에게만 전도할 수 있었다. 이보다 앞서 1866년 쿠바 망명자 호아킨 데 팔마가 뉴욕에 세인트제임스 성공회 교회를 세웠고, 성공회는 1875년부터 플로리다 키웨스트의 쿠바인을 돌봤다.",
+        "en": "In 1871 the Rev. Edward Kenney arrived from the United States and organised the first Episcopal mission in Cuba, though he was allowed to preach only to foreigners. Earlier, in 1866, the Cuban exile Joaquín de Palma had founded St. James Episcopal Church in New York with a largely Cuban congregation, and from 1875 the Episcopal Church cared for Cubans in Key West, Florida.",
+        "zh-TW": "1871年，美國的愛德華·肯尼（Edward Kenney）牧師在古巴組織了第一個聖公會宣教站，但只被允許向外國人傳道。更早的1866年，古巴流亡者華金·德帕爾馬（Joaquín de Palma）在紐約創立以古巴人為主的聖雅各聖公會教會；自1875年起，聖公會也照顧佛羅里達基韋斯特的古巴人。"
+      },
+      "sources": [3, 5]
+    },
+    {
+      "year": "1882–1886",
+      "from": 1882,
+      "to": 1886,
+      "tags": ["founding", "mission"],
+      "title": {
+        "ko": "플로리다에서 돌아온 이들의 침례교·감리교 개척",
+        "en": "Baptist and Methodist beginnings by returning exiles",
+        "zh-TW": "返國流亡者開拓浸信會與衛理公會"
+      },
+      "text": {
+        "ko": "호아킨 데 팔마는 1882년 성경 보급자로 쿠바에 돌아왔고, 알베르토 J. 디아스는 1883년 아바나에 독립 개신교 교회를 세웠다. 이 교회는 1886년 겟세마니 침례교회가 됐다. 감리교 쪽은 미국 감리교회가 1883년 쿠바 이민자 출신 목회자들을 보내 사역이 시작됐다고 세계교회협의회는 설명한다.",
+        "en": "Joaquín de Palma returned to Cuba in 1882 as a Bible distributor, and Alberto J. Díaz founded an independent Protestant church in Havana in 1883, which became Iglesia Bautista Getsemaní in 1886. For Methodism, the World Council of Churches says the Methodist Church in the USA sent Cuban emigrant pastors in 1883, which is where the work began.",
+        "zh-TW": "華金·德帕爾馬於1882年以聖經分發者身分回到古巴；阿爾貝托·J·迪亞斯（Alberto J. Díaz）於1883年在哈瓦那創立獨立的基督新教教會，1886年成為客西馬尼浸信會（Iglesia Bautista Getsemaní）。衛理公會方面，普世教會協會指出美國衛理公會於1883年派出古巴移民出身的牧者，事工由此開始。"
+      },
+      "sources": [3, 6]
+    },
+    {
+      "year": "1898",
+      "from": 1898,
+      "tags": ["mission", "politics", "social"],
+      "title": {
+        "ko": "미국의 개입과 선교부의 귀환",
+        "en": "US intervention and the return of the mission boards",
+        "zh-TW": "美國介入與差會返回"
+      },
+      "text": {
+        "ko": "1898년 미국의 개입으로 쿠바에 종교의 법적 평등이 도입됐고, 미국 선교부들이 들어와 학교와 병원을 세웠다. 독립전쟁으로 중단됐던 감리교 사역은 그해 미국 선교사들이 돌아와 재개했고, 침례교회도 1898년 미국 국제선교부의 선교에서 뿌리를 찾는다.",
+        "en": "The 1898 US intervention brought legal religious equality to Cuba, and American mission boards opened schools and hospitals. Methodist work interrupted by the war of independence resumed that year with returning American missionaries, and the Baptist Convention of Western Cuba traces its roots to an American mission of the International Mission Board in 1898.",
+        "zh-TW": "1898年美國介入後，古巴確立宗教的法律平等，美國各差會前來設立學校與醫院。因獨立戰爭中斷的衛理公會事工，在當年隨美國宣教士返回而恢復；古巴西部浸信會聯會也把根源追溯到1898年美國國際差會（International Mission Board）的宣教。"
+      },
+      "sources": [3, 6, 4]
+    },
+    {
+      "year": "1901–1923",
+      "from": 1901,
+      "to": 1923,
+      "tags": ["founding", "split_union"],
+      "title": {
+        "ko": "교단 조직의 형성",
+        "en": "Denominational bodies take shape",
+        "zh-TW": "宗派組織成形"
+      },
+      "text": {
+        "ko": "1901년 미국 성공회 주교회의가 쿠바 선교구를 두었고 앨비언 W. 나이트가 1905년 첫 주교가 됐다. 서부 침례교 연합회는 1905년 공식 설립됐고, 감리교는 1923년 첫 쿠바 연회를 열었다.",
+        "en": "In 1901 the Episcopal House of Bishops created the Missionary District of Cuba, and Albion W. Knight became its first bishop in 1905. The Baptist Convention of Western Cuba was officially founded in 1905, and the Methodists held their first Cuban annual conference in 1923.",
+        "zh-TW": "1901年美國聖公會主教院設立古巴宣教區，艾爾比恩·W·奈特（Albion W. Knight）於1905年成為首任主教。古巴西部浸信會聯會於1905年正式成立，衛理公會則在1923年召開第一屆古巴年會。"
+      },
+      "sources": [5, 4, 6]
+    },
+    {
+      "year": "1959–1963",
+      "from": 1959,
+      "to": 1963,
+      "tags": ["politics", "social"],
+      "title": {
+        "ko": "혁명 뒤의 학교 폐쇄와 성직자 감소",
+        "en": "After the revolution: school closures and a fall in clergy",
+        "zh-TW": "革命後的學校關閉與牧者減少"
+      },
+      "text": {
+        "ko": "1959년 혁명 뒤 개신교회는 법적으로 계속 활동할 수 있었지만 미국과의 관계가 부담이 되면서 교회 학교가 문을 닫았고 무상 공교육이 도입됐다. 대부분의 개신교 교단에서 성직자 수가 1960년에서 1963년 사이 크게 줄었으며, 1963년 3월 연설에서 카스트로는 오순절 교회 등을 제국주의의 도구로 지목했다.",
+        "en": "After the 1959 revolution Protestant churches were legally allowed to continue, but ties to the United States became a burden, church schools closed and free public education was introduced. The number of clergy in most Protestant churches fell sharply between 1960 and 1963, and in a March 1963 speech Castro named Pentecostals, among others, as tools of imperialism.",
+        "zh-TW": "1959年革命後，基督新教教會在法律上得以繼續活動，但與美國的關係成為負擔，教會學校關閉，並實施免費公共教育。1960至1963年間，多數基督新教教會的牧者人數大幅減少；1963年3月的演說中，卡斯楚把五旬節派等點名為帝國主義的工具。"
+      },
+      "sources": [1, 7]
+    },
+    {
+      "year": "1965–1968",
+      "from": 1965,
+      "to": 1968,
+      "tags": ["persecution"],
+      "title": {
+        "ko": "UMAP 노동수용소",
+        "en": "The UMAP labour camps",
+        "zh-TW": "UMAP勞動營"
+      },
+      "text": {
+        "ko": "1965년 11월부터 1968년 7월까지 카마게이 주에서 운영된 군 생산지원부대(UMAP)에는 약 3만~3만 5,000명이 수용됐고, 여기에는 여호와의 증인, 제7일안식일예수재림교인, 가톨릭 사제와 함께 개신교 목회자가 있었다. 침례교 신학생 알베르토 무뇨스와 훗날 국회의원이 된 침례교인 라울 수아레스도 수용자였다고 한 연구는 전한다.",
+        "en": "The Military Units to Aid Production (UMAP) ran in Camagüey Province from November 1965 to July 1968 and held an estimated 30,000 to 35,000 people, among them Jehovah's Witnesses, Seventh-day Adventists, Catholic priests and Protestant ministers. One study reports that the Baptist seminarian Alberto Muñoz and the Baptist Raúl Suárez, later a member of parliament, were among the internees.",
+        "zh-TW": "1965年11月至1968年7月在卡馬圭省運作的軍事生產支援部隊（UMAP）關押了約3萬至3萬5千人，其中有耶和華見證人、基督復臨安息日會信徒、天主教神父與基督新教牧師。一項研究指出，浸信會神學生阿爾貝托·穆尼奧斯，以及後來成為國會議員的浸信會信徒勞爾·蘇亞雷斯（Raúl Suárez）都曾被關押。"
+      },
+      "sources": [7, 8]
+    },
+    {
+      "year": "1966–2020",
+      "from": 1966,
+      "to": 2020,
+      "tags": ["split_union", "founding"],
+      "title": {
+        "ko": "성공회·감리교의 자립과 성공회의 복귀",
+        "en": "Episcopal and Methodist self-government, and the Episcopal return",
+        "zh-TW": "聖公會與衛理公會自立，聖公會重新回歸"
+      },
+      "text": {
+        "ko": "1966년 미국 성공회는 쿠바 교구와의 관계를 정리했고 쿠바 성공회는 대도교구 평의회가 감독하는 독립 교회가 됐다. 감리교는 1968년 자치를 얻어 세계교회협의회에 가입했고 1969년부터 재정 자립을 했다. 성공회는 2018년 미국 성공회 총회의 만장일치 표결을 거쳐 2020년 2월 15일 미국 성공회의 쿠바 교구로 복귀했다.",
+        "en": "In 1966 the American Episcopal Church ended its association with the Cuban diocese, which became an extra-provincial church overseen by a Metropolitan Council. The Methodist Church gained autonomy in 1968 and joined the World Council of Churches that year, and has been self-supporting since 1969. After a unanimous vote at the Episcopal General Convention in 2018, the Cuban church became the Diocese of Cuba of the Episcopal Church on 15 February 2020.",
+        "zh-TW": "1966年，美國聖公會終止與古巴教區的隸屬關係，古巴聖公會成為由大都會議會監督的獨立教會。衛理公會於1968年取得自治並加入普世教會協會，自1969年起財務自給。2018年美國聖公會總議會一致表決後，古巴聖公會於2020年2月15日正式成為美國聖公會的古巴教區。"
+      },
+      "sources": [5, 6]
+    },
+    {
+      "year": "1990–1992",
+      "from": 1990,
+      "to": 1992,
+      "tags": ["politics"],
+      "title": {
+        "ko": "신자의 입당 허용과 세속 국가 헌법 개정",
+        "en": "Believers admitted to the Party; the secular-state amendment",
+        "zh-TW": "信徒獲准入黨與世俗國家修憲"
+      },
+      "text": {
+        "ko": "1990년 라울 수아레스 등의 노력으로 신자들이 가정에서 모일 권리가 확인됐다고 한 연구는 전한다. 1991년 11월 공산당이 신자의 입당을 허용했고, 1992년 7월 헌법을 고쳐 국가의 성격을 '무신론'에서 '세속'으로 바꾸고 종교적 신념에 따른 차별을 금지하는 제42조를 더했다.",
+        "en": "One study says that in 1990 Raúl Suárez and others helped secure believers' right to meet in homes. In November 1991 the Communist Party began admitting believers, and in July 1992 the constitution was amended to describe the state as secular instead of atheist and to add Article 42, which bars discrimination on the basis of religious belief.",
+        "zh-TW": "一項研究指出，1990年勞爾·蘇亞雷斯等人促成信徒在家中聚會的權利獲得確認。1991年11月共產黨開始接納信徒入黨，1992年7月修憲，把國家性質從「無神論」改為「世俗」，並新增禁止因宗教信仰而歧視的第42條。"
+      },
+      "sources": [2, 7]
+    },
+    {
+      "year": "1990–2015",
+      "from": 1990,
+      "to": 2015,
+      "tags": ["revival", "statistics"],
+      "title": {
+        "ko": "1990년대 이후의 성장과 가정교회",
+        "en": "Growth since the 1990s and house churches",
+        "zh-TW": "1990年代以來的成長與家庭教會"
+      },
+      "text": {
+        "ko": "크리스채너티 투데이는 2015년 쿠바 개신교의 성장을 중국과 비교될 만한 수십 년의 부흥이라 하고, 아바나의 한 교회(알칸세 빅토리아)는 교인 500명에 매주 모이는 가정 모임이 42곳이라고 전했다.",
+        "en": "In 2015 Christianity Today described Cuban Protestant growth as a decades-long revival often compared only with China's, and reported that one congregation, Alcance Victoria, had 500 members and 42 house groups meeting weekly.",
+        "zh-TW": "《今日基督教》2015年形容古巴基督新教的成長是歷時數十年、常被拿來與中國相提並論的復興，並報導一間名為「勝利之路」（Alcance Victoria）的教會有500名會友，每週有42個家庭小組聚會。"
+      },
+      "sources": [11]
+    },
+    {
+      "year": "2019",
+      "from": 2019,
+      "tags": ["politics"],
+      "title": {
+        "ko": "2019년 헌법 국민투표와 복음주의 교회의 공동 대응",
+        "en": "The 2019 constitutional referendum and the evangelical campaign",
+        "zh-TW": "2019年憲法公投與福音派教會的聯合行動"
+      },
+      "text": {
+        "ko": "2019년 2월 헌법 초안의 혼인 규정에 반대해 감리교, 침례교, 오순절, 하나님의성회 등이 함께 전통적 혼인관을 지지하는 운동을 벌였고, 크리스채너티 투데이는 17만 8,000명의 서명을 정부에 전달했다고 보도했다. 같은 보도는 투표가 2월 24일 일요일에 치러졌고 전문가들이 찬성을 70~80%로 추정했다고 전했다.",
+        "en": "In February 2019 Methodists, Baptists, Pentecostals, the Assemblies of God and others campaigned together against the marriage wording of the draft constitution; Christianity Today reported that a petition with 178,000 signatures was delivered to the government. It added that the vote took place on Sunday, 24 February, and that experts estimated 70 to 80 percent voted in favour.",
+        "zh-TW": "2019年2月，衛理公會、浸信會、五旬節派、神召會等聯合發起行動，反對憲法草案中的婚姻條文；《今日基督教》報導，一份有17萬8千人連署的請願書已送交政府。該報導並指出投票於2月24日星期日舉行，專家估計贊成票約占70%至80%。"
+      },
+      "sources": [10]
+    },
+    {
+      "year": "2021–2026",
+      "from": 2021,
+      "to": 2026,
+      "tags": ["persecution", "politics"],
+      "title": {
+        "ko": "목회자 체포와 소환, 국외 이주 사례",
+        "en": "Arrests, summonses and departures of pastors",
+        "zh-TW": "牧者被捕、傳訊與離境的案例"
+      },
+      "text": {
+        "ko": "미국 국무부 보고서에 따르면 로렌소 로살레스 파하르도 목사는 2022년 징역 7년을 선고받았다. CSW에 따르면 하나님의성회 소속 루이스 기예르모 보르하스 목사 부부는 2025년 5월 군사법정에서 발언한 뒤 구금됐고 검찰은 징역 8년을 구형했다. 오픈도어는 2026년 3월 마탄사스에서 목회자 로날도 페레스 로라가 공원에서 기도하다 몇 시간 구금됐다고 전했다.",
+        "en": "According to the US State Department, Pastor Lorenzo Rosales Fajardo was sentenced in 2022 to seven years in prison. According to CSW, the Assemblies of God pastor Luis Guillermo Borjas and his wife Roxana Rojas were detained in May 2025 after he spoke at a military tribunal over their son, and the prosecutor asked for eight years. Open Doors reported that in March 2026 the pastor Ronaldo Pérez Lora was held for a few hours in Matanzas while praying in a public park.",
+        "zh-TW": "據美國國務院報告，牧師洛倫索·羅薩萊斯·法哈多（Lorenzo Rosales Fajardo）於2022年被判處七年徒刑。據基督教聲援會（CSW）所述，神召會牧師路易斯·吉列爾莫·博爾哈斯（Luis Guillermo Borjas）夫婦在軍事法庭為兒子的案件發言後，於2025年5月被拘留，檢方求刑八年。據開門會（Open Doors）報導，牧者羅納爾多·佩雷斯·洛拉（Ronaldo Pérez Lora）2026年3月在馬坦薩斯的公園禱告時被拘留數小時。"
+      },
+      "sources": [9, 12, 13]
+    }
+  ],
+  "issues": [
+    {
+      "asOf": "2023",
+      "tags": ["statistics"],
+      "title": {
+        "ko": "인구의 5% 안팎인 개신교",
+        "en": "Protestants at around 5% of the population",
+        "zh-TW": "基督新教約占人口5%"
+      },
+      "text": {
+        "ko": "미국 국무부의 2023년 보고서는 개신교 교인이 인구의 약 5%로 추정되며, 하나님의성회가 약 15만 명, 침례교 4개 연합회가 합쳐 10만 명 이상을 보고했고 오순절과 침례 계열이 가장 클 것이라고 적었다. 크리스채너티 투데이(2019)는 5~10%가 복음주의자로 자처한다고 전했다.",
+        "en": "The US State Department's 2023 report puts Protestant membership at about 5 percent of the population, with the Assemblies of God reporting about 150,000 members and the four Baptist conventions together more than 100,000; Pentecostals and Baptists are likely the largest groups. Christianity Today (2019) said between 5 and 10 percent of Cubans consider themselves evangelical.",
+        "zh-TW": "美國國務院2023年報告估計基督新教信徒約占人口5%，神召會回報約15萬名會員，四個浸信會聯會合計超過10萬人，五旬節派與浸信會可能是最大的宗派。《今日基督教》（2019）則指有5%至10%的古巴人自認為福音派。"
+      },
+      "sources": [9, 10]
+    },
+    {
+      "asOf": "2023",
+      "tags": ["politics"],
+      "title": {
+        "ko": "등록 제도와 가정교회 규제",
+        "en": "Registration rules and house-church limits",
+        "zh-TW": "登記制度與家庭教會的限制"
+      },
+      "text": {
+        "ko": "미국 국무부 보고서는 법무부가 종교 교단을 협회로 등록하고 종교업무국과 법무부가 많은 활동을 승인해야 하며, 같은 교단의 가정교회 둘은 1.2마일(약 1.9km) 안에 있을 수 없다고 전한다. 오픈도어의 현지 협력자는 2026년 보도에서 독립 교회가 인정받지 못해 불법으로 취급된다고 말했다.",
+        "en": "The State Department report says the Ministry of Justice registers religious denominations as associations, that the Office of Religious Affairs and the ministry must approve many activities, and that two house churches of the same denomination may not be within 1.2 miles of each other. A local partner of Open Doors said in a 2026 article that independent churches are not recognised and are treated as illegal.",
+        "zh-TW": "美國國務院報告指出，司法部把宗教宗派當作協會登記，許多活動須經宗教事務辦公室與司法部批准，同一宗派的兩間家庭教會不得相距在1.2英里（約1.9公里）以內。開門會的當地合作者在2026年的報導中表示，獨立教會不被承認，被視為非法。"
+      },
+      "sources": [9, 13]
+    },
+    {
+      "asOf": "2023",
+      "tags": ["persecution", "statistics"],
+      "title": {
+        "ko": "종교 자유 침해 집계와 국제 평가",
+        "en": "Counts of violations and international assessments",
+        "zh-TW": "侵犯宗教自由的統計與國際評價"
+      },
+      "text": {
+        "ko": "미국 국무부 보고서는 CSW가 종교·신념의 자유 침해를 2021년 272건에서 2022년 657건으로 집계했고 쿠바 인권감시소(OCDH)가 2023년 최소 936건을 집계했다고 전하며, 2023년 12월 29일 쿠바가 '특별우려국'으로 지정됐다고 밝힌다. 오픈도어는 2026년 세계감시목록에서 쿠바가 26위라고 밝혔다.",
+        "en": "The State Department report cites CSW as counting 657 violations of freedom of religion or belief in 2022, up from 272 in 2021, and the Cuban Observatory of Human Rights as counting at least 936 in 2023, and notes that Cuba was designated a Country of Particular Concern on 29 December 2023. Open Doors says Cuba ranks 26th on its 2026 World Watch List.",
+        "zh-TW": "美國國務院報告引述CSW統計，侵犯宗教或信仰自由的案件由2021年的272件增至2022年的657件，並引述古巴人權觀察站（OCDH）2023年至少記錄936件，同時指出古巴於2023年12月29日被列為「特別關注國」。開門會表示古巴在其2026年世界守望榜上排名第26。"
+      },
+      "sources": [9, 13]
+    },
+    {
+      "asOf": "2022",
+      "tags": ["persecution"],
+      "title": {
+        "ko": "압박 속의 목회자 국외 이주",
+        "en": "Pastors leaving the country under pressure",
+        "zh-TW": "牧者在壓力下離開古巴"
+      },
+      "text": {
+        "ko": "미국 국무부 보고서는 엔리케 데 헤수스 푼도라가 30년 징역 위협을 받은 뒤 2022년 3월 스위스로 떠났고, 알랭 톨레다노 발렌티와 요르다니스 디아스 아르테아가가 정부의 최후통첩과 14년의 괴롭힘 끝에 2022년 가족과 함께 출국했다고 전한다.",
+        "en": "The State Department report says Enrique de Jesús Fundora left for Switzerland in March 2022 after threats of 30 years in prison, and that Alain Toledano Valiente and Yordanys Díaz Arteaga left with their families in 2022 after a government ultimatum and 14 years of harassment respectively.",
+        "zh-TW": "美國國務院報告指出，恩里克·德赫蘇斯·富恩多拉（Enrique de Jesús Fundora）在被威脅判處30年徒刑後，於2022年3月前往瑞士；阿蘭·托萊達諾·巴連特（Alain Toledano Valiente）與約爾達尼斯·迪亞斯·阿爾特阿加（Yordanys Díaz Arteaga）則分別在政府最後通牒與14年騷擾之後，於2022年攜家人離開。"
+      },
+      "sources": [9]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "Protestantism in Cuba",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Protestantism_in_Cuba",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 2,
+      "title": "Religion in Cuba",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Religion_in_Cuba",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 3,
+      "title": "Christianity in Cuba",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Christianity_in_Cuba",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 4,
+      "title": "Baptist Convention of Western Cuba",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Baptist_Convention_of_Western_Cuba",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 5,
+      "title": "Episcopal Church of Cuba",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Episcopal_Church_of_Cuba",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 6,
+      "title": "Methodist Church in Cuba",
+      "publisher": "World Council of Churches (member churches)",
+      "url": "https://www.oikoumene.org/member-churches/methodist-church-in-cuba",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 7,
+      "title": "Demystifying las UMAP: The Politics of Sugar, Gender, and Religion in 1960s Cuba (Joseph Tahbaz)",
+      "publisher": "Delaware Review of Latin American Studies 14(2), University of Delaware (2013-12-31)",
+      "url": "https://www1.udel.edu/LAS/Vol14-2Tahbaz.html",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 8,
+      "title": "Military Units to Aid Production",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Military_Units_to_Aid_Production",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 9,
+      "title": "2023 Report on International Religious Freedom: Cuba",
+      "publisher": "U.S. Department of State (published 2024-06-26), via ecoi.net",
+      "url": "https://www.ecoi.net/en/document/2111848.html",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 10,
+      "title": "Cuba vote constitution referendum evangelicals marriage",
+      "publisher": "Christianity Today (2019-02-25)",
+      "url": "https://www.christianitytoday.com/2019/02/cuba-vote-constitution-referendum-evangelicals-marriage",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 11,
+      "title": "Will Success Spoil Cuba's Revival?",
+      "publisher": "Christianity Today (2015-11)",
+      "url": "https://www.christianitytoday.com/ct/2015/november/will-success-spoil-cuba-revival-havana-us-embargo.html",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 12,
+      "title": "Illegal to Mention God: Cuban Pastor and Wife Detained, Facing 8 Years in Prison",
+      "publisher": "CBN News (2025-05-28), reporting a CSW press release of 2025-05-21",
+      "url": "https://cbn.com/news/world/illegal-mention-god-cuban-pastor-and-wife-detained-facing-8-years-prison",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 13,
+      "title": "Cuba: Christians targeted in deepening crisis",
+      "publisher": "Open Doors Australia (2026-03-24)",
+      "url": "https://www.opendoors.org.au/frontline-faith/cuba-christians-targeted-in-deepening-crisis/",
+      "accessed": "2026-12-11"
+    }
+  ]
+}

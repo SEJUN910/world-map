@@ -1,5 +1,13 @@
 # Work Log
 
+## 2026-12-11 - LukeMap Church: North America history, part 1 (11 countries)
+
+- Same process as the earlier batches (brief `.omc/research/church-history-brief.md`, progress `.omc/research/church-history-progress.md`). Researchers for this batch ran on Sonnet after the usage limit stopped the first attempt; partial files were checked and finished.
+- New: Canada (1750~, 15 events), Mexico (1864~, 13), Cuba (1871~, 11), Dominican Republic (1824~, 11), Haiti (1817~, 10), Jamaica (1664~, 13), Guatemala (1882~, 13), Honduras (1839~, 11), El Salvador (1896~, 10), Nicaragua (1849~, 11), Costa Rica (1848~, 11). 3–4 issues each, 7 photos credited. 120 countries now have a history.
+- Rule check: Wikipedia-only numbers removed (Cuba "membership doubled in the 1990s"; Mexico "four others" and "twelve relatives"; Dominican Republic "29 members"); Costa Rica's seminary link reworded to what Mission 21 says. El Salvador's state-of-exception details cite a blog summarising the 2022 State Department report, labelled as such, because no copy of the report could be opened. Notes in `.omc/research/church-history-north_america/<iso>.md`.
+- Excluded-group scan: Jehovah's Witnesses and Latter-day Saints only as context (UMAP internees, survey categories, "not counted as Protestant"); 召會 hits are 神召會.
+- Verified: check script, 145 unit tests, build, headless Chrome (11 pages, photos, no CSP blocks or page errors, globe and picker count 120, timeline 1,404 entries). Data only.
+
 ## 2026-12-11 - LukeMap Church: South America history (11 countries)
 
 - Same process as the earlier batches (brief `.omc/research/church-history-brief.md`, progress `.omc/research/church-history-progress.md`).

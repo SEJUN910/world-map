@@ -1,0 +1,412 @@
+{
+  "country": "ni",
+  "status": "published",
+  "updated": "2026-12-11",
+  "firstYear": 1849,
+  "title": {
+    "ko": "니카라과 개신교 역사",
+    "en": "Protestant history of Nicaragua",
+    "zh-TW": "尼加拉瓜基督新教歷史"
+  },
+  "summary": {
+    "ko": "1849년 블루필즈에 온 모라비안 선교부터 1972년 마나과 지진 뒤 세워진 CEPAD, 산디니스타 시기, 2018년 이후 교회와 단체에 대한 폐쇄·추방 조치까지 니카라과 개신교의 흐름을 정리했습니다.",
+    "en": "Nicaraguan Protestant history: the Moravian mission at Bluefields in 1849, CEPAD after the 1972 earthquake, the Sandinista years, and the closures and expulsions since 2018.",
+    "zh-TW": "從1849年摩拉維亞教會抵達布盧菲爾茲、1972年馬那瓜地震後成立的CEPAD、桑定政權時期，到2018年以後教會與機構遭關閉、人員被驅逐，整理尼加拉瓜基督新教的發展。"
+  },
+  "overview": {
+    "ko": [
+      "니카라과 개신교는 1849년 독일 모라비안 선교사들이 카리브해 연안의 블루필즈에 도착하면서 시작됐다. 모라비안 교회는 이곳에서 크리올, 미스키토, 수모, 라마 등 연안 주민 사이로 퍼졌고, 지금도 연안 지역에 집중돼 있다. 태평양 쪽에는 20세기 초에 중앙아메리카선교회(1900년), 미국 침례교(1917년), 오순절 계열(1910년대) 등이 들어왔다. 1937년에는 선교 단체가 일곱 곳뿐이었지만 1965년에는 26개 교단이 활동했다.",
+      "1972년 마나과 지진 뒤 개신교 교단들이 함께 구호에 나서면서 니카라과개신교협의회(CEPAD)가 생겼다. 1979년 산디니스타 혁명 뒤에도 CEPAD는 정부와 사회사업에서 협력했고, 1980년대 초 개신교인은 인구의 상당한 비율로 늘었다는 보도가 나왔다. 개신교와 정부의 관계는 시기에 따라 긴장과 협력이 엇갈렸다.",
+      "2018년 4월 시위와 그 진압 이후 정부는 비영리단체의 법적 지위를 대거 취소했다. 미국 국무부 보고서(2023년)는 가톨릭뿐 아니라 복음주의 교회·단체·목회자도 영향을 받았다고 적었다. 인구 조사(2005년)에서 복음주의 계열은 22%였으나, 2022년 CID-Gallup 조사에서는 38%로 나타나 조사별 차이가 크다."
+    ],
+    "en": [
+      "Protestantism in Nicaragua began in 1849, when German Moravian missionaries reached Bluefields on the Caribbean coast. From there the Moravian Church spread among the Creole, Miskito, Sumo and Rama peoples, and it is still concentrated on the coast. On the Pacific side, the Central American Mission (1900), American Baptists (1917) and Pentecostal groups (from the 1910s) arrived in the early twentieth century. In 1937 only seven mission agencies were at work; by 1965 there were 26 denominations.",
+      "After the 1972 Managua earthquake, Protestant denominations worked together on relief, and the Evangelical Committee for Development (CEPAD) took shape. After the 1979 Sandinista revolution CEPAD cooperated with the government on social projects, and reports from the early 1980s describe a Protestant community that had grown to a substantial share of the population. Relations with the state alternated between cooperation and tension.",
+      "After the April 2018 protests and their repression, the government cancelled the legal status of large numbers of non-profit organisations. The US State Department's 2023 report says that not only Catholic but also evangelical churches, organisations and pastors were affected. Estimates of the evangelical share differ widely: 22% in the 2005 census, but 38% in a September 2022 CID-Gallup survey."
+    ],
+    "zh-TW": [
+      "尼加拉瓜的基督新教始於1849年，德國摩拉維亞宣教士抵達加勒比海岸的布盧菲爾茲。摩拉維亞教會從這裡傳入克里奧爾人、米斯基托人、蘇莫人與拉瑪人之間，至今仍集中在海岸地區。太平洋一側則在20世紀初陸續迎來中美洲差會（1900年）、美國浸信會（1917年）與五旬節派團體（1910年代起）。1937年只有七個差會在當地工作，到1965年已有26個宗派。",
+      "1972年馬那瓜地震後，各基督新教宗派聯合救災，進而成立尼加拉瓜福音發展委員會（CEPAD）。1979年桑定革命後，CEPAD在社會事工上與政府合作，1980年代初的報導也提到基督新教人口已占相當比例。教會與政府的關係在合作與緊張之間反覆。",
+      "2018年4月的示威及其鎮壓之後，政府大量撤銷非營利組織的法律地位。美國國務院2023年報告指出，受影響的不只是天主教，福音派教會、機構與牧師也在其中。福音派占人口的比例，2005年人口普查為22%，2022年9月CID-Gallup調查則為38%，各項調查差距很大。"
+    ]
+  },
+  "events": [
+    {
+      "year": "1849",
+      "from": 1849,
+      "tags": [
+        "mission"
+      ],
+      "title": {
+        "ko": "블루필즈에 도착한 모라비안 선교사들",
+        "en": "Moravian missionaries reach Bluefields",
+        "zh-TW": "摩拉維亞宣教士抵達布盧菲爾茲"
+      },
+      "text": {
+        "ko": "독일 모라비안 선교사들이 1849년 카리브해 연안의 블루필즈에 도착했고, 이곳에서 미스키토·수모·라마·가리푸나·크리올 사이로 복음을 전했다. 도착 시기를 홀란드는 1849년으로, 세계선교부(Global Ministries)는 1847~1849년경으로 적는다.",
+        "en": "German Moravian missionaries reached Bluefields on the Caribbean coast in 1849 and from there evangelised the Miskito, Sumo, Rama, Garifuna and Creole peoples. Holland dates the arrival to 1849, while Global Ministries gives about 1847–1849.",
+        "zh-TW": "德國摩拉維亞宣教士於1849年抵達加勒比海岸的布盧菲爾茲，並由此向米斯基托、蘇莫、拉瑪、加里富納與克里奧爾人傳福音。霍蘭（Holland）把抵達時間定為1849年，而Global Ministries則寫作約1847至1849年。"
+      },
+      "sources": [
+        1,
+        2
+      ]
+    },
+    {
+      "year": "1899–1949",
+      "from": 1899,
+      "to": 1949,
+      "tags": [
+        "founding"
+      ],
+      "title": {
+        "ko": "모라비안 교회의 현지인 지도력",
+        "en": "Local leadership in the Moravian Church",
+        "zh-TW": "摩拉維亞教會的本地領導"
+      },
+      "text": {
+        "ko": "모라비안 교회는 1899년 첫 니카라과인 목사를 안수했고, 1949년에는 첫 원주민 주교를 세웠다. 교회는 학교와 병원, 농업 개발 사업을 운영하며 원주민·아프리카계 카리브 지역 사회의 중심 기관이 됐다.",
+        "en": "The Moravian Church ordained its first Nicaraguan pastor in 1899 and consecrated its first indigenous bishop in 1949. It founded schools, hospitals and agricultural programmes and became a central institution in the indigenous and Afro-Caribbean areas.",
+        "zh-TW": "摩拉維亞教會在1899年按立第一位尼加拉瓜籍牧師，1949年祝聖第一位原住民主教。教會創辦學校、醫院和農業發展計畫，成為原住民與非裔加勒比社群的重要機構。"
+      },
+      "sources": [
+        2
+      ]
+    },
+    {
+      "year": "1900",
+      "from": 1900,
+      "tags": [
+        "mission"
+      ],
+      "title": {
+        "ko": "중앙아메리카선교회의 활동 시작",
+        "en": "Central American Mission begins work",
+        "zh-TW": "中美洲差會開始工作"
+      },
+      "text": {
+        "ko": "초교파 신앙선교단체인 중앙아메리카선교회(CAM)가 1900년 니카라과에서 사역을 시작했다. 이로써 모라비안 이후 태평양 쪽 스페인어권 지역에서 복음주의 선교가 본격화됐다.",
+        "en": "The independent Central American Mission (CAM) began work in Nicaragua in 1900. It was among the evangelical missions that began reaching the Spanish-speaking Pacific side after the Moravians.",
+        "zh-TW": "獨立的中美洲差會（CAM）於1900年開始在尼加拉瓜工作，是繼摩拉維亞教會之後進入太平洋側西語地區的福音派差會之一。"
+      },
+      "sources": [
+        1
+      ]
+    },
+    {
+      "year": "1910–1919",
+      "from": 1910,
+      "to": 1919,
+      "tags": [
+        "founding"
+      ],
+      "title": {
+        "ko": "오순절 계열의 도래",
+        "en": "Pentecostals arrive",
+        "zh-TW": "五旬節派傳入"
+      },
+      "text": {
+        "ko": "독립 오순절 선교는 1910년에 시작됐고(에드워드 반스가 언급된다), 하나님의성회는 1912년 브루노 쇼네이히가 시작한 사역을 바탕으로 1919년에 활동을 시작한 것으로 정리된다. 하나님의성회의 시작 연도는 자료마다 다를 수 있다.",
+        "en": "Holland dates independent Pentecostal work to 1910 (naming Edward Barnes) and the Assemblies of God to 1919, building on work begun by Bruno Schoneich in 1912. Other accounts may give different dates for the Assemblies of God.",
+        "zh-TW": "霍蘭把獨立五旬節派的工作定在1910年（提到愛德華．巴恩斯），神召會則定在1919年，是在布魯諾．蕭奈希（Bruno Schoneich）1912年開始的工作之上發展。其他資料對神召會開始年份的記載可能不同。"
+      },
+      "sources": [
+        1
+      ]
+    },
+    {
+      "year": "1917",
+      "from": 1917,
+      "tags": [
+        "mission",
+        "founding"
+      ],
+      "title": {
+        "ko": "미국 침례교의 선교 시작",
+        "en": "American Baptists begin work",
+        "zh-TW": "美國浸信會開始宣教"
+      },
+      "text": {
+        "ko": "북부침례교회연합(미국 침례교)이 1917년 니카라과에서 선교를 시작했다. 이 사역이 이후 니카라과 침례교의 뿌리가 됐다.",
+        "en": "The American (Northern) Baptists began mission work in Nicaragua in 1917. This work became the root of Nicaraguan Baptist churches.",
+        "zh-TW": "美國北方浸信會於1917年開始在尼加拉瓜宣教，這項工作成為日後尼加拉瓜浸信會的根源。"
+      },
+      "sources": [
+        1
+      ]
+    },
+    {
+      "year": "1937–1978",
+      "from": 1937,
+      "to": 1978,
+      "tags": [
+        "statistics",
+        "founding"
+      ],
+      "title": {
+        "ko": "교단 수의 증가",
+        "en": "Growth in the number of denominations",
+        "zh-TW": "宗派數量增加"
+      },
+      "text": {
+        "ko": "홀란드에 따르면 1937년 양쪽 해안에서 사역하던 개신교 선교 단체는 일곱 곳뿐이었고, 1965년에는 26개 교단이 활동했으며, 1978년까지 46개 교단이 새로 들어왔다. 1936년 교인은 카리브 연안의 원주민·크리올이 75%, 태평양 쪽 히스패닉이 25%였다.",
+        "en": "According to Holland, only seven Protestant mission agencies were at work on either coast in 1937; 26 denominations were active in 1965, and 46 more had arrived by 1978. In 1936, 75% of members were Indians and Creoles on the Caribbean coast and 25% Hispanics on the Pacific side.",
+        "zh-TW": "據霍蘭所述，1937年兩岸只有七個基督新教差會在工作，1965年已有26個宗派活動，到1978年又有46個新宗派進入。1936年的信徒中，75%是加勒比海岸的原住民與克里奧爾人，25%是太平洋側的西語裔。"
+      },
+      "sources": [
+        1
+      ]
+    },
+    {
+      "year": "1972",
+      "from": 1972,
+      "tags": [
+        "social",
+        "split_union"
+      ],
+      "title": {
+        "ko": "마나과 지진과 CEPAD의 설립",
+        "en": "The Managua earthquake and the founding of CEPAD",
+        "zh-TW": "馬那瓜地震與CEPAD成立"
+      },
+      "text": {
+        "ko": "1972년 12월 큰 지진이 나라를 덮친 뒤 의사 구스타보 파라혼(Gustavo Parajón)을 중심으로 여러 교단이 함께 구호에 나서 CEPAD를 세웠다. 기독교 매체는 개신교 목회자들이 자원봉사자를 조직해 아침 식사 3만 끼를 만들었다고 전한다. 구호가 끝난 뒤에도 장기 지역개발 사업을 이어 갔고, 2022년 현재 70개 교단과 교회가 참여한다고 한다.",
+        "en": "After a major earthquake in December 1972, several denominations worked together on relief around the physician Gustavo Parajón, and CEPAD was formed. Christianity Today reported that Protestant pastors organised volunteers who cooked 30,000 breakfasts. After the emergency CEPAD continued with long-term community development; in 2022 it was said to include 70 denominations and churches.",
+        "zh-TW": "1972年12月一場大地震襲擊尼加拉瓜後，多個宗派圍繞醫師古斯塔沃．帕拉洪（Gustavo Parajón）共同投入救援，成立了CEPAD。《今日基督教》報導，基督新教牧師組織志工，煮了三萬份早餐。緊急救援結束後，CEPAD繼續推動長期社區發展；據2022年的報導，成員包括70個宗派與教會。"
+      },
+      "sources": [
+        4,
+        5
+      ]
+    },
+    {
+      "year": "1979–1983",
+      "from": 1979,
+      "to": 1983,
+      "tags": [
+        "politics",
+        "statistics"
+      ],
+      "title": {
+        "ko": "산디니스타 초기와 개신교",
+        "en": "Protestants in the early Sandinista years",
+        "zh-TW": "桑定政權初期的基督新教"
+      },
+      "text": {
+        "ko": "1983년 크리스채니티 투데이는 개신교인이 인구 280만 명 중 약 40만 명이고 CEPAD가 그중 약 80%를 대표한다고 보도했다. CEPAD는 정부와 사회사업에서 협력했으나 1982년에는 관영 지면이 '종파의 침입'을 비판하고 일부 교회가 일시 점거됐다가 돌려받았다. 같은 시기 홀란드는 1980년 개신교 교단 72개 이상, 조직된 교회 약 1,500곳, 모라비안 교인 12,950명, 하나님의성회 8,500명을 집계했다.",
+        "en": "In 1983 Christianity Today reported about 400,000 Protestants in a population of 2.8 million, with CEPAD representing roughly 80% of them. CEPAD worked with the government on social projects, but in 1982 the official newspaper ran an article criticising 'the invasion of the sects' and some churches were briefly seized before being returned. For 1980 Holland counted at least 72 Protestant denominations, about 1,500 organised congregations, 12,950 Moravians and 8,500 Assemblies of God members.",
+        "zh-TW": "1983年《今日基督教》報導，在280萬人口中基督新教徒約40萬人，其中約八成由CEPAD代表。CEPAD在社會事工上與政府合作，但1982年官方報紙刊出批評「教派入侵」的文章，部分教會一度被占用後歸還。霍蘭統計1980年至少有72個基督新教宗派、約1,500個組織教會、摩拉維亞教會12,950人、神召會8,500人。"
+      },
+      "sources": [
+        5,
+        1
+      ]
+    },
+    {
+      "year": "1998–2010",
+      "from": 1998,
+      "to": 2010,
+      "tags": [
+        "bible"
+      ],
+      "title": {
+        "ko": "미스키토어 성경 출판",
+        "en": "The Bible in Miskito",
+        "zh-TW": "米斯基托語聖經出版"
+      },
+      "text": {
+        "ko": "니카라과성서공회는 1998년 미스키토어 신약성경 『Dawan Bîla』를, 2010년 전체 성경 『Dawan Bîla Aiska』를 펴냈다. 1980년대 후반 구약 번역은 모라비안 목사 조 그레이가 미스키토 번역자 5명과 함께 이끌었다.",
+        "en": "The Bible Society of Nicaragua published the Miskito New Testament, Dawan Bîla, in 1998 and the whole Bible, Dawan Bîla Aiska, in 2010. A late-1980s Old Testament effort was led by the Moravian minister Joe Gray with five Miskito translators.",
+        "zh-TW": "尼加拉瓜聖經公會於1998年出版米斯基托語新約《Dawan Bîla》，2010年出版全本聖經《Dawan Bîla Aiska》。1980年代後期的舊約翻譯工作由摩拉維亞牧師喬．格雷（Joe Gray）與五位米斯基托譯者主持。"
+      },
+      "sources": [
+        3
+      ]
+    },
+    {
+      "year": "2018–2022",
+      "from": 2018,
+      "to": 2022,
+      "tags": [
+        "politics",
+        "persecution"
+      ],
+      "title": {
+        "ko": "2018년 위기와 단체 폐쇄의 시작",
+        "en": "The 2018 crisis and the start of closures",
+        "zh-TW": "2018年危機與機構關閉的開始"
+      },
+      "text": {
+        "ko": "2018년 시위가 진압되는 과정에서 300명 넘게 숨졌고, 이후 정부는 비영리단체의 법적 지위를 잇따라 취소했다. 미국 국무부 보고서가 인용한 2023년 보고서는 2018~2022년 복음주의 교회 50곳 이상이 공격받고 복음주의 단체가 폐쇄됐으며 목회자 20명 이상이 추방됐다고 기록했다.",
+        "en": "More than 300 people were killed as the 2018 protests were repressed, and the government then cancelled the legal status of non-profit organisations one after another. A 2023 report cited by the US State Department documented attacks on more than 50 evangelical churches, closures of evangelical NGOs and the exile of more than 20 evangelical pastors between 2018 and 2022.",
+        "zh-TW": "2018年示威遭鎮壓期間有三百多人死亡，其後政府陸續撤銷非營利組織的法律地位。美國國務院報告引用的一份2023年報告記錄，2018至2022年間有五十多間福音派教會遭攻擊、福音派非政府組織被關閉、二十多位福音派牧師被迫流亡。"
+      },
+      "sources": [
+        7,
+        6
+      ]
+    },
+    {
+      "year": "2022–2025",
+      "from": 2022,
+      "to": 2025,
+      "tags": [
+        "persecution",
+        "politics"
+      ],
+      "title": {
+        "ko": "교회·단체 폐쇄와 성직자 추방",
+        "en": "Closures of churches and organisations, and expulsions",
+        "zh-TW": "教會與機構遭關閉、神職人員被驅逐"
+      },
+      "text": {
+        "ko": "미국 국무부 2023년 보고서에 따르면 2023년 상반기에 신앙 기반 비영리단체 315곳의 등록이 취소됐고 그중 233곳이 복음주의 계열이었다. 크리스채니티 투데이는 복음주의 단체 최소 256곳이 폐쇄됐다고 전했다. 기독연대(CSW)는 2024년 9월 마운틴 게이트웨이 소속 개신교 목회자를 포함한 정치범 135명이 과테말라로 추방되고 국적이 박탈됐다고 주장하며, 같은 해 8월 종교 기관의 세금 면제가 폐지됐다고 적었다.",
+        "en": "The US State Department's 2023 report says 315 faith-based non-profits lost their licences in the first half of 2023, 233 of them evangelical. Christianity Today reported at least 256 evangelical organisations shut down. Christian Solidarity Worldwide (CSW) says that in September 2024 135 political prisoners, including Protestant pastors linked to Mountain Gateway, were exiled to Guatemala and stripped of nationality, and that tax exemptions for religious institutions were repealed in August 2024.",
+        "zh-TW": "美國國務院2023年報告指出，2023年上半年有315個信仰類非營利組織被撤銷許可，其中233個屬福音派。《今日基督教》報導至少有256個福音派機構被關閉。基督徒團結世界協會（CSW）稱，2024年9月包括與Mountain Gateway有關的基督新教牧師在內的135名政治犯被驅逐到瓜地馬拉並被剝奪國籍，宗教機構的免稅待遇也在2024年8月被廢除。"
+      },
+      "sources": [
+        6,
+        7,
+        8
+      ]
+    }
+  ],
+  "issues": [
+    {
+      "asOf": "2022",
+      "tags": [
+        "statistics"
+      ],
+      "title": {
+        "ko": "복음주의 비율, 조사마다 다르다",
+        "en": "The evangelical share varies by survey",
+        "zh-TW": "福音派比例因調查而異"
+      },
+      "text": {
+        "ko": "미국 국무부 보고서(2023)에 따르면 인구 약 660만 명(2023년 중반 추정) 가운데 복음주의 계열은 2005년 인구조사 22%, 2019년 Borge and Associates 조사 41%, 2022년 9월 CID-Gallup 조사 38%였다(가톨릭은 각각 59%, 43%, 41%). 모라비안 루터교는 주로 북·남 카리브 해안 자치지역에 있다.",
+        "en": "The US State Department's 2023 report puts the population at about 6.6 million (mid-2023) and gives the evangelical share (including Pentecostals, Mennonites, Moravians and Baptists) as 22% in the 2005 census, 41% in a 2019 Borge and Associates survey and 38% in a September 2022 CID-Gallup survey (Catholics: 59%, 43% and 41%). Moravians are concentrated in the North and South Caribbean Coast Autonomous Regions.",
+        "zh-TW": "美國國務院2023年報告估計人口約660萬（2023年年中），福音派（含五旬節派、門諾會、摩拉維亞教會、浸信會）占比在2005年人口普查為22%，2019年Borge and Associates調查為41%，2022年9月CID-Gallup調查為38%（天主教分別為59%、43%、41%）。摩拉維亞教會主要集中在北、南加勒比海岸自治區。"
+      },
+      "sources": [
+        6
+      ]
+    },
+    {
+      "asOf": "2023",
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "종교단체 등록 규정과 허가 취소",
+        "en": "Registration rules and revoked licences",
+        "zh-TW": "宗教團體登記規定與許可被撤銷"
+      },
+      "text": {
+        "ko": "국무부 보고서에 따르면 가톨릭을 제외한 종교 단체는 국회와 내무부에 등록해야 하며 절차는 비영리단체와 비슷하다. 2023년 상반기에 신앙 기반 단체 315곳의 허가가 취소됐고, 복음주의 교회 23곳(27개 교회 연합체 Verbo 포함)도 허가를 잃었다. 한 언론 보도는 정부가 친정부 성향의 복음주의 교회 연합을 만들었다고 전했다.",
+        "en": "According to the State Department report, non-Catholic religious groups must register with the National Assembly and then the Ministry of Interior, under rules similar to those for NGOs. In the first half of 2023, 315 faith-based groups had licences revoked, and 23 evangelical churches, including the Verbo association (a network of 27 churches), lost theirs. A media report cited in it says the government created a federation of evangelical churches to build pro-government loyalty.",
+        "zh-TW": "據國務院報告，天主教以外的宗教團體必須向國民議會及內政部登記，程序與非政府組織類似。2023年上半年有315個信仰類團體被撤銷許可，包括Verbo協會（由27間教會組成）在內的23間福音派教會也失去許可。報告引用的一則媒體報導稱，政府成立了一個福音派教會聯盟，以建立親政府的忠誠。"
+      },
+      "sources": [
+        6
+      ]
+    },
+    {
+      "asOf": "2023",
+      "tags": [
+        "persecution"
+      ],
+      "title": {
+        "ko": "복음주의 목회자의 해외 이주와 추방",
+        "en": "Exile of evangelical pastors",
+        "zh-TW": "福音派牧師流亡"
+      },
+      "text": {
+        "ko": "국무부 보고서는 2018년 이후 복음주의 목회자 60명 이상이 스스로 떠났거나 추방됐다고 적었다. 2023년 2월에는 석방 조건으로 미국에 보내진 정치범 222명 중에 개신교 목사가 포함돼 있었다고 CSW는 전한다.",
+        "en": "The State Department report says that since 2018 more than 60 evangelical pastors have gone into exile or been forced out. CSW reports that the 222 political prisoners sent to the United States in February 2023 included a Protestant pastor.",
+        "zh-TW": "國務院報告指出，2018年以來有六十多位福音派牧師自行流亡或被迫離開。CSW表示，2023年2月被送往美國的222名政治犯中包括一位基督新教牧師。"
+      },
+      "sources": [
+        6,
+        8
+      ]
+    },
+    {
+      "asOf": "2025",
+      "tags": [
+        "politics",
+        "persecution"
+      ],
+      "title": {
+        "ko": "세금 면제 폐지와 종교지도자 감시",
+        "en": "Tax exemption repealed and monitoring of religious leaders",
+        "zh-TW": "免稅待遇廢除與宗教領袖受監控"
+      },
+      "text": {
+        "ko": "CSW는 2024년 8월 종교 기관의 세금 면제가 폐지됐다고 적었다. 같은 단체에 따르면 '예방 조치' 대상 종교지도자는 경찰에 매주 출석하고 활동 계획을 제출해야 하며, CSW는 2024년 종교·신앙의 자유 침해 사례 222건을 기록했으나 실제로는 더 많을 것이라고 밝혔다. 정부의 입장은 이 자료에 실려 있지 않다.",
+        "en": "CSW says tax exemptions for religious institutions were repealed in August 2024. According to CSW, religious leaders under 'precautionary measures' must report weekly to the police and submit activity plans, and it recorded 222 freedom-of-religion-or-belief cases in 2024, adding that many more likely go unreported. The government's position is not given in this source.",
+        "zh-TW": "CSW指出，宗教機構的免稅待遇已在2024年8月廢除。依該組織所述，受「預防措施」約束的宗教領袖須每週向警方報到並提交活動計畫；CSW記錄了2024年222起宗教或信仰自由案件，並表示實際數字可能更高。此資料中未載明政府的立場。"
+      },
+      "sources": [
+        8
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "An Historical Profile of Religion in Nicaragua",
+      "publisher": "Clifton L. Holland (revised 20 July 2001); copy read at ranchocolibri.net, the original publisher is not stated on the page",
+      "url": "https://ranchocolibri.net/prolades/cra/regions/cam/nic/ingles/nicaragua.html",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 2,
+      "title": "Moravian Church of Nicaragua",
+      "publisher": "Global Ministries (Christian Church (Disciples of Christ) and United Church of Christ)",
+      "url": "https://www.globalministries.org/lac_partners_iglesia_morava",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 3,
+      "title": "Miskito Bible (Dawan Bîla, 1998; Dawan Bîla Aiska, 2010)",
+      "publisher": "find.bible (Bible Society of Nicaragua edition)",
+      "url": "https://find.bible/bibles/MIQSBN/",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 4,
+      "title": "PMA global partner celebrates 50 years helping people in Nicaragua",
+      "publisher": "Presbyterian Church (U.S.A.), 21 April 2022",
+      "url": "https://pcusa.org/es/news-storytelling/news/2022/4/21/pma-global-partner-celebrates-50-years-helping-people-nicaragua",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 5,
+      "title": "Why the Gospel Grows in Socialist Nicaragua",
+      "publisher": "Christianity Today, 8 April 1983",
+      "url": "https://christianitytoday.com/?p=124411",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 6,
+      "title": "2023 Report on International Religious Freedom: Nicaragua",
+      "publisher": "US Department of State (read at ecoi.net)",
+      "url": "https://www.ecoi.net/en/document/2111931.html",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 7,
+      "title": "Nicaragua's Relentless Crackdown on the Church Continues",
+      "publisher": "Christianity Today, 22 January 2024 (Kai M. Thaler, first published in The Conversation)",
+      "url": "https://christianitytoday.com/?p=212088",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 8,
+      "title": "General Briefing: Nicaragua",
+      "publisher": "Christian Solidarity Worldwide, 29 May 2025",
+      "url": "https://www.csw.org.uk/2025/05/29/report/6519/article.htm",
+      "accessed": "2026-12-11"
+    }
+  ]
+}

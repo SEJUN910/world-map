@@ -1,0 +1,600 @@
+{
+  "country": "ca",
+  "status": "published",
+  "updated": "2026-12-11",
+  "firstYear": 1750,
+  "title": {
+    "ko": "캐나다 개신교 역사",
+    "en": "History of Protestantism in Canada",
+    "zh-TW": "加拿大基督新教歷史"
+  },
+  "summary": {
+    "ko": "1750년 핼리팩스의 영국국교회와 독일 루터교 이민자에서 출발해 로열리스트와 감리교·침례교의 성장, 1925년 캐나다연합교회 결성, 기숙학교와 교회들의 사과, 2021년 인구조사의 세속화까지 캐나다 개신교의 흐름을 정리했습니다.",
+    "en": "Canadian Protestant history from Anglicans and German Lutherans at Halifax in 1750 through the Loyalists, Methodist and Baptist growth, the 1925 United Church of Canada, residential schools and the churches' apologies, to secularization in the 2021 census.",
+    "zh-TW": "從1750年哈利法克斯的英國國教會與德裔信義宗移民出發，經過效忠派移民、衛理公會與浸信會的成長、1925年加拿大聯合教會成立、寄宿學校與各教會的道歉，到2021年人口普查所見的世俗化，整理加拿大基督新教的發展。"
+  },
+  "overview": {
+    "ko": [
+      "프랑스령 누벨프랑스는 1627년 리슐리외가 위그노의 이주를 막으면서 가톨릭 식민지가 됐고, 지속적인 개신교 존재는 영국이 지배한 뒤에 시작됐다. 1750년 노바스코샤 핼리팩스에 세인트폴 교회가 세워져 영국국교회가 사실상의 공인 교회가 됐고, 1752년경부터 독일어를 쓰는 이민자들이 루터교 예배를 드렸다. 1759년 이후 퀘벡과 피크투에서 스코틀랜드 장로교가, 1766년 뉴펀들랜드에서 감리교가 뿌리를 내렸다.",
+      "미국 독립 뒤 들어온 로열리스트는 영국국교회와 감리교, 침례교를 퍼뜨렸다. 헨리 얼라인의 ‘새 빛’ 부흥(1776~1783)은 마리타임 지방 침례교의 바탕이 됐고, 1791년 윌리엄 로시가 온타리오 최초의 감리교 속회를 조직했으며, 펜실베이니아에서 온 메노나이트도 1770년대부터 온타리오에 정착했다. 19세기에는 장로교(1875)와 감리교(1884)가 각각 연합했고, 1925년 감리교·회중교회·장로교 다수가 합쳐 캐나다연합교회를 세웠다. 오순절 운동은 20세기 초 토론토에서 시작해 1919년 캐나다오순절총회(PAOC)로 이어졌다.",
+      "1831년부터 교회들이 운영에 참여한 원주민 기숙학교에는 15만 명이 넘는 아이들이 다녔다. 연합교회(1986·1998), 성공회(1993), 장로교(1994) 등이 사과했고, 진실과화해위원회는 2015년 94개 권고를 내놓았다. 통계청의 2021년 인구조사에서 기독교인은 53.3%, 무종교는 34.6%였고, 연합교회와 성공회 같은 주류 교단은 크게 줄었다."
+    ],
+    "en": [
+      "New France became a Catholic colony after Cardinal Richelieu forbade Huguenot emigration in 1627, so a lasting Protestant presence began only under British rule. St. Paul's Church was built at Halifax, Nova Scotia, in 1750 and the Church of England was tacitly treated as the established church, while German-speaking immigrants held Lutheran services from about 1752. Scottish Presbyterianism took root at Quebec and Pictou after 1759, and Methodism began in Newfoundland in 1766.",
+      "Loyalists arriving after the American Revolution spread Anglicanism, Methodism and the Baptist cause. Henry Alline's New Light revival (1776–1783) prepared ground for the Baptists of the Maritimes, William Losee organized the first Methodist classes in Ontario in 1791, and Mennonites from Pennsylvania settled in Ontario from the 1770s. Presbyterians (1875) and Methodists (1884) each united, and in 1925 the Methodists, Congregationalists and most Presbyterians formed the United Church of Canada. Pentecostalism began in Toronto in the early twentieth century and led to the Pentecostal Assemblies of Canada, chartered in 1919.",
+      "More than 150,000 children attended the Indigenous residential schools, the first church-run one opening in 1831 and many run by the churches. The United Church (1986, 1998), the Anglican Church (1993) and the Presbyterian Church (1994) apologized, and the Truth and Reconciliation Commission issued 94 Calls to Action in 2015. In Statistics Canada's 2021 census 53.3% of Canadians reported a Christian religion and 34.6% none, and mainline churches such as the United and Anglican churches have shrunk sharply."
+    ],
+    "zh-TW": [
+      "1627年黎塞留禁止胡格諾派移民之後，法屬新法蘭西成為天主教殖民地，持續的基督新教存在要到英國統治後才開始。1750年新斯科細亞的哈利法克斯建成聖保羅教堂，英國國教會實際上被視為官方教會；約從1752年起，說德語的移民也在此舉行信義宗禮拜。1759年之後蘇格蘭長老會在魁北克與皮克圖紮根，1766年衛理公會在紐芬蘭展開。",
+      "美國獨立後到來的效忠派移民把英國國教會、衛理公會與浸信會傳開。亨利・艾林（Henry Alline）的「新光派」復興（1776–1783）為沿海省分的浸信會鋪路，1791年威廉・洛西（William Losee）在安大略組成第一批衛理公會小組，來自賓夕法尼亞的門諾會也從1770年代起定居安大略。長老會（1875）與衛理公會（1884）各自合併，1925年衛理公會、公理會與多數長老會組成加拿大聯合教會。五旬節運動在20世紀初從多倫多開始，並於1919年成立加拿大五旬節聚會（PAOC）。",
+      "從1831年起有教會參與經營的原住民寄宿學校，就讀兒童超過15萬人。聯合教會（1986、1998年）、聖公會（1993年）與長老會（1994年）先後道歉，真相與和解委員會於2015年提出94項行動呼籲。加拿大統計局2021年人口普查中，53.3%回答有基督宗教信仰，34.6%無宗教，聯合教會與聖公會等主流教派大幅縮減。"
+    ]
+  },
+  "events": [
+    {
+      "year": "1605–1627",
+      "from": 1605,
+      "to": 1627,
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "누벨프랑스의 위그노와 1627년 이주 금지",
+        "en": "Huguenots in New France and the 1627 exclusion",
+        "zh-TW": "新法蘭西的胡格諾派與1627年的禁令"
+      },
+      "text": {
+        "ko": "1605년 피에르 뒤가 드 몽이 세운 포르루아얄 식민지의 정착민은 가톨릭과 개신교가 절반씩이었다. 그러나 1627년 리슐리외는 가톨릭 일색의 백인회사(One Hundred Associates)에 누벨프랑스 경영을 맡기고 위그노의 신대륙 이주를 금지해, 개신교 교회가 뿌리내리지 못하게 했다. 개별 위그노는 계속 건너왔지만 이 시기에는 지속적인 개신교 회중이 생기지 않았다.",
+        "en": "The settlers of the Port Royal colony founded by Pierre Dugua de Mons in 1605 were evenly divided between Catholics and Protestants. In 1627, however, Richelieu put New France in the hands of the all-Catholic One Hundred Associates and forbade Huguenots to emigrate to the New World, aiming to keep a Protestant church from taking root. Individual Huguenots still crossed the Atlantic, but no lasting Protestant congregation formed in this period.",
+        "zh-TW": "1605年皮耶・杜加・德蒙（Pierre Dugua de Mons）建立的皇家港殖民地，移民中天主教徒與新教徒各占一半。但1627年黎塞留把新法蘭西交給全由天主教徒組成的百人公司，並禁止胡格諾派移民新大陸，目的是不讓新教教會在當地扎根。個別胡格諾派信徒仍然渡海而來，但這段時期沒有形成持續的新教會眾。"
+      },
+      "sources": [
+        1
+      ]
+    },
+    {
+      "year": "1750–1787",
+      "from": 1750,
+      "to": 1787,
+      "tags": [
+        "founding",
+        "politics"
+      ],
+      "title": {
+        "ko": "핼리팩스 세인트폴 교회와 노바스코샤 주교구",
+        "en": "St. Paul's, Halifax, and the Diocese of Nova Scotia",
+        "zh-TW": "哈利法克斯聖保羅教堂與新斯科細亞教區"
+      },
+      "text": {
+        "ko": "핼리팩스의 세인트폴 교회는 1750년에 지어졌고, 파크스캐나다는 영국 밖에서 처음 성공회 대성당으로 지정된 교회라고 설명한다. 1787년 찰스 잉글리스가 영국령 북아메리카 최초의 성공회 주교로 노바스코샤 주교구를 맡자 이 교회는 1864년까지 주교좌 성당이었다. 캐나다 백과사전에 따르면 식민지에서 영국국교회는 별도 입법 없이 사실상 공인 교회로 여겨졌고, 노바스코샤의 18세기 법은 개신교인의 예배 자유를 보장하면서 로마 가톨릭을 배제했다.",
+        "en": "St. Paul's Church in Halifax was built in 1750, and Parks Canada describes it as the first church outside Great Britain designated an Anglican cathedral. When Charles Inglis became the first Anglican bishop in British North America in 1787, heading the Diocese of Nova Scotia, it served as the cathedral until 1864. According to The Canadian Encyclopedia, the Church of England was tacitly assumed to be the established church in the colonies without special legislation, and Nova Scotia's eighteenth-century laws assured Protestants of freedom of worship while excluding Roman Catholics.",
+        "zh-TW": "哈利法克斯的聖保羅教堂建於1750年，加拿大公園局稱它是大不列顛以外第一座被指定為聖公會座堂的教堂。1787年查爾斯・英格利斯（Charles Inglis）出任英屬北美第一位聖公會主教、主管新斯科細亞教區後，該教堂到1864年為止一直是主教座堂。依《加拿大百科全書》，英國國教會在殖民地未經特別立法就被默認為官方教會，新斯科細亞18世紀的法律保障新教徒的禮拜自由，同時排除羅馬天主教徒。"
+      },
+      "sources": [
+        3,
+        2
+      ]
+    },
+    {
+      "year": "1752–1758",
+      "from": 1752,
+      "to": 1758,
+      "tags": [
+        "founding"
+      ],
+      "title": {
+        "ko": "핼리팩스의 독일계 ‘작은 네덜란드 교회’",
+        "en": "The German “Little Dutch Church” in Halifax",
+        "zh-TW": "哈利法克斯的德裔「小荷蘭教堂」"
+      },
+      "text": {
+        "ko": "1752년 핼리팩스 북쪽 끝에 새로 도착한 이민자들을 위한 묘지가 마련됐고, 1756년 공동체가 건물을 구해 이곳으로 옮겨 예배당으로 고쳤으며 1758년 내부를 완성했다. 이 교회는 루터교 예배를 드리면서도 공식적으로는 영국국교회 세인트조지 교구에 속했고, 파크스캐나다는 독일계 캐나다인 공동체와 관련된 현존 최고(最古)의 교회로 평가한다.",
+        "en": "In 1752 a burying ground was set aside in the north end of Halifax for newly arrived immigrants; in 1756 the community acquired a building, moved it onto the site and adapted it as a church, and in 1758 the interior was finished. It offered Lutheran services while officially belonging to the Anglican parish of St. George, and Parks Canada calls it the oldest known surviving church in Canada associated with the German Canadian community.",
+        "zh-TW": "1752年哈利法克斯北端為新到的移民闢出墓地；1756年這個社群取得一棟建築，遷到此處改建為教堂，1758年完成內部。教堂舉行信義宗禮拜，但在名義上隸屬英國國教會的聖喬治堂區。加拿大公園局稱它是現存與德裔加拿大人社群相關、已知最古老的教堂。"
+      },
+      "sources": [
+        4
+      ]
+    },
+    {
+      "year": "1759–1787",
+      "from": 1759,
+      "to": 1787,
+      "tags": [
+        "founding",
+        "mission"
+      ],
+      "title": {
+        "ko": "스코틀랜드 장로교의 정착",
+        "en": "Scottish Presbyterians take root",
+        "zh-TW": "蘇格蘭長老會紮根"
+      },
+      "text": {
+        "ko": "1759년 퀘벡시에서 프레이저 하이랜더스 제78연대 군목 로버트 맥퍼슨이 장로교 예배를 시작했고, 1765년까지 회중이 조직됐다. 1773년에는 스코틀랜드 고지대 이민자가 노바스코샤 피크투에 정착했고 제임스 맥그리거 목사가 그곳에 첫 장로교회를 세웠다. 1786년 몬트리올에서는 존 베순 목사 아래 세인트가브리엘가 교회가 조직됐고, 이듬해 온타리오 윌리엄스타운에 통나무 교회가 지어졌다.",
+        "en": "In 1759 the Rev. Robert McPherson, chaplain to the 78th Fraser Highlanders, began Presbyterian services in Quebec City, and a congregation had formed by 1765. In 1773 Highland Scots settled at Pictou, Nova Scotia, where the Rev. James MacGregor founded the first Presbyterian church. In 1786 the St. Gabriel Street congregation was formed in Montreal under the Rev. John Bethune, and a log church was built at Williamstown, Ontario, in 1787.",
+        "zh-TW": "1759年，弗雷澤高地兵團第78團隨軍牧師羅伯特・麥佛森（Robert McPherson）在魁北克市開始長老會禮拜，1765年已組成會眾。1773年蘇格蘭高地移民在新斯科細亞皮克圖定居，詹姆斯・麥格雷戈（James MacGregor）牧師在當地建立第一間長老會教會。1786年蒙特婁在約翰・貝森（John Bethune）牧師帶領下成立聖加百列街教會，次年安大略的威廉斯敦建起一座木造教堂。"
+      },
+      "sources": [
+        5
+      ]
+    },
+    {
+      "year": "1776–1784",
+      "from": 1776,
+      "to": 1784,
+      "tags": [
+        "revival",
+        "founding"
+      ],
+      "title": {
+        "ko": "헨리 얼라인과 ‘새 빛’ 부흥",
+        "en": "Henry Alline and the New Light revival",
+        "zh-TW": "亨利・艾林與「新光派」復興"
+      },
+      "text": {
+        "ko": "헨리 얼라인은 1775년 회심한 뒤 1776년 4월 19일 설교를 시작해 1776~1783년 노바스코샤를 중심으로 ‘새 빛(New Light)’ 부흥을 이끌었고, 1779년 4월 6일 애너폴리스 계곡의 교회 세 곳에서 전도자로 안수받았다. 그가 조직한 교회는 대부분 짧게 존속했고, 1784년 2월 2일 그가 죽은 뒤 대다수가 무너지거나 침례교 지도자들 아래로 들어갔다. 이 때문에 그는 마리타임 지방 침례교 형성에 큰 영향을 준 인물로 평가된다.",
+        "en": "Converted in 1775, Henry Alline began preaching on 19 April 1776 and led the New Light revival, centred on Nova Scotia, from 1776 to 1783; on 6 April 1779 three Annapolis valley churches ordained him as an evangelist. Most of the churches he organized were short-lived, and after his death on 2 February 1784 most collapsed or came under Baptist leadership. He is regarded as a major influence on the formation of the Baptist church in the Maritimes.",
+        "zh-TW": "亨利・艾林於1775年悔改歸信，1776年4月19日開始講道，並在1776至1783年間以新斯科細亞為中心帶領「新光派」復興，1779年4月6日獲安納波利斯谷的三間教會按立為佈道家。他組織的教會多半存續不久，1784年2月2日他去世後，大多瓦解或歸入浸信會領袖之下。他被視為沿海省分浸信會形成的重要影響者。"
+      },
+      "sources": [
+        7,
+        8
+      ]
+    },
+    {
+      "year": "1776–1929",
+      "from": 1776,
+      "to": 1929,
+      "tags": [
+        "founding",
+        "mission"
+      ],
+      "title": {
+        "ko": "온타리오와 매니토바의 메노나이트",
+        "en": "Mennonites in Ontario and Manitoba",
+        "zh-TW": "安大略與曼尼托巴的門諾會"
+      },
+      "text": {
+        "ko": "메노나이트는 1776년경부터 상층캐나다에 들어오기 시작했고, 펜실베이니아에서 온 스위스계 약 2,000명이 나이아가라 반도와 요크·워털루 카운티에 땅을 얻었다. 1870년대에는 러시아화 정책을 피해 네덜란드계 약 18,000명이 러시아를 떠났고 그중 약 7,000명이 매니토바 남부에 정착했다. 1920년대에는 기근과 혁명을 피해 약 2만 명이 더 이주했다. 2001년 인구조사에서 메노나이트는 191,000명이었다.",
+        "en": "Mennonites began arriving in Upper Canada around 1776, when about 2,000 Swiss Mennonites from Pennsylvania acquired land in the Niagara Peninsula and in York and Waterloo counties. In the 1870s, to escape Russification, some 18,000 Dutch Mennonites left Russia and about 7,000 of them settled in southern Manitoba. Around 20,000 more came in the 1920s, fleeing famine and the effects of revolution. The 2001 census recorded 191,000 Mennonites.",
+        "zh-TW": "門諾會約從1776年起進入上加拿大，約2,000名來自賓夕法尼亞的瑞士裔門諾會信徒在尼加拉半島與約克、滑鐵盧郡取得土地。1870年代，為避開俄羅斯化政策，約18,000名荷蘭裔門諾會信徒離開俄國，其中約7,000人在曼尼托巴南部定居。1920年代又有約2萬人為逃避飢荒與革命的影響而移入。2001年人口普查記錄的門諾會信徒為19.1萬人。"
+      },
+      "sources": [
+        11
+      ]
+    },
+    {
+      "year": "1780–1789",
+      "from": 1780,
+      "to": 1789,
+      "tags": [
+        "politics",
+        "founding"
+      ],
+      "title": {
+        "ko": "로열리스트의 이주와 흑인 침례교회",
+        "en": "The Loyalists and the Black Baptist church",
+        "zh-TW": "效忠派移民與黑人浸信會"
+      },
+      "text": {
+        "ko": "미국 독립 뒤 이주한 로열리스트 가운데에는 영국국교회 신자가 많아 이 교회가 퍼지는 데 도움이 됐다. 흑인 로열리스트 중에서는 조지아에서 침례교 목사로 안수받은 데이비드 조지가 셸번에서 설교했는데, 백인 주민들이 그의 예배당을 허물고 그를 때려 쫓아냈다가 그가 돌아와 다시 설교했다. 그의 아프리카침례교회는 백인 교단의 권위에 속하지 않았고, 거의 모든 흑인 신도가 그와 함께 시에라리온으로 떠났다.",
+        "en": "Many of the Loyalists who arrived after the American Revolution were Anglicans, which helped spread the Church of England. Among Black Loyalists, David George, a Baptist minister ordained in Georgia, preached at Shelburne, where white residents tore down his meeting house and beat him badly before he returned and resumed preaching. His African Baptist Church answered to no white religious authority, and nearly his whole Black congregation went with him to Sierra Leone.",
+        "zh-TW": "美國獨立後移入的效忠派中有許多英國國教會信徒，有助於這個教會的擴展。黑人效忠派中，在喬治亞按立的浸信會牧師大衛・喬治（David George）在雪爾本傳道，白人居民拆毀他的會堂並將他毒打趕走，他後來回到當地繼續講道。他的非洲浸信會不隸屬任何白人教會權威，幾乎全體黑人會眾都隨他前往獅子山。"
+      },
+      "sources": [
+        2,
+        9
+      ]
+    },
+    {
+      "year": "1791",
+      "from": 1791,
+      "tags": [
+        "mission",
+        "founding"
+      ],
+      "title": {
+        "ko": "온타리오 최초의 감리교 속회",
+        "en": "The first Methodist classes in Ontario",
+        "zh-TW": "安大略第一批衛理公會小組"
+      },
+      "text": {
+        "ko": "뉴욕 연회의 선택을 받은 윌리엄 로시는 1791년 2월 애덜포스타운과 어니스트타운에서 오늘날 온타리오 최초의 정식 감리교 속회를 조직했고, 3월 초 프레더릭스버그에도 세 번째 속회를 세웠다. 그는 킹스턴 순회구를 맡았으며 1792년 신도 165명을 보고했다. 로시가 오기 전에도 인가받지 않은 설교자들이 있었지만, 그는 이 지역에 정식으로 파견된 첫 감리교 순회 전도자였다.",
+        "en": "Chosen by the New York Conference, William Losee formed in February 1791 what the Dictionary of Canadian Biography calls the first regularly organized Methodist classes in what is now Ontario, at Adolphustown and Ernestown, and added a third at Fredericksburgh in early March. He served the Kingston Circuit and reported 165 members in 1792. Unauthorized preachers had come before him, but he was the first regularly appointed Methodist itinerant in the region.",
+        "zh-TW": "受紐約年會選派的威廉・洛西於1791年2月在阿道弗斯敦與厄內斯敦組成了《加拿大傳記辭典》所稱今日安大略第一批正式組織的衛理公會小組，3月初又在弗雷德里克斯堡成立第三個。他負責金斯敦巡迴區，1792年回報有165名會友。在他之前也有未經授權的傳道人，但他是該地區第一位正式受派的衛理公會巡迴傳道人。"
+      },
+      "sources": [
+        10
+      ]
+    },
+    {
+      "year": "1831",
+      "from": 1831,
+      "tags": [
+        "social",
+        "politics"
+      ],
+      "title": {
+        "ko": "교회 운영 기숙학교의 시작",
+        "en": "The church-run residential schools begin",
+        "zh-TW": "教會經營的寄宿學校開始"
+      },
+      "text": {
+        "ko": "국립진실화해센터(NCTR)에 따르면 첫 교회 운영 기숙학교는 1831년에 문을 열었고, 1880년대에는 연방정부가 기숙학교를 전국적으로 지원하는 정책을 채택했다. 이 학교들에 다닌 아이들은 15만 명이 넘는다. 성공회는 1820~1970년 사이 최대 26개 학교를 운영했다고 밝힌다.",
+        "en": "According to the National Centre for Truth and Reconciliation (NCTR), the first church-run residential school opened in 1831, and by the 1880s the federal government had adopted a policy of funding such schools across Canada. More than 150,000 children attended. The Anglican Church says it ran up to 26 residential schools between 1820 and 1970.",
+        "zh-TW": "依國家真相與和解中心（NCTR），第一所教會經營的寄宿學校於1831年開辦，到1880年代聯邦政府採取在全國資助寄宿學校的政策，就讀兒童超過15萬人。聖公會表示，1820至1970年間它最多經營過26所寄宿學校。"
+      },
+      "sources": [
+        15,
+        16
+      ]
+    },
+    {
+      "year": "1875–1884",
+      "from": 1875,
+      "to": 1884,
+      "tags": [
+        "split_union"
+      ],
+      "title": {
+        "ko": "장로교(1875)와 감리교(1884)의 교단 연합",
+        "en": "Presbyterian (1875) and Methodist (1884) unions",
+        "zh-TW": "長老會（1875）與衛理公會（1884）的合併"
+      },
+      "text": {
+        "ko": "1850년까지 오늘날 캐나다 지역에는 별개의 장로교 조직이 7개 있었고, 1868년에는 지역 연합으로 4개가 됐다. 이 4개가 1875년 캐나다장로교회로 합쳐졌고 존 쿡이 초대 총회장이 됐다. 감리교에서는 1874년 먼저 합친 웨슬리안 계열에 감리교감독교회, 프리미티브 감리교, 바이블 크리스천스 등이 1884년 합류해 전국 규모의 감리교회가 출범했다.",
+        "en": "By 1850 there were seven separate Presbyterian organizations in what is now Canada, reduced to four by regional unions in 1868. The four united in 1875 as The Presbyterian Church in Canada, with John Cook as its first Moderator. Among Methodists, the Methodist Episcopal Church, the Primitive Methodists and the Bible Christians joined in 1884 the Wesleyan and New Connexion bodies (which had united in 1874), forming a national Methodist Church.",
+        "zh-TW": "到1850年，今日加拿大境內有七個各自獨立的長老會組織，1868年經區域性合併減為四個。這四個在1875年合併為加拿大長老教會，約翰・庫克（John Cook）當選首任議長。衛理公會方面，1884年衛理公會聖公會、原始衛理公會與聖經基督徒會，加入1874年已先行合併的衛斯理派等團體，形成全國性的衛理公會。"
+      },
+      "sources": [
+        5,
+        6
+      ]
+    },
+    {
+      "year": "1906–1919",
+      "from": 1906,
+      "to": 1919,
+      "tags": [
+        "revival",
+        "founding"
+      ],
+      "title": {
+        "ko": "토론토의 오순절 부흥과 캐나다오순절총회",
+        "en": "Pentecostal revival in Toronto and the Pentecostal Assemblies of Canada",
+        "zh-TW": "多倫多的五旬節復興與加拿大五旬節聚會"
+      },
+      "text": {
+        "ko": "캐나다 오순절 운동에서 ‘성령 세례’의 메시지는 토론토 퀸가의 헤브던 선교회에서 처음 받아들여졌다. 캐나다오순절총회(PAOC)는 오순절 부흥이 1906년에 시작됐다고 소개하며, 1919년 법인 인가를 받은 종교 단체가 됐다. 캐나다 백과사전은 PAOC를 캐나다 최대의 오순절 교단으로 설명하고, 한동안 미국 하나님의성회의 일부였다고 적는다.",
+        "en": "In the Canadian Pentecostal movement the message of the baptism of the Holy Spirit was first accepted at the Hebden Mission on Queen Street in Toronto. The Pentecostal Assemblies of Canada (PAOC) says its revival began in 1906, and it became a chartered religious organization in 1919. The Canadian Encyclopedia calls it the largest Pentecostal denomination in Canada and notes that for a time it was part of the American Assemblies of God.",
+        "zh-TW": "在加拿大五旬節運動中，「聖靈洗」的信息最先在多倫多皇后街的赫布登差會（Hebden Mission）被接受。加拿大五旬節聚會（PAOC）說其復興始於1906年，並於1919年成為立案的宗教團體。《加拿大百科全書》稱它是加拿大最大的五旬節宗派，並指出它曾有一段時間隸屬美國的神召會。"
+      },
+      "sources": [
+        13,
+        14
+      ]
+    },
+    {
+      "year": "1925",
+      "from": 1925,
+      "tags": [
+        "split_union"
+      ],
+      "title": {
+        "ko": "캐나다연합교회 결성",
+        "en": "The United Church of Canada is formed",
+        "zh-TW": "加拿大聯合教會成立"
+      },
+      "text": {
+        "ko": "1925년 6월 10일 토론토 뮤추얼가 경기장에서 장로교, 감리교, 회중교회, 지역 연합교회가 합쳐 캐나다연합교회가 출범했고, 교단 소개는 캐나다장로교회의 70%가 참여했다고 설명한다. 캐나다 백과사전에 따르면 감리교회는 연합 때 목사 2,061명과 교인 418,352명을 가지고 있었다. 2021년 인구조사에서 연합교회는 인구의 3.3%, 100만 명이 넘었다.",
+        "en": "On 10 June 1925, at the Mutual Street Arena in Toronto, the Presbyterian, Methodist, Congregational and Local Union church bodies merged to form the United Church of Canada; the church's history page says 70 percent of the Presbyterian Church in Canada took part. According to The Canadian Encyclopedia the Methodist Church entered the union with 2,061 ministers and 418,352 members. In the 2021 census the United Church accounted for 3.3% of the population, more than one million people.",
+        "zh-TW": "1925年6月10日，長老會、衛理公會、公理會與地方聯合教會在多倫多互助街體育館合併，成立加拿大聯合教會；該教會的歷史頁面指出，加拿大長老教會有70%參加。依《加拿大百科全書》，衛理公會加入時有牧師2,061人、會友418,352人。2021年人口普查中，聯合教會占人口的3.3%，超過100萬人。"
+      },
+      "sources": [
+        12,
+        6,
+        22
+      ]
+    },
+    {
+      "year": "1936–1988",
+      "from": 1936,
+      "to": 1988,
+      "tags": [
+        "social"
+      ],
+      "title": {
+        "ko": "연합교회의 여성 안수와 안수 자격 확대",
+        "en": "Ordination in the United Church: women (1936) and sexual orientation (1988)",
+        "zh-TW": "聯合教會的按立：女性（1936）與性傾向（1988）"
+      },
+      "text": {
+        "ko": "연합교회는 1936년 리디아 그루치를 첫 여성 목사로 안수했다. 1988~90년 회기의 총회는 모든 교인이 안수 사역을 위해 고려될 자격이 있다고 선언해 성적 지향을 이유로 한 제한을 없앴다.",
+        "en": "The United Church ordained its first woman minister, the Rev. Lydia Gruchy, in 1936. The General Council of 1988–90 declared that all members of the United Church are eligible to be considered for ordered ministry, removing sexual orientation as a barrier.",
+        "zh-TW": "聯合教會於1936年按立第一位女牧師莉迪亞・格魯奇（Lydia Gruchy）。1988至90年會期的總議會宣布，所有聯合教會會友都有資格被考慮擔任按立聖職，不再以性傾向設限。"
+      },
+      "sources": [
+        12
+      ]
+    },
+    {
+      "year": "1986–1998",
+      "from": 1986,
+      "to": 1998,
+      "tags": [
+        "politics",
+        "social"
+      ],
+      "title": {
+        "ko": "교회들의 사과",
+        "en": "The churches' apologies",
+        "zh-TW": "各教會的道歉"
+      },
+      "text": {
+        "ko": "연합교회 총회는 1986~88년 회기에 원주민 회중에게 ‘원주민 영성을 부정한 과거’를 사과했고, 1998년 10월에는 연합교회 기숙학교 졸업생들에게 사과했다. 성공회 수좌 주교 마이클 피어스는 1993년 8월 온타리오 미나키의 전국 원주민 대회에서 기숙학교에 대해 사과했으며, 교회 자료는 날짜를 8월 6일과 8일로 달리 적는다. 장로교회는 1994년 기숙학교 운영과 식민화 정책에 협력한 책임을 고백하고 용서를 구했다.",
+        "en": "The United Church's General Council apologized to Native congregations in 1986–88 “for past denial of Native spirituality” and in October 1998 apologized to former students of its Indian residential schools. The Anglican Primate Michael Peers apologized for the residential schools in August 1993 at the National Native Convocation at Minaki, Ontario; church pages give the date as both 6 and 8 August. In 1994 the Presbyterian Church in Canada confessed its complicity in the residential school system and colonization policy and asked forgiveness.",
+        "zh-TW": "加拿大聯合教會總議會在1986至88年會期，為「過去否定原住民靈性」向原住民會眾道歉，1998年10月又向該教會寄宿學校的前學生道歉。聖公會首席主教邁克爾・皮爾斯（Michael Peers）於1993年8月在安大略省米納基的全國原住民大會上就寄宿學校道歉，教會網頁的日期分別寫作8月6日與8日。加拿大長老教會於1994年承認在寄宿學校制度與殖民政策上的共謀並請求寬恕。"
+      },
+      "sources": [
+        12,
+        16,
+        17,
+        18
+      ]
+    },
+    {
+      "year": "2015",
+      "from": 2015,
+      "tags": [
+        "politics",
+        "social"
+      ],
+      "title": {
+        "ko": "진실과화해위원회 최종 보고서",
+        "en": "The Truth and Reconciliation Commission's final report",
+        "zh-TW": "真相與和解委員會最終報告"
+      },
+      "text": {
+        "ko": "진실과화해위원회는 2015년 6월 요약 보고서와 94개 권고를, 12월 최종 보고서를 공개했다. 위원회는 기숙학교를 ‘원주민 문화와 언어를 없애려는 체계적이고 정부가 후원한 시도’로 평가하고 그 의도를 ‘문화적 집단학살’이라고 표현했다. 정부는 94개 권고 가운데 76개가 연방정부와 관련된다고 설명한다.",
+        "en": "The Truth and Reconciliation Commission released its executive summary and 94 Calls to Action in June 2015 and its final report in December. It described the schools as “a systematic, government-sponsored attempt to destroy Aboriginal cultures and languages” and called that intent “cultural genocide.” The government says 76 of the 94 Calls to Action involve the federal government.",
+        "zh-TW": "真相與和解委員會於2015年6月公布摘要報告與94項行動呼籲，12月發表最終報告。委員會稱這些學校是「有系統、由政府贊助、旨在摧毀原住民文化與語言的企圖」，並把這種意圖稱為「文化滅絕」。政府表示94項呼籲中有76項涉及聯邦政府。"
+      },
+      "sources": [
+        20,
+        19,
+        15,
+        21
+      ]
+    }
+  ],
+  "issues": [
+    {
+      "asOf": "2021",
+      "tags": [
+        "statistics"
+      ],
+      "title": {
+        "ko": "2021년 인구조사: 기독교 53.3%, 무종교 34.6%",
+        "en": "2021 census: 53.3% Christian, 34.6% no religion",
+        "zh-TW": "2021年人口普查：基督宗教53.3%，無宗教34.6%"
+      },
+      "text": {
+        "ko": "캐나다 통계청의 2021년 인구조사에서 기독교인은 1,930만 명(53.3%)으로 2011년 67.3%, 2001년 77.1%에서 줄었고, 무종교는 1,260만 명(34.6%)으로 2011년 23.9%, 2001년 16.5%에서 늘었다. 가톨릭은 29.9%였다. 개신교 전체 수치는 발표되지 않았고, 교단별로는 연합교회 3.3%, 성공회 3.1%, 침례교 1.2%, 오순절·기타 은사주의 1.1%였다. 정교회와 ‘그리스도인’이라고만 답한 이를 뺀 모든 기독교 교단의 비율이 2011년보다 줄었다.",
+        "en": "In Statistics Canada's 2021 census 19.3 million people (53.3%) reported a Christian religion, down from 67.3% in 2011 and 77.1% in 2001, while 12.6 million (34.6%) reported no religious affiliation, up from 23.9% in 2011 and 16.5% in 2001. Catholics were 29.9%. No total for Protestants was published; by denomination the United Church was 3.3%, Anglicans 3.1%, Baptists 1.2% and Pentecostal and other Charismatic 1.1%. The share of every Christian denomination fell from 2011 except Orthodox Christians and those who reported only “Christian.”",
+        "zh-TW": "加拿大統計局2021年人口普查中，有1,930萬人（53.3%）回答信奉基督宗教，低於2011年的67.3%與2001年的77.1%；無宗教者為1,260萬人（34.6%），高於2011年的23.9%與2001年的16.5%。天主教徒占29.9%。新教整體未公布合計數字，分宗派為：聯合教會3.3%、聖公會3.1%、浸信會1.2%、五旬節派與其他靈恩派1.1%。除東正教徒與只填「基督徒」者外，所有基督宗教宗派的比例都比2011年下降。"
+      },
+      "sources": [
+        22
+      ]
+    },
+    {
+      "asOf": "2022",
+      "tags": [
+        "statistics"
+      ],
+      "title": {
+        "ko": "주류 교단의 급감",
+        "en": "Sharp decline in the mainline churches",
+        "zh-TW": "主流教派的大幅縮減"
+      },
+      "text": {
+        "ko": "「브로드뷰」는 연합교회의 소속자가 2011~2021년 약 200만 명에서 120만 명으로 40% 줄었고, 교인은 약 48만 명에서 약 35만 명으로, 주일 출석은 16만 5천 명 넘게에서 12만 명 아래로 줄었다고 전했다. 「앵글리칸 저널」은 성공회의 교구 명부가 2019~2022년 12%, 평균 주일 출석이 26% 줄었다고 보도했다.",
+        "en": "Broadview reported that the United Church lost 40 percent of its affiliates between 2011 and 2021, from roughly 2 million to 1.2 million, with membership falling from about 480,000 to roughly 350,000 and attendance from over 165,000 to under 120,000. The Anglican Journal reported that the Anglican Church of Canada's total parish roll fell 12% and average Sunday attendance 26% between 2019 and 2022.",
+        "zh-TW": "《Broadview》報導，聯合教會在2011至2021年間流失40%的歸屬者，由約200萬人降至120萬人，會友由約48萬人降至約35萬人，聚會人數由16萬5千多人降到12萬人以下。《聖公會期刊》報導，加拿大聖公會的堂區名冊在2019至2022年間減少12%，平均主日出席減少26%。"
+      },
+      "sources": [
+        23,
+        24
+      ]
+    },
+    {
+      "asOf": "2025",
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "94개 권고의 이행 상황",
+        "en": "Progress on the 94 Calls to Action",
+        "zh-TW": "94項行動呼籲的落實情況"
+      },
+      "text": {
+        "ko": "캐나다 정부(왕실-원주민 관계·북부 업무부)는 94개 권고 가운데 76개가 연방정부와 관련되며 그중 85% 넘게가 완료됐거나 순조롭게 진행 중이라고 밝힌다. 이 수치는 정부의 자체 평가다.",
+        "en": "The Government of Canada (Crown-Indigenous Relations and Northern Affairs) says that 76 of the 94 Calls to Action involve the federal government and that more than 85% of those are completed or well underway. The figure is the government's own assessment.",
+        "zh-TW": "加拿大政府（皇室與原住民關係及北方事務部）表示，94項行動呼籲中有76項涉及聯邦政府，其中85%以上已完成或進展順利。這項數字是政府自己的評估。"
+      },
+      "sources": [
+        21
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "The first Canadian colony: Acadia",
+      "publisher": "Musée protestant (Fondation du protestantisme)",
+      "url": "https://museeprotestant.org/en/notice/the-first-canadian-colony-acadia/",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 2,
+      "title": "Anglicanism",
+      "publisher": "The Canadian Encyclopedia (Historica Canada)",
+      "url": "https://www.thecanadianencyclopedia.ca/en/article/anglicanism",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 3,
+      "title": "St. Paul's Anglican Church National Historic Site of Canada",
+      "publisher": "Parks Canada",
+      "url": "https://www.pc.gc.ca/apps/dfhd/page_nhs_eng.aspx?id=297",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 4,
+      "title": "Little Dutch (Deutsch) Church National Historic Site of Canada",
+      "publisher": "Parks Canada",
+      "url": "https://pc.gc.ca/apps/dfhd/page_nhs_eng.aspx?id=1769",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 5,
+      "title": "Scottish Roots of The Presbyterian Church in Canada",
+      "publisher": "The Presbyterian Church in Canada, Archives",
+      "url": "https://presbyterianarchives.ca/?p=32",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 6,
+      "title": "Methodism",
+      "publisher": "The Canadian Encyclopedia (Historica Canada)",
+      "url": "https://www.thecanadianencyclopedia.ca/en/article/methodism",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 7,
+      "title": "Alline, Henry",
+      "publisher": "Dictionary of Canadian Biography",
+      "url": "https://www.biographi.ca/en/bio/alline_henry_4E.html",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 8,
+      "title": "Henry Alline",
+      "publisher": "The Canadian Encyclopedia (Historica Canada)",
+      "url": "https://thecanadianencyclopedia.ca/en/article/henry-alline",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 9,
+      "title": "Baptists (Black Loyalist faith)",
+      "publisher": "Black Loyalist Heritage Society / Canadian Heritage (Canadian Digital Collections)",
+      "url": "https://blackloyalist.com/cdc/story/faith/baptist.htm",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 10,
+      "title": "Losee, William",
+      "publisher": "Dictionary of Canadian Biography",
+      "url": "https://www.biographi.ca/en/bio/losee_william_6E.html",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 11,
+      "title": "Mennonites",
+      "publisher": "The Canadian Encyclopedia (Historica Canada)",
+      "url": "https://www.thecanadianencyclopedia.ca/en/article/mennonites",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 12,
+      "title": "Historical timeline",
+      "publisher": "The United Church of Canada",
+      "url": "https://united-church.ca/community-faith/welcome-united-church-canada/history-united-church-canada/historical-timeline",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 13,
+      "title": "Pentecostal Movement in Canada",
+      "publisher": "The Canadian Encyclopedia (Historica Canada)",
+      "url": "https://www.thecanadianencyclopedia.ca/en/article/pentecostal-movement-in-canada",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 14,
+      "title": "Archives",
+      "publisher": "The Pentecostal Assemblies of Canada",
+      "url": "https://paoc.org/family/archives",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 15,
+      "title": "Residential School History",
+      "publisher": "National Centre for Truth and Reconciliation, University of Manitoba",
+      "url": "https://nctr.ca/education/teaching-resources/residential-school-history/",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 16,
+      "title": "Anglican leader apologizes to Aboriginal people for residential schools",
+      "publisher": "The Anglican Church of Canada",
+      "url": "https://www.anglican.ca/news/anglican-leader-apologizes-aboriginal-people-residential-schools/",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 17,
+      "title": "Apology by the Primate, Archbishop Michael Peers (1993)",
+      "publisher": "The Anglican Church of Canada",
+      "url": "https://www.anglican.ca/tr/apology/english/",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 18,
+      "title": "TBT: The Presbyterian Church's confession",
+      "publisher": "New Journeys (The Presbyterian Church in Canada)",
+      "url": "https://newjourneys.ca/en/articles/tbt-presbyterian-church-confession",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 19,
+      "title": "Canadian Human Rights Commission commends TRC on final report and calls for action (2015-12-15)",
+      "publisher": "Canadian Human Rights Commission, Government of Canada",
+      "url": "https://www.canada.ca/en/human-rights-commission/news/2015/12/canadian-human-rights-commission-commends-trc-on-final-report-and-calls-for-action.html",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 20,
+      "title": "Final report of the Truth and Reconciliation Commission of Canada (backgrounder, 2015-12-15)",
+      "publisher": "Office of the Prime Minister of Canada",
+      "url": "https://pm.gc.ca/en/news/backgrounders/2015/12/15/final-report-truth-and-reconciliation-commission-canada",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 21,
+      "title": "Truth and Reconciliation Commission of Canada",
+      "publisher": "Crown-Indigenous Relations and Northern Affairs Canada",
+      "url": "https://rcaanc-cirnac.gc.ca/eng/1450124405592/1529106060525",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 22,
+      "title": "The Canadian census: A rich portrait of the country's religious and ethnocultural diversity (2022-10-26)",
+      "publisher": "Statistics Canada, The Daily",
+      "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/221026/dq221026b-eng.htm",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 23,
+      "title": "Inside the United Church's decline (2023-05-09)",
+      "publisher": "Broadview",
+      "url": "https://broadview.org/inside-united-church-decline/",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 24,
+      "title": "Membership decline steepens",
+      "publisher": "Anglican Journal",
+      "url": "https://anglicanjournal.com/membership-decline-steepens/",
+      "accessed": "2026-12-11"
+    }
+  ]
+}

@@ -1,0 +1,348 @@
+{
+  "country": "ht",
+  "status": "published",
+  "updated": "2026-12-11",
+  "firstYear": 1817,
+  "title": {
+    "ko": "아이티 개신교 역사",
+    "en": "History of Protestantism in Haiti",
+    "zh-TW": "海地基督新教歷史"
+  },
+  "summary": {
+    "ko": "1816~1817년 퀘이커와 웨슬리 감리회 선교사의 입국부터 1861년 홀리의 이주, 1985년 개신교 공인, 2010년 지진과 2021년 선교사 납치, 갱단 폭력 속의 오늘까지 아이티 개신교의 흐름을 정리했습니다.",
+    "en": "Haitian Protestant history: the Quakers and Wesleyan Methodists of 1816-1817, Holly's 1861 emigration and 1874 consecration, the 1985 Creole Bible and official recognition, the 2010 earthquake, the 2021 kidnapping, and churches under gang violence today.",
+    "zh-TW": "從1816至1817年貴格會與衛斯理衛理公會宣教士抵達、1861年霍利率眾移居與1874年受任主教，到1985年克里奧爾語聖經與官方承認、2010年地震、2021年宣教士綁架及幫派暴力下的教會，整理海地基督新教的發展。"
+  },
+  "overview": {
+    "ko": [
+      "아이티의 개신교는 독립 직후인 1816~1817년에 시작됐다. 퀘이커 선교사들이 페티옹 대통령에게 성경을 전했고, 이듬해 웨슬리 선교회의 존 브라운과 제임스 캣츠가 초청받아 들어와 감리교회가 세워졌다. 1823년에는 아프리카계 미국인 침례교 선교사들이 전도를 시작했고, 1861년에는 성공회의 제임스 시어도어 홀리가 아프리카계 이주민 약 110명을 이끌고 들어와 1874년 아이티 주교로 성별됐다.",
+      "20세기 전반 침례교 연합과 여러 북미 선교단체의 진출이 이어졌고, 1940~50년대에 대규모 선교가 본격화됐다. 뒤발리에 정권 시기(1957~1986)에는 오순절·은사주의 계열 개신교가 급속히 성장했으며, 1985년 정부가 개신교를 공식 종교로 인정했다. 같은 해 크리올어 성경 『비 라』가 출판됐다.",
+      "2010년 1월 지진 뒤에는 교회 구호 단체와 외국 복음주의 선교가 크게 늘었다. 2021년에는 미국 선교단체 구성원 17명이 갱단에 납치됐고, 이후 갱단의 납치와 갈취가 교회 예배와 성직자에게도 영향을 주고 있다. 개신교 비율은 조사마다 크게 달라, 정부 2017년 조사는 기독교인(개신교 포함)을 52%, 세계종교데이터베이스(2025)는 개신교 약 19%와 독립교회 약 7%로 본다."
+    ],
+    "en": [
+      "Protestantism in Haiti began shortly after independence, in 1816-1817. Quaker visitors presented Bibles to President Pétion, and the following year John Brown and James Catts of the Wesleyan Missionary Society were invited to the country, founding what became the Methodist Church. In 1823 African American Baptist missionaries began preaching, and in 1861 the Episcopal priest James Theodore Holly led about 110 African American emigrants to Haiti; he was consecrated bishop of Haiti in 1874.",
+      "In the first half of the twentieth century Baptist churches were drawn together and a series of North American mission agencies arrived, with large-scale mission work gathering pace from the 1940s. Under the Duvalier governments (1957-1986) Pentecostal and charismatic Protestantism grew rapidly, and in 1985 the government officially recognised Protestantism as a religion. A complete Haitian Creole Bible, Bib La, was published the same year.",
+      "After the January 2010 earthquake, church relief agencies and foreign evangelical missions expanded their work. In 2021 seventeen members of a US mission group were kidnapped by a gang, and gang kidnapping and extortion has since affected congregations and clergy. Estimates of the Protestant share vary widely: a 2017 government survey put Christians (including Protestants) at 52%, while the World Religion Database (2025) gives about 19% Protestant and about 7% independent."
+    ],
+    "zh-TW": [
+      "海地的基督新教始於獨立後不久的1816至1817年。貴格會訪客向佩蒂翁總統贈送聖經，翌年衛斯理差會的約翰·布朗（John Brown）與詹姆斯·卡茨（James Catts）應邀入境，開創了後來的衛理公會。1823年，非裔美國浸信會宣教士開始傳道；1861年，聖公會的詹姆斯·西奧多·霍利（James Theodore Holly）帶領約110名非裔美國移民前來，並於1874年受任為海地主教。",
+      "20世紀上半葉，浸信會教會逐漸聯合，多個北美差會陸續進入，大規模宣教自1940年代起展開。杜瓦利埃政權時期（1957至1986年），五旬節與靈恩派基督新教快速成長，1985年政府正式承認基督新教為宗教；同年，完整的海地克里奧爾語聖經《Bib La》出版。",
+      "2010年1月地震後，教會救援機構與外國福音派宣教活動明顯增加。2021年，一個美國宣教機構的17名成員遭幫派綁架，此後幫派的綁架與勒索也波及會眾與牧者。基督新教的人口比例各項調查差異很大：政府2017年調查將基督徒（含基督新教）定為52%，世界宗教資料庫（2025）則估計基督新教約19%、獨立教會約7%。"
+    ]
+  },
+  "events": [
+    {
+      "year": "1816–1817",
+      "from": 1816,
+      "to": 1817,
+      "tags": ["mission", "founding"],
+      "title": {
+        "ko": "퀘이커의 방문과 웨슬리 감리회 선교사의 입국",
+        "en": "Quaker visitors and the arrival of Wesleyan Methodist missionaries",
+        "zh-TW": "貴格會訪客與衛斯理衛理公會宣教士抵達"
+      },
+      "text": {
+        "ko": "1816년 퀘이커 선교사 스티븐 그렐레와 존 핸콕이 페티옹 대통령을 찾아 성경을 전했고, 1817년 페티옹의 초청으로 웨슬리 선교회의 존 브라운과 제임스 캣츠가 들어와 선교 기지를 세웠다. 아이티 감리교회는 1817년을 창립 해로 삼아 2017년 200주년을 기념했으며, 이 교회는 나라에서 가장 오래된 개신교회로 소개된다. 한 연표는 웨슬리 선교회가 1816년에 목사 두 명을 보낸 것으로 적는다.",
+        "en": "In 1816 the Quaker visitors Stephen Grellet and John Hancock called on President Pétion and presented him with Bibles, and in 1817 Pétion invited John Brown and James Catts of the Wesleyan Missionary Society, who set up a mission base. The Methodist Church of Haiti dates its founding to 1817, marked its 200th anniversary in 2017, and is described as the country's oldest Protestant church. One chronology places the Wesleyan society's dispatch of two pastors in 1816.",
+        "zh-TW": "1816年，貴格會的格雷萊（Stephen Grellet）與漢考克（John Hancock）拜訪佩蒂翁總統並贈送聖經；1817年，衛斯理差會的約翰·布朗與詹姆斯·卡茨應佩蒂翁之邀入境，建立宣教據點。海地衛理公會以1817年為創立之年，並於2017年慶祝200週年，被介紹為該國最古老的基督新教教會。另有一份年表把衛斯理差會派出兩位牧者的時間記為1816年。"
+      },
+      "sources": [1, 2, 3]
+    },
+    {
+      "year": "1823",
+      "from": 1823,
+      "tags": ["mission"],
+      "title": {
+        "ko": "아프리카계 미국인 침례교 선교사들의 전도",
+        "en": "African American Baptist missionaries begin work",
+        "zh-TW": "非裔美國浸信會宣教士開始傳道"
+      },
+      "text": {
+        "ko": "1823년 아프리카계 미국인 침례교 선교사 토머스 폴, 윌리엄 먼로, 아서 워링이 미국 침례교 선교회의 후원으로 전도를 시작했다. 이후 미국·영국·자메이카 침례교인들이 포르토프랭스, 캅아이시앵 등에 자리를 잡았고 자크멜이 침례교 활동의 거점이 됐다. 이 초기 사역은 얼마 뒤 철수한 것으로 정리되기도 한다.",
+        "en": "In 1823 the African American Baptist missionaries Thomas Paul, William Monroe and Arthur Waring began evangelising with the backing of US Baptist societies. American, English and Jamaican Baptists later established themselves in Port-au-Prince, Cap-Haïtien and elsewhere, and Jacmel became a base of Baptist work. One chronology records that the first Baptist missionaries later withdrew.",
+        "zh-TW": "1823年，非裔美國浸信會宣教士托馬斯·保羅（Thomas Paul）、威廉·門羅（William Monroe）與亞瑟·沃林（Arthur Waring）在美國浸信會差會的支持下開始傳道。其後美國、英國與牙買加的浸信會信徒在太子港、海地角等地設立據點，雅克梅勒成為浸信會工作的基地。也有年表記載，最初的浸信會宣教士後來撤離。"
+      },
+      "sources": [1, 2]
+    },
+    {
+      "year": "1861–1863",
+      "from": 1861,
+      "to": 1863,
+      "tags": ["mission", "founding"],
+      "title": {
+        "ko": "홀리의 이주와 첫 성공회 교회",
+        "en": "Holly's emigration and the first Episcopal congregation",
+        "zh-TW": "霍利移居海地與第一個聖公會會眾"
+      },
+      "text": {
+        "ko": "1855~1856년 미국 성공회에서 집사와 사제로 서품된 제임스 시어도어 홀리는 1861년 5월 1일 뉴헤이븐을 떠나 아프리카계 이주민 약 110명(자료에 따라 112명)과 함께 아이티로 갔다. 열병으로 첫 몇 달 동안 이주민 수십 명이 죽었고(자료에 따라 43명 또는 47명), 홀리의 가족도 여럿 잃었다. 1863년 1월 포르토프랭스에서 예배가 시작됐고 5월 25일 성삼위교회가 조직돼 미국 성공회 총회에 가입했다.",
+        "en": "James Theodore Holly, ordained deacon and priest in the American Episcopal Church in 1855-1856, sailed from New Haven on 1 May 1861 with about 110 African American emigrants (112 in another account) invited by the Haitian president. Fever killed dozens of the company in the first months (43 in one account, 47 in another), including several members of Holly's own household. Services began in Port-au-Prince in January 1863, and Holy Trinity Church was organised on 25 May 1863 and received into union with the General Convention of the Episcopal Church.",
+        "zh-TW": "1855至1856年在美國聖公會受立為執事與司祭的詹姆斯·西奧多·霍利，於1861年5月1日自紐哈芬啟程，帶領約110名非裔美國移民（另一說為112人）前往海地。熱病在最初幾個月奪走數十名移民的性命（一說43人，一說47人），霍利的家人也有多人過世。1863年1月太子港開始聚會，5月25日聖三一堂成立，並加入美國聖公會總會。"
+      },
+      "sources": [4, 5, 2]
+    },
+    {
+      "year": "1874",
+      "from": 1874,
+      "tags": ["founding"],
+      "title": {
+        "ko": "홀리, 아이티 주교로 성별",
+        "en": "Holly consecrated Bishop of Haiti",
+        "zh-TW": "霍利受任為海地主教"
+      },
+      "text": {
+        "ko": "미국 성공회 주교원과 아이티 교회 협의회의 계약이 1874년 11월 3일 맺어졌고, 홀리는 11월 8일 뉴욕 그레이스교회에서 주교로 성별됐다. 한 연표는 이때 아이티 성공회가 자치 교구가 되었다가 1917년 미국 성공회로 다시 합쳤다고 적는다. 홀리는 1911년 죽을 때까지 50년 가까이 아이티에서 사역했고, 당시 교구에는 교구 15곳, 선교지 7곳, 현지인 사제 15명이 있었다고 한다.",
+        "en": "A covenant between the Episcopal House of Bishops and the Haitian Convocation was concluded on 3 November 1874, and Holly was consecrated bishop at Grace Church, New York, on 8 November. One chronology says the Haitian church then became an autonomous province, reuniting with the Episcopal Church in 1917. Holly served in Haiti for about fifty years until his death in 1911, when the church was reported to have 15 parishes, 7 missions and 15 Haitian clergy.",
+        "zh-TW": "美國聖公會主教院與海地教務會議的盟約於1874年11月3日簽訂，霍利於11月8日在紐約恩典堂受任為主教。一份年表指出，海地聖公會此後成為自治教省，1917年再與美國聖公會合併。霍利在海地服事近五十年，至1911年逝世；據載當時教會有15個堂區、7個宣教點與15位海地籍神職人員。"
+      },
+      "sources": [4, 5, 2]
+    },
+    {
+      "year": "1923–1960",
+      "from": 1923,
+      "to": 1960,
+      "tags": ["founding", "split_union"],
+      "title": {
+        "ko": "침례교의 연합과 아이티침례교연합회",
+        "en": "Baptist churches drawn together: the Baptist Convention of Haiti",
+        "zh-TW": "浸信會教會的聯合與海地浸信會聯會"
+      },
+      "text": {
+        "ko": "미국 침례교 국내선교회가 1923년 아이티 침례교회들의 연합 사역을 시작했고, 한 연표는 1960년 미국 침례교와 관련 단체들이 아이티침례교연합회를 구성한 것으로 적는다. 자크멜 일대의 일부 침례교회는 이 연합회에 들어가지 않았다. 남부 아이티침례교복음선교회 등 다른 침례교 단체도 따로 활동한다.",
+        "en": "The American Baptist Home Mission Society began work to unite Baptist churches in Haiti in 1923, and one chronology records that the Baptist Convention of Haiti was formed in 1960 by American Baptists and affiliated groups. A group of Baptist churches in the Jacmel area did not join the Convention, and other Baptist bodies such as the Evangelical Baptist Mission of South Haiti work separately.",
+        "zh-TW": "美國浸信會國內宣教協會於1923年著手聯合海地的浸信會教會；一份年表記載，海地浸信會聯會於1960年由美國浸信會及相關團體組成。雅克梅勒一帶的部分浸信會教會沒有加入聯會，南海地福音浸信會宣教團等其他浸信會團體也各自運作。"
+      },
+      "sources": [2, 12]
+    },
+    {
+      "year": "1943–1957",
+      "from": 1943,
+      "to": 1957,
+      "tags": ["mission"],
+      "title": {
+        "ko": "북미 선교단체의 대규모 진출",
+        "en": "The wave of North American mission agencies",
+        "zh-TW": "北美宣教機構大舉進入"
+      },
+      "text": {
+        "ko": "1915~1934년 미국 점령기에는 미국 개신교 선교가 크게 늘지 않았고, 대규모 선교는 1940년대에 본격화됐다. 한 연표에는 1943년 미전도지역선교회(UFM), 1949년 침례교 중부선교회, 1950년 나사렛교회, 1957년 하나님의성회가 들어온 것으로 나온다. 1950년대 이후 오순절 계열 단체들도 이어서 들어왔다.",
+        "en": "The US occupation of 1915-1934 did not bring a large increase in American Protestant missionary activity; large-scale mission work began in the 1940s. One chronology lists the Unevangelized Fields Mission arriving in 1943, Baptist Mid-Missions in 1949, the Church of the Nazarene in 1950 and the Assemblies of God in 1957, with further Pentecostal bodies following, among them the United Pentecostal Church International in 1966.",
+        "zh-TW": "1915至1934年美軍占領期間，美國基督新教的宣教活動並未明顯增加，大規模宣教自1940年代才展開。一份年表列出：1943年未傳福音地區差會（UFM）、1949年浸信會中部宣教會、1950年拿撒勒人會、1957年神召會相繼入境，其後還有1966年的國際聯合五旬節教會等五旬節派團體。"
+      },
+      "sources": [1, 2]
+    },
+    {
+      "year": "1957–1986",
+      "from": 1957,
+      "to": 1986,
+      "tags": ["revival", "politics"],
+      "title": {
+        "ko": "뒤발리에 시기의 오순절·은사주의 성장",
+        "en": "Pentecostal and charismatic growth under the Duvaliers",
+        "zh-TW": "杜瓦利埃時期五旬節與靈恩派的成長"
+      },
+      "text": {
+        "ko": "베르틴 루이스의 논문은 프랑수아 뒤발리에 집권기(1957~1971)에 오순절·은사주의 개신교가 기하급수적으로 성장했고 미국 선교사들이 교육과 식수 사업을 맡았다고 설명한다. 1941년 가톨릭 주도의 미신 퇴치 운동은 커지는 개신교의 영향도 겨냥했다는 해석이 있다.",
+        "en": "Bertin Louis writes that Pentecostal and charismatic Protestantism grew exponentially under François Duvalier (1957-1971), with American missionaries providing education and drinking water. A Catholic-led anti-superstition campaign in 1941 is read by some scholars as also aimed at growing Protestant influence.",
+        "zh-TW": "貝爾坦·路易斯（Bertin Louis）的論文指出，在弗朗索瓦·杜瓦利埃執政期間（1957至1971年），五旬節與靈恩派基督新教呈等比級數成長，美國宣教士也提供教育與飲用水。也有學者認為，1941年由天主教主導的反迷信運動同時針對日漸擴大的基督新教影響。"
+      },
+      "sources": [1]
+    },
+    {
+      "year": "1985",
+      "from": 1985,
+      "tags": ["bible", "politics"],
+      "title": {
+        "ko": "크리올어 성경 『비 라』와 개신교 공인",
+        "en": "The Creole Bible Bib La and official recognition of Protestantism",
+        "zh-TW": "克里奧爾語聖經《Bib La》與基督新教獲官方承認"
+      },
+      "text": {
+        "ko": "1985년 아이티 크리올어 성경 『비 라』가 출판됐다. 같은 해 장클로드 뒤발리에 정부는 개신교 신자가 늘어난 것을 이유로 개신교를 종교로 공식 인정했다. 학자 헤네이스는 크리올어 성경 번역과 크리올어 전도가 침례교 전도를 효과적으로 만들었다고 평가한다.",
+        "en": "The Haitian Creole Bible, Bib La, was published in 1985. In the same year the government of Jean-Claude Duvalier officially recognised Protestantism as a religion, citing the growing number of converts. The scholar Heneise, cited by Louis, credits Creole Bible translation and Creole-language evangelism with making Baptist evangelism effective.",
+        "zh-TW": "1985年，海地克里奧爾語聖經《Bib La》出版。同年，尚-克勞德·杜瓦利埃政府因信徒人數增加，正式承認基督新教為宗教。學者赫內斯（Heneise）認為，克里奧爾語聖經翻譯與克里奧爾語佈道使浸信會的傳福音更有成效（路易斯文中引述）。"
+      },
+      "sources": [6, 7, 1]
+    },
+    {
+      "year": "2010",
+      "from": 2010,
+      "tags": ["social", "mission"],
+      "title": {
+        "ko": "2010년 지진과 교회의 구호",
+        "en": "The 2010 earthquake and church relief",
+        "zh-TW": "2010年地震與教會救援"
+      },
+      "text": {
+        "ko": "2010년 1월 12일 포르토프랭스 부근에서 지진이 일어난 직후 월드비전, 사마리안스 퍼스, 구세군, 세계침례교구호회 등 신앙 기반 단체가 구호에 나섰다. 세계침례교구호회는 아이티침례교연합회와 아이티침례교선교회에 2만 달러를 나눠 지원하기로 했다. 학자 루이스는 지진 뒤 미국 복음주의 선교 활동이 늘었다고 쓴다.",
+        "en": "After the earthquake near Port-au-Prince on 12 January 2010, faith-based agencies including World Vision, Samaritan's Purse, the Salvation Army and Baptist World Aid moved to respond; Baptist World Aid pledged $20,000, split between the Baptist Convention of Haiti and the Haiti Baptist Mission. Bertin Louis writes that American evangelical missionary activity rose after the quake.",
+        "zh-TW": "2010年1月12日太子港附近發生地震後，世界宣明會、撒瑪利亞救援會、救世軍與世界浸信會救援會等信仰團體隨即展開救援；世界浸信會救援會承諾提供2萬美元，由海地浸信會聯會與海地浸信會宣教團平分。路易斯寫道，地震後美國福音派的宣教活動增加。"
+      },
+      "sources": [8, 1]
+    },
+    {
+      "year": "2021",
+      "from": 2021,
+      "tags": ["persecution"],
+      "title": {
+        "ko": "미국 선교단체 구성원 17명 납치",
+        "en": "Seventeen members of a US mission group kidnapped",
+        "zh-TW": "美國宣教機構17名成員遭綁架"
+      },
+      "text": {
+        "ko": "2021년 10월 오하이오에 본부를 둔 크리스천 에이드 미니스트리스의 구성원 17명(미국인 16명, 캐나다인 1명)이 고아원을 방문한 뒤 갱단 '400 마워조'에 납치됐다. 보도에 따르면 갱단 두목은 1인당 100만 달러를 요구했다. 이 단체와 아이티 경찰에 따르면 12월 16일까지 17명이 모두 풀려났다.",
+        "en": "In October 2021, 17 members (16 Americans and one Canadian) of the Ohio-based Christian Aid Ministries were kidnapped by the 400 Mawozo gang after visiting an orphanage. According to reports, the gang's leader demanded a ransom of one million dollars per person. According to the organisation and Haitian police, all 17 had been released by 16 December.",
+        "zh-TW": "2021年10月，總部設於俄亥俄州的基督徒援助事工（Christian Aid Ministries）17名成員（16名美國人、1名加拿大人）在探訪孤兒院後遭「400 Mawozo」幫派綁架。據報導，幫派首領要求每人100萬美元贖金。依該機構與海地警方的說法，至12月16日17人已全數獲釋。"
+      },
+      "sources": [9]
+    }
+  ],
+  "issues": [
+    {
+      "asOf": "2025",
+      "tags": ["statistics"],
+      "title": {
+        "ko": "조사마다 크게 다른 개신교 비율",
+        "en": "Protestant shares that differ widely between surveys",
+        "zh-TW": "各項調查差異很大的基督新教比例"
+      },
+      "text": {
+        "ko": "미국 국무부 보고서(2023)가 인용한 정부 2017년 조사는 기독교인(개신교, 성공회, 감리교, 재림교, 여호와의증인 포함) 52%, 가톨릭 35%이며, 개신교인의 약 60%가 개신교연맹에 속한다. 세계종교데이터베이스(2025)는 개신교 19.12%, 독립교회 7.19%, 가톨릭 66.71%로 추산한다. 유엔인구기금이 2006년 발표한 2003년 인구조사는 침례교 15.4%, 오순절 7.9%, 재림교 3%였다. 국무부는 치안 불안 때문에 정확한 수치를 확인하기 어렵다고 적는다.",
+        "en": "A 2017 government survey, cited in the US State Department's 2023 report, found Christians (Protestant, Episcopalian, Methodist, Seventh-day Adventist and Jehovah's Witness) at 52% and Catholics at 35%, with about 60% of Protestants belonging to the Protestant Federation. The World Religion Database (2025) estimates 19.12% Protestant, 7.19% independent and 66.71% Catholic. A 2003 census, released in 2006 by the UN Population Fund, gave Baptists 15.4%, Pentecostals 7.9% and Adventists 3%. The State Department notes that insecurity makes precise figures hard to confirm.",
+        "zh-TW": "美國國務院2023年報告引用的政府2017年調查顯示，基督徒（含基督新教、聖公會、衛理公會、基督復臨安息日會與耶和華見證人）占52%、天主教徒占35%，約60%的基督新教徒隸屬基督新教聯盟。世界宗教資料庫（2025）則估計基督新教19.12%、獨立教會7.19%、天主教66.71%。聯合國人口基金2006年公布的2003年人口普查顯示浸信會15.4%、五旬節派7.9%、復臨安息日會3%。國務院指出，治安不佳使準確數字難以確認。"
+      },
+      "sources": [10, 11]
+    },
+    {
+      "asOf": "2023",
+      "tags": ["persecution", "social"],
+      "title": {
+        "ko": "갱단 폭력 속의 교회",
+        "en": "Churches under gang violence",
+        "zh-TW": "幫派暴力下的教會"
+      },
+      "text": {
+        "ko": "미국 국무부 2023년 보고서에 따르면 무장 갱단이 종교 지도자와 신자를 몸값이나 갈취를 노리고 납치했고, 개신교 지도자들은 재정이 넉넉한 교회일수록 더 높은 '보호비'를 요구받는다고 말했다. 7월 30일에는 델마의 알타그라스교회 예배 중 갱단이 들어와 신자 한 명을 납치했다. 침례교 목회자들은 예배와 성경공부 횟수가 줄고 저녁 행사가 취소됐으며 출석이 감소했다고 전했다(침례교 프레스, 2023년 8월).",
+        "en": "The US State Department's 2023 report says armed gangs kidnapped religious leaders and congregants for ransom or extortion, and Protestant leaders said gangs demanded higher protection payments from churches with more financial resources. On 30 July gang members entered Altagrace Church in Delmas during a service and kidnapped a congregant. Baptist pastors told Baptist Press in August 2023 that churches had cut worship and Bible study, cancelled evening events and seen attendance fall.",
+        "zh-TW": "美國國務院2023年報告指出，武裝幫派為取得贖金或勒索而綁架宗教領袖與會眾；基督新教領袖表示，財力較佳的教會被要求繳交更高的「保護費」。7月30日，幫派成員闖入德爾馬的阿爾塔格拉斯教會禮拜現場，綁走一名會眾。浸信會牧者於2023年8月向浸信會新聞社表示，教會已減少崇拜與查經次數、取消晚間活動，出席人數也下降。"
+      },
+      "sources": [10, 12]
+    },
+    {
+      "asOf": "2023",
+      "tags": ["politics"],
+      "title": {
+        "ko": "종교 등록 제도와 개신교의 법적 지위",
+        "en": "Religious registration and the legal position of Protestants",
+        "zh-TW": "宗教登記制度與基督新教的法律地位"
+      },
+      "text": {
+        "ko": "헌법은 모든 종교의 자유로운 실천을 보장한다. 외무부 산하 예배국이 종교 단체와 성직자를 등록·인증하며, 개신교도 가톨릭과 같은 절차를 거친다. 1860년 교황청과의 정교협약은 가톨릭에만 특권을 주며, 한 개신교 지도자는 이를 불평등 대우라고 불렀다. 예배국은 2021년 개신교 목회자 9,195명을 인증했고, 2023년 1월 개신교연맹 회장 칼릭스트 플뢰리도르 목사가 고등전환위원회 위원에 임명됐다.",
+        "en": "The constitution provides for free exercise of all religions. The Bureau of Worship in the Ministry of Foreign Affairs registers religious organisations and certifies clergy, and Protestant groups use the same process as others. The 1860 concordat with the Holy See gives privileges to the Catholic Church only, which one Protestant leader called unequal treatment. The Bureau certified 9,195 Protestant pastors in 2021, and in January 2023 the Protestant Federation's president, Pastor Calixte Fleuridor, was appointed to the High Transition Council.",
+        "zh-TW": "憲法保障所有宗教的自由實踐。外交部下的禮拜局負責登記宗教團體並認證神職人員，基督新教團體與其他團體適用相同程序。1860年與教廷簽訂的協約僅賦予天主教特權，一位基督新教領袖稱之為不平等待遇。禮拜局在2021年認證了9,195名基督新教牧師；2023年1月，基督新教聯盟會長卡利克斯特·弗勒里多爾（Calixte Fleuridor）牧師獲任命為高級過渡委員會成員。"
+      },
+      "sources": [10]
+    },
+    {
+      "asOf": "2019",
+      "tags": ["social"],
+      "title": {
+        "ko": "개신교의 보두 이해와 사회 인식",
+        "en": "Protestant views of Vodou",
+        "zh-TW": "基督新教對巫毒的看法"
+      },
+      "text": {
+        "ko": "베르틴 루이스(2019)는 아이티 개신교가 대체로 보두를 악마적인 것으로 규정하고, 보두와 개신교의 혼합은 가톨릭보다 훨씬 드물다고 설명한다. 1998년 8월 14일 '비전: 아이티'는 부아 카이망에서 여리고 행진을 열어 그 땅을 '예수께 바친다'고 선포했다. 이 해석은 학자들 사이에서 논쟁이 있는 주제다.",
+        "en": "Bertin Louis (2019) describes Haitian Protestants as generally treating Vodou as demonic, and notes that mixing Vodou with Protestant faith is much rarer than among Catholics. On 14 August 1998 the group Vision: Haiti held a Jericho march at Bwa Kayiman to claim the site for Jesus. These interpretations are contested among scholars.",
+        "zh-TW": "貝爾坦·路易斯（2019）指出，海地基督新教徒普遍視巫毒為邪靈之事，且巫毒與基督新教信仰混合的情形遠比天主教少見。1998年8月14日，「Vision: Haiti」在布瓦卡伊曼舉行耶利哥遊行，宣告將該地獻給耶穌。這些詮釋在學者之間仍有爭議。"
+      },
+      "sources": [1]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "Haiti's Pact with the Devil? Bwa Kayiman, Haitian Protestant Views of Vodou, and the Future of Haiti (Bertin M. Louis Jr.)",
+      "publisher": "Religions 10(8), 464, MDPI (2019)",
+      "url": "https://mdpi.com/2077-1444/10/8/464",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 2,
+      "title": "A Chronology of Protestant Beginnings: Haiti (Platt and Holland)",
+      "publisher": "PROLADES (Latin American Socio-religious Studies Program), last revised 2003",
+      "url": "https://ranchocolibri.net/prolades/cra/regions/caribe/hai/hai-chron.htm",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 3,
+      "title": "Haitian Methodists celebrate bicentenary",
+      "publisher": "Life and Work (Church of Scotland magazine), April 2017, via pocketmags.com",
+      "url": "https://pocketmags.com/au/life-and-work-magazine/april-2016/articles/85476/haitian-methodists-celebrate-bicentenary",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 4,
+      "title": "Facts about the Church's Mission in Haiti (1897)",
+      "publisher": "Project Canterbury (anglicanhistory.org)",
+      "url": "https://anglicanhistory.org/usa/jtholly/facts1897.html",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 5,
+      "title": "Holly, James Theodore (1829-1911)",
+      "publisher": "Boston University School of Theology (Missiology)",
+      "url": "https://www.bu.edu/missiology/?p=409",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 6,
+      "title": "Holy Bible in Haitian Creole (Kreyòl Ayisyen), Bib La, 1985",
+      "publisher": "eBible.org",
+      "url": "https://ebible.org/study/content/texts/hat/about.html",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 7,
+      "title": "Haitian religious traditions",
+      "publisher": "Digital Chicago History, Spaces and Stories: Haiti",
+      "url": "https://digitalchicagohistory.org/exhibits/show/spaces-and-stories-haiti/haitian-religious-traditions",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 8,
+      "title": "Earthquake Devastates Haiti",
+      "publisher": "Christianity Today (2010-01-13)",
+      "url": "https://www.christianitytoday.com/news/2010/january/earthquake-devastates-haiti.html",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 9,
+      "title": "Haiti missionaries kidnapped, released (Christian Aid, Ohio)",
+      "publisher": "Christianity Today (2021-11-21, updated 2021-12-16)",
+      "url": "https://christianitytoday.com/news/2021/november/haiti-missionaries-kidnapped-released-christian-aid-ohio.html",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 10,
+      "title": "2023 Report on International Religious Freedom: Haiti",
+      "publisher": "US Department of State, read as archived on ecoi.net (Austrian Red Cross)",
+      "url": "https://www.ecoi.net/en/document/2111877.html",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 11,
+      "title": "Haiti: national religion profile (World Religion Database 2025; UN Population Fund census 2003)",
+      "publisher": "Association of Religion Data Archives (ARDA)",
+      "url": "https://www.thearda.com/world-religion/national-profiles?u=103c",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 12,
+      "title": "Haiti kidnapping, gang violence, Port-au-Prince church worship (Baptist Press report by Diana Chandler)",
+      "publisher": "Christianity Today (2023-08-07), reprinting Baptist Press",
+      "url": "https://www.christianitytoday.com/news/2023/august/haiti-kidnapping-gang-violence-port-au-prince-church-worshi.html",
+      "accessed": "2026-12-11"
+    }
+  ]
+}

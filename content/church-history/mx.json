@@ -1,0 +1,481 @@
+{
+  "country": "mx",
+  "status": "published",
+  "updated": "2026-12-11",
+  "firstYear": 1864,
+  "title": {
+    "ko": "멕시코 개신교 역사",
+    "en": "Protestant history of Mexico",
+    "zh-TW": "墨西哥基督新教歷史"
+  },
+  "summary": {
+    "ko": "1827년 성서공회의 성경 보급과 1860년 신앙자유법에서 1914년 신시내티 계획, 1992년 종교단체법, 치아파스의 개종자 추방, 인구의 11%를 넘는 오늘의 개신교·복음주의 신자까지 멕시코 개신교의 흐름을 정리했습니다.",
+    "en": "Mexican Protestant history: Bible distribution from 1827, the 1860 freedom-of-worship law, the 1914 Cincinnati Plan, the 1992 religious-associations reforms, expulsions of converts in Chiapas, and today's 11% Protestant or evangelical share.",
+    "zh-TW": "從1827年聖經公會的聖經散發、1860年信仰自由法，到1914年辛辛那提計畫、1992年宗教團體法、恰帕斯的改信者驅逐事件，以及今日占人口逾11%的基督新教與福音派信徒，整理墨西哥基督新教的發展。"
+  },
+  "overview": {
+    "ko": [
+      "멕시코의 개신교는 1827년 영국해외성서공회의 대리인 디에고 톰슨이 성경을 보급하면서 처음 모습을 드러냈다. 1860년 후아레스 정부가 공포한 신앙자유법이 모든 예배를 법적으로 허용한 뒤 여러 교파가 정식으로 들어왔다. 1864년 몬테레이에 첫 침례교회가 조직됐고, 1870년대에는 북·남 감리교, 장로교 등 미국 선교회가 학교와 신문, 병원을 앞세워 교세를 넓혔다.",
+      "초기 교회는 외국 선교회가 재정과 운영을 쥐고 있었고, 멕시코인 목회자들은 자립과 자치를 요구했다. 1914년 신시내티에서 미국 선교회들이 멕시코인 없이 선교지 재분배를 정한 일은 큰 반발을 낳았고, 1917년 헌법의 제한 속에서 1930년 감리교는 멕시코인이 이끄는 자치 교회가 됐다. 같은 1914년에는 오순절 계열의 사도적 교회가 치와와에서 시작됐다.",
+      "1992년 헌법 개정과 종교단체법으로 교회가 종교단체로 등록해 법인격을 얻게 됐다. 2020년 인구총조사에서 '개신교/복음주의 기독교인'은 인구의 11.2%였고 가톨릭은 77.7%였다. 한편 치아파스 고지대에서는 산후안 차물라 등에서 개종자를 마을에서 내쫓는 일이 1990년대 이후에도 이어졌다고 인권기관과 교회 단체가 보고했다."
+    ],
+    "en": [
+      "Protestantism in Mexico first appeared in 1827, when Diego Thomson, an agent of the British and Foreign Bible Society, distributed Bibles. After the Juárez government's 1860 law of freedom of worship made all worship legal, a number of denominations arrived formally. The first Baptist congregation was organised in Monterrey in 1864, and in the 1870s northern and southern Methodist, Presbyterian and other American missions grew through schools, newspapers and hospitals.",
+      "Early congregations were funded and run by foreign missions, and Mexican pastors pressed for self-support and self-government. The Cincinnati Plan of 1914, in which American mission boards redistributed the mission field without consulting Mexicans, provoked strong resistance; under the limits of the 1917 constitution, Methodism became a self-governing Mexican-led church in 1930. The Pentecostal Iglesia Apostólica de la Fe en Cristo Jesús began in Chihuahua in the same year as the Cincinnati meeting, 1914.",
+      "The constitutional reforms and the Law on Religious Associations of 1992 let churches register as religious associations with legal personality. In the 2020 census 11.2% of Mexicans declared themselves Protestant or evangelical Christian and 77.7% Catholic. In the Chiapas highlands, human-rights and church bodies have reported expulsions of converts from villages such as those in San Juan Chamula, continuing after the 1990s."
+    ],
+    "zh-TW": [
+      "墨西哥的基督新教始於1827年，英國及海外聖經公會的代理人迪亞哥．湯姆森（Diego Thomson）在當地散發聖經。1860年華雷斯政府頒布信仰自由法，使一切禮拜合法後，多個宗派正式進入墨西哥。1864年蒙特雷組成第一間浸信會，1870年代，美國北、南衛理公會、長老會等差會憑藉學校、報刊與醫院擴展勢力。",
+      "早期教會由外國差會出資並掌控，墨西哥籍牧者則要求自養與自治。1914年美國差會在辛辛那提未諮詢墨西哥人就重分宣教區，引發強烈反彈；在1917年憲法的限制下，衛理公會於1930年成為由墨西哥人領導的自治教會。同樣在1914年，五旬節派的「基督耶穌信仰使徒教會」在奇瓦瓦州展開。",
+      "1992年的憲法修正與《宗教團體與公開崇拜法》，讓教會可登記為宗教團體並取得法人資格。2020年人口普查中，自稱「基督新教／福音派基督徒」者占11.2%，天主教徒占77.7%。另一方面，人權機構與教會團體報告，恰帕斯高地的聖胡安查穆拉等地驅逐改信者的事件在1990年代之後仍持續發生。"
+    ]
+  },
+  "events": [
+    {
+      "year": "1827",
+      "from": 1827,
+      "tags": [
+        "bible",
+        "mission"
+      ],
+      "title": {
+        "ko": "디에고 톰슨의 성경 보급",
+        "en": "Diego Thomson distributes Bibles",
+        "zh-TW": "迪亞哥．湯姆森散發聖經"
+      },
+      "text": {
+        "ko": "1827년 영국해외성서공회의 대리인 디에고 톰슨(Thomson, 자료에 따라 Thompson)이 멕시코에서 성경을 보급하며 개신교 교육을 알렸다. 이를 멕시코 개신교의 시작으로 꼽는 자료들이 있으나, 이때는 아직 교회가 세워지지 않았다.",
+        "en": "In 1827 Diego Thomson (spelled Thompson in some sources), an agent of the British and Foreign Bible Society, distributed Bibles in Mexico and promoted Protestant teaching. Some accounts treat this as the start of Mexican Protestantism, although no church was founded at the time.",
+        "zh-TW": "1827年，英國及海外聖經公會的代理人迪亞哥．湯姆森（Thomson，部分資料作Thompson）在墨西哥散發聖經，並宣傳基督新教的教導。部分說法視此為墨西哥基督新教的起點，但當時尚未成立教會。"
+      },
+      "sources": [
+        1,
+        2
+      ]
+    },
+    {
+      "year": "1854–1872",
+      "from": 1854,
+      "to": 1872,
+      "tags": [
+        "mission",
+        "social"
+      ],
+      "title": {
+        "ko": "멜린다 랭킨의 국경 학교와 성경 반입",
+        "en": "Melinda Rankin's border school and Bible smuggling",
+        "zh-TW": "梅琳達．蘭金的邊境學校與走私聖經"
+      },
+      "text": {
+        "ko": "미국 장로교 선교사 멜린다 랭킨은 텍사스 브라운즈빌에서 1854년 멕시코 소녀들을 위한 리오그란데 여자학교를 열고, 1850년대에 스페인어 성경을 멕시코로 들여보냈다. 남북전쟁 중 몬터레이로 옮겨 일했으며(자료는 이를 멕시코 첫 개신교 선교로 평가하고 1866년으로 적는다), 1872년 일을 미국 선교회에 넘기고 귀국했다.",
+        "en": "The American Presbyterian missionary Melinda Rankin opened the Rio Grande Female Institute for Mexican girls in Brownsville, Texas, in 1854 and in the 1850s smuggled Spanish-language Bibles into Mexico. During the Civil War she worked from Monterrey, where one account credits her with founding the first Protestant mission in Mexico and dates it to 1866; in 1872 she handed her work to an American mission board and returned to the United States.",
+        "zh-TW": "美國長老會宣教士梅琳達．蘭金（Melinda Rankin）1854年在德州布朗斯維爾為墨西哥女孩開辦里奧格蘭德女子學院，1850年代並把西班牙文聖經偷運入墨西哥。南北戰爭期間她轉往蒙特雷工作（有資料稱她創立了墨西哥第一個基督新教差會，並繫於1866年），1872年她把工作移交給美國差會後返回美國。"
+      },
+      "sources": [
+        3
+      ]
+    },
+    {
+      "year": "1860",
+      "from": 1860,
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "후아레스의 신앙자유법",
+        "en": "Juárez's law of freedom of worship",
+        "zh-TW": "華雷斯的信仰自由法"
+      },
+      "text": {
+        "ko": "1860년 베니토 후아레스가 공포한 신앙자유법은 멕시코에서 모든 예배를 자유롭게 드릴 수 있는 법적 공간을 열었고, 이후 여러 개신교 교파가 정식으로 들어왔다. 한 연구는 이들 교파가 레르도 데 테하다, 후아레스, 포르피리오 디아스의 자유주의 정부의 지원을 받았다고 설명한다.",
+        "en": "The law of freedom of worship issued by Benito Juárez in 1860 opened the legal space for all forms of worship in Mexico, and a number of Protestant denominations then arrived formally. One study says they were supported by the liberal governments of Lerdo de Tejada, Juárez and Porfirio Díaz, although rejected by the Catholic Church and many of its faithful.",
+        "zh-TW": "1860年貝尼托．華雷斯頒布的信仰自由法，為墨西哥各種禮拜開啟了法律空間，其後多個基督新教宗派正式進入。有研究指出，這些宗派獲得萊爾多．德．特哈達、華雷斯與波菲里奧．迪亞斯的自由派政府支持，但遭到天主教會及許多信徒的反對。"
+      },
+      "sources": [
+        4
+      ]
+    },
+    {
+      "year": "1864",
+      "from": 1864,
+      "tags": [
+        "founding"
+      ],
+      "title": {
+        "ko": "몬테레이의 첫 침례교회",
+        "en": "The first Baptist congregation in Monterrey",
+        "zh-TW": "蒙特雷第一間浸信會"
+      },
+      "text": {
+        "ko": "1864년 1월 30일 누에보레온주 몬테레이에서 제임스 히키 등이 침례교회를 조직했다. 한 자료는 이를 멕시코 최초의 정식 복음주의 교회로 소개한다.",
+        "en": "On 30 January 1864 James Hickey and others organised a Baptist congregation in Monterrey, Nuevo León, which one account describes as the first formal evangelical church in Mexico.",
+        "zh-TW": "1864年1月30日，詹姆斯．希基（James Hickey）等人在新萊昂州蒙特雷組成一間浸信會，有資料稱它是墨西哥第一間正式的福音派教會。"
+      },
+      "sources": [
+        1
+      ]
+    },
+    {
+      "year": "1865–1867",
+      "from": 1865,
+      "to": 1867,
+      "tags": [
+        "founding"
+      ],
+      "title": {
+        "ko": "예수교회와 첫 개신교 신문",
+        "en": "The Iglesia de Jesús and the first Protestant newspaper",
+        "zh-TW": "耶穌教會與第一份基督新教報紙"
+      },
+      "text": {
+        "ko": "분리파 사제 출신 소스테네스 후아레스는 1865년 기독교친우회를 만들었고, 같은 분리파 출신 마누엘 아길라르와 함께 예수교회(Iglesia de Jesús)를 세웠다. 이 교회가 1867년 낸 『라 에스트레야 데 벨렌』은 멕시코 최초의 개신교 신문이다. 성공회 계열로 분류된다.",
+        "en": "Sóstenes Juárez, a former dissident priest, formed the Society of Christian Friends in 1865 and, with Manuel Aguilar, another former dissident priest, founded the Iglesia de Jesús. Its paper La Estrella de Belén (1867) was Mexico's first Protestant newspaper. The body is classed as Anglican in line.",
+        "zh-TW": "出身異議派神父的索斯特內斯．華雷斯（Sóstenes Juárez）於1865年組成基督徒之友會，並與同為前異議派神父的馬努埃爾．阿吉拉爾（Manuel Aguilar）創立耶穌教會（Iglesia de Jesús）。1867年其刊物《伯利恆之星》是墨西哥第一份基督新教報紙。該團體被歸為聖公會系統。"
+      },
+      "sources": [
+        4
+      ]
+    },
+    {
+      "year": "1872–1873",
+      "from": 1872,
+      "to": 1873,
+      "tags": [
+        "mission",
+        "social"
+      ],
+      "title": {
+        "ko": "감리교의 도래",
+        "en": "Methodism arrives",
+        "zh-TW": "衛理公會到來"
+      },
+      "text": {
+        "ko": "감리교는 1872~1873년 미국 북감리교(감리교감독교회)와 남감리교 두 교회를 통해 멕시코에 들어왔고, 각각 멕시코 연회를 두었다. 1873년 북감리교의 윌리엄 버틀러가 멕시코 선교를 시작해 인쇄소와 학교, 여자 고아원, 예배당을 세웠다.",
+        "en": "Methodism entered Mexico in 1872–1873 through two American churches, the Methodist Episcopal Church (north) and the Methodist Episcopal Church, South, each of which formed its own Mexico Conference. In 1873 William Butler began the Methodist Episcopal mission and set up a printing press, schools, a girls' orphanage and churches.",
+        "zh-TW": "衛理公會於1872至1873年透過美國的兩個教會進入墨西哥，即衛理公會監督教會（北）與衛理公會監督教會（南），兩者各自設立墨西哥年議會。1873年，威廉．巴特勒（William Butler）展開北方教會的宣教，建立印刷所、學校、女子孤兒院與教堂。"
+      },
+      "sources": [
+        5,
+        6
+      ]
+    },
+    {
+      "year": "1874–1885",
+      "from": 1874,
+      "to": 1885,
+      "tags": [
+        "split_union"
+      ],
+      "title": {
+        "ko": "멕시코인 목회자의 자립·자치 요구",
+        "en": "Mexican pastors press for self-government",
+        "zh-TW": "墨西哥牧者爭取自治"
+      },
+      "text": {
+        "ko": "초기 교회는 외국 선교회가 재정을 대고 운영해, 멕시코인 목회자는 선교회의 고용인으로 여겨졌다. 1874년 소스테네스 후아레스가 합동 위원회를 요청했으나 윌리엄 버틀러가 거절했고, 1881년 멕시코 지도자들은 '자립 위원회'를 꾸렸다. 장로교 신자들은 1885년 멕시코시티 노회를 세웠다.",
+        "en": "Early congregations were financed and governed by foreign missions, and Mexican pastors were treated as mission employees. In 1874 Sóstenes Juárez asked for a joint board of national and foreign leaders, which William Butler rejected; in 1881 Mexican leaders formed a 'self-support' commission, and Presbyterians organised the Presbytery of Mexico City in 1885.",
+        "zh-TW": "早期教會由外國差會出資並管理，墨西哥牧者被視為差會的雇員。1874年索斯特內斯．華雷斯請求成立本地與外國領袖共組的聯合委員會，遭威廉．巴特勒拒絕；1881年墨西哥領袖組成「自養委員會」，長老會則在1885年成立墨西哥城長老會。"
+      },
+      "sources": [
+        4
+      ]
+    },
+    {
+      "year": "1914",
+      "from": 1914,
+      "tags": [
+        "split_union",
+        "politics"
+      ],
+      "title": {
+        "ko": "신시내티 계획",
+        "en": "The Cincinnati Plan",
+        "zh-TW": "辛辛那提計畫"
+      },
+      "text": {
+        "ko": "1914년 6월 30일~7월 1일 오하이오주 신시내티에서 미국 11개 선교회 대표 60명이 모여 멕시코 선교의 새 방향을 정했다. 선교지 재분배와 하나의 출판사·신학교 설립을 멕시코인에게 묻지 않고 정해 반발을 샀고, 일부 선교사도 비판했다.",
+        "en": "On 30 June–1 July 1914, 60 representatives of eleven American mission boards met in Cincinnati, Ohio, and set a new direction for the work in Mexico: a redistribution of the mission field and a single press, publishing house and seminary. The decisions were made without consulting Mexican church leaders, which drew resistance, and some missionaries also criticised them.",
+        "zh-TW": "1914年6月30日至7月1日，十一個美國差會的60名代表在俄亥俄州辛辛那提聚會，決定墨西哥宣教的新方向：重新分配宣教區，並設立單一的出版機構與神學院。這些決定未諮詢墨西哥教會領袖，引發反彈，部分宣教士也提出批評。"
+      },
+      "sources": [
+        4,
+        7
+      ]
+    },
+    {
+      "year": "1914",
+      "from": 1914,
+      "tags": [
+        "founding",
+        "revival"
+      ],
+      "title": {
+        "ko": "오순절 계열 사도적 교회의 시작",
+        "en": "Pentecostal beginnings: the Iglesia Apostólica",
+        "zh-TW": "五旬節派的開端：使徒教會"
+      },
+      "text": {
+        "ko": "일체론 오순절 신앙은 로마나 카르바할 데 발렌수엘라를 통해 멕시코에 들어왔다. 그는 고향 치와와주 빌라 알다마로 돌아가 1914년 11월 1일 친척들을 개종시켰고, 이것이 '예수 그리스도 신앙의 사도적 교회(IAFCJ)'의 시작으로 전해진다.",
+        "en": "Oneness Pentecostalism came to Mexico through Romana Carbajal de Valenzuela, who returned to her hometown of Villa Aldama, Chihuahua, and on 1 November 1914 converted relatives; this is given as the start of the Iglesia Apostólica de la Fe en Cristo Jesús (IAFCJ).",
+        "zh-TW": "「獨一神派」五旬節信仰經由羅馬娜．卡瓦哈爾（Romana Carbajal de Valenzuela）傳入墨西哥。她回到故鄉奇瓦瓦州阿爾達馬村，於1914年11月1日使親人歸信，這被視為「基督耶穌信仰使徒教會」（IAFCJ）的開端。"
+      },
+      "sources": [
+        8
+      ]
+    },
+    {
+      "year": "1917",
+      "from": 1917,
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "1917년 헌법의 제한",
+        "en": "Limits in the 1917 constitution",
+        "zh-TW": "1917年憲法的限制"
+      },
+      "text": {
+        "ko": "1917년 멕시코 헌법은 예배와 성직 수행을 멕시코 출생 성직자로 한정하고 학교의 종교 교육을 제한했다. 감리교 자료는 이 규정이 외국인 선교사를 역할에서 밀어냈다고 설명한다.",
+        "en": "The 1917 Mexican constitution limited worship and ministry to Mexican-born ministers and restricted religious teaching in schools. A Methodist account says these rules pushed foreign missionaries out of their roles.",
+        "zh-TW": "1917年墨西哥憲法把禮拜與聖職限於墨西哥出生的聖職人員，並限制學校的宗教教育。衛理公會的資料指出，這些規定使外國宣教士無法再擔任原有職務。"
+      },
+      "sources": [
+        5
+      ]
+    },
+    {
+      "year": "1927–1930",
+      "from": 1927,
+      "to": 1930,
+      "tags": [
+        "split_union",
+        "founding"
+      ],
+      "title": {
+        "ko": "복음주의 교회 전국협의회와 멕시코 감리교회의 자치",
+        "en": "The national council and the autonomous Methodist Church of Mexico",
+        "zh-TW": "全國福音派教會議會與墨西哥衛理公會自治"
+      },
+      "text": {
+        "ko": "1927년 멕시코복음주의교회 전국협의회가 만들어졌다. 1930년 7월 합동위원회가 통합을 선포하고 9월 첫 총회가 열려 북·남 감리교가 하나의 자치 교회인 멕시코감리교회가 됐고, 후안 N. 파스코가 첫 감독으로 선출됐다. 1931년 감독의 보고로는 약 1만 명의 교인과 목회자 약 100명이 있었다.",
+        "en": "A National Council of Evangelical Churches in Mexico was formed in 1927. In 1930 a joint commission proclaimed union in July and a first General Conference in September made the northern and southern Methodists one autonomous Iglesia Metodista de México, electing Juan N. Pascoe as its first bishop. According to his 1931 report, the church had about 10,000 members and about 100 preachers.",
+        "zh-TW": "1927年成立墨西哥福音派教會全國議會。1930年7月聯合委員會宣告合一，9月召開首屆總議會，使北、南衛理公會合為一間自治的墨西哥衛理公會，並選出璜．N．帕斯科（Juan N. Pascoe）為首任監督。依他1931年的報告，教會約有1萬名會友與約100名傳道人。"
+      },
+      "sources": [
+        5
+      ]
+    },
+    {
+      "year": "1992",
+      "from": 1992,
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "1992년 종교 관련 헌법 개정과 종교단체법",
+        "en": "The 1992 constitutional reforms and the Law on Religious Associations",
+        "zh-TW": "1992年宗教憲法修正與宗教團體法"
+      },
+      "text": {
+        "ko": "1992년 1월 28일 관보에 헌법 제3·5·24·27·130조 개정이 공포됐고, 7월 15일 종교단체와 공개예배법이 공포됐다. 개정 전 제130조는 교회라는 종교단체에 법인격을 인정하지 않았으나, 개정 뒤에는 등록한 교회와 종교단체가 종교단체로서 법인격을 갖는다.",
+        "en": "Reforms to articles 3, 5, 24, 27 and 130 of the constitution were published in the Official Gazette on 28 January 1992, and the Law on Religious Associations and Public Worship on 15 July 1992. Before the reform, article 130 gave no legal personality to religious groups called churches; afterwards churches and religious groups acquire it as religious associations once registered.",
+        "zh-TW": "憲法第3、5、24、27與130條的修正案於1992年1月28日刊登於官方公報，《宗教團體與公開崇拜法》則於7月15日公布。修憲前第130條不承認稱為教會的宗教團體具有法人資格；修憲後，教會與宗教團體登記後即以宗教團體的身分取得法人資格。"
+      },
+      "sources": [
+        9,
+        10
+      ]
+    },
+    {
+      "year": "1994",
+      "from": 1994,
+      "tags": [
+        "persecution",
+        "politics"
+      ],
+      "title": {
+        "ko": "산후안 차물라의 추방과 국가인권위원회 권고",
+        "en": "Expulsions in San Juan Chamula and the CNDH recommendation",
+        "zh-TW": "聖胡安查穆拉的驅逐與國家人權委員會建議"
+      },
+      "text": {
+        "ko": "1994년 4월 19일 국가인권위원회(CNDH)는 치아파스주 산후안 차물라 여러 마을에서 일어난 원주민 추방 사건에 권고 58/94를 냈다. 주지사에게 수사 마무리와 추방당한 이들의 귀향 보장, 신앙의 자유 존중을 권고했다. 미국 국무부 1999년 보고서는 차물라 당국이 지난 30년간 복음주의자 3만 명을 추방했다고 적었다고 보도됐다.",
+        "en": "On 19 April 1994 the National Human Rights Commission (CNDH) issued Recommendation 58/94 on the expulsion of indigenous people from several hamlets of San Juan Chamula, Chiapas, asking the governor to complete the investigations, guarantee the expelled people's return and respect freedom of belief. Christianity Today reported in 2000 that the US State Department's 1999 report said Chamula's municipal authorities had expelled 30,000 evangelicals over the previous 30 years.",
+        "zh-TW": "1994年4月19日，國家人權委員會（CNDH）就恰帕斯州聖胡安查穆拉多個村落驅逐原住民一事發出第58/94號建議，要求州長完成調查、保障被逐者返鄉並尊重信仰自由。《今日基督教》2000年報導，美國國務院1999年報告指出，查穆拉地方當局在過去30年間驅逐了3萬名福音派信徒。"
+      },
+      "sources": [
+        11,
+        12
+      ]
+    }
+  ],
+  "issues": [
+    {
+      "asOf": "2020",
+      "tags": [
+        "statistics"
+      ],
+      "title": {
+        "ko": "2020년 인구총조사의 종교 분포",
+        "en": "Religion in the 2020 census",
+        "zh-TW": "2020年人口普查的宗教分布"
+      },
+      "text": {
+        "ko": "INEGI 2020년 인구총조사에서 가톨릭은 77.7%, 개신교 또는 복음주의 기독교인은 11.2%, 다른 종교는 0.2%, 소속 없는 신자는 2.5%, 무종교는 8.1%였다. 인원은 가톨릭 9,786만 4,218명, 개신교·복음주의 1,409만 5,307명이다. '개신교/복음주의'는 역사적 개신교와 오순절 등 여러 교회를 묶은 분류다.",
+        "en": "In INEGI's 2020 census, 77.7% declared themselves Catholic, 11.2% Protestant or evangelical Christian, 0.2% another religion, 2.5% believers without a religious affiliation and 8.1% without religion. In numbers, 97,864,218 were Catholic and 14,095,307 Protestant or evangelical Christian. 'Protestant/evangelical' is a broad census category covering historic Protestant, Pentecostal and other churches.",
+        "zh-TW": "在INEGI的2020年人口普查中，77.7%自稱天主教徒，11.2%為基督新教或福音派基督徒，0.2%信其他宗教，2.5%為無宗教隸屬的信徒，8.1%無宗教。人數上，天主教徒為97,864,218人，基督新教／福音派基督徒為14,095,307人。「基督新教／福音派」是涵蓋歷史悠久的新教、五旬節派等教會的廣泛分類。"
+      },
+      "sources": [
+        13,
+        14,
+        9
+      ]
+    },
+    {
+      "asOf": "2015",
+      "tags": [
+        "persecution"
+      ],
+      "title": {
+        "ko": "치아파스 고지대의 개종자 추방 보고",
+        "en": "Reports of expulsions of converts in the Chiapas highlands",
+        "zh-TW": "恰帕斯高地驅逐改信者的報告"
+      },
+      "text": {
+        "ko": "Christianity Today는 2000년 3월 플랜 데 아얄라에서 개신교 가족 약 70가구가 가톨릭 다수에게 쫓겨났다고 보도했다(재림교 목사 증언). 영국 인권단체 CSW는 2015년 1월 산후안 차물라의 라스 오야스에서 개신교인들이 과달루페 축제 참여를 거부해 폭행당하고 수도·전기가 끊겼다고 전했다. 이는 치아파스 고지대 복음주의자 단체(OPEACH)의 주장이며 CSW가 독자 검증하지 않았다.",
+        "en": "Christianity Today reported that in March 2000 about 70 Protestant families were expelled from Plan de Ayala, Chiapas, by the Catholic majority, according to a Seventh-day Adventist pastor. In January 2015 Christian Solidarity Worldwide reported that Protestants in Las Ollas, San Juan Chamula, who refused to join festivals for the Virgin of Guadalupe, were beaten and had water and electricity cut off. The account comes from the Organization of Evangelical Peoples of the Chiapas Highlands (OPEACH) and was not independently verified by CSW.",
+        "zh-TW": "《今日基督教》報導，2000年3月，恰帕斯州阿亞拉計畫村約70戶基督新教家庭遭天主教多數居民驅逐（據一位基督復臨安息日會牧師所述）。2015年1月，基督徒聲援團（CSW）報導，聖胡安查穆拉拉斯奧亞斯村的基督新教徒因拒絕參加瓜達盧佩聖母節慶而遭毆打，水電也被切斷。此說法出自恰帕斯高地福音派民族組織（OPEACH），CSW並未獨立查證。"
+      },
+      "sources": [
+        12,
+        15
+      ]
+    },
+    {
+      "asOf": "2003",
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "종교단체로 등록한 교회의 법적 지위",
+        "en": "Legal status of registered churches",
+        "zh-TW": "登記教會的法律地位"
+      },
+      "text": {
+        "ko": "1992년 종교단체법의 기본 원칙에는 국가와 교회의 분리가 포함된다. 교회와 종교단체는 등록해야 종교단체로서 법인격을 얻으며, 이 등록은 법인격을 국가가 인정하는 것이 아니라 부여하는 구성적 효력을 갖는다고 법학자 라울 곤살레스 슈말은 설명한다. 이 법의 시행규칙은 2003년 11월 6일 관보에 공포됐다.",
+        "en": "The basic principles of the 1992 law include the separation of state and churches. Churches and religious groups obtain legal personality as religious associations only once registered, and the jurist Raúl González Schmal explains that this registration is constitutive: the state grants rather than merely recognises the personality. The regulation implementing the law was published in the Official Gazette on 6 November 2003.",
+        "zh-TW": "1992年宗教團體法的基本原則包括國家與教會分離。教會與宗教團體須登記才能以宗教團體身分取得法人資格；法學者勞爾．岡薩雷斯．施馬爾（Raúl González Schmal）說明，這項登記具「構成性」效力，即法人資格由國家賦予，而非僅予承認。該法的施行細則於2003年11月6日刊登於官方公報。"
+      },
+      "sources": [
+        10
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "Protestantism in Mexico",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Protestantism_in_Mexico",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 2,
+      "title": "National Presbyterian Church in Mexico",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/National_Presbyterian_Church_in_Mexico",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 3,
+      "title": "Melinda Rankin",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Melinda_Rankin",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 4,
+      "title": "Las iglesias protestantes nacionales en el contexto de las relaciones misioneras México-Estados Unidos (1881-1919) (Leticia Mendoza García)",
+      "publisher": "Historia Mexicana LXXII:3, El Colegio de México (2023), via Redalyc",
+      "url": "https://www.redalyc.org/journal/600/60074288004/60074288004.pdf",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 5,
+      "title": "LXXXV Aniversario de la Autonomía de la IMMAR",
+      "publisher": "El Evangelista Mexicano (Iglesia Metodista de México, 2015-10-15)",
+      "url": "https://elevangelistamexicano.org/2015/10/15/lxxxv-aniversario-de-la-autonomia-de-la-immar",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 6,
+      "title": "Butler, William (1818-1899) and Clementina [Rowe] (1820-1913)",
+      "publisher": "Boston University School of Theology, Missionary Biography",
+      "url": "https://www.bu.edu/missiology/missionary-biography/a-c/butler-william-1818-1899-and-clementina-rowe-1820-1913/",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 7,
+      "title": "The Cincinnati Plan of 1914 and the Mexican Protestant Church (dissertation abstract, Daniel James Young)",
+      "publisher": "ScholarWorks@UTEP, University of Texas at El Paso",
+      "url": "https://scholarworks.utep.edu/dissertations/AAI1435310",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 8,
+      "title": "Iglesia Apostólica de la Fe en Cristo Jesús",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Iglesia_Apost%C3%B3lica_de_la_Fe_en_Cristo_Jes%C3%BAs",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 9,
+      "title": "Religion in Mexico",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Religion_in_Mexico",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 10,
+      "title": "Régimen jurídico de las asociaciones religiosas en México (Raúl González Schmal)",
+      "publisher": "Instituto de Investigaciones Jurídicas, UNAM",
+      "url": "https://revistas-colaboracion.juridicas.unam.mx/index.php/juridica/article/viewFile/11698/10700",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 11,
+      "title": "Recomendación 58/1994: Caso de las expulsiones en distintos parajes del municipio de San Juan Chamula, Chiapas",
+      "publisher": "Comisión Nacional de los Derechos Humanos (CNDH)",
+      "url": "https://www.cndh.org.mx/sites/default/files/doc/Recomendaciones/1994/REC_1994_058.pdf",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 12,
+      "title": "Mexico: Healing the Violence (Kenneth D. MacHarg)",
+      "publisher": "Christianity Today (2000-08-07)",
+      "url": "https://christianitytoday.com/ct/2000/august7/17.30.html",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 13,
+      "title": "Comunicado de prensa núm. 24/21: Censo de Población y Vivienda 2020 (resultados, 2021-01-25)",
+      "publisher": "INEGI",
+      "url": "https://www.inegi.org.mx/Contenidos/Saladeprensa/Boletines/2021/Estsociodemo/Resultcenso2020_Nal.Pdf",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 14,
+      "title": "Las religiones en México de Descubre (guía de apoyo para docentes)",
+      "publisher": "INEGI, Cuéntame",
+      "url": "https://www.cuentame.inegi.org.mx/guia/descubre/religiones_en_mexico/docs/guia-las_religiones_en_mexico-descubre.pdf",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 15,
+      "title": "Displaced protestants refused re-entry to village (2015-01-27)",
+      "publisher": "Christian Solidarity Worldwide (CSW)",
+      "url": "https://www.csw.org.uk/2015/01/27/news/2453/article.htm",
+      "accessed": "2026-12-11"
+    }
+  ]
+}

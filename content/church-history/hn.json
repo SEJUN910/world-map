@@ -1,0 +1,478 @@
+{
+  "country": "hn",
+  "status": "published",
+  "updated": "2026-12-11",
+  "firstYear": 1839,
+  "title": {
+    "ko": "온두라스 개신교 역사",
+    "en": "History of Protestantism in Honduras",
+    "zh-TW": "宏都拉斯基督新教歷史"
+  },
+  "summary": {
+    "ko": "베이제도의 성공회·감리교·침례교와 1896년 중앙아메리카선교회, 1930년 모스키티아의 모라비아교회, 오순절 교회의 급성장과 CEDEN·복음주의형제회, 가리푸나어 신약성경, 그리고 복음주의 인구가 가톨릭을 넘어선 오늘까지 온두라스 개신교의 흐름을 정리했습니다.",
+    "en": "Honduran Protestant history: Anglicans, Methodists and Baptists on the Bay Islands, the Central American Mission of 1896, Moravians among the Miskito from 1930, rapid Pentecostal growth, CEDEN and the Evangelical Fellowship, the Garifuna New Testament, and an evangelical share that now rivals or passes the Catholic one.",
+    "zh-TW": "從海灣群島的聖公會、衛理公會與浸信會，1896年的中美洲宣教會、1930年起在米斯基托人中工作的摩拉維亞弟兄會，到五旬節教會的快速成長、CEDEN與福音派聯誼會、加里富納語新約聖經，以及福音派人口已與天主教相當甚至超越的今天，整理宏都拉斯基督新教的發展。"
+  },
+  "overview": {
+    "ko": [
+      "온두라스의 개신교는 영국의 영향 아래 있던 카리브해 연안에서 시작됐다. 18세기 모스키토 해안에서 영국 성공회 선교사와 사제들이 미스키토족과 영국 정착민 사이에서 일했고, 1839년 영국이 베이제도를 점령한 뒤 성공회·감리교·침례교가 차례로 들어와 서인도제도에서 건너온 영어 사용 주민들의 교회가 됐다. 1900년 이전 온두라스 개신교인의 대다수는 이들 영어권 주민이었다.",
+      "1880년 자유주의 개혁으로 교회와 국가가 분리되자, 1896년 중앙아메리카선교회가 스페인어를 쓰는 내륙 주민을 대상으로 선교를 시작했고 플리머스 형제단, 퀘이커, 성결교 계열이 뒤를 이었다. 1930년에는 모라비아교회가 동부 모스키티아의 미스키토족 가운데 자리를 잡았다. 1930~1950년대에 하나님의성회, 하나님의교회, 포스퀘어 등 오순절 교회가 들어와 1960년대 이후 개신교 성장을 이끌었고, 1974년 허리케인 피피 뒤 세워진 CEDEN처럼 구호·개발에 나선 연합 기구도 생겼다.",
+      "개신교 공동체는 1935년 인구의 1%에도 못 미쳤으나 1980년 8%, 1985년 11.7%로 늘었고, 2010년대에는 여론조사에서 가톨릭과 비슷한 수준에 이르렀다. 최근 조사들은 복음주의 개신교인을 인구의 32~48%로 추산하며, 라틴바로메트로 2025/2026년 조사에서는 복음주의자가 가톨릭보다 많았다. 1987년 세워진 복음주의형제회(CEH)는 400곳이 넘는 교회와 단체를 대표해 정부와 사회 현안에 목소리를 내고 있으며, 학교 성경 읽기 법안 같은 교회와 국가 관계 문제가 논란이 되고 있다."
+    ],
+    "en": [
+      "Protestantism in Honduras began on the Caribbean coast, where British influence was strong. In the eighteenth century Anglican missionaries and chaplains worked among the Miskito and British settlers of the Mosquito Shore, and after Britain occupied the Bay Islands in 1839, Anglicans, Methodists and Baptists arrived in turn and became the churches of English-speaking settlers from the West Indies. Before 1900 most Protestants in Honduras belonged to this English-speaking population.",
+      "After the liberal reform of 1880 separated church and state, the Central American Mission began work among Spanish-speaking people of the interior in 1896, followed by the Plymouth Brethren, Quakers and Holiness missions. In 1930 the Moravian Church established itself among the Miskito of the eastern Mosquitia. Pentecostal churches, among them the Assemblies of God, the Church of God and the Foursquare Church, arrived between the 1930s and 1950s and drove Protestant growth from the 1960s, while joint bodies such as CEDEN, formed after Hurricane Fifi in 1974, took up relief and development work.",
+      "The Protestant community, under 1% of the population in 1935, reached 8% in 1980 and 11.7% in 1985, and by the 2010s surveys put it close to the Catholic share. Recent estimates of evangelicals range from 32% to 48% of the population, and in Latinobarómetro's 2025/2026 survey evangelicals outnumbered Catholics. The Evangelical Fellowship of Honduras (CEH), founded in 1987, speaks for more than 400 churches and organisations on public questions, and church–state issues such as a bill on Bible reading in schools remain under debate."
+    ],
+    "zh-TW": [
+      "宏都拉斯的基督新教始於英國影響深厚的加勒比海沿岸。18世紀，英國聖公會的宣教士和牧師在莫斯基托海岸的米斯基托人與英國移民中工作；1839年英國占領海灣群島後，聖公會、衛理公會和浸信會相繼進入，成為從西印度群島移居而來、說英語的居民的教會。1900年以前，宏都拉斯的新教徒大多屬於這群英語居民。",
+      "1880年的自由派改革使政教分離之後，中美洲宣教會於1896年開始向內陸說西班牙語的居民傳教，普利茅斯弟兄會、貴格會與聖潔運動差會隨後跟進。1930年，摩拉維亞弟兄會在東部莫斯基蒂亞的米斯基托人中建立據點。1930到1950年代，神召會、上帝教會、四方福音會等五旬節教會進入，帶動1960年代以後新教的成長；1974年菲菲颶風後成立的CEDEN等聯合組織也投入救援與發展工作。",
+      "新教群體在1935年還不到人口的1%，1980年增至8%，1985年達11.7%，到2010年代，民調中的比例已與天主教相近。近年的估計認為福音派占人口的32%至48%，在「拉丁美洲晴雨表」2025/2026年調查中，福音派人數已超過天主教。1987年成立的宏都拉斯福音派聯誼會（CEH）代表400多間教會和機構，對公共議題發聲；學校讀經法案等政教關係問題仍有爭議。"
+    ]
+  },
+  "events": [
+    {
+      "year": "1739–1785",
+      "from": 1739,
+      "to": 1785,
+      "tags": [
+        "mission"
+      ],
+      "title": {
+        "ko": "모스키토 해안의 성공회 선교",
+        "en": "Anglican missions on the Mosquito Shore",
+        "zh-TW": "莫斯基托海岸的聖公會宣教"
+      },
+      "text": {
+        "ko": "영국의 보호 아래 있던 모스키토 해안에서 1739년 미스키토 족장들이 자녀들을 위한 성공회 신앙 교육을 요청했고, 1740년대에는 청년 몇 명이 자메이카로 보내져 교육을 받았다. 영국 해외복음전파회(SPG)가 보낸 크리스천 프레더릭 포스트가 1768년 블랙리버에 도착해 1785년까지 일했고, 워런·쇼·스탠퍼드 등 성공회 사제들도 뒤따랐지만 풍토병과 열악한 환경으로 오래 머물지 못했다. 포스트를 두고는 성공회 선교사로 보는 견해(홀랜드)와 독일 모라비아 교인으로 보는 견해가 엇갈리며, 사역 시작 연도도 자료에 따라 1752년, 1762년, 1768년으로 다르다.",
+        "en": "On the Mosquito Shore, then under British protection, Miskito chiefs asked in 1739 for Anglican religious instruction for their children, and in the 1740s some young men were sent to Jamaica to be educated. Christian Frederick Post, sent by the Society for the Propagation of the Gospel (SPG), arrived at Black River in 1768 and served until 1785; Anglican chaplains such as Warren, Shaw and Stanford followed, but disease and hard conditions cut their stays short. Sources differ on Post: Holland treats him as an Anglican missionary, others as a German Moravian, and his start is dated variously to 1752, 1762 or 1768.",
+        "zh-TW": "在當時受英國保護的莫斯基托海岸，米斯基托酋長們於1739年請求為子女提供聖公會的信仰教育，1740年代也有幾名青年被送往牙買加受教育。英國海外福音傳播會（SPG）派出的波斯特（Christian Frederick Post）於1768年抵達黑河（Black River），工作到1785年；華倫、蕭、史丹佛等聖公會牧師也相繼前來，但因疾病和艱困環境而無法久留。關於波斯特，霍蘭（Holland）視他為聖公會宣教士，另有資料認為他是德國摩拉維亞弟兄會信徒；他開始工作的年份也有1752年、1762年和1768年等不同說法。"
+      },
+      "sources": [
+        1,
+        3
+      ]
+    },
+    {
+      "year": "1839–1860",
+      "from": 1839,
+      "to": 1860,
+      "tags": [
+        "mission",
+        "founding"
+      ],
+      "title": {
+        "ko": "베이제도의 성공회·감리교·침례교",
+        "en": "Anglicans, Methodists and Baptists on the Bay Islands",
+        "zh-TW": "海灣群島的聖公會、衛理公會與浸信會"
+      },
+      "text": {
+        "ko": "1839년 영국이 베이제도(이슬라스데라바이아)를 점령하자 벨리즈의 성공회가 N. 뉴포트 목사를 로아탄섬으로 보냈고, 그는 학교와 성공회 교회를 세웠다. 웨슬리파 감리교 선교사들이 1844년 들어와 1844~1845년 첫 감리교 신도회를 조직했고, 1846년에는 서인도제도 침례교인들의 초청으로 침례교 선교사가 왔다. 감리교 교인은 1860년 1,000명 가까이 됐다. 1900년 이전 온두라스 개신교인의 대다수는 영국령 서인도제도에서 건너와 베이제도와 그 맞은편 해안에 사는 영어 사용 주민들이었다.",
+        "en": "When Britain occupied the Bay Islands in 1839, the Anglican church in Belize sent the Rev. N. Newport to Roatán, where he set up a school and then an Anglican church. Wesleyan Methodist missionaries arrived in 1844 and formed the first Methodist society in 1844–45, and in 1846 Baptist missionaries came at the invitation of West Indian Baptists. Methodist membership was close to 1,000 by 1860. Before 1900 most Protestants in Honduras were English-speaking people from the British West Indies living on the Bay Islands and the facing coast.",
+        "zh-TW": "1839年英國占領海灣群島後，貝里斯的聖公會派紐波特（N. Newport）牧師前往羅阿坦島，他先設立學校，再建立聖公會教會。衛斯理宗衛理公會宣教士於1844年到來，1844至1845年組成第一個衛理公會會社；1846年，浸信會宣教士應西印度群島浸信會信徒之邀前來。到1860年，衛理公會會友已接近1,000人。1900年以前，宏都拉斯的新教徒大多是從英屬西印度群島移居、住在海灣群島及對岸沿海一帶的英語居民。"
+      },
+      "sources": [
+        1,
+        2,
+        3
+      ],
+      "image": {
+        "file": "File:West End Methodist Church.jpg",
+        "alt": {
+          "ko": "로아탄섬 웨스트엔드의 감리교회 건물",
+          "en": "The Methodist church at West End, Roatán",
+          "zh-TW": "羅阿坦島西端（West End）的衛理公會教堂"
+        },
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/West_End_Methodist_Church.jpg/960px-West_End_Methodist_Church.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:West_End_Methodist_Church.jpg",
+        "width": 640,
+        "height": 480,
+        "author": "Cory Doctorow",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+      }
+    },
+    {
+      "year": "1859–1880",
+      "from": 1859,
+      "to": 1880,
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "베이제도 반환과 1880년 정교분리",
+        "en": "The Bay Islands returned, and church and state separated in 1880",
+        "zh-TW": "海灣群島歸還與1880年政教分離"
+      },
+      "text": {
+        "ko": "1859년 영국이 베이제도를 온두라스에 돌려줄 때, 보수 성향이던 산토스 과르디올라 정부는 섬 주민들에게 신앙의 자유를 인정했고 이는 이 지역 개신교가 퍼지는 데 도움이 됐다. 본토에서는 1839년과 1848년 헌법이 가톨릭을 국교로 두었으나, 1880년 마르코 아우렐리오 소토의 자유주의 정부가 교회와 국가를 분리하고 예배의 자유, 민사혼, 묘지 세속화 등을 도입했다. 이 개혁으로 개신교 선교사들이 본토에 들어올 길이 열렸다.",
+        "en": "When Britain returned the Bay Islands to Honduras in 1859, the conservative government of Santos Guardiola granted the islanders freedom of religion, which helped Protestantism spread there. On the mainland the constitutions of 1839 and 1848 kept Catholicism as the state religion, but in 1880 the liberal government of Marco Aurelio Soto separated church and state and introduced freedom of worship, civil marriage and secular cemeteries, opening the way for Protestant missionaries on the mainland.",
+        "zh-TW": "1859年英國把海灣群島歸還宏都拉斯時，立場保守的瓜爾迪奧拉（Santos Guardiola）政府仍承認島民的信仰自由，有助於新教在當地傳開。本土方面，1839年與1848年憲法都以天主教為國教；1880年，索托（Marco Aurelio Soto）的自由派政府實行政教分離，並引進信仰自由、民事婚姻與墓地世俗化等措施，為新教宣教士進入本土開了路。"
+      },
+      "sources": [
+        3
+      ],
+      "image": {
+        "file": "File:Roatán old protestant church.jpg",
+        "alt": {
+          "ko": "1960년에 찍은 로아탄섬의 오래된 개신교회",
+          "en": "An old Protestant church on Roatán, photographed in 1960",
+          "zh-TW": "1960年拍攝的羅阿坦島一座老新教教堂"
+        },
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Roat%C3%A1n_old_protestant_church.jpg/960px-Roat%C3%A1n_old_protestant_church.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Roat%C3%A1n_old_protestant_church.jpg",
+        "width": 640,
+        "height": 651,
+        "author": "Juan Pablo Martell",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+      }
+    },
+    {
+      "year": "1896",
+      "from": 1896,
+      "tags": [
+        "mission",
+        "founding"
+      ],
+      "title": {
+        "ko": "중앙아메리카선교회의 내륙 선교",
+        "en": "The Central American Mission in the interior",
+        "zh-TW": "中美洲宣教會進入內陸"
+      },
+      "text": {
+        "ko": "중앙아메리카선교회(CAM, 현 CAM 인터내셔널)는 스페인어를 쓰는 온두라스인을 대상으로 한 첫 개신교 선교 단체였다. H. C. 딜런과 셀레스티노 케사다의 정탐 여행에 이어 1896년 에드워드 비숍 부부와 L. H. 재미슨 등 선교사 일행이 푸에르토코르테스에 내려 서부 산타로사데코판에 자리를 잡았다. 이듬해 코판주 엘파라이소 마을에서 석 달 만에 105명이 신앙을 고백해 교회가 세워졌지만, 가톨릭 사제와 당국의 반대도 뒤따랐다. 1898년에는 플리머스 형제단의 크리스토퍼 냅이 산페드로술라에 첫 집회소를 열었다. CAM 교회는 1936년 21곳, 교인 1,175명이 됐다.",
+        "en": "The Central American Mission (CAM, now CAM International) was the first Protestant mission to target Spanish-speaking Hondurans. After a survey trip by H. C. Dillon and Celestino Quezada, a party including Edward Bishop and his wife and L. H. Jamison landed at Puerto Cortés in 1896 and settled in Santa Rosa de Copán in the west. The next year 105 people professed faith within three months in the village of El Paraíso, Copán, and a church was formed, though opposition from Catholic priests and local authorities followed. In 1898 Christopher Knapp of the Plymouth Brethren opened the first gospel hall in San Pedro Sula. By 1936 the CAM had 21 churches with 1,175 members.",
+        "zh-TW": "中美洲宣教會（CAM，今CAM International）是第一個以說西班牙語的宏都拉斯人為對象的新教差會。繼狄龍（H. C. Dillon）與克薩達（Celestino Quezada）的考察之旅後，畢夏普（Edward Bishop）夫婦與傑米森（L. H. Jamison）等宣教士於1896年在科爾特斯港登岸，落腳西部的聖羅莎德科潘。次年，科潘省埃爾帕拉伊索村在三個月內有105人決志信主並成立教會，但隨之而來的是天主教神父與地方當局的反對。1898年，普利茅斯弟兄會的納普（Christopher Knapp）在汕埠開設第一間聚會所。到1936年，CAM已有21間教會、1,175名會友。"
+      },
+      "sources": [
+        1,
+        3
+      ]
+    },
+    {
+      "year": "1930",
+      "from": 1930,
+      "tags": [
+        "mission",
+        "social",
+        "bible"
+      ],
+      "title": {
+        "ko": "모스키티아의 모라비아교회",
+        "en": "The Moravian Church in the Mosquitia",
+        "zh-TW": "莫斯基蒂亞的摩拉維亞弟兄會"
+      },
+      "text": {
+        "ko": "니카라과에서 20년 넘게 일한 모라비아교회 선교사 조지·마거릿 히스 부부가 1930년 온두라스 동부 모스키티아로 파송되어, 그해 11월 18일 카우키라에 첫 모라비아 예배당의 기둥을 세웠다. 1940년 아우아스에서 첫 총회가 열렸고, 1947년 아우아스에서 의료 사역이 시작됐으며, 1959년 첫 현지인 목사 두 명이 안수를 받았다. 미스키토어 신약성경은 니카라과의 모라비아 선교사들이 번역해 1905년 헤른후트에서 인쇄됐다. 1980년 무렵 모라비아교회는 미스키토족 가운데 세례교인 약 6,200명, 신자 약 1만 2,000명을 두었다.",
+        "en": "George and Margaret Heath, Moravian missionaries who had served in Nicaragua for more than twenty years, were sent to the eastern Mosquitia of Honduras in 1930, and on 18 November that year set the first post of the first Moravian chapel at Cauquira. The first church conference met at Ahuas in 1940, medical work began at Ahuas in 1947, and the first two local pastors were ordained in 1959. The Miskito New Testament, translated by Moravian missionaries in Nicaragua, had been printed at Herrnhut in 1905. Around 1980 the Moravian Church counted about 6,200 baptised members and some 12,000 adherents among the Miskito.",
+        "zh-TW": "曾在尼加拉瓜服事二十多年的摩拉維亞弟兄會宣教士希斯（George and Margaret Heath）夫婦，於1930年被派往宏都拉斯東部的莫斯基蒂亞，同年11月18日在考基拉（Cauquira）立起第一座摩拉維亞禮拜堂的第一根柱子。1940年在阿瓦斯（Ahuas）召開第一次教會大會，1947年在阿瓦斯開始醫療工作，1959年按立了最早的兩位本地牧師。米斯基托語新約聖經由在尼加拉瓜的摩拉維亞宣教士翻譯，1905年在赫恩胡特印行。約1980年，摩拉維亞弟兄會在米斯基托人中約有受洗會友6,200人、信徒約12,000人。"
+      },
+      "sources": [
+        2,
+        3
+      ]
+    },
+    {
+      "year": "1931–1952",
+      "from": 1931,
+      "to": 1952,
+      "tags": [
+        "mission",
+        "revival"
+      ],
+      "title": {
+        "ko": "오순절 교회들의 시작",
+        "en": "The first Pentecostal churches",
+        "zh-TW": "五旬節教會的開端"
+      },
+      "text": {
+        "ko": "1931년 엘살바도르에서 건너온 캐나다 출신 독립 선교사 프레더릭(페데리코) 메비우스가 서부 오코테페케 지역에서 첫 오순절 신자들을 얻었고, 하나님의성회는 엘살바도르 교회의 도움을 받다가 1940년 첫 선교사가 들어오면서 자리를 잡았다. 하나님의교회(테네시주 클리블랜드)는 1944년 프레드·루실 리턴 부부가 베이제도에서 부흥 집회를 열며 시작됐고, 멕시코인 전도자 호수에 루비오가 테구시갈파에 첫 교회를 세웠다(1950년, 홀랜드는 1951년). 1952년에는 포스퀘어복음교회도 들어왔다. 하나님의성회 세례교인은 1960년 680명에서 1986년 1만 156명으로 늘었다.",
+        "en": "In 1931 Frederick (Federico) Mebius, an independent Canadian missionary who crossed from El Salvador, won the first Pentecostal converts in the western Ocotepeque area; the Assemblies of God grew with help from Salvadoran churches and took root when their first missionaries arrived in 1940. The Church of God (Cleveland, Tennessee) began in 1944 with revival meetings held on the Bay Islands by Fred and Lucille Litton, and the Mexican evangelist Josué Rubio founded its first church in Tegucigalpa (1950; Holland gives 1951). The Foursquare Gospel Church arrived in 1952. Assemblies of God baptised membership rose from 680 in 1960 to 10,156 in 1986.",
+        "zh-TW": "1931年，從薩爾瓦多越境而來的加拿大獨立宣教士梅比烏斯（Frederick/Federico Mebius）在西部奧科特佩克一帶帶領了最早的五旬節信徒；神召會在薩爾瓦多教會的協助下發展，1940年第一批宣教士抵達後站穩腳步。上帝教會（田納西州克里夫蘭）始於1944年李頓（Fred and Lucille Litton）夫婦在海灣群島舉行的奮興聚會，墨西哥佈道家魯比奧（Josué Rubio）在德古西加巴建立了第一間教會（1950年，霍蘭記為1951年）。四方福音會於1952年進入。神召會的受洗會友從1960年的680人增至1986年的10,156人。"
+      },
+      "sources": [
+        1,
+        3
+      ]
+    },
+    {
+      "year": "1935–1986",
+      "from": 1935,
+      "to": 1986,
+      "tags": [
+        "revival",
+        "statistics"
+      ],
+      "title": {
+        "ko": "인구 1% 미만에서 10% 이상으로",
+        "en": "From under 1% to over 10% of the population",
+        "zh-TW": "從不到1%成長到超過10%"
+      },
+      "text": {
+        "ko": "클리프턴 홀랜드의 집계로 1935년 개신교 공동체는 약 9,500명으로 인구의 1%에 못 미쳤으나, 1965년 2.2%, 1980년 8%(약 30만 명)로 늘었다. 1965~1980년 교인 수는 해마다 평균 13.4% 늘었다. 1986년 PROCADES·월드비전 조사는 교회 2,644곳과 지교회 645곳, 교인 14만 9,313명, 개신교 공동체 약 45만 명(1985년 인구의 11.7%)을 집계했다. 이 집계에는 제칠일안식일예수재림교가 포함되어 있으며, 재림교회는 1986년 교인 1만 8,383명으로 가장 큰 단일 교단이었다.",
+        "en": "By Clifton Holland's count, the Protestant community in 1935 numbered about 9,500, under 1% of the population; it rose to 2.2% in 1965 and 8% (nearly 300,000) in 1980, with membership growing by an average of 13.4% a year between 1965 and 1980. A 1986 PROCADES–World Vision survey counted 2,644 churches and 645 missions, 149,313 members and a Protestant community of about 450,000, or 11.7% of the 1985 population. These totals include the Seventh-day Adventists, who with 18,383 members in 1986 were the largest single denomination.",
+        "zh-TW": "依霍蘭（Clifton Holland）的統計，1935年新教群體約9,500人，不到人口的1%；1965年增至2.2%，1980年達8%（近30萬人），1965至1980年間會友人數平均每年成長13.4%。1986年PROCADES與世界展望會的調查統計出教會2,644間、分堂645處、會友149,313人，新教群體約45萬人，占1985年人口的11.7%。這些數字包含基督復臨安息日會；該會在1986年有會友18,383人，是最大的單一宗派。"
+      },
+      "sources": [
+        1,
+        2
+      ]
+    },
+    {
+      "year": "1958–1974",
+      "from": 1958,
+      "to": 1974,
+      "tags": [
+        "split_union",
+        "social"
+      ],
+      "title": {
+        "ko": "복음주의연맹과 CEDEN",
+        "en": "The Evangelical Alliance and CEDEN",
+        "zh-TW": "福音派聯盟與CEDEN"
+      },
+      "text": {
+        "ko": "1958년 온두라스 복음주의연맹이 생겨 종교 교육·세금·관세 문제 등에서 정부를 상대로 개신교계를 대표했고, 1960년대 초 ‘심층 전도’ 운동 때 가장 활발했다. 1969년 엘살바도르와의 전쟁 때 꾸려진 긴급 위원회는 1974년 허리케인 피피 참사 뒤 상설 기구인 복음주의 국가비상위원회(CEDEN)로 조직됐고, 적어도 29개 교단과 단체가 CEDEN을 통해 구호와 개발 사업을 펼쳤다. 같은 시기 온두라스 성서공회가 1968년 전국 조직을 갖추었고, 1970년에는 문해 교육 단체 알팔릿(ALFALIT) 온두라스가 시작됐다.",
+        "en": "The Evangelical Alliance of Honduras, formed in 1958, represented Protestants before the government on religious education, taxes and customs duties, and was most active during the Evangelism-in-Depth campaign of the early 1960s. An emergency committee set up during the 1969 war with El Salvador became, after the devastation of Hurricane Fifi in 1974, the permanent Evangelical Committee for Relief and National Emergency (CEDEN), through which at least 29 denominations and agencies carried out relief and development work. In the same period the Honduran Bible Society was organised as a national society in 1968, and the literacy organisation ALFALIT Honduras began in 1970.",
+        "zh-TW": "1958年成立的宏都拉斯福音派聯盟，在宗教教育、稅務與關稅等事務上代表新教界與政府交涉，1960年代初的「深入佈道」運動期間最為活躍。1969年與薩爾瓦多交戰時組成的緊急委員會，在1974年菲菲颶風重創後改組為常設的福音派國家緊急委員會（CEDEN），至少29個宗派與機構透過CEDEN進行救援與發展工作。同一時期，宏都拉斯聖經公會於1968年成為全國性組織，掃盲機構ALFALIT宏都拉斯分會也在1970年成立。"
+      },
+      "sources": [
+        2,
+        3
+      ]
+    },
+    {
+      "year": "1983",
+      "from": 1983,
+      "tags": [
+        "bible"
+      ],
+      "title": {
+        "ko": "가리푸나어 신약성경 봉헌",
+        "en": "The Garifuna New Testament dedicated",
+        "zh-TW": "加里富納語新約聖經奉獻"
+      },
+      "text": {
+        "ko": "가리푸나족은 1797년 영국에 의해 세인트빈센트섬에서 베이제도로 강제 이주된 뒤 카리브해 연안에 흩어져 정착한 민족이다. 1980년 무렵까지 성공회·침례교·감리교·형제단·메노나이트 등이 이들 가운데 교회를 세우려 했지만 개신교인은 적었다. 위클리프 성경번역회의 릴리언 하울랜드가 1950년대 초에 시작한 번역 끝에 첫 가리푸나어 신약성경 인쇄본이 1983년 3월 1일 온두라스 산후안에서 봉헌됐고, 2012년에는 개정판이 나왔다.",
+        "en": "The Garifuna were deported by the British from St Vincent to the Bay Islands in 1797 and settled along the Caribbean coast. Up to about 1980 Anglicans, Baptists, Methodists, Brethren, Mennonites and others had tried to plant churches among them with little success. Translation work begun in the early 1950s by the Wycliffe translator Lillian Howland led to the first printed Garifuna New Testament, dedicated on 1 March 1983 at San Juan, Honduras; a revised edition followed in 2012.",
+        "zh-TW": "加里富納人於1797年被英國從聖文森島強制遷往海灣群島，之後散居加勒比海沿岸。到1980年前後，聖公會、浸信會、衛理公會、弟兄會、門諾會等雖曾嘗試在他們當中建立教會，信徒仍然很少。威克理夫聖經翻譯會的豪蘭（Lillian Howland）自1950年代初開始翻譯，第一部印行的加里富納語新約聖經於1983年3月1日在宏都拉斯聖胡安奉獻，2012年又出版了修訂版。"
+      },
+      "sources": [
+        2,
+        4,
+        5
+      ]
+    },
+    {
+      "year": "1987",
+      "from": 1987,
+      "tags": [
+        "founding",
+        "split_union"
+      ],
+      "title": {
+        "ko": "온두라스 복음주의형제회(CEH) 창립",
+        "en": "The Evangelical Fellowship of Honduras (CEH) founded",
+        "zh-TW": "宏都拉斯福音派聯誼會（CEH）成立"
+      },
+      "text": {
+        "ko": "1987년 온두라스 복음주의형제회(Confraternidad Evangélica de Honduras, CEH)가 세워졌다. 신앙 공동체 사이의 연합과 사회봉사를 내세우며 정부 당국 앞에서 회원 교회를 대표하고 국가적 현안에 목소리를 내 왔고, 2026년 기준 400곳이 넘는 교회와 복음주의 단체가 속해 있다. CEH는 국가반부패위원회(CNA)에 대표를 두었으나 2011년 10월 탈퇴했다. 가톨릭교회는 2010년 3월에 먼저 이 기구를 떠났다.",
+        "en": "The Evangelical Fellowship of Honduras (Confraternidad Evangélica de Honduras, CEH) was founded in 1987. Promoting unity among faith communities and social service, it represents its member churches before the authorities and speaks on national issues; in 2026 it brought together more than 400 evangelical churches and organisations. The CEH had a seat in the National Anti-Corruption Council (CNA) but withdrew in October 2011, after the Catholic Church had left the body in March 2010.",
+        "zh-TW": "宏都拉斯福音派聯誼會（Confraternidad Evangélica de Honduras，CEH）成立於1987年，以促進信仰群體之間的合一和社會服務為宗旨，在政府面前代表會員教會，並就國家議題發聲；2026年共有400多間福音派教會與機構加入。CEH曾在國家反貪腐委員會（CNA）派有代表，但於2011年10月退出；天主教會則已先在2010年3月退出該機構。"
+      },
+      "sources": [
+        6,
+        7
+      ]
+    },
+    {
+      "year": "1996–2013",
+      "from": 1996,
+      "to": 2013,
+      "tags": [
+        "statistics",
+        "revival"
+      ],
+      "title": {
+        "ko": "가톨릭과 어깨를 나란히 한 복음주의",
+        "en": "Evangelicals draw level with Catholics",
+        "zh-TW": "福音派與天主教並駕齊驅"
+      },
+      "text": {
+        "ko": "라틴바로메트로 조사에서 온두라스의 가톨릭 신자 비율은 1996년 76%에서 2013년 47%로 떨어졌고, 복음주의 개신교인은 같은 기간 12%에서 41%로 늘었다. 1997년 7월 CID 갤럽 조사에서는 가톨릭 63%, 개신교 21%였다. 퓨 리서치센터는 1970년부터 2014년 사이 가톨릭 정체성이 47%포인트 줄어 라틴아메리카에서 가장 큰 폭으로 떨어진 나라로 온두라스를 꼽았다.",
+        "en": "In Latinobarómetro surveys the Catholic share of Hondurans fell from 76% in 1996 to 47% in 2013, while evangelical Protestants rose from 12% to 41%. A CID-Gallup poll in July 1997 found 63% Catholic and 21% Protestant. Pew Research Center reported that Catholic identification in Honduras dropped by 47 percentage points between 1970 and 2014, the largest fall in Latin America.",
+        "zh-TW": "在「拉丁美洲晴雨表」的調查中，宏都拉斯天主教徒的比例從1996年的76%降到2013年的47%，福音派新教徒則從12%增至41%。1997年7月CID蓋洛普民調顯示天主教63%、新教21%。皮尤研究中心指出，1970至2014年間宏都拉斯自認天主教徒的比例下降了47個百分點，是拉丁美洲降幅最大的國家。"
+      },
+      "sources": [
+        8,
+        1,
+        9
+      ]
+    }
+  ],
+  "issues": [
+    {
+      "asOf": "2026",
+      "tags": [
+        "statistics"
+      ],
+      "title": {
+        "ko": "복음주의 개신교인, 인구의 32~48%",
+        "en": "Evangelicals: 32–48% of the population",
+        "zh-TW": "福音派約占人口32%至48%"
+      },
+      "text": {
+        "ko": "온두라스 인구조사는 종교를 묻지 않아 수치는 조사마다 다르다. 라틴바로메트로의 2025/2026년 보고서에서 온두라스는 복음주의자 44%, 가톨릭 38%로 라틴아메리카에서 복음주의 비율이 가장 높았고, 자신을 신앙생활을 하는 사람으로 여기는 비율(65%)도 가장 높았다. 미국 국무부 2023년 종교자유 보고서는 2020년 CID 갤럽 조사의 복음주의 개신교 48%, 가톨릭 34%를 인용하면서, 온두라스 복음주의연맹은 복음주의자를 약 300만 명(인구의 약 32%)으로, 가톨릭교회는 인구의 75%를 가톨릭으로 추산한다고 적었다.",
+        "en": "Honduras's census does not ask about religion, so figures vary by survey. In Latinobarómetro's 2025/2026 report Honduras had the highest evangelical share in Latin America, 44% against 38% Catholic, and the highest share of people calling themselves practising (65%). The US State Department's 2023 religious freedom report cites a 2020 CID-Gallup poll finding 48% evangelical Protestant and 34% Catholic, and notes that the Evangelical Alliance of Honduras estimates about three million evangelicals (about 32%), while Catholic officials say 75% of the population is Catholic.",
+        "zh-TW": "宏都拉斯的人口普查不問宗教，因此數字因調查而異。在「拉丁美洲晴雨表」2025/2026年報告中，宏都拉斯福音派占44%、天主教占38%，福音派比例為拉丁美洲最高，自認有在實踐信仰的比例（65%）也最高。美國國務院2023年宗教自由報告引用2020年CID蓋洛普民調，福音派新教徒48%、天主教34%；報告也指出，宏都拉斯福音派聯盟估計福音派約300萬人（約占32%），天主教會則稱人口的75%為天主教徒。"
+      },
+      "sources": [
+        10,
+        11
+      ]
+    },
+    {
+      "asOf": "2026",
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "학교 성경 읽기 법안",
+        "en": "Bible reading in schools",
+        "zh-TW": "學校讀經法案"
+      },
+      "text": {
+        "ko": "2023년 6월 교육부가 공립학교의 종교 활동을 금지하려다 여론의 반발로 철회했다. 2026년 2월 국회는 토마스 삼브라노 의장이 낸 동의안에 따라 학교 성경 읽기 도입을 검토할 초당적 특별위원회(위원장 아르놀드 부르고스)를 만들었고, 위원회는 교회 등과의 의견 수렴 기간을 30일에서 90일로 늘렸다. 부르고스는 참여가 의무가 아니며 국가의 세속성을 정한 헌법 조항도 바꾸지 않는다고 밝혔다. 2026년 9월 21일 삼브라노 의장은 교육부가 ‘성경 읽기와 가치 국가 계획’을 만들어 시행하도록 하는 법안을 내 국회 교육위원회로 넘겼다.",
+        "en": "In June 2023 the Education Ministry tried to ban religious activities in public schools and reversed itself after public backlash. In February 2026 Congress, on a motion by its president Tomás Zambrano, set up a cross-party special commission chaired by Arnold Burgos to study Bible reading in schools; the commission extended its consultation with churches and others from 30 to 90 days. Burgos said participation would not be compulsory and that the constitutional articles establishing a secular state would not change. On 21 September 2026 Zambrano introduced a bill directing the Education Ministry to design and run a national plan for Bible reading and values, which was sent to the education committee.",
+        "zh-TW": "2023年6月，教育部試圖禁止公立學校的宗教活動，因輿論反彈而撤回。2026年2月，國會依議長贊布拉諾（Tomás Zambrano）的動議，成立由布爾戈斯（Arnold Burgos）主持的跨黨派特別委員會，研議在學校推行讀經，委員會並把與教會等各界的諮詢期從30天延長為90天。布爾戈斯表示參與並非強制，也不會修改規定國家世俗性的憲法條文。2026年9月21日，贊布拉諾提出法案，要求教育部設計並推行「全國讀經與價值計畫」，法案已交付國會教育委員會審議。"
+      },
+      "sources": [
+        11,
+        12,
+        13
+      ]
+    },
+    {
+      "asOf": "2025",
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "교회 등록과 정부·교회 관계",
+        "en": "Church registration and church–state relations",
+        "zh-TW": "教會登記與政教關係"
+      },
+      "text": {
+        "ko": "종교 단체는 내무·법무·분권부 산하 DIRRSAC에 등록해야 세금 면제 등을 받을 수 있으며, 2023년 새로 등록된 종교 단체 103곳(2022년 54곳)은 대부분 복음주의 교회였다. 같은 해 무슬림 지도자들은 일부 복음주의자들의 적대적인 소셜미디어 게시물이 늘었다고 말했다. 2025년 8월에는 시오마라 카스트로 정부의 한 관리가 CEH와 헤라르도 이리아스 목사가 이끄는 교회의 법인 자격 정지를 요구했고, 이리아스는 법인 자격이 있든 없든 설교는 계속될 것이라고 말했다. 이리아스는 2026년 3월 CEH 회장에 다시 뽑혔다.",
+        "en": "Religious groups must register with DIRRSAC, an office of the Ministry of Governance, Justice and Decentralization, to obtain tax exemptions and other benefits; of the 103 religious associations it registered in 2023 (54 in 2022), most were evangelical churches. That year Muslim leaders reported a rise in hostile social media posts by some evangelicals. In August 2025 an official of Xiomara Castro's government asked for the legal registration of the CEH and of the church led by pastor Gerardo Irías to be suspended; Irías said the church would preach with or without it. He was re-elected CEH president in March 2026.",
+        "zh-TW": "宗教團體須向治理、司法與權力下放部轄下的DIRRSAC登記，才能取得免稅等待遇；2023年該處登記的103個宗教團體（2022年為54個）大多是福音派教會。同年，穆斯林領袖表示部分福音派人士在社群媒體上的敵意貼文增加。2025年8月，卡斯楚（Xiomara Castro）政府的一名官員要求暫停CEH及伊里亞斯（Gerardo Irías）牧師所領導教會的法人資格；伊里亞斯表示，無論有沒有法人資格，教會都會繼續傳道。他在2026年3月連任CEH會長。"
+      },
+      "sources": [
+        11,
+        14,
+        6
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "An Historical Profile of Religion in Honduras",
+      "publisher": "PROLADES (Clifton L. Holland, revised 2001)",
+      "url": "https://ranchocolibri.net/prolades/cra/regions/cam/hon/honduras.html",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 2,
+      "title": "Expanded Status of Christianity Country Profile: Honduras",
+      "publisher": "PROLADES (Clifton L. Holland, 1981, revised 2002)",
+      "url": "https://www.ranchocolibri.net/prolades/cra/docs/holland/english/hon1980_profile.pdf",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 3,
+      "title": "Historia y misión del protestantismo hondureño",
+      "publisher": "Marlo René López L., licentiate thesis, Seminario Internacional Teológico Bautista (1992), via PROLADES",
+      "url": "https://www.ranchocolibri.net/prolades/cra/regions/cam/hon/rene_lopez_historia_honduras1993.pdf",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 4,
+      "title": "Garifuna New Testament (CABNVS)",
+      "publisher": "Faith Comes By Hearing (find.bible)",
+      "url": "https://find.bible/bibles/CABNVS/",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 5,
+      "title": "Lerérun Búngiu To Lánina Iséri Darádu (New Testament in Garifuna)",
+      "publisher": "eBible.org",
+      "url": "https://ebible.org/study/content/texts/cabNT/about.html",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 6,
+      "title": "Pastor Gerardo Irías es reelecto presidente de la Confraternidad Evangélica de Honduras",
+      "publisher": "La Prensa (Honduras), 12 March 2026",
+      "url": "https://www.laprensa.hn/honduras/pastor-gerardo-irias-reelecto-presidente-confraternidad-evangelica-honduras-FN29715437",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 7,
+      "title": "Confraternidad Evangélica de Honduras se retira del CNA",
+      "publisher": "La Prensa (Honduras), 12 October 2011",
+      "url": "https://www.laprensa.hn/honduras/confraternidad-evangelica-de-honduras-se-retira-del-cna-BDLP332232",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 8,
+      "title": "Catolicismo se redujo 29% en Honduras en 17 años",
+      "publisher": "El Heraldo (Honduras), 17 April 2014",
+      "url": "https://www.elheraldo.hn/honduras/catolicismo-se-redujo-29-en-honduras-en-17-anos-IKEH703487",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 9,
+      "title": "Religion in Latin America: Widespread Change in a Historically Catholic Region",
+      "publisher": "Pew Research Center, 13 November 2014",
+      "url": "https://www.pewresearch.org/religion/2014/11/13/religion-in-latin-america/",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 10,
+      "title": "Evangélicos superan a católicos en El Salvador, así cambia la religión",
+      "publisher": "El Diario de Hoy (elsalvador.com), 24 November 2026",
+      "url": "https://www.elsalvador.com/?p=1305715",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 11,
+      "title": "2023 Report on International Religious Freedom: Honduras",
+      "publisher": "US Department of State, via ecoi.net",
+      "url": "https://www.ecoi.net/de/dokument/2111878.html",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 12,
+      "title": "Al 20 de febrero, es falso que el Congreso aprobó la lectura de la Biblia en escuelas",
+      "publisher": "La Prensa Verifica (Honduras), 21 February 2026",
+      "url": "https://www.laprensa.hn/verifica/bulos/falso-congreso-aprobo-lectura-obligatoria-biblia-en-escuelas-honduras-GP29404640",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 13,
+      "title": "Tomás Zambrano impulsa plan de lectura de la Biblia en escuelas de Honduras",
+      "publisher": "La Prensa (Honduras), 22 September 2026",
+      "url": "https://www.laprensa.hn/honduras/tomas-zambrano-impulsa-plan-lectura-biblia-escuelas-honduras-OA32104390",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 14,
+      "title": "Líder de la Confraternidad Evangélica: “Una personería jurídica no nos detiene para predicar”",
+      "publisher": "La Prensa (Honduras), 3 August 2025",
+      "url": "https://www.laprensa.hn/honduras/honduras-lider-confraternidad-evangelica-personeria-juridica-no-nos-detiene-predicar-NL26871950",
+      "accessed": "2026-12-11"
+    }
+  ]
+}

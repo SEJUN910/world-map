@@ -1,0 +1,381 @@
+{
+  "country": "cr",
+  "status": "published",
+  "updated": "2026-12-11",
+  "firstYear": 1848,
+  "title": {
+    "ko": "코스타리카 개신교 역사",
+    "en": "Protestant history of Costa Rica",
+    "zh-TW": "哥斯大黎加基督新教歷史"
+  },
+  "summary": {
+    "ko": "1848년 산호세 외국인 공동체의 연합교회와 1880년대 리몬의 자메이카계 노동자 교회에서 시작해 1917년 감리교, 1921년 라틴아메리카선교회, 오순절 교단의 성장, 2018년 대선까지 코스타리카 개신교의 흐름을 정리했습니다.",
+    "en": "Costa Rican Protestant history: the foreign community's Union Church of 1848, the Jamaican railway-worker churches in Limón, the Methodists and the Latin America Mission, rapid Pentecostal and evangelical growth, and the 2018 election.",
+    "zh-TW": "從1848年聖荷西外僑社群的聯合教會、1880年代利蒙牙買加裔鐵路工人的教會，到1917年衛理公會、1921年拉丁美洲差會、五旬節派的成長與2018年大選，整理哥斯大黎加基督新教的發展。"
+  },
+  "overview": {
+    "ko": [
+      "코스타리카 개신교는 19세기 중반 산호세에 사는 외국인 공동체의 예배에서 시작됐다. 1848년 외국인들이 집에서 모이며 연합교회를 조직했고, 1865년에는 외국인을 위한 교회가 산호세에 세워졌다. 1880년대 이후에는 카리브해 쪽 리몬 지방에서 철도 건설 등으로 이주해 온 영어권 자메이카계 노동자들 사이에 침례교, 중앙아메리카선교회, 웨슬리 감리교, 성공회가 차례로 자리 잡았다.",
+      "스페인어권 중부 계곡 지대의 전도는 20세기에 본격화됐다. 1917년 미국 북부 감리교회(Methodist Episcopal Church, North)가 들어왔고, 1921년에는 스코틀랜드 출신 스트라챈 부부가 훗날 라틴아메리카선교회가 되는 단체를 세웠다. 별도로 라틴아메리카성서신학교(현 라틴아메리카성서대학교 UBL의 전신)가 1923년에 시작됐다. 1930~40년대에는 하나님의 성회, 하나님의 교회(클리블랜드), 남침례회 선교부가 들어왔고, 1950년대 이후에는 오순절·침례·루터교·개혁교회 계열의 교단과 독립 교회가 빠르게 늘었다. 프롤라데스(PROLADES)는 복음주의 교단과 교회 연합체가 최소 500개에 이른다고 추산한다.",
+      "헌법 제75조는 가톨릭을 국가 종교로 정하면서 다른 신앙의 자유로운 실천을 허용한다. 코스타리카대학교 정치연구센터(CIEP-UCR)의 조사에서 복음주의자는 2016년 11월 약 12%에서 2018년 2월 22%로 나타났고, 2021년 5월에는 19.8%였다. 2018년 대선에서는 복음주의 의원 파브리시오 알바라도가 1차 투표에서 1위를 했으나 결선에서 졌다."
+    ],
+    "en": [
+      "Protestantism in Costa Rica began in the nineteenth century among the foreign community of San José. In 1848 foreign residents organized a Union Church that met in their homes, and in 1865 a church for foreigners was founded in the capital. From the 1880s, English-speaking Jamaican workers who had come to Limón province on the Caribbean coast, in the era of railway building, were reached in turn by Baptists, the Central American Mission, Wesleyan Methodists and Anglicans.",
+      "Work among Spanish speakers in the Central Valley grew in the twentieth century. The Methodist Episcopal Church, North, arrived in 1917; in 1921 Scottish-born Harry and Susan Strachan founded the agency that became the Latin America Mission. Separately, the Latin American Biblical Seminary, predecessor of today's Latin American Biblical University (UBL), began in 1923. The 1930s and 1940s brought the Church of God (Cleveland), the Assemblies of God and the Southern Baptist mission board, and from the 1950s Pentecostal, Baptist, Lutheran and Reformed bodies and independent churches multiplied. PROLADES estimates that there are at least 500 evangelical denominations and church associations.",
+      "Article 75 of the constitution makes the Catholic religion that of the State while allowing other beliefs to be freely practised. In University of Costa Rica (CIEP-UCR) surveys, evangelicals were 22% in February 2018, up 10 points from November 2016, and 19.8% in May 2021. In the 2018 presidential election the evangelical congressman Fabricio Alvarado won the first round but lost the runoff."
+    ],
+    "zh-TW": [
+      "哥斯大黎加的基督新教始於19世紀中葉聖荷西的外僑社群。1848年外國居民在家中聚會並組成聯合教會（Union Church），1865年首都成立了服務外國人的教會。1880年代起，因興建鐵路等來到加勒比海岸利蒙省的講英語牙買加裔工人，先後有浸信會、中美洲差會、衛斯理循道會與聖公會前來傳道。",
+      "針對講西班牙語的中央谷地的傳道在20世紀展開。1917年美國北方衛理公會（Methodist Episcopal Church, North）進入；1921年蘇格蘭出身的斯特拉坎（Harry與Susan Strachan）夫婦創立了後來成為拉丁美洲差會的組織。另外，拉丁美洲聖經神學院（今日拉丁美洲聖經大學UBL的前身）始於1923年。1930至1940年代，神的教會（克里夫蘭）、神召會與南方浸信會差會陸續到來，1950年代以後五旬節派、浸信會、路德會、改革宗團體與獨立教會迅速增加。PROLADES估計福音派宗派與教會聯合組織至少有500個。",
+      "憲法第75條規定天主教為國家宗教，同時允許其他信仰自由實踐。哥斯大黎加大學政治研究中心（CIEP-UCR）的調查顯示，福音派在2018年2月占22%，比2016年11月增加10個百分點；2021年5月為19.8%。2018年總統大選中，福音派國會議員法布里西奧·阿爾瓦拉多贏得第一輪投票，但在決選中落敗。"
+    ]
+  },
+  "events": [
+    {
+      "year": "1848",
+      "from": 1848,
+      "tags": [
+        "founding"
+      ],
+      "title": {
+        "ko": "산호세 외국인 공동체의 연합교회",
+        "en": "Union Church of the foreign community in San José",
+        "zh-TW": "聖荷西外僑社群組成聯合教會"
+      },
+      "text": {
+        "ko": "프롤라데스의 연표에 따르면 1845년 영국성서공회 대리인이 방문했고, 1848년 산호세의 외국인 공동체 구성원들이 서로의 집에 모여 연합교회(Union Church)를 조직했다.",
+        "en": "According to a PROLADES chronology, agents of the British and Foreign Bible Society visited in 1845, and in 1848 members of the foreign community in San José organized the Union Church, meeting in one another's homes.",
+        "zh-TW": "依PROLADES的年表，1845年英國及海外聖經公會的代表曾到訪；1848年，聖荷西外僑社群的成員在彼此家中聚會，組成聯合教會（Union Church）。"
+      },
+      "sources": [
+        1
+      ]
+    },
+    {
+      "year": "1865",
+      "from": 1865,
+      "tags": [
+        "founding"
+      ],
+      "title": {
+        "ko": "산호세 첫 개신교 예배당과 선한목자교회",
+        "en": "The first Protestant church building in San José",
+        "zh-TW": "聖荷西第一座基督新教禮拜堂"
+      },
+      "text": {
+        "ko": "1865년 외국인들이 산호세에 첫 개신교 예배당을 지었다. 프롤라데스는 이를 외국인 주민을 위한 선한목자교회(Church of the Good Shepherd)로 기록하며, 이 교회가 1896년 성공회에 가입했다고 적는다.",
+        "en": "In 1865 foreigners built the first Protestant church building in San José. PROLADES records it as the Church of the Good Shepherd, serving the foreign population, which affiliated with the Anglican Church in 1896.",
+        "zh-TW": "1865年，外國人在聖荷西建造了第一座基督新教禮拜堂。PROLADES記載其為服務外籍居民的善牧堂（Church of the Good Shepherd），該堂於1896年加入聖公會。"
+      },
+      "sources": [
+        1,
+        2
+      ]
+    },
+    {
+      "year": "1887–1896",
+      "from": 1887,
+      "to": 1896,
+      "tags": [
+        "mission",
+        "founding"
+      ],
+      "title": {
+        "ko": "리몬의 자메이카계 노동자 사이에 세워진 교회들",
+        "en": "Churches among Jamaican workers in Limón",
+        "zh-TW": "利蒙牙買加裔工人之間的教會"
+      },
+      "text": {
+        "ko": "카리브해 쪽 리몬 지방의 영어권 자메이카계 주민을 위해 자메이카·중앙아메리카 침례선교회(1887년 또는 1888년), 중앙아메리카선교회(1891년), 웨슬리 감리교(1894년), 성공회(1896년)가 차례로 활동을 시작했다. 침례교의 시작은 프롤라데스가 1887년, 다른 연구는 1888년으로 적는다.",
+        "en": "For the English-speaking Jamaican population of Limón province on the Caribbean coast, the Jamaican and Central American Baptist Missionary Society (1887 or 1888), the Central American Mission (1891), the Wesleyan Methodists (1894) and the Anglicans (1896) began work in turn. PROLADES dates the Baptists to 1887; another study gives 1888.",
+        "zh-TW": "針對加勒比海岸利蒙省講英語的牙買加裔居民，牙買加及中美洲浸信會宣教會（1887或1888年）、中美洲差會（1891年）、衛斯理循道會（1894年）與聖公會（1896年）先後開展工作。浸信會的起點，PROLADES記為1887年，另一項研究則記為1888年。"
+      },
+      "sources": [
+        1,
+        2
+      ]
+    },
+    {
+      "year": "1917",
+      "from": 1917,
+      "tags": [
+        "mission",
+        "founding"
+      ],
+      "title": {
+        "ko": "중부 계곡의 감리교",
+        "en": "Methodists in the Central Valley",
+        "zh-TW": "中央谷地的衛理公會"
+      },
+      "text": {
+        "ko": "1917년 미국 북부 감리교회(Methodist Episcopal Church, North)가 스페인어권 중부 계곡에서 사역을 시작했다. 프롤라데스는 이를 중부 계곡에 세워진 첫 개신교 교단으로 기록하며, 이 교회가 지금의 코스타리카 감리교회다.",
+        "en": "In 1917 the Methodist Episcopal Church, North, began work among the Spanish-speaking population of the Central Valley. PROLADES records it as the first Protestant denomination founded there; it is today's Methodist Church of Costa Rica.",
+        "zh-TW": "1917年，美國北方衛理公會（Methodist Episcopal Church, North）開始在講西班牙語的中央谷地工作。PROLADES記載它是在中央谷地建立的第一個基督新教宗派，即今日的哥斯大黎加衛理公會。"
+      },
+      "sources": [
+        1,
+        2
+      ]
+    },
+    {
+      "year": "1921",
+      "from": 1921,
+      "tags": [
+        "mission"
+      ],
+      "title": {
+        "ko": "라틴아메리카선교회의 출발",
+        "en": "The Latin America Mission begins",
+        "zh-TW": "拉丁美洲差會創立"
+      },
+      "text": {
+        "ko": "스코틀랜드 출신 엔리케(해리)·수산나 스트라챈 부부가 1921년 코스타리카에서 라틴아메리카복음화십자군을 세웠고, 이는 뒤에 라틴아메리카선교회가 됐다. 이 선교회와 연결된 코스타리카성경교회협회(AIBC)는 1945년에 설립됐다. 한 연구는 이 선교회의 시작을 1923년으로 적는다.",
+        "en": "Scottish-born Henry (Harry) and Susan Strachan founded the Latin American Evangelization Crusade in Costa Rica in 1921; it later became the Latin America Mission. The Association of Costa Rican Bible Churches (AIBC), linked to the mission, was formed in 1945. One study dates the mission's start to 1923.",
+        "zh-TW": "蘇格蘭出身的斯特拉坎夫婦（Henry [Harry] 與 Susan Strachan）於1921年在哥斯大黎加創立拉丁美洲福音化十字軍，後來成為拉丁美洲差會。與該差會相連的哥斯大黎加聖經教會協會（AIBC）成立於1945年。另一項研究則把該差會的起點記為1923年。"
+      },
+      "sources": [
+        1,
+        2
+      ]
+    },
+    {
+      "year": "1923",
+      "from": 1923,
+      "tags": [
+        "social",
+        "founding"
+      ],
+      "title": {
+        "ko": "라틴아메리카성서신학교의 시작",
+        "en": "The Latin American Biblical Seminary begins",
+        "zh-TW": "拉丁美洲聖經神學院開辦"
+      },
+      "text": {
+        "ko": "라틴아메리카성서신학교(SBL)는 1923년에 시작됐다. 이 학교는 오늘날 라틴아메리카성서대학교(UBL)의 전신이다.",
+        "en": "The Latin American Biblical Seminary (SBL) has its beginnings in 1923. It is the predecessor of today's Latin American Biblical University (UBL).",
+        "zh-TW": "拉丁美洲聖經神學院（SBL）始於1923年，是今日拉丁美洲聖經大學（UBL）的前身。"
+      },
+      "sources": [
+        3
+      ]
+    },
+    {
+      "year": "1937–1948",
+      "from": 1937,
+      "to": 1948,
+      "tags": [
+        "mission",
+        "founding"
+      ],
+      "title": {
+        "ko": "오순절·침례 계열의 도착",
+        "en": "Pentecostal and Baptist bodies arrive",
+        "zh-TW": "五旬節派與浸信會相繼到來"
+      },
+      "text": {
+        "ko": "하나님의 교회(클리블랜드)가 1937년 리몬에서 사역을 시작했고(1950년 중부 계곡으로 확대), 하나님의 성회가 1942년, 남침례회 선교부가 1943년 들어와 코스타리카침례교연맹을 세웠다. 1948년에는 중앙아메리카선교회와 연결된 중앙아메리카복음교회협회(AIECA)가 설립됐다.",
+        "en": "The Church of God (Cleveland) began work in Limón in 1937 and reached the Central Valley in 1950; the Assemblies of God arrived in 1942, and the Southern Baptist mission board in 1943, founding the Baptist Convention of Costa Rica. In 1948 the Association of Central American Evangelical Churches (AIECA), tied to the Central American Mission, was formed.",
+        "zh-TW": "神的教會（克里夫蘭）於1937年在利蒙開始工作，1950年擴及中央谷地；神召會於1942年進入，南方浸信會差會於1943年到來並設立哥斯大黎加浸信會聯會。1948年，與中美洲差會相連的中美洲福音教會協會（AIECA）成立。"
+      },
+      "sources": [
+        1
+      ]
+    },
+    {
+      "year": "1950–1999",
+      "from": 1950,
+      "to": 1999,
+      "tags": [
+        "statistics",
+        "revival"
+      ],
+      "title": {
+        "ko": "교단과 교회 연합체의 급증",
+        "en": "Proliferation of denominations and associations",
+        "zh-TW": "宗派與教會聯合組織激增"
+      },
+      "text": {
+        "ko": "프롤라데스는 1999년까지 설립 연도를 확인한 교단·선교단체 97곳 가운데 1950~1969년에 22곳, 1970년대에 21곳, 1980년대와 1990년대에 각 17곳이 세워졌다고 집계했다. 같은 자료는 복음주의 교단과 교회 연합체가 최소 500개라고 추정한다.",
+        "en": "Of the 97 denominations and mission agencies whose founding year PROLADES could record up to 1999, 22 were founded in 1950–1969, 21 in the 1970s and 17 in each of the 1980s and 1990s. The same document estimates at least 500 evangelical denominations and church associations in the country.",
+        "zh-TW": "截至1999年，PROLADES能記錄創立年份的97個宗派與差會中，1950至1969年有22個，1970年代有21個，1980年代與1990年代各有17個。同一份資料估計全國至少有500個福音派宗派與教會聯合組織。"
+      },
+      "sources": [
+        1
+      ]
+    },
+    {
+      "year": "1956–1988",
+      "from": 1956,
+      "to": 1988,
+      "tags": [
+        "founding"
+      ],
+      "title": {
+        "ko": "루터교회의 형성",
+        "en": "Lutheran churches take shape",
+        "zh-TW": "路德會的形成"
+      },
+      "text": {
+        "ko": "1956년 독일어권 루터교회가 미주리 시노드 루터교회와 교류 관계를 맺었고, 1964년 코스타리카·파나마 루터교회협회가 세워졌으며, 1988년에는 중앙아메리카 루터교회 연합(CILCA)에 속한 코스타리카 루터교회(ILCO)가 설립됐다.",
+        "en": "In 1956 a German-speaking Lutheran church established fraternal relations with the Lutheran Church–Missouri Synod; the Association of Lutheran Churches of Costa Rica and Panama followed in 1964, and in 1988 the Costa Rican Lutheran Church (ILCO), affiliated with the Communion of Lutheran Churches of Central America (CILCA), was founded.",
+        "zh-TW": "1956年，一間德語路德會與密蘇里會議路德教會建立友好關係；1964年成立哥斯大黎加與巴拿馬路德教會協會；1988年成立隸屬中美洲路德教會聯誼會（CILCA）的哥斯大黎加路德教會（ILCO）。"
+      },
+      "sources": [
+        1
+      ]
+    },
+    {
+      "year": "1984–1985",
+      "from": 1984,
+      "to": 1985,
+      "tags": [
+        "founding",
+        "split_union"
+      ],
+      "title": {
+        "ko": "개혁·장로교 계열의 출발",
+        "en": "Reformed and Presbyterian bodies emerge",
+        "zh-TW": "改革宗與長老會團體出現"
+      },
+      "text": {
+        "ko": "1983년 북미 기독개혁교회가 코스타리카에서 선교를 시작했고, 1984년에는 코스타리카개혁·장로교회협회가 분립했다. 1985년에는 성경교회협회(AIBC)에서 갈라진 FIEC가 세워졌고, 이는 지금의 코스타리카복음장로교회로 이어졌다.",
+        "en": "The Christian Reformed Church in North America began a mission in 1983, and in 1984 the Association of Reformed and Presbyterian Churches of Costa Rica split from it. In 1985 the FIEC, a division of the AIBC, was formed; it is now the Evangelical Presbyterian Church of Costa Rica.",
+        "zh-TW": "北美基督教改革宗教會於1983年開始在哥斯大黎加宣教；1984年哥斯大黎加改革宗與長老會協會由此分出。1985年，從AIBC分出的FIEC成立，即今日的哥斯大黎加福音長老教會。"
+      },
+      "sources": [
+        1
+      ]
+    },
+    {
+      "year": "2018",
+      "from": 2018,
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "2018년 대선과 복음주의 후보",
+        "en": "The 2018 election and an evangelical candidate",
+        "zh-TW": "2018年大選與福音派候選人"
+      },
+      "text": {
+        "ko": "복음주의 의원 파브리시오 알바라도(국가회복당, PRN)는 동성결혼에 대한 반대 정서 속에 2월 4일 1차 투표에서 근소하게 1위를 했으나, 4월 1일 결선에서 시민행동당의 카를로스 알바라도에게 39.3% 대 60.7%로 졌다. CIEP-UCR이 앞서 10월 조사에서 파브리시오 알바라도 지지자의 70%가 복음주의자라고 밝혔다.",
+        "en": "The evangelical congressman Fabricio Alvarado (National Restoration Party, PRN) narrowly won the first round on 4 February amid opposition to same-sex marriage, but lost the 1 April runoff to Carlos Alvarado of the Citizen Action Party, 39.3% to 60.7%. An earlier October survey by CIEP-UCR found that 70% of his voters were evangelical.",
+        "zh-TW": "福音派國會議員法布里西奧·阿爾瓦拉多（國家復興黨，PRN）在反對同性婚姻的氛圍中，於2月4日的第一輪投票以些微差距領先，但4月1日決選以39.3%對60.7%敗給公民行動黨的卡洛斯·阿爾瓦拉多。CIEP-UCR先前10月的調查顯示，他的支持者中有70%是福音派。"
+      },
+      "sources": [
+        7,
+        4
+      ]
+    }
+  ],
+  "issues": [
+    {
+      "asOf": "2018",
+      "tags": [
+        "statistics"
+      ],
+      "title": {
+        "ko": "복음주의자 22%, 가톨릭 52%",
+        "en": "Evangelicals 22%, Catholics 52%",
+        "zh-TW": "福音派22%，天主教52%"
+      },
+      "text": {
+        "ko": "2018년 2월 27~28일 CIEP-UCR 휴대전화 조사에서 가톨릭은 52%로 2016년 11월의 72%에서 줄었고, 복음주의자는 22%로 10%포인트 늘었으며, 무종교는 17%였다. 조사 방식이 유선에서 휴대전화로 바뀌었다는 점을 감안해야 한다.",
+        "en": "In a CIEP-UCR mobile-phone survey of 27–28 February 2018, Catholics were 52%, down from 72% in November 2016; evangelicals were 22%, up 10 points; and 17% had no religion. The earlier survey was by landline, so the two are not strictly comparable.",
+        "zh-TW": "CIEP-UCR於2018年2月27至28日以手機進行的調查顯示，天主教徒占52%，低於2016年11月的72%；福音派占22%，增加10個百分點；無宗教者占17%。先前的調查採市話，兩者不完全可比。"
+      },
+      "sources": [
+        4
+      ]
+    },
+    {
+      "asOf": "2021",
+      "tags": [
+        "statistics"
+      ],
+      "title": {
+        "ko": "2021년 조사: 복음주의 19.8%, 무종교 27%",
+        "en": "2021 survey: evangelicals 19.8%, no religion 27%",
+        "zh-TW": "2021年調查：福音派19.8%，無宗教27%"
+      },
+      "text": {
+        "ko": "2021년 5월 10~19일 CIEP-UCR 전화 조사(813명, 오차 3%포인트)에서 가톨릭은 47.5%, 복음주의·신오순절은 19.8%(2019년 11월 21.6%), 무신론·불가지론자는 27%(19.9%)였다. 복음주의 비율의 변화는 오차 범위 안이다.",
+        "en": "In a CIEP-UCR telephone survey of 10–19 May 2021 (813 people, margin of error 3 points), 47.5% were Catholic, 19.8% evangelical or neo-Pentecostal (21.6% in November 2019) and 27% atheist or agnostic (19.9%). The change in the evangelical share is within the margin of error.",
+        "zh-TW": "CIEP-UCR於2021年5月10至19日的電話調查（813人，誤差3個百分點）顯示，天主教徒占47.5%，福音派或新五旬節派占19.8%（2019年11月為21.6%），無神論或不可知論者占27%（19.9%）。福音派比例的變化在誤差範圍內。"
+      },
+      "sources": [
+        5
+      ]
+    },
+    {
+      "asOf": "2011",
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "가톨릭 국교와 신앙의 자유",
+        "en": "A Catholic state religion with freedom of worship",
+        "zh-TW": "天主教為國教，同時保障信仰自由"
+      },
+      "text": {
+        "ko": "1949년 헌법(2011년 개정본) 제75조는 가톨릭 사도 로마 종교를 국가의 종교로 정하고 국가가 그 유지에 기여한다고 규정한다. 같은 조항은 보편 도덕과 선량한 풍속에 어긋나지 않는 한 다른 신앙을 공화국에서 자유롭게 실천할 수 있다고 허용한다.",
+        "en": "Article 75 of the 1949 constitution (as revised in 2011) makes the Roman, Catholic, Apostolic Religion that of the State, which contributes to its maintenance, while allowing other beliefs to be freely practised in the Republic as long as they do not conflict with universal morality or good customs.",
+        "zh-TW": "1949年憲法（2011年修訂本）第75條規定羅馬天主教為國家宗教，國家負責其維持；同一條文也允許其他信仰在共和國內自由實踐，只要不違反普世道德與善良風俗。"
+      },
+      "sources": [
+        6
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "Cronología de la fundación de agencias misioneras y denominaciones del movimiento protestante en Costa Rica, 1845-2010",
+      "publisher": "PROLADES (Programa Latinoamericano de Estudios Sociorreligiosos), Estudio Nacional 2013-2014",
+      "url": "https://www.ranchocolibri.net/prolades/cri-estudio-nacional-2014-final/cri_cronologia_1845-2010.pdf",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 2,
+      "title": "El protestantismo en Costa Rica, su arraigo y consolidación en los siglos XIX – XX",
+      "publisher": "Orellana Urtubia, Pérez Barría y Colombo, Intus-Legere Historia (Universidad Adolfo Ibáñez); abstract read on the Universidad de Chile journals portal",
+      "url": "https://revistaschilenas.uchile.cl/handle/2250/242592",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 3,
+      "title": "UBL, Latin American Bible University",
+      "publisher": "Mission 21",
+      "url": "https://mission-21.org/en/partner/ubl-latin-american-bible-university",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 4,
+      "title": "Ahora solo la mitad de los ticos se declara católica",
+      "publisher": "Semanario Universidad (Universidad de Costa Rica), 6 March 2018",
+      "url": "https://semanariouniversidad.com/destacadas/ahora-solo-la-mitad-los-ticos-se-declara-catolica/",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 5,
+      "title": "Encuesta CIEP-UCR evidencia a una Costa Rica estatista y menos religiosa",
+      "publisher": "Semanario Universidad (Universidad de Costa Rica), 7 July 2021",
+      "url": "https://semanariouniversidad.com/pais/encuesta-ciep-ucr-evidencia-a-una-costa-rica-estatista-y-menos-religiosa/",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 6,
+      "title": "Costa Rica 1949 (rev. 2011) Constitution",
+      "publisher": "Constitute Project",
+      "url": "https://www.constituteproject.org/constitution/Costa_Rica_2011?lang=en",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 7,
+      "title": "Costa Rica Update: Carlos Alvarado Wins Presidency in Landslide",
+      "publisher": "Americas Society/Council of the Americas (AS/COA), 2 April 2018",
+      "url": "https://as-coa.org/articles/costa-rica-update-carlos-alvarado-wins-presidency-landslide",
+      "accessed": "2026-12-11"
+    }
+  ]
+}
