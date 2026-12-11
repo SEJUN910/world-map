@@ -1,0 +1,268 @@
+{
+  "country": "ml",
+  "status": "published",
+  "updated": "2026-12-11",
+  "firstYear": 1923,
+  "title": {
+    "ko": "말리 개신교 역사",
+    "en": "Protestant history of Mali",
+    "zh-TW": "馬利基督新教歷史"
+  },
+  "summary": {
+    "ko": "1923년 시카소의 첫 선교연합(C&MA) 교회부터 1963년 국가 인정, 2012년 북부 점령과 선교사 납치, 인구의 95%가 무슬림인 오늘의 소수 교회까지 정리했다.",
+    "en": "Protestantism in Mali from the first Christian and Missionary Alliance church in Sikasso in 1923 and state recognition in 1963 to the 2012 northern occupation, the kidnapping of a missionary and a small church in a 95% Muslim country.",
+    "zh-TW": "從1923年錫卡索的第一間基督教宣道會教會、1963年獲政府承認，到2012年北部被佔領、宣教士遭綁架，以及在95%為穆斯林的國家中屬少數的教會現況。"
+  },
+  "overview": {
+    "ko": [
+      "말리의 개신교는 프랑스령 수단 시기인 1923년 기독교선교연합(C&MA)이 남부 시카소에서 첫 교회를 세우며 시작된 것으로 기록된다. 이후 선교 거점이 톰북투, 가오, 쿠티알라 등으로 넓어졌고, 1950년대 후반에는 쿠티알라와 요로소 일대에서 밤바라어 성경 번역 작업이 진행됐다. 독립 직후인 1963년 4월 2일 정부가 교회를 공식 인정했고, 교회는 말리인 지도부로 넘어갔다.",
+      "2006년에는 약 100만 명이 쓰는 마시나 풀풀데어로 신약성경이 나왔다. 2012년 3월 쿠데타 이후 북부 톰북투·가오·키달이 무장 단체에 넘어갔고, 오픈도어는 교회들이 문을 닫았고 신자 대부분이 남쪽으로 피했다고 보고했다. 같은 해 톰북투의 스위스 선교사 베아트리체 스퇴클리가 납치됐다가 풀려났고, 2016년 다시 납치돼 2020년 사망한 것으로 알려졌다.",
+      "미국 국무부 2023년 보고서에 따르면 말리 인구의 약 95%가 무슬림이며, 기독교인은 대략 3분의 2가 가톨릭, 3분의 1이 개신교다. 2023년 7월 헌법은 세속 국가와 종교의 자유를 명시했으나, 모프티 지역의 개신교 지도자들은 극단주의 세력 아래 면사포 강요와 세금, 징집 문제를 우려했다."
+    ],
+    "en": [
+      "Protestantism in Mali is recorded as beginning in 1923, in French Sudan, when the Christian and Missionary Alliance (C&MA) started its first church in Sikasso in the south. Stations later opened in Timbuktu, Gao, Koutiala and elsewhere, and in the late 1950s a Bambara Bible translation project was under way around Koutiala and Yorosso. Soon after independence, on 2 April 1963, the government officially recognised the church, which passed into Malian leadership.",
+      "In 2006 a New Testament appeared in Maasina Fulfulde, a language with over one million speakers in Mali. After the March 2012 coup, armed groups took over Timbuktu, Gao and Kidal in the north; Open Doors reported that churches were closed and most Christians fled south. In the same year the Swiss missionary Beatrice Stöckli was abducted in Timbuktu and released; she was abducted again in 2016 and reportedly killed in 2020.",
+      "According to the US State Department's 2023 report, about 95% of Malians are Muslim, and of the Christians roughly two-thirds are Catholic and one-third Protestant. A July 2023 constitution defines the state as secular and protects freedom of religion, while Protestant leaders in Mopti described veiling, taxes and conscription under extremist influence as threats to Christian communities."
+    ],
+    "zh-TW": [
+      "馬利的基督新教，一般記載始於法屬蘇丹時期的1923年，基督教宣道會（C&MA）在南部錫卡索建立第一間教會。其後宣教據點擴及廷巴克圖、加奧、庫提亞拉等地，1950年代後期在庫提亞拉與約羅索一帶展開班巴拉語聖經翻譯工作。獨立後不久的1963年4月2日，政府正式承認該教會，教會領導權移交馬利人。",
+      "2006年，約有百萬人使用的馬西納富拉語出版了新約聖經。2012年3月政變後，北部的廷巴克圖、加奧與基達勒落入武裝團體手中；開放之門（Open Doors）報告教會被關閉，多數基督徒南逃。同年，瑞士宣教士斯特克利（Beatrice Stöckli）在廷巴克圖遭綁架後獲釋，2016年再度被綁，據報於2020年遇害。",
+      "依美國國務院2023年報告，馬利約95%人口為穆斯林；基督徒中約三分之二為天主教徒、三分之一為新教徒。2023年7月的憲法規定國家世俗並保障宗教自由，但莫普提的新教領袖指出，極端勢力影響下強制戴面紗、徵稅與徵兵，對基督徒社群構成威脅。"
+    ]
+  },
+  "events": [
+    {
+      "year": "1923",
+      "from": 1923,
+      "tags": ["mission", "founding"],
+      "title": {
+        "ko": "시카소의 첫 C&MA 교회",
+        "en": "First Alliance church in Sikasso",
+        "zh-TW": "錫卡索的第一間宣道會教會"
+      },
+      "text": {
+        "ko": "기독교선교연합(C&MA)의 선교 활동으로 당시 프랑스령 수단이던 남부 시카소에서 말리의 첫 C&MA 교회가 시작됐다. 이후 톰북투, 가오, 쿠티알라 등에 선교 거점이 생겼고 여러 민족 출신이 신앙을 받아들였다.",
+        "en": "Through the work of the Christian and Missionary Alliance, the first C&MA church in Mali began in Sikasso, then in French Sudan. Stations later opened in Timbuktu, Gao, Koutiala and other places, and people of several ethnic groups converted.",
+        "zh-TW": "透過基督教宣道會（C&MA）的宣教工作，馬利第一間宣道會教會在當時屬法屬蘇丹的南部錫卡索成立。其後在廷巴克圖、加奧、庫提亞拉等地設立據點，不同族群的人陸續信主。"
+      },
+      "sources": [1]
+    },
+    {
+      "year": "1957",
+      "from": 1957,
+      "tags": ["bible", "social"],
+      "title": {
+        "ko": "밤바라어 성경 번역 작업과 성경학교",
+        "en": "Bambara Bible work and a Bible college",
+        "zh-TW": "班巴拉語聖經翻譯與聖經學校"
+      },
+      "text": {
+        "ko": "말리인 목회자 카쑴 케이타(약 1937~2006)는 1957년 은토로소의 성경학교에 들어갔고, 1950년대 후반 선교사 L. 라이트와 함께 쿠티알라와 요로소에서 밤바라어 성경 번역 작업에 참여했다. 케이타는 1966년 바마코에서 목사로 안수받았다.",
+        "en": "The Malian pastor Kassoum Keita (c. 1937–2006) joined a Bible college at N'Torosso in 1957 and, in the late 1950s, worked with the missionary L. Wright on a Bambara Bible translation project in Koutiala and Yorosso. He was ordained a pastor in Bamako in 1966.",
+        "zh-TW": "馬利牧師凱塔（Kassoum Keita，約1937–2006）於1957年進入恩托羅索的聖經學校，1950年代後期與宣教士萊特（L. Wright）在庫提亞拉和約羅索參與班巴拉語聖經翻譯計畫。1966年他在巴馬科按立為牧師。"
+      },
+      "sources": [2]
+    },
+    {
+      "year": "1963",
+      "from": 1963,
+      "tags": ["founding", "politics"],
+      "title": {
+        "ko": "정부의 교회 공식 인정과 이름 변경",
+        "en": "Government recognition and a new name",
+        "zh-TW": "政府正式承認與更名"
+      },
+      "text": {
+        "ko": "독립 몇 해 뒤 C&MA 지도자들은 말리인에게 지도권을 넘겼고, 1963년 4월 2일 정부가 교회를 '말리 복음주의 기독교회'(Église Chrétienne Évangélique au Mali)로 공식 인정했다. 1974년 교회 이름은 Christian Evangelical Church of Mali로 바뀌었다.",
+        "en": "A few years after independence C&MA leaders moved to national leadership, and on 2 April 1963 the government officially recognised the church as the Église Chrétienne Évangélique au Mali. In 1974 it was renamed the Christian Evangelical Church of Mali.",
+        "zh-TW": "獨立數年後，宣道會領袖將領導權交給馬利人；1963年4月2日政府正式承認該教會為「馬利福音派基督教會」（Église Chrétienne Évangélique au Mali）。1974年改名為 Christian Evangelical Church of Mali。"
+      },
+      "sources": [1]
+    },
+    {
+      "year": "2006",
+      "from": 2006,
+      "tags": ["bible"],
+      "title": {
+        "ko": "마시나 풀풀데어 신약성경",
+        "en": "New Testament in Maasina Fulfulde",
+        "zh-TW": "馬西納富拉語新約聖經"
+      },
+      "text": {
+        "ko": "2006년 12월 말리의 풀베족이 쓰는 마시나 풀풀데어 신약성경이 나왔다고 선교사들이 알렸다. 스콧·메리 크릭모어가 초안을 만들고 위클리프성경번역회와 노르웨이선교회 번역자들이 개정했으며, 기독교개혁교회 선교사들이 마을에서 검토했다. 이 언어를 쓰는 사람은 말리에 100만 명이 넘는다고 한다.",
+        "en": "In December 2006 missionaries announced that a New Testament was available in Maasina Fulfulde, the language of the Fulbe in Mali. Scott and Mary Crickmore made the first draft, Wycliffe Bible Translators and Norwegian Mission Society translators revised it, and Christian Reformed Church missionaries tested it in villages. The article says over one million people in Mali speak it.",
+        "zh-TW": "2006年12月，宣教士宣布馬利富拉尼人使用的馬西納富拉語新約聖經問世。克里克莫爾（Scott與Mary Crickmore）夫婦完成初稿，威克理夫聖經翻譯會與挪威宣教會的翻譯者負責修訂，基督教改革宗教會的宣教士則在村落中試讀檢驗。報導指馬利有逾一百萬人使用此語言。"
+      },
+      "sources": [3]
+    },
+    {
+      "year": "2012",
+      "from": 2012,
+      "tags": ["persecution", "politics"],
+      "title": {
+        "ko": "북부 점령과 교회 폐쇄",
+        "en": "Northern occupation and church closures",
+        "zh-TW": "北部遭佔領與教會關閉"
+      },
+      "text": {
+        "ko": "2012년 3월 22일 쿠데타 뒤 투아레그 반군과 이슬람 무장 단체가 북부를 장악했고, 4월에는 키달·가오·톰북투를 통제했다. 오픈도어는 '모든 교회가 문을 닫았다'고 전했으며, 신자 대부분이 북부를 떠나 남쪽으로 피했고 버려진 교회는 몰수되거나 파괴됐다고 보고했다.",
+        "en": "After the coup of 22 March 2012, Tuareg rebels and Islamist armed groups took the north, controlling Kidal, Gao and Timbuktu by April. Open Doors said \"all the churches were closed\" and reported that most Christians fled the north, with abandoned churches later confiscated or destroyed.",
+        "zh-TW": "2012年3月22日政變後，圖阿雷格反抗軍與伊斯蘭武裝團體掌控北部，4月已控制基達勒、加奧與廷巴克圖。開放之門表示「所有教會都被關閉」，並報告多數基督徒逃離北部，被遺棄的教會後來遭沒收或毀壞。"
+      },
+      "sources": [4, 5]
+    },
+    {
+      "year": "2012",
+      "from": 2012,
+      "tags": ["persecution"],
+      "title": {
+        "ko": "톰북투 스위스 선교사 납치",
+        "en": "Swiss missionary abducted in Timbuktu",
+        "zh-TW": "廷巴克圖瑞士宣教士遭綁架"
+      },
+      "text": {
+        "ko": "2012년 4월 15일 무장 괴한들이 톰북투의 자택에서 스위스 선교사 베아트리체를 납치했다. 안사르 딘이 개입해 4월 24일 스위스 외교관에게 넘겨졌다.",
+        "en": "On 15 April 2012 gunmen took the Swiss missionary Beatrice from her home in Timbuktu. Ansar Dine intervened and handed her to Swiss diplomats on 24 April 2012.",
+        "zh-TW": "2012年4月15日，武裝分子從廷巴克圖住處綁走瑞士宣教士貝雅特麗絲；安薩爾丁（Ansar Dine）介入後，於4月24日將她交給瑞士外交人員。"
+      },
+      "sources": [6, 7]
+    },
+    {
+      "year": "2016–2020",
+      "from": 2016,
+      "to": 2020,
+      "tags": ["persecution"],
+      "title": {
+        "ko": "스퇴클리의 재납치와 사망 발표",
+        "en": "Stöckli abducted again; death announced",
+        "zh-TW": "斯特克利再度被綁與死訊"
+      },
+      "text": {
+        "ko": "베아트리체 스퇴클리는 2016년 1월 8일 톰북투 자택에서 다시 납치됐다. 2020년 10월 스위스 외교부는 그가 약 한 달 전 JNIM에 의해 살해된 것으로 보인다고 발표했으며, 정확한 경위는 확인되지 않았다.",
+        "en": "Beatrice Stöckli was taken again from her home in Timbuktu on 8 January 2016. In October 2020 the Swiss Foreign Ministry said she had apparently been killed by JNIM about a month earlier; the circumstances remain unclear.",
+        "zh-TW": "斯特克利（Beatrice Stöckli）於2016年1月8日再度在廷巴克圖住處被綁。2020年10月，瑞士外交部表示她約一個月前顯然已遭JNIM殺害，詳細經過仍不清楚。"
+      },
+      "sources": [6]
+    }
+  ],
+  "issues": [
+    {
+      "asOf": "2023",
+      "tags": ["statistics"],
+      "title": {
+        "ko": "무슬림 95%, 기독교인의 3분의 1이 개신교",
+        "en": "95% Muslim; one third of Christians Protestant",
+        "zh-TW": "95%為穆斯林，基督徒中三分之一為新教徒"
+      },
+      "text": {
+        "ko": "종교부 추정으로 인구의 약 95%가 무슬림이고 기독교인·전통 신앙인·무종교인을 합쳐 5% 미만이다. 미국 국무부 2023년 보고서는 기독교인의 약 3분의 2가 가톨릭, 3분의 1이 개신교라고 적었으며 정확한 개신교 인구는 제시하지 않았다.",
+        "en": "The Ministry of Religious Affairs estimates that about 95% of the population is Muslim, with Christians, followers of indigenous beliefs and the non-religious together under 5%. The 2023 US State Department report says about two-thirds of Christians are Catholic and one-third Protestant, and gives no exact Protestant figure.",
+        "zh-TW": "據宗教事務部估計，約95%人口為穆斯林，基督徒、傳統信仰者與無宗教者合計不到5%。美國國務院2023年報告指基督徒中約三分之二為天主教徒、三分之一為新教徒，但未提供確切的新教人數。"
+      },
+      "sources": [8]
+    },
+    {
+      "asOf": "2023",
+      "tags": ["politics"],
+      "title": {
+        "ko": "세속 헌법과 종교법 초안",
+        "en": "Secular constitution and a draft religion law",
+        "zh-TW": "世俗憲法與宗教法草案"
+      },
+      "text": {
+        "ko": "2023년 7월 헌법은 국가를 세속으로 규정하고 종교의 자유를 보장한다. 종교 단체는 공공 결사로 등록해야 하며, 2021년 각료회의가 채택한 종교법 초안은 2023년 말까지 계류 중이었다. 국가이행평의회의 종교 단체 몫 4석 중 2석은 개신교 측이 차지했다.",
+        "en": "The July 2023 constitution defines the state as secular and protects freedom of religion. Religious groups must register as public associations, and a draft religion law adopted by the Council of Ministers in 2021 was still pending at the end of 2023. Protestants held two of the four National Transition Council seats reserved for religious associations.",
+        "zh-TW": "2023年7月的憲法規定國家世俗並保障宗教自由。宗教團體須登記為公共社團；2021年部長會議通過的宗教法草案到2023年底仍未定案。過渡國家委員會為宗教團體保留的4個席次中，新教徒佔2席。"
+      },
+      "sources": [8]
+    },
+    {
+      "asOf": "2023",
+      "tags": ["persecution"],
+      "title": {
+        "ko": "중부 모프티의 안보 위협",
+        "en": "Security pressure in Mopti",
+        "zh-TW": "莫普提的安全壓力"
+      },
+      "text": {
+        "ko": "카리타스와 개신교 지도자들은 모프티 일부 지역에서 여성의 면사포 강요, 의무적 세금, 남성 징집이 있다고 설명하고 이를 기독교 공동체에 대한 위협으로 보았다. 일부 선교사는 외딴 지역의 극단주의 영향이 장기 사역에 영향을 줄 수 있다고 말했다.",
+        "en": "Caritas and Protestant leaders described women forced to wear veils, compulsory taxes and conscription of men in parts of Mopti, which they saw as threats to Christian communities. Some missionaries said extremist influence in remote areas could affect their long-term work.",
+        "zh-TW": "Caritas與新教領袖描述莫普提部分地區有婦女被迫戴面紗、強制徵稅與徵兵，視之為對基督徒社群的威脅。部分宣教士表示，偏遠地區的極端勢力影響可能衝擊其長期事工。"
+      },
+      "sources": [8]
+    },
+    {
+      "asOf": "2020",
+      "tags": ["persecution", "statistics"],
+      "title": {
+        "ko": "오픈도어 박해 순위",
+        "en": "Open Doors World Watch List ranking",
+        "zh-TW": "開放之門迫害排名"
+      },
+      "text": {
+        "ko": "말리는 2013년 오픈도어 세계 박해 순위에서 처음 7위에 올랐고, 2020년에는 29위였다고 보도됐다.",
+        "en": "Mali first appeared on the Open Doors World Watch List at No. 7 in the 2013 list and was reported at No. 29 in 2020.",
+        "zh-TW": "馬利於2013年首度登上開放之門世界觀察榜，排名第7；據報導，2020年排名第29。"
+      },
+      "sources": [5, 6]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "The Alliance in Mali: Growth and Continued Blessing",
+      "publisher": "Alliance World Fellowship (AWF)",
+      "url": "https://awf.world/awf-news/the-alliance-in-mali-growth-and-continued-blessing/",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 2,
+      "title": "Keita, Kassoum",
+      "publisher": "Dictionary of African Christian Biography (DACB)",
+      "url": "https://dacb.org/stories/mali/keita-kassoum/",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 3,
+      "title": "Malian translation of New Testament completed",
+      "publisher": "Banner of Truth Trust",
+      "url": "https://banneroftruth.org/uk/resources/articles/2006/malian-translation-of-new-testament-completed/",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 4,
+      "title": "World Report 2013: Mali",
+      "publisher": "Human Rights Watch",
+      "url": "https://www.hrw.org/world-report/2013/country-chapters/mali",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 5,
+      "title": "African Nations Surge Up Ranks of World's Worst Persecutors",
+      "publisher": "Christianity Today",
+      "url": "https://christianitytoday.com/news/2013/january/african-nations-surge-up-ranks-of-worlds-worst-persecutors.html",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 6,
+      "title": "Swiss Missionary Hostage Killed in Mali by Islamist Extremists",
+      "publisher": "Christianity Today",
+      "url": "https://www.christianitytoday.com/news/2020/october/swiss-missionary-hostage-killed-mali-islamist-extremist.html",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 7,
+      "title": "Swiss woman abducted in Mali's Timbuktu",
+      "publisher": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2012/4/16/swiss-woman-abducted-in-malis-timbuktu",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 8,
+      "title": "2023 Report on International Religious Freedom: Mali",
+      "publisher": "US Department of State (copy read on ecoi.net, Austrian Red Cross)",
+      "url": "https://www.ecoi.net/en/document/2111917.html",
+      "accessed": "2026-12-11"
+    }
+  ]
+}

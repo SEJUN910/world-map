@@ -1,0 +1,382 @@
+{
+  "country": "mw",
+  "status": "published",
+  "updated": "2026-12-11",
+  "firstYear": 1875,
+  "title": {
+    "ko": "말라위 개신교 역사",
+    "en": "Protestant history of Malawi",
+    "zh-TW": "馬拉威基督新教歷史"
+  },
+  "summary": {
+    "ko": "1861년 성공회 대학선교회와 1875·1876년 스코틀랜드 리빙스토니아·블랜타이어 선교부, 1915년 칠렘브웨 봉기, 1924년 중앙아프리카장로교회(CCAP) 출범을 거쳐 2018년 인구의 77.3%가 기독교인인 오늘까지 말라위 개신교의 흐름을 정리했습니다.",
+    "en": "Malawi's Protestant story: the Anglican UMCA of 1861, the Scottish Livingstonia (1875) and Blantyre (1876) missions, the Chilembwe rising of 1915, the CCAP formed in 1924–26, and a country 77.3% Christian in the 2018 census.",
+    "zh-TW": "從1861年的聖公會大學中非宣教會、1875與1876年蘇格蘭的利文斯通尼亞與布蘭泰爾宣教站、1915年奇倫布韋起事、1924年中非長老會（CCAP）成立，到2018年人口77.3%為基督徒的今日，整理馬拉威基督新教的發展。"
+  },
+  "overview": {
+    "ko": [
+      "말라위의 개신교는 탐험가 데이비드 리빙스턴이 1859년 말라위호(당시 니아사호)에 닿은 뒤 들어온 선교회들에서 시작됐다. 영국 성공회 계열의 중앙아프리카 대학선교회가 1861년 시레 고원에 첫 원정대를 보냈으나 곧 철수했고, 오래 남은 선교는 1875년 스코틀랜드 자유교회의 리빙스토니아 선교회(북부)와 1876년 스코틀랜드 교회의 블랜타이어 선교부(남부), 1889년 남아프리카 케이프 네덜란드개혁교회의 중부 선교(음베라, 이후 응코마)가 열었다. 이 선교회들은 학교와 의료, 치냐자어(치체와어) 성경 번역을 함께 이끌었다.",
+      "1900년 침례교 목사 존 칠렘브웨는 독립교회 프로비던스 산업선교회를 세웠고, 1915년 그의 추종자들이 식민지 농장을 공격한 봉기는 진압됐지만 오늘날 말라위의 민족주의를 상징하는 사건이 됐다. 세 선교회의 교회들은 1924~1926년 단계적으로 합쳐 중앙아프리카장로교회(CCAP)가 됐다. 반다 정권 말기인 1992년에는 가톨릭 주교단의 서한에 이어 CCAP를 비롯한 개신교 기관들이 다당제 요구에 힘을 보탰다.",
+      "2018년 인구조사에서 기독교인은 인구의 77.3%였고, 교파별로는 가톨릭 17.2%, CCAP 14.2%, 재림교·침례교·사도교회 계열 9.4%, 오순절 7.6%, 성공회 2.3%, 기타 기독교 26.6%로 집계됐다. 무슬림은 13.8%였다. 공립 초등학교의 종교 수업, 종교 단체 등록, 라스타파리 학생의 학교 입학과 같은 쟁점이 오늘의 과제로 남아 있다."
+    ],
+    "en": [
+      "Protestantism in Malawi grew out of the missions that followed David Livingstone to Lake Malawi (then Lake Nyasa) after 1859. The Anglican Universities' Mission to Central Africa sent a first expedition into the Shire Highlands in 1861 but soon withdrew. The lasting missions were the Free Church of Scotland's Livingstonia mission in the north (1875), the Church of Scotland's Blantyre mission in the south (1876) and, from 1889, the Dutch Reformed Church of the Cape in the centre, first at Mvera and later at Nkhoma. Together they led schools, medical work and the translation of the Bible into Chinyanja (Chichewa).",
+      "In 1900 the Baptist minister John Chilembwe founded the independent Providence Industrial Mission, and in 1915 a rising by his followers against colonial estates, quickly put down, became a lasting symbol of Malawian nationalism. The churches of the three missions merged in stages in 1924–1926 into the Church of Central Africa Presbyterian (CCAP). Near the end of the Banda era, in 1992, a Catholic bishops' letter was followed by statements from the CCAP and other Protestant bodies in support of calls for multiparty politics.",
+      "In the 2018 census 77.3% of Malawians were Christian: Roman Catholic 17.2%, CCAP 14.2%, Seventh Day Adventist/Baptist/Apostolic 9.4%, Pentecostal 7.6%, Anglican 2.3% and other Christians 26.6%, against 13.8% Muslim. Religious instruction in public primary schools, the registration of religious groups and the schooling of Rastafarian children are among the questions in the news today."
+    ],
+    "zh-TW": [
+      "馬拉威的基督新教，起於1859年李文斯頓抵達馬拉威湖（當時稱尼亞薩湖）之後前來的各宣教會。英國聖公會的大學中非宣教會於1861年派出首支遠征隊進入希爾高地，隨即撤出；真正長久留下的是1875年蘇格蘭自由教會在北部的利文斯通尼亞宣教站、1876年蘇格蘭教會在南部的布蘭泰爾宣教站，以及1889年起南非開普荷蘭改革宗教會在中部的工作（先在姆韋拉，後遷至恩科馬）。這些宣教會同時推動學校、醫療與齊尼揚加語（奇切瓦語）聖經的翻譯。",
+      "1900年，浸信會牧師約翰·奇倫布韋創立獨立教會「普羅維登斯工業宣教會」；1915年他的追隨者攻擊殖民地農場，起事雖迅速被鎮壓，卻成為馬拉威民族主義的象徵。三個宣教會的教會於1924至1926年分階段合併為中非長老會（CCAP）。班達政權末期的1992年，天主教主教團的牧函之後，CCAP等基督新教機構也聲援多黨政治的呼聲。",
+      "2018年人口普查中，77.3%的馬拉威人是基督徒：天主教17.2%、CCAP 14.2%、基督復臨安息日會／浸信會／使徒教會系9.4%、五旬節派7.6%、聖公會2.3%、其他基督徒26.6%；穆斯林占13.8%。公立小學的宗教課、宗教團體登記，以及拉斯塔法里教徒學童的入學，是目前仍受關注的課題。"
+    ]
+  },
+  "events": [
+    {
+      "year": "1861–1862",
+      "from": 1861,
+      "to": 1862,
+      "tags": ["mission"],
+      "title": {
+        "ko": "대학선교회(UMCA)의 첫 원정",
+        "en": "The Universities' Mission to Central Africa arrives",
+        "zh-TW": "大學中非宣教會首度入境"
+      },
+      "text": {
+        "ko": "1857년 리빙스턴의 호소 끝에 세워진 성공회 계열의 중앙아프리카 대학선교회(UMCA)는 1861년 찰스 매켄지 주교의 인솔로 시레 고원에 첫 원정대를 보냈다. 매켄지는 1862년 1월 숨졌고 선교회는 철수했다. 1884년 찰스 잰슨과 윌리엄 퍼시벌 존슨이 육로로 니아사 호수에 닿으면서 호수 지역의 성공회 선교가 이어졌다.",
+        "en": "The Universities' Mission to Central Africa (UMCA), an Anglican mission founded after David Livingstone's 1857 appeal, sent its first expedition under Bishop Charles Mackenzie into the Shire Highlands in 1861. Mackenzie died in January 1862 and the mission withdrew. In 1884 Charles Janson and William Percival Johnson reached Lake Nyasa overland, and Anglican work on the lake continued from there.",
+        "zh-TW": "1857年李文斯頓呼籲後成立的英國聖公會「大學中非宣教會」（UMCA），於1861年由查爾斯·麥肯齊（Charles Mackenzie）主教率領首支遠征隊進入希爾高地。麥肯齊於1862年1月去世，宣教會隨後撤出。1884年，查爾斯·詹森（Charles Janson）與威廉·珀西瓦爾·強森（William Percival Johnson）由陸路抵達尼亞薩湖，湖區的聖公會工作由此延續。"
+      },
+      "sources": [13, 17]
+    },
+    {
+      "year": "1875",
+      "from": 1875,
+      "tags": ["mission", "founding"],
+      "title": {
+        "ko": "스코틀랜드 자유교회의 리빙스토니아 선교회",
+        "en": "The Free Church of Scotland's Livingstonia mission",
+        "zh-TW": "蘇格蘭自由教會的利文斯通尼亞宣教站"
+      },
+      "text": {
+        "ko": "1875년 스코틀랜드 자유교회의 리빙스토니아 선교회 선구대가 말라위에 도착했고, 의사 로버트 로스가 의무관으로 합류했다. 첫 거점은 말라위호 남쪽 끝의 케이프 매클리어였으나, 로스는 본부를 호수 동안의 반다웨로 옮겨 오늘의 말라위 북부와 잠비아 북동부로 선교를 넓혔다. 로스는 1878년 선교회의 책임자가 됐다.",
+        "en": "In 1875 the pioneer party of the Free Church of Scotland's Livingstonia mission reached Malawi, with Robert Laws joining as medical officer. The first site was Cape Maclear at the southern end of the lake; Laws later moved the headquarters to Bandawe on the eastern shore, from where the mission reached what is now northern Malawi and north-eastern Zambia. He became head of the mission in 1878.",
+        "zh-TW": "1875年，蘇格蘭自由教會利文斯通尼亞宣教團的先遣隊抵達馬拉威，羅伯特·勞斯（Robert Laws）以醫務官身分加入。第一處據點在馬拉威湖南端的馬克萊爾角，後來勞斯把總部遷到湖東岸的班達韋，宣教範圍擴及今日馬拉威北部與尚比亞東北部。他於1878年成為宣教團負責人。"
+      },
+      "sources": [4, 6]
+    },
+    {
+      "year": "1876",
+      "from": 1876,
+      "tags": ["mission", "founding"],
+      "title": {
+        "ko": "스코틀랜드 교회의 블랜타이어 선교부",
+        "en": "The Church of Scotland's Blantyre mission",
+        "zh-TW": "蘇格蘭教會的布蘭泰爾宣教站"
+      },
+      "text": {
+        "ko": "1876년 스코틀랜드 교회(Church of Scotland)가 남부에 블랜타이어 선교부를 세웠다. 이름은 리빙스턴의 출생지에서 땄고, 선교부는 교인 30명으로 시작했다고 오늘의 블랜타이어 시노드는 설명한다.",
+        "en": "In 1876 the Church of Scotland founded the Blantyre mission in the south. It was named after Livingstone's birthplace and, according to the present Blantyre Synod, began with 30 members.",
+        "zh-TW": "1876年，蘇格蘭教會在南部設立布蘭泰爾宣教站。名稱取自李文斯頓的出生地；據今日的布蘭泰爾議會（Blantyre Synod）說明，宣教站起初只有30名會友。"
+      },
+      "sources": [3, 5]
+    },
+    {
+      "year": "1889",
+      "from": 1889,
+      "tags": ["mission", "founding"],
+      "title": {
+        "ko": "네덜란드개혁교회의 중부 선교와 응코마",
+        "en": "The Dutch Reformed Church begins work in central Malawi",
+        "zh-TW": "荷蘭改革宗教會在中部開展工作"
+      },
+      "text": {
+        "ko": "1889년 남아프리카 케이프 네덜란드개혁교회(DRC)의 선교사들이 중부 말라위에서 일을 시작했다. 첫 거점은 음베라였고 이후 응코마로 옮겼다. 목사선교연합의 노력으로 교회의 공식 결정 없이 시작된 이 일은 1903년에야 DRC가 선교사들에 대한 책임을 공식적으로 졌고, 응코마 시노드의 뿌리가 됐다.",
+        "en": "In 1889 missionaries of the Dutch Reformed Church of the Cape in South Africa began work in central Malawi, first at Mvera and later at Nkhoma. The effort came from the Ministers' Mission Union rather than a church decision, and the DRC formally took responsibility for its missionaries only in 1903; the work became the Nkhoma Synod.",
+        "zh-TW": "1889年，南非開普荷蘭改革宗教會（DRC）的宣教士開始在馬拉威中部工作，先設於姆韋拉（Mvera），後遷至恩科馬（Nkhoma）。這項工作出自牧師宣教聯盟（Ministers' Mission Union）的努力而非教會的正式決議，DRC直到1903年才正式為其宣教士負責；這項工作後來成為恩科馬議會（Nkhoma Synod）。"
+      },
+      "sources": [5, 7, 9]
+    },
+    {
+      "year": "1891",
+      "from": 1891,
+      "tags": ["social"],
+      "title": {
+        "ko": "호수 위 고원의 오버툰 학원",
+        "en": "The Overtoun Institution at Khondowe",
+        "zh-TW": "康多韋高原的奧弗頓學院"
+      },
+      "text": {
+        "ko": "1891년 로버트 로스가 케이프 식민지의 러브데일을 본보기로 콘도웨 고원에 오버툰 학원을 세우기 시작했다. 학원은 리빙스토니아 선교회의 초등학교 망을 이끄는 중심이 됐다.",
+        "en": "In 1891 Robert Laws began the Overtoun Institution on the Khondowe plateau, modelled on Lovedale in the Cape Colony. It became the anchor of the Livingstonia mission's growing network of primary schools.",
+        "zh-TW": "1891年，羅伯特·勞斯仿照開普殖民地的洛夫代爾（Lovedale）學院，在康多韋（Khondowe）高原開始興辦奧弗頓學院（Overtoun Institution）。這所學院成為利文斯通尼亞宣教團日漸擴大的小學網絡的核心。"
+      },
+      "sources": [4]
+    },
+    {
+      "year": "1893–1922",
+      "from": 1893,
+      "to": 1922,
+      "tags": ["bible"],
+      "title": {
+        "ko": "치냐자어(치체와어) 성경 《부쿠 로파툴리카》",
+        "en": "The Chinyanja (Chichewa) Bible, Buku Lopatulika",
+        "zh-TW": "齊尼揚加語（奇切瓦語）聖經《Buku Lopatulika》"
+      },
+      "text": {
+        "ko": "블랜타이어의 데이비드 클레멘트 스콧이 번역한 복음서가 1893년, 신약이 1896년 인쇄됐다. 1900년 망고치 선교사 회의에서 번역위원회가 꾸려졌고 응코마의 윌리엄 머레이가 1903년부터 아프리카인 번역자들과 일했다. 신약은 1906년 출간됐고 구약은 1919년 완성돼, 1922년 스코틀랜드 국립성서공회가 《부쿠 로파툴리카》 1만 5500부를 인쇄했다(말라위 도착은 1923년). 이후 1936년, 1966년, 2014년에 개정됐다.",
+        "en": "David Clement Scott of Blantyre had the Gospels printed in 1893 and the New Testament in 1896. A translation commission was formed at a missionaries' meeting in Mangochi in 1900, and William Murray of Nkhoma worked full time with African translators from 1903. The New Testament appeared in 1906 and the Old Testament was finished in 1919; in 1922 the National Bible Society of Scotland printed 15,500 copies of Buku Lopatulika, which reached Malawi in 1923. It was revised in 1936, 1966 and 2014.",
+        "zh-TW": "布蘭泰爾的大衛·克萊門特·斯科特（David Clement Scott）翻譯的福音書於1893年、新約於1896年印行。1900年在曼戈奇（Mangochi）的宣教士會議上成立翻譯委員會，恩科馬的威廉·默里（William Murray）自1903年起全職與非洲籍翻譯者共同工作。新約於1906年出版，舊約於1919年完成；1922年蘇格蘭國家聖經公會印製了15,500冊《Buku Lopatulika》，於1923年運抵馬拉威。此後於1936年、1966年與2014年修訂。"
+      },
+      "sources": [8]
+    },
+    {
+      "year": "1900",
+      "from": 1900,
+      "tags": ["founding", "social"],
+      "title": {
+        "ko": "칠렘브웨의 프로비던스 산업선교회",
+        "en": "John Chilembwe founds the Providence Industrial Mission",
+        "zh-TW": "奇倫布韋創立普羅維登斯工業宣教會"
+      },
+      "text": {
+        "ko": "침례교 선교사 조지프 부스의 조수로 1892~1895년 일한 존 칠렘브웨는 미국에서 공부하고 침례교 목사로 안수받아 1900년 귀국했다. 그는 남부 치라줄루 지역에 독립교회이자 학교인 프로비던스 산업선교회(PIM)를 세웠고, 선교회는 학교 일곱 곳으로 자랐다.",
+        "en": "John Chilembwe, who had worked as an assistant to the Baptist missionary Joseph Booth in 1892–1895, studied in the United States, was ordained a Baptist minister and returned in 1900. He founded the Providence Industrial Mission, an independent church and school network at Chiradzulu in the south, which grew to seven schools.",
+        "zh-TW": "約翰·奇倫布韋（John Chilembwe）在1892至1895年間擔任浸信會宣教士約瑟夫·布斯（Joseph Booth）的助手，後赴美求學並被按立為浸信會牧師，於1900年返回。他在南部奇拉祖盧（Chiradzulu）創立獨立教會兼學校的「普羅維登斯工業宣教會」（Providence Industrial Mission），後來發展為七所學校。"
+      },
+      "sources": [10, 11, 12]
+    },
+    {
+      "year": "1915",
+      "from": 1915,
+      "tags": ["politics"],
+      "title": {
+        "ko": "칠렘브웨 봉기",
+        "en": "The Chilembwe rising",
+        "zh-TW": "奇倫布韋起事"
+      },
+      "text": {
+        "ko": "1915년 1월 23일 칠렘브웨의 추종자들이 샤이어 고원의 유럽인 농장을 공격해 농장 관리자 윌리엄 저비스 리빙스턴을 비롯한 백인 남성 세 명을 죽였다. 봉기는 곧 진압됐고 칠렘브웨는 2월 3일 숨졌다. 식민 정부는 프로비던스 산업선교회를 폐쇄했고 선교회는 1926년 다니엘 샤프 말레케부 아래 다시 문을 열었다. 말라위는 칠렘브웨를 국민 영웅으로 기린다.",
+        "en": "On 23 January 1915 Chilembwe's followers attacked European estates in the Shire Highlands and killed three white men, among them the estate manager William Jervis Livingstone. The rising was quickly put down and Chilembwe was killed on 3 February. The colonial government closed the Providence Industrial Mission, which reopened in 1926 under Daniel Sharpe Malekebu. Malawi honours Chilembwe as a national hero.",
+        "zh-TW": "1915年1月23日，奇倫布韋的追隨者攻擊希爾高地的歐洲人農場，殺死包括農場經理威廉·傑維斯·利文斯頓（William Jervis Livingstone）在內的三名白人男子。起事很快被鎮壓，奇倫布韋於2月3日被殺。殖民政府關閉了普羅維登斯工業宣教會，該會於1926年在丹尼爾·夏普·馬萊克布（Daniel Sharpe Malekebu）領導下重新開放。馬拉威尊奇倫布韋為民族英雄。"
+      },
+      "sources": [11, 12, 16]
+    },
+    {
+      "year": "1924–1926",
+      "from": 1924,
+      "to": 1926,
+      "tags": ["founding", "split_union"],
+      "title": {
+        "ko": "중앙아프리카장로교회(CCAP) 출범",
+        "en": "The Church of Central Africa Presbyterian is formed",
+        "zh-TW": "中非長老會（CCAP）成立"
+      },
+      "text": {
+        "ko": "리빙스토니아와 블랜타이어 선교회의 교회들은 1911년 합동에 합의했으나 제1차 세계대전으로 미뤄졌고, 1924년 9월 중앙아프리카장로교회(CCAP)로 합쳤다. 네덜란드개혁교회의 응코마 선교회는 인종과 교리를 둘러싼 이견과 협상 끝에, 나중에 탈퇴할 권리를 조건으로 1926년 합류했다.",
+        "en": "The churches of the Livingstonia and Blantyre missions had agreed to unite in 1911, but the First World War delayed it, and in September 1924 they formed the Church of Central Africa Presbyterian (CCAP). The Dutch Reformed Nkhoma mission joined in 1926 after negotiations over race and doctrine, with a right to withdraw later.",
+        "zh-TW": "利文斯通尼亞與布蘭泰爾兩個宣教會的教會在1911年同意合併，但因第一次世界大戰延後，於1924年9月合組為中非長老會（CCAP）。荷蘭改革宗教會的恩科馬宣教會在就種族與教義問題協商後，附帶日後可退出的權利，於1926年加入。"
+      },
+      "sources": [5, 7, 15]
+    },
+    {
+      "year": "1992–1993",
+      "from": 1992,
+      "to": 1993,
+      "tags": ["politics"],
+      "title": {
+        "ko": "반다 정권 말기의 교회들",
+        "en": "The churches and the end of the Banda era",
+        "zh-TW": "班達時代末期的教會"
+      },
+      "text": {
+        "ko": "30년 넘게 이어진 반다 통치의 끝으로 이어진 1992년의 변화는 가톨릭 주교단의 사순절 사목서한에서 시작됐고, 다른 교파가 그 흐름을 이어 갔다. 리빙스토니아 시노드가 6월 9일 CCAP 총회에 성명을 냈고, 8월에는 말라위기독교협의회가 정부에 공개서한을 보냈으며 CCAP·성공회 등이 함께 쓴 건의서가 대통령에게 전달됐다. 블랜타이어 시노드는 1993년 집권당과 가까웠던 과거를 인정하고, 정부에 목회적으로 말할 힘을 잃었다고 밝혔다.",
+        "en": "The changes of 1992 that led to the end of more than 30 years of Banda's rule were, in one scholar's account, sparked by the Catholic bishops' Lenten pastoral letter and sustained by other denominations. The Synod of Livingstonia issued a statement to the CCAP General Synod on 9 June 1992, the Christian Council of Malawi sent an open letter to the government in August, and a joint memorandum from the CCAP, Anglicans and others went to the Life President. In 1993 the Blantyre Synod acknowledged its past closeness to the ruling party and said it had lost its ability to speak pastorally to the government.",
+        "zh-TW": "據一位學者的說法，導致班達三十多年統治告終的1992年變局，起於天主教主教團的四旬期牧函，並由其他宗派接續推動。利文斯通尼亞議會於1992年6月9日向CCAP總議會發表聲明，8月基督教協進會（Christian Council of Malawi）向政府發出公開信，CCAP、聖公會等聯署的備忘錄也送交終身總統。1993年，布蘭泰爾議會承認過去與執政黨關係密切，並表示已失去向政府進行牧養性勸告的能力。"
+      },
+      "sources": [14, 5]
+    }
+  ],
+  "issues": [
+    {
+      "asOf": "2018",
+      "tags": ["statistics"],
+      "title": {
+        "ko": "2018년 인구조사의 종교 분포",
+        "en": "Religion in the 2018 census",
+        "zh-TW": "2018年人口普查的宗教分布"
+      },
+      "text": {
+        "ko": "2018년 인구조사(상주인구 17,563,749명)에서 가톨릭 17.2%, CCAP 14.2%(2,498,969명), 재림교·침례교·사도교회 계열 9.4%, 오순절 7.6%, 성공회 2.3%, 기타 기독교 26.6%였고, 이를 합친 기독교인은 77.3%였다. 무슬림은 13.8%, 종교 없음은 2.1%였다. 인구조사 분류에는 개신교라는 항목이 없고 기독교 교파 사이에 가톨릭이 들어 있어 개신교 인구를 따로 합산할 수 없다.",
+        "en": "In the 2018 census (17,563,749 usual residents), Roman Catholics were 17.2%, the CCAP 14.2% (2,498,969 people), Seventh Day Adventist/Baptist/Apostolic 9.4%, Pentecostal 7.6%, Anglican 2.3% and other Christians 26.6%, for 77.3% Christian in all. Muslims were 13.8% and those with no religion 2.1%. The census has no Protestant category and its Christian groups include Catholics, so a Protestant total cannot be summed from it.",
+        "zh-TW": "2018年人口普查（常住人口17,563,749人）中，天主教17.2%、CCAP 14.2%（2,498,969人）、基督復臨安息日會／浸信會／使徒教會系9.4%、五旬節派7.6%、聖公會2.3%、其他基督徒26.6%，合計基督徒占77.3%；穆斯林13.8%，無宗教2.1%。普查分類中沒有「基督新教」一項，且基督徒類別含天主教，因此無法從中加總出新教人口。"
+      },
+      "sources": [1, 2]
+    },
+    {
+      "asOf": "2024",
+      "tags": ["statistics", "split_union"],
+      "title": {
+        "ko": "CCAP 100주년과 교세",
+        "en": "The CCAP at its centenary",
+        "zh-TW": "CCAP百年與規模"
+      },
+      "text": {
+        "ko": "CCAP는 2024년 1924년 합동 100주년을 맞았다. 2018년 인구조사는 CCAP 소속을 2,498,969명으로 집계했고, 블랜타이어 시노드는 2016년 WCC에 자체 교인을 약 180만 명, 예배 처소를 약 1,400곳이라고 밝혔다(조사 방식이 달라 직접 비교할 수 없다). 100주년 평가 논문은 말라위와 이웃 나라에 걸친 수백만 교인과 함께 통일성과 다양성 사이의 오랜 긴장을 짚었다.",
+        "en": "The CCAP marked 100 years since the 1924 union in 2024. The 2018 census counted 2,498,969 people as CCAP, while the Blantyre Synod said in 2016 that it alone had about 1.8 million members and some 1,400 worshipping stations (the methods differ, so the figures are not directly comparable). A centenary assessment notes millions of members in Malawi and neighbouring countries and a long-running tension between unity and diversity.",
+        "zh-TW": "CCAP於2024年迎來1924年合併滿百年。2018年人口普查統計CCAP信徒為2,498,969人；布蘭泰爾議會則在2016年向普世教協表示，僅該議會就有約180萬會友、約1,400個崇拜據點（調查方式不同，數字不能直接比較）。一篇百年評估指出，CCAP在馬拉威及鄰國有數百萬會友，並長期存在統一與多元之間的張力。"
+      },
+      "sources": [1, 3, 15]
+    },
+    {
+      "asOf": "2023",
+      "tags": ["politics", "social"],
+      "title": {
+        "ko": "학교 종교 수업과 종교 단체 등록",
+        "en": "Religion in schools and registration of religious groups",
+        "zh-TW": "學校宗教課與宗教團體登記"
+      },
+      "text": {
+        "ko": "미 국무부 2023년 보고서에 따르면 헌법은 종교 차별을 금지하고 양심·종교의 자유를 보장하지만, 공립 초등학교의 종교 수업은 면제 없이 필수이고 학교는 기독교 색채의 〈성경 지식〉 과목과 종교 간 〈도덕·종교 교육〉 과목 중 하나를 쓴다. 종교 단체는 법적 인정을 받으려면 등록해야 하며 수수료는 1,000콰차다. 2023년 5월 8일 고등법원은 라스타파리 아동의 입학을 허용하라고 판결했다.",
+        "en": "According to the US State Department's 2023 report, the constitution bars religious discrimination and protects freedom of conscience and religion, yet religious instruction is mandatory in public primary schools with no opt-out, using either a Christian-oriented Bible knowledge course or an interfaith moral and religious education course. Religious groups must register for legal recognition, for a fee of 1,000 kwacha. On 8 May 2023 the High Court ruled that Rastafarian children with dreadlocks must be enrolled in government schools.",
+        "zh-TW": "依美國國務院2023年報告，憲法禁止宗教歧視並保障良心與宗教自由，但公立小學的宗教課為必修且不得免修，學校採用偏基督教的「聖經知識」或跨宗教的「道德與宗教教育」課程。宗教團體須登記才能取得法律承認，費用為1,000誇查。2023年5月8日，高等法院裁定留著辮髮（dreadlocks）的拉斯塔法里教徒學童必須獲准入讀公立學校。"
+      },
+      "sources": [2]
+    },
+    {
+      "asOf": "2023",
+      "tags": ["politics"],
+      "title": {
+        "ko": "종교 단체의 공적 발언과 종교 간 대화",
+        "en": "Religious groups in public debate and interfaith dialogue",
+        "zh-TW": "宗教團體的公共發言與宗教對話"
+      },
+      "text": {
+        "ko": "2023년 7월 13일 종교 단체들이 여러 도시의 동성결혼 반대 평화 시위에 참여했다. 같은 해 11월 공공문제위원회(PAC)는 2022년 한 가톨릭 주교의 설교로 긴장이 생긴 망고치 지역에서 가톨릭과 무슬림을 중재하는 지역 대화 사업을 열었다. 미 국무부 보고서는 교육부가 학교 히잡 지침을 아직 마련하지 못했다고 전했다.",
+        "en": "On 13 July 2023 religious groups joined peaceful protests in several cities against same-sex marriage. In November 2023 the Public Affairs Committee (PAC) set up a District Dialogue Initiative in Mangochi to mediate between Catholics and Muslims after tension caused by a 2022 sermon of a Catholic bishop. The US State Department report said the Ministry of Education had not yet adopted a uniform hijab policy for schools.",
+        "zh-TW": "2023年7月13日，宗教團體參與多個城市反對同性婚姻的和平示威。同年11月，公共事務委員會（PAC）在曼戈奇設立地區對話倡議，調解2022年一位天主教主教的講道所引起的天主教與穆斯林之間的緊張。美國國務院報告指出，教育部尚未制定統一的學校頭巾政策。"
+      },
+      "sources": [2]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "2018 Malawi Population and Housing Census Main Report",
+      "publisher": "National Statistical Office of Malawi (May 2019); copy hosted by UNFPA Malawi",
+      "url": "https://malawi.unfpa.org/sites/default/files/resource-pdf/2018%20Malawi%20Population%20and%20Housing%20Census%20Main%20Report%20(1).pdf",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 2,
+      "title": "2023 Report on International Religious Freedom: Malawi",
+      "publisher": "U.S. Department of State (copy on ecoi.net)",
+      "url": "https://www.ecoi.net/en/document/2111914.html",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 3,
+      "title": "“We value unity, fellowship, and learning from others” says new WCC member Blantyre Synod",
+      "publisher": "World Council of Churches (8 September 2016)",
+      "url": "https://www.oikoumene.org/news/we-value-unity-fellowship-and-learning-from-others-says-new-wcc-member-blantyre-synod",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 4,
+      "title": "Laws, Robert",
+      "publisher": "Dictionary of African Christian Biography (from the Biographical Dictionary of Christian Missions, Eerdmans, 1998)",
+      "url": "https://www.dacb.org/stories/malawi/laws-robert/",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 5,
+      "title": "Church of Central Africa Presbyterian",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Church_of_Central_Africa_Presbyterian",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 6,
+      "title": "Church of Central Africa Presbyterian – Synod of Livingstonia",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Church_of_Central_Africa_Presbyterian_%E2%80%93_Synod_of_Livingstonia",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 7,
+      "title": "Formation of the Church of Central Africa Presbyterian",
+      "publisher": "Centre for the Study of World Christianity, University of Edinburgh (2017)",
+      "url": "https://www.cswc.div.ed.ac.uk/2017/12/formation-of-the-church-of-central-africa-presbyterian/",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 8,
+      "title": "Buku Lopatulika turns 100",
+      "publisher": "Bible Society of Malawi (3 August 2022)",
+      "url": "https://biblesociety-malawi.org/buku-lopatulika-turns-100/",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 9,
+      "title": "Mission and church in Malawi: the history of the Nkhoma Synod of the Church of Central Africa, Presbyterian, 1889–1962 (C. M. Pauw, doctoral thesis, 1980)",
+      "publisher": "Stellenbosch University",
+      "url": "https://scholar.sun.ac.za/handle/10019.1/64564",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 10,
+      "title": "Chilembwe, John (A)",
+      "publisher": "Dictionary of African Christian Biography",
+      "url": "https://dacb.org/stories/malawi/chilembwe-john/",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 11,
+      "title": "John Chilembwe (Robert I. Rotberg)",
+      "publisher": "Harvard Magazine (March–April 2005)",
+      "url": "https://www.harvardmagazine.com/index%2ephp/2005/03/john-chilembwe-html",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 12,
+      "title": "Chilembwe uprising",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Chilembwe_uprising",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 13,
+      "title": "Universities' Mission to Central Africa",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Universities%27_Mission_to_Central_Africa",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 14,
+      "title": "‘A moment of truth?’ The Church and political change in Malawi, 1992 (Jonathan Newell)",
+      "publisher": "The Journal of Modern African Studies 33(2), Cambridge University Press (1995)",
+      "url": "https://www.cambridge.org/core/journals/journal-of-modern-african-studies/article/moment-of-truth-the-church-and-political-change-in-malawi-1992/A5FF9FF17C056E0AA22854DE57BEE1C2",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 15,
+      "title": "The Church of Central Africa Presbyterian 1924–2024: a centenary assessment (J. J. Knoetze and K. R. Ross)",
+      "publisher": "Studia Historiae Ecclesiasticae 50(2), Unisa Press (2024); abstract on the University of Pretoria repository",
+      "url": "https://repository.up.ac.za/items/ec4bbece-72e8-42aa-ad8b-3deb37b97d8f",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 16,
+      "title": "John Chilembwe",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/John_Chilembwe",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 17,
+      "title": "Christianity in Malawi",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Christianity_in_Malawi",
+      "accessed": "2026-12-11"
+    }
+  ]
+}

@@ -1,5 +1,14 @@
 # Work Log
 
+## 2026-12-11 - LukeMap Church: Africa history, part 3 (10 countries)
+
+- Same process as the earlier batches (brief `.omc/research/church-history-brief.md`, progress `.omc/research/church-history-progress.md`); researchers on Sonnet.
+- New: Liberia (1821~, 9 events), Lesotho (1833~, 10), Libya (1962~, 8), Morocco (1892~, 9), Madagascar (1818~, 12; 1 photo credited), Mali (1923~, 7), Mauritania (no first year, 6), Mauritius (1814~, 10), Malawi (1875~, 10), Mozambique (1882~, 10). 3–5 issues each. 163 countries now have a history.
+- Skipped (note only, fewer than 3 sourced events): Comoros (`.omc/research/church-history-africa/km.md`).
+- Rule check: where sources disagree (Liberia's Providence church 1821/1822, Madagascar's ban and baptism dates, Mozambique's Berthoud arrival 1877/1887, Mauritius's Anglican church 1825/1828, Lesotho's Catholic arrival 1862/1863) both are given. Wikipedia-only items are dates, marked as such in the text (Morocco's EEAM 1958, Lesotho's Morija). Undated WCC figures use asOf 2026. State Department reports were read as ecoi.net, hrvoices.org or (Morocco 2010) Jewish Virtual Library copies, labelled in the source entry. Notes in `.omc/research/church-history-africa/<iso>.md`.
+- Excluded-group scan: clean; 召會 hits are 神召會.
+- Verified: check script, 145 unit tests, build, headless Chrome (10 pages, one photo loaded, no CSP blocks or page errors, globe and picker count 163, timeline 1,783 entries). Data only.
+
 ## 2026-12-11 - LukeMap Church: Africa history, part 2 (11 countries)
 
 - Same process as the earlier batches (brief `.omc/research/church-history-brief.md`, progress `.omc/research/church-history-progress.md`); researchers on Sonnet.

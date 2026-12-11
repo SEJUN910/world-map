@@ -1,0 +1,430 @@
+{
+  "country": "mz",
+  "status": "published",
+  "updated": "2026-12-11",
+  "firstYear": 1882,
+  "title": {
+    "ko": "모잠비크 개신교 역사",
+    "en": "History of Protestantism in Mozambique",
+    "zh-TW": "莫三比克基督新教歷史"
+  },
+  "summary": {
+    "ko": "1882년 스위스 선교회 계통의 전도자 파송과 1887년 리카틀라 선교, 감리교·장로교의 학교와 병원, 독립 투쟁과 사회주의 정권의 교회 시설 국유화, 오순절·시온계 교회의 성장과 북부 카부델가두의 폭력까지 모잠비크 개신교의 흐름을 정리했습니다.",
+    "en": "Mozambican Protestant history: the Swiss Mission from 1882, Methodist and Presbyterian schools and hospitals, Mondlane and the liberation struggle, nationalisation after 1975, and today's Pentecostal, Zionist and violence-hit church.",
+    "zh-TW": "從1882年瑞士差會系統的傳道人派遣與1887年里卡特拉宣教，到衛理公會與長老會的學校和醫院、獨立鬥爭、1975年後的國有化，以及五旬節與錫安系教會的成長和北部德爾加杜角的暴力，整理莫三比克基督新教的發展。"
+  },
+  "overview": {
+    "ko": [
+      "모잠비크의 개신교는 포르투갈 식민지 시기에 남아프리카에서 들어온 선교로 시작됐다. 1882년 남아프리카 스펠롱켄의 스위스 선교회 계통 교회가 전도자 조세파 말라믈라를 보냈고, 1887년 스위스 선교회의 폴 베르투가 리카틀라에 첫 선교 기지를 세웠다. 이어 미국 감리교 선교사들은 이냥바네 지역에서 학교와 병원을 운영했다. 가톨릭이 식민지의 주된 기독교였고 개신교 선교회들은 소수였지만, 학교와 의료를 통해 훗날 독립운동 지도자가 될 사람들을 길러냈다.",
+      "해방 투쟁을 이끈 에두아르두 몬들라네는 스위스 선교회 학교와 감리교 선교학교에서 공부했고, 그가 1962년 초대 의장이 된 프렐리모의 지도자 가운데는 개신교 학교 출신이 많았다. 장로교회는 1970년 선교 기지를 모두 이어받아 자립했지만 1972~74년에는 식민 당국의 탄압을 받았다. 1975년 독립한 프렐리모 정부는 종교 단체가 운영하던 학교와 보건 시설을 국유화했고, 1970년대 말의 반종교 운동은 1980년 무렵 완화되어 1982년 공식적으로 끝났다.",
+      "오늘날 모잠비크 인구의 약 62%가 기독교인이다. 통계청의 2020년 자료를 인용한 미 국무부 보고서는 복음주의·오순절 17%, 시온계 16%, 가톨릭 27%, 성공회 2%로 집계했다(2023년 보고서는 복음주의·오순절을 33%로 적었다). 1990년대 중반 이후에는 아이리스 선교회 같은 은사주의 단체와 오순절 교회가 빠르게 늘었다. 2017년부터 북부 카부델가두에서 이어진 무장 폭력은 교회와 신자에게도 피해를 줬다."
+    ],
+    "en": [
+      "Protestantism in Mozambique began under Portuguese rule with missions coming in from South Africa. In 1882 the Swiss Mission-linked church at Spelonken in South Africa sent the evangelist Josefa Mhalamhala, and in 1887 Paul Berthoud of the Swiss Mission opened the first mission station at Ricatla. American Methodist missionaries later ran schools and clinics in the Inhambane area. Catholicism was the main Christian presence in the colony and the Protestant missions were small, but their schools and medical work trained people who later became leaders of the independence movement.",
+      "Eduardo Mondlane, who led the liberation struggle, was educated at Swiss Mission and Methodist mission schools, and many leaders of Frelimo, whose first president he became in 1962, had been trained in Protestant schools. The Presbyterian church became self-governing in 1970, when all mission stations passed to it, but suffered colonial repression in 1972-74. After independence in 1975 the Frelimo government nationalised schools and health facilities run by religious bodies; the anti-religious campaign of the late 1970s eased around 1980 and formally ended in 1982.",
+      "Christians today make up about 62% of the population. A US State Department report citing the National Statistics Institute's 2020 data gave evangelical and Pentecostal Christians 17%, Zionist Christians 16%, Catholics 27% and Anglicans 2% (its 2023 report put evangelical and Pentecostal Christians at 33%). Since the mid-1990s charismatic bodies such as Iris Ministries and Pentecostal churches have grown quickly. Armed violence in the northern province of Cabo Delgado since 2017 has also hit churches and believers."
+    ],
+    "zh-TW": [
+      "莫三比克的基督新教始於葡萄牙殖民時期，由南非傳入。1882年，南非斯珀隆肯（Spelonken）隸屬瑞士差會系統的教會派出傳道人約瑟法·馬拉姆拉（Josefa Mhalamhala）；1887年，瑞士差會的貝爾圖（Paul Berthoud）在里卡特拉（Ricatla）設立第一個宣教據點。其後美國衛理公會宣教士在伊尼揚巴內（Inhambane）一帶辦學校與診所。天主教是殖民地的主要基督教勢力，新教差會規模不大，但他們的學校與醫療工作培養出日後獨立運動的領袖。",
+      "領導解放鬥爭的蒙德拉內（Eduardo Mondlane）就讀過瑞士差會學校與衛理公會的宣教學校；他在1962年出任首任主席的莫三比克解放陣線（Frelimo）中，也有許多領袖出身新教學校。長老會在1970年接收全部宣教據點、實現自立，但在1972至1974年受到殖民當局打壓。1975年獨立後，Frelimo政府將宗教團體經營的學校與醫療設施收歸國有；1970年代末的反宗教運動在1980年前後緩和，1982年正式結束。",
+      "今天約62%的莫三比克人是基督徒。美國國務院報告引用國家統計局2020年資料，福音派與五旬節派占17%、錫安派占16%、天主教占27%、聖公會占2%（其2023年報告則把福音派與五旬節派寫成33%）。1990年代中期以來，艾瑞斯事工（Iris Ministries）等靈恩團體與五旬節教會快速成長。2017年起北部德爾加杜角（Cabo Delgado）的武裝暴力也波及教會與信徒。"
+    ]
+  },
+  "events": [
+    {
+      "year": "1882–1889",
+      "from": 1882,
+      "to": 1889,
+      "tags": [
+        "mission",
+        "founding"
+      ],
+      "title": {
+        "ko": "스위스 선교회의 모잠비크 선교와 리카틀라 기지",
+        "en": "The Swiss Mission reaches Mozambique and founds Ricatla",
+        "zh-TW": "瑞士差會進入莫三比克並設立里卡特拉據點"
+      },
+      "text": {
+        "ko": "세계교회협의회(WCC)의 모잠비크 장로교회 소개에 따르면 1882년 남아프리카 스펠롱켄의 스위스 선교회 계통 교회가 조세파 말라믈라를 지금의 모잠비크로 보냈고, 1887년 스위스 선교회가 처음 파송한 선교사 폴 베르투가 도착해 리카틀라가 첫 선교 기지가 됐다. 베르투는 1889년 로렌수마르케스(오늘의 마푸투)에도 두 번째 기지를 열었다. 베르투의 도착 연도를 1877년으로 적은 자료(성서 사전 DACB)도 있어 자료마다 다르다.",
+        "en": "According to the World Council of Churches' profile of the Presbyterian Church of Mozambique, in 1882 the church at Spelonken in South Africa, linked to the Swiss Mission, sent Josefa Mhalamhala to preach in what is now Mozambique, and in 1887 Paul Berthoud, the first missionary sent by the Swiss Mission, arrived and Ricatla became the first mission station. Berthoud opened a second station at Lourenço Marques (today Maputo) in 1889. The Dictionary of African Christian Biography gives 1877 for his move to the colony, so sources differ.",
+        "zh-TW": "據普世教會協會（WCC）對莫三比克長老會的介紹，1882年南非斯珀隆肯隸屬瑞士差會系統的教會派約瑟法·馬拉姆拉前往今日的莫三比克傳道；1887年瑞士差會派出的第一位宣教士貝爾圖（Paul Berthoud）抵達，里卡特拉成為第一個宣教據點。貝爾圖在1889年又於洛倫索馬克斯（今馬布多）設立第二個據點。《非洲基督教人物辭典》（DACB）把他赴任的時間寫成1877年，各資料說法不一。"
+      },
+      "sources": [
+        1,
+        2
+      ]
+    },
+    {
+      "year": "1889–1913",
+      "from": 1889,
+      "to": 1913,
+      "tags": [
+        "mission",
+        "social"
+      ],
+      "title": {
+        "ko": "쥐노의 론가어·총가어 연구와 민족지",
+        "en": "Junod's work on Ronga and Tsonga and his ethnography",
+        "zh-TW": "朱諾對隆加語、聰加語的研究與民族誌"
+      },
+      "text": {
+        "ko": "스위스 선교사 앙리 알렉상드르 쥐노는 1889년 모잠비크로 떠나 리카틀라에서 가르쳤다. 그는 1896년 론가어 문법과 사전, 1909년 총가어(샹가네) 문법을 펴냈고, 1912~1913년 두 권으로 낸 『남아프리카 한 부족의 삶』은 당대에 아프리카 부족에 대한 가장 훌륭한 연구서로 평가받았다. 같은 선교회의 베르투도 총가어와 론가어 지식으로 성경 번역을 도왔고 찬송과 문법서를 남겼다.",
+        "en": "The Swiss missionary Henri-Alexandre Junod sailed for Mozambique in 1889 and taught at Ricatla. He published a Ronga grammar and dictionary in 1896 and a Tsonga (Shangane) grammar in 1909, and his two-volume The Life of a South African Tribe (1912-1913) was judged in its day the finest monograph on an African tribe. His Swiss Mission colleague Berthoud likewise used his knowledge of Tsonga and Ronga to support Bible translation and wrote hymns and grammars.",
+        "zh-TW": "瑞士宣教士朱諾（Henri-Alexandre Junod）1889年啟程前往莫三比克，在里卡特拉任教。他在1896年出版隆加語（Ronga）文法與辭典，1909年出版聰加語（尚加納）文法；1912至1913年的兩卷本《南非一個部族的生活》，在當時被評為關於非洲部族最出色的專著。同屬瑞士差會的貝爾圖也運用聰加語與隆加語的知識協助聖經翻譯，並留下聖詩與文法書。"
+      },
+      "sources": [
+        3,
+        2
+      ]
+    },
+    {
+      "year": "1913–1915",
+      "from": 1913,
+      "to": 1915,
+      "tags": [
+        "mission",
+        "social"
+      ],
+      "title": {
+        "ko": "감리교 의료선교와 치쿠케 병원",
+        "en": "Methodist medical mission and the Chicuque hospital",
+        "zh-TW": "衛理公會醫療宣教與奇庫凱醫院"
+      },
+      "text": {
+        "ko": "위스콘신 출신 의료선교사 찰스 스타우파커 부부가 1913년 모잠비크에 도착했고, 감리교회(Methodist Episcopal Church)는 1915년 치쿠케 농촌병원을 세웠다. 이냥바네 지역의 캄비네에도 같은 시기에 선교 시설이 생겼으며 지금은 교육 센터와 보건소, 고아원이 있다. 치쿠케 병원은 1976년 정부에 접수돼 공공 병원이 됐다가 이후 연합감리교회가 운영을 맡았다.",
+        "en": "The medical missionaries Charles and Grace Stauffacher from Wisconsin arrived in Mozambique in 1913, and the Methodist Episcopal Church founded the Chicuque Rural Hospital in 1915. Cambine, in the Inhambane area, was established in the same period and today has an education centre, a health centre and an orphanage. The government took over Chicuque in 1976 as a public hospital, and it has since come back under United Methodist management.",
+        "zh-TW": "來自威斯康辛州的醫療宣教士史陶法克（Charles Stauffacher）夫婦1913年抵達莫三比克，美以美會（Methodist Episcopal Church）於1915年設立奇庫凱鄉村醫院。伊尼揚巴內地區的坎比內（Cambine）同期也建立宣教設施，如今有教育中心、衛生所與孤兒院。奇庫凱醫院1976年被政府接管成為公立醫院，之後又交由聯合衛理公會經營。"
+      },
+      "sources": [
+        7
+      ]
+    },
+    {
+      "year": "1948",
+      "from": 1948,
+      "tags": [
+        "split_union",
+        "founding"
+      ],
+      "title": {
+        "ko": "모잠비크 기독교협의회 설립과 장로교회의 재정 자립",
+        "en": "The Christian Council of Mozambique is founded; the Presbyterians take on their own finances",
+        "zh-TW": "莫三比克基督教協進會成立與長老會財務自立"
+      },
+      "text": {
+        "ko": "모잠비크 기독교협의회가 1948년 설립됐다. 이 협의회는 세계교회협의회 회원이며 현재 9개 주 협의회를 두고 있다. 같은 1948년 장로교회는 스위스 선교회에 기대던 재정을 스스로 책임지기 시작했다.",
+        "en": "The Christian Council of Mozambique was founded in 1948; it is a member of the World Council of Churches and today has nine provincial councils. In the same year the Presbyterian church began to take responsibility for its own finances, which had rested with the Swiss Mission.",
+        "zh-TW": "莫三比克基督教協進會成立於1948年，是普世教會協會的成員，現設有九個省級協進會。同一年，長老會開始自行負擔財務責任。"
+      },
+      "sources": [
+        6,
+        1
+      ]
+    },
+    {
+      "year": "1962–1969",
+      "from": 1962,
+      "to": 1969,
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "몬들라네와 프렐리모의 해방 투쟁",
+        "en": "Mondlane and the Frelimo liberation struggle",
+        "zh-TW": "蒙德拉內與Frelimo的解放鬥爭"
+      },
+      "text": {
+        "ko": "에두아르두 몬들라네는 스위스 선교회 학교에서 초등 교육을 마치고 리카틀라에서 전도사 자격을 받았으며 캄비네의 감리교 선교학교에서도 공부했다. 1962년 6월 25일 세 독립운동 단체가 합쳐 프렐리모가 결성되자 그가 의장으로 뽑혔고, 1969년 2월 3일 책 꾸러미에 든 폭탄이 터져 숨졌다. 프렐리모 지도자들 가운데 개신교 학교에서 교육받은 사람이 많았다는 지적도 있다.",
+        "en": "Eduardo Mondlane finished primary school at the Swiss Mission, qualified as an evangelist at Ricatla and also studied at the Methodist mission at Cambine. When three independence movements merged to form Frelimo on 25 June 1962 he was elected its president, and he was killed on 3 February 1969 when a booby-trapped package of books exploded. It is also noted that many Frelimo leaders had been trained in Protestant schools.",
+        "zh-TW": "蒙德拉內（Eduardo Mondlane）在瑞士差會學校讀完小學，於里卡特拉取得傳道人資格，也曾在坎比內的衛理公會宣教學校就讀。1962年6月25日三個獨立運動團體合併為Frelimo，他當選主席；1969年2月3日，他因一包書籍中的炸彈爆炸身亡。也有論述指出，許多Frelimo領袖出身新教學校。"
+      },
+      "sources": [
+        4,
+        5
+      ]
+    },
+    {
+      "year": "1962–1970",
+      "from": 1962,
+      "to": 1970,
+      "tags": [
+        "founding"
+      ],
+      "title": {
+        "ko": "장로교회의 자립",
+        "en": "The Presbyterian church becomes self-governing",
+        "zh-TW": "長老會走向自立"
+      },
+      "text": {
+        "ko": "1962년 교회와 스위스 선교회 대표가 교회의 자치를 공식 인정했고, 1963년 로렌수마르케스 총회가 새 헌법을 채택하며 목사 5명을 안수했다. 1970년에는 모든 선교 기지가 교회 소유가 되어 자립이 현실이 됐다. WCC는 이 교회의 신도를 2만 4,000명, 목사를 42명으로 소개하며 1981년 가입했다고 적었다.",
+        "en": "In 1962 representatives of the church and the Swiss Mission formally recognised the church's autonomy, and in 1963 a synod at Lourenço Marques adopted a new constitution and ordained five pastors. In 1970 all mission stations became church property, making autonomy a reality. The WCC lists the church with 24,000 members and 42 pastors and as a member since 1981.",
+        "zh-TW": "1962年，教會與瑞士差會代表正式承認教會自治；1963年洛倫索馬克斯的議會通過新憲章並按立五位牧師。1970年所有宣教據點歸教會所有，自立成為事實。WCC列出該會有24,000名信徒、42位牧師，並於1981年加入。"
+      },
+      "sources": [
+        1
+      ]
+    },
+    {
+      "year": "1964",
+      "from": 1964,
+      "tags": [
+        "founding",
+        "politics"
+      ],
+      "title": {
+        "ko": "송구제, 감리교회 최초의 아프리카인 감독",
+        "en": "Escrivão Zunguze becomes the Methodist Church's first African bishop",
+        "zh-TW": "宗古澤成為衛理公會首位非洲籍主教"
+      },
+      "text": {
+        "ko": "1914년에 태어난 에스크리방 앙글라제 송구제는 1946년 목회에 들어서고 1950년 장로로 안수받았으며, 캄비네 감리교회를 맡았다. 그는 1964년 감독으로 선출되어 감리교회(The Methodist Church)에서 첫 아프리카인 감독이 됐고, 같은 해 포르투갈 정부는 그의 출국을 막았다. 식민 당국은 1920~30년대에도 강제 노동에 동정적이던 감리교인들을 제약했다.",
+        "en": "Escrivão Anglaze Zunguze, born in 1914, entered the ministry in 1946, was ordained elder in 1950 and pastored the Cambine Methodist Church. In 1964 he was elected bishop, the first African to become a bishop in The Methodist Church, and that year the Portuguese government barred him from leaving Mozambique. The colonial authorities had also restricted Methodists in the 1920s and 1930s because of their sympathy with forced labourers.",
+        "zh-TW": "1914年出生的宗古澤（Escrivão Anglaze Zunguze）1946年進入牧職，1950年按立為長老，牧養坎比內衛理公會。他在1964年當選主教，成為衛理公會（The Methodist Church）首位非洲籍主教，同年葡萄牙政府禁止他出國。殖民當局在1920至1930年代也曾因衛理公會同情強迫勞動者而加以限制。"
+      },
+      "sources": [
+        8
+      ]
+    },
+    {
+      "year": "1972–1974",
+      "from": 1972,
+      "to": 1974,
+      "tags": [
+        "persecution",
+        "politics"
+      ],
+      "title": {
+        "ko": "식민 당국의 장로교회 탄압",
+        "en": "Colonial repression of the Presbyterian church",
+        "zh-TW": "殖民當局對長老會的打壓"
+      },
+      "text": {
+        "ko": "1972~74년 장로교회는 식민 당국 아래에서 고난을 겪었다. 많은 지도자가 투옥됐고, 총회 의장 제데키아스 만간글레아 목사는 마차바 수용소에서 목숨을 잃었다.",
+        "en": "In 1972-74 the Presbyterian church suffered under the colonial authorities: many leaders were imprisoned, and the synod council president, Rev. Zedequias Manganhlea, was killed at the Machava camp.",
+        "zh-TW": "1972至1974年，長老會在殖民當局之下受到迫害，許多領袖入獄，議會主席澤德基亞斯·曼甘赫萊亞（Zedequias Manganhlea）牧師死於馬查瓦（Machava）營地。"
+      },
+      "sources": [
+        1
+      ]
+    },
+    {
+      "year": "1975–1982",
+      "from": 1975,
+      "to": 1982,
+      "tags": [
+        "politics",
+        "persecution"
+      ],
+      "title": {
+        "ko": "독립 뒤 국유화와 종교 정책의 전환",
+        "en": "Nationalisation after independence and the shift in religious policy",
+        "zh-TW": "獨立後的國有化與宗教政策轉向"
+      },
+      "text": {
+        "ko": "위키백과 정리에 따르면 독립 뒤 프렐리모 정부는 국가 무신론을 선언하고 종교 단체가 운영하던 학교와 보건 시설을 포함해 모든 학교와 보건 시설을 국유화했다. 감리교의 치쿠케 병원도 1976년 정부에 넘어갔다. 1979년 초 시작된 반종교 운동은 국제적 비판 속에 1980년까지 완화됐고 1982년 당과 종교 기관들의 회의로 공식 종결됐으며, 이후에도 종교 기관에 대한 국가 통제는 이어졌다.",
+        "en": "According to an encyclopedic summary, after independence the Frelimo government declared state atheism and nationalised all schools and health facilities, including those run by religious bodies; the Methodists' Chicuque hospital passed to the state in 1976. The campaign against religion that began in early 1979 was reversed by 1980 after international criticism and formally ended in 1982 at a meeting of the party and religious institutions, although state control of religious institutions continued afterwards.",
+        "zh-TW": "據維基百科整理，獨立後Frelimo政府宣布國家無神論，並將包括宗教團體經營者在內的所有學校與醫療設施收歸國有；衛理公會的奇庫凱醫院也在1976年轉歸政府。1979年初開始的反宗教運動在國際批評下於1980年前後逆轉，1982年在黨與各宗教機構的會議上正式結束，但國家對宗教機構的管控其後仍持續。"
+      },
+      "sources": [
+        5,
+        7
+      ]
+    },
+    {
+      "year": "1995–2004",
+      "from": 1995,
+      "to": 2004,
+      "tags": [
+        "mission",
+        "revival",
+        "social"
+      ],
+      "title": {
+        "ko": "아이리스 선교회의 모잠비크 사역",
+        "en": "Iris Ministries in Mozambique",
+        "zh-TW": "艾瑞斯事工在莫三比克"
+      },
+      "text": {
+        "ko": "롤랜드·하이디 베이커 부부는 1995년 모잠비크에 와서 마푸투 근처 치항고 어린이 센터를 맡았고, 2004년에는 북부 해안 도시 펨바로 영구 이주했다. 아이리스는 자체 소개에서 2000·2001년 홍수 때 농촌 교회망이 구호에 참여했고 지금은 1만 곳이 넘는 교회(마쿠아족 사이에 약 2,000곳)와 성경학교 5곳을 두고 있다고 밝혔다. 이 숫자는 단체 스스로의 집계다.",
+        "en": "Rolland and Heidi Baker came to Mozambique in 1995 and took charge of the Chihango children's centre near Maputo; in 2004 they moved permanently to the northern coastal city of Pemba. Iris says its rural church network took part in flood relief in 2000 and 2001 and that it now has more than 10,000 churches (about 2,000 among the Makua) and five Bible schools. These figures are the organisation's own count.",
+        "zh-TW": "貝克（Rolland與Heidi Baker）夫婦1995年來到莫三比克，接手馬布多附近的奇杭戈（Chihango）兒童中心，2004年永久遷居北部海港城市彭巴（Pemba）。艾瑞斯表示，其鄉村教會網絡在2000與2001年水災時參與救援，目前有逾1萬間教會（馬庫阿族中約2,000間）和5所聖經學校。這些數字是該機構自己的統計。"
+      },
+      "sources": [
+        9
+      ]
+    }
+  ],
+  "issues": [
+    {
+      "asOf": "2020",
+      "tags": [
+        "statistics"
+      ],
+      "title": {
+        "ko": "인구의 약 62%가 기독교인, 분류에 따라 다른 개신교 비율",
+        "en": "About 62% Christian, with Protestant shares that depend on the categories",
+        "zh-TW": "約62%為基督徒，新教比例因分類而異"
+      },
+      "text": {
+        "ko": "2023년 미 국무부 보고서는 통계청의 2020년 자료를 인용해 시민의 62%가 기독교인이며 복음주의·오순절 기독교인 33%, 가톨릭 27%, 성공회 2%, 무종교 14%라고 적었다. 2021년 보고서는 같은 2020년 통계청 자료로 가톨릭 27%, 무슬림 19%, 복음주의·오순절 17%, 시온계 16%, 성공회 2%로 나눴다. 2017년 보고서는 미국 정부 추정치로 시온계 15%, 개신교 12%, 가톨릭 28%를 적었다. 분류 방식이 보고서마다 달라 서로 직접 비교할 수 없으며, 무슬림 지도자들은 인구조사가 부정확하다고 주장한다. 오픈도어는 2026년 세계 감시 목록에서 모잠비크 기독교인을 1,993만 7,000명으로 집계했다.",
+        "en": "The 2023 State Department report, citing National Statistics Institute data from 2020, says 62% of citizens are Christian, with evangelical and Pentecostal Christians at 33%, Catholics 27%, Anglicans 2% and 14% with no affiliation. The 2021 report, citing the same 2020 data, split them as Catholic 27%, Muslim 19%, evangelical or Pentecostal 17%, Zionist 16% and Anglican 2%. The 2017 report gave US government estimates of Zionist Christians 15%, Protestants 12% and Catholics 28%. The categories differ from report to report, so the figures are not directly comparable, and Muslim leaders say the census is unreliable. Open Doors counted 19,937,000 Christians in Mozambique in its 2026 World Watch List.",
+        "zh-TW": "美國國務院2023年報告引用國家統計局2020年資料，指62%的公民是基督徒，其中福音派與五旬節派占33%、天主教27%、聖公會2%，14%無宗教歸屬。2021年報告引用同一份2020年資料，分為天主教27%、穆斯林19%、福音派或五旬節派17%、錫安派16%、聖公會2%。2017年報告則採美國政府估計：錫安派15%、新教12%、天主教28%。各報告的分類不同，數字無法直接比較，穆斯林領袖也認為人口普查不可靠。Open Doors在2026年世界觀察名單中估計莫三比克有1,993萬7,000名基督徒。"
+      },
+      "sources": [
+        10,
+        11,
+        12,
+        15
+      ]
+    },
+    {
+      "asOf": "2025",
+      "tags": [
+        "persecution"
+      ],
+      "title": {
+        "ko": "카부델가두 무장 폭력과 교회",
+        "en": "Armed violence in Cabo Delgado and the churches",
+        "zh-TW": "德爾加杜角武裝暴力與教會"
+      },
+      "text": {
+        "ko": "북부 카부델가두에서는 2017년 10월 첫 공격 이후 무장 폭력이 이어졌다. 크리스채너티 투데이(2021)는 유엔 관계자의 말을 인용해 이재민이 80만 명을 넘는다고 전했고, 오픈도어는 신자 300명 이상이 숨지고 교회와 선교 기지·병원 등에 약 100건의 공격이 있었다고 밝혔다. 오픈도어는 2026년 목록에서 모잠비크를 39위로 두며 이슬람 극단주의 세력이 교회를 불태우고 민간인을 살해한다고 설명했다. 미 국무부는 2023년 9월 이슬람국가 계열(ISIS-M)의 공격으로 기독교인 최소 11명이 숨졌다고 전했고, 이 세력이 무슬림과 기독교 공동체를 모두 겨냥한 것으로 보도됐다고 적었다.",
+        "en": "Armed violence has continued in northern Cabo Delgado since the first attacks in October 2017. Christianity Today (2021) reported UN estimates of more than 800,000 displaced, and Open Doors said at least 300 believers had been killed and there had been about 100 attacks on churches, ministry bases and clinics. Open Doors ranks Mozambique 39th on its 2026 World Watch List and says Islamist extremists burn churches and kill civilians there. The State Department reported that an attack by the Islamic State-linked ISIS-M in September 2023 reportedly killed at least 11 Christians, and noted media reports that the group targeted both Muslim and Christian communities.",
+        "zh-TW": "北部德爾加杜角自2017年10月首次攻擊以來，武裝暴力持續不斷。《今日基督教》（2021）引述聯合國官員，稱流離失所者逾80萬人；Open Doors表示至少300名信徒喪生，教會、宣教據點與診所遭到約100次攻擊。Open Doors在2026年世界觀察名單中把莫三比克列為第39名，稱伊斯蘭極端分子在當地焚燒教會、殺害平民。美國國務院指出，2023年9月伊斯蘭國關聯組織ISIS-M的一次攻擊據報造成至少11名基督徒死亡，並提到媒體報導該組織同時針對穆斯林與基督徒社群。"
+      },
+      "sources": [
+        14,
+        15,
+        10
+      ]
+    },
+    {
+      "asOf": "2021",
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "종교 단체 등록, 종교법 개정안과 기독교협의회",
+        "en": "Registration, the pending religion law and the Christian Council",
+        "zh-TW": "宗教團體登記、待審的宗教法修正案與基督教協進會"
+      },
+      "text": {
+        "ko": "종교 단체는 교단 단위로, 소속이 없으면 회중 단위로 등록하며 미등록에 대한 처벌은 없지만 은행 계좌를 열려면 등록 증거가 필요하다. 2018년 법무부는 종교 집단 32곳과 종교 조직 6곳을 새로 등록해 합계가 종교 집단 913곳, 종교 조직 232곳이 됐다. 독립 이전의 종교 활동법을 고치는 법안은 2019년 처음 제안됐지만 2021년 보고서 시점에도 의회에 계류 중이었다. 모잠비크 기독교협의회는 24개 교단을 대표한다고 같은 보고서는 적었다.",
+        "en": "Religious groups register at the denominational level, or at the congregational level if unaffiliated; there is no penalty for not registering, but groups must show proof of registration to open bank accounts. In 2018 the Ministry of Justice registered 32 new religious groups and six new religious organisations, bringing the totals to 913 groups and 232 organisations. A draft law to update a pre-independence law on religious practice was first proposed in 2019 and was still pending in Parliament at the time of the 2021 report, which also says the Christian Council of Mozambique represents 24 denominations.",
+        "zh-TW": "宗教團體以宗派為單位登記，無所屬者則以會眾為單位登記；不登記沒有處罰，但開設銀行帳戶須出示登記證明。2018年司法部新登記32個宗教團體與6個宗教組織，總數達913個團體、232個組織。修訂獨立前宗教活動法律的草案於2019年首次提出，到2021年報告時仍在國會審議。同一份報告也指出，莫三比克基督教協進會代表24個宗派。"
+      },
+      "sources": [
+        13,
+        11,
+        10
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "Presbyterian Church of Mozambique",
+      "publisher": "World Council of Churches",
+      "url": "https://www.oikoumene.org/member-churches/presbyterian-church-of-mozambique",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 2,
+      "title": "Berthoud, Paul",
+      "publisher": "Dictionary of African Christian Biography (DACB)",
+      "url": "https://dacb.org/stories/southafrica/berthoud-paul2/",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 3,
+      "title": "Junod, Henri-Alexandre",
+      "publisher": "Dictionary of African Christian Biography (DACB)",
+      "url": "https://dacb.org/stories/mozambique/junod-henrialex/",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 4,
+      "title": "Mondlane, Eduardo Chivambo",
+      "publisher": "Dictionary of African Christian Biography (DACB)",
+      "url": "https://dacb.org/stories/mozambique/mondlane-eduardo/",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 5,
+      "title": "Religion in Mozambique (Christianity in Mozambique)",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Christianity_in_Mozambique",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 6,
+      "title": "Christian Council of Mozambique",
+      "publisher": "World Council of Churches",
+      "url": "https://www.oikoumene.org/organization/christian-council-of-mozambique",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 7,
+      "title": "United Methodist health care in Mozambique upholds tradition and expertise",
+      "publisher": "United Methodist Mission (umcmission.org)",
+      "url": "https://umcmission.org/?p=19332",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 8,
+      "title": "Zunguze, Escrivão Anglaze (1914-1980)",
+      "publisher": "Boston University School of Theology, Center for Global Christianity and Mission (Missiology)",
+      "url": "https://www.bu.edu/missiology/?p=5876",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 9,
+      "title": "The History of Iris",
+      "publisher": "Iris Global",
+      "url": "https://www.irisglobal.org/history",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 10,
+      "title": "2023 Report on International Religious Freedom: Mozambique",
+      "publisher": "US Department of State (copy on ecoi.net)",
+      "url": "https://www.ecoi.net/de/dokument/2111926.html",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 11,
+      "title": "2021 Report on International Religious Freedom: Mozambique",
+      "publisher": "US Department of State (copy on ecoi.net)",
+      "url": "https://www.ecoi.net/en/document/2074089.html",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 12,
+      "title": "2017 Report on International Religious Freedom: Mozambique",
+      "publisher": "US Department of State (copy on ecoi.net)",
+      "url": "https://www.ecoi.net/de/dokument/1436830.html",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 13,
+      "title": "2018 Report on International Religious Freedom: Mozambique",
+      "publisher": "US Department of State (copy on ecoi.net)",
+      "url": "https://www.ecoi.net/de/dokument/2011109.html",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 14,
+      "title": "Mozambique insurgency: attacks in Cabo Delgado on pastors and ministry",
+      "publisher": "Christianity Today (2021-08-03)",
+      "url": "https://www.christianitytoday.com/news/2021/august/mozambique-insurgency-attacks-cabo-delgado-pastors-minister.html",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 15,
+      "title": "World Watch List: Mozambique",
+      "publisher": "Open Doors Australia",
+      "url": "https://www.opendoors.org.au/world-watch-list/mozambique/",
+      "accessed": "2026-12-11"
+    }
+  ]
+}

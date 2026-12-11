@@ -1,0 +1,220 @@
+{
+  "country": "mr",
+  "status": "published",
+  "updated": "2026-12-11",
+  "firstYear": null,
+  "title": {
+    "ko": "모리타니 개신교 역사",
+    "en": "Protestant history of Mauritania",
+    "zh-TW": "茅利塔尼亞基督新教歷史"
+  },
+  "summary": {
+    "ko": "이슬람 공화국 모리타니에서 개신교는 외국인 공동체에 한정되어 왔고, 교회 신축 거부, 배교·신성모독 사형 조항, 2023년 셀리바비 체포 사건 같은 제약 속에 있다.",
+    "en": "In the Islamic Republic of Mauritania, Protestant life is largely limited to foreign communities, under church-building refusals, death-penalty apostasy and blasphemy provisions, and the 2023 Selibaby arrests.",
+    "zh-TW": "在伊斯蘭共和國茅利塔尼亞，基督新教大致限於外籍人士團體，並面對拒絕建堂、叛教與褻瀆罪死刑條款，以及2023年塞利巴比逮捕事件等限制。"
+  },
+  "overview": {
+    "ko": [
+      "모리타니 헌법은 이슬람을 국민과 국가의 유일한 종교로 규정하며, 미국 국무부 종교자유 보고서에 따르면 비무슬림은 거의 모두 외국인이다. 이 글에서 다룬 자료에서 최초의 개신교 선교나 토착 개신교 교단의 설립 연도는 확인되지 않아 시작 연도는 비워 두었다.",
+      "보고서들은 누악쇼트, 카에디, 아타르, 누아디부, 로소 등지에 교회가 있다고 전한다. 정부가 종교 단체를 따로 등록하지는 않지만 모든 집단 모임에는 내무부의 사전 허가가 필요하고, 비이슬람 예배는 외국인에게만 열려 있다. 2018년 형법 개정으로 배교와 신성모독에는 사형이 의무화됐으나 정부가 이를 집행한 적은 없다고 보고서들은 밝힌다."
+    ],
+    "en": [
+      "Mauritania's constitution makes Islam the sole religion of its citizens and the state, and according to US State Department religious freedom reports almost all non-Muslims are foreigners. The sources read for this file do not give a date for a first Protestant mission or for the founding of an indigenous Protestant body, so the start year is left empty.",
+      "The reports say churches operate in Nouakchott, Kaedi, Atar, Nouadhibou and Rosso. The government does not register religious groups as such, but all group meetings need advance Interior Ministry authorization, and non-Islamic services are open to foreigners only. A 2018 criminal code amendment made the death sentence mandatory for apostasy and blasphemy; the reports say the government has never applied it."
+    ],
+    "zh-TW": [
+      "茅利塔尼亞憲法規定伊斯蘭為公民與國家的唯一宗教，依美國國務院國際宗教自由報告，非穆斯林幾乎全是外國人。本檔所查閱的資料並未載明首次新教宣教或本地新教教會成立的年份，因此起始年份留空。",
+      "報告指出，努瓦克肖特、凱迪、阿塔爾、努瓦迪布與羅索等地設有教會。政府不另行登記宗教團體，但所有團體聚會都須事先取得內政部許可，非伊斯蘭的禮拜只對外國人開放。2018年刑法修正規定叛教與褻瀆須判死刑，報告稱政府從未執行。"
+    ]
+  },
+  "events": [
+    {
+      "year": "2012",
+      "from": 2012,
+      "tags": ["politics"],
+      "title": {
+        "ko": "누악쇼트 교회 신축 요청 불허 통보",
+        "en": "Request for a new church in Nouakchott informally refused",
+        "zh-TW": "努瓦克肖特新建教堂的申請被非正式拒絕"
+      },
+      "text": {
+        "ko": "2012년 미국 국무부 보고서에 따르면 정부는 누악쇼트에 새 교회를 지으려는 그리스도인들에게 허가하지 않겠다고 비공식적으로 알렸다. 대신 활동을 눈에 띄지 않게 한다면 지역 센터는 가능하다는 입장을 밝혔다.",
+        "en": "The US State Department's 2012 report says the government informally told Christians seeking to build a new church in Nouakchott that it would not approve the request. It said a community center would be acceptable if its activities were discreet.",
+        "zh-TW": "依美國國務院2012年報告，政府非正式告知想在努瓦克肖特興建新教堂的基督徒，不會批准該申請，但表示若活動低調，可設社區中心。"
+      },
+      "sources": [1]
+    },
+    {
+      "year": "2013",
+      "from": 2013,
+      "tags": ["persecution"],
+      "title": {
+        "ko": "누아디부에서 선교사 의심자 5명 구금",
+        "en": "Five suspected missionaries detained in Nouadhibou",
+        "zh-TW": "努瓦迪布五名疑似宣教士被拘留"
+      },
+      "text": {
+        "ko": "미국 국무부 2013년 보고서에 따르면 10월 12일 누아디부 경찰이 '교회 청년'이라고 적힌 티셔츠를 입은 5명을 선교사 혐의로 구금했다. 이들은 조사 중 석방됐다.",
+        "en": "The US State Department's 2013 report says police in Nouadhibou detained five suspected missionaries on 12 October. They wore T-shirts reading \"Youth of the Church\"; all five were released pending investigation.",
+        "zh-TW": "依美國國務院2013年報告，10月12日努瓦迪布警方拘留五名疑似宣教士，他們穿著印有「教會青年」字樣的T恤，五人均在調查期間獲釋。"
+      },
+      "sources": [2]
+    },
+    {
+      "year": "2018",
+      "from": 2018,
+      "tags": ["politics"],
+      "title": {
+        "ko": "형법 개정으로 배교·신성모독 사형 의무화",
+        "en": "Criminal code amendment makes apostasy and blasphemy punishable by mandatory death",
+        "zh-TW": "刑法修正規定叛教與褻瀆須判死刑"
+      },
+      "text": {
+        "ko": "2018년 4월 형법 개정으로 배교로 유죄 판결을 받은 무슬림에게 사형 선고가 의무화됐고 신성모독도 사형 대상이 됐으며, 회개에 따른 감형 사유도 삭제됐다. 2019년 보고서는 정부가 이를 적용하지 않았다고 밝혔다.",
+        "en": "An April 2018 criminal code amendment required a death sentence for any Muslim convicted of apostasy, made blasphemy a capital offense and removed repentance as a mitigating factor. The 2019 report says the government did not apply it.",
+        "zh-TW": "2018年4月的刑法修正規定，被判叛教的穆斯林須處死刑，褻瀆亦可處死，並取消悔改作為減刑理由。2019年報告稱政府並未適用。"
+      },
+      "sources": [3, 6]
+    },
+    {
+      "year": "2019",
+      "from": 2019,
+      "tags": ["founding"],
+      "title": {
+        "ko": "누악쇼트 국제 개신교 공동체, 독립 교회당에서 예배 시작",
+        "en": "International Protestant community begins services in its own church in Nouakchott",
+        "zh-TW": "努瓦克肖特的國際新教團體在獨立教堂開始禮拜"
+      },
+      "text": {
+        "ko": "2019년 보고서에 따르면 몇 해 동안 가톨릭 교회 부지에서 예배해 온 국제 개신교 공동체가 12월 누악쇼트에 새로 봉헌된 독립 교회당에서 예배를 시작했다.",
+        "en": "The 2019 report says an international Protestant community, which had held services for several years on the grounds of the Catholic church, began services in December at a newly consecrated, stand-alone church in Nouakchott.",
+        "zh-TW": "依2019年報告，數年來在天主教堂院內聚會的國際新教團體，於12月起在努瓦克肖特新奉獻的獨立教堂舉行禮拜。"
+      },
+      "sources": [3]
+    },
+    {
+      "year": "2023",
+      "from": 2023,
+      "tags": ["persecution"],
+      "title": {
+        "ko": "로소 인근 성경 반입 사건",
+        "en": "Bible-smuggling case near Rosso",
+        "zh-TW": "羅索附近的聖經攜入案"
+      },
+      "text": {
+        "ko": "2023년 4월 25일 로소 인근에서 아들이 세네갈에서 성경과 기독교 자료를 가져오다 적발되자 경찰이 아버지를 구금했다. 판사가 사형이 자동 적용되는 위선(tartuffery) 혐의를 적용하려 했으나 7월 법무장관이 석방과 기소 취하를 승인했다고 미국 국무부는 전한다.",
+        "en": "On 25 April 2023 police near Rosso detained a man after his son was found bringing Bibles and Christian materials from Senegal. According to the US State Department, a judge intended to charge him with tartuffery, which carries an automatic death sentence, but in July the Minister of Justice authorized his release and dropped the charges.",
+        "zh-TW": "2023年4月25日，羅索附近警方因其子從塞內加爾攜入聖經與基督教資料而拘留其父。依美國國務院報告，法官原擬以須自動判死刑的「偽善」罪名起訴，7月司法部長批准釋放並撤銷所有指控。"
+      },
+      "sources": [4]
+    },
+    {
+      "year": "2023–2024",
+      "from": 2023,
+      "to": 2024,
+      "tags": ["persecution"],
+      "title": {
+        "ko": "셀리바비 목사와 교인 체포",
+        "en": "Arrest of a pastor and congregation members in Selibaby",
+        "zh-TW": "塞利巴比牧師與信徒被捕"
+      },
+      "text": {
+        "ko": "2023년 11월 30일 셀리바비 경찰은 세례 영상이 퍼진 뒤 아다마 디알로 목사를 체포했고, 이후 일주일 사이 교인 25명을 더 체포했다. 미국 국무부에 따르면 이들은 이슬람으로 돌아오라는 압박을 받았으나 거부했고 신앙 진술서에 서명한 뒤 풀려났으며, Middle East Concern은 이 사건이 국회에서도 논의됐고 구금자들이 2024년 초 석방됐다고 전했다.",
+        "en": "On 30 November 2023 police in Selibaby arrested pastor Adama Diallo after a baptism video went viral, and arrested 25 more members of his congregation over the following week. The US State Department says they were pressed to return to Islam, refused and signed a statement of belief in God before release; Middle East Concern reports the case was debated in Parliament and the detainees were freed in early 2024.",
+        "zh-TW": "2023年11月30日，塞利巴比警方在一段洗禮影片流傳後逮捕牧師阿達馬·迪亞洛，其後一週又逮捕25名信徒。美國國務院稱他們被施壓重返伊斯蘭而拒絕，簽署信仰上帝的聲明後獲釋；Middle East Concern 則指此案曾在國會討論，被拘留者於2024年初獲釋。"
+      },
+      "sources": [4, 5]
+    }
+  ],
+  "issues": [
+    {
+      "asOf": "2023",
+      "tags": ["statistics"],
+      "title": {
+        "ko": "거의 전부가 외국인인 소수 그리스도인",
+        "en": "A small Christian population, almost all foreigners",
+        "zh-TW": "人數極少且幾乎全為外國人的基督徒"
+      },
+      "text": {
+        "ko": "미국 국무부 2023년 보고서는 인구 약 420만 명 가운데 비무슬림(대부분 그리스도인과 소수의 유대인)을 비공식 추정 약 1%로 적고, 거의 모두 외국인 거주자라고 밝혔다. 보고서는 그리스도인이나 개신교인 수를 따로 제시하지 않는다.",
+        "en": "The US State Department's 2023 report puts the population at about 4.2 million and gives an unofficial estimate of about 1% non-Muslims, mostly Christians plus a small group of Jews, almost all noncitizen residents. It gives no separate count of Christians or Protestants.",
+        "zh-TW": "美國國務院2023年報告估計人口約420萬，非正式估計非穆斯林（多為基督徒，另有少數猶太人）約占1%，幾乎都是非公民居民。報告未另列基督徒或新教徒人數。"
+      },
+      "sources": [4]
+    },
+    {
+      "asOf": "2023",
+      "tags": ["politics"],
+      "title": {
+        "ko": "교회 허가, 은행 계좌, 성경 수입의 어려움",
+        "en": "Church authorization, bank accounts and Bible imports",
+        "zh-TW": "教會許可、銀行帳戶與聖經進口的困難"
+      },
+      "text": {
+        "ko": "2023년 보고서에 따르면 비무슬림 단체는 내무부와 이슬람부를 통해 등록할 수 있지만 연말까지 등록된 곳이 없었고, 허가를 받지 못한 개신교 단체와 교회 명의의 은행 계좌를 열지 못한 교회가 있었다. 교회는 성경과 교육 자료를 들여오는 데도 어려움을 겪었고, 비이슬람 예배는 외국인에게만 허용되며 선교는 금지된다.",
+        "en": "The 2023 report says non-Muslim groups may register through the Ministries of Interior and Islamic Affairs, but none were registered by year's end; some Protestant groups could not obtain authorization and some churches could not open bank accounts in their name. Churches sometimes had difficulty importing Bibles and religious education books, non-Islamic services are open only to foreigners, and proselytizing is prohibited.",
+        "zh-TW": "2023年報告指出，非穆斯林團體可透過內政部與伊斯蘭事務部登記，但年底前無一登記；部分新教團體無法取得許可，部分教會無法以教會名義開設銀行帳戶。教會進口聖經與宗教教材時時有困難，非伊斯蘭禮拜只對外國人開放，且禁止傳教。"
+      },
+      "sources": [4]
+    },
+    {
+      "asOf": "2025",
+      "tags": ["persecution"],
+      "title": {
+        "ko": "개종자 압박과 2025년 셀리바비 사건",
+        "en": "Pressure on converts and the 2025 Selibaby incident",
+        "zh-TW": "改宗者承受的壓力與2025年塞利巴比事件"
+      },
+      "text": {
+        "ko": "Open Doors는 이슬람에서 개종한 사람이 가족과 공동체의 반대를 겪는다고 전한다. Middle East Concern에 따르면 2025년 4월 7일 셀리바비에서 허가된 시위가 열려 그리스도인 집을 불태우겠다는 위협이 나왔고, 군중이 최근 숨진 그리스도인의 묘비를 부수고 시신을 꺼냈다. 4월 8일 당국은 조사 뒤 현지 보안 책임자들을 해임했다고 발표했다.",
+        "en": "Open Doors says converts from Islam face opposition from family and community. According to Middle East Concern, an authorized demonstration took place in Selibaby on 7 April 2025 with threats to burn Christians' homes, and a mob broke the tombstone of a recently deceased Christian and removed the body. On 8 April authorities announced that local security leaders had been dismissed after an investigation.",
+        "zh-TW": "Open Doors 指出，從伊斯蘭改信的人面臨家庭與社群的反對。依 Middle East Concern，2025年4月7日塞利巴比舉行獲准的示威，出現焚燒基督徒住家的威脅，群眾砸毀一名剛過世基督徒的墓碑並挖出遺體；4月8日當局宣布調查後撤換當地安全首長。"
+      },
+      "sources": [5, 6]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "2012 International Religious Freedom Report - Mauritania",
+      "publisher": "US Department of State (copy on ecoi.net)",
+      "url": "https://www.ecoi.net/en/document/247507",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 2,
+      "title": "2013 International Religious Freedom Report - Mauritania",
+      "publisher": "US Department of State (copy on ecoi.net)",
+      "url": "https://www.ecoi.net/en/document/1055908.html",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 3,
+      "title": "2019 Report on International Religious Freedom: Mauritania",
+      "publisher": "US Department of State (copy on ecoi.net)",
+      "url": "https://www.ecoi.net/en/document/2031311.html",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 4,
+      "title": "2023 Report on International Religious Freedom: Mauritania",
+      "publisher": "US Department of State (copy on ecoi.net)",
+      "url": "https://www.ecoi.net/en/document/2111919.html",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 5,
+      "title": "Mauritania: Christians still concerned for their safety",
+      "publisher": "Middle East Concern",
+      "url": "https://www.meconcern.org/2025/04/09/mauritania-christians-still-concerned-for-their-safety/",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 6,
+      "title": "Mauritania - World Watch List",
+      "publisher": "Open Doors UK",
+      "url": "https://www.opendoorsuk.org/persecution/world-watch-list/mauritania/",
+      "accessed": "2026-12-11"
+    }
+  ]
+}

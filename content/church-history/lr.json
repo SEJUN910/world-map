@@ -1,0 +1,457 @@
+{
+  "country": "lr",
+  "status": "published",
+  "updated": "2026-12-11",
+  "firstYear": 1821,
+  "title": {
+    "ko": "라이베리아 개신교 역사",
+    "en": "History of Protestantism in Liberia",
+    "zh-TW": "賴比瑞亞基督新教歷史"
+  },
+  "summary": {
+    "ko": "1821~1822년 릿 캐리가 세운 몬로비아 침례교회와 1833년 감리교 선교, 1889년 커팅턴의 출발, 1990년 내전 속 교회의 수난과 평화 중재, 인구의 85% 안팎인 기독교인까지 라이베리아 개신교의 흐름을 정리했습니다.",
+    "en": "Liberian Protestant history: Lott Cary's Baptist church of 1821–1822, the Methodist mission of 1833, the Episcopal school that became Cuttington, the churches in the civil war and the peace talks, and a population about 85% Christian today.",
+    "zh-TW": "從1821至1822年李特·凱里創立的蒙羅維亞浸信會、1833年的衛理公會宣教、後來成為卡廷頓大學的聖公會學校，到內戰中教會的受難與和平斡旋，以及今日約85%人口為基督徒的現況，整理賴比瑞亞基督新教的發展。"
+  },
+  "overview": {
+    "ko": [
+      "라이베리아 개신교는 미국에서 건너온 해방 노예와 자유 흑인 이주민과 함께 시작됐다. 버지니아의 침례교 신자 릿 캐리는 1821년 노퍽에서 배를 타고 떠났고, 1822년 초 케이프 메수라도 부근에서 그의 신도들이 프로비던스 침례교회로 조직됐다. 1833년에는 감리교 감독교회가 멜빌 콕스를 보냈고, 성공회(미국 감독교회)는 케이프 팔마스를 중심으로 학교를 세웠다.",
+      "교회는 학교와 함께 자랐다. 성공회 선교구는 1889년 호프먼 학원(후의 커팅턴)을 열었고, 이 학교는 1949년 수아코코에서 다시 문을 열어 오늘의 커팅턴대학교가 됐다. 그레보인 윌리엄 웨이드 해리스는 1913~1914년 코트디부아르에서 10만 명 넘게 세례를 주었고, 그의 영향은 해리스교회로 이어졌다. 1990년 내전 중에는 교회 건물이 피난처이자 표적이 됐으며, 라이베리아교회협의회는 무슬림 협의회와 함께 평화 협상에 나섰다.",
+      "2022년 인구조사에서 기독교인은 84.9%였다. 라이베리아 헌법은 국교를 두지 않는다고 규정하지만, 2023년 선거를 앞두고 일부 정치인이 '기독교 국가'를 공약해 논란이 됐다. 무슬림 단체는 공식 통계보다 자신들의 비율이 더 높다고 주장한다. 인구조사는 개신교를 따로 집계하지 않는다."
+    ],
+    "en": [
+      "Protestantism in Liberia began with the freed and free Black emigrants who crossed from the United States. Lott Cary, a Baptist from Richmond, Virginia, sailed from Norfolk in 1821, and in early 1822 his congregation was organised near Cape Mesurado as Providence Baptist Church. In 1833 the Methodist Episcopal Church sent Melville Cox, and the Episcopal Church in the United States built a network of schools centred on Cape Palmas.",
+      "The churches grew up alongside their schools. The Episcopal missionary district opened the Hoffman Institute in 1889; the school later became Cuttington and was reopened at Suakoko in 1949, the origin of Cuttington University today. The Grebo preacher William Wadé Harris baptised more than 100,000 people in the Ivory Coast in 1913–1914, and his influence continued in the Harrist church. In the 1990 civil war church buildings were both shelters and targets, and the Liberian Council of Churches worked with the Muslim council on peace talks.",
+      "In the 2022 census 84.9% of Liberians were Christian. The constitution provides for no state religion, yet before the 2023 elections some politicians promised to make Liberia a Christian state. Muslim organisations say their share is higher than the official count. The census does not count Protestants separately."
+    ],
+    "zh-TW": [
+      "賴比瑞亞的基督新教隨著從美國渡海而來的獲釋奴隸與自由黑人移民開始。維吉尼亞州里奇蒙的浸信會信徒李特·凱里（Lott Cary）於1821年從諾福克啟航，1822年初，他的會眾在梅蘇拉多角（Cape Mesurado）附近組成普羅維登斯浸信會。1833年，衛理公會（Methodist Episcopal Church）派出梅爾維爾·考克斯（Melville Cox），美國聖公會也以帕爾馬斯角為中心設立學校。",
+      "教會與學校一同成長。聖公會宣教區於1889年開辦霍夫曼學院，後來成為卡廷頓學院，1949年在蘇阿科科復校，即今日的卡廷頓大學。格雷博人威廉·韋德·哈里斯（William Wadé Harris）1913至1914年在象牙海岸為十萬人以上施洗，影響延續為哈里斯教會。1990年內戰期間，教堂既是避難所也成為攻擊目標，賴比瑞亞教會協會與穆斯林協會一同推動和談。",
+      "2022年人口普查中，基督徒占84.9%。憲法規定不設國教，但2023年大選前，部分政治人物承諾要讓賴比瑞亞成為基督教國家。穆斯林團體則說自己的比例高於官方統計。普查並未單獨統計基督新教人數。"
+    ]
+  },
+  "events": [
+    {
+      "year": "1821–1822",
+      "from": 1821,
+      "to": 1822,
+      "tags": [
+        "mission",
+        "founding"
+      ],
+      "title": {
+        "ko": "릿 캐리와 프로비던스 침례교회",
+        "en": "Lott Cary and Providence Baptist Church",
+        "zh-TW": "李特·凱里與普羅維登斯浸信會"
+      },
+      "text": {
+        "ko": "릿 캐리는 1815년 4월 리치먼드 아프리카 침례교 선교회를 세우는 데 참여했고, 1821년 1월 23일 노퍽에서 노틸러스호를 타고 이주민들과 함께 시에라리온에 닿았다. 떠나기 전 이주민 7명이 침례교회를 이루고 캐리를 목사로 안수했으며, 1822년 초 이 교회가 케이프 메수라도 부근(뒤의 몬로비아)에서 프로비던스 침례교회로 조직됐다. 교회 쪽 자료는 설립을 1821년으로 적는다.",
+        "en": "Lott Cary helped found the Richmond African Baptist Missionary Society in April 1815 and sailed from Norfolk on the Nautilus on 23 January 1821 with other emigrants, landing in Sierra Leone. Before leaving, seven emigrants formed a Baptist church with Cary ordained as its minister, and in early 1822 the congregation was organised as Providence Baptist Church near Cape Mesurado, later Monrovia. Church-side accounts give 1821 as its founding year.",
+        "zh-TW": "李特·凱里於1815年4月參與創立里奇蒙非洲浸信會宣教會，並於1821年1月23日與其他移民從諾福克搭乘「鸚鵡螺號」出發，抵達獅子山。出發前，七位移民組成一間浸信會，凱里被按立為牧師；1822年初，這個會眾在梅蘇拉多角附近（即後來的蒙羅維亞）組成普羅維登斯浸信會。教會方面的資料把創立年份記為1821年。"
+      },
+      "sources": [
+        1,
+        2
+      ]
+    },
+    {
+      "year": "1833",
+      "from": 1833,
+      "tags": [
+        "mission",
+        "founding"
+      ],
+      "title": {
+        "ko": "멜빌 콕스와 감리교 선교의 시작",
+        "en": "Melville Cox and the start of the Methodist mission",
+        "zh-TW": "梅爾維爾·考克斯與衛理公會宣教的開始"
+      },
+      "text": {
+        "ko": "미국 감리교 감독교회 선교사 멜빌 콕스는 1833년 3월 라이베리아에 도착해 이주민 사이에 첫 감리교 감독교회를 조직하고 그랜드바사에 선교지를 열었다. 도착 한 달쯤 뒤 말라리아에 걸렸으나 귀국을 거부했고, 넉 달이 지나기 전에 숨졌다. 그의 죽음은 많은 후속 지원자를 낳았다.",
+        "en": "Melville Cox, a missionary of the Methodist Episcopal Church in the United States, reached Liberia in March 1833, organised the first Methodist Episcopal church among the emigrants and opened a mission at Grand Bassa. About a month after arriving he fell ill with malaria but refused to go home, and he died within four months. News of his death led many others to volunteer.",
+        "zh-TW": "美國衛理公會（Methodist Episcopal Church）宣教士梅爾維爾·考克斯於1833年3月抵達賴比瑞亞，在移民中組成第一間衛理公會教會，並在大巴薩（Grand Bassa）開設宣教站。抵達約一個月後他染上瘧疾，卻拒絕返美，不到四個月便去世。他的死訊促使許多人自願接續他的工作。"
+      },
+      "sources": [
+        3
+      ]
+    },
+    {
+      "year": "1847",
+      "from": 1847,
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "프로비던스 침례교회에서 채택된 독립선언",
+        "en": "The Declaration of Independence adopted at Providence Baptist Church",
+        "zh-TW": "獨立宣言在普羅維登斯浸信會通過"
+      },
+      "text": {
+        "ko": "1839년에 완공된 프로비던스 침례교회 예배당은 라이베리아에서 가장 오래된 영구 건물이며 아프리카에서 가장 오래된 침례교 예배당으로 소개된다. 이곳에서 1847년 7월 26일 라이베리아 독립선언이 공식 채택됐다. 교회는 1975년 국가 성지로 지정됐다.",
+        "en": "The Providence Baptist Church sanctuary, completed in 1839, is described as Liberia's oldest permanent building and the oldest Baptist church building in Africa. The Liberian Declaration of Independence was officially adopted there on 26 July 1847. The church was named a national shrine in 1975.",
+        "zh-TW": "1839年落成的普羅維登斯浸信會禮拜堂，被介紹為賴比瑞亞最古老的永久建築，也是非洲最古老的浸信會禮拜堂。1847年7月26日，賴比瑞亞獨立宣言在此正式通過。該教會於1975年被定為國家聖地。"
+      },
+      "sources": [
+        2
+      ]
+    },
+    {
+      "year": "1880",
+      "from": 1880,
+      "tags": [
+        "mission",
+        "split_union"
+      ],
+      "title": {
+        "ko": "흑인 침례교 해외선교대회와 라이베리아 선교지",
+        "en": "Black Baptists organise a foreign mission convention for Liberia",
+        "zh-TW": "黑人浸信會籌組海外宣教大會，支持賴比瑞亞宣教站"
+      },
+      "text": {
+        "ko": "1875년 남침례회 해외선교부는 흑인 목사 윌리엄 콜리를 아프리카 선교사로 임명했고, 그는 약 5년 동안 라이베리아에서 일했다. 1880년 11월 앨라배마주 몽고메리에서 해외선교대회(Foreign Mission Convention of the United States) 조직을 위한 모임이 열렸다. 흑인 침례교인이 라이베리아의 벤두와 준두 선교지를 지원하려 한 첫 전국적 노력으로 소개된다.",
+        "en": "In 1875 the Foreign Mission Board of the Southern Baptist Convention appointed the African American minister William Colley as a missionary to Africa, and he worked in Liberia for nearly five years. In November 1880 a meeting at Montgomery, Alabama, was called to organise the Foreign Mission Convention of the United States, described as the first national effort among Black Baptists to support mission stations in Liberia, at Bendoo and Jundoo.",
+        "zh-TW": "1875年，南方浸信會海外宣教部任命非裔牧師威廉·科利（William Colley）為非洲宣教士，他在賴比瑞亞工作近五年。1880年11月，阿拉巴馬州蒙哥馬利召開會議，籌組「美國海外宣教大會」（Foreign Mission Convention of the United States），被視為黑人浸信會首次以全國規模支持賴比瑞亞本杜（Bendoo）與準杜（Jundoo）宣教站的努力。"
+      },
+      "sources": [
+        7
+      ]
+    },
+    {
+      "year": "1885–1889",
+      "from": 1885,
+      "to": 1889,
+      "tags": [
+        "founding",
+        "social"
+      ],
+      "title": {
+        "ko": "퍼거슨 주교와 호프먼 학원(커팅턴)의 출발",
+        "en": "Bishop Ferguson and the founding of the Hoffman Institute (Cuttington)",
+        "zh-TW": "弗格森主教與霍夫曼學院（卡廷頓）的創立"
+      },
+      "text": {
+        "ko": "새뮤얼 데이비드 퍼거슨은 1885년 미국 성공회가 관할 지역을 위해 성별한 첫 아프리카계 주교가 됐다. 그의 감독 아래 성공회 선교는 학교 56곳을 지원해 교육에서 어느 교회보다 앞섰고, 교인 수는 약 다섯 배로 늘었다. 1889년 케이프 팔마스 선교구는 호프먼 학원을 세웠는데, 로버트 풀턴 커팅의 기부를 기려 이름 붙인 이 학교가 뒤의 커팅턴이다.",
+        "en": "In 1885 Samuel David Ferguson became the first bishop of African descent consecrated for a jurisdiction of the American Episcopal Church. Under him the Episcopal mission supported fifty-six schools, leading all churches in education, and the number of communicants rose about fivefold. In 1889 the Cape Palmas Missionary District founded the Hoffman Institute, which became Cuttington and is named after the donor Robert Fulton Cutting.",
+        "zh-TW": "1885年，塞繆爾·戴維·弗格森（Samuel David Ferguson）成為美國聖公會為某一管轄區按立的第一位非裔主教。在他任內，聖公會宣教支持56所學校，教育事工居各教會之首，領聖餐人數增加約五倍。1889年，帕爾馬斯角宣教區創辦霍夫曼學院，後來的卡廷頓即以捐款人羅伯特·富爾頓·卡廷（Robert Fulton Cutting）命名。"
+      },
+      "sources": [
+        4,
+        5
+      ]
+    },
+    {
+      "year": "1913–1915",
+      "from": 1913,
+      "to": 1915,
+      "tags": [
+        "revival",
+        "mission"
+      ],
+      "title": {
+        "ko": "윌리엄 웨이드 해리스의 코트디부아르 전도",
+        "en": "William Wadé Harris preaches in the Ivory Coast",
+        "zh-TW": "威廉·韋德·哈里斯在象牙海岸傳道"
+      },
+      "text": {
+        "ko": "케이프 팔마스 부근에서 태어나 어려서 감리교 목사에게 교육받고 성공회에 들어갔던 해리스는, 1909년 투옥 중 예언자로 부름받았다고 전해진다. 1913년 코트디부아르에 들어가 1913~1914년에 10만 명 넘게 개종시켰고, 1915년 프랑스 당국이 그를 라이베리아로 추방하고 교회를 부쉈다. 1929년 숨졌다.",
+        "en": "Harris, born near Cape Palmas, was educated as a boy by a Methodist minister and later joined the Episcopal Church; while in prison after the 1909 incident he is said to have received a call to be a prophet. He crossed into the Ivory Coast in 1913 and over 100,000 people were converted in 1913–1914, until in 1915 the French authorities expelled him to Liberia and destroyed his churches. He died in 1929.",
+        "zh-TW": "哈里斯出生在帕爾馬斯角附近，年少時受一位衛理公會牧師教育，後來加入聖公會；據說他1909年事件後在獄中領受了先知的呼召。1913年他進入象牙海岸，1913至1914年間有十萬人以上歸信；1915年法國當局將他驅逐回賴比瑞亞並毀掉他的教會。他於1929年去世。"
+      },
+      "sources": [
+        6
+      ]
+    },
+    {
+      "year": "1949",
+      "from": 1949,
+      "tags": [
+        "social"
+      ],
+      "title": {
+        "ko": "커팅턴, 수아코코에서 다시 문을 열다",
+        "en": "Cuttington reopens at Suakoko",
+        "zh-TW": "卡廷頓在蘇阿科科復校"
+      },
+      "text": {
+        "ko": "커팅턴은 1922년 학위 수여 인가를 받았으나 1929년 규율과 재정 문제로 문을 닫았다. 1949년 브래비드 W. 해리스 주교와 터브먼 대통령의 도움으로 본(Bong) 카운티에서 정부가 기증한 1,500에이커 위에 다시 열렸고, 사하라 이남 최초의 4년제 학위 수여 남녀공학 사립 인문대학으로 소개된다. 1990년 5월 내전으로 폐쇄됐으며, 2005년 7월 20일 법에 따라 커팅턴대학교가 됐다.",
+        "en": "Cuttington was incorporated to grant degrees in 1922 but closed in 1929 for disciplinary and financial reasons. In 1949, with the help of Bishop Bravid W. Harris and President William V. S. Tubman, it reopened on 1,500 acres given by the government in Bong County, and is described as the first four-year, degree-granting, coeducational private liberal arts college south of the Sahara. It closed in May 1990 because of the civil war, and an act signed on 20 July 2005 made it Cuttington University.",
+        "zh-TW": "卡廷頓於1922年獲准授予學位，卻在1929年因紀律與財務問題關閉。1949年，在布雷維德·W·哈里斯主教與杜伯曼總統協助下，於邦（Bong）郡政府捐贈的1,500英畝土地上復校，被介紹為撒哈拉以南第一所四年制、授予學位的男女同校私立文理學院。1990年5月因內戰關閉；2005年7月20日簽署的法案使其成為卡廷頓大學。"
+      },
+      "sources": [
+        5
+      ]
+    },
+    {
+      "year": "1982",
+      "from": 1982,
+      "tags": [
+        "split_union",
+        "founding"
+      ],
+      "title": {
+        "ko": "라이베리아교회협의회 창립",
+        "en": "The Liberian Council of Churches is founded",
+        "zh-TW": "賴比瑞亞教會協會成立"
+      },
+      "text": {
+        "ko": "라이베리아교회협의회(LCC)는 1982년에 창립된 교회 연합 기구로, 세계교회협의회(WCC) 회원이다. 회원 교회에는 라이베리아 루터교회, 라이베리아 장로교회, 성공회, 연합감리교회, 아프리카감리교감독교회(AME)와 시온교회(AMEZ), 라이베리아침례교선교교육대회 등이 있고, 가톨릭교회도 포함된다.",
+        "en": "The Liberian Council of Churches (LCC), founded in 1982, is an ecumenical body and a member of the World Council of Churches. Its members include the Lutheran Church in Liberia, the Presbyterian Church of Liberia, the Episcopal Church in Liberia, the United Methodist Church, the African Methodist Episcopal and AME Zion churches and the Liberia Baptist Missionary and Educational Convention, together with the Catholic Church.",
+        "zh-TW": "賴比瑞亞教會協會（LCC）成立於1982年，是普世教會協會（WCC）的會員，屬教會合一組織。會員教會包括賴比瑞亞路德會、賴比瑞亞長老會、聖公會、聯合衛理公會、非洲衛理聖公會（AME）與錫安堂（AME Zion）、賴比瑞亞浸信會宣教與教育大會等，天主教會也在其中。"
+      },
+      "sources": [
+        8
+      ]
+    },
+    {
+      "year": "1990",
+      "from": 1990,
+      "tags": [
+        "persecution",
+        "politics"
+      ],
+      "title": {
+        "ko": "내전 속의 교회: 성 베드로 루터교회 학살과 평화 협상",
+        "en": "Churches in the civil war: the St. Peter's Lutheran massacre and peace talks",
+        "zh-TW": "內戰中的教會：聖彼得路德會慘案與和談"
+      },
+      "text": {
+        "ko": "1990년 7월 정부군이 몬로비아의 성 베드로 루터교회를 공격해 피난해 있던 사람들 최대 600명이 숨졌다. 같은 해 6월 LCC는 무슬림 협의회와 함께 평화 협상을 주선했고, 두 기구는 1990년 종교간평화협의회(IRCL)를 이뤘다. 전쟁 중 LCC 본부는 약탈·파괴됐으며, 교회들은 가정 모임으로 예배를 이어갔고, 연합감리교회는 '특공대'가 된 목회자 일부를 정직시켰다.",
+        "en": "In July 1990 government troops attacked St. Peter's Lutheran Church in Monrovia, killing as many as 600 people sheltering there. In June of that year the LCC had worked with the Muslim council to organise peace talks, and the two bodies formed the Inter-Religious Council of Liberia (IRCL) in 1990. During the war the LCC headquarters was looted and destroyed, churches kept meeting in homes, and the United Methodist Church suspended some ministers who had become fighters.",
+        "zh-TW": "1990年7月，政府軍攻擊蒙羅維亞的聖彼得路德會教堂，在此避難的人多達600人喪生。同年6月，LCC曾與穆斯林協會共同安排和談，兩個團體在1990年組成賴比瑞亞宗教間協會（IRCL）。戰爭期間LCC總部遭洗劫破壞，教會改在家中聚會；聯合衛理公會則停職了一些成為「突擊隊」成員的牧師。"
+      },
+      "sources": [
+        9,
+        10
+      ]
+    },
+    {
+      "year": "2003",
+      "from": 2003,
+      "tags": [
+        "politics",
+        "split_union"
+      ],
+      "title": {
+        "ko": "아크라 평화 협상과 교회협의회",
+        "en": "The Accra peace talks and the Council of Churches",
+        "zh-TW": "阿克拉和談與教會協會"
+      },
+      "text": {
+        "ko": "2003년 6월 4일 가나 아크라에서 유엔이 후원하는 평화 회의가 열렸고 6월 17일 휴전에 합의했으며, 8월 18일 과도정부 구성을 담은 합의가 이뤄졌다. 세계교회협의회(WCC) 중앙위원회는 LCC 지도부가 회담 내내 아크라에 머물며 당사자들과 협의하고 세계 교회에 소식을 전했다고 밝히고, 종교간평화협의회 등과 함께 노력을 평가했다.",
+        "en": "A UN-backed peace conference opened in Accra, Ghana, on 4 June 2003, a ceasefire was agreed on 17 June, and on 18 August an agreement provided for a transitional government. The World Council of Churches Central Committee said the LCC leadership stayed in Accra throughout, consulted the parties and kept churches worldwide informed, and commended its efforts along with those of the inter-religious council and others.",
+        "zh-TW": "2003年6月4日，聯合國支持的和平會議在迦納阿克拉召開，6月17日達成停火，8月18日簽署成立過渡政府的協議。普世教會協會（WCC）中央委員會指出，LCC領導層在會談期間一直留在阿克拉，與各方協商並向世界各地教會通報進展，並與宗教間協會等一同受到讚揚。"
+      },
+      "sources": [
+        11
+      ]
+    }
+  ],
+  "issues": [
+    {
+      "asOf": "2022",
+      "tags": [
+        "statistics"
+      ],
+      "title": {
+        "ko": "인구의 약 85%가 기독교인",
+        "en": "About 85% of the population is Christian",
+        "zh-TW": "約85%人口為基督徒"
+      },
+      "text": {
+        "ko": "미국 국무부 종교자유보고서에 따르면 2022년 인구조사 결과는 기독교 84.9%, 이슬람 12%, 무종교 2.6%, 전통 종교 0.5%였고, 2008년 조사(기독교 85.6%, 이슬람 12.2%)와 큰 차이가 없다. 보고서는 '개신교'를 따로 구분하지 않으며, 침례교·성공회·루터교·장로교·연합감리교·오순절 계열 등의 교단을 나열한다. 무슬림 단체는 자신들이 최대 20%라고 주장한다.",
+        "en": "According to the US State Department's religious freedom report, the 2022 census recorded 84.9% Christian, 12% Muslim, 2.6% no religion and 0.5% traditional beliefs, close to the 2008 census (85.6% Christian, 12.2% Muslim). The report does not count 'Protestants' separately and lists denominations including Baptist, Episcopal, Lutheran, Presbyterian, United Methodist and Pentecostal churches. Muslim organisations say they make up as much as 20%.",
+        "zh-TW": "依美國國務院宗教自由報告，2022年人口普查結果為基督徒84.9%、穆斯林12%、無宗教2.6%、傳統信仰0.5%，與2008年普查（基督徒85.6%、穆斯林12.2%）相差不大。報告並未單獨統計「基督新教」，而是列出浸信會、聖公會、路德會、長老會、聯合衛理公會與五旬節派等宗派。穆斯林團體則主張自己占人口多達20%。"
+      },
+      "sources": [
+        13,
+        12
+      ]
+    },
+    {
+      "asOf": "2023",
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "'기독교 국가' 공약과 정교분리",
+        "en": "Promises of a 'Christian state' and the separation of religion and state",
+        "zh-TW": "「基督教國家」承諾與政教分離"
+      },
+      "text": {
+        "ko": "헌법은 정교분리를 규정하고 국교를 두지 않는다. 2023년 선거 전 일부 정치인이 라이베리아를 기독교 국가로 만들겠다고 약속했고, 자유 복원당의 앨런 루스벨트 브라운은 1986년 헌법 때문에 나라가 세속화됐다고 말했다. 무슬림 지도자들은 차분함을 당부했고, 한 대선 후보는 이드 알피트르를 공휴일로 하자고 주장했다.",
+        "en": "The constitution provides for the separation of religion and state and establishes no state religion. Before the 2023 elections some politicians promised to make the country a Christian state, and Allen Roosevelt Brown of the Liberia Restoration Party said the 1986 constitution had made the country secular. Muslim leaders urged calm, and one presidential candidate argued that Eid al-Fitr should be a national holiday.",
+        "zh-TW": "憲法規定政教分離，不設國教。2023年大選前，部分政治人物承諾要讓賴比瑞亞成為基督教國家，自由復興黨的艾倫·羅斯福·布朗（Allen Roosevelt Brown）說，是1986年憲法使國家世俗化。穆斯林領袖呼籲保持冷靜，一位總統候選人則主張把開齋節訂為國定假日。"
+      },
+      "sources": [
+        13
+      ]
+    },
+    {
+      "asOf": "2020",
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "기독교 명절과 공공기관 사목",
+        "en": "Christian holidays and chaplains in public bodies",
+        "zh-TW": "基督教節日與公部門的牧師"
+      },
+      "text": {
+        "ko": "2020년 보고서에 따르면 무슬림 단체는 성탄절과 금식·기도의 날을 공식 인정된 기독교 명절로 꼽으며 이드 알피트르와 이드 알아드하의 공휴일 지정을 요구했다. 이에 루터교 옌센 세옌쿨로 주교는 성탄절과 부활절은 법으로 정해지지 않았고 금식·기도의 날은 모든 종교에 걸친다고 답했다. 2022년 보고서는 19개 정부 부처 모두에 기독교 채플린이 있고 무슬림 채플린은 드물다고 전한다.",
+        "en": "The 2020 report says Muslim organisations cited Christmas and Fast and Prayer Day as officially recognised Christian holidays and sought national holiday status for Eid al-Fitr and Eid al-Adha; the Lutheran bishop Jensen Seyenkulo replied that Christmas and Easter are not legislated and that Fast and Prayer Day spans all religions. The 2022 report says each of the 19 government ministries reportedly had a Christian chaplain, while few had Muslim chaplains.",
+        "zh-TW": "2020年的報告指出，穆斯林團體把聖誕節與禁食禱告日列為官方認可的基督教節日，並要求將開齋節與宰牲節訂為國定假日；路德會主教詹森·塞延庫洛（Jensen Seyenkulo）回應，聖誕節與復活節並無立法，禁食禱告日則涵蓋所有宗教。2022年的報告說，19個政府部會據稱都有基督教牧師，穆斯林牧師則很少。"
+      },
+      "sources": [
+        15,
+        12
+      ]
+    },
+    {
+      "asOf": "2023",
+      "tags": [
+        "social",
+        "split_union"
+      ],
+      "title": {
+        "ko": "공론장에 선 교회협의회와 종교간협의회",
+        "en": "The Council of Churches and the inter-religious council in public life",
+        "zh-TW": "教會協會與宗教間協會在公共事務中的角色"
+      },
+      "text": {
+        "ko": "2022년 6월 3일 프로비던스 침례교회에서 새뮤얼 브룸필드 리브스 2세가 LCC 회장에 취임했다. LCC는 2022년 9월 선거 조작설 영상을, 2023년 4월 몬로비아의 치안 불안을 각각 비판했다. 종교간평화협의회 헌장은 회원을 LCC와 전국무슬림협의회로 한정하며, 2023년 바하이 전국영적회가 가입 가능성을 알아보았다. 같은 보고서는 연합감리교회를 최대 기독교 교단으로 소개한다.",
+        "en": "On 3 June 2022 the Rev. Samuel Broomfield Reeves Jr. was inducted as LCC president at Providence Baptist Church. The LCC condemned a social-media video alleging election rigging in September 2022 and called on the government in April 2023 to address insecurity in Monrovia. The IRCL's constitution limits membership to the LCC and the National Muslim Council of Liberia, and in 2023 the Baha'i National Spiritual Assembly began exploring joining. The 2023 report names the United Methodist Church as the largest Christian denomination, citing the Set Free Alliance.",
+        "zh-TW": "2022年6月3日，塞繆爾·布魯姆菲爾德·里夫斯二世牧師在普羅維登斯浸信會就任LCC會長。LCC在2022年9月譴責一段指稱選舉舞弊的社群影片，並於2023年4月呼籲政府處理蒙羅維亞的治安問題。IRCL章程把會員限於LCC與賴比瑞亞全國穆斯林協會，2023年巴哈伊全國靈體會開始研究加入的可能。2023年的報告引用 Set Free Alliance，稱聯合衛理公會為最大的基督教宗派。"
+      },
+      "sources": [
+        12,
+        13
+      ]
+    },
+    {
+      "asOf": "2020",
+      "tags": [
+        "statistics"
+      ],
+      "title": {
+        "ko": "퓨리서치의 전망: 기독교 비율 완만한 감소",
+        "en": "Pew projection: a gradual decline in the Christian share",
+        "zh-TW": "皮尤預測：基督徒比例緩慢下降"
+      },
+      "text": {
+        "ko": "퓨리서치센터는 라이베리아의 기독교인 비율이 2020년 85.2%에서 2050년 81.7%, 2070년 79.9%로 줄어들 것으로 전망한다. 이 자료는 개신교를 따로 나누지 않고 기독교 전체만 제시한다.",
+        "en": "The Pew Research Center projects Liberia's Christian share to fall from 85.2% in 2020 to 81.7% in 2050 and 79.9% in 2070. The data give only the Christian total, not a separate Protestant figure.",
+        "zh-TW": "皮尤研究中心預測，賴比瑞亞的基督徒比例將從2020年的85.2%降至2050年的81.7%與2070年的79.9%。這項資料只提供基督徒總數，並未單獨列出基督新教。"
+      },
+      "sources": [
+        14
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "Cary, Lott (ca. 1780–1828)",
+      "publisher": "Encyclopedia Virginia (Virginia Humanities)",
+      "url": "https://encyclopediavirginia.org/entries/cary-lott-ca-1780-1828/",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 2,
+      "title": "Providence Baptist Church",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Providence_Baptist_Church",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 3,
+      "title": "Cox, Melville Beveridge (1799–1833)",
+      "publisher": "Dictionary of African Christian Biography (DACB)",
+      "url": "https://dacb.org/stories/liberia/cox-melville/",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 4,
+      "title": "Ferguson, Samuel David (1842–1916)",
+      "publisher": "Dictionary of African Christian Biography (DACB)",
+      "url": "https://dacb.org/stories/liberia/ferguson-samuel/",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 5,
+      "title": "History",
+      "publisher": "Cuttington University",
+      "url": "https://www.cu.edu.lr/history",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 6,
+      "title": "Harris, William Wadé",
+      "publisher": "Dictionary of African Christian Biography (DACB)",
+      "url": "https://dacb.org/stories/liberia/harris-william/",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 7,
+      "title": "Colley, William W. (1847–1909)",
+      "publisher": "Dictionary of African Christian Biography (DACB)",
+      "url": "https://dacb.org/stories/liberia/colley-william/",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 8,
+      "title": "Liberian Council of Churches",
+      "publisher": "World Council of Churches",
+      "url": "https://www.oikoumene.org/en/member-churches/africa/liberia/lcc",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 9,
+      "title": "Church Emerges from Bloody Civil War",
+      "publisher": "Christianity Today (1991-10)",
+      "url": "https://www.christianitytoday.com/1991/10/church-emerges-from-bloody-civil-war/",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 10,
+      "title": "Faiths Active in Peace Efforts",
+      "publisher": "World Wide Religious News (wwrn.org)",
+      "url": "https://wwrn.org/articles/10793",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 11,
+      "title": "WCC Central Committee, Geneva, 26 August–2 September 2003: Statement on Liberia",
+      "publisher": "World Council of Churches",
+      "url": "https://www.oikoumene.org/resources/documents/statement-on-liberia",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 12,
+      "title": "2022 Report on International Religious Freedom: Liberia",
+      "publisher": "US Department of State, read as a copy on ecoi.net (Austrian Red Cross)",
+      "url": "https://www.ecoi.net/en/document/2091950.html",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 13,
+      "title": "2023 Report on International Religious Freedom: Liberia",
+      "publisher": "US Department of State, read as a copy on ecoi.net (Austrian Red Cross)",
+      "url": "https://www.ecoi.net/en/document/2111905.html",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 14,
+      "title": "Liberia: religious projections 2020–2070",
+      "publisher": "Pew Research Center",
+      "url": "https://www.pewresearch.org/future-of-world-religions/country/liberia/markdown",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 15,
+      "title": "2020 Report on International Religious Freedom: Liberia",
+      "publisher": "US Department of State, read as a copy on ecoi.net (Austrian Red Cross)",
+      "url": "https://www.ecoi.net/en/document/2051647.html",
+      "accessed": "2026-12-11"
+    }
+  ]
+}

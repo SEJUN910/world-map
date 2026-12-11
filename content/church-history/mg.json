@@ -1,0 +1,526 @@
+{
+  "country": "mg",
+  "status": "published",
+  "updated": "2026-12-11",
+  "firstYear": 1818,
+  "title": {
+    "ko": "마다가스카르 개신교 역사",
+    "en": "Protestant history of Madagascar",
+    "zh-TW": "馬達加斯加基督新教歷史"
+  },
+  "summary": {
+    "ko": "1818년 런던선교회의 첫 선교사 입국과 1835년 말라가시어 성경, 라나발로나 1세의 박해, 1869년 궁정의 개종, 1968년 FJKM 출범과 2009년 이후 정치 위기 속 교회협의회(FFKM)의 역할까지 마다가스카르 개신교의 흐름을 정리했습니다.",
+    "en": "Protestantism in Madagascar: the London Missionary Society from 1818, the 1835 Malagasy Bible and the persecution under Ranavalona I, the court's conversion in 1869, the 1968 FJKM union, and the churches' council in the crises since 2009.",
+    "zh-TW": "從1818年倫敦傳道會首批宣教士抵達、1835年馬達加斯加文聖經與拉納瓦洛娜一世的迫害、1869年宮廷歸信、1968年FJKM成立，到2009年以來政治危機中教會協會（FFKM）的角色，整理馬達加斯加基督新教的發展。"
+  },
+  "overview": {
+    "ko": [
+      "마다가스카르 개신교는 1818년 영국 런던선교회(LMS)의 웨일스 출신 선교사 데이비드 존스와 토머스 베번이 동부 항구 타마타브에 도착하면서 시작됐다. 말라리아로 가족을 잃은 존스는 이후 메리나 왕국의 라다마 1세의 후원 아래 학교를 열었고, 선교사들은 말라가시어를 로마자로 적는 표기를 정착시켜 1835년 성경 전체를 인쇄했다.",
+      "같은 1835년 라나발로나 여왕은 기독교를 금지했다. 선교사들은 떠났고, 1861년 여왕이 죽을 때까지 신자들은 은밀히 모이며 벌금·노예형·처형 같은 처벌을 받았다. 1861년 라다마 2세가 종교의 자유를 선언한 뒤 영국 성공회(1864), 노르웨이 루터교 선교회(1866) 등 새 선교가 들어왔고, 1869년 라나발로나 2세가 궁정과 함께 세례를 받으면서 개신교는 사실상 왕실의 종교가 됐다.",
+      "20세기에는 1894년 레이니소알람보가 시작한 부흥운동 피포하자나가 일어났고, 루터교(1950)와 개혁교회 계열 FJKM(1968)이 자치 교회·연합 교회로 출범했다. 오늘날 개신교의 주요 교단이 가톨릭과 함께 교회협의회 FFKM을 이루며, 2009년 이후 정치 위기와 2025년 정권 교체 뒤의 국민 협의에서도 중재자 역할을 해 왔다. 기독교인 비율 추정은 조사에 따라 크게 다르다."
+    ],
+    "en": [
+      "Protestantism in Madagascar began in 1818, when the Welsh missionaries David Jones and Thomas Bevan of the London Missionary Society (LMS) landed at the eastern port of Tamatave. Jones, who lost his family to fever, went on to open a school under the patronage of King Radama I of Imerina; the missionaries fixed a Latin-letter spelling for Malagasy, and the whole Bible was printed in 1835.",
+      "In that same year Queen Ranavalona I banned Christianity. The missionaries left, and until her death in 1861 believers met in secret and faced fines, enslavement and execution. After Radama II proclaimed religious freedom in 1861, new missions arrived, among them the Anglicans (1864) and the Norwegian Missionary Society (1866). In 1869 Queen Ranavalona II was baptised with her court, and Protestantism became in effect the religion of the palace.",
+      "The twentieth century brought the Fifohazana revival, begun in 1894 by Rainisoalambo, the autonomous Malagasy Lutheran Church (1950) and the Reformed-tradition FJKM, formed by union in 1968. The main Protestant churches sit with the Catholic Church in the Council of Christian Churches (FFKM), which has acted as a mediator in the political crises since 2009 and in the national consultation after the 2025 change of government. Estimates of the Christian share of the population differ widely between surveys."
+    ],
+    "zh-TW": [
+      "馬達加斯加的基督新教始於1818年，英國倫敦傳道會（LMS）的威爾斯籍宣教士大衛・瓊斯（David Jones）與湯瑪斯・貝文（Thomas Bevan）抵達東部港口塔馬塔夫（Tamatave）。瓊斯因熱病失去家人，後來在伊梅里納國王拉達馬一世的支持下開辦學校；宣教士們確立了以拉丁字母書寫馬達加斯加語的拼寫法，並在1835年印行了整本聖經。",
+      "同在1835年，女王拉納瓦洛娜一世禁止基督教。宣教士離開，直到1861年女王去世為止，信徒只能秘密聚會，並面臨罰款、淪為奴隸乃至處死的刑罰。1861年拉達馬二世宣布宗教自由後，聖公會（1864）、挪威傳道會（1866）等新的宣教工作相繼進入；1869年女王拉納瓦洛娜二世連同宮廷受洗，基督新教實際上成為王室的宗教。",
+      "20世紀出現了1894年由賴尼索阿蘭博（Rainisoalambo）發起的復興運動Fifohazana，馬達加斯加路德會（1950年自立）與改革宗系統的FJKM（1968年合併成立）也相繼成形。主要的基督新教教會與天主教共同組成教會協會FFKM，自2009年政治危機以來，以及2025年政權更替後的全國協商中，扮演調解者的角色。基督徒占人口的比例，不同調查的估計差距很大。"
+    ]
+  },
+  "events": [
+    {
+      "year": "1818",
+      "from": 1818,
+      "tags": [
+        "mission"
+      ],
+      "title": {
+        "ko": "런던선교회 첫 선교사들의 도착",
+        "en": "The first London Missionary Society missionaries land",
+        "zh-TW": "倫敦傳道會首批宣教士抵達"
+      },
+      "text": {
+        "ko": "웨일스 출신의 데이비드 존스와 토머스 베번이 1818년 8월 18일 동부 항구 타마타브에 도착했고, 이것이 마다가스카르 개신교의 출발로 꼽힌다. 존스의 아내와 딸은 그해 안에 말라리아로 숨졌고 베번 일가도 이듬해 2월 초까지 모두 세상을 떠났으며, 중병을 앓은 존스는 모리셔스로 돌아갔다.",
+        "en": "The Welsh missionaries David Jones and Thomas Bevan reached the eastern port of Tamatave on 18 August 1818, which is counted as the start of Protestantism in Madagascar. Jones's wife and daughter died of malaria before the year was out and the whole Bevan family had died by early February 1819; Jones, gravely ill, returned to Mauritius.",
+        "zh-TW": "威爾斯籍的大衛・瓊斯與湯瑪斯・貝文於1818年8月18日抵達東部港口塔馬塔夫，這被視為馬達加斯加基督新教的開端。瓊斯的妻女當年即因瘧疾去世，貝文一家也在隔年2月初前全數亡故；重病的瓊斯退回模里西斯。"
+      },
+      "sources": [
+        1,
+        4
+      ],
+      "image": {
+        "file": "File:Portrait of Revd. David Jones, Missionary (Madagascar) (4674797).jpg",
+        "alt": {
+          "ko": "마다가스카르 선교사 데이비드 존스의 1833년 판화 초상",
+          "en": "Engraved portrait of David Jones, missionary to Madagascar (1833)",
+          "zh-TW": "馬達加斯加宣教士大衛・瓊斯的1833年版畫肖像"
+        },
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Portrait_of_Revd._David_Jones%2C_Missionary_%28Madagascar%29_%284674797%29.jpg/960px-Portrait_of_Revd._David_Jones%2C_Missionary_%28Madagascar%29_%284674797%29.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Portrait_of_Revd._David_Jones,_Missionary_(Madagascar)_(4674797).jpg",
+        "width": 640,
+        "height": 1066,
+        "author": "Henry Richard Cook",
+        "license": "Public domain"
+      }
+    },
+    {
+      "year": "1820–1823",
+      "from": 1820,
+      "to": 1823,
+      "tags": [
+        "social",
+        "bible"
+      ],
+      "title": {
+        "ko": "학교 설립과 말라가시어의 로마자 표기",
+        "en": "Schools and the Latin spelling of Malagasy",
+        "zh-TW": "辦學與馬達加斯加語的拉丁字母拼寫"
+      },
+      "text": {
+        "ko": "존스는 1820년 12월 8일 학생 세 명으로 학교를 열었고, 이후 LMS 선교사들이 말라가시어를 로마자로 옮겨 적었다. 라다마 1세는 아랍 문자 대신 로마자를 택했고, 표기 규칙은 1823년에 정해졌다고 DACB는 적는다(위키백과는 1822년 메리나 방언 표기가 공식이 됐다고 한다).",
+        "en": "Jones opened a school with three pupils on 8 December 1820, and LMS missionaries went on to write Malagasy in Latin letters. King Radama I chose Roman script over Arabic, and the Dictionary of African Christian Biography says the spelling rules were fixed in 1823 (Wikipedia says the Merina dialect became the official written form in 1822).",
+        "zh-TW": "瓊斯於1820年12月8日以三名學生開辦學校，其後倫敦傳道會的宣教士以拉丁字母書寫馬達加斯加語。拉達馬一世選擇拉丁字母而非阿拉伯文字，《非洲基督教人物辭典》（DACB）記載拼寫規則在1823年確定（維基百科則稱梅里納方言於1822年成為官方書寫形式）。"
+      },
+      "sources": [
+        1,
+        4
+      ]
+    },
+    {
+      "year": "1835",
+      "from": 1835,
+      "tags": [
+        "bible"
+      ],
+      "title": {
+        "ko": "말라가시어 성경 인쇄",
+        "en": "The Malagasy Bible is printed",
+        "zh-TW": "馬達加斯加文聖經印行"
+      },
+      "text": {
+        "ko": "존스와 데이비드 그리피스는 원어 성경을 바탕으로 말라가시어 성경을 번역했고, LMS가 1835년에 인쇄했다. 신약은 1829~1830년에 먼저 배포됐다. 이 번역본은 약 50년 뒤 쿠진스의 개정이 나올 때까지 쓰였다.",
+        "en": "Jones and David Griffiths translated the Bible into Malagasy from the original languages, and the LMS printed it in 1835. The New Testament had been distributed earlier, in 1829–1830. This version stayed in use until a revision supervised by Cousins about fifty years later.",
+        "zh-TW": "瓊斯與大衛・格里菲斯（David Griffiths）依原文聖經翻譯成馬達加斯加文，倫敦傳道會於1835年印行。新約早在1829至1830年已先行發送。這個譯本沿用了約五十年，直到庫辛斯（Cousins）主持的修訂本出現。"
+      },
+      "sources": [
+        1,
+        4
+      ]
+    },
+    {
+      "year": "1835–1861",
+      "from": 1835,
+      "to": 1861,
+      "tags": [
+        "persecution",
+        "politics"
+      ],
+      "title": {
+        "ko": "라나발로나 1세의 기독교 금지와 박해",
+        "en": "Ranavalona I bans Christianity and persecutes believers",
+        "zh-TW": "拉納瓦洛娜一世禁教與迫害"
+      },
+      "text": {
+        "ko": "라나발로나 1세 여왕은 1835년 기독교를 금지하고 어기는 자는 사형에 처한다고 선언했다(날짜는 위키백과가 2월 26일, 한 신학자 개설서가 3월 1일로 적는다). 선교사들은 1836년 해안으로 떠났고, 박해가 절정이던 1849년 3월 22일에는 18명이 사형을, 37명이 가족과 함께 노예형을 선고받았으며 2,055명이 벌금을 냈다고 한다.",
+        "en": "In 1835 Queen Ranavalona I banned Christianity on pain of death (Wikipedia gives 26 February, a theological survey 1 March). The missionaries left for the coast in 1836; at the height of the persecution, on 22 March 1849, 18 people were condemned to death and 37 to slavery with their families, and 2,055 were fined, according to the same survey.",
+        "zh-TW": "女王拉納瓦洛娜一世於1835年禁止基督教，違者處死（維基百科記為2月26日，一本神學概論則記為3月1日）。宣教士在1836年退往海岸；據該概論，迫害最烈的1849年3月22日，有18人被判死刑，37人連同家人被判為奴，另有2,055人被罰款。"
+      },
+      "sources": [
+        3,
+        4,
+        9
+      ]
+    },
+    {
+      "year": "1837",
+      "from": 1837,
+      "tags": [
+        "persecution"
+      ],
+      "title": {
+        "ko": "첫 말라가시인 순교자 라살라마",
+        "en": "Rasalama, the first Malagasy martyr",
+        "zh-TW": "第一位馬達加斯加殉道者拉薩拉瑪"
+      },
+      "text": {
+        "ko": "1831년 5월 세례를 받은 라파라바비 라살라마는 금령이 내려지자 숨어 지냈지만 1837년 7월 은신처가 발각돼 체포됐고, 8월 14일 암보히포치에서 창에 찔려 처형됐다. 그는 첫 말라가시인 기독교 순교자로 불리며, 처형 터에 기념 교회가 서 있다.",
+        "en": "Rafaravavy Rasalama, baptised in May 1831, went into hiding when the ban came, but her refuge was discovered in July 1837 and she was arrested; she was speared to death at Ambohipotsy on 14 August 1837. She is called the first Malagasy Christian martyr, and a memorial church stands on the site.",
+        "zh-TW": "1831年5月受洗的拉法拉瓦維・拉薩拉瑪（Rafaravavy Rasalama）在禁令頒布後藏匿，1837年7月藏身處被發現而遭逮捕，8月14日在安博希波齊（Ambohipotsy）被長矛刺死。她被稱為馬達加斯加第一位基督徒殉道者，行刑處建有紀念教堂。"
+      },
+      "sources": [
+        2
+      ]
+    },
+    {
+      "year": "1861",
+      "from": 1861,
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "라다마 2세의 종교 자유 선언",
+        "en": "Radama II proclaims religious freedom",
+        "zh-TW": "拉達馬二世宣布宗教自由"
+      },
+      "text": {
+        "ko": "1861년 라나발로나 1세가 죽고 아들 라다마 2세가 즉위하자 박해는 끝났고 선교사들이 돌아와 학교를 다시 열었다. 1863년 뒤를 이은 라소헤리나 여왕은 원주민과 외국인, 기독교인과 비기독교인 모두에게 예배가 똑같이 자유롭다는 조건을 받아들였다.",
+        "en": "When Ranavalona I died and her son Radama II took the throne in 1861, the persecution ended; missionaries returned and their schools reopened. In 1863 his successor Queen Rasoherina accepted terms under which worship was to be equally free for natives and foreigners, Christians and non-Christians.",
+        "zh-TW": "1861年拉納瓦洛娜一世去世、其子拉達馬二世即位後，迫害結束，宣教士返回並重開學校。1863年繼位的女王拉索赫麗娜（Rasoherina）接受了本地人與外國人、基督徒與非基督徒禮拜同樣自由的條件。"
+      },
+      "sources": [
+        12,
+        4
+      ]
+    },
+    {
+      "year": "1864–1874",
+      "from": 1864,
+      "to": 1874,
+      "tags": [
+        "mission",
+        "founding"
+      ],
+      "title": {
+        "ko": "성공회의 도래와 마다가스카르 교구",
+        "en": "Anglicans arrive and the Diocese of Madagascar is founded",
+        "zh-TW": "聖公會進入與馬達加斯加教區成立"
+      },
+      "text": {
+        "ko": "복음전파협회(SPG)가 보낸 첫 성공회 선교사가 1864년 도착했고, 1874년 마다가스카르 교구가 세워졌다. 교구는 1969년 셋으로 나뉘었고, 1973년 마다가스카르·모리셔스·세이셸·레위니옹을 아우르는 인도양 관구가 출범했다.",
+        "en": "The first Anglican missionary, sent by the Society for the Propagation of the Gospel (SPG), arrived in 1864, and the Diocese of Madagascar was founded in 1874. It was divided into three in 1969, and in 1973 the Province of the Indian Ocean was formed, covering Madagascar, Mauritius, Seychelles and Réunion.",
+        "zh-TW": "福音傳播會（SPG）派遣的首位聖公會宣教士於1864年抵達，馬達加斯加教區於1874年成立。該教區於1969年分為三個，1973年成立涵蓋馬達加斯加、模里西斯、塞席爾與留尼旺的印度洋教省。"
+      },
+      "sources": [
+        7
+      ]
+    },
+    {
+      "year": "1866",
+      "from": 1866,
+      "tags": [
+        "mission",
+        "founding"
+      ],
+      "title": {
+        "ko": "노르웨이 선교회의 루터교 선교 시작",
+        "en": "The Norwegian Missionary Society begins Lutheran work",
+        "zh-TW": "挪威傳道會開始路德宗宣教"
+      },
+      "text": {
+        "ko": "노르웨이선교회는 1866년 중부와 남부에서 선교를 시작했고, 미국 루터교회 선교는 1888년 남서부에서 시작됐다. 이 두 갈래가 훗날 말라가시루터교회가 된다.",
+        "en": "The Norwegian Missionary Society began work in the centre and south of the island in 1866, and the American Lutheran Church mission started in the south-west in 1888. These two strands later became the Malagasy Lutheran Church.",
+        "zh-TW": "挪威傳道會於1866年開始在島嶼中部與南部宣教，美國路德教會的宣教工作則於1888年在西南部展開。這兩條脈絡後來成為馬達加斯加路德會。"
+      },
+      "sources": [
+        6
+      ]
+    },
+    {
+      "year": "1869",
+      "from": 1869,
+      "tags": [
+        "politics",
+        "mission"
+      ],
+      "title": {
+        "ko": "라나발로나 2세와 궁정의 세례",
+        "en": "Ranavalona II and the court are baptised",
+        "zh-TW": "拉納瓦洛娜二世與宮廷受洗"
+      },
+      "text": {
+        "ko": "1869년 2월 21일 라나발로나 2세 여왕은 총리 라이닐라이아리보니와 함께 안타나나리보에서 공개적으로 신앙을 고백하고 세례를 받았다(DACB는 날짜를 2월 29일로 적는다). 같은 해 왕실의 부적(삼피)을 시작으로 우상과 부적을 없애라는 포고가 내려졌고, 이후 개신교는 궁정과 일반 주민 사이에서 퍼졌다.",
+        "en": "On 21 February 1869 Queen Ranavalona II publicly confessed her faith and was baptised in Antananarivo together with her prime minister, Rainilaiarivony (the Dictionary of African Christian Biography gives the date as 29 February). The same year a decree ordered idols and talismans destroyed, beginning with the royal sampy, and Protestantism spread among court dignitaries and the wider population.",
+        "zh-TW": "1869年2月21日，女王拉納瓦洛娜二世與首相賴尼萊亞里韋洛（Rainilaiarivony）在安塔那那利佛公開表明信仰並受洗（《非洲基督教人物辭典》記為2月29日）。同年頒布詔令，從王室的護符（sampy）開始銷毀偶像與符咒，其後基督新教在宮廷顯貴與一般民眾之間擴展。"
+      },
+      "sources": [
+        10,
+        11,
+        9
+      ]
+    },
+    {
+      "year": "1894–1904",
+      "from": 1894,
+      "to": 1904,
+      "tags": [
+        "revival"
+      ],
+      "title": {
+        "ko": "피포하자나 부흥운동",
+        "en": "The Fifohazana revival",
+        "zh-TW": "Fifohazana復興運動"
+      },
+      "text": {
+        "ko": "치유사였던 베칠레오인 레이니소알람보가 1894년 10월 14일 꿈을 꾼 뒤 부적을 버렸고, 1895년 6월 9일 열두 명의 초기 개종자와 함께 '주의 제자들' 모임을 열었다. 1902년 중심지가 노르웨이 선교회의 소아타나나로 옮겨 루터교회에 편입됐으며, 1904년까지 약 50명의 '이라카(보냄 받은 자)'가 전도했다.",
+        "en": "Rainisoalambo, a Betsileo healer and diviner, had a dream on 14 October 1894, discarded his amulets, and on 9 June 1895 gathered twelve early converts as the Disciples of the Lord. In 1902 the centre moved to Soatanana, a Norwegian mission station, and was folded into the Lutheran parish; by 1904 about fifty 'Iraka' (the sent ones) were travelling to preach.",
+        "zh-TW": "貝齊萊奧（Betsileo）族的醫治者與占卜者賴尼索阿蘭博於1894年10月14日做了一個夢，丟棄護符，並在1895年6月9日與十二位早期歸信者組成「主的門徒」。1902年中心遷到挪威傳道會的索阿塔納納（Soatanana），併入路德宗堂區；到1904年已有約50位「伊拉卡」（被差遣者）四處傳道。"
+      },
+      "sources": [
+        8
+      ]
+    },
+    {
+      "year": "1950",
+      "from": 1950,
+      "tags": [
+        "founding"
+      ],
+      "title": {
+        "ko": "말라가시루터교회의 자치",
+        "en": "The Malagasy Lutheran Church becomes autonomous",
+        "zh-TW": "馬達加斯加路德會自立"
+      },
+      "text": {
+        "ko": "중부와 남부의 루터교회들이 1950년 하나의 몸으로 자치 교회가 되어 말라가시인 지도부 아래 말라가시루터교회(FLM)라는 이름을 쓰기 시작했다. 이 교회는 1966년 세계교회협의회(WCC)에 가입했고, WCC 회원 교회 정보는 약 300만 명, 목회자 1,200명, 회중 5,000곳으로 적고 있다(연도 미표기).",
+        "en": "In 1950 the Lutheran congregations of the centre and south became autonomous as one body under Malagasy leadership, taking the name Malagasy Lutheran Church (FLM). It joined the World Council of Churches in 1966, and the WCC's member-church page lists about 3,000,000 members, 1,200 pastors and 5,000 congregations (no year given).",
+        "zh-TW": "1950年，中部與南部的路德宗教會合為一體並在馬達加斯加人領導下自立，定名馬達加斯加路德會（FLM）。該會於1966年加入普世教會協會（WCC），WCC會員教會頁面列出約300萬名會友、1,200名牧師、5,000個會眾（未註明年份）。"
+      },
+      "sources": [
+        6
+      ]
+    },
+    {
+      "year": "1968",
+      "from": 1968,
+      "tags": [
+        "split_union",
+        "founding"
+      ],
+      "title": {
+        "ko": "그리스도 예수 마다가스카르 교회(FJKM) 출범",
+        "en": "The Church of Jesus Christ in Madagascar (FJKM) is formed",
+        "zh-TW": "馬達加斯加耶穌基督教會（FJKM）成立"
+      },
+      "text": {
+        "ko": "18년의 협상 끝에 1968년 런던선교회, 파리복음선교회, 프렌즈외국선교협회에서 비롯된 세 교회가 합쳐 FJKM이 출범했다. 합동 논의는 선교사들이 시작했지만 말라가시인 교회 지도자들이 마무리했고, FJKM은 1969년 WCC에 가입했다. WCC 회원 교회 정보는 회원 약 350만 명, 목회자 1,200명, 회중 5,795곳으로 적고 있다(연도 미표기).",
+        "en": "After eighteen years of negotiation, three churches that grew from the London Missionary Society, the Paris Missionary Society and the Friends Foreign Mission Association united in 1968 as the FJKM. The union talks were begun by missionaries but completed by Malagasy church leaders, and the FJKM joined the WCC in 1969. The WCC's member-church page lists 3,500,000 members, 1,200 pastors and 5,795 congregations (no year given).",
+        "zh-TW": "歷經18年協商，源自倫敦傳道會、巴黎傳道會與公誼會海外宣教協會的三個教會，於1968年合併成為FJKM。合併談判由宣教士發起，最後由馬達加斯加教會領袖完成；FJKM於1969年加入WCC。WCC會員教會頁面列出350萬名會友、1,200名牧師、5,795個會眾（未註明年份）。"
+      },
+      "sources": [
+        5
+      ]
+    },
+    {
+      "year": "2009–2013",
+      "from": 2009,
+      "to": 2013,
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "정치 위기 속 교회협의회(FFKM)의 중재",
+        "en": "The churches' council (FFKM) as mediator in the political crisis",
+        "zh-TW": "政治危機中教會協會（FFKM）的調解"
+      },
+      "text": {
+        "ko": "2009년 라발로마나나 대통령의 강제 사임으로 시작된 정치 위기에서 교회들은 정치인들 사이의 중재에 나섰지만, 세계교회협의회(WCC)는 2011년 그 결과가 늘 기대만큼은 아니었다고 전했다. 2013년 4월 18일에는 FFKM 본부에서 라조엘리나 과도정부 대통령 등이 참여한 국민 대화가 시작됐다. 교회 구성원이 폭력 속에서 '박해'를 겪었다는 증언도 WCC 기사에 담겼다.",
+        "en": "In the political crisis that began with President Ravalomanana's forced resignation in 2009, the churches mediated between politicians, though the WCC reported in 2011 that results had not always been as successful as hoped. On 18 April 2013 a national dialogue began at FFKM headquarters, with the transitional president Andry Rajoelina among the participants. The WCC article also records church members facing 'persecutions' during the violence.",
+        "zh-TW": "2009年總統拉瓦盧馬納遭迫辭而引發政治危機，教會出面在政治人物之間調解，但普世教會協會（WCC）2011年報導，成果並不總如預期。2013年4月18日，全國對話在FFKM總部展開，過渡政府總統拉喬利納（Andry Rajoelina）等人與會。WCC的報導也提到教會成員在暴力中遭受「迫害」。"
+      },
+      "sources": [
+        13,
+        14
+      ]
+    }
+  ],
+  "issues": [
+    {
+      "asOf": "2023",
+      "tags": [
+        "statistics"
+      ],
+      "title": {
+        "ko": "기독교인 비율 추정이 크게 갈린다",
+        "en": "Estimates of the Christian share differ widely",
+        "zh-TW": "基督徒比例的估計差距很大"
+      },
+      "text": {
+        "ko": "미국 국무부의 2023년 종교자유 보고서는 퓨리서치센터의 2021년 추정(기독교 85.3%, 이슬람 3%, 전통 신앙 4.5%, 무종교 6.9%)을 싣는 한편 현지 종교 단체들은 기독교인을 약 50%로 본다고 적었다. 퓨리서치센터 자체 자료는 2020년 기독교인 74.2%(2,149만 명)이며 2070년 65.5%로 줄 것으로 전망한다. 보고서는 재림교회 약 20만 명, 신흥 복음주의 교단 아포칼립시 교회 약 260만 명(교회 측 주장)도 언급하지만 개신교만의 비율은 제시하지 않는다.",
+        "en": "The US State Department's 2023 religious freedom report quotes a Pew Research Center estimate for 2021 (85.3% Christian, 3% Muslim, 4.5% traditional beliefs, 6.9% unaffiliated), while local religious groups put Christians at about 50%. Pew's own country page gives 74.2% Christian in 2020 (21.49 million) and projects 65.5% by 2070. The report also mentions about 200,000 Seventh-day Adventists and the evangelical Apokalipsy Church, which reports about 2.6 million members, but gives no Protestant-only share.",
+        "zh-TW": "美國國務院2023年宗教自由報告引述皮尤研究中心2021年的估計（基督徒85.3%、穆斯林3%、傳統信仰4.5%、無宗教6.9%），同時指出當地宗教團體認為基督徒約占50%。皮尤自己的國別頁面則顯示2020年基督徒占74.2%（2,149萬人），預測2070年降至65.5%。報告另提到約20萬名基督復臨安息日會信徒，以及自稱有約260萬會友的福音派「Apokalipsy教會」，但未提供僅限基督新教的比例。"
+      },
+      "sources": [
+        15,
+        16
+      ]
+    },
+    {
+      "asOf": "2023",
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "종교단체 등록 요건과 2023년의 사건",
+        "en": "Registration rules for religious groups and 2023 events",
+        "zh-TW": "宗教團體登記規定與2023年事件"
+      },
+      "text": {
+        "ko": "국무부 보고서에 따르면 종교단체가 면세 헌금을 받고 토지를 취득하려면 내무부에 등록해야 하고, 신도 100명 이상과 시민 9명 이내의 선출 위원회가 필요하다. 2023년 11월 중순 등록된 종교단체는 400곳이었다. 같은 해 1월에는 전통 신앙인들이 FJKM 신자들의 퇴마 예식이 암보히망가 왕궁을 더럽혔다고 비난했고, 9월에는 정부가 세 단체를 '교회'로 인정했다.",
+        "en": "According to the State Department report, religious groups must register with the Ministry of the Interior to receive tax-exempt donations and acquire land, which requires at least 100 members and an elected council of no more than nine citizens. The Ministry reported 400 registered religious groups in mid-November 2023. In January, traditional believers accused FJKM members of desecrating the Ambohimanga royal palace with exorcism sessions, and in September the government recognised three groups as 'churches'.",
+        "zh-TW": "依國務院報告，宗教團體須向內政部登記才能接受免稅捐款與取得土地，條件是至少100名成員與由不超過九名公民組成的選任委員會。內政部表示，截至2023年11月中旬登記的宗教團體共400個。同年1月，傳統信仰者指控FJKM信徒的驅魔聚會褻瀆了安博希曼加（Ambohimanga）王宮；9月政府則承認三個團體為「教會」。"
+      },
+      "sources": [
+        15
+      ]
+    },
+    {
+      "asOf": "2026",
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "2025년 정권 교체 뒤 국민 협의와 교회",
+        "en": "The churches and the national consultation after the 2025 change of government",
+        "zh-TW": "2025年政權更替後的全國協商與教會"
+      },
+      "text": {
+        "ko": "2025년 9월 말 시위 속에서 교회협의회는 유혈 사태 중단을 촉구하며 중재를 제안했고, 10월 10일 같은 제안을 되풀이했다. 10월 중순 군부가 권력을 잡은 뒤 미카엘 랑드리아니리나 대통령은 2026년 5월 FFKM이 '청렴하고 비정치적'이라며 국민 협의를 이끌어 달라고 재확인했고, 2026년 11월 19일에는 지연된 협의를 서둘러 진행하라고 FFKM에 요구했다.",
+        "en": "During the protests in late September 2025 the council of churches urged an end to the bloodshed and offered to mediate, repeating the offer on 10 October. After the military took power in mid-October, President Michaël Randrianirina in May 2026 reaffirmed that the FFKM, which he called 'incorruptible and apolitical', should lead the national consultation, and on 19 November 2026 he asked the FFKM to remove obstacles and move the delayed consultation forward.",
+        "zh-TW": "2025年9月底的抗議期間，教會協會呼籲停止流血並提議調解，10月10日再度提出。10月中旬軍方掌權後，總統米歇爾・蘭德里亞尼里納（Michaël Randrianirina）在2026年5月重申，由他稱為「廉潔且不涉政治」的FFKM主導全國協商；2026年11月19日，他要求FFKM排除障礙，推進進度落後的協商。"
+      },
+      "sources": [
+        17,
+        18,
+        19
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "Jones, David (Dictionary of African Christian Biography)",
+      "publisher": "Dictionary of African Christian Biography (dacb.org)",
+      "url": "https://dacb.org/stories/madagascar/jones-david/",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 2,
+      "title": "Rasalama, Rafaravavy (Dictionary of African Christian Biography)",
+      "publisher": "Dictionary of African Christian Biography (dacb.org)",
+      "url": "https://dacb.org/stories/madagascar/rasalama-raf/",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 3,
+      "title": "Chapter 2: The Martyrs of Madagascar (1835-1861) (Alex P. John)",
+      "publisher": "Religion Online",
+      "url": "https://www.religion-online.org/?p=10181",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 4,
+      "title": "Christianity in Madagascar",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Christianity_in_Madagascar",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 5,
+      "title": "Church of Jesus Christ in Madagascar",
+      "publisher": "World Council of Churches (member churches)",
+      "url": "https://www.oikoumene.org/member-churches/church-of-jesus-christ-in-madagascar",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 6,
+      "title": "Malagasy Lutheran Church",
+      "publisher": "World Council of Churches (member churches)",
+      "url": "https://www.oikoumene.org/member-churches/malagasy-lutheran-church",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 7,
+      "title": "Church of the Province of the Indian Ocean",
+      "publisher": "World Council of Churches (member churches)",
+      "url": "https://www.oikoumene.org/member-churches/church-of-the-province-of-the-indian-ocean",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 8,
+      "title": "Rainisoalambo (Dictionary of African Christian Biography)",
+      "publisher": "Dictionary of African Christian Biography (dacb.org)",
+      "url": "https://dacb.org/stories/madagascar/rainisoalambo/",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 9,
+      "title": "Ranavalona II (Dictionary of African Christian Biography)",
+      "publisher": "Dictionary of African Christian Biography (dacb.org)",
+      "url": "https://dacb.org/stories/madagascar/ranavalona2/",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 10,
+      "title": "February 21, 1869: A Queen's Public Confession of Christ",
+      "publisher": "BibleHub (This Day in Christian History)",
+      "url": "https://biblehub.com/history/A_Queens_Public_Confession_of_Christ.htm",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 11,
+      "title": "Ranavalona II",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Ranavalona_II",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 12,
+      "title": "Radama II",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Radama_II",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 13,
+      "title": "Madagascar in search of peace (2011-02-18)",
+      "publisher": "World Council of Churches",
+      "url": "https://www.oikoumene.org/news/madagascar-in-search-of-peace",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 14,
+      "title": "National dialogue mediated by the Ecumenical Council of Christian Churches begins (2013)",
+      "publisher": "Agenzia Fides",
+      "url": "https://fides.org/en/news/33545-AFRICA_MADAGASCAR_National_dialogue_mediated_by_the_Ecumenical_Council_of_Christian_Churches_begins",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 15,
+      "title": "2023 Report on International Religious Freedom: Madagascar",
+      "publisher": "U.S. Department of State (copy at ecoi.net, Austrian Red Cross)",
+      "url": "https://www.ecoi.net/en/document/2111913.html",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 16,
+      "title": "Madagascar (Future of World Religions)",
+      "publisher": "Pew Research Center",
+      "url": "https://www.pewresearch.org/future-of-world-religions/country/madagascar/markdown",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 17,
+      "title": "Military topples Madagascar government (2025-10-24)",
+      "publisher": "Christianity Today",
+      "url": "https://www.christianitytoday.com/2025/10/military-topples-madagascar-government",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 18,
+      "title": "Madagascar: Concertation nationale - Michaël Randrianirina convoque le FFKM (2026-11-20)",
+      "publisher": "AllAfrica (French edition)",
+      "url": "https://fr.allafrica.com/stories/202611200259.html",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 19,
+      "title": "Concertation nationale - L'État réaffirme sa confiance au FFKM (May 2026)",
+      "publisher": "L'Express de Madagascar",
+      "url": "https://www.lexpress.mg/2026/05/concertation-nationale-letat-reaffirme.html",
+      "accessed": "2026-12-11"
+    }
+  ]
+}

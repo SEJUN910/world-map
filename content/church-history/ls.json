@@ -1,0 +1,360 @@
+{
+  "country": "ls",
+  "status": "published",
+  "updated": "2026-12-11",
+  "firstYear": 1833,
+  "title": {
+    "ko": "레소토 개신교 역사",
+    "en": "Protestant history of Lesotho",
+    "zh-TW": "賴索托基督新教歷史"
+  },
+  "summary": {
+    "ko": "1833년 모셰슈 1세의 초청으로 온 파리복음선교회 선교사들과 모리자 인쇄소, 1878년 세소토어 성경 완역을 거쳐 1964년 레소토복음교회가 자립하고 인구 대부분이 그리스도인인 오늘에 이르기까지를 정리했습니다.",
+    "en": "From the Paris mission's arrival at King Moshoeshoe I's invitation in 1833, through the Morija press and the complete Sesotho Bible of 1878, to the Lesotho Evangelical Church's autonomy in 1964 and a largely Christian population today.",
+    "zh-TW": "從1833年巴黎福音宣教會應莫舒舒一世之邀來到此地，經莫里賈印刷所與1878年完整的塞索托語聖經，到1964年賴索托福音教會自立，以及今日以基督徒為主的人口，整理賴索托基督新教的發展。"
+  },
+  "overview": {
+    "ko": [
+      "레소토 개신교는 1833년 프랑스 개혁교회 계열의 파리복음선교회 선교사 카잘리스, 아르부세, 고슬랭이 바소토 왕 모셰슈 1세의 초청으로 타바보시우에 도착하면서 시작됐다. 선교사들은 곧 모리자에 선교 거점을 세웠고, 카잘리스는 왕의 조언자 역할을 했다. 1860년 모리자에 온 마비유는 1863년 신문 «레셀리냐나 라 레소토»를 창간하고 1875년 인쇄소를 세웠으며, 1878년에는 세소토어 성경 전체가 나왔다.",
+      "1862년 무렵 프랑스 가톨릭 선교사들이 들어와 선교 경쟁이 시작됐고, 영국 성공회는 1870년대 중반부터 상주 사제를 두고 선교소를 세웠다. 1950년에는 바수톨란드 성공회 교구가 독립했다. 파리복음선교회가 세운 교회는 1964년 현지인 지도 아래 자립해 레소토복음교회가 됐고, 이듬해 세계교회협의회에 가입했다.",
+      "오늘날 레소토 인구의 약 90% 이상이 그리스도인으로 추산되며, 설문에 따라 개신교가 가톨릭보다 많거나 비슷하게 나타난다. 교회는 초등학교의 83%, 중등학교의 66%를 운영하는 등 교육에서 큰 몫을 맡고 있다."
+    ],
+    "en": [
+      "Protestantism in Lesotho began in 1833, when the Paris Evangelical Missionary Society missionaries Eugène Casalis, Thomas Arbousset and Constant Gosselin reached Thaba Bosiu at the invitation of the Basotho king Moshoeshoe I. They soon founded the Morija station, and Casalis became the king's adviser. Adolphe Mabille, who arrived at Morija in 1860, launched the newspaper Leselinyana la Lesotho in 1863 and set up a printing press in 1875, and the complete Bible in Sesotho appeared in 1878.",
+      "French Catholic missionaries arrived around 1862, beginning a rivalry between the missions, and the Anglicans stationed a resident priest and founded missions from the mid-1870s; the Anglican Diocese of Basutoland became independent in 1950. The church founded by the Paris society became self-governing under Basotho leadership in 1964 as the Lesotho Evangelical Church and joined the World Council of Churches in 1965.",
+      "Today around 90 percent or more of the population is estimated to be Christian, and, depending on the survey, Protestants outnumber or roughly match Catholics. Churches run 83 percent of primary and 66 percent of secondary schools, giving them a large place in education."
+    ],
+    "zh-TW": [
+      "賴索托的基督新教始於1833年，巴黎福音宣教會的卡薩利斯（Eugène Casalis）、阿爾布塞（Thomas Arbousset）與戈瑟蘭（Constant Gosselin）應巴蘇陀國王莫舒舒一世之邀抵達塔巴博休（Thaba Bosiu）。他們隨即建立莫里賈（Morija）據點，卡薩利斯也成為國王的顧問。1860年來到莫里賈的馬比勒（Adolphe Mabille）在1863年創辦報紙《Leselinyana la Lesotho》，1875年設立印刷所，1878年完整的塞索托語聖經問世。",
+      "1862年前後，法國天主教傳教士進入，兩個差會之間出現競爭；英國聖公會自1870年代中期起派駐常駐司鐸並設立宣教站，1950年巴蘇陀蘭聖公會教區獨立。巴黎宣教會所建立的教會於1964年在巴蘇陀人領導下自立，成為賴索托福音教會，隔年加入普世教會協會。",
+      "今日賴索托約九成以上人口估計為基督徒，依調查不同，基督新教的比例高於或約略相當於天主教。教會辦理全國83%的小學與66%的中學，在教育上占有重要地位。"
+    ]
+  },
+  "events": [
+    {
+      "year": "1833",
+      "from": 1833,
+      "tags": ["mission", "founding"],
+      "title": {
+        "ko": "모셰슈 1세의 초청으로 파리복음선교회 선교사 도착",
+        "en": "Paris mission arrives at Moshoeshoe I's invitation",
+        "zh-TW": "巴黎福音宣教會應莫舒舒一世之邀抵達"
+      },
+      "text": {
+        "ko": "1833년 6월 초 파리복음선교회의 카잘리스, 아르부세, 고슬랭이 바소토 왕국의 수도 타바보시우에 도착했다. 알제리 선교를 준비하다 방향을 바꾼 이들은 모셰슈 1세의 후원을 받았고, 그해 7월 평원에 모리자 선교소를 세웠다(위키백과). 카잘리스는 왕의 조언자가 되어 23년 동안 바소토 사이에서 일했다.",
+        "en": "In early June 1833 Casalis, Arbousset and Gosselin of the Paris Evangelical Missionary Society reached Thaba Bosiu, the capital of the Basotho kingdom, having been redirected from a planned Algerian mission. Moshoeshoe I supported them, and in July 1833 they named a second station on the plain Morija (according to Wikipedia). Casalis became the king's adviser and worked among the Basotho for twenty-three years.",
+        "zh-TW": "1833年6月初，巴黎福音宣教會的卡薩利斯、阿爾布塞與戈瑟蘭抵達巴蘇陀王國首都塔巴博休；他們原本準備前往阿爾及利亞，後來改道。莫舒舒一世給予支持，同年7月他們在平原上建立莫里賈宣教站（據維基百科）。卡薩利斯成為國王的顧問，在巴蘇陀人中工作了23年。"
+      },
+      "sources": [1, 2, 12]
+    },
+    {
+      "year": "1862–1863",
+      "from": 1862,
+      "to": 1863,
+      "tags": ["mission"],
+      "title": {
+        "ko": "가톨릭 선교사의 도착과 선교 경쟁",
+        "en": "Catholic missionaries arrive and the missions compete",
+        "zh-TW": "天主教傳教士到來與差會競爭"
+      },
+      "text": {
+        "ko": "프랑스 가톨릭 선교사들이 1862년 레소토에 들어왔다고 보는 자료가 있고, 첫 가톨릭 선교소 모체오마마지에수는 1863년 알라르 주교 아래 세워졌다고 하는 자료도 있다. 모셰슈 1세가 가톨릭에도 관심을 보였으나 두 선교회의 경쟁이 일을 복잡하게 했다고 한다.",
+        "en": "One source dates the arrival of French Catholic missionaries to 1862, while another places the first Catholic mission, Motse-oa-'M'a-Jesu, in 1863 under Bishop Allard. Moshoeshoe I was drawn to the Catholics, but rivalry between the missions complicated matters.",
+        "zh-TW": "有資料指法國天主教傳教士於1862年進入賴索托，另一資料則稱第一個天主教宣教站「Motse-oa-'M'a-Jesu」於1863年在阿拉爾主教（Bishop Allard）帶領下建立。莫舒舒一世對天主教也有興趣，但兩個差會之間的競爭使情況複雜。"
+      },
+      "sources": [1, 11]
+    },
+    {
+      "year": "1863",
+      "from": 1863,
+      "tags": ["founding", "mission"],
+      "title": {
+        "ko": "첫 소토인 목사 안수와 해외 선교 파송",
+        "en": "First Sotho minister installed; missionaries sent abroad",
+        "zh-TW": "第一位索托牧師就任與差派海外宣教"
+      },
+      "text": {
+        "ko": "1863년 마비유는 첫 소토인 목사 에사이아 레에티를 모리자 인근 콜로에 세웠다. 같은 해 이사야 세엘레가 트랜스발의 페디족에게 파송됐고, 1875년과 1883년에도 선교사가 이어 파송됐다.",
+        "en": "In 1863 Mabille installed the first Sotho minister, Esaia Leeti, at Kolo near Morija. That year Isaiah Seële was sent to the Pedi of the Transvaal, and further workers followed in 1875 and 1883.",
+        "zh-TW": "1863年，馬比勒在莫里賈附近的科洛（Kolo）按立了第一位索托籍牧師艾賽亞·萊提（Esaia Leeti）。同年，以賽亞·塞埃勒（Isaiah Seële）被差往德蘭士瓦的佩迪人中，1875年與1883年又有人接續前往。"
+      },
+      "sources": [4]
+    },
+    {
+      "year": "1863",
+      "from": 1863,
+      "tags": ["social"],
+      "title": {
+        "ko": "신문 «레셀리냐나 라 레소토» 창간",
+        "en": "Leselinyana la Lesotho newspaper founded",
+        "zh-TW": "《Leselinyana la Lesotho》報創刊"
+      },
+      "text": {
+        "ko": "1863년 11월 3일 모리자에서 마비유가 «레셀리냐나 라 레소토»(‘레소토의 작은 빛’) 창간호를 냈다. 처음에는 종교 교육과 선교 소식이 중심이었고, 이 신문은 지금도 발행된다.",
+        "en": "On 3 November 1863 Mabille issued the first number of Leselinyana la Lesotho (\"The Little Light of Lesotho\") at Morija. Its content was mainly religious instruction and mission news, and the paper still appears today.",
+        "zh-TW": "1863年11月3日，馬比勒在莫里賈出版《Leselinyana la Lesotho》（「賴索托的小亮光」）創刊號。內容起初以宗教教導與宣教消息為主，該報至今仍在發行。"
+      },
+      "sources": [5, 3]
+    },
+    {
+      "year": "1870",
+      "from": 1870,
+      "tags": ["mission"],
+      "title": {
+        "ko": "세례를 앞두고 세상을 떠난 모셰슈 1세",
+        "en": "Moshoeshoe I dies on the eve of his planned baptism",
+        "zh-TW": "莫舒舒一世於預定受洗前夕去世"
+      },
+      "text": {
+        "ko": "1870년 모셰슈 1세는 카잘리스의 딸 아델 마비유에게 석 달 전부터 신자였다고 말했다. 파리 선교사들에게 공개 세례를 받기로 했으나 그 전날 밤 세상을 떠났다. 그는 가족의 개종을 장려했지만 끝내 완전히 헌신하지는 않았다고 평가된다.",
+        "en": "In 1870 Moshoeshoe I told Adèle Mabille, Casalis's daughter, that he had been a believer for three months. A public baptism by the Paris missionaries was arranged, but he died the night before. He had encouraged conversion in his family while never fully committing himself, according to the Dictionary of African Christian Biography.",
+        "zh-TW": "1870年，莫舒舒一世告訴卡薩利斯的女兒阿黛勒·馬比勒（Adèle Mabille），自己已信主三個月。巴黎宣教士原定為他公開施洗，但他在前一晚去世。據《非洲基督教人物辭典》，他鼓勵家人歸信，自己卻始終未完全委身。"
+      },
+      "sources": [1]
+    },
+    {
+      "year": "1875",
+      "from": 1875,
+      "tags": ["social", "bible"],
+      "title": {
+        "ko": "모리자 인쇄소와 서점 설립",
+        "en": "Morija printing press and book depot",
+        "zh-TW": "莫里賈印刷所與書店設立"
+      },
+      "text": {
+        "ko": "1875년 마비유는 모리자에 인쇄소를 세우고 소토인 견습생을 훈련했으며 서점을 열었다. 이 인쇄소는 교과서, 선교·개인 도서, 정부 출판물을 찍었다.",
+        "en": "In 1875 Mabille set up a printing press at Morija, trained Sotho apprentices and opened a book depot. The press produced school books, mission and private books and government publications.",
+        "zh-TW": "1875年，馬比勒在莫里賈設立印刷所，訓練索托學徒並開設書店。這間印刷所印製教科書、宣教與私人書籍，以及政府出版品。"
+      },
+      "sources": [3]
+    },
+    {
+      "year": "1875–1878",
+      "from": 1875,
+      "to": 1878,
+      "tags": ["mission", "founding"],
+      "title": {
+        "ko": "성공회 상주 사제와 선교소 설립",
+        "en": "Anglican resident priest and first missions",
+        "zh-TW": "聖公會常駐司鐸與首批宣教站"
+      },
+      "text": {
+        "ko": "1850년 케이프타운의 그레이 주교가 이 지역을 지났고, 1863년 에드워드 트웰스 주교가 타바보시우에서 첫 성공회 예배를 드렸다. 1875년 아일랜드인 스텐슨 사제가 첫 상주 사제가 됐고, 1876년 모할레스훅의 성 스테파노 선교소, 1877년 보타보테, 1878년 마시테의 성 바나바 선교소가 세워졌다.",
+        "en": "Bishop Gray of Cape Town passed through the region in 1850, and in 1863 Bishop Edward Twells held the first Anglican service in the country at Thaba Bosiu. In 1875 the Irish priest Rev. Stenson became the first resident Anglican priest; St. Stephen's Mission at Mohale's Hoek was founded in 1876, mission work began at Botha-Bothe in 1877 and St. Barnabas Mission at Masite in 1878.",
+        "zh-TW": "1850年開普敦的格雷主教曾途經此地；1863年愛德華·特威爾斯主教在塔巴博休主持該國第一場聖公會禮拜。1875年愛爾蘭籍的斯騰森（Stenson）神父成為第一位常駐司鐸，1876年在莫哈勒斯胡克（Mohale's Hoek）設立聖司提反宣教站，1877年在博塔博特（Botha-Bothe）開始宣教，1878年在馬西特（Masite）設立聖巴拿巴宣教站。"
+      },
+      "sources": [7]
+    },
+    {
+      "year": "1878",
+      "from": 1878,
+      "tags": ["bible"],
+      "title": {
+        "ko": "세소토어 성경 완역",
+        "en": "Complete Sesotho Bible published",
+        "zh-TW": "完整的塞索托語聖經出版"
+      },
+      "text": {
+        "ko": "1878년 파리복음선교회 선교사들의 주도로 세소토어 성경 전체가 처음 출간됐다는 기록이 있다. 마비유 전기는 완역 시점을 1879년으로 적는다. 이 번역은 세소토어 표준화와 문해력 보급에 기여했다고 한다.",
+        "en": "The Bible Society of Lesotho says the first complete Sesotho Bible was published in 1878, largely through Paris Evangelical Missionary Society missionaries; a biography of Mabille gives 1879 for its completion. The translation is said to have helped standardise Sesotho and spread literacy.",
+        "zh-TW": "賴索托聖經公會指出，第一本完整的塞索托語聖經於1878年出版，主要出自巴黎福音宣教會的宣教士之手；馬比勒的傳記則記載完成於1879年。該譯本據稱有助於塞索托語的標準化與讀寫能力的推廣。"
+      },
+      "sources": [6, 4]
+    },
+    {
+      "year": "1950",
+      "from": 1950,
+      "tags": ["founding"],
+      "title": {
+        "ko": "바수톨란드 성공회 교구 독립",
+        "en": "Anglican Diocese of Basutoland established",
+        "zh-TW": "巴蘇陀蘭聖公會教區成立"
+      },
+      "text": {
+        "ko": "1950년 11월 19일 바수톨란드 교구가 세워지고 존 마운드가 초대 주교가 됐다. 1966년 레소토가 독립하면서 레소토 성공회 교구로 이름이 바뀌었다.",
+        "en": "The Diocese of Basutoland was established on 19 November 1950 with John Maund as its first bishop. After independence in 1966 it was renamed the Anglican Diocese of Lesotho.",
+        "zh-TW": "巴蘇陀蘭教區於1950年11月19日成立，約翰·莫恩德（John Maund）出任首任主教。1966年賴索托獨立後，改名為賴索托聖公會教區。"
+      },
+      "sources": [7]
+    },
+    {
+      "year": "1964",
+      "from": 1964,
+      "tags": ["founding", "split_union"],
+      "title": {
+        "ko": "레소토복음교회의 자립과 세계교회협의회 가입",
+        "en": "Lesotho Evangelical Church becomes autonomous",
+        "zh-TW": "賴索托福音教會自立"
+      },
+      "text": {
+        "ko": "파리복음선교회에서 비롯된 레소토복음교회는 1964년 바소토 지도자들 아래 자립했고 1965년 세계교회협의회에 가입했다. 세계교회협의회는 이 교회가 개혁교회 전통에 속하며 목회자 64명에 교인 약 34만 500명이라고 소개한다.",
+        "en": "The Lesotho Evangelical Church, which traces its origins to the Paris Evangelical Missionary Society, became autonomous under Basotho leadership in 1964 and joined the World Council of Churches in 1965. The WCC lists it as a Reformed church with about 340,500 members and 64 pastors.",
+        "zh-TW": "源自巴黎福音宣教會的賴索托福音教會於1964年在巴蘇陀人領導下自立，1965年加入普世教會協會。普世教會協會將其列為改革宗教會，約有340,500名信徒與64位牧師。"
+      },
+      "sources": [8]
+    }
+  ],
+  "issues": [
+    {
+      "asOf": "2023",
+      "tags": ["statistics"],
+      "title": {
+        "ko": "인구 대부분이 그리스도인, 조사마다 다른 교파 비율",
+        "en": "A largely Christian population; denominational shares vary by survey",
+        "zh-TW": "人口以基督徒為主，各項調查的宗派比例不一"
+      },
+      "text": {
+        "ko": "미국 국무부 2023년 보고서는 인구를 223만 명으로 추산하고, 레소토기독교협의회(CCL)가 약 90%를 그리스도인으로 본다고 전했다. 2022년 2~3월 아프로바로미터 조사는 개신교 56.2%, 가톨릭 39%였다. 퓨리서치센터는 2020년 그리스도인 비율을 97.3%로 추정했다. 많은 그리스도인이 전통 의례도 함께 행한다고 한다.",
+        "en": "The US State Department's 2023 report estimated the population at 2.23 million and said the Christian Council of Lesotho (CCL) puts the Christian share at about 90 percent. An Afrobarometer survey of February–March 2022 found Protestants at 56.2 percent and Roman Catholics at 39 percent. Pew Research Center estimated Christians at 97.3 percent in 2020. Many Christians also practise traditional rituals.",
+        "zh-TW": "美國國務院2023年報告估計人口為223萬，並指賴索托基督教協會（CCL）認為約九成人口為基督徒；2022年2至3月的Afrobarometer調查顯示基督新教占56.2%、天主教占39%；皮尤研究中心估計2020年基督徒占97.3%。許多基督徒同時也實行傳統儀式。"
+      },
+      "sources": [9, 10]
+    },
+    {
+      "asOf": "2026",
+      "tags": ["statistics"],
+      "title": {
+        "ko": "레소토복음교회의 규모",
+        "en": "Size of the Lesotho Evangelical Church",
+        "zh-TW": "賴索托福音教會的規模"
+      },
+      "text": {
+        "ko": "세계교회협의회 회원교회 소개는 레소토복음교회의 교인을 약 34만 500명, 목회자를 64명으로 적고 있다. 이 교회는 세계개혁교회공동체, 전아프리카교회협의회, 레소토기독교협의회 회원이다.",
+        "en": "The WCC's member-church page lists the Lesotho Evangelical Church with about 340,500 members and 64 pastors; it belongs to the World Communion of Reformed Churches, the All Africa Conference of Churches and the Christian Council of Lesotho. The page does not state the year of the figures.",
+        "zh-TW": "普世教會協會的會員教會頁面列出賴索托福音教會約有340,500名信徒與64位牧師；該會同時是世界改革宗教會共同體、全非洲教會協會與賴索托基督教協會的成員。頁面未註明數字的年份。"
+      },
+      "sources": [8]
+    },
+    {
+      "asOf": "2021",
+      "tags": ["statistics", "social"],
+      "title": {
+        "ko": "성공회 레소토 교구의 현황",
+        "en": "The Anglican Diocese of Lesotho today",
+        "zh-TW": "賴索托聖公會教區現況"
+      },
+      "text": {
+        "ko": "교구 사이트는 성도 약 30만 명, 교구 47곳, 사제 45명이라고 소개한다. 교구는 초·중등학교 210곳과 만촌사네의 성 야고보 성공회 병원을 운영하며, 레소토기독교협의회 창립 회원이다.",
+        "en": "The diocese's own website describes about 300,000 communicants in 47 parishes with 45 priests. It runs 210 primary and high schools and St. James Anglican Mission Hospital at Mantšonyane, and is a founding member of the Christian Council of Lesotho.",
+        "zh-TW": "教區官方網站稱約有30萬名領聖體者、47個堂區與45位司鐸；教區辦理210所中小學及曼聰亞內（Mantšonyane）的聖雅各聖公會宣教醫院，並是賴索托基督教協會的創始會員。"
+      },
+      "sources": [7]
+    },
+    {
+      "asOf": "2023",
+      "tags": ["social", "politics"],
+      "title": {
+        "ko": "교회가 운영하는 학교와 종교 교육",
+        "en": "Church-run schools and religious education",
+        "zh-TW": "教會辦學與宗教教育"
+      },
+      "text": {
+        "ko": "미국 국무부 2023년 보고서에 따르면 교회가 공적 재정을 받는 초등학교의 83%, 중등학교의 66%를 운영한다. 법적으로 종교 교육은 의무가 아니지만 학부모와 교사들은 이들 학교에서 기독교 종교 교육이 사실상 필수라고 전했고, 2023년에 빠진 학생은 보고되지 않았다. 헌법은 종교 차별을 금지하고 양심·종교의 자유를 보장한다.",
+        "en": "According to the US State Department's 2023 report, churches run 83 percent of publicly funded primary schools and 66 percent of secondary schools. Religious education is not required by law, but parents and teachers said Christian religious education is effectively mandatory in these schools, and no student was reported to have opted out in 2023. The constitution prohibits religious discrimination and protects freedom of conscience and religion.",
+        "zh-TW": "依美國國務院2023年報告，教會辦理由公帑支持的小學83%與中學66%。法律上宗教教育並非必修，但家長與教師表示這些學校的基督教宗教教育實際上是強制的，2023年未有學生被報告退出。憲法禁止宗教歧視，並保障良心與宗教自由。"
+      },
+      "sources": [9]
+    },
+    {
+      "asOf": "2023",
+      "tags": ["politics"],
+      "title": {
+        "ko": "기독교협의회의 정치 발언과 소수 종교 논란",
+        "en": "Christian Council statements and minority-religion controversy",
+        "zh-TW": "基督教協會的政治發言與少數宗教爭議"
+      },
+      "text": {
+        "ko": "2023년 3월 한 장관이 무슬림을 안보 위협이라 부르며 \"이곳은 기독교 국가\"라고 말하자 야당 지도자와 무슬림 단체가 비판했다. 5월 22일 레소토기독교협의회는 정치 지도자들에게 분열을 낳는 발언을 멈추라고 촉구했다. 같은 달 라스타파리 신자 12명은 대마 규제에 종교적 예외가 없다며 헌법재판소에 소송을 냈다.",
+        "en": "In March 2023 a government minister called Muslims a security risk and said \"this is a Christian country\"; an opposition leader and Muslim groups condemned the remarks. On 22 May the Christian Council of Lesotho urged political leaders to stop divisive statements. In the same month twelve Rastafarians sued at the Constitutional Court over cannabis regulations that lack a religious exemption.",
+        "zh-TW": "2023年3月，一名部長稱穆斯林為安全風險並說「這是個基督教國家」，反對黨領袖與穆斯林團體對此表示譴責。5月22日，賴索托基督教協會呼籲政治領袖停止分裂性言論。同月，12名拉斯塔法里信徒因大麻管制規定沒有宗教豁免，向憲法法院提起訴訟。"
+      },
+      "sources": [9]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "Moshoeshoe (Moshesh)",
+      "publisher": "Dictionary of African Christian Biography",
+      "url": "https://dacb.org/stories/lesotho/moshoeshoe/",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 2,
+      "title": "Eugène Casalis",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Eug%C3%A8ne_Casalis",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 3,
+      "title": "Mabille, Adolphe",
+      "publisher": "Dictionary of African Christian Biography",
+      "url": "https://dacb.org/stories/lesotho/mabille-adolphe/",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 4,
+      "title": "Mabille, Adolphe (1836-1894)",
+      "publisher": "Boston University School of Theology, Missiology: Missionary Biography",
+      "url": "https://www.bu.edu/missiology/missionary-biography/l-m/mabille-adolphe-1836-1894",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 5,
+      "title": "Leselinyana la Lesotho and Sotho Historiography",
+      "publisher": "History in Africa, Cambridge University Press",
+      "url": "https://cambridge.org/core/journals/history-in-africa/article/leselinyana-la-lesotho-and-sotho-historiography/DCD685A32D05D7151B8397355F404FF9",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 6,
+      "title": "Sesotho Bible",
+      "publisher": "Bible Society of Lesotho",
+      "url": "https://biblesociety.org.ls/2024/08/05/sesotho-bible",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 7,
+      "title": "Short history of the Diocese of Lesotho",
+      "publisher": "Anglican Diocese of Lesotho",
+      "url": "https://www.dol.org.ls/shorthistory.html",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 8,
+      "title": "Lesotho Evangelical Church",
+      "publisher": "World Council of Churches",
+      "url": "https://www.oikoumene.org/member-churches/lesotho-evangelical-church",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 9,
+      "title": "2023 Report on International Religious Freedom: Lesotho",
+      "publisher": "US Department of State (copy read at ecoi.net, Austrian Red Cross)",
+      "url": "https://www.ecoi.net/en/document/2111904.html",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 10,
+      "title": "Religious composition by country, 2010-2050: Lesotho",
+      "publisher": "Pew Research Center",
+      "url": "https://www.pewresearch.org/future-of-world-religions/country/lesotho.md",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 11,
+      "title": "Religion in Lesotho",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Religion_in_Lesotho",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 12,
+      "title": "Casalis, Eugene",
+      "publisher": "Dictionary of African Christian Biography",
+      "url": "https://dacb.org/stories/southafrica/casalis-eugene/",
+      "accessed": "2026-12-11"
+    }
+  ]
+}
