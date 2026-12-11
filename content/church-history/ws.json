@@ -1,0 +1,276 @@
+{
+  "country": "ws",
+  "status": "published",
+  "updated": "2026-12-11",
+  "firstYear": 1830,
+  "title": {
+    "ko": "사모아 개신교 역사",
+    "en": "Protestant history of Samoa",
+    "zh-TW": "薩摩亞基督新教歷史"
+  },
+  "summary": {
+    "ko": "1830년 런던선교회의 도착과 말리에토아 바이이누포의 수용부터 사모아어 성경, 감리교 선교, 2017년 헌법 개정과 인구 대부분이 기독교인인 오늘의 모습까지 사모아 개신교의 흐름을 정리했습니다.",
+    "en": "Samoan Protestant history: the London Missionary Society's arrival in 1830, the Samoan Bible, the Methodist mission, the 2017 constitutional amendment and a population that is almost entirely Christian today.",
+    "zh-TW": "從1830年倫敦傳道會抵達、馬列托阿．瓦伊努波接受基督教，到薩摩亞語聖經、衛理公會宣教、2017年修憲，以及今日人口幾乎全屬基督徒的現況，整理薩摩亞基督新教的發展。"
+  },
+  "overview": {
+    "ko": [
+      "사모아의 개신교는 1830년 런던선교회(LMS)의 존 윌리엄스 일행이 사바이이섬에 도착하면서 시작됐다. 선교사들은 추장들 사이의 전쟁이 이어지던 때에 들어왔고, 최고 추장 말리에토아 바이이누포가 기독교를 받아들이면서 복음은 빠르게 퍼졌다. 선교회는 사모아어 문자를 만들고 1839년 인쇄소를 세웠으며, 1844년 말루아 신학교를 열고 1855년까지 사모아어 성경을 완성했다.",
+      "감리교는 통가를 거쳐 들어온 신앙의 영향 속에서 1835년 피터 터너가 사투파이테아에 도착하며 선교가 시작됐다. 이 선교는 1839년 중단됐다가 1857년 오스트랄라시아 웨슬리 선교회가 다시 세웠다. 사모아 회중기독교회(CCCS)는 1961년 세계교회협의회에 가입했고, 1980년에는 미국령 사모아 지구가 떨어져 나가 별도의 교회를 세웠다.",
+      "2017년 사모아는 헌법 본문에 사모아가 기독교 국가임을 명시했다. 2021년 인구조사에서 가장 큰 교단은 CCCS(약 27%)였고 가톨릭, 후기성도, 감리교, 하나님의 성회가 뒤를 이었다. 퓨리서치센터는 2020년 기독교인 비율을 97.6%로 추산한다."
+    ],
+    "en": [
+      "Protestantism in Samoa began in 1830 when John Williams and his party of the London Missionary Society (LMS) reached Savai'i. They arrived during a period of warfare between chiefs, and the faith spread quickly after the paramount chief Malietoa Vainu'upo accepted Christianity. The mission devised a written Samoan, set up a printing press in 1839, opened Malua Theological College in 1844 and completed a Samoan Bible translation by 1855.",
+      "Methodism came through Tongan influence, and the Rev. Peter Turner arrived at Satupa'itea in 1835. The mission was withdrawn in 1839 and re-established by the Wesleyan Methodist Missionary Society in Australasia in 1857. The Congregational Christian Church in Samoa (CCCS) joined the World Council of Churches in 1961, and in 1980 its American Samoa district split away to form a separate church.",
+      "In 2017 Samoa amended the body of its constitution to state that it is a Christian nation. In the 2021 census the largest denomination was the CCCS (about 27%), followed by the Catholic Church, the Latter-day Saints, the Methodists and the Assemblies of God. The Pew Research Center estimated Christians at 97.6% of the population in 2020."
+    ],
+    "zh-TW": [
+      "薩摩亞的基督新教始於1830年，倫敦傳道會（LMS）的約翰．威廉斯一行抵達薩瓦伊島。宣教士到來時正值各酋長之間戰事不斷，最高酋長馬列托阿．瓦伊努波（Malietoa Vainu'upo）接受基督教後，信仰迅速傳開。傳道會創製了薩摩亞文字，1839年設立印刷所，1844年開辦馬盧阿神學院，並在1855年前完成薩摩亞語聖經翻譯。",
+      "衛理公會透過東加傳來的影響，由彼得．透納（Peter Turner）於1835年抵達薩圖帕伊特亞（Satupa'itea）展開宣教。這項宣教在1839年中止，1857年由澳大拉西亞衛斯理差會重新建立。薩摩亞公理基督教會（CCCS）於1961年加入普世教會協會，1980年其美屬薩摩亞教區另組教會。",
+      "2017年，薩摩亞修憲，在憲法條文本身明定薩摩亞是基督教國家。2021年人口普查中，最大的教派是CCCS（約27%），其次是天主教、後期聖徒、衛理公會與神召會。皮尤研究中心估計2020年基督徒占人口97.6%。"
+    ]
+  },
+  "events": [
+    {
+      "year": "1830",
+      "from": 1830,
+      "tags": ["mission"],
+      "title": {
+        "ko": "런던선교회, 사모아에 도착",
+        "en": "London Missionary Society arrives in Samoa",
+        "zh-TW": "倫敦傳道會抵達薩摩亞"
+      },
+      "text": {
+        "ko": "1830년 런던선교회의 존 윌리엄스 일행이 사바이이섬에 들어왔고, 8월 24일 사파파리이에서 최고 추장 말리에토아 바이이누포를 만났다. 말리에토아는 기독교를 받아들였고 그의 추종자들과 친족이 뒤를 따랐다. 세계교회협의회는 이 해를 사모아 회중기독교회의 기원으로 든다.",
+        "en": "In 1830 John Williams and his party from the London Missionary Society reached Savai'i and on 24 August met the paramount chief Malietoa Vainu'upo at Sapapali'i. Malietoa accepted Christianity, and his followers and kin followed. The World Council of Churches gives 1830 as the origin of the Congregational Christian Church in Samoa.",
+        "zh-TW": "1830年，倫敦傳道會的約翰．威廉斯一行抵達薩瓦伊島，8月24日在薩帕帕利伊（Sapapali'i）見到最高酋長馬列托阿．瓦伊努波。馬列托阿接受了基督教，其追隨者與親族也隨之跟進。普世教會協會以這一年作為薩摩亞公理基督教會的起源。"
+      },
+      "sources": [1, 2, 3]
+    },
+    {
+      "year": "1835–1857",
+      "from": 1835,
+      "to": 1857,
+      "tags": ["mission", "founding"],
+      "title": {
+        "ko": "감리교 선교의 시작과 재건",
+        "en": "The Methodist mission begins and is re-established",
+        "zh-TW": "衛理公會宣教的開始與重建"
+      },
+      "text": {
+        "ko": "통가의 웨슬리파 신자들을 통해 기독교가 먼저 전해진 뒤, 1835년 피터 터너 목사가 사투파이테아에 도착해 설교와 성경·찬송 번역을 시작했다. 선교사는 1839년 5월 철수했으나 일부 사모아 웨슬리파는 신앙을 이어갔고, 1857년 오스트랄라시아 웨슬리 선교회가 선교를 다시 세웠다.",
+        "en": "After Christian teaching first came through Wesleyan Tongans, the Rev. Peter Turner arrived at Satupa'itea in 1835 and began preaching and translating Scripture and hymns. The missionary withdrew in May 1839, but some Samoan Wesleyans kept their practices, and the Wesleyan Methodist Missionary Society in Australasia re-established the mission in 1857.",
+        "zh-TW": "基督教教導先經由東加的衛斯理派信徒傳入，1835年彼得．透納牧師抵達薩圖帕伊特亞，開始傳道並翻譯聖經與詩歌。這位宣教士於1839年5月撤離，但部分薩摩亞衛斯理派信徒延續了信仰，1857年澳大拉西亞衛斯理差會重新建立宣教工作。"
+      },
+      "sources": [4]
+    },
+    {
+      "year": "1839",
+      "from": 1839,
+      "tags": ["social", "mission"],
+      "title": {
+        "ko": "인쇄소 설립과 사모아인 선교사 파송",
+        "en": "A printing press and Samoan missionaries to other islands",
+        "zh-TW": "設立印刷所並差派薩摩亞宣教士"
+      },
+      "text": {
+        "ko": "1839년 사모아에 인쇄소가 세워졌고 월간지 《술루 사모아》가 나왔다. 같은 해 사모아인 선교사들이 다른 태평양 섬들에 복음을 전하기 시작했고, 12명이 멜라네시아로 떠났다.",
+        "en": "A printing press was set up in Samoa in 1839 and the monthly journal Sulu Samoa appeared. In the same year Samoan missionaries began evangelising other Pacific islands, and twelve left for Melanesia.",
+        "zh-TW": "1839年薩摩亞設立了印刷所，並發行月刊《Sulu Samoa》。同年，薩摩亞宣教士開始向太平洋其他島嶼傳福音，有12人前往美拉尼西亞。"
+      },
+      "sources": [1, 2]
+    },
+    {
+      "year": "1844",
+      "from": 1844,
+      "tags": ["social", "founding"],
+      "title": {
+        "ko": "말루아 신학교 설립",
+        "en": "Malua Theological College is founded",
+        "zh-TW": "馬盧阿神學院成立"
+      },
+      "text": {
+        "ko": "1844년 마을마다 목회자를 두기 위한 인력을 기르려고 말루아 신학교가 세워졌다. 이 교회의 목회는 사모아 마을 구조를 본떠 짜였다.",
+        "en": "Malua Theological College was established in 1844 to train a pastor for each village. The church's ministry was modelled on the Samoan village structure.",
+        "zh-TW": "馬盧阿神學院於1844年成立，目的是為每個村莊培訓一位牧者。教會的牧養模式仿照薩摩亞的村落結構。"
+      },
+      "sources": [1, 2]
+    },
+    {
+      "year": "1855",
+      "from": 1855,
+      "tags": ["bible"],
+      "title": {
+        "ko": "사모아어 성경 완성",
+        "en": "The Samoan Bible is completed",
+        "zh-TW": "薩摩亞語聖經完成"
+      },
+      "text": {
+        "ko": "런던선교회는 사모아어 문자를 만들었고, 1855년까지 사모아어 성경 번역을 마쳤다. 1886년에는 런던에서 사모아어 성경판이 인쇄됐다.",
+        "en": "The LMS developed a written Samoan alphabet and had completed a Samoan Bible translation, O le Tusi Pa'ia, by 1855. An edition of the Samoan Bible was printed in London in 1886.",
+        "zh-TW": "倫敦傳道會創製了薩摩亞文字，並在1855年前完成薩摩亞語聖經《O le Tusi Pa'ia》的翻譯。1886年，薩摩亞語聖經的一個版本在倫敦印行。"
+      },
+      "sources": [1, 2]
+    },
+    {
+      "year": "1961",
+      "from": 1961,
+      "tags": ["split_union"],
+      "title": {
+        "ko": "회중기독교회, 세계교회협의회 가입",
+        "en": "The Congregational Christian Church joins the World Council of Churches",
+        "zh-TW": "公理基督教會加入普世教會協會"
+      },
+      "text": {
+        "ko": "사모아 회중기독교회(CCCS)는 1961년 세계교회협의회(WCC)에 가입했다. WCC는 이 교회의 신자를 7만 명으로 소개하지만 연도는 밝히지 않았다.",
+        "en": "The Congregational Christian Church in Samoa (CCCS) joined the World Council of Churches in 1961. The WCC lists the church's membership as 70,000 without giving a year.",
+        "zh-TW": "薩摩亞公理基督教會（CCCS）於1961年加入普世教會協會。該協會列出的信徒人數為7萬人，但未註明年份。"
+      },
+      "sources": [1]
+    },
+    {
+      "year": "1980",
+      "from": 1980,
+      "tags": ["split_union"],
+      "title": {
+        "ko": "미국령 사모아 지구의 분립",
+        "en": "The American Samoa district breaks away",
+        "zh-TW": "美屬薩摩亞教區分出"
+      },
+      "text": {
+        "ko": "1980년 분열로 미국령 사모아 지구가 사모아 회중기독교회에서 나와 미국령 사모아 회중기독교회(CCCAS)를 세웠다. 이 교회는 1994년 세계선교협의회(CWM) 회원이 됐다.",
+        "en": "In a schism in 1980 the American Samoa district withdrew from the CCCS and formed the Congregational Christian Church of American Samoa (CCCAS). It became a member of the Council for World Mission in 1994.",
+        "zh-TW": "1980年的分裂中，美屬薩摩亞教區脫離CCCS，另組美屬薩摩亞公理基督教會（CCCAS）。該會於1994年成為世界宣教協會（CWM）會員。"
+      },
+      "sources": [2]
+    },
+    {
+      "year": "2017",
+      "from": 2017,
+      "tags": ["politics"],
+      "title": {
+        "ko": "헌법에 기독교 국가 명시",
+        "en": "The constitution declares Samoa a Christian nation",
+        "zh-TW": "憲法明定薩摩亞為基督教國家"
+      },
+      "text": {
+        "ko": "2017년 6월 초 의회는 헌법에 '사모아는 기독교 국가'임을 명시하는 개정안을 통과시켰다. 정부는 전문(前文)의 기독교 문구가 법정에서 효력이 없다며 조문 본문에 넣어야 한다고 설명했고, 법무장관은 신앙의 자유가 달라지지 않는다고 말했다. 표결은 매체에 따라 49명 중 43명 찬성 또는 만장일치로 보도됐다.",
+        "en": "In early June 2017 Parliament passed an amendment writing into the constitution that Samoa is a Christian nation. The government argued that the Christian reference in the preamble would not stand in court and so had to be in the body of the constitution, and the Attorney General said freedom of religion was not changed. Reports of the vote differ: 43 of 49 members in favour in one, unanimous in another.",
+        "zh-TW": "2017年6月初，國會通過修憲案，將薩摩亞為基督教國家明文寫入憲法。政府表示前言中的基督教字句在法庭上不具效力，必須寫入憲法條文本身；司法部長則說宗教自由不受影響。投票結果各報導不一：一說49名議員中43人贊成，另一說全票通過。"
+      },
+      "sources": [5, 6, 7]
+    }
+  ],
+  "issues": [
+    {
+      "asOf": "2021",
+      "tags": ["statistics"],
+      "title": {
+        "ko": "2021년 인구조사의 교단별 분포",
+        "en": "Denominations in the 2021 census",
+        "zh-TW": "2021年人口普查的教派分布"
+      },
+      "text": {
+        "ko": "2021년 인구조사에서 사모아 회중기독교회는 남성 26.9%, 여성 27.0%로 가장 큰 교단이었고, 가톨릭은 약 18%였다. 감리교는 11.8~11.9%, 하나님의 성회는 10.0~10.1%였다. 후기성도(약 17.5%)는 개신교로 세지 않는다.",
+        "en": "In the 2021 census the Congregational Christian Church in Samoa was the largest denomination, at 26.9% of men and 27.0% of women, with the Catholic Church at about 18%. The Methodists were 11.8–11.9% and the Assemblies of God 10.0–10.1%. The Latter-day Saints (about 17.5%) are not counted as Protestant.",
+        "zh-TW": "2021年人口普查中，薩摩亞公理基督教會是最大教派，男性占26.9%、女性占27.0%，天主教約18%。衛理公會為11.8%至11.9%，神召會為10.0%至10.1%。後期聖徒（約17.5%）不計入基督新教。"
+      },
+      "sources": [8]
+    },
+    {
+      "asOf": "2020",
+      "tags": ["statistics"],
+      "title": {
+        "ko": "인구 대부분이 기독교인",
+        "en": "Almost the whole population is Christian",
+        "zh-TW": "人口幾乎全屬基督徒"
+      },
+      "text": {
+        "ko": "퓨리서치센터는 2020년 사모아의 기독교인 비율을 97.6%로 추산하고, 2070년에도 96.2%일 것으로 내다본다.",
+        "en": "The Pew Research Center estimated that 97.6% of Samoans were Christian in 2020 and projects 96.2% in 2070.",
+        "zh-TW": "皮尤研究中心估計2020年薩摩亞基督徒占97.6%，並預測2070年仍有96.2%。"
+      },
+      "sources": [9]
+    },
+    {
+      "asOf": "2017",
+      "tags": ["politics"],
+      "title": {
+        "ko": "기독교 국가 조항과 종교의 자유 논쟁",
+        "en": "The Christian-nation clause and religious freedom",
+        "zh-TW": "基督教國家條款與宗教自由之爭"
+      },
+      "text": {
+        "ko": "헌법 개정에 대해 정부는 헌법 제11조의 신앙의 자유가 영향받지 않는다고 밝혔다. 법학자 발 카마는 제11조 2항이 국가 안보, 도덕 등을 이유로 한 제한을 폭넓게 허용한다고 지적하며 다른 신앙을 배제할 우려를 제기했고, 무슬림 공동체는 이슬람을 고립시키려는 조치라고 주장했다.",
+        "en": "The government said the amendment does not affect the freedom of religion in Article 11 of the constitution. The commentator Bal Kama noted that Article 11(2) allows broad restrictions on grounds such as national security and morals and warned that other faiths could be excluded, and the Muslim community argued that the measure aimed to isolate Islam.",
+        "zh-TW": "政府表示修憲不影響憲法第11條的宗教自由。評論者巴爾．卡馬（Bal Kama）指出第11條第2項允許以國家安全、道德等理由設限，並憂心其他信仰可能被排除；穆斯林社群則主張此舉意在孤立伊斯蘭。"
+      },
+      "sources": [6, 7]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "Congregational Christian Church in Samoa",
+      "publisher": "World Council of Churches",
+      "url": "https://www.oikoumene.org/member-churches/congregational-christian-church-in-samoa",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 2,
+      "title": "Congregational Christian Church of Samoa",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Congregational_Christian_Church_in_Samoa",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 3,
+      "title": "John Williams (missionary)",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/John_Williams_(missionary)",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 4,
+      "title": "Pacific Missionary George Brown 1835–1917, chapter 2: Alone yet not alone (Samoa 1860–1864)",
+      "publisher": "ANU Press",
+      "url": "https://press-files.anu.edu.au/downloads/press/p191461/html/ch02.html?page=8",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 5,
+      "title": "Samoa amends Constitution transforming itself from a secular to a Christian state",
+      "publisher": "ConstitutionNet (International IDEA), 16 June 2017",
+      "url": "https://constitutionnet.org/news/samoa-amends-constitution-transforming-itself-secular-christian-state",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 6,
+      "title": "Samoa poised to become Christian state",
+      "publisher": "RNZ Pacific, 9 June 2017",
+      "url": "https://www.rnz.co.nz/international/pacific-news/332670/samoa-poised-to-become-christian-state",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 7,
+      "title": "Christianising Samoa's constitution and religious freedom in the Pacific",
+      "publisher": "Devpolicy Blog, Australian National University, 27 April 2017",
+      "url": "https://devpolicy.org/christianising-samoas-constitution-religious-freedom-pacific-20170427/",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 8,
+      "title": "Census data confirms C.C.C.S. largest church",
+      "publisher": "Samoa Observer (reporting the 2021 census of the Samoa Bureau of Statistics)",
+      "url": "https://samoaobserver.ws/category/samoa/101476",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 9,
+      "title": "Samoa: religious composition, 2020–2070",
+      "publisher": "Pew Research Center, Future of World Religions",
+      "url": "https://www.pewresearch.org/future-of-world-religions/country/samoa.md",
+      "accessed": "2026-12-11"
+    }
+  ]
+}

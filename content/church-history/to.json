@@ -1,0 +1,304 @@
+{
+  "country": "to",
+  "status": "published",
+  "updated": "2026-12-11",
+  "firstYear": 1826,
+  "title": {
+    "ko": "통가 개신교 역사",
+    "en": "Protestant history of Tonga",
+    "zh-TW": "東加基督新教歷史"
+  },
+  "summary": {
+    "ko": "1826년 웨슬리파 선교와 1831년 타우파아하우 족장의 세례부터 1885년 자유교회 분열, 1924년 재통합, 지금도 주일을 엄격히 지키는 나라의 모습까지 통가 개신교의 흐름을 정리했습니다.",
+    "en": "Protestant history of Tonga: the Wesleyan mission of 1826, the baptism of Taufa'ahau in 1831, the 1885 Free Church schism, the 1924 reunion and a country that still keeps a strict Sunday.",
+    "zh-TW": "從1826年衛斯理宗宣教、1831年陶法阿豪受洗，到1885年自由教會分裂、1924年重新合一，以及至今嚴守主日的社會，整理東加基督新教的發展。"
+  },
+  "overview": {
+    "ko": [
+      "통가의 개신교는 선교사들의 오랜 시행착오 끝에 뿌리내렸다. 1797년 런던선교회 선교사 10명이 더프호로 들어왔으나 3명이 살해당했고 영구한 교회는 세워지지 않았다. 1822년 월터 로리가 웨슬리파 선교를 시작했지만 이듬해 중단됐고, 1826년 존 토머스와 존 허친슨이 투가타푸 서부 하아타푸에 상륙하면서 지속적인 선교가 시작됐다.",
+      "1831년 하아파이의 통치자 타우파아하우가 세례를 받아 '조지(시아오시)'라는 이름을 얻었고, 1834년 바바우와 하아파이를 중심으로 '통가의 오순절'이라 불리는 부흥이 일어났다. 타우파아하우는 1845년 통가를 통일해 훗날 조지 투포우 1세로 불렸고, 1875년 헌법은 주일 준수와 예배를 보호했다. 1885년에는 왕과 총리 셜리 베이커가 호주 감리교 총회에서 떨어져 나온 자유교회(Free Church of Tonga)를 세워 교회가 크게 갈라졌다.",
+      "1924년 웨슬리파 교회와 자유교회 다수가 통가자유웨슬리교회로 합쳤고, 일부는 통가교회(Church of Tonga) 등으로 남았다. 통가자유웨슬리교회는 1975년 세계교회협의회에 가입했고 1977년 호주 연합교회 출범과 함께 완전한 자치를 얻었다. 2021년 인구·주택 센서스에서 이 교회는 인구의 약 34%로 가장 큰 교파이며, 일요일에는 대부분의 가게가 문을 닫는 사회 질서가 지금도 이어진다."
+    ],
+    "en": [
+      "Protestantism took root in Tonga only after several false starts. In 1797 ten London Missionary Society missionaries arrived on the Duff, three were killed and no lasting church was formed. Walter Lawry began a Wesleyan mission in 1822 that was discontinued the following year; the enduring mission dates from 1826, when John Thomas and John Hutchinson landed at Ha'atafu in western Tongatapu.",
+      "In 1831 Taufa'ahau, ruler of Ha'apai, was baptised with the name George (Siaosi), and in 1834 a revival known as the 'Tongan Pentecost' spread, especially in Vava'u and Ha'apai. Taufa'ahau united the islands in 1845 and became known as King George Tupou I; the 1875 Constitution protected Sabbath observance and worship. In 1885 the king and his Prime Minister, Shirley Baker, a former Wesleyan missionary, set up the Free Church of Tonga apart from the Australian Methodist Conference, causing a major division.",
+      "In 1924 the Wesleyan body and most of the Free Church united as the Free Wesleyan Church of Tonga, while a minority continued separately, including as the Church of Tonga. The Free Wesleyan Church joined the World Council of Churches in 1975 and became fully autonomous in 1977 when the Uniting Church in Australia was formed. In the 2021 census it is the largest denomination at about 34% of the population, and a strictly observed Sunday, with most shops closed, remains part of national life."
+    ],
+    "zh-TW": [
+      "東加的基督新教是經過多次嘗試後才扎根的。1797年，倫敦傳道會的10位宣教士搭乘「達夫號」抵達，其中3人被殺，並未建立持久的教會。1822年華特·勞瑞（Walter Lawry）開始衛斯理宗宣教，次年即告中止；持久的宣教要到1826年，約翰·湯瑪斯與約翰·赫欽森在東加塔布島西部的哈阿塔普登陸才開始。",
+      "1831年，哈阿派的統治者陶法阿豪受洗，教名喬治（Siaosi）；1834年，以瓦瓦烏與哈阿派為中心爆發了稱為「東加五旬節」的復興。陶法阿豪於1845年統一各島，後來稱喬治·圖普一世，1875年憲法保護守安息日與敬拜。1885年，國王與前衛斯理宗宣教士、首相謝利·貝克（Shirley Baker）脫離澳洲衛理公會議會，另立東加自由教會（Free Church of Tonga），造成嚴重分裂。",
+      "1924年，衛斯理宗教會與自由教會的多數合併為東加自由衛斯理教會，少數人則另行延續，包括東加教會（Church of Tonga）。東加自由衛斯理教會1975年加入普世教會協會，1977年隨澳洲聯合教會成立而完全自治。在2021年人口普查中，它約占人口34%，是最大的宗派；主日大多數商店關門的社會秩序至今仍在。"
+    ]
+  },
+  "events": [
+    {
+      "year": "1797",
+      "from": 1797,
+      "tags": ["mission"],
+      "title": {
+        "ko": "런던선교회 선교사들의 첫 시도",
+        "en": "The London Missionary Society's first attempt",
+        "zh-TW": "倫敦傳道會的首次嘗試"
+      },
+      "text": {
+        "ko": "1797년 런던선교회 선교사 10명이 더프호를 타고 통가에 도착했다. 이 가운데 3명이 살해당했고, 이 선교는 영구한 교회를 남기지 못했다.",
+        "en": "In 1797 ten London Missionary Society missionaries arrived in Tonga aboard the Duff. Three were killed, and the mission did not establish a permanent church.",
+        "zh-TW": "1797年，倫敦傳道會的10位宣教士搭乘「達夫號」抵達東加，其中3人被殺，這次宣教並未建立持久的教會。"
+      },
+      "sources": [1]
+    },
+    {
+      "year": "1822–1823",
+      "from": 1822,
+      "to": 1823,
+      "tags": ["mission"],
+      "title": {
+        "ko": "월터 로리의 웨슬리파 선교",
+        "en": "Walter Lawry's Wesleyan mission",
+        "zh-TW": "華特·勞瑞的衛斯理宗宣教"
+      },
+      "text": {
+        "ko": "1822년 웨슬리파 선교사 월터 로리 부부가 투가타푸에서 사역을 시작했다. 선교는 이듬해인 1823년에 중단됐다. 세계교회협의회는 통가에 감리교 선교사가 처음 들어온 해를 1822년으로 적는다.",
+        "en": "In 1822 the Wesleyan missionary Walter Lawry and his wife began work on Tongatapu; the mission was discontinued the following year, 1823. The World Council of Churches dates the first arrival of Methodist missionaries in Tonga to 1822.",
+        "zh-TW": "1822年，衛斯理宗宣教士華特·勞瑞夫婦在東加塔布島開始工作，宣教於次年（1823年）中止。普世教會協會把衛理公會宣教士首次抵達東加的時間記為1822年。"
+      },
+      "sources": [1, 2]
+    },
+    {
+      "year": "1826",
+      "from": 1826,
+      "tags": ["mission", "founding"],
+      "title": {
+        "ko": "존 토머스와 존 허친슨의 상륙",
+        "en": "John Thomas and John Hutchinson land",
+        "zh-TW": "約翰·湯瑪斯與約翰·赫欽森登陸"
+      },
+      "text": {
+        "ko": "1826년 존 토머스와 존 허친슨이 투가타푸 서부 하아타푸에 상륙해 지속적인 웨슬리파 선교를 시작했고, 이후 콜로바이에 정착했다. 허친슨은 결국 떠났고 토머스가 사역을 이어 갔다. 통가자유웨슬리교회는 2026년을 이 선교 200주년으로 기념했다.",
+        "en": "In 1826 John Thomas and John Hutchinson landed at Ha'atafu in western Tongatapu and began the enduring Wesleyan mission, later settling at Kolovai. Hutchinson eventually left and Thomas continued the work. The Free Wesleyan Church marked 2026 as the bicentenary of this mission.",
+        "zh-TW": "1826年，約翰·湯瑪斯與約翰·赫欽森在東加塔布島西部的哈阿塔普登陸，開啟持久的衛斯理宗宣教，後來定居於科洛懷。赫欽森最終離開，由湯瑪斯繼續工作。東加自由衛斯理教會把2026年定為這次宣教的200週年。"
+      },
+      "sources": [1]
+    },
+    {
+      "year": "1831",
+      "from": 1831,
+      "tags": ["mission", "politics"],
+      "title": {
+        "ko": "타우파아하우의 세례",
+        "en": "Taufa'ahau is baptised",
+        "zh-TW": "陶法阿豪受洗"
+      },
+      "text": {
+        "ko": "1831년 하아파이의 통치자 타우파아하우가 '조지(시아오시)'라는 세례명으로 세례를 받았다. 그는 훗날 조지 투포우 1세가 됐다. 브리검영대학교 종교연구센터의 글은 그의 세례 뒤 대다수 통가인이 그의 신앙으로 돌아섰고 기독교화는 1840년대에 대체로 끝났다고 설명한다.",
+        "en": "In 1831 Taufa'ahau, ruler of Ha'apai, was baptised with the Christian name George (Siaosi); he later became King George Tupou I. A Brigham Young University Religious Studies Center chapter says that after his baptism the vast majority of Tongans converted to his faith and that Christianisation was largely complete by the 1840s.",
+        "zh-TW": "1831年，哈阿派的統治者陶法阿豪受洗，教名喬治（Siaosi），後來成為喬治·圖普一世。楊百翰大學宗教研究中心的文章指出，他受洗後絕大多數東加人跟隨他的信仰，基督教化在1840年代大致完成。"
+      },
+      "sources": [1, 4]
+    },
+    {
+      "year": "1834",
+      "from": 1834,
+      "tags": ["revival"],
+      "title": {
+        "ko": "'통가의 오순절' 부흥",
+        "en": "The 'Tongan Pentecost' revival",
+        "zh-TW": "「東加五旬節」復興"
+      },
+      "text": {
+        "ko": "1834년 '통가의 오순절'이라 불리는 부흥이 일어나 특히 바바우와 하아파이에서 널리 회심이 이어졌다.",
+        "en": "In 1834 a revival known as the 'Tongan Pentecost' led to widespread conversions, especially in Vava'u and Ha'apai.",
+        "zh-TW": "1834年爆發稱為「東加五旬節」的復興，尤其在瓦瓦烏與哈阿派帶來廣泛的歸信。"
+      },
+      "sources": [1]
+    },
+    {
+      "year": "1847–1863",
+      "from": 1847,
+      "to": 1863,
+      "tags": ["bible"],
+      "title": {
+        "ko": "통가어 성경의 완성",
+        "en": "The Bible in Tongan",
+        "zh-TW": "東加語聖經完成"
+      },
+      "text": {
+        "ko": "신약은 1847년에 완성되어 바바우의 선교 인쇄소에서 4,000부가 인쇄됐다. 영국해외성서공회는 1852년 1만 부판을 지원했고, 1860년에는 토머스 웨스트의 편집 아래 1만 부가 다시 나왔으며 같은 해 구약 번역과 인쇄 준비가 시작되어 1863년 구약 번역이 끝났다. 이 자료는 1889년 3월 31일까지 전체 또는 일부 35,276부가 보급됐다고 적는다.",
+        "en": "The New Testament was completed in 1847 and 4,000 copies were printed at the mission press in Vava'u. The British and Foreign Bible Society supplied a 10,000-copy edition in 1852; another 10,000 copies appeared in 1860 under the editorship of Thomas West, when work on translating and printing the Old Testament began, and the Old Testament translation was completed in 1863. The source records 35,276 copies, whole or in part, circulated by 31 March 1889.",
+        "zh-TW": "新約於1847年完成，在瓦瓦烏的宣教印刷所印了4,000本。英國海外聖經公會在1852年提供一萬本的版本；1860年在湯瑪斯·韋斯特（Thomas West）編輯下再印一萬本，同年開始翻譯並籌備印刷舊約，舊約翻譯於1863年完成。該資料記載，到1889年3月31日為止，全本或部分聖經共發行35,276本。"
+      },
+      "sources": [5]
+    },
+    {
+      "year": "1875",
+      "from": 1875,
+      "tags": ["politics"],
+      "title": {
+        "ko": "1875년 헌법과 주일 보호",
+        "en": "The 1875 Constitution",
+        "zh-TW": "1875年憲法"
+      },
+      "text": {
+        "ko": "1875년 조지 투포우 1세가 헌법을 공포해 통가를 입헌군주국으로 세웠고, 헌법은 주일 준수와 예배를 보호했다. 브리검영대학교의 글은 선교사들의 영향을 받은 이 헌법이 기독교 도덕을 법제화하는 동시에 종교의 자유를 보장했다고 설명한다.",
+        "en": "In 1875 George Tupou I promulgated the Constitution, which made Tonga a constitutional monarchy and protected Sabbath observance and worship. The BYU chapter says the constitution, shaped by missionary influence, legislated Christian morality and also granted freedom of religion.",
+        "zh-TW": "1875年，喬治·圖普一世頒布憲法，確立東加為君主立憲國家，憲法保護守安息日與敬拜。楊百翰大學的文章指出，這部受宣教士影響的憲法一方面將基督教道德入法，另一方面也保障宗教自由。"
+      },
+      "sources": [1, 4]
+    },
+    {
+      "year": "1885",
+      "from": 1885,
+      "tags": ["split_union", "politics"],
+      "title": {
+        "ko": "자유교회의 분리와 교회 분열",
+        "en": "The Free Church of Tonga and the division",
+        "zh-TW": "東加自由教會與教會分裂"
+      },
+      "text": {
+        "ko": "1885년 조지 투포우 1세가 전직 웨슬리파 선교사인 총리 셜리 베이커의 지원을 받아 통가자유교회를 세웠고, 이는 큰 분열로 이어졌다. 통가자유웨슬리교회는 자신들의 역사에서 웨슬리파에 남은 사람들에 대한 강압과 박해가 있었다고 적는다. 세계교회협의회는 이 분열이 1924년에 일부 해소됐다고 설명한다.",
+        "en": "In 1885 King George Tupou I, backed by his Prime Minister Shirley Baker, a former Wesleyan missionary, established the Free Church of Tonga, causing a major division. The Free Wesleyan Church's own history describes coercion and persecution of those who stayed loyal to the Wesleyan body. The World Council of Churches says the split was partly resolved in 1924.",
+        "zh-TW": "1885年，喬治·圖普一世在前衛斯理宗宣教士、首相謝利·貝克支持下成立東加自由教會，造成嚴重分裂。東加自由衛斯理教會的自述提到，對留在衛斯理宗的人有脅迫與迫害。普世教會協會指出，這次分裂在1924年部分化解。"
+      },
+      "sources": [1, 2, 6]
+    },
+    {
+      "year": "1924",
+      "from": 1924,
+      "tags": ["split_union", "founding"],
+      "title": {
+        "ko": "통가자유웨슬리교회의 재통합",
+        "en": "Reunion as the Free Wesleyan Church of Tonga",
+        "zh-TW": "合併為東加自由衛斯理教會"
+      },
+      "text": {
+        "ko": "살로테 여왕이 1918년 즉위해 화해를 추진한 끝에, 1924년 5월 누쿠알로파 총회에서 합동이 이루어졌고 5월 30일 헌법이 확정되어 세타레키 마누가 초대 회장이 됐다. 교회는 통가자유웨슬리교회로 불리게 됐으며, 소수는 통가교회(Church of Tonga)로 따로 남았다.",
+        "en": "After Queen Sālote came to the throne in 1918 and worked toward reconciliation, a General Conference in Nuku'alofa in May 1924 formalised the union, and on 30 May the constitution was confirmed with Rev. Setaleki Manu as first President. The body became the Free Wesleyan Church of Tonga, while a minority continued separately as the Church of Tonga.",
+        "zh-TW": "薩洛特女王1918年即位後致力和解，1924年5月在努庫阿洛法召開總會議，正式合併；5月30日確認憲章，塞塔萊基·馬努（Setaleki Manu）出任首任會長。教會稱為東加自由衛斯理教會，少數人則另以東加教會（Church of Tonga）延續。"
+      },
+      "sources": [1, 2]
+    },
+    {
+      "year": "1975–1977",
+      "from": 1975,
+      "to": 1977,
+      "tags": ["split_union"],
+      "title": {
+        "ko": "세계교회협의회 가입과 완전 자치",
+        "en": "WCC membership and full autonomy",
+        "zh-TW": "加入普世教會協會與完全自治"
+      },
+      "text": {
+        "ko": "통가자유웨슬리교회는 1975년 세계교회협의회에 가입했고, 1977년 호주 연합교회가 출범하면서 통가 총회가 완전한 교회적 자치를 얻었다. 그때까지 통가는 호주 감리교회의 한 총회였다.",
+        "en": "The Free Wesleyan Church joined the World Council of Churches in 1975, and in 1977, with the formation of the Uniting Church in Australia, the Tongan Conference gained full ecclesiastical autonomy. Until then Tonga had been a conference of the Methodist Church of Australasia.",
+        "zh-TW": "東加自由衛斯理教會1975年加入普世教會協會；1977年澳洲聯合教會成立，東加議會取得完全的教會自治。在此之前，東加是澳大利西亞衛理公會的一個議會。"
+      },
+      "sources": [1, 2]
+    }
+  ],
+  "issues": [
+    {
+      "asOf": "2021",
+      "tags": ["statistics"],
+      "title": {
+        "ko": "2021년 센서스의 교파별 분포",
+        "en": "Denominations in the 2021 census",
+        "zh-TW": "2021年人口普查的宗派分布"
+      },
+      "text": {
+        "ko": "문화 안내 사이트 Cultural Atlas가 제시한 2021년 수치로는 통가자유웨슬리교회 34.2%, 말일성도예수그리스도교회 19.7%, 가톨릭 13.7%, 통가자유교회 11.3%, 통가교회 6.8%, 하나님의성회 2.5%, 제7일안식일예수재림교 2.5%, 토카이콜로기독교회 1.5%, 기타 개신교 4.0%, 무종교 0.6%였다. 말일성도교회와 가톨릭은 개신교가 아니다. 이 문서의 수치는 2차 자료의 인용이며 통가 통계국 원자료는 열람하지 못했다.",
+        "en": "Cultural Atlas gives these 2021 shares: Free Wesleyan Church 34.2%, Latter-day Saints 19.7%, Roman Catholic 13.7%, Free Church of Tonga 11.3%, Church of Tonga 6.8%, Assembly of God 2.5%, Seventh Day Adventist 2.5%, Tokaikolo Christian Church 1.5%, other Protestant 4.0% and no religion 0.6%. The Latter-day Saints and the Catholic Church are not Protestant. These figures are quoted from a secondary source; the Tonga Statistics Department's own tables could not be opened.",
+        "zh-TW": "文化資訊網站 Cultural Atlas 列出2021年的比例：東加自由衛斯理教會34.2%、後期聖徒教會19.7%、天主教13.7%、東加自由教會11.3%、東加教會6.8%、神召會2.5%、基督復臨安息日會2.5%、托凱科洛基督教會1.5%、其他基督新教4.0%、無宗教0.6%。後期聖徒教會與天主教不屬於基督新教。這些數字轉引自二手資料，未能開啟東加統計局的原始表格。"
+      },
+      "sources": [3]
+    },
+    {
+      "asOf": "2025",
+      "tags": ["statistics"],
+      "title": {
+        "ko": "세계교회협의회가 적은 교세",
+        "en": "Membership listed by the WCC",
+        "zh-TW": "普世教會協會列載的教勢"
+      },
+      "text": {
+        "ko": "세계교회협의회의 회원 교회 소개 쪽은 통가자유웨슬리교회의 교인을 38,692명, 회중을 157곳(목회자 216명)으로 적는다. 이 쪽은 기준 연도를 밝히지 않는다. 이 교회는 통가가 감리교 총회였을 때부터 이어진 왕실과의 긴밀한 관계로도 알려져 있다.",
+        "en": "The World Council of Churches' member-church page lists the Free Wesleyan Church of Tonga with 38,692 members and 157 congregations with 216 pastors; the page gives no reference year. It also notes the church's close ties with the Tongan monarchy since Taufa'ahau Tupou I founded modern Tonga in 1845.",
+        "zh-TW": "普世教會協會的會員教會頁面列出東加自由衛斯理教會有38,692名會友、157個會眾及216名牧者，該頁未註明統計年份。頁面也提到，自1845年陶法阿豪·圖普一世建立現代東加以來，該教會與東加王室關係密切。"
+      },
+      "sources": [2]
+    },
+    {
+      "asOf": "2021",
+      "tags": ["politics"],
+      "title": {
+        "ko": "엄격한 주일 준수",
+        "en": "A strictly observed Sunday",
+        "zh-TW": "嚴格的主日遵守"
+      },
+      "text": {
+        "ko": "Cultural Atlas는 통가에서 일요일이 안식일에 따라 엄격히 지켜지며 대부분의 가게가 문을 닫고 응급 서비스 같은 필수 업무만 허용된다고 설명한다. 같은 글은 웨슬리파가 국가와 왕실의 공식 종교라고 적는다. 1875년 헌법이 주일 준수를 보호한 역사가 이 관행의 배경이다.",
+        "en": "Cultural Atlas describes Sunday in Tonga as a strictly observed day of rest based on the Sabbath, with most shops closed and only essential work such as emergency services allowed. The same page calls Wesleyanism the official religion of the state and the monarchy. The 1875 Constitution's protection of Sabbath observance is the background to the practice.",
+        "zh-TW": "Cultural Atlas 描述東加的星期日依安息日嚴格遵守，大多數商店關門，僅允許緊急服務等必要工作；該文也稱衛斯理宗是國家與王室的官方宗教。1875年憲法保護守安息日，是這項慣例的背景。"
+      },
+      "sources": [3, 1]
+    },
+    {
+      "asOf": "2026",
+      "tags": ["social"],
+      "title": {
+        "ko": "선교 200주년과 교회의 학교 사역",
+        "en": "The bicentenary and the church's schools",
+        "zh-TW": "宣教200週年與教會辦學"
+      },
+      "text": {
+        "ko": "통가자유웨슬리교회는 2026년을 1826년 선교 200주년으로 기념했다고 적는다. 이 교회는 초등·중등학교, 직업교육 기관, 신학교육을 세웠다고 밝히지만 학교 수는 제시하지 않는다. 이 내용은 교회 자신의 한 쪽짜리 자료에만 근거한다.",
+        "en": "The Free Wesleyan Church says it marked 2026 as the bicentenary of the 1826 mission. It states that it established primary and secondary schools, vocational institutions and theological education, without giving a number of schools. This rests on the church's own page alone.",
+        "zh-TW": "東加自由衛斯理教會表示，2026年紀念1826年宣教200週年。教會稱創辦了小學、中學、職業教育機構與神學教育，但未給出學校數量。這些內容僅出自教會自己的網頁。"
+      },
+      "sources": [1]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "History",
+      "publisher": "Siasi Uesiliana Tauʻatāina ʻo Tonga (Free Wesleyan Church of Tonga)",
+      "url": "https://fwc.to/about/",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 2,
+      "title": "Free Wesleyan Church of Tonga",
+      "publisher": "World Council of Churches (member churches)",
+      "url": "https://www.oikoumene.org/member-churches/free-wesleyan-church-of-tonga",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 3,
+      "title": "Religion in Tonga: Church and the Sabbath",
+      "publisher": "Cultural Atlas (Multicultural Australia / SBS)",
+      "url": "https://theculturalatlas.org/tongan-culture/tongan-culture-religion",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 4,
+      "title": "Church Growth in Tonga",
+      "publisher": "Religious Studies Center, Brigham Young University",
+      "url": "https://rsc.byu.edu/regional-studies-latter-day-saint-church-history-pacific-isles/church-growth-tonga",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 5,
+      "title": "Tongan Version",
+      "publisher": "McClintock and Strong Biblical Cyclopedia (biblicalcyclopedia.com)",
+      "url": "https://www.biblicalcyclopedia.com/T/tongan-version.html",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 6,
+      "title": "Shirley Waldemar Baker",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Shirley_Waldemar_Baker",
+      "accessed": "2026-12-11"
+    }
+  ]
+}

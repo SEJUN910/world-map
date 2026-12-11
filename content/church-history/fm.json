@@ -1,0 +1,310 @@
+{
+  "country": "fm",
+  "status": "published",
+  "updated": "2026-12-11",
+  "firstYear": 1852,
+  "title": {
+    "ko": "미크로네시아 연방 개신교 역사",
+    "en": "Protestant history of the Federated States of Micronesia",
+    "zh-TW": "密克羅尼西亞聯邦基督新教歷史"
+  },
+  "summary": {
+    "ko": "1852년 보스턴 아메리칸보드(ABCFM)와 하와이 전도자들의 코스라에·폰페이 선교부터 독일 리벤첼 선교회, 토착 교회의 독립, 개신교 신자가 인구의 약 41%라는 오늘의 모습까지 정리했습니다.",
+    "en": "Protestant history in the Federated States of Micronesia: the 1852 ABCFM and Hawaiian mission to Kosrae and Pohnpei, the German Liebenzell Mission, the rise of local churches, and a Protestant share of about 41% today.",
+    "zh-TW": "從1852年波士頓美國公理會海外傳道部（ABCFM）與夏威夷傳道人前往科斯雷與波納佩，到德國利本采爾差會、本地教會的獨立，以及今日基督新教約占人口41%的情況，整理密克羅尼西亞聯邦基督新教的發展。"
+  },
+  "overview": {
+    "ko": [
+      "미크로네시아 연방의 개신교는 1852년 보스턴의 아메리칸보드(ABCFM)가 하와이 교회의 후원을 받아 보낸 선교단이 코스라에(쿠사이에)와 폰페이에 들어오면서 시작됐다. 하와이 출신 전도자들이 처음부터 함께했고, 폰페이에서는 첫 10년 동안 개종자가 거의 없었으나 선교는 모틀록 제도(1873)와 추크(1879)까지 현지 교사와 전도자들의 손으로 퍼졌다. 코스라에에서는 1900년 부흥으로 주민의 절반가량이 교회에 들어왔고 1905년 교회가 자립했다.",
+      "스페인(1886~1899) 통치기에는 개신교 학교가 폐쇄되고 선교사가 추방됐으며, 독일 통치기에는 1906년부터 독일 리벤첼 선교회가 폰페이와 추크의 사역을 이어받았다. 이후 일본 위임통치와 미국 신탁통치를 거치며 선교의 주체는 현지 교회로 옮겨 갔고, 1973년에는 리벤첼 계열 교회들이 추크복음교회로 독립했다. 오늘날 개신교는 인구의 40% 남짓으로 추정되며(2010년 추정), 회중교회 계열이 가장 크다. 가톨릭이 절반을 조금 넘는다."
+    ],
+    "en": [
+      "Protestantism in the Federated States of Micronesia began in 1852, when a mission sent by the American Board of Commissioners for Foreign Missions (ABCFM) of Boston, backed by the Hawaiian churches, settled on Kosrae (Kusaie) and Pohnpei. Hawaiian evangelists were part of the work from the start. On Pohnpei there were almost no converts in the first decade, yet the work spread through local teachers and evangelists to the Mortlock Islands in 1873 and to Chuuk in 1879. On Kosrae a revival around 1900 brought about half the population into the church, and the church became independent in 1905.",
+      "Under Spanish rule (1886–1899) Protestant schools were closed and a missionary was deported; under German rule the German Liebenzell Mission took over the work on Pohnpei and in Chuuk from 1906. Through the Japanese mandate and the American trusteeship that followed, responsibility passed increasingly to local churches, and in 1973 the congregations nurtured by the Liebenzell Mission became the independent Evangelical Church of Chuuk. Protestants are estimated at a little over 40% of the population (2010 estimate), with Congregationalists the largest group, while Catholics make up slightly more than half."
+    ],
+    "zh-TW": [
+      "密克羅尼西亞聯邦的基督新教始於1852年：波士頓的美國公理會海外傳道部（ABCFM）在夏威夷教會支持下派出宣教團，進入科斯雷（庫賽埃）與波納佩（龐貝）。夏威夷籍傳道人從一開始便參與其中。波納佩最初十年幾乎沒有歸信者，但工作透過本地教師與傳道人於1873年擴展到莫特洛克群島，1879年進入丘克（楚克）。科斯雷在1900年前後的復興使約半數居民加入教會，教會於1905年獨立。",
+      "西班牙統治時期（1886～1899年），基督新教學校遭關閉、宣教士被驅逐；德國統治時期，德國利本采爾差會自1906年起接手波納佩與丘克的工作。經日本委任統治與美國託管，責任逐漸移轉給本地教會，1973年由利本采爾差會培育的教會獨立為丘克福音教會。今日基督新教估計占人口四成多（2010年估計），其中公理會系統最大，天主教則略過半數。"
+    ]
+  },
+  "events": [
+    {
+      "year": "1852–1853",
+      "from": 1852,
+      "to": 1853,
+      "tags": ["mission", "founding"],
+      "title": {
+        "ko": "ABCFM과 하와이 전도자의 코스라에·폰페이 선교",
+        "en": "The ABCFM and Hawaiian evangelists reach Kosrae and Pohnpei",
+        "zh-TW": "ABCFM與夏威夷傳道人抵達科斯雷與波納佩"
+      },
+      "text": {
+        "ko": "하와이 교회의 지원을 받은 보스턴 아메리칸보드(ABCFM)의 첫 미크로네시아 선교단이 1852년 7월 호놀룰루에서 파송돼 스쿠너 캐롤라인호로 그해 8월 미크로네시아에 도착했다. 벤저민 스노와 아내, 하와이인 다니엘 오푸누이 부부는 코스라에에, 루서 걸릭·앨버트 스터지스와 하와이인 베리타 카아이카울라는 폰페이에 정착했다. 코스라에에서는 12월 12일 첫 공개 예배가 열렸고, 1853년 1월 16일 첫 성찬식에는 왕 한 사람만 참석했다.",
+        "en": "The first Micronesian Mission party of the ABCFM of Boston, backed by the Hawaiian churches, was installed at Honolulu in July 1852 and reached Micronesia in August aboard the schooner Caroline. Benjamin Snow, his wife and the Hawaiian couple Daniel Opunui and his wife settled on Kosrae; Luther Gulick, Albert Sturges and the Hawaiian Berita Kaaikaula settled on Pohnpei. On Kosrae the first public worship for islanders was held on 12 December 1852, and the first communion service on 16 January 1853 was attended only by the king.",
+        "zh-TW": "1852年7月，獲夏威夷教會支持的波士頓ABCFM首批密克羅尼西亞宣教團在檀香山就任，同年8月乘「卡洛琳」號縱帆船抵達密克羅尼西亞。史諾（Benjamin Snow）夫婦與夏威夷人歐普努伊（Daniel Opunui）夫婦定居科斯雷；吉利克（Luther Gulick）、斯特吉斯（Albert Sturges）與夏威夷人卡艾卡烏拉（Berita Kaaikaula）定居波納佩。科斯雷在12月12日舉行了第一次對島民的公開崇拜，1853年1月16日的第一次聖餐只有國王一人出席。"
+      },
+      "sources": [1, 2, 3]
+    },
+    {
+      "year": "1853–1859",
+      "from": 1853,
+      "to": 1859,
+      "tags": ["mission", "social"],
+      "title": {
+        "ko": "폰페이의 더딘 첫 10년과 학교·인쇄",
+        "en": "Pohnpei's slow first decade, schools and printing",
+        "zh-TW": "波納佩緩慢的頭十年、學校與印刷"
+      },
+      "text": {
+        "ko": "폰페이 선교부는 1853년 마돌레니흐므에 두 번째 선교지를 열었고, 1854년 천연두가 섬에 퍼져 인구가 크게 줄었다. 1858년까지 선교 인쇄소가 9,200쪽을 찍었고, 1850년대 말에는 큰 교회 2곳과 여러 전도소, 학교 7곳이 있었지만 첫 10년 동안 개종자는 없었다고 서술된다.",
+        "en": "The Pohnpei mission opened a second station at Madolenihmw in 1853, and a smallpox epidemic in 1854 spread across the island. By 1858 the mission press had printed 9,200 pages, and by the end of the 1850s there were two major churches, several outstations and seven schools, though one account says no converts had been made in the first decade.",
+        "zh-TW": "波納佩宣教團1853年在馬多勒尼姆（Madolenihmw）開設第二個據點，1854年天花席捲全島。到1858年，宣教印刷所已印出9,200頁；1850年代末有兩間主要教會、數處外站與七所學校，不過有記述指出頭十年並無歸信者。"
+      },
+      "sources": [4]
+    },
+    {
+      "year": "1873–1879",
+      "from": 1873,
+      "to": 1879,
+      "tags": ["mission"],
+      "title": {
+        "ko": "토착 선교사가 모틀록 제도와 추크로",
+        "en": "Local missionaries carry the work to the Mortlocks and Chuuk",
+        "zh-TW": "本地宣教士把工作帶到莫特洛克與丘克"
+      },
+      "text": {
+        "ko": "1873년 앨버트 스터지스의 지도 아래 폰페이 출신 첫 현지 선교사와 교사들이 남서쪽 모틀록 제도의 사토완과 루쿠노르로 파송됐다. 1879년 12월에는 키리바시·폰페이 출신 교사 부부 모세와 지포라의 인연으로 추크 환초호에도 복음이 들어갔다. 독일 선교사가 오기 전에 이미 현지인이 이끄는 개신교회가 자리 잡고 있었다.",
+        "en": "In 1873, under the guidance of Albert Sturges, the first local missionaries and teachers from Pohnpei were sent to Satowan and Lukunor in the Mortlock Islands to the south-west. In December 1879 the work entered the Chuuk (Truk) lagoon through contacts of the Kiribati-Pohnpeian teaching couple Moses and Zippora. By the time German Protestant missionaries came, an indigenous Protestant church with its own structures and leaders was already in place.",
+        "zh-TW": "1873年，在斯特吉斯的指導下，首批來自波納佩的本地宣教士與教師被派往西南方的莫特洛克群島（薩托萬與盧庫諾爾）。1879年12月，透過吉里巴斯—波納佩籍教師夫婦摩西與西波拉的人脈，福音進入丘克環礁湖。德國基督新教宣教士到來之前，當地已有擁有自身組織與領袖的本地基督新教教會。"
+      },
+      "sources": [5]
+    },
+    {
+      "year": "1887–1890",
+      "from": 1887,
+      "to": 1890,
+      "tags": ["persecution", "politics"],
+      "title": {
+        "ko": "스페인 통치기의 학교 폐쇄와 선교사 추방",
+        "en": "Spanish rule: school closures and expulsions",
+        "zh-TW": "西班牙統治下的學校關閉與宣教士被驅逐"
+      },
+      "text": {
+        "ko": "1887년 스페인 카푸친회 선교사 6명이 군대와 함께 폰페이에 도착했고, 포사디요 총독은 개신교 학교 9곳 가운데 7곳을 폐쇄하고 선교부 토지 일부의 소유권을 부인했다. ABCFM 선교사 도언이 이에 이의를 제기하다 체포돼 마닐라로 추방됐다. 1890년에는 오아(오와) 인근에 카푸친 교회가 세워졌고 미국인 여성 선교사 두 명과 랜드 선교사가 추방됐다.",
+        "en": "In 1887 six Spanish Capuchin missionaries arrived on Pohnpei under military protection; Governor Posadillo closed seven of the nine Protestant-run schools and denied the mission's title to part of its land. The ABCFM missionary Doane, who questioned this, was arrested and deported to Manila. In 1890 a Capuchin station was built near Oa, the centre of the Protestant mission, and two American women missionaries and the missionary Rand were expelled.",
+        "zh-TW": "1887年，六名西班牙嘉布遣會宣教士在軍隊保護下抵達波納佩；總督波薩迪略關閉了九所基督新教學校中的七所，並否認宣教團部分土地的所有權。質疑此事的ABCFM宣教士多恩（Doane）遭逮捕並被驅逐到馬尼拉。1890年，嘉布遣會在基督新教宣教中心歐阿（Oa）附近興建教堂，兩位美國女宣教士與宣教士蘭德（Rand）被驅逐出境。"
+      },
+      "sources": [5, 2]
+    },
+    {
+      "year": "1900–1905",
+      "from": 1900,
+      "to": 1905,
+      "tags": ["revival", "founding"],
+      "title": {
+        "ko": "코스라에의 부흥과 교회의 자립",
+        "en": "Kosrae's revival and an independent church",
+        "zh-TW": "科斯雷的復興與教會獨立"
+      },
+      "text": {
+        "ko": "코스라에 관광 당국의 역사 개요에 따르면 1900년의 부흥으로 주민의 약 절반이 교회에 들어왔고, 1902년 2월 2일 미국인 선교사 에드먼드 라이프가 코스라에 기독교면려회를 세웠다. 1905년 코스라에 교회는 자립했다. 이 개요는 출처를 밝히지 않은 문서에 바탕을 두고 있어 일부 내용이 다른 기록과 다를 수 있다고 스스로 밝힌다.",
+        "en": "According to the Kosrae tourism authority's history outline, a revival in 1900 brought about half of the population into the church, and on 2 February 1902 the American missionary Edmond Rife founded Kosrae Christian Endeavor. In 1905 the Kosrae church became independent. The outline itself says it rests on an uncited document and that some details differ from other accounts.",
+        "zh-TW": "據科斯雷觀光主管機關的歷史概述，1900年的復興使約半數居民加入教會；1902年2月2日，美國宣教士萊夫（Edmond Rife）創立科斯雷基督徒奮進會。1905年科斯雷教會獨立。該概述自己說明其依據的是未註明出處的文件，部分細節與其他記載不同。"
+      },
+      "sources": [6]
+    },
+    {
+      "year": "1906–1919",
+      "from": 1906,
+      "to": 1919,
+      "tags": ["mission", "social"],
+      "title": {
+        "ko": "독일 리벤첼 선교회의 폰페이·추크 사역",
+        "en": "The German Liebenzell Mission on Pohnpei and in Chuuk",
+        "zh-TW": "德國利本采爾差會在波納佩與丘克的工作"
+      },
+      "text": {
+        "ko": "독일 선교사 식스투스 후겐슈미트가 1906년 3월 폰페이에 왔고, 9월에는 리벤첼 선교회의 에른스트 비제와 빌헬름 자이볼트가 도착했다. 이듬해 폰페이 사역의 책임이 ABCFM에서 리벤첼 선교회로 넘어갔고, 추크는 1908년 4월 1일 넘겨받았다. 1919년 베르사유 조약에 따라 마지막 독일 선교사 아담 지링이 추방될 때 폰페이에는 12개 교회와 성찬 참여 교인 1,438명, 세례 준비자 180명이 있었다.",
+        "en": "The German missionary Sixtus Hugenschmidt reached Pohnpei in March 1906, and the Liebenzell missionaries Ernst Wiese and Wilhelm Seibold arrived that September. Leadership of the Pohnpei work passed from the ABCFM to the Liebenzell Mission the following year, and Chuuk was taken over on 1 April 1908. When the last German missionary, Adam Syring, was expelled in 1919 under the Treaty of Versailles, Pohnpei had 12 congregations with 1,438 communicant members and 180 baptismal candidates.",
+        "zh-TW": "德國宣教士胡根施密特（Sixtus Hugenschmidt）於1906年3月抵達波納佩，同年9月利本采爾差會的維澤（Ernst Wiese）與賽博爾特（Wilhelm Seibold）到來。次年波納佩工作的領導權由ABCFM移交利本采爾差會，丘克則於1908年4月1日接手。1919年依《凡爾賽條約》，最後一位德國宣教士西靈（Adam Syring）被驅逐時，波納佩有12個教會、1,438位領聖餐會員與180位受洗候選人。"
+      },
+      "sources": [5, 10]
+    },
+    {
+      "year": "1919–1934",
+      "from": 1919,
+      "to": 1934,
+      "tags": ["bible"],
+      "title": {
+        "ko": "폰페이어 신약성경과 시편",
+        "en": "The Pohnpeian New Testament and Psalms",
+        "zh-TW": "波納佩語新約與詩篇"
+      },
+      "text": {
+        "ko": "아담 지링과 에른스트 비제는 폰페이어로 찬송가집, 교리문답, 성경 이야기, 신약성경과 시편을 만들었다. 지링은 1927년 가을부터 일본에서 일본어를 배우며 번역을 이어 갔고, 1930년 여름 6주간 폰페이에 가서 현지 동역자들과 원고를 다듬었다. 원고는 1934년 무렵 미국성서공회가 인쇄했다.",
+        "en": "Adam Syring and Ernst Wiese wrote a hymnal, a catechism, Bible stories, the New Testament and the Psalms in Pohnpeian. Syring continued the translation in Japan from autumn 1927, where he also learned Japanese, and in summer 1930 spent six weeks on Pohnpei revising the manuscript with local colleagues. The manuscript was printed by the American Bible Society around 1934.",
+        "zh-TW": "西靈與維澤以波納佩語編寫了詩歌本、要理問答、聖經故事、新約與詩篇。西靈自1927年秋天起在日本一面學日語一面繼續翻譯，1930年夏天回波納佩六週，與本地同工修訂書稿。書稿約在1934年由美國聖經公會印行。"
+      },
+      "sources": [5]
+    },
+    {
+      "year": "1927–1973",
+      "from": 1927,
+      "to": 1973,
+      "tags": ["mission", "split_union"],
+      "title": {
+        "ko": "일본·미국 통치기와 추크복음교회의 독립",
+        "en": "Japanese and American rule, and the Evangelical Church of Chuuk",
+        "zh-TW": "日本與美國統治時期與丘克福音教會獨立"
+      },
+      "text": {
+        "ko": "일본 위임통치기에 독일인 입국 금지가 풀리자 협상 끝에 리벤첼 선교회는 1927년 1월 1일부터 추크 서부와 모틀록 제도에서 다시 일할 수 있게 됐다(폰페이는 제외). 이곳에서는 일본의 작은 개신교 선교회 난요 덴도단이 사역을 이어 오고 있었다. 1959년 리벤첼 선교사가 야프에서 사역을 시작했고, 1973년 리벤첼 계열 교회들이 추크복음교회로 독립했다. 이 교회는 추크의 약 40개 교회와 괌·하와이·미국 본토의 약 30개 교회로 이루어진다.",
+        "en": "After the ban on Germans entering the Japanese mandate was lifted in 1926, negotiations allowed the Liebenzell Mission to return to western Chuuk and the Mortlocks from 1 January 1927 (but not to Pohnpei), where the small Japanese Protestant mission Nanyo Dendo Dan had carried on the work. A Liebenzell missionary began work on Yap in 1959, and in 1973 the congregations served by the Liebenzell Mission became the independent Evangelical Church of Chuuk, with nearly 40 congregations in Chuuk and about 30 on Guam, Hawaii and the US mainland.",
+        "zh-TW": "1926年日本委任統治區對德國人的入境禁令解除，經協商，利本采爾差會自1927年1月1日起得以重返丘克西部與莫特洛克群島（不含波納佩），當地原由日本的小型基督新教差會南洋傳道團（Nanyo Dendo Dan）延續工作。1959年利本采爾宣教士開始在雅浦工作；1973年，利本采爾差會所牧養的教會獨立為丘克福音教會，在丘克約有40間、在關島、夏威夷與美國本土約有30間教會。"
+      },
+      "sources": [5]
+    },
+    {
+      "year": "1985",
+      "from": 1985,
+      "tags": ["politics"],
+      "title": {
+        "ko": "코스라에 주의회의 포교 자제 요청 결의",
+        "en": "Kosrae's legislature asks a new church not to proselytise",
+        "zh-TW": "科斯雷州議會通過請求新教會勿傳教的決議"
+      },
+      "text": {
+        "ko": "코스라에는 한 세기 넘게 개신교 회중교회가 지배하는 '단일 종교 섬'이었다. 1985년 3월 25일 후기성도 선교사들이 도착하자 회중교회 집사가 \"나는 코스라에 사람들을 대표해서 말한다\"며 교회를 세우지 말아 달라고 요청했고, 3월 29일 코스라에 주의회는 이 교회에 포교를 삼가 달라는 결의를 통과시켰다. 후기성도교회는 개신교가 아니다.",
+        "en": "For more than a century Kosrae had been a 'one-religion island' dominated by the Protestant Congregational church. When Latter-day Saint missionaries arrived on 25 March 1985, a Congregational deacon told them, 'I speak for the people of Kosrae,' and asked them not to establish a church; on 29 March the Kosrae State Legislature passed a resolution asking that church not to proselytise. The Latter-day Saints are not Protestant.",
+        "zh-TW": "一個多世紀以來，科斯雷一直是由基督新教公理會主導的「單一宗教島」。1985年3月25日末世聖徒宣教士抵達時，一位公理會執事對他們說：「我代表科斯雷的人民說話。」並請他們不要設立教會；3月29日，科斯雷州議會通過決議，請該教會不要傳教。末世聖徒教會不屬於基督新教。"
+      },
+      "sources": [7]
+    }
+  ],
+  "issues": [
+    {
+      "asOf": "2010",
+      "tags": ["statistics"],
+      "title": {
+        "ko": "개신교 약 41%, 회중교회가 최대",
+        "en": "Protestants about 41%, Congregationalists the largest group",
+        "zh-TW": "基督新教約41%，公理會最大"
+      },
+      "text": {
+        "ko": "오픈팩트북이 정리한 2010년 추정치에 따르면 가톨릭이 54.7%, 개신교가 41.1%다. 개신교 가운데 회중교회가 38.5%로 가장 크고, 침례교 1.1%, 제7일안식일예수재림교 0.8%, 하나님의성회 0.7%가 뒤따른다(후기성도교회 1.5%는 개신교가 아니다). 이 페이지는 수치의 출처를 밝히지 않고 CIA 월드팩트북 등을 취합했다고만 적는다.",
+        "en": "An Open Factbook page compiling a 2010 estimate gives Roman Catholics 54.7% and Protestants 41.1%. Within the Protestant total, Congregationalists are the largest at 38.5%, followed by Baptists 1.1%, Seventh-day Adventists 0.8% and Assemblies of God 0.7% (the Latter-day Saints, at 1.5%, are not Protestant). The page does not name the source of the figures, saying only that its data is compiled from the CIA World Factbook and other sources.",
+        "zh-TW": "Open Factbook彙整的2010年估計顯示，天主教占54.7%，基督新教占41.1%。基督新教中以公理會最多，占38.5%，其次是浸信會1.1%、基督復臨安息日會0.8%、神召會0.7%（末世聖徒教會占1.5%，不屬於基督新教）。該頁面未註明數字出處，只說明資料彙整自CIA世界概況等來源。"
+      },
+      "sources": [8]
+    },
+    {
+      "asOf": "2007",
+      "tags": ["split_union"],
+      "title": {
+        "ko": "폰페이의 씨족 따라 갈린 교파",
+        "en": "Pohnpei: denominations that follow clan lines",
+        "zh-TW": "波納佩：沿氏族界線劃分的教派"
+      },
+      "text": {
+        "ko": "위키백과는 2007년 미국 국무부 보고서를 인용해 대부분의 개신교 집단이 미국 회중교회 선교사에게서 비롯됐다고 적고, 폰페이에서는 1890년대 선교사 간 갈등과 씨족 지도자들의 개종으로 종교 구분이 씨족 선을 따라 나뉘었고 지금도 이어진다고 설명한다. 독일 통치기 초 가톨릭 선교사 유입이 개신교가 다수이던 폰페이에서 긴장을 낳았다는 연구도 있다.",
+        "en": "Wikipedia, citing a 2007 US State Department report, says most Protestant groups trace their roots to American Congregationalist missionaries, and that on Pohnpei, intermissionary conflicts and the conversion of clan leaders in the 1890s divided religious affiliation along clan lines, a pattern that persists. A study of the German period also describes tensions on Pohnpei, then still mostly Protestant, as German Catholic missionaries arrived after 1903.",
+        "zh-TW": "維基百科引述2007年美國國務院報告指出，多數基督新教團體源自美國公理會宣教士；在波納佩，1890年代宣教士之間的衝突與氏族領袖的歸信，使宗教歸屬沿氏族界線劃分，至今仍然如此。另有針對德國統治時期的研究指出，1903年後德國天主教宣教士前來，使當時仍以基督新教為主的波納佩出現緊張關係。"
+      },
+      "sources": [9, 5]
+    },
+    {
+      "asOf": "2011",
+      "tags": ["social", "founding"],
+      "title": {
+        "ko": "리벤첼 선교회가 남긴 교회와 대학",
+        "en": "Churches and a university from the Liebenzell Mission",
+        "zh-TW": "利本采爾差會留下的教會與大學"
+      },
+      "text": {
+        "ko": "리벤첼 선교회는 자신의 사역에서 약 70개 교회가 나와 독립 교회가 됐다고 밝힌다. 2011년 강연은 추크복음교회가 추크에 약 40개 교회를 두고 있다고 전했다. 선교회가 세운 퍼시픽아일랜드대학은 괌에 본부를 두고 미크로네시아에도 사역하며, 2009년 신학대학으로 인정받았다.",
+        "en": "The Liebenzell Mission says that about 70 congregations came out of its work and later became independent churches. A 2011 lecture reported that the Evangelical Church of Chuuk had nearly 40 congregations in Chuuk. Pacific Islands University, which grew out of the mission's work, is headquartered on Guam, also serves Micronesia, and was recognised as a theological university in 2009.",
+        "zh-TW": "利本采爾差會表示，其工作催生了約70個後來成為獨立教會的會眾。2011年的一場演講指出，丘克福音教會在丘克約有40間教會。由差會工作發展出的太平洋群島大學總部設於關島，也服務密克羅尼西亞，並於2009年獲認可為神學大學。"
+      },
+      "sources": [10, 5, 11]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "Micronesian Mission (1852–1872)",
+      "publisher": "Haili Congregational Church (Hilo, Hawaii)",
+      "url": "https://hailichurch.org/micronesian-mission.html",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 2,
+      "title": "The Federated States of Micronesia's Engagement with the Outside World, chapter 3",
+      "publisher": "ANU Press",
+      "url": "https://press-files.anu.edu.au/downloads/press/n8894/html/ch03.xhtml",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 3,
+      "title": "Narrative of missionary events on Kosrae 1852 to 1857 (Benjamin Snow)",
+      "publisher": "College of Micronesia-FSM (comfsm.fm)",
+      "url": "https://www.comfsm.fm/~dleeling/kosrae/benjamin_snow.html",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 4,
+      "title": "God versus Gods, in Upon a Stone Altar: A History of the Island of Pohnpei to 1890",
+      "publisher": "University of Hawai'i Press (Manifold)",
+      "url": "https://manifold.uhpress.hawaii.edu/read/upon-a-stone-altar-a-history-of-the-island-of-pohnpei-to-1890/section/e8b9c5b5-4383-473b-ad29-cd6be5566b97",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 5,
+      "title": "Die deutsche evangelische Mission in Mikronesien (Manuel Rauchholz, lecture of 4-5 Nov 2011)",
+      "publisher": "Universität Rostock (rosdok)",
+      "url": "https://rosdok.uni-rostock.de/file/rosdok_document_0000000251/rosdok_derivate_0000005224/Vortrag_Rauchholz_2013.pdf",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 6,
+      "title": "Our History",
+      "publisher": "Visit Kosrae (Kosrae Visitors Bureau)",
+      "url": "https://visitkosrae.com/index.php/en/our-history",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 7,
+      "title": "Kosrae in Micronesia just celebrated 40 years of the Church (2025-08-14)",
+      "publisher": "Church News (The Church of Jesus Christ of Latter-day Saints)",
+      "url": "https://www.thechurchnews.com/history-archive/2025/08/14/micronesia-kosrae-celebrates-40-years-of-jesus-christ-church/",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 8,
+      "title": "Federated States of Micronesia - Country Profile",
+      "publisher": "Open Factbook (compiled data; 2010 estimate, original source not named)",
+      "url": "https://openfactbook.org/countries/federated-states-of-micronesia/",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 9,
+      "title": "Christianity in the Federated States of Micronesia",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Christianity_in_the_Federated_States_of_Micronesia",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 10,
+      "title": "Mikronesien",
+      "publisher": "Liebenzeller Mission",
+      "url": "https://www.liebenzell.org/mission/laender/mikronesien/",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 11,
+      "title": "Pacific Islands University",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Pacific_Islands_University",
+      "accessed": "2026-12-11"
+    }
+  ]
+}

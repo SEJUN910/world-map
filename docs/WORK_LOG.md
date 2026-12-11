@@ -1,5 +1,13 @@
 # Work Log
 
+## 2026-12-11 - LukeMap Church: Oceania history (14 countries)
+
+- Same process as the earlier batches (brief `.omc/research/church-history-brief.md`, progress `.omc/research/church-history-progress.md`); researchers on Sonnet.
+- New: Australia (1788~, 10 events), Fiji (1830~, 12), Micronesia (1852~, 9), Kiribati (1857~, 8), Marshall Islands (1857~, 7), Nauru (1899~, 6), New Zealand (1814~, 9), Papua New Guinea (1872~, 10), Palau (1906~, 4), Solomon Islands (1873~, 10), Tonga (1826~, 10), Tuvalu (1861~, 5), Vanuatu (1848~, 11), Samoa (1830~, 8). 2–5 issues each. 196 countries now have a history.
+- Rule check: Wikipedia-only head counts removed (Australia's Johnson school numbers, Nauru's deportation numbers). Where sources disagree (Tonga mission start 1822/1826, Tuvalu 1861/1865, PNG LMS 1872–74, Australia's Hermannsburg date) both are given. Nauru, Palau and Tuvalu rest on few sources; Nauru's and Vanuatu's Wikipedia-only items are dates and names, marked as such. Undated WCC membership figures (Marshall Islands, Kiribati) use asOf 2026. Notes in `.omc/research/church-history-oceania/<iso>.md`.
+- Excluded-group scan: Latter-day Saints and Jehovah's Witnesses only as survey categories or "not Protestant"; 召會 hits are 神召會.
+- Verified: check script, 145 unit tests, build, headless Chrome (14 pages in ko/en/zh-TW, no CSP blocks or page errors, globe and picker count 196, timeline 2,085 entries). Data only.
+
 ## 2026-12-11 - LukeMap Church: Africa history, part 5 (8 countries)
 
 - Same process as the earlier batches (brief `.omc/research/church-history-brief.md`, progress `.omc/research/church-history-progress.md`); researchers on Sonnet.

@@ -1,0 +1,238 @@
+{
+  "country": "ki",
+  "status": "published",
+  "updated": "2026-12-11",
+  "firstYear": 1857,
+  "title": {
+    "ko": "키리바시 개신교 역사",
+    "en": "Protestant history of Kiribati",
+    "zh-TW": "吉里巴斯基督新教歷史"
+  },
+  "summary": {
+    "ko": "1857년 미국 해외선교위원회 선교사의 도착부터 1870년 런던선교회와 사모아 목회자, 1968년 자치 교회 출범, 2014년 키리바시연합교회 개명까지 키리바시 개신교의 흐름을 정리했다.",
+    "en": "Kiribati Protestant history: the American Board missionaries of 1857, the London Missionary Society and Samoan pastors from 1870, the autonomous church of 1968 and the 2014 renaming as the Kiribati Uniting Church.",
+    "zh-TW": "從1857年美國海外宣教委員會宣教士抵達、1870年倫敦傳道會與薩摩亞牧者，到1968年自治教會成立及2014年改名為吉里巴斯聯合教會，整理吉里巴斯基督新教的發展。"
+  },
+  "overview": {
+    "ko": [
+      "키리바시의 개신교는 1857년 미국해외선교위원회(ABCFM) 소속 선교사가 하와이 목회자들과 함께 들어오면서 시작됐다. 이들은 북부 섬에 자리 잡고 학교를 세웠다. 1870년에는 런던선교회(LMS) 선교사가 사모아 목회자들과 함께 남부 섬에 들어왔다. 그 결과 개신교는 남부에, 가톨릭은 북부에 터를 잡는 경향이 생겼다.",
+      "히람 빙엄 2세는 길버트어 성경 번역을 1859년에 시작해 1890년 구약 번역을 마쳤다. 교회 기관에서는 성경 번역이 1893년에 이뤄졌다고 전한다. 1917년 ABCFM이 철수하자 LMS가 북부와 중부의 학교와 교회를 넘겨받았고, 1920년 무렵부터 현지 목회자가 사모아 목회자를 돕기 시작해 제2차 세계대전 이후 점차 지도력을 이어받았다.",
+      "1968년 길버트제도개신교회의 첫 총회가 열려 자치 교회가 출범했고, 1979년 독립과 함께 키리바시개신교회가 됐다. 2014년 총회에서 키리바시연합교회로 이름을 바꾸고 회중교회, 복음주의, 성공회, 장로교 계통을 아우르겠다고 밝혔으나, 이에 동의하지 않은 일부 교인이 키리바시개신교회를 이어 갔다는 기록이 있다. 2020년 인구조사에서 기독교인은 약 98%로, 가톨릭이 약 59%로 가장 크다."
+    ],
+    "en": [
+      "Protestantism in Kiribati began in 1857, when a missionary of the American Board of Commissioners for Foreign Missions (ABCFM) arrived with Hawaiian pastors, settled in the northern islands and started a school. In 1870 a London Missionary Society (LMS) missionary reached the southern islands with Samoan pastors. Protestants became established mainly in the south and Catholics in the north.",
+      "Hiram Bingham II began translating the Bible into Gilbertese in 1859 and completed the Old Testament in 1890; church sources date the Bible translation to 1893. When the ABCFM withdrew in 1917, the LMS took over its schools and churches in the north and centre. From about 1920 local pastors began to assist the Samoan pastors, and after the Second World War they gradually took over leadership.",
+      "The first general assembly of the Gilbert Islands Protestant Church in 1968 marked the start of an autonomous church, which became the Kiribati Protestant Church at independence in 1979. In 2014 an assembly renamed it the Kiribati Uniting Church, aiming to bring together Congregationalist, Evangelical, Anglican and Presbyterian traditions; accounts say some members did not accept the change and continued as the Kiribati Protestant Church. In the 2020 census about 98% of people were Christian, with Catholics the largest group at about 59%."
+    ],
+    "zh-TW": [
+      "吉里巴斯的基督新教始於1857年，美國海外宣教委員會（ABCFM）的宣教士帶著夏威夷牧者抵達，在北部島嶼定居並設立學校。1870年，倫敦傳道會（LMS）的宣教士帶著薩摩亞牧者來到南部島嶼。此後新教主要扎根於南部，天主教則集中在北部。",
+      "希蘭・賓漢二世於1859年開始將聖經譯為吉爾伯特語，並在1890年完成舊約；教會方面的資料則記載聖經翻譯完成於1893年。1917年ABCFM撤離後，LMS接管北部與中部的學校和教會。約從1920年起，本地牧者開始協助薩摩亞牧者，第二次世界大戰後逐步接掌領導。",
+      "1968年，吉爾伯特群島基督新教會召開首屆大會，自治教會就此起步，並於1979年獨立時改稱吉里巴斯基督新教會。2014年大會將其改名為吉里巴斯聯合教會，目標是結合公理宗、福音派、聖公宗與長老宗傳統；有紀錄指出，部分會友不接受這項改變，繼續以吉里巴斯基督新教會之名存在。2020年人口普查中，約98%的居民為基督徒，其中天主教最多，約占59%。"
+    ]
+  },
+  "events": [
+    {
+      "year": "1857",
+      "from": 1857,
+      "tags": ["mission"],
+      "title": {
+        "ko": "ABCFM 선교사가 하와이 목회자와 함께 도착",
+        "en": "ABCFM missionary arrives with Hawaiian pastors",
+        "zh-TW": "ABCFM宣教士與夏威夷牧者抵達"
+      },
+      "text": {
+        "ko": "1857년 미국해외선교위원회(ABCFM)가 보낸 히람 빙엄 2세 부부가 하와이 목회자들과 함께 길버트제도에 들어와 첫 개신교 선교를 시작했다. 이들은 북부 섬에 자리 잡고 학교를 세웠다.",
+        "en": "In 1857 Hiram Bingham II and his wife, sent by the American Board of Commissioners for Foreign Missions (ABCFM), reached the Gilbert Islands with Hawaiian pastors and began the first Protestant mission. They settled in the northern islands and opened a school.",
+        "zh-TW": "1857年，美國海外宣教委員會（ABCFM）派出的希蘭・賓漢二世夫婦與夏威夷牧者抵達吉爾伯特群島，展開首次基督新教宣教。他們在北部島嶼定居並設立學校。"
+      },
+      "sources": [1, 3, 5]
+    },
+    {
+      "year": "1859–1890",
+      "from": 1859,
+      "to": 1890,
+      "tags": ["bible"],
+      "title": {
+        "ko": "빙엄의 길버트어 성경 번역",
+        "en": "Bingham translates the Bible into Gilbertese",
+        "zh-TW": "賓漢翻譯吉爾伯特語聖經"
+      },
+      "text": {
+        "ko": "빙엄은 1859년 2월 아파이앙에서 번역을 시작해 1890년 4월 11일 구약의 마지막 구절을 받아쓰게 하며 길버트어 성경을 완성했다고 선교 기록은 전한다. 빙엄은 문자 체계와 사전, 문법서, 찬송가도 만들었으며, 교단 소개 자료는 성경 번역이 1893년에 이뤄졌다고 적는다.",
+        "en": "Mission records say Bingham began the translation at Apaiang in February 1859 and completed the Gilbertese Bible on 11 April 1890 by dictating the last verse of the Old Testament. He also produced a Roman-letter alphabet, a dictionary, grammar books and hymns; the church's own history pages date the Bible translation to 1893.",
+        "zh-TW": "據宣教紀錄，賓漢於1859年2月在阿拜昂開始翻譯，並於1890年4月11日口述舊約最後一節，完成吉爾伯特語聖經。他也編製了羅馬字母拼寫、辭典、文法書與詩歌；教會方面的歷史介紹則將聖經翻譯定為1893年。"
+      },
+      "sources": [4, 3, 2]
+    },
+    {
+      "year": "1870",
+      "from": 1870,
+      "tags": ["mission", "founding"],
+      "title": {
+        "ko": "런던선교회와 사모아 목회자가 남부에 들어옴",
+        "en": "LMS and Samoan pastors reach the south",
+        "zh-TW": "倫敦傳道會與薩摩亞牧者抵達南部"
+      },
+      "text": {
+        "ko": "1870년 런던선교회(LMS) 선교사가 사모아 선교사들과 함께 키리바시 남부에 들어왔다. 이후 사모아 목회자들이 남부 개신교를 굳히는 데 기여했다.",
+        "en": "In 1870 a London Missionary Society (LMS) missionary arrived in southern Kiribati with Samoan missionaries. Samoan pastors afterwards helped consolidate Protestantism in the south.",
+        "zh-TW": "1870年，倫敦傳道會（LMS）宣教士帶著薩摩亞宣教士抵達吉里巴斯南部。其後，薩摩亞牧者協助鞏固了南部的基督新教。"
+      },
+      "sources": [1, 2, 3]
+    },
+    {
+      "year": "1900",
+      "from": 1900,
+      "tags": ["social"],
+      "title": {
+        "ko": "기숙학교, 목회자 양성기관, 인쇄소 설립",
+        "en": "Boarding school, pastor training and a printing press",
+        "zh-TW": "寄宿學校、牧者培訓機構與印刷所設立"
+      },
+      "text": {
+        "ko": "1900년까지 선교회는 기숙학교와 목회자 양성기관, 인쇄소를 세웠다. 오늘날 교회는 중등학교와 직업훈련 과정, 탕인테부 신학교도 운영한다.",
+        "en": "By 1900 the missions had set up a boarding school, a pastor training institution and a printing press. The church today also runs secondary schools, vocational training and the Tangintebu Theological College.",
+        "zh-TW": "到1900年，宣教團體已設立寄宿學校、牧者培訓機構與印刷所。如今教會也經營中學、職業訓練，以及坦金特布神學院。"
+      },
+      "sources": [1, 2]
+    },
+    {
+      "year": "1917",
+      "from": 1917,
+      "tags": ["split_union"],
+      "title": {
+        "ko": "ABCFM 철수, LMS가 북부·중부 교회 인수",
+        "en": "ABCFM withdraws; LMS takes over north and centre",
+        "zh-TW": "ABCFM撤離，LMS接管北部與中部教會"
+      },
+      "text": {
+        "ko": "1917년 ABCFM이 철수하면서 북부와 중부 키리바시의 학교와 교회가 런던선교회로 넘어갔다.",
+        "en": "In 1917 the ABCFM left and handed its schools and churches in northern and central Kiribati to the London Missionary Society.",
+        "zh-TW": "1917年ABCFM撤離，將吉里巴斯北部與中部的學校和教會交給倫敦傳道會。"
+      },
+      "sources": [1, 2]
+    },
+    {
+      "year": "1920–1968",
+      "from": 1920,
+      "to": 1968,
+      "tags": ["founding", "politics"],
+      "title": {
+        "ko": "현지 목회자의 인수와 자치 교회 출범",
+        "en": "Local pastors take over; autonomous church formed",
+        "zh-TW": "本地牧者接手與自治教會成立"
+      },
+      "text": {
+        "ko": "1920년 무렵부터 현지 목회자가 사모아 목회자를 돕기 시작해 사모아 인력 충원이 점차 끝났고, 제2차 세계대전 이후 자치를 준비했다. 1968년 길버트제도개신교회의 첫 총회가 열려 자치 교회가 출범했다.",
+        "en": "From about 1920 local pastors began to assist the Samoan pastors and recruitment from Samoa gradually ended; after the Second World War they took over and planned for autonomy. The first general assembly of the Gilbert Islands Protestant Church in 1968 launched an autonomous church.",
+        "zh-TW": "約從1920年起，本地牧者開始協助薩摩亞牧者，自薩摩亞招募人員逐漸停止；第二次世界大戰後，本地牧者接手並籌備自治。1968年，吉爾伯特群島基督新教會召開首屆大會，自治教會成立。"
+      },
+      "sources": [1, 2, 6]
+    },
+    {
+      "year": "1979",
+      "from": 1979,
+      "tags": ["politics", "founding"],
+      "title": {
+        "ko": "독립과 함께 키리바시개신교회로 개칭",
+        "en": "Renamed Kiribati Protestant Church at independence",
+        "zh-TW": "獨立時改稱吉里巴斯基督新教會"
+      },
+      "text": {
+        "ko": "1979년 길버트제도가 독립 키리바시 공화국이 되면서 교회는 키리바시개신교회로 이름을 바꿨다. 교회는 1989년 세계교회협의회(WCC)에 가입했다.",
+        "en": "When the Gilbert Islands became the independent Republic of Kiribati in 1979, the church became the Kiribati Protestant Church. It joined the World Council of Churches in 1989.",
+        "zh-TW": "1979年吉爾伯特群島成為獨立的吉里巴斯共和國，教會改稱吉里巴斯基督新教會。教會於1989年加入普世教會協會。"
+      },
+      "sources": [1, 2]
+    },
+    {
+      "year": "2014",
+      "from": 2014,
+      "tags": ["split_union"],
+      "title": {
+        "ko": "키리바시연합교회로 개명과 분열",
+        "en": "Renamed Kiribati Uniting Church; part of the membership splits",
+        "zh-TW": "改名為吉里巴斯聯合教會並出現分裂"
+      },
+      "text": {
+        "ko": "2014년 총회(아로라이 마웅가타부)에서 교회는 키리바시연합교회로 이름을 바꾸고 회중교회, 복음주의, 성공회, 장로교 계통을 아우르겠다고 밝혔다. 위키백과는 이에 동의하지 않은 교인들이 키리바시개신교회를 다시 세웠다고 적는다.",
+        "en": "At its 2014 assembly (Maungatabu) on Arorae the church renamed itself the Kiribati Uniting Church, integrating Congregationalist, Evangelical, Anglican and Presbyterian traditions. Wikipedia says members who rejected the change re-established the Kiribati Protestant Church.",
+        "zh-TW": "2014年，教會在阿羅拉伊島的大會（Maungatabu）上改名為吉里巴斯聯合教會，並結合公理宗、福音派、聖公宗與長老宗傳統。維基百科記載，不接受此變動的會友重新成立吉里巴斯基督新教會。"
+      },
+      "sources": [1, 2, 6, 7]
+    }
+  ],
+  "issues": [
+    {
+      "asOf": "2020",
+      "tags": ["statistics"],
+      "title": {
+        "ko": "2020년 인구조사의 종교 분포",
+        "en": "Religion in the 2020 census",
+        "zh-TW": "2020年人口普查的宗教分布"
+      },
+      "text": {
+        "ko": "인본주의국제기구(Humanists International)는 2020년 인구조사에서 인구의 약 98%가 기독교인이고 가톨릭이 약 59%로 가장 크다고 전한다. 이 자료에는 개신교 교단별 수치가 없다.",
+        "en": "Humanists International reports that in the 2020 census about 98% of the population was Christian, with Catholics the largest group at about 59%. Its page gives no figures for individual Protestant churches.",
+        "zh-TW": "國際人文主義者組織（Humanists International）指出，2020年人口普查中約98%的居民為基督徒，其中天主教最多，約占59%。該頁面沒有新教各教會的個別數字。"
+      },
+      "sources": [8]
+    },
+    {
+      "asOf": "2026",
+      "tags": ["statistics"],
+      "title": {
+        "ko": "연합교회의 규모",
+        "en": "Size of the Uniting Church",
+        "zh-TW": "聯合教會的規模"
+      },
+      "text": {
+        "ko": "세계교회협의회(WCC)는 키리바시연합교회의 교인을 4만 명, 회중을 136곳, 목회자를 209명으로 소개하고 인구의 약 3분의 1이라고 적는다. 글로벌미니스트리스도 인구의 약 3분의 1이라고 쓴다. 해당 페이지에 기준 연도는 적혀 있지 않다.",
+        "en": "The World Council of Churches lists the Kiribati Uniting Church with 40,000 members, 136 congregations and 209 pastors, about one-third of the population; Global Ministries also says about one-third. The pages give no reference year.",
+        "zh-TW": "普世教會協會列出吉里巴斯聯合教會有4萬名會友、136個會眾與209位牧者，約占人口三分之一；Global Ministries也稱約占人口三分之一。這些頁面未註明統計年份。"
+      },
+      "sources": [2, 1]
+    },
+    {
+      "asOf": "2023",
+      "tags": ["politics"],
+      "title": {
+        "ko": "종교와 학교 교육",
+        "en": "Religion and school education",
+        "zh-TW": "宗教與學校教育"
+      },
+      "text": {
+        "ko": "2023년 갱신된 자유사상보고서는 키리바시를 국가가 종교에 상징적 경의를 표하는 나라로 분류하고, 공립 학교에서 선택 과목으로 종교 교육이 이뤄지며 비종교 대안은 없다고 평가한다.",
+        "en": "The Freedom of Thought Report, updated in 2023, classes Kiribati as showing official symbolic deference to religion and says state-funded schools offer optional religious instruction with no secular alternative.",
+        "zh-TW": "2023年更新的《思想自由報告》將吉里巴斯歸為官方對宗教表示象徵性尊重的國家，並指出公立學校提供選修的宗教教育，且沒有非宗教的替代課程。"
+      },
+      "sources": [8]
+    },
+    {
+      "asOf": "2070",
+      "tags": ["statistics"],
+      "title": {
+        "ko": "퓨리서치의 전망",
+        "en": "Pew Research projection",
+        "zh-TW": "皮尤研究中心的預測"
+      },
+      "text": {
+        "ko": "퓨리서치센터는 2070년에도 기독교인이 인구의 98%를 차지할 것으로 전망한다. 이 전망은 2020년 이후를 인구통계로 추정한 것이다.",
+        "en": "The Pew Research Center projects that Christians will still make up 98% of the population in 2070; its figures after 2020 are demographic projections.",
+        "zh-TW": "皮尤研究中心預測，2070年基督徒仍將占人口的98%；2020年之後的數字屬人口統計推估。"
+      },
+      "sources": [9]
+    }
+  ],
+  "sources": [
+    { "id": 1, "title": "Kiribati Uniting Church", "publisher": "Global Ministries (Christian Church (Disciples of Christ) and United Church of Christ)", "url": "https://www.globalministries.org/partner/eap_partners_kiribati_protestant_church/", "accessed": "2026-12-11" },
+    { "id": 2, "title": "Kiribati Uniting Church", "publisher": "World Council of Churches", "url": "https://www.oikoumene.org/en/member-churches/kiribati-protestant-church", "accessed": "2026-12-11" },
+    { "id": 3, "title": "A Beacon to the Isles of the Sea: How Education Brought Gospel Light to Kiribati", "publisher": "Religious Studies Center, Brigham Young University", "url": "https://rsc.byu.edu/pioneers-pacific/beacon-isles-sea-how-education-brought-gospel-light-kiribati", "accessed": "2026-12-11" },
+    { "id": 4, "title": "Hiram Bingham II and the Gilbertese Bible (photo caption)", "publisher": "Hawaiian Mission Houses Historic Site and Archives", "url": "https://hmha.missionhouses.org/items/show/3786", "accessed": "2026-12-11" },
+    { "id": 5, "title": "Hiram Bingham II", "publisher": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Hiram_Bingham_II", "accessed": "2026-12-11" },
+    { "id": 6, "title": "Kiribati Uniting Church", "publisher": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Kiribati_Uniting_Church", "accessed": "2026-12-11" },
+    { "id": 7, "title": "Kiribati Protestant Church", "publisher": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Kiribati_Protestant_Church", "accessed": "2026-12-11" },
+    { "id": 8, "title": "Kiribati: Freedom of Thought Report", "publisher": "Humanists International", "url": "https://fot.humanists.international/?p=583", "accessed": "2026-12-11" },
+    { "id": 9, "title": "Kiribati: religious projections 2020-2070", "publisher": "Pew Research Center", "url": "https://www.pewresearch.org/future-of-world-religions/country/kiribati/", "accessed": "2026-12-11" }
+  ]
+}

@@ -1,0 +1,441 @@
+{
+  "country": "au",
+  "status": "published",
+  "updated": "2026-12-11",
+  "firstYear": 1788,
+  "title": {
+    "ko": "호주 개신교 역사",
+    "en": "Protestant history of Australia",
+    "zh-TW": "澳洲基督新教歷史"
+  },
+  "summary": {
+    "ko": "1788년 제1함대와 함께 온 리처드 존슨 목사부터 1977년 연합교회 출범, 원주민 선교와 '도둑맞은 세대' 사과, 2021년 인구조사에서 기독교인 43.9%로 줄어든 오늘까지 호주 개신교의 흐름을 정리했습니다.",
+    "en": "Australian Protestant history: chaplain Richard Johnson with the First Fleet in 1788, Methodist, Presbyterian and Lutheran arrivals, Aboriginal missions, the Uniting Church of 1977, and a Christian share down to 43.9% in the 2021 census.",
+    "zh-TW": "從1788年隨第一艦隊抵達的隨軍牧師理查德·約翰遜，到衛理公會、長老會與路德會的到來、原住民宣教、1977年的澳洲聯合教會，以及2021年人口普查中基督徒比例降至43.9%，整理澳洲基督新教的發展。"
+  },
+  "overview": {
+    "ko": [
+      "호주의 개신교는 1788년 죄수 유형지 시드니 코브에 도착한 제1함대와 함께 시작됐다. 영국 국교회 군목 리처드 존슨이 그해 2월 3일 첫 예배를 인도했다. 19세기 초에는 새뮤얼 마스든이 파라마타에서 사역하며 뉴질랜드 선교를 일으켰고, 1815년 웨슬리파 감리교의 새뮤얼 리, 1820년대 시드니 스코츠 교회의 존 던모어 랭 같은 이들이 감리교와 장로교의 기반을 놓았다. 1836년 교회법으로 영국 국교회의 특권이 사라지고 여러 교파가 법적으로 동등해졌다.",
+      "독일에서 신앙의 자유를 찾아 1838년 남호주에 도착한 루터교 이민자들, 1877년 중부 호주 힌터만스부르크에서 시작된 루터교 원주민 선교 등이 교파 지형을 넓혔다. 20세기에는 1909년 멜버른의 오순절 모임에서 시작한 오순절 운동이 자라 힐송 같은 대형 교회를 낳았다. 1977년에는 감리교, 장로교 다수, 회중교회가 합쳐 연합교회가 출범했다. 선교회와 교회가 운영한 시설은 원주민 아동 분리 정책과 얽혀 있었고, 1997년 『집으로 데려오기』 보고서 뒤 연합교회 등이 공식 사과했다.",
+      "2021년 인구조사에서 기독교인은 인구의 43.9%로, 2016년 52.1%, 1971년 86.2%에서 꾸준히 줄었고 '종교 없음'이 38.9%로 늘었다. 성공회와 연합교회, 장로교는 2016~2021년 사이 신자 수가 크게 줄었다. 연합교회는 동성 관계를 둘러싼 논의에서 지역 교회와 노회의 판단을 인정하는 방식을 택해 왔다."
+    ],
+    "en": [
+      "Protestantism in Australia began in 1788 with the First Fleet, which landed a convict colony at Sydney Cove. The Church of England chaplain Richard Johnson led the first service on 3 February that year. In the early nineteenth century Samuel Marsden served at Parramatta and promoted the New Zealand mission; Samuel Leigh, the first Wesleyan Methodist minister, arrived in 1815, and John Dunmore Lang built Scots Church in Sydney in the 1820s, laying foundations for Methodism and Presbyterianism. The Church Act of 1836 ended the Church of England's privileged position in New South Wales and put the main churches on an equal legal footing.",
+      "Lutheran refugees from Prussia reached South Australia in 1838, and a Lutheran mission began at Hermannsburg in Central Australia in 1877, widening the denominational map. In the twentieth century Pentecostalism, which started with a Melbourne congregation in 1909, grew into large bodies such as Hillsong. In 1977 the Methodist Church of Australasia, most of the Presbyterian Church of Australia and the Congregational Union united as the Uniting Church. Missions and church institutions were entangled with the removal of Aboriginal children, and after the 1997 Bringing Them Home report the Uniting Church and others apologised.",
+      "In the 2021 census Christians were 43.9% of the population, down from 52.1% in 2016 and 86.2% in 1971, while 'no religion' rose to 38.9%. The Anglican, Uniting and Presbyterian and Reformed categories all lost large numbers between 2016 and 2021. The Uniting Church has handled debates on same-sex relationships by leaving decisions to local bodies."
+    ],
+    "zh-TW": [
+      "澳洲的基督新教始於1788年：第一艦隊在雪梨灣建立流放犯殖民地，英國國教會隨軍牧師理查德·約翰遜（Richard Johnson）於當年2月3日主領第一次禮拜。19世紀初，塞繆爾·馬斯登（Samuel Marsden）在帕拉馬塔服事並推動紐西蘭宣教；1815年首位衛斯理衛理公會牧師塞繆爾·李（Samuel Leigh）抵達，1820年代約翰·鄧莫爾·朗（John Dunmore Lang）在雪梨建立蘇格蘭教會，為衛理公會與長老會奠基。1836年的《教會法》結束了英國國教會在新南威爾斯的特權，使主要教會在法律上平等。",
+      "1838年，為求信仰自由的普魯士路德會難民抵達南澳；1877年，路德會在澳洲中部開辦赫爾曼斯堡宣教站，使宗派版圖更為多元。20世紀，始於1909年墨爾本聚會的五旬節運動發展出希尚（Hillsong）等大型教會。1977年，澳大拉西亞衛理公會、澳洲長老會的多數堂會與公理會聯合會合併為澳洲聯合教會。教會與宣教站曾牽涉原住民兒童被迫分離的政策，1997年《帶他們回家》報告發表後，聯合教會等公開道歉。",
+      "2021年人口普查中，基督徒占人口43.9%，低於2016年的52.1%與1971年的86.2%，「無宗教」則升至38.9%。2016至2021年間，聖公宗、聯合教會、長老與改革宗的人數都大幅減少。聯合教會在同性關係的討論上，採取把決定權交給地方組織的做法。"
+    ]
+  },
+  "events": [
+    {
+      "year": "1788",
+      "from": 1788,
+      "tags": [
+        "mission",
+        "founding"
+      ],
+      "title": {
+        "ko": "제1함대와 리처드 존슨 군목의 첫 예배",
+        "en": "The First Fleet and Richard Johnson's first service",
+        "zh-TW": "第一艦隊與約翰遜牧師的首次禮拜"
+      },
+      "text": {
+        "ko": "영국 국교회 군목 리처드 존슨은 제1함대와 함께 와서 1788년 2월 3일 일요일 시드니 코브에서 시편 116편 12~13절을 본문으로 첫 기독교 예배를 인도했다. 그와 아내 메리는 이후 아이들을 가르쳤고, 그는 1801년 무렵 영국으로 돌아가 헐의 교회에서 사역했다.",
+        "en": "Richard Johnson, a Church of England chaplain who came with the First Fleet, held the first Christian service at Sydney Cove on Sunday 3 February 1788, taking Psalm 116:12–13 as his text. He and his wife Mary went on to teach schoolchildren, and around 1801 he returned to England and took a curacy at Kingston-upon-Hull.",
+        "zh-TW": "隨第一艦隊前來的英國國教會隨軍牧師理查德·約翰遜，於1788年2月3日（週日）在雪梨灣主領第一次基督教禮拜，經文取自詩篇116篇12至13節。他與妻子瑪麗後來教導學童；約1801年他返回英國，在赫爾的金斯頓擔任副牧師。"
+      },
+      "sources": [
+        1,
+        2
+      ]
+    },
+    {
+      "year": "1814",
+      "from": 1814,
+      "tags": [
+        "mission"
+      ],
+      "title": {
+        "ko": "파라마타의 새뮤얼 마스든과 뉴질랜드 선교",
+        "en": "Samuel Marsden at Parramatta and the New Zealand mission",
+        "zh-TW": "帕拉馬塔的馬斯登與紐西蘭宣教"
+      },
+      "text": {
+        "ko": "영국 국교회 보조 군목 새뮤얼 마스든은 파라마타에서 사역하며 20년 넘게 치안판사로도 일했다. 그는 새로 생긴 교회선교회(CMS)가 뉴질랜드를 두 번째 선교지로 삼도록 설득했고, 마오리 족장 루아타라와 함께 1814년 12월 25일 베이오브아일랜즈의 랑이호아에서 누가복음 2장 10절로 설교했다.",
+        "en": "Samuel Marsden, an assistant chaplain of the Church of England, served at Parramatta and was also a magistrate for more than twenty years. He persuaded the newly formed Church Missionary Society to make New Zealand its second mission field, and on 25 December 1814 he preached on Luke 2:10 at Rangihoua in the Bay of Islands, with the Māori chief Ruatara translating.",
+        "zh-TW": "英國國教會助理隨軍牧師塞繆爾·馬斯登在帕拉馬塔服事，並擔任治安法官二十多年。他說服剛成立的教會差會（CMS）把紐西蘭列為第二個宣教地；1814年12月25日，他在群島灣的蘭伊霍阿（Rangihoua）以路加福音2章10節講道，由毛利酋長魯阿塔拉（Ruatara）翻譯。"
+      },
+      "sources": [
+        3
+      ]
+    },
+    {
+      "year": "1815",
+      "from": 1815,
+      "tags": [
+        "mission",
+        "founding"
+      ],
+      "title": {
+        "ko": "첫 감리교 목사 새뮤얼 리의 도착",
+        "en": "Samuel Leigh, the first Methodist minister, arrives",
+        "zh-TW": "首位衛理公會牧師塞繆爾·李抵達"
+      },
+      "text": {
+        "ko": "시드니의 초기 웨슬리파 신자들이 영국 감리교회에 목사 파송을 요청한 끝에 1815년 새뮤얼 리가 시드니에 도착했다. 호주 최초의 감리교 목사이자 선교사로 꼽히는 그는 가가호호 방문과 말을 타고 다니는 순회 설교로 전도했고, 가난한 이들과 원주민에게도 관심을 보였다.",
+        "en": "After Sydney's earliest Wesleyans pleaded with the Methodist Church in Britain for a minister, Samuel Leigh arrived in Sydney in 1815. Regarded as Australia's first Methodist minister and missionary, he preached door to door and on horseback and was concerned for the poor and for Aboriginal people.",
+        "zh-TW": "雪梨最早的衛斯理派信徒向英國衛理公會請求派遣牧師，1815年塞繆爾·李抵達雪梨。他被視為澳洲第一位衛理公會牧師與宣教士，挨家挨戶拜訪、騎馬巡迴講道，並關心窮人與原住民。"
+      },
+      "sources": [
+        4
+      ]
+    },
+    {
+      "year": "1823–1826",
+      "from": 1823,
+      "to": 1826,
+      "tags": [
+        "founding"
+      ],
+      "title": {
+        "ko": "존 던모어 랭과 시드니 스코츠 교회",
+        "en": "John Dunmore Lang and Scots Church, Sydney",
+        "zh-TW": "約翰·鄧莫爾·朗與雪梨蘇格蘭教會"
+      },
+      "text": {
+        "ko": "존 던모어 랭은 1823년 시드니에 도착해 장로교 모임을 세우기 시작했고, 1826년 시드니 최초의 장로교회인 스코츠 교회가 세워졌다. 그는 1878년 죽을 때까지 이 교회의 목사였다. 교회 건축비 지원을 둘러싸고 브리즈번 총독과 초기에 갈등을 겪기도 했다.",
+        "en": "John Dunmore Lang arrived in Sydney in 1823 and began organising the Presbyterian cause; Scots Church, the first Presbyterian church in Sydney, was built in 1826. Lang remained its minister until his death in 1878, and he had an early dispute with Governor Brisbane over funding for a Church of Scotland church.",
+        "zh-TW": "約翰·鄧莫爾·朗於1823年抵達雪梨，著手組織長老會；1826年，雪梨第一間長老會教會「蘇格蘭教會」落成。他在該教會擔任牧師直到1878年去世，早年也曾因建堂經費問題與布里斯班總督發生爭執。"
+      },
+      "sources": [
+        5
+      ]
+    },
+    {
+      "year": "1836",
+      "from": 1836,
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "교회법으로 국교회 특권 폐지",
+        "en": "The Church Act ends the Church of England's privilege",
+        "zh-TW": "《教會法》終結國教會特權"
+      },
+      "text": {
+        "ko": "뉴사우스웨일스 총독 리처드 버크가 1836년 7월 29일 도입한 교회법은 가톨릭, 성공회, 장로교회에 정부 보조금을 동등하게 주도록 했다. 이로써 영국 국교회의 법적 특권이 사라졌고, 혜택은 뒤에 감리교회로도 넓어졌다. 영국 국교회는 1986년 인구조사까지 호주 최대 교회였다.",
+        "en": "The Church Act, brought in by New South Wales Governor Richard Bourke on 29 July 1836, gave government subsidies to the Catholic, Anglican and Presbyterian churches on equal terms. It ended the Church of England's legal privileges, and equality was later extended to the Methodists. The Church of England remained the largest church until the 1986 census.",
+        "zh-TW": "新南威爾斯總督理查德·伯克於1836年7月29日提出的《教會法》，讓天主教、聖公會與長老會平等地獲得政府補助。這結束了英國國教會的法律特權，其後平等待遇也擴及衛理公會。英國國教會直到1986年人口普查之前仍是澳洲最大的教會。"
+      },
+      "sources": [
+        6,
+        2
+      ]
+    },
+    {
+      "year": "1838–1846",
+      "from": 1838,
+      "to": 1846,
+      "tags": [
+        "founding",
+        "split_union"
+      ],
+      "title": {
+        "ko": "남호주의 루터교 이민자와 분열",
+        "en": "Lutheran settlers in South Australia and their split",
+        "zh-TW": "南澳的路德會移民與分裂"
+      },
+      "text": {
+        "ko": "1838~1839년 아우구스트 카벨 목사가 이끄는 독일어권 신자 500~600명이 프로이센의 교회 통제를 피해 남호주에 도착했고, 클렘직과 애들레이드 힐스를 거쳐 1843년부터 바로사 밸리에 정착했다. 1846년 교리 차이로 카벨 그룹과 프리치 그룹으로 갈라졌고, 이 분열은 1966년 현재의 호주루터교회가 세워지며 완전히 풀렸다.",
+        "en": "In 1838–39 five to six hundred mostly German-speaking believers under Pastor August Kavel reached South Australia, leaving Prussia where the state church denied them freedom to worship as Lutherans. They settled at Klemzig, then in the Adelaide Hills, and from 1843 in the Barossa Valley. In 1846 doctrinal differences split them into a Kavel group and a Fritzsche group; the rift was not fully healed until the present Lutheran Church of Australia was formed in 1966.",
+        "zh-TW": "1838至1839年，約500至600名以德語為主的信徒在奧古斯特·卡維爾（August Kavel）牧師帶領下，為擺脫普魯士國家教會的管制來到南澳，先後定居克萊姆齊格、阿得雷德山區，1843年起進入巴羅薩谷。1846年因教義分歧分為卡維爾派與弗里切（Fritzsche）派，直到1966年成立現今的澳洲路德教會，分裂才完全癒合。"
+      },
+      "sources": [
+        7
+      ]
+    },
+    {
+      "year": "1877",
+      "from": 1877,
+      "tags": [
+        "mission",
+        "bible"
+      ],
+      "title": {
+        "ko": "힌터만스부르크 원주민 선교",
+        "en": "The Hermannsburg Aboriginal mission",
+        "zh-TW": "赫爾曼斯堡原住民宣教站"
+      },
+      "text": {
+        "ko": "1877년 6월 헤르만 켐프와 빌헬름 슈바르츠 등 힌터만스부르크 선교회와 호주 복음주의 루터교회 소속 선교사들이 중부 호주 핑케강변에 선교지를 열었다(날짜는 자료에 따라 6월 4일 또는 8일). 이곳의 칼 스트렐로는 아란다어(아런테어) 신약을 1919년에 완성했다. 선교지 땅은 1982년 원주민 소유로 돌아갔다.",
+        "en": "In June 1877 missionaries of the Hermannsburg Missionary Society and the Evangelical Lutheran Church of Australia, among them Hermann Kempe and Wilhelm Schwarz, opened a mission on the Finke River in Central Australia (sources give 4 or 8 June). Carl Strehlow, who worked there, finished an Aranda (Arrernte) New Testament in 1919. Lutheran control ended and the land returned to Aboriginal owners in 1982.",
+        "zh-TW": "1877年6月，赫爾曼斯堡差會與澳洲福音派路德教會的宣教士（包括赫爾曼·肯普與威廉·施瓦茨）在澳洲中部芬克河畔開設宣教站（各資料記為6月4日或8日）。在當地工作的卡爾·斯特雷洛（Carl Strehlow）於1919年完成阿蘭達語（阿蘭特語）新約翻譯。路德會的管理於1982年結束，土地歸還原住民所有。"
+      },
+      "sources": [
+        8,
+        9,
+        10
+      ]
+    },
+    {
+      "year": "1909–1937",
+      "from": 1909,
+      "to": 1937,
+      "tags": [
+        "revival",
+        "founding"
+      ],
+      "title": {
+        "ko": "오순절 운동의 시작과 하나님의성회",
+        "en": "Pentecostalism begins and the Assemblies of God forms",
+        "zh-TW": "五旬節運動興起與神召會成立"
+      },
+      "text": {
+        "ko": "새라 제인 랭커스터가 1909년 세운 굿뉴스홀이 호주 최초의 오순절 교회로 꼽힌다. 1937년 여러 모임이 합쳐 호주 하나님의성회가 출범했으며, 2007년 호주크리스천교회(ACC)로 이름을 바꿨다. 1983년 브라이언·바비 휴스턴 부부가 세운 힐송은 2018년 9월 ACC를 떠나 독자 교단을 만들었다.",
+        "en": "Good News Hall, founded by Sarah Jane Lancaster in 1909, is counted as Australia's first Pentecostal church. Several groups merged in 1937 as the Assemblies of God in Australia, renamed Australian Christian Churches (ACC) in 2007. Hillsong, founded in 1983 by Brian and Bobbie Houston, left the ACC in September 2018 to form its own denomination.",
+        "zh-TW": "莎拉·珍·蘭開斯特（Sarah Jane Lancaster）1909年創立的「好消息堂」被視為澳洲第一間五旬節教會。1937年數個團體合併成立澳洲神召會，2007年更名為澳洲基督教會（ACC）。1983年由布萊恩與巴比·休斯頓夫婦創立的希尚（Hillsong），於2018年9月脫離ACC，另組教派。"
+      },
+      "sources": [
+        11
+      ]
+    },
+    {
+      "year": "1977",
+      "from": 1977,
+      "tags": [
+        "split_union"
+      ],
+      "title": {
+        "ko": "호주연합교회 출범",
+        "en": "The Uniting Church in Australia is inaugurated",
+        "zh-TW": "澳洲聯合教會成立"
+      },
+      "text": {
+        "ko": "1977년 6월 22일 호주감리교회(1902년 5개 감리교단이 합쳐 출범), 호주장로교회(1901년 설립)의 다수 교회, 회중교회연합의 교회들이 '연합의 기초'에 따라 합쳐 연합교회가 됐다. 연합에 참여하지 않은 장로교회는 호주장로교회로 계속 남았다.",
+        "en": "On 22 June 1977 congregations of the Methodist Church of Australasia (formed in 1902 from five Methodist bodies), most congregations of the Presbyterian Church of Australia (formed in 1901) and the Congregational Union of Australia came together under the Basis of Union as the Uniting Church. The Presbyterians who did not join continue as the Presbyterian Church of Australia.",
+        "zh-TW": "1977年6月22日，澳大拉西亞衛理公會（1902年由五個衛理宗團體合併而成）、澳洲長老會（1901年成立）的多數堂會，以及澳洲公理會聯合會的教會，依《聯合基礎》合併為澳洲聯合教會。未加入的長老會堂會則繼續以澳洲長老會存在。"
+      },
+      "sources": [
+        12,
+        13
+      ]
+    },
+    {
+      "year": "1997",
+      "from": 1997,
+      "tags": [
+        "social",
+        "politics"
+      ],
+      "title": {
+        "ko": "『집으로 데려오기』 보고서와 교회의 사과",
+        "en": "Bringing Them Home and the churches' apologies",
+        "zh-TW": "《帶他們回家》報告與教會道歉"
+      },
+      "text": {
+        "ko": "원주민 아동 강제 분리를 조사한 『집으로 데려오기』 보고서가 1997년 5월 26일 연방의회에 제출됐고, 조사에는 교회 49곳이 의견서를 냈다. 연합교회는 1997년 원주민과 토레스 해협 섬 주민들에게 공식 사과했고, 2018년 총회장 스튜어트 맥밀런이 다시 사과했다. 연방정부의 공식 사과는 2008년 2월 13일 러드 총리가 했다.",
+        "en": "The Bringing Them Home report on the forced removal of Aboriginal children was tabled in Federal Parliament on 26 May 1997, and the inquiry received 49 submissions from churches. The Uniting Church made a formal apology to Aboriginal and Torres Strait Islander people in 1997, and its Assembly President Stuart McMillan apologised again in 2018. The federal government's apology came on 13 February 2008 under Prime Minister Kevin Rudd.",
+        "zh-TW": "調查原住民兒童被迫分離的《帶他們回家》報告於1997年5月26日提交聯邦國會，調查期間共有49份來自教會的意見書。澳洲聯合教會於1997年正式向原住民與托雷斯海峽島民道歉，2018年議會會長斯圖爾特·麥克米倫再次致歉。聯邦政府則於2008年2月13日由陸克文總理正式道歉。"
+      },
+      "sources": [
+        14,
+        15,
+        8
+      ]
+    }
+  ],
+  "issues": [
+    {
+      "asOf": "2021",
+      "tags": [
+        "statistics"
+      ],
+      "title": {
+        "ko": "기독교인 43.9%, 종교 없음 38.9%",
+        "en": "Christians 43.9%, no religion 38.9%",
+        "zh-TW": "基督徒43.9%，無宗教38.9%"
+      },
+      "text": {
+        "ko": "2021년 인구조사에서 기독교인은 약 1,110만 명(43.9%)으로 2016년 1,220만 명(52.1%), 2011년 61.1%, 1971년 86.2%보다 줄었고, 종교 없음은 약 990만 명(38.9%)이었다. 가톨릭은 20.0%, 성공회는 9.8%였다. 2021년 호주공동체조사(인구조사 아님)에서는 월 1회 이상 예배에 참석하는 비율이 약 21%였다.",
+        "en": "In the 2021 census Christians numbered about 11.1 million (43.9%), down from 12.2 million (52.1%) in 2016, 61.1% in 2011 and 86.2% in 1971, while 'no religion' was almost 9.9 million (38.9%). Catholics were 20.0% and Anglicans 9.8%. In the 2021 Australian Community Survey (not the census) about 21% said they attend services at least monthly.",
+        "zh-TW": "2021年人口普查中，基督徒約1,110萬人（43.9%），低於2016年的1,220萬人（52.1%）、2011年的61.1%與1971年的86.2%；無宗教者近990萬人（38.9%）。天主教占20.0%，聖公宗占9.8%。2021年澳洲社群調查（非人口普查）顯示，約21%的人每月至少參加一次禮拜。"
+      },
+      "sources": [
+        16,
+        17,
+        18
+      ]
+    },
+    {
+      "asOf": "2021",
+      "tags": [
+        "statistics"
+      ],
+      "title": {
+        "ko": "2016~2021년 교파별 감소",
+        "en": "Denominational decline, 2016–2021",
+        "zh-TW": "2016至2021年各宗派人數減少"
+      },
+      "text": {
+        "ko": "호주통계청에 따르면 2016~2021년 성공회는 310만 명(13.3%)에서 250만 명(9.8%)으로 60만 4,900명 줄었다. 같은 기간 연합교회는 19만 6,900명, 장로교·개혁교회는 11만 1,800명, 루터교회는 2만 8,200명, 오순절은 4,700명 줄었다. 반면 교파를 밝히지 않은 '기독교'는 7만 6,100명 늘어 68만 8,400명이 됐다.",
+        "en": "According to the Australian Bureau of Statistics, between 2016 and 2021 Anglicans fell from 3.1 million (13.3%) to 2.5 million (9.8%), a drop of 604,900. Over the same period the Uniting Church lost 196,900, Presbyterian and Reformed 111,800, Lutheran 28,200 and Pentecostal 4,700, while 'Christianity not further defined' rose by 76,100 to 688,400.",
+        "zh-TW": "據澳洲統計局資料，2016至2021年間，聖公宗由310萬人（13.3%）降至250萬人（9.8%），減少604,900人。同期聯合教會減少196,900人，長老與改革宗減少111,800人，路德會減少28,200人，五旬節派減少4,700人；而未進一步說明宗派的「基督教」增加76,100人，達688,400人。"
+      },
+      "sources": [
+        17
+      ]
+    },
+    {
+      "asOf": "2018",
+      "tags": [
+        "politics",
+        "split_union"
+      ],
+      "title": {
+        "ko": "연합교회와 동성 관계 논의",
+        "en": "The Uniting Church and same-sex relationships",
+        "zh-TW": "聯合教會與同性關係的討論"
+      },
+      "text": {
+        "ko": "연합교회는 2003년 동성애자 목회자 안수 여부를 지역 노회가 정하도록 했고, 2015년 목회자가 시민결합 부부를 축복하도록 허용했으며, 2018년에는 동성 결혼 축복 여부를 지역 교회가 정하도록 결의했다. 여기에 쓴 단일 출처는 이 결정들을 두고 교단 안의 의견이 어느 정도 갈렸는지는 설명하지 않는다.",
+        "en": "In 2003 the Uniting Church let local presbyteries decide on ordaining gay and lesbian ministers; in 2015 it allowed ministers to bless couples in civil unions; and in 2018 a resolution let local churches decide on blessing same-sex marriages. The single source used here does not describe how far opinion within the church divided over these decisions.",
+        "zh-TW": "2003年，聯合教會讓地方區會（presbytery）決定是否按立同性戀牧者；2015年允許牧者為民事結合的伴侶祝福；2018年通過決議，由地方教會決定是否為同性婚姻祝福。本處使用的單一來源並未說明教會內部對此意見分歧的程度。"
+      },
+      "sources": [
+        13
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "Richard Johnson (chaplain)",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Richard_Johnson_(chaplain)",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 2,
+      "title": "Christianity in Australia",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Christianity_in_Australia",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 3,
+      "title": "Samuel Marsden: The Road to Rangihoua",
+      "publisher": "Christian Study Library",
+      "url": "https://www.christianstudylibrary.org/article/samuel-marsden-road-rangihoua",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 4,
+      "title": "Celebration to mark the faith, mission and ministry of Australia's first Methodist minister",
+      "publisher": "Insights, Uniting Church in Australia",
+      "url": "https://insights.uca.org.au/articles/celebration-to-mark-the-faith-mission-and-ministry-of-australia-s-first-methodist-minister/",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 5,
+      "title": "Scots",
+      "publisher": "Dictionary of Sydney",
+      "url": "https://dictionaryofsydney.org/entry/scots",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 6,
+      "title": "Sir Richard Bourke",
+      "publisher": "Museum of Australian Democracy at Old Parliament House (Exploring Democracy)",
+      "url": "https://explore.moadoph.gov.au/people/sir-richard-bourke.html",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 7,
+      "title": "Lutheran Church",
+      "publisher": "SA History Hub, History Trust of South Australia",
+      "url": "https://sahistoryhub.history.sa.gov.au/organisations/lutheran-church/",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 8,
+      "title": "Hermannsburg Mission",
+      "publisher": "Find & Connect (Australian Government)",
+      "url": "https://www.findandconnect.gov.au/entity/hermannsburg-mission-2/",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 9,
+      "title": "Hermannsburg Aboriginal mission on the Finke River Northern Territory",
+      "publisher": "South Australian History (southaustralianhistory.com.au)",
+      "url": "https://www.southaustralianhistory.com.au/hermannsburg.htm",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 10,
+      "title": "Hermannsburg, Northern Territory",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Hermannsburg,_Northern_Territory",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 11,
+      "title": "Pentecostalism in Australia",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Pentecostalism_in_Australia",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 12,
+      "title": "Who We Are",
+      "publisher": "Uniting Church in Australia, Synod of Victoria and Tasmania",
+      "url": "https://victas.uca.org.au/who-we-are/",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 13,
+      "title": "Uniting Church in Australia",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Uniting_Church_in_Australia",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 14,
+      "title": "The Apology to the Stolen Generations, Ten Years On",
+      "publisher": "Insights, Uniting Church in Australia",
+      "url": "https://www.insights.uca.org.au/the-apology-to-the-stolen-generations-ten-years-on/",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 15,
+      "title": "Bringing Them Home",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Bringing_Them_Home",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 16,
+      "title": "2021 Census shows changes in Australia's religious diversity",
+      "publisher": "Australian Bureau of Statistics (media release, 28 June 2022)",
+      "url": "https://www.abs.gov.au/media-centre/media-releases/2021-census-shows-changes-australias-religious-diversity",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 17,
+      "title": "Religious affiliation in Australia",
+      "publisher": "Australian Bureau of Statistics",
+      "url": "https://www.abs.gov.au/articles/religious-affiliation-australia",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 18,
+      "title": "'No religion' part of ongoing trend, but not whole story",
+      "publisher": "NCLS Research",
+      "url": "https://www.ncls.org.au/articles/no-religion-part-of-ongoing-trend-but-not-whole-story/",
+      "accessed": "2026-12-11"
+    }
+  ]
+}

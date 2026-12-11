@@ -1,0 +1,350 @@
+{
+  "country": "nz",
+  "status": "published",
+  "updated": "2026-12-11",
+  "firstYear": 1814,
+  "title": {
+    "ko": "뉴질랜드 개신교 역사",
+    "en": "History of Protestantism in New Zealand",
+    "zh-TW": "紐西蘭基督新教歷史"
+  },
+  "summary": {
+    "ko": "1814년 크리스마스 마스든의 첫 예배와 마오리어 성경, 와이탕이 조약, 오타고의 장로교 정착, 마오리 예언자 운동(파이마리레·링가투·라타나)을 거쳐 2023년 인구조사에서 무종교가 과반이 된 오늘까지 정리했습니다.",
+    "en": "Protestant history of New Zealand: Samuel Marsden's Christmas Day 1814 service, the Māori Bible, the Treaty of Waitangi, Presbyterian Otago, the Māori prophet movements, and the 2023 census in which 'no religion' passed half the population.",
+    "zh-TW": "從1814年聖誕日馬斯登的首次禮拜、毛利語聖經、《懷唐伊條約》、奧塔哥的長老會移民，到毛利先知運動（派馬里雷、林加圖、拉塔納），以及2023年人口普查中無宗教者過半的現況。"
+  },
+  "overview": {
+    "ko": [
+      "뉴질랜드 개신교는 영국 성공회 계통의 교회선교회(CMS)가 1814년 12월 25일 북섬 베이오브아일랜즈의 오이히에서 새뮤얼 마스든의 예배로 첫걸음을 뗐다. 마오리 수장 루아타라의 보호 아래 선교지가 세워졌고, 1819년에는 케리케리에 새 선교지가 생겼다. 선교사들은 인쇄기를 들여와 마오리어 신약(1837)과 전체 성경(1868)을 펴냈고, 헨리 윌리엄스는 1840년 와이탕이 조약의 마오리어 번역과 설명에 깊이 관여했다.",
+      "성공회 외에도 감리교와 장로교가 자리를 잡았다. 1848년 스코틀랜드 자유교회 계통의 이민자들이 더니든(오타고)에 정착했고, 오타고는 장로교의 중심지가 됐다. 한편 토지 몰수와 전쟁을 겪은 마오리 사이에서는 성경을 바탕으로 한 토착 운동이 나왔다. 1860년대의 파이마리레와 링가투, 1918년 환상으로 시작해 1925년 교회로 세워진 라타나가 대표적이며, 라타나는 1936년 노동당과 손을 잡았다.",
+      "2023년 인구조사에서 무종교는 51.6%(257만 6,049명)로 처음 과반이 됐고, 기독교는 32.3%로 2018년의 36.5%보다 줄었다. 라타나와 링가투는 여전히 인구의 각각 약 0.9%, 0.2%가 신자로 응답했다."
+    ],
+    "en": [
+      "Protestantism in New Zealand began when the Anglican-linked Church Missionary Society (CMS) held its first service, led by Samuel Marsden, at Oihi in the Bay of Islands on 25 December 1814. The mission was set up under the protection of the Māori leader Ruatara, and a new station followed at Kerikeri in 1819. Missionaries brought printing presses and published the Māori New Testament (1837) and the whole Bible (1868), and Henry Williams was deeply involved in translating and explaining the Treaty of Waitangi in 1840.",
+      "Methodists and Presbyterians took root alongside the Anglicans. In 1848 settlers of Free Church of Scotland background landed at Dunedin, and Otago became the Presbyterian heartland. Among Māori who had experienced land loss and war, Bible-based movements of their own arose: Pai Mārire and Ringatū in the 1860s, and Rātana, which began with a vision in 1918, was established as a church in 1925 and allied itself with the Labour Party in 1936.",
+      "In the 2023 census 'no religion' passed half the population for the first time, at 51.6% (2,576,049 people), while Christians were 32.3%, down from 36.5% in 2018. Rātana and Ringatū were still stated as their religion by about 0.9% and 0.2% of people respectively."
+    ],
+    "zh-TW": [
+      "紐西蘭的基督新教始於聖公會背景的教會傳道會（CMS）。1814年12月25日，馬斯登（Samuel Marsden）在北島島嶼灣的奧伊希（Oihi）主領了首次禮拜。宣教站在毛利領袖魯阿塔拉（Ruatara）的保護下建立，1819年又在凱里凱里（Kerikeri）設立新據點。宣教士引進印刷機，出版毛利語新約（1837）與全本聖經（1868），亨利·威廉斯也在1840年深度參與《懷唐伊條約》的翻譯與解說。",
+      "除聖公會外，衛理公會與長老會也相繼立足。1848年，具蘇格蘭自由教會背景的移民在但尼丁（奧塔哥）登陸，奧塔哥成為長老會的重鎮。另一方面，歷經土地流失與戰爭的毛利人中，出現了以聖經為基礎的本土運動：1860年代的派馬里雷（Pai Mārire）與林加圖（Ringatū），以及1918年因異象而起、1925年正式成立教會、1936年與工黨結盟的拉塔納（Rātana）。",
+      "2023年人口普查中，無宗教者首次過半，達51.6%（257萬6,049人），基督徒占32.3%，低於2018年的36.5%。填寫拉塔納與林加圖為宗教的人，分別約占人口的0.9%與0.2%。"
+    ]
+  },
+  "events": [
+    {
+      "year": "1814",
+      "from": 1814,
+      "tags": ["mission", "founding"],
+      "title": {
+        "ko": "오이히의 크리스마스 예배와 첫 CMS 선교지",
+        "en": "The Christmas Day service at Oihi and the first CMS station",
+        "zh-TW": "奧伊希的聖誕日禮拜與首個CMS宣教站"
+      },
+      "text": {
+        "ko": "1814년 12월 25일 교회선교회(CMS)의 새뮤얼 마스든이 베이오브아일랜즈의 오이히에서 뉴질랜드에서 기록된 가장 이른 예배로 꼽히는 예배를 인도했다. 교회선교회는 루아타라와 홍이 히카의 보호 아래 같은 달 오이히에 첫 선교지를 세웠다. 이 선교지는 1832년 인근 테푸나로 옮겨 갔고, 1819년에는 케리케리에 새 선교지가 세워졌다.",
+        "en": "On 25 December 1814 Samuel Marsden of the Church Missionary Society led a service at Oihi in the Bay of Islands, regarded as the earliest recorded church service in New Zealand. The society founded its first mission station at Oihi that month under the protection of Ruatara and Hongi Hika. The station moved to nearby Te Puna in 1832, and a new station had been opened at Kerikeri in 1819.",
+        "zh-TW": "1814年12月25日，教會傳道會（CMS）的馬斯登在島嶼灣的奧伊希主領禮拜，被視為紐西蘭有紀錄的最早一次禮拜。同月，傳道會在魯阿塔拉與洪伊·希卡（Hongi Hika）的保護下，於奧伊希設立第一個宣教站。該站於1832年遷往鄰近的特普納（Te Puna），1819年則已在凱里凱里開設新的宣教站。"
+      },
+      "sources": [1, 2, 3]
+    },
+    {
+      "year": "1837–1868",
+      "from": 1837,
+      "to": 1868,
+      "tags": ["bible"],
+      "title": {
+        "ko": "마오리어 신약과 전체 성경",
+        "en": "The Māori New Testament and the full Bible",
+        "zh-TW": "毛利語新約與全本聖經"
+      },
+      "text": {
+        "ko": "1827년 시드니에서 헨리·윌리엄 윌리엄스가 마오리어 성경 일부를 펴낸 뒤, 윌리엄 콜렌소가 1834년 파이히아에 들여온 인쇄기로 1836~1837년에 마오리어 신약 5,000부를 찍었다. 전체 마오리어 성경 『테 파이페라 타푸』는 1868년에 처음 나왔고, 1889년·1925년·1952년에 다시 펴냈다.",
+        "en": "After Henry and William Williams published portions of Scripture in Māori in Sydney in 1827, William Colenso's press, brought to Paihia in 1834, printed 5,000 copies of the Māori New Testament in 1836–1837. The complete Māori Bible, Te Paipera Tapu, was first published in 1868, with later editions in 1889, 1925 and 1952.",
+        "zh-TW": "1827年亨利與威廉·威廉斯在雪梨出版了部分毛利語聖經；1834年柯倫索（William Colenso）把印刷機運到派希亞（Paihia），並在1836至1837年印製了5,000本毛利語新約。全本毛利語聖經《Te Paipera Tapu》於1868年首次出版，其後又有1889、1925與1952年的版本。"
+      },
+      "sources": [3, 4]
+    },
+    {
+      "year": "1840",
+      "from": 1840,
+      "tags": ["politics", "mission"],
+      "title": {
+        "ko": "와이탕이 조약과 선교사 헨리 윌리엄스",
+        "en": "The Treaty of Waitangi and the missionary Henry Williams",
+        "zh-TW": "《懷唐伊條約》與宣教士亨利·威廉斯"
+      },
+      "text": {
+        "ko": "CMS 선교사 헨리 윌리엄스는 아들 에드워드의 도움으로 1840년 2월 4일 밤 사이 조약의 영어 초안을 마오리어로 옮겼고, 이튿날 족장 회의에서 이를 설명했다. 조약은 2월 6일 와이탕이에서 서명이 시작됐다. 선교사들의 설명을 신뢰해 많은 족장, 특히 기독교인 족장이 서명한 것으로 전해지며, 마오리어판과 영어판의 차이는 지금도 논쟁거리다.",
+        "en": "The CMS missionary Henry Williams, helped by his son Edward, translated the English draft of the treaty into Māori overnight on 4 February 1840 and explained it to the chiefs' meeting the next day; signing began at Waitangi on 6 February. Many chiefs, especially Christian ones, are reported to have signed trusting the missionaries' explanation, and differences between the Māori and English versions remain debated.",
+        "zh-TW": "CMS宣教士亨利·威廉斯在兒子愛德華協助下，於1840年2月4日夜間把條約英文草案譯成毛利語，並於次日向酋長會議說明；2月6日起在懷唐伊開始簽署。據說許多酋長（尤其是基督徒酋長）信任宣教士的說明而簽署；毛利文本與英文本之間的差異，至今仍是爭論所在。"
+      },
+      "sources": [5, 6]
+    },
+    {
+      "year": "1841–1843",
+      "from": 1841,
+      "to": 1843,
+      "tags": ["founding", "social"],
+      "title": {
+        "ko": "셀윈 주교와 성공회 신학교",
+        "en": "Bishop Selwyn and the Anglican college",
+        "zh-TW": "賽爾溫主教與聖公會神學院"
+      },
+      "text": {
+        "ko": "조지 오거스터스 셀윈은 1841년 뉴질랜드의 첫 성공회 주교가 됐고, 1843년 세인트존스 신학교를 세웠다. 이 학교는 오늘날 마오리·파케하·태평양계 세 공동체가 함께하는 '세 티카나' 구조를 이어받았다.",
+        "en": "George Augustus Selwyn became the first Anglican Bishop of New Zealand in 1841 and founded St John's College in 1843. The college today carries the 'three tikanga' structure that brings together Māori, Pākehā and Pacific communities.",
+        "zh-TW": "賽爾溫（George Augustus Selwyn）於1841年成為紐西蘭首任聖公會主教，並於1843年創辦聖約翰神學院。該學院今日承襲「三傳統（three tikanga）」架構，結合毛利、白人（Pākehā）與太平洋社群。"
+      },
+      "sources": [7, 4]
+    },
+    {
+      "year": "1848",
+      "from": 1848,
+      "tags": ["founding", "mission"],
+      "title": {
+        "ko": "오타고의 장로교 정착",
+        "en": "The Presbyterian settlement of Otago",
+        "zh-TW": "奧塔哥的長老會移民"
+      },
+      "text": {
+        "ko": "1848년 3월 존 위클리프호가 윌리엄 카길 대위 일행을 포트 채머스에 내려놓았고, 그해 4월 토머스 번스 목사가 필립 레잉호로 도착했다(도착일을 4월 11일로 쓰는 자료와 15일로 쓰는 자료가 있다). 번스는 6년 동안 오타고의 유일한 장로교 목사였다. 장로교는 선교사를 보내지 않고 스코틀랜드·아일랜드 이민자와 함께 들어왔으며 더니든은 장로교 정착지로 불린다.",
+        "en": "In March 1848 the John Wickliffe landed Captain William Cargill's party at Port Chalmers, and in April the Rev. Thomas Burns arrived on the Philip Laing (sources give the date as 11 or 15 April). Burns was the only Presbyterian minister in Otago for six years. Presbyterians did not send missionaries but came with Scottish and Irish settlers, and Dunedin is described as a Presbyterian settlement.",
+        "zh-TW": "1848年3月，約翰·威克利夫號把威廉·卡吉爾（William Cargill）船長一行載到查爾莫斯港；同年4月，湯瑪斯·伯恩斯牧師乘菲利普·萊恩號抵達（資料記為4月11日或15日）。此後六年，伯恩斯是奧塔哥唯一的長老會牧師。長老會不派宣教士，而是隨蘇格蘭與愛爾蘭移民而來，但尼丁被稱為長老會的移民地。"
+      },
+      "sources": [8, 9, 10]
+    },
+    {
+      "year": "1862",
+      "from": 1862,
+      "tags": ["revival", "politics"],
+      "title": {
+        "ko": "테 우아 하우메네와 파이마리레",
+        "en": "Te Ua Haumēne and Pai Mārire",
+        "zh-TW": "特烏阿·豪梅內與派馬里雷"
+      },
+      "text": {
+        "ko": "타라나키의 예언자 테 우아 하우메네는 1862년 9월의 환상을 계기로 '선하고 평화로운'이란 뜻의 파이마리레를 창시했다. 구약의 도덕과 기독교 가르침, 마오리 전통 신앙이 섞였고, 1865년 3월 오포티키에서 독일 출신 선교사 카를 푈크너가 살해되는 등 일부 추종자는 무장했다. 정부는 이에 대응해 단속에 나섰다.",
+        "en": "The Taranaki prophet Te Ua Haumēne founded Pai Mārire ('good and peaceful') after a vision in September 1862. It blended Old Testament morality, Christian teaching and traditional Māori belief, and some followers took up arms: in March 1865 the German-born missionary Carl Völkner was killed at Ōpōtiki, and the government responded with a campaign against the movement.",
+        "zh-TW": "塔拉納基的先知特烏阿·豪梅內（Te Ua Haumēne）在1862年9月的異象後創立派馬里雷（Pai Mārire，意為「良善與和平」）。它融合舊約道德、基督教教導與毛利傳統信仰；部分追隨者後來拿起武器，1865年3月德國出身的宣教士福克納（Carl Völkner）在奧波蒂基被殺，政府隨即展開鎮壓。"
+      },
+      "sources": [11, 12]
+    },
+    {
+      "year": "1868",
+      "from": 1868,
+      "tags": ["revival", "persecution"],
+      "title": {
+        "ko": "테 코오티와 링가투",
+        "en": "Te Kooti and Ringatū",
+        "zh-TW": "特庫提與林加圖"
+      },
+      "text": {
+        "ko": "채텀 제도에 갇혀 있던 테 코오티 리키랑이는 1868년 6월 환상을 겪고 성경을 바탕으로 링가투를 일으켰으며, 같은 해 7월 추종자들과 배 리플맨호를 탈취해 본토로 돌아왔다. 이후 몇 년 동안 정부군과 싸웠고, 1883년 사면됐다.",
+        "en": "Te Kooti Rikirangi, held on the Chatham Islands, had a visitation in June 1868 and founded Ringatū on the Bible; in July his followers seized the ship Rifleman and returned to the mainland. He fought government forces for several years and was pardoned in 1883.",
+        "zh-TW": "被囚禁於查塔姆群島的特庫提·里基蘭伊（Te Kooti Rikirangi）在1868年6月經歷異象，以聖經為基礎創立林加圖；同年7月，他的追隨者奪取「來福曼號」船隻返回本島。他其後與政府軍交戰數年，1883年獲赦免。"
+      },
+      "sources": [12, 13]
+    },
+    {
+      "year": "1918–1925",
+      "from": 1918,
+      "to": 1925,
+      "tags": ["founding", "revival"],
+      "title": {
+        "ko": "라타나 교회의 시작",
+        "en": "The beginnings of the Rātana Church",
+        "zh-TW": "拉塔納教會的起源"
+      },
+      "text": {
+        "ko": "1918년 11월 8일 타후포티키 와이레무 라타나가 성령의 방문을 받았다고 말하며 마오리 사이에서 사역을 시작했다. 1925년 5월 31일 라타나 교회가 세워지고 7월 헌법이 인정됐으며, 1928년에는 와이랑이 라타나 파에 템페라 타푸 성전이 문을 열었다. 라타나는 성경을 한 손에, 와이탕이 조약을 다른 손에 들었다고 한다.",
+        "en": "On 8 November 1918 Tahupōtiki Wiremu Rātana said he was visited by the Holy Spirit and began his work among Māori. The Rātana Church was established on 31 May 1925 and its constitution accepted in July; the temple Te Temepara Tapu o Ihoa at Rātana Pā opened in 1928. He is said to have held the Bible in one hand and the Treaty of Waitangi in the other.",
+        "zh-TW": "1918年11月8日，塔胡波提基·懷雷穆·拉塔納（Tahupōtiki Wiremu Rātana）自述受聖靈造訪，開始在毛利人中傳道。拉塔納教會於1925年5月31日成立，7月憲章獲承認；1928年，拉塔納村的聖殿 Te Temepara Tapu o Ihoa 啟用。據說他一手持聖經，一手持《懷唐伊條約》。"
+      },
+      "sources": [14, 15]
+    },
+    {
+      "year": "1936",
+      "from": 1936,
+      "tags": ["politics"],
+      "title": {
+        "ko": "라타나 운동과 노동당의 제휴",
+        "en": "The Rātana movement allies with the Labour Party",
+        "zh-TW": "拉塔納運動與工黨結盟"
+      },
+      "text": {
+        "ko": "1936년 라타나는 노동당 총리 마이클 조지프 세이비지에게 상징적인 선물을 건네고 스스로 노동당원이라고 선언했다. 이후 라타나 계열 후보들이 마오리 선거구 의석을 차지해, 1943년에는 네 석 모두를 얻어 1963년까지 이어졌다.",
+        "en": "In 1936 Rātana gave Labour Prime Minister Michael Joseph Savage symbolic gifts and declared himself a Labour Party member. Rātana-backed candidates went on to win Māori seats, holding all four by 1943, a monopoly that lasted until 1963.",
+        "zh-TW": "1936年，拉塔納向工黨總理薩維奇（Michael Joseph Savage）致贈象徵性禮物，並宣布自己是工黨黨員。其後拉塔納系候選人陸續贏得毛利選區席位，1943年囊括全部四席，此局面維持到1963年。"
+      },
+      "sources": [14, 15]
+    }
+  ],
+  "issues": [
+    {
+      "asOf": "2023",
+      "tags": ["statistics"],
+      "title": {
+        "ko": "2023년 인구조사: 무종교가 과반",
+        "en": "2023 census: 'no religion' passes half",
+        "zh-TW": "2023年人口普查：無宗教者過半"
+      },
+      "text": {
+        "ko": "2023년 인구조사에서 무종교는 51.6%(257만 6,049명)로 2018년의 48.2%보다 늘었다. 기독교는 32.3%로 2018년의 36.5%보다 줄었고, 힌두교는 2.9%, 이슬람은 1.5%였다. 이 수치는 개신교만이 아니라 가톨릭 등 모든 기독교를 합친 것이다.",
+        "en": "In the 2023 census 'no religion' was 51.6% (2,576,049 people), up from 48.2% in 2018. Christians were 32.3%, down from 36.5% in 2018, with Hinduism at 2.9% and Islam at 1.5%. The Christian figure covers all Christians, including Catholics, not Protestants alone.",
+        "zh-TW": "2023年人口普查中，無宗教者占51.6%（257萬6,049人），高於2018年的48.2%。基督徒占32.3%，低於2018年的36.5%；印度教2.9%，伊斯蘭教1.5%。這項基督徒數字包含天主教等所有基督徒，不只基督新教。"
+      },
+      "sources": [16, 17]
+    },
+    {
+      "asOf": "2023",
+      "tags": ["statistics"],
+      "title": {
+        "ko": "마오리 토착 교회의 규모",
+        "en": "The size of the Māori-founded churches",
+        "zh-TW": "毛利本土教會的規模"
+      },
+      "text": {
+        "ko": "2023년 인구조사에서 라타나는 인구의 0.88%, 링가투는 0.24%였다(Figure.NZ가 통계청 자료로 계산). 뉴질랜드 헤럴드는 지난 인구조사의 라타나 신자를 3만~4만 명으로 전하면서, 교회 서기는 전체 신자를 10만~12만 명으로 추산한다고 썼다. RNZ 기사는 파이마리레가 등록되지 않아 2013년 인구조사에 신자가 집계되지 않았다고 전했다.",
+        "en": "In the 2023 census Rātana was 0.88% of the population and Ringatū 0.24% (Figure.NZ's calculation from Stats NZ data). The NZ Herald reported 30,000 to 40,000 Rātana followers in the last census, while the church's secretary estimated the total at 100,000 to 120,000. An RNZ report said Paimārire is not registered and recorded no followers in the 2013 census.",
+        "zh-TW": "2023年人口普查中，拉塔納占人口0.88%，林加圖占0.24%（Figure.NZ依紐西蘭統計局資料計算）。《紐西蘭先驅報》報導，上一次普查的拉塔納信徒為3萬至4萬人，教會秘書則估計總數為10萬至12萬人。RNZ報導指出，派馬里雷未登記，2013年普查中沒有紀錄到信徒。"
+      },
+      "sources": [17, 14, 12]
+    },
+    {
+      "asOf": "2026",
+      "tags": ["split_union", "social"],
+      "title": {
+        "ko": "성공회의 세 티카나 구조",
+        "en": "The Anglican three tikanga structure",
+        "zh-TW": "聖公會的三傳統架構"
+      },
+      "text": {
+        "ko": "세인트존스 신학교는 오늘날 자신을 조약(Te Tiriti)에 따른 동반자 관계를 지향하는 교회에 연결하며, 마오리·파케하·태평양계 공동체를 아우르는 세 티카나 구조가 개정된 교회 헌법 '테 포우헤레'를 반영한다고 설명한다.",
+        "en": "St John's Theological College today links itself to a church committed to partnership under Te Tiriti, and describes its Three Tikanga structure, bringing together Māori, Pākehā and Pacific communities, as reflecting the revised church constitution, Te Pouhere.",
+        "zh-TW": "聖約翰神學院今日將自己連結到致力於依《條約》（Te Tiriti）建立夥伴關係的教會，並說明其結合毛利、白人與太平洋社群的三傳統架構，反映了修訂後的教會憲章「Te Pouhere」。"
+      },
+      "sources": [7]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "Rangihoua Heritage Park",
+      "publisher": "Department of Conservation (New Zealand)",
+      "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/northland/places/kerikeri-area/rangihoua-heritage-park/",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 2,
+      "title": "Rangihoua Historic Area",
+      "publisher": "Heritage New Zealand Pouhere Taonga",
+      "url": "https://www.heritage.org.nz/list-details/7724/Listing",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 3,
+      "title": "The Bible in Māori",
+      "publisher": "Bible Society New Zealand",
+      "url": "https://biblesociety.org.nz/discover-the-bible/the-bible-in-maori/",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 4,
+      "title": "Church Missionary Society in New Zealand",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Church_Missionary_Society_in_New_Zealand",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 5,
+      "title": "The content of the Treaty of Waitangi",
+      "publisher": "Museum of New Zealand Te Papa Tongarewa",
+      "url": "https://www.tepapa.govt.nz/digital-museum/explore-digital-museum/treaty-waitangi/treaty-close/content-treaty-waitangi",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 6,
+      "title": "Treaty of Waitangi",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Te_Tiriti_o_Waitangi",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 7,
+      "title": "About Us",
+      "publisher": "St John's Theological College (Auckland)",
+      "url": "https://stjohnscollege.ac.nz/about-us/",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 8,
+      "title": "Thomas Burns (minister, born 1796)",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Thomas_Burns_(minister,_born_1796)",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 9,
+      "title": "History of Knox Church Dunedin, Chapter 1 (John Hislop)",
+      "publisher": "Wikisource (English)",
+      "url": "https://en.wikisource.org/wiki/History_of_Knox_Church_Dunedin/Chapter_1",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 10,
+      "title": "Presbyterian Church of Aotearoa New Zealand",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Presbyterian_Church_of_Aotearoa_New_Zealand",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 11,
+      "title": "Pai Mārire",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Pai_M%C4%81rire",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 12,
+      "title": "Easter and the story of Māori faiths",
+      "publisher": "RNZ (Te Manu Korihi)",
+      "url": "https://www.rnz.co.nz/news/te-manu-korihi/300017/easter-and-the-story-of-maori-faiths",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 13,
+      "title": "Ringatū",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Ringat%C5%AB",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 14,
+      "title": "Ratana - the man, the movement, the settlement",
+      "publisher": "NZ Herald (Whanganui Chronicle)",
+      "url": "https://www.nzherald.co.nz/whanganui-chronicle/news/ratana-the-man-the-movement-the-settlement/NY4Y3CPZMGVEKUQWV2XOX42GYM/",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 15,
+      "title": "Rātana",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/R%C4%81tana",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 16,
+      "title": "Census data NZ: More than half of the population has no religion",
+      "publisher": "NZ Herald",
+      "url": "https://www.nzherald.co.nz/nz/census-data-nz-more-than-half-of-the-population-has-no-religion/YT2KJBSTQNBDTPVDHJYHNALIZA/",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 17,
+      "title": "Most common religious affiliations in New Zealand",
+      "publisher": "Figure.NZ (from Stats NZ 2023 Census data)",
+      "url": "https://figure.nz/chart/RfmHYb2IsMMrn9OC",
+      "accessed": "2026-12-11"
+    }
+  ]
+}

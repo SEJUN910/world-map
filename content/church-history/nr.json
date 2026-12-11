@@ -1,0 +1,249 @@
+{
+  "country": "nr",
+  "status": "published",
+  "updated": "2026-12-11",
+  "firstYear": 1899,
+  "title": {
+    "ko": "나우루 개신교 역사",
+    "en": "Protestant history of Nauru",
+    "zh-TW": "諾魯基督新教歷史"
+  },
+  "summary": {
+    "ko": "1890년 전후 길버트 제도 출신 목사의 전도부터 1899년 델라포르트 선교사의 도착, 나우루어 성경 번역, 2015년 첫 여성 목사 안수와 2021년 인구조사까지 나우루 개신교의 흐름을 정리했다.",
+    "en": "Protestantism in Nauru: a Gilbertese pastor around 1890, Philip Delaporte's arrival in 1899, the Nauruan Bible, the wartime deportation, the first women ministers in 2015 and the 2021 census.",
+    "zh-TW": "整理諾魯基督新教的發展：1890年前後的吉爾伯特籍牧師、1899年德拉波特抵達、諾魯語聖經、戰時流放、2015年首批女牧師與2021年人口普查。"
+  },
+  "overview": {
+    "ko": [
+      "나우루는 1888년 독일령이 된 태평양의 작은 섬나라이다. 개신교는 길버트 제도 출신 목사 타부이아가 1890년 전후에 세운 선교에서 시작됐다고 전해지며, 그가 1892년 독일 당국의 요청으로 떠난 뒤에도 소수의 나우루인 신자가 남았다.",
+      "1899년 호놀룰루 센트럴유니언교회가 미국 해외선교위원회(ABCFM) 소속으로 독일 출신 필립 델라포르트 부부를 보냈다. 델라포르트는 섬의 유일한 학교와 의료를 맡았고, 나우루인 티머시 데투다모와 함께 나우루어 표기법, 사전, 성경과 찬송가를 만들었다. 이 선교에서 나우루 회중교회가 이어졌다.",
+      "2021년 인구조사에서 나우루 회중교회는 4,001명(34.3%)으로 가장 큰 교단이었고 가톨릭이 3,959명(33.9%)으로 뒤를 이었다. 하나님의성회, 나우루독립교회, 퍼시픽라이트하우스교회 등 다른 개신교 계통 교회도 있다. 이 파일은 개신교 교단별 상세 역사와 현재의 종교 자유 상황을 열어 본 자료로는 확인하지 못했다."
+    ],
+    "en": [
+      "Nauru is a small Pacific island nation that became a German protectorate in 1888. Protestantism is said to have begun with a mission founded around 1890 by a Gilbertese pastor named Tabuia; when he withdrew in 1892 at the German government's request, a small core of Nauruan Christians remained.",
+      "In 1899 the Central Union Church of Honolulu sent the German-born Philip Delaporte and his wife Salome under the American Board of Commissioners for Foreign Missions (ABCFM). Delaporte ran the island's only school and gave medical care, and with the Nauruan Timothy Detudamo he produced a Nauruan orthography, a dictionary, a Bible and a hymnal. The Nauru Congregational Church descends from this mission.",
+      "In the 2021 census the Nauru Congregational Church was the largest denomination with 4,001 members (34.3%), followed by Roman Catholics with 3,959 (33.9%). Other Protestant-tradition bodies include the Assemblies of God, the Nauru Independent Church and the Pacific Light House Church. Detailed histories of individual Protestant bodies and the current religious-freedom situation could not be confirmed from the sources opened for this file."
+    ],
+    "zh-TW": [
+      "諾魯是1888年成為德國保護地的太平洋小島國。據載，基督新教始於吉爾伯特籍牧師塔布亞（Tabuia）約1890年前後創立的宣教工作；他於1892年應德國當局要求離開後，仍留下少數諾魯信徒。",
+      "1899年，檀香山中央聯合教會隸屬美國公理會海外傳道部（ABCFM），派出德國出生的菲利普·德拉波特（Philip Delaporte）夫婦。德拉波特負責島上唯一的學校並提供醫療，並與諾魯人提摩太·德圖達莫（Timothy Detudamo）共同編成諾魯語拼寫法、字典、聖經與詩歌本。諾魯公理會即承接這項宣教工作。",
+      "在2021年人口普查中，諾魯公理會以4,001人（34.3%）為最大教派，天主教以3,959人（33.9%）居次。其他屬新教傳統的團體還有神召會、諾魯獨立教會與太平洋燈塔教會。各新教團體的詳細歷史與目前的宗教自由狀況，無法由本檔所查閱的資料確認。"
+    ]
+  },
+  "events": [
+    {
+      "year": "c. 1889–1892",
+      "from": 1889,
+      "to": 1892,
+      "tags": [
+        "mission"
+      ],
+      "title": {
+        "ko": "길버트 제도 출신 목사 타부이아의 선교",
+        "en": "Gilbertese pastor Tabuia's mission",
+        "zh-TW": "吉爾伯特籍牧師塔布亞的宣教"
+      },
+      "text": {
+        "ko": "길버트 제도 출신 목사 타부이아가 델라포르트 도착 약 10년 전에 나우루 선교를 시작했다. 그는 1892년 독일 정부의 요청으로 떠났고, 소수의 나우루인 신자가 남았다.",
+        "en": "A Gilbertese pastor named Tabuia founded the Nauru mission about ten years before Delaporte arrived. He withdrew in 1892 at the request of the German government, leaving a small core of Nauruan Christians.",
+        "zh-TW": "吉爾伯特籍牧師塔布亞在德拉波特抵達約十年前開創諾魯宣教工作。他於1892年應德國政府要求離開，留下少數諾魯信徒。"
+      },
+      "sources": [
+        1
+      ]
+    },
+    {
+      "year": "1899",
+      "from": 1899,
+      "tags": [
+        "mission",
+        "social"
+      ],
+      "title": {
+        "ko": "델라포르트 부부 도착, 학교와 의료",
+        "en": "The Delaportes arrive; school and medical care",
+        "zh-TW": "德拉波特夫婦抵達，辦學與醫療"
+      },
+      "text": {
+        "ko": "호놀룰루 센트럴유니언교회가 ABCFM 소속으로 필립·살로메 델라포르트 부부를 나우루에 보냈다. 이들은 선교와 섬의 유일한 정규 학교를 맡았고, 의사가 없던 섬에서 의료도 제공했다.",
+        "en": "The Central Union Church of Honolulu sent Philip and Salome Delaporte to Nauru under the ABCFM. They took over the mission and the island's only formal school, and Delaporte gave medical care because there was no doctor on the island.",
+        "zh-TW": "檀香山中央聯合教會隸屬ABCFM，派遣菲利普與莎樂美·德拉波特夫婦前往諾魯。他們接手宣教工作與島上唯一的正規學校，而島上沒有醫生，德拉波特也提供醫療。"
+      },
+      "sources": [
+        1,
+        2
+      ]
+    },
+    {
+      "year": "1907",
+      "from": 1907,
+      "tags": [
+        "bible"
+      ],
+      "title": {
+        "ko": "독일어-나우루어 사전과 나우루어 신약성경",
+        "en": "German-Nauruan dictionary and a Nauruan New Testament",
+        "zh-TW": "德語—諾魯語字典與諾魯語新約"
+      },
+      "text": {
+        "ko": "델라포르트는 자신이 만든 표기법을 담은 독일어-나우루어 휴대용 사전을 냈다. 같은 해 데투다모는 야코브 아로이와 함께 나우루어 신약성경 제작에 참여했다.",
+        "en": "Delaporte published a pocket German-Nauruan dictionary that included an orthography he developed. In the same year Detudamo, with Jacob Aroi, helped produce a Nauruan New Testament.",
+        "zh-TW": "德拉波特出版附有自編拼寫法的德語—諾魯語袖珍字典。同年，德圖達莫與雅各·阿羅伊（Jacob Aroi）協助編成諾魯語新約。"
+      },
+      "sources": [
+        1,
+        2
+      ]
+    },
+    {
+      "year": "1915–1917",
+      "from": 1915,
+      "to": 1917,
+      "tags": [
+        "bible",
+        "politics"
+      ],
+      "title": {
+        "ko": "델라포르트의 출국과 나우루어 성경·찬송가 출간",
+        "en": "Delaporte leaves; the Nauruan Bible and hymnal are published",
+        "zh-TW": "德拉波特離開，諾魯語聖經與詩歌本出版"
+      },
+      "text": {
+        "ko": "1914년 영국이 나우루를 장악한 뒤 델라포르트는 1915년 미국으로 돌아갔다. 그는 나우루어 성경과 찬송가 원고를 가져갔고, ABCFM 인쇄소가 데투다모의 도움으로 이를 출간했다고 1917년에 보고됐다.",
+        "en": "After Britain took control of Nauru in 1914, Delaporte returned to the United States in 1915 with manuscript copies of the Nauruan Bible and hymnal. The ABCFM press published them with Detudamo's help, as reported in 1917.",
+        "zh-TW": "1914年英國接管諾魯後，德拉波特於1915年返回美國，帶著諾魯語聖經與詩歌本的手稿。1917年的報告指出，ABCFM出版社在德圖達莫協助下將其出版。"
+      },
+      "sources": [
+        1,
+        2
+      ]
+    },
+    {
+      "year": "1943–1946",
+      "from": 1943,
+      "to": 1946,
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "일본 점령기 트루크 강제 이주",
+        "en": "Deportation to Truk under Japanese occupation",
+        "zh-TW": "日本占領期間被流放至楚克"
+      },
+      "text": {
+        "ko": "1942년 일본이 나우루를 점령했고, 1943년 나우루인들이 트루크로 보내졌다. 성경 번역에 참여했던 족장 데투다모도 1943년 6월 추방됐다가 1946년 1월 돌아왔다.",
+        "en": "Japan occupied Nauru in 1942, and in 1943 Nauruans were sent to Truk. Head Chief Timothy Detudamo, who had helped translate the Bible, was deported in June 1943 and returned in January 1946.",
+        "zh-TW": "1942年日本占領諾魯，1943年諾魯人被送往楚克。曾參與聖經翻譯的首席酋長德圖達莫於1943年6月被流放，1946年1月返回。"
+      },
+      "sources": [
+        2,
+        3
+      ]
+    },
+    {
+      "year": "2015",
+      "from": 2015,
+      "tags": [
+        "founding"
+      ],
+      "title": {
+        "ko": "나우루 회중교회, 첫 여성 목사 안수",
+        "en": "Nauru Congregational Church ordains its first women ministers",
+        "zh-TW": "諾魯公理會首度按立女牧師"
+      },
+      "text": {
+        "ko": "2015년 11월 29일 나우루 회중교회는 완다 졸린 히람과 루스 오모디엔 가라브완 두 사람을 처음으로 여성 목사로 안수했다. 같은 예식에서 남성 5명도 안수를 받았다.",
+        "en": "On 29 November 2015 the Nauru Congregational Church ordained Wanda Joleen Hiram and Ruth Omodien Garabwan as its first women ministers. Five men were ordained at the same service.",
+        "zh-TW": "2015年11月29日，諾魯公理會首次按立女牧師，由旺達·喬琳·希拉姆（Wanda Joleen Hiram）與露絲·奧莫迪恩·加拉布萬（Ruth Omodien Garabwan）兩人獲按立。同一場禮拜另有五名男性受按立。"
+      },
+      "sources": [
+        5,
+        6
+      ]
+    }
+  ],
+  "issues": [
+    {
+      "asOf": "2021",
+      "tags": [
+        "statistics"
+      ],
+      "title": {
+        "ko": "2021년 인구조사: 회중교회와 가톨릭이 비슷한 규모",
+        "en": "2021 census: Congregational and Catholic shares nearly equal",
+        "zh-TW": "2021年人口普查：公理會與天主教比例相近"
+      },
+      "text": {
+        "ko": "2021년 인구조사(총 11,680명)에서 나우루 회중교회는 4,001명(34.3%)으로 2011년의 3,552명(9,945명 중 35.7%)보다 수는 늘고 비율은 줄었다. 가톨릭은 3,959명(33.9%), 하나님의성회는 1,365명(11.7%)이었다. 무종교는 표에서 157명(약 1.3%)이나 보고서 본문은 0.5%라고 적어 서로 다르다.",
+        "en": "In the 2021 census (11,680 people) the Nauru Congregational Church had 4,001 members (34.3%), up in number but down in share from 3,552 (35.7% of 9,945) in 2011. Roman Catholics had 3,959 (33.9%) and the Assemblies of God 1,365 (11.7%). People with no religion number 157 (about 1.3%) in the table, while the report's text says 0.5%.",
+        "zh-TW": "2021年人口普查（共11,680人）顯示，諾魯公理會有4,001人（34.3%），人數較2011年的3,552人（占9,945人的35.7%）增加，但比例下降。天主教有3,959人（33.9%），神召會有1,365人（11.7%）。表中無宗教者為157人（約1.3%），但報告正文寫為0.5%，兩者不一致。"
+      },
+      "sources": [
+        4
+      ]
+    },
+    {
+      "asOf": "2021",
+      "tags": [
+        "statistics"
+      ],
+      "title": {
+        "ko": "소규모 개신교 계통 교회의 증감",
+        "en": "Changes among smaller Protestant-tradition bodies",
+        "zh-TW": "規模較小的新教傳統團體消長"
+      },
+      "text": {
+        "ko": "2011년과 2021년 사이 나우루독립교회는 945명에서 410명으로 줄었다. 같은 기간 퍼시픽라이트하우스교회는 706명(2011년 항목 없음), 재림교는 73명에서 168명, 침례교는 148명에서 175명이 되었고, 하나님의성회는 1,291명에서 1,365명이 되었다. 보고서는 감리교 18명이 모두 비나우루 시민이라고 밝혔다.",
+        "en": "Between 2011 and 2021 the Nauru Independent Church fell from 945 to 410 members. The Pacific Light House Church had 706 (no entry in 2011), Seventh-day Adventists rose from 73 to 168, Baptists from 148 to 175 and the Assemblies of God from 1,291 to 1,365. The report says all 18 Methodists were non-Nauruan citizens.",
+        "zh-TW": "2011至2021年間，諾魯獨立教會由945人降至410人。太平洋燈塔教會有706人（2011年無此項），基督復臨安息日會由73人增至168人，浸信會由148人增至175人，神召會由1,291人增至1,365人。報告指出，18名衛理公會信徒全為非諾魯公民。"
+      },
+      "sources": [
+        4
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "Philip Delaporte",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Philip_Delaporte",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 2,
+      "title": "Timothy Detudamo",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Timothy_Detudamo",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 3,
+      "title": "Japanese occupation of Nauru",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Japanese_occupation_of_Nauru",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 4,
+      "title": "Nauru 2021 Population and Housing Census - Analytical Report",
+      "publisher": "Pacific Community (SPC), Statistics for Development Division",
+      "url": "https://spccfpstore1.blob.core.windows.net/digitallibrary-docs/files/17/17393b49917952d43c970aad4eb0ef39.pdf",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 5,
+      "title": "Nauru makes history by ordaining their very first women ministers",
+      "publisher": "Council for World Mission",
+      "url": "https://www.cwmission.org/news/member-church-news/nauru-makes-history-by-ordaining-their-very-first-women-ministers/",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 6,
+      "title": "Nauru Congregational Church",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Nauru_Congregational_Church",
+      "accessed": "2026-12-11"
+    }
+  ]
+}

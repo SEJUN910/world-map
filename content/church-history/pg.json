@@ -1,0 +1,405 @@
+{
+  "country": "pg",
+  "status": "published",
+  "updated": "2026-12-11",
+  "firstYear": 1872,
+  "title": {
+    "ko": "파푸아뉴기니 개신교 역사",
+    "en": "Protestant history of Papua New Guinea",
+    "zh-TW": "巴布亞紐幾內亞基督新教歷史"
+  },
+  "summary": {
+    "ko": "1872년 런던선교회 교사들의 상륙과 1886년 루터교 선교 시작부터 연합교회·루터교회의 토착화, 2011년 센서스, 2025년 헌법 개정까지 파푸아뉴기니 개신교의 흐름을 정리했습니다.",
+    "en": "Protestant history of Papua New Guinea: the London Missionary Society landing of 1872, the Methodist, Lutheran and Anglican missions, the United Church and Lutheran churches becoming self-governing, the 2011 census and the 2025 constitutional amendment.",
+    "zh-TW": "整理巴布亞紐幾內亞基督新教的發展：1872年倫敦傳道會教師登陸，衛理公會、路德會與聖公會相繼來到，聯合教會與路德教會走向自治，以及2011年人口普查和2025年修憲。"
+  },
+  "overview": {
+    "ko": [
+      "파푸아뉴기니의 개신교는 1872년 11월 라로통가에서 훈련받은 폴리네시아 출신 런던선교회(LMS) 교사들이 마누마누 마을에 상륙하면서 시작됐다. 1874년 W. G. 로스가 포트모르즈비에 정착했고, 1875년에는 감리교의 조지 브라운이 뉴브리튼 인근 듀크오브요크 제도에서 선교를 시작했다. 독일 노이엔데텔자우 선교회의 요한 플리얼은 1886년 핀슈하펜 지역에 도착해 루터교 선교를 열었고, 성공회는 1891년 파푸아 남동부에서 활동을 시작했다.",
+      "선교회가 세운 교회들은 20세기 중반 이후 자치 교회가 됐다. 루터교는 1956년 첫 총회를 거쳐 1976년 파푸아뉴기니복음루터교회(ELCPNG)로 자치를 선언했고, 파푸아 에클레시아와 감리교는 1968년 연합교회로 합쳤으며, 성공회는 1977년 자치 관구가 됐다. 1969년에는 피진어(톡피신) 신약, 1989년에는 전체 성경이 나왔다.",
+      "국가통계청 센서스에서 기독교인 비율은 2000년과 2011년 모두 약 96%였다. 가톨릭이 가장 크고 복음루터교회가 그다음이며, 재림교·오순절 계열의 비중은 커졌다. 2025년 3월 의회는 헌법 전문에 삼위일체 하나님을 명시하는 개정안을 80대 4로 통과시켰다. 한편 고지대를 중심으로 한 마술 혐의 폭력은 교회와 시민사회가 함께 대응하는 과제로 남아 있다."
+    ],
+    "en": [
+      "Protestantism in Papua New Guinea began in about November 1872, when Polynesian teachers trained by the London Missionary Society (LMS) landed at the Motuan village of Manumanu. W. G. Lawes settled at Port Moresby in 1874, and in 1875 the Methodist George Brown began work in the Duke of York Islands off New Britain. Johann Flierl of the German Neuendettelsau Mission reached the Finschhafen area in 1886 to open the Lutheran mission, and the Anglicans started work in south-eastern Papua in 1891.",
+      "The mission churches became self-governing from the mid twentieth century. The Lutherans held their first synod in 1956 and declared autonomy as the Evangelical Lutheran Church of Papua New Guinea (ELCPNG) in 1976; the Papua Ekalesia and the Methodists united as the United Church in 1968; and the Anglicans became an autonomous province in 1977. The Tok Pisin New Testament appeared in 1969 and the whole Bible in 1989.",
+      "In the National Statistical Office censuses about 96% of citizens were counted as Christian in both 2000 and 2011. The Catholic Church is the largest body and the Evangelical Lutheran Church the second, while Seventh-day Adventist and Pentecostal-type groups grew in share. In March 2025 Parliament passed, 80 to 4, an amendment naming the Trinity in the constitution's preamble. Sorcery accusation-related violence, mostly reported in the highlands, remains an issue that churches and civil society address together with government."
+    ],
+    "zh-TW": [
+      "巴布亞紐幾內亞的基督新教始於1872年11月前後：在拉羅湯加受訓的玻里尼西亞籍倫敦傳道會（LMS）教師在莫圖人的馬努馬努村登陸。1874年勞斯（W. G. Lawes）定居莫士比港，1875年衛理公會的喬治·布朗在新不列顛附近的約克公爵群島開始工作。德國諾伊恩德特爾紹宣教會的弗利爾（Johann Flierl）於1886年抵達芬什港一帶，開啟路德會宣教，聖公會則在1891年於巴布亞東南部展開工作。",
+      "宣教會所建立的教會在20世紀中葉以後走向自治。路德會在1956年舉行首次總會，1976年宣布自治，成為巴布亞紐幾內亞福音路德教會（ELCPNG）；巴布亞教會（Papua Ekalesia）與衛理公會於1968年合併為聯合教會；聖公會在1977年成為自治教省。1969年出版皮欽語（托克皮辛語）新約，1989年出版全本聖經。",
+      "在國家統計局的人口普查中，2000年和2011年的公民都約有96%登記為基督徒。天主教是最大宗派，福音路德教會居次，基督復臨安息日會與五旬節類團體的比例上升。2025年3月，國會以80比4通過修憲案，在憲法序言中寫入三位一體的神。另一方面，以高地為主的巫術指控相關暴力，仍是教會與公民社會和政府共同面對的課題。"
+    ]
+  },
+  "events": [
+    {
+      "year": "1872–1874",
+      "from": 1872,
+      "to": 1874,
+      "tags": [
+        "mission",
+        "founding"
+      ],
+      "title": {
+        "ko": "런던선교회 교사들의 상륙과 로스의 정착",
+        "en": "The LMS teachers land and Lawes settles at Port Moresby",
+        "zh-TW": "倫敦傳道會教師登陸與勞斯定居莫士比港"
+      },
+      "text": {
+        "ko": "1872년 11월께 라로통가에서 훈련받은 폴리네시아 출신 교사 6명이 아내들과 함께 모투 사람의 마누마누 마을에 상륙했고, 1873년 11월 포레포레나(하누아바다) 마을 앞에 이르렀다. 1874년 11월 23일 윌리엄 조지 로스가 포트모르즈비에 영구 거주를 시작해 첫 선교 거점을 맡았다. 로스 가족은 파푸아의 첫 영구 거주 유럽인으로 소개된다.",
+        "en": "In about November 1872 six Polynesian teachers trained by the LMS in Rarotonga, with their wives, landed at the Motuan village of Manumanu, and in November 1873 they reached Poreporena (Hanuabada). On 23 November 1874 Rev. William George Lawes took up permanent residence at Port Moresby and oversaw the first mission station. His family is described as the first permanent European residents of Papua.",
+        "zh-TW": "1872年11月前後，在拉羅湯加受訓的六位玻里尼西亞籍教師攜妻子在莫圖人的馬努馬努村登陸，1873年11月抵達波雷波雷納（哈努阿巴達）村。1874年11月23日，勞斯牧師（William George Lawes）在莫士比港長期定居，負責第一個宣教據點；勞斯一家被稱為巴布亞第一批長期定居的歐洲人。"
+      },
+      "sources": [
+        1,
+        2
+      ]
+    },
+    {
+      "year": "1875",
+      "from": 1875,
+      "tags": [
+        "mission"
+      ],
+      "title": {
+        "ko": "조지 브라운의 듀크오브요크 제도 선교",
+        "en": "George Brown begins the Methodist mission in the Duke of York Islands",
+        "zh-TW": "喬治·布朗在約克公爵群島開始衛理公會宣教"
+      },
+      "text": {
+        "ko": "감리교 선교사 조지 브라운은 1875년 뉴브리튼과 뉴아일랜드 사이의 듀크오브요크 제도에 처음 상륙해 선교를 시작했다. 1886년 플리얼 일행은 브라운의 선교회에서 조력자 3명을 데려갔다.",
+        "en": "The Methodist missionary George Brown first landed in the Duke of York Islands, in the channel between New Britain and New Ireland, in 1875 and began his work there. When Flierl's party began at Simbang in 1886 it recruited three assistants from Brown's mission.",
+        "zh-TW": "衛理公會宣教士喬治·布朗於1875年首次登陸新不列顛與新愛爾蘭之間的約克公爵群島，開始宣教。1886年弗利爾一行在西姆邦展開工作時，從布朗的宣教會招募了三名助手。"
+      },
+      "sources": [
+        3,
+        4
+      ]
+    },
+    {
+      "year": "1886",
+      "from": 1886,
+      "tags": [
+        "mission",
+        "founding"
+      ],
+      "title": {
+        "ko": "플리얼의 루터교 선교 시작",
+        "en": "Flierl opens the Lutheran mission",
+        "zh-TW": "弗利爾開啟路德會宣教"
+      },
+      "text": {
+        "ko": "독일 노이엔데텔자우 선교회의 요한 플리얼은 1886년 7월 핀슈하펜에 도착했고, 10월 8일 심방에 파푸아뉴기니 최초의 루터교 선교 거점이 공식 설립됐다. 이 선교는 1889년 타미 섬, 1892년 자텔베르크로 거점을 넓혔다.",
+        "en": "Johann Flierl of the German Neuendettelsau Mission arrived at Finschhafen in July 1886, and on 8 October the first Lutheran mission station in Papua New Guinea was formally established at Simbang. Stations followed on Tami Island in 1889 and at Sattelberg in 1892.",
+        "zh-TW": "德國諾伊恩德特爾紹宣教會的弗利爾（Johann Flierl）於1886年7月抵達芬什港，10月8日在西姆邦正式設立巴布亞紐幾內亞第一個路德會宣教據點。1889年和1892年又相繼在塔米島與扎特爾貝格設站。"
+      },
+      "sources": [
+        4,
+        5
+      ]
+    },
+    {
+      "year": "1891",
+      "from": 1891,
+      "tags": [
+        "mission",
+        "founding"
+      ],
+      "title": {
+        "ko": "성공회 뉴기니 선교의 시작",
+        "en": "The Anglican New Guinea Mission begins",
+        "zh-TW": "聖公會新幾內亞宣教開始"
+      },
+      "text": {
+        "ko": "1891년 앨버트 맥클래런과 코플랜드 킹 신부가 파푸아 남동부 밀른베이 지방 웨다우 인근에 상륙해 성공회의 첫 선교사가 됐고, 도구라에 임시 예배당을 세웠다. 첫 세례는 1896년에 있었고(15명), 도구라의 성베드로·바울 대성당은 1939년 봉헌됐다.",
+        "en": "In 1891 the Revs. Albert Maclaren and Copland King landed near Wedau in what is now Milne Bay Province as the first Anglican missionaries and built a temporary chapel at Dogura. The first 15 baptisms took place in 1896, and the Cathedral of Saints Peter and Paul at Dogura was consecrated in 1939.",
+        "zh-TW": "1891年，聖公會的麥克拉倫（Albert Maclaren）與金恩（Copland King）兩位神父在今米爾恩灣省的韋達烏附近登陸，成為聖公會首批宣教士，並在多古拉搭建臨時禮拜堂。1896年有首批15人受洗，多古拉的聖彼得與聖保羅座堂於1939年奉獻。"
+      },
+      "sources": [
+        6
+      ]
+    },
+    {
+      "year": "1899",
+      "from": 1899,
+      "tags": [
+        "founding"
+      ],
+      "title": {
+        "ko": "루터교 첫 세례",
+        "en": "The first Lutheran baptisms",
+        "zh-TW": "路德會首批受洗"
+      },
+      "text": {
+        "ko": "심방에서 선교 13년 만인 1899년에 현지인 두 사람, 카보잉(토비아스)과 카문상가(사일러스)가 처음 세례를 받았다. 이후 5년 동안 36명이 더 세례를 받았다고 선교 역사는 전한다.",
+        "en": "In 1899, after 13 years of work, two local mission workers, Kaboing (Tobias) and Kamunsanga (Silas), were baptised at Simbang, the first Lutheran baptisms there. A mission history says that 36 more people joined over the following five years.",
+        "zh-TW": "1899年，在宣教十三年後，兩位當地宣教助手卡博因（多比亞）與卡蒙桑加（賽拉）在西姆邦受洗，這是當地路德會的首批受洗者。宣教歷史記載，其後五年又有36人加入。"
+      },
+      "sources": [
+        4,
+        5
+      ]
+    },
+    {
+      "year": "1956–1976",
+      "from": 1956,
+      "to": 1976,
+      "tags": [
+        "founding",
+        "politics"
+      ],
+      "title": {
+        "ko": "루터교회의 자치",
+        "en": "The Lutheran church becomes self-governing",
+        "zh-TW": "路德教會走向自治"
+      },
+      "text": {
+        "ko": "1956년 루터교 선교 단체 세 곳이 심방에서 첫 총회를 열어 자치 교회인 뉴기니복음루터교회(ELCONG)가 출범했다. 1973년 제9차 총회에서 첫 현지인 감독 주레웨 주레누오크가 선출됐고, 1975년 독립 이듬해인 1976년 7월 2일 교회는 자치를 선언하며 ELCPNG가 됐다.",
+        "en": "In 1956 three Lutheran mission bodies met at Simbang for the first synod, which led to the self-governing Evangelical Lutheran Church of New Guinea (ELCONG). The ninth general synod in 1973 elected Zurewe Zurenuoc as the first indigenous bishop, and on 2 July 1976, the year after independence, the church declared its autonomy as the ELCPNG.",
+        "zh-TW": "1956年，三個路德會宣教團體在西姆邦召開首次總會，催生出自治的新幾內亞福音路德教會（ELCONG）。1973年第九屆總會選出第一位本地主教祖雷韋·祖雷努奧克（Zurewe Zurenuoc）；1975年獨立後次年的1976年7月2日，教會宣布自治，成為ELCPNG。"
+      },
+      "sources": [
+        5
+      ]
+    },
+    {
+      "year": "1962–1968",
+      "from": 1962,
+      "to": 1968,
+      "tags": [
+        "split_union"
+      ],
+      "title": {
+        "ko": "파푸아 에클레시아와 연합교회",
+        "en": "The Papua Ekalesia and the United Church",
+        "zh-TW": "巴布亞教會與聯合教會"
+      },
+      "text": {
+        "ko": "1962년 11월 21일 런던선교회 등이 모여 파푸아 에클레시아를 세웠고, 1968년 1월 19일 파푸아 에클레시아와 감리교 선교회(포트모르즈비 연합교회 포함)가 합쳐 파푸아뉴기니·솔로몬 제도 연합교회가 출범했다. 이 교회는 1996년 11월 솔로몬 제도 쪽이 분리되면서 파푸아뉴기니 연합교회가 됐고, 세계교회협의회(WCC)에는 1971년부터 가입해 있다.",
+        "en": "The LMS and other mission bodies formed the Papua Ekalesia on 21 November 1962, and on 19 January 1968 the Papua Ekalesia and the Methodist mission (together with the Union Church of Port Moresby, according to the WCC) formed the United Church in Papua New Guinea and the Solomon Islands. The Solomon Islands part separated in November 1996, leaving the United Church in Papua New Guinea, which has been a member of the World Council of Churches since 1971.",
+        "zh-TW": "1962年11月21日，倫敦傳道會等宣教團體組成巴布亞教會（Papua Ekalesia）；1968年1月19日，巴布亞教會與衛理公會宣教會（WCC另提到莫士比港聯合教會）合併，成立巴布亞紐幾內亞與索羅門群島聯合教會。1996年11月索羅門群島部分另立後，成為巴布亞紐幾內亞聯合教會，自1971年起為普世教會協會（WCC）成員。"
+      },
+      "sources": [
+        1,
+        7
+      ]
+    },
+    {
+      "year": "1969–1989",
+      "from": 1969,
+      "to": 1989,
+      "tags": [
+        "bible"
+      ],
+      "title": {
+        "ko": "톡피신 신약과 전체 성경",
+        "en": "The Tok Pisin New Testament and complete Bible",
+        "zh-TW": "托克皮辛語新約與全本聖經"
+      },
+      "text": {
+        "ko": "파푸아뉴기니성서공회는 톡피신어 신약 『누펠라 테스타멘』을 1969년에, 전체 성경을 1989년에 펴냈다.",
+        "en": "The Bible Society of Papua New Guinea published the Tok Pisin New Testament, Nupela Testamen, in 1969 and the complete Bible in 1989.",
+        "zh-TW": "巴布亞紐幾內亞聖經公會於1969年出版托克皮辛語新約《Nupela Testamen》，1989年出版全本聖經。"
+      },
+      "sources": [
+        8
+      ]
+    },
+    {
+      "year": "1977",
+      "from": 1977,
+      "tags": [
+        "founding",
+        "politics"
+      ],
+      "title": {
+        "ko": "성공회 자치 관구",
+        "en": "The Anglican Church becomes an autonomous province",
+        "zh-TW": "聖公會成為自治教省"
+      },
+      "text": {
+        "ko": "1977년 파푸아뉴기니 성공회가 성공회 공동체 안의 자치 관구가 되고 새 교구 5개가 만들어졌다.",
+        "en": "In 1977 the Anglican Church of Papua New Guinea became an autonomous province within the Anglican Communion, and five new dioceses were created.",
+        "zh-TW": "1977年，巴布亞紐幾內亞聖公會成為聖公宗內的自治教省，並新設五個教區。"
+      },
+      "sources": [
+        6
+      ]
+    },
+    {
+      "year": "2025",
+      "from": 2025,
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "헌법에 기독교 정체성 명시",
+        "en": "The constitution names the Trinity",
+        "zh-TW": "憲法載明基督教身分"
+      },
+      "text": {
+        "ko": "2025년 3월 12일 의회는 헌법 개정안을 80대 4로 통과시켰다. 전문에 하나님과 예수 그리스도, 성령이 창조주이자 유지자로 언급되고 성경이 국가 상징으로 인정되며, 다른 종교를 믿을 자유는 유지된다고 보도됐다.",
+        "en": "On 12 March 2025 Parliament passed a constitutional amendment by 80 votes to 4. The preamble now refers to God, Jesus Christ and the Holy Spirit as Creator and Sustainer, the Bible is recognised as a national symbol, and reports say the freedom to practise other religions is preserved.",
+        "zh-TW": "2025年3月12日，國會以80票對4票通過修憲案。序言中新增上帝、耶穌基督與聖靈為創造者與維繫者，聖經被承認為國家象徵；報導指出信奉其他宗教的自由仍受保障。"
+      },
+      "sources": [
+        9,
+        10
+      ]
+    }
+  ],
+  "issues": [
+    {
+      "asOf": "2011",
+      "tags": [
+        "statistics"
+      ],
+      "title": {
+        "ko": "센서스의 기독교 비율 약 96%",
+        "en": "Censuses: about 96% Christian",
+        "zh-TW": "人口普查：基督徒約占96%"
+      },
+      "text": {
+        "ko": "국가통계청 센서스(시민 기준)에서 기독교인은 2000년 517만 명 가운데 약 493만 명, 2011년 723만 명 가운데 약 691만 명(둘 다 약 96%)이었다. 2011년에는 가톨릭 26.0%, 복음루터교회 18.4%(126만 9,361명), 재림교 12.9%, 오순절 계열 10.4%, 연합교회 10.3%, 복음동맹 5.8%, 성공회 3.1%, 침례교 2.8%였다. 복음루터교회는 1966년 28.5%에서, 연합교회는 14.5%에서 줄었고 재림교는 3.1%에서 늘었다. 이 자료는 멜라네시아연구소의 논문을 옮겨 실은 글에서 읽었으며, '기타 기독교'에는 말일성도와 여호와의 증인이 들어 있다.",
+        "en": "In the National Statistical Office censuses (citizens in private dwellings) about 4.93 million of 5.17 million people were Christian in 2000 and about 6.91 million of 7.23 million in 2011, about 96% both times. In 2011 the shares were Catholic 26.0%, Evangelical Lutheran 18.4% (1,269,361), Seventh-day Adventist 12.9%, Pentecostal 10.4%, United Church 10.3%, Evangelical Alliance 5.8%, Anglican 3.1% and Baptist 2.8%. The Lutheran share fell from 28.5% in 1966 and the United Church from 14.5%, while the Adventist share rose from 3.1%. The figures were read in a Melanesian Institute paper reproduced online; the \"other Christian\" group includes Latter-day Saints and Jehovah's Witnesses, who are not counted as Protestant here.",
+        "zh-TW": "在國家統計局的人口普查（居住於私人住宅的公民）中，2000年517萬人中約493萬人是基督徒，2011年723萬人中約691萬人是基督徒，兩次都約為96%。2011年各宗派比例為：天主教26.0%、福音路德教會18.4%（126萬9,361人）、基督復臨安息日會12.9%、五旬節派10.4%、聯合教會10.3%、福音聯盟5.8%、聖公會3.1%、浸信會2.8%。路德教會比例自1966年的28.5%下降，聯合教會自14.5%下降，復臨安息日會則自3.1%上升。這些數字取自轉載於網路的美拉尼西亞研究所論文；「其他基督教」包含耶穌基督後期聖徒教會與耶和華見證人，本站不把他們算作基督新教。"
+      },
+      "sources": [
+        11
+      ]
+    },
+    {
+      "asOf": "2025",
+      "tags": [
+        "persecution",
+        "social"
+      ],
+      "title": {
+        "ko": "마술 혐의 폭력과 교회의 대응",
+        "en": "Sorcery accusation-related violence",
+        "zh-TW": "巫術指控相關暴力"
+      },
+      "text": {
+        "ko": "2013년 마술 혐의로 여성 두 명이 숨진 사건이 알려진 뒤 정부는 1971년 마술법을 폐지하고 형법 299A조를 만들었다. 2014년 6월 정부·시민사회·교회·학계가 참여한 워크숍에서 국가행동계획 초안이 만들어졌고, 2015년 시행됐다. 2025년에는 마술 혐의로 이익을 얻는 것을 금지한 법과 새 행동계획이 나왔다. 학자들은 매달 약 6명이 마술 혐의로 숨진다고 추산하며, 가톨릭 카리타스 등 교회 단체가 피해자 구조와 인식 개선을 하고 있지만 2014년 당시 주류 교회들은 아직 공통된 접근을 갖지 못했다고 평가됐다.",
+        "en": "After the 2013 publicity over two women who died after sorcery accusations, the government repealed the Sorcery Act 1971 and created section 299A of the Criminal Code. A national action plan was drafted at a June 2014 workshop of about 80 people from government, civil society, churches and academia and launched in 2015. In 2025 a law against profiting from sorcery accusations and a new action plan followed. Academics estimate about six people a month are killed over such accusations; church groups such as Catholic Caritas help rescue victims and change attitudes, although in 2014 the mainline churches were described as not yet sharing a common approach.",
+        "zh-TW": "2013年兩名婦女因巫術指控身亡的事件受到關注後，政府廢除1971年《巫術法》，在刑法中增訂第299A條。2014年6月，約80位來自政府、公民社會、教會與學界的人士舉辦工作坊，擬定國家行動計畫，並於2015年推行。2025年又通過禁止以巫術指控牟利的法律，並推出新的行動計畫。學者估計每月約有六人因此被殺；天主教明愛等教會團體協助救援受害者並改變觀念，不過在2014年時，主流教會被描述為尚未形成共同的作法。"
+      },
+      "sources": [
+        12,
+        13
+      ]
+    },
+    {
+      "asOf": "2026",
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "기독교 국가 선언 이후의 논쟁",
+        "en": "Debate after the Christian-identity amendment",
+        "zh-TW": "基督教身分入憲後的爭論"
+      },
+      "text": {
+        "ko": "2026년 3월 보도에 따르면 가톨릭 멘디 교구의 도널드 리퍼트 주교는 개정이 상징적일 뿐 교회 생활에 구체적 변화는 없다고 했고, 라에 교구의 로자리오 메네제스 주교는 교회가 개정을 '불필요하고 문제가 있다'며 반대했으며 장기적으로 양심·종교의 자유를 해칠 수 있다고 우려했다. 정부 쪽은 헌법 45조의 종교의 자유가 유지된다고 밝혔다.",
+        "en": "According to a March 2026 report, Bishop Donald Lippert of the Catholic Diocese of Mendi said the amendment had had little practical effect and was more symbolic, while Bishop Rozario Menezes of Lae said the Church had opposed it as \"unnecessary and problematic\" and warned of long-term risks to freedom of conscience and religion. Reports of the government's position say section 45 on freedom of religion remains intact.",
+        "zh-TW": "依2026年3月的報導，天主教門迪教區主教李伯特（Donald Lippert）表示修憲案較偏象徵意義，對教會生活沒有具體影響；拉埃教區主教梅內塞斯（Rozario Menezes）則表示教會曾認為此案「不必要且有問題」，並憂心長遠會影響良心與信仰自由。有關政府立場的報導指出，保障宗教自由的憲法第45條維持不變。"
+      },
+      "sources": [
+        10,
+        9
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "Celebrating 150 years of LMS landing",
+      "publisher": "The National (Papua New Guinea)",
+      "url": "https://www.thenational.com.pg/celebrating-150-years-of-lms-landing/",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 2,
+      "title": "Lest we forget our first missionaries",
+      "publisher": "The National (Papua New Guinea, 2019-10-04)",
+      "url": "https://www.thenational.com.pg/lest-we-forget-our-first-missionaries/",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 3,
+      "title": "Pacific Missionary George Brown 1835–1917 (Margaret Reeson), chapter 14",
+      "publisher": "ANU Press",
+      "url": "https://press-files.anu.edu.au/downloads/press/p191461/html/ch14.html?page=20",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 4,
+      "title": "Flierl, Johann (1858–1947)",
+      "publisher": "Griffith University, Missionaries in Papua New Guinea biographical database",
+      "url": "https://missionaries.griffith.edu.au/biography/flierl-johann-1858-1947",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 5,
+      "title": "A shared story of faith across generations",
+      "publisher": "Lutheran Church of Australia",
+      "url": "https://www.lca.org.au/a-shared-story-of-faith-across-generations/",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 6,
+      "title": "Addendum 21: History of the Anglican Church in PNG",
+      "publisher": "The District Commissioner (thedistrictcommissioner.com)",
+      "url": "https://www.thedistrictcommissioner.com/addendum-21-history-of-the-anglican-church-in-png",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 7,
+      "title": "United Church in Papua New Guinea",
+      "publisher": "World Council of Churches",
+      "url": "https://www.oikoumene.org/member-churches/united-church-in-papua-new-guinea",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 8,
+      "title": "Tok Pisin Bible (Bible Society of Papua New Guinea)",
+      "publisher": "Find.Bible",
+      "url": "https://find.bible/bibles/TPIPNG/",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 9,
+      "title": "Papua New Guinea's parliament amends constitution to declare Christian identity",
+      "publisher": "ConstitutionNet (International IDEA, 2025-03-12)",
+      "url": "https://constitutionnet.org/news/papua-new-guineas-parliament-amends-constitution-declare-christian-identity",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 10,
+      "title": "1 year after Papua New Guinea declared itself Christian, bishops say little has changed",
+      "publisher": "EWTN News (2026-03-19)",
+      "url": "https://www.ewtnnews.com/world/asia-pacific/one-year-after-papua-new-guinea-declared-itself-christian-bishops-say-little-has-changed",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 11,
+      "title": "PNG religious affiliation (census figures from a Melanesian Institute article, National Statistical Office data); copy read on Catholic Reporter PNG blog, original not opened",
+      "publisher": "Catholic Reporter PNG (2014-10-04), reproducing a Melanesian Institute article",
+      "url": "https://catholicreporterpng.wordpress.com/2014/10/04/png-religious-affiliation/",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 12,
+      "title": "Sorcery National Action Plan",
+      "publisher": "Stop Sorcery Violence (stopsorceryviolence.org)",
+      "url": "https://www.stopsorceryviolence.org/the-sorcery-national-action-plan/",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 13,
+      "title": "Breaking the spell: Can PNG end sorcery violence?",
+      "publisher": "ABC Pacific (Australian Broadcasting Corporation)",
+      "url": "https://www.abc.net.au/pacific/programs/politok/politok/106208198",
+      "accessed": "2026-12-11"
+    }
+  ]
+}

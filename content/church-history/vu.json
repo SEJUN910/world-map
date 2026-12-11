@@ -1,0 +1,499 @@
+{
+  "country": "vu",
+  "status": "published",
+  "updated": "2026-12-11",
+  "firstYear": 1848,
+  "title": {
+    "ko": "바누아투 개신교 역사",
+    "en": "Protestant history of Vanuatu",
+    "zh-TW": "萬那杜基督新教歷史"
+  },
+  "summary": {
+    "ko": "1839년 존 윌리엄스의 순교와 1848년 게디의 아네이티움 선교에서 1948년 장로교회 자치, 1980년 독립과 헌법 전문의 기독교 원칙, 2020년 인구조사의 교단별 분포까지 바누아투 개신교의 흐름을 정리했습니다.",
+    "en": "Protestant history in Vanuatu: John Williams's death on Erromango in 1839, Geddie's mission on Aneityum from 1848, the Presbyterian church's autonomy in 1948, independence in 1980 and today's denominational picture.",
+    "zh-TW": "從1839年約翰·威廉斯在埃羅芒阿島遇害、1848年蓋迪在阿尼瓦島（Aneityum）宣教，到1948年長老會自治、1980年獨立與今日各宗派分布，整理萬那杜基督新教的發展。"
+  },
+  "overview": {
+    "ko": [
+      "바누아투(옛 뉴헤브리디스)의 개신교는 19세기 태평양 선교와 함께 들어왔다. 런던선교회의 존 윌리엄스는 1839년 에로망고에 상륙한 직후 목숨을 잃었고, 1848년 노바스코샤 출신 장로교 선교사 존 게디가 아네이티움에 정착하면서 지속적인 선교가 시작됐다. 1849년에는 성공회 멜라네시아 선교회가 출발했고, 존 G. 페이턴 등 스코틀랜드·캐나다·호주·뉴질랜드의 장로교 선교사들이 남쪽 섬들에서 북쪽으로 활동 범위를 넓혔다. 1912년에는 제칠일안식일예수재림교 선교도 시작됐다.",
+      "장로교는 1948년 선교 100주년에 '뉴헤브리디스 장로교회'로 자치를 이뤘고 1980년 독립과 함께 이름이 바뀌었다. 독립운동 지도자 가운데는 성공회 사제 월터 리니처럼 교회 교육을 받은 이들이 많았고, 헌법 전문은 '전통 멜라네시아 가치, 하나님에 대한 믿음, 기독교 원칙'을 언급하면서도 양심과 예배의 자유를 보장한다. 한편 타나 섬에서는 1940년대 존 프럼 운동이 일어나 선교교회를 떠나는 사람들이 나왔다.",
+      "2020년 인구조사에서 장로교가 약 27%로 가장 많았고 재림교(약 15%), 성공회·가톨릭(각 약 12%)이 뒤를 이었다. 다만 인구 조사 수치와 세계종교데이터베이스(WRD) 등의 추정치가 서로 달라 출처를 구분해 읽어야 한다."
+    ],
+    "en": [
+      "Protestantism reached Vanuatu (then the New Hebrides) with the nineteenth-century Pacific missions. John Williams of the London Missionary Society was killed soon after landing on Erromango in 1839; lasting work began when the Nova Scotian Presbyterian John Geddie settled on Aneityum in 1848. The Anglican Melanesian Mission was founded in 1849, and Presbyterian missionaries from Scotland, Canada, Australia and New Zealand, among them John G. Paton, extended the work from the southern islands northwards. Seventh-day Adventist work began in 1912.",
+      "The Presbyterians became autonomous in 1948, the mission's centenary, as the Presbyterian Church of the New Hebrides, a name kept until independence in 1980. Several leaders of the independence movement had church schooling, among them the Anglican priest Walter Lini, and the constitution's preamble speaks of 'traditional Melanesian values, faith in God, and Christian principles' while guaranteeing freedom of conscience and worship. On Tanna, meanwhile, the John Frum movement of the 1940s led many to leave the mission churches.",
+      "In the 2020 census the Presbyterians were the largest denomination at about 27%, followed by Seventh-day Adventists (about 15%) and the Anglican and Catholic churches (about 12% each). Census figures and estimates such as the World Religion Database differ, so sources need to be read separately."
+    ],
+    "zh-TW": [
+      "萬那杜（舊稱新赫布里底群島）的基督新教隨19世紀的太平洋宣教傳入。倫敦傳道會的約翰·威廉斯在1839年登上埃羅芒阿島後不久遇害；1848年新斯科舍的長老會宣教士蓋迪（John Geddie）在阿尼瓦島（Aneityum）定居，持續的宣教工作才展開。1849年聖公會的美拉尼西亞差會成立，來自蘇格蘭、加拿大、澳洲與紐西蘭的長老會宣教士（包括佩頓〔John G. Paton〕）則從南部島嶼向北拓展。1912年，基督復臨安息日會也開始在當地工作。",
+      "長老會在1948年宣教百週年時以「新赫布里底長老會」之名取得自治，此名稱沿用到1980年獨立。獨立運動的領袖中有不少人受過教會教育，例如聖公會神父沃爾特·利尼（Walter Lini）；憲法序言提到「傳統美拉尼西亞價值、對上帝的信仰與基督教原則」，同時保障良心與崇拜自由。另一方面，1940年代塔納島興起約翰·弗拉姆運動，不少人離開了宣教會的教會。",
+      "在2020年人口普查中，長老會約占27%，為最大宗派，其次是基督復臨安息日會（約15%），聖公會與天主教各約12%。普查數字與世界宗教資料庫等估計值並不一致，須分開閱讀。"
+    ]
+  },
+  "events": [
+    {
+      "year": "1839",
+      "from": 1839,
+      "tags": [
+        "mission",
+        "persecution"
+      ],
+      "title": {
+        "ko": "존 윌리엄스, 에로망고에서 목숨을 잃다",
+        "en": "John Williams is killed on Erromango",
+        "zh-TW": "約翰·威廉斯在埃羅芒阿島遇害"
+      },
+      "text": {
+        "ko": "남태평양 여러 섬에서 활동한 런던선교회 선교사 존 윌리엄스는 1839년 11월 20일 동료 제임스 해리스와 함께 에로망고에 상륙한 직후 살해됐다. 에로망고 쪽 자료는 백단향 상인들이 앞서 저지른 잘못에 분노한 주민들이 외국인의 유입을 막으려 했다고 설명한다.",
+        "en": "John Williams, a London Missionary Society missionary who had worked across the South Pacific, was killed with his colleague James Harris shortly after landing on Erromango on 20 November 1839. An Erromango account says the killers were angered by earlier wrongs committed by sandalwood traders and wanted to stop more foreigners from coming.",
+        "zh-TW": "曾在南太平洋各島工作的倫敦傳道會宣教士約翰·威廉斯，於1839年11月20日與同工詹姆斯·哈里斯登上埃羅芒阿島後不久遇害。埃羅芒阿方面的說明指出，殺害者是因為先前檀香木商人的惡行而憤怒，想阻止更多外國人前來。"
+      },
+      "sources": [
+        1,
+        2
+      ]
+    },
+    {
+      "year": "1848–1863",
+      "from": 1848,
+      "to": 1863,
+      "tags": [
+        "mission",
+        "bible"
+      ],
+      "title": {
+        "ko": "게디의 아네이티움 선교와 아네이티움어 신약",
+        "en": "Geddie on Aneityum and the Aneityumese New Testament",
+        "zh-TW": "蓋迪在阿尼瓦島的宣教與阿尼瓦語新約"
+      },
+      "text": {
+        "ko": "스코틀랜드계 캐나다인 장로교 선교사 존 게디는 1848년 7월 29일 아이작 아치볼드와 함께 아네이티움에 닿았다. 그는 아네이티움어로 성경 일부를 옮기기 시작했고 신약 전체는 런던에서 인쇄돼 1863년 첫 부수가 섬에 도착했다. 1850년대 중반에는 섬 주민의 절반 넘게가 기독교인이라고 그는 추산했다.",
+        "en": "The Scots-Canadian Presbyterian missionary John Geddie reached Aneityum with Isaac Archibald on 29 July 1848. He began translating parts of the Bible into Aneityumese, the New Testament was printed in London, and the first copies reached the island in 1863. By the mid-1850s he estimated that more than half the islanders were Christian.",
+        "zh-TW": "蘇格蘭裔加拿大長老會宣教士約翰·蓋迪（John Geddie）與艾薩克·阿奇博爾德於1848年7月29日抵達阿尼瓦島。他開始把部分聖經譯成阿尼瓦語，新約全書在倫敦印刷，第一批書於1863年運抵該島。他估計到1850年代中期，島上一半以上居民已是基督徒。"
+      },
+      "sources": [
+        3
+      ]
+    },
+    {
+      "year": "1849",
+      "from": 1849,
+      "tags": [
+        "mission",
+        "founding"
+      ],
+      "title": {
+        "ko": "성공회 멜라네시아 선교회의 출범",
+        "en": "The Anglican Melanesian Mission is founded",
+        "zh-TW": "聖公會美拉尼西亞差會成立"
+      },
+      "text": {
+        "ko": "뉴질랜드의 초대 주교 조지 셀윈이 1849년 서태평양 선교를 위해 멜라네시아 선교회를 세웠다. 선교회는 훗날 뱅크스 제도의 모타 섬(현 바누아투)에 행정 중심지를 두었고, 모타어는 선교회의 공용어가 됐다. 1861년 패터슨이 멜라네시아의 초대 주교로 서품됐다.",
+        "en": "George Selwyn, the first Bishop of New Zealand, founded the Melanesian Mission in 1849 to work in the western Pacific. It later set up an administrative centre on Mota in the Banks Islands, now part of Vanuatu, and the Mota language became the mission's lingua franca. John Coleridge Patteson was consecrated the first Bishop of Melanesia in 1861.",
+        "zh-TW": "紐西蘭首任主教喬治·塞爾溫（George Selwyn）於1849年創立美拉尼西亞差會，在西太平洋宣教。差會後來在班克斯群島（今萬那杜）的莫塔島設立行政中心，莫塔語成為差會的通用語。1861年，帕特森（John Coleridge Patteson）受任為首任美拉尼西亞主教。"
+      },
+      "sources": [
+        5,
+        11
+      ]
+    },
+    {
+      "year": "1858–1899",
+      "from": 1858,
+      "to": 1899,
+      "tags": [
+        "mission",
+        "bible"
+      ],
+      "title": {
+        "ko": "페이턴의 타나·아니와 선교",
+        "en": "John G. Paton on Tanna and Aniwa",
+        "zh-TW": "佩頓在塔納島與阿尼瓦島宣教"
+      },
+      "text": {
+        "ko": "스코틀랜드 개혁장로교 선교사 존 G. 페이턴은 1858년 11월 5일 타나에 상륙했으나 아내와 아들을 잃고 적대 속에서 섬을 떠나야 했다. 그는 1866년 가까운 아니와에 선교지를 세우고 현지어를 문자로 옮겼으며, 아니와어 신약은 1899년 인쇄됐다. 페이턴의 기록에 따르면 이 무렵 섬 전체가 기독교를 믿게 됐다.",
+        "en": "John G. Paton, a Reformed Presbyterian missionary from Scotland, landed on Tanna on 5 November 1858 but lost his wife and infant son there and had to leave amid hostility. In 1866 he founded a station on nearby Aniwa, put the local language into writing, and saw an Aniwan New Testament printed in 1899. By then, according to the biographical account, the whole island professed Christianity.",
+        "zh-TW": "蘇格蘭改革宗長老會宣教士約翰·G·佩頓（John G. Paton）於1858年11月5日登上塔納島，但在那裡失去妻子與幼子，並在敵意中被迫離開。1866年他在鄰近的阿尼瓦島（Aniwa）設立宣教站，將當地語言文字化，阿尼瓦語新約於1899年印行。據傳記資料，到那時全島都已信奉基督教。"
+      },
+      "sources": [
+        4
+      ]
+    },
+    {
+      "year": "1861",
+      "from": 1861,
+      "tags": [
+        "persecution",
+        "mission"
+      ],
+      "title": {
+        "ko": "에로망고에서 고든 부부 피살",
+        "en": "The Gordons are killed on Erromango",
+        "zh-TW": "戈登夫婦在埃羅芒阿島遇害"
+      },
+      "text": {
+        "ko": "노바스코샤 출신 장로교 선교사 조지 고든과 아내 엘런은 1861년 5월 20일 에로망고의 딜런스 만에서 살해됐다. 윌리엄스가 숨진 곳과 같은 곳이다. 이후 그의 동생 제임스 고든이 1864년 에로망고에 와 사역했으나 1872년 피살됐다.",
+        "en": "The Nova Scotian Presbyterian missionary George Gordon and his wife Ellen were killed at Dillons Bay on Erromango on 20 May 1861, the same bay where Williams had died. His brother James D. Gordon came to Erromango in 1864 and worked there until he too was killed in 1872.",
+        "zh-TW": "新斯科舍的長老會宣教士喬治·戈登與妻子艾倫於1861年5月20日在埃羅芒阿島的狄龍灣遇害，即威廉斯當年遇害的海灣。他的弟弟詹姆斯·戈登於1864年來到埃羅芒阿島工作，1872年同樣遇害。"
+      },
+      "sources": [
+        6,
+        17
+      ]
+    },
+    {
+      "year": "1912",
+      "from": 1912,
+      "tags": [
+        "mission",
+        "founding"
+      ],
+      "title": {
+        "ko": "제칠일안식일예수재림교의 선교 시작",
+        "en": "Seventh-day Adventist work begins",
+        "zh-TW": "基督復臨安息日會開始宣教"
+      },
+      "text": {
+        "ko": "재림교는 1911년 뉴헤브리디스 선교를 결정했고, 1912년 칼빈 파커 부부와 해럴드 카 부부가 의료 활동을 시작해 1913년 아친 섬에 터를 마련했다. 첫 세례는 1923년에 있었고, 1927년 아오레 훈련학교가 문을 열었다. 1950년까지 교인은 전쟁 전 수준인 약 500명을 회복했다.",
+        "en": "The Adventists decided in 1911 to open work in the New Hebrides; in 1912 Calvin and Myrtle Parker and Harold and Clara Carr began medical work, and in 1913 they bought a property on Atchin. The first baptisms took place in 1923, and the Aore Training School opened in 1927. By 1950 membership had regained its pre-war level of about 500.",
+        "zh-TW": "復臨安息日會於1911年決定在新赫布里底開展工作；1912年帕克（Calvin與Myrtle Parker）夫婦與卡爾（Harold與Clara Carr）夫婦開始醫療工作，1913年在阿欽島購得土地。首次洗禮在1923年舉行，1927年成立奧雷訓練學校。到1950年，信徒人數恢復到戰前的約500人。"
+      },
+      "sources": [
+        7
+      ]
+    },
+    {
+      "year": "1941–1957",
+      "from": 1941,
+      "to": 1957,
+      "tags": [
+        "split_union",
+        "politics"
+      ],
+      "title": {
+        "ko": "타나의 존 프럼 운동",
+        "en": "The John Frum movement on Tanna",
+        "zh-TW": "塔納島的約翰·弗拉姆運動"
+      },
+      "text": {
+        "ko": "타나 섬의 존 프럼 운동은 1930년대 후반에는 이미 존재했다. 1941년 추종자들은 돈을 버리고 선교교회·학교·농장을 떠나 전통 의례로 돌아갔으며, 이들 대부분은 장로교인이었다. 식민 당국은 지도자들을 체포·유배했고 1957년에는 '타나 군대'를 진압했다. 이 운동은 개신교가 아닌 토착 종교 운동으로 본다.",
+        "en": "The John Frum movement on Tanna existed by the late 1930s. In 1941 followers gave up money, left mission churches, schools and plantations and returned to traditional ceremonies; most had been Presbyterians. The colonial authorities arrested and exiled leaders and in 1957 moved against the 'Tanna Army'. The movement is an indigenous religion, not a Protestant body.",
+        "zh-TW": "塔納島的約翰·弗拉姆運動至遲在1930年代後期已經存在。1941年，追隨者放棄金錢，離開宣教會的教會、學校與農場，回到傳統儀式，其中多數原本是長老會信徒。殖民當局逮捕並流放領袖，1957年又對「塔納軍」採取行動。此運動屬本土宗教運動，不是基督新教團體。"
+      },
+      "sources": [
+        8,
+        13
+      ]
+    },
+    {
+      "year": "1948",
+      "from": 1948,
+      "tags": [
+        "founding",
+        "split_union"
+      ],
+      "title": {
+        "ko": "뉴헤브리디스 장로교회의 자치",
+        "en": "The Presbyterian Church becomes autonomous",
+        "zh-TW": "長老會取得自治"
+      },
+      "text": {
+        "ko": "선교 100주년인 1948년 뉴헤브리디스 장로교선교회 시노드가 책임을 현지 지도부에 넘기면서 장로교회가 출범했다. 교회는 1980년 독립까지 '뉴헤브리디스 장로교회'로 불렸다. 세계교회협의회(WCC)에는 1961년부터 회원이다.",
+        "en": "In 1948, the mission's centenary, the New Hebrides Presbyterian Mission Synod handed responsibility to local leaders and the Presbyterian church was inaugurated. It was called the Presbyterian Church of the New Hebrides until independence in 1980. It has been a member of the World Council of Churches since 1961.",
+        "zh-TW": "1948年宣教百週年，新赫布里底長老會宣教會議把責任移交給本地領袖，長老會正式成立，直到1980年獨立前稱為「新赫布里底長老會」。該會自1961年起是普世教會協會（WCC）的成員。"
+      },
+      "sources": [
+        9,
+        10
+      ]
+    },
+    {
+      "year": "1971–1980",
+      "from": 1971,
+      "to": 1980,
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "독립과 헌법 전문의 기독교 원칙",
+        "en": "Independence and the Christian principles in the constitution",
+        "zh-TW": "獨立與憲法序言中的基督教原則"
+      },
+      "text": {
+        "ko": "1971년 기독교로 개종한 현지인들이 뉴헤브리디스 민족당(후의 바누아쿠 당)을 만들었다. 성공회 사제 월터 리니가 1980년 7월 30일 독립 바누아투의 첫 총리가 됐고, 독립 주간에는 교회 예배와 전통 의례가 함께 열렸다. 헌법 전문은 '전통 멜라네시아 가치, 하나님에 대한 믿음, 기독교 원칙'을 명시하며 5조는 양심과 예배의 자유를 보장한다.",
+        "en": "In 1971 ni-Vanuatu Christian converts founded the New Hebrides National Party, later the Vanua'aku Pati. The Anglican priest Walter Lini became the first prime minister of independent Vanuatu on 30 July 1980, and Independence Week combined church services with custom ceremonies. The constitution's preamble names 'traditional Melanesian values, faith in God, and Christian principles', while Article 5 guarantees freedom of conscience and worship.",
+        "zh-TW": "1971年，皈信基督教的本地人創立新赫布里底民族黨（後來的瓦努阿庫黨）。聖公會神父沃爾特·利尼於1980年7月30日成為獨立後萬那杜的首任總理，獨立週期間教會禮拜與傳統儀式並行。憲法序言載明「傳統美拉尼西亞價值、對上帝的信仰與基督教原則」，第5條則保障良心與崇拜自由。"
+      },
+      "sources": [
+        12,
+        13,
+        14
+      ]
+    },
+    {
+      "year": "1975",
+      "from": 1975,
+      "tags": [
+        "founding",
+        "politics"
+      ],
+      "title": {
+        "ko": "멜라네시아 성공회 관구의 독립과 바누아투 교구",
+        "en": "The Church of Melanesia becomes a province; Diocese of Vanuatu",
+        "zh-TW": "美拉尼西亞聖公會成為教省與萬那杜教區"
+      },
+      "text": {
+        "ko": "멜라네시아 성공회는 1975년 독립된 관구가 됐고, 같은 해 뉴헤브리디스(오늘의 바누아투)와 누벨칼레도니를 담당하는 교구가 세워졌다. 1996년에는 뱅크스·토레스 교구가 더해졌다.",
+        "en": "The Church of Melanesia became a province of its own in 1975, and in the same year a diocese covering the New Hebrides (now Vanuatu) and New Caledonia was created. The Diocese of Banks and Torres followed in 1996.",
+        "zh-TW": "美拉尼西亞聖公會於1975年成為獨立的教省，同年設立涵蓋新赫布里底（今萬那杜）與新喀里多尼亞的教區。班克斯與托雷斯教區則在1996年增設。"
+      },
+      "sources": [
+        11
+      ]
+    },
+    {
+      "year": "2009",
+      "from": 2009,
+      "tags": [
+        "social",
+        "politics"
+      ],
+      "title": {
+        "ko": "에로망고의 화해 의식",
+        "en": "The reconciliation ceremony on Erromango",
+        "zh-TW": "埃羅芒阿島的和解儀式"
+      },
+      "text": {
+        "ko": "2009년 11월 20일 존 윌리엄스의 후손과 에로망고 사람들이 윌리엄스 피살 170년 만에 화해 의식을 가졌다. 에로망고 문화협회가 지원한 이 행사는 윌리엄스의 캐나다 후손이 그가 모은 유물을 브리티시컬럼비아대학교 인류학박물관에 기증한 일이 계기가 됐다. 윌리엄스가 상륙한 딜런스 만은 윌리엄스 만으로 이름이 바뀌었다.",
+        "en": "On 20 November 2009, about 170 years after Williams's death, his descendants and the people of Erromango held a reconciliation ceremony. Supported by the Erromango Cultural Association, it grew out of a donation by Williams's Canadian descendants of items he had collected to the University of British Columbia's Museum of Anthropology. Dillons Bay, where he landed, was renamed Williams Bay.",
+        "zh-TW": "2009年11月20日，在威廉斯遇害約170年後，他的後裔與埃羅芒阿島居民舉行和解儀式。這場儀式由埃羅芒阿文化協會支持，起因是威廉斯的加拿大後裔把他收集的文物捐給不列顛哥倫比亞大學人類學博物館。他當年登陸的狄龍灣因而改名為威廉斯灣。"
+      },
+      "sources": [
+        2,
+        1
+      ]
+    }
+  ],
+  "issues": [
+    {
+      "asOf": "2020",
+      "tags": [
+        "statistics"
+      ],
+      "title": {
+        "ko": "2020년 인구조사의 교단별 분포",
+        "en": "Denominations in the 2020 census",
+        "zh-TW": "2020年人口普查的宗派分布"
+      },
+      "text": {
+        "ko": "2020년 인구조사를 요약한 백과사전 자료에 따르면 장로교 27.2%, 제칠일안식일예수재림교 14.8%, 성공회 12%, 가톨릭 12.1%, 하나님의성회 4.9%, 닐 토머스 사역 3.2%, 사도교회 2.3%였고, 전통 신앙을 가진 사람도 많았다. 장로교가 최대 교단이고 재림교가 두 번째다.",
+        "en": "A reference summary of the 2020 census gives Presbyterian 27.2%, Seventh-day Adventist 14.8%, Anglican 12%, Roman Catholic 12.1%, Assemblies of God 4.9%, Neil Thomas Ministry 3.2% and Apostolic 2.3%, with many others keeping traditional beliefs. The Presbyterians are the largest denomination and the Adventists the second.",
+        "zh-TW": "據一份概述2020年人口普查的百科資料，長老會占27.2%、基督復臨安息日會14.8%、聖公會12%、天主教12.1%、神召會4.9%、尼爾·湯瑪斯事工3.2%、使徒教會2.3%，另有許多人保有傳統信仰。長老會是最大宗派，復臨安息日會居次。"
+      },
+      "sources": [
+        15,
+        13
+      ]
+    },
+    {
+      "asOf": "2025",
+      "tags": [
+        "statistics"
+      ],
+      "title": {
+        "ko": "출처마다 다른 추정치",
+        "en": "Estimates that differ by source",
+        "zh-TW": "各來源估計值不一"
+      },
+      "text": {
+        "ko": "세계종교데이터베이스(2025년)는 기독교인을 93.39%, 그중 개신교 66.33%, 독립교회 15.49%, 가톨릭 18.29%로 제시한다. ARDA 요약이 인용한 미국 국무부 보고서의 서술형 추정은 장로교 약 32%, 가톨릭 약 13%, 성공회 약 13%, 재림교 약 11%로, 인구조사나 WRD 수치와 맞지 않으므로 합쳐 읽을 수 없다.",
+        "en": "The World Religion Database (2025) puts Christians at 93.39%, of whom Protestants 66.33%, independents 15.49% and Catholics 18.29%. The narrative estimate in the ARDA profile, attributed to the US State Department report, gives about 32% Presbyterian, 13% Catholic, 13% Anglican and 11% Adventist; these do not match the census or WRD figures and cannot be combined.",
+        "zh-TW": "世界宗教資料庫（2025年）估計基督徒占93.39%，其中新教66.33%、獨立教會15.49%、天主教18.29%。ARDA資料中引用美國國務院報告的敘述性估計為長老會約32%、天主教約13%、聖公會約13%、復臨安息日會約11%，與普查及WRD數字不符，不能混合閱讀。"
+      },
+      "sources": [
+        16
+      ]
+    },
+    {
+      "asOf": "2022",
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "헌법의 기독교 원칙과 종교의 자유",
+        "en": "Christian principles in the constitution and religious freedom",
+        "zh-TW": "憲法中的基督教原則與宗教自由"
+      },
+      "text": {
+        "ko": "헌법 전문은 기독교 원칙을 언급하지만 5조는 양심과 예배의 자유를 보장하며 종교·전통 신앙에 따른 차별을 금한다. 위키백과 요약에 따르면 2016년 이후 일부 공직자가 바누아투를 기독교 국가로 규정하는 데 관심을 보였으나 2022년 말까지 국교는 없었고, 종교 단체는 등록해야 하나 실제로 시행되지 않는다.",
+        "en": "The preamble refers to Christian principles, but Article 5 guarantees freedom of conscience and worship and bars discrimination on the grounds of religious or traditional beliefs. According to a Wikipedia summary, some officials have expressed interest since 2016 in defining Vanuatu as a Christian country, but there was no state religion as of the end of 2022, and religious groups must register though this is not enforced.",
+        "zh-TW": "憲法序言提到基督教原則，但第5條保障良心與崇拜自由，並禁止以宗教或傳統信仰為由歧視。據維基百科的整理，2016年起有些官員表示有意把萬那杜界定為基督教國家，但截至2022年底仍無國教；宗教團體須登記，但實際上並未執行。"
+      },
+      "sources": [
+        14,
+        13
+      ]
+    },
+    {
+      "asOf": "2020",
+      "tags": [
+        "social"
+      ],
+      "title": {
+        "ko": "탄나의 존 프럼 축제",
+        "en": "The John Frum festival on Tanna",
+        "zh-TW": "塔納島的約翰·弗拉姆節"
+      },
+      "text": {
+        "ko": "존 프럼 운동은 지금도 타나에서 이어지며 해마다 2월 15일 존 프럼 축제를 연다. 추종자는 존 프럼이 돌아와 물질적 필요를 채워 줄 것이라고 믿는다. 이 운동은 개신교가 아니며, 교세는 출처에 따라 다르다.",
+        "en": "The John Frum movement continues on Tanna and holds its festival every year on 15 February. Followers believe John Frum will return and meet their material needs. It is not a Protestant body, and estimates of its size differ by source.",
+        "zh-TW": "約翰·弗拉姆運動至今仍在塔納島延續，每年2月15日舉行約翰·弗拉姆節。追隨者相信約翰·弗拉姆將會回來，滿足他們的物質需求。此運動不屬基督新教，其規模各來源估計不一。"
+      },
+      "sources": [
+        15,
+        8
+      ]
+    },
+    {
+      "asOf": "2006",
+      "tags": [
+        "statistics"
+      ],
+      "title": {
+        "ko": "장로교회의 규모",
+        "en": "The size of the Presbyterian Church",
+        "zh-TW": "長老會的規模"
+      },
+      "text": {
+        "ko": "세계교회협의회 소개 페이지는 바누아투 장로교회의 신자를 약 7만 8,000명, 목사 200명, 회중 400곳으로 소개한다. 위키백과는 이 수치를 2006년 1월 1일 기준으로 적고, 6개 노회에 450개 가정 모임이 있었다고 한다.",
+        "en": "The World Council of Churches page on the Presbyterian Church of Vanuatu gives about 78,000 members, 200 pastors and 400 congregations. Wikipedia dates the figures to 1 January 2006 and adds 450 house fellowships in six presbyteries.",
+        "zh-TW": "普世教會協會介紹萬那杜長老會時，列出約7萬8,000名會友、200位牧師與400個會眾。維基百科把這些數字標為2006年1月1日的資料，並補充當時有六個牧區、450個家庭團契。"
+      },
+      "sources": [
+        10,
+        9
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "John Williams (missionary)",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/John_Williams_(missionary)",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 2,
+      "title": "Reconciliation with the descendants of Rev. John Williams",
+      "publisher": "Erromango Cultural Association (erromango.org)",
+      "url": "https://www.erromango.org/reconciliation-with-the-descendants-of-rev-john-williams/",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 3,
+      "title": "John Geddie (missionary)",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/John_Geddie_(missionary)",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 4,
+      "title": "John Gibson Paton",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/John_Gibson_Paton",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 5,
+      "title": "Melanesian Mission",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Melanesian_Mission",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 6,
+      "title": "Erromango",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Erromango",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 7,
+      "title": "Vanuatu",
+      "publisher": "Adventist Heritage Centre (General Conference of Seventh-day Adventists)",
+      "url": "https://heritage.adventistchurch.com/vanuatu/",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 8,
+      "title": "Jon Frum",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Jon_Frum",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 9,
+      "title": "Presbyterian Church of Vanuatu",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Presbyterian_Church_of_Vanuatu",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 10,
+      "title": "Presbyterian Church of Vanuatu",
+      "publisher": "World Council of Churches",
+      "url": "https://www.oikoumene.org/member-churches/presbyterian-church-of-vanuatu",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 11,
+      "title": "Church of Melanesia",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Church_of_Melanesia",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 12,
+      "title": "Walter Lini",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Walter_Lini",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 13,
+      "title": "Religion in Vanuatu",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Religion_in_Vanuatu",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 14,
+      "title": "Vanuatu's Constitution of 1980 with Amendments through 2013",
+      "publisher": "Constitute Project",
+      "url": "https://www.constituteproject.org/constitution/Vanuatu_2013",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 15,
+      "title": "Vanuatu",
+      "publisher": "EBSCO Research Starters",
+      "url": "https://www.ebsco.com/research-starters/geography-and-cartography/vanuatu/",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 16,
+      "title": "National Profiles: Vanuatu",
+      "publisher": "The Association of Religion Data Archives (World Religion Database)",
+      "url": "https://www.thearda.com/world-religion/national-profiles?u=237c",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 17,
+      "title": "James Gordon (missionary)",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/James_Gordon_(missionary)",
+      "accessed": "2026-12-11"
+    }
+  ]
+}

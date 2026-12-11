@@ -1,0 +1,231 @@
+{
+  "country": "pw",
+  "status": "published",
+  "updated": "2026-12-11",
+  "firstYear": 1906,
+  "title": {
+    "ko": "팔라우 개신교 역사",
+    "en": "Protestant history of Palau",
+    "zh-TW": "帛琉基督新教歷史"
+  },
+  "summary": {
+    "ko": "1906년 독일 리벤첼 선교회의 사역 시작부터 1964년 팔라우어 신약성경, 안식교 학교 설립, 오늘날 복음주의 교회가 인구의 약 4분의 1을 차지하는 현황까지 정리했습니다.",
+    "en": "From the Liebenzell Mission's work beginning in 1906 to the 1964 Palauan New Testament, Adventist schools, and an evangelical church that makes up about a quarter of the population today.",
+    "zh-TW": "從1906年德國利本采爾差會開始工作，到1964年帛琉語新約聖經、安息日會學校，以及今日約占人口四分之一的福音派教會，整理帛琉基督新教的發展。"
+  },
+  "overview": {
+    "ko": [
+      "팔라우의 개신교는 독일 통치기인 1906년 독일 복음주의 리벤첼 선교회가 남태평양(추크, 모틀록 제도, 팔라우, 폰페이, 야프) 사역을 시작하면서 들어왔다. 이 선교회의 열매로 코로르 복음교회(Koror Evangelical Church)가 알려져 있다. 팔라우 사회에서는 가톨릭이 다수이고, 개신교는 복음주의 계열을 중심으로 안식교, 하나님의성회, 침례교 등이 뒤를 잇는다.",
+      "팔라우 고유의 모데크게이(Modekngei)는 1910년대 중반 이후 퍼진 토착 종교로, 그리스도교와 전통 신앙이 섞인 운동이다. 개신교로 분류하지 않으므로 이 기록에서는 배경으로만 다룬다. 1964년 리벤첼 선교회의 힐데가르트 티엠이 번역한 팔라우어 신약성경이 나왔고, 안식교는 1953년 코로르에 초등학교, 1963년 바벨다오브 섬에 학원을 열었다.",
+      "2020년 인구조사에서 가톨릭은 약 47%, 복음주의는 약 25%, 안식교는 약 5%, 모데크게이는 약 5%로 보고됐다. 헌법은 신앙의 자유를 보장하고, 종교 단체가 운영하는 일부 학교에는 국가 지원이 있다. 이 기록은 팔라우 개신교에 관해 열어볼 수 있었던 자료가 많지 않아 사건 수가 적다."
+    ],
+    "en": [
+      "Protestantism reached Palau in 1906, under German rule, when the German evangelical Liebenzell Mission began work in the South Seas (Chuuk, the Mortlock Islands, Palau, Pohnpei and Yap). Operation World describes the Koror Evangelical Church as the fruit of that mission. Catholics are the largest group in Palau; Protestants are led by the evangelical churches, followed by Seventh-day Adventists, Assemblies of God and Baptists.",
+      "Modekngei, Palau's own religion, spread from the mid-1910s and mixes Christian and traditional beliefs. It is not counted as Protestant here and appears only as background. The Palauan New Testament, translated by the Liebenzell missionary Hildegard Thiem, appeared in 1964, and Seventh-day Adventists opened an elementary school in Koror in 1953 and an academy on Babeldaob in 1963.",
+      "In the 2020 census, Catholics were reported at about 47%, evangelicals at about 25%, Seventh-day Adventists at about 5% and Modekngei at about 5%. The constitution protects religious freedom, and some religious schools receive state funding. Few sources on Palau's Protestant history could be opened, so the number of events here is small."
+    ],
+    "zh-TW": [
+      "基督新教於1906年德國統治時期傳入帛琉，當年德國福音派的利本采爾差會（Liebenzell Mission）開始在南太平洋（楚克、莫特洛克群島、帛琉、波納佩與雅浦）工作。《為世界禱告》（Operation World）稱科羅爾福音教會是該差會工作的果子。帛琉以天主教徒最多，基督新教以福音派為主，其後依序有安息日會、神召會與浸信會。",
+      "帛琉本土宗教莫德克蓋（Modekngei）自1910年代中期起流傳，混合了基督教與傳統信仰；本文不把它算作基督新教，只作為背景提及。1964年，利本采爾差會的蒂姆（Hildegard Thiem）翻譯的帛琉語新約聖經問世；安息日會則於1953年在科羅爾開辦小學，1963年在巴伯爾索普島開辦學院。",
+      "2020年人口普查中，天主教徒約占47%，福音派約25%，安息日會約5%，莫德克蓋約5%。憲法保障宗教自由，部分宗教學校可獲政府經費。由於能開啟的帛琉基督新教史料有限，本文所列事件不多。"
+    ]
+  },
+  "events": [
+    {
+      "year": "1906",
+      "from": 1906,
+      "tags": [
+        "mission"
+      ],
+      "title": {
+        "ko": "리벤첼 선교회의 남태평양 사역 시작",
+        "en": "The Liebenzell Mission begins work in the South Seas",
+        "zh-TW": "利本采爾差會開始南太平洋工作"
+      },
+      "text": {
+        "ko": "독일 복음주의 리벤첼 선교회는 독일이 다스리던 시기인 1906년 추크, 모틀록 제도, 팔라우, 폰페이, 야프에서 사역을 시작했다. 미크로네시아 세미나(Micronesian Seminar)의 사진 자료는 이 선교사들이 20세기 초 추크, 야프, 팔라우에서 일했다고 설명한다. 코로르 복음교회는 이 선교회의 열매로 소개된다.",
+        "en": "The German evangelical Liebenzell Mission began work in the South Seas in 1906, under German rule, in Chuuk, the Mortlock Islands, Palau, Pohnpei and Yap. A Micronesian Seminar photo record says these missionaries worked in Chuuk, Yap and Palau in the early 1900s. The Koror Evangelical Church is described as the fruit of this mission.",
+        "zh-TW": "德國福音派的利本采爾差會在德國統治時期的1906年，開始在楚克、莫特洛克群島、帛琉、波納佩與雅浦工作。密克羅尼西亞研討會（Micronesian Seminar）的照片資料說明，這些宣教士在20世紀初於楚克、雅浦與帛琉工作。科羅爾福音教會被稱為該差會工作的果子。"
+      },
+      "sources": [
+        1,
+        2,
+        6
+      ]
+    },
+    {
+      "year": "1915",
+      "from": 1915,
+      "tags": [
+        "founding"
+      ],
+      "title": {
+        "ko": "토착 종교 모데크게이의 등장 (배경)",
+        "en": "The Modekngei movement emerges (background)",
+        "zh-TW": "本土宗教莫德克蓋興起（背景）"
+      },
+      "text": {
+        "ko": "위키백과는 모데크게이가 1915년경 바벨다오브 출신의 타마닷(Tamadad)이 시작해 팔라우 전역에 퍼졌다고 적는다. 팔라우의 전통 신앙과 그리스도교가 섞인 종교로, 신자는 예수 그리스도를 구원자로 받아들이면서 전통 의례를 지킨다고 한다. 이 기록은 모데크게이를 개신교로 보지 않는다.",
+        "en": "Wikipedia says Modekngei was started around 1915 by Tamadad, a native of Babeldaob, and spread across Palau. It is a religion that mixes traditional Palauan belief with Christianity, and its followers are said to accept Jesus Christ as saviour while keeping traditional rituals. It is not counted as Protestant here.",
+        "zh-TW": "維基百科記載，莫德克蓋約於1915年由來自巴伯爾索普島的塔瑪達德（Tamadad）創立，並傳遍帛琉。它混合帛琉傳統信仰與基督教，據說信徒接受耶穌基督為救主，同時保留傳統儀式。本文不把它算作基督新教。"
+      },
+      "sources": [
+        3,
+        7
+      ]
+    },
+    {
+      "year": "1953–1963",
+      "from": 1953,
+      "to": 1963,
+      "tags": [
+        "social"
+      ],
+      "title": {
+        "ko": "안식교의 학교 설립",
+        "en": "Seventh-day Adventists open schools",
+        "zh-TW": "安息日會開辦學校"
+      },
+      "text": {
+        "ko": "괌-미크로네시아 선교회(안식교) 팔라우 페이지에 따르면 팔라우 안식교 초등학교가 1953년 코로르에서 문을 열었고, 팔라우 미션 아카데미가 1963년 바벨다오브 섬에 세워졌다. 같은 페이지는 안식교가 팔라우에 교회 7곳과 학교 2곳을 두고 있다고 적지만, 자료 연도는 밝히지 않았다.",
+        "en": "According to the Palau page of the Guam-Micronesia Mission of the Seventh-day Adventist Church, the Palau Seventh-day Adventist Elementary School opened in Koror in 1953 and Palau Mission Academy was established on Babeldaob in 1963. The same page says the church has seven churches and two schools in Palau, without giving the year of that count.",
+        "zh-TW": "據安息日會關島－密克羅尼西亞區會的帛琉頁面，帛琉安息日會小學於1953年在科羅爾開辦，帛琉宣道學院（Palau Mission Academy）於1963年在巴伯爾索普島設立。同一頁面稱該會在帛琉有7間教會與2所學校，但未註明資料年份。"
+      },
+      "sources": [
+        4
+      ]
+    },
+    {
+      "year": "1964–2004",
+      "from": 1964,
+      "to": 2004,
+      "tags": [
+        "bible"
+      ],
+      "title": {
+        "ko": "팔라우어 신약성경과 완역 성경",
+        "en": "The Palauan New Testament and the full Bible",
+        "zh-TW": "帛琉語新約聖經與全本聖經"
+      },
+      "text": {
+        "ko": "팔라우어 신약성경은 1964년 처음 출간됐고 1967년과 1977년에 다시 인쇄됐다. 리벤첼 선교회의 힐데가르트 티엠이 파울루스 수브리스 에르망의 도움을 받아 번역했고, 미크로네시아 성서공회가 펴냈다. 같은 목록에는 2004년 날짜의 완역 성경이 올라 있으나 번역자와 출판사 정보는 없다.",
+        "en": "The Palauan New Testament was first published in 1964, with reprints in 1967 and 1977. It was translated by Hildegard Thiem of the Liebenzell Mission, assisted by Paulus Subris Ermang, and published by the Bible Society of Micronesia. The same catalogue lists a complete Bible dated 2004, without translator or publisher details.",
+        "zh-TW": "帛琉語新約聖經於1964年首次出版，1967年與1977年重印。譯者是利本采爾差會的蒂姆（Hildegard Thiem），由保羅斯・蘇布里斯・埃爾芒（Paulus Subris Ermang）協助，由密克羅尼西亞聖經公會出版。同一目錄還列有2004年的全本聖經，但沒有譯者與出版者資料。"
+      },
+      "sources": [
+        5
+      ]
+    }
+  ],
+  "issues": [
+    {
+      "asOf": "2020",
+      "tags": [
+        "statistics"
+      ],
+      "title": {
+        "ko": "2020년 인구조사의 종교 구성",
+        "en": "Religious make-up in the 2020 census",
+        "zh-TW": "2020年人口普查的宗教組成"
+      },
+      "text": {
+        "ko": "인본주의국제기구(Humanists International)의 『사상의 자유 보고서』는 2020년 인구조사를 인용해 가톨릭 47%, 복음주의 25%, 안식교 5%, 이슬람 5%, 모데크게이 5%로 적었다. 종교를 묻는 질문이 주관식이었고 무종교 응답은 '기타'로 분류돼 무종교 인구는 알 수 없다고 한다.",
+        "en": "Citing the 2020 census, the Humanists International Freedom of Thought Report gives 47% Catholic, 25% evangelical, 5% Seventh-day Adventist, 5% Muslim and 5% Modekngei. The religion question was open-ended and those with no belief were coded as 'other', so the number of non-religious people cannot be determined.",
+        "zh-TW": "國際人文主義者組織（Humanists International）的《思想自由報告》引用2020年人口普查，列出天主教47%、福音派25%、安息日會5%、伊斯蘭5%、莫德克蓋5%。宗教題為開放式提問，無信仰者被歸入「其他」，因此無法得知無宗教人口。"
+      },
+      "sources": [
+        7
+      ]
+    },
+    {
+      "asOf": "2015",
+      "tags": [
+        "statistics"
+      ],
+      "title": {
+        "ko": "복음주의 비율과 명목 신앙 문제",
+        "en": "Evangelical share and nominalism",
+        "zh-TW": "福音派比例與名義信徒問題"
+      },
+      "text": {
+        "ko": "오퍼레이션 월드(Operation World)는 팔라우에서 그리스도교인이 95.9%, 복음주의자가 23.9%라고 적으면서 명목상의 신앙이 널리 퍼져 있다고 평가한다. 이 글은 2010년판 『오퍼레이션 월드』와 2015년 『Pray for the World』를 바탕으로 한다. 같은 글은 하나님의성회의 사역이 작지만 자라고 있다고 소개한다.",
+        "en": "Operation World gives Christians as 95.9% of the population of Palau and evangelicals as 23.9%, and says nominalism is widespread. The text is adapted from the 2010 edition of Operation World and from Pray for the World (2015). It also says the Assemblies of God have a small but growing work.",
+        "zh-TW": "《為世界禱告》（Operation World）稱帛琉基督徒占人口95.9%，福音派占23.9%，並指名義信徒相當普遍。該文改寫自2010年版《為世界禱告》與2015年《Pray for the World》。同一文也提到神召會的工作雖小但在成長。"
+      },
+      "sources": [
+        6
+      ]
+    },
+    {
+      "year": "2023",
+      "asOf": "2023",
+      "tags": [
+        "politics"
+      ],
+      "title": {
+        "ko": "종교 학교에 대한 국가 지원",
+        "en": "State funding for some religious schools",
+        "zh-TW": "政府補助部分宗教學校"
+      },
+      "text": {
+        "ko": "인본주의국제기구의 『사상의 자유 보고서』(2023년 7월 갱신)는 팔라우를 '종교 학교 일부에 국가 지원이 있는 나라'로 분류한다. 같은 보고서는 헌법과 정부에서 종교에 대한 상징적 존중이 있다고 적는다.",
+        "en": "The Humanists International Freedom of Thought Report (last updated July 2023) classes Palau as a country where there is state funding of at least some religious schools. It also notes official symbolic deference to religion in the constitution and government.",
+        "zh-TW": "國際人文主義者組織的《思想自由報告》（2023年7月更新）把帛琉列為「至少有部分宗教學校獲政府經費」的國家，並指出憲法與政府帶有對宗教的象徵性尊崇。"
+      },
+      "sources": [
+        7
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "Liebenzeller Mission (jubilee timeline, English e-paper, page 7)",
+      "publisher": "Liebenzeller Mission",
+      "url": "https://www.liebenzell.org/files/epaper/jubilaeum_eng/7/",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 2,
+      "title": "Founding the Protestant Church 19",
+      "publisher": "Micronesian Seminar Photo Album, via Digital Pasifik",
+      "url": "https://digitalpasifik.org/items/181468",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 3,
+      "title": "Modekngei",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Modekngei",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 4,
+      "title": "Palau",
+      "publisher": "Guam-Micronesia Mission of Seventh-day Adventists",
+      "url": "https://gmmsda.org/palau",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 5,
+      "title": "Palauan New Testament (PAUPOT)",
+      "publisher": "find.bible (Global Bible Catalogue)",
+      "url": "https://find.bible/bibles/PAUPOT/",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 6,
+      "title": "Palau",
+      "publisher": "Operation World",
+      "url": "https://www.operationworld.org/locations/palau",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 7,
+      "title": "Palau (Freedom of Thought Report)",
+      "publisher": "Humanists International",
+      "url": "https://fot.humanists.international/Palau/",
+      "accessed": "2026-12-11"
+    }
+  ]
+}

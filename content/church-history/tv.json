@@ -1,0 +1,194 @@
+{
+  "country": "tv",
+  "status": "published",
+  "updated": "2026-12-11",
+  "firstYear": 1861,
+  "title": {
+    "ko": "투발루 개신교 역사",
+    "en": "Protestant history of Tuvalu",
+    "zh-TW": "吐瓦魯基督新教歷史"
+  },
+  "summary": {
+    "ko": "1861년 쿡 제도 집사 엘레카나의 표류와 사모아 목회자들의 선교에서 시작해, 1968~69년 자치 교회가 된 투발루 기독교회와 안식교 등 소수 교단의 역사를 정리했습니다.",
+    "en": "Tuvalu's Protestant history: the 1861 landing of the Cook Islands deacon Elekana, the Samoan pastors of the London Missionary Society, the self-governing Church of Tuvalu of 1968–69, and smaller bodies such as the Adventists.",
+    "zh-TW": "整理吐瓦魯基督新教的發展：1861年庫克群島執事埃萊卡納漂流登陸、倫敦傳道會的薩摩亞牧者、1968至69年成為自治教會的吐瓦魯基督教會，以及安息日會等少數教派。"
+  },
+  "overview": {
+    "ko": [
+      "투발루(옛 엘리스 제도)의 개신교는 1861년 쿡 제도 마니히키의 집사 엘레카나가 폭풍에 밀려 누쿨라이라에 닿으면서 시작됐다고 전해진다. 그의 요청으로 런던선교회(LMS)가 움직였고, 1865년 영국인 선교사 A. W. 머리가 처음 들어온 뒤에는 사모아의 말루아 신학교에서 훈련받은 사모아 목회자들이 섬마다 교회를 세웠다. 이 때문에 투발루의 교회는 사모아 회중교회 체계 안에서 자라났다.",
+      "이 교회는 20세기 중반에 자치를 향해 나아가 1968년 세계선교협의회(옛 LMS)의 승인을 받았고, 1969년 LMS에서 독립한 투발루 기독교회(Te Ekalesia Kelisiano Tuvalu)가 됐다. 이 교회는 세계교회협의회 회원 교회이며, 2022년에는 처음으로 여성 목사를 안수한 것으로 알려져 있다.",
+      "20세기 중반에는 안식교(제칠일안식일예수재림교) 선교가 시작됐다. 투발루인들이 다른 기독교 단체를 막아 왔다는 기록이 있어 초기 활동은 쉽지 않았다. 형제교회 등 소수 교단도 있으나, 이 문서에서는 열어 본 자료로 확인되는 범위만 다뤘다."
+    ],
+    "en": [
+      "Protestantism in Tuvalu, formerly the Ellice Islands, is traditionally said to begin in 1861, when Elekana, a deacon from Manihiki in the Cook Islands, was blown off course by a storm and landed on Nukulaelae. His request moved the London Missionary Society (LMS); after the English missionary A. W. Murray arrived in 1865, Samoan pastors trained at Malua Theological College set up churches island by island, so the church grew within the Samoan Congregational system.",
+      "In the mid-twentieth century the church moved toward self-government. The Council for World Mission (the former LMS) approved its request on 4 October 1968, and by 1969 the Church of Tuvalu (Te Ekalesia Kelisiano Tuvalu) was independent of the LMS. It is a member of the World Council of Churches and is reported to have ordained its first women ministers in 2022.",
+      "Seventh-day Adventist work began in the 1940s; an Adventist account says Tuvaluans had barred other Christian groups, which made the early work hard. Smaller bodies such as the Brethren also exist, but this file covers only what could be confirmed in the sources opened."
+    ],
+    "zh-TW": [
+      "吐瓦魯（舊稱埃利斯群島）的基督新教，傳統上認為始於1861年：庫克群島馬尼希基的執事埃萊卡納（Elekana）被風暴吹離航道，漂流抵達努庫萊拉厄。倫敦傳道會（LMS）因他的請求而行動；1865年英國宣教士穆雷（A. W. Murray）首次到來後，在薩摩亞馬魯瓦神學院受訓的薩摩亞牧者陸續在各島建立教會，教會也因此在薩摩亞公理會體系內成長。",
+      "20世紀中期，教會朝自治邁進。世界宣教協會（前身為LMS）於1968年10月4日批准其請求，至1969年吐瓦魯基督教會（Te Ekalesia Kelisiano Tuvalu）脫離LMS而獨立。該會是普世教會協會的會員教會，據報導於2022年首次按立女性牧師。",
+      "1940年代起，安息日會（基督復臨安息日會）開始在當地工作；安息日會的記述指出，吐瓦魯人曾禁止其他基督教團體進入，使早期工作相當困難。弟兄會等小型教派也存在，但本文只涵蓋已開啟的資料所能確認的內容。"
+    ]
+  },
+  "events": [
+    {
+      "year": "1861",
+      "from": 1861,
+      "tags": ["mission"],
+      "title": {
+        "ko": "엘레카나가 누쿨라이라에 닿다",
+        "en": "Elekana lands on Nukulaelae",
+        "zh-TW": "埃萊卡納漂流登陸努庫萊拉厄"
+      },
+      "text": {
+        "ko": "쿡 제도 마니히키 출신의 집사 엘레카나는 폭풍에 밀려 약 8주 동안 표류한 끝에 1861년 누쿨라이라에 닿아 복음을 전하기 시작했다. 상륙일을 5월 10일로 적는 자료도 있으나 세부는 전승에 따라 다르며, 조직적인 선교의 시작을 1865년으로 보는 견해도 있다.",
+        "en": "Elekana, a deacon from Manihiki in the Cook Islands, drifted for about eight weeks after a storm and landed at Nukulaelae in 1861, where he began to preach. One account gives 10 May as the day he came ashore, but details vary between traditions, and some date the start of an organised mission to 1865 instead.",
+        "zh-TW": "庫克群島馬尼希基的執事埃萊卡納遭風暴吹離航道，漂流約八週後於1861年抵達努庫萊拉厄，並開始傳講福音。有資料記載其登陸日為5月10日，但細節因傳述而異，也有人把有組織的宣教起點算作1865年。"
+      },
+      "sources": [1, 2, 3]
+    },
+    {
+      "year": "1865–1899",
+      "from": 1865,
+      "to": 1899,
+      "tags": ["mission", "founding"],
+      "title": {
+        "ko": "런던선교회와 사모아 목회자들",
+        "en": "The London Missionary Society and the Samoan pastors",
+        "zh-TW": "倫敦傳道會與薩摩亞牧者"
+      },
+      "text": {
+        "ko": "1865년 런던선교회의 A. W. 머리가 첫 유럽인 선교사로 들어왔고, 1870년 S. J. 휘트미가 뒤를 이었다. 초기 목회자는 대부분 사모아 말루아 신학교에서 훈련받은 사모아인이었고, 이오아네(누쿨라이라·누마누가, 1865~88년)와 키리솜(누이, 1865~99년) 등이 섬을 맡았다.",
+        "en": "In 1865 A. W. Murray of the London Missionary Society arrived as the first European missionary, followed by S. J. Whitmee in 1870. Most early pastors were Samoans trained at Malua Theological College, among them Ioane (Nukulaelae and Nanumanga, 1865–88) and Kirisome (Nui, 1865–99).",
+        "zh-TW": "1865年倫敦傳道會的穆雷（A. W. Murray）作為首位歐洲宣教士到來，1870年由惠特米（S. J. Whitmee）接任。早期牧者多為在薩摩亞馬魯瓦神學院受訓的薩摩亞人，例如伊奧阿內（努庫萊拉厄與努馬努加，1865至1888年）與基里索梅（努伊，1865至1899年）。"
+      },
+      "sources": [3, 1, 2]
+    },
+    {
+      "year": "1944–1950",
+      "from": 1944,
+      "to": 1950,
+      "tags": ["mission", "founding"],
+      "title": {
+        "ko": "안식교 선교의 시작",
+        "en": "Adventist work begins",
+        "zh-TW": "安息日會宣教展開"
+      },
+      "text": {
+        "ko": "안식교 자료에 따르면 사모아에서 훈련받은 투발루인 사무엘루와 시에니가 1944년 귀향해 선교를 시작했고, 1946년 푸나푸티에서 작은 안식일학교가 열렸다. 1947년 존 하우즈가 선교에 나섰는데, 투발루인들이 다른 기독교 단체를 막아 왔기 때문에 정부 관리와 함께 다니는 일이 많았다. 첫 세례는 1949년으로 적혀 있으며(연표는 1947년 항목에 둔다), 두 번째 세례에는 옛 LMS 교인 7명이 있었고 1950년에 세 번째 세례가 있었다.",
+        "en": "An Adventist heritage account says that Samuelu and Sieni, Tuvaluans trained in Samoa, returned home in 1944 to begin mission work, and that a small Sabbath School opened on Funafuti in 1946. John Howse began pioneering in 1947, often travelling with a government official because Tuvaluans had barred other Christian groups. The first baptism is given as 1949 (its timeline places it under 1947); the second included seven former LMS members, and a third followed in 1950.",
+        "zh-TW": "安息日會的歷史記述指出，在薩摩亞受訓的吐瓦魯人薩穆埃盧（Samuelu）與西尼（Sieni）於1944年返鄉開始宣教，1946年富那富提開設了小型安息日學。1947年約翰·豪斯（John Howse）開始開拓工作，由於吐瓦魯人禁止其他基督教團體進入，他常與政府官員同行。首次洗禮記為1949年（其年表將之列在1947年項下），第二次洗禮包括七位前LMS會友，1950年又有第三次洗禮。"
+      },
+      "sources": [5]
+    },
+    {
+      "year": "1968–1969",
+      "from": 1968,
+      "to": 1969,
+      "tags": ["founding", "split_union"],
+      "title": {
+        "ko": "자치 교회로 독립한 투발루 기독교회",
+        "en": "The Church of Tuvalu becomes self-governing",
+        "zh-TW": "吐瓦魯基督教會成為自治教會"
+      },
+      "text": {
+        "ko": "투발루 교회는 1957년 사모아로부터의 자치를 구상했고, LMS는 브라이언 랜포드 목사를 보내 준비를 도왔다. 세계선교협의회(옛 LMS)는 1968년 10월 4일 자치·자립 교회가 되겠다는 요청을 승인했다. 위키백과는 1969년 LMS에서 독립한 것으로 적는다.",
+        "en": "The church planned autonomy from Samoa from 1957, and the LMS sent Rev. Brien Ranford to help prepare it. On 4 October 1968 the Council for World Mission (the former LMS) approved its request to become a self-governing, self-propagating church; Wikipedia gives 1969 as the year of its independence from the LMS.",
+        "zh-TW": "吐瓦魯教會自1957年起謀求脫離薩摩亞而自治，LMS派布萊恩·蘭福德牧師協助籌備。世界宣教協會（前身為LMS）於1968年10月4日批准其成為自治、自傳教會的請求；維基百科則記載其於1969年脫離LMS而獨立。"
+      },
+      "sources": [1, 4, 3]
+    },
+    {
+      "year": "2022",
+      "from": 2022,
+      "tags": ["social"],
+      "title": {
+        "ko": "첫 여성 목사 안수",
+        "en": "The first women are ordained",
+        "zh-TW": "首度按立女性牧師"
+      },
+      "text": {
+        "ko": "글로벌 미니스트리즈의 교회 소개는 이 교회에 안수받은 여성 목회자가 없다고 적는다. 위키백과는 교회가 2022년 7월 16일 처음으로 여성 두 명을 안수했다고 전하는데, 이는 한 출처에만 근거한 정보다.",
+        "en": "The Global Ministries profile of the church says it has no ordained women pastors. Wikipedia reports that on 16 July 2022 the church ordained women for the first time, two in all, a fact resting on that single source.",
+        "zh-TW": "Global Ministries對該教會的介紹寫道教會沒有受按立的女性牧師。維基百科則報導，教會於2022年7月16日首度按立女性，共兩人；此事僅有這一個來源。"
+      },
+      "sources": [3, 4]
+    }
+  ],
+  "issues": [
+    {
+      "asOf": "2018",
+      "tags": ["social", "politics"],
+      "title": {
+        "ko": "복음의 날과 교회가 꼽은 과제",
+        "en": "Gospel Day and the challenges the church names",
+        "zh-TW": "福音日與教會所指出的挑戰"
+      },
+      "text": {
+        "ko": "투발루 정부는 기독교 도래를 기념해 5월 10일을 공휴일 '복음의 날'로 정했다. 세계선교협의회가 2018년 실은 소개글은 이 교회가 기후 변화와 해수면 상승, 세계화와 이주, 복음주의·오순절 계열 신흥 종교운동, 여성·아동 폭력, 학교 체벌 금지 법안을 과제로 든다고 전한다.",
+        "en": "The Tuvalu government made 10 May a public holiday, Gospel Day, to mark the arrival of Christianity. A Council for World Mission feature of 2018 lists the challenges the church names: climate change and rising seas, globalisation and migration, new religious movements such as evangelical and Pentecostal groups, violence against women and children, and a bill to end corporal punishment in schools.",
+        "zh-TW": "吐瓦魯政府為紀念基督教傳入，把5月10日訂為公共假日「福音日」。世界宣教協會2018年的專文列出該教會所指出的挑戰：氣候變遷與海平面上升、全球化與移民、福音派與五旬節派等新興宗教運動、對婦女與兒童的暴力，以及禁止學校體罰的法案。"
+      },
+      "sources": [1]
+    },
+    {
+      "asOf": "2020",
+      "tags": ["mission", "statistics"],
+      "title": {
+        "ko": "안식교, 첫 투발루인 목사 안수",
+        "en": "Adventists ordain their first Tuvaluan minister",
+        "zh-TW": "安息日會按立首位吐瓦魯籍牧師"
+      },
+      "text": {
+        "ko": "2020년 2월 22일 푸나푸티 안식교회에서 니우타오 섬에서 7년간 일한 바구나 사투파가 안수받았다. 안식교 보도는 투발루 국적자로서는 처음이라고 하며, 사람이 사는 섬 최소 11곳 가운데 3곳에 안식교가 있다고 적는다. 그때까지 목회자는 다른 태평양 섬에서 파견됐다.",
+        "en": "On 22 February 2020 Vaguna Satupa, who had served on Niutao for seven years, was ordained at Funafuti Seventh-day Adventist Church. The Adventist report calls it the first ordination of a Tuvaluan citizen and says three of the at least 11 inhabited islands have an Adventist presence; until then pastors were sent from other Pacific islands.",
+        "zh-TW": "2020年2月22日，在尼烏塔奧島服事七年的瓦古納·薩圖帕（Vaguna Satupa）於富那富提安息日會教會受按立。安息日會的報導稱這是首次按立吐瓦魯公民，並指至少11個有人居住的島嶼中有3個有安息日會；在此之前，牧者都由太平洋其他島嶼派來。"
+      },
+      "sources": [6]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "Member Church feature: Ekalesia Kelisiano Tuvalu (EKT)",
+      "publisher": "Council for World Mission (2018-01-02)",
+      "url": "https://www.cwmission.org/news/member-church-news/member-church-feature-ekalesia-kelisiano-tuvalu-ekt/",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 2,
+      "title": "Elekana",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Elekana",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 3,
+      "title": "Church of Tuvalu",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Church_of_Tuvalu",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 4,
+      "title": "Congregational Christian Church of Tuvalu",
+      "publisher": "Global Ministries (United Church of Christ and Disciples of Christ)",
+      "url": "https://www.globalministries.org/?p=20313",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 5,
+      "title": "Kiribati & Tuvalu",
+      "publisher": "Seventh-day Adventist Church, Adventist Heritage",
+      "url": "https://heritage.adventistchurch.com/kiribati-and-tuvalu/",
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": 6,
+      "title": "Historic ordination in Tuvalu",
+      "publisher": "Adventist Record (2020-03-04)",
+      "url": "https://record.adventistchurch.com/2020/03/04/historic-ordination-in-tuvalu/",
+      "accessed": "2026-12-11"
+    }
+  ]
+}
