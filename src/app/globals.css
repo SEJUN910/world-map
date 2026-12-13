@@ -3311,3 +3311,13 @@ body:has(.site-header) .site-tools { top: auto; bottom: 16px; }
   .home-church-corner { display: none; }
   .home-dock .home-church { display: flex; margin-top: 4px; padding: 8px 12px; }
 }
+
+/* LukeMap Church on phones: account and language sit at the top right and scroll away with the
+   page, instead of floating over the text at the bottom. */
+@media (max-width: 700px) {
+  body:has(.church-home, .church-page) .site-tools { position: absolute; top: calc(10px + env(safe-area-inset-top)); bottom: auto; right: 10px; }
+  .church-home { padding-top: calc(66px + env(safe-area-inset-top)); }
+  .church-home__masthead .home-wordmark { font-size: 28px; }
+  body:has(.church-page) .site-tools .language-select select { max-width: 76px; }
+  .church-page .split-panel .home-wordmark { font-size: 17px; }
+}

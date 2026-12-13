@@ -1,5 +1,12 @@
 # Work Log
 
+## 2026-12-13 - Site check; church pages on phones keep account and language out of the text
+
+- User: "푸시햇어? 웹들어가봐서 오류점검이랑 부족한부분 점검해봐". The live site (world-map-imtc.vercel.app) is not reachable from this session (the user declined adding the host), so the check ran on a local production build of this branch against the real Supabase data: 19 pages × phone (Pixel 7) and desktop (1366×820), plus an event sheet.
+- No page errors, no failed app requests, no sideways scrolling. What failed only here: posters and church photos from culture.go.kr, visitkorea and Wikimedia (hosts blocked in this session), `/api/traffic` 503 (no `ANALYTICS_WRITE_KEY` locally), "구글 로그인을 준비 중이에요" (no `GOOGLE_AUTH_ENABLED` locally).
+- Event locations: 35 Korean and 15 Taiwanese events lie just outside the coarse country outlines; all are real coastal places (ports, islands), not bad data.
+- Fixed: on phones the floating account/language pill covered the text at the bottom of every LukeMap Church page. It now sits at the top right and scrolls with the page (church home and history get room for it above the wordmark; the church country page's wordmark is 17px so it fits beside it). Checked: nothing under the pill on /church, /church/history, /church/korea (both tabs), /church/brazil.
+
 ## 2026-12-13 - Home: brand menu on phones, a way to LukeMap Church, flag badges; church globe turns with one finger
 
 - User (phone screenshot of the home page): "헤드보이지? 저거 수정하고 / 첫페이지에서 보면 church가 잇는지도 모르겟어 / church 두손가락으로 돌리는 이유는 머지? / 국가마다 점에 작게 국기라도". Done without an Antigravity plan (`omc` is not installed here; small UX fixes).
