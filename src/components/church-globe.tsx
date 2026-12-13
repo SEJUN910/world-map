@@ -4,7 +4,10 @@ import { useRouter } from "next/navigation";
 import type { ExpressionSpecification, GeoJSONSource, Map as MapLibreMap, MapGeoJSONFeature, PointLike } from "maplibre-gl";
 import type { Feature, FeatureCollection, Geometry, Point, Position } from "geojson";
 import { useTranslations } from "@/components/language-provider";
-import { SMALL_COUNTRIES, type GlobeCountry } from "@/lib/church-globe";
+import { geoContains } from "d3-geo";
+import { flagSrc } from "@/components/flag";
+import { SMALL_COUNTRIES, labelPoint, type GlobeCountry } from "@/lib/church-globe";
+import { flagBadge } from "@/lib/flag-badge";
 import { globeZoom } from "@/lib/map-style";
 
 // The /church home globe (.omc/plans/church-globe.md): countries with a Protestant history are
@@ -16,7 +19,7 @@ type Shape = { i?: string; t: "Polygon" | "MultiPolygon"; c: Position[][] | Posi
 type View = { center: [number, number]; zoom: number };
 
 const LAND = "#eef2f8", HISTORY = "#8fb3ec", ACTIVE = "#4f86dd", OUTLINE = "#5d8bd0", DOT = "#14213d";
-/** From this zoom a church dot is its own click target (the church map). */
+/** From this zoom a church dot is its own click target (the church map); the flags step aside. */
 const DOTS_ZOOM = 3;
 const hover: ExpressionSpecification = ["boolean", ["feature-state", "hover"], false];
 
@@ -93,6 +96,15 @@ export function ChurchGlobe({ countries }: { countries: GlobeCountry[] }) {
         views.set(iso, { center, zoom: 5 });
         small.push({ type: "Feature", id: small.length, properties: { iso }, geometry: { type: "Point", coordinates: center } });
       }
+      // A round flag for every country with a page, inside its outline (or on its dot).
+      const flags: Feature<Point>[] = [];
+      for (const country of known.values()) {
+        const shape = world.find((candidate) => candidate.i === country.iso);
+        const center = shape
+          ? labelPoint((shape.t === "Polygon" ? [shape.c] : shape.c) as [number, number][][][], (polygon, point) => geoContains({ type: "Polygon", coordinates: polygon }, point))
+          : views.get(country.iso)?.center;
+        if (center) flags.push({ type: "Feature", id: flags.length, properties: { iso: country.iso, rank: country.churches ? 0 : 1 }, geometry: { type: "Point", coordinates: center } });
+      }
       instance = new lib.Map({
         container: container.current,
         style: {
@@ -133,7 +145,8 @@ export function ChurchGlobe({ countries }: { countries: GlobeCountry[] }) {
       const pick = (point: { x: number; y: number }, radius: number): { iso: string; churches: boolean; feature: MapGeoJSONFeature } | null => {
         if (!instance) return null;
         const box: [PointLike, PointLike] = [[point.x - radius, point.y - radius], [point.x + radius, point.y + radius]];
-        const layers = instance.getZoom() >= DOTS_ZOOM ? ["church-dots", "small-countries", "land-fill"] : ["small-countries", "land-fill"];
+        const layers = instance.getZoom() >= DOTS_ZOOM ? [...(instance.getLayer("country-flags-near") ? ["country-flags-near"] : []), "church-dots", "small-countries", "land-fill"]
+          : instance.getLayer("country-flags") ? ["country-flags", "small-countries", "land-fill"] : ["small-countries", "land-fill"];
         for (const feature of instance.queryRenderedFeatures(box, { layers })) {
           const iso = feature.layer.id === "church-dots" ? withMap[feature.properties?.n] : feature.properties?.iso;
           if (typeof iso === "string" && known.has(iso)) return { iso, churches: feature.layer.id === "church-dots", feature };
@@ -185,6 +198,22 @@ export function ChurchGlobe({ countries }: { countries: GlobeCountry[] }) {
       instance.on("load", () => {
         if (disposed || !instance) return;
         setState("ready");
+        // Flags once the globe is up; overlapping ones give way (the church-map countries win).
+        void Promise.all(flags.map(async (flag) => {
+          const iso = flag.properties!.iso as string;
+          const badge = await flagBadge(flagSrc(iso), { size: 18 }).catch(() => null);
+          if (!badge || disposed || !instance) return null;
+          instance.addImage(`flag-${iso}`, badge, { pixelRatio: 2 });
+          return flag;
+        })).then((drawn) => {
+          const features = drawn.filter((flag): flag is Feature<Point> => !!flag);
+          if (disposed || !instance || !features.length) return;
+          instance.addSource("flags", { type: "geojson", data: { type: "FeatureCollection", features } });
+          const layout = { "icon-image": ["concat", "flag-", ["get", "iso"]] as ExpressionSpecification, "symbol-sort-key": ["get", "rank"] as ExpressionSpecification, "icon-padding": 0 };
+          instance.addLayer({ id: "country-flags", type: "symbol", source: "flags", maxzoom: DOTS_ZOOM, layout: { ...layout, "icon-size": ["interpolate", ["linear"], ["zoom"], 0, 0.85, 2.5, 1.1] } });
+          // Closer in, Korea, Taiwan and France are their church dots; the other flags stay.
+          instance.addLayer({ id: "country-flags-near", type: "symbol", source: "flags", minzoom: DOTS_ZOOM, filter: ["==", ["get", "rank"], 1], layout: { ...layout, "icon-size": 1.1 } });
+        });
         // Church dots after the globe is up: [longitude, latitude] only.
         void Promise.all(withMap.map((iso, n) => fetch(`/api/churches?country=${iso}&shape=points`, { signal: controller.signal })
           .then((response) => response.ok ? response.json() as Promise<[number, number][]> : [])

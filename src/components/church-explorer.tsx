@@ -3,6 +3,7 @@
 // (역사·이슈, 교회 찾기) beside a map of Protestant churches, laid out like a LukeMap
 // country page. Churches come from /api/churches (OpenStreetMap + approved requests).
 import Link from "next/link";
+import { Flag } from "./flag";
 import { useRouter } from "next/navigation";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import type { GeoJSONSource, Map as MapLibreMap } from "maplibre-gl";
@@ -261,7 +262,7 @@ export function ChurchExplorer({ country, history, initialTab, at }: { country: 
           <BrandSwitch current="church" />
         </header>
         <div className="church-intro">
-          <h1>{t("{country}의 교회", { country: t(countries[country].name) })}</h1>
+          <h1><Flag iso={country} size={22} />{t("{country}의 교회", { country: t(countries[country].name) })}</h1>
           <SelectChip display={t(countries[country].name)} aria-label={t("나라")} value={country} onChange={(event) => changeCountry(event.target.value)}>
             {CHURCH_COUNTRIES.map((code) => <option key={code} value={code}>{t(countries[code].name)}</option>)}
           </SelectChip>

@@ -20,3 +20,28 @@ export type GlobeCountry = {
   /** Korea, Taiwan, France: the church map tab (their dots lead there). */
   churches?: string;
 };
+
+type Ring = [number, number][];
+/** Where a country's flag goes on the globe: inside its largest part, near that part's middle.
+ * The middle of the outline's box can fall outside (Norway, Chile, crescent shapes), so it is
+ * only used when it is inside; otherwise the inside point of a grid nearest to it. */
+export function labelPoint(polygons: Ring[][], contains: (polygon: Ring[], point: [number, number]) => boolean): [number, number] {
+  const box = (ring: Ring) => {
+    let west = 180, south = 90, east = -180, north = -90;
+    for (const [x, y] of ring) { west = Math.min(west, x); east = Math.max(east, x); south = Math.min(south, y); north = Math.max(north, y); }
+    return [west, south, east, north];
+  };
+  const area = (polygon: Ring[]) => { const [w, s, e, n] = box(polygon[0]); return (e - w) * (n - s); };
+  const largest = polygons.reduce((a, b) => (area(b) > area(a) ? b : a));
+  const [west, south, east, north] = box(largest[0]);
+  const middle: [number, number] = [(west + east) / 2, (south + north) / 2];
+  if (contains(largest, middle)) return middle;
+  let best: [number, number] | null = null, bestDistance = Infinity;
+  const steps = 24;
+  for (let i = 1; i < steps; i++) for (let j = 1; j < steps; j++) {
+    const point: [number, number] = [west + ((east - west) * i) / steps, south + ((north - south) * j) / steps];
+    const distance = (point[0] - middle[0]) ** 2 + (point[1] - middle[1]) ** 2;
+    if (distance < bestDistance && contains(largest, point)) { best = point; bestDistance = distance; }
+  }
+  return best ?? largest[0][0];
+}

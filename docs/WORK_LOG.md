@@ -1,5 +1,14 @@
 # Work Log
 
+## 2026-12-13 - Flags on LukeMap Church (globe, cards, lists, headings)
+
+- User: "교회 역사와 지도에도 국기해야대는뎅". Done without an Antigravity plan (`omc` is not installed here).
+- Flags: flag-icons 7.8.0 square SVGs (MIT, `public/flags/LICENSE`) for the 196 countries in `content/church-history/countries.json` plus kr/tw/fr, 200 files, about 1.3 MB, served from this site (no new package, no outside request). `src/components/flag.tsx` shows one round, next to a name.
+- /church globe: a round flag inside each country with a page (`labelPoint` in `src/lib/church-globe.ts`: the middle of its largest part, or the nearest inside point; a test checks it for every outline). Overlapping flags give way, and Korea, Taiwan and France win. A flag click is the country's click. From zoom 3, Korea, Taiwan and France are their church dots and the other flags stay.
+- Text: flags beside the country cards, the continent index (home and timeline), each timeline entry's country, the history title and the church map page's "…의 교회".
+- Home globe: its badges now use the same flag files (`src/lib/flag-badge.ts` is shared, so `src/lib/flags.ts` is gone).
+- Verified: 147 unit tests, tsc, build, headless Chrome (phone and desktop: /, /church, /church/korea, /church/history, /church/brazil; flags load, no page errors; zoom steps on the church globe).
+
 ## 2026-12-13 - Site check; church pages on phones keep account and language out of the text
 
 - User: "푸시햇어? 웹들어가봐서 오류점검이랑 부족한부분 점검해봐". The live site (world-map-imtc.vercel.app) is not reachable from this session (the user declined adding the host), so the check ran on a local production build of this branch against the real Supabase data: 19 pages × phone (Pixel 7) and desktop (1366×820), plus an event sheet.

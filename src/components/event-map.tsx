@@ -3,7 +3,8 @@ import { accuracyCircle, type Position } from "@/lib/nearby";
 import { useTranslations } from "@/components/language-provider";
 
 import { countries, isCountryCode, pointInCountry, type CountryCode } from "@/lib/countries";
-import { roundFlagSvg } from "@/lib/flags";
+import { flagBadge } from "@/lib/flag-badge";
+import { flagSrc } from "./flag";
 import { useEffect, useRef, useState } from "react";
 import type { FeatureCollection, Geometry, LineString, Point } from "geojson";
 import type { ExpressionSpecification, GeoJSONSource, Map as MapLibreMap, Marker, PointLike } from "maplibre-gl";
@@ -42,40 +43,6 @@ function collection(points: EventMapPoint[]): FeatureCollection<Point> {
 
 /** Below this zoom the home globe shows one flag badge per country instead of event dots. */
 const FLAG_MAX_ZOOM = 4;
-
-/** A country badge for the home globe: its round flag in a white ring, the event count under it.
- * Drawn at twice the size (pixelRatio 2), centred on the flag so the image's middle is the spot. */
-async function flagBadge(code: CountryCode, count: number, locale: string): Promise<ImageData> {
-  const image = new Image();
-  image.src = `data:image/svg+xml;charset=utf-8,${encodeURIComponent(roundFlagSvg(code))}`;
-  await image.decode();
-  const scale = 2, flag = 28, ring = 2.5, label = count.toLocaleString(locale);
-  const canvas = document.createElement("canvas");
-  const context = canvas.getContext("2d");
-  if (!context) throw new Error("canvas");
-  const font = `700 11px "Noto Sans KR", Arial, sans-serif`;
-  context.font = font;
-  const pillWidth = Math.ceil(context.measureText(label).width) + 12, pillHeight = 16;
-  const width = Math.max(flag + ring * 2, pillWidth) + 8, height = 2 * (flag / 2 + 2 + pillHeight + 3);
-  canvas.width = width * scale; canvas.height = height * scale;
-  context.scale(scale, scale);
-  const cx = width / 2, cy = height / 2, radius = flag / 2;
-  context.shadowColor = "#182c4c40"; context.shadowBlur = 6; context.shadowOffsetY = 1.5;
-  context.fillStyle = "#fff";
-  context.beginPath(); context.arc(cx, cy, radius + ring, 0, Math.PI * 2); context.fill();
-  context.shadowColor = "transparent";
-  context.save();
-  context.beginPath(); context.arc(cx, cy, radius, 0, Math.PI * 2); context.clip();
-  context.drawImage(image, cx - radius, cy - radius, flag, flag);
-  context.restore();
-  // The count, on a pill that overlaps the bottom of the ring.
-  const top = cy + radius - 4, left = cx - pillWidth / 2;
-  context.fillStyle = "#14213d"; context.strokeStyle = "#fff"; context.lineWidth = 1.5;
-  context.beginPath(); context.roundRect(left, top, pillWidth, pillHeight, pillHeight / 2); context.fill(); context.stroke();
-  context.fillStyle = "#fff"; context.font = font; context.textAlign = "center"; context.textBaseline = "middle";
-  context.fillText(label, cx, top + pillHeight / 2 + 0.5);
-  return context.getImageData(0, 0, canvas.width, canvas.height);
-}
 
 function escapeHtml(value: string) {
   return value.replace(/[&<>"']/g, (char) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[char]!);
@@ -485,7 +452,7 @@ export function EventMap({ points, point, onPick, fitToPoints = false, country =
             const dots = ["event-clusters", "event-points"];
             for (const layer of dots) instance.setLayerZoomRange(layer, FLAG_MAX_ZOOM, 24);
             void Promise.all([...events].map(async ([code, count]) => {
-              const badge = await flagBadge(code, count, document.documentElement.lang || "ko").catch(() => null);
+              const badge = await flagBadge(flagSrc(code), { count, locale: document.documentElement.lang || "ko" }).catch(() => null);
               if (badge && instance && !disposed) instance.addImage(`flag-${code}`, badge, { pixelRatio: 2 });
               return badge ? code : null;
             })).then((drawn) => {

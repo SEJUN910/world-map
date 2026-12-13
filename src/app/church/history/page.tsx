@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { Flag } from "@/components/flag";
 import Link from "next/link";
 import { BrandSwitch } from "@/components/brand-switch";
 import { HistoryPhoto } from "@/components/church-history-view";
@@ -110,7 +111,7 @@ export default async function WorldHistoryPage({ searchParams }: Props) {
           {heading && <h2 className="church-world__century">{centuryLabel(eventCentury)}</h2>}
           <div className="church-world__head">
             <span className="church-timeline__year">{event.year}</span>
-            <Link className="church-world__country" href={localizedPath(churchCountryPath(event.country), locale)}>{countryName(event.country, locale)}</Link>
+            <Link className="church-world__country" href={localizedPath(churchCountryPath(event.country), locale)}><Flag iso={event.country} size={14} />{countryName(event.country, locale)}</Link>
           </div>
           <strong>{event.title}</strong> <span>{event.text}</span>
           <span className="church-timeline__tags">{event.tags.map((name) => <Link key={name} href={link({ tag: name })}>#{t(HISTORY_TAG_LABELS[name])}</Link>)}</span>
@@ -126,7 +127,7 @@ export default async function WorldHistoryPage({ searchParams }: Props) {
 
     <section className="church-world__countries">
       <h2>{continent ? t("{continent}의 나라별 역사", { continent: t(CONTINENT_LABELS[continent]) }) : t("나라별 역사")}</h2>
-      <ul>{countries.map((iso) => <li key={iso}><Link href={localizedPath(churchCountryPath(iso), locale)}>{countryName(iso, locale)}</Link></li>)}</ul>
+      <ul>{countries.map((iso) => <li key={iso}><Link href={localizedPath(churchCountryPath(iso), locale)}><Flag iso={iso} size={16} />{countryName(iso, locale)}</Link></li>)}</ul>
     </section>
     <p className="church-home__note">{t("각 나라의 기록은 공개된 자료를 바탕으로 정리했고, 기록마다 출처를 달았어요. 사진은 위키미디어 공용의 자유 이용 사진이에요.")}</p>
   </main>;

@@ -3321,3 +3321,7 @@ body:has(.site-header) .site-tools { top: auto; bottom: 16px; }
   body:has(.church-page) .site-tools .language-select select { max-width: 76px; }
   .church-page .split-panel .home-wordmark { font-size: 17px; }
 }
+
+/* Round country flags next to names (src/components/flag.tsx). */
+.flag { display: inline-block; flex: none; margin-right: .4em; border-radius: 50%; box-shadow: 0 0 0 1px #0000001a; vertical-align: -0.18em; object-fit: cover; }
+:is(.church-history__title, .church-intro h1, .church-card h2 a) { display: flex; align-items: center; }

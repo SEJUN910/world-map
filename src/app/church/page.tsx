@@ -3,6 +3,7 @@ import Link from "next/link";
 import { unstable_cache } from "next/cache";
 import { BrandSwitch } from "@/components/brand-switch";
 import { ChurchGlobe } from "@/components/church-globe";
+import { Flag } from "@/components/flag";
 import type { GlobeCountry } from "@/lib/church-globe";
 import { CONTINENT_LABELS, CONTINENTS, churchCountryPath, churchHistory, countryName, hasChurchMap, historyCountry, historyIsos } from "@/lib/church-history";
 import { CHURCH_COUNTRIES, CHURCH_HOME, CHURCH_PATHS, churchBrand, type ChurchCountry } from "@/lib/churches";
@@ -56,7 +57,7 @@ export default async function ChurchHome() {
         const history = churchHistory(country, locale);
         const count = counts?.[country];
         return <li key={country} className="church-card">
-          <h2><Link href={localizedPath(CHURCH_PATHS[country], locale)}>{countryName(country, locale)}</Link></h2>
+          <h2><Link href={localizedPath(CHURCH_PATHS[country], locale)}><Flag iso={country} size={22} />{countryName(country, locale)}</Link></h2>
           <p className="church-card__summary">{history?.summary ?? t("교회 역사를 정리하고 있어요.")}</p>
           {typeof count === "number" && <p className="church-card__count">{t("지도에 교회 {count}곳", { count: count.toLocaleString(locale) })}</p>}
           <div className="church-card__links">
@@ -80,7 +81,7 @@ export default async function ChurchHome() {
           <h3>{t(CONTINENT_LABELS[continent])}</h3>
           <ul>{list.map((iso) => {
             const first = churchHistory(iso, locale)?.firstYear;
-            return <li key={iso}><Link href={localizedPath(churchCountryPath(iso), locale)}>{countryName(iso, locale)}</Link>{first ? <span>{` ${first}~`}</span> : null}</li>;
+            return <li key={iso}><Link href={localizedPath(churchCountryPath(iso), locale)}><Flag iso={iso} size={16} />{countryName(iso, locale)}</Link>{first ? <span>{` ${first}~`}</span> : null}</li>;
           })}</ul>
         </div>;
       })}

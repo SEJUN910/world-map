@@ -2,6 +2,7 @@
 import { useState } from "react";
 import { HISTORY_TAG_LABELS, HISTORY_TAGS, type ChurchHistory, type HistoryImage, type HistoryTag } from "@/lib/church-history-meta";
 import { useTranslations } from "./language-provider";
+import { Flag } from "./flag";
 
 // One country's church history: overview, a timeline that can be narrowed by tag, current
 // issues and numbered sources. Citation marks link to their source at the end.
@@ -14,7 +15,9 @@ export function ChurchHistoryView({ history, worldLink, headingLevel = 2 }: { hi
   const events = tag ? history.events.filter((event) => event.tags.includes(tag)) : history.events;
   return <article className="church-history" lang={history.locale}>
     {history.status !== "published" && <p className="church-history__draft" role="note">{t("검수 전 초안이에요. 운영자가 확인한 뒤 공개돼요.")}</p>}
-    {headingLevel === 1 ? <h1 className="church-history__title">{history.title}</h1> : <h2>{history.title}</h2>}
+    {headingLevel === 1
+      ? <h1 className="church-history__title"><Flag iso={history.country} size={28} />{history.title}</h1>
+      : <h2 className="church-history__title"><Flag iso={history.country} size={22} />{history.title}</h2>}
     {history.overview.map((paragraph, index) => <p key={index}>{paragraph}</p>)}
 
     <h3>{t("연표")}</h3>
