@@ -9,8 +9,9 @@ import { globeZoom } from "@/lib/map-style";
 
 // The /church home globe (.omc/plans/church-globe.md): countries with a Protestant history are
 // coloured; a click flies there and opens the history. Korea, Taiwan and France also show their
-// churches as dots, which lead to the church map. The page scrolls past the globe, so it uses
-// cooperative gestures (Ctrl + scroll to zoom, two fingers on phones).
+// churches as dots, which lead to the church map. One finger (or the mouse) turns the globe and
+// two fingers zoom it; the mouse wheel is left to the page, which scrolls past the globe (the
+// zoom buttons zoom it on a computer).
 type Shape = { i?: string; t: "Polygon" | "MultiPolygon"; c: Position[][] | Position[][][] };
 type View = { center: [number, number]; zoom: number };
 
@@ -118,15 +119,10 @@ export function ChurchGlobe({ countries }: { countries: GlobeCountry[] }) {
         zoom: globeZoom(container.current, 0.86),
         minZoom: -0.5, maxZoom: 6.5,
         renderWorldCopies: false, attributionControl: false,
-        cooperativeGestures: true,
-        locale: {
-          "NavigationControl.ZoomIn": translate("확대"), "NavigationControl.ZoomOut": translate("축소"), "Map.Title": translate("나라별 교회 역사 지구본"),
-          "CooperativeGesturesHandler.WindowsHelpText": translate("Ctrl 키를 누른 채 스크롤하면 지구본이 커지고 작아져요"),
-          "CooperativeGesturesHandler.MacHelpText": translate("⌘ 키를 누른 채 스크롤하면 지구본이 커지고 작아져요"),
-          "CooperativeGesturesHandler.MobileHelpText": translate("두 손가락으로 지구본을 돌려 보세요"),
-        },
+        locale: { "NavigationControl.ZoomIn": translate("확대"), "NavigationControl.ZoomOut": translate("축소"), "Map.Title": translate("나라별 교회 역사 지구본") },
       });
       instance.dragRotate.disable();
+      instance.scrollZoom.disable();
       instance.touchZoomRotate.disableRotation();
       instance.addControl(new lib.NavigationControl({ showCompass: false }), "top-right");
       const tip = new lib.Popup({ closeButton: false, closeOnClick: false, focusAfterOpen: false, offset: 12, className: "country-hover-popup" });

@@ -1,5 +1,14 @@
 # Work Log
 
+## 2026-12-13 - Home: brand menu on phones, a way to LukeMap Church, flag badges; church globe turns with one finger
+
+- User (phone screenshot of the home page): "헤드보이지? 저거 수정하고 / 첫페이지에서 보면 church가 잇는지도 모르겟어 / church 두손가락으로 돌리는 이유는 머지? / 국가마다 점에 작게 국기라도". Done without an Antigravity plan (`omc` is not installed here; small UX fixes).
+- Brand menu: on phones the wordmark sits at the left edge but the menu was centred under it, so its left half went off screen. Up to 700px wide it now opens from the wordmark's left edge, at most the screen width minus 24px.
+- Home: a "LukeMap Church · 나라별 교회 역사와 교회 지도" link (bottom-left card on a computer, a row in the phone dock above "행사 올리기"), since the church site was only behind the wordmark menu.
+- Church globe: no more cooperative gestures. One finger (or the mouse) turns it, two fingers zoom it; the mouse wheel is left to the page (zoom buttons on a computer). The three help texts are gone from the messages.
+- Home globe: below zoom 4 each country is one round flag (`src/lib/flags.ts`, drawn for kr/tw/fr) in a white ring with its event count, at the country's centre; it leads to the country like the outline does. The event dots take over from zoom 4 (on the flight in). Before, Korea and Taiwan merged into one grey cluster in the Yellow Sea. A country whose badge cannot be drawn keeps its dots.
+- Verified: 145 unit tests, tsc, build, headless Chrome (Pixel 7: menu at x 16–296, badges, church row; desktop 1366×820: badges, corner card; /church: one-finger drag turns the globe).
+
 ## 2026-12-08 - LukeMap Church: a globe on /church
 
 - User: "이거 church는 왜 지도돌아가는게 아니지?" → chose "나라 색칠 + 교회 점". Plan `.omc/plans/church-globe.md`.

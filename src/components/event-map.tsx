@@ -3,6 +3,7 @@ import { accuracyCircle, type Position } from "@/lib/nearby";
 import { useTranslations } from "@/components/language-provider";
 
 import { countries, isCountryCode, pointInCountry, type CountryCode } from "@/lib/countries";
+import { roundFlagSvg } from "@/lib/flags";
 import { useEffect, useRef, useState } from "react";
 import type { FeatureCollection, Geometry, LineString, Point } from "geojson";
 import type { ExpressionSpecification, GeoJSONSource, Map as MapLibreMap, Marker, PointLike } from "maplibre-gl";
@@ -37,6 +38,43 @@ function collection(points: EventMapPoint[]): FeatureCollection<Point> {
     features: points.filter((event) => Number.isFinite(event.longitude) && Number.isFinite(event.latitude) && Math.abs(event.longitude) <= 180 && Math.abs(event.latitude) <= 85)
       .map((event) => ({ type: "Feature", geometry: { type: "Point", coordinates: [event.longitude, event.latitude] }, properties: { id: event.id, slug: event.slug, title: event.title, countryCode: event.countryCode || "kr", category: event.category || "other" } })),
   };
+}
+
+/** Below this zoom the home globe shows one flag badge per country instead of event dots. */
+const FLAG_MAX_ZOOM = 4;
+
+/** A country badge for the home globe: its round flag in a white ring, the event count under it.
+ * Drawn at twice the size (pixelRatio 2), centred on the flag so the image's middle is the spot. */
+async function flagBadge(code: CountryCode, count: number, locale: string): Promise<ImageData> {
+  const image = new Image();
+  image.src = `data:image/svg+xml;charset=utf-8,${encodeURIComponent(roundFlagSvg(code))}`;
+  await image.decode();
+  const scale = 2, flag = 28, ring = 2.5, label = count.toLocaleString(locale);
+  const canvas = document.createElement("canvas");
+  const context = canvas.getContext("2d");
+  if (!context) throw new Error("canvas");
+  const font = `700 11px "Noto Sans KR", Arial, sans-serif`;
+  context.font = font;
+  const pillWidth = Math.ceil(context.measureText(label).width) + 12, pillHeight = 16;
+  const width = Math.max(flag + ring * 2, pillWidth) + 8, height = 2 * (flag / 2 + 2 + pillHeight + 3);
+  canvas.width = width * scale; canvas.height = height * scale;
+  context.scale(scale, scale);
+  const cx = width / 2, cy = height / 2, radius = flag / 2;
+  context.shadowColor = "#182c4c40"; context.shadowBlur = 6; context.shadowOffsetY = 1.5;
+  context.fillStyle = "#fff";
+  context.beginPath(); context.arc(cx, cy, radius + ring, 0, Math.PI * 2); context.fill();
+  context.shadowColor = "transparent";
+  context.save();
+  context.beginPath(); context.arc(cx, cy, radius, 0, Math.PI * 2); context.clip();
+  context.drawImage(image, cx - radius, cy - radius, flag, flag);
+  context.restore();
+  // The count, on a pill that overlaps the bottom of the ring.
+  const top = cy + radius - 4, left = cx - pillWidth / 2;
+  context.fillStyle = "#14213d"; context.strokeStyle = "#fff"; context.lineWidth = 1.5;
+  context.beginPath(); context.roundRect(left, top, pillWidth, pillHeight, pillHeight / 2); context.fill(); context.stroke();
+  context.fillStyle = "#fff"; context.font = font; context.textAlign = "center"; context.textBaseline = "middle";
+  context.fillText(label, cx, top + pillHeight / 2 + 0.5);
+  return context.getImageData(0, 0, canvas.width, canvas.height);
 }
 
 function escapeHtml(value: string) {
@@ -399,7 +437,9 @@ export function EventMap({ points, point, onPick, fitToPoints = false, country =
             // Event markers sit above countries and keep their own hover and click behavior.
             const onMarker = (point: PointLike) => !!instance?.queryRenderedFeatures(point, { layers: ["event-clusters", "event-points"] }).length;
             const countryAt = (point: { x: number; y: number }, radius: number) => {
-              const code = instance?.queryRenderedFeatures([[point.x - radius, point.y - radius], [point.x + radius, point.y + radius]], { layers: ["country-fill"] })[0]?.properties?.code;
+              // A country's flag badge first (it can sit over the sea next to a small country).
+              const layers = instance?.getLayer("country-flags") ? ["country-flags", "country-fill"] : ["country-fill"];
+              const code = instance?.queryRenderedFeatures([[point.x - radius, point.y - radius], [point.x + radius, point.y + radius]], { layers })[0]?.properties?.code;
               return isCountryCode(code) ? code : null;
             };
             instance.on("mousemove", (event) => {
@@ -437,6 +477,27 @@ export function EventMap({ points, point, onPick, fitToPoints = false, country =
           instance.addSource("events", { type: "geojson", data: collection(latestPoints.current), cluster: true, clusterMaxZoom: 15, clusterRadius: 40, clusterProperties });
           instance.addLayer({ id: "event-clusters", type: "circle", source: "events", filter: ["has", "point_count"], paint: { "circle-color": clusterColor, "circle-radius": ["step", ["get", "point_count"], 9, 10, 13, 50, 17], "circle-stroke-width": 2, "circle-stroke-color": "#ffffff", "circle-opacity": 1 } });
           instance.addLayer({ id: "event-points", type: "circle", source: "events", filter: ["!", ["has", "point_count"]], paint: { "circle-color": pointColor, "circle-radius": 5, "circle-stroke-width": 2, "circle-stroke-color": "#ffffff", "circle-opacity": 1 } });
+          if (overview) {
+            // Seen whole, each country is one round flag with its event count (a link to the
+            // country, through countryAt); the event dots take over on the way in.
+            const events = new Map<CountryCode, number>();
+            for (const event of latestPoints.current) { const code = event.countryCode || "kr"; events.set(code, (events.get(code) || 0) + 1); }
+            const dots = ["event-clusters", "event-points"];
+            for (const layer of dots) instance.setLayerZoomRange(layer, FLAG_MAX_ZOOM, 24);
+            void Promise.all([...events].map(async ([code, count]) => {
+              const badge = await flagBadge(code, count, document.documentElement.lang || "ko").catch(() => null);
+              if (badge && instance && !disposed) instance.addImage(`flag-${code}`, badge, { pixelRatio: 2 });
+              return badge ? code : null;
+            })).then((drawn) => {
+              if (!instance || disposed) return;
+              const codes = drawn.filter((code): code is CountryCode => !!code);
+              // No badge for a country (no canvas, say): its dots stay, at every zoom.
+              if (codes.length < events.size) { for (const layer of dots) instance.setLayerZoomRange(layer, 0, 24); }
+              if (!codes.length) return;
+              instance.addSource("country-flags", { type: "geojson", data: { type: "FeatureCollection", features: codes.map((code) => ({ type: "Feature", properties: { code }, geometry: { type: "Point", coordinates: countries[code].center } })) } });
+              instance.addLayer({ id: "country-flags", type: "symbol", source: "country-flags", maxzoom: FLAG_MAX_ZOOM, layout: { "icon-image": ["concat", "flag-", ["get", "code"]], "icon-allow-overlap": true, "icon-ignore-placement": true } });
+            });
+          }
           // The visitor's position ("near me"), under the event markers so they stay clickable.
           instance.addSource("user-location", { type: "geojson", data: { type: "FeatureCollection", features: [] } });
           instance.addLayer({ id: "user-accuracy", type: "fill", source: "user-location", filter: ["==", ["geometry-type"], "Polygon"], paint: { "fill-color": "#2865c5", "fill-opacity": 0.12 } }, "event-clusters");

@@ -1,5 +1,8 @@
 "use client";
+import Link from "next/link";
 import { useTranslations } from "@/components/language-provider";
+import { CHURCH_HOME } from "@/lib/churches";
+import { localizedPath } from "@/lib/seo";
 
 import { COUNTRY_CODES, countries, isCountryCode, type CountryCode } from "@/lib/countries";
 import { useRef, useState } from "react";
@@ -12,7 +15,7 @@ import { EventCreateButton } from "./event-create-button";
 const REQUEST_OPTION = "__request__";
 
 export function Globe({ points }: { points: EventMapPoint[] }) {
-  const { t } = useTranslations();
+  const { t, locale } = useTranslations();
   const router = useRouter();
   const focusCountry = useRef<((country: CountryCode) => void) | null>(null);
   const destination = useRef("/korea");
@@ -37,6 +40,14 @@ export function Globe({ points }: { points: EventMapPoint[] }) {
     setNavigating(code);
     focusCountry.current(code);
   }
+
+  // LukeMap Church was only behind the wordmark's menu; this says it exists (a corner card on
+  // a computer, a row in the phone dock).
+  const church = <Link className="home-church" href={localizedPath(CHURCH_HOME, locale)}>
+    <svg className="home-church__icon" viewBox="0 0 24 24" width="22" height="22" fill="none" aria-hidden="true"><path d="M12 2v4M10 4h4M12 6l-6 5v10h12V11l-6-5Z" stroke="currentColor" strokeWidth="1.6" strokeLinejoin="round" /><path d="M10 21v-4a2 2 0 0 1 4 0v4" stroke="currentColor" strokeWidth="1.6" /></svg>
+    <span><strong>LukeMap Church</strong><small>{t("나라별 교회 역사와 교회 지도")}</small></span>
+    <svg className="home-church__go" viewBox="0 0 24 24" width="16" height="16" fill="none" aria-hidden="true"><path d="m9 6 6 6-6 6" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" /></svg>
+  </Link>;
 
   return (
     <>
@@ -68,6 +79,7 @@ export function Globe({ points }: { points: EventMapPoint[] }) {
           onCountryClick={go}
         />
       </div>
+      <div className="home-church-corner">{church}</div>
       {/* Phones: what this is, one tap to a country, and a labelled add button. */}
       <section className="home-dock" aria-label={t("나라 선택")}>
         <h2>{t("지도로 만나는 우리 동네 행사")}</h2>
@@ -78,6 +90,7 @@ export function Globe({ points }: { points: EventMapPoint[] }) {
           </button>)}
           <button ref={requestButton} type="button" className="home-dock__request" onClick={() => setRequesting("dock")}>{t("다른 나라 요청")}</button>
         </div>
+        {church}
         <EventCreateButton className="button home-dock__add">{t("＋ 행사 올리기")}</EventCreateButton>
       </section>
     </>
