@@ -1,7 +1,7 @@
 {
   "country": "mh",
   "status": "published",
-  "updated": "2026-12-11",
+  "updated": "2026-12-14",
   "firstYear": 1857,
   "title": {
     "ko": "마셜 제도 개신교 역사",
@@ -32,6 +32,48 @@
   },
   "events": [
     {
+      "year": "1852",
+      "from": 1852,
+      "tags": [
+        "mission"
+      ],
+      "title": {
+        "ko": "하와이 선교사들과 쿠사이에 기지",
+        "en": "Hawaiian missionaries and the Kosrae base",
+        "zh-TW": "夏威夷宣教士與庫賽埃基地"
+      },
+      "text": {
+        "ko": "1852년 하와이 복음주의협회 등의 후원으로 다니엘라 오푸누이 부부를 비롯한 하와이 사람 선교사들이 쿠사이에(코스라에)로 파송됐다. 하와이 선교사의 집 기록관은 1851년 보스턴을 떠난 미국 선교사 일행이 1852년 쿠사이에에 닿았다고 적는다. 모닝 스타호의 빙엄 2세는 쿠사이에가 마셜 제도 사역의 앞선 기지였다고 썼다. 두 자료는 도착일을 서로 다르게 적는다(8월 21일 또는 10월 6일).",
+        "en": "In 1852 Native Hawaiian missionaries, among them Daniela Opunui and his wife Doreka Kaholua, were sent to Kosrae (Kusaie) with funding from the Hawaiian Evangelical Society and others. The Hawaiian Mission Houses archive says the American missionary party that had embarked from Boston in 1851 reached Kusaie in 1852, and Hiram Bingham Jr. wrote that Kusaie was the earlier base for the work in the Marshalls. The two sources give different arrival dates (21 August or 6 October 1852).",
+        "zh-TW": "1852年，在夏威夷福音協會等的資助下，包括達尼耶拉・奧普努伊（Daniela Opunui）夫婦在內的夏威夷原住民宣教士被派往庫賽埃（科斯雷）。夏威夷宣教士之家檔案館記載，1851年自波士頓啟程的美國宣教士一行於1852年抵達庫賽埃；小海拉姆・賓厄姆（Hiram Bingham Jr.）則寫道，庫賽埃是馬紹爾群島工作的先前基地。兩份資料對抵達日期的記載不同（8月21日或10月6日）。"
+      },
+      "sources": [
+        9,
+        10,
+        11
+      ]
+    },
+    {
+      "year": "1855",
+      "from": 1855,
+      "tags": [
+        "mission"
+      ],
+      "title": {
+        "ko": "피어슨 박사와 족장 카이부케의 첫 만남",
+        "en": "Dr. Pierson meets the chief Kaibuke",
+        "zh-TW": "皮爾森醫師初會酋長凱布克"
+      },
+      "text": {
+        "ko": "빙엄 2세의 『모닝 스타호 이야기』에 따르면 1855년 벨호가 마셜 제도를 찾았을 때 피어슨 박사가 족장 카이부케와 그의 누이 네마이르를 만났다. 그때 이 제도에는 백인이 살지 않았다고 한다. 글은 1855년 무렵 마셜 제도 인구를 적어도 1만 명으로 어림했다.",
+        "en": "According to Hiram Bingham Jr.'s Story of the Morning Star, when the Belle visited the Marshalls in 1855, Dr. Pierson met the chief Kaibuke and his sister Nemair; no white men were then living in the group. The text estimated the Marshallese population in 1855 at not fewer than 10,000.",
+        "zh-TW": "據小海拉姆・賓厄姆的《晨星號的故事》，1855年貝爾號造訪馬紹爾群島時，皮爾森（Pierson）醫師結識了酋長凱布克及其姊妹內邁爾（Nemair），當時群島上沒有白人居住。該書估計1855年馬紹爾群島的人口至少有1萬人。"
+      },
+      "sources": [
+        9
+      ]
+    },
+    {
       "year": "1857",
       "from": 1857,
       "tags": [
@@ -43,14 +85,37 @@
         "zh-TW": "晨星號將ABCFM宣教帶到埃邦"
       },
       "text": {
-        "ko": "미국 해외선교위원회(ABCFM)의 선교선 모닝 스타호는 1856년 12월 1일 보스턴을 떠나 1857년 마셜 제도의 에본 환초에 닿았다. 랄릭 사슬의 이로이랍라랍(최고 족장) 카이부케가 배를 맞이하라고 명했고, 회중교회 선교사들이 마셜 제도의 첫 교회를 세웠다. 마셜 사람들은 지금도 12월 4일 무렵 이 도착을 기념한다.",
-        "en": "The ABCFM mission ship Morning Star left Boston on 1 December 1856 and reached Ebon Atoll in 1857. Kaibuke, the Ralik paramount chief (iroojlaplap), ordered that the ship be welcomed, and Congregational missionaries established the first church in the Marshall Islands. Marshallese still mark the arrival around 4 December.",
-        "zh-TW": "美國公理會海外宣道會（ABCFM）的宣教船晨星號於1856年12月1日自波士頓出發，1857年抵達埃邦環礁。拉利克鏈的最高酋長（iroojlaplap）凱布克（Kaibuke）下令歡迎該船，公理會宣教士在此建立了馬紹爾群島第一間教會。馬紹爾人至今仍在12月4日前後紀念這次抵達。"
+        "ko": "미국 해외선교위원회(ABCFM)의 선교선 모닝 스타호는 1856년 12월 1일 보스턴을 떠나 1857년 마셜 제도의 에본 환초에 닿았다. 랄릭 사슬의 이로이랍라랍(최고 족장) 카이부케가 배를 맞이하라고 명했고, 회중교회 선교사들이 마셜 제도의 첫 교회를 세웠다. 빙엄 2세는 피어슨 박사와 도언 선교사 부부가 에본에 배치됐고 모닝 스타호가 1857년 12월 집이 반쯤 지어진 그들을 두고 떠났다고 적으며, 하와이 선교사의 집 기록관은 피어슨이 1857년 에본에서 첫 개신교 선교를 열었다고 한다. 마셜 사람들은 지금도 12월 4일 무렵 이 도착을 기념한다.",
+        "en": "The ABCFM mission ship Morning Star left Boston on 1 December 1856 and reached Ebon Atoll in 1857. Kaibuke, the Ralik paramount chief (iroojlaplap), ordered that the ship be welcomed, and Congregational missionaries established the first church in the Marshall Islands. Hiram Bingham Jr. wrote that Dr. Pierson and Mr. Doane, with their wives, were stationed at Ebon and that the Morning Star left them in December 1857 with their houses partly built; the Hawaiian Mission Houses archive says Pierson opened the first Protestant mission on Ebon in 1857. Marshallese still mark the arrival around 4 December.",
+        "zh-TW": "美國公理會海外宣道會（ABCFM）的宣教船晨星號於1856年12月1日自波士頓出發，1857年抵達埃邦環礁。拉利克鏈的最高酋長（iroojlaplap）凱布克（Kaibuke）下令歡迎該船，公理會宣教士在此建立了馬紹爾群島第一間教會。小海拉姆・賓厄姆寫道，皮爾森醫師與多恩（Doane）夫婦被派駐埃邦，晨星號於1857年12月離開時他們的房屋尚未完工；夏威夷宣教士之家檔案館則稱皮爾森於1857年在埃邦開設了第一個基督新教宣教站。馬紹爾人至今仍在12月4日前後紀念這次抵達。"
       },
       "sources": [
         1,
         2,
-        3
+        3,
+        9,
+        11
+      ]
+    },
+    {
+      "year": "1862",
+      "from": 1862,
+      "tags": [
+        "mission",
+        "bible"
+      ],
+      "title": {
+        "ko": "스노 선교사가 에본으로 옮기다",
+        "en": "Mr. Snow moves to Ebon",
+        "zh-TW": "斯諾宣教士遷往埃邦"
+      },
+      "text": {
+        "ko": "빙엄 2세에 따르면 1862년 스노 선교사가 쿠사이에에서 에본으로 옮겼다. 그는 쿠사이에에 신자 약 30명을 남겼고, 젊은 신자 셀파스가 번역을 돕기 위해 동행했다. 같은 글은 1865년 무렵 에본 학교의 시험에서 학생 125명 가운데 44명이 마가복음을 외웠다고 전한다(에머슨 보고).",
+        "en": "According to Hiram Bingham Jr., Mr. Snow moved from Kusaie to Ebon in 1862, leaving about thirty converts at Kusaie; a young Christian, Selpas, went with him to help with translations. The same text reports that at a school examination on Ebon around 1865, 44 of 125 pupils could recite the Gospel of Mark (a report by Mr. Emerson).",
+        "zh-TW": "據小海拉姆・賓厄姆記載，1862年斯諾（Snow）宣教士從庫賽埃遷往埃邦，在庫賽埃留下約30名信徒；年輕信徒塞爾帕斯（Selpas）同行，協助翻譯。同書還說，1865年前後埃邦學校考試時，125名學生中有44人能背誦馬可福音（艾默生報告）。"
+      },
+      "sources": [
+        9
       ]
     },
     {
@@ -106,13 +171,12 @@
         "zh-TW": "比基尼居民為核試驗遷離"
       },
       "text": {
-        "ko": "1946년 2월 어느 일요일 예배 뒤, 미 해군 벤 와이엇 준장이 비키니 주민 167명에게 핵실험을 위해 잠시 떠나 달라고 요청했다. 주민 대표 주다 왕은 \"모든 것이 하나님의 손에 있다고 믿고 가겠다\"고 답했다. 주민들은 롱게릭, 콰잘레인을 거쳐 1948년 11월 킬리 섬으로 옮겼고, 미국은 1946~1958년 비키니에서 핵장치 23개를 터뜨렸다.",
-        "en": "After church on a Sunday in February 1946, US Navy Commodore Ben Wyatt asked the 167 people of Bikini Atoll to leave temporarily so nuclear weapons could be tested. King Juda answered that they would go believing that everything is in the hands of God. The community was moved to Rongerik, then Kwajalein, and in November 1948 to Kili Island; the United States detonated 23 nuclear devices at Bikini between 1946 and 1958.",
-        "zh-TW": "1946年2月某個主日禮拜後，美國海軍准將本・懷亞特（Ben Wyatt）請比基尼環礁的167位居民暫時離開，以便進行核試驗。酋長朱達（Juda）回答說，他們會懷著「一切都在上帝手中」的信念離開。居民先後被遷往朗格里克、誇賈林，1948年11月再遷到基里島；美國在1946至1958年間於比基尼引爆了23枚核裝置。"
+        "ko": "1946년 2월 어느 일요일 예배 뒤, 미 해군 벤 와이엇 준장이 비키니 주민 167명에게 핵실험을 위해 잠시 떠나 달라고 요청했다. 주민 대표 주다 왕은 \"모든 것이 하나님의 손에 있다고 믿고 가겠다\"고 답했다. 주민들은 롱게릭, 콰잘레인을 거쳐 1948년 11월 킬리 섬으로 옮겼다.",
+        "en": "After church on a Sunday in February 1946, US Navy Commodore Ben Wyatt asked the 167 people of Bikini Atoll to leave temporarily so nuclear weapons could be tested. King Juda answered that they would go believing that everything is in the hands of God. The community was moved to Rongerik, then Kwajalein, and in November 1948 to Kili Island.",
+        "zh-TW": "1946年2月某個主日禮拜後，美國海軍准將本・懷亞特（Ben Wyatt）請比基尼環礁的167位居民暫時離開，以便進行核試驗。酋長朱達（Juda）回答說，他們會懷著「一切都在上帝手中」的信念離開。居民先後被遷往朗格里克、誇賈林，1948年11月再遷到基里島。"
       },
       "sources": [
-        5,
-        6
+        5
       ]
     },
     {
@@ -244,6 +308,27 @@
   ],
   "sources": [
     {
+      "id": 9,
+      "title": "Story of the Morning Star: The Children's Missionary Vessel (Hiram Bingham, Jr., 1866)",
+      "publisher": "Charles Sturt University, Digital Micronesia (text of H. Bingham Jr., 1866)",
+      "url": "https://micronesia.csu.edu.au/Marshalls/html/MorningStar/MorningStar1866.html",
+      "accessed": "2026-12-14"
+    },
+    {
+      "id": 10,
+      "title": "Hawaiians in the Marshall Islands",
+      "publisher": "Bishop Museum",
+      "url": "https://blog.bishopmuseum.org/?p=69280",
+      "accessed": "2026-12-14"
+    },
+    {
+      "id": 11,
+      "title": "Micronesian Mission Collection - Hawaiian Evangelical Association Papers",
+      "publisher": "Hawaiian Mission Houses Historic Site and Archives",
+      "url": "https://hmha.missionhouses.org/collections/show/596",
+      "accessed": "2026-12-14"
+    },
+    {
       "id": 1,
       "title": "Excitement on Gospel Day",
       "publisher": "Marshall Islands Journal",
@@ -276,13 +361,6 @@
       "title": "A Short History of the People of Bikini Atoll",
       "publisher": "Charles Sturt University, Marshall Islands collection",
       "url": "https://marshall.csu.edu.au/Marshalls/html/History_Varia/Bikini_History/Bikini_History.html",
-      "accessed": "2026-12-11"
-    },
-    {
-      "id": 6,
-      "title": "Bikini Atoll",
-      "publisher": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Bikini_Atoll",
       "accessed": "2026-12-11"
     },
     {

@@ -1,7 +1,7 @@
 {
   "country": "dm",
   "status": "published",
-  "updated": "2026-12-11",
+  "updated": "2026-12-14",
   "firstYear": 1787,
   "title": {
     "ko": "도미니카 연방 개신교 역사",
@@ -115,6 +115,27 @@
       ]
     },
     {
+      "year": "1883",
+      "from": 1883,
+      "tags": [
+        "founding",
+        "split_union"
+      ],
+      "title": {
+        "ko": "서인도 제도 성공회 관구의 정식 설립",
+        "en": "The Church in the Province of the West Indies is formally established",
+        "zh-TW": "西印度群島聖公會教省正式成立"
+      },
+      "text": {
+        "ko": "세계교회협의회(WCC)의 소개에 따르면 서인도 제도 관구는 1883년 정식으로 설립됐다. 영국 정착민과 함께 들어온 성공회는 1824년 자메이카와 바베이도스 교구가 생긴 뒤 19세기에 교구가 모두 8개로 늘었다. WCC는 도미니카를 이 교회가 있는 나라로 적고, 이 교회가 도미니카 크리스천 협의회의 회원이라고 밝힌다.",
+        "en": "According to the World Council of Churches, the Province of the West Indies was formally established in 1883. Anglicanism came with British settlers, the dioceses of Jamaica and Barbados were created in 1824, and the number of dioceses grew to eight in the nineteenth century. The WCC lists Dominica among the countries where the church is present and says it is a member of the Dominica Christian Council.",
+        "zh-TW": "據普世教協（WCC）介紹，西印度群島教省於1883年正式成立。聖公會隨英國移民傳入，1824年設立牙買加與巴貝多教區，19世紀教區增至八個。WCC把多米尼克列為該教會所在的國家，並說該教會是多米尼克基督教協進會（Dominica Christian Council）的成員。"
+      },
+      "sources": [
+        9
+      ]
+    },
+    {
       "year": "1904",
       "from": 1904,
       "tags": [
@@ -132,6 +153,47 @@
       },
       "sources": [
         4
+      ]
+    },
+    {
+      "year": "1967",
+      "from": 1967,
+      "tags": [
+        "founding",
+        "split_union"
+      ],
+      "title": {
+        "ko": "카리브·아메리카 감리교회의 출범",
+        "en": "The Methodist Church in the Caribbean and the Americas is constituted",
+        "zh-TW": "加勒比及美洲衛理公會成立"
+      },
+      "text": {
+        "ko": "세계교회협의회의 소개에 따르면 카리브·아메리카 감리교회는 1967년 앤티가 세인트존스의 감리교 협의회 센터에서 공식 출범했다. 뿌리는 1760년 앤티가의 설교로 거슬러 올라가며, 런던 감리교 선교회의 선교지였다. WCC는 이 교회를 도미니카가 있는 지역의 교회로 두고 도미니카 크리스천 협의회의 회원이라고 적는다.",
+        "en": "According to the World Council of Churches, the Methodist Church in the Caribbean and the Americas was formally established in 1967 at the Methodist Conference Centre in St John's, Antigua. Its roots go back to preaching in Antigua in 1760, and the work was a mission field of the Methodist Missionary Society of London. The WCC lists Dominica among the countries where the church is present and says it is a member of the Dominica Christian Council.",
+        "zh-TW": "據普世教協介紹，加勒比及美洲衛理公會於1967年在安提瓜聖約翰的衛理公會會議中心正式成立。其根源可追溯到1760年安提瓜的講道，早期是倫敦衛理公會宣道會的宣教區。WCC把多米尼克列為該教會所在的國家，並說該教會是多米尼克基督教協進會的成員。"
+      },
+      "sources": [
+        8
+      ]
+    },
+    {
+      "year": "1976",
+      "from": 1976,
+      "tags": [
+        "social"
+      ],
+      "title": {
+        "ko": "에벤에셀 재림교 초등학교의 개교",
+        "en": "Ebenezer Adventist Primary School opens in Roseau",
+        "zh-TW": "羅梭以便以謝復臨派小學開辦"
+      },
+      "text": {
+        "ko": "인터아메리카 지부의 보도에 따르면 에벤에셀 재림교 초등학교는 1976년 로조 재림교회 지하에서 문을 열었다. 처음 학습 센터를 세운 사람들과 초대 교장 모차르트 세랑(Mozart Serrant) 목사가 언급되며, 2017년 이전 학생은 323명이었다. 2023년 3월 새 학교 건물 기공식이 열렸다.",
+        "en": "According to the Inter-American Division of the Adventist Church, Ebenezer Seventh-day Adventist Primary School began operating in 1976 in the basement of the Roseau Adventist church. Its original learning centre was founded by four named people, with Pastor Mozart Serrant as first principal; it had 323 students before 2017. Ground was broken for a new school building in March 2023.",
+        "zh-TW": "據復臨教會美洲區會報導，以便以謝復臨派小學於1976年在羅梭復臨教會的地下室開辦。最初的學習中心由四位人士創立，首任校長為莫札特·塞蘭（Mozart Serrant）牧師；2017年之前有學生323人。新校舍於2023年3月動土。"
+      },
+      "sources": [
+        10
       ]
     },
     {
@@ -288,6 +350,27 @@
       "publisher": "Freedom House",
       "url": "https://freedomhouse.org/country/dominica/freedom-world/2024",
       "accessed": "2026-12-11"
+    },
+    {
+      "id": 8,
+      "title": "Methodist Church in the Caribbean and the Americas",
+      "publisher": "World Council of Churches",
+      "url": "https://www.oikoumene.org/member-churches/methodist-church-in-the-caribbean-and-the-americas",
+      "accessed": "2026-12-14"
+    },
+    {
+      "id": 9,
+      "title": "Church in the Province of the West Indies",
+      "publisher": "World Council of Churches",
+      "url": "https://www.oikoumene.org/member-churches/church-in-the-province-of-the-west-indies",
+      "accessed": "2026-12-14"
+    },
+    {
+      "id": 10,
+      "title": "Adventist Church in Dominica Breaks Ground For a New State-of-the-Art School",
+      "publisher": "Seventh-day Adventist Church, Inter-American Division",
+      "url": "https://interamerica.org/2023/03/adventist-church-in-dominica-breaks-ground-for-a-new-state-of-the-art-school/",
+      "accessed": "2026-12-14"
     }
   ]
 }

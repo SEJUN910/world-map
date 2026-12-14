@@ -1,7 +1,7 @@
 {
   "country": "bj",
   "status": "published",
-  "updated": "2026-12-11",
+  "updated": "2026-12-14",
   "firstYear": 1843,
   "title": {
     "ko": "베냉 개신교 역사",
@@ -34,7 +34,9 @@
     {
       "year": "1843",
       "from": 1843,
-      "tags": ["mission"],
+      "tags": [
+        "mission"
+      ],
       "title": {
         "ko": "프리먼의 위다 선교",
         "en": "Freeman's mission at Ouidah",
@@ -45,12 +47,17 @@
         "en": "The British Methodist missionary Thomas Birch Freeman landed at Ouidah on 1 January 1843. In March he had an audience with King Gezo of Dahomey at Kana, near Abomey, where Gezo asked whether he could do work at Ouidah similar to his mission at Badagry. Freeman received an invitation to found a mission at Ouidah and returned to Cape Coast.",
         "zh-TW": "英國衛理公會宣教士托馬斯·伯奇·弗里曼於1843年1月1日登陸維達。3月他在阿波美附近的卡納謁見達荷美的蓋佐王，蓋佐問他能否在維達進行類似巴達格里（Badagry）宣教站的工作。弗里曼獲邀在維達設立宣教站，隨後返回海岸角。"
       },
-      "sources": [1, 2]
+      "sources": [
+        1,
+        2
+      ]
     },
     {
       "year": "1854",
       "from": 1854,
-      "tags": ["mission"],
+      "tags": [
+        "mission"
+      ],
       "title": {
         "ko": "프리먼의 다호메이 재방문",
         "en": "Freeman returns to Dahomey",
@@ -61,12 +68,37 @@
         "en": "Freeman visited Dahomey and Abeokuta again in 1854. He had expanded the missions from 1843 but ran up large deficits, and after an investigation over building churches without London's authority he resigned as general superintendent in 1856.",
         "zh-TW": "弗里曼於1854年再度造訪達荷美與阿貝奧庫塔。他自1843年起擴展各宣教站，但積欠大量赤字，又因未經倫敦授權而建造教堂受到調查，於1856年辭去總監督一職。"
       },
-      "sources": [1]
+      "sources": [
+        1
+      ]
+    },
+    {
+      "year": "1945",
+      "from": 1945,
+      "tags": [
+        "mission"
+      ],
+      "title": {
+        "ko": "SIM의 베냉 북부 사역 시작",
+        "en": "SIM begins work in northern Benin",
+        "zh-TW": "SIM在貝南北部開始工作"
+      },
+      "text": {
+        "ko": "UEEB 공식 사이트는 수단내지선교회(SIM, 현 국제선교회)가 1945년부터 베냉(당시 다호메이)에서 일하고 있다고 소개한다. 이 선교에서 훗날 베냉복음교회연합(UEEB)이 나왔다.",
+        "en": "The UEEB's official site says the Sudan Interior Mission (SIM, now the Société Internationale Missionnaire) has worked in Benin, then Dahomey, since 1945. The Union of Evangelical Churches of Benin (UEEB) later grew out of this work.",
+        "zh-TW": "貝南福音教會聯合會（UEEB）官方網站指出，蘇丹內地會（SIM，現稱國際宣教會）自1945年起在貝南（當時的達荷美）工作。貝南福音教會聯合會後來即源於這項宣教工作。"
+      },
+      "sources": [
+        8
+      ]
     },
     {
       "year": "1947",
       "from": 1947,
-      "tags": ["founding", "revival"],
+      "tags": [
+        "founding",
+        "revival"
+      ],
       "title": {
         "ko": "포르토노보에서 시작된 하늘그리스도교회",
         "en": "The Celestial Church of Christ begins at Porto-Novo",
@@ -77,12 +109,17 @@
         "en": "Samuel Bilewu Oschoffa, a carpenter raised in a Methodist family, reported spending about three months in the bush near Porto-Novo from May 1947 and, on 29 September 1947, an angelic visitation commissioning him to heal in the name of Jesus Christ. This is taken as the start of the Celestial Church of Christ; the account rests on Oschoffa's and his followers' testimony. The church is classed as an African independent church.",
         "zh-TW": "成長於衛理公會家庭的木匠薩繆爾·比萊烏·奧肖法自述，1947年5月起在波多諾伏附近的叢林中度過約三個月，並於9月29日經歷天使顯現，受命奉耶穌基督之名醫治。這被視為天上基督教會的開端；此說法依據奧肖法及其追隨者的見證。該教會被歸類為非洲獨立教會。"
       },
-      "sources": [3]
+      "sources": [
+        3
+      ]
     },
     {
       "year": "1951",
       "from": 1951,
-      "tags": ["mission", "split_union"],
+      "tags": [
+        "mission",
+        "split_union"
+      ],
       "title": {
         "ko": "하늘그리스도교회, 라고스로 확산",
         "en": "The Celestial Church spreads to Lagos",
@@ -93,28 +130,98 @@
         "en": "Oschoffa moved to Makoko, Lagos, Nigeria, on 3 March 1951, which became the church's first Nigerian base. In Dahomey the colonial authorities and mission churches opposed the movement, and a dispute over registration with the Council of Protestant Churches in Dahomey added to the tension. The church grew rapidly in Nigeria in the 1970s.",
         "zh-TW": "奧肖法於1951年3月3日遷往奈及利亞拉哥斯的馬科科，該地成為教會在奈及利亞的第一個據點。在達荷美，殖民當局與傳教會教會反對這項運動，與達荷美基督新教教會協會之間的登記爭議也加深了緊張。教會在1970年代於奈及利亞快速成長。"
       },
-      "sources": [3]
+      "sources": [
+        3
+      ]
+    },
+    {
+      "year": "1972",
+      "from": 1972,
+      "tags": [
+        "split_union"
+      ],
+      "title": {
+        "ko": "세계교회협의회 가입",
+        "en": "Joins the World Council of Churches",
+        "zh-TW": "加入普世教會協會"
+      },
+      "text": {
+        "ko": "세계교회협의회(WCC) 회원 소개에 따르면 베냉개신교감리교회는 1972년부터 WCC 회원이다.",
+        "en": "According to the World Council of Churches' member-church page, the Protestant Methodist Church of Benin has been a WCC member since 1972.",
+        "zh-TW": "依普世教會協會（WCC）會員教會介紹，貝南基督新教衛理公會自1972年起為WCC會員。"
+      },
+      "sources": [
+        9
+      ]
+    },
+    {
+      "year": "1978",
+      "from": 1978,
+      "tags": [
+        "founding"
+      ],
+      "title": {
+        "ko": "베냉복음교회연합(UEEB) 설립",
+        "en": "Union of Evangelical Churches of Benin founded",
+        "zh-TW": "貝南福音教會聯合會成立"
+      },
+      "text": {
+        "ko": "UEEB는 자기 사이트에서 1978년에 설립되었다고 밝히며 SIM의 선교 사역에서 나왔다고 설명한다. 같은 페이지는 시기를 적지 않은 채 신자 5만 명 이상, 예배당 500곳 이상이라고 적는다.",
+        "en": "The UEEB states on its own site that it was founded in 1978, growing out of the SIM mission. The same page, without giving a date, claims more than 50,000 faithful and more than 500 temples.",
+        "zh-TW": "UEEB在自己的網站上表示成立於1978年，源於SIM的宣教工作。同一頁面未註明年份，稱有5萬名以上信徒、500間以上聚會所。"
+      },
+      "sources": [
+        8
+      ]
+    },
+    {
+      "year": "1993",
+      "from": 1993,
+      "tags": [
+        "founding",
+        "split_union"
+      ],
+      "title": {
+        "ko": "베냉개신교감리교회의 자치",
+        "en": "The Methodist church becomes autonomous",
+        "zh-TW": "衛理公會成為自治教會"
+      },
+      "text": {
+        "ko": "선교공동체 CEVAA의 교회 소개에 따르면 EPMB는 1993년에 자치 교회가 되었다. 이후 약 20년간의 내분이 이어졌고, 이 페이지는 분열 시작 시점을 적지 않았다. 프랑스 개신교 선교회 데파프는 1993년을 두 분파로 갈라진 위기와 연결해 설명한다.",
+        "en": "According to the church profile of the Communauté d'Églises en mission (Cevaa), the EPMB became autonomous in 1993. A division of about twenty years followed; the page gives no start date for it. The French Protestant mission service Défap links 1993 to the crisis that split the church into two branches.",
+        "zh-TW": "依差會共同體Cevaa的教會簡介，EPMB於1993年成為自治教會，其後出現約二十年的分裂；該頁面未註明分裂的起始時間。法國基督新教差會Défap則把1993年與教會分裂為兩派的危機相連。"
+      },
+      "sources": [
+        7
+      ]
     },
     {
       "year": "2016",
       "from": 2016,
-      "tags": ["split_union"],
+      "tags": [
+        "split_union"
+      ],
       "title": {
         "ko": "베냉개신교감리교회의 재통합 선언",
         "en": "Reunification of the Protestant Methodist Church proclaimed",
         "zh-TW": "貝南基督新教衛理公會宣告重新合一"
       },
       "text": {
-        "ko": "약 20년간 이어진 내분 끝에 베냉개신교감리교회(EPMB)는 2016년 7월 3일 코토누 회의궁에서 예배를 열고 두 분파의 화해와 재통합을 선언했다. 탈롱 대통령이 중재자로 참석했고 1년 임기의 15명 과도기구가 구성됐다.",
-        "en": "After an internal crisis about two decades old, the Protestant Methodist Church of Benin (EPMB) proclaimed the reconciliation and reunification of its two wings at a service at the Palais des congrès in Cotonou on 3 July 2016. President Patrice Talon attended as mediator, and a 15-member transition body with a one-year mandate was installed.",
-        "zh-TW": "經過約二十年的內部危機，貝南基督新教衛理公會（EPMB）於2016年7月3日在科托努會議宮舉行禮拜，宣告兩個派系和解並重新合一。總統塔隆以調解人身分出席，並成立任期一年、由15人組成的過渡機構。"
+        "ko": "약 20년간 이어진 내분 끝에 베냉개신교감리교회(EPMB)는 2016년 7월 3일 코토누 회의궁에서 예배를 열고 두 분파의 화해와 재통합을 선언했다. 탈롱 대통령이 중재자로 참석했고 1년 임기의 15명 과도기구가 구성됐다. CEVAA는 재통합을 기리는 임시 시노드가 2017년 6월 26일~7월 2일 코토누에서 열렸고 아모스 훈사가 회장에 선출됐다고 적는다.",
+        "en": "After an internal crisis about two decades old, the Protestant Methodist Church of Benin (EPMB) proclaimed the reconciliation and reunification of its two wings at a service at the Palais des congrès in Cotonou on 3 July 2016. President Patrice Talon attended as mediator, and a 15-member transition body with a one-year mandate was installed. Cevaa dates an extraordinary synod marking the reunification to 26 June–2 July 2017 in Cotonou, where Amos Hounsa was elected president.",
+        "zh-TW": "經過約二十年的內部危機，貝南基督新教衛理公會（EPMB）於2016年7月3日在科托努會議宮舉行禮拜，宣告兩個派系和解並重新合一。總統塔隆以調解人身分出席，並成立任期一年、由15人組成的過渡機構。Cevaa則記載，慶祝重新合一的特別議會於2017年6月26日至7月2日在科托努舉行，阿莫斯·洪薩當選會長。"
       },
-      "sources": [4]
+      "sources": [
+        4,
+        7
+      ]
     },
     {
       "year": "2019",
       "from": 2019,
-      "tags": ["split_union"],
+      "tags": [
+        "split_union"
+      ],
       "title": {
         "ko": "개정 규약을 둘러싼 새 갈등",
         "en": "New dispute over revised statutes",
@@ -125,13 +232,17 @@
         "en": "The EPMB was divided again over amendments to its statutes and internal rules adopted by the General Synod in Porto-Novo in February 2019. In early September 2019 the Shalom parish of Gbéto in Cotonou rejected the new texts at a general assembly and suspended its financial contributions.",
         "zh-TW": "EPMB因2019年2月波多諾伏總議會通過的會章與內規修訂案再度出現分歧。2019年9月初，科托努格貝托的沙龍教會在全體大會上否決新文本，並暫停繳納財務分擔金。"
       },
-      "sources": [5]
+      "sources": [
+        5
+      ]
     }
   ],
   "issues": [
     {
       "asOf": "2013",
-      "tags": ["statistics"],
+      "tags": [
+        "statistics"
+      ],
       "title": {
         "ko": "2013년 인구조사의 종교 분포",
         "en": "Religious makeup in the 2013 census",
@@ -142,11 +253,15 @@
         "en": "According to the 2013 census as cited in the US State Department report, 48.5% of the population was Christian (Catholic 25.5%, Celestial Church of Christ 6.7%), 27.7% Muslim, 11.6% Vodun and 5.8% without religious affiliation. The report notes that many Christians and Muslims also practise Vodun or other traditional religions. No separate figure for Protestants as a whole is given.",
         "zh-TW": "依美國國務院報告引用的2013年人口普查，基督徒占48.5%（天主教25.5%、天上基督教會6.7%），穆斯林27.7%，伏都11.6%，無宗教信仰5.8%。報告指出許多基督徒與穆斯林同時奉行伏都或其他傳統宗教。普查沒有基督新教整體的單獨數字。"
       },
-      "sources": [6]
+      "sources": [
+        6
+      ]
     },
     {
       "asOf": "2023",
-      "tags": ["politics"],
+      "tags": [
+        "politics"
+      ],
       "title": {
         "ko": "종교단체 등록과 복음주의 교회",
         "en": "Registration of religious groups and evangelical churches",
@@ -157,22 +272,30 @@
         "en": "Religious groups must register with the Ministry of Interior for a fee of 50,000 CFA francs (about $85), and the ministry may close the facilities of unregistered groups until they register. The US State Department reported that in June 2023 police entered an evangelical church in Abomey Calavi and seized musical instruments under a 2022 noise-control decree; the instruments were returned after a fine was paid.",
         "zh-TW": "宗教團體須向內政部登記，費用為5萬西非法郎（約85美元），未登記團體的場所可能被關閉，直到完成登記。美國國務院報告，2023年6月警方依2022年噪音管制法令進入阿波美卡拉維的一間福音派教會並扣押樂器，繳納罰款後樂器發還。"
       },
-      "sources": [6]
+      "sources": [
+        6
+      ]
     },
     {
       "asOf": "2026",
-      "tags": ["statistics"],
+      "tags": [
+        "statistics"
+      ],
       "title": {
         "ko": "베냉개신교감리교회의 현황",
         "en": "The Protestant Methodist Church today",
         "zh-TW": "貝南基督新教衛理公會現況"
       },
       "text": {
-        "ko": "세계감리교협의회 회원 소개에 따르면 EPMB는 대서양 연안에서 니제르 국경까지 15개 노회(시노드)에 약 420개 회중, 약 9만 명의 교인이 있다. 연도가 적히지 않은 어림값이다. 같은 페이지는 포르토노보의 서아프리카 개신교대학이 프랑스어권 서아프리카의 목회자를 양성한다고 소개한다.",
-        "en": "According to the World Methodist Council's member page, the EPMB has about 420 congregations in 15 synods from the Atlantic coast to the Niger border, with roughly 90,000 members. The figures are undated approximations. The same page says the Protestant University of West Africa in Porto-Novo trains pastors from across Francophone West Africa.",
-        "zh-TW": "依世界衛理公會理事會的會員教會介紹，EPMB在從大西洋沿岸到尼日河邊界的15個議區（synod）共有約420個會眾、約9萬名信徒。這些數字未標示年份，屬概略估計。同一頁面並提到，波多諾伏的西非基督新教大學為法語系西非培訓牧者。"
+        "ko": "세계교회협의회 회원 소개는 EPMB가 15개 노회에 420개 회중, 목회자 72명, 교인 9만 명이라고 적고, 같은 소개에서 포르토노보의 기관이 2004년 서아프리카 개신교대학(UPAO)으로 대학 지위를 얻었다고 한다. 세계감리교협의회도 약 9만 명을 적지만, CEVAA 소개는 교인 21만 명이라고 적어 서로 다르다. 어느 수치도 연도가 없다.",
+        "en": "The World Council of Churches member page gives the EPMB 420 congregations in 15 synods, 72 pastors and 90,000 members, and says its training institution in Porto-Novo gained university status in 2004 as the Protestant University of West Africa (UPAO). The World Methodist Council page also gives about 90,000, but the Cevaa profile lists 210,000 members, so the sources differ. None of the figures is dated.",
+        "zh-TW": "普世教會協會的會員教會介紹稱EPMB有15個議區、420個會眾、72位牧者、9萬名信徒，並指波多諾伏的培訓機構於2004年取得大學地位，成為西非基督新教大學（UPAO）。世界衛理公會理事會也列約9萬人，但Cevaa簡介列為21萬名信徒，兩者不一致。這些數字皆未標示年份。"
       },
-      "sources": [2]
+      "sources": [
+        2,
+        7,
+        9
+      ]
     }
   ],
   "sources": [
@@ -217,6 +340,27 @@
       "publisher": "US Department of State (copy read on ecoi.net, Austrian Red Cross)",
       "url": "https://www.ecoi.net/en/document/2111827.html",
       "accessed": "2026-12-11"
+    },
+    {
+      "id": 7,
+      "title": "EPMB - Bénin",
+      "publisher": "Communauté d'Églises en mission (Cevaa)",
+      "url": "https://www.cevaa.org/la-communaute/fiches-deglises/afrique-occidentale-centrafrique/epmb-eglise-protestante-methodiste-du-benin",
+      "accessed": "2026-12-14"
+    },
+    {
+      "id": 8,
+      "title": "Qui sommes nous",
+      "publisher": "Union des Églises Évangéliques du Bénin (UEEB)",
+      "url": "https://www.ueeb.org/ueeb.html",
+      "accessed": "2026-12-14"
+    },
+    {
+      "id": 9,
+      "title": "Protestant Methodist Church of Benin",
+      "publisher": "World Council of Churches",
+      "url": "https://www.oikoumene.org/member-churches/protestant-methodist-church-of-benin",
+      "accessed": "2026-12-14"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "country": "ga",
   "status": "published",
-  "updated": "2026-12-11",
+  "updated": "2026-12-14",
   "firstYear": 1842,
   "title": {
     "ko": "가봉 개신교 역사",
@@ -101,6 +101,27 @@
       ]
     },
     {
+      "year": "1879",
+      "from": 1879,
+      "tags": [
+        "founding"
+      ],
+      "title": {
+        "ko": "캉궤에서 오고웨 교회 조직",
+        "en": "The Ogowe church is organized at Kangwe",
+        "zh-TW": "奧果韋教會在岡韋組成"
+      },
+      "text": {
+        "ko": "선교사 사전은 미국 장로교 선교사 로버트 해밀 내소가 1874년 내륙의 발림빌라에 선교지를 열고 1876년 캉궤로 옮겼으며, 1879년 캉궤에서 오고웨 교회가 조직돼 음퐁궤 사람들 사이의 사역이 시작됐다고 적는다. 같은 사전은 1892~1893년 프랑스가 가봉을 식민지로 삼자 장로교가 이 지역의 사업을 파리복음선교회에 넘겼다고 하며, 이는 세계교회협의회가 말하는 이양 시기(1913년까지의 장로교 책임)와 다르다.",
+        "en": "The Biographical Dictionary of Christian Missions entry says the Presbyterian missionary Robert Hamill Nassau opened a station at Balimbila inland in 1874 and moved to Kangwe in 1876, and that in 1879 the Ogowe church was organized at Kangwe, the start of a growing work among the Mpongwe. The same entry says that when France claimed Gabon as a colony in 1892-1893 the Presbyterians transferred their work there to the Paris Evangelical Mission Society, a date that differs from the World Council of Churches' account, which has the Presbyterian responsibility lasting to 1913.",
+        "zh-TW": "《宣教傳記辭典》條目指出，美國長老會宣教士納索（Robert Hamill Nassau）1874年在內陸的巴利姆比拉開設據點，1876年遷往岡韋（Kangwe），1879年奧果韋教會在岡韋組成，開啟在姆蓬圭人中的事工。同一條目稱，1892至1893年法國宣告加彭為殖民地後，長老會把當地工作轉交巴黎福音宣教會；此說與普世教會協會所述（長老會負責至1913年）不同。"
+      },
+      "sources": [
+        9,
+        1
+      ]
+    },
+    {
       "year": "1913",
       "from": 1913,
       "tags": [
@@ -118,6 +139,47 @@
       },
       "sources": [
         4,
+        5
+      ]
+    },
+    {
+      "year": "1913–1929",
+      "from": 1913,
+      "to": 1929,
+      "tags": [
+        "mission"
+      ],
+      "title": {
+        "ko": "북부 올레우은템 지방의 개신교 선교",
+        "en": "Protestant missions in the northern Woleu-Ntem",
+        "zh-TW": "北部沃萊—恩特姆地區的基督新教宣教"
+      },
+      "text": {
+        "ko": "가봉 역사가 미셸 아수무 은시는 1913년 개신교 전도사 한 무리가 북부 올레우은템 지방에 상륙했고, 선교가 먼저 은템 쪽의 비탐에 자리 잡은 뒤 올레우로 퍼졌다고 서술한다. 1929년에는 새 프랑스인 선교사들이 도착해 사역의 둘째 단계가 시작됐다.",
+        "en": "In an article in HISTARC, Michel Assoumou Nsi writes that a group of Protestant catechists landed in the northern Woleu-Ntem province in 1913, that the mission first settled at Bitam on the Ntem side before extending to Woleu, and that a second phase began in 1929 with the arrival of new French missionaries.",
+        "zh-TW": "米歇爾·阿蘇穆·恩西（Michel Assoumou Nsi）在《HISTARC》期刊的文章中寫道，1913年一批基督新教傳道員抵達北部沃萊—恩特姆省，宣教先在恩特姆一側的比坦（Bitam）落腳，再擴展到沃萊；1929年新的法國宣教士到來，開啟第二階段。"
+      },
+      "sources": [
+        10
+      ]
+    },
+    {
+      "year": "1924",
+      "from": 1924,
+      "tags": [
+        "social"
+      ],
+      "title": {
+        "ko": "병원을 상류 쪽으로 새로 지음",
+        "en": "The hospital is rebuilt upstream",
+        "zh-TW": "醫院在上游重建"
+      },
+      "text": {
+        "ko": "아프리카 기독교 인명사전은 슈바이처가 1924년 랑바레네로 돌아와 보니 처음 병원이 낡고 일부가 밀림에 덮여 있어, 오고웨 강 몇 마일 상류에 병원을 다시 지었다고 적는다. 같은 글은 병원을 지은 몇 해 뒤 환자 약 150명 규모의 나환자 마을이 세워졌다고 한다.",
+        "en": "The Dictionary of African Christian Biography says that when Schweitzer returned to Lambaréné in 1924 the original hospital had decayed and been partly reclaimed by the jungle, and he rebuilt several miles upstream on the Ogooué River. The entry adds that a leprosy village of about 150 patients was built a few years after the hospital.",
+        "zh-TW": "《非洲基督教人物辭典》指出，史懷哲1924年回到蘭巴雷內時，最初的醫院已經朽壞、部分被叢林吞沒，於是在奧果韋河上游數英里處重建；該條目又說，醫院建成數年後，另建了一處約有150名患者的痲瘋病人村。"
+      },
+      "sources": [
         5
       ]
     },
@@ -314,6 +376,20 @@
       "publisher": "Pew Research Center",
       "url": "https://www.pewresearch.org/future-of-world-religions/country/gabon/markdown",
       "accessed": "2026-12-11"
+    },
+    {
+      "id": 9,
+      "title": "Nassau, Robert Hamill (Dictionary of African Christian Biography, from the Biographical Dictionary of Christian Missions, ed. Gerald H. Anderson; author Norman A. Horner)",
+      "publisher": "Dictionary of African Christian Biography (dacb.org)",
+      "url": "https://dacb.org/stories/gabon/nassau-robert/",
+      "accessed": "2026-12-14"
+    },
+    {
+      "id": 10,
+      "title": "Les missionnaires protestants dans la province du Woleu Ntem : implantation et actions (1913-1961)",
+      "publisher": "HISTARC no. 9 (July 2022), Michel Assoumou Nsi",
+      "url": "https://histarc.net/histarc_numero9/Les%20missionnaires%20protestants%20dans%20la%20province%20du%20Woleu%20Ntem%20%20implantation%20et%20actions%20(1913-1961).html",
+      "accessed": "2026-12-14"
     },
     {
       "id": 8,

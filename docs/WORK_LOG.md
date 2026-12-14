@@ -1,5 +1,12 @@
 # Work Log
 
+## 2026-12-14 - LukeMap Church: thin countries filled out (20 countries)
+
+- User: "그래 보강해줘" after "역사는 넣을만큼 다 넣었나?". The 20 countries with 7 or fewer events were each given a second research pass (Sonnet researchers, same brief, new sources only, existing correct events kept).
+- Events before → after: Antigua and Barbuda 7→10, Benin 6→10, DR Congo 7→12, Djibouti 4→8, Dominica 7→10, Gabon 7→10, Guinea 7→11, Guinea-Bissau 7→11, Saint Lucia 6→9, Marshall Islands 7→10, Mali 7→11, Mauritania 6→9, Nauru 6→7, Oman 7→10, Palau 4→7, Seychelles 6→10, Senegal 5→11, Chad 7→10, Tuvalu 5→7, Niger 7→11. 2,154 timeline entries now (was 2,085).
+- Rule check: no Wikipedia-only numbers remain (Marshall Islands' Bikini device count removed). Wikipedia-only items left are dates only (Nauru's older events, Senegal's 1913 Dakar temple, marked as such). Where sources disagree both versions are given (Palau mission 1906/1929, Seychelles 1830s missionary, Benin reunification 2016/2017, Niger AMEEN 1998/2001, Chad and Gabon). Some new events rest on one source and are worded as that source's claim (Antigua and Seychelles church/tourism pages, Niger's Baptist union, Mauritania's Open Doors). Guinea's firstYear 1918 → 1855 and Seychelles' none → 1859.
+- Verified: check script (196/196), 145 unit tests, build, headless Chrome (20 pages in ko/en/zh-TW, no CSP blocks or page errors, globe 196, timeline 2,154). Data only. Notes appended in `.omc/research/church-history-<continent>/<iso>.md`.
+
 ## 2026-12-14 - LukeMap Church globe: one colour per continent
 
 - User: "이 지도는 좀 칼라풀하게해줄수 없나?" The countries with a history were all one blue. Now each continent has its own colour (Asia orange, Europe blue, Africa yellow, North and Central America green, South America pink, Oceania purple); the pointer makes the country's colour stronger. Small countries shown as dots use the same colours. The legend under the globe lists the six continents instead of one blue square.

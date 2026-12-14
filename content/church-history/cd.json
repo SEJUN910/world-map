@@ -1,7 +1,7 @@
 {
   "country": "cd",
   "status": "published",
-  "updated": "2026-12-11",
+  "updated": "2026-12-14",
   "firstYear": 1878,
   "title": {
     "ko": "콩고민주공화국 개신교 역사",
@@ -46,7 +46,7 @@
         "en": "In February 1878 Henry Craven and Strom of the Livingstone Inland Mission reached Matadi on the lower Congo. That year George Grenfell and Thomas Comber of the British Baptist Missionary Society (BMS) made two exploratory journeys, and the BMS Congo mission began the following year. In 1884 the LIM, in financial difficulty, accepted an offer from the American Baptist Missionary Union to take over its work.",
         "zh-TW": "1878年2月，利文斯頓內陸差會的克雷文（Henry Craven）與斯特羅姆（Strom）抵達剛果河下游的馬塔迪。同年，英國浸信會差會（BMS）的格倫費爾（George Grenfell）與康伯（Thomas Comber）進行了兩次勘查，翌年BMS的剛果宣教展開。財務困難的LIM於1884年接受美國浸信會宣教聯盟的接手提議。"
       },
-      "sources": [1, 2, 3]
+      "sources": [1, 2, 3, 15]
     },
     {
       "year": "1890–1909",
@@ -59,11 +59,79 @@
         "zh-TW": "謝潑德與對剛果自由邦虐行的揭露"
       },
       "text": {
-        "ko": "미국 장로교 선교사 윌리엄 셰퍼드는 1890년 새뮤얼 랩슬리와 함께 카사이 지방에 들어와 루에보 선교지를 세웠다. 1908년 1월 선교회 소식지에 식민지 학대를 알리는 보고를 실었다가 카사이 고무회사에 명예훼손으로 고소됐고, 1909년 9월 재판에서 무죄를 받았다(함께 기소된 윌리엄 모리슨은 기술적 이유로 기각되었다는 설명과 함께 무죄라는 설명이 엇갈린다). 이후 셰퍼드는 선교회를 사임하고 미국으로 돌아갔다.",
-        "en": "The American Presbyterian missionary William Sheppard arrived in 1890 and, with Samuel Lapsley, founded the Luebo station in the Kasai region. In January 1908 he published a report on colonial abuses in the mission newsletter, for which the Kasai Rubber Company sued him for libel; he was acquitted at the trial in September 1909 (accounts differ on whether his co-defendant William Morrison's case was dismissed on a technicality or ended in acquittal). Sheppard then resigned from the mission and returned to the United States.",
-        "zh-TW": "美國長老會宣教士謝潑德（William Sheppard）於1890年與拉普斯利（Samuel Lapsley）一同進入開賽地區，建立盧埃博（Luebo）佈道站。1908年1月他在宣教會通訊刊物發表揭露殖民虐行的報告，被開賽橡膠公司以誹謗罪提告，1909年9月審判中獲判無罪（同案的莫里森〈William Morrison〉，有的說法是因技術性理由駁回，有的說是無罪）。之後謝潑德辭去宣教職務，返回美國。"
+        "ko": "미국 장로교 선교사 윌리엄 셰퍼드는 1890년 새뮤얼 랩슬리와 함께 콩고로 가 1891년 카사이 지방에 루에보 선교지를 세웠다. 1908년 1월 선교회 소식지에 식민지 학대를 알리는 보고를 실었다가 카사이 고무회사에 명예훼손으로 고소됐고, 1909년 9월 재판에서 무죄를 받았다(함께 기소된 윌리엄 모리슨은 기술적 이유로 기각되었다는 설명과 함께 무죄라는 설명이 엇갈린다). 이후 셰퍼드는 선교회를 사임하고 미국으로 돌아갔다.",
+        "en": "The American Presbyterian missionary William Sheppard sailed in 1890 with Samuel Lapsley, and the Luebo station in the Kasai region was founded in 1891. In January 1908 he published a report on colonial abuses in the mission newsletter, for which the Kasai Rubber Company sued him for libel; he was acquitted at the trial in September 1909 (accounts differ on whether his co-defendant William Morrison's case was dismissed on a technicality or ended in acquittal). Sheppard then resigned from the mission and returned to the United States.",
+        "zh-TW": "美國長老會宣教士謝潑德（William Sheppard）於1890年與拉普斯利（Samuel Lapsley）一同前往剛果，1891年在開賽地區建立盧埃博（Luebo）佈道站。1908年1月他在宣教會通訊刊物發表揭露殖民虐行的報告，被開賽橡膠公司以誹謗罪提告，1909年9月審判中獲判無罪（同案的莫里森〈William Morrison〉，有的說法是因技術性理由駁回，有的說是無罪）。之後謝潑德辭去宣教職務，返回美國。"
       },
-      "sources": [4, 5]
+      "sources": [4, 5, 13]
+    },
+    {
+      "year": "1891–1969",
+      "from": 1891,
+      "to": 1969,
+      "tags": ["mission", "founding"],
+      "title": {
+        "ko": "미국 장로교 콩고선교회와 콩고 장로교회",
+        "en": "The American Presbyterian Congo Mission and the Presbyterian Church of the Congo",
+        "zh-TW": "美國長老會剛果差會與剛果長老教會"
+      },
+      "text": {
+        "ko": "미국 남장로교(PCUS)는 1890년 사무엘 랩슬리와 윌리엄 셰퍼드를 파송해 1891년 카사이의 루에보에 첫 선교지를 세웠다. 선교회 자료는 1919년 이 선교회를 콩고 최대의 개신교 선교회로, 선교사 48명과 세례교인 약 2만 명이라고 적는다. 1959년 콩고 장로교회가 선교회에서 독립했고, 선교회는 1969년 공식 해산되어 사업이 이 교회에 통합됐다.",
+        "en": "The Presbyterian Church in the U.S. (PCUS) sent Samuel Lapsley and William Sheppard in 1890 and founded its first station at Luebo in the Kasai in 1891. The mission's archive guide describes it in 1919 as the largest Protestant mission in the Congo, with 48 missionaries and nearly 20,000 communicants. The Presbyterian Church of the Congo became independent of mission control in 1959, and the mission was officially dissolved in 1969, its programmes integrated into that church.",
+        "zh-TW": "美國南長老會（PCUS）於1890年差派拉普斯利（Samuel Lapsley）與謝潑德（William Sheppard），1891年在開賽的盧埃博設立第一個佈道站。該差會的檔案指南記載，1919年它是剛果最大的新教差會，有48名宣教士與近2萬名領餐會友。剛果長老教會於1959年脫離差會管轄而獨立，差會於1969年正式解散，事工併入該教會。"
+      },
+      "sources": [13]
+    },
+    {
+      "year": "1897–1899",
+      "from": 1897,
+      "to": 1899,
+      "tags": ["mission", "founding"],
+      "title": {
+        "ko": "볼렝게의 그리스도의 제자회 선교",
+        "en": "The Disciples of Christ mission at Bolenge",
+        "zh-TW": "博倫蓋的基督門徒會宣教"
+      },
+      "text": {
+        "ko": "엘즈워스 페리스(Faris)와 해리 비들은 1897년 5월 27일 콩고에 도착했고, 1899년 4월 17일 미국침례교선교연합이 적도 지방의 볼렝게 선교지를 그리스도의 제자회에 넘겨 이들의 첫 콩고 선교지가 열렸다. 제자회 소식은 이 지역 교회가 1903년 24명에서 시작해 20세기 말 약 60만 명으로 늘었다고 전한다. 이 교회는 오늘날 콩고 그리스도의 제자회 공동체로 이어진다.",
+        "en": "Ellsworth Faris and Harry Biddle reached the Congo on 27 May 1897, and on 17 April 1899 the American Baptist Missionary Union handed its Bolenge station on the Congo River to the Disciples of Christ, opening their first mission station there. A Disciples news report says the church at Bolenge had 24 members in 1903 and that the Congolese Disciples church was estimated at 600,000 members at the end of the 20th century. It continues today as the Community of Disciples of Christ in Congo.",
+        "zh-TW": "法里斯（Ellsworth Faris）與比德爾（Harry Biddle）於1897年5月27日抵達剛果；1899年4月17日，美國浸信會宣教聯盟把剛果河畔的博倫蓋（Bolenge）佈道站移交基督門徒會，成為其在剛果的第一個佈道站。門徒會的新聞稿指出，1903年博倫蓋教會有24名會友，至20世紀末剛果門徒會教會估計達60萬人。該教會延續為今日的剛果基督門徒會共同體。"
+      },
+      "sources": [17, 18]
+    },
+    {
+      "year": "1902–1928",
+      "from": 1902,
+      "to": 1928,
+      "tags": ["split_union"],
+      "title": {
+        "ko": "선교사 협의회에서 콩고개신교협의회로",
+        "en": "From the missionary conference to the Protestant Council of the Congo",
+        "zh-TW": "從宣教士會議到剛果基督新教協會"
+      },
+      "text": {
+        "ko": "『크리스채니티 투데이』는 1902년 콩고의 개신교 선교회 7곳 대표가 처음 만나 공통 과제를 논의했다고 적고, 세계교회협의회(WCC) 자료는 침례교를 포함해 8개 선교회가 선교사협의회를 만들었다고 한다. 두 자료 모두 이 협의회가 1928년 콩고개신교협의회(CPC)로 이어졌다고 본다. 1928년 9월 킨샤사 회의에서 선교회들은 현지 목회자와 전도자를 서로 교환하기로 합의했다.",
+        "en": "Christianity Today says representatives of seven Protestant missions in the Congo first met in 1902 to discuss common problems, while a World Council of Churches (WCC) page says one Baptist body and seven other societies formed a Missionary Conference, so eight in all. Both place the conference as the forerunner of the Protestant Council of the Congo (CPC) of 1928. At a conference in Kinshasa in September 1928 the missions agreed to exchange local pastors and evangelists.",
+        "zh-TW": "《今日基督教》記載，1902年剛果七個新教差會的代表首次聚會商討共同問題；普世教會協會（WCC）的頁面則說，一個浸信會團體與另外七個差會共同組成宣教會議（共八個）。兩者都把它視為1928年剛果基督新教協會（CPC）的前身。1928年9月的金夏沙會議中，各差會同意互相交換當地牧師與佈道人員。"
+      },
+      "sources": [8, 15, 16]
+    },
+    {
+      "year": "1910–1917",
+      "from": 1910,
+      "to": 1917,
+      "tags": ["mission"],
+      "title": {
+        "ko": "감리교의 콩고 선교와 존 스프링어",
+        "en": "Methodist work in the Congo and John Springer",
+        "zh-TW": "衛理公會在剛果的宣教與斯普林格"
+      },
+      "text": {
+        "ko": "감리교 선교사 존 스프링어(John Springer)는 1910년 콩고에서 사역을 시작했고, 1917년까지 카난가, 캄보베, 루붐바시에 선교지와 훈련학교가 열렸다. 1920년대에는 남감리교가 월터 램버스 감독 아래 웸보냐마 선교지를 세웠다. 보스턴대학교 신학대학원의 자료는 스프링어를 '콩고 감리교의 창시자'로 소개하며, 현재 콩고 연합감리교회의 설립이 그의 탐사에서 비롯됐다고 본다.",
+        "en": "The Methodist missionary John Springer began work in the Congo in 1910, and by 1917 stations and training schools were open at Kananga, Kambove and Lubumbashi. In the 1920s Southern Methodists established Wembo Nyama under Bishop Walter Lambuth. A Boston University School of Theology page calls Springer the 'founder of Methodism in the Congo' and credits his explorations with founding what is now the United Methodist Church there.",
+        "zh-TW": "衛理公會宣教士約翰・斯普林格（John Springer）於1910年開始在剛果工作，至1917年已在卡南加、坎博韋與盧本巴希設立佈道站與訓練學校。1920年代，南方衛理公會在蘭伯斯（Walter Lambuth）主教之下設立溫博尼亞馬（Wembo Nyama）。波士頓大學神學院的頁面稱斯普林格為「剛果衛理公會的創始人」，並認為今日剛果聯合衛理公會的建立源自他的探勘。"
+      },
+      "sources": [14]
     },
     {
       "year": "1921",
@@ -130,6 +198,23 @@
         "zh-TW": "1970年3月8日，剛果基督新教協會的代表以32票贊成、14票反對、2票棄權通過成立薩伊基督教會（CCZ）。原本的協商性協會改為決議對成員具約束力的總會，成員不再稱為教會而稱「共同體」，部分團體（如聯合衛理公會）拒絕加入或退出。蒙博托總統承認其為薩伊唯一的新教教會。該教會現稱剛果基督教會（ECC）。"
       },
       "sources": [8, 9]
+    },
+    {
+      "year": "2014–2015",
+      "from": 2014,
+      "to": 2015,
+      "tags": ["bible"],
+      "title": {
+        "ko": "음반자어 성경 봉헌",
+        "en": "The Mbandja Bible is dedicated",
+        "zh-TW": "姆班賈語聖經奉獻"
+      },
+      "text": {
+        "ko": "콩고언약교회(CEUM)의 고마 마벨레 목사가 주도한 음반자어(Mbandja) 성경이 2014년 성탄절 직전 봉헌됐고 2015년 출간됐다. 신약 번역은 1989년부터 2001년까지, 구약은 2010년에 완료됐다. 위클리프 성경번역가회의 선교사 부부가 언어 작업을 시작했으며, 번역에는 모두 32년이 걸렸다고 한다.",
+        "en": "The Mbandja Bible, led by Rev. Goma Mabele of the Covenant Church of Congo (CEUM), was dedicated in the days before Christmas 2014 and published in 2015. The New Testament was translated from 1989 to 2001 and the Old Testament was completed in 2010. Wycliffe Bible Translators missionaries began the linguistic work, and the project is said to have taken 32 years.",
+        "zh-TW": "由剛果盟約教會（CEUM）的戈馬・馬貝萊（Goma Mabele）牧師主持的姆班賈語（Mbandja）聖經，於2014年聖誕節前夕奉獻，2015年出版。新約翻譯自1989年至2001年，舊約於2010年完成。威克理夫聖經翻譯會的宣教士夫婦起初進行語言研究，整個計畫據稱歷時32年。"
+      },
+      "sources": [19]
     },
     {
       "year": "2018",
@@ -279,6 +364,55 @@
       "publisher": "Christianity Today (2023-01-18)",
       "url": "https://www.christianitytoday.com/2023/01/congo-church-attack-kasindi-kivu-drc-terrorism-adf/",
       "accessed": "2026-12-11"
+    },
+    {
+      "id": 13,
+      "title": "Guide to the American Presbyterian Congo Mission Records",
+      "publisher": "Presbyterian Historical Society (PC(USA))",
+      "url": "https://pcusa.org/historical-society/collections/research-tools/guides-archival-collections/rg-432",
+      "accessed": "2026-12-14"
+    },
+    {
+      "id": 14,
+      "title": "Springer, John (1863-1963)",
+      "publisher": "History of Missiology, Boston University School of Theology",
+      "url": "https://www.bu.edu/missiology/2020/03/02/springer-john-1863-1963",
+      "accessed": "2026-12-14"
+    },
+    {
+      "id": 15,
+      "title": "Church of Christ in Congo: Baptist Community of Congo (CBCO)",
+      "publisher": "World Council of Churches",
+      "url": "https://www.oikoumene.org/member-churches/church-of-christ-in-congo",
+      "accessed": "2026-12-14"
+    },
+    {
+      "id": 16,
+      "title": "The Church of Christ in Congo (ECC) and Protestant ecumenism in the Democratic Republic of Congo (DRC)",
+      "publisher": "Global Ministries (Disciples of Christ and United Church of Christ), 2020-10-12",
+      "url": "https://www.globalministries.org/the_church_of_christ_in_congo_ecc_and_protestant_ecumenism_in_the_democratic_republic_of_congo_drc/",
+      "accessed": "2026-12-14"
+    },
+    {
+      "id": 17,
+      "title": "Disciples celebrate 100th year of mission",
+      "publisher": "Disciples News Service, via Worldwide Faith News (1999-04)",
+      "url": "https://archive.wfn.org/1999/04/msg00189.html",
+      "accessed": "2026-12-14"
+    },
+    {
+      "id": 18,
+      "title": "The Restoration (Stone-Campbell) Movement in Africa: Its Beginning and Development",
+      "publisher": "Global Ministries (Disciples of Christ and United Church of Christ)",
+      "url": "https://www.globalministries.org/?p=32844",
+      "accessed": "2026-12-14"
+    },
+    {
+      "id": 19,
+      "title": "Congo Bible Dedication Caps Decades of Translation Work",
+      "publisher": "Evangelical Covenant Church (covchurch.org), 2015-01-12",
+      "url": "https://covchurch.org/?p=75828",
+      "accessed": "2026-12-14"
     }
   ]
 }

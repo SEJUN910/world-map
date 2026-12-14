@@ -1,7 +1,7 @@
 {
   "country": "ne",
   "status": "published",
-  "updated": "2026-12-11",
+  "updated": "2026-12-14",
   "firstYear": 1924,
   "title": {
     "ko": "니제르 개신교 역사",
@@ -65,6 +65,22 @@
       "sources": [4]
     },
     {
+      "year": "1928",
+      "from": 1928,
+      "tags": ["founding"],
+      "title": {
+        "ko": "1928년에 세워진 니제르 첫 복음주의 교회",
+        "en": "Niger's first evangelical church, built in 1928",
+        "zh-TW": "1928年建立的尼日第一間福音派教會"
+      },
+      "text": {
+        "ko": "2015년 방화 직후 니제르복음침례교회연합 회장 탈리에니 판리에바는 '니제르 최초의 복음주의 교회는 1928년에 세워졌다'고 이메일로 밝혔고, 불탄 침례교회 두 곳 중 하나가 그 교회라고 했다. 이 연대는 연합 회장의 진술이며 다른 자료로 확인하지 못했다.",
+        "en": "After the 2015 burnings, Panlieba Tchalieni, president of the Union of Evangelical Baptist Churches of Niger, said by email that the first evangelical church in Niger was built in 1928, and that it was one of the two Baptist churches burned. This date is the union president's statement and could not be checked against another source.",
+        "zh-TW": "2015年教會遭焚後，尼日福音浸信會聯會會長潘利埃巴・查利埃尼（Panlieba Tchalieni）以電子郵件表示，尼日第一間福音派教會建於1928年，且該教會是被焚毀的兩間浸信會教會之一。此年份僅為聯會會長的說法，未能由其他資料印證。"
+      },
+      "sources": [12]
+    },
+    {
       "year": "1940–1945",
       "from": 1940,
       "to": 1945,
@@ -99,6 +115,40 @@
       "sources": [4, 1]
     },
     {
+      "year": "1990–2006",
+      "from": 1990,
+      "to": 2006,
+      "tags": ["mission", "founding"],
+      "title": {
+        "ko": "하나님의성회 니제르 선교와 전국 교회 조직",
+        "en": "Assemblies of God arrives in Niger and forms a national church",
+        "zh-TW": "神召會進入尼日並成立全國性教會"
+      },
+      "text": {
+        "ko": "세계하나님의성회협의회 소개문은 하나님의성회가 1990년 프랑스, 부르키나파소, 미국 선교사들과 함께 니제르에서 시작됐고, 2006년 니제르인 지도자가 이끄는 전국 교회가 조직됐다고 적는다. 같은 글은 교회 60곳, 목회자 50명, 교인 약 4,000명을 보고하지만 이 수치의 기준 연도는 밝히지 않는다.",
+        "en": "The World Assemblies of God Fellowship says the Assemblies of God in Niger began in 1990 with missionaries from France, Burkina Faso and the United States, and that a national church led by Nigerien leaders was formed in 2006. The same page reports 60 churches, 50 pastors and about 4,000 members, without giving a year for these figures.",
+        "zh-TW": "世界神召會團契的介紹指出，神召會於1990年隨著來自法國、布吉納法索與美國的宣教士在尼日展開工作，並於2006年成立由尼日籍領袖帶領的全國性教會。同頁報導有60間教會、50位牧者、約4,000名會友，但未註明這些數字的年份。"
+      },
+      "sources": [14]
+    },
+    {
+      "year": "1998–2001",
+      "from": 1998,
+      "to": 2001,
+      "tags": ["split_union"],
+      "title": {
+        "ko": "니제르 복음주의 선교회·교회 연합(AMEEN) 결성",
+        "en": "Formation of AMEEN, the alliance of evangelical missions and churches",
+        "zh-TW": "尼日福音派差會與教會聯盟（AMEEN）成立"
+      },
+      "text": {
+        "ko": "아프리카복음주의연맹(AEA)은 AMEEN이 2001년 만들어졌고 현재 60개가 넘는 교단이 8개 전 지역에 걸쳐 속해 있다고 적는다. 선교사 부부의 2009년 블로그는 약 20개 교회가 1998년 이 연합을 결성했다고 하여 연도가 서로 다르다.",
+        "en": "The Association of Evangelicals in Africa says AMEEN was created in 2001 and now includes more than sixty denominations in all eight regions of Niger. A 2009 blog by missionary workers says about 20 churches formed the alliance in 1998, so the sources differ on the year.",
+        "zh-TW": "非洲福音派協會（AEA）指出，AMEEN成立於2001年，現有60多個宗派，分布於尼日全部8個地區。一對宣教工作者2009年的部落格則說，約20間教會於1998年組成該聯盟，兩者年份不一。"
+      },
+      "sources": [15, 16]
+    },
+    {
       "year": "2000",
       "from": 2000,
       "tags": ["bible"],
@@ -124,11 +174,11 @@
         "zh-TW": "《查理週刊》抗議後教會遭焚毀"
       },
       "text": {
-        "ko": "2015년 1월 16~17일 진데르에서 시작해 니아메로 번진 시위로 교회들이 불탔다. 경찰은 사망 10명, 교회 45곳 소실을 발표했고, 월드워치모니터는 70곳 넘는 교회가 파괴됐다고 전했다. EERN 회장은 무슬림 이웃들이 시위대 앞을 막아섰다고 밝혔고, 교회들은 다음 주일 천막에서 예배했다.",
-        "en": "Protests that began in Zinder on 16 January 2015 and spread to Niamey the next day left churches in flames. Police reported 10 dead and 45 churches burned, while World Watch Monitor counted more than 70 churches destroyed. The EERN president said Muslim neighbours stood in front of protesters to protect churches, and congregations met in tents the following Sunday.",
-        "zh-TW": "2015年1月16日自津德爾開始、翌日蔓延至尼亞美的示威，造成多間教會被焚毀。警方公布10人死亡、45間教會被燒；World Watch Monitor則統計超過70間教會被毀。EERN會長表示，穆斯林鄰居曾擋在示威者面前保護教會，信徒在隔週主日於帳篷中聚會。"
+        "ko": "2015년 1월 16~17일 진데르에서 시작해 니아메로 번진 시위로 교회들이 불탔다. 경찰은 사망 10명, 교회 45곳 소실을 발표했고, 월드워치모니터는 70곳 넘는 교회가, 세계침례교연맹은 최소 68곳이 파괴됐다고 전했다. EERN 회장은 무슬림 이웃들이 시위대 앞을 막아섰다고 밝혔고, 교회들은 다음 주일 천막에서 예배했다.",
+        "en": "Protests that began in Zinder on 16 January 2015 and spread to Niamey the next day left churches in flames. Police reported 10 dead and 45 churches burned, while World Watch Monitor counted more than 70 churches destroyed and the Baptist World Alliance at least 68. The EERN president said Muslim neighbours stood in front of protesters to protect churches, and congregations met in tents the following Sunday.",
+        "zh-TW": "2015年1月16日自津德爾開始、翌日蔓延至尼亞美的示威，造成多間教會被焚毀。警方公布10人死亡、45間教會被燒；World Watch Monitor則統計超過70間教會被毀，浸信會世界聯盟則稱至少68間。EERN會長表示，穆斯林鄰居曾擋在示威者面前保護教會，信徒在隔週主日於帳篷中聚會。"
       },
-      "sources": [7, 8]
+      "sources": [7, 8, 12]
     },
     {
       "year": "2016–2023",
@@ -146,6 +196,22 @@
         "zh-TW": "2016年10月，武裝分子襲擊美籍援助人員傑佛瑞・伍德克位於阿巴拉克的住處，殺害其護衛並將他載往北方的馬利邊境。他在被囚禁六年多後，於2023年3月20日獲釋；美方表示未支付贖金。"
       },
       "sources": [9]
+    },
+    {
+      "year": "2023",
+      "from": 2023,
+      "tags": ["split_union"],
+      "title": {
+        "ko": "니제르복음침례교회연합, 세계침례교연맹 가입",
+        "en": "Union of Evangelical Baptist Churches of Niger joins the Baptist World Alliance",
+        "zh-TW": "尼日福音浸信會聯會加入浸信會世界聯盟"
+      },
+      "text": {
+        "ko": "세계침례교연맹(BWA)은 니아메에 본부를 둔 니제르복음침례교회연합을 2023년 7월 연례 모임에서 새 회원으로 받아들였다고 밝혔다. 이 연합의 설립 연도는 BWA 소개 페이지에 나오지 않는다.",
+        "en": "The Baptist World Alliance says it welcomed the Niamey-based Union of Evangelical Baptist Churches of Niger as one of its newest members at its Annual Gathering in July 2023. The BWA page does not give the union's founding date.",
+        "zh-TW": "浸信會世界聯盟（BWA）表示，總部設於尼亞美的尼日福音浸信會聯會，於2023年7月的年度聚會中成為其最新會員之一。BWA的介紹頁面未載明該聯會的成立年份。"
+      },
+      "sources": [13]
     }
   ],
   "issues": [
@@ -221,5 +287,11 @@
     { "id": 8, "title": "Niger", "publisher": "Presbyterian Church (U.S.A.), Presbyterian Mission Agency", "url": "https://pcusa.org/news-storytelling/news/2016/5/12/niger", "accessed": "2026-12-11" },
     { "id": 9, "title": "Kidnapped U.S. aid worker and French journalist freed in West Africa", "publisher": "PBS NewsHour (Associated Press)", "url": "https://www.pbs.org/newshour/world/kidnapped-u-s-aid-worker-french-journalist-freed-in-west-africa", "accessed": "2026-12-11" },
     { "id": 10, "title": "2023 Report on International Religious Freedom: Niger", "publisher": "US Department of State (copy read on ecoi.net)", "url": "https://www.ecoi.net/en/document/2111932.html", "accessed": "2026-12-11" },
-    { "id": 11, "title": "Beautiful feet carry good news", "publisher": "Presbyterian Church (U.S.A.), Presbyterian Mission Agency", "url": "https://pcusa.org/news-storytelling/news/2019/4/15/beautiful-feet-carry-good-news", "accessed": "2026-12-11" }  ]
+    { "id": 11, "title": "Beautiful feet carry good news", "publisher": "Presbyterian Church (U.S.A.), Presbyterian Mission Agency", "url": "https://pcusa.org/news-storytelling/news/2019/4/15/beautiful-feet-carry-good-news", "accessed": "2026-12-11" },
+    { "id": 12, "title": "Churches burned in Niger", "publisher": "Baptist World Alliance", "url": "https://baptistworld.org/news/churches-burned-in-niger/", "accessed": "2026-12-14" },
+    { "id": 13, "title": "Union of Evangelical Baptist Churches of Niger", "publisher": "Baptist World Alliance", "url": "https://baptistworld.org/member/union-of-evangelical-baptist-churches-of-niger/", "accessed": "2026-12-14" },
+    { "id": 14, "title": "Participating Countries: M-R (Niger)", "publisher": "World Assemblies of God Fellowship", "url": "https://worldagfellowship.org/Fellowship/Participating-Countries/M-R", "accessed": "2026-12-14" },
+    { "id": 15, "title": "AEA Secretary General's visit to Niger", "publisher": "Association of Evangelicals in Africa", "url": "https://aeafrica.org/news/aea-secretary-generals-visit-to-niger/", "accessed": "2026-12-14" },
+    { "id": 16, "title": "Our involvement with local evangelical churches (blog post, 16 February 2009)", "publisher": "timchristine.blogspot.com (personal blog of mission workers in Niger)", "url": "https://timchristine.blogspot.com/2009/02/our-involvement-with-local-evangelical.html", "accessed": "2026-12-14" }
+  ]
 }

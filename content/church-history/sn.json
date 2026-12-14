@@ -1,7 +1,7 @@
 {
   "country": "sn",
   "status": "published",
-  "updated": "2026-12-11",
+  "updated": "2026-12-14",
   "firstYear": 1863,
   "title": {
     "ko": "세네갈 개신교 역사",
@@ -31,6 +31,28 @@
     ]
   },
   "events": [
+    {
+      "year": "1862–1863",
+      "from": 1862,
+      "to": 1863,
+      "tags": [
+        "mission"
+      ],
+      "title": {
+        "ko": "카사망스 세디우 선교 거점",
+        "en": "The Sédhiou station in Casamance",
+        "zh-TW": "卡薩芒斯塞迪烏宣教據點"
+      },
+      "text": {
+        "ko": "Cevaa에 따르면 파리복음선교회 책임자 카잘리스가 1862년 12월 제자 루이 자크를 세네갈로 보냈고, 자크는 카사망스의 세디우에 선교 거점을 세웠다. 황열병으로 22세의 프레데리크 쥘 로가가 숨지고 이듬해 에티엔 갱데도 숨졌다. Cevaa의 교회 소개 쪽은 카잘리스가 1863년에 제자를 생루이로 보냈다고 적어 연도가 다르다.",
+        "en": "According to Cevaa, Eugène Casalis, director of the Paris Evangelical Missionary Society, sent his student Louis Jaques to Senegal in December 1862, and he founded a station at Sédhiou in Casamance. Yellow fever killed the 22-year-old Frédéric Jules Lauga and, the following year, Étienne Guindet. Cevaa's church profile instead says Casalis sent the student to Saint-Louis in 1863, so the two pages differ on the year and place.",
+        "zh-TW": "據Cevaa說明，巴黎福音宣教會負責人卡薩利斯於1862年12月派學生路易・雅克（Louis Jaques）前往塞內加爾，他在卡薩芒斯的塞迪烏設立宣教據點。黃熱病奪走22歲的弗雷德里克・朱勒・勞加，翌年又奪走艾蒂安・甘德。Cevaa的教會簡介則說卡薩利斯於1863年派學生前往聖路易，年份與地點兩頁說法不同。"
+      },
+      "sources": [
+        7,
+        8
+      ]
+    },
     {
       "year": "1863",
       "from": 1863,
@@ -76,6 +98,26 @@
       ]
     },
     {
+      "year": "1913",
+      "from": 1913,
+      "tags": [
+        "founding"
+      ],
+      "title": {
+        "ko": "다카르 개신교 예배당 봉헌",
+        "en": "The Dakar Protestant temple is inaugurated",
+        "zh-TW": "達喀爾新教禮拜堂落成"
+      },
+      "text": {
+        "ko": "프랑스어 위키백과는 1913년 5월 1일 다카르 예배당(플라토 예배당)이 문을 열었다고 적는다. 이 날짜에는 출처가 달려 있지 않고 다른 자료로 확인하지 못했다.",
+        "en": "French Wikipedia says the Dakar temple (the Temple du Plateau) was inaugurated on 1 May 1913. The page gives no source for this date and it could not be checked elsewhere.",
+        "zh-TW": "法文維基百科稱達喀爾禮拜堂（普拉托禮拜堂）於1913年5月1日落成。該頁未附出處，也未能由其他資料查證。"
+      },
+      "sources": [
+        10
+      ]
+    },
+    {
       "year": "1963–2020",
       "from": 1963,
       "to": 2020,
@@ -109,12 +151,80 @@
         "zh-TW": "塞內加爾基督新教教會成立"
       },
       "text": {
-        "ko": "위키백과는 개혁교회 계통의 세네갈 개신교회(EPS)가 1972년 세워졌다고 적는다. 이 교회는 세계개혁교회공동체 회원이며 본부는 다카르에 있다. 연도는 위키백과 한 곳에서만 확인했고, 다른 자료에는 1974년으로 적혀 있다는 말도 있으나 열어 보지 못했다.",
-        "en": "Wikipedia says the Reformed-tradition Protestant Church in Senegal (EPS) was founded in 1972. It is a member of the World Communion of Reformed Churches and is headquartered in Dakar. The year rests on Wikipedia alone; a search summary mentioned 1974 in another source, which could not be opened.",
-        "zh-TW": "維基百科稱，改革宗傳統的塞內加爾基督新教教會（EPS）成立於1972年。該教會是普世改革宗教會共同體的成員，總部在達喀爾。此年份僅見於維基百科；搜尋摘要提到另一來源為1974年，但未能開啟查證。"
+        "ko": "개혁교회 계통의 세네갈 개신교회(EPS)가 1972년 세워졌다는 설명이 프랑스어 위키백과에 있으며, 이 문서는 베네데토·맥킴의 『개혁교회 역사 사전』을 근거로 든다(직접 열어 보지는 못했다). 세계개혁교회공동체 회원이고 본부는 다카르에 있다. 연합선교공동체(Cevaa)는 1960년대부터 1974년까지 교회 이름이 「세네갈 및 흩어진 이들의 개신교회」였고 교인은 대부분 세네갈 외국인이었다고 쓴다. 설립 연도는 자료마다 다를 수 있다.",
+        "en": "French Wikipedia says the Reformed-tradition Protestant Church in Senegal (EPS) was founded in 1972, citing Benedetto and McKim's Historical Dictionary of the Reformed Churches (not opened here). It is a member of the World Communion of Reformed Churches and is based in Dakar. Cevaa says that until 1974 the church was called \"Église protestante du Sénégal et des disséminés\" and mostly served non-Senegalese members, so the founding or renaming year may differ by source.",
+        "zh-TW": "法文維基百科稱改革宗傳統的塞內加爾基督新教教會（EPS）成立於1972年，並引用Benedetto與McKim的《改革宗教會歷史辭典》（本次未能開啟）。該教會是普世改革宗教會共同體成員，總部在達喀爾。宣教共同體Cevaa則說，直到1974年教會名稱仍是「塞內加爾及分散者的新教教會」，成員多為非塞內加爾人，因此成立或更名年份各來源可能不同。"
       },
       "sources": [
-        2
+        2,
+        10,
+        7
+      ]
+    },
+    {
+      "year": "1974–1991",
+      "from": 1974,
+      "to": 1991,
+      "tags": [
+        "mission",
+        "founding"
+      ],
+      "title": {
+        "ko": "핀란드 선교회와 세네갈 루터교회",
+        "en": "Finnish mission and the Lutheran Church of Senegal",
+        "zh-TW": "芬蘭宣教會與塞內加爾路德會"
+      },
+      "text": {
+        "ko": "세계루터교연맹은 핀란드 복음루터교선교회 선교사들이 1974년 세네갈에 와서, 하나님의성회 교회와 함께 예배하던 세레르인 신자들을 만나 협력하며 루터교 회중을 세웠다고 전한다. 1978년 첫 세례자 가운데 한 사람이 마마두 토마 디우프였고, 그는 1991년 해외에서 신학을 공부한 첫 현지인 목사로 안수받았다.",
+        "en": "The Lutheran World Federation says missionaries of the Finnish Evangelical Lutheran Mission arrived in 1974, found Seereer Christians worshipping with an Assemblies of God congregation, and worked with them to establish a Lutheran congregation. Mamadou Thomas Diouf was among the first baptized in 1978 and in 1991 was ordained as the first local pastor trained abroad. Cevaa describes the church as founded in the 1970s in the Fatick region.",
+        "zh-TW": "路德宗世界聯合會說，芬蘭福音路德宣教會的宣教士於1974年抵達，遇見與神召會會眾一同敬拜的謝列爾族信徒，並與他們合作設立路德會會眾。1978年首批受洗者中有馬馬杜・托馬・迪烏夫，他於1991年按立為首位在海外受神學訓練的本地牧師。Cevaa則說該教會於1970年代在法蒂克地區成立。"
+      },
+      "sources": [
+        9,
+        7
+      ]
+    },
+    {
+      "year": "1982",
+      "from": 1982,
+      "tags": [
+        "founding"
+      ],
+      "title": {
+        "ko": "생루이 출신 첫 목사 안수",
+        "en": "First pastor from Saint-Louis ordained",
+        "zh-TW": "首位聖路易出身牧師按立"
+      },
+      "text": {
+        "ko": "Cevaa에 따르면 세네갈 개신교회(EPS)는 1960년대부터 1974년까지 교인 대부분이 세네갈 외국인이었고, 생루이 출신 첫 목사는 1982년에야 안수받았다.",
+        "en": "Cevaa reports that the EPS mostly served non-Senegalese members from the 1960s to 1974 and that its first pastor from Saint-Louis was ordained only in 1982.",
+        "zh-TW": "據Cevaa說明，塞內加爾基督新教教會（EPS）在1960年代至1974年間成員多為非塞內加爾人，第一位聖路易出身的牧師遲至1982年才按立。"
+      },
+      "sources": [
+        7
+      ]
+    },
+    {
+      "year": "1996–2003",
+      "from": 1996,
+      "to": 2003,
+      "tags": [
+        "split_union",
+        "politics"
+      ],
+      "title": {
+        "ko": "EPS의 위기와 재건",
+        "en": "Crisis and revitalization of the EPS",
+        "zh-TW": "EPS的危機與復興"
+      },
+      "text": {
+        "ko": "Cevaa는 EPS가 1990년대에 정체와 공개적 위기를 겪었고 2000년대 초 Cevaa의 도움으로 재건이 시작됐다고 쓴다. 프랑스어 위키백과는 1996년 플라토 예배당이 내부 위기 속에 행정 당국에 의해 폐쇄됐고 2003년 Cevaa가 코트디부아르 출신 목사 조나스 아두를 보냈다고 적지만 출처는 달려 있지 않다.",
+        "en": "Cevaa says the EPS went through stagnation and an open crisis in the 1990s, and that with Cevaa's help a revitalization began in the early 2000s. French Wikipedia adds, without a source, that the Temple du Plateau was closed by the authorities in 1996 during an internal crisis and that Cevaa sent the Ivorian pastor Jonas Adou in 2003.",
+        "zh-TW": "Cevaa說，EPS在1990年代陷入停滯與公開危機，2000年代初在Cevaa協助下展開復興。法文維基百科補充（未附出處）：1996年普拉托禮拜堂在內部危機中被行政當局關閉，2003年Cevaa派出象牙海岸籍牧師喬納斯・阿杜。"
+      },
+      "sources": [
+        7,
+        10
       ]
     },
     {
@@ -136,6 +246,28 @@
       },
       "sources": [
         5
+      ]
+    },
+    {
+      "year": "2010–2011",
+      "from": 2010,
+      "to": 2011,
+      "tags": [
+        "persecution"
+      ],
+      "title": {
+        "ko": "다카르 복음주의 교회 공격",
+        "en": "Attacks on evangelical churches in Dakar",
+        "zh-TW": "達喀爾福音派教會遭攻擊"
+      },
+      "text": {
+        "ko": "Apic 보도에 따르면 2010년 9월부터 2011년 7월 초까지 다카르에서 '하나님 나라' 공동체의 교회 일곱 곳이 군중에게 파괴됐고, 2011년 6월 26일 요프의 교회가 부서졌다. 세네갈 복음주의 형제단(FES)은 7월 10일 평화 행진을 알렸다. 정부 입장은 이 기사에 실려 있지 않으며, Cevaa는 2011년 다카르의 예배당 일곱 곳이 공격받았다고 쓴다.",
+        "en": "Apic reported that between September 2010 and early July 2011 seven churches of the \"Kingdom of God\" community were destroyed by crowds in Dakar, including one at Yoff on 26 June 2011. The Fraternité évangélique du Sénégal (FES) announced a peaceful march for 10 July. The article carries no government statement; Cevaa separately says seven Dakar temples were attacked in 2011, mainly targeting the FES.",
+        "zh-TW": "據Apic報導，2010年9月至2011年7月初，達喀爾有七間「神的國度」團體的教會被群眾破壞，包括2011年6月26日的約夫教會。塞內加爾福音派弟兄會（FES）宣布7月10日舉行和平遊行。該報導未載政府說法；Cevaa另說2011年達喀爾有七座禮拜堂遭攻擊，主要目標是FES。"
+      },
+      "sources": [
+        11,
+        7
       ]
     }
   ],
@@ -196,6 +328,27 @@
       "sources": [
         3
       ]
+    },
+    {
+      "asOf": "2026",
+      "tags": [
+        "statistics",
+        "founding"
+      ],
+      "title": {
+        "ko": "EPS의 현재 모습",
+        "en": "The EPS today",
+        "zh-TW": "EPS現況"
+      },
+      "text": {
+        "ko": "Cevaa는 2014년 EPS 교인이 약 1,000명이며 대부분 세네갈 외국인이고 교체가 잦다고 적었다. EPS 누리집은 다카르(플라토, 디외피외유)와 생루이(코르)의 세 교구를 소개하고 2026년 3월 21일 카사망스 비뇨나 교구를 열었다고 알린다. 후자는 교회 자체 게시이며 단일 출처다.",
+        "en": "Cevaa reported in 2014 about a thousand EPS members, mostly non-Senegalese, with high turnover. The EPS website lists three parishes, in Dakar (Plateau, Dieuppeul) and Saint-Louis (Khor), and says a new parish at Bignona in Casamance was inaugurated on 21 March 2026. The latter is the church's own posting and a single source.",
+        "zh-TW": "Cevaa於2014年指出EPS約有一千名成員，多為非塞內加爾人，流動頻繁。EPS網站列出三個堂區，分別在達喀爾（普拉托、迪厄皮厄）與聖路易（科爾），並稱卡薩芒斯的比尼奧納新堂區於2026年3月21日落成。後者為教會自身發布，僅有單一來源。"
+      },
+      "sources": [
+        7,
+        12
+      ]
     }
   ],
   "sources": [
@@ -204,7 +357,7 @@
       "title": "The first missions",
       "publisher": "Musée protestant",
       "url": "https://museeprotestant.org/en/notice/the-first-missions/",
-      "accessed": "2026-12-11"
+      "accessed": "2026-12-14"
     },
     {
       "id": 2,
@@ -240,6 +393,48 @@
       "publisher": "US Department of State (archived at ecoi.net)",
       "url": "https://www.ecoi.net/en/document/2074008.html",
       "accessed": "2026-12-11"
+    },
+    {
+      "id": 7,
+      "title": "Visages du protestantisme au Sénégal",
+      "publisher": "Communauté d'Églises en mission (Cevaa)",
+      "url": "https://www.cevaa.org/actualites/archives/2014/septembre/visages-du-protestantisme-au-senegal",
+      "accessed": "2026-12-14"
+    },
+    {
+      "id": 8,
+      "title": "EPS - Sénégal (fiche d'Église)",
+      "publisher": "Communauté d'Églises en mission (Cevaa)",
+      "url": "https://www.cevaa.org/la-communaute/fiches-deglises/afrique-occidentale-centrafrique/eps-eglise-protestante-du-senegal/RSS",
+      "accessed": "2026-12-14"
+    },
+    {
+      "id": 9,
+      "title": "Senegal: from struggling student to one of the first pastors and president",
+      "publisher": "The Lutheran World Federation",
+      "url": "https://lutheranworld.org/news/senegal-struggling-student-one-first-pastors-and-president",
+      "accessed": "2026-12-14"
+    },
+    {
+      "id": 10,
+      "title": "Église protestante du Sénégal",
+      "publisher": "Wikipédia (fr)",
+      "url": "https://fr.wikipedia.org/wiki/%C3%89glise_protestante_du_S%C3%A9n%C3%A9gal",
+      "accessed": "2026-12-14"
+    },
+    {
+      "id": 11,
+      "title": "Sénégal: La Fraternité évangélique dénonce les attaques répétées contre ses églises",
+      "publisher": "cath.ch (Apic), 3 July 2011",
+      "url": "https://www.cath.ch/newsf/marche-pacifique-contre-les-agressions-le-dimanche-10-juillet/",
+      "accessed": "2026-12-14"
+    },
+    {
+      "id": 12,
+      "title": "Église Protestante du Sénégal - EPS",
+      "publisher": "Église protestante du Sénégal",
+      "url": "https://egliseprotestante.sn/",
+      "accessed": "2026-12-14"
     }
   ]
 }

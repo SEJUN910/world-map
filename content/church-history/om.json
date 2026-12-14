@@ -1,7 +1,7 @@
 {
   "country": "om",
   "status": "published",
-  "updated": "2026-12-08",
+  "updated": "2026-12-14",
   "firstYear": 1893,
   "title": {
     "ko": "오만 개신교 역사",
@@ -112,6 +112,27 @@
       ]
     },
     {
+      "year": "1931",
+      "from": 1931,
+      "tags": [
+        "social"
+      ],
+      "title": {
+        "ko": "알아마나 학교 설립",
+        "en": "Al Amana School founded",
+        "zh-TW": "阿馬納學校創辦"
+      },
+      "text": {
+        "ko": "미국 개혁교회 선교사들은 1931년 무스카트에 알아마나 학교를 세웠다. 이 학교는 종교와 상관없이 아이들을 받았다. 학교는 1980년대에 문을 닫았다.",
+        "en": "Missionaries of the Reformed Church in America founded Al Amana School in Muscat in 1931. It served children of all faiths and closed in the 1980s.",
+        "zh-TW": "美國歸正教會的宣教士於1931年在馬斯喀特創辦阿馬納學校（Al Amana School），招收不分信仰的孩子。該校於1980年代關閉。"
+      },
+      "sources": [
+        13,
+        14
+      ]
+    },
+    {
       "year": "1939–1970",
       "from": 1939,
       "to": 1970,
@@ -134,6 +155,29 @@
       ]
     },
     {
+      "year": "1973",
+      "from": 1973,
+      "tags": [
+        "social",
+        "politics"
+      ],
+      "title": {
+        "ko": "선교 병원망의 정부 이관",
+        "en": "The mission hospitals pass to the government",
+        "zh-TW": "宣教醫院移交政府"
+      },
+      "text": {
+        "ko": "개혁교회는 1890년대 오만에서 병원으로 사역을 시작했고, 1960년에는 이 병원망이 오만에서 가장 큰 고용주가 됐다. 의과대학을 세워 운영을 오만에 넘긴다는 계획이 1973년에 이루어졌다. 크리스채너티 투데이는 이를 오만 정부의 병원 국유화로 적었다.",
+        "en": "The Reformed Church began its work in Oman with a hospital in the 1890s, and by 1960 its hospital network was the largest employer in the country. A plan to start a medical college and hand the operation to Oman was carried out in 1973; Christianity Today described it as the Omani government nationalising the RCA's hospital.",
+        "zh-TW": "歸正教會1890年代在阿曼以醫院開始事工，到1960年其醫院網絡已是當地最大的雇主。設立醫學院並將營運交給阿曼的計畫於1973年完成；《今日基督教》稱之為阿曼政府將歸正教會的醫院國有化。"
+      },
+      "sources": [
+        15,
+        14,
+        13
+      ]
+    },
+    {
       "year": "1975–1992",
       "from": 1975,
       "to": 1992,
@@ -153,6 +197,28 @@
       "sources": [
         1,
         9
+      ]
+    },
+    {
+      "year": "1987",
+      "from": 1987,
+      "tags": [
+        "founding",
+        "social"
+      ],
+      "title": {
+        "ko": "알아마나 센터의 시작",
+        "en": "Al Amana Centre begins",
+        "zh-TW": "阿馬納中心開始"
+      },
+      "text": {
+        "ko": "크리스채너티 투데이에 따르면 알아마나 센터는 개혁교회가 무스카트의 알아마나 미국인 학교를 닫은 1987년에 시작됐다. 다른 글은 1980년대 후반에 생겼다고만 적는다. 센터는 개혁교회의 사업으로 출발해 지금은 오만 정부 아래에서 기독교·무슬림 만남과 대화의 장으로 운영된다.",
+        "en": "According to Christianity Today, the Al Amana Centre began in 1987 when the RCA closed the Al Amana American school in Muscat; another account says only that it was formed in the late 1980s. It started as an initiative of the Reformed Church in America and now operates under the auspices of the Omani government as a place for Christian-Muslim encounter and dialogue.",
+        "zh-TW": "據《今日基督教》，阿馬納中心始於1987年，當年歸正教會關閉了馬斯喀特的阿馬納美國學校；另一篇文章只說它成立於1980年代後期。該中心原為美國歸正教會的事工，現在在阿曼政府的庇護下運作，是基督徒與穆斯林交流對話的場所。"
+      },
+      "sources": [
+        14,
+        15
       ]
     },
     {
@@ -364,6 +430,27 @@
       "publisher": "Anglican Diocese of Cyprus and the Gulf (17 April 2023)",
       "url": "https://www.cypgulf.org/?p=13570",
       "accessed": "2026-12-08"
+    },
+    {
+      "id": 13,
+      "title": "A Pioneer for Women & Children in a Muslim Sultanate",
+      "publisher": "The Reformed Journal",
+      "url": "https://reformedjournal.com/?p=39143",
+      "accessed": "2026-12-14"
+    },
+    {
+      "id": 14,
+      "title": "Church Life (article on the Al Amana Centre, Oman)",
+      "publisher": "Christianity Today",
+      "url": "https://www.christianitytoday.com/?p=371634",
+      "accessed": "2026-12-14"
+    },
+    {
+      "id": 15,
+      "title": "Muslim-Christian Dialogue in the Gulf",
+      "publisher": "Contending Modernities (University of Notre Dame)",
+      "url": "https://contendingmodernities.nd.edu/field-notes/muslim-christian-dialogue-in-the-gulf/",
+      "accessed": "2026-12-14"
     }
   ]
 }

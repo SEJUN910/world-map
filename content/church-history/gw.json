@@ -1,7 +1,7 @@
 {
   "country": "gw",
   "status": "published",
-  "updated": "2026-12-11",
+  "updated": "2026-12-14",
   "firstYear": 1940,
   "title": {
     "ko": "기니비사우 개신교 역사",
@@ -137,6 +137,28 @@
       ]
     },
     {
+      "year": "1963–1974",
+      "from": 1963,
+      "to": 1974,
+      "tags": [
+        "persecution",
+        "politics"
+      ],
+      "title": {
+        "ko": "독립 전쟁 시기 복음 전도의 위축",
+        "en": "Evangelism confined during the independence war",
+        "zh-TW": "獨立戰爭期間傳福音受限"
+      },
+      "text": {
+        "ko": "1963년에 시작된 무장 투쟁 동안 기독교 활동가들이 해방군으로 여겨져 복음 전도는 비사우에 한정됐다. 이 장(章)은 북부의 모르모소 씨와 남부의 빅토르 마르틴스 씨를 비롯해 여러 명이 살해돼 순교자가 되었다고 적고, 많은 사람이 이웃 나라로 떠났다고 한다.",
+        "en": "During the armed struggle that began in 1963, Christian activists were perceived as freedom fighters and evangelisation was confined to Bissau. The chapter says many were killed, among them Mr Mormoso in the north and Mr Victor Martins in the south, who became martyrs, and that many people left for neighbouring countries.",
+        "zh-TW": "1963年開始的武裝鬥爭期間，基督徒工人被視為自由鬥士，傳福音工作被限制在比紹。該章指出許多人被殺，包括北部的莫爾莫索先生與南部的維克多·馬丁斯先生，他們成為殉道者；也有許多人遷往鄰國。"
+      },
+      "sources": [
+        5
+      ]
+    },
+    {
       "year": "1971",
       "from": 1971,
       "tags": [
@@ -154,6 +176,27 @@
       },
       "sources": [
         1
+      ]
+    },
+    {
+      "year": "1974",
+      "from": 1974,
+      "tags": [
+        "politics",
+        "mission"
+      ],
+      "title": {
+        "ko": "독립 후 신자의 귀환과 선교사 유입",
+        "en": "After independence, believers return and missionaries arrive",
+        "zh-TW": "獨立後信徒返國、宣教士湧入"
+      },
+      "text": {
+        "ko": "1974년 포르투갈로부터 독립한 뒤 이전에 나라를 떠났던 많은 기독교인이 돌아오기 시작했고, 복음 전도에 새 동력이 생겼다. 미국, 영국, 네덜란드, 브라질 등 세계 각지에서 선교사들이 들어왔다.",
+        "en": "After independence from Portugal in 1974, many Christians who had left the country began to return, which gave new momentum to evangelisation. Missionaries came from the USA, the UK, the Netherlands and Brazil.",
+        "zh-TW": "1974年脫離葡萄牙獨立後，許多先前離開的基督徒開始返國，為傳福音工作帶來新的動力。宣教士從美國、英國、荷蘭與巴西等地前來。"
+      },
+      "sources": [
+        5
       ]
     },
     {
@@ -175,6 +218,48 @@
       },
       "sources": [
         2
+      ]
+    },
+    {
+      "year": "1990",
+      "from": 1990,
+      "tags": [
+        "politics",
+        "founding"
+      ],
+      "title": {
+        "ko": "복수정당제 도입과 새 교단의 진출",
+        "en": "Multi-party politics and new denominations",
+        "zh-TW": "多黨制與新宗派進入"
+      },
+      "text": {
+        "ko": "1990년 나라가 복수정당제로 바뀌고 외부에 문이 열리면서 JOCUM(예수전도단), 하나님의 성회, 침례교회 등 새 교단이 활동을 시작했다. 이 자료는 오늘날 25개 이상의 기독교 교단이 있으며 이들을 아우르는 교회 연합 기구는 없다고 적는다.",
+        "en": "When the country became multi-party in 1990 and opened to the world, new denominations began work, including JOCUM (Youth with a Mission), the Assemblies of God and the Baptist Church. The source says there are now more than twenty-five Christian denominations and no ecumenical body that oversees them all.",
+        "zh-TW": "1990年國家轉為多黨制並向世界開放後，新的宗派開始在當地工作，包括JOCUM（青年使命團）、神召會與浸信會。該資料指出，現有25個以上的基督教宗派，且沒有統管各宗派的普世合一機構。"
+      },
+      "sources": [
+        5
+      ]
+    },
+    {
+      "year": "1999",
+      "from": 1999,
+      "tags": [
+        "politics",
+        "persecution"
+      ],
+      "title": {
+        "ko": "내전으로 내륙 선교 사역이 무너짐",
+        "en": "Civil war destroys mission work in the interior",
+        "zh-TW": "內戰摧毀內陸宣教工作"
+      },
+      "text": {
+        "ko": "1999년 내전으로 내륙의 선교 사역 상당 부분이 파괴되어 사역자들이 서부로 피난했다. 같은 자료는 그럼에도 복음 전도가 이어지고 있으며 성경이 현지어 세 가지로 번역됐다고 적는다.",
+        "en": "In 1999 civil war destroyed much of the mission work in the interior and forced workers to flee to the western part of the country. The same source says evangelistic work continues and that the Bible has been translated into three local languages.",
+        "zh-TW": "1999年內戰摧毀了內陸大部分宣教工作，迫使工作人員逃往西部。同一資料指出，傳福音工作仍在持續，聖經已被翻譯成三種當地語言。"
+      },
+      "sources": [
+        5
       ]
     }
   ],
@@ -256,6 +341,26 @@
         4
       ]
     }
+    ,
+    {
+      "asOf": "2010",
+      "tags": [
+        "statistics"
+      ],
+      "title": {
+        "ko": "개신교 인구 추정치(CSGC)",
+        "en": "Protestant population estimates (CSGC)",
+        "zh-TW": "基督新教人口估計（CSGC）"
+      },
+      "text": {
+        "ko": "고든콘웰신학교 세계기독교연구센터(CSGC)의 표를 실은 한 장(章)은 2010년 인구 163만 4천 명 중 개신교 25,100명(1.5%), 복음주의 교회 18,600명(1.1%), 가톨릭 169,000명(10.3%)으로 추정하고, 2025년에는 개신교 45,300명(2.0%)으로 전망한다. 이는 인구조사가 아닌 연구 기관의 추정이며, 2009년 국가 인구조사는 개신교를 따로 집계하지 않았다.",
+        "en": "A chapter reproducing a table from the Center for the Study of Global Christianity (CSGC) at Gordon-Conwell estimates, for 2010 and a population of 1,634,000, 25,100 Protestants (1.5%), 18,600 in evangelical churches (1.1%) and 169,000 Catholics (10.3%), and projects 45,300 Protestants (2.0%) for 2025. These are research-centre estimates, not census counts; the 2009 national census did not report Protestants separately.",
+        "zh-TW": "一篇轉載戈登—康威爾神學院全球基督教研究中心（CSGC）表格的章節，估計2010年人口163萬4千人中，基督新教徒25,100人（1.5%）、福音派教會18,600人（1.1%）、天主教徒169,000人（10.3%），並預測2025年新教徒為45,300人（2.0%）。這是研究機構的估計，並非人口普查數字；2009年全國人口普查未單獨統計基督新教。"
+      },
+      "sources": [
+        5
+      ]
+    }
   ],
   "sources": [
     {
@@ -285,6 +390,13 @@
       "publisher": "US Department of State (copy read on ecoi.net)",
       "url": "https://www.ecoi.net/en/document/2111875.html",
       "accessed": "2026-12-11"
+    },
+    {
+      "id": 5,
+      "title": "Christianity in Guinea Bissau (A)",
+      "publisher": "Regnum Books International, chapter by Chammah J. Kaunda and Luciano Chianeque (copy read in the Globethics Repository test server)",
+      "url": "https://globethics.dspace7-test.openrepository.com/bitstreams/91659a59-ca88-4f70-b255-4770a927d066/download",
+      "accessed": "2026-12-14"
     }
   ]
 }

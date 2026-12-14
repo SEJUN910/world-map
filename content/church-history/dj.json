@@ -1,7 +1,7 @@
 {
   "country": "dj",
   "status": "published",
-  "updated": "2026-12-11",
+  "updated": "2026-12-14",
   "firstYear": 1960,
   "title": {
     "ko": "지부티 개신교 역사",
@@ -31,6 +31,26 @@
     ]
   },
   "events": [
+    {
+      "year": "After 1945",
+      "from": 1945,
+      "tags": [
+        "founding"
+      ],
+      "title": {
+        "ko": "교회의 기원: 제2차 세계대전 이후 군목 공동체",
+        "en": "Origins after the Second World War",
+        "zh-TW": "二戰後的教會起源"
+      },
+      "text": {
+        "ko": "프랑스 개신교 선교 기관 데파프에 따르면 EPED는 제2차 세계대전 뒤 말라가시·프랑스 그리스도인과 아프리카 출신 군인으로 이뤄진 공동체에서 시작해 개신교 군목 사역을 통해 자리 잡았다. 1960년 설립이라는 다른 자료와 달리 데파프 쪽은 정확한 연도를 밝히지 않는다.",
+        "en": "According to Défap, the mission department of the French Protestant churches, the EPED arose after the Second World War in a community of Malagasy and French Christians and African soldiers, and took shape through the Protestant chaplaincy. Défap gives no exact year, unlike other sources that date the founding to 1960.",
+        "zh-TW": "據法國新教宣教部門Défap指出，EPED於二戰後由馬達加斯加人、法國基督徒與非洲籍士兵組成的群體中誕生，並透過新教隨軍牧區而成形。Défap未提供確切年份，與其他以1960年為創立年的資料不同。"
+      },
+      "sources": [
+        7
+      ]
+    },
     {
       "year": "1960",
       "from": 1960,
@@ -74,6 +94,29 @@
       ]
     },
     {
+      "year": "1972–2023",
+      "from": 1972,
+      "to": 2023,
+      "tags": [
+        "bible"
+      ],
+      "title": {
+        "ko": "소말리어·아파르어 성경 번역",
+        "en": "Somali and Afar Scripture translation",
+        "zh-TW": "索馬利語與阿法爾語聖經翻譯"
+      },
+      "text": {
+        "ko": "조슈아 프로젝트는 소말리어 신약이 1972~1976년, 소말리어 성경 전체가 1979~2008년 사이에 나왔고, 아파르어 성경 일부가 1975~1986년, 신약이 1994년, 전체 성경이 2013~2023년 사이에 나왔다고 정리한다. 오퍼레이션 월드는 아파르어 신약이 출판됐고 개정 소말리어 성경이 인쇄됐다고 전한다. 연도는 모두 범위 또는 단체의 집계다.",
+        "en": "Joshua Project lists a Somali New Testament in 1972–1976 and a complete Somali Bible in 1979–2008, and Afar Bible portions in 1975–1986, an Afar New Testament in 1994 and a complete Afar Bible in 2013–2023. Operation World reports that the Afar New Testament is published and that a revised Somali Bible has been printed. The years are ranges as compiled by these organizations.",
+        "zh-TW": "Joshua Project列出索馬利語新約於1972至1976年、完整索馬利語聖經於1979至2008年，以及阿法爾語聖經部分於1975至1986年、新約於1994年、完整聖經於2013至2023年。Operation World則指阿法爾語新約已出版，修訂版索馬利語聖經已印行。這些年份為相關機構彙整的區間。"
+      },
+      "sources": [
+        8,
+        9,
+        10
+      ]
+    },
+    {
       "year": "1977",
       "from": 1977,
       "tags": [
@@ -92,7 +135,28 @@
       },
       "sources": [
         5,
-        6
+        6,
+        7
+      ]
+    },
+    {
+      "year": "1980s",
+      "from": 1980,
+      "tags": [
+        "social"
+      ],
+      "title": {
+        "ko": "교육·사회봉사 센터 운영",
+        "en": "Training and social service centre",
+        "zh-TW": "培訓與社會服務中心"
+      },
+      "text": {
+        "ko": "데파프에 따르면 EPED는 1980년대부터 직업 훈련과 사회 서비스를 위한 교육·사회봉사 센터를 통해 사회 사업을 해 왔고, 현지 당국과 협력해 직업 교육을 제공한다.",
+        "en": "According to Défap, from the 1980s the EPED has carried out social work through a training and social service centre (Centre de Formation et de Service Social), which offers vocational training in partnership with the authorities.",
+        "zh-TW": "據Défap指出，EPED自1980年代起透過「培訓與社會服務中心」從事社會工作，並與當局合作提供職業訓練。"
+      },
+      "sources": [
+        7
       ]
     },
     {
@@ -115,6 +179,26 @@
       },
       "sources": [
         3
+      ]
+    },
+    {
+      "year": "2024",
+      "from": 2024,
+      "tags": [
+        "social"
+      ],
+      "title": {
+        "ko": "안식일교 보건센터 재건",
+        "en": "Adventist health centre rebuilt",
+        "zh-TW": "安息日會保健中心重建"
+      },
+      "text": {
+        "ko": "지부티 제칠일안식일예수재림교 보건센터의 치과·진료소는 1995년 두 차례 홍수로 피해를 입어 방치됐다가, 브라질 출신 치과의사가 2022년 3월 부임한 뒤 NGO와 민간 기부로 재건되어 2024년 3월 3일 공사가 끝났다. 미 육군 민사부대가 의료 물품을 구해 2024년 4월 7일 전달했다.",
+        "en": "The Seventh-day Adventist health centre in Djibouti (Djibouti Adventist Health Center) was damaged by two floods in 1995 and left in disrepair; after a dentist from Brazil arrived in March 2022 it was rebuilt with help from NGOs and private donors, and construction was completed on 3 March 2024. US Army civil affairs soldiers obtained medical supplies that were delivered on 7 April 2024.",
+        "zh-TW": "吉布地基督復臨安息日會的保健中心（Djibouti Adventist Health Center）於1995年遭兩次水災損毀後荒廢；一位巴西牙醫2022年3月到任後，在NGO與民間捐助下重建，於2024年3月3日完工。美國陸軍民事單位取得的醫療物資於2024年4月7日送達。"
+      },
+      "sources": [
+        11
       ]
     }
   ],
@@ -221,6 +305,41 @@
       "publisher": "Wikipedia",
       "url": "https://en.wikipedia.org/wiki/Djibouti",
       "accessed": "2026-12-11"
+    },
+    {
+      "id": 7,
+      "title": "Djibouti: Église Protestante Évangélique de Djibouti (EPED)",
+      "publisher": "Défap, service protestant de mission",
+      "url": "https://www.defap.fr/djibouti",
+      "accessed": "2026-12-14"
+    },
+    {
+      "id": 8,
+      "title": "Afar in Djibouti",
+      "publisher": "Joshua Project",
+      "url": "https://joshuaproject.net/people_groups/11486/DJ",
+      "accessed": "2026-12-14"
+    },
+    {
+      "id": 9,
+      "title": "Somali in Djibouti",
+      "publisher": "Joshua Project",
+      "url": "https://joshuaproject.net/people_groups/14983/DJ",
+      "accessed": "2026-12-14"
+    },
+    {
+      "id": 10,
+      "title": "May 9 - Pray for: Djibouti",
+      "publisher": "Operation World (from Operation World 7th ed., 2010, and Pray for the World, 2015)",
+      "url": "https://operationworld.org/prayer-calendar/05-09/",
+      "accessed": "2026-12-14"
+    },
+    {
+      "id": 11,
+      "title": "Impact Company Enhances Healthcare with Medical Supply Delivery",
+      "publisher": "DVIDS (US Department of Defense), posted 27 April 2024",
+      "url": "https://www.dvidshub.net/news/printable/469702",
+      "accessed": "2026-12-14"
     }
   ]
 }

@@ -1,55 +1,77 @@
 {
   "country": "sc",
   "status": "published",
-  "updated": "2026-12-11",
-  "firstYear": null,
+  "updated": "2026-12-14",
+  "firstYear": 1859,
   "title": {
     "ko": "세이셸 개신교 역사",
     "en": "Protestant history of Seychelles",
     "zh-TW": "塞席爾基督新教歷史"
   },
   "summary": {
-    "ko": "1832년 영국성공회 목사 파송 시도부터 1973년 성공회 세이셸 교구, 크레올어 성경 번역과 2010년 인구조사까지 가톨릭이 다수인 세이셸의 개신교 흐름을 정리했습니다.",
-    "en": "Protestantism in Catholic-majority Seychelles: an Anglican chaplain in 1832, the Anglican Diocese in 1973, Adventist and Pentecostal churches, the Creole Bible and the 2010 census.",
-    "zh-TW": "整理天主教占多數的塞席爾的基督新教發展：1832年聖公會牧師來訪、1973年聖公會塞席爾教區、克里奧爾語聖經與2010年人口普查。"
+    "ko": "1830년 성공회 선교사의 방문부터 1973년 성공회 세이셸 교구, 크레올어 성경 번역과 2010년 인구조사까지 가톨릭이 다수인 세이셸의 개신교 흐름을 정리했습니다.",
+    "en": "Protestantism in Catholic-majority Seychelles: an Anglican missionary's visit in 1830, the Anglican Diocese in 1973, Adventist and Pentecostal churches, the Creole Bible and the 2010 census.",
+    "zh-TW": "整理天主教占多數的塞席爾的基督新教發展：1830年聖公會宣教師來訪、1973年聖公會塞席爾教區、克里奧爾語聖經與2010年人口普查。"
   },
   "overview": {
     "ko": [
       "세이셸은 18세기 후반 프랑스인 정착민이 들어오며 형성된 섬나라로, 1811년 영국령이 됐다. 선교와 교육을 주도한 쪽은 가톨릭이었으며, 개신교는 영국 식민 통치와 함께 소수로 자리 잡았다.",
-      "자료에서 확인되는 가장 이른 개신교 시도는 1832년 모리셔스 총독이 영국성공회 목사를 보낸 일이다. 이후 성공회는 1973년 독립된 세이셸 교구가 되었고, 안식교와 오순절 계통 교회도 활동하고 있다. 1970년대 말에는 성공회 주교가 성공회·가톨릭·안식교 신자를 모아 복음서의 크레올어(크레올 세셀르와) 번역을 시작했고, 전체 성경은 2015년에 완성돼 봉헌됐다.",
+      "자료에서 확인되는 가장 이른 개신교 시도는 1830년 인도에서 온 성공회 선교사 윌리엄 모턴의 방문이며, 1859년에는 빅토리아에 성 바오로 성공회 성당이 봉헌됐다. 이후 성공회는 1973년 독립된 세이셸 교구가 되었고, 안식교와 오순절 계통 교회도 활동하고 있다. 1970년대 말에는 성공회 주교가 성공회·가톨릭·안식교 신자를 모아 복음서의 크레올어(크레올 세셀르와) 번역을 시작했고, 전체 성경은 2015년에 완성돼 봉헌됐다.",
       "2010년 인구조사 보도에 따르면 성공회는 약 6.1%였다. 다만 개신교 각 교단의 상세한 역사와 최신 수치는 이 파일에서 출처로 확인하지 못했다."
     ],
     "en": [
       "Seychelles was settled by French colonists from the late eighteenth century and became a British colony in 1811. Catholicism led mission and education, and Protestants remained a minority that took root under British rule.",
-      "The earliest Protestant effort found in the sources is the dispatch of an Anglican clergyman by the governor of Mauritius in 1832. The Anglican Church later became its own Diocese of Seychelles in 1973, and Seventh-day Adventist and Pentecostal churches are also active. In the late 1970s an Anglican bishop brought together members of the Anglican, Catholic and Adventist churches to translate the Gospels into Seychellois Creole (Kreol Seselwa), and the complete Bible was finished and launched in 2015.",
+      "The earliest Protestant effort found in the sources is the 1830 visit of the Anglican missionary William Morton from India, and St Paul's Anglican church in Victoria was consecrated in 1859. The Anglican Church later became its own Diocese of Seychelles in 1973, and Seventh-day Adventist and Pentecostal churches are also active. In the late 1970s an Anglican bishop brought together members of the Anglican, Catholic and Adventist churches to translate the Gospels into Seychellois Creole (Kreol Seselwa), and the complete Bible was finished and launched in 2015.",
       "According to a Seychelles Nation report on the 2010 census, about 6.1% were Anglican. Detailed histories of the individual Protestant bodies and up-to-date figures could not be confirmed from the sources opened for this file."
     ],
     "zh-TW": [
       "塞席爾自18世紀後期起由法國移民開墾，1811年成為英國殖民地。宣教與教育以天主教為主導，基督新教在英國統治下成為少數群體並逐漸扎根。",
-      "所查資料中最早的新教嘗試，是1832年模里西斯總督派遣一名聖公會牧師前往。聖公會後於1973年成為獨立的塞席爾教區，基督復臨安息日會與五旬節派教會亦在當地活動。1970年代後期，聖公會主教召集聖公會、天主教與復臨安息日會信徒，開始把福音書譯成塞席爾克里奧爾語（Kreol Seselwa），整部聖經於2015年完成並舉行獻呈。",
+      "所查資料中最早的新教嘗試，是1830年來自印度的聖公會宣教師威廉·莫頓來訪，1859年維多利亞的聖保羅聖公會教堂祝聖。聖公會後於1973年成為獨立的塞席爾教區，基督復臨安息日會與五旬節派教會亦在當地活動。1970年代後期，聖公會主教召集聖公會、天主教與復臨安息日會信徒，開始把福音書譯成塞席爾克里奧爾語（Kreol Seselwa），整部聖經於2015年完成並舉行獻呈。",
       "據《塞席爾國家報》對2010年人口普查的報導，聖公會約占6.1%。至於各新教宗派的詳細歷史與最新數字，本檔案所開啟的資料中無法確認。"
     ]
   },
   "events": [
     {
-      "year": "1832",
-      "from": 1832,
+      "year": "1830–1833",
+      "from": 1830,
       "tags": [
         "mission",
         "politics"
       ],
       "title": {
-        "ko": "모리셔스 총독이 성공회 목사를 파송",
-        "en": "Anglican clergyman sent from Mauritius",
-        "zh-TW": "模里西斯總督派遣聖公會牧師"
+        "ko": "인도에서 온 성공회 목사의 방문과 교회 건립 시도",
+        "en": "Anglican missionary visits and tries to build a church",
+        "zh-TW": "來自印度的聖公會牧師來訪並嘗試建堂"
       },
       "text": {
-        "ko": "1832년 모리셔스 총독이 성공회 목사 노턴을 세이셸에 보내 성공회를 세우게 했으나, 그는 몇 달 뒤 섬을 떠났다. 가톨릭 세이셸 교구 누리집이 전하는 내용으로, 다른 자료로는 확인하지 못했다.",
-        "en": "In 1832 the governor of Mauritius sent an Anglican pastor named Norton to establish the Anglican Church in Seychelles, but he left a few months later. This is recorded on the Catholic Diocese of Port Victoria's website and was not confirmed in a second source.",
-        "zh-TW": "1832年，模里西斯總督派遣聖公會牧師諾頓（Norton）前往塞席爾建立聖公會，但他數月後便離開。此事見於天主教維多利亞港教區的網站，未能由第二份資料證實。"
+        "ko": "인사이드 세이셸스에 따르면 인도에서 온 성공회 선교사 윌리엄 모턴이 1830년 6월 세이셸을 찾아 주민 약 100명에게 세례를 주었고, 1832년 10월 교회 건립 계획을 추진하려 돌아왔으나 식민 당국의 지원을 얻지 못해 약 1년 뒤 떠났다. 가톨릭 세이셸 교구 누리집은 1832년 모리셔스 총독이 성공회 목사 '노턴'을 보냈으나 몇 달 만에 떠났다고 적어, 이름과 경위가 자료마다 다르다.",
+        "en": "According to Inside Seychelles, the Anglican missionary Rev. William Morton came from India in June 1830 and baptised about 100 inhabitants, then returned in October 1832 to pursue a church-building plan but, lacking support from the colonial authorities, left about a year later. The Catholic Diocese of Port Victoria's website instead says the governor of Mauritius sent an Anglican pastor named 'Norton' in 1832, who left after a few months, so the name and the circumstances differ between the sources.",
+        "zh-TW": "據Inside Seychelles，來自印度的聖公會宣教師威廉·莫頓（William Morton）於1830年6月訪問塞席爾，為約100名居民施洗，1832年10月再度前來推動建堂計畫，但未獲殖民當局支持，約一年後離開。天主教維多利亞港教區網站則稱1832年模里西斯總督派遣名為「諾頓（Norton）」的聖公會牧師，數月後離去，兩者在姓名與經過上不一致。"
       },
       "sources": [
+        10,
         1
+      ],
+      "to": 1833
+    },
+    {
+      "year": "1859",
+      "from": 1859,
+      "tags": [
+        "founding"
+      ],
+      "title": {
+        "ko": "빅토리아 성 바오로 성공회 성당 봉헌",
+        "en": "St Paul's Anglican church in Victoria consecrated",
+        "zh-TW": "維多利亞聖保羅聖公會教堂祝聖"
+      },
+      "text": {
+        "ko": "인사이드 세이셸스에 따르면 1859년 5월 15일 모리셔스의 초대 성공회 주교 윌리엄 빈센트 라이언이 빅토리아의 작은 성 바오로 성당을 봉헌했다. 1855년 다른 민간 사목이 부임하며 건립 계획이 구체화된 결과였다.",
+        "en": "According to Inside Seychelles, the first Anglican Bishop of Mauritius, William Vincent Ryan, consecrated the original small St Paul's church in Victoria on 15 May 1859. Plans for it had taken shape after another civil chaplain arrived in 1855.",
+        "zh-TW": "據Inside Seychelles，1859年5月15日，模里西斯首任聖公會主教威廉·文森特·賴安（William Vincent Ryan）為維多利亞市的小型聖保羅教堂祝聖。1855年另一位民事牧師到任後，建堂計畫才逐漸成形。"
+      },
+      "sources": [
+        10
       ]
     },
     {
@@ -70,6 +92,46 @@
       },
       "sources": [
         2
+      ]
+    },
+    {
+      "year": "1961",
+      "from": 1961,
+      "tags": [
+        "founding"
+      ],
+      "title": {
+        "ko": "성 바오로 성당이 대성당이 됨",
+        "en": "St Paul's becomes a cathedral",
+        "zh-TW": "聖保羅教堂升為座堂"
+      },
+      "text": {
+        "ko": "1961년 4월 모리셔스 주교 앨런 프랜시스 로저스가 성 바오로 성당에 대성당 지위를 부여했다고 인사이드 세이셸스는 전한다.",
+        "en": "Inside Seychelles records that in April 1961 Bishop Alan Francis Rogers of Mauritius granted St Paul's the status of a cathedral.",
+        "zh-TW": "Inside Seychelles記載，1961年4月，模里西斯主教艾倫·法蘭西斯·羅傑斯（Alan Francis Rogers）賜予聖保羅教堂座堂地位。"
+      },
+      "sources": [
+        10
+      ]
+    },
+    {
+      "year": "1963",
+      "from": 1963,
+      "tags": [
+        "founding"
+      ],
+      "title": {
+        "ko": "세이셸에서 첫 성공회 사제 안수",
+        "en": "First Anglican priest ordained in Seychelles",
+        "zh-TW": "首位在塞席爾按立的聖公會司祭"
+      },
+      "text": {
+        "ko": "인사이드 세이셸스에 따르면 1963년 프렌치 창힘이 세이셸에서 안수받은 첫 성공회 사제가 되었다. 그는 훗날 교구 주교(1979~2004)를 맡았다.",
+        "en": "According to Inside Seychelles, in 1963 French Chang-Him became the first Anglican priest ordained in Seychelles; he later served as diocesan bishop (1979–2004).",
+        "zh-TW": "據Inside Seychelles，1963年弗倫奇·昌欣成為首位在塞席爾按立的聖公會司祭，後來出任教區主教（1979至2004年）。"
+      },
+      "sources": [
+        10
       ]
     },
     {
@@ -107,12 +169,33 @@
         "zh-TW": "聖公會塞席爾教區成立"
       },
       "text": {
-        "ko": "1973년 성공회 세이셸 교구가 설립돼 조지 브릭스가 초대 주교로 1979년까지 재임했다. 이후 프렌치 창힘(1979~2004)이 주교를 맡았다.",
-        "en": "The Anglican Diocese of Seychelles was founded in 1973, with George Briggs as first bishop until 1979, followed by French Chang-Him (1979–2004).",
-        "zh-TW": "聖公會塞席爾教區於1973年成立，首任主教為喬治·布里格斯（George Briggs），任至1979年，之後由弗倫奇·昌欣（French Chang-Him）接任（1979至2004年）。"
+        "ko": "1973년 성공회 세이셸 교구가 설립돼 조지 브릭스가 초대 주교로 1979년까지 재임했다. 이후 프렌치 창힘(1979~2004)이 주교를 맡았다. 세계교회협의회 회원교회 소개는 세이셸 성공회가 1973년 이전에는 모리셔스 교회에 속해 있었다고 확인한다.",
+        "en": "The Anglican Diocese of Seychelles was founded in 1973, with George Briggs as first bishop until 1979, followed by French Chang-Him (1979–2004). The World Council of Churches member-church page confirms that the church in Seychelles belonged to the Mauritius church until 1973.",
+        "zh-TW": "聖公會塞席爾教區於1973年成立，首任主教為喬治·布里格斯（George Briggs），任至1979年，之後由弗倫奇·昌欣（French Chang-Him）接任（1979至2004年）。普世教協會員教會頁面亦確認塞席爾聖公會在1973年以前隸屬於模里西斯教會。"
       },
       "sources": [
-        3
+        3,
+        9
+      ]
+    },
+    {
+      "year": "2004",
+      "from": 2004,
+      "tags": [
+        "founding"
+      ],
+      "title": {
+        "ko": "성 바오로 대성당 재건 봉헌",
+        "en": "Rebuilt St Paul's Cathedral consecrated",
+        "zh-TW": "重建的聖保羅座堂祝聖"
+      },
+      "text": {
+        "ko": "성 바오로 대성당은 2000~2004년에 철거 후 같은 자리에 재건됐고, 2004년 4월 15일 창힘 대주교가 새 성당을 봉헌했다고 인사이드 세이셸스는 적었다.",
+        "en": "Inside Seychelles states that St Paul's Cathedral was demolished and rebuilt on the same site in 2000–2004, and that Archbishop Chang-Him inaugurated and re-consecrated the new cathedral on 15 April 2004.",
+        "zh-TW": "Inside Seychelles指出，聖保羅座堂於2000至2004年拆除並在原址重建，2004年4月15日由昌欣大主教為新座堂落成並重新祝聖。"
+      },
+      "sources": [
+        10
       ]
     },
     {
@@ -257,6 +340,20 @@
       "publisher": "Seychelles Nation",
       "url": "https://www.nation.sc/archive/117779/latest-national-census-reveals-interesting-facts",
       "accessed": "2026-12-11"
+    },
+    {
+      "id": 9,
+      "title": "Church of the Province of the Indian Ocean",
+      "publisher": "World Council of Churches",
+      "url": "https://www.oikoumene.org/member-churches/church-of-the-province-of-the-indian-ocean",
+      "accessed": "2026-12-14"
+    },
+    {
+      "id": 10,
+      "title": "St. Paul's Cathedral",
+      "publisher": "Inside Seychelles",
+      "url": "https://www.insideseychelles.com/st-pauls-cathedral/",
+      "accessed": "2026-12-14"
     }
   ]
 }

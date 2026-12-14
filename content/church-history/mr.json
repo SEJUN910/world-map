@@ -1,7 +1,7 @@
 {
   "country": "mr",
   "status": "published",
-  "updated": "2026-12-11",
+  "updated": "2026-12-14",
   "firstYear": null,
   "title": {
     "ko": "모리타니 개신교 역사",
@@ -28,6 +28,54 @@
     ]
   },
   "events": [
+    {
+      "year": "2009",
+      "from": 2009,
+      "tags": ["persecution"],
+      "title": {
+        "ko": "미국인 구호 활동가 피살과 모리타니 그리스도인 35명 체포",
+        "en": "Killing of an American Christian aid worker and arrest of 35 Mauritanian Christians",
+        "zh-TW": "美籍基督徒援助人員遇害與35名茅利塔尼亞基督徒被捕"
+      },
+      "text": {
+        "ko": "Open Doors가 2010년 4월 유엔 보편적 정례 검토에 낸 의견서에 따르면 누악쇼트에서 어학·컴퓨터 학교를 운영하던 미국인 그리스도인 구호 활동가가 2009년 6월 피살됐고, 알카에다 마그레브 지부(AQIM)가 범행을 주장했다. 7월 초 모리타니 그리스도인 35명이 체포돼 고문당했다고 이 단체는 전하며, 대부분 닷새 뒤 보석금을 내고 풀려났다.",
+        "en": "According to Open Doors' April 2010 submission to the UN Universal Periodic Review, an American Christian aid worker who ran a language and computer school in Nouakchott was shot dead in June 2009, and al-Qaida in the Islamic Maghreb claimed the killing. The organization says 35 Mauritanian Christians were arrested and tortured in early July, most being released after five days on bail.",
+        "zh-TW": "依Open Doors於2010年4月提交聯合國普遍定期審議的意見書，在努瓦克肖特經營語言與電腦學校的美籍基督徒援助人員於2009年6月遇害，「伊斯蘭馬格里布基地組織」宣稱犯案。該組織稱7月初有35名茅利塔尼亞基督徒被捕並遭酷刑，多數人關押五天後繳保釋金獲釋。"
+      },
+      "sources": [7]
+    },
+    {
+      "year": "2009",
+      "from": 2009,
+      "tags": ["persecution"],
+      "title": {
+        "ko": "서아프리카 출신 그리스도인 150명 구금",
+        "en": "150 Sub-Saharan Christians detained",
+        "zh-TW": "150名撒哈拉以南非洲基督徒被拘留"
+      },
+      "text": {
+        "ko": "Open Doors는 2009년 8월 30일 자택에서 자기 언어로 예배 모임을 연 사하라 이남 출신 그리스도인 150명이 체포됐다고 전한다. 이들은 이틀간 구금된 뒤 가톨릭 교회에서만 모이라는 명령을 받고 풀려났다.",
+        "en": "Open Doors reports that on 30 August 2009 a group of 150 Sub-Saharan Christians were arrested for holding a church meeting in their own language at a home. After two days in detention they were released with an order to meet only in the Catholic church.",
+        "zh-TW": "Open Doors指出，2009年8月30日，150名撒哈拉以南非洲基督徒因在自家以母語聚會而被捕，拘留兩天後獲釋，並被命令只能在天主教堂聚會。"
+      },
+      "sources": [7]
+    },
+    {
+      "year": "2010",
+      "from": 2010,
+      "tags": ["statistics"],
+      "title": {
+        "ko": "토착 그리스도인 약 700명, 외국인 그리스도인 약 4,250명 추정",
+        "en": "About 700 indigenous and about 4,250 expatriate Christians estimated",
+        "zh-TW": "估計本地基督徒約700人、外籍基督徒約4,250人"
+      },
+      "text": {
+        "ko": "Open Doors의 2010년 4월 의견서는 이슬람에서 개종한 토착 그리스도인을 약 700명으로 추정하되 실제 범위는 400~1,000명으로 확인이 매우 어렵다고 밝혔고, 외국인 그리스도인은 약 4,250명으로 추정했다. 이 의견서는 외국인 그리스도인이 가톨릭·개신교 교회 몇 곳에서 모일 수 있으며 외국인 전용으로 합법 인정된 개신교 교회가 하나 있다고 전해진다고 적었다.",
+        "en": "Open Doors' April 2010 submission estimated about 700 indigenous Christians, born Muslim, while noting the real range is 400 to 1,000 and very hard to verify, and about 4,250 expatriate Christians. It says expatriates may gather in a few Catholic and Protestant churches and that, reportedly, one Protestant church is legally recognized, for expatriates only.",
+        "zh-TW": "Open Doors 2010年4月的意見書估計由穆斯林改信的本地基督徒約700人（實際範圍為400至1,000人，極難查證），外籍基督徒約4,250人。該文件稱外籍基督徒可在少數天主教與新教教堂聚會，據報有一間僅限外籍人士的新教教會獲合法承認。"
+      },
+      "sources": [7]
+    },
     {
       "year": "2012",
       "from": 2012,
@@ -119,14 +167,29 @@
         "zh-TW": "塞利巴比牧師與信徒被捕"
       },
       "text": {
-        "ko": "2023년 11월 30일 셀리바비 경찰은 세례 영상이 퍼진 뒤 아다마 디알로 목사를 체포했고, 이후 일주일 사이 교인 25명을 더 체포했다. 미국 국무부에 따르면 이들은 이슬람으로 돌아오라는 압박을 받았으나 거부했고 신앙 진술서에 서명한 뒤 풀려났으며, Middle East Concern은 이 사건이 국회에서도 논의됐고 구금자들이 2024년 초 석방됐다고 전했다.",
-        "en": "On 30 November 2023 police in Selibaby arrested pastor Adama Diallo after a baptism video went viral, and arrested 25 more members of his congregation over the following week. The US State Department says they were pressed to return to Islam, refused and signed a statement of belief in God before release; Middle East Concern reports the case was debated in Parliament and the detainees were freed in early 2024.",
-        "zh-TW": "2023年11月30日，塞利巴比警方在一段洗禮影片流傳後逮捕牧師阿達馬·迪亞洛，其後一週又逮捕25名信徒。美國國務院稱他們被施壓重返伊斯蘭而拒絕，簽署信仰上帝的聲明後獲釋；Middle East Concern 則指此案曾在國會討論，被拘留者於2024年初獲釋。"
+        "ko": "2023년 11월 30일 셀리바비 경찰은 세례 영상이 퍼진 뒤 아다마 디알로 목사를 체포했고, 이후 일주일 사이 교인 25명을 더 체포했다. 미국 국무부에 따르면 이들은 이슬람으로 돌아오라는 압박을 받았으나 거부했고 신앙 진술서에 서명한 뒤 풀려났으며, Middle East Concern은 이 사건이 국회에서도 논의됐고 구금자들이 2024년 초 석방됐다고 전했다. Morning Star News는 12월 22일 기사에서 그리스도인 지도자 15명이 체포됐고 국제기독연대(ICC)에 따르면 그중 14명의 가족도 체포됐다고 보도해 인원 집계가 자료마다 다르다.",
+        "en": "On 30 November 2023 police in Selibaby arrested pastor Adama Diallo after a baptism video went viral, and arrested 25 more members of his congregation over the following week. The US State Department says they were pressed to return to Islam, refused and signed a statement of belief in God before release; Middle East Concern reports the case was debated in Parliament and the detainees were freed in early 2024. Counts differ: a 22 December 2023 Morning Star News report in Evangelical Focus says 15 Christian leaders were arrested and, per International Christian Concern, the families of 14 of them as well.",
+        "zh-TW": "2023年11月30日，塞利巴比警方在一段洗禮影片流傳後逮捕牧師阿達馬·迪亞洛，其後一週又逮捕25名信徒。美國國務院稱他們被施壓重返伊斯蘭而拒絕，簽署信仰上帝的聲明後獲釋；Middle East Concern 則指此案曾在國會討論，被拘留者於2024年初獲釋。人數各說不一：Morning Star News 於2023年12月22日的報導稱15名基督徒領袖被捕，且據國際基督徒關懷協會（ICC），其中14人的家屬也被捕。"
       },
-      "sources": [4, 5]
+      "sources": [4, 5, 9]
     }
   ],
   "issues": [
+    {
+      "asOf": "2021",
+      "tags": ["statistics"],
+      "title": {
+        "ko": "세계기독교데이터베이스의 교파별 추정",
+        "en": "World Christian Database estimate by tradition",
+        "zh-TW": "世界基督教資料庫的各宗派估計"
+      },
+      "text": {
+        "ko": "Open Doors 2022년 1월 국가 보고서가 인용한 세계기독교데이터베이스(2021년 4월 조회)는 모리타니 그리스도인을 약 10,870명으로 보며 가톨릭 5,300명, 개신교 2,300명, 독립 교회 2,600명, 무소속 670명으로 나눈다. 같은 보고서는 개신교가 가톨릭만큼 자리 잡지 못했고, 가톨릭만 법적 지위가 있으며 개신교 일부가 누악쇼트 가톨릭 교회 경내 뒷방에서 예배한다고 적었다.",
+        "en": "The World Christian Database (accessed April 2021), as quoted in Open Doors' January 2022 country dossier, counts about 10,870 Christians in Mauritania: Catholic 5,300, Protestant 2,300, Independent 2,600 and unaffiliated 670. The dossier says Protestants are less established than Catholics, that only the Catholic Church has legal status, and that Evangelicals are allowed to use a back room in the main Catholic compound in the Nouakchott diocese.",
+        "zh-TW": "Open Doors 2022年1月國家報告引用的世界基督教資料庫（2021年4月查閱）估計茅利塔尼亞基督徒約10,870人：天主教5,300人、新教2,300人、獨立教會2,600人、無宗派670人。該報告稱新教的根基不如天主教，只有天主教具法律地位，福音派獲准使用努瓦克肖特教區天主教堂院內的一間後室禮拜。"
+      },
+      "sources": [8]
+    },
     {
       "asOf": "2023",
       "tags": ["statistics"],
@@ -215,6 +278,27 @@
       "publisher": "Open Doors UK",
       "url": "https://www.opendoorsuk.org/persecution/world-watch-list/mauritania/",
       "accessed": "2026-12-11"
+    },
+    {
+      "id": 7,
+      "title": "Universal Periodic Review - The Islamic Republic of Mauritania (April 2010)",
+      "publisher": "Open Doors International, Advocacy Department (copy hosted by UPR Info)",
+      "url": "https://upr-info.org/sites/default/files/documents/2013-09/odiopendoorsinternational.pdf",
+      "accessed": "2026-12-14"
+    },
+    {
+      "id": 8,
+      "title": "Mauritania - WWL 2022 Full Country Dossier (January 2022)",
+      "publisher": "Open Doors International / World Watch Research",
+      "url": "https://www.opendoors.org/en-US/research-reports/country-dossiers/Full-Country-Dossier-Mauritania-2022.pdf",
+      "accessed": "2026-12-14"
+    },
+    {
+      "id": 9,
+      "title": "15 Christians arrested in response to Muslims' outrage in Mauritania",
+      "publisher": "Evangelical Focus (Morning Star News)",
+      "url": "https://evangelicalfocus.com/world/24787/15-christians-arrested-in-response-to-muslims-outrage-in-mauritania",
+      "accessed": "2026-12-14"
     }
   ]
 }

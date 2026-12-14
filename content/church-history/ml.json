@@ -1,7 +1,7 @@
 {
   "country": "ml",
   "status": "published",
-  "updated": "2026-12-11",
+  "updated": "2026-12-14",
   "firstYear": 1923,
   "title": {
     "ko": "말리 개신교 역사",
@@ -48,6 +48,39 @@
       "sources": [1]
     },
     {
+      "year": "1930–1939",
+      "from": 1930,
+      "to": 1939,
+      "tags": ["mission", "bible"],
+      "title": {
+        "ko": "도곤 지역의 첫 선교사 부부",
+        "en": "First missionary couple among the Dogon",
+        "zh-TW": "多貢地區的首對宣教士夫婦"
+      },
+      "text": {
+        "ko": "1930년대 미국 기독교선교연합(C&MA) 소속 부부가 도곤 지역에 들어온 첫 기독교 선교사로 보도됐다. 이들 가운데 존 매키니의 부모가 1950년대에 도곤어(토로 소)로 신약성경을 번역했다고 한다.",
+        "en": "A couple from the American Christian and Missionary Alliance were reported as the first Christian missionaries to reach Dogon country in the 1930s. John McKinney's parents are said to have translated the New Testament into Dogon (Toro So) in the 1950s.",
+        "zh-TW": "據報導，1930年代一對來自美國基督教宣道會（C&MA）的夫婦是最早進入多貢地區的基督教宣教士；約翰・麥金尼（John McKinney）的父母據稱於1950年代將新約聖經譯為多貢語（Toro So）。"
+      },
+      "sources": [9]
+    },
+    {
+      "year": "1951",
+      "from": 1951,
+      "tags": ["mission"],
+      "title": {
+        "ko": "C&MA의 남부 이동과 복음주의 침례선교회",
+        "en": "Alliance moves south; Evangelical Baptist Mission",
+        "zh-TW": "宣道會南移與福音派浸信會差會"
+      },
+      "text": {
+        "ko": "복음주의 타임스는 척박했던 북부 사역 뒤 C&MA가 1951년 남부 말리로 옮겨 복음주의 침례선교회(EBM)와 함께 일했다고 전했다. EBM 선교사들은 치과·안과 진료를 했으나 오랫동안 회심자는 적었고, 1980년대부터 지도권이 현지 신자에게 넘어가며 북부 교회가 조금씩 자랐다고 한다.",
+        "en": "Evangelical Times reported that after difficult work in the north the C&MA moved to southern Mali in 1951 and worked alongside the Evangelical Baptist Mission (EBM). EBM missionaries ran dental and optical clinics but for many years there were few converts; from the 1980s leadership passed to local believers and the northern church slowly grew.",
+        "zh-TW": "《福音派時報》（Evangelical Times）報導，在艱困的北部事工後，宣道會於1951年移往馬利南部，與福音派浸信會差會（EBM）共同工作。EBM宣教士提供牙科與眼科診療，但多年來信主者不多；1980年代起領導權移交當地信徒，北部教會逐漸成長。"
+      },
+      "sources": [10]
+    },
+    {
       "year": "1957",
       "from": 1957,
       "tags": ["bible", "social"],
@@ -78,6 +111,23 @@
         "zh-TW": "獨立數年後，宣道會領袖將領導權交給馬利人；1963年4月2日政府正式承認該教會為「馬利福音派基督教會」（Église Chrétienne Évangélique au Mali）。1974年改名為 Christian Evangelical Church of Mali。"
       },
       "sources": [1]
+    },
+    {
+      "year": "1996–2013",
+      "from": 1996,
+      "to": 2013,
+      "tags": ["bible"],
+      "title": {
+        "ko": "말리성서공회의 밤바라어 성경",
+        "en": "Bible Society of Mali Bambara editions",
+        "zh-TW": "馬利聖經公會的班巴拉語聖經"
+      },
+      "text": {
+        "ko": "성경 목록 사이트 find.bible에 따르면 말리성서공회(Alliance Biblique au Mali)는 1996년 바마코에서 밤바라어 신약성경 판을 냈고, 2013년에는 용어집과 개정 철자를 갖춘 밤바라어 완역 성경을 냈다. 더 이른 시기의 밤바라어 성경 작업 연대는 출처마다 달라 확인하지 못했다.",
+        "en": "According to the Bible catalogue find.bible, the Bible Society of Mali (Alliance Biblique au Mali) published a Bambara New Testament edition in Bamako in 1996 and a complete Bambara Bible in 2013, with a glossary and updated orthography. Dates of earlier Bambara Bible work differ between sources and could not be confirmed.",
+        "zh-TW": "據聖經目錄網站find.bible，馬利聖經公會（Alliance Biblique au Mali）於1996年在巴馬科出版班巴拉語新約聖經版本，2013年出版附詞彙表與新拼寫的班巴拉語全本聖經。更早的班巴拉語聖經工作年代各來源不一，未能確認。"
+      },
+      "sources": [11]
     },
     {
       "year": "2006",
@@ -143,6 +193,22 @@
         "zh-TW": "斯特克利（Beatrice Stöckli）於2016年1月8日再度在廷巴克圖住處被綁。2020年10月，瑞士外交部表示她約一個月前顯然已遭JNIM殺害，詳細經過仍不清楚。"
       },
       "sources": [6]
+    },
+    {
+      "year": "2024",
+      "from": 2024,
+      "tags": ["bible"],
+      "title": {
+        "ko": "키타 마닝카어 신약성경 봉헌",
+        "en": "Kita Maninka New Testament dedicated",
+        "zh-TW": "基塔曼寧卡語新約聖經奉獻"
+      },
+      "text": {
+        "ko": "말리성서공회는 2024년 6월 14일 키타에서 약 40km 떨어진 탐바가 마을에서 키타 마닝카어(Maninkakan) 신약성경 봉헌식을 열었다. 이 언어의 첫 신약 번역으로, 성서공회 연합회·가톨릭과 복음주의 교회·노르웨이 개신교선교회(MPN)·SIL 등이 협력했다.",
+        "en": "On 14 June 2024 the Bible Society of Mali held the dedication of a Kita Maninka (Maninkakan) New Testament in Tambaga, a village about 40 km from Kita. It is the first New Testament in the language; partners included the UBS Fellowship, Catholic and Evangelical churches, the Norwegian Protestant Mission (MPN) and SIL.",
+        "zh-TW": "馬利聖經公會於2024年6月14日在距基塔約40公里的坦巴加村舉行基塔曼寧卡語（Maninkakan）新約聖經奉獻禮。這是該語言的第一部新約譯本，合作單位包括聯合聖經公會團契、天主教與福音派教會、挪威新教差會（MPN）及SIL。"
+      },
+      "sources": [12]
     }
   ],
   "issues": [
@@ -263,6 +329,34 @@
       "publisher": "US Department of State (copy read on ecoi.net, Austrian Red Cross)",
       "url": "https://www.ecoi.net/en/document/2111917.html",
       "accessed": "2026-12-11"
+    },
+    {
+      "id": 9,
+      "title": "Bible translated into Mali's Dogon language",
+      "publisher": "The World (PRX/WGBH)",
+      "url": "https://theworld.org/stories/2016/08/02/bible-translated-malis-dogon-language",
+      "accessed": "2026-12-14"
+    },
+    {
+      "id": 10,
+      "title": "Missionary Spotlight - Even the water is dry",
+      "publisher": "Evangelical Times",
+      "url": "https://evangelical-times.org/missionary-spotlight-even-the-water-is-dry",
+      "accessed": "2026-12-14"
+    },
+    {
+      "id": 11,
+      "title": "The Holy Bible In Bambara (BAMLSB)",
+      "publisher": "find.bible (catalogue entry citing Bible Society of Mali)",
+      "url": "https://find.bible/bibles/BAMLSB/",
+      "accessed": "2026-12-14"
+    },
+    {
+      "id": 12,
+      "title": "Maningaxan New Testament (MWKPOG)",
+      "publisher": "find.bible (catalogue entry citing Alliance Biblique du Mali)",
+      "url": "https://find.bible/bibles/MWKPOG/",
+      "accessed": "2026-12-14"
     }
   ]
 }

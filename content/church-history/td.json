@@ -1,7 +1,7 @@
 {
   "country": "td",
   "status": "published",
-  "updated": "2026-12-11",
+  "updated": "2026-12-14",
   "firstYear": 1925,
   "title": {
     "ko": "차드 개신교 역사",
@@ -31,6 +31,28 @@
     ]
   },
   "events": [
+    {
+      "year": "1920",
+      "from": 1920,
+      "tags": [
+        "mission",
+        "founding"
+      ],
+      "title": {
+        "ko": "루터교형제회, 1920년을 사역의 시작으로 삼다",
+        "en": "The Lutheran Brethren date their work in Chad from 1920",
+        "zh-TW": "路德會弟兄會以1920年為在查德事工的起點"
+      },
+      "text": {
+        "ko": "차드 루터교형제교회(EFLT)는 미국 루터교형제교회의 선교로 태어났다며 1920년부터의 여정을 기린다. 2020년 2월 알위다 인포 보도에 따르면 이 교회는 2020년 100주년 행사를 레레에서 열 계획이었고 레레를 차드 교회의 '개척지이자 역사적 장소'로 꼽았다. 루터교세계연맹은 1920년 루터교형제선교회가 가루아에서 차드호에 이르는 평원에서 일을 시작했고 차드 국경 가까운 카메룬 야구아에 거점을 두었다고 적어, 1920년의 첫 거점이 어느 쪽 국경이었는지는 자료마다 표현이 다르다.",
+        "en": "The Lutheran Brethren Church of Chad (EFLT) describes itself as the fruit of the American Lutheran Brethren mission and dates its journey from 1920. According to Alwihda Info in February 2020, the church planned its 2020 centenary celebration at Léré, which it called the pioneer and historic site of the church in Chad. The Lutheran World Federation says that in 1920 the Lutheran Brethren Mission began work on the plain from Garoua to Lake Chad with a station at Yagoua in Cameroon, near the Chad border, so the sources differ in how they place the 1920 beginning relative to the frontier.",
+        "zh-TW": "查德路德會弟兄會（EFLT）自稱是美國路德會弟兄會宣教的果子，並以1920年作為教會歷程的起點。依阿爾維達資訊（Alwihda Info）2020年2月的報導，該會計畫在萊雷（Léré）舉行2020年百週年慶，並稱萊雷是查德教會的「開創與歷史之地」。路德宗世界聯盟則記載，1920年路德會弟兄會差會在加魯瓦至查德湖的平原開始工作，據點設在靠近查德邊界的喀麥隆亞古阿（Yagoua），因此各資料對1920年起點在邊界哪一側的說法並不一致。"
+      },
+      "sources": [
+        17,
+        18
+      ]
+    },
     {
       "year": "1925",
       "from": 1925,
@@ -97,6 +119,28 @@
         3,
         8,
         2
+      ]
+    },
+    {
+      "year": "1935–1966",
+      "from": 1935,
+      "to": 1966,
+      "tags": [
+        "mission",
+        "founding"
+      ],
+      "title": {
+        "ko": "중앙아프리카공화국에서 남부 차드로 번진 카리스 연합 사역",
+        "en": "Charis Alliance work spreads from the Central African Republic into southern Chad",
+        "zh-TW": "查理斯聯盟事工自中非共和國延伸至查德南部"
+      },
+      "text": {
+        "ko": "카리스 연합(Charis Alliance, 인컴패스 월드 파트너스)의 역사 정리에 따르면 1935년 중앙아프리카공화국 북부 베코로에 선교 거점이 세워졌고, 이곳을 기반으로 남부 차드에서 전도 여행이 이어졌다. 1960년 차드가 공화국이 되면서 차드의 카리스 교회들은 중앙아프리카 지도부에서 독립해 별도 협회로 인정받았고, 1966년에는 제이크·프리다 클리버 부부가 첫 인컴패스 선교사로 차드에 파송돼 11년간 일했다. 이 단체가 밝힌 현재 규모는 카리스 교회 244곳, 교회 개척지 406곳이다(단체 자체 집계).",
+        "en": "According to the Charis Alliance (Encompass World Partners) account of its history, a mission station was built at Békoro in northern Central African Republic in 1935, and evangelistic trips into southern Chad followed from it. When Chad became a republic in 1960 its Charis churches became independent of the Central African leadership and were recognised as their own association, and in 1966 Jake and Freda Kliever were sent as the first Encompass missionaries to Chad, serving 11 years. The organisation reports 244 Charis churches and 406 church plants today (its own count).",
+        "zh-TW": "依查理斯聯盟（Charis Alliance，即Encompass World Partners）的歷史敘述，1935年在中非共和國北部貝科羅（Békoro）設立宣教站，並由此展開前往查德南部的佈道旅行。1960年查德成為共和國，當地的查理斯教會脫離中非領導層，被承認為獨立協會；1966年傑克與弗麗達·克利弗（Jake與Freda Kliever）夫婦成為首批差往查德的Encompass宣教士，服事11年。該組織表示目前有244間查理斯教會與406處植堂點（機構自行統計）。"
+      },
+      "sources": [
+        19
       ]
     },
     {
@@ -190,6 +234,27 @@
       },
       "sources": [
         3
+      ]
+    }
+    ,
+    {
+      "year": "1998",
+      "from": 1998,
+      "tags": [
+        "split_union"
+      ],
+      "title": {
+        "ko": "EEMET 헌장(1998)과 윤리·평화·정의 부서(2008)",
+        "en": "The EEMET constitution of 1998 and its ethics, peace and justice department (2008)",
+        "zh-TW": "EEMET的1998年章程與2008年倫理、和平與正義部門"
+      },
+      "text": {
+        "ko": "복음주의교회·선교회연합(EEMET)의 윤리·평화·정의 부서는 2008년에 만들어졌고 '1998년 EEMET 헌장'의 적용을 받는다고 2023년 4월 차드인포스(Tchadinfos)는 전했다. 이 보도는 EEMET 자체의 설립 연도나 회원 교단은 밝히지 않으며, 1998년이 창립 연도인지는 확인하지 못했다.",
+        "en": "Tchadinfos reported in April 2023 that the ethics, peace and justice department of the Entente des Églises et Missions Évangéliques au Tchad (EEMET) was created in 2008 and is governed by the 'EEMET constitution of 1998'. The report gives no founding year for EEMET itself or its member bodies, so whether 1998 marks its creation is unconfirmed.",
+        "zh-TW": "查德資訊（Tchadinfos）2023年4月報導，福音派教會與差會聯盟（EEMET）的倫理、和平與正義部門成立於2008年，受「1998年EEMET章程」規範。該報導未說明EEMET本身的創立年份或成員團體，因此1998年是否為成立之年尚無法確認。"
+      },
+      "sources": [
+        20
       ]
     }
   ],
@@ -409,6 +474,34 @@
       "publisher": "WEC International (Chad)",
       "url": "https://www.chad.wecinternational.org/?p=1359",
       "accessed": "2026-12-11"
+    },
+    {
+      "id": 17,
+      "title": "Tchad : l'Eglise Fraternelle Luthérienne va célébrer son centenaire",
+      "publisher": "Alwihda Info (2020-02-03)",
+      "url": "https://www.alwihdainfo.com/tchad-l-eglise-fraternelle-lutherienne-va-celebrer-son-centenaire-a82137/",
+      "accessed": "2026-12-14"
+    },
+    {
+      "id": 18,
+      "title": "Cameroon (Lutheran churches)",
+      "publisher": "The Lutheran World Federation, Reformation 2017 website",
+      "url": "https://2017.lutheranworld.org/node/4171",
+      "accessed": "2026-12-14"
+    },
+    {
+      "id": 19,
+      "title": "How We Got Started: Chad",
+      "publisher": "Charis Alliance (Encompass World Partners)",
+      "url": "https://charisalliance.org/history/how-we-got-started-chad",
+      "accessed": "2026-12-14"
+    },
+    {
+      "id": 20,
+      "title": "Religion : le département Éthique, Paix et Justice de l'EEMET se dote de son plan stratégique quinquennal",
+      "publisher": "Tchadinfos (2023-04-06)",
+      "url": "https://tchadinfos.com/2023/04/06/religion-le-departement-ethique-paix-et-justice-de-leemet-se-dote-de-son-plan-strategique-quinquennal/",
+      "accessed": "2026-12-14"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "country": "nr",
   "status": "published",
-  "updated": "2026-12-11",
+  "updated": "2026-12-14",
   "firstYear": 1899,
   "title": {
     "ko": "나우루 개신교 역사",
@@ -141,6 +141,29 @@
       ]
     },
     {
+      "year": "1984–2017",
+      "from": 1984,
+      "to": 2017,
+      "tags": [
+        "founding",
+        "politics"
+      ],
+      "title": {
+        "ko": "재림교 모임의 조직과 등록, 첫 교회 건물",
+        "en": "Adventist group organized, registered and given a first church building",
+        "zh-TW": "基督復臨安息日會團體成立、登記並建成首座教堂"
+      },
+      "text": {
+        "ko": "1970년대 중반 인광 회사에서 일하던 키리바시·솔로몬 제도 출신 재림교인들이 모여 예배했고, 1984년 약 30명이 공식 모임(company)으로 조직됐다. 정부는 1995년 첫 나우루 출신 신자의 세례를 섬에서 허용하지 않아 세례가 키리바시 타라와에서 열렸고, 교단은 2013년 등록됐다. 첫 교회 건물은 2017년 4월 9일 봉헌됐으며, 교인 수는 2017년 기사에서 50명 이상, 2018년 헤리티지센터 자료에서 62명이다.",
+        "en": "In the mid-1970s Adventist workers from Kiribati and the Solomon Islands employed by the phosphate company began worshipping together, and about thirty members were organized as an official company in 1984. In 1995 the government would not allow the baptism of the first native-born Nauruan member on the island, so it took place in Tarawa, Kiribati, and the denomination was registered in 2013. The first church building opened on 9 April 2017; membership is given as more than 50 in a 2017 report and 62 in 2018 by the Adventist Heritage Centre.",
+        "zh-TW": "1970年代中期，受僱於磷酸鹽公司的吉里巴斯與索羅門群島籍基督復臨安息日會信徒開始聚會，1984年約30人被正式組織為會友團體（company）。1995年政府不許在島上為首位諾魯出生的信徒施洗，洗禮改在吉里巴斯塔拉瓦舉行；該教會於2013年登記。首座教堂於2017年4月9日開堂，2017年報導稱會友逾50人，阿德文蒂斯特遺產中心則稱2018年為62人。"
+      },
+      "sources": [
+        7,
+        8
+      ]
+    },
+    {
       "year": "2015",
       "from": 2015,
       "tags": [
@@ -244,6 +267,20 @@
       "publisher": "Wikipedia",
       "url": "https://en.wikipedia.org/wiki/Nauru_Congregational_Church",
       "accessed": "2026-12-11"
+    },
+    {
+      "id": 7,
+      "title": "Nauru",
+      "publisher": "Adventist Heritage Centre (Seventh-day Adventist Church)",
+      "url": "https://heritage.adventistchurch.com/nauru/",
+      "accessed": "2026-12-14"
+    },
+    {
+      "id": 8,
+      "title": "Church building for Nauruan Adventists",
+      "publisher": "Adventist Record (South Pacific Division, Seventh-day Adventist Church)",
+      "url": "https://record.adventistchurch.com/?p=13832",
+      "accessed": "2026-12-14"
     }
   ]
 }

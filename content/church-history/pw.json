@@ -1,7 +1,7 @@
 {
   "country": "pw",
   "status": "published",
-  "updated": "2026-12-11",
+  "updated": "2026-12-14",
   "firstYear": 1906,
   "title": {
     "ko": "팔라우 개신교 역사",
@@ -43,14 +43,15 @@
         "zh-TW": "利本采爾差會開始南太平洋工作"
       },
       "text": {
-        "ko": "독일 복음주의 리벤첼 선교회는 독일이 다스리던 시기인 1906년 추크, 모틀록 제도, 팔라우, 폰페이, 야프에서 사역을 시작했다. 미크로네시아 세미나(Micronesian Seminar)의 사진 자료는 이 선교사들이 20세기 초 추크, 야프, 팔라우에서 일했다고 설명한다. 코로르 복음교회는 이 선교회의 열매로 소개된다.",
-        "en": "The German evangelical Liebenzell Mission began work in the South Seas in 1906, under German rule, in Chuuk, the Mortlock Islands, Palau, Pohnpei and Yap. A Micronesian Seminar photo record says these missionaries worked in Chuuk, Yap and Palau in the early 1900s. The Koror Evangelical Church is described as the fruit of this mission.",
-        "zh-TW": "德國福音派的利本采爾差會在德國統治時期的1906年，開始在楚克、莫特洛克群島、帛琉、波納佩與雅浦工作。密克羅尼西亞研討會（Micronesian Seminar）的照片資料說明，這些宣教士在20世紀初於楚克、雅浦與帛琉工作。科羅爾福音教會被稱為該差會工作的果子。"
+        "ko": "독일 복음주의 리벤첼 선교회는 독일이 다스리던 시기인 1906년 추크, 모틀록 제도, 팔라우, 폰페이, 야프에서 사역을 시작했다. 미크로네시아 세미나(Micronesian Seminar)의 사진 자료는 이 선교사들이 20세기 초 추크, 야프, 팔라우에서 일했다고 설명한다. 코로르 복음교회는 이 선교회의 열매로 소개된다. 다만 태평양 선교대학(PIBC)의 2007-2008년 요람은 독일 통치가 1914년 일본에 의해 끝난 뒤인 1929년에 리벤첼 선교사들이 추크인 신자들과 함께 팔라우로 가서 교회를 세우기 시작했다고 적어, 팔라우에서의 실제 시작 시기는 두 자료가 다르다.",
+        "en": "The German evangelical Liebenzell Mission began work in the South Seas in 1906, under German rule, in Chuuk, the Mortlock Islands, Palau, Pohnpei and Yap. A Micronesian Seminar photo record says these missionaries worked in Chuuk, Yap and Palau in the early 1900s. The Koror Evangelical Church is described as the fruit of this mission. However, the 2007-2008 catalog of Pacific Islands Bible College says Liebenzell missionaries went to Palau to plant churches in 1929, after Japan ended German rule in 1914, accompanied by Chuukese Christians, so the two sources differ on when the work in Palau itself began.",
+        "zh-TW": "德國福音派的利本采爾差會在德國統治時期的1906年，開始在楚克、莫特洛克群島、帛琉、波納佩與雅浦工作。密克羅尼西亞研討會（Micronesian Seminar）的照片資料說明，這些宣教士在20世紀初於楚克、雅浦與帛琉工作。科羅爾福音教會被稱為該差會工作的果子。不過，太平洋島嶼聖經學院（PIBC）2007–2008年度簡章記載，德國統治於1914年被日本結束後，利本采爾宣教士於1929年與楚克信徒一同前往帛琉植堂，因此兩份資料對帛琉本地工作的開始時間說法不同。"
       },
       "sources": [
         1,
         2,
-        6
+        6,
+        8
       ]
     },
     {
@@ -72,6 +73,47 @@
       "sources": [
         3,
         7
+      ]
+    },
+    {
+      "year": "1929",
+      "from": 1929,
+      "tags": [
+        "mission",
+        "founding"
+      ],
+      "title": {
+        "ko": "리벤첼 선교사들의 팔라우 교회 개척",
+        "en": "Liebenzell missionaries plant churches in Palau",
+        "zh-TW": "利本采爾宣教士在帛琉植堂"
+      },
+      "text": {
+        "ko": "태평양 선교대학(PIBC)의 2007-2008년 요람에 따르면 1929년 리벤첼 선교사들이 추크인 신자들과 함께 팔라우로 가서 교회를 개척했다. 독일 통치는 1914년 일본의 진출로 끝난 뒤였다. 이 자료는 그 뒤 세부 경과나 교회 수는 적지 않았다.",
+        "en": "According to the 2007-2008 catalog of Pacific Islands Bible College, Liebenzell missionaries, accompanied by Chuukese Christians, went to Palau in 1929 to plant churches. German rule had ended in 1914 with the arrival of the Japanese. The source gives no further detail or number of churches.",
+        "zh-TW": "據太平洋島嶼聖經學院（PIBC）2007–2008年度簡章，1929年利本采爾宣教士與楚克信徒一同前往帛琉植堂，此時德國統治已於1914年隨日本到來而結束。該資料未提供進一步細節或教會數量。"
+      },
+      "sources": [
+        8
+      ]
+    },
+    {
+      "year": "1951",
+      "from": 1951,
+      "tags": [
+        "mission"
+      ],
+      "title": {
+        "ko": "팔라우 교회가 야프에 교회를 세우도록 사람을 파송",
+        "en": "The Palauan church sends two believers to Yap",
+        "zh-TW": "帛琉教會差派兩名信徒前往雅浦"
+      },
+      "text": {
+        "ko": "PIBC 요람에 따르면 1951년 팔라우 교회는 야프에 교회를 세우기 위해 현지인 신자 두 명을 보냈다. 이는 팔라우 교회가 다른 섬으로 보낸 선교로 기록된 사례이며, 두 사람의 이름이나 이후 결과는 이 자료에 없다.",
+        "en": "The PIBC catalog says that in 1951 the Palauan church sent two national believers to establish a church in Yap. It is recorded as a mission sent by the Palauan church to another island; the source gives neither their names nor the outcome.",
+        "zh-TW": "PIBC簡章記載，1951年帛琉教會差派兩名本地信徒前往雅浦建立教會。這是帛琉教會向其他島嶼差派的宣教，該資料未載明兩人姓名或後續結果。"
+      },
+      "sources": [
+        8
       ]
     },
     {
@@ -114,6 +156,28 @@
       },
       "sources": [
         5
+      ]
+    },
+    {
+      "year": "1976–1991",
+      "from": 1976,
+      "to": 1991,
+      "tags": [
+        "social",
+        "founding"
+      ],
+      "title": {
+        "ko": "미크로네시아 성경학교와 태평양 선교대학",
+        "en": "Micronesian Institute of Biblical Studies and Pacific Islands Bible College",
+        "zh-TW": "密克羅尼西亞聖經學院與太平洋島嶼聖經學院"
+      },
+      "text": {
+        "ko": "교회와 선교회 지도자들은 목회자 훈련을 미크로네시아 밖에서 받아야 하는 점에 불만을 갖고 1976년 추크에 미크로네시아 성경학교(MIBS)를 세웠다. 리벤첼 선교회와 섬 교회 지도자들은 이후 괌에 학교를 두기로 해 1991년 롤란드 라우홀츠 박사를 초대 총장으로 태평양 선교대학(PIBC)을 설립했다. PIBC는 2007-2008년 요람 기준으로 팔라우에도 교육 시설(Palau Teaching Facility)을 두고 있다.",
+        "en": "Dissatisfied with having to obtain pastoral training outside Micronesia, church and mission leaders organised the Micronesian Institute of Biblical Studies (MIBS) in Chuuk in 1976. The Liebenzell Mission and island church leaders then decided on a centre in Guam, and Pacific Islands Bible College (PIBC) was founded in 1991 with Dr. Roland Rauchholz as first president. The 2007-2008 catalog lists a Palau Teaching Facility in Koror.",
+        "zh-TW": "教會與差會領袖不滿牧者訓練須在密克羅尼西亞以外進行，1976年在楚克成立密克羅尼西亞聖經學院（MIBS）。利本采爾差會與各島教會領袖其後決定在關島設立中心，1991年以勞豪茲（Roland Rauchholz）博士為首任校長創立太平洋島嶼聖經學院（PIBC）。2007–2008年度簡章列有設於科羅爾的帛琉教學點。"
+      },
+      "sources": [
+        8
       ]
     }
   ],
@@ -226,6 +290,13 @@
       "publisher": "Humanists International",
       "url": "https://fot.humanists.international/Palau/",
       "accessed": "2026-12-11"
+    },
+    {
+      "id": 8,
+      "title": "Pacific Islands Bible College Online Catalog 2007-2008 (history section, pp. 26-27)",
+      "publisher": "Pacific Islands Bible College (PIBC), Guam",
+      "url": "https://www.piu.edu/wp-content/uploads/2021/05/PIBC-catalog-2007-2008.pdf",
+      "accessed": "2026-12-14"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "country": "ag",
   "status": "published",
-  "updated": "2026-12-11",
+  "updated": "2026-12-14",
   "firstYear": 1756,
   "title": {
     "ko": "앤티가 바부다 개신교 역사",
@@ -98,6 +98,23 @@
       "sources": [3]
     },
     {
+      "year": "1821–1823",
+      "from": 1821,
+      "to": 1823,
+      "tags": ["revival", "statistics"],
+      "title": {
+        "ko": "1822년 부흥과 감리교 교인 증가",
+        "en": "The 1822 revival and Methodist growth",
+        "zh-TW": "1822年復興與衛理公會會友增長"
+      },
+      "text": {
+        "ko": "앤티가 감리교회에 따르면 교인은 1821년 3,912명이었고 1822년 부흥으로 크게 늘어 1823년 4,560명으로 정점에 이르렀다. 1823년 섬은 서부와 동부 두 순회구로 나뉘었으나 2년 뒤인 1827년에 다시 합쳐졌다.",
+        "en": "According to the Methodist Church of Antigua and Barbuda, membership stood at 3,912 in 1821, a revival in 1822 brought great growth, and membership peaked at 4,560 in 1823. The island was divided into Antigua West and Antigua East circuits in 1823, and they were reunited in 1827.",
+        "zh-TW": "據安地卡及巴布達衛理公會的說法，會友人數1821年為3,912人，1822年的復興帶來大幅增長，1823年達到高峰4,560人。1823年全島分為安地卡西區與東區兩個巡迴區，1827年重新合併。"
+      },
+      "sources": [12]
+    },
+    {
       "year": "1834",
       "from": 1834,
       "tags": ["politics", "social"],
@@ -112,6 +129,23 @@
         "zh-TW": "英國於1834年廢除奴隸制時，多數殖民地設有學徒期，但安地卡與百慕達的種植園主立即解放奴隸。PortCities Bristol 說明，這是因為園主認為支付日薪比供養學徒的吃住更便宜。"
       },
       "sources": [6]
+    },
+    {
+      "year": "1836–1843",
+      "from": 1836,
+      "to": 1843,
+      "tags": ["social", "politics"],
+      "title": {
+        "ko": "해방 전후 웨슬리파의 사회 참여",
+        "en": "Wesleyans and the transition from slavery",
+        "zh-TW": "衛斯理派與脫離奴隸制的過渡"
+      },
+      "text": {
+        "ko": "앤티가 감리교회는 1836년 웨슬리파 제임스 콕스와 에드워드 프레이저가 평화로운 전환을 권하는 교리문답서를 만들었다고 전한다. 또 1841년 공직에 임명된 서인도 출신 32명 가운데 유색인 10명, 그중 5명이 웨슬리파였고, 1843년에는 웨슬리파가 혼인법 제정에 주도적 역할을 했다고 한다.",
+        "en": "The Methodist Church of Antigua and Barbuda records that in 1836 the Wesleyans James Cox and Edward Fraser devised a catechism advocating a peaceful transition. It also states that of 32 West Indians appointed to public office in 1841, ten were coloured and five of those were Wesleyans, and that in 1843 Wesleyans played a leading part in enacting suitable marriage laws.",
+        "zh-TW": "安地卡及巴布達衛理公會記載，1836年衛斯理派的詹姆斯·考克斯（James Cox）與愛德華·弗雷澤（Edward Fraser）編寫了主張和平過渡的教理問答。該會又稱，1841年獲任公職的32名西印度人中有10名有色人種，其中5人是衛斯理派；1843年衛斯理派在制定婚姻法上發揮主導作用。"
+      },
+      "sources": [12]
     },
     {
       "year": "1837",
@@ -145,6 +179,23 @@
         "zh-TW": "1842年8月成立聖公會安地卡教區，聖約翰教堂升為座堂；廢奴主義者丹尼爾·戴維斯（Daniel Davis）於8月24日在西敏寺受任為首任主教。1843年2月地震嚴重損毀教堂後，同年10月新座堂奠基，1847年10月開始禮拜，1848年7月25日奉獻。"
       },
       "sources": [8, 9]
+    },
+    {
+      "year": "1946–1967",
+      "from": 1946,
+      "to": 1967,
+      "tags": ["split_union", "social"],
+      "title": {
+        "ko": "여성 사역자 양성과 감리교 연회의 자치",
+        "en": "Deaconess training and an autonomous Methodist Conference",
+        "zh-TW": "女執事培訓與衛理公會議會自治"
+      },
+      "text": {
+        "ko": "앤티가 감리교회에 따르면 1940년대에 현지 흑인 목회 후보자가 나오기 시작했고, 1946년 여집사회(Deaconess Order)가 와서 여성과 소녀의 훈련이 늘었다. 이전의 자치 시도는 실패했으나 1967년 연회가 자치를 얻었다.",
+        "en": "The Methodist Church of Antigua and Barbuda says local Black candidates for the ministry began to come forward in the 1940s, and the Deaconess Order arrived in 1946, boosting the training of women and girls. An earlier attempt at autonomy failed, and the Conference became autonomous in 1967.",
+        "zh-TW": "據安地卡及巴布達衛理公會的說法，1940年代起本地黑人開始報考牧職，1946年女執事團（Deaconess Order）到來，促進了婦女與女孩的培訓。早先的自治嘗試失敗，議會於1967年取得自治。"
+      },
+      "sources": [13]
     }
   ],
   "issues": [
@@ -271,6 +322,20 @@
       "publisher": "Moravian Church, Eastern West Indies Province",
       "url": "https://moravians.net/en/about-us",
       "accessed": "2026-12-11"
+    },
+    {
+      "id": 12,
+      "title": "Our history Part 3 (The Work Takes Shape)",
+      "publisher": "Methodist Church of Antigua & Barbuda",
+      "url": "https://methodistchurchantigua.org/our-history-part-3/",
+      "accessed": "2026-12-14"
+    },
+    {
+      "id": 13,
+      "title": "Our history Part 4",
+      "publisher": "Methodist Church of Antigua & Barbuda",
+      "url": "https://methodistchurchantigua.org/our-history-part-4/",
+      "accessed": "2026-12-14"
     }
   ]
 }

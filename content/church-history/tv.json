@@ -1,7 +1,7 @@
 {
   "country": "tv",
   "status": "published",
-  "updated": "2026-12-11",
+  "updated": "2026-12-14",
   "firstYear": 1861,
   "title": {
     "ko": "투발루 개신교 역사",
@@ -99,6 +99,39 @@
       "sources": [1, 4, 3]
     },
     {
+      "year": "1977",
+      "from": 1977,
+      "tags": ["bible"],
+      "title": {
+        "ko": "투발루어 성경",
+        "en": "The Tuvaluan Bible"
+        ,"zh-TW": "吐瓦魯語聖經"
+      },
+      "text": {
+        "ko": "조슈아 프로젝트의 연표는 투발루어 성경 일부가 1969년, 신약이 1977년에 나왔다고 적고 완역 성경은 '1987~2018년'이라는 폭으로만 표시한다. 예수그리스도 후기 성도 교회의 언어 안내 페이지는 남태평양성서공회가 낸 '투발루 개정 성경'(1977·1984년판)을 투발루어 성경으로 올린다.",
+        "en": "The Joshua Project timeline lists Tuvaluan Bible portions in 1969 and a New Testament in 1977, and gives the complete Bible only as a span, 1987–2018. A language page of The Church of Jesus Christ of Latter-day Saints lists the Tuvalu Revised Bible (Te Tusi Tapu I Te Gana Tuvalu Lomiga Lua), published by the Bible Society in the South Pacific in 1977 and 1984, as the Tuvaluan Bible.",
+        "zh-TW": "Joshua Project的年表記載吐瓦魯語聖經選段於1969年、新約於1977年出版，全本聖經則只標示為1987至2018年這個區間。耶穌基督後期聖徒教會的語言介紹頁，將南太平洋聖經公會於1977與1984年出版的《吐瓦魯修訂版聖經》（Te Tusi Tapu I Te Gana Tuvalu Lomiga Lua）列為吐瓦魯語聖經。"
+      },
+      "sources": [9, 10]
+    },
+    {
+      "year": "2005–2009",
+      "from": 2005,
+      "to": 2009,
+      "tags": ["persecution", "politics"],
+      "title": {
+        "ko": "나누마가 섬 형제교회 소송",
+        "en": "The Brethren Church case on Nanumanga",
+        "zh-TW": "努馬努加島弟兄會案"
+      },
+      "text": {
+        "ko": "미국 국무부 2010년 보고서에 따르면 2005년 고등법원은 전통 장로회의가 전통을 위협한다고 볼 때 종교의 자유를 제한할 수 있다고 판결했다. 투발루 형제교회가 항소했고 2009년 9월 항소법원은 이 판결을 파기하며 형제교회를 금지한 나누마가 섬 회의의 결의가 위헌이라고 선언했다. 이는 독립 이후 처음 열린 항소법원이었다고 보고서는 적는다.",
+        "en": "According to the US State Department's 2010 report, a 2005 High Court judgment upheld the right of traditional island elder councils to restrict religious freedom where they saw a threat to tradition. The Tuvalu Brethren Church appealed; in September 2009 the Court of Appeal set the ruling aside and declared unconstitutional the Nanumanga island council's resolution banning the Brethren Church. The report calls it the first appeal of a High Court decision since independence.",
+        "zh-TW": "依美國國務院2010年報告，2005年高等法院判決傳統長老會議在認為威脅傳統時，可限制宗教自由。吐瓦魯弟兄會（Tuvalu Brethren Church）提出上訴，2009年9月上訴法院推翻該判決，並宣告努馬努加島議會禁止弟兄會的決議違憲。報告稱這是獨立以來首次對高等法院判決提出的上訴。"
+      },
+      "sources": [7]
+    },
+    {
       "year": "2022",
       "from": 2022,
       "tags": ["social"],
@@ -116,6 +149,21 @@
     }
   ],
   "issues": [
+    {
+      "asOf": "2010",
+      "tags": ["statistics", "politics"],
+      "title": {
+        "ko": "국가 교회 지위와 교세 추정",
+        "en": "State-church status and the 2010 affiliation estimates",
+        "zh-TW": "國教地位與2010年信仰比例估計"
+      },
+      "text": {
+        "ko": "미국 국무부 2010년 보고서에 따르면 투발루 기독교회는 법적으로 국가 교회이나 '주요 국가 행사에서 특별 예배를 맡는 특권' 정도의 의미만 있고, 헌법은 정교분리를 규정한다. 정부 추정 종교 분포는 투발루 기독교회 91%, 안식교 3%, 바하이 3%, 여호와의 증인 2%, 가톨릭 1%였고 새 종교 단체는 회원 50명이 넘으면 등록해야 한다. 헌법 서문은 나라가 '기독교 원칙'에 기초한다고 밝히며, 헌법 제23조는 신앙의 자유를 보장하되 공공질서·도덕 등을 이유로 제한할 수 있게 한다.",
+        "en": "The US State Department's 2010 report says the Church of Tuvalu is by law the state church, a status that gives it little beyond \"the privilege of performing special services on major national events\", while the constitution provides for separation of church and state. Government estimates put affiliation at Church of Tuvalu 91%, Seventh-day Adventist 3%, Baha'i 3%, Jehovah's Witnesses 2% and Roman Catholic 1%, and a new religious group with more than 50 members must register. The constitution's preamble speaks of a state \"based on Christian principles\", and section 23 guarantees freedom of belief subject to limits such as public order and morality.",
+        "zh-TW": "依美國國務院2010年報告，吐瓦魯基督教會在法律上是國教，但此地位只帶來「在重大國家活動中主持特別禮拜的特權」，憲法並規定政教分離。政府估計的信仰比例為吐瓦魯基督教會91%、安息日會3%、巴哈伊3%、耶和華見證人2%、天主教1%；新宗教團體成員超過50人須登記。憲法序言稱國家「以基督教原則為基礎」，第23條保障信仰自由，但可基於公共秩序、道德等理由加以限制。"
+      },
+      "sources": [7, 8]
+    },
     {
       "asOf": "2018",
       "tags": ["social", "politics"],
@@ -189,6 +237,34 @@
       "publisher": "Adventist Record (2020-03-04)",
       "url": "https://record.adventistchurch.com/2020/03/04/historic-ordination-in-tuvalu/",
       "accessed": "2026-12-11"
+    },
+    {
+      "id": 7,
+      "title": "International Religious Freedom Report 2010: Tuvalu (17 November 2010)",
+      "publisher": "US Department of State, Bureau of Democracy, Human Rights, and Labor (read as a PDF copy hosted by the US Department of Justice, EOIR)",
+      "url": "https://www.justice.gov/sites/default/files/eoir/legacy/2013/06/10/Tuvalu_1.pdf",
+      "accessed": "2026-12-14"
+    },
+    {
+      "id": 8,
+      "title": "Tuvalu 2010 constitution (text as shown on Constitute)",
+      "publisher": "Constitute Project",
+      "url": "https://www.constituteproject.org/constitution/Tuvalu_2010",
+      "accessed": "2026-12-14"
+    },
+    {
+      "id": 9,
+      "title": "Tuvaluan language resources",
+      "publisher": "Joshua Project",
+      "url": "https://joshuaproject.net/languages/tvl",
+      "accessed": "2026-12-14"
+    },
+    {
+      "id": 10,
+      "title": "Tuvaluan",
+      "publisher": "The Church of Jesus Christ of Latter-day Saints (translations and downloads, language page)",
+      "url": "https://www.churchofjesuschrist.org/study/manual/translations-and-downloads/languages/tuvaluan?lang=eng",
+      "accessed": "2026-12-14"
     }
   ]
 }
