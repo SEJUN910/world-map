@@ -10,8 +10,8 @@ import { globeZoom } from "@/lib/map-style";
 // The /church home globe (.omc/plans/church-globe.md): countries with a Protestant history are
 // coloured; a click flies there and opens the history. Korea, Taiwan and France also show their
 // churches as dots, which lead to the church map. One finger (or the mouse) turns the globe and
-// two fingers zoom it; the mouse wheel is left to the page, which scrolls past the globe (the
-// zoom buttons zoom it on a computer).
+// two fingers zoom it; the mouse wheel zooms it too, except when the globe is at its opening size
+// and the wheel turns out: then the page scrolls on past the globe.
 type Shape = { i?: string; t: "Polygon" | "MultiPolygon"; c: Position[][] | Position[][][] };
 type View = { center: [number, number]; zoom: number };
 
@@ -73,6 +73,7 @@ export function ChurchGlobe({ countries }: { countries: GlobeCountry[] }) {
     if (!container.current) return;
     let disposed = false;
     let instance: MapLibreMap | null = null;
+    let removeWheel = () => {};
     const controller = new AbortController();
     const { byIso: known, t: translate } = latest.current;
     const isDone = () => started.current;
@@ -126,8 +127,12 @@ export function ChurchGlobe({ countries }: { countries: GlobeCountry[] }) {
         locale: { "NavigationControl.ZoomIn": translate("확대"), "NavigationControl.ZoomOut": translate("축소"), "Map.Title": translate("나라별 교회 역사 지구본") },
       });
       instance.dragRotate.disable();
-      instance.scrollZoom.disable();
       instance.touchZoomRotate.disableRotation();
+      // The wheel zooms the globe; at the opening view, scrolling down is left to the page so it can scroll on.
+      const box = container.current, startZoom = instance.getZoom();
+      const letPageScroll = (event: WheelEvent) => { if (event.deltaY > 0 && instance && instance.getZoom() <= startZoom + 0.05) event.stopPropagation(); };
+      box.addEventListener("wheel", letPageScroll, { capture: true });
+      removeWheel = () => box.removeEventListener("wheel", letPageScroll, { capture: true });
       instance.addControl(new lib.NavigationControl({ showCompass: false }), "top-right");
       const tip = new lib.Popup({ closeButton: false, closeOnClick: false, focusAfterOpen: false, offset: 12, className: "country-hover-popup" });
 
@@ -198,7 +203,7 @@ export function ChurchGlobe({ countries }: { countries: GlobeCountry[] }) {
       });
       instance.on("error", (event) => console.warn("map", event.error?.message));
     })().catch((error) => { if (!disposed) { console.error(error); setState("failed"); } });
-    return () => { disposed = true; fly.current = null; controller.abort(); instance?.remove(); };
+    return () => { disposed = true; fly.current = null; controller.abort(); removeWheel(); instance?.remove(); };
     // The globe is made once; names, paths and `open` are read through `latest`.
   }, []);
 

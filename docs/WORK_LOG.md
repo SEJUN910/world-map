@@ -1,5 +1,12 @@
 # Work Log
 
+## 2026-12-14 - LukeMap Church globe: the mouse wheel zooms
+
+- User: "지도확대는 마우스 스크롤 먹게 해주는게 어때?" Before, the wheel was left to the page (only the +/- buttons and two fingers zoomed). Now the wheel zooms the globe.
+- One exception so the page is not trapped: while the globe is at its opening size, scrolling down goes to the page, so the page scrolls on past the globe. Once the globe is zoomed in, scrolling down zooms out until it is back at the opening size, then the page scrolls.
+- File: `src/components/church-globe.tsx` (wheel handler, comment).
+- Verified: type check, build, headless Chrome with real wheel events: wheel up over the globe zooms it in (page stays put); wheel down at the opening size scrolls the page (0 → 300). Not checked: a laptop trackpad (pinch and two-finger scroll) and the phone layout (phones keep the finger gestures).
+
 ## 2026-12-14 - LukeMap Church: thin countries filled out (20 countries)
 
 - User: "그래 보강해줘" after "역사는 넣을만큼 다 넣었나?". The 20 countries with 7 or fewer events were each given a second research pass (Sonnet researchers, same brief, new sources only, existing correct events kept).
