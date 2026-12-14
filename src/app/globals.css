@@ -3095,6 +3095,10 @@ body:has(.site-header) .site-tools { top: auto; bottom: 16px; }
 .brand-switch__menu span { color: #666; font-size: 12px; }
 .brand-switch__menu svg { position: absolute; top: 50%; right: 12px; transform: translateY(-50%); color: #1f5fd1; }
 .minimal-home .brand-switch__menu, .country-page--atlas > .home-masthead .brand-switch__menu { left: 50%; transform: translateX(-50%); }
+/* Phones: the wordmark sits at the left edge, so the menu opens from there and stays on screen. */
+@media (max-width: 700px) {
+  .brand-switch__menu, .minimal-home .brand-switch__menu, .country-page--atlas > .home-masthead .brand-switch__menu { left: 0; transform: none; width: min(280px, calc(100vw - 24px)); }
+}
 
 /* Country page: list panel + map, like a LukeMap country page. */
 .church-page.country-page.country-page--split { position: fixed; inset: 0; height: auto; font-family: "Noto Sans KR", Arial, sans-serif; }
@@ -3290,4 +3294,30 @@ body:has(.site-header) .site-tools { top: auto; bottom: 16px; }
 @media (max-width: 700px) {
   .church-globe__map, .church-globe__placeholder { height: clamp(320px, 58vh, 460px); }
   .church-globe .maplibregl-ctrl-top-right { display: none; }
+}
+
+/* Home: the way to LukeMap Church (src/components/globe.tsx). */
+.home-church { display: flex; align-items: center; gap: 10px; padding: 10px 12px; border: 1px solid #d5e0ef; border-radius: 12px; background: #fff; color: #12233f; text-decoration: none; transition: border-color .18s, background .18s; }
+.home-church:hover { border-color: #9dbdf0; background: #f5f9ff; }
+.home-church:focus-visible { outline: 2px solid #1f5fd1; outline-offset: 2px; }
+.home-church__icon { flex: none; color: #1f5fd1; }
+.home-church > span { display: grid; gap: 1px; min-width: 0; }
+.home-church strong { font-size: 14px; font-weight: 700; }
+.home-church small { overflow: hidden; color: #60759a; font-size: 12px; white-space: nowrap; text-overflow: ellipsis; }
+.home-church__go { flex: none; margin-left: auto; color: #8193ad; }
+.home-church-corner { position: absolute; z-index: 3; left: 24px; bottom: 24px; box-shadow: 0 6px 20px #182c4c14; border-radius: 12px; }
+.home-dock .home-church { display: none; }
+@media (max-width: 700px) {
+  .home-church-corner { display: none; }
+  .home-dock .home-church { display: flex; margin-top: 4px; padding: 8px 12px; }
+}
+
+/* LukeMap Church on phones: account and language sit at the top right and scroll away with the
+   page, instead of floating over the text at the bottom. */
+@media (max-width: 700px) {
+  body:has(.church-home, .church-page) .site-tools { position: absolute; top: calc(10px + env(safe-area-inset-top)); bottom: auto; right: 10px; }
+  .church-home { padding-top: calc(66px + env(safe-area-inset-top)); }
+  .church-home__masthead .home-wordmark { font-size: 28px; }
+  body:has(.church-page) .site-tools .language-select select { max-width: 76px; }
+  .church-page .split-panel .home-wordmark { font-size: 17px; }
 }

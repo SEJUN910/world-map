@@ -1,5 +1,21 @@
 # Work Log
 
+## 2026-12-13 - Site check; church pages on phones keep account and language out of the text
+
+- User: "푸시햇어? 웹들어가봐서 오류점검이랑 부족한부분 점검해봐". The live site (world-map-imtc.vercel.app) is not reachable from this session (the user declined adding the host), so the check ran on a local production build of this branch against the real Supabase data: 19 pages × phone (Pixel 7) and desktop (1366×820), plus an event sheet.
+- No page errors, no failed app requests, no sideways scrolling. What failed only here: posters and church photos from culture.go.kr, visitkorea and Wikimedia (hosts blocked in this session), `/api/traffic` 503 (no `ANALYTICS_WRITE_KEY` locally), "구글 로그인을 준비 중이에요" (no `GOOGLE_AUTH_ENABLED` locally).
+- Event locations: 35 Korean and 15 Taiwanese events lie just outside the coarse country outlines; all are real coastal places (ports, islands), not bad data.
+- Fixed: on phones the floating account/language pill covered the text at the bottom of every LukeMap Church page. It now sits at the top right and scrolls with the page (church home and history get room for it above the wordmark; the church country page's wordmark is 17px so it fits beside it). Checked: nothing under the pill on /church, /church/history, /church/korea (both tabs), /church/brazil.
+
+## 2026-12-13 - Home: brand menu on phones, a way to LukeMap Church, flag badges; church globe turns with one finger
+
+- User (phone screenshot of the home page): "헤드보이지? 저거 수정하고 / 첫페이지에서 보면 church가 잇는지도 모르겟어 / church 두손가락으로 돌리는 이유는 머지? / 국가마다 점에 작게 국기라도". Done without an Antigravity plan (`omc` is not installed here; small UX fixes).
+- Brand menu: on phones the wordmark sits at the left edge but the menu was centred under it, so its left half went off screen. Up to 700px wide it now opens from the wordmark's left edge, at most the screen width minus 24px.
+- Home: a "LukeMap Church · 나라별 교회 역사와 교회 지도" link (bottom-left card on a computer, a row in the phone dock above "행사 올리기"), since the church site was only behind the wordmark menu.
+- Church globe: no more cooperative gestures. One finger (or the mouse) turns it, two fingers zoom it; the mouse wheel is left to the page (zoom buttons on a computer). The three help texts are gone from the messages.
+- Home globe: below zoom 4 each country is one round flag (`src/lib/flags.ts`, drawn for kr/tw/fr) in a white ring with its event count, at the country's centre; it leads to the country like the outline does. The event dots take over from zoom 4 (on the flight in). Before, Korea and Taiwan merged into one grey cluster in the Yellow Sea. A country whose badge cannot be drawn keeps its dots.
+- Verified: 145 unit tests, tsc, build, headless Chrome (Pixel 7: menu at x 16–296, badges, church row; desktop 1366×820: badges, corner card; /church: one-finger drag turns the globe).
+
 ## 2026-12-11 - LukeMap Church: Oceania history (14 countries)
 
 - Same process as the earlier batches (brief `.omc/research/church-history-brief.md`, progress `.omc/research/church-history-progress.md`); researchers on Sonnet.
@@ -133,6 +149,7 @@
 - New: India (1706~, 15 events), Vietnam (1911~, 13), Thailand (1828~, 14), Singapore (1819~, 13), Hong Kong (1841~, 12), Myanmar (1813~, 12), Malaysia (1641~, 15), Mongolia (1990~, 10; the 1817 mission was in Buryatia, now Russia), Cambodia (1923~, 11), North Korea (1884~, 12; pre-1945 kept short, kr.json has the rest). 4–5 issues each, 17–46 opened sources each, 31 photos (all credited, none taken out). 23 countries now have a history; the globe colours them.
 - Dropped one Vietnam photo (a 1934 pastor's boat) whose Commons copy came from Facebook with a watermark. Each researcher's uncertainties (unopened census tables, sources that disagree, single-source facts from 2026) are in `.omc/research/church-history-asia/<iso>.md`; the text gives both readings where sources differ. Scanned for the excluded groups: only mentioned as context (Latter-day Saints in Mongolia), never counted; "神召會" in vn/mm is the Assemblies of God.
 - Verified: 23 of 23 files pass the check, 145 unit tests, build, headless Chrome (10 new pages in ko/en/zh-TW, every photo loads, no CSP blocks or page errors, globe and picker count 23, timeline Asia filter). Data only, no code changed.
+
 
 ## 2026-12-08 - LukeMap Church: a globe on /church
 
