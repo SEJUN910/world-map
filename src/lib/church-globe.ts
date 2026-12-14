@@ -15,8 +15,20 @@ export type GlobeCountry = {
   name: string;
   /** The country's page (its history; Korea, Taiwan and France also have the church map). */
   path: string;
+  /** Continent (its colour on the globe). */
+  continent: string;
   /** Has a published history (coloured on the globe). */
   history: boolean;
   /** Korea, Taiwan, France: the church map tab (their dots lead there). */
   churches?: string;
+};
+
+/** One colour per continent: [calm, under the pointer]. Countries with a history take their continent's colour; the rest stay pale. */
+export const CONTINENT_COLORS: Record<string, { name: string; base: string; active: string }> = {
+  asia: { name: "아시아", base: "#f4a261", active: "#e07a2c" },
+  europe: { name: "유럽", base: "#7fb3e8", active: "#3f86d6" },
+  africa: { name: "아프리카", base: "#e9c46a", active: "#d4a017" },
+  north_america: { name: "북중미", base: "#8fd19e", active: "#43a85c" },
+  south_america: { name: "남미", base: "#e58a9b", active: "#d04a65" },
+  oceania: { name: "오세아니아", base: "#b49ce6", active: "#7f5fd0" },
 };

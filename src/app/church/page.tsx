@@ -41,7 +41,7 @@ export default async function ChurchHome() {
   // Sorted here, so the globe's country list is the same on the server and in the browser.
   const byName = new Intl.Collator(locale).compare;
   const globe: GlobeCountry[] = [...new Set<string>([...histories, ...CHURCH_COUNTRIES])].map((iso) => ({
-    iso, name: countryName(iso, locale), path: localizedPath(churchCountryPath(iso), locale), history: histories.includes(iso),
+    iso, name: countryName(iso, locale), continent: historyCountry(iso)?.continent ?? "asia", path: localizedPath(churchCountryPath(iso), locale), history: histories.includes(iso),
     ...(hasChurchMap(iso) ? { churches: localizedPath(CHURCH_PATHS[iso], locale, { tab: "churches" }) } : {}),
   })).sort((a, b) => byName(a.name, b.name));
   return <main id="main" className="church-home">

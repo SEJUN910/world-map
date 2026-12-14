@@ -4,7 +4,7 @@ import { useRouter } from "next/navigation";
 import type { ExpressionSpecification, GeoJSONSource, Map as MapLibreMap, MapGeoJSONFeature, PointLike } from "maplibre-gl";
 import type { Feature, FeatureCollection, Geometry, Point, Position } from "geojson";
 import { useTranslations } from "@/components/language-provider";
-import { SMALL_COUNTRIES, type GlobeCountry } from "@/lib/church-globe";
+import { CONTINENT_COLORS, SMALL_COUNTRIES, type GlobeCountry } from "@/lib/church-globe";
 import { globeZoom } from "@/lib/map-style";
 
 // The /church home globe (.omc/plans/church-globe.md): countries with a Protestant history are
@@ -15,10 +15,14 @@ import { globeZoom } from "@/lib/map-style";
 type Shape = { i?: string; t: "Polygon" | "MultiPolygon"; c: Position[][] | Position[][][] };
 type View = { center: [number, number]; zoom: number };
 
-const LAND = "#eef2f8", HISTORY = "#8fb3ec", ACTIVE = "#4f86dd", OUTLINE = "#5d8bd0", DOT = "#14213d";
+const LAND = "#eef2f8", OUTLINE = "#5d8bd0", DOT = "#14213d";
+const hover: ExpressionSpecification = ["boolean", ["feature-state", "hover"], false];
+/** A country's fill from its continent: calm, or stronger under the pointer. */
+const byContinent = (field: "base" | "active", other: string): ExpressionSpecification =>
+  ["match", ["get", "continent"], ...Object.entries(CONTINENT_COLORS).flatMap(([name, color]) => [name, color[field]]), other] as unknown as ExpressionSpecification;
+const FILL: ExpressionSpecification = ["case", ["all", ["get", "history"], hover], byContinent("active", LAND), ["get", "history"], byContinent("base", LAND), LAND];
 /** From this zoom a church dot is its own click target (the church map). */
 const DOTS_ZOOM = 3;
-const hover: ExpressionSpecification = ["boolean", ["feature-state", "hover"], false];
 
 /** Where to fly for a country: the middle of its outline (its largest part when it spreads round the world) at a zoom that fits it. */
 function viewOf(shape: Shape): View {
@@ -84,14 +88,14 @@ export function ChurchGlobe({ countries }: { countries: GlobeCountry[] }) {
       const views = new Map<string, View>();
       const land: FeatureCollection = { type: "FeatureCollection", features: world.map((shape, id) => {
         if (shape.i && known.has(shape.i)) views.set(shape.i, viewOf(shape));
-        return { type: "Feature", id, properties: { iso: shape.i ?? "", history: !!shape.i && !!known.get(shape.i)?.history }, geometry: { type: shape.t, coordinates: shape.c } as Geometry };
+        return { type: "Feature", id, properties: { iso: shape.i ?? "", history: !!shape.i && !!known.get(shape.i)?.history, continent: (shape.i && known.get(shape.i)?.continent) || "" }, geometry: { type: shape.t, coordinates: shape.c } as Geometry };
       }) };
       // Countries too small for the outline file, shown as a dot when they have a history.
       const small: Feature<Point>[] = [];
       for (const [iso, center] of Object.entries(SMALL_COUNTRIES)) {
         if (!known.has(iso) || views.has(iso)) continue;
         views.set(iso, { center, zoom: 5 });
-        small.push({ type: "Feature", id: small.length, properties: { iso }, geometry: { type: "Point", coordinates: center } });
+        small.push({ type: "Feature", id: small.length, properties: { iso, continent: known.get(iso)?.continent ?? "" }, geometry: { type: "Point", coordinates: center } });
       }
       instance = new lib.Map({
         container: container.current,
@@ -105,9 +109,9 @@ export function ChurchGlobe({ countries }: { countries: GlobeCountry[] }) {
           },
           layers: [
             { id: "space", type: "background", paint: { "background-color": "#f4f8fd" } },
-            { id: "land-fill", type: "fill", source: "land", paint: { "fill-color": ["case", ["all", ["get", "history"], hover], ACTIVE, ["get", "history"], HISTORY, LAND] } },
+            { id: "land-fill", type: "fill", source: "land", paint: { "fill-color": FILL } },
             { id: "land-outline", type: "line", source: "land", paint: { "line-color": OUTLINE, "line-width": 0.7, "line-opacity": 0.6 } },
-            { id: "small-countries", type: "circle", source: "small", paint: { "circle-color": ["case", hover, ACTIVE, HISTORY], "circle-radius": 5, "circle-stroke-color": OUTLINE, "circle-stroke-width": 1 } },
+            { id: "small-countries", type: "circle", source: "small", paint: { "circle-color": ["case", hover, byContinent("active", LAND), byContinent("base", LAND)], "circle-radius": 5, "circle-stroke-color": OUTLINE, "circle-stroke-width": 1 } },
             { id: "church-dots", type: "circle", source: "churches", paint: {
               "circle-color": DOT, "circle-opacity": 0.8, "circle-stroke-color": "#ffffff", "circle-stroke-width": ["case", ["has", "point_count"], 1, 0],
               "circle-radius": ["case", ["has", "point_count"], ["step", ["get", "point_count"], 3, 20, 4, 100, 5, 500, 6.5], 2],
@@ -212,7 +216,8 @@ export function ChurchGlobe({ countries }: { countries: GlobeCountry[] }) {
     {state === "loading" && <div className="church-globe__placeholder" aria-hidden="true"><span /><p>{t("지도 불러오는 중…")}</p></div>}
     {state === "failed" && <p className="church-globe__failed">{t("지도를 불러오지 못했어요.")}</p>}
     <p className="church-globe__legend">
-      <span><span className="church-globe__key church-globe__key--history" aria-hidden="true" />{t("개신교 역사가 있는 나라 {count}곳", { count: countries.filter((country) => country.history).length })}</span>
+      <span>{t("개신교 역사가 있는 나라 {count}곳", { count: countries.filter((country) => country.history).length })}</span>
+      {Object.values(CONTINENT_COLORS).map((continent) => <span key={continent.name}><span className="church-globe__key" style={{ background: continent.base, borderColor: continent.active }} aria-hidden="true" />{t(continent.name)}</span>)}
       <span><span className="church-globe__key church-globe__key--church" aria-hidden="true" />{t("교회 지도: {countries}", { countries: countries.filter((country) => country.churches).map((country) => country.name).join(" · ") })} (© OpenStreetMap)</span>
     </p>
     <p className="visually-hidden" role="status">{goingName ? t("{country} 페이지로 이동 중…", { country: goingName }) : ""}</p>

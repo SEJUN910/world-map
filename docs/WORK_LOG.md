@@ -1,5 +1,11 @@
 # Work Log
 
+## 2026-12-14 - LukeMap Church globe: one colour per continent
+
+- User: "이 지도는 좀 칼라풀하게해줄수 없나?" The countries with a history were all one blue. Now each continent has its own colour (Asia orange, Europe blue, Africa yellow, North and Central America green, South America pink, Oceania purple); the pointer makes the country's colour stronger. Small countries shown as dots use the same colours. The legend under the globe lists the six continents instead of one blue square.
+- Files: `src/lib/church-globe.ts` (colour table, `continent` on each globe country), `src/app/church/page.tsx` (passes the continent), `src/components/church-globe.tsx` (paint, legend). Church dots stay dark navy so they still stand out. Colours follow the continent in `countries.json` (for example Timor-Leste is purple, Russia is blue).
+- Verified: type check, 145 unit tests, production build, headless Chrome screenshot of the globe (colours and legend show). Pointer colour and phone layout not checked by eye.
+
 ## 2026-12-13 - Site check; church pages on phones keep account and language out of the text
 
 - User: "푸시햇어? 웹들어가봐서 오류점검이랑 부족한부분 점검해봐". The live site (world-map-imtc.vercel.app) is not reachable from this session (the user declined adding the host), so the check ran on a local production build of this branch against the real Supabase data: 19 pages × phone (Pixel 7) and desktop (1366×820), plus an event sheet.
