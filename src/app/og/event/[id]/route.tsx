@@ -5,6 +5,7 @@ import { CATEGORY_COLORS, CATEGORY_LABELS } from "@/lib/event-categories";
 import { isLocale, translate, type Locale } from "@/lib/i18n";
 import { isResizablePoster, LOCAL_POSTER_PATH } from "@/lib/poster-hosts";
 import { siteUrl } from "@/lib/site";
+import { googleFont, type OgFont as Font } from "@/lib/og-font";
 
 // The 1200×630 card shown when an event link is shared (KakaoTalk, Facebook, X …).
 // Only posters that may be resized are drawn on it; event pages point unalterable
@@ -15,7 +16,6 @@ export const dynamic = "force-dynamic";
 const MAX_POSTER_BYTES = 8 * 1024 * 1024;
 // A day at the CDN; no long stale window, so a hidden event's card goes away soon.
 const CACHE = "public, max-age=86400, s-maxage=86400, stale-while-revalidate=3600";
-type Font = { name: string; data: ArrayBuffer; weight: 400 | 700; style: "normal" };
 
 /** Reads at most `limit` bytes; null when the body is larger. */
 async function readCapped(response: Response, limit: number): Promise<Uint8Array | null> {
@@ -63,22 +63,6 @@ async function posterData(poster: string): Promise<string | null> {
   } catch {
     return null;
   }
-}
-/**
- * A Google Fonts subset holding just the card's characters. Loaded here, with a timeout,
- * instead of next/og's silent fallback, which draws empty boxes when the download fails.
- */
-async function googleFont(family: string, weight: 400 | 700, text: string): Promise<Font> {
-  const css = await (await fetch(`https://fonts.googleapis.com/css2?family=${family.replace(/ /g, "+")}:wght@${weight}&text=${encodeURIComponent(text)}`, {
-    // An old Safari user agent makes Google serve TTF, which the renderer reads (it cannot read WOFF2).
-    headers: { "User-Agent": "Mozilla/5.0 (Macintosh; U; Intel Mac OS X 10_6_8; de-at) AppleWebKit/533.21.1 (KHTML, like Gecko) Version/5.0.5 Safari/533.21.1" },
-    signal: AbortSignal.timeout(3000),
-  })).text();
-  const source = css.match(/src: url\((.+?)\) format\('(opentype|truetype)'\)/)?.[1];
-  if (!source) throw new Error("No font in the stylesheet");
-  const response = await fetch(source, { signal: AbortSignal.timeout(3000) });
-  if (!response.ok) throw new Error(`Font download failed: ${response.status}`);
-  return { name: family, data: await response.arrayBuffer(), weight, style: "normal" };
 }
 const clip = (value: string, max: number) => {
   const chars = Array.from(value.replace(/\s+/g, " ").trim());

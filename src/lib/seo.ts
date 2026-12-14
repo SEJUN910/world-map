@@ -124,3 +124,26 @@ export function breadcrumbData(country: keyof typeof countries, locale: Locale, 
   return { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: items.map((item, index) => ({ "@type": "ListItem", position: index + 1, name: item.name, item: absoluteUrl(localizedPath(item.path, locale)) })) };
 }
 export function serializeJsonLd(value: unknown) { return JSON.stringify(value).replace(/</g, "\\u003c").replace(/\u2028/g, "\\u2028").replace(/\u2029/g, "\\u2029"); }
+
+// ---- LukeMap Church pages: search-result length descriptions and structured data.
+const DESCRIPTION_LIMITS: Record<Locale, number> = { ko: 100, en: 155, "zh-TW": 80 };
+/** A description that fits a search result: cut at the last phrase break (or space) before the limit, with "…". */
+export function metaDescription(text: string, locale: Locale) {
+  const chars = Array.from(text.replace(/\s+/g, " ").trim()), limit = DESCRIPTION_LIMITS[locale];
+  if (chars.length <= limit) return chars.join("");
+  const head = chars.slice(0, limit - 1);
+  let cut = head.length;
+  for (let i = head.length - 1; i >= Math.floor(limit * 0.6); i--) if (/[\s,.;:、，。；：]/.test(head[i])) { cut = i; break; }
+  return `${head.slice(0, cut).join("").replace(/[\s,.;:、，。；：]+$/, "")}…`;
+}
+type Crumb = { name: string; path: string };
+/** A BreadcrumbList for the page's trail (Church home › world timeline › country). */
+export function breadcrumbJsonLd(trail: Crumb[], locale: Locale) {
+  return { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: trail.map((crumb, index) => ({ "@type": "ListItem", position: index + 1, name: crumb.name, item: absoluteUrl(localizedPath(crumb.path, locale)) })) };
+}
+/** A country's history page as an Article, with its share image and last update. */
+export function churchArticleJsonLd({ title, description, path, locale, image, updated, brand, country }: { title: string; description: string; path: string; locale: Locale; image: string; updated: string; brand: string; country: string }) {
+  const url = absoluteUrl(localizedPath(path, locale));
+  return { "@context": "https://schema.org", "@type": "Article", headline: title, description, inLanguage: locale, url, mainEntityOfPage: url, image: [absoluteUrl(image)], dateModified: updated, about: { "@type": "Country", name: country },
+    author: { "@type": "Organization", name: brand, url: absoluteUrl("/church") }, publisher: { "@type": "Organization", name: brand, url: absoluteUrl("/church") } };
+}

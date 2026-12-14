@@ -8,7 +8,8 @@ import {
 } from "@/lib/church-history";
 import { CHURCH_HOME, churchBrand } from "@/lib/churches";
 import { getLocale, getTranslations } from "@/lib/i18n/server";
-import { localizedPath, pageMetadata } from "@/lib/seo";
+import { StructuredData } from "@/components/structured-data";
+import { breadcrumbJsonLd, localizedPath, pageMetadata } from "@/lib/seo";
 
 // The world timeline of Protestant history (.omc/plans/church-history-world.md): every country's
 // events in one list, narrowed by century, tag, continent and words. Plain links and a GET form,
@@ -75,6 +76,7 @@ export default async function WorldHistoryPage({ searchParams }: Props) {
 
   let lastCentury = 0;
   return <main id="main" className="church-home church-world">
+    <StructuredData value={breadcrumbJsonLd([{ name: churchBrand(locale), path: CHURCH_HOME }, { name: t("세계 개신교 연표"), path: "/church/history" }], locale)} />
     <header className="home-masthead church-home__masthead"><BrandSwitch current="church" /></header>
     <nav className="church-crumbs" aria-label={t("위치")}>
       <Link href={localizedPath(CHURCH_HOME, locale)}>{churchBrand(locale)}</Link> › <span aria-current="page">{t("세계 개신교 연표")}</span>

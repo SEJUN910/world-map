@@ -1,5 +1,13 @@
 # Work Log
 
+## 2026-12-14 - LukeMap Church SEO: structured data, share cards, shorter descriptions
+
+- User: "SEO처리는 어떤지 점검해줘", then "전부다 진행해줘 그냥 할수있는만큼 최대로". Audit result: titles, descriptions, canonical, hreflang, robots, the sitemap (198 church URLs) and noindex for map/preview views were already fine. Gaps: no structured data on church pages, one shared card image for every page, English descriptions too long for a search result (193 of 196 over 160 characters).
+- Done: (1) Structured data: every country page has a BreadcrumbList (Church home › world timeline › country) and, for a published history, an Article (headline, description, language, last update, image, publisher); the world timeline has a BreadcrumbList. (2) Share card per country: `/og/church/<country>?lang=…` draws the country name, its continent colour, "Protestant history" and the first year in ko/en/zh-TW; country pages use it as og:image and twitter image; a draft (`?preview=1`) keeps the site card; a failed font download falls back to the site card like the event card does. The font loader moved from the event card route to `src/lib/og-font.ts` and both routes use it. (3) Descriptions: `metaDescription()` cuts at a phrase break (ko 100, en 155, zh-TW 80 characters, "…"), used for country pages. (4) Sitemap: country history entries carry `lastmod` from the file's update date.
+- Not done: moving the language from `?lang=` to a path (`/en/church/…`). It would change every link, the language switcher and the addresses search engines already know; hreflang already ties the three versions together, so it is left as a proposal.
+- Files: `src/lib/seo.ts`, `src/lib/og-font.ts`, `src/app/og/church/[country]/route.tsx`, `src/app/og/event/[id]/route.tsx`, `src/app/church/[country]/page.tsx`, `src/app/church/history/page.tsx`, `src/app/sitemap.ts`.
+- Verified: type check, 145 unit tests, production build, rendered HTML (description lengths 62–153 in three languages, both JSON-LD blocks parse, og:image per country), the card in ko/zh-TW looked at by eye, sitemap `lastmod`, headless check of 5 pages. Not checked: the live site, the event card after the font-loader move (same code, not rendered), Google's rich-result tester.
+
 ## 2026-12-14 - LukeMap Church globe: the mouse wheel zooms
 
 - User: "지도확대는 마우스 스크롤 먹게 해주는게 어때?" Before, the wheel was left to the page (only the +/- buttons and two fingers zoomed). Now the wheel zooms the globe.
