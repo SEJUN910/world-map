@@ -18,7 +18,7 @@ const countries = only ? only.split(",").map((code) => code.trim()).filter(Boole
 for (const country of countries) if (!CHURCH_COUNTRIES[country]) throw new Error(`Unknown country ${country}`);
 
 // Fewer rows than this means Overpass or the filter broke; nothing is written for that country.
-const MIN_ROWS = { kr: 1000, tw: 50, fr: 50, jp: 50, ph: 50, nl: 50, ch: 50, gb: 50 };
+const MIN_ROWS = { kr: 1000, tw: 50, fr: 50, jp: 50, ph: 50, nl: 50, ch: 50 };
 // Nor when a country would lose more than a quarter of its published import rows at once.
 const MIN_KEPT_SHARE = 0.75;
 const ENDPOINTS = ["https://overpass-api.de/api/interpreter", "https://maps.mail.ru/osm/tools/overpass/api/interpreter", "https://overpass.private.coffee/api/interpreter"];

@@ -13,7 +13,6 @@ export const CHURCH_COUNTRIES = {
   ph: { iso: "PH", denominationsOnly: true, dots: true },
   nl: { iso: "NL", denominationsOnly: true, dots: true },
   ch: { iso: "CH", denominationsOnly: true, dots: true },
-  gb: { iso: "GB", denominationsOnly: true, dots: true },
 };
 
 // OSM denomination values that are Protestant, mapped to the site's list (null: Protestant, no family).

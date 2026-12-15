@@ -159,9 +159,9 @@ test("dot countries: no regions in the query, no address, other traditions left 
   assert.doesNotMatch(query, /"admin_level"="4"/);
   assert.match(query, /"denomination"~/);
   assert.match(overpassQuery("kr"), /"admin_level"="4"/);
-  const row = churchRow(place({ denomination: "baptist", name: "Grace Church", "addr:street": "Main St", "addr:housenumber": "1" }), "gb");
+  const row = churchRow(place({ denomination: "baptist", name: "Grace Church", "addr:street": "Main St", "addr:housenumber": "1" }), "nl");
   assert.equal(row.address, null);
-  assert.equal(row.country_code, "gb");
+  assert.equal(row.country_code, "nl");
   assert.equal(churchRow(place({ denomination: "protestant", name: "Iglesia ni Cristo Locale" }), "ph"), null);
   assert.equal(churchRow(place({ denomination: "christian", name: "カトリック教会" }), "jp"), null);
   assert.equal(churchRow(place({ denomination: "protestant", name: "Rooms-Katholieke Kerk" }), "nl"), null);
