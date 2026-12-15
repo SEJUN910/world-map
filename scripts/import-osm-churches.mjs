@@ -1,6 +1,6 @@
 // Imports Protestant churches from OpenStreetMap (ODbL; © OpenStreetMap contributors) into
 // public.churches for LukeMap Church. Dry run by default.
-//   --country kr|tw|fr   one country (default: all three)
+//   --country kr,jp      one or more countries, comma-separated (default: all in church-osm-lib.mjs)
 //   --apply              write through the service key (GitHub Actions weekly sync)
 //   --sql DIR            write reviewed SQL files for the database Management API
 // Rows a member request or an admin changed (verified) are never overwritten or hidden.
@@ -14,11 +14,11 @@ const option = (name) => { const index = args.indexOf(name); return index >= 0 ?
 const sqlDir = option("--sql");
 if (apply && sqlDir) throw new Error("Use either --apply or --sql");
 const only = option("--country");
-const countries = only ? [only] : Object.keys(CHURCH_COUNTRIES);
+const countries = only ? only.split(",").map((code) => code.trim()).filter(Boolean) : Object.keys(CHURCH_COUNTRIES);
 for (const country of countries) if (!CHURCH_COUNTRIES[country]) throw new Error(`Unknown country ${country}`);
 
 // Fewer rows than this means Overpass or the filter broke; nothing is written for that country.
-const MIN_ROWS = { kr: 1000, tw: 50, fr: 50 };
+const MIN_ROWS = { kr: 1000, tw: 50, fr: 50, jp: 50, ph: 50, nl: 50, ch: 50, gb: 50 };
 // Nor when a country would lose more than a quarter of its published import rows at once.
 const MIN_KEPT_SHARE = 0.75;
 const ENDPOINTS = ["https://overpass-api.de/api/interpreter", "https://maps.mail.ru/osm/tools/overpass/api/interpreter", "https://overpass.private.coffee/api/interpreter"];

@@ -6,6 +6,10 @@ import type { Locale } from "./i18n";
 
 export const CHURCH_COUNTRIES = ["kr", "tw", "fr"] as const satisfies readonly CountryCode[];
 export type ChurchCountry = (typeof CHURCH_COUNTRIES)[number];
+/** Countries whose churches show only as dots on the /church globe (no church map, no requests): scripts/church-osm-lib.mjs. */
+export const CHURCH_DOT_COUNTRIES = ["jp", "ph", "nl", "ch", "gb"] as const;
+export type ChurchDotCountry = (typeof CHURCH_DOT_COUNTRIES)[number];
+export function hasChurchDots(iso: string): iso is ChurchDotCountry { return (CHURCH_DOT_COUNTRIES as readonly string[]).includes(iso); }
 export const CHURCH_HOME = "/church";
 export const CHURCH_PATHS = { kr: "/church/korea", tw: "/church/taiwan", fr: "/church/france" } as const satisfies Record<ChurchCountry, string>;
 const SLUGS: Record<string, ChurchCountry> = { korea: "kr", taiwan: "tw", france: "fr" };

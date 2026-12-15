@@ -1,5 +1,13 @@
 # Work Log
 
+## 2026-12-15 - LukeMap Church: church dots for Japan, Philippines, Netherlands, Switzerland, UK (code only, not imported yet)
+
+- User: "교회 위치 점 다른 나라도 늘려줘", then "해봐" (first set: jp ph nl ch gb). These countries get dots on the /church globe only: no church map, no member requests (church_requests stays kr/tw/fr). The full explorer needs per-country map bounds and address rules and is tied to the festival country list, so it was not extended.
+- Why a GitHub run: this sandbox's address is banned by overpass-api.de ("permanently banned"), and the other mirrors failed (two with a server-side database error, one timeout, one whitelist-only), so data cannot be fetched here. The import runs in GitHub Actions (church-sync.yml), which now takes a `countries` input.
+- Code: `church-osm-lib.mjs` (jp ph nl ch gb with `dots: true`: tagged Protestant places only, query without region loops, no address, names of other traditions in Japanese/Dutch/Filipino added to the filter), `import-osm-churches.mjs` (`--country jp,ph` comma list, minimum 50 rows each), `churches.ts` (CHURCH_DOT_COUNTRIES), `/api/churches` (dot countries only with `shape=points`; cache key v4), globe (dots lead to the country page; legend line "교회 위치 점만 있는 나라"), `messages.ts` (one new string), migration `202612150001_church_dot_countries.sql` (churches.country_code check widened; NOT applied).
+- Verified: tsc clean, 146 tests, production build, local server: `/api/churches?country=jp` 400, `…&shape=points` 200 (empty before import), unknown country 400, legend line in ko/en.
+- Not done: the import itself. Order: push → GitHub dry run for the five countries (counts only) → user approves the migration and the apply. The weekly Tuesday sync will also try these countries once pushed; until the migration is applied their inserts fail and only the run's exit code shows it.
+
 ## 2026-12-14 - LukeMap Church SEO: structured data, share cards, shorter descriptions
 
 - User: "SEO처리는 어떤지 점검해줘", then "전부다 진행해줘 그냥 할수있는만큼 최대로". Audit result: titles, descriptions, canonical, hreflang, robots, the sitemap (198 church URLs) and noindex for map/preview views were already fine. Gaps: no structured data on church pages, one shared card image for every page, English descriptions too long for a search result (193 of 196 over 160 characters).

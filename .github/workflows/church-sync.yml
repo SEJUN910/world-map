@@ -10,6 +10,10 @@ on:
         description: "Write to database (omit for dry-run)"
         type: boolean
         default: false
+      countries:
+        description: "Only these countries, comma-separated (e.g. jp,ph); empty = all"
+        type: string
+        default: ""
 
 permissions:
   contents: read
@@ -36,7 +40,9 @@ jobs:
       # apply only when the box is checked.
       - name: Run church import (dry-run)
         if: ${{ github.event_name == 'workflow_dispatch' && !inputs.apply }}
-        run: node scripts/import-osm-churches.mjs
+        env:
+          COUNTRIES: ${{ inputs.countries }}
+        run: node scripts/import-osm-churches.mjs ${COUNTRIES:+--country "$COUNTRIES"}
 
       - name: Run church import (apply)
         if: ${{ github.event_name == 'schedule' || inputs.apply }}
@@ -45,4 +51,5 @@ jobs:
           NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY: ${{ secrets.NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY }}
           SUPABASE_IMPORT_SERVICE_KEY: ${{ secrets.SUPABASE_IMPORT_SERVICE_KEY }}
           SUPABASE_IMPORT_PROJECT_REF: ${{ secrets.SUPABASE_IMPORT_PROJECT_REF }}
-        run: node scripts/import-osm-churches.mjs --apply
+          COUNTRIES: ${{ inputs.countries }}
+        run: node scripts/import-osm-churches.mjs --apply ${COUNTRIES:+--country "$COUNTRIES"}

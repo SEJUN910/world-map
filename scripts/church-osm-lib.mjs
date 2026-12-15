@@ -8,6 +8,12 @@ export const CHURCH_COUNTRIES = {
   tw: { iso: "TW" },
   // France has tens of thousands of (mostly Catholic) churches: only tagged Protestant ones are asked for.
   fr: { iso: "FR", denominationsOnly: true },
+  // Dots on the /church globe only (no church map, no requests): tagged Protestant places, no regions, no address.
+  jp: { iso: "JP", denominationsOnly: true, dots: true },
+  ph: { iso: "PH", denominationsOnly: true, dots: true },
+  nl: { iso: "NL", denominationsOnly: true, dots: true },
+  ch: { iso: "CH", denominationsOnly: true, dots: true },
+  gb: { iso: "GB", denominationsOnly: true, dots: true },
 };
 
 // OSM denomination values that are Protestant, mapped to the site's list (null: Protestant, no family).
@@ -31,7 +37,7 @@ const OTHER_TRADITIONS = new Set([
 // 세계복음선교협회, 신천지, 구원파 기쁜소식선교회/대한예수교침례회/기독교복음침례회, 통일교, 천부교)
 // and the Adventists' 삼육 institutions. Taiwan: 召會/基督徒聚會所 (the Local Church; 神召會 is the
 // Assemblies of God and stays) and 真耶穌教會, which Korean denominations treat the same way.
-const STRONG_OTHER = /(?<!神)召會|基督徒聚會所|真耶穌|천주교|정교회|왕국회관|여호와의\s*증인|후기\s*성도|몰몬|안식일|삼육|세계복음선교|안상홍|신천지|기쁜소식|대한예수교\s*침례회|기독교복음침례회|통일교|가정연합|천부교|天主|聖心|沙勿|高隆邦|東正教|耶和華見證人|後期聖徒|末世聖徒|摩門|安息日|宮(?=\s|$)|catholi|orthodox|kingdom\s*hall|latter[- ]day|n[ée]o[- ]?apostoli/i;
+const STRONG_OTHER = /(?<!神)召會|基督徒聚會所|真耶穌|천주교|정교회|왕국회관|여호와의\s*증인|후기\s*성도|몰몬|안식일|삼육|세계복음선교|안상홍|신천지|기쁜소식|대한예수교\s*침례회|기독교복음침례회|통일교|가정연합|천부교|天主|聖心|沙勿|高隆邦|東正教|耶和華見證人|後期聖徒|末世聖徒|摩門|安息日|宮(?=\s|$)|カトリック|ロシア正教|ハリストス|エホバの証人|モルモン|末日聖徒|統一教会|家庭連合|katholi|katolic|cattolic|iglesia\s+ni\s+[ck]risto|ang\s+dating\s+daan|jehovah|mormon|catholi|orthodox|kingdom\s*hall|latter[- ]day|n[ée]o[- ]?apostoli/i;
 // And on untagged places, the names Catholic churches usually have.
 const OTHER_NAMES = new RegExp(`${STRONG_OTHER.source}|성당|공소|수도원|수녀원|聖母|聖保祿|聖若瑟|聖方濟|修道院|cathédrale|cathedral|basilique|basilica|chapelle notre|notre[- ]dame|abbaye|monastère|paroisse`, "i");
 // Family hints in names, for untagged places.
@@ -69,6 +75,7 @@ export function churchFamily(tags) {
 /** An address from addr:* tags, in the order people write it in that country. */
 export function churchAddress(tags, country) {
   if (clean(tags["addr:full"], 300)) return clean(tags["addr:full"], 300);
+  if (CHURCH_COUNTRIES[country]?.dots) return null; // no known order for these countries, and nothing shows it
   const street = [tags["addr:street"], tags["addr:housenumber"]];
   const parts = country === "fr"
     ? [[tags["addr:housenumber"], tags["addr:street"]].filter(Boolean).join(" "), [tags["addr:postcode"], tags["addr:city"]].filter(Boolean).join(" ")]
@@ -196,13 +203,13 @@ export function overpassQuery(country) {
 area["ISO3166-1"="${setup.iso}"][admin_level=2]->.c;
 nwr["amenity"="place_of_worship"]["religion"="christian"]${filter}(area.c)->.all;
 .all out tags center;
-rel(area.c)["boundary"="administrative"]["admin_level"="4"];
+${setup.dots ? "" : `rel(area.c)["boundary"="administrative"]["admin_level"="4"];
 map_to_area->.regions;
 foreach.regions->.r(
   .r out tags;
   nwr.all(area.r);
   out ids;
-);${setup.districts ? `
+);`}${setup.districts ? `
 rel(area.c)["boundary"="administrative"]["admin_level"~"^(6|7)$"];
 map_to_area->.districts;
 foreach.districts->.d(

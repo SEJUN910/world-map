@@ -5,7 +5,7 @@ import { BrandSwitch } from "@/components/brand-switch";
 import { ChurchGlobe } from "@/components/church-globe";
 import type { GlobeCountry } from "@/lib/church-globe";
 import { CONTINENT_LABELS, CONTINENTS, churchCountryPath, churchHistory, countryName, hasChurchMap, historyCountry, historyIsos } from "@/lib/church-history";
-import { CHURCH_COUNTRIES, CHURCH_HOME, CHURCH_PATHS, churchBrand, type ChurchCountry } from "@/lib/churches";
+import { CHURCH_COUNTRIES, CHURCH_DOT_COUNTRIES, CHURCH_HOME, CHURCH_PATHS, churchBrand, hasChurchDots, type ChurchCountry } from "@/lib/churches";
 import { publicClient } from "@/lib/event-repository";
 import { getLocale, getTranslations } from "@/lib/i18n/server";
 import { localizedPath, pageMetadata } from "@/lib/seo";
@@ -40,9 +40,9 @@ export default async function ChurchHome() {
   const histories = historyIsos();
   // Sorted here, so the globe's country list is the same on the server and in the browser.
   const byName = new Intl.Collator(locale).compare;
-  const globe: GlobeCountry[] = [...new Set<string>([...histories, ...CHURCH_COUNTRIES])].map((iso) => ({
+  const globe: GlobeCountry[] = [...new Set<string>([...histories, ...CHURCH_COUNTRIES, ...CHURCH_DOT_COUNTRIES])].map((iso) => ({
     iso, name: countryName(iso, locale), continent: historyCountry(iso)?.continent ?? "asia", path: localizedPath(churchCountryPath(iso), locale), history: histories.includes(iso),
-    ...(hasChurchMap(iso) ? { churches: localizedPath(CHURCH_PATHS[iso], locale, { tab: "churches" }) } : {}),
+    ...(hasChurchMap(iso) ? { churches: localizedPath(CHURCH_PATHS[iso], locale, { tab: "churches" }), explorer: true } : hasChurchDots(iso) ? { churches: localizedPath(churchCountryPath(iso), locale) } : {}),
   })).sort((a, b) => byName(a.name, b.name));
   return <main id="main" className="church-home">
     <header className="home-masthead church-home__masthead"><BrandSwitch current="church" /></header>

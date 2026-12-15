@@ -737,6 +737,7 @@ export const messages: [string, string, string][] = [
   ["나라별 교회 역사 지구본", "Globe of church history by country", "各國教會歷史地球儀"],
   ["개신교 역사가 있는 나라 {count}곳", "{count} countries with a Protestant history", "有新教歷史的國家 {count} 個"],
   ["교회 지도: {countries}", "Church map: {countries}", "教會地圖：{countries}"],
+  ["교회 위치 점만 있는 나라: {countries}", "Church dots only: {countries}", "僅標示教會位置的國家：{countries}"],
   ["{country} 페이지로 이동 중…", "Opening {country}…", "正在前往{country}…"],
   ["교회 정보는 OpenStreetMap과 교회가 직접 보내준 정보로 만들어요. 우리 교회가 없다면 나라 페이지의 \"교회 찾기\"에서 등록해 주세요.", "Church data comes from OpenStreetMap and from churches themselves. If your church is missing, add it from \"Find a church\" on the country page.", "教會資訊來自 OpenStreetMap 與教會自行提供的資料。若找不到您的教會，請在國家頁面的「尋找教會」中登錄。"],
   ["{country} 교회 역사와 교회 지도", "{country} church history and church map", "{country}教會歷史與教會地圖"],

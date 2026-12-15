@@ -165,7 +165,7 @@ export function ChurchGlobe({ countries }: { countries: GlobeCountry[] }) {
         setHover(found.feature);
         instance.getCanvas().style.cursor = "pointer";
         // Names follow a language switch (the page stays mounted).
-        tip.setLngLat(event.lngLat).setText(found.churches ? `${country.name} · ${latest.current.t("교회 지도")}` : country.name).addTo(instance);
+        tip.setLngLat(event.lngLat).setText(found.churches && country.explorer ? `${country.name} · ${latest.current.t("교회 지도")}` : country.name).addTo(instance);
       });
       instance.on("mouseout", clear);
       instance.on("dragstart", clear);
@@ -223,7 +223,8 @@ export function ChurchGlobe({ countries }: { countries: GlobeCountry[] }) {
     <p className="church-globe__legend">
       <span>{t("개신교 역사가 있는 나라 {count}곳", { count: countries.filter((country) => country.history).length })}</span>
       {Object.values(CONTINENT_COLORS).map((continent) => <span key={continent.name}><span className="church-globe__key" style={{ background: continent.base, borderColor: continent.active }} aria-hidden="true" />{t(continent.name)}</span>)}
-      <span><span className="church-globe__key church-globe__key--church" aria-hidden="true" />{t("교회 지도: {countries}", { countries: countries.filter((country) => country.churches).map((country) => country.name).join(" · ") })} (© OpenStreetMap)</span>
+      <span><span className="church-globe__key church-globe__key--church" aria-hidden="true" />{t("교회 지도: {countries}", { countries: countries.filter((country) => country.explorer).map((country) => country.name).join(" · ") })} (© OpenStreetMap)</span>
+      {countries.some((country) => country.churches && !country.explorer) && <span>{t("교회 위치 점만 있는 나라: {countries}", { countries: countries.filter((country) => country.churches && !country.explorer).map((country) => country.name).join(" · ") })}</span>}
     </p>
     <p className="visually-hidden" role="status">{goingName ? t("{country} 페이지로 이동 중…", { country: goingName }) : ""}</p>
   </section>;

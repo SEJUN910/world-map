@@ -19,8 +19,10 @@ export type GlobeCountry = {
   continent: string;
   /** Has a published history (coloured on the globe). */
   history: boolean;
-  /** Korea, Taiwan, France: the church map tab (their dots lead there). */
+  /** Has church dots on the globe; where they lead: the church map tab (Korea, Taiwan, France) or the country's page. */
   churches?: string;
+  /** Has the church map itself (Korea, Taiwan, France), not only dots. */
+  explorer?: boolean;
 };
 
 /** One colour per continent: [calm, under the pointer]. Countries with a history take their continent's colour; the rest stay pale. */

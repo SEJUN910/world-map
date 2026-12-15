@@ -152,3 +152,18 @@ test("addresses from reverse geocoding, in each country's order", () => {
   assert.equal(geoAddress({ city: "용인시", distance: 3 }, "kr"), null);
   assert.equal(geoAddress(undefined, "kr"), null);
 });
+
+test("dot countries: no regions in the query, no address, other traditions left out", () => {
+  const query = overpassQuery("jp");
+  assert.match(query, /"ISO3166-1"="JP"/);
+  assert.doesNotMatch(query, /"admin_level"="4"/);
+  assert.match(query, /"denomination"~/);
+  assert.match(overpassQuery("kr"), /"admin_level"="4"/);
+  const row = churchRow(place({ denomination: "baptist", name: "Grace Church", "addr:street": "Main St", "addr:housenumber": "1" }), "gb");
+  assert.equal(row.address, null);
+  assert.equal(row.country_code, "gb");
+  assert.equal(churchRow(place({ denomination: "protestant", name: "Iglesia ni Cristo Locale" }), "ph"), null);
+  assert.equal(churchRow(place({ denomination: "christian", name: "カトリック教会" }), "jp"), null);
+  assert.equal(churchRow(place({ denomination: "protestant", name: "Rooms-Katholieke Kerk" }), "nl"), null);
+  assert.equal(churchRow(place({ denomination: "protestant", name: "日本基督教団 東京教会" }), "jp")?.denomination, null);
+});
