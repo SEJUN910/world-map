@@ -1,12 +1,13 @@
 # Work Log
 
-## 2026-12-15 - LukeMap Church: church dots for Japan, Philippines, Netherlands, Switzerland (UK dropped; code only, not imported yet)
+## 2026-12-15 - LukeMap Church: church dots for Japan, Philippines, Netherlands, Switzerland (UK dropped)
 
 - User: "교회 위치 점 다른 나라도 늘려줘", then "해봐" (first set: jp ph nl ch gb). GitHub dry run (no DB writes): jp 342, ph 1,560, nl 2,747, ch 1,341, gb 25,107 (16,653 Anglican). User: "영국 빼고 4개국만 반영해줘", so gb was removed from the code and the migration.. These countries get dots on the /church globe only: no church map, no member requests (church_requests stays kr/tw/fr). The full explorer needs per-country map bounds and address rules and is tied to the festival country list, so it was not extended.
 - Why a GitHub run: this sandbox's address is banned by overpass-api.de ("permanently banned"), and the other mirrors failed (two with a server-side database error, one timeout, one whitelist-only), so data cannot be fetched here. The import runs in GitHub Actions (church-sync.yml), which now takes a `countries` input.
 - Code: `church-osm-lib.mjs` (jp ph nl ch with `dots: true`: tagged Protestant places only, query without region loops, no address, names of other traditions in Japanese/Dutch/Filipino added to the filter), `import-osm-churches.mjs` (`--country jp,ph` comma list, minimum 50 rows each), `churches.ts` (CHURCH_DOT_COUNTRIES), `/api/churches` (dot countries only with `shape=points`; cache key v4), globe (dots lead to the country page; legend line "교회 위치 점만 있는 나라"), `messages.ts` (one new string), migration `202612150001_church_dot_countries.sql` (churches.country_code check widened; NOT applied).
 - Verified: tsc clean, 146 tests, production build, local server: `/api/churches?country=jp` 400, `…&shape=points` 200 (empty before import), unknown country 400, legend line in ko/en.
-- Not done: the import itself. Order: push → GitHub dry run for the five countries (counts only) → user approves the migration and the apply. The weekly Tuesday sync will also try these countries once pushed; until the migration is applied their inserts fail and only the run's exit code shows it.
+- Done 2026-12-16: migration applied through the Supabase MCP (user connected it; live constraint name checked first), 8a88216 pushed, GitHub run 49693355633 (apply, jp,ph,nl,ch): inserted jp 342, ph 1,561, nl 2,747, ch 1,341, nothing hidden; the database shows the same counts, all published. Local server against the live database served ph/nl/ch points; jp came back empty from a cache entry made before the import (`unstable_cache`, one hour), and production can show the same for up to an hour.
+- Earlier plan (kept for the record): the import itself. Order: push → GitHub dry run for the five countries (counts only) → user approves the migration and the apply. The weekly Tuesday sync will also try these countries once pushed; until the migration is applied their inserts fail and only the run's exit code shows it.
 
 ## 2026-12-14 - LukeMap Church SEO: structured data, share cards, shorter descriptions
 
