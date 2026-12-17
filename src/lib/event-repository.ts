@@ -506,7 +506,8 @@ export async function listHotEventIds(country: CountryCode, limit = 10): Promise
 }
 
 // ---- "지도 다트 던지기" (.omc/plans/map-dart.md).
-export type DartEventPoint = { id: string; latitude: number; longitude: number; category: string; region: string; startDate: string | null; endDate: string | null };
+// approximate: a major festival shown by its usual months (never "this weekend").
+export type DartEventPoint = { id: string; latitude: number; longitude: number; category: string; region: string; startDate: string | null; endDate: string | null; approximate?: true };
 /** A country's listed, not-ended events as light map points (the game filters them in the browser). */
 export async function listDartPoints(country: CountryCode): Promise<DartEventPoint[]> {
   const client = publicClient();
@@ -514,7 +515,7 @@ export async function listDartPoints(country: CountryCode): Promise<DartEventPoi
   const out: DartEventPoint[] = [];
   for (let offset = 0; offset < 5000; offset += 1000) {
     const { data, error } = await client.from("events")
-      .select("id,latitude,longitude,category,region_code,start_date,end_date")
+      .select("id,latitude,longitude,category,region_code,start_date,end_date,date_approximate")
       .eq("country_code", country)
       .eq("publication_status", "published")
       .or(activeSourceFilter())
@@ -523,7 +524,7 @@ export async function listDartPoints(country: CountryCode): Promise<DartEventPoi
       .range(offset, offset + 999);
     if (error) throw new Error("행사 위치를 불러오지 못했어요.");
     for (const row of data || []) {
-      if (Number.isFinite(row.latitude) && Number.isFinite(row.longitude)) out.push({ id: row.id, latitude: row.latitude, longitude: row.longitude, category: row.category, region: row.region_code, startDate: row.start_date, endDate: row.end_date });
+      if (Number.isFinite(row.latitude) && Number.isFinite(row.longitude)) out.push({ id: row.id, latitude: row.latitude, longitude: row.longitude, category: row.category, region: row.region_code, startDate: row.start_date, endDate: row.end_date, ...(row.date_approximate ? { approximate: true as const } : {}) });
     }
     if (!data || data.length < 1000) break;
   }

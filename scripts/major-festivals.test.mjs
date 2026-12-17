@@ -86,3 +86,19 @@ test("imported editions: an ended one moves the window on; a picked one is not p
   // Another festival already took the row.
   assert.equal(pickImported(during, nextEdition(during, "2027-07-20"), rows, "2027-07-20", new Set(["a"])), null);
 });
+
+test("the shipped lists (data/major-festivals) have no problems", async () => {
+  const { readFile, readdir } = await import("node:fs/promises");
+  const ts = (await import("typescript")).default;
+  const source = await readFile(new URL("../src/lib/countries.ts", import.meta.url), "utf8");
+  const { countries } = await import(`data:text/javascript;base64,${Buffer.from(ts.transpileModule(source, { compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2022 } }).outputText).toString("base64")}`);
+  const dir = new URL("../data/major-festivals/", import.meta.url);
+  const files = (await readdir(dir)).filter((name) => /^[a-z]{2}\.json$/.test(name));
+  assert.ok(files.length >= 5);
+  for (const file of files) {
+    const country = file.slice(0, 2);
+    assert.ok(countries[country], `${file}: not a supported country`);
+    const list = JSON.parse(await readFile(new URL(file, dir), "utf8"));
+    assert.deepEqual(listProblems(list, country, countries[country].bounds), [], file);
+  }
+});

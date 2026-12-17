@@ -36,6 +36,8 @@ const FLAGS: Record<CountryCode, string> = {
   // The white bauhinia: five petals swirled around the centre, a small red star on each.
   hk: `<rect width="100" height="100" fill="#de2910"/><g fill="#fff">${[0, 1, 2, 3, 4].map((petal) => `<ellipse cx="55" cy="33" rx="9" ry="16" transform="rotate(${petal * 72} 50 50) rotate(-28 55 33)"/>`).join("")}</g>`
     + `<g fill="#de2910">${[0, 1, 2, 3, 4].map((petal) => `<polygon points="${star(53, 31, 5, 3.2, 1.3)}" transform="rotate(${petal * 72} 50 50)"/>`).join("")}</g>`,
+  // Red, white, blue (double width), white, red.
+  th: `<rect width="100" height="100" fill="#a51931"/><rect y="16.7" width="100" height="66.6" fill="#f4f5f8"/><rect y="33.3" width="100" height="33.4" fill="#2d2a4a"/>`,
 };
 
 /** The country's round flag as an SVG document (100×100, clipped to a circle). */

@@ -69,12 +69,20 @@ const clip = (value: string, max: number) => {
   return chars.length > max ? `${chars.slice(0, max - 1).join("").trimEnd()}…` : chars.join("");
 };
 
+// The card renderer cannot stack Thai marks properly: a title that also has a Latin name
+// ("Yi Peng Festival ยี่เป็ง") keeps only that; an all-Thai title stays as it is.
+const THAI_RUN = /[\u0E00-\u0E7F][\u0E00-\u0E7F\s]*/g;
+const cardTitle = (title: string) => {
+  const latin = title.replace(THAI_RUN, " ").replace(/\s+/g, " ").trim();
+  return latin !== title.trim() && /[A-Za-z]/.test(latin) ? latin : title;
+};
+
 function cardText(event: FestivalEvent, locale: Locale) {
   const t = (key: string) => translate(locale, key);
   const category = event.category || "other";
   return {
     category, label: t(CATEGORY_LABELS[category]), date: t(eventDate(event)), brand: t("루크맵"), host: new URL(siteUrl).host,
-    title: clip(event.title, 60),
+    title: clip(cardTitle(event.title), 60),
     place: clip([...new Set([event.venue, event.region].map((value) => (value || "").trim()).filter(Boolean))].join(" · "), 60),
   };
 }
@@ -127,8 +135,11 @@ export async function GET(request: Request, { params }: { params: Promise<{ id: 
   try {
     // Taiwan and Hong Kong: Traditional Chinese first, so shared Han characters take those
     // shapes; the Korean font still covers the Korean labels.
-    const families = event.countryCode === "tw" || event.countryCode === "hk" ? ["Noto Sans TC", "Noto Sans KR"] : ["Noto Sans KR"];
-    fonts = await Promise.all(families.flatMap((family) => [googleFont(family, 400, characters), googleFont(family, 700, characters)]));
+    const sets: [string, string][] = (event.countryCode === "tw" || event.countryCode === "hk" ? ["Noto Sans TC", "Noto Sans KR"] : ["Noto Sans KR"]).map((family) => [family, characters]);
+    // Thai script (Thai festival titles) is in none of those: its own font, for those characters only.
+    const thai = [...characters].filter((char) => /[\u0E00-\u0E7F]/.test(char)).join("");
+    if (thai) sets.push(["Noto Sans Thai", thai]);
+    fonts = await Promise.all(sets.flatMap(([family, subset]) => [googleFont(family, 400, subset), googleFont(family, 700, subset)]));
   } catch {
     return fallback(request);
   }

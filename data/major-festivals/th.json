@@ -1,0 +1,355 @@
+{
+  "country": "th",
+  "note": "대표 축제 목록 (.omc/plans/major-festivals.md, 조사 .omc/research/major-festivals-th.md). 불교력·음력 계산 날짜는 공식 발표가 아니라서 editions에 넣지 않는다. 날짜가 발표되면 editions에 추가한다.",
+  "festivals": [
+    {
+      "id": "th-yaowarat-chinese-new-year",
+      "title": "Yaowarat Chinese New Year ตรุษจีนเยาวราช",
+      "region": {
+        "name": "Bangkok",
+        "code": "th-bangkok"
+      },
+      "latitude": 13.7372,
+      "longitude": 100.513,
+      "venue": "방콕 차이나타운 야오와랏 거리 (오데온 로터리 기념문 일대)",
+      "address": "ถนนเยาวราช เขตสัมพันธวงศ์ กรุงเทพมหานคร",
+      "category": "festival",
+      "officialUrl": "https://thailand.prd.go.th/en/content/category/detail/id/52/iid/476147",
+      "usualMonths": [
+        1,
+        2
+      ],
+      "description": "설을 맞은 방콕 차이나타운 큰길이 붉은 등과 사자춤, 먹거리 노점으로 가득 차는 태국 최대의 춘절 거리 축제. 날짜는 음력설 무렵입니다."
+    },
+    {
+      "id": "th-chiang-mai-flower-festival",
+      "title": "Chiang Mai Flower Festival งานมหกรรมไม้ดอกไม้ประดับเชียงใหม่",
+      "region": {
+        "name": "Chiang Mai",
+        "code": "th-chiang-mai"
+      },
+      "latitude": 18.7822,
+      "longitude": 98.9794,
+      "venue": "농부악핫 공원 (꽃차 퍼레이드: 나와랏 다리 → 타패 문 → 공원)",
+      "address": "สวนบวกหาด อำเภอเมืองเชียงใหม่",
+      "category": "festival",
+      "officialUrl": "https://thailand.go.th/event-detail/chiang-mai-flower-festival-2026",
+      "usualMonths": [
+        2,
+        2
+      ],
+      "description": "북부의 겨울 꽃이 절정일 때 꽃으로 덮은 꽃차가 구시가를 행진하고, 공원에서 화훼 전시가 열리는 50년 된 축제. 보통 2월 첫째 주말입니다."
+    },
+    {
+      "id": "th-maha-songkran-bangkok",
+      "title": "Maha Songkran World Water Festival มหาสงกรานต์",
+      "region": {
+        "name": "Bangkok",
+        "code": "th-bangkok"
+      },
+      "latitude": 13.7291,
+      "longitude": 100.5548,
+      "venue": "벤짜끼띠 공원 (2026 장소, 해마다 바뀜)",
+      "address": "สวนเบญจกิติ เขตคลองเตย กรุงเทพมหานคร",
+      "category": "festival",
+      "officialUrl": "https://www.tatnews.org/2026/04/maha-songkran-world-water-festival-2026-opens-in-bangkok/",
+      "usualMonths": [
+        4,
+        4
+      ],
+      "description": "유네스코 무형유산인 태국 설날 송끄란에 관광청이 방콕 도심에 퍼레이드와 물놀이 구역, 지역별 송끄란 체험장을 차리는 대표 행사."
+    },
+    {
+      "id": "th-yasothon-rocket-festival",
+      "title": "Yasothon Rocket Festival บุญบั้งไฟยโสธร",
+      "region": {
+        "name": "Yasothon",
+        "code": "th-yasothon"
+      },
+      "latitude": 15.7832,
+      "longitude": 104.1534,
+      "venue": "파야탠 공원 (로켓 발사), 짱사닛 거리 (행렬)",
+      "address": "สวนสาธารณะพญาแถน อำเภอเมืองยโสธร",
+      "category": "festival",
+      "officialUrl": "https://thailand.go.th/event-detail/yasothon-rocket-festival-2026",
+      "usualMonths": [
+        5,
+        5
+      ],
+      "description": "마을마다 만든 수제 로켓을 화려한 행렬로 끌고 다닌 뒤 하늘 높이 쏘아 올려 비를 비는 이산 지방 최대의 로켓 축제."
+    },
+    {
+      "id": "th-phi-ta-khon",
+      "title": "Phi Ta Khon Festival ผีตาโขน",
+      "region": {
+        "name": "Loei",
+        "code": "th-loei"
+      },
+      "latitude": 17.2745,
+      "longitude": 101.1491,
+      "venue": "단사이 왓 폰차이·군청 앞",
+      "address": "วัดโพนชัย อำเภอด่านซ้าย จังหวัดเลย",
+      "category": "festival",
+      "officialUrl": "https://thailand.go.th/event-detail/bun-luang-festival-and-phi-ta-khon-festival-2026",
+      "usualMonths": [
+        6,
+        7
+      ],
+      "description": "코코넛 잎과 찹쌀 바구니로 만든 큰 귀신 가면을 쓴 마을 사람들이 방울을 흔들며 행진하는 단사이의 불교 공덕 축제. 날짜는 마을 영매가 해마다 정합니다."
+    },
+    {
+      "id": "th-ubon-candle-festival",
+      "title": "Ubon Ratchathani Candle Festival แห่เทียนพรรษาอุบลราชธานี",
+      "region": {
+        "name": "Ubon Ratchathani",
+        "code": "th-ubon-ratchathani"
+      },
+      "latitude": 15.2299,
+      "longitude": 104.8575,
+      "venue": "퉁시무앙 공원",
+      "address": "ทุ่งศรีเมือง อำเภอเมืองอุบลราชธานี",
+      "category": "festival",
+      "officialUrl": "https://thailand.go.th/event-detail/ubon-ratchathani-candle-festival-2026",
+      "usualMonths": [
+        7,
+        7
+      ],
+      "description": "안거 시작에 절에 바칠 거대한 밀랍 초를 조각 작품으로 만들어 꽃차에 싣고 시내를 행진하는 120년 넘은 이산 축제."
+    },
+    {
+      "id": "th-bangkok-festival-dance-music",
+      "title": "Bangkok's International Festival of Dance & Music",
+      "region": {
+        "name": "Bangkok",
+        "code": "th-bangkok"
+      },
+      "latitude": 13.7662,
+      "longitude": 100.574,
+      "venue": "태국문화센터 대극장",
+      "address": "ศูนย์วัฒนธรรมแห่งประเทศไทย เขตห้วยขวาง กรุงเทพมหานคร",
+      "category": "performance",
+      "officialUrl": "https://www.bangkokfestivals.com/",
+      "usualMonths": [
+        9,
+        10
+      ],
+      "description": "해마다 가을에 세계 각국의 오페라단·발레단·현대무용단을 불러 한 달 넘게 무대를 여는 태국 최대의 국제 공연예술제."
+    },
+    {
+      "id": "th-phuket-vegetarian-festival",
+      "title": "Phuket Vegetarian Festival เทศกาลกินผักภูเก็ต",
+      "region": {
+        "name": "Phuket",
+        "code": "th-phuket"
+      },
+      "latitude": 7.8831,
+      "longitude": 98.3831,
+      "venue": "푸껫 타운 쭈이뚜이 사당 일대",
+      "address": "ศาลเจ้าจุ๊ยตุ่ย อำเภอเมืองภูเก็ต",
+      "category": "festival",
+      "officialUrl": "https://www.tatnews.org/2026/10/tat-highlights-phuket-vegetarian-festival-2026-as-a-distinctive-cultural-experience/",
+      "usualMonths": [
+        9,
+        10
+      ],
+      "description": "주민들이 중국 음력 9월 1~9일 아흐레 동안 채식을 하며, 신들린 신도들의 행렬과 불 위 걷기 의식이 거리를 메우는 축제."
+    },
+    {
+      "id": "th-nakhon-phanom-illuminated-boat",
+      "title": "Nakhon Phanom Illuminated Boat Procession ไหลเรือไฟนครพนม",
+      "region": {
+        "name": "Nakhon Phanom",
+        "code": "th-nakhon-phanom"
+      },
+      "latitude": 17.3993,
+      "longitude": 104.7905,
+      "venue": "메콩 강변 순톤위찟 거리 (도청 앞)",
+      "address": "ถนนสุนทรวิจิตร อำเภอเมืองนครพนม",
+      "category": "festival",
+      "officialUrl": "https://www.tatnews.org/2026/10/tat-spotlights-2026-nakhon-phanom-illuminated-boat-procession-on-the-mekong/",
+      "usualMonths": [
+        10,
+        10
+      ],
+      "description": "안거가 끝나는 보름밤, 불빛으로 장식한 큰 배들이 차례로 메콩 강을 떠내려가며 강을 밝히는 축제."
+    },
+    {
+      "id": "th-chak-phra-surat-thani",
+      "title": "Chak Phra Festival ประเพณีชักพระสุราษฎร์ธานี",
+      "region": {
+        "name": "Surat Thani",
+        "code": "th-surat-thani"
+      },
+      "latitude": 9.1392,
+      "longitude": 99.3217,
+      "venue": "땁피 강변과 시내 거리",
+      "address": "อำเภอเมืองสุราษฎร์ธานี",
+      "category": "festival",
+      "officialUrl": "https://thailand.go.th/event-detail/traditional-chak-phra-kathin-ceremony--long-boat-races-surat-thani",
+      "usualMonths": [
+        10,
+        10
+      ],
+      "description": "안거가 끝난 다음 날 불상을 모신 꽃수레와 장식 배를 줄로 끌며 거리와 강을 행진하고, 긴 배 경주가 이어지는 남부 축제."
+    },
+    {
+      "id": "th-chiang-mai-yi-peng",
+      "title": "Chiang Mai Yi Peng Festival ยี่เป็งเชียงใหม่",
+      "region": {
+        "name": "Chiang Mai",
+        "code": "th-chiang-mai"
+      },
+      "latitude": 18.7878,
+      "longitude": 98.9933,
+      "venue": "타패 문 일대 (시청, 핑 강 나루)",
+      "address": "ประตูท่าแพ อำเภอเมืองเชียงใหม่",
+      "category": "festival",
+      "officialUrl": "https://thailand.go.th/event-detail/chiang-mai-yee-peng-festival-2025",
+      "usualMonths": [
+        11,
+        11
+      ],
+      "description": "보름달 밤 옛 성문과 거리에 수천 개의 란나식 등을 걸고, 끄라통 행렬과 강에 끄라통 띄우기가 이어지는 북부식 로이끄라통."
+    },
+    {
+      "id": "th-sukhothai-loy-krathong",
+      "title": "Sukhothai Loy Krathong Festival ลอยกระทง เผาเทียน เล่นไฟ สุโขทัย",
+      "region": {
+        "name": "Sukhothai",
+        "code": "th-sukhothai"
+      },
+      "latitude": 17.0172,
+      "longitude": 99.7036,
+      "venue": "수코타이 역사공원 왓 마하탓 일대",
+      "address": "อุทยานประวัติศาสตร์สุโขทัย อำเภอเมืองสุโขทัย",
+      "category": "festival",
+      "officialUrl": "https://www.tatnews.org/2026/11/loi-krathong-2026-lights-up-thailands-rivers-and-historic-cities/",
+      "usualMonths": [
+        11,
+        11
+      ],
+      "description": "로이끄라통이 시작된 곳으로 알려진 옛 수도 유적에서 촛불과 불꽃, 빛·소리 공연으로 보름달 밤을 기리는 축제."
+    },
+    {
+      "id": "th-surin-elephant-round-up",
+      "title": "Surin Elephant Round-up งานแสดงช้างสุรินทร์",
+      "region": {
+        "name": "Surin",
+        "code": "th-surin"
+      },
+      "latitude": 14.8751,
+      "longitude": 103.4967,
+      "venue": "시나롱 경기장",
+      "address": "สนามแสดงช้าง ศรีณรงค์ อำเภอเมืองสุรินทร์",
+      "category": "festival",
+      "officialUrl": "https://thailand.go.th/event-detail/amazing-surins-elephant-round-up-2025",
+      "usualMonths": [
+        11,
+        11
+      ],
+      "description": "코끼리 수백 마리가 옛 전투 재현과 줄다리기를 선보이고 거리에서 과일 잔치를 받는 코끼리 마을 수린의 대표 축제."
+    },
+    {
+      "id": "th-pattaya-fireworks-festival",
+      "title": "Pattaya International Fireworks Festival เทศกาลพลุนานาชาติพัทยา",
+      "region": {
+        "name": "Chon Buri",
+        "code": "th-chon-buri"
+      },
+      "latitude": 12.9366,
+      "longitude": 100.886,
+      "venue": "센트럴 파타야 비치",
+      "address": "ชายหาดพัทยา อำเภอบางละมุง ชลบุรี",
+      "category": "festival",
+      "officialUrl": "https://www.tatnews.org/2026/10/november-event-and-calendar/",
+      "usualMonths": [
+        11,
+        11
+      ],
+      "description": "이틀 밤 동안 여러 나라 불꽃 팀이 파타야 해변 위로 불꽃을 쏘고, 해변 도로에 공연과 먹거리 장터가 열리는 축제."
+    },
+    {
+      "id": "th-vijit-chao-phraya",
+      "title": "Vijit Chao Phraya วิจิตรเจ้าพระยา",
+      "region": {
+        "name": "Bangkok",
+        "code": "th-bangkok"
+      },
+      "latitude": 13.7439,
+      "longitude": 100.4885,
+      "venue": "짜오프라야 강변 여러 곳 (왓 아룬 등)",
+      "address": "วัดอรุณราชวราราม เขตบางกอกใหญ่ กรุงเทพมหานคร",
+      "category": "festival",
+      "officialUrl": "https://www.tatnews.org/2026/11/vijit-chao-phraya-2026-opens-31-nights-of-light-and-imagination-across-bangkoks-riverfront/",
+      "usualMonths": [
+        11,
+        12
+      ],
+      "editions": [
+        {
+          "start": "2026-11-13",
+          "end": "2026-12-13",
+          "source": "https://www.tatnews.org/2026/11/vijit-chao-phraya-2026-opens-31-nights-of-light-and-imagination-across-bangkoks-riverfront/"
+        }
+      ],
+      "description": "밤마다 짜오프라야 강변의 사원·다리·요새에 조명과 프로젝션을 입히고 드론 쇼를 띄우는 방콕의 연말 빛 축제."
+    },
+    {
+      "id": "th-wonderfruit",
+      "title": "Wonderfruit",
+      "region": {
+        "name": "Chon Buri",
+        "code": "th-chon-buri"
+      },
+      "latitude": 12.9108,
+      "longitude": 100.985,
+      "venue": "The Fields at Siam Country Club (파타야 동쪽)",
+      "address": "อำเภอบางละมุง ชลบุรี",
+      "category": "performance",
+      "officialUrl": "https://www.wonderfruit.co/",
+      "usualMonths": [
+        12,
+        12
+      ],
+      "editions": [
+        {
+          "start": "2026-12-03",
+          "end": "2026-12-07",
+          "source": "https://www.wonderfruit.co/"
+        },
+        {
+          "start": "2027-12-02",
+          "end": "2027-12-06",
+          "source": "https://www.wonderfruit.co/"
+        }
+      ],
+      "description": "들판에 친환경 무대와 설치미술을 세우고 닷새 동안 음악·예술 프로그램을 이어 가는 태국의 대표 야외 음악·예술 축제."
+    },
+    {
+      "id": "th-amazing-thailand-countdown",
+      "title": "Amazing Thailand Countdown",
+      "region": {
+        "name": "Bangkok",
+        "code": "th-bangkok"
+      },
+      "latitude": 13.7268,
+      "longitude": 100.5103,
+      "venue": "아이콘시암 리버파크 (짜오프라야 강변)",
+      "address": "ICONSIAM เขตคลองสาน กรุงเทพมหานคร",
+      "category": "festival",
+      "officialUrl": "https://www.tatnews.org/2026/11/tat-and-iconsiam-unveil-amazing-thailand-countdown-2027-in-bangkok/",
+      "usualMonths": [
+        12,
+        12
+      ],
+      "editions": [
+        {
+          "start": "2026-12-27",
+          "end": "2026-12-31",
+          "source": "https://www.tatnews.org/2026/11/tat-and-iconsiam-unveil-amazing-thailand-countdown-2027-in-bangkok/"
+        }
+      ],
+      "description": "섣달그믐 자정에 짜오프라야 강 위로 불꽃이 길게 이어지는 방콕의 대표 새해 카운트다운."
+    }
+  ]
+}

@@ -73,7 +73,8 @@ export default async function AdminPage({ searchParams }: { searchParams: Promis
     .select("id,title,country_code,start_date,end_date,official_url,date_approximate,source_name")
     .not("major_festival", "is", null).eq("publication_status", "published").order("start_date").limit(300);
   // Requested countries, most wanted first (all time or the last 30 days).
-  const requestRows = [...(requests ?? [])].sort((a, b) => sortRecent
+  const supportedIsos = new Set<string>(Object.values(countries).map((country) => country.iso));
+  const requestRows = [...(requests ?? [])].filter((row) => !supportedIsos.has(row.country_code)).sort((a, b) => sortRecent
     ? Number(b.recent_count) - Number(a.recent_count) || Number(b.total_count) - Number(a.total_count)
     : Number(b.total_count) - Number(a.total_count) || Number(b.recent_count) - Number(a.recent_count));
 

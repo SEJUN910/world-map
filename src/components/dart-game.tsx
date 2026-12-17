@@ -125,7 +125,7 @@ export function DartGame({ country, points, regions, initial, backHref }: {
   const active = useMemo(() => {
     const range = weekend ? discoveryDateRange({ ...emptyDiscoveryFilters, when: "weekend" }, country) : null;
     return (points || []).filter((point) => (!category || point.category === category)
-      && (!range || ((point.startDate || "0000-00-00") <= range.to && (point.endDate || point.startDate || "9999-12-31") >= range.from)));
+      && (!range || (!point.approximate && (point.startDate || "0000-00-00") <= range.to && (point.endDate || point.startDate || "9999-12-31") >= range.from)));
   }, [points, category, weekend, country]);
   const categoryCounts = useMemo(() => {
     const counts: Record<string, number> = {};
