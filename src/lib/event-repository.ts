@@ -166,10 +166,10 @@ export async function listEvents({
 export async function listEventMapPoints({ country, region = "", district = "", query = "", filters = emptyDiscoveryFilters, withTags = false }: { country?: CountryCode; region?: string; district?: string; query?: string; filters?: DiscoveryFilters; withTags?: boolean } = {}) {
   const client = publicClient();
   // category colours the marker; startDate/endDate are for server-side counts only (strip before sending).
-  const result: { id: string; slug: string; title: string; latitude: number; longitude: number; countryCode?: CountryCode; category: EventCategory; startDate: string | null; endDate: string | null; tags?: string[] }[] = [];
+  const result: { id: string; slug: string; title: string; latitude: number; longitude: number; countryCode?: CountryCode; category: EventCategory; startDate: string | null; endDate: string | null; tags?: string[]; majorFestival?: string }[] = [];
   for (let offset = 0; offset < 5000; offset += 1000) {
     let request = client.from("events")
-      .select("id,slug,title,latitude,longitude,country_code,tags,category,start_date,end_date")
+      .select("id,slug,title,latitude,longitude,country_code,tags,category,start_date,end_date,major_festival")
       .eq("publication_status", "published")
       .or(activeSourceFilter())
       .order("created_at", { ascending: false }).order("id");
@@ -179,7 +179,8 @@ export async function listEventMapPoints({ country, region = "", district = "", 
     request = applyDiscoveryFilters(request, filters, country || "kr");
     const { data, error } = await request.range(offset, offset + 999);
     if (error) throw new Error("지도 위치를 불러오지 못했어요.");
-    result.push(...(data || []).map(({ tags, category, start_date, end_date, ...row }) => ({ ...row, countryCode: isCountryCode(row.country_code) ? row.country_code : "kr" as const, category: isEventCategory(category) ? category : "other" as const, startDate: start_date, endDate: end_date, ...(withTags ? { tags } : {}) })));
+    // majorFestival only when set: thousands of points should not each carry a null.
+    result.push(...(data || []).map(({ tags, category, start_date, end_date, major_festival, ...row }) => ({ ...row, countryCode: isCountryCode(row.country_code) ? row.country_code : "kr" as const, category: isEventCategory(category) ? category : "other" as const, startDate: start_date, endDate: end_date, ...(major_festival ? { majorFestival: major_festival } : {}), ...(withTags ? { tags } : {}) })));
     if (!data || data.length < 1000) break;
   }
   return result;

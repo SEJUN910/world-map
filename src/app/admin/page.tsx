@@ -7,6 +7,7 @@ import { countries, isCountryCode } from "@/lib/countries";
 import { countryName } from "@/lib/requestable-countries";
 import { analyticsRetentionDays } from "@/lib/analytics";
 import { AnalyticsSection, statPeriod, type AnalyticsPages, type AnalyticsSummary } from "./analytics-section";
+import { MajorFestivalsSection, type MajorFestivalRow } from "./major-festivals-section";
 
 export const dynamic = "force-dynamic";
 export const metadata = { title: "Admin", robots: { index: false, follow: false } };
@@ -67,6 +68,10 @@ export default async function AdminPage({ searchParams }: { searchParams: Promis
   const { data: summary, error: summaryError } = await client.rpc("admin_analytics_summary", { p_days: period, p_retention_days: analyticsRetentionDays(process.env.ANALYTICS_RETENTION_DAYS) });
   // Per-page split (festival maps vs. LukeMap Church); the block is simply left out if it fails.
   const { data: pages, error: pagesError } = await client.rpc("admin_analytics_pages", { p_days: period });
+  // Major festivals on the site (published), for the "날짜 필요" list; on their own like the statistics.
+  const { data: majors, error: majorsError } = await client.from("events")
+    .select("id,title,country_code,start_date,end_date,official_url,date_approximate,source_name")
+    .not("major_festival", "is", null).eq("publication_status", "published").order("start_date").limit(300);
   // Requested countries, most wanted first (all time or the last 30 days).
   const requestRows = [...(requests ?? [])].sort((a, b) => sortRecent
     ? Number(b.recent_count) - Number(a.recent_count) || Number(b.total_count) - Number(a.total_count)
@@ -90,6 +95,8 @@ export default async function AdminPage({ searchParams }: { searchParams: Promis
       )}
 
       <AnalyticsSection summary={summaryError || !summary ? null : summary as unknown as AnalyticsSummary} pages={pagesError || !Array.isArray(pages) ? null : pages as unknown as AnalyticsPages} failed={!!summaryError} period={period} reqSort={sortRecent ? "30d" : ""} />
+
+      <MajorFestivalsSection rows={majors as MajorFestivalRow[] | null} failed={!!majorsError} />
 
       <section style={{ marginTop: "3rem" }}>
         <h2 style={{ fontSize: "1.1rem", marginBottom: "1rem" }}>교회 등록·수정 요청 ({pendingChurch.count ?? pendingChurch.data?.length ?? 0}개 대기)</h2>
