@@ -44,6 +44,7 @@ export function EventListItem({ event, selected = false, highlighted = false, on
       </span>
       <span className="event-row__text">
         <span className="event-row__meta">
+          {event.majorFestival && <span className="event-badge event-badge--major">★ {t("대표 축제")}</span>}
           {badge && <span className={`event-badge event-badge--${badge.tone}`} suppressHydrationWarning>{t(badge.label, badge.values)}</span>}
           {event.category && <span className={`event-row__category event-row__category--${event.category}`}><span className="category-dot" style={{ background: CATEGORY_COLORS[event.category] }} aria-hidden="true" />{t(CATEGORY_LABELS[event.category])}</span>}
           {event.region && <span>{event.region}</span>}

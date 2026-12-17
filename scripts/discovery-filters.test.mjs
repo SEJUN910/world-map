@@ -39,6 +39,7 @@ test("catalog and map filters use inclusive event overlap and exclude undated ev
   assert.deepEqual(calls,[
     ["lte","start_date","2026-11-15"],
     ["or","end_date.gte.2026-11-14,and(end_date.is.null,start_date.gte.2026-11-14)"],
+    ["or","date_approximate.is.false"],
     ["gte","longitude",120],["lte","longitude",122],["gte","latitude",22],["lte","latitude",25]
   ]);
 });
@@ -51,7 +52,8 @@ test("ending soon: started already, last day within today..today+2 (a one-day ev
   const request = { lte: (...args) => { calls.push(["lte", ...args]); return request; }, gte: (...args) => { calls.push(["gte", ...args]); return request; }, or: (value) => { calls.push(["or", value]); return request; } };
   applyDiscoveryFilters(request, normalizeDiscoveryFilters({ when: "ending" }), "kr");
   const { from, to } = discoveryDateRange(filter("ending"), "kr");
-  assert.deepEqual(calls, [["or", `and(start_date.lte.${from},end_date.gte.${from},end_date.lte.${to}),and(end_date.is.null,start_date.eq.${from})`]]);
+  // A major festival known only by its usual months is never "ending soon".
+  assert.deepEqual(calls, [["or", `and(start_date.lte.${from},end_date.gte.${from},end_date.lte.${to}),and(end_date.is.null,start_date.eq.${from})`], ["or", "date_approximate.is.false"]]);
 });
 
 test("category filter accepts only known categories, travels in URLs and filters the query", () => {

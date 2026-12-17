@@ -208,6 +208,8 @@ export const messages: [string, string, string][] = [
   ["행사 위치 선택 지도", "Choose the event location", "選擇活動位置"],
   ["행사 지도", "Event map", "活動地圖"],
   ["일정 미정", "Dates to be announced", "日期待定"],
+  ["날짜 발표 전", "Dates TBA", "日期未公布"],
+  ["대표 축제", "Major festival", "代表節慶"],
   ["일정", "Dates", "日期"],
   ["장소", "Venue", "場地"],
   ["위치", "Location", "位置"],

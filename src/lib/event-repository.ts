@@ -108,6 +108,8 @@ async function mapEvents(
     sourceImageCredit: row.source_image_credit ?? null,
     category: isEventCategory(row.category) ? row.category : "other",
     tags: row.tags ?? [],
+    majorFestival: row.major_festival ?? null,
+    dateApproximate: row.date_approximate ?? false,
     hearts: reactions.get(row.id)?.hearts ?? 0,
     comments: reactions.get(row.id)?.comments ?? 0,
   }));
@@ -423,6 +425,21 @@ async function eventsInOrder(client: SupabaseClient<Database>, ids: string[]) {
   if (error) throw new Error("행사를 불러오지 못했어요.");
   const position = new Map(ids.map((id, index) => [id, index]));
   return (await mapEvents(client, data || [])).map(publicEvent).sort((a, b) => (position.get(a.id) ?? 0) - (position.get(b.id) ?? 0));
+}
+
+/**
+ * "대표 축제": the country's major festivals that have not ended, soonest first
+ * (data/major-festivals, scripts/import-major-festivals.mjs). Festivals shown by their usual
+ * months start on the 1st, so they sort at the start of that month.
+ */
+export async function listMajorFestivals(country: CountryCode, limit = 30): Promise<FestivalEvent[]> {
+  const client = publicClient();
+  const today = todayInCountry(country);
+  const { data, error } = await client.from("events").select("*, event_images(storage_path)")
+    .eq("country_code", country).eq("publication_status", "published").not("major_festival", "is", null)
+    .gte("end_date", today).order("start_date").order("id").limit(limit);
+  if (error) throw new Error("대표 축제를 불러오지 못했어요.");
+  return (await mapEvents(client, data || [])).map(publicEvent);
 }
 
 /** Open today or this weekend, ranked with the stored forecast; each with its reason codes. */

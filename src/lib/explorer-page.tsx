@@ -3,7 +3,7 @@ import { cache } from "react";
 import { notFound, redirect } from "next/navigation";
 import { Explorer } from "@/components/explorer";
 import { StructuredData } from "@/components/structured-data";
-import { listEvents, listEventMapPoints, getRegions, getPublicEvent, countEvents, searchSuggestion, listRecommendedEvents, getCategoryCounts, getThemeCounts, listNowPicks, listHotEvents, listRecentComments, getMapPosterEvents, getDistricts, type HotEvent, type RecentComment } from "./event-repository";
+import { listEvents, listEventMapPoints, getRegions, getPublicEvent, countEvents, searchSuggestion, listRecommendedEvents, getCategoryCounts, getThemeCounts, listNowPicks, listHotEvents, listRecentComments, listMajorFestivals, getMapPosterEvents, getDistricts, type HotEvent, type RecentComment } from "./event-repository";
 import { buildAreaSummary, type AreaGroup } from "./area-summary";
 import type { NowPick } from "./weather";
 import { pickAlternative, recommendationHints, type ZeroResult } from "./zero-result";
@@ -26,7 +26,7 @@ const load = cache(async (country: CountryCode, region: string, district: string
   if (eventId) {
     const event = await getPublicEvent(eventId);
     if (!event || event.countryCode !== country) notFound();
-    return { result: { events: [event], total: 1 }, regions: [], districts: [] as { name: string; count: number }[], mapPoints: [event], initialEvent: event, tagChips: [] as EventTag[], featured: [] as FestivalEvent[], zeroResult: null as ZeroResult | null, chipCounts: null as ChipCounts | null, quickCounts: null as QuickCounts | null, weekendShort: null as number | null, nowPicks: [] as { event: FestivalEvent; pick: NowPick }[], hot: [] as HotEvent[], recentComments: [] as RecentComment[], areaSummary: null as AreaSummaryData | null };
+    return { result: { events: [event], total: 1 }, regions: [], districts: [] as { name: string; count: number }[], mapPoints: [event], initialEvent: event, tagChips: [] as EventTag[], featured: [] as FestivalEvent[], zeroResult: null as ZeroResult | null, chipCounts: null as ChipCounts | null, quickCounts: null as QuickCounts | null, weekendShort: null as number | null, nowPicks: [] as { event: FestivalEvent; pick: NowPick }[], hot: [] as HotEvent[], recentComments: [] as RecentComment[], majors: [] as FestivalEvent[], areaSummary: null as AreaSummaryData | null };
   }
   // Tag chips count the category's events under every filter except the tag
   // itself, so choosing one tag keeps the others. Without a tag that is the
@@ -43,13 +43,15 @@ const load = cache(async (country: CountryCode, region: string, district: string
   const now = plain ? listNowPicks(country).catch(() => []) : [];
   const hotNow = plain ? listHotEvents(country).catch(() => []) : [];
   const recent = plain ? listRecentComments(country).catch(() => []) : [];
+  // "대표 축제": the country's big yearly festivals (data/major-festivals), on the same plain first page.
+  const majorList = plain ? listMajorFestivals(country).catch(() => []) : [];
   // A 시·도's districts for the "동네별로 보기" row (Korea). With a district asked for, a failed
   // lookup must be an error (retried by crawlers), not an empty list that turns the page into a 404.
   const districtList = country === "kr" && region ? (district ? getDistricts(region) : getDistricts(region).catch(() => [])) : [];
-  const [result, regions, points, tagged, weekend, chipCounts, nowPicks, hot, quickCounts, recentComments, districts] = await Promise.all([
+  const [result, regions, points, tagged, weekend, chipCounts, nowPicks, hot, quickCounts, recentComments, districts, majors] = await Promise.all([
     listEvents({ country, region, district, query, page, filters, sort }), getRegions(country),
     tagScope && !filters.tag ? tagScope : listEventMapPoints({ country, region, district, query, filters, withTags: summarize }),
-    tagScope, picks, chipCountsFor(country), now, hotNow, quickCountsFor(country, region, district, query, filters), recent, districtList,
+    tagScope, picks, chipCountsFor(country), now, hotNow, quickCountsFor(country, region, district, query, filters), recent, districtList, majorList,
   ]);
   if (page > 1 && !result.events.length) notFound();
   const tagChips = tagged ? selectVisibleTags(countTags(tagged), tagged.length, filters.tag) : [];
@@ -62,7 +64,7 @@ const load = cache(async (country: CountryCode, region: string, district: string
   // Only when the points are exactly the listed events (not capped at 5,000, and not a date
   // order that leaves out ended or undated events), so every count is what a tap lists.
   const areaSummary = summarize && points.length === result.total ? await areaSummaryFor(points, country) : null;
-  return { result, regions, districts, mapPoints, initialEvent: null, tagChips, featured, zeroResult, chipCounts, quickCounts, weekendShort, nowPicks: nowPicks.filter(({ event }) => event.poster), hot, recentComments, areaSummary };
+  return { result, regions, districts, mapPoints, initialEvent: null, tagChips, featured, zeroResult, chipCounts, quickCounts, weekendShort, nowPicks: nowPicks.filter(({ event }) => event.poster), hot, recentComments, majors, areaSummary };
 });
 /** Groups of the chosen area and the events of their previews; null when there is nothing to group or loading fails. */
 export type AreaSummaryData = { groups: AreaGroup[]; events: FestivalEvent[] };
@@ -165,6 +167,6 @@ export async function ExplorerPage({ country, params, routePath, districtRoute =
   return <main id="main" className="country-entrance">
     <StructuredData value={data.initialEvent ? eventStructuredData(data.initialEvent, ctx.locale) : collectionStructuredData(ctx.title, ctx.path, data.result.events, ctx.locale, ctx.page, ctx.values)} />
     <StructuredData value={breadcrumbData(country, ctx.locale, ctx.region && ctx.path.startsWith("/regions/") ? [{ name: ctx.region.name, path: regionPath(ctx.region.code) }, ...(ctx.district ? [{ name: ctx.district, path: ctx.path }] : [])] : [])} />
-    <Explorer country={country} regions={data.regions} key={country} filters={ctx.filters} events={data.result.events} initialEvent={data.initialEvent} mapPoints={data.mapPoints} total={data.result.total} initialRegion={data.initialEvent ? "" : ctx.region?.code || params.region || ""} districts={data.initialEvent ? [] : data.districts} initialDistrict={data.initialEvent ? "" : ctx.district} initialQuery={data.initialEvent ? "" : ctx.query} page={data.initialEvent ? 1 : ctx.page} initialView={data.initialEvent ? "map" : ctx.view} sort={data.initialEvent ? DEFAULT_SORT : ctx.sort} tagChips={data.tagChips} featured={data.featured} zeroResult={data.zeroResult} chipCounts={data.chipCounts} quickCounts={data.quickCounts} seasons={seasonThemesOn(todayInCountry(country))} weekendShort={data.weekendShort} areaSummary={data.areaSummary} nowPicks={data.nowPicks} hot={data.hot} recentComments={data.recentComments} />
+    <Explorer country={country} regions={data.regions} key={country} filters={ctx.filters} events={data.result.events} initialEvent={data.initialEvent} mapPoints={data.mapPoints} total={data.result.total} initialRegion={data.initialEvent ? "" : ctx.region?.code || params.region || ""} districts={data.initialEvent ? [] : data.districts} initialDistrict={data.initialEvent ? "" : ctx.district} initialQuery={data.initialEvent ? "" : ctx.query} page={data.initialEvent ? 1 : ctx.page} initialView={data.initialEvent ? "map" : ctx.view} sort={data.initialEvent ? DEFAULT_SORT : ctx.sort} tagChips={data.tagChips} featured={data.featured} zeroResult={data.zeroResult} chipCounts={data.chipCounts} quickCounts={data.quickCounts} seasons={seasonThemesOn(todayInCountry(country))} weekendShort={data.weekendShort} areaSummary={data.areaSummary} nowPicks={data.nowPicks} hot={data.hot} recentComments={data.recentComments} majors={data.majors} />
   </main>;
 }

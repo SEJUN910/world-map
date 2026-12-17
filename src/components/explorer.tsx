@@ -41,7 +41,7 @@ import { APPROXIMATE_METERS, NO_DISTANCE_METERS, countryAt, formatDistance, hand
 const MobileEventSheet = dynamic(() => import("./mobile-event-sheet").then(module => module.MobileEventSheet), { ssr: false });
 const PosterSwipe = dynamic(() => import("./poster-swipe").then(module => module.PosterSwipe), { ssr: false });
 
-export function Explorer({ country = "kr", events, mapPoints, total, regions, initialRegion = "", initialQuery = "", page = 1, initialEvent = null, filters = emptyDiscoveryFilters, initialView = "map", sort = DEFAULT_SORT, tagChips = [], featured = [], zeroResult = null, chipCounts = null, quickCounts = null, seasons = [], weekendShort = null, areaSummary = null, nowPicks = [], hot = [], recentComments = [], districts = [], initialDistrict = "" }: {
+export function Explorer({ country = "kr", events, mapPoints, total, regions, initialRegion = "", initialQuery = "", page = 1, initialEvent = null, filters = emptyDiscoveryFilters, initialView = "map", sort = DEFAULT_SORT, tagChips = [], featured = [], zeroResult = null, chipCounts = null, quickCounts = null, seasons = [], weekendShort = null, areaSummary = null, nowPicks = [], hot = [], recentComments = [], majors = [], districts = [], initialDistrict = "" }: {
   country?: CountryCode; events: FestivalEvent[]; mapPoints: EventMapPoint[]; total: number;
   regions: { code: string; name: string }[]; initialRegion?: string; initialQuery?: string; page?: number;
   initialEvent?: FestivalEvent | null; filters?: DiscoveryFilters; initialView?: ExplorerView; sort?: EventSort; tagChips?: EventTag[]; featured?: FestivalEvent[];
@@ -57,7 +57,7 @@ export function Explorer({ country = "kr", events, mapPoints, total, regions, in
   /** "This area at a glance" for a chosen region or map area (first page, not yet narrowed). */
   areaSummary?: AreaSummaryData | null;
   /** Plain first page: "good to go now" (weather-aware), "실시간 HOT" and the newest comments. */
-  nowPicks?: { event: FestivalEvent; pick: NowPick }[]; hot?: HotEvent[]; recentComments?: RecentComment[];
+  nowPicks?: { event: FestivalEvent; pick: NowPick }[]; hot?: HotEvent[]; recentComments?: RecentComment[]; majors?: FestivalEvent[];
   /** The 시·도's 시·군·구 with listed events, and the one this page shows (.omc/plans/district-pages.md). */
   districts?: { name: string; count: number }[]; initialDistrict?: string;
 }) {
@@ -443,7 +443,7 @@ export function Explorer({ country = "kr", events, mapPoints, total, regions, in
           </> : <>
           {districtNav}
           {areaSummary && <AreaSummary summary={areaSummary} place={placeName || t("이 지도 영역")} filters={filters} disabled={pending} onShowOnMap={showOnMap} onChange={next => apply(initialRegion, initialQuery, next)} />}
-          {!filtered && page === 1 && sort === DEFAULT_SORT && <NowStrips nowPicks={nowPicks} hot={hot} recentComments={recentComments} featured={featured} onShowOnMap={showOnMap} />}
+          {!filtered && page === 1 && sort === DEFAULT_SORT && <NowStrips nowPicks={nowPicks} hot={hot} recentComments={recentComments} featured={featured} majors={majors} onShowOnMap={showOnMap} />}
           {events.length
             ? <div className="split-panel__rows">{events.map(event => <EventListItem key={event.id} event={event} selected={selectedId === event.id} highlighted={highlightedId === event.id} onHover={handleCardHighlight} onShowOnMap={showOnMap} />)}</div>
             : <div className="empty-state"><span aria-hidden="true">✳</span><h2>{t("아직 발견하지 못했어요.")}</h2>
@@ -483,7 +483,7 @@ export function Explorer({ country = "kr", events, mapPoints, total, regions, in
       </div>
     </div>
     {isMobile ? <>
-      <MobileEventSheet country={country} events={events} total={total} page={page} regions={options} region={initialRegion} query={initialQuery} filters={filters} pending={pending} tagChips={tagChips} featured={featured} zeroResult={zeroResult} onSearchInstead={searchInstead} themeCounts={chipCounts?.themes} weekendShort={weekendShort} nowPicks={nowPicks} hot={hot} recentComments={recentComments} areaSummary={areaSummary} districtNav={districtNav} placeName={placeName}
+      <MobileEventSheet country={country} events={events} total={total} page={page} regions={options} region={initialRegion} query={initialQuery} filters={filters} pending={pending} tagChips={tagChips} featured={featured} zeroResult={zeroResult} onSearchInstead={searchInstead} themeCounts={chipCounts?.themes} weekendShort={weekendShort} nowPicks={nowPicks} hot={hot} recentComments={recentComments} majors={majors} areaSummary={areaSummary} districtNav={districtNav} placeName={placeName}
         selectedIds={selectedIds} selectedId={selectedId} onSelect={setSelectedId}
         selectionLabel={nearbyActive ? t("내 주변 {km}km", { km: nearby!.radiusKm }) : undefined}
         distanceOf={nearbyActive && nearby!.distances ? (id) => nearby!.distances!.get(id) : undefined} onSelectionClear={() => { setSelectedIds(null); setSelectedId(""); }}

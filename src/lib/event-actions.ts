@@ -37,8 +37,9 @@ export type CalendarPlan =
  * remaining days (from today) when that is a week or less; otherwise one day
  * the visitor picks, so a six-month exhibition does not fill the calendar.
  */
-export function calendarPlan(event: { startDate: string | null; endDate: string | null; eventStatus?: string | null }, today: string): CalendarPlan {
-  if (!event.startDate || (event.eventStatus && event.eventStatus !== "scheduled")) return { kind: "none" };
+export function calendarPlan(event: { startDate: string | null; endDate: string | null; eventStatus?: string | null; dateApproximate?: boolean }, today: string): CalendarPlan {
+  // Usual months only (dates not announced): nothing to put in a calendar yet.
+  if (!event.startDate || event.dateApproximate || (event.eventStatus && event.eventStatus !== "scheduled")) return { kind: "none" };
   const last = event.endDate || event.startDate;
   if (![event.startDate, last, today].every((date) => Number.isFinite(parse(date)))) return { kind: "none" };
   if (last < today || last < event.startDate) return { kind: "none" };

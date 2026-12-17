@@ -84,6 +84,8 @@ export type Database = {
           created_at: string;
           description: string;
           description_content: Json | null;
+          major_festival: string | null;
+          date_approximate: boolean;
           end_date: string | null;
           event_status: string;
           id: string;
@@ -120,6 +122,8 @@ export type Database = {
           created_at?: string;
           description?: string;
           description_content?: Json | null;
+          major_festival?: string | null;
+          date_approximate?: boolean;
           end_date?: string | null;
           event_status?: string;
           id?: string;
@@ -154,6 +158,8 @@ export type Database = {
           created_at?: string;
           description?: string;
           description_content?: Json | null;
+          major_festival?: string | null;
+          date_approximate?: boolean;
           end_date?: string | null;
           event_status?: string;
           id?: string;

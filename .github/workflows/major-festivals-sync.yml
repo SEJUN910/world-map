@@ -1,0 +1,48 @@
+name: Major Festivals Sync
+
+on:
+  schedule:
+    # Every Monday 04:00 UTC, after the TourAPI, culture info, Paris and Taiwan syncs,
+    # so the marks land on the freshly imported rows.
+    - cron: "0 4 * * 1"
+  workflow_dispatch:
+    inputs:
+      apply:
+        description: "Write to database (omit for dry-run)"
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: major-festivals-sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+          cache: "npm"
+
+      - run: npm ci
+
+      # The lists live in data/major-festivals/. Scheduled runs always apply; manual runs
+      # apply only when the box is checked.
+      - name: Apply major festival lists (dry-run)
+        if: ${{ github.event_name == 'workflow_dispatch' && !inputs.apply }}
+        run: node scripts/import-major-festivals.mjs
+
+      - name: Apply major festival lists (apply)
+        if: ${{ github.event_name == 'schedule' || inputs.apply }}
+        env:
+          NEXT_PUBLIC_SUPABASE_URL: ${{ secrets.NEXT_PUBLIC_SUPABASE_URL }}
+          SUPABASE_IMPORT_SERVICE_KEY: ${{ secrets.SUPABASE_IMPORT_SERVICE_KEY }}
+          SUPABASE_IMPORT_PROJECT_REF: ${{ secrets.SUPABASE_IMPORT_PROJECT_REF }}
+        run: node scripts/import-major-festivals.mjs --apply

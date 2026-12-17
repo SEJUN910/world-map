@@ -55,9 +55,11 @@ export function PicksStrip({ title, items, via, onShowOnMap }: {
           opener.current = click.currentTarget;
           setOpen(event);
         }}>
-          <img src={posterSrc(event.poster, "thumb")} {...fallBackToOriginal(event.poster)} alt="" width={132} height={84} loading="lazy" />
+          {event.poster
+            ? <img src={posterSrc(event.poster, "thumb")} {...fallBackToOriginal(event.poster)} alt="" width={132} height={84} loading="lazy" />
+            : <span className="featured-strip__blank" aria-hidden="true">★</span>}
           {!!badges?.length && <span className="featured-strip__badges">{badges.map((badge) => <em key={badge.key}>{t(badge.key, badge.values)}</em>)}</span>}
-          <strong lang={event.sourceName === "paris_qfap" ? "fr" : undefined}>{event.title}</strong>
+          <strong lang={event.sourceName === "paris_qfap" || (event.majorFestival && event.countryCode === "fr") ? "fr" : undefined}>{event.title}</strong>
           <span>{t(eventDate(event))}</span>
         </Link>
       </li>)}
@@ -74,10 +76,11 @@ export function FeaturedStrip({ events, onShowOnMap }: { events: FestivalEvent[]
 }
 
 /** "Good to go now" (with weather reasons; falls back to the weekend strip), "실시간 HOT" and the newest comments. */
-export function NowStrips({ nowPicks, hot, recentComments, featured, onShowOnMap }: {
-  nowPicks: { event: FestivalEvent; pick: NowPick }[]; hot: HotEvent[]; recentComments: RecentComment[]; featured: FestivalEvent[]; onShowOnMap?: (event: FestivalEvent) => void;
+export function NowStrips({ nowPicks, hot, recentComments, featured, majors = [], onShowOnMap }: {
+  nowPicks: { event: FestivalEvent; pick: NowPick }[]; hot: HotEvent[]; recentComments: RecentComment[]; featured: FestivalEvent[]; majors?: FestivalEvent[]; onShowOnMap?: (event: FestivalEvent) => void;
 }) {
   return <>
+    <PicksStrip title="대표 축제" items={majors.map((event) => ({ event, badges: event.dateApproximate ? [{ key: "날짜 발표 전" }] : undefined }))} onShowOnMap={onShowOnMap} />
     {nowPicks.length >= 3
       ? <PicksStrip title="지금 가기 좋은" via="now" items={nowPicks.map(({ event, pick }) => ({ event, badges: pickReasons(pick) }))} onShowOnMap={onShowOnMap} />
       : <FeaturedStrip events={featured} onShowOnMap={onShowOnMap} />}

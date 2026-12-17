@@ -99,7 +99,8 @@ export function eventDescription(event: Pick<FestivalEvent, "title" | "descripti
   return chars.length > max ? `${chars.slice(0, max - 1).join("").trimEnd()}…` : text;
 }
 export function eventStructuredData(event: FestivalEvent, locale: Locale) {
-  if (!event.startDate || !event.address) return null;
+  // A major festival shown by its usual months has no real dates to publish yet.
+  if (!event.startDate || !event.address || event.dateApproximate) return null;
   const url = absoluteUrl(localizedPath(eventPath(event), locale));
   return { "@context": "https://schema.org", "@type": "Event", "@id": `${url}#event`, name: event.title, description: event.description, url,
     startDate: event.startDate, ...(event.endDate ? { endDate: event.endDate } : {}),

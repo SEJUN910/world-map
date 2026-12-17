@@ -67,6 +67,8 @@ export function applyDiscoveryFilters<T extends { lte(column: string, value: str
   // date ends on its start day (as everywhere else), so it matches on that day.
   if (range && filters.when === "ending") request = request.or(`and(start_date.lte.${range.from},end_date.gte.${range.from},end_date.lte.${range.to}),and(end_date.is.null,start_date.eq.${range.from})`);
   else if (range) request = request.lte("start_date", range.to).or(`end_date.gte.${range.from},and(end_date.is.null,start_date.gte.${range.from})`);
+  // A major festival shown by its usual months (dates not announced) is not "on" any given day.
+  if (range) request = request.or("date_approximate.is.false");
   const bounds = parseBounds(filters.bounds);
   if (bounds) request = request.gte("longitude", bounds[0]).lte("longitude", bounds[2]).gte("latitude", bounds[1]).lte("latitude", bounds[3]);
   if (isEventCategory(filters.category)) {
