@@ -22,10 +22,12 @@ test("analytics allowlists public routes and bounded non-sensitive payloads", ()
   assert.equal(analyticsPath("/regions/taipei"), "/regions");
   assert.equal(analyticsPath("/france"), "/france"); assert.equal(analyticsPath("/francex"), null);
   assert.equal(analyticsPath("/dart"), "/dart"); assert.equal(analyticsPath("/dart/x"), null);
+  assert.equal(analyticsPath("/church"), "/church"); assert.equal(analyticsPath("/church/korea"), "/church"); assert.equal(analyticsPath("/church/history"), "/church"); assert.equal(analyticsPath("/churches"), null);
   assert.equal(isLocalHost("127.0.0.1:3011"), true); assert.equal(isLocalHost("localhost.evil.com"), false);
   const valid = { id: crypto.randomUUID(), kind: "page_view", eventId: null, path: "/taiwan", country: "tw", locale: "en", referrer: "example.com" };
   assert.equal(analyticsInput.safeParse(valid).success, true);
   assert.equal(analyticsInput.safeParse({ ...valid, path: "/france", country: "fr" }).success, true);
+  assert.equal(analyticsInput.safeParse({ ...valid, path: "/church", country: null }).success, true);
   assert.equal(analyticsInput.safeParse({ ...valid, country: "jp" }).success, false);
   for (const override of [{ eventId: crypto.randomUUID() }, { kind: "event_view" }, { path: "/admin" }, { locale: "x" }, { referrer: "https://example.com/?secret=x" }, { userIp: "127.0.0.1" }]) assert.equal(analyticsInput.safeParse({ ...valid, ...override }).success, false);
 });

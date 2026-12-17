@@ -344,6 +344,7 @@ export type Database = {
       record_analytics_v2: { Args: { p_key: string; p_id: string; p_kind: string; p_event_id: string | null; p_visitor: string; p_session: string; p_path: string; p_country: string | null; p_locale: string; p_referrer: string; p_visitor_country: string | null; p_device: string | null; p_search_query: string | null; p_result_count: number | null; p_filter_key: string | null; p_filter_value: string | null; p_link_type: string | null; p_link_service: string | null; p_via?: string | null }; Returns: undefined };
       rollup_analytics_daily: { Args: { p_key: string; p_from?: string; p_to?: string }; Returns: number };
       admin_analytics_summary: { Args: { p_days?: number; p_retention_days?: number }; Returns: Json };
+      admin_analytics_pages: { Args: { p_days?: number }; Returns: Json };
       search_suggestion: { Args: { p_country: string; p_query: string; p_today: string }; Returns: string | null };
       recommended_events: { Args: { p_country: string; p_today: string; p_region?: string; p_category?: string; p_tag?: string; p_words?: string[]; p_limit?: number }; Returns: string[] };
       ranked_event_ids: { Args: { p_ids: string[]; p_day: string }; Returns: { id: string; ord: number }[] };

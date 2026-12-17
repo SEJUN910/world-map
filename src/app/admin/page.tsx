@@ -6,7 +6,7 @@ import Link from "next/link";
 import { countries, isCountryCode } from "@/lib/countries";
 import { countryName } from "@/lib/requestable-countries";
 import { analyticsRetentionDays } from "@/lib/analytics";
-import { AnalyticsSection, statPeriod, type AnalyticsSummary } from "./analytics-section";
+import { AnalyticsSection, statPeriod, type AnalyticsPages, type AnalyticsSummary } from "./analytics-section";
 
 export const dynamic = "force-dynamic";
 export const metadata = { title: "Admin", robots: { index: false, follow: false } };
@@ -65,6 +65,8 @@ export default async function AdminPage({ searchParams }: { searchParams: Promis
   const { data: comments, error: commentsError } = await client.rpc("admin_comments", { p_limit: 50 });
   // Statistics load on their own so a failure (e.g. migration not applied yet) leaves the rest usable.
   const { data: summary, error: summaryError } = await client.rpc("admin_analytics_summary", { p_days: period, p_retention_days: analyticsRetentionDays(process.env.ANALYTICS_RETENTION_DAYS) });
+  // Per-page split (festival maps vs. LukeMap Church); the block is simply left out if it fails.
+  const { data: pages, error: pagesError } = await client.rpc("admin_analytics_pages", { p_days: period });
   // Requested countries, most wanted first (all time or the last 30 days).
   const requestRows = [...(requests ?? [])].sort((a, b) => sortRecent
     ? Number(b.recent_count) - Number(a.recent_count) || Number(b.total_count) - Number(a.total_count)
@@ -87,7 +89,7 @@ export default async function AdminPage({ searchParams }: { searchParams: Promis
         </p>
       )}
 
-      <AnalyticsSection summary={summaryError || !summary ? null : summary as unknown as AnalyticsSummary} failed={!!summaryError} period={period} reqSort={sortRecent ? "30d" : ""} />
+      <AnalyticsSection summary={summaryError || !summary ? null : summary as unknown as AnalyticsSummary} pages={pagesError || !Array.isArray(pages) ? null : pages as unknown as AnalyticsPages} failed={!!summaryError} period={period} reqSort={sortRecent ? "30d" : ""} />
 
       <section style={{ marginTop: "3rem" }}>
         <h2 style={{ fontSize: "1.1rem", marginBottom: "1rem" }}>교회 등록·수정 요청 ({pendingChurch.count ?? pendingChurch.data?.length ?? 0}개 대기)</h2>

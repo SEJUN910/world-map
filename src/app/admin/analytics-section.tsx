@@ -1,6 +1,6 @@
 import type { ReactNode } from "react";
 import Link from "next/link";
-import { countries, isCountryCode } from "@/lib/countries";
+import { countries, countryByPath, isCountryCode } from "@/lib/countries";
 import { countryName } from "@/lib/requestable-countries";
 
 // Shape returned by public.admin_analytics_summary (supabase/migrations/202611290001_analytics_insights.sql).
@@ -22,6 +22,8 @@ export type AnalyticsSummary = {
   /** Sessions that opened an event from each strip (via): now, popular, suggestion. Missing before 202611300004. */
   picks?: Record<string, number>;
 };
+/** Shape returned by public.admin_analytics_pages (supabase/migrations/202612170001_analytics_church.sql). */
+export type AnalyticsPages = { path: string; pageViews: number; visitors: number }[];
 export const STAT_PERIODS = [7, 30, 90] as const;
 export type StatPeriod = typeof STAT_PERIODS[number];
 export function statPeriod(value: unknown): StatPeriod { return value === "7" ? 7 : value === "90" ? 90 : 30; }
@@ -39,6 +41,8 @@ const LOCALE_LABELS: Record<string, string> = { ko: "한국어", en: "English", 
 const FILTER_LABELS: Record<string, string> = { when: "기간", category: "카테고리", tag: "태그", theme: "테마", sort: "정렬", view: "보기" };
 const LINK_LABELS: Record<string, string> = { official: "공식 안내", directions: "길찾기", calendar_google: "Google 캘린더", calendar_ics: "일정 파일(.ics)", source: "출처" };
 const SERVICE_LABELS: Record<string, string> = { naver: "네이버 지도", kakao: "카카오맵", google: "Google 지도" };
+const PAGE_LABELS: Record<string, string> = { "/": "첫 화면", "/regions": "지역 페이지", "/dart": "다트 게임", "/church": "루크맵 처치 (교회 전체)" };
+function pageLabel(path: string) { const code = countryByPath(path); return code ? `${countries[code].name} 축제 지도` : PAGE_LABELS[path] ?? path; }
 
 function Empty() { return <p style={muted}>아직 데이터 없음</p>; }
 function Block({ title, note, children }: { title: string; note?: string; children: ReactNode }) {
@@ -61,7 +65,7 @@ function Bars({ rows }: { rows: { label: ReactNode; value: number; key: string }
   </tbody></table>;
 }
 
-export function AnalyticsSection({ summary, failed, period, reqSort }: { summary: AnalyticsSummary | null; failed: boolean; period: StatPeriod; reqSort: string }) {
+export function AnalyticsSection({ summary, pages, failed, period, reqSort }: { summary: AnalyticsSummary | null; pages: AnalyticsPages | null; failed: boolean; period: StatPeriod; reqSort: string }) {
   const periodHref = (days: StatPeriod) => `/admin?${new URLSearchParams({ ...(days !== 30 ? { stats: String(days) } : {}), ...(reqSort ? { reqSort } : {}) })}`.replace(/\?$/, "");
   const s = summary;
   const since = s?.collectionStart ? `수집 시작: ${s.collectionStart}` : "배포 후부터 수집";
@@ -102,6 +106,9 @@ export function AnalyticsSection({ summary, failed, period, reqSort }: { summary
       </Block>
 
       <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(380px, 1fr))", columnGap: "2rem" }}>
+        {pages && <Block title="페이지별" note="페이지뷰 · 교회는 2026-12-17부터 집계">
+          <Bars rows={pages.map((p) => ({ key: p.path, label: <>{pageLabel(p.path)} <span style={muted}>방문자 {num(p.visitors)}</span></>, value: p.pageViews }))} />
+        </Block>}
         <Block title="방문자 국가" note={`페이지뷰 기준 · ${since}`}>
           <Bars rows={s.visitorCountries.map((c) => ({ key: c.code ?? "?", label: c.code ? <>{countryName(c.code, "ko")} <span style={muted}>{c.code}</span></> : <span style={muted}>알 수 없음</span>, value: c.pageViews }))} />
         </Block>
