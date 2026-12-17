@@ -57,30 +57,43 @@ async function main() {
     client = createClient(url, service, options);
     publicClient = createClient(url, publicKey, options);
   }
-  let failed = 0;
-  for (const country of countries) {
-    try {
-      const rows = churchRows(await overpass(country), country);
-      const byFamily = {}, byRegion = {};
-      for (const row of rows) { byFamily[row.denomination ?? "-"] = (byFamily[row.denomination ?? "-"] || 0) + 1; byRegion[row.region ?? "-"] = (byRegion[row.region ?? "-"] || 0) + 1; }
-      console.log(`${country}: ${rows.length} churches`, JSON.stringify(byFamily));
-      console.log(`  regions: ${JSON.stringify(byRegion)}`);
-      if (rows.length < MIN_ROWS[country]) throw new Error(`only ${rows.length} rows; refusing to write`);
-      if (sqlDir) {
-        await mkdir(sqlDir, { recursive: true });
-        const statements = churchSql(rows, country);
-        for (const [index, statement] of statements.entries()) await writeFile(`${sqlDir}/${country}-${String(index).padStart(2, "0")}.sql`, statement, "utf8");
-        console.log(`  wrote ${statements.length} SQL files to ${sqlDir}`);
-        continue;
-      }
-      if (!apply) { console.log("  dry run only; add --apply to write"); continue; }
-      await write(client, publicClient, country, rows);
-    } catch (error) {
-      failed++;
+  // Overpass servers are often briefly at capacity: countries that failed get one more go after a pause.
+  let failures = await importAll(countries, client, publicClient);
+  if (failures.length) {
+    console.log(`Retrying ${failures.join(", ")} in 5 minutes`);
+    await sleep(300_000);
+    failures = await importAll(failures, client, publicClient);
+  }
+  if (failures.length) { console.error(`Failed after a retry: ${failures.join(", ")}`); process.exitCode = 1; }
+}
+
+async function importAll(list, client, publicClient) {
+  const failures = [];
+  for (const country of list) {
+    try { await importCountry(country, client, publicClient); } catch (error) {
+      failures.push(country);
       console.error(`${country}: import stopped: ${error.message}`);
     }
   }
-  if (failed) process.exitCode = 1;
+  return failures;
+}
+
+async function importCountry(country, client, publicClient) {
+  const rows = churchRows(await overpass(country), country);
+  const byFamily = {}, byRegion = {};
+  for (const row of rows) { byFamily[row.denomination ?? "-"] = (byFamily[row.denomination ?? "-"] || 0) + 1; byRegion[row.region ?? "-"] = (byRegion[row.region ?? "-"] || 0) + 1; }
+  console.log(`${country}: ${rows.length} churches`, JSON.stringify(byFamily));
+  console.log(`  regions: ${JSON.stringify(byRegion)}`);
+  if (rows.length < MIN_ROWS[country]) throw new Error(`only ${rows.length} rows; refusing to write`);
+  if (sqlDir) {
+    await mkdir(sqlDir, { recursive: true });
+    const statements = churchSql(rows, country);
+    for (const [index, statement] of statements.entries()) await writeFile(`${sqlDir}/${country}-${String(index).padStart(2, "0")}.sql`, statement, "utf8");
+    console.log(`  wrote ${statements.length} SQL files to ${sqlDir}`);
+    return;
+  }
+  if (!apply) { console.log("  dry run only; add --apply to write"); return; }
+  await write(client, publicClient, country, rows);
 }
 
 async function write(client, publicClient, country, rows) {

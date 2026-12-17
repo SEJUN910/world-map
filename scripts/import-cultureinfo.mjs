@@ -31,6 +31,9 @@ const MIN_EVENTS = 30;
 const MIN_KEPT_SHARE = 0.7;
 const SPACING_MS = 250;
 let lastCall = 0;
+// The gateway sometimes drops a connection or answers 5xx for a moment. Such calls are retried
+// after a growing pause, from one budget for the whole run so a long outage still ends the run.
+let networkRetries = 8;
 
 const clean = (value) => String(value ?? "").replace(/\s+/g, " ").trim();
 const slug = (value) => clean(value).normalize("NFKC").toLowerCase().replace(/[^\p{L}\p{N}]+/gu, "-").replace(/^-|-$/g, "").slice(0, 80) || "event";
@@ -54,8 +57,15 @@ async function call(operation, params) {
     const wait = SPACING_MS - (Date.now() - lastCall);
     if (wait > 0) await new Promise((resolve) => setTimeout(resolve, wait));
     lastCall = Date.now();
-    const response = await fetch(`${api}/${operation}?serviceKey=${serviceKey}&${query}`, { signal: AbortSignal.timeout(30000) });
-    const body = await response.text();
+    let response, body;
+    try {
+      response = await fetch(`${api}/${operation}?serviceKey=${serviceKey}&${query}`, { signal: AbortSignal.timeout(30000) });
+      body = await response.text();
+    } catch (error) {
+      if (networkRetries-- > 0) { console.log(`  ${operation}: ${error.cause?.code || error.name}; retrying`); await new Promise((resolve) => setTimeout(resolve, 10_000 * (8 - networkRetries))); continue; }
+      throw new Error(`Culture info ${operation} unreachable (${error.cause?.code || error.name})`);
+    }
+    if (response.status >= 500 && networkRetries-- > 0) { console.log(`  ${operation}: HTTP ${response.status}; retrying`); await new Promise((resolve) => setTimeout(resolve, 10_000 * (8 - networkRetries))); continue; }
     if (/PER_SECOND_EXCEEDS/.test(body) && attempt < 5) { await new Promise((resolve) => setTimeout(resolve, 1000 * (attempt + 1))); continue; }
     const code = (body.match(/<resultCode>(\w+)<\/resultCode>/) || body.match(/<returnReasonCode>(\w+)<\/returnReasonCode>/) || [])[1];
     if (!response.ok || code !== "00") throw new Error(`Culture info ${operation} failed (${response.status} ${code || "?"})`);
