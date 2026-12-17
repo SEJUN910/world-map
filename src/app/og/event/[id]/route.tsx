@@ -125,9 +125,9 @@ export async function GET(request: Request, { params }: { params: Promise<{ id: 
   const characters = [...new Set(Object.values(text).join("") + "…")].join("");
   let fonts: Font[];
   try {
-    // Taiwan: Traditional Chinese first, so shared Han characters take Taiwanese shapes;
-    // the Korean font still covers the Korean labels.
-    const families = event.countryCode === "tw" ? ["Noto Sans TC", "Noto Sans KR"] : ["Noto Sans KR"];
+    // Taiwan and Hong Kong: Traditional Chinese first, so shared Han characters take those
+    // shapes; the Korean font still covers the Korean labels.
+    const families = event.countryCode === "tw" || event.countryCode === "hk" ? ["Noto Sans TC", "Noto Sans KR"] : ["Noto Sans KR"];
     fonts = await Promise.all(families.flatMap((family) => [googleFont(family, 400, characters), googleFont(family, 700, characters)]));
   } catch {
     return fallback(request);

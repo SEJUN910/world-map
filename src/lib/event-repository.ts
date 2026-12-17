@@ -556,7 +556,9 @@ export async function listRecentComments(country: CountryCode, limit = 5): Promi
 // ---- Weather layer on the map (.omc/plans/map-weather.md).
 /** Forecast cells inside the country's bounds for one day (stored by /api/cron/weather). */
 export async function getMapWeather(country: CountryCode, day: string): Promise<MapWeatherCell[]> {
-  const [west, south, east, north] = countries[country].bounds;
+  // Cells are 0.5° (public.weather_cell): a half-cell margin keeps the edge cells, which matters
+  // for a small country (Hong Kong's south coast rounds to 22.0, below its 22.1 bound).
+  const [west, south, east, north] = countries[country].bounds.map((value, index) => value + (index < 2 ? -0.25 : 0.25));
   const { data, error } = await publicClient().from("weather_daily")
     .select("cell_lat,cell_lon,weather_code,temp_max,temp_min,precip_prob")
     .eq("day", day).gte("cell_lon", west).lte("cell_lon", east).gte("cell_lat", south).lte("cell_lat", north)

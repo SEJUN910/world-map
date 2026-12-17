@@ -1,0 +1,197 @@
+{
+  "country": "hk",
+  "note": "대표 축제 목록 (.omc/plans/major-festivals.md, 조사 .omc/research/major-festivals-hk.md). 음력 날짜 계산값은 공식 발표가 아니라서 editions에 넣지 않는다. 날짜가 발표되면 editions에 추가한다.",
+  "festivals": [
+    {
+      "id": "hk-chinese-new-year-night-parade",
+      "title": "Chinese New Year Night Parade 新春國際匯演之夜",
+      "region": { "name": "Yau Tsim Mong", "code": "hk-yau-tsim-mong" },
+      "latitude": 22.2937, "longitude": 114.1705,
+      "venue": "침사추이 홍콩문화센터 출발, 캔턴 로드·네이선 로드", "address": "九龍尖沙咀梳士巴利道10號 香港文化中心",
+      "category": "festival",
+      "officialUrl": "https://www.discoverhongkong.com/eng/what-s-new/events.html",
+      "usualMonths": [1, 2],
+      "description": "설날 밤 침사추이 거리를 꽃차와 세계 각국 공연단이 행진하며 새해를 여는 퍼레이드. 날짜는 음력설 첫날 밤입니다."
+    },
+    {
+      "id": "hk-lunar-new-year-fireworks",
+      "title": "Lunar New Year Fireworks Display 農曆新年煙花匯演",
+      "region": { "name": "Yau Tsim Mong", "code": "hk-yau-tsim-mong" },
+      "latitude": 22.2941, "longitude": 114.1758,
+      "venue": "빅토리아 하버 (침사추이·완차이 해변에서 관람)", "address": "九龍尖沙咀 星光大道",
+      "category": "festival",
+      "officialUrl": "https://www.news.gov.hk/eng/2026/01/20260116/20260116_131400_790.html",
+      "usualMonths": [1, 2],
+      "description": "음력설 이튿날 밤 빅토리아 하버 위로 20분 넘게 불꽃이 터지는 새해 행사."
+    },
+    {
+      "id": "hk-arts-festival",
+      "title": "Hong Kong Arts Festival 香港藝術節",
+      "region": { "name": "Yau Tsim Mong", "code": "hk-yau-tsim-mong" },
+      "latitude": 22.2937, "longitude": 114.1705,
+      "venue": "홍콩문화센터 등 여러 공연장", "address": "九龍尖沙咀梳士巴利道10號 香港文化中心",
+      "category": "performance",
+      "officialUrl": "https://www.hk.artsfestival.org/en/",
+      "usualMonths": [2, 3],
+      "description": "1973년부터 이어진 홍콩 최대의 공연예술제. 봄마다 4~5주 동안 오페라·발레·연극·광둥 오페라 공연이 이어집니다."
+    },
+    {
+      "id": "hk-art-basel-hong-kong",
+      "title": "Art Basel Hong Kong 巴塞爾藝術展香港展會",
+      "region": { "name": "Wan Chai", "code": "hk-wan-chai" },
+      "latitude": 22.2826, "longitude": 114.1731,
+      "venue": "홍콩컨벤션센터 (HKCEC)", "address": "香港灣仔港灣道1號 香港會議展覽中心",
+      "category": "exhibition",
+      "officialUrl": "https://www.artbasel.com/hong-kong",
+      "usualMonths": [3, 3],
+      "editions": [{ "start": "2027-03-25", "end": "2027-03-27", "source": "https://www.artbasel.com/hong-kong" }],
+      "description": "세계 각국 갤러리 200여 곳이 참가하는 아시아 최대급 현대미술 아트페어. 일반 관람일에는 표를 사서 누구나 들어갈 수 있습니다."
+    },
+    {
+      "id": "hk-flower-show",
+      "title": "Hong Kong Flower Show 香港花卉展覽",
+      "region": { "name": "Wan Chai", "code": "hk-wan-chai" },
+      "latitude": 22.2812, "longitude": 114.1891,
+      "venue": "코즈웨이베이 빅토리아 공원", "address": "香港銅鑼灣興發街1號 維多利亞公園",
+      "category": "exhibition",
+      "officialUrl": "https://www.lcsd.gov.hk/en/hkfs/",
+      "usualMonths": [3, 3],
+      "description": "봄마다 열흘 동안 빅토리아 공원을 테마 꽃 장식과 국내외 원예 출품작으로 채우는 꽃 전시회."
+    },
+    {
+      "id": "hk-cheung-chau-bun-festival",
+      "title": "Cheung Chau Bun Festival 長洲太平清醮",
+      "region": { "name": "Islands", "code": "hk-islands" },
+      "latitude": 22.2124, "longitude": 114.0279,
+      "venue": "청차우섬 북제묘 앞 놀이터", "address": "新界離島區長洲 北帝廟",
+      "category": "festival",
+      "officialUrl": "https://www.lcsd.gov.hk/CE/Museum/ICHO/en_US/web/icho/representative_list_cheungchau.html",
+      "usualMonths": [4, 5],
+      "description": "섬마을에 빵 탑을 쌓고 아이들을 꽃차에 태워 행진한 뒤, 자정의 빵 산 오르기로 마무리하는 국가급 무형문화유산 축제. 음력 4월 8일 무렵에 열립니다."
+    },
+    {
+      "id": "hk-tai-o-dragon-boat-water-parade",
+      "title": "Tai O Dragon Boat Water Parade 大澳端午龍舟遊涌",
+      "region": { "name": "Islands", "code": "hk-islands" },
+      "latitude": 22.2544, "longitude": 113.8642,
+      "venue": "란타우섬 타이오 수상가옥 마을 물길", "address": "新界離島區大嶼山 大澳",
+      "category": "festival",
+      "officialUrl": "https://www.lcsd.gov.hk/CE/Museum/ICHO/en_US/web/icho/representative_list_taio.html",
+      "usualMonths": [5, 6],
+      "description": "단오날 어민 단체들이 사당의 신상을 모신 배를 용선으로 끌고 수상가옥 사이 물길을 도는 의식."
+    },
+    {
+      "id": "hk-book-fair",
+      "title": "Hong Kong Book Fair 香港書展",
+      "region": { "name": "Wan Chai", "code": "hk-wan-chai" },
+      "latitude": 22.2826, "longitude": 114.1731,
+      "venue": "홍콩컨벤션센터 (HKCEC)", "address": "香港灣仔港灣道1號 香港會議展覽中心",
+      "category": "exhibition",
+      "officialUrl": "https://www.hktdc.com/event/hkbookfair/en",
+      "usualMonths": [7, 7],
+      "description": "여름방학마다 출판사 수백 곳이 컨벤션센터를 채우는 일주일짜리 대중 도서 박람회."
+    },
+    {
+      "id": "hk-ani-com-games",
+      "title": "Ani-Com & Games Hong Kong 香港動漫電玩節",
+      "region": { "name": "Wan Chai", "code": "hk-wan-chai" },
+      "latitude": 22.2826, "longitude": 114.1731,
+      "venue": "홍콩컨벤션센터 (HKCEC)", "address": "香港灣仔港灣道1號 香港會議展覽中心",
+      "category": "exhibition",
+      "officialUrl": "https://www.ani-com.hk/",
+      "usualMonths": [7, 8],
+      "description": "만화·애니메이션·게임 업체 부스와 코스프레 참가자들로 북적이는 홍콩 최대의 서브컬처 박람회."
+    },
+    {
+      "id": "hk-food-expo",
+      "title": "HKTDC Food Expo 美食博覽",
+      "region": { "name": "Wan Chai", "code": "hk-wan-chai" },
+      "latitude": 22.2826, "longitude": 114.1731,
+      "venue": "홍콩컨벤션센터 (HKCEC)", "address": "香港灣仔港灣道1號 香港會議展覽中心",
+      "category": "exhibition",
+      "officialUrl": "https://hkfoodexpo.hktdc.com/",
+      "usualMonths": [8, 8],
+      "description": "세계 각지의 먹거리를 맛보고 사 갈 수 있어 여름마다 가족 단위 시민이 몰리는 대중 식품 박람회."
+    },
+    {
+      "id": "hk-yu-lan-cultural-festival",
+      "title": "Yu Lan Cultural Festival 盂蘭文化節",
+      "region": { "name": "Wan Chai", "code": "hk-wan-chai" },
+      "latitude": 22.2812, "longitude": 114.1891,
+      "venue": "코즈웨이베이 빅토리아 공원", "address": "香港銅鑼灣興發街1號 維多利亞公園",
+      "category": "festival",
+      "officialUrl": "https://www.hkyulan.org/",
+      "usualMonths": [8, 9],
+      "description": "차오저우 출신 공동체가 음력 7월에 지내 온 제례를 공연과 체험 행사로 풀어낸 국가급 무형문화유산 축제."
+    },
+    {
+      "id": "hk-mid-autumn-lantern-carnival",
+      "title": "Mid-Autumn Lantern Carnival 中秋綵燈會",
+      "region": { "name": "Wan Chai", "code": "hk-wan-chai" },
+      "latitude": 22.2812, "longitude": 114.1891,
+      "venue": "코즈웨이베이 빅토리아 공원", "address": "香港銅鑼灣興發街1號 維多利亞公園",
+      "category": "festival",
+      "officialUrl": "https://www.cpo.gov.hk/event/en-mid-autumn-lantern-carnival-2026/",
+      "usualMonths": [9, 10],
+      "description": "중추절 무렵 빅토리아 공원을 대형 등불 조형물로 밝히고 무료 공연과 등불 수수께끼를 여는 달맞이 행사."
+    },
+    {
+      "id": "hk-tai-hang-fire-dragon-dance",
+      "title": "Tai Hang Fire Dragon Dance 大坑舞火龍",
+      "region": { "name": "Wan Chai", "code": "hk-wan-chai" },
+      "latitude": 22.2794, "longitude": 114.1931,
+      "venue": "타이항 마을 골목 (연화궁 앞)", "address": "香港銅鑼灣大坑 蓮花宮",
+      "category": "festival",
+      "officialUrl": "https://www.lcsd.gov.hk/CE/Museum/ICHO/en_US/web/icho/representative_list_taihang.html",
+      "usualMonths": [9, 10],
+      "description": "향을 꽂은 67m 짚 용이 연기를 뿜으며 골목을 누비는, 19세기부터 이어진 중추절 사흘 밤의 의식."
+    },
+    {
+      "id": "hk-wine-dine-festival",
+      "title": "Hong Kong Wine & Dine Festival 香港美酒佳餚巡禮",
+      "region": { "name": "Central and Western", "code": "hk-central-and-western" },
+      "latitude": 22.2839, "longitude": 114.1625,
+      "venue": "센트럴 하버프런트 이벤트 스페이스", "address": "香港中環龍和道9號 中環海濱活動空間",
+      "category": "festival",
+      "officialUrl": "https://www.discoverhongkong.com/eng/what-s-new/events.html",
+      "usualMonths": [10, 11],
+      "description": "하버 앞 야외 광장에 세계 와인 부스와 레스토랑 음식 노점이 늘어서는 가을 미식 축제."
+    },
+    {
+      "id": "hk-clockenflap",
+      "title": "Clockenflap Music & Arts Festival",
+      "region": { "name": "Central and Western", "code": "hk-central-and-western" },
+      "latitude": 22.2839, "longitude": 114.1625,
+      "venue": "센트럴 하버프런트 이벤트 스페이스", "address": "香港中環龍和道9號 中環海濱活動空間",
+      "category": "performance",
+      "officialUrl": "https://www.clockenflap.com/",
+      "usualMonths": [12, 12],
+      "editions": [{ "start": "2026-12-04", "end": "2026-12-06", "source": "https://www.clockenflap.com/" }],
+      "description": "센트럴 하버프런트에서 사흘 동안 국내외 음악가 수십 팀이 무대에 서는 홍콩 최대의 야외 음악 축제."
+    },
+    {
+      "id": "hk-winterfest",
+      "title": "Hong Kong WinterFest 香港繽紛冬日節",
+      "region": { "name": "Central and Western", "code": "hk-central-and-western" },
+      "latitude": 22.2818, "longitude": 114.1601,
+      "venue": "센트럴 황후상 광장", "address": "香港中環 皇后像廣場",
+      "category": "festival",
+      "officialUrl": "https://www.discoverhongkong.com/eng/events/hong-kong-winterfest.html",
+      "usualMonths": [11, 1],
+      "editions": [{ "start": "2026-11-18", "end": "2027-01-05", "source": "https://www.brandhk.gov.hk/en/mega-events/what%27s-on-in-hong-kong" }],
+      "description": "황후상 광장에 대형 크리스마스트리와 오두막 마켓이 들어서는 홍콩관광청의 연말 축제."
+    },
+    {
+      "id": "hk-new-year-countdown",
+      "title": "Hong Kong New Year Countdown 香港跨年倒數",
+      "region": { "name": "Yau Tsim Mong", "code": "hk-yau-tsim-mong" },
+      "latitude": 22.2941, "longitude": 114.1758,
+      "venue": "빅토리아 하버 (해변 관람 지점 여러 곳)", "address": "九龍尖沙咀 星光大道",
+      "category": "festival",
+      "officialUrl": "https://www.discoverhongkong.com/eng/what-s-new/events.html",
+      "usualMonths": [12, 12],
+      "editions": [{ "start": "2026-12-31", "end": "2026-12-31", "source": "https://www.scmp.com/news/hong-kong/society/article/3378206/hong-kong-ring-2027-dancing-robots-record-fireworks-countdown" }],
+      "description": "자정에 빅토리아 하버의 바지선과 고층 빌딩에서 불꽃이 터지며 새해를 맞는 카운트다운."
+    }
+  ]
+}

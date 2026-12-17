@@ -7,7 +7,7 @@ export const TAG_LABELS = {
   "contemporary-art": "현대미술", photo: "사진", painting: "회화", "street-art": "스트리트 아트", comics: "만화",
   literature: "문학", history: "역사", nature: "자연", walk: "도보 투어", kids: "어린이",
   food: "음식", fair: "박람회", "flea-market": "플리마켓", film: "영화", comedy: "코미디",
-  circus: "서커스", night: "야간", sport: "스포츠", science: "과학",
+  circus: "서커스", night: "야간", sport: "스포츠", science: "과학", "chinese-opera": "중국 전통극",
 } as const satisfies Record<string, string>;
 export type EventTag = keyof typeof TAG_LABELS;
 

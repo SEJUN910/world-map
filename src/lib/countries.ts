@@ -6,6 +6,8 @@ export const countries = {
   tw: { path: "/taiwan", name: "대만", english: "TAIWAN", iso: "TW", timezone: "Asia/Taipei", center: [120.9, 23.7] as [number, number], zoom: 6.4, bounds: [118, 21.8, 123, 26.5], boundary: "/assets/taiwan.json" },
   // Events come from Paris, so the page opens on the city; bounds cover metropolitan France.
   fr: { path: "/france", name: "프랑스", english: "FRANCE", iso: "FR", timezone: "Europe/Paris", center: [2.3522, 48.8566] as [number, number], zoom: 11.5, bounds: [-5.5, 41.3, 9.8, 51.2], boundary: "/assets/france.json" },
+  // Bounds take in the outlying islands (Po Toi, the Soko Islands); outline: Natural Earth 10m.
+  hk: { path: "/hongkong", name: "홍콩", english: "HONG KONG", iso: "HK", timezone: "Asia/Hong_Kong", center: [114.16, 22.33] as [number, number], zoom: 10.2, bounds: [113.8, 22.1, 114.5, 22.6], boundary: "/assets/hongkong.json" },
 } as const;
 export type CountryCode = keyof typeof countries;
 export const COUNTRY_CODES = Object.keys(countries) as [CountryCode, ...CountryCode[]];
