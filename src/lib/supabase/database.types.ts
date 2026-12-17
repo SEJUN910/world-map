@@ -355,6 +355,7 @@ export type Database = {
       recommended_events: { Args: { p_country: string; p_today: string; p_region?: string; p_category?: string; p_tag?: string; p_words?: string[]; p_limit?: number }; Returns: string[] };
       ranked_event_ids: { Args: { p_ids: string[]; p_day: string }; Returns: { id: string; ord: number }[] };
       category_counts: { Args: { p_country: string; p_today: string }; Returns: { category: string; n: number }[] };
+      theme_counts: { Args: { p_country: string; p_today: string; p_themes: Json }; Returns: { theme: string; n: number }[] };
       weather_cells: { Args: never; Returns: { cell_lat: number; cell_lon: number }[] };
       store_weather: { Args: { p_key: string; p_rows: Json }; Returns: number };
       now_picks: { Args: { p_country: string; p_today: string; p_until: string; p_limit?: number }; Returns: { id: string; when_code: string; weather: string | null; temp_max: number | null; setting: string }[] };
