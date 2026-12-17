@@ -14,7 +14,7 @@ const securityHeaders = [
   { key: "Content-Security-Policy", value: csp },
 ];
 
-// The first address. Once NEXT_PUBLIC_SITE_URL names another host (map.lukearound.com), every
+// The first address. Once NEXT_PUBLIC_SITE_URL names another host (lukearound.com), every
 // page here moves there for good. /api and /auth stay so Vercel Cron and sign-ins already under
 // way keep working. Evaluated at build time: changing the address needs a redeploy.
 const LEGACY_HOST = "lukemap.vercel.app";
