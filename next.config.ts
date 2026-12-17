@@ -1,6 +1,7 @@
 import type { NextConfig } from "next";
 import { buildCsp } from "./src/lib/csp";
 import { RESIZABLE_POSTER_HOSTS } from "./src/lib/poster-hosts";
+import { siteUrl } from "./src/lib/site";
 
 // headers() is evaluated at build time: changing MAP_TILE_URL or the Supabase URL needs a redeploy.
 const csp = buildCsp({ supabaseUrl: process.env.NEXT_PUBLIC_SUPABASE_URL, mapTileUrl: process.env.MAP_TILE_URL });
@@ -12,6 +13,12 @@ const securityHeaders = [
   { key: "Permissions-Policy", value: "camera=(), microphone=(), geolocation=(self)" },
   { key: "Content-Security-Policy", value: csp },
 ];
+
+// The first address. Once NEXT_PUBLIC_SITE_URL names another host (map.lukearound.com), every
+// page here moves there for good. /api and /auth stay so Vercel Cron and sign-ins already under
+// way keep working. Evaluated at build time: changing the address needs a redeploy.
+const LEGACY_HOST = "lukemap.vercel.app";
+const movedFromLegacy = new URL(siteUrl).host !== LEGACY_HOST && siteUrl.startsWith("https://");
 
 const config: NextConfig = {
   poweredByHeader: false,
@@ -29,6 +36,9 @@ const config: NextConfig = {
     imageSizes: [192],
     deviceSizes: [384],
     minimumCacheTTL: 2_678_400,
+  },
+  async redirects() {
+    return movedFromLegacy ? [{ source: "/:path((?!api/|auth/).*)", has: [{ type: "host" as const, value: LEGACY_HOST }], destination: `${siteUrl}/:path`, permanent: true }] : [];
   },
   async headers() {
     return [{ source: "/(.*)", headers: securityHeaders }];

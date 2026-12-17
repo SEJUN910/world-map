@@ -16,7 +16,7 @@ const bare = (url) => { const parsed = new URL(url); parsed.search = ""; return 
 
 async function commons(file) {
   const query = new URLSearchParams({ action: "query", titles: file, prop: "imageinfo", iiprop: "url|extmetadata|size", iiurlwidth: "640", redirects: "1", format: "json", formatversion: "2" });
-  const response = await fetch(`https://commons.wikimedia.org/w/api.php?${query}`, { headers: { "User-Agent": "lukemap-church-history/1.0 (https://lukemap.vercel.app)" }, signal: AbortSignal.timeout(20_000) });
+  const response = await fetch(`https://commons.wikimedia.org/w/api.php?${query}`, { headers: { "User-Agent": "lukemap-church-history/1.0 (https://map.lukearound.com)" }, signal: AbortSignal.timeout(20_000) });
   if (!response.ok) throw new Error(`Commons ${response.status}`);
   const page = (await response.json()).query?.pages?.[0];
   const info = page?.imageinfo?.[0];
