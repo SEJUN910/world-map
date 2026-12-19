@@ -22,7 +22,7 @@ const { normalizeDiscoveryFilters } = await import(discoveryFilters);
 const { translate } = await import(i18n);
 let source = await file("seo");
 for (const [name, value] of [["./i18n",i18n],["./site",site],["./countries",countries],["./events",events],["./discovery-filters",discoveryFilters],["./event-themes",eventThemes]]) source = source.replace(JSON.stringify(name), JSON.stringify(value));
-const { pageMetadata, localizedPath, eventStructuredData, serializeJsonLd, collectionStructuredData, sitemapEntry, sitemapUrl, eventDescription, pageTopic, explorerHeading, topicInSeason, sitemapTopics, topicFilters, regionPath, breadcrumbData } = await import(compile(source));
+const { pageMetadata, localizedPath, eventStructuredData, serializeJsonLd, collectionStructuredData, sitemapEntry, sitemapUrl, eventDescription, pageTopic, explorerHeading, topicInSeason, sitemapTopics, topicFilters, regionPath, breadcrumbData, eventPrices, organizerName } = await import(compile(source));
 test("canonical language/event/page URLs stay distinct and share reciprocal alternates", () => {
   const metadata = pageMetadata({ title:"Events",description:"Explore",path:"/korea",locale:"en",values:{page:2} });
   assert.equal(metadata.alternates.canonical,"https://festiva.test/korea?page=2&lang=en");
@@ -126,4 +126,37 @@ test("district pages: encoded paths under the 시·도, place names in headings,
   assert.deepEqual(crumbs.itemListElement.map((item) => item.name), ["루크맵", "SOUTH KOREA", "서울특별시", "종로구"]);
   assert.equal(crumbs.itemListElement[3].item, "https://festiva.test/regions/%EC%84%9C%EC%9A%B8%ED%8A%B9%EB%B3%84%EC%8B%9C/%EC%A2%85%EB%A1%9C%EA%B5%AC?lang=ko");
   assert.equal(breadcrumbData("kr", "ko").itemListElement.length, 2);
+});
+
+test("organizer and offers come only from what the feed states", () => {
+  const base = { id:"11111111-1111-4111-8111-111111111111", countryCode:"kr", title:"강릉 단오제", description:"", startDate:"2027-06-01", endDate:"2027-06-08", address:"강원특별자치도 강릉시 단오장길 1", venue:"단오장", region:"강원특별자치도", latitude:37.75, longitude:128.9, officialUrl:"https://www.danojefestival.or.kr/" };
+  const plain = eventStructuredData(base, "ko");
+  assert.equal(plain.organizer, undefined);
+  assert.equal(plain.offers, undefined);
+  assert.equal(plain.performer, undefined);
+  const full = eventStructuredData({ ...base, organizer:"강릉시, (재)강릉단오제위원회 033-641-1593", priceInfo:"성인 5,000원 / 청소년 3천원 / 7세 이하 무료" }, "ko");
+  assert.deepEqual(full.organizer, { "@type":"Organization", name:"강릉시, (재)강릉단오제위원회" });
+  assert.deepEqual(full.offers.map((offer) => offer.price), [0, 3000, 5000]);
+  assert.ok(full.offers.every((offer) => offer.priceCurrency === "KRW" && offer.url === "https://www.danojefestival.or.kr/"));
+  const free = eventStructuredData({ ...base, officialUrl:"", priceInfo:"무료" }, "ko");
+  assert.deepEqual(free.offers, { "@type":"Offer", price:0, priceCurrency:"KRW", url:free.url });
+});
+test("prices need their currency next to them", () => {
+  assert.deepEqual(eventPrices("1만원", "KRW"), [10000]);
+  assert.deepEqual(eventPrices("1만 5천원 (현장 2만원)", "KRW"), [15000, 20000]);
+  assert.deepEqual(eventPrices("무료 (사전 예약)", "KRW"), [0]);
+  assert.deepEqual(eventPrices("무료(일부 체험 유료)", "KRW"), []);
+  assert.deepEqual(eventPrices("무료 주차, 입장료 8,000원", "KRW"), [8000]);
+  assert.deepEqual(eventPrices("2027년 5월 3일 10시, 만 7세 이상", "KRW"), []);
+  assert.deepEqual(eventPrices("유료", "KRW"), []);
+  assert.deepEqual(eventPrices("-", "KRW"), []);
+  assert.deepEqual(eventPrices("gratuit — Entrée libre", "EUR"), [0]);
+  assert.deepEqual(eventPrices("payant — Plein tarif : 12,50 €, réduit 8 €", "EUR"), [8, 12.5]);
+  assert.deepEqual(eventPrices("$280, $220, $160", "HKD"), [160, 220, 280]);
+  assert.deepEqual(eventPrices("Free admission", "HKD"), [0]);
+  assert.deepEqual(eventPrices("免費", "TWD"), [0]);
+  assert.deepEqual(eventPrices("全票 NT$1,200、優待票 600元", "TWD"), [600, 1200]);
+  assert.deepEqual(eventPrices("100 baht", "THB"), []);
+  assert.equal(organizerName(" - "), "");
+  assert.equal(organizerName("<b>Leisure and Cultural Services Department</b>"), "Leisure and Cultural Services Department");
 });

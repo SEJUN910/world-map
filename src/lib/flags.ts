@@ -38,6 +38,11 @@ const FLAGS: Record<CountryCode, string> = {
     + `<g fill="#de2910">${[0, 1, 2, 3, 4].map((petal) => `<polygon points="${star(53, 31, 5, 3.2, 1.3)}" transform="rotate(${petal * 72} 50 50)"/>`).join("")}</g>`,
   // Red, white, blue (double width), white, red.
   th: `<rect width="100" height="100" fill="#a51931"/><rect y="16.7" width="100" height="66.6" fill="#f4f5f8"/><rect y="33.3" width="100" height="33.4" fill="#2d2a4a"/>`,
+  // Blue over red, a white triangle at the hoist with the eight-rayed sun and three stars
+  // (the triangle is shortened so it reads inside the round crop).
+  ph: `<rect width="100" height="50" fill="#0038a8"/><rect y="50" width="100" height="50" fill="#ce1126"/><polygon points="0,0 58,50 0,100" fill="#fff"/>`
+    + `<g fill="#fcd116"><circle cx="20" cy="50" r="6"/>${[0, 1, 2, 3, 4, 5, 6, 7].map((ray) => `<polygon points="20,37 18.4,43.5 21.6,43.5" transform="rotate(${ray * 45} 20 50)"/>`).join("")}`
+    + `<polygon points="${star(9, 14, 5, 4.5, 1.8)}"/><polygon points="${star(9, 86, 5, 4.5, 1.8)}"/><polygon points="${star(45, 50, 5, 4.5, 1.8)}"/></g>`,
 };
 
 /** The country's round flag as an SVG document (100×100, clipped to a circle). */

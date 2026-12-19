@@ -106,6 +106,8 @@ async function mapEvents(
     sourceReferenceDate: row.source_reference_date,
     sourceImageLicense: row.source_image_license,
     sourceImageCredit: row.source_image_credit ?? null,
+    organizer: row.organizer ?? null,
+    priceInfo: row.price_info ?? null,
     category: isEventCategory(row.category) ? row.category : "other",
     tags: row.tags ?? [],
     majorFestival: row.major_festival ?? null,

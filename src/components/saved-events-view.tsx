@@ -53,6 +53,7 @@ export function SavedEventsView({ active, ended, unavailableIds, member }: {
         <Link className="button button-secondary" href="/france">{t("프랑스 행사 둘러보기")}</Link>
         <Link className="button button-secondary" href="/hongkong">{t("홍콩 행사 둘러보기")}</Link>
         <Link className="button button-secondary" href="/thailand">{t("태국 행사 둘러보기")}</Link>
+        <Link className="button button-secondary" href="/philippines">{t("필리핀 행사 둘러보기")}</Link>
       </div>
     </div>}
     {!!past.length && <section aria-labelledby="saved-ended" className="saved-page__ended">

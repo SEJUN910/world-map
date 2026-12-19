@@ -22,6 +22,7 @@ const syncedAt = new Date().toISOString();
 const skipped = new Map();
 function skip(reason) { skipped.set(reason, (skipped.get(reason) || 0) + 1); return null; }
 const clean = (value) => typeof value === "string" ? value.trim() : "";
+const cut = (value, max) => Array.from(value).length <= max ? value : `${Array.from(value).slice(0, max - 1).join("").trimEnd()}…`;
 const slug = (value) => clean(value).normalize("NFKC").toLowerCase().replace(/[^\p{L}\p{N}]+/gu, "-").replace(/^-|-$/g, "").slice(0, 80) || "event";
 function date(value) {
   const v = clean(value).slice(0, 8);
@@ -117,6 +118,9 @@ async function buildEvent(item) {
     title, slug: slug(title), description: plainText(common.overview).slice(0, 3000),
     region, region_code: slug(region), venue, address, latitude, longitude,
     start_date: startDate, end_date: endDate, official_url: website(extra.eventhomepage) || website(common.homepage),
+    // 주최자 and 이용요금, for the event's structured data (organizer, offers).
+    organizer: cut(plainText(extra.sponsor1).replace(/\s+/g, " "), 200) || null,
+    price_info: cut(plainText(extra.usetimefestival).replace(/\s+/g, " "), 500) || null,
   };
 }
 async function main() {
