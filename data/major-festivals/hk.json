@@ -25,6 +25,39 @@
       "description": "음력설 이튿날 밤 빅토리아 하버 위로 20분 넘게 불꽃이 터지는 새해 행사."
     },
     {
+      "id": "hk-che-kung-festival",
+      "title": "Che Kung Festival 車公誕",
+      "region": { "name": "Sha Tin", "code": "hk-sha-tin" },
+      "latitude": 22.3727, "longitude": 114.1784,
+      "venue": "사틴 타이와이 차공묘", "address": "7 Che Kung Miu Road, Tai Wai, Sha Tin, New Territories",
+      "category": "festival",
+      "officialUrl": "https://www.discoverhongkong.com/uk/place-to-go/culture/che-kung-temple.html",
+      "usualMonths": [1, 2],
+      "description": "음력 설 무렵 사틴 차공묘에서 열리는 차공 탄신 축제. 전통 공연과 먹거리 노점이 들어서고, 많은 참배객이 행운을 비는 바람개비(풍차)를 돌립니다."
+    },
+    {
+      "id": "hk-lam-tsuen-well-wishing-festival",
+      "title": "Lam Tsuen Well-wishing Festival 林村許願節",
+      "region": { "name": "Tai Po", "code": "hk-tai-po" },
+      "latitude": 22.4566, "longitude": 114.1435,
+      "venue": "타이포 림춘 소원나무 광장", "address": "Lam Tsuen Heung Kung Sho Road, Lam Tsuen, Tai Po, New Territories",
+      "category": "festival",
+      "officialUrl": "https://www.info.gov.hk/gia/general/202501/17/P2025011700475.htm",
+      "usualMonths": [1, 2],
+      "description": "소원나무로 유명한 타이포 림춘에서 음력 설 연휴에 열리는 소원 축제. 새해 소원을 빌러 오는 방문객이 많아 축제 기간에는 주변 도로가 보행자 구역으로 바뀝니다."
+    },
+    {
+      "id": "hk-victoria-park-lunar-new-year-fair",
+      "title": "Victoria Park Lunar New Year Fair 維多利亞公園年宵市場",
+      "region": { "name": "Wan Chai", "code": "hk-wan-chai" },
+      "latitude": 22.282, "longitude": 114.188,
+      "venue": "코즈웨이베이 빅토리아 공원", "address": "Victoria Park, Causeway Bay, Hong Kong Island",
+      "category": "festival",
+      "officialUrl": "https://news.gov.hk/eng/2025/10/20251030/20251030_174506_250.html",
+      "usualMonths": [1, 2],
+      "description": "음력 설 직전 며칠 동안 빅토리아 공원에 400여 개 노점이 들어서는 설맞이 시장. 생화·화분 같은 '습한 물건'과 장식품·잡화 같은 '마른 물건', 간식거리를 팔아 설 준비를 하는 인파로 붐빕니다."
+    },
+    {
       "id": "hk-arts-festival",
       "title": "Hong Kong Arts Festival 香港藝術節",
       "region": { "name": "Yau Tsim Mong", "code": "hk-yau-tsim-mong" },
@@ -59,6 +92,17 @@
       "description": "봄마다 열흘 동안 빅토리아 공원을 테마 꽃 장식과 국내외 원예 출품작으로 채우는 꽃 전시회."
     },
     {
+      "id": "hk-ap-lei-chau-hung-shing-festival",
+      "title": "Hung Shing Festival 洪聖誕",
+      "region": { "name": "Southern", "code": "hk-southern" },
+      "latitude": 22.2445, "longitude": 114.153,
+      "venue": "압레이차우 홍성묘", "address": "Hung Shing Temple, Ap Lei Chau, Hong Kong Island",
+      "category": "festival",
+      "officialUrl": "https://www.discoverhongkong.com/eng/events/chinese-festivals.html",
+      "usualMonths": [3, 4],
+      "description": "바다의 신 홍성의 탄신(음력 2월 13일)을 기리는 전통 축제. 압레이차우 홍성묘 일대에서 탄신을 축하하는 의식과 행사가 열립니다."
+    },
+    {
       "id": "hk-cheung-chau-bun-festival",
       "title": "Cheung Chau Bun Festival 長洲太平清醮",
       "region": { "name": "Islands", "code": "hk-islands" },
@@ -70,6 +114,72 @@
       "description": "섬마을에 빵 탑을 쌓고 아이들을 꽃차에 태워 행진한 뒤, 자정의 빵 산 오르기로 마무리하는 국가급 무형문화유산 축제. 음력 4월 8일 무렵에 열립니다."
     },
     {
+      "id": "hk-joss-house-bay-tin-hau-festival",
+      "title": "Tin Hau Festival at Joss House Bay 大廟灣天后誕",
+      "region": { "name": "Sai Kung", "code": "hk-sai-kung" },
+      "latitude": 22.2741, "longitude": 114.2895,
+      "venue": "사이쿵 대묘만(조스하우스베이) 천후고묘", "address": "Tin Hau Temple, Joss House Bay, Sai Kung, New Territories",
+      "category": "festival",
+      "officialUrl": "https://discoverhongkong.com/vn/what-s-new/events/detail.id83581.html",
+      "usualMonths": [4, 5],
+      "description": "바다의 여신 천후의 탄신(음력 3월 22~23일)을 홍콩에서 가장 오래되고 큰 천후묘인 '대묘'에서 기리는 축제. 신을 모시는 의식이 열리고 노스포인트에서 특별 페리가 운항하며, 입장은 무료입니다."
+    },
+    {
+      "id": "hk-yuen-long-tin-hau-procession",
+      "title": "Yuen Long Shap Pat Heung Tin Hau Festival Procession 元朗十八鄉天后誕巡遊",
+      "region": { "name": "Yuen Long", "code": "hk-yuen-long" },
+      "latitude": 22.44, "longitude": 114.039,
+      "venue": "위엔롱 시내 및 십팔향 대수하 천후고묘", "address": "Tai Shu Ha Tin Hau Temple, Shap Pat Heung, Yuen Long, New Territories",
+      "category": "festival",
+      "officialUrl": "https://discoverhongkong.com/vn/what-s-new/events/detail.id83516.html",
+      "usualMonths": [4, 5],
+      "description": "1963년부터 이어진 홍콩 최대급 천후 탄신 행사로, 국가급 무형문화유산에 올라 있습니다. 음력 3월 23일 십팔향 마을 단체들이 꽃패(화포) 행렬과 용춤·사자춤을 선보이며 위엔롱 시내를 행진하고, 관람은 무료입니다."
+    },
+    {
+      "id": "hk-cha-kwo-ling-tin-hau-festival",
+      "title": "Cha Kwo Ling Tin Hau Festival 茶果嶺天后寶誕",
+      "region": { "name": "Kwun Tong", "code": "hk-kwun-tong" },
+      "latitude": 22.2985, "longitude": 114.2305,
+      "venue": "쿤통 차궈링 마을 천후궁 일대", "address": "Cha Kwo Ling, Kwun Tong, Kowloon",
+      "category": "festival",
+      "officialUrl": "https://discoverhongkong.com/vn/what-s-new/events/detail.id83580.%E8%8C%B6%E6%9E%9C%E5%B2%AD%E5%A4%A9%E5%90%8E%E5%AE%9D%E8%AF%9E.html",
+      "usualMonths": [4, 5],
+      "description": "옛 채석 마을 차궈링 주민회가 해마다 음력 3월 23일에 여는 천후 탄신 축제. 광둥 오페라 공연과 신맞이 의식, 용춤·사자춤이 펼쳐지며 입장은 무료입니다."
+    },
+    {
+      "id": "hk-tam-kung-festival",
+      "title": "Tam Kung Festival 譚公誕",
+      "region": { "name": "Eastern", "code": "hk-eastern" },
+      "latitude": 22.281, "longitude": 114.23,
+      "venue": "샤우케이완 담공묘", "address": "Tam Kung Temple, Shau Kei Wan, Hong Kong Island",
+      "category": "festival",
+      "officialUrl": "https://www.discoverhongkong.com/eng/events/festival-birthday-hung-shing.html",
+      "usualMonths": [4, 5],
+      "description": "어민들이 섬기는 바다의 신 담공의 탄신(음력 4월 8일)을 기리는 축제. 1905년에 세워진 샤우케이완 담공묘 일대에서 사자춤과 거리 행렬이 열립니다."
+    },
+    {
+      "id": "hk-po-lin-buddhas-birthday",
+      "title": "Buddha's Birthday at Po Lin Monastery 寶蓮禪寺佛誕",
+      "region": { "name": "Islands", "code": "hk-islands" },
+      "latitude": 22.2556, "longitude": 113.9056,
+      "venue": "란타우섬 응옹핑 보련선사(천단대불)", "address": "Po Lin Monastery, Ngong Ping, Lantau Island",
+      "category": "festival",
+      "officialUrl": "https://www.discoverhongkong.com/eng/events/festival-birthday-hung-shing.html",
+      "usualMonths": [4, 5],
+      "description": "음력 4월 8일 부처님 오신 날에 천단대불이 있는 보련선사에서 열리는 욕불(관불) 의식. 신도와 방문객이 불상을 씻으며 마음을 깨끗이 하는 의식에 참여합니다."
+    },
+    {
+      "id": "hk-international-film-festival",
+      "title": "Hong Kong International Film Festival 香港國際電影節",
+      "region": { "name": "Yau Tsim Mong", "code": "hk-yau-tsim-mong" },
+      "latitude": 22.2937, "longitude": 114.1701,
+      "venue": "홍콩문화센터 등 시내 여러 극장", "address": "Hong Kong Cultural Centre, 10 Salisbury Road, Tsim Sha Tsui, Kowloon",
+      "category": "festival",
+      "officialUrl": "https://www.info.gov.hk/gia/general/202604/01/P2026040100252.htm",
+      "usualMonths": [4, 4],
+      "description": "반세기 역사를 지닌 홍콩의 대표 국제 영화제. 매년 봄 약 2주 동안 홍콩문화센터 등 시내 극장에서 세계 각국 영화가 상영됩니다."
+    },
+    {
       "id": "hk-tai-o-dragon-boat-water-parade",
       "title": "Tai O Dragon Boat Water Parade 大澳端午龍舟遊涌",
       "region": { "name": "Islands", "code": "hk-islands" },
@@ -79,6 +189,39 @@
       "officialUrl": "https://www.lcsd.gov.hk/CE/Museum/ICHO/en_US/web/icho/representative_list_taio.html",
       "usualMonths": [5, 6],
       "description": "단오날 어민 단체들이 사당의 신상을 모신 배를 용선으로 끌고 수상가옥 사이 물길을 도는 의식."
+    },
+    {
+      "id": "hk-stanley-dragon-boat-championships",
+      "title": "Stanley International Dragon Boat Championships 赤柱國際龍舟錦標賽",
+      "region": { "name": "Southern", "code": "hk-southern" },
+      "latitude": 22.2203, "longitude": 114.2142,
+      "venue": "스탠리 메인 비치", "address": "Stanley Main Beach, Stanley, Hong Kong Island",
+      "category": "festival",
+      "officialUrl": "https://www.dragonboat.org.hk/en/%E8%B5%A4%E6%9F%B1%E5%9C%8B%E9%9A%9B%E9%BE%8D%E8%88%9F%E9%8C%A6%E6%A8%99%E8%B3%BD",
+      "usualMonths": [5, 6],
+      "description": "단오절 당일 스탠리 메인 비치 앞바다에서 열리는 용선 경주 대회. 270m 코스에서 국내외 팀들이 하루 종일 경주를 펼치고 해변에서 응원할 수 있습니다."
+    },
+    {
+      "id": "hk-sha-tin-dragon-boat-race",
+      "title": "Sha Tin Dragon Boat Race 沙田龍舟競賽",
+      "region": { "name": "Sha Tin", "code": "hk-sha-tin" },
+      "latitude": 22.382, "longitude": 114.192,
+      "venue": "사틴 싱문강", "address": "Shing Mun River, Sha Tin, New Territories",
+      "category": "festival",
+      "officialUrl": "https://www.td.gov.hk/en/traffic_notices/index_id_86756.html",
+      "usualMonths": [5, 6],
+      "description": "단오절 무렵 사틴 시내를 가로지르는 싱문강에서 열리는 지역 용선 경주. 강을 따라 늘어선 산책로에서 경기를 지켜볼 수 있습니다."
+    },
+    {
+      "id": "hk-international-dragon-boat-races",
+      "title": "Hong Kong International Dragon Boat Races 香港國際龍舟邀請賽",
+      "region": { "name": "Yau Tsim Mong", "code": "hk-yau-tsim-mong" },
+      "latitude": 22.2934, "longitude": 114.1745,
+      "venue": "침사추이 프롬나드 앞 빅토리아 하버", "address": "Tsim Sha Tsui Promenade, Kowloon",
+      "category": "festival",
+      "officialUrl": "https://www.discoverhongkong.com/us/what-s-new/events/dragon-boat-races.html",
+      "usualMonths": [6, 6],
+      "description": "빅토리아 하버에서 세계 정상급 팀들이 이틀간 겨루는 국제 용선 대회와 함께 열리는 축제. 침사추이 프롬나드와 스타의 거리에 먹거리 골목, 맥주 정원, 공연 무대가 들어섭니다."
     },
     {
       "id": "hk-book-fair",
@@ -158,18 +301,6 @@
       "description": "하버 앞 야외 광장에 세계 와인 부스와 레스토랑 음식 노점이 늘어서는 가을 미식 축제."
     },
     {
-      "id": "hk-clockenflap",
-      "title": "Clockenflap Music & Arts Festival",
-      "region": { "name": "Central and Western", "code": "hk-central-and-western" },
-      "latitude": 22.2839, "longitude": 114.1625,
-      "venue": "센트럴 하버프런트 이벤트 스페이스", "address": "香港中環龍和道9號 中環海濱活動空間",
-      "category": "performance",
-      "officialUrl": "https://www.clockenflap.com/",
-      "usualMonths": [12, 12],
-      "editions": [{ "start": "2026-12-04", "end": "2026-12-06", "source": "https://www.clockenflap.com/" }],
-      "description": "센트럴 하버프런트에서 사흘 동안 국내외 음악가 수십 팀이 무대에 서는 홍콩 최대의 야외 음악 축제."
-    },
-    {
       "id": "hk-winterfest",
       "title": "Hong Kong WinterFest 香港繽紛冬日節",
       "region": { "name": "Central and Western", "code": "hk-central-and-western" },
@@ -180,6 +311,18 @@
       "usualMonths": [11, 1],
       "editions": [{ "start": "2026-11-18", "end": "2027-01-05", "source": "https://www.brandhk.gov.hk/en/mega-events/what%27s-on-in-hong-kong" }],
       "description": "황후상 광장에 대형 크리스마스트리와 오두막 마켓이 들어서는 홍콩관광청의 연말 축제."
+    },
+    {
+      "id": "hk-clockenflap",
+      "title": "Clockenflap Music & Arts Festival",
+      "region": { "name": "Central and Western", "code": "hk-central-and-western" },
+      "latitude": 22.2839, "longitude": 114.1625,
+      "venue": "센트럴 하버프런트 이벤트 스페이스", "address": "香港中環龍和道9號 中環海濱活動空間",
+      "category": "performance",
+      "officialUrl": "https://www.clockenflap.com/",
+      "usualMonths": [12, 12],
+      "editions": [{ "start": "2026-12-04", "end": "2026-12-06", "source": "https://www.clockenflap.com/" }],
+      "description": "센트럴 하버프런트에서 사흘 동안 국내외 음악가 수십 팀이 무대에 서는 홍콩 최대의 야외 음악 축제."
     },
     {
       "id": "hk-new-year-countdown",

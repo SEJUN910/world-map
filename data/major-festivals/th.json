@@ -22,6 +22,51 @@
       "description": "설을 맞은 방콕 차이나타운 큰길이 붉은 등과 사자춤, 먹거리 노점으로 가득 차는 태국 최대의 춘절 거리 축제. 날짜는 음력설 무렵입니다."
     },
     {
+      "id": "th-bo-sang-umbrella-festival",
+      "title": "Bo Sang Umbrella and Sankamphaeng Handicrafts Festival งานเทศกาลร่มบ่อสร้างและหัตถกรรมสันกำแพง",
+      "region": {
+        "name": "Chiang Mai",
+        "code": "th-chiang-mai"
+      },
+      "latitude": 18.766,
+      "longitude": 99.081,
+      "venue": "보상 우산 마을 일대",
+      "address": "Bo Sang, San Kamphaeng, Chiang Mai",
+      "category": "festival",
+      "officialUrl": "https://tatnews.org/?p=53331",
+      "usualMonths": [
+        1,
+        1
+      ],
+      "description": "수공예 종이우산으로 유명한 보상 마을의 연례 축제. 집과 상점마다 우산과 등불이 걸리고, 우산을 든 자전거 퍼레이드와 우산 디자인 경연, 공연과 먹거리 장터가 열립니다."
+    },
+    {
+      "id": "th-bangkok-design-week",
+      "title": "Bangkok Design Week เทศกาลงานออกแบบกรุงเทพฯ",
+      "region": {
+        "name": "Bangkok",
+        "code": "th-bangkok"
+      },
+      "latitude": 13.73,
+      "longitude": 100.515,
+      "venue": "짜런끄룽–딸랏너이 등 방콕 창의 지구 곳곳",
+      "address": "Charoen Krung, Bang Rak, Bangkok",
+      "category": "festival",
+      "officialUrl": "https://www.bangkokdesignweek.com/en/bkkdw2027/about",
+      "usualMonths": [
+        1,
+        2
+      ],
+      "editions": [
+        {
+          "start": "2027-02-18",
+          "end": "2027-02-28",
+          "source": "https://www.bangkokdesignweek.com/en/bkkdw2027/about"
+        }
+      ],
+      "description": "방콕의 오래된 동네와 창의 지구 곳곳을 전시·설치미술·워크숍·마켓으로 채우는 디자인 축제. 창조경제진흥원(CEA)이 주최합니다."
+    },
+    {
       "id": "th-chiang-mai-flower-festival",
       "title": "Chiang Mai Flower Festival งานมหกรรมไม้ดอกไม้ประดับเชียงใหม่",
       "region": {
@@ -39,6 +84,196 @@
         2
       ],
       "description": "북부의 겨울 꽃이 절정일 때 꽃으로 덮은 꽃차가 구시가를 행진하고, 공원에서 화훼 전시가 열리는 50년 된 축제. 보통 2월 첫째 주말입니다."
+    },
+    {
+      "id": "th-singha-park-balloon-fiesta",
+      "title": "Singha Park International Balloon Fiesta เทศกาลบอลลูนนานาชาติสิงห์ปาร์ค เชียงราย",
+      "region": {
+        "name": "Chiang Rai",
+        "code": "th-chiang-rai"
+      },
+      "latitude": 19.8655,
+      "longitude": 99.7535,
+      "venue": "싱하 파크 치앙라이",
+      "address": "Singha Park, Mueang Chiang Rai, Chiang Rai",
+      "category": "festival",
+      "officialUrl": "https://thailand.go.th/event-detail/singha-park-international-balloon-fiesta-2026",
+      "usualMonths": [
+        2,
+        2
+      ],
+      "description": "세계 각국의 열기구 30여 대가 치앙라이 싱하 파크 하늘을 수놓는 국제 열기구 축제. 밤에 열기구를 밝히는 나이트 글로 쇼와 콘서트, 야외 콘 공연이 함께 열립니다."
+    },
+    {
+      "id": "th-sukhothai-phra-mae-ya-festival",
+      "title": "Phra Mae Ya Worship Festival งานสักการะพระแม่ย่า สุโขทัย",
+      "region": {
+        "name": "Sukhothai",
+        "code": "th-sukhothai"
+      },
+      "latitude": 17.0075,
+      "longitude": 99.8235,
+      "venue": "프라매야 사당 (차롯위티통 로드)",
+      "address": "Charot Withi Thong Road, Mueang Sukhothai, Sukhothai",
+      "category": "festival",
+      "officialUrl": "https://www.tatnews.org/2026/01/february-2026-festivals-and-events-in-thailand/",
+      "usualMonths": [
+        2,
+        2
+      ],
+      "description": "수코타이 시내 프라매야 사당에서 해마다 열리는 참배 축제. 사당 앞에서 제례와 함께 공연과 장터가 열흘가량 이어집니다."
+    },
+    {
+      "id": "th-king-narai-reign-fair",
+      "title": "King Narai Reign Fair งานแผ่นดินสมเด็จพระนารายณ์มหาราช",
+      "region": {
+        "name": "Lop Buri",
+        "code": "th-lop-buri"
+      },
+      "latitude": 14.7998,
+      "longitude": 100.6097,
+      "venue": "프라나라이 랏차니웻 궁전",
+      "address": "Phra Narai Ratchaniwet, Mueang Lop Buri, Lop Buri",
+      "category": "festival",
+      "officialUrl": "https://www.tatnews.org/2026/01/february-2026-festivals-and-events-in-thailand/",
+      "usualMonths": [
+        2,
+        2
+      ],
+      "description": "아유타야 시대 나라이 대왕의 치세를 기리는 롭부리의 연례 축제(2026년 제38회). 나라이 왕궁 프라나라이 랏차니웻 일대에서 열흘간 열립니다."
+    },
+    {
+      "id": "th-phra-nakhon-khiri-fair",
+      "title": "Phra Nakhon Khiri Fair งานพระนครคีรี-เมืองเพชร",
+      "region": {
+        "name": "Phetchaburi",
+        "code": "th-phetchaburi"
+      },
+      "latitude": 13.11,
+      "longitude": 99.939,
+      "venue": "프라나콘키리 역사공원(카오왕) 일대",
+      "address": "Phra Nakhon Khiri Historical Park, Mueang Phetchaburi, Phetchaburi",
+      "category": "festival",
+      "officialUrl": "https://www.tatnews.org/2026/01/february-2026-festivals-and-events-in-thailand/",
+      "usualMonths": [
+        2,
+        3
+      ],
+      "description": "언덕 위 왕궁 유적 카오왕(프라나콘키리 역사공원)과 주변에서 열리는 펫차부리의 연례 축제(2026년 제39회). 2월 말부터 3월 초까지 열흘간 이어집니다."
+    },
+    {
+      "id": "th-hae-pha-khuen-that",
+      "title": "Hae Pha Khuen That Festival ประเพณีแห่ผ้าขึ้นธาตุ",
+      "region": {
+        "name": "Nakhon Si Thammarat",
+        "code": "th-nakhon-si-thammarat"
+      },
+      "latitude": 8.4116,
+      "longitude": 99.9666,
+      "venue": "왓 프라마하탓 워라마하위한",
+      "address": "Wat Phra Mahathat Woramahawihan, Mueang Nakhon Si Thammarat, Nakhon Si Thammarat",
+      "category": "festival",
+      "officialUrl": "https://thailand.go.th/event-detail/011_034",
+      "usualMonths": [
+        2,
+        3
+      ],
+      "description": "마카부차 무렵 긴 천을 들고 행진해 부처님 사리를 모신 대탑 기단에 두르는 나콘시탐마랏의 전통 의식. 촛불 행렬과 남부 디저트 장터, 문화 공연이 함께 열립니다."
+    },
+    {
+      "id": "th-trang-underwater-wedding",
+      "title": "Trang Underwater Wedding Ceremony พิธีวิวาห์ใต้สมุทร ตรัง",
+      "region": {
+        "name": "Trang",
+        "code": "th-trang"
+      },
+      "latitude": 7.488,
+      "longitude": 99.314,
+      "venue": "핫짜오마이 국립공원 해변 (꼬끄라단 앞바다)",
+      "address": "Hat Chao Mai National Park, Sikao, Trang",
+      "category": "festival",
+      "officialUrl": "https://www.tatnews.org/2025/02/love-wins-in-trang-thailands-iconic-underwater-wedding-celebrates-equality/",
+      "usualMonths": [
+        2,
+        2
+      ],
+      "description": "1996년부터 밸런타인데이 무렵 안다만 해 바닷속에서 커플들이 혼인 서약을 하는 뜨랑의 이색 행사. 모래 붓기 의식과 시내 카니발 퍼레이드도 함께 열립니다."
+    },
+    {
+      "id": "th-poy-sang-long",
+      "title": "Poy Sang Long Festival ประเพณีปอยส่างลอง",
+      "region": {
+        "name": "Mae Hong Son",
+        "code": "th-mae-hong-son"
+      },
+      "latitude": 19.3015,
+      "longitude": 97.969,
+      "venue": "매홍손 시내 사원들과 마을 중심 도로",
+      "address": "Mueang Mae Hong Son, Mae Hong Son",
+      "category": "festival",
+      "officialUrl": "https://www.thailand.go.th/event-detail/011_047",
+      "usualMonths": [
+        3,
+        4
+      ],
+      "description": "따이야이(샨)족 소년들이 왕자처럼 화려하게 차려입고 사미승 출가를 하는 매홍손의 대표 불교 의례. 삭발식과 사원 참배 행렬, 마을을 도는 대규모 퍼레이드가 이어집니다."
+    },
+    {
+      "id": "th-thao-suranari-festival",
+      "title": "Thao Suranari Victory Celebration งานฉลองวันแห่งชัยชนะของท้าวสุรนารี",
+      "region": {
+        "name": "Nakhon Ratchasima",
+        "code": "th-nakhon-ratchasima"
+      },
+      "latitude": 14.9748,
+      "longitude": 102.0985,
+      "venue": "타오수라나리 기념비와 시청 앞 광장 일대",
+      "address": "Thao Suranari Monument, Mueang Nakhon Ratchasima, Nakhon Ratchasima",
+      "category": "festival",
+      "officialUrl": "https://www.thailand.go.th/event-detail/011_028",
+      "usualMonths": [
+        3,
+        4
+      ],
+      "description": "1826년 비엔티안 군을 물리친 여걸 타오수라나리(야모)를 기리는 코랏의 연례 축제. 참배 의식과 대규모 퍼레이드, 실크 패션쇼와 적십자 박람회, 공연이 12일간 열립니다."
+    },
+    {
+      "id": "th-wat-rai-khing-fair",
+      "title": "Luang Pho Wat Rai Khing Worship Festival งานนมัสการหลวงพ่อวัดไร่ขิง",
+      "region": {
+        "name": "Nakhon Pathom",
+        "code": "th-nakhon-pathom"
+      },
+      "latitude": 13.744,
+      "longitude": 100.273,
+      "venue": "왓 라이킹",
+      "address": "Wat Rai Khing, Sam Phran, Nakhon Pathom",
+      "category": "festival",
+      "officialUrl": "https://www.tatnews.org/2026/02/march-2026-festivals-and-events-in-thailand/",
+      "usualMonths": [
+        3,
+        4
+      ],
+      "description": "불상 '루앙포 왓 라이킹'을 참배하는 나콘빠톰의 대표 사원 축제. 사원 경내에 공연과 장터가 아흐레가량 이어집니다."
+    },
+    {
+      "id": "th-pattaya-music-festival",
+      "title": "Pattaya Music Festival พัทยามิวสิคเฟสติวัล",
+      "region": {
+        "name": "Chon Buri",
+        "code": "th-chon-buri"
+      },
+      "latitude": 12.934,
+      "longitude": 100.881,
+      "venue": "파타야 비치, 좀티엔 비치, 꼬란 등",
+      "address": "Pattaya Beach, Pattaya, Chon Buri",
+      "category": "performance",
+      "officialUrl": "https://www.tatnews.org/2026/02/march-2026-festivals-and-events-in-thailand/",
+      "usualMonths": [
+        3,
+        3
+      ],
+      "description": "3월 매주 주말 파타야 비치와 좀티엔 비치 등 해변을 돌며 무대를 세우는 야외 음악 축제. 태국 인기 가수들의 공연을 바닷가에서 즐길 수 있습니다."
     },
     {
       "id": "th-maha-songkran-bangkok",
@@ -60,6 +295,63 @@
       "description": "유네스코 무형유산인 태국 설날 송끄란에 관광청이 방콕 도심에 퍼레이드와 물놀이 구역, 지역별 송끄란 체험장을 차리는 대표 행사."
     },
     {
+      "id": "th-phanom-rung-festival",
+      "title": "Phanom Rung Festival งานประเพณีขึ้นเขาพนมรุ้ง",
+      "region": {
+        "name": "Buri Ram",
+        "code": "th-buri-ram"
+      },
+      "latitude": 14.532,
+      "longitude": 102.942,
+      "venue": "파놈룽 역사공원",
+      "address": "Phanom Rung Historical Park, Chaloem Phra Kiat, Buri Ram",
+      "category": "festival",
+      "officialUrl": "https://www.tatnews.org/2026/04/april-2026-festivals-and-events-in-thailand/",
+      "usualMonths": [
+        4,
+        4
+      ],
+      "description": "사화산 위 크메르 석조 사원 파놈룽 역사공원에서 해마다 4월 초 열리는 부리람의 대표 축제. 유적을 배경으로 전통 행렬과 공연이 펼쳐집니다."
+    },
+    {
+      "id": "th-lai-bangsaen",
+      "title": "Wan Lai Bangsaen Festival ประเพณีวันไหลบางแสน",
+      "region": {
+        "name": "Chon Buri",
+        "code": "th-chon-buri"
+      },
+      "latitude": 13.284,
+      "longitude": 100.915,
+      "venue": "방센 비치",
+      "address": "Bangsaen Beach, Saen Suk, Mueang Chon Buri, Chon Buri",
+      "category": "festival",
+      "officialUrl": "https://www.thailand.go.th/event-detail/011_048",
+      "usualMonths": [
+        4,
+        4
+      ],
+      "description": "송끄란 직후 방센 해변에서 열리는 '완라이' 전통 행사. 스님께 공양하고 모래탑 쌓기와 모래 불상 경연, 물놀이와 놀이 경기를 즐깁니다."
+    },
+    {
+      "id": "th-sa-kaeo-king-naresuan-festival",
+      "title": "King Naresuan the Great Festival งานสมเด็จพระนเรศวรมหาราช สระแก้ว",
+      "region": {
+        "name": "Sa Kaeo",
+        "code": "th-sa-kaeo"
+      },
+      "latitude": 13.877,
+      "longitude": 102.311,
+      "venue": "나레수안 대왕 기념비 (왓타나나콘군)",
+      "address": "King Naresuan the Great Monument, Watthana Nakhon, Sa Kaeo",
+      "category": "festival",
+      "officialUrl": "https://www.tatnews.org/2026/04/april-2026-festivals-and-events-in-thailand/",
+      "usualMonths": [
+        4,
+        4
+      ],
+      "description": "아유타야의 영웅 나레수안 대왕을 기리는 사깨우의 연례 축제. 대왕 기념비 앞에서 기념 의식과 공연, 장터가 열립니다."
+    },
+    {
       "id": "th-yasothon-rocket-festival",
       "title": "Yasothon Rocket Festival บุญบั้งไฟยโสธร",
       "region": {
@@ -77,6 +369,44 @@
         5
       ],
       "description": "마을마다 만든 수제 로켓을 화려한 행렬로 끌고 다닌 뒤 하늘 높이 쏘아 올려 비를 비는 이산 지방 최대의 로켓 축제."
+    },
+    {
+      "id": "th-loei-phi-khon-nam",
+      "title": "Bun Duean Hok and Phi Khon Nam Festival ประเพณีบุญเดือนหกและผีขนน้ำ บ้านนาซ่าว",
+      "region": {
+        "name": "Loei",
+        "code": "th-loei"
+      },
+      "latitude": 17.864,
+      "longitude": 101.661,
+      "venue": "반 나싸오 마을 (치앙칸군)",
+      "address": "Ban Na Sao, Chiang Khan, Loei",
+      "category": "festival",
+      "officialUrl": "https://www.tatnews.org/2026/04/may-2026-festivals-and-events-in-thailand/",
+      "usualMonths": [
+        5,
+        5
+      ],
+      "description": "가면을 쓴 '피콘남' 귀신들이 마을을 누비는 러이 반나싸오의 전통 축제. 음력 6월 공덕 행사와 함께 가면 행렬이 펼쳐집니다."
+    },
+    {
+      "id": "th-rayong-fruit-festival",
+      "title": "Rayong Fruit Festival งานมหกรรมผลไม้และของดีเมืองระยอง",
+      "region": {
+        "name": "Rayong",
+        "code": "th-rayong"
+      },
+      "latitude": 12.682,
+      "longitude": 101.266,
+      "venue": "라용 도립 중앙경기장",
+      "address": "Rayong Provincial Central Stadium, Mueang Rayong, Rayong",
+      "category": "festival",
+      "officialUrl": "https://thailand.go.th/event-detail/rayong-fruit-and-local-goods-festival-2026",
+      "usualMonths": [
+        5,
+        6
+      ],
+      "description": "'동부의 과일 수도' 라용의 제철 과일 축제. 농가 직판 부스와 과일 뷔페, 과일 품평회와 과수원 여왕 선발대회, 밤 콘서트가 열립니다."
     },
     {
       "id": "th-phi-ta-khon",
@@ -98,6 +428,25 @@
       "description": "코코넛 잎과 찹쌀 바구니로 만든 큰 귀신 가면을 쓴 마을 사람들이 방울을 흔들며 행진하는 단사이의 불교 공덕 축제. 날짜는 마을 영매가 해마다 정합니다."
     },
     {
+      "id": "th-sisaket-durian-festival",
+      "title": "Sisaket Volcano Durian Festival งานเทศกาลทุเรียนภูเขาไฟศรีสะเกษ",
+      "region": {
+        "name": "Si Sa Ket",
+        "code": "th-si-sa-ket"
+      },
+      "latitude": 15.1185,
+      "longitude": 104.322,
+      "venue": "시사껫 도청 앞 광장",
+      "address": "Provincial Hall Ground, Mueang Si Sa Ket, Si Sa Ket",
+      "category": "festival",
+      "officialUrl": "https://www.tatnews.org/2026/05/june-2026-festivals-and-events-in-thailand/",
+      "usualMonths": [
+        6,
+        6
+      ],
+      "description": "화산 토양에서 자란 시사껫 특산 '화산 두리안'을 맛보고 살 수 있는 연례 과일 축제. 도청 앞 광장에 농가 직판 부스가 늘어섭니다."
+    },
+    {
       "id": "th-ubon-candle-festival",
       "title": "Ubon Ratchathani Candle Festival แห่เทียนพรรษาอุบลราชธานี",
       "region": {
@@ -115,6 +464,82 @@
         7
       ],
       "description": "안거 시작에 절에 바칠 거대한 밀랍 초를 조각 작품으로 만들어 꽃차에 싣고 시내를 행진하는 120년 넘은 이산 축제."
+    },
+    {
+      "id": "th-isan-creative-festival",
+      "title": "Isan Creative Festival เทศกาลอีสานสร้างสรรค์",
+      "region": {
+        "name": "Khon Kaen",
+        "code": "th-khon-kaen"
+      },
+      "latitude": 16.433,
+      "longitude": 102.827,
+      "venue": "TCDC 콘깬, 센트럴 콘깬 캠퍼스, 시짠 크리에이티브 디스트릭트 등",
+      "address": "Mueang Khon Kaen, Khon Kaen",
+      "category": "festival",
+      "officialUrl": "https://www.thailand.go.th/event-detail/thailands-july-2026-events-and-calendar",
+      "usualMonths": [
+        7,
+        7
+      ],
+      "description": "콘깬을 중심으로 동북부(이산) 곳곳에서 열리는 창의 문화 축제. 이산의 디자인·음식·음악·공예를 전시와 공연, 마켓으로 선보입니다."
+    },
+    {
+      "id": "th-nakhon-phanom-phaya-sri-satta-nakarat",
+      "title": "Phaya Sri Satta Nakarat Worship Festival งานสักการะพญาศรีสัตตนาคราช",
+      "region": {
+        "name": "Nakhon Phanom",
+        "code": "th-nakhon-phanom"
+      },
+      "latitude": 17.4045,
+      "longitude": 104.786,
+      "venue": "메콩 강변 파야 시삿따나까랏 상",
+      "address": "Mekong Riverfront, Mueang Nakhon Phanom, Nakhon Phanom",
+      "category": "festival",
+      "officialUrl": "https://www.thailand.go.th/event-detail/thailands-july-2026-events-and-calendar",
+      "usualMonths": [
+        7,
+        7
+      ],
+      "description": "메콩 강변에 선 일곱 머리 나가상 '파야 시삿따나까랏'을 참배하는 나콘파놈의 축제. 강변 광장에서 제례와 공연, 장터가 일주일간 열립니다."
+    },
+    {
+      "id": "th-saraburi-tak-bat-dok-mai",
+      "title": "Saraburi Tak Bat Dok Mai Festival ประเพณีตักบาตรดอกไม้ สระบุรี",
+      "region": {
+        "name": "Saraburi",
+        "code": "th-saraburi"
+      },
+      "latitude": 14.718,
+      "longitude": 100.793,
+      "venue": "왓 프라풋타밧",
+      "address": "Wat Phra Phutthabat, Phra Phutthabat, Saraburi",
+      "category": "festival",
+      "officialUrl": "https://www.thailand.go.th/event-detail/thailands-july-2026-events-and-calendar",
+      "usualMonths": [
+        7,
+        7
+      ],
+      "description": "안거가 시작되는 날 신도들이 스님들에게 음식 대신 노란 '독카오파사' 꽃을 공양하는 사라부리의 전통 행사. 부처님 발자국 사원 왓 프라풋타밧에서 열립니다."
+    },
+    {
+      "id": "th-phichit-long-boat-racing",
+      "title": "Phichit Long-boat Racing Festival ประเพณีแข่งเรือยาวพิจิตร",
+      "region": {
+        "name": "Phichit",
+        "code": "th-phichit"
+      },
+      "latitude": 16.441,
+      "longitude": 100.353,
+      "venue": "난 강 왓 타루앙 앞 / 욤 강 왓 타부아통 앞",
+      "address": "Mueang Phichit, Phichit",
+      "category": "festival",
+      "officialUrl": "https://www.tatnews.org/2023/09/experience-the-thrill-of-thailands-famous-long-boat-racing-this-september-november-2023/",
+      "usualMonths": [
+        8,
+        9
+      ],
+      "description": "난 강과 욤 강에서 전통 롱보트들이 실력을 겨루는 피찟의 연례 보트 경주 축제. 욤 강에서는 밤에 펼쳐지는 야간 경주도 열립니다."
     },
     {
       "id": "th-bangkok-festival-dance-music",
@@ -155,6 +580,63 @@
       "description": "주민들이 중국 음력 9월 1~9일 아흐레 동안 채식을 하며, 신들린 신도들의 행렬과 불 위 걷기 의식이 거리를 메우는 축제."
     },
     {
+      "id": "th-nan-long-boat-racing",
+      "title": "Nan Long-boat Racing Festival ประเพณีแข่งเรือยาวน่าน",
+      "region": {
+        "name": "Nan",
+        "code": "th-nan"
+      },
+      "latitude": 18.78,
+      "longitude": 100.779,
+      "venue": "난 강 일대 (난 시내 경주장 등 여러 곳)",
+      "address": "Mueang Nan, Nan",
+      "category": "festival",
+      "officialUrl": "https://www.tatnews.org/2023/09/experience-the-thrill-of-thailands-famous-long-boat-racing-this-september-november-2023/",
+      "usualMonths": [
+        9,
+        11
+      ],
+      "description": "용머리 장식을 단 전통 롱보트들이 난 강에서 속도를 겨루는 난의 대표 전통 행사. 9월부터 11월까지 시내와 여러 군 경주장에서 차례로 경기가 열립니다."
+    },
+    {
+      "id": "th-sart-duean-sip",
+      "title": "Sart Duean Sip Festival ประเพณีสารทเดือนสิบ นครศรีธรรมราช",
+      "region": {
+        "name": "Nakhon Si Thammarat",
+        "code": "th-nakhon-si-thammarat"
+      },
+      "latitude": 8.443,
+      "longitude": 99.961,
+      "venue": "솜뎃 프라시나카린 84 공원(퉁타랏), 왓 프라마하탓 등",
+      "address": "Thung Tha Lat, Mueang Nakhon Si Thammarat, Nakhon Si Thammarat",
+      "category": "festival",
+      "officialUrl": "https://www.tatnews.org/2026/08/september-event-and-calendar/",
+      "usualMonths": [
+        9,
+        10
+      ],
+      "description": "음력 10월 조상의 영혼에게 음식을 바치는 나콘시탐마랏의 전통 명절 축제. 적십자 박람회와 함께 퉁타랏 공원과 왓 프라마하탓 등 시내 곳곳에서 2주가량 열립니다."
+    },
+    {
+      "id": "th-narathiwat-ko-lae-boat-racing",
+      "title": "Narathiwat Ko Lae Boat Racing การแข่งขันเรือกอและ นราธิวาส",
+      "region": {
+        "name": "Narathiwat",
+        "code": "th-narathiwat"
+      },
+      "latitude": 6.428,
+      "longitude": 101.823,
+      "venue": "방나라 강 (찰름프라끼앗 공원, 타프라야사이 댐)",
+      "address": "Bang Nara River, Mueang Narathiwat, Narathiwat",
+      "category": "festival",
+      "officialUrl": "https://www.tatnews.org/2023/09/experience-the-thrill-of-thailands-famous-long-boat-racing-this-september-november-2023/",
+      "usualMonths": [
+        9,
+        9
+      ],
+      "description": "화려한 그림으로 장식한 남부 전통 어선 '꺼래' 배와 롱보트들이 방나라 강에서 겨루는 나라티왓의 연례 보트 경주."
+    },
+    {
       "id": "th-nakhon-phanom-illuminated-boat",
       "title": "Nakhon Phanom Illuminated Boat Procession ไหลเรือไฟนครพนม",
       "region": {
@@ -191,6 +673,101 @@
         10
       ],
       "description": "안거가 끝난 다음 날 불상을 모신 꽃수레와 장식 배를 줄로 끌며 거리와 강을 행진하고, 긴 배 경주가 이어지는 남부 축제."
+    },
+    {
+      "id": "th-naga-fireball-festival",
+      "title": "Naga Fireball Festival ประเพณีบั้งไฟพญานาค",
+      "region": {
+        "name": "Nong Khai",
+        "code": "th-nong-khai"
+      },
+      "latitude": 18.02,
+      "longitude": 103.077,
+      "venue": "메콩 강변 (폰피사이·농카이 시내 등)",
+      "address": "Phon Phisai, Nong Khai",
+      "category": "festival",
+      "officialUrl": "https://thailand.go.th/event-detail/naga-fireball-miracle-of-faith",
+      "usualMonths": [
+        10,
+        10
+      ],
+      "description": "불교 안거가 끝나는 무렵 메콩 강 위로 솟는다는 '나가의 불덩이'를 보러 모이는 농카이의 축제. 나가 신앙 의식과 빛과 소리 쇼, 밀랍 성 행렬과 불배 행렬, 롱보트 경주가 함께 열립니다."
+    },
+    {
+      "id": "th-sakon-nakhon-wax-castle",
+      "title": "Sakon Nakhon Wax Castle Festival ประเพณีแห่ปราสาทผึ้ง สกลนคร",
+      "region": {
+        "name": "Sakon Nakhon",
+        "code": "th-sakon-nakhon"
+      },
+      "latitude": 17.1565,
+      "longitude": 104.147,
+      "venue": "왓 프라탓 청춤",
+      "address": "Wat Phra That Choeng Chum, Mueang Sakon Nakhon, Sakon Nakhon",
+      "category": "festival",
+      "officialUrl": "https://www.tatnews.org/2026/09/october-event-and-calendar/",
+      "usualMonths": [
+        10,
+        10
+      ],
+      "description": "안거가 끝날 무렵 밀랍으로 만든 '밀랍 성'을 들고 왓 프라탓 청춤으로 행진하는 사꼰나콘의 전통 축제. 왕실 트로피 롱보트 경주도 함께 열립니다."
+    },
+    {
+      "id": "th-mukdahan-boun-suang-heua",
+      "title": "Mukdahan Boun Suang Heua Long-boat Racing ประเพณีบุญส่วงเฮือ มุกดาหาร",
+      "region": {
+        "name": "Mukdahan",
+        "code": "th-mukdahan"
+      },
+      "latitude": 16.545,
+      "longitude": 104.727,
+      "venue": "메콩 강 제방 (인도차이나 시장 선착장 앞)",
+      "address": "Mekong Riverside, Mueang Mukdahan, Mukdahan",
+      "category": "festival",
+      "officialUrl": "https://www.tatnews.org/2026/09/october-event-and-calendar/",
+      "usualMonths": [
+        10,
+        10
+      ],
+      "description": "안거가 끝날 무렵 메콩 강에서 전통 롱보트 경주를 벌이는 묵다한의 '분 쑤앙 흐아' 축제. 강변 제방에서 경주와 불교 행사를 함께 볼 수 있습니다."
+    },
+    {
+      "id": "th-surin-san-don-ta",
+      "title": "San Don Ta Festival ประเพณีแซนโฎนตา สุรินทร์",
+      "region": {
+        "name": "Surin",
+        "code": "th-surin"
+      },
+      "latitude": 14.883,
+      "longitude": 103.493,
+      "venue": "프라야 수린팍디 기념비 앞",
+      "address": "Phraya Surin Phakdi Monument, Mueang Surin, Surin",
+      "category": "festival",
+      "officialUrl": "https://www.tatnews.org/2026/09/october-event-and-calendar/",
+      "usualMonths": [
+        10,
+        10
+      ],
+      "description": "크메르계 주민들이 조상의 영혼에 음식을 올려 기리는 수린의 조상 제례 축제. 기념비 앞에서 전통 의식과 행렬이 열립니다."
+    },
+    {
+      "id": "th-bang-phli-rap-bua",
+      "title": "Rap Bua Festival ประเพณีรับบัว บางพลี",
+      "region": {
+        "name": "Samut Prakan",
+        "code": "th-samut-prakan"
+      },
+      "latitude": 13.606,
+      "longitude": 100.712,
+      "venue": "왓 방플리 야이 나이",
+      "address": "Wat Bang Phli Yai Nai, Bang Phli, Samut Prakan",
+      "category": "festival",
+      "officialUrl": "https://www.tatnews.org/2026/09/october-event-and-calendar/",
+      "usualMonths": [
+        10,
+        10
+      ],
+      "description": "운하를 지나는 배 위의 불상을 향해 주민들이 연꽃을 던져 바치는 방플리의 독특한 전통 축제. 왓 방플리 야이 나이 일대에서 열립니다."
     },
     {
       "id": "th-chiang-mai-yi-peng",
@@ -295,6 +872,82 @@
       "description": "밤마다 짜오프라야 강변의 사원·다리·요새에 조명과 프로젝션을 입히고 드론 쇼를 띄우는 방콕의 연말 빛 축제."
     },
     {
+      "id": "th-phimai-festival",
+      "title": "Phimai Festival งานเทศกาลเที่ยวพิมาย",
+      "region": {
+        "name": "Nakhon Ratchasima",
+        "code": "th-nakhon-ratchasima"
+      },
+      "latitude": 15.221,
+      "longitude": 102.494,
+      "venue": "피마이 역사공원과 짝까랏 강변",
+      "address": "Phimai Historical Park, Phimai, Nakhon Ratchasima",
+      "category": "festival",
+      "officialUrl": "https://www.thailand.go.th/event-detail/phimai-festival-2024---experience-the-charm-of-isan-with-lights-and-sound-shows-on-november-6-10",
+      "usualMonths": [
+        11,
+        11
+      ],
+      "description": "매년 11월 둘째 주 피마이 역사공원에서 닷새간 열리는 축제. 크메르 석조 사원을 배경으로 한 빛과 소리 쇼, 옛 시장, 동북부 최대 규모의 전통 롱보트 경주가 펼쳐집니다."
+    },
+    {
+      "id": "th-lopburi-monkey-buffet",
+      "title": "Lopburi Monkey Buffet Festival งานโต๊ะจีนลิง ลพบุรี",
+      "region": {
+        "name": "Lop Buri",
+        "code": "th-lop-buri"
+      },
+      "latitude": 14.8023,
+      "longitude": 100.6145,
+      "venue": "왓 프라쁘랑삼욧과 프라깐 사당",
+      "address": "Wat Phra Prang Sam Yot, Mueang Lop Buri, Lop Buri",
+      "category": "festival",
+      "officialUrl": "https://www.tatnews.org/?p=67764",
+      "usualMonths": [
+        11,
+        11
+      ],
+      "description": "롭부리 도심의 원숭이들에게 과일과 간식을 산처럼 차려 주는 이색 축제. 보통 11월 마지막 일요일 프라쁘랑삼욧 사원 앞에서 열립니다."
+    },
+    {
+      "id": "th-ayutthaya-loi-krathong",
+      "title": "Ayutthaya Loi Krathong Festival งานลอยกระทงพระนครศรีอยุธยา",
+      "region": {
+        "name": "Phra Nakhon Si Ayutthaya",
+        "code": "th-phra-nakhon-si-ayutthaya"
+      },
+      "latitude": 14.358,
+      "longitude": 100.557,
+      "venue": "고궁터와 왓 프라시산펫 일대, 사깨우 연못",
+      "address": "Ayutthaya Historical Park, Phra Nakhon Si Ayutthaya",
+      "category": "festival",
+      "officialUrl": "https://www.tatnews.org/2026/11/ayutthaya-loi-krathong-festival-2026-opens-with-historic-chong-priang-lantern-lighting-ceremony/",
+      "usualMonths": [
+        11,
+        11
+      ],
+      "description": "아유타야 고궁터에서 옛 '총쁘리앙' 등불 의식과 함께 열리는 러이끄라통 축제. 연못에 끄라통을 띄우고 왓 프라시산펫 세 탑을 배경으로 한 공연을 볼 수 있으며, 입장은 무료입니다."
+    },
+    {
+      "id": "th-river-kwai-bridge-week",
+      "title": "River Kwai Bridge Week and Red Cross Fair งานสัปดาห์สะพานข้ามแม่น้ำแคว",
+      "region": {
+        "name": "Kanchanaburi",
+        "code": "th-kanchanaburi"
+      },
+      "latitude": 14.041,
+      "longitude": 99.504,
+      "venue": "콰이 강의 다리 일대",
+      "address": "River Kwai Bridge, Tha Makham, Mueang Kanchanaburi, Kanchanaburi",
+      "category": "festival",
+      "officialUrl": "https://thailand.go.th/event-detail/the-river-kwai-bridge-week-and-red-cross-fair",
+      "usualMonths": [
+        11,
+        12
+      ],
+      "description": "제2차 세계대전의 역사를 간직한 콰이 강의 다리 앞에서 열리는 깐짜나부리의 연례 축제. 다리를 무대로 한 무료 빛과 소리 쇼와 불꽃놀이, 꽃 퍼레이드와 장터가 열립니다."
+    },
+    {
       "id": "th-wonderfruit",
       "title": "Wonderfruit",
       "region": {
@@ -350,6 +1003,115 @@
         }
       ],
       "description": "섣달그믐 자정에 짜오프라야 강 위로 불꽃이 길게 이어지는 방콕의 대표 새해 카운트다운."
+    },
+    {
+      "id": "th-chiang-rai-flower-festival",
+      "title": "Chiang Rai Flower Festival งานเชียงรายดอกไม้งาม",
+      "region": {
+        "name": "Chiang Rai",
+        "code": "th-chiang-rai"
+      },
+      "latitude": 19.9195,
+      "longitude": 99.838,
+      "venue": "꼭강 강변 꽃 공원 (치앙라이 시내)",
+      "address": "Mueang Chiang Rai, Chiang Rai",
+      "category": "festival",
+      "officialUrl": "https://thailand.go.th/event-detail/chiang-rai-asean-flower-festival-2025-reflect-of-seasons",
+      "usualMonths": [
+        12,
+        1
+      ],
+      "description": "꼭강 강변 공원을 사계절 테마 꽃정원으로 꾸미는 치앙라이의 연말연시 꽃 축제. 란나 문화 공연과 소수민족 생활 전시, 야시장과 먹거리 존이 함께 열립니다."
+    },
+    {
+      "id": "th-colors-of-doi-tung",
+      "title": "Colors of Doi Tung Festival เทศกาลสีสันดอยตุง",
+      "region": {
+        "name": "Chiang Rai",
+        "code": "th-chiang-rai"
+      },
+      "latitude": 20.3245,
+      "longitude": 99.8302,
+      "venue": "도이뚱 매파루앙 정원과 도이뚱 워킹스트리트",
+      "address": "Doi Tung, Mae Fah Luang, Chiang Rai",
+      "category": "festival",
+      "officialUrl": "https://www.tatnews.org/2026/11/thailands-december-2026-festivals-celebrate-culture-and-creativity/",
+      "usualMonths": [
+        12,
+        1
+      ],
+      "editions": [
+        {
+          "start": "2026-12-02",
+          "end": "2027-01-31",
+          "source": "https://www.tatnews.org/2026/11/thailands-december-2026-festivals-celebrate-culture-and-creativity/"
+        }
+      ],
+      "description": "도이뚱 산 위 매파루앙 정원에서 열리는 겨울 축제. 산악 소수민족 꽃정원과 수공예·먹거리 장터, 전통 공연과 공예 체험이 주말과 공휴일에 펼쳐집니다."
+    },
+    {
+      "id": "th-nakhon-sawan-lantern-festival",
+      "title": "Nakhon Sawan Lantern Festival เทศกาลโคมไฟนครสวรรค์",
+      "region": {
+        "name": "Nakhon Sawan",
+        "code": "th-nakhon-sawan"
+      },
+      "latitude": 15.702,
+      "longitude": 100.13,
+      "venue": "사완 파크 (농솜분)",
+      "address": "Sawan Park (Nong Somboon), Mueang Nakhon Sawan, Nakhon Sawan",
+      "category": "festival",
+      "officialUrl": "https://www.tatnews.org/2026/11/thailands-december-2026-festivals-celebrate-culture-and-creativity/",
+      "usualMonths": [
+        12,
+        1
+      ],
+      "editions": [
+        {
+          "start": "2026-12-23",
+          "end": "2027-01-03",
+          "source": "https://www.tatnews.org/2026/11/thailands-december-2026-festivals-celebrate-culture-and-creativity/"
+        }
+      ],
+      "description": "연말연시 나콘사완 사완 파크를 화려한 등불 조형물로 밝히는 빛 축제. 호숫가 공원을 걸으며 대형 랜턴 작품을 구경할 수 있습니다."
+    },
+    {
+      "id": "th-ayutthaya-world-heritage-fair",
+      "title": "Ayutthaya World Heritage Fair งานยอยศยิ่งฟ้าอยุธยามรดกโลก",
+      "region": {
+        "name": "Phra Nakhon Si Ayutthaya",
+        "code": "th-phra-nakhon-si-ayutthaya"
+      },
+      "latitude": 14.356,
+      "longitude": 100.5585,
+      "venue": "아유타야 역사공원",
+      "address": "Ayutthaya Historical Park, Phra Nakhon Si Ayutthaya",
+      "category": "festival",
+      "officialUrl": "https://thailand.go.th/issue-focus-detail/join-us-for-the-grandest-event-of-the-year-in-ayutthaya-the-ayutthaya-world-heritage-2024-celebration",
+      "usualMonths": [
+        12,
+        1
+      ],
+      "description": "아유타야의 유네스코 세계유산 등재를 기념하는 연례 축제. 유적을 밝히는 조명 속에 코끼리와 말이 등장하는 역사 빛과 소리 쇼(유료)와 먹거리 장터가 열립니다."
+    },
+    {
+      "id": "th-mae-klong-mackerel-festival",
+      "title": "Mae Klong Mackerel Festival งานเทศกาลปลาทูแม่กลอง",
+      "region": {
+        "name": "Samut Songkhram",
+        "code": "th-samut-songkhram"
+      },
+      "latitude": 13.4105,
+      "longitude": 100.001,
+      "venue": "사뭇송크람 도청 일대",
+      "address": "Samut Songkhram Provincial Hall, Mueang Samut Songkhram, Samut Songkhram",
+      "category": "festival",
+      "officialUrl": "https://www.tatnews.org/2026/11/thailands-december-2026-festivals-celebrate-culture-and-creativity/",
+      "usualMonths": [
+        12,
+        12
+      ],
+      "description": "매끌롱 특산 고등어(쁠라투)를 주제로 한 사뭇송크람의 연례 먹거리 축제. 도청 일대에서 고등어 요리와 지역 특산물 장터가 열립니다."
     }
   ]
 }

@@ -27,6 +27,41 @@
       "description": "분장한 행렬이 노래하며 거리를 누비고 시청 발코니에서 청어를 던지는 북해 항구도시의 겨울 카니발. 절정은 마르디 그라 전 사흘입니다."
     },
     {
+      "id": "fr-carnaval-limoux",
+      "title": "Carnaval de Limoux",
+      "region": { "name": "Limoux", "code": "limoux" },
+      "latitude": 43.0546, "longitude": 2.2185,
+      "venue": "리무 레퓌블리크 광장(Place de la République)", "address": "Place de la République, 11300 Limoux",
+      "category": "festival",
+      "officialUrl": "https://www.tourisme-occitanie.com/carnaval-de-limoux/limoux/fmaocci",
+      "usualMonths": [1, 3],
+      "description": "가면과 의상을 갖춘 무리가 중세 아케이드 광장을 돌며 춤추는 오랜 전통의 카니발. 1월 중순부터 3월 말까지 주말마다와 마르디 그라에 열립니다."
+    },
+    {
+      "id": "fr-folle-journee-nantes",
+      "title": "La Folle Journée de Nantes",
+      "region": { "name": "Nantes", "code": "nantes" },
+      "latitude": 47.2133, "longitude": -1.5432,
+      "venue": "낭트 콩그레 센터(Cité des Congrès)와 시내 공연장", "address": "Cité des Congrès, 44000 Nantes",
+      "category": "performance",
+      "officialUrl": "https://metropole.nantes.fr/que-faire-a-nantes/agenda/la-folle-journee-de-nantes-2027-ouverture-billetterie-le-5-decembre",
+      "usualMonths": [1, 1],
+      "editions": [{ "start": "2027-01-27", "end": "2027-01-31", "source": "https://metropole.nantes.fr/que-faire-a-nantes/agenda/la-folle-journee-de-nantes-2027-ouverture-billetterie-le-5-decembre" }],
+      "description": "짧은 클래식 공연이 하루 종일 여러 홀에서 이어지는 클래식 음악 축제. 2027년은 베토벤 서거 200주년을 맞아 '베토벤 갤럭시'를 주제로 열립니다."
+    },
+    {
+      "id": "fr-court-metrage-clermont",
+      "title": "Festival international du court métrage de Clermont-Ferrand",
+      "region": { "name": "Clermont-Ferrand", "code": "clermont-ferrand" },
+      "latitude": 45.7731, "longitude": 3.0886,
+      "venue": "클레르몽페랑 시내 상영관", "address": "Clermont-Ferrand, Puy-de-Dôme",
+      "category": "festival",
+      "officialUrl": "https://www.lecourt-clermont.org/en/pros/press/",
+      "usualMonths": [1, 2],
+      "editions": [{ "start": "2027-01-29", "end": "2027-02-06", "source": "https://www.lecourt-clermont.org/en/pros/press/" }],
+      "description": "세계 최대 규모의 단편 영화제로 수많은 단편 영화가 시내 극장에서 상영됩니다. 매년 1월 말부터 2월 초까지 열립니다."
+    },
+    {
       "id": "fr-carnaval-nice",
       "title": "Carnaval de Nice",
       "region": { "name": "Nice", "code": "nice" },
@@ -51,6 +86,86 @@
       "description": "레몬과 오렌지 수십 톤으로 만든 대형 조형물과 과일 퍼레이드가 열리는 망통의 겨울 축제."
     },
     {
+      "id": "fr-carnaval-granville",
+      "title": "Carnaval de Granville",
+      "region": { "name": "Granville", "code": "granville" },
+      "latitude": 48.838, "longitude": -1.597,
+      "venue": "그랑빌 시내 거리", "address": "Granville, Manche",
+      "category": "festival",
+      "officialUrl": "https://en.normandie-tourisme.fr/highlight/granville-carnival/",
+      "usualMonths": [2, 2],
+      "description": "풍자적인 꽃수레 행렬과 브라스 밴드, 색종이 싸움으로 유명한 프랑스 서부 최대의 카니발. 매년 2월 몽생미셸만 북쪽의 항구 도시 그랑빌에서 열립니다."
+    },
+    {
+      "id": "fr-fete-du-mimosa-mandelieu",
+      "title": "Fête du Mimosa",
+      "region": { "name": "Mandelieu-la-Napoule", "code": "mandelieu-la-napoule" },
+      "latitude": 43.542, "longitude": 6.938,
+      "venue": "앙리 클루스 대로(Avenue Henry Clews)와 프랑스 광장", "address": "Avenue Henry Clews, 06210 Mandelieu-la-Napoule",
+      "category": "festival",
+      "officialUrl": "https://cotedazurfrance.fr/offres/fete-du-mimosa-2027-le-mimosa-entre-en-jeu-mandelieu-la-napoule-fr-2830647/",
+      "usualMonths": [2, 2],
+      "editions": [{ "start": "2027-02-10", "end": "2027-02-14", "source": "https://cotedazurfrance.fr/offres/fete-du-mimosa-2027-le-mimosa-entre-en-jeu-mandelieu-la-napoule-fr-2830647/" }],
+      "description": "노란 미모사 꽃으로 장식한 꽃수레 행렬과 꽃 던지기, 불꽃놀이가 열리는 겨울 꽃 축제. 매년 2월에 열리며 코르소 관람석은 유료, 산책로 관람은 무료입니다."
+    },
+    {
+      "id": "fr-feria-paques-arles",
+      "title": "Feria de Pâques",
+      "region": { "name": "Arles", "code": "arles" },
+      "latitude": 43.6778, "longitude": 4.6311,
+      "venue": "아를 원형경기장과 시내 곳곳", "address": "Arles, Bouches-du-Rhône",
+      "category": "festival",
+      "officialUrl": "https://provence-alpes-cotedazur.com/que-faire/sortir/toutes-les-sorties/la-feria-de-paques-arles-fr-4565560/",
+      "usualMonths": [3, 4],
+      "editions": [{ "start": "2027-03-26", "end": "2027-03-29", "source": "https://provence-alpes-cotedazur.com/que-faire/sortir/toutes-les-sorties/la-feria-de-paques-arles-fr-4565560/" }],
+      "description": "로마 원형경기장의 코리다와 거리의 소 몰이 행사, 보데가가 어우러지는 부활절 축제. 매년 부활절 주말에 열리며 투우 관람은 유료입니다."
+    },
+    {
+      "id": "fr-festival-jardins-chaumont",
+      "title": "Festival International des Jardins de Chaumont-sur-Loire",
+      "region": { "name": "Chaumont-sur-Loire", "code": "chaumont-sur-loire" },
+      "latitude": 47.48, "longitude": 1.183,
+      "venue": "쇼몽쉬르루아르 성 영지(Domaine de Chaumont-sur-Loire)", "address": "Domaine de Chaumont-sur-Loire, 41150 Chaumont-sur-Loire",
+      "category": "exhibition",
+      "officialUrl": "https://www.france.fr/en/event/chaumont-sur-loire-international-garden-festival/",
+      "usualMonths": [4, 11],
+      "editions": [{ "start": "2027-04-21", "end": "2027-11-01", "source": "https://www.france.fr/en/event/chaumont-sur-loire-international-garden-festival/" }],
+      "description": "루아르 강변 성의 영지에서 해마다 주제를 정해 새로운 정원 작품을 선보이는 국제 정원 축제. 4월부터 11월까지 열립니다."
+    },
+    {
+      "id": "fr-fetes-jeanne-arc-orleans",
+      "title": "Fêtes de Jeanne d'Arc d'Orléans",
+      "region": { "name": "Orléans", "code": "orleans" },
+      "latitude": 47.9017, "longitude": 1.91,
+      "venue": "생트크루아 대성당과 마르트루아 광장 일대", "address": "Cathédrale Sainte-Croix, 45000 Orléans",
+      "category": "festival",
+      "officialUrl": "https://www.orleans.fr/fileadmin/fete-jeanne-arc/MEDIA/document/fetes_jeanne_arc/2026/FJA-2026-Programme-ENG.pdf",
+      "usualMonths": [4, 5],
+      "description": "1429년 잔 다르크의 오를레앙 해방을 기리는 축제로 기마 행진, 대성당 의식, 중세 시장이 열립니다. 매년 4월 말부터 5월 초까지 열립니다."
+    },
+    {
+      "id": "fr-chartres-en-lumieres",
+      "title": "Chartres en lumières",
+      "region": { "name": "Chartres", "code": "chartres" },
+      "latitude": 48.4478, "longitude": 1.4876,
+      "venue": "샤르트르 대성당과 시내 기념물 일대", "address": "Chartres, Eure-et-Loir",
+      "category": "festival",
+      "officialUrl": "https://www.france.fr/en/event/chartres-lumieres/",
+      "usualMonths": [4, 1],
+      "description": "샤르트르 대성당을 비롯한 스무 곳이 넘는 기념물과 외르 강변을 매일 밤 빛으로 물들이는 조명 축제. 4월부터 연말연시까지 열립니다."
+    },
+    {
+      "id": "fr-printemps-de-bourges",
+      "title": "Le Printemps de Bourges",
+      "region": { "name": "Bourges", "code": "bourges" },
+      "latitude": 47.0814, "longitude": 2.3986,
+      "venue": "부르주 시내 공연장 일대", "address": "Bourges, Cher",
+      "category": "performance",
+      "officialUrl": "https://www.culture.gouv.fr/regions/drac-centre-val-de-loire/actualites-regionales-centre-val-de-loire/le-printemps-de-bourges-donne-le-ton",
+      "usualMonths": [4, 4],
+      "description": "프랑스 대중음악의 신구 아티스트가 한자리에 모이는 봄 음악 축제. 매년 4월 부르주 시내 곳곳의 공연장에서 열립니다."
+    },
+    {
       "id": "fr-feria-nimes",
       "title": "Feria de Pentecôte de Nîmes",
       "region": { "name": "Nîmes", "code": "nimes" },
@@ -61,6 +176,29 @@
       "usualMonths": [5, 6],
       "editions": [],
       "description": "성령강림절 주말에 로마 원형경기장 주변에서 거리 음악과 남프랑스 전통 행사가 닷새간 이어지는 축제. 투우 행사도 포함됩니다."
+    },
+    {
+      "id": "fr-fetes-jeanne-arc-rouen",
+      "title": "Fêtes Jeanne d'Arc",
+      "region": { "name": "Rouen", "code": "rouen" },
+      "latitude": 49.443, "longitude": 1.0886,
+      "venue": "루앙 구시가 일대", "address": "Rouen, Seine-Maritime",
+      "category": "festival",
+      "officialUrl": "https://www.seine-maritime-tourisme.com/en/offers/fetes-jeanne-darc-rouen-en-5305497",
+      "usualMonths": [5, 5],
+      "description": "잔 다르크가 최후를 맞은 도시 루앙에서 사흘 동안 중세 행렬, 투어, 놀이, 공연이 펼쳐지는 축제. 매년 5월에 열리며 무료입니다."
+    },
+    {
+      "id": "fr-fete-des-mai-nice",
+      "title": "Fête des Mai",
+      "region": { "name": "Nice", "code": "nice" },
+      "latitude": 43.7195, "longitude": 7.2757,
+      "venue": "시미에 원형극장 정원(Jardins des Arènes de Cimiez)", "address": "184 avenue des Arènes de Cimiez, 06000 Nice",
+      "category": "festival",
+      "officialUrl": "https://cotedazurfrance.fr/offres/fete-des-mai-nice-fr-4185995/",
+      "usualMonths": [5, 5],
+      "editions": [{ "start": "2027-05-01", "end": "2027-05-30", "source": "https://cotedazurfrance.fr/offres/fete-des-mai-nice-fr-4185995/" }],
+      "description": "장식한 '마이' 나무를 중심으로 니스 전통 춤과 노래, 향토 음식을 즐기는 봄 축제. 5월 일요일마다 시미에 정원에서 열리며 입장은 무료입니다."
     },
     {
       "id": "fr-hellfest",
@@ -85,6 +223,87 @@
       "usualMonths": [6, 7],
       "editions": [],
       "description": "로마 시대 원형극장에서 오페라와 대형 콘서트를 여는, 프랑스에서 가장 오래된 음악 축제 가운데 하나."
+    },
+    {
+      "id": "fr-bordeaux-fete-le-vin",
+      "title": "Bordeaux Fête le Vin",
+      "region": { "name": "Bordeaux", "code": "bordeaux" },
+      "latitude": 44.8415, "longitude": -0.5700,
+      "venue": "Quais de Bordeaux · Place de la Bourse", "address": "Bordeaux, Gironde",
+      "category": "festival",
+      "officialUrl": "https://www.bordeaux-fete-le-vin.com",
+      "usualMonths": [6, 7],
+      "editions": [{ "start": "2027-07-07", "end": "2027-07-11", "source": "https://www.bordeaux-fete-le-vin.com" }],
+      "description": "가론강 부두를 따라 와인 시음 부스와 범선 행사가 펼쳐지는 강변 축제. 2년에 한 번 열립니다."
+    },
+    {
+      "id": "fr-nuits-de-fourviere",
+      "title": "Les Nuits de Fourvière",
+      "region": { "name": "Lyon", "code": "lyon" },
+      "latitude": 45.7597, "longitude": 4.8197,
+      "venue": "푸르비에르 고대 로마 극장", "address": "6 rue de l'Antiquaille, 69005 Lyon",
+      "category": "performance",
+      "officialUrl": "https://www.visiterlyon.com/sortir/les-grands-evenements/les-nuits-de-fourviere",
+      "usualMonths": [6, 7],
+      "description": "푸르비에르 언덕의 고대 로마 극장에서 연극, 음악, 서커스, 무용 공연이 이어지는 리옹의 여름 공연 축제. 매년 여름 6~7월에 열립니다."
+    },
+    {
+      "id": "fr-festival-carcassonne",
+      "title": "Festival de Carcassonne",
+      "region": { "name": "Carcassonne", "code": "carcassonne" },
+      "latitude": 43.2058, "longitude": 2.3637,
+      "venue": "카르카손 성채 안 장데샹 극장(Théâtre Jean-Deschamps)", "address": "Théâtre Jean-Deschamps, La Cité, 11000 Carcassonne",
+      "category": "performance",
+      "officialUrl": "https://www.tourisme-carcassonne.fr/en/highligths/carcassonne-festival/",
+      "usualMonths": [6, 7],
+      "description": "중세 성채 도시 카르카손에서 콘서트, 연극, 무용 공연이 펼쳐지는 여름 축제. 6월 말부터 7월까지 성채 극장과 시내 곳곳에서 열리며 일부 야외 상영은 무료입니다."
+    },
+    {
+      "id": "fr-festival-animation-annecy",
+      "title": "Festival international du film d'animation d'Annecy",
+      "region": { "name": "Annecy", "code": "annecy" },
+      "latitude": 45.901, "longitude": 6.129,
+      "venue": "안시 시내 극장과 파키에(Pâquier) 야외 상영장", "address": "74000 Annecy, Haute-Savoie",
+      "category": "festival",
+      "officialUrl": "https://hautesavoiemontblanc-tourisme.com/offres/festival-international-du-film-danimation-annecy-fr-5866239/",
+      "usualMonths": [6, 6],
+      "editions": [{ "start": "2027-06-13", "end": "2027-06-19", "source": "https://hautesavoiemontblanc-tourisme.com/offres/festival-international-du-film-danimation-annecy-fr-5866239/" }],
+      "description": "세계 최대 규모의 애니메이션 영화제로 극장 시사와 시상식이 열립니다. 호숫가 파키에 잔디밭에서는 무료 야외 상영도 진행됩니다."
+    },
+    {
+      "id": "fr-jazz-a-vienne",
+      "title": "Jazz à Vienne",
+      "region": { "name": "Vienne", "code": "vienne" },
+      "latitude": 45.5263, "longitude": 4.877,
+      "venue": "비엔 고대 로마 극장(Théâtre Antique)", "address": "Théâtre Antique, 38200 Vienne",
+      "category": "performance",
+      "officialUrl": "https://www.alpes-isere.com/?p=134334",
+      "usualMonths": [6, 7],
+      "editions": [{ "start": "2027-06-25", "end": "2027-07-10", "source": "https://www.alpes-isere.com/?p=134334" }],
+      "description": "고대 로마 극장을 중심으로 네 개 무대에서 재즈, 블루스 공연이 이어지는 음악 축제. 매년 6월 말부터 7월 초까지 열립니다."
+    },
+    {
+      "id": "fr-cinescenie-puy-du-fou",
+      "title": "La Cinéscénie du Puy du Fou",
+      "region": { "name": "Les Epesses", "code": "les-epesses" },
+      "latitude": 46.8913, "longitude": -0.93,
+      "venue": "퓌뒤푸 테마파크", "address": "Puy du Fou, 85590 Les Epesses",
+      "category": "performance",
+      "officialUrl": "https://www.puydufou.com/france/fr/node/11116",
+      "usualMonths": [6, 9],
+      "editions": [{ "start": "2027-06-05", "end": "2027-09-11", "source": "https://www.vendeebocage.fr/en/puy-du-fou/cinescenie/" }],
+      "description": "퓌뒤푸에서 자원봉사 배우들이 펼치는 대규모 야간 역사 공연. 6월부터 9월까지 금요일과 토요일 밤에만 열리며 별도 입장권이 필요합니다."
+    },
+    {
+      "id": "fr-fete-des-loges",
+      "title": "Fête des Loges",
+      "region": { "name": "Saint-Germain-en-Laye", "code": "saint-germain-en-laye" },
+      "latitude": 48.9135, "longitude": 2.085,
+      "venue": "생제르맹앙레 숲 속 축제장", "address": "Avenue des Loges, 78100 Saint-Germain-en-Laye",
+      "category": "festival",
+      "officialUrl": "https://www.seine-saintgermain.fr/en/agenda/not-to-be-missed-events/the-fete-des-loges-in-saint-germain-en-laye/",
+      "usualMonths": [6, 8],
+      "description": "생제르맹앙레 숲 속 8헥타르 부지에 200여 개 놀이기구와 먹거리 거리가 들어서는 여름 축제. 6월 말부터 8월 중순까지 열리며 입장은 무료입니다."
     },
     {
       "id": "fr-eurockeennes-belfort",
@@ -121,18 +340,6 @@
       "usualMonths": [7, 10],
       "editions": [{ "start": "2027-07-05", "end": "2027-10-03", "source": "https://www.rencontres-arles.com" }],
       "description": "여름부터 가을까지 고대 유적과 옛 공장 건물 수십 곳에서 사진 전시가 열리는 세계적인 사진 축제. 개막 주간은 7월 5~11일입니다."
-    },
-    {
-      "id": "fr-bordeaux-fete-le-vin",
-      "title": "Bordeaux Fête le Vin",
-      "region": { "name": "Bordeaux", "code": "bordeaux" },
-      "latitude": 44.8415, "longitude": -0.5700,
-      "venue": "Quais de Bordeaux · Place de la Bourse", "address": "Bordeaux, Gironde",
-      "category": "festival",
-      "officialUrl": "https://www.bordeaux-fete-le-vin.com",
-      "usualMonths": [6, 7],
-      "editions": [{ "start": "2027-07-07", "end": "2027-07-11", "source": "https://www.bordeaux-fete-le-vin.com" }],
-      "description": "가론강 부두를 따라 와인 시음 부스와 범선 행사가 펼쳐지는 강변 축제. 2년에 한 번 열립니다."
     },
     {
       "id": "fr-francofolies-la-rochelle",
@@ -195,6 +402,185 @@
       "description": "브르타뉴, 스코틀랜드, 아일랜드, 갈리시아 등 켈트권 음악과 춤을 열흘간 모아 보여주는 대규모 문화 축제."
     },
     {
+      "id": "fr-festival-aix-en-provence",
+      "title": "Festival d'Aix-en-Provence",
+      "region": { "name": "Aix-en-Provence", "code": "aix-en-provence" },
+      "latitude": 43.5299, "longitude": 5.4471,
+      "venue": "구 대주교 궁전(Palais de l'Ancien Archevêché)과 시내 공연장", "address": "Palais de l'Ancien Archevêché, 13100 Aix-en-Provence",
+      "category": "performance",
+      "officialUrl": "https://festival-aix.com/en",
+      "usualMonths": [7, 7],
+      "editions": [{ "start": "2027-07-01", "end": "2027-07-20", "source": "https://festival-aix.com/en" }],
+      "description": "오페라와 클래식 콘서트를 중심으로 한 세계적인 음악 축제. 매년 7월 엑상프로방스 구시가의 야외 극장과 공연장에서 열립니다."
+    },
+    {
+      "id": "fr-jazz-in-marciac",
+      "title": "Jazz in Marciac",
+      "region": { "name": "Marciac", "code": "marciac" },
+      "latitude": 43.5262, "longitude": 0.1613,
+      "venue": "마르시악 마을 일대", "address": "8 place du Chevalier d'Antras, 32230 Marciac",
+      "category": "performance",
+      "officialUrl": "https://www.tourisme-occitanie.com/festival-jazz-marciac/marciac/fmaocci",
+      "usualMonths": [7, 8],
+      "description": "작은 마을 마르시악이 세계적인 재즈 뮤지션들의 무대로 바뀌는 재즈 축제. 매년 7월 마지막 주부터 8월 초까지 열립니다."
+    },
+    {
+      "id": "fr-festival-cornouaille",
+      "title": "Festival de Cornouaille",
+      "region": { "name": "Quimper", "code": "quimper" },
+      "latitude": 47.996, "longitude": -4.102,
+      "venue": "캥페르 역사 지구", "address": "Quimper, Finistère",
+      "category": "festival",
+      "officialUrl": "https://www.tourismebretagne.com/selon-mes-envies/culture-et-patrimoine-de-bretagne/les-grands-evenements/festival-de-cornouaille/",
+      "usualMonths": [7, 7],
+      "description": "브르타뉴 전통 음악과 춤, 의상을 기리는 축제로 일요일에는 전통 의상을 입은 대행진이 열립니다. 매년 7월 캥페르 구시가에서 열립니다."
+    },
+    {
+      "id": "fr-festival-bout-du-monde",
+      "title": "Festival du Bout du Monde",
+      "region": { "name": "Crozon", "code": "crozon" },
+      "latitude": 48.247, "longitude": -4.472,
+      "venue": "크로종 근교 초원 공연장", "address": "Crozon, Finistère",
+      "category": "performance",
+      "officialUrl": "https://www.tourismebretagne.com/selon-mes-envies/culture-et-patrimoine-de-bretagne/les-grands-evenements/festival-du-bout-du-monde/",
+      "usualMonths": [7, 8],
+      "description": "아르모리크 자연공원의 크로종 반도에서 세계 음악을 소개하는 야외 음악 축제. 매년 7월 말부터 8월 초까지 열립니다."
+    },
+    {
+      "id": "fr-corso-lavande-digne",
+      "title": "Corso de la Lavande",
+      "region": { "name": "Digne-les-Bains", "code": "digne-les-bains" },
+      "latitude": 44.0925, "longitude": 6.2356,
+      "venue": "디뉴레뱅 시내 거리", "address": "Digne-les-Bains, Alpes-de-Haute-Provence",
+      "category": "festival",
+      "officialUrl": "https://en.tourisme-alpes-haute-provence.com/major-events/lavender-parade/",
+      "usualMonths": [7, 8],
+      "editions": [{ "start": "2027-07-30", "end": "2027-08-03", "source": "https://en.tourisme-alpes-haute-provence.com/major-events/lavender-parade/" }],
+      "description": "라벤더로 장식한 꽃수레 행렬과 콘서트, 무도회, 불꽃놀이가 이어지는 라벤더 축제. 매년 8월 첫째 일요일을 중심으로 열립니다."
+    },
+    {
+      "id": "fr-fete-lavande-valensole",
+      "title": "Fête de la Lavande de Valensole",
+      "region": { "name": "Valensole", "code": "valensole" },
+      "latitude": 43.837, "longitude": 5.983,
+      "venue": "발랑솔 마을", "address": "Valensole, Alpes-de-Haute-Provence",
+      "category": "festival",
+      "officialUrl": "https://provence-alpes-cotedazur.com/que-faire/sortir/fete-de-la-lavande/",
+      "usualMonths": [7, 7],
+      "description": "라벤더 밭으로 유명한 발랑솔 고원에서 수확철을 맞아 열리는 라벤더 축제. 매년 7월 셋째 일요일에 열립니다."
+    },
+    {
+      "id": "fr-main-square-arras",
+      "title": "Main Square Festival",
+      "region": { "name": "Arras", "code": "arras" },
+      "latitude": 50.286, "longitude": 2.759,
+      "venue": "아라스 시타델(La Citadelle)", "address": "La Citadelle, 62000 Arras",
+      "category": "performance",
+      "officialUrl": "https://mainsquarefestival.fr/en/?p=8715",
+      "usualMonths": [7, 7],
+      "editions": [{ "start": "2027-07-02", "end": "2027-07-04", "source": "https://mainsquarefestival.fr/en/?p=8715" }],
+      "description": "아라스의 보방 시타델에서 열리는 대형 팝·록 음악 축제. 매년 7월 초 사흘 동안 열립니다."
+    },
+    {
+      "id": "fr-chalon-dans-la-rue",
+      "title": "Chalon dans la Rue",
+      "region": { "name": "Chalon-sur-Saône", "code": "chalon-sur-saone" },
+      "latitude": 46.781, "longitude": 4.853,
+      "venue": "샬롱쉬르손 시내와 조르주 누엘 공원", "address": "Centre-ville, Parc Georges Nouelle, 71100 Chalon-sur-Saône",
+      "category": "performance",
+      "officialUrl": "https://www.achalon.com/en/touristic_sheet/festival-chalon-dans-la-rue-chalon-sur-saone-en-4855322/",
+      "usualMonths": [7, 7],
+      "description": "도시 전체가 무대가 되는 국제 거리 예술 축제로 거리 곳곳에서 연극, 서커스, 퍼포먼스가 펼쳐집니다. 매년 7월에 무료로 열립니다."
+    },
+    {
+      "id": "fr-fetes-de-gayant",
+      "title": "Fêtes de Gayant",
+      "region": { "name": "Douai", "code": "douai" },
+      "latitude": 50.3705, "longitude": 3.079,
+      "venue": "두에 시청과 시내 거리", "address": "Hôtel de Ville, 83 rue de la Mairie, 59500 Douai",
+      "category": "festival",
+      "officialUrl": "https://www.culture.gouv.fr/w/372539/evenement/18402547/fetes-de-gayant",
+      "usualMonths": [7, 7],
+      "description": "거인 인형 가얀 가족이 사흘 동안 두에 거리를 행진하는 북프랑스 전통 축제. 매년 7월에 열리며 일요일 오후에는 수백 명의 예술가가 함께하는 대행렬이 펼쳐집니다."
+    },
+    {
+      "id": "fr-medievales-bayeux",
+      "title": "Les Médiévales de Bayeux",
+      "region": { "name": "Bayeux", "code": "bayeux" },
+      "latitude": 49.2765, "longitude": -0.703,
+      "venue": "바이외 역사 지구", "address": "Bayeux, Calvados",
+      "category": "festival",
+      "officialUrl": "https://lesmedievales.bayeux.fr/en/",
+      "usualMonths": [7, 7],
+      "description": "중세 시대로 돌아간 듯 거리 공연과 시장, 기사 행사가 펼쳐지는 바이외의 중세 축제. 매년 7월 초 사흘 동안 열립니다."
+    },
+    {
+      "id": "fr-nuits-guitare-patrimonio",
+      "title": "Les Nuits de la Guitare de Patrimonio",
+      "region": { "name": "Patrimonio", "code": "patrimonio" },
+      "latitude": 42.705, "longitude": 9.364,
+      "venue": "파트리모니오 야외극장(Théâtre de Verdure)", "address": "Théâtre de Verdure, 20253 Patrimonio",
+      "category": "performance",
+      "officialUrl": "https://www.visit-corsica.com/nl/Mon-sejour/Manifestations/Toutes-les-manifestations/NUITS-DE-LA-GUITARE-GUITAR-NIGHTS",
+      "usualMonths": [7, 7],
+      "description": "코르시카 포도 산지 파트리모니오의 야외극장에서 재즈, 블루스, 플라멩코, 록 등 다양한 기타 음악을 들려주는 축제. 매년 7월 일주일 동안 매일 밤 열립니다."
+    },
+    {
+      "id": "fr-route-du-rock",
+      "title": "La Route du Rock – Collection Été",
+      "region": { "name": "Saint-Père-Marc-en-Poulet", "code": "saint-pere-marc-en-poulet" },
+      "latitude": 48.59, "longitude": -1.926,
+      "venue": "생페르 요새(Fort de Saint-Père)", "address": "Fort de Saint-Père, 35430 Saint-Père-Marc-en-Poulet",
+      "category": "performance",
+      "officialUrl": "https://www.tourismebretagne.com/selon-mes-envies/culture-et-patrimoine/les-grands-evenements/la-route-du-rock/",
+      "usualMonths": [8, 8],
+      "description": "생말로 근교 보방 요새에서 인디 록과 일렉트로닉 공연이 열리는 음악 축제. 매년 8월에 열립니다."
+    },
+    {
+      "id": "fr-fetes-mirabelle-metz",
+      "title": "Fêtes de la Mirabelle",
+      "region": { "name": "Metz", "code": "metz" },
+      "latitude": 49.1165, "longitude": 6.1717,
+      "venue": "메스 에스플라나드와 레퓌블리크 광장", "address": "Esplanade, 57000 Metz",
+      "category": "festival",
+      "officialUrl": "https://metz.fr/fichiers/2026/07/30/Fete_mirabelle_2026_programme_A5_WEB.pdf",
+      "usualMonths": [8, 9],
+      "description": "로렌 지방 특산 과일 미라벨을 기리는 축제로 미라벨 여왕 선발, 맛 시장, 놀이공원, 열기구 행사가 이어집니다. 매년 8월 말부터 9월 초까지 열립니다."
+    },
+    {
+      "id": "fr-feria-beziers",
+      "title": "Feria de Béziers",
+      "region": { "name": "Béziers", "code": "beziers" },
+      "latitude": 43.3365, "longitude": 3.2153,
+      "venue": "베지에 투우장(Arènes)과 시내 거리", "address": "Arènes de Béziers, avenue Émile Claparède, 34500 Béziers",
+      "category": "festival",
+      "officialUrl": "https://www.tourisme-occitanie.com/fr/fiche/fete-et-manifestation/feria-de-beziers-beziers_TFOFMACRTL1677229420/",
+      "usualMonths": [8, 8],
+      "description": "투우장의 코리다와 밤거리의 보데가, 밴드 음악과 춤이 어우러지는 남프랑스식 축제. 매년 8월 15일 무렵 5일 동안 열립니다."
+    },
+    {
+      "id": "fr-fetes-de-dax",
+      "title": "Fêtes de Dax",
+      "region": { "name": "Dax", "code": "dax" },
+      "latitude": 43.7095, "longitude": -1.056,
+      "venue": "닥스 투우장 공원과 시내 중심가", "address": "Dax, Landes",
+      "category": "festival",
+      "officialUrl": "https://www.tourismelandes.com/en/discover-the-destination/highlights/dax-fair/",
+      "usualMonths": [8, 8],
+      "description": "투우 전통과 무료 콘서트, 보데가, 반다 음악, 가스코뉴 민속이 어우러지는 닥스의 페리아. 매년 8월 15일 무렵 열립니다."
+    },
+    {
+      "id": "fr-fetes-saint-louis-sete",
+      "title": "Fêtes de la Saint-Louis",
+      "region": { "name": "Sète", "code": "sete" },
+      "latitude": 43.404, "longitude": 3.696,
+      "venue": "세트 로열 운하(Canal Royal)", "address": "Sète, Hérault",
+      "category": "festival",
+      "officialUrl": "https://www.tourisme-occitanie.com/fete-de-la-saint-louis-a-sete/sete/fmaocci",
+      "usualMonths": [8, 8],
+      "description": "배 위에서 창으로 상대를 밀어 떨어뜨리는 랑그도크 전통 수상 창 시합(주트)을 중심으로 한 항구 축제. 성 루이 축일인 8월 25일 무렵 6일 동안 열립니다."
+    },
+    {
       "id": "fr-braderie-lille",
       "title": "Braderie de Lille",
       "region": { "name": "Lille", "code": "lille" },
@@ -219,6 +605,17 @@
       "description": "노르망디 해변 휴양지에서 미국 독립영화와 화제작을 상영하는 영화제. 일반 관객도 표를 사서 볼 수 있습니다."
     },
     {
+      "id": "fr-festival-lumiere-lyon",
+      "title": "Festival Lumière",
+      "region": { "name": "Lyon", "code": "lyon" },
+      "latitude": 45.7451, "longitude": 4.8705,
+      "venue": "뤼미에르 연구소(Institut Lumière)와 토니 가르니에 홀", "address": "Institut Lumière, rue du Premier-Film, 69008 Lyon",
+      "category": "festival",
+      "officialUrl": "https://en.visiterlyon.com/out-and-about/major-events/the-lumiere-festival",
+      "usualMonths": [10, 10],
+      "description": "영화가 탄생한 도시 리옹에서 고전 영화와 거장들을 기리는 영화제. 매년 10월 뤼미에르 연구소와 시내 극장에서 상영과 특별 행사가 열립니다."
+    },
+    {
       "id": "fr-marche-noel-strasbourg",
       "title": "Marché de Noël de Strasbourg",
       "region": { "name": "Strasbourg", "code": "strasbourg" },
@@ -231,6 +628,39 @@
       "description": "1570년부터 이어온 프랑스에서 가장 오래된 크리스마스 마켓. 구시가지 곳곳에 노점과 장식이 들어섭니다."
     },
     {
+      "id": "fr-marches-noel-colmar",
+      "title": "Marchés de Noël de Colmar",
+      "region": { "name": "Colmar", "code": "colmar" },
+      "latitude": 48.0781, "longitude": 7.3567,
+      "venue": "콜마르 구시가의 광장들", "address": "Colmar, Haut-Rhin",
+      "category": "festival",
+      "officialUrl": "https://www.noel-colmar.com",
+      "usualMonths": [11, 12],
+      "description": "알자스 전통 가옥이 늘어선 콜마르 구시가 곳곳에 여섯 개의 크리스마스 마켓이 열리는 겨울 축제. 매년 11월 말부터 12월 말까지 열립니다."
+    },
+    {
+      "id": "fr-vente-vins-hospices-beaune",
+      "title": "Vente des Vins des Hospices de Beaune",
+      "region": { "name": "Beaune", "code": "beaune" },
+      "latitude": 47.0225, "longitude": 4.838,
+      "venue": "본 레 알(Les Halles de Beaune)과 구시가", "address": "Les Halles, Place de la Halle, 21200 Beaune",
+      "category": "festival",
+      "officialUrl": "https://beaune-tourism.com/explore/discover-the-hospices-de-beaune/the-hospices-de-beaune-wine-sale",
+      "usualMonths": [11, 11],
+      "description": "부르고뉴 와인의 상징인 오스피스 드 본 자선 와인 경매와 함께 거리 공연, 민속 행렬, 미식 마을, 하프 마라톤이 열리는 축제. 매년 11월 셋째 일요일 주말에 열립니다."
+    },
+    {
+      "id": "fr-fete-du-hareng-boulogne",
+      "title": "Fête du Hareng",
+      "region": { "name": "Boulogne-sur-Mer", "code": "boulogne-sur-mer" },
+      "latitude": 50.726, "longitude": 1.597,
+      "venue": "불로뉴쉬르메르 항구 부두", "address": "Boulogne-sur-Mer, Pas-de-Calais",
+      "category": "festival",
+      "officialUrl": "https://www.boulonnaisautop.com/en/discover/seaside/major-maritime-events",
+      "usualMonths": [11, 11],
+      "description": "프랑스 최대 어항 불로뉴쉬르메르에서 청어 요리를 맛보고 음악 공연을 즐기는 항구 축제. 매년 11월 부두에서 열립니다."
+    },
+    {
       "id": "fr-fete-des-lumieres-lyon",
       "title": "Fête des Lumières",
       "region": { "name": "Lyon", "code": "lyon" },
@@ -241,6 +671,28 @@
       "usualMonths": [12, 12],
       "editions": [{ "start": "2026-12-05", "end": "2026-12-08", "source": "https://www.fetedeslumieres.lyon.fr" }],
       "description": "12월 8일 무렵 나흘 밤 동안 리옹의 건물과 광장을 빛 설치작품과 프로젝션으로 물들이는 축제."
+    },
+    {
+      "id": "fr-trans-musicales-rennes",
+      "title": "Rencontres Trans Musicales de Rennes",
+      "region": { "name": "Rennes", "code": "rennes" },
+      "latitude": 48.07, "longitude": -1.727,
+      "venue": "렌 파크 엑스포(Parc Expo)와 시내 공연장", "address": "Rennes, Ille-et-Vilaine",
+      "category": "performance",
+      "officialUrl": "https://www.tourismebretagne.com/selon-mes-envies/culture-et-patrimoine/les-grands-evenements/les-trans-musicales/",
+      "usualMonths": [12, 12],
+      "description": "새로운 아티스트를 발굴하는 무대로 유명한 렌의 음악 축제. 매년 12월 초 렌의 전시장과 시내 공연장에서 열립니다."
+    },
+    {
+      "id": "fr-fetes-saint-nicolas-nancy",
+      "title": "Fêtes de Saint-Nicolas",
+      "region": { "name": "Nancy", "code": "nancy" },
+      "latitude": 48.6935, "longitude": 6.1833,
+      "venue": "스타니슬라스 광장 일대", "address": "Place Stanislas, 54000 Nancy",
+      "category": "festival",
+      "officialUrl": "https://www.france.fr/fr/article/3-spots-pour-feter-la-saint-nicolas-en-france/",
+      "usualMonths": [12, 12],
+      "description": "로렌의 수호성인 성 니콜라를 기리는 축제로 조명이 밝혀진 스타니슬라스 광장 주변에서 성 니콜라 대행진이 열립니다. 매년 12월 초 무료로 열립니다."
     }
   ]
 }
