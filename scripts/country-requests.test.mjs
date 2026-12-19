@@ -8,8 +8,8 @@ const countries = compile(await file("countries"));
 const { REQUESTABLE_COUNTRIES, isRequestableCountry, searchRequestableCountries, countryName } = await import(compile((await file("requestable-countries")).replace('"./countries"', JSON.stringify(countries))));
 
 test("supported countries cannot be requested; other ISO codes can", () => {
-  for (const code of ["KR", "TW", "FR", "HK", "TH", "PH"]) { assert.equal(REQUESTABLE_COUNTRIES.includes(code), false, code); assert.equal(isRequestableCountry(code), false); }
-  for (const code of ["JP", "SG", "US", "VN"]) assert.equal(isRequestableCountry(code), true, code);
+  for (const code of ["KR", "TW", "FR", "HK", "TH", "PH", "US"]) { assert.equal(REQUESTABLE_COUNTRIES.includes(code), false, code); assert.equal(isRequestableCountry(code), false); }
+  for (const code of ["JP", "SG", "CA", "VN"]) assert.equal(isRequestableCountry(code), true, code);
   for (const value of ["jp", "JPN", "", "XX", null, 81, ["JP"], "__proto__"]) assert.equal(isRequestableCountry(value), false, String(value));
   assert.equal(new Set(REQUESTABLE_COUNTRIES).size, REQUESTABLE_COUNTRIES.length);
   assert.ok(REQUESTABLE_COUNTRIES.length > 240);

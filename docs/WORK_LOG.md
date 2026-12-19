@@ -1,5 +1,12 @@
 # Work Log
 
+## 2026-12-19 - The United States (major festivals)
+
+- User asked whether the US could be added (most visitors come from there); plan approved ("이대로 넣어줘"): like Thailand and the Philippines, major festivals only, because the US has no nationwide open events feed like TourAPI.
+- Country `us` (`countries.ts`: /usa, USD, lower 48 only, bounds -125..-66.9 / 24.4..49.5, "today" in Eastern time), round flag (13 stripes, canton with a 5×4 star grid), three UI strings, noscript and saved-page links, outline `public/assets/usa.json` (Natural Earth 50m, mainland polygons, simplified). A country can now span time zones: `timezones` in `countries.ts` and the importer's COUNTRIES, `festival.timezone` in the list (checked by `listProblems`), written to the row by `eventRow`.
+- `data/major-festivals/us.json`: 14 festivals with usual months, venues and, where the organiser or city tourism office already gives them, 2027 dates (Rose Parade, SF Chinese New Year Parade, Mardi Gras day, SXSW, Cherry Blossom Festival, Fiesta San Antonio, Jazz Fest, Summerfest, Seafair Weekend). Macy's parade and fireworks were left out: their official pages could not be read from here.
+- Migration `202612190004_united_states.sql` (NOT applied): `us` in the country, location (five mainland time zones), analytics country/path (`/usa`) and major_festival checks. Apply before merging.
+
 ## 2026-12-19 - Admin 할 일: 최근 3일 방문
 
 - User: "Admin 할일에 최근3일 방문 조회좀 해줘", then "카드 넣어줘". The 할 일 tab shows visitors, page views and event views for the last 3 days (Korea time) and the top visitor countries, from `admin_analytics_summary` with 7 days (its shortest period, so the country line covers 7 days). No database change.
