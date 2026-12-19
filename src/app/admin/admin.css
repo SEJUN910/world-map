@@ -12,6 +12,7 @@
 /* Tabs: one row that scrolls sideways on phones, stuck to the top while the page scrolls. */
 .adm-tabs { position: sticky; top: 0; z-index: 5; display: flex; gap: 0.25rem; overflow-x: auto; background: #fff; border-bottom: 1px solid #e3e6ec; margin: 0 -1rem 1.25rem; padding: 0.5rem 1rem 0; scrollbar-width: none; }
 .adm-tabs::-webkit-scrollbar { display: none; }
+.adm-tabs.has-more { -webkit-mask-image: linear-gradient(to right, #000 80%, transparent); mask-image: linear-gradient(to right, #000 80%, transparent); }
 .adm-tabs a { flex: none; padding: 0.6rem 0.85rem; border-radius: 8px 8px 0 0; color: #444; text-decoration: none; font-size: 0.9rem; white-space: nowrap; border-bottom: 2px solid transparent; }
 .adm-tabs a[aria-current="page"] { color: #1f5fd1; font-weight: 700; border-bottom-color: #1f5fd1; }
 .adm-badge { display: inline-block; min-width: 1.3em; margin-left: 0.3rem; padding: 0 0.35rem; border-radius: 999px; background: #c00; color: #fff; font-size: 0.72rem; line-height: 1.35rem; text-align: center; font-weight: 700; }
@@ -60,6 +61,11 @@
   .adm-table.stack tr td { background: none; border: 0; padding: 0.3rem 0; }
   .adm-table.stack td[data-label]::before { content: attr(data-label); display: block; color: #888; font-size: 0.72rem; margin-bottom: 0.1rem; }
   .adm-table.stack td:empty { display: none; }
+  /* Compact cards (대표 축제): the name on its own line, the short facts on one line under it. */
+  .adm-table.stack.compact tr { padding: 0.5rem 0.7rem; margin-bottom: 0.45rem; }
+  .adm-table.stack.compact td { padding: 0.1rem 0; }
+  .adm-table.stack.compact td.inline { display: inline-block; width: auto; margin-right: 0.75rem; font-size: 0.82rem; color: #555; }
+  .adm-table.stack.compact td.inline::before { display: none; }
   .adm-btn { min-height: 40px; padding: 0.45rem 1rem; font-size: 0.9rem; }
   .adm-reject input { font-size: 0.95rem; padding: 0.5rem; }
 }

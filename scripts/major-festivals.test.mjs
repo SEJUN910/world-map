@@ -102,3 +102,18 @@ test("the shipped lists (data/major-festivals) have no problems", async () => {
     assert.deepEqual(listProblems(list, country, countries[country].bounds), [], file);
   }
 });
+
+test("keepMemberDates keeps a member's dates for this edition only", async () => {
+  const { keepMemberDates } = await import("./major-festivals-lib.mjs");
+  const usual = { id: "a", start_date: "2027-01-01", end_date: "2027-02-28", date_approximate: true };
+  const announced = { id: "b", start_date: "2027-03-01", end_date: "2027-03-05", date_approximate: false };
+  const [kept, listed, old] = keepMemberDates([usual, announced, { ...usual, id: "c" }], [
+    { id: "a", start_date: "2027-01-10", end_date: "2027-01-12" },
+    { id: "b", start_date: "2027-03-02", end_date: "2027-03-04" },
+    { id: "c", start_date: "2026-01-10", end_date: "2026-01-12" },
+  ]);
+  assert.deepEqual([kept.start_date, kept.end_date, kept.date_approximate], ["2027-01-10", "2027-01-12", false]);
+  assert.equal(listed, announced);
+  assert.equal(old.start_date, "2027-01-01");
+  assert.equal(old.date_approximate, true);
+});

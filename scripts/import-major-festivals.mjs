@@ -10,7 +10,7 @@
 // Other importers never write major_festival, so the mark survives their weekly runs.
 import { readFile, readdir } from "node:fs/promises";
 import { createClient } from "@supabase/supabase-js";
-import { eventRow, listProblems, nextEdition, pickImported, SOURCE, withImportedEditions } from "./major-festivals-lib.mjs";
+import { eventRow, keepMemberDates, listProblems, nextEdition, pickImported, SOURCE, withImportedEditions } from "./major-festivals-lib.mjs";
 
 const args = process.argv.slice(2);
 const apply = args.includes("--apply");
@@ -114,7 +114,14 @@ async function applyList(client, list) {
   const { data: deleted, error: deletedError } = await client.from("events").select("id").eq("source_name", SOURCE).eq("country_code", country).eq("publication_status", "deleted");
   if (deletedError) throw new Error(`${country}: could not read deleted rows (${deletedError.code})`);
   const deletedIds = new Set(deleted.map((row) => row.id));
-  const write = own.filter((row) => !deletedIds.has(row.id));
+  // Dates members set on the site stay for this edition (keepMemberDates). Before that column
+  // exists (202612190003_festival_date_edits.sql not applied yet) there are none to keep.
+  const { data: memberDates, error: memberError } = await client.from("events").select("id,start_date,end_date").eq("source_name", SOURCE).eq("country_code", country).not("dates_set_at", "is", null);
+  if (memberError && memberError.code !== "42703") throw new Error(`${country}: could not read member dates (${memberError.code})`);
+  const ownRows = own.filter((row) => !deletedIds.has(row.id));
+  const write = keepMemberDates(ownRows, memberDates ?? []);
+  const kept = write.filter((row, index) => row !== ownRows[index]).length;
+  if (kept) console.log(`  kept member-set dates for ${kept} festival(s)`);
   if (write.length) {
     const { error } = await client.from("events").upsert(write, { onConflict: "id" });
     if (error) throw new Error(`${country}: could not write own rows (${error.code} ${error.message})`);

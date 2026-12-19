@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { countries, isCountryCode, type CountryCode } from "@/lib/countries";
 import { todayInCountry } from "@/lib/events";
+import { adminCountryLabel } from "./tabs";
 
 // "대표 축제 · 날짜 필요" (.omc/plans/major-festivals.md): the major festivals on the site, and
 // which of them are still shown by their usual months because no dates are announced yet.
@@ -34,10 +35,10 @@ export function MajorFestivalsSection({ rows, failed }: { rows: MajorFestivalRow
     {failed ? <p role="alert" style={{ color: "#a00" }}>대표 축제를 불러오지 못했어요.</p> : <>
       <p style={{ color: "#555", fontSize: "0.85rem", margin: "0 0 0.75rem" }}>
         {byCountry.map((item) => `${countries[item.code].name} ${item.total}개 중 ${item.dated}개 날짜 확정`).join(" · ") || "아직 대표 축제가 없어요."}
-        <br />날짜가 아직 없어 예년 시기로 보이는 축제예요. 공식 사이트에서 날짜가 나오면 목록 파일(data/major-festivals)에 넣으면 다음 월요일 자동 갱신 때 반영돼요. 관광공사·대만 관광청 자료에 먼저 들어오면 저절로 바뀌어요.
+        <br />날짜가 아직 없어 예년 시기로 보이는 축제예요. 공식 사이트에서 날짜가 나오면 목록 파일(data/major-festivals)에 넣으면 다음 월요일 자동 갱신 때 반영돼요. 관광공사·대만 관광청 자료에 먼저 들어오면 저절로 바뀌어요. 로그인한 사람은 축제 창의 "날짜 알려주기"로 바로 넣을 수도 있어요.
       </p>
       {!needed.length ? <p style={{ color: "#666" }}>날짜가 필요한 축제가 없어요.</p>
-        : <table className="adm-table stack">
+        : <table className="adm-table stack compact">
           <thead>
             <tr>
               <th>축제</th><th>국가</th><th>예년 시기</th><th>남은 때</th><th>확인할 곳</th>
@@ -46,10 +47,10 @@ export function MajorFestivalsSection({ rows, failed }: { rows: MajorFestivalRow
           <tbody>
             {needed.map(({ row, when }) => <tr key={row.id}>
               <td data-label="축제"><Link href={`${countries[isCountryCode(row.country_code) ? row.country_code : "kr"].path}?event=${row.id}`} target="_blank" style={{ color: "#1a56db" }}>{row.title}</Link></td>
-              <td data-label="국가">{row.country_code.toUpperCase()}</td>
-              <td data-label="예년 시기">{months(row.start_date, row.end_date)}</td>
-              <td data-label="남은 때" style={{ color: when.color, fontWeight: when.rank < 2 ? 600 : 400, whiteSpace: "nowrap" }}>{when.label}</td>
-              <td data-label="확인할 곳">{row.official_url ? <a href={row.official_url} target="_blank" rel="noopener noreferrer" style={{ color: "#1a56db" }}>공식 사이트</a> : "—"}</td>
+              <td data-label="국가" className="inline">{adminCountryLabel(row.country_code, countries)}</td>
+              <td data-label="예년 시기" className="inline">{months(row.start_date, row.end_date)}</td>
+              <td data-label="남은 때" className="inline" style={{ color: when.color, fontWeight: when.rank < 2 ? 600 : 400, whiteSpace: "nowrap" }}>{when.label}</td>
+              <td data-label="확인할 곳" className="inline">{row.official_url ? <a href={row.official_url} target="_blank" rel="noopener noreferrer" style={{ color: "#1a56db" }}>공식 사이트</a> : "—"}</td>
             </tr>)}
           </tbody>
         </table>}

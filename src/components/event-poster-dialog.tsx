@@ -1,5 +1,6 @@
 "use client";
 import { EventDetailActions } from "./event-detail-actions";
+import { FestivalDateEditor } from "./festival-date-editor";
 import { useTranslations } from "@/components/language-provider";
 
 import { useEffect, useLayoutEffect, useRef, useState } from "react";
@@ -91,6 +92,7 @@ export function EventPosterDialog({ event, opener, onDismiss, initiallyOpen = fa
                   {event.countryCode === "kr" && event.district && event.regionCode && (!event.endDate || event.endDate >= todayInCountry("kr")) && <Link className="poster-modal__district" href={localizedPath(regionPath(event.regionCode, event.district), locale)}>{t("{district} 행사 더 보기", { district: event.district })}</Link>}
                 </dd></div>}
               </dl>
+              <FestivalDateEditor key={`dates-${event.id}`} event={event} />
               <EventDetailActions key={event.id} event={event} />
               {/* Some imported listings carry no description; the official link covers them. */}
               {(event.description.trim() || event.descriptionContent) && <div className="poster-modal__description" lang={textLang}>
