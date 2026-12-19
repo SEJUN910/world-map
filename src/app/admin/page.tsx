@@ -104,10 +104,12 @@ export default async function AdminPage({ searchParams }: { searchParams: Promis
 }
 
 async function TodoTab({ client, counts, flaggedComments, commentsFailed }: { client: Client; counts: Counts; flaggedComments: CommentRow[]; commentsFailed: boolean }) {
-  const [{ data: reports, error: reportsError }, church] = await Promise.all([
+  const [{ data: reports, error: reportsError }, church, visits] = await Promise.all([
     client.from("reports").select("id,reason,created_at,status,events(id,title,publication_status)")
       .eq("status", "open").order("created_at", { ascending: false }).limit(100),
     pendingChurchRequests(client),
+    // The shortest period the summary takes is 7 days; the card shows its last 3.
+    client.rpc("admin_analytics_summary", { p_days: 7, p_retention_days: analyticsRetentionDays(process.env.ANALYTICS_RETENTION_DAYS) }),
   ]);
   const reportRows = (reports ?? []) as ReportRow[];
   const tiles = [
@@ -122,6 +124,7 @@ async function TodoTab({ client, counts, flaggedComments, commentsFailed }: { cl
         <strong>{count(tile.value)}</strong><span>{tile.label}</span>
       </a>)}
     </div>
+    <RecentVisits summary={visits.error || !visits.data ? null : visits.data as unknown as AnalyticsSummary} />
     {!counts.reports && !counts.churches && !counts.comments && <p className="adm-muted">지금 처리할 신고·교회 요청·신고된 댓글이 없어요.</p>}
 
     <h2 id="reports">신고 대기 ({reportRows.length})</h2>
@@ -133,6 +136,29 @@ async function TodoTab({ client, counts, flaggedComments, commentsFailed }: { cl
     <h2 id="comments">신고된 댓글 ({flaggedComments.length})</h2>
     <CommentsTable rows={flaggedComments} failed={commentsFailed} tab="todo" empty="신고된 댓글이 없어요." />
   </>;
+}
+
+// 최근 3일 방문: visitors, page views and event views per day (Korea time), from the 7-day summary.
+function RecentVisits({ summary }: { summary: AnalyticsSummary | null }) {
+  if (!summary) return <p className="adm-muted">최근 방문을 불러오지 못했어요.</p>;
+  const days = [...summary.daily].sort((a, b) => b.date.localeCompare(a.date)).slice(0, 3);
+  const countriesSeen = summary.visitorCountries.filter((c) => c.code).slice(0, 5);
+  const label = (date: string) => `${Number(date.slice(5, 7))}월 ${Number(date.slice(8, 10))}일`;
+  const today = new Intl.DateTimeFormat("en-CA", { timeZone: "Asia/Seoul", year: "numeric", month: "2-digit", day: "2-digit" }).format(new Date());
+  return <section className="adm-visits">
+    <h2>최근 3일 방문</h2>
+    {!days.length ? <p className="adm-muted">아직 방문 기록이 없어요.</p> : <table className="adm-table">
+      <thead><tr><th>날짜</th><th>방문자</th><th>페이지</th><th>축제 창</th></tr></thead>
+      <tbody>{days.map((day) => <tr key={day.date}>
+        <td>{label(day.date)}{day.date === today && <span className="adm-sub"> (오늘)</span>}</td>
+        <td><strong>{day.visitors.toLocaleString("ko-KR")}</strong></td>
+        <td>{day.pageViews.toLocaleString("ko-KR")}</td>
+        <td>{day.eventViews.toLocaleString("ko-KR")}</td>
+      </tr>)}</tbody>
+    </table>}
+    {!!countriesSeen.length && <p className="adm-note">많이 온 나라 (최근 7일, 페이지 수): {countriesSeen.map((c) => `${countryName(c.code!, "ko")} ${c.pageViews.toLocaleString("ko-KR")}`).join(" · ")}</p>}
+    <p className="adm-note"><Link href="/admin?tab=stats&stats=7">통계 탭에서 더 보기</Link></p>
+  </section>;
 }
 
 function ReportsTable({ rows }: { rows: ReportRow[] }) {
