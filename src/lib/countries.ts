@@ -10,6 +10,9 @@ export const countries = {
   hk: { path: "/hongkong", name: "홍콩", english: "HONG KONG", iso: "HK", currency: "HKD", timezone: "Asia/Hong_Kong", center: [114.16, 22.33] as [number, number], zoom: 10.2, bounds: [113.8, 22.1, 114.5, 22.6], boundary: "/assets/hongkong.json" },
   // Major festivals only for now (no keyless events feed); outline: Natural Earth 10m.
   th: { path: "/thailand", name: "태국", english: "THAILAND", iso: "TH", currency: "THB", timezone: "Asia/Bangkok", center: [100.9, 13.2] as [number, number], zoom: 4.8, bounds: [97.3, 5.6, 105.7, 20.5], boundary: "/assets/thailand.json" },
+  // Major festivals only for now (no keyless events feed); outline: Natural Earth 10m, small islets dropped.
+  // Bounds take in Batanes and Tawi-Tawi, so Sabah's northern tip also counts as the Philippines.
+  ph: { path: "/philippines", name: "필리핀", english: "PHILIPPINES", iso: "PH", currency: "PHP", timezone: "Asia/Manila", center: [122.0, 12.3] as [number, number], zoom: 4.6, bounds: [116.9, 4.5, 126.7, 21.2], boundary: "/assets/philippines.json" },
 } as const;
 export type CountryCode = keyof typeof countries;
 export const COUNTRY_CODES = Object.keys(countries) as [CountryCode, ...CountryCode[]];

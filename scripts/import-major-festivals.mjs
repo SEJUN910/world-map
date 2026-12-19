@@ -20,6 +20,7 @@ const COUNTRIES = {
   fr: { timezone: "Europe/Paris", bounds: [-5.5, 41.3, 9.8, 51.2] },
   hk: { timezone: "Asia/Hong_Kong", bounds: [113.8, 22.1, 114.5, 22.6] },
   th: { timezone: "Asia/Bangkok", bounds: [97.3, 5.6, 105.7, 20.5] },
+  ph: { timezone: "Asia/Manila", bounds: [116.9, 4.5, 126.7, 21.2] },
 };
 const only = args.includes("--country") ? (args[args.indexOf("--country") + 1] ?? "").split(",").map((code) => code.trim()).filter(Boolean) : null;
 if (only && (!only.length || only.some((code) => !COUNTRIES[code]))) throw new Error(`--country takes a list of ${Object.keys(COUNTRIES).join(", ")}`);
