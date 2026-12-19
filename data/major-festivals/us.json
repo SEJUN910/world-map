@@ -3,6 +3,60 @@
   "note": "대표 축제 목록 (.omc/plans/major-festivals.md). 미국 본토만 (알래스카·하와이 제외). 시기·장소·2027년 날짜는 주최 측이나 도시 관광청 공식 페이지에서 확인했다(officialUrl, editions의 source). 추수감사절처럼 규칙으로 계산되는 날짜는 공식 발표가 아니라서 editions에 넣지 않는다. 축제마다 자기 시간대(timezone)를 둔다.",
   "festivals": [
     {
+      "id": "us-gasparilla-pirate-fest",
+      "title": "Gasparilla Pirate Fest",
+      "region": {
+        "name": "Florida",
+        "code": "us-florida"
+      },
+      "latitude": 27.942,
+      "longitude": -82.47,
+      "venue": "탬파 베이쇼어 대로와 도심 일대",
+      "address": "Bayshore Boulevard, Tampa, FL",
+      "category": "festival",
+      "officialUrl": "https://www.tampa.gov/special-events-coordination/gasparilla-parades-2026-information",
+      "usualMonths": [
+        1,
+        1
+      ],
+      "editions": [
+        {
+          "start": "2027-01-30",
+          "end": "2027-01-30",
+          "source": "https://www.tampa.gov/special-events-coordination/gasparilla-parades-2026-information"
+        }
+      ],
+      "timezone": "America/New_York",
+      "description": "해적선이 탬파만으로 '침공'한 뒤 해적 차림의 행렬이 거리를 행진하는 탬파의 1월 축제. 일주일 전에는 어린이 퍼레이드가 열립니다."
+    },
+    {
+      "id": "us-mummers-parade",
+      "title": "Mummers Parade",
+      "region": {
+        "name": "Pennsylvania",
+        "code": "us-pennsylvania"
+      },
+      "latitude": 39.9526,
+      "longitude": -75.1636,
+      "venue": "필라델피아 시청에서 브로드 스트리트를 따라 워싱턴 애비뉴까지",
+      "address": "Broad Street, Philadelphia, PA",
+      "category": "festival",
+      "officialUrl": "https://www.visitphilly.com/things-to-do/events/the-mummers-parade/",
+      "usualMonths": [
+        1,
+        1
+      ],
+      "editions": [
+        {
+          "start": "2027-01-01",
+          "end": "2027-01-01",
+          "source": "https://www.visitphilly.com/things-to-do/events/the-mummers-parade/"
+        }
+      ],
+      "timezone": "America/New_York",
+      "description": "새해 첫날 깃털과 반짝이 의상을 입은 머머 클럽들이 음악과 춤으로 브로드 스트리트를 행진하는 필라델피아 전통 퍼레이드."
+    },
+    {
       "id": "us-rose-parade",
       "title": "Rose Parade (Tournament of Roses)",
       "region": {
@@ -84,33 +138,6 @@
       "description": "사순절 전날(마디그라)까지 이어지는 뉴올리언스 카니발. 마지막 며칠은 날마다 퍼레이드가 열리고, 날짜는 부활절에 따라 2월 초에서 3월 초 사이로 바뀝니다."
     },
     {
-      "id": "us-sxsw",
-      "title": "SXSW (South by Southwest)",
-      "region": {
-        "name": "Texas",
-        "code": "us-texas"
-      },
-      "latitude": 30.2635,
-      "longitude": -97.7395,
-      "venue": "오스틴 도심 (컨벤션 센터와 주변 공연장)",
-      "address": "Downtown Austin, TX",
-      "category": "festival",
-      "officialUrl": "https://support.sxsw.com/hc/en-us/articles/360014267771-When-and-where-does-the-SXSW-Conference-take-place",
-      "usualMonths": [
-        3,
-        3
-      ],
-      "editions": [
-        {
-          "start": "2027-03-15",
-          "end": "2027-03-20",
-          "source": "https://support.sxsw.com/hc/en-us/articles/360014267771-When-and-where-does-the-SXSW-Conference-take-place"
-        }
-      ],
-      "timezone": "America/Chicago",
-      "description": "영화·음악·기술 행사가 오스틴 도심 곳곳에서 한꺼번에 열리는 축제이자 콘퍼런스. 대부분 프로그램은 배지(입장권)가 있어야 들어갈 수 있습니다."
-    },
-    {
       "id": "us-national-cherry-blossom-festival",
       "title": "National Cherry Blossom Festival",
       "region": {
@@ -136,6 +163,53 @@
       ],
       "timezone": "America/New_York",
       "description": "1912년 도쿄가 선물한 벚나무가 피는 봄, 타이들 베이슨 둘레에서 약 4주 동안 열리는 벚꽃 축제. 퍼레이드와 연날리기 행사도 열립니다."
+    },
+    {
+      "id": "us-savannah-st-patricks-day",
+      "title": "Savannah St. Patrick's Day Parade",
+      "region": {
+        "name": "Georgia",
+        "code": "us-georgia"
+      },
+      "latitude": 32.0809,
+      "longitude": -81.0912,
+      "venue": "서배너 역사지구 (애버콘·그위넷 교차로에서 출발)",
+      "address": "Abercorn St & Gwinnett St, Savannah, GA",
+      "category": "festival",
+      "officialUrl": "https://www.savannahga.gov/stpats",
+      "usualMonths": [
+        3,
+        3
+      ],
+      "timezone": "America/New_York",
+      "description": "200년 넘게 이어진 서배너의 성 패트릭의 날 퍼레이드. 초록색 차림의 인파가 오크나무 광장들 사이를 메웁니다."
+    },
+    {
+      "id": "us-sxsw",
+      "title": "SXSW (South by Southwest)",
+      "region": {
+        "name": "Texas",
+        "code": "us-texas"
+      },
+      "latitude": 30.2635,
+      "longitude": -97.7395,
+      "venue": "오스틴 도심 (컨벤션 센터와 주변 공연장)",
+      "address": "Downtown Austin, TX",
+      "category": "festival",
+      "officialUrl": "https://support.sxsw.com/hc/en-us/articles/360014267771-When-and-where-does-the-SXSW-Conference-take-place",
+      "usualMonths": [
+        3,
+        3
+      ],
+      "editions": [
+        {
+          "start": "2027-03-15",
+          "end": "2027-03-20",
+          "source": "https://support.sxsw.com/hc/en-us/articles/360014267771-When-and-where-does-the-SXSW-Conference-take-place"
+        }
+      ],
+      "timezone": "America/Chicago",
+      "description": "영화·음악·기술 행사가 오스틴 도심 곳곳에서 한꺼번에 열리는 축제이자 콘퍼런스. 대부분 프로그램은 배지(입장권)가 있어야 들어갈 수 있습니다."
     },
     {
       "id": "us-fiesta-san-antonio",
@@ -165,6 +239,26 @@
       "description": "11일 동안 샌안토니오 곳곳에서 열리는 도시 축제. 강 위를 지나는 리버 퍼레이드와 꽃의 전투 퍼레이드가 대표 행사입니다."
     },
     {
+      "id": "us-kentucky-derby-festival",
+      "title": "Kentucky Derby Festival",
+      "region": {
+        "name": "Kentucky",
+        "code": "us-kentucky"
+      },
+      "latitude": 38.258,
+      "longitude": -85.748,
+      "venue": "루이빌 오하이오강 변과 도심 일대",
+      "address": "Louisville, KY",
+      "category": "festival",
+      "officialUrl": "https://www.gotolouisville.com/events-calendar/annual-events/kentucky-derby-guide/",
+      "usualMonths": [
+        4,
+        5
+      ],
+      "timezone": "America/New_York",
+      "description": "5월 첫 토요일 켄터키 더비를 앞두고 루이빌에서 몇 주 동안 이어지는 축제. 불꽃놀이와 퍼레이드가 열립니다."
+    },
+    {
       "id": "us-new-orleans-jazz-heritage-festival",
       "title": "New Orleans Jazz & Heritage Festival",
       "region": {
@@ -192,24 +286,24 @@
       "description": "재즈·블루스·가스펠 등 루이지애나 음악과 음식을 두 주말에 걸쳐 즐기는 음악 축제. 입장권이 필요합니다."
     },
     {
-      "id": "us-kentucky-derby-festival",
-      "title": "Kentucky Derby Festival",
+      "id": "us-portland-rose-festival",
+      "title": "Portland Rose Festival",
       "region": {
-        "name": "Kentucky",
-        "code": "us-kentucky"
+        "name": "Oregon",
+        "code": "us-oregon"
       },
-      "latitude": 38.258,
-      "longitude": -85.748,
-      "venue": "루이빌 오하이오강 변과 도심 일대",
-      "address": "Louisville, KY",
+      "latitude": 45.5152,
+      "longitude": -122.671,
+      "venue": "포틀랜드 워터프런트 파크와 도심 일대",
+      "address": "Tom McCall Waterfront Park, Portland, OR",
       "category": "festival",
-      "officialUrl": "https://www.gotolouisville.com/events-calendar/annual-events/kentucky-derby-guide/",
+      "officialUrl": "https://www.travelportland.com/events/portland-rose-festival/",
       "usualMonths": [
-        4,
-        5
+        5,
+        6
       ],
-      "timezone": "America/New_York",
-      "description": "5월 첫 토요일 켄터키 더비를 앞두고 루이빌에서 몇 주 동안 이어지는 축제. 불꽃놀이와 퍼레이드가 열립니다."
+      "timezone": "America/Los_Angeles",
+      "description": "5월 말부터 6월 중순까지 꽃 퍼레이드, 강변 놀이공원, 용선 경주가 이어지는 포틀랜드의 장미 축제."
     },
     {
       "id": "us-chicago-blues-festival",
@@ -230,6 +324,33 @@
       ],
       "timezone": "America/Chicago",
       "description": "6월에 나흘 동안 밀레니엄 파크에서 열리는 블루스 음악 축제. 시카고시가 열고 입장은 무료입니다."
+    },
+    {
+      "id": "us-cma-fest",
+      "title": "CMA Fest",
+      "region": {
+        "name": "Tennessee",
+        "code": "us-tennessee"
+      },
+      "latitude": 36.1627,
+      "longitude": -86.7744,
+      "venue": "내슈빌 도심 (리버프런트 파크, 니산 스타디움 등)",
+      "address": "Downtown Nashville, TN",
+      "category": "performance",
+      "officialUrl": "https://www.visitmusiccity.com/things-to-do/events/cma-fest-nashville",
+      "usualMonths": [
+        6,
+        6
+      ],
+      "editions": [
+        {
+          "start": "2027-06-10",
+          "end": "2027-06-13",
+          "source": "https://www.visitmusiccity.com/things-to-do/events/cma-fest-nashville"
+        }
+      ],
+      "timezone": "America/Chicago",
+      "description": "컨트리 음악의 도시 내슈빌 도심에서 나흘 동안 열리는 컨트리 음악 축제. 저녁 스타디움 공연은 입장권이 필요합니다."
     },
     {
       "id": "us-summerfest",
@@ -259,6 +380,60 @@
       "description": "미시간호 변 공원에서 세 주말 동안 열리는 대형 음악 축제. 입장권이 필요합니다."
     },
     {
+      "id": "us-cheyenne-frontier-days",
+      "title": "Cheyenne Frontier Days",
+      "region": {
+        "name": "Wyoming",
+        "code": "us-wyoming"
+      },
+      "latitude": 41.158,
+      "longitude": -104.82,
+      "venue": "샤이엔 프런티어 파크",
+      "address": "Frontier Park, Cheyenne, WY",
+      "category": "festival",
+      "officialUrl": "https://cfdrodeo.com/visitor-information/faq/",
+      "usualMonths": [
+        7,
+        8
+      ],
+      "editions": [
+        {
+          "start": "2027-07-23",
+          "end": "2027-08-01",
+          "source": "https://cfdrodeo.com/visitor-information/faq/"
+        }
+      ],
+      "timezone": "America/Denver",
+      "description": "세계 최대 야외 로데오로 알려진 서부 개척 시대 축제. 로데오 경기와 퍼레이드, 콘서트가 열흘 동안 이어집니다."
+    },
+    {
+      "id": "us-maine-lobster-festival",
+      "title": "Maine Lobster Festival",
+      "region": {
+        "name": "Maine",
+        "code": "us-maine"
+      },
+      "latitude": 44.1037,
+      "longitude": -69.1089,
+      "venue": "록랜드 항구 공원 일대",
+      "address": "Rockland, ME",
+      "category": "festival",
+      "officialUrl": "https://mainelobsterfestival.com/about/",
+      "usualMonths": [
+        7,
+        8
+      ],
+      "editions": [
+        {
+          "start": "2027-08-04",
+          "end": "2027-08-08",
+          "source": "https://mainelobsterfestival.com/about/"
+        }
+      ],
+      "timezone": "America/New_York",
+      "description": "8월 첫 주말을 낀 닷새 동안 메인주 바닷가 마을 록랜드에서 랍스터 요리와 퍼레이드를 즐기는 축제."
+    },
+    {
       "id": "us-seafair-weekend",
       "title": "Seafair Weekend",
       "region": {
@@ -284,6 +459,80 @@
       ],
       "timezone": "America/Los_Angeles",
       "description": "워싱턴호에서 수상 경주와 블루엔젤스 에어쇼가 펼쳐지는 시애틀 여름 축제."
+    },
+    {
+      "id": "us-iowa-state-fair",
+      "title": "Iowa State Fair",
+      "region": {
+        "name": "Iowa",
+        "code": "us-iowa"
+      },
+      "latitude": 41.596,
+      "longitude": -93.55,
+      "venue": "디모인 아이오와 주 박람회장",
+      "address": "3000 East Grand Ave, Des Moines, IA 50317",
+      "category": "festival",
+      "officialUrl": "https://www.iowastatefair.org/about/fair-dates-attendance",
+      "usualMonths": [
+        8,
+        8
+      ],
+      "editions": [
+        {
+          "start": "2027-08-12",
+          "end": "2027-08-22",
+          "source": "https://www.iowastatefair.org/about/fair-dates-attendance"
+        }
+      ],
+      "timezone": "America/Chicago",
+      "description": "8월에 열하루 동안 열리는 아이오와 주 박람회. 버터로 만든 소 조각과 막대에 꽂은 먹거리로 유명합니다."
+    },
+    {
+      "id": "us-minnesota-state-fair",
+      "title": "Minnesota State Fair",
+      "region": {
+        "name": "Minnesota",
+        "code": "us-minnesota"
+      },
+      "latitude": 44.982,
+      "longitude": -93.169,
+      "venue": "미네소타 주 박람회장 (세인트폴 옆 팰컨하이츠)",
+      "address": "Minnesota State Fairgrounds, Falcon Heights, MN",
+      "category": "festival",
+      "officialUrl": "https://www.mnstatefair.org/faq",
+      "usualMonths": [
+        8,
+        9
+      ],
+      "editions": [
+        {
+          "start": "2027-08-26",
+          "end": "2027-09-06",
+          "source": "https://www.mnstatefair.org/faq"
+        }
+      ],
+      "timezone": "America/Chicago",
+      "description": "노동절(9월 첫 월요일)까지 12일 동안 열리는 미국 최대 규모의 주 박람회 가운데 하나."
+    },
+    {
+      "id": "us-oktoberfest-zinzinnati",
+      "title": "Oktoberfest Zinzinnati",
+      "region": {
+        "name": "Ohio",
+        "code": "us-ohio"
+      },
+      "latitude": 39.099,
+      "longitude": -84.5,
+      "venue": "신시내티 오하이오강 변 소여 포인트와 예이츠먼스 코브",
+      "address": "Sawyer Point, Cincinnati, OH",
+      "category": "festival",
+      "officialUrl": "https://oktoberfestzinzinnati.com/festival-information/",
+      "usualMonths": [
+        9,
+        9
+      ],
+      "timezone": "America/New_York",
+      "description": "독일계 이민자의 도시 신시내티에서 9월에 나흘 동안 열리는 옥토버페스트. 입장은 무료입니다."
     },
     {
       "id": "us-state-fair-of-texas",
@@ -324,6 +573,26 @@
       ],
       "timezone": "America/Denver",
       "description": "10월에 아흐레 동안 수백 개의 열기구가 아침 하늘로 함께 떠오르는 세계적인 열기구 축제."
+    },
+    {
+      "id": "us-head-of-the-charles",
+      "title": "Head of the Charles Regatta",
+      "region": {
+        "name": "Massachusetts",
+        "code": "us-massachusetts"
+      },
+      "latitude": 42.37,
+      "longitude": -71.123,
+      "venue": "보스턴과 케임브리지 사이 찰스강",
+      "address": "Charles River, Cambridge, MA",
+      "category": "other",
+      "officialUrl": "https://www.meetboston.com/events/festivals-and-special-events/head-of-the-charles/",
+      "usualMonths": [
+        10,
+        10
+      ],
+      "timezone": "America/New_York",
+      "description": "10월 사흘 동안 찰스강에서 열리는 세계 최대 규모의 조정 대회. 강가 다리와 둑에서 누구나 구경할 수 있습니다."
     },
     {
       "id": "us-rockefeller-center-christmas-tree",
