@@ -21,6 +21,8 @@ const COUNTRIES = {
   hk: { timezone: "Asia/Hong_Kong", bounds: [113.8, 22.1, 114.5, 22.6] },
   th: { timezone: "Asia/Bangkok", bounds: [97.3, 5.6, 105.7, 20.5] },
   ph: { timezone: "Asia/Manila", bounds: [116.9, 4.5, 126.7, 21.2] },
+  // Several time zones: each festival names its own (festival.timezone); Eastern is the default.
+  us: { timezone: "America/New_York", bounds: [-125, 24.4, -66.9, 49.5], timezones: ["America/New_York", "America/Chicago", "America/Denver", "America/Phoenix", "America/Los_Angeles"] },
 };
 const only = args.includes("--country") ? (args[args.indexOf("--country") + 1] ?? "").split(",").map((code) => code.trim()).filter(Boolean) : null;
 if (only && (!only.length || only.some((code) => !COUNTRIES[code]))) throw new Error(`--country takes a list of ${Object.keys(COUNTRIES).join(", ")}`);
@@ -37,7 +39,7 @@ async function loadLists() {
     if (only && !only.includes(country)) continue;
     if (!COUNTRIES[country]) throw new Error(`${file}: country ${country} is not supported here yet`);
     const list = JSON.parse(await readFile(new URL(file, dir), "utf8"));
-    const problems = listProblems(list, country, COUNTRIES[country].bounds);
+    const problems = listProblems(list, country, COUNTRIES[country].bounds, COUNTRIES[country].timezones);
     if (problems.length) throw new Error(`${file}:\n  ${problems.join("\n  ")}`);
     lists.push(list);
   }

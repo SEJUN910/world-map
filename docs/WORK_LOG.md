@@ -1,5 +1,13 @@
 # Work Log
 
+## 2026-12-19 - The United States (major festivals)
+
+- User asked whether the US could be added (most visitors come from there); plan approved ("이대로 넣어줘"): like Thailand and the Philippines, major festivals only, because the US has no nationwide open events feed like TourAPI.
+- Country `us` (`countries.ts`: /usa, USD, lower 48 only, bounds -125..-66.9 / 24.4..49.5, "today" in Eastern time), round flag (13 stripes, canton with a 5×4 star grid), three UI strings, noscript and saved-page links, outline `public/assets/usa.json` (Natural Earth 50m, mainland polygons, simplified). A country can now span time zones: `timezones` in `countries.ts` and the importer's COUNTRIES, `festival.timezone` in the list (checked by `listProblems`), written to the row by `eventRow`.
+- `data/major-festivals/us.json`: 25 festivals in 21 states and DC (user then asked for more, regional signature festivals first: "지역별 대표축제 위주로"), with usual months, venues and, for 16, the 2027 dates the organiser, city or tourism office already gives. Macy's parade and fireworks were left out: their official pages could not be read from here.
+- User then: "더찾아봐 아주 많이 최대한 오래걸리더라도". Five research helpers (Northeast, Southeast, Midwest, Mountain/Southwest, West Coast) added 149 more under the same rules (official page read for month and place; 2027 dates only where an official page states them; nothing computed). The list now has 174 festivals in all 48 lower states and DC, 102 with 2027 dates. Dropped as ended or unconfirmed: Gathering of Nations, Kutztown Folk Festival, Norsk Høstfest, Waterfront Blues Festival, Bonnaroo 2027, and others the helpers could not confirm. Weaker spots: some coordinates are approximate (venue from knowledge), some sources are tourism-office pages rather than the organiser's.
+- Migration `202612190004_united_states.sql` (applied Dec 19 in the Supabase SQL editor, not in Supabase migration history): `us` in the country, location (five mainland time zones), analytics country/path (`/usa`) and major_festival checks. The 174 festivals were inserted the same day in the SQL editor with the importer's ids (sha256 of `major_festival:<id>`); a check showed 174 published, 72 with approximate dates, 5 time zones.
+
 ## 2026-12-19 - Admin 할 일: 최근 3일 방문
 
 - User: "Admin 할일에 최근3일 방문 조회좀 해줘", then "카드 넣어줘". The 할 일 tab shows visitors, page views and event views for the last 3 days (Korea time) and the top visitor countries, from `admin_analytics_summary` with 7 days (its shortest period, so the country line covers 7 days). No database change.

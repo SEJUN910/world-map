@@ -43,6 +43,11 @@ const FLAGS: Record<CountryCode, string> = {
   ph: `<rect width="100" height="50" fill="#0038a8"/><rect y="50" width="100" height="50" fill="#ce1126"/><polygon points="0,0 58,50 0,100" fill="#fff"/>`
     + `<g fill="#fcd116"><circle cx="20" cy="50" r="6"/>${[0, 1, 2, 3, 4, 5, 6, 7].map((ray) => `<polygon points="20,37 18.4,43.5 21.6,43.5" transform="rotate(${ray * 45} 20 50)"/>`).join("")}`
     + `<polygon points="${star(9, 14, 5, 4.5, 1.8)}"/><polygon points="${star(9, 86, 5, 4.5, 1.8)}"/><polygon points="${star(45, 50, 5, 4.5, 1.8)}"/></g>`,
+  // Thirteen stripes and a blue canton over the top seven; the fifty stars become a 5×4 grid
+  // of small stars so they still read at about 30 px.
+  us: `<rect width="100" height="100" fill="#fff"/>${[0, 2, 4, 6, 8, 10, 12].map((stripe) => `<rect y="${(stripe * 100 / 13).toFixed(2)}" width="100" height="${(100 / 13).toFixed(2)}" fill="#b22234"/>`).join("")}`
+    + `<rect width="46" height="${(700 / 13).toFixed(2)}" fill="#3c3b6e"/>`
+    + `<g fill="#fff">${[0, 1, 2, 3].flatMap((row) => [0, 1, 2, 3, 4].map((col) => `<polygon points="${star(7 + col * 8.5, 8 + row * 12, 5, 2.8, 1.1)}"/>`)).join("")}</g>`,
 };
 
 /** The country's round flag as an SVG document (100×100, clipped to a circle). */

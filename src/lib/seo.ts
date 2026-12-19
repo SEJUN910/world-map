@@ -42,7 +42,7 @@ export function pageMetadata({ title, description, path, locale, values = {}, no
   };
 }
 // Page titles (translation keys) shared by the metadata and the page's <h1>.
-export const COUNTRY_PAGE_TITLES = { kr: "한국의 축제와 동네 행사", tw: "대만의 축제와 행사", fr: "프랑스의 축제와 행사", hk: "홍콩의 축제와 행사", th: "태국의 축제와 행사", ph: "필리핀의 축제와 행사" } as const satisfies Record<CountryCode, string>;
+export const COUNTRY_PAGE_TITLES = { kr: "한국의 축제와 동네 행사", tw: "대만의 축제와 행사", fr: "프랑스의 축제와 행사", hk: "홍콩의 축제와 행사", th: "태국의 축제와 행사", ph: "필리핀의 축제와 행사", us: "미국의 축제와 행사" } as const satisfies Record<CountryCode, string>;
 export const REGION_PAGE_TITLE = "{region}의 축제와 행사";
 
 // ---- Topic pages (.omc/plans/search-and-share.md): a country or region narrowed by exactly one
