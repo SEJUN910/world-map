@@ -1,0 +1,65 @@
+/* LukeMap admin (/admin): tab bar, to-do summary, and tables that turn into cards on phones. */
+.adm { max-width: 960px; margin: 0 auto; padding: 1.25rem 1rem 4rem; font-family: sans-serif; color: #1d2433; }
+.adm h1 { font-size: 1.35rem; margin: 0 0 1rem; }
+.adm h2 { font-size: 1.05rem; margin: 2rem 0 0.75rem; }
+.adm h2:first-child { margin-top: 0.5rem; }
+.adm-muted { color: #666; }
+.adm-note { color: #555; font-size: 0.85rem; margin: 0 0 0.75rem; }
+.adm-flash { padding: 0.75rem 1rem; margin-bottom: 1rem; border-radius: 6px; background: #eaf6ec; color: #0a5c1f; }
+.adm-flash[role="alert"] { background: #fdecec; color: #a00; }
+.adm-error { color: #a00; }
+
+/* Tabs: one row that scrolls sideways on phones, stuck to the top while the page scrolls. */
+.adm-tabs { position: sticky; top: 0; z-index: 5; display: flex; gap: 0.25rem; overflow-x: auto; background: #fff; border-bottom: 1px solid #e3e6ec; margin: 0 -1rem 1.25rem; padding: 0.5rem 1rem 0; scrollbar-width: none; }
+.adm-tabs::-webkit-scrollbar { display: none; }
+.adm-tabs a { flex: none; padding: 0.6rem 0.85rem; border-radius: 8px 8px 0 0; color: #444; text-decoration: none; font-size: 0.9rem; white-space: nowrap; border-bottom: 2px solid transparent; }
+.adm-tabs a[aria-current="page"] { color: #1f5fd1; font-weight: 700; border-bottom-color: #1f5fd1; }
+.adm-badge { display: inline-block; min-width: 1.3em; margin-left: 0.3rem; padding: 0 0.35rem; border-radius: 999px; background: #c00; color: #fff; font-size: 0.72rem; line-height: 1.35rem; text-align: center; font-weight: 700; }
+
+/* To-do summary: one tile per kind of waiting work. */
+.adm-cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 0.6rem; margin-bottom: 0.5rem; }
+.adm-card { display: block; padding: 0.85rem 1rem; border: 1px solid #e3e6ec; border-radius: 10px; color: inherit; text-decoration: none; background: #fff; }
+.adm-card strong { display: block; font-size: 1.6rem; line-height: 1.2; }
+.adm-card span { color: #555; font-size: 0.85rem; }
+.adm-card.is-waiting { border-color: #f0b4b4; background: #fff7f7; }
+.adm-card.is-waiting strong { color: #c00; }
+
+/* Tables. */
+.adm-table { width: 100%; border-collapse: collapse; font-size: 0.875rem; }
+.adm-table th { text-align: left; padding: 0.5rem; border-bottom: 2px solid #eee; white-space: nowrap; }
+.adm-table td { padding: 0.55rem 0.5rem; border-bottom: 1px solid #f0f0f0; vertical-align: top; overflow-wrap: anywhere; }
+.adm-table tr.is-pending td { background: #fffbea; }
+.adm-table tr.is-flagged td { background: #fff7f0; }
+.adm-table a { color: #1f5fd1; }
+.adm-sub { color: #888; font-size: 0.8rem; }
+.adm-ok { color: #0a5c1f; }
+.adm-bad { color: #c00; }
+.adm-actions { display: flex; flex-wrap: wrap; gap: 0.4rem; align-items: center; }
+.adm-actions form { margin: 0; }
+.adm-reject { display: flex; gap: 0.3rem; width: 100%; }
+.adm-reject input { flex: 1; min-width: 0; font-size: 0.85rem; padding: 0.35rem 0.5rem; border: 1px solid #ccc; border-radius: 6px; }
+
+.adm-btn { border: 1px solid transparent; border-radius: 6px; padding: 0.35rem 0.8rem; font-size: 0.82rem; cursor: pointer; background: #eee; color: #222; min-height: 32px; }
+.adm-btn.primary { background: #1f5fd1; color: #fff; }
+.adm-btn.danger { background: #c00; color: #fff; }
+.adm-btn.outline { background: none; border-color: #1f5fd1; color: #1f5fd1; }
+.adm-btn.outline-danger { background: #fff; border-color: #c00; color: #c00; }
+
+.adm-sort { font-size: 0.875rem; margin: 0 0 1rem; }
+.adm-scroll { overflow-x: auto; }
+
+/* Phones: each row becomes a card, each cell a line with its column name in front. */
+@media (max-width: 700px) {
+  .adm { padding: 0.75rem 0.75rem 4rem; }
+  .adm-tabs { margin: 0 -0.75rem 1rem; padding: 0.4rem 0.75rem 0; }
+  .adm-table.stack thead { display: none; }
+  .adm-table.stack, .adm-table.stack tbody, .adm-table.stack tr, .adm-table.stack td { display: block; width: 100%; }
+  .adm-table.stack tr { border: 1px solid #e3e6ec; border-radius: 10px; margin-bottom: 0.6rem; padding: 0.35rem 0.6rem; background: #fff; }
+  .adm-table.stack tr.is-pending { background: #fffbea; }
+  .adm-table.stack tr.is-flagged { background: #fff7f0; }
+  .adm-table.stack tr td { background: none; border: 0; padding: 0.3rem 0; }
+  .adm-table.stack td[data-label]::before { content: attr(data-label); display: block; color: #888; font-size: 0.72rem; margin-bottom: 0.1rem; }
+  .adm-table.stack td:empty { display: none; }
+  .adm-btn { min-height: 40px; padding: 0.45rem 1rem; font-size: 0.9rem; }
+  .adm-reject input { font-size: 0.95rem; padding: 0.5rem; }
+}

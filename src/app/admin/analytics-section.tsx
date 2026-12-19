@@ -65,8 +65,8 @@ function Bars({ rows }: { rows: { label: ReactNode; value: number; key: string }
   </tbody></table>;
 }
 
-export function AnalyticsSection({ summary, pages, failed, period, reqSort }: { summary: AnalyticsSummary | null; pages: AnalyticsPages | null; failed: boolean; period: StatPeriod; reqSort: string }) {
-  const periodHref = (days: StatPeriod) => `/admin?${new URLSearchParams({ ...(days !== 30 ? { stats: String(days) } : {}), ...(reqSort ? { reqSort } : {}) })}`.replace(/\?$/, "");
+export function AnalyticsSection({ summary, pages, failed, period }: { summary: AnalyticsSummary | null; pages: AnalyticsPages | null; failed: boolean; period: StatPeriod }) {
+  const periodHref = (days: StatPeriod) => `/admin?${new URLSearchParams({ tab: "stats", ...(days !== 30 ? { stats: String(days) } : {}) })}`;
   const s = summary;
   const since = s?.collectionStart ? `수집 시작: ${s.collectionStart}` : "배포 후부터 수집";
   const maxDaily = Math.max(1, ...(s?.daily ?? []).map((d) => d.pageViews));
