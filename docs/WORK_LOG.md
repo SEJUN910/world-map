@@ -2,11 +2,12 @@
 
 ## 2026-12-19 - More major festivals for the existing countries
 
-- User: "다른 나라들도 비슷하게 최대한 준비해봐" (after the US list). Prepared on branch `more-festivals` only; no DB change, no PR yet.
+- User: "다른 나라들도 비슷하게 최대한 준비해봐" (after the US list), then "다해": rows inserted in production and PR opened. Rows went in on Dec 19 through the Supabase SQL editor with the importer's ids: 173 own rows published (th 39, ph 47, fr 40, kr 19, tw 15, hk 13). kr-seoul-lantern and tw-pingtung-luoshan-wind-art already had a matching feed event (tourapi 서울빛초롱축제, taiwan_tourism Luoshanfeng Art Festival), so those two events were marked major_festival instead, as the importer does. Merge before the Monday sync: the importer hides own rows and clears marks for ids missing from main's lists.
 - Added 175 festivals: th 17→56, ph 14→61, fr 20→60, kr 22→42, tw 18→34, hk 17→30. Same rules as the US: each entry's month and place read on an official page (organiser, government or tourism office); editions only where an official page states dates from 2026-12-20 on (20 entries); no lunar/Buddhist or "Nth Sunday" dates computed. Existing entries' text left as it was; lists kept in month order.
 - kr entries all carry `match` (tourapi, kcisa_culture) and each pattern matches its own title. tw entries carry `match` (taiwan_tourism) but the patterns are guesses: most of these festivals are not in the English feed, so they will usually be own rows.
 - Weak spots: most new ph entries rest on Tourism Promotions Board pages first posted 2016–2021; some th entries rest only on TAT monthly calendars; a few fr pages show an older year (Rouen, Beaune, Fête des Loges, Nancy).
 - Left out (no official page, cancelled, biennial, sports or trade): e.g. Rock en Seine 2027 (cancelled), Fête des Remparts (biennial), Taoyuan Land Art (biennial since 2026), 포항국제불빛축제 (month unsettled), Pok Fu Lam fire dragon (no official page).
+
 ## 2026-12-19 - The United States (major festivals)
 
 - User asked whether the US could be added (most visitors come from there); plan approved ("이대로 넣어줘"): like Thailand and the Philippines, major festivals only, because the US has no nationwide open events feed like TourAPI.
