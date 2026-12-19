@@ -372,6 +372,8 @@ export type Database = {
       is_admin: { Args: never; Returns: boolean };
       list_comments: { Args: { p_event: string; p_before?: string | null; p_limit?: number }; Returns: { id: string; author_name: string; body: string; created_at: string; mine: boolean }[] };
       post_comment: { Args: { p_event: string; p_body: string }; Returns: string };
+      edit_festival_dates: { Args: { p_event: string; p_start: string; p_end: string; p_source?: string | null }; Returns: boolean };
+      admin_festival_date_edits: { Args: { p_limit?: number }; Returns: { id: string; event_id: string; event_title: string; country_code: string; user_name: string; user_email: string | null; old_start: string | null; old_end: string | null; old_approximate: boolean; new_start: string; new_end: string; source_url: string | null; created_at: string }[] };
       delete_comment: { Args: { p_id: string }; Returns: boolean };
       report_comment: { Args: { p_id: string }; Returns: boolean };
       admin_comments: { Args: { p_limit?: number }; Returns: { id: string; event_id: string; event_title: string; author_name: string; body: string; status: string; reports: number; created_at: string }[] };

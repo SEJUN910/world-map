@@ -2200,6 +2200,17 @@ body:has(.site-header) .site-tools { top: auto; bottom: 16px; }
 .share-event__button:focus-visible { outline: 2px solid #7ba6e8; outline-offset: 2px; }
 /* Directions and calendar in the event detail: buttons, then one inline row of choices. */
 .detail-actions { display: grid; gap: 10px; margin-top: 18px; }
+/* Festival dates set by members (festival-date-editor.tsx). */
+.festival-dates { display: grid; gap: 8px; margin-top: 14px; justify-items: start; }
+.festival-dates__form { display: grid; grid-template-columns: 1fr 1fr; gap: 8px 10px; width: 100%; padding: 12px; border: 1px solid #dbe6f7; border-radius: 12px; background: #f5f8fe; }
+.festival-dates__form p { grid-column: 1 / -1; margin: 0; color: #445; font-size: 12px; }
+.festival-dates__form label { display: grid; gap: 4px; font-size: 12px; color: #556; }
+.festival-dates__form input { min-height: 38px; padding: 0 8px; border: 1px solid #cfdcf1; border-radius: 8px; font: inherit; font-size: 14px; background: #fff; min-width: 0; }
+.festival-dates__form .festival-dates__source { grid-column: 1 / -1; }
+.festival-dates__form button { grid-column: 1 / -1; justify-self: start; min-height: 40px; padding: 0 16px; border: 0; border-radius: 999px; background: var(--color-primary); color: #fff; font: inherit; font-size: 13px; font-weight: 600; cursor: pointer; }
+.festival-dates__form button:disabled { opacity: 0.6; cursor: default; }
+.festival-dates__error { margin: 0; color: #a33; font-size: 12px; }
+.festival-dates__done { margin: 0; color: #0a5c1f; font-size: 12px; }
 .detail-actions__buttons { display: flex; flex-wrap: wrap; gap: 8px; }
 .detail-actions__panel { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; padding: 10px 12px; border: 1px solid #dbe6f7; border-radius: 12px; background: #f5f8fe; }
 .detail-actions__panel a, .detail-actions__panel button { display: inline-flex; align-items: center; min-height: 36px; padding: 0 12px; border: 1px solid #cfdcf1; border-radius: 999px; background: #fff; color: var(--color-primary); font: inherit; font-size: 12px; font-weight: 600; text-decoration: none; cursor: pointer; }

@@ -131,3 +131,20 @@ export function pickImported(festival, edition, candidates, today = "", taken = 
     .filter((row) => matches(festival, row) && !taken.has(row.id) && row.end_date >= today && row.start_date <= edition.end && row.end_date >= edition.start)
     .sort((a, b) => a.start_date.localeCompare(b.start_date) || a.id.localeCompare(b.id))[0] ?? null;
 }
+
+const daysBefore = (day, days) => new Date(Date.parse(`${day}T00:00:00Z`) - days * 86_400_000).toISOString().slice(0, 10);
+
+/**
+ * Own rows to write, with the dates a member set on the site (events.dates_set_at,
+ * 202612190003_festival_date_edits.sql) kept while the list only knows the usual months and
+ * the member's dates belong to this edition (they end no earlier than a month before its
+ * usual window). Announced dates in the list win; dates for a past edition give way.
+ */
+export function keepMemberDates(rows, memberDates) {
+  const byId = new Map(memberDates.map((row) => [row.id, row]));
+  return rows.map((row) => {
+    const set = byId.get(row.id);
+    if (!row.date_approximate || !set?.start_date || !set.end_date || set.end_date < daysBefore(row.start_date, 31)) return row;
+    return { ...row, start_date: set.start_date, end_date: set.end_date, date_approximate: false };
+  });
+}

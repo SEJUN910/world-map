@@ -35,7 +35,7 @@ export function MajorFestivalsSection({ rows, failed }: { rows: MajorFestivalRow
     {failed ? <p role="alert" style={{ color: "#a00" }}>대표 축제를 불러오지 못했어요.</p> : <>
       <p style={{ color: "#555", fontSize: "0.85rem", margin: "0 0 0.75rem" }}>
         {byCountry.map((item) => `${countries[item.code].name} ${item.total}개 중 ${item.dated}개 날짜 확정`).join(" · ") || "아직 대표 축제가 없어요."}
-        <br />날짜가 아직 없어 예년 시기로 보이는 축제예요. 공식 사이트에서 날짜가 나오면 목록 파일(data/major-festivals)에 넣으면 다음 월요일 자동 갱신 때 반영돼요. 관광공사·대만 관광청 자료에 먼저 들어오면 저절로 바뀌어요.
+        <br />날짜가 아직 없어 예년 시기로 보이는 축제예요. 공식 사이트에서 날짜가 나오면 목록 파일(data/major-festivals)에 넣으면 다음 월요일 자동 갱신 때 반영돼요. 관광공사·대만 관광청 자료에 먼저 들어오면 저절로 바뀌어요. 로그인한 사람은 축제 창의 "날짜 알려주기"로 바로 넣을 수도 있어요.
       </p>
       {!needed.length ? <p style={{ color: "#666" }}>날짜가 필요한 축제가 없어요.</p>
         : <table className="adm-table stack compact">

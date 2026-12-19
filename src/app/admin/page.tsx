@@ -277,7 +277,36 @@ async function FestivalsTab({ client }: { client: Client }) {
   const { data, error } = await client.from("events")
     .select("id,title,country_code,start_date,end_date,official_url,date_approximate,source_name")
     .not("major_festival", "is", null).eq("publication_status", "published").order("start_date").limit(300);
-  return <MajorFestivalsSection rows={data as MajorFestivalRow[] | null} failed={!!error} />;
+  const edits = await client.rpc("admin_festival_date_edits", { p_limit: 100 });
+  return <>
+    <DateEditLog rows={edits.data ?? null} failed={!!edits.error} />
+    <MajorFestivalsSection rows={data as MajorFestivalRow[] | null} failed={!!error} />
+  </>;
+}
+
+type DateEdit = { id: string; event_id: string; event_title: string; country_code: string; user_name: string; user_email: string | null; old_start: string | null; old_end: string | null; old_approximate: boolean; new_start: string; new_end: string; source_url: string | null; created_at: string };
+const dayRange = (start: string | null, end: string | null) => !start ? "—" : !end || end === start ? start : `${start} ~ ${end}`;
+
+// Dates members set on festivals (202612190003_festival_date_edits.sql): they apply at once,
+// so this log is how the admin sees who changed what.
+function DateEditLog({ rows, failed }: { rows: DateEdit[] | null; failed: boolean }) {
+  return <section>
+    <h2>사용자가 고친 축제 날짜 (최근 100건)</h2>
+    {failed ? <p className="adm-muted">기록을 불러오지 못했어요. 날짜 기록 표가 아직 없을 수 있어요.</p>
+      : !rows?.length ? <p className="adm-muted">아직 고친 기록이 없어요.</p>
+      : <table className="adm-table stack">
+        <thead><tr><th>언제</th><th>축제</th><th>바뀐 날짜</th><th>누가</th><th>근거</th></tr></thead>
+        <tbody>
+          {rows.map((row) => <tr key={row.id}>
+            <td data-label="언제" style={{ whiteSpace: "nowrap" }}>{new Date(row.created_at).toLocaleString("ko-KR", { timeZone: "Asia/Seoul", month: "numeric", day: "numeric", hour: "2-digit", minute: "2-digit" })}</td>
+            <td data-label="축제"><Link href={eventLink(row.event_id, row.country_code)} target="_blank">{row.event_title}</Link> <span className="adm-sub">{adminCountryLabel(row.country_code, countries)}</span></td>
+            <td data-label="바뀐 날짜">{row.old_approximate ? <span className="adm-sub">예년 시기</span> : <span className="adm-sub">{dayRange(row.old_start, row.old_end)}</span>} → <strong>{dayRange(row.new_start, row.new_end)}</strong></td>
+            <td data-label="누가">{row.user_name || "이름 없음"}{row.user_email && <div className="adm-sub">{row.user_email}</div>}</td>
+            <td data-label="근거">{row.source_url ? <a href={row.source_url} target="_blank" rel="noopener noreferrer nofollow">링크</a> : "—"}</td>
+          </tr>)}
+        </tbody>
+      </table>}
+  </section>;
 }
 
 async function EventsTab({ client }: { client: Client }) {
