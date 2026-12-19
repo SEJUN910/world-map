@@ -3,80 +3,81 @@ import { revalidatePath, updateTag } from "next/cache";
 import { COUNTRY_PATHS } from "@/lib/countries";
 import { redirect } from "next/navigation";
 import { requireAdmin } from "@/lib/admin";
+import { adminResultPath } from "./tabs";
 
 const UUID = /^[0-9a-f-]{36}$/i;
 
 // RLS silently filters rows it does not allow, so a 0-row update is a failure too.
-export async function adminDeleteEventAction(eventId: string): Promise<void> {
-  if (!UUID.test(eventId)) redirect("/admin?result=delete-failed");
+export async function adminDeleteEventAction(eventId: string, form?: FormData): Promise<void> {
+  if (!UUID.test(eventId)) redirect(adminResultPath("delete-failed", form));
   const client = await requireAdmin();
-  if (!client) redirect("/admin?result=forbidden");
+  if (!client) redirect(adminResultPath("forbidden", form));
   const { data, error } = await client.from("events").update({ publication_status: "deleted" }).eq("id", eventId).select("id");
   if (error || !data?.length) {
     if (error) console.error("[admin] delete event failed", error.code);
-    redirect("/admin?result=delete-failed");
+    redirect(adminResultPath("delete-failed", form));
   }
   revalidatePath("/");
   for (const path of COUNTRY_PATHS) revalidatePath(path);
   revalidatePath("/admin");
-  redirect("/admin?result=deleted");
+  redirect(adminResultPath("deleted", form));
 }
 
-export async function adminResolveReportAction(reportId: string): Promise<void> {
-  if (!UUID.test(reportId)) redirect("/admin?result=resolve-failed");
+export async function adminResolveReportAction(reportId: string, form?: FormData): Promise<void> {
+  if (!UUID.test(reportId)) redirect(adminResultPath("resolve-failed", form));
   const client = await requireAdmin();
-  if (!client) redirect("/admin?result=forbidden");
+  if (!client) redirect(adminResultPath("forbidden", form));
   // reports.status only allows 'open' | 'resolved' (202611040001_initial_events.sql).
   const { data, error } = await client.from("reports").update({ status: "resolved" }).eq("id", reportId).select("id");
   if (error || !data?.length) {
     if (error) console.error("[admin] resolve report failed", error.code);
-    redirect("/admin?result=resolve-failed");
+    redirect(adminResultPath("resolve-failed", form));
   }
   revalidatePath("/admin");
-  redirect("/admin?result=resolved");
+  redirect(adminResultPath("resolved", form));
 }
 
 // Comments (202612010001_hearts_comments.sql): hide or restore one; the database checks is_admin too.
-export async function adminCommentStatusAction(commentId: string, status: "visible" | "hidden"): Promise<void> {
-  if (!UUID.test(commentId) || (status !== "visible" && status !== "hidden")) redirect("/admin?result=comment-failed");
+export async function adminCommentStatusAction(commentId: string, status: "visible" | "hidden", form?: FormData): Promise<void> {
+  if (!UUID.test(commentId) || (status !== "visible" && status !== "hidden")) redirect(adminResultPath("comment-failed", form));
   const client = await requireAdmin();
-  if (!client) redirect("/admin?result=forbidden");
+  if (!client) redirect(adminResultPath("forbidden", form));
   const { data, error } = await client.rpc("admin_set_comment_status", { p_id: commentId, p_status: status });
   if (error || !data) {
     if (error) console.error("[admin] comment status failed", error.code);
-    redirect("/admin?result=comment-failed");
+    redirect(adminResultPath("comment-failed", form));
   }
   revalidatePath("/admin");
-  redirect(`/admin?result=${status === "hidden" ? "comment-hidden" : "comment-restored"}`);
+  redirect(adminResultPath(status === "hidden" ? "comment-hidden" : "comment-restored", form));
 }
 
 // LukeMap Church requests (202612070001_churches.sql): approve (the church is created or
 // updated, verified) or reject with a reason the requester sees; hide or show a church.
 export async function adminChurchRequestAction(requestId: string, approve: boolean, form: FormData): Promise<void> {
-  if (!UUID.test(requestId)) redirect("/admin?result=church-failed");
+  if (!UUID.test(requestId)) redirect(adminResultPath("church-failed", form));
   const client = await requireAdmin();
-  if (!client) redirect("/admin?result=forbidden");
+  if (!client) redirect(adminResultPath("forbidden", form));
   const reason = String(form.get("reason") ?? "").trim().slice(0, 300);
   const { error } = await client.rpc("admin_review_church_request", { p_request: requestId, p_approve: approve, p_reason: reason || null });
   if (error) {
     console.error("[admin] church request failed", error.code);
-    redirect("/admin?result=church-failed");
+    redirect(adminResultPath("church-failed", form));
   }
   updateTag("churches");
   revalidatePath("/admin");
-  redirect(`/admin?result=${approve ? "church-approved" : "church-rejected"}`);
+  redirect(adminResultPath(approve ? "church-approved" : "church-rejected", form));
 }
 
-export async function adminChurchStatusAction(churchId: string, status: "published" | "hidden"): Promise<void> {
-  if (!UUID.test(churchId) || (status !== "published" && status !== "hidden")) redirect("/admin?result=church-failed");
+export async function adminChurchStatusAction(churchId: string, status: "published" | "hidden", form?: FormData): Promise<void> {
+  if (!UUID.test(churchId) || (status !== "published" && status !== "hidden")) redirect(adminResultPath("church-failed", form));
   const client = await requireAdmin();
-  if (!client) redirect("/admin?result=forbidden");
+  if (!client) redirect(adminResultPath("forbidden", form));
   const { error } = await client.rpc("admin_set_church_status", { p_church: churchId, p_status: status });
   if (error) {
     console.error("[admin] church status failed", error.code);
-    redirect("/admin?result=church-failed");
+    redirect(adminResultPath("church-failed", form));
   }
   updateTag("churches");
   revalidatePath("/admin");
-  redirect(`/admin?result=${status === "hidden" ? "church-hidden" : "church-shown"}`);
+  redirect(adminResultPath(status === "hidden" ? "church-hidden" : "church-shown", form));
 }

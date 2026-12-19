@@ -8,7 +8,6 @@ import { todayInCountry } from "@/lib/events";
 export type MajorFestivalRow = { id: string; title: string; country_code: string; start_date: string | null; end_date: string | null; official_url: string; date_approximate: boolean; source_name: string | null };
 
 const SOON_DAYS = 60;
-const cell = { padding: "0.5rem", verticalAlign: "top" } as const;
 const months = (start: string | null, end: string | null) => !start ? "" : !end || start.slice(0, 7) === end.slice(0, 7) ? start.slice(0, 7).replace("-", ".") : `${start.slice(0, 7).replace("-", ".")} — ${end.slice(0, 7).replace("-", ".")}`;
 const daysBetween = (from: string, to: string) => Math.round((Date.parse(`${to}T00:00:00Z`) - Date.parse(`${from}T00:00:00Z`)) / 86_400_000);
 
@@ -30,27 +29,27 @@ export function MajorFestivalsSection({ rows, failed }: { rows: MajorFestivalRow
     const mine = list.filter((row) => row.country_code === code);
     return { code, total: mine.length, dated: mine.filter((row) => !row.date_approximate).length };
   }).filter((item) => item.total);
-  return <section style={{ marginTop: "3rem" }}>
-    <h2 style={{ fontSize: "1.1rem", marginBottom: "0.5rem" }}>대표 축제 · 날짜 필요 ({needed.length}개)</h2>
+  return <section>
+    <h2>대표 축제 · 날짜 필요 ({needed.length}개)</h2>
     {failed ? <p role="alert" style={{ color: "#a00" }}>대표 축제를 불러오지 못했어요.</p> : <>
       <p style={{ color: "#555", fontSize: "0.85rem", margin: "0 0 0.75rem" }}>
         {byCountry.map((item) => `${countries[item.code].name} ${item.total}개 중 ${item.dated}개 날짜 확정`).join(" · ") || "아직 대표 축제가 없어요."}
         <br />날짜가 아직 없어 예년 시기로 보이는 축제예요. 공식 사이트에서 날짜가 나오면 목록 파일(data/major-festivals)에 넣으면 다음 월요일 자동 갱신 때 반영돼요. 관광공사·대만 관광청 자료에 먼저 들어오면 저절로 바뀌어요.
       </p>
       {!needed.length ? <p style={{ color: "#666" }}>날짜가 필요한 축제가 없어요.</p>
-        : <table style={{ width: "100%", borderCollapse: "collapse", fontSize: "0.875rem" }}>
+        : <table className="adm-table stack">
           <thead>
-            <tr style={{ borderBottom: "2px solid #eee", textAlign: "left" }}>
-              <th style={cell}>축제</th><th style={cell}>국가</th><th style={cell}>예년 시기</th><th style={cell}>남은 때</th><th style={cell}>확인할 곳</th>
+            <tr>
+              <th>축제</th><th>국가</th><th>예년 시기</th><th>남은 때</th><th>확인할 곳</th>
             </tr>
           </thead>
           <tbody>
-            {needed.map(({ row, when }) => <tr key={row.id} style={{ borderBottom: "1px solid #f0f0f0" }}>
-              <td style={cell}><Link href={`${countries[isCountryCode(row.country_code) ? row.country_code : "kr"].path}?event=${row.id}`} target="_blank" style={{ color: "#1a56db" }}>{row.title}</Link></td>
-              <td style={cell}>{row.country_code.toUpperCase()}</td>
-              <td style={{ ...cell, whiteSpace: "nowrap" }}>{months(row.start_date, row.end_date)}</td>
-              <td style={{ ...cell, color: when.color, fontWeight: when.rank < 2 ? 600 : 400, whiteSpace: "nowrap" }}>{when.label}</td>
-              <td style={cell}>{row.official_url ? <a href={row.official_url} target="_blank" rel="noopener noreferrer" style={{ color: "#1a56db" }}>공식 사이트</a> : "—"}</td>
+            {needed.map(({ row, when }) => <tr key={row.id}>
+              <td data-label="축제"><Link href={`${countries[isCountryCode(row.country_code) ? row.country_code : "kr"].path}?event=${row.id}`} target="_blank" style={{ color: "#1a56db" }}>{row.title}</Link></td>
+              <td data-label="국가">{row.country_code.toUpperCase()}</td>
+              <td data-label="예년 시기">{months(row.start_date, row.end_date)}</td>
+              <td data-label="남은 때" style={{ color: when.color, fontWeight: when.rank < 2 ? 600 : 400, whiteSpace: "nowrap" }}>{when.label}</td>
+              <td data-label="확인할 곳">{row.official_url ? <a href={row.official_url} target="_blank" rel="noopener noreferrer" style={{ color: "#1a56db" }}>공식 사이트</a> : "—"}</td>
             </tr>)}
           </tbody>
         </table>}

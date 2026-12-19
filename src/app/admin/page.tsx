@@ -1,3 +1,4 @@
+import "./admin.css";
 import { notFound } from "next/navigation";
 import { requireAdmin } from "@/lib/admin";
 import { adminChurchRequestAction, adminChurchStatusAction, adminCommentStatusAction, adminDeleteEventAction, adminResolveReportAction } from "./actions";
@@ -8,6 +9,7 @@ import { countryName } from "@/lib/requestable-countries";
 import { analyticsRetentionDays } from "@/lib/analytics";
 import { AnalyticsSection, statPeriod, type AnalyticsPages, type AnalyticsSummary } from "./analytics-section";
 import { MajorFestivalsSection, type MajorFestivalRow } from "./major-festivals-section";
+import { ADMIN_TABS, adminTab, type AdminTab } from "./tabs";
 
 export const dynamic = "force-dynamic";
 export const metadata = { title: "Admin", robots: { index: false, follow: false } };
@@ -28,265 +30,303 @@ const RESULTS: Record<string, { text: string; failed: boolean }> = {
   "church-failed": { text: "교회 요청을 처리하지 못했어요. 이미 처리됐는지 확인해주세요.", failed: true },
 };
 
+type Client = NonNullable<Awaited<ReturnType<typeof requireAdmin>>>;
 type ReportRow = { id: string; reason: string; created_at: string; status: string; events: { id: string; title: string; publication_status: string } | null };
 type EventRow = { id: string; title: string; publication_status: string; created_at: string; country_code: string };
+type CommentRow = { id: string; event_title: string; author_name: string; body: string; status: string; reports: number | string; created_at: string };
+type ChurchRequest = { id: string; kind: string; church_id: string | null; country_code: string; name: string; denomination: string | null; latitude: number; longitude: number; address: string | null; website: string | null; phone: string | null; service_times: string | null; role: string; note: string | null; status: string; reject_reason: string | null; created_at: string };
+const CHURCH_REQUEST_FIELDS = "id,kind,church_id,country_code,name,denomination,latitude,longitude,address,website,phone,service_times,role,note,status,reject_reason,created_at";
 
-export default async function AdminPage({ searchParams }: { searchParams: Promise<{ result?: string | string[]; reqSort?: string | string[]; stats?: string | string[] }> }) {
+const when = (value: string) => value.slice(0, 16).replace("T", " ");
+const day = (value: string) => value.slice(0, 10);
+const eventLink = (id: string, country: string) => `${countries[isCountryCode(country) ? country : "kr"].path}?event=${id}`;
+/** Where an action sends the admin back to: the tab its button was on. */
+const TabField = ({ tab }: { tab: AdminTab }) => <input type="hidden" name="tab" value={tab} />;
+const count = (value: number | null) => value === null ? "?" : value;
+
+type Search = { result?: string | string[]; reqSort?: string | string[]; stats?: string | string[]; tab?: string | string[] };
+type Counts = Record<"reports" | "churches" | "festivals" | "comments", number | null>;
+
+// One tab at a time: "할 일" first with what waits on the admin,
+// the rest on their own tabs, so a phone shows a short page and loads only that tab's data.
+export default async function AdminPage({ searchParams }: { searchParams: Promise<Search> }) {
   const client = await requireAdmin();
   if (!client) notFound();
-  const { result: resultParam, reqSort, stats } = await searchParams;
-  const sortRecent = reqSort === "30d";
-  const period = statPeriod(stats);
-  const statsQuery = period !== 30 ? `stats=${period}` : "";
+  const { result: resultParam, reqSort, stats, tab: tabParam } = await searchParams;
+  const tab = adminTab(tabParam);
   const result = typeof resultParam === "string" ? RESULTS[resultParam] : undefined;
 
-  const [{ data: reports, error: reportsError }, { data: events, error: eventsError }, { data: requests, error: requestsError }] = await Promise.all([
-    client.from("reports").select("id,reason,created_at,status,events(id,title,publication_status)")
-      .eq("status", "open").order("created_at", { ascending: false }).limit(100),
-    client.from("events").select("id,title,publication_status,created_at,country_code")
-      .order("created_at", { ascending: false }).limit(50),
-    client.rpc("country_request_summary"),
+  // Counts for the tab badges and the to-do tiles; each on its own, so a failure shows as "?".
+  const [openReports, pendingChurches, datelessFestivals, commentAnswer] = await Promise.all([
+    client.from("reports").select("id", { count: "exact", head: true }).eq("status", "open"),
+    client.from("church_requests").select("id", { count: "exact", head: true }).eq("status", "pending"),
+    client.from("events").select("id", { count: "exact", head: true }).not("major_festival", "is", null)
+      .eq("publication_status", "published").eq("date_approximate", true),
+    // Comments: reported first, then the newest.
+    client.rpc("admin_comments", { p_limit: 50 }),
   ]);
-  // LukeMap Church: every pending request (oldest first: the longest waiting), then the latest
-  // 30 decisions; and whether each church is on the map now (an admin may have hidden it).
-  const CHURCH_REQUEST_FIELDS = "id,kind,church_id,country_code,name,denomination,latitude,longitude,address,website,phone,service_times,role,note,status,reject_reason,created_at";
-  const [pendingChurch, decidedChurch] = await Promise.all([
-    client.from("church_requests").select(CHURCH_REQUEST_FIELDS, { count: "exact" }).eq("status", "pending").order("created_at").limit(300),
-    client.from("church_requests").select(CHURCH_REQUEST_FIELDS).neq("status", "pending").order("created_at", { ascending: false }).limit(30),
-  ]);
-  const churchError = pendingChurch.error || decidedChurch.error;
-  const churchRequests = [...(pendingChurch.data ?? []), ...(decidedChurch.data ?? [])];
-  const churchIds = [...new Set(churchRequests.map((r) => r.church_id).filter((id): id is string => !!id))];
-  // Ids go in the URL: batches of 150.
-  const churchStates = await Promise.all(Array.from({ length: Math.ceil(churchIds.length / 150) }, (_, index) =>
-    client.from("churches").select("id,status").in("id", churchIds.slice(index * 150, index * 150 + 150))));
-  const churchStateError = churchStates.find((answer) => answer.error)?.error;
-  const hiddenChurches = new Set(churchStates.flatMap((answer) => answer.data ?? []).filter((c) => c.status === "hidden").map((c) => c.id));
-  // Comments: reported first, then the newest (on their own, like the statistics).
-  const { data: comments, error: commentsError } = await client.rpc("admin_comments", { p_limit: 50 });
-  // Statistics load on their own so a failure (e.g. migration not applied yet) leaves the rest usable.
-  const { data: summary, error: summaryError } = await client.rpc("admin_analytics_summary", { p_days: period, p_retention_days: analyticsRetentionDays(process.env.ANALYTICS_RETENTION_DAYS) });
-  // Per-page split (festival maps vs. LukeMap Church); the block is simply left out if it fails.
-  const { data: pages, error: pagesError } = await client.rpc("admin_analytics_pages", { p_days: period });
-  // Major festivals on the site (published), for the "날짜 필요" list; on their own like the statistics.
-  const { data: majors, error: majorsError } = await client.from("events")
-    .select("id,title,country_code,start_date,end_date,official_url,date_approximate,source_name")
-    .not("major_festival", "is", null).eq("publication_status", "published").order("start_date").limit(300);
-  // Requested countries, most wanted first (all time or the last 30 days).
-  const supportedIsos = new Set<string>(Object.values(countries).map((country) => country.iso));
-  const requestRows = [...(requests ?? [])].filter((row) => !supportedIsos.has(row.country_code)).sort((a, b) => sortRecent
-    ? Number(b.recent_count) - Number(a.recent_count) || Number(b.total_count) - Number(a.total_count)
-    : Number(b.total_count) - Number(a.total_count) || Number(b.recent_count) - Number(a.recent_count));
-
-  const typedReports = (reports ?? []) as ReportRow[];
-  const typedEvents = (events ?? []) as EventRow[];
+  const comments = (commentAnswer.data ?? []) as CommentRow[];
+  const flaggedComments = comments.filter((c) => Number(c.reports) > 0 && c.status !== "hidden");
+  const counts: Counts = {
+    reports: openReports.error ? null : openReports.count ?? 0,
+    churches: pendingChurches.error ? null : pendingChurches.count ?? 0,
+    festivals: datelessFestivals.error ? null : datelessFestivals.count ?? 0,
+    comments: commentAnswer.error ? null : flaggedComments.length,
+  };
+  const badges: Partial<Record<AdminTab, number>> = {
+    todo: (counts.reports ?? 0) + (counts.churches ?? 0) + (counts.comments ?? 0),
+    festivals: counts.festivals ?? 0, churches: counts.churches ?? 0, comments: counts.comments ?? 0,
+  };
 
   return (
-    <main style={{ padding: "2rem", maxWidth: "900px", margin: "0 auto", fontFamily: "sans-serif" }}>
-      <h1 style={{ fontSize: "1.5rem", marginBottom: "2rem" }}>LukeMap admin</h1>
-      {result && (
-        <p role={result.failed ? "alert" : "status"} style={{ padding: "0.75rem 1rem", marginBottom: "1.5rem", borderRadius: "6px", background: result.failed ? "#fdecec" : "#eaf6ec", color: result.failed ? "#a00" : "#0a5c1f" }}>
-          {result.text}
-        </p>
-      )}
-      {(reportsError || eventsError) && (
-        <p role="alert" style={{ padding: "0.75rem 1rem", marginBottom: "1.5rem", borderRadius: "6px", background: "#fdecec", color: "#a00" }}>
-          목록을 불러오지 못했어요. 잠시 후 새로고침해주세요.
-        </p>
-      )}
+    <main className="adm">
+      <h1>LukeMap admin</h1>
+      <nav className="adm-tabs" aria-label="관리 메뉴">
+        {ADMIN_TABS.map((item) => <Link key={item.id} href={item.id === "todo" ? "/admin" : `/admin?tab=${item.id}`} aria-current={item.id === tab ? "page" : undefined}>
+          {item.label}{!!badges[item.id] && <span className="adm-badge">{badges[item.id]}</span>}
+        </Link>)}
+      </nav>
+      {result && <p role={result.failed ? "alert" : "status"} className="adm-flash">{result.text}</p>}
 
-      <AnalyticsSection summary={summaryError || !summary ? null : summary as unknown as AnalyticsSummary} pages={pagesError || !Array.isArray(pages) ? null : pages as unknown as AnalyticsPages} failed={!!summaryError} period={period} reqSort={sortRecent ? "30d" : ""} />
-
-      <MajorFestivalsSection rows={majors as MajorFestivalRow[] | null} failed={!!majorsError} />
-
-      <section style={{ marginTop: "3rem" }}>
-        <h2 style={{ fontSize: "1.1rem", marginBottom: "1rem" }}>교회 등록·수정 요청 ({pendingChurch.count ?? pendingChurch.data?.length ?? 0}개 대기)</h2>
-        {churchStateError && <p role="alert" style={{ color: "#a00" }}>교회가 지도에 보이는지 확인하지 못했어요. 숨기기/다시 보이기 버튼이 맞지 않을 수 있어요.</p>}
-        {churchError ? <p role="alert" style={{ color: "#a00" }}>교회 요청을 불러오지 못했어요.</p>
-          : !churchRequests?.length ? <p style={{ color: "#666" }}>요청 없음</p>
-          : <table style={{ width: "100%", borderCollapse: "collapse", fontSize: "0.875rem" }}>
-            <thead>
-              <tr style={{ borderBottom: "2px solid #eee", textAlign: "left" }}>
-                <th style={{ padding: "0.5rem" }}>요청</th><th style={{ padding: "0.5rem" }}>교회</th><th style={{ padding: "0.5rem" }}>보낸 사람 · 메모</th><th style={{ padding: "0.5rem" }}>처리</th>
-              </tr>
-            </thead>
-            <tbody>
-              {churchRequests.map((r) => {
-                const where = `${CHURCH_PATHS[r.country_code as ChurchCountry] ?? "/church"}?at=${r.latitude.toFixed(5)},${r.longitude.toFixed(5)}`;
-                return <tr key={r.id} style={{ borderBottom: "1px solid #f0f0f0", background: r.status === "pending" ? "#fffbea" : undefined, verticalAlign: "top" }}>
-                  <td style={{ padding: "0.5rem", whiteSpace: "nowrap" }}>{r.kind === "new" ? "새 교회" : "정보 수정"}<br /><span style={{ color: "#888" }}>{r.created_at.slice(0, 16).replace("T", " ")}</span></td>
-                  <td style={{ padding: "0.5rem", maxWidth: "320px" }}>
-                    <strong>{r.name}</strong> {isDenomination(r.denomination) ? `· ${DENOMINATION_LABELS[r.denomination]}` : ""}<br />
-                    {r.address ?? <span style={{ color: "#888" }}>(주소 그대로)</span>} <Link href={where} target="_blank" style={{ color: "#1f5fd1" }}>지도</Link>
-                    {r.website && <><br /><a href={r.website} target="_blank" rel="noopener noreferrer nofollow" style={{ color: "#1f5fd1" }}>{r.website}</a></>}
-                    {(r.phone || r.service_times) && <><br /><span style={{ color: "#555" }}>{[r.phone, r.service_times].filter(Boolean).join(" · ")}</span></>}
-                  </td>
-                  <td style={{ padding: "0.5rem", maxWidth: "200px" }}>{ROLE_LABELS[r.role as keyof typeof ROLE_LABELS] ?? r.role}{r.note && <><br /><span style={{ color: "#555" }}>{r.note}</span></>}</td>
-                  <td style={{ padding: "0.5rem", minWidth: "180px" }}>
-                    {r.status === "pending" ? <>
-                      <form action={adminChurchRequestAction.bind(null, r.id, true)} style={{ marginBottom: "0.4rem" }}>
-                        <button type="submit" style={{ background: "#1f5fd1", color: "#fff", border: "none", borderRadius: "4px", padding: "0.25rem 0.75rem", cursor: "pointer", fontSize: "0.8rem" }}>승인</button>
-                      </form>
-                      <form action={adminChurchRequestAction.bind(null, r.id, false)} style={{ display: "flex", gap: "0.3rem" }}>
-                        <input name="reason" maxLength={300} placeholder="반려 이유 (요청자에게 보여요)" aria-label="반려 이유" style={{ flex: 1, minWidth: 0, fontSize: "0.8rem", padding: "0.2rem 0.4rem" }} />
-                        <button type="submit" style={{ background: "#eee", color: "#222", border: "none", borderRadius: "4px", padding: "0.25rem 0.6rem", cursor: "pointer", fontSize: "0.8rem" }}>반려</button>
-                      </form>
-                    </> : <span style={{ color: r.status === "approved" ? "#0a5c1f" : "#c00" }}>{r.status === "approved" ? "승인됨" : `반려됨${r.reject_reason ? ` · ${r.reject_reason}` : ""}`}</span>}
-                    {r.church_id && r.status !== "rejected" && (hiddenChurches.has(r.church_id)
-                      ? <form action={adminChurchStatusAction.bind(null, r.church_id, "published")} style={{ marginTop: "0.4rem" }}>
-                        <span style={{ color: "#888", fontSize: "0.75rem", marginRight: "0.4rem" }}>지도에서 숨겨짐</span>
-                        <button type="submit" style={{ background: "none", color: "#1f5fd1", border: "1px solid #1f5fd1", borderRadius: "4px", padding: "0.15rem 0.6rem", cursor: "pointer", fontSize: "0.75rem" }}>다시 보이기</button>
-                      </form>
-                      : <form action={adminChurchStatusAction.bind(null, r.church_id, "hidden")} style={{ marginTop: "0.4rem" }}>
-                        <button type="submit" style={{ background: "none", color: "#c00", border: "1px solid #c00", borderRadius: "4px", padding: "0.15rem 0.6rem", cursor: "pointer", fontSize: "0.75rem" }}>지도에서 숨기기</button>
-                      </form>)}
-                  </td>
-                </tr>;
-              })}
-            </tbody>
-          </table>}
-      </section>
-
-      <section style={{ marginTop: "3rem" }}>
-        <h2 style={{ fontSize: "1.1rem", marginBottom: "1rem" }}>댓글 (신고된 것 먼저, 최근 50개)</h2>
-        {commentsError ? <p role="alert" style={{ color: "#a00" }}>댓글을 불러오지 못했어요.</p>
-          : !comments?.length ? <p style={{ color: "#666" }}>댓글 없음</p>
-          : <table style={{ width: "100%", borderCollapse: "collapse", fontSize: "0.875rem" }}>
-            <thead>
-              <tr style={{ borderBottom: "2px solid #eee", textAlign: "left" }}>
-                <th style={{ padding: "0.5rem" }}>행사</th><th style={{ padding: "0.5rem" }}>작성자 · 내용</th><th style={{ padding: "0.5rem" }}>신고</th><th style={{ padding: "0.5rem" }}>상태</th><th style={{ padding: "0.5rem" }}>액션</th>
-              </tr>
-            </thead>
-            <tbody>
-              {comments.map((c) => (
-                <tr key={c.id} style={{ borderBottom: "1px solid #f0f0f0", background: Number(c.reports) > 0 ? "#fff7f0" : undefined }}>
-                  <td style={{ padding: "0.5rem", maxWidth: "180px" }}>{c.event_title}</td>
-                  <td style={{ padding: "0.5rem", maxWidth: "320px" }}><strong>{c.author_name}</strong> <span style={{ color: "#888" }}>{c.created_at.slice(0, 16).replace("T", " ")}</span><br />{c.body}</td>
-                  <td style={{ padding: "0.5rem" }}>{Number(c.reports)}</td>
-                  <td style={{ padding: "0.5rem", color: c.status === "hidden" ? "#c00" : "#0a5c1f" }}>{c.status === "hidden" ? "숨김" : "보임"}</td>
-                  <td style={{ padding: "0.5rem" }}>
-                    <form action={adminCommentStatusAction.bind(null, c.id, c.status === "hidden" ? "visible" : "hidden")}>
-                      <button type="submit" style={{ background: c.status === "hidden" ? "#eee" : "#c00", color: c.status === "hidden" ? "#222" : "#fff", border: "none", borderRadius: "4px", padding: "0.25rem 0.75rem", cursor: "pointer", fontSize: "0.8rem" }}>{c.status === "hidden" ? "다시 보이기" : "숨기기"}</button>
-                    </form>
-                  </td>
-                </tr>
-              ))}
-            </tbody>
-          </table>}
-      </section>
-
-      <section style={{ marginTop: "3rem" }}>
-        <h2 style={{ fontSize: "1.1rem", marginBottom: "1rem" }}>신고 대기 ({typedReports.length})</h2>
-        {typedReports.length === 0 ? (
-          <p style={{ color: "#666" }}>신고 없음</p>
-        ) : (
-          <table style={{ width: "100%", borderCollapse: "collapse", fontSize: "0.875rem" }}>
-            <thead>
-              <tr style={{ borderBottom: "2px solid #eee", textAlign: "left" }}>
-                <th style={{ padding: "0.5rem" }}>행사</th>
-                <th style={{ padding: "0.5rem" }}>신고 사유</th>
-                <th style={{ padding: "0.5rem" }}>일시</th>
-                <th style={{ padding: "0.5rem" }}>상태</th>
-                <th style={{ padding: "0.5rem" }}>액션</th>
-              </tr>
-            </thead>
-            <tbody>
-              {typedReports.map((r) => (
-                <tr key={r.id} style={{ borderBottom: "1px solid #f0f0f0" }}>
-                  <td style={{ padding: "0.5rem" }}>
-                    {r.events ? (
-                      <span>
-                        <span style={{ opacity: 0.5, marginRight: "0.25rem", fontSize: "0.75rem" }}>[{r.events.publication_status}]</span>
-                        {r.events.title}
-                      </span>
-                    ) : <span style={{ color: "#999" }}>삭제된 행사</span>}
-                  </td>
-                  <td style={{ padding: "0.5rem", maxWidth: "240px" }}>{r.reason}</td>
-                  <td style={{ padding: "0.5rem", whiteSpace: "nowrap", color: "#666" }}>{r.created_at.slice(0, 10)}</td>
-                  <td style={{ padding: "0.5rem" }}>
-                    <span style={{ color: r.events?.publication_status === "published" ? "#c00" : "#888" }}>
-                      {r.events?.publication_status ?? "—"}
-                    </span>
-                  </td>
-                  <td style={{ padding: "0.5rem", display: "flex", gap: "0.5rem", flexWrap: "wrap" }}>
-                    {r.events && r.events.publication_status !== "deleted" && (
-                      <form action={adminDeleteEventAction.bind(null, r.events.id)}>
-                        <button type="submit" style={{ background: "#c00", color: "#fff", border: "none", borderRadius: "4px", padding: "0.25rem 0.75rem", cursor: "pointer", fontSize: "0.8rem" }}>삭제</button>
-                      </form>
-                    )}
-                    <form action={adminResolveReportAction.bind(null, r.id)}>
-                      <button type="submit" style={{ background: "#eee", border: "none", borderRadius: "4px", padding: "0.25rem 0.75rem", cursor: "pointer", fontSize: "0.8rem" }}>처리 완료</button>
-                    </form>
-                  </td>
-                </tr>
-              ))}
-            </tbody>
-          </table>
-        )}
-      </section>
-
-      <section style={{ marginTop: "3rem" }}>
-        <h2 style={{ fontSize: "1.1rem", marginBottom: "1rem" }}>최근 행사 (50개)</h2>
-        <table style={{ width: "100%", borderCollapse: "collapse", fontSize: "0.875rem" }}>
-          <thead>
-            <tr style={{ borderBottom: "2px solid #eee", textAlign: "left" }}>
-              <th style={{ padding: "0.5rem" }}>제목</th>
-              <th style={{ padding: "0.5rem" }}>국가</th>
-              <th style={{ padding: "0.5rem" }}>상태</th>
-              <th style={{ padding: "0.5rem" }}>등록일</th>
-              <th style={{ padding: "0.5rem" }}>액션</th>
-            </tr>
-          </thead>
-          <tbody>
-            {typedEvents.map((e) => (
-              <tr key={e.id} style={{ borderBottom: "1px solid #f0f0f0" }}>
-                <td style={{ padding: "0.5rem" }}>
-                  <Link href={`${countries[isCountryCode(e.country_code) ? e.country_code : "kr"].path}?event=${e.id}`} target="_blank" style={{ color: "#1a56db" }}>{e.title}</Link>
-                </td>
-                <td style={{ padding: "0.5rem" }}>{e.country_code?.toUpperCase()}</td>
-                <td style={{ padding: "0.5rem", color: e.publication_status === "published" ? "#090" : e.publication_status === "deleted" ? "#999" : "#a60" }}>{e.publication_status}</td>
-                <td style={{ padding: "0.5rem", color: "#666" }}>{e.created_at.slice(0, 10)}</td>
-                <td style={{ padding: "0.5rem" }}>
-                  {e.publication_status !== "deleted" && (
-                    <form action={adminDeleteEventAction.bind(null, e.id)}>
-                      <button type="submit" style={{ background: "#fee", border: "1px solid #c00", color: "#c00", borderRadius: "4px", padding: "0.25rem 0.75rem", cursor: "pointer", fontSize: "0.8rem" }}>삭제</button>
-                    </form>
-                  )}
-                </td>
-              </tr>
-            ))}
-          </tbody>
-        </table>
-      </section>
-      <section style={{ marginTop: "3rem" }}>
-        <h2 style={{ fontSize: "1.1rem", marginBottom: "0.5rem" }}>나라 추가 요청 ({requestRows.length}개국)</h2>
-        <p style={{ marginBottom: "1rem", fontSize: "0.875rem" }}>
-          정렬: <Link href={statsQuery ? `/admin?${statsQuery}` : "/admin"} style={{ fontWeight: sortRecent ? 400 : 700 }}>전체순</Link> · <Link href={`/admin?reqSort=30d${statsQuery ? `&${statsQuery}` : ""}`} style={{ fontWeight: sortRecent ? 700 : 400 }}>최근 30일순</Link>
-        </p>
-        {requestsError ? <p role="alert" style={{ color: "#a00" }}>요청 집계를 불러오지 못했어요.</p> : requestRows.length === 0 ? (
-          <p style={{ color: "#666" }}>아직 요청 없음</p>
-        ) : (
-          <table style={{ width: "100%", borderCollapse: "collapse", fontSize: "0.875rem" }}>
-            <thead>
-              <tr style={{ borderBottom: "2px solid #eee", textAlign: "left" }}>
-                <th style={{ padding: "0.5rem" }}>순위</th><th style={{ padding: "0.5rem" }}>나라</th>
-                <th style={{ padding: "0.5rem" }}>전체</th><th style={{ padding: "0.5rem" }}>최근 30일</th><th style={{ padding: "0.5rem" }}>마지막 요청</th>
-              </tr>
-            </thead>
-            <tbody>
-              {requestRows.map((row, index) => (
-                <tr key={row.country_code} style={{ borderBottom: "1px solid #f0f0f0" }}>
-                  <td style={{ padding: "0.5rem" }}>{index + 1}</td>
-                  <td style={{ padding: "0.5rem" }}>{countryName(row.country_code, "ko")} <span style={{ color: "#999" }}>{row.country_code}</span></td>
-                  <td style={{ padding: "0.5rem" }}>{row.total_count}</td>
-                  <td style={{ padding: "0.5rem" }}>{row.recent_count}</td>
-                  <td style={{ padding: "0.5rem", color: "#666" }}>{row.last_requested_at.slice(0, 10)}</td>
-                </tr>
-              ))}
-            </tbody>
-          </table>
-        )}
-      </section>
+      {tab === "todo" && <TodoTab client={client} counts={counts} flaggedComments={flaggedComments} commentsFailed={!!commentAnswer.error} />}
+      {tab === "stats" && <StatsTab client={client} period={statPeriod(stats)} />}
+      {tab === "festivals" && <FestivalsTab client={client} />}
+      {tab === "churches" && <ChurchesTab client={client} />}
+      {tab === "comments" && <>
+        <h2>댓글 (신고된 것 먼저, 최근 50개)</h2>
+        <CommentsTable rows={comments} failed={!!commentAnswer.error} tab="comments" empty="댓글 없음" />
+      </>}
+      {tab === "events" && <EventsTab client={client} />}
+      {tab === "requests" && <RequestsTab client={client} sortRecent={reqSort === "30d"} />}
     </main>
   );
+}
+
+async function TodoTab({ client, counts, flaggedComments, commentsFailed }: { client: Client; counts: Counts; flaggedComments: CommentRow[]; commentsFailed: boolean }) {
+  const [{ data: reports, error: reportsError }, church] = await Promise.all([
+    client.from("reports").select("id,reason,created_at,status,events(id,title,publication_status)")
+      .eq("status", "open").order("created_at", { ascending: false }).limit(100),
+    pendingChurchRequests(client),
+  ]);
+  const reportRows = (reports ?? []) as ReportRow[];
+  const tiles = [
+    { label: "신고 대기", value: counts.reports, href: "#reports" },
+    { label: "교회 요청 대기", value: counts.churches, href: "#churches" },
+    { label: "신고된 댓글", value: counts.comments, href: "#comments" },
+    { label: "날짜 필요한 대표 축제", value: counts.festivals, href: "/admin?tab=festivals" },
+  ];
+  return <>
+    <div className="adm-cards">
+      {tiles.map((tile) => <a key={tile.label} className={`adm-card${tile.value ? " is-waiting" : ""}`} href={tile.href}>
+        <strong>{count(tile.value)}</strong><span>{tile.label}</span>
+      </a>)}
+    </div>
+    {!counts.reports && !counts.churches && !counts.comments && <p className="adm-muted">지금 처리할 신고·교회 요청·신고된 댓글이 없어요.</p>}
+
+    <h2 id="reports">신고 대기 ({reportRows.length})</h2>
+    {reportsError ? <p role="alert" className="adm-error">신고를 불러오지 못했어요. 잠시 후 새로고침해주세요.</p> : <ReportsTable rows={reportRows} />}
+
+    <h2 id="churches">교회 요청 대기 ({church.count})</h2>
+    <ChurchTable rows={church.rows} hidden={church.hidden} failed={church.failed} stateFailed={church.stateFailed} tab="todo" empty="대기 중인 교회 요청이 없어요." />
+
+    <h2 id="comments">신고된 댓글 ({flaggedComments.length})</h2>
+    <CommentsTable rows={flaggedComments} failed={commentsFailed} tab="todo" empty="신고된 댓글이 없어요." />
+  </>;
+}
+
+function ReportsTable({ rows }: { rows: ReportRow[] }) {
+  if (!rows.length) return <p className="adm-muted">신고 없음</p>;
+  return <table className="adm-table stack">
+    <thead><tr><th>행사</th><th>신고 사유</th><th>일시</th><th>처리</th></tr></thead>
+    <tbody>
+      {rows.map((r) => <tr key={r.id}>
+        <td data-label="행사">{r.events
+          ? <>{r.events.title} <span className={r.events.publication_status === "published" ? "adm-bad" : "adm-sub"}>· {r.events.publication_status}</span></>
+          : <span className="adm-sub">삭제된 행사</span>}</td>
+        <td data-label="신고 사유">{r.reason}</td>
+        <td data-label="일시" className="adm-sub">{day(r.created_at)}</td>
+        <td data-label="처리"><div className="adm-actions">
+          {r.events && r.events.publication_status !== "deleted" && <form action={adminDeleteEventAction.bind(null, r.events.id)}>
+            <TabField tab="todo" /><button type="submit" className="adm-btn danger">행사 삭제</button>
+          </form>}
+          <form action={adminResolveReportAction.bind(null, r.id)}>
+            <TabField tab="todo" /><button type="submit" className="adm-btn">처리 완료</button>
+          </form>
+        </div></td>
+      </tr>)}
+    </tbody>
+  </table>;
+}
+
+/** Whether each church behind these requests is on the map now (an admin may have hidden it). Ids go in the URL: batches of 150. */
+async function hiddenChurches(client: Client, rows: ChurchRequest[]) {
+  const ids = [...new Set(rows.map((r) => r.church_id).filter((id): id is string => !!id))];
+  const answers = await Promise.all(Array.from({ length: Math.ceil(ids.length / 150) }, (_, index) =>
+    client.from("churches").select("id,status").in("id", ids.slice(index * 150, index * 150 + 150))));
+  return {
+    hidden: new Set(answers.flatMap((answer) => answer.data ?? []).filter((c) => c.status === "hidden").map((c) => c.id)),
+    failed: answers.some((answer) => !!answer.error),
+  };
+}
+/** Every pending LukeMap Church request, oldest first (the longest waiting). */
+async function pendingChurchRequests(client: Client) {
+  const { data, count: total, error } = await client.from("church_requests").select(CHURCH_REQUEST_FIELDS, { count: "exact" }).eq("status", "pending").order("created_at").limit(300);
+  const rows = (data ?? []) as ChurchRequest[];
+  const states = await hiddenChurches(client, rows);
+  return { rows, count: total ?? rows.length, failed: !!error, hidden: states.hidden, stateFailed: states.failed };
+}
+
+async function ChurchesTab({ client }: { client: Client }) {
+  const [pending, decided] = await Promise.all([
+    pendingChurchRequests(client),
+    client.from("church_requests").select(CHURCH_REQUEST_FIELDS).neq("status", "pending").order("created_at", { ascending: false }).limit(30),
+  ]);
+  const decidedRows = (decided.data ?? []) as ChurchRequest[];
+  const decidedStates = await hiddenChurches(client, decidedRows);
+  return <>
+    <h2>교회 등록·수정 요청 · 대기 ({pending.count})</h2>
+    <ChurchTable rows={pending.rows} hidden={pending.hidden} failed={pending.failed} stateFailed={pending.stateFailed} tab="churches" empty="대기 중인 요청이 없어요." />
+    <h2>최근 처리한 요청 (30개)</h2>
+    <ChurchTable rows={decidedRows} hidden={decidedStates.hidden} failed={!!decided.error} stateFailed={decidedStates.failed} tab="churches" empty="처리한 요청이 없어요." />
+  </>;
+}
+
+function ChurchTable({ rows, hidden, failed, stateFailed, tab, empty }: { rows: ChurchRequest[]; hidden: Set<string>; failed: boolean; stateFailed: boolean; tab: AdminTab; empty: string }) {
+  if (failed) return <p role="alert" className="adm-error">교회 요청을 불러오지 못했어요.</p>;
+  if (!rows.length) return <p className="adm-muted">{empty}</p>;
+  return <>
+    {stateFailed && <p role="alert" className="adm-error">교회가 지도에 보이는지 확인하지 못했어요. 숨기기/다시 보이기 버튼이 맞지 않을 수 있어요.</p>}
+    <table className="adm-table stack">
+      <thead><tr><th>요청</th><th>교회</th><th>보낸 사람 · 메모</th><th>처리</th></tr></thead>
+      <tbody>
+        {rows.map((r) => {
+          const where = `${CHURCH_PATHS[r.country_code as ChurchCountry] ?? "/church"}?at=${r.latitude.toFixed(5)},${r.longitude.toFixed(5)}`;
+          return <tr key={r.id} className={r.status === "pending" ? "is-pending" : undefined}>
+            <td data-label="요청">{r.kind === "new" ? "새 교회" : "정보 수정"} <span className="adm-sub">{when(r.created_at)}</span></td>
+            <td data-label="교회">
+              <strong>{r.name}</strong> {isDenomination(r.denomination) ? `· ${DENOMINATION_LABELS[r.denomination]}` : ""}<br />
+              {r.address ?? <span className="adm-sub">(주소 그대로)</span>} <Link href={where} target="_blank">지도</Link>
+              {r.website && <><br /><a href={r.website} target="_blank" rel="noopener noreferrer nofollow">{r.website}</a></>}
+              {(r.phone || r.service_times) && <><br /><span className="adm-muted">{[r.phone, r.service_times].filter(Boolean).join(" · ")}</span></>}
+            </td>
+            <td data-label="보낸 사람 · 메모">{ROLE_LABELS[r.role as keyof typeof ROLE_LABELS] ?? r.role}{r.note && <><br /><span className="adm-muted">{r.note}</span></>}</td>
+            <td data-label="처리"><div className="adm-actions">
+              {r.status === "pending" ? <>
+                <form action={adminChurchRequestAction.bind(null, r.id, true)}>
+                  <TabField tab={tab} /><button type="submit" className="adm-btn primary">승인</button>
+                </form>
+                <form action={adminChurchRequestAction.bind(null, r.id, false)} className="adm-reject">
+                  <TabField tab={tab} />
+                  <input name="reason" maxLength={300} placeholder="반려 이유 (요청자에게 보여요)" aria-label="반려 이유" />
+                  <button type="submit" className="adm-btn">반려</button>
+                </form>
+              </> : <span className={r.status === "approved" ? "adm-ok" : "adm-bad"}>{r.status === "approved" ? "승인됨" : `반려됨${r.reject_reason ? ` · ${r.reject_reason}` : ""}`}</span>}
+              {r.church_id && r.status !== "rejected" && (hidden.has(r.church_id)
+                ? <form action={adminChurchStatusAction.bind(null, r.church_id, "published")}>
+                  <TabField tab={tab} /><span className="adm-sub">지도에서 숨겨짐 </span>
+                  <button type="submit" className="adm-btn outline">다시 보이기</button>
+                </form>
+                : <form action={adminChurchStatusAction.bind(null, r.church_id, "hidden")}>
+                  <TabField tab={tab} /><button type="submit" className="adm-btn outline-danger">지도에서 숨기기</button>
+                </form>)}
+            </div></td>
+          </tr>;
+        })}
+      </tbody>
+    </table>
+  </>;
+}
+
+function CommentsTable({ rows, failed, tab, empty }: { rows: CommentRow[]; failed: boolean; tab: AdminTab; empty: string }) {
+  if (failed) return <p role="alert" className="adm-error">댓글을 불러오지 못했어요.</p>;
+  if (!rows.length) return <p className="adm-muted">{empty}</p>;
+  return <table className="adm-table stack">
+    <thead><tr><th>행사</th><th>작성자 · 내용</th><th>신고</th><th>상태</th><th>처리</th></tr></thead>
+    <tbody>
+      {rows.map((c) => <tr key={c.id} className={Number(c.reports) > 0 ? "is-flagged" : undefined}>
+        <td data-label="행사">{c.event_title}</td>
+        <td data-label="작성자 · 내용"><strong>{c.author_name}</strong> <span className="adm-sub">{when(c.created_at)}</span><br />{c.body}</td>
+        <td data-label="신고">{Number(c.reports)}</td>
+        <td data-label="상태" className={c.status === "hidden" ? "adm-bad" : "adm-ok"}>{c.status === "hidden" ? "숨김" : "보임"}</td>
+        <td data-label="처리">
+          <form action={adminCommentStatusAction.bind(null, c.id, c.status === "hidden" ? "visible" : "hidden")}>
+            <TabField tab={tab} />
+            <button type="submit" className={`adm-btn${c.status === "hidden" ? "" : " danger"}`}>{c.status === "hidden" ? "다시 보이기" : "숨기기"}</button>
+          </form>
+        </td>
+      </tr>)}
+    </tbody>
+  </table>;
+}
+
+async function StatsTab({ client, period }: { client: Client; period: ReturnType<typeof statPeriod> }) {
+  // Statistics load on their own so a failure (e.g. migration not applied yet) leaves the rest usable;
+  // the per-page split is simply left out if it fails.
+  const [{ data: summary, error: summaryError }, { data: pages, error: pagesError }] = await Promise.all([
+    client.rpc("admin_analytics_summary", { p_days: period, p_retention_days: analyticsRetentionDays(process.env.ANALYTICS_RETENTION_DAYS) }),
+    client.rpc("admin_analytics_pages", { p_days: period }),
+  ]);
+  return <div className="adm-scroll">
+    <AnalyticsSection summary={summaryError || !summary ? null : summary as unknown as AnalyticsSummary} pages={pagesError || !Array.isArray(pages) ? null : pages as unknown as AnalyticsPages} failed={!!summaryError} period={period} />
+  </div>;
+}
+
+async function FestivalsTab({ client }: { client: Client }) {
+  // Major festivals on the site (published), for the "날짜 필요" list.
+  const { data, error } = await client.from("events")
+    .select("id,title,country_code,start_date,end_date,official_url,date_approximate,source_name")
+    .not("major_festival", "is", null).eq("publication_status", "published").order("start_date").limit(300);
+  return <MajorFestivalsSection rows={data as MajorFestivalRow[] | null} failed={!!error} />;
+}
+
+async function EventsTab({ client }: { client: Client }) {
+  const { data, error } = await client.from("events").select("id,title,publication_status,created_at,country_code")
+    .order("created_at", { ascending: false }).limit(50);
+  const rows = (data ?? []) as EventRow[];
+  return <>
+    <h2>최근 등록된 행사 (50개)</h2>
+    {error ? <p role="alert" className="adm-error">행사를 불러오지 못했어요. 잠시 후 새로고침해주세요.</p>
+      : <table className="adm-table stack">
+        <thead><tr><th>제목</th><th>국가</th><th>상태</th><th>등록일</th><th>처리</th></tr></thead>
+        <tbody>
+          {rows.map((e) => <tr key={e.id}>
+            <td data-label="제목"><Link href={eventLink(e.id, e.country_code)} target="_blank">{e.title}</Link></td>
+            <td data-label="국가">{e.country_code?.toUpperCase()}</td>
+            <td data-label="상태" className={e.publication_status === "published" ? "adm-ok" : e.publication_status === "deleted" ? "adm-sub" : undefined}>{e.publication_status}</td>
+            <td data-label="등록일" className="adm-sub">{day(e.created_at)}</td>
+            <td data-label="처리">{e.publication_status !== "deleted" && <form action={adminDeleteEventAction.bind(null, e.id)}>
+              <TabField tab="events" /><button type="submit" className="adm-btn outline-danger">삭제</button>
+            </form>}</td>
+          </tr>)}
+        </tbody>
+      </table>}
+  </>;
+}
+
+async function RequestsTab({ client, sortRecent }: { client: Client; sortRecent: boolean }) {
+  const { data, error } = await client.rpc("country_request_summary");
+  // Requested countries, most wanted first (all time or the last 30 days); supported ones left out.
+  const supportedIsos = new Set<string>(Object.values(countries).map((country) => country.iso));
+  const rows = [...(data ?? [])].filter((row) => !supportedIsos.has(row.country_code)).sort((a, b) => sortRecent
+    ? Number(b.recent_count) - Number(a.recent_count) || Number(b.total_count) - Number(a.total_count)
+    : Number(b.total_count) - Number(a.total_count) || Number(b.recent_count) - Number(a.recent_count));
+  return <>
+    <h2>나라 추가 요청 ({rows.length}개국)</h2>
+    <p className="adm-sort">
+      정렬: <Link href="/admin?tab=requests" style={{ fontWeight: sortRecent ? 400 : 700 }}>전체순</Link> · <Link href="/admin?tab=requests&reqSort=30d" style={{ fontWeight: sortRecent ? 700 : 400 }}>최근 30일순</Link>
+    </p>
+    {error ? <p role="alert" className="adm-error">요청 집계를 불러오지 못했어요.</p> : !rows.length ? <p className="adm-muted">아직 요청 없음</p>
+      : <table className="adm-table">
+        <thead><tr><th>순위</th><th>나라</th><th>전체</th><th>30일</th><th>마지막</th></tr></thead>
+        <tbody>
+          {rows.map((row, index) => <tr key={row.country_code}>
+            <td>{index + 1}</td>
+            <td>{countryName(row.country_code, "ko")} <span className="adm-sub">{row.country_code}</span></td>
+            <td>{row.total_count}</td>
+            <td>{row.recent_count}</td>
+            <td className="adm-sub">{day(row.last_requested_at)}</td>
+          </tr>)}
+        </tbody>
+      </table>}
+  </>;
 }
