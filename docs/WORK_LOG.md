@@ -1,5 +1,9 @@
 # Work Log
 
+## 2026-12-19 - Admin 할 일: 최근 3일 방문
+
+- User: "Admin 할일에 최근3일 방문 조회좀 해줘", then "카드 넣어줘". The 할 일 tab shows visitors, page views and event views for the last 3 days (Korea time) and the top visitor countries, from `admin_analytics_summary` with 7 days (its shortest period, so the country line covers 7 days). No database change.
+
 ## 2026-12-19 - Admin on phones (round 2) and festival dates from members
 
 - User sent a phone screenshot of /admin ("여기더 수정"); 4-point plan approved ("이대로 진행해"): festival cards compact on phones (name, then country · usual months · D-day · link on one line), country as flag + name (`adminCountryLabel`), the floating saved/account buttons hidden on /admin (`site-chrome.tsx`), the tab row scrolls to the open tab and fades on the right while more tabs are off screen (`tab-bar.tsx`).

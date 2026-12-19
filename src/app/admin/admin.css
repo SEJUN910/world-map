@@ -69,3 +69,8 @@
   .adm-btn { min-height: 40px; padding: 0.45rem 1rem; font-size: 0.9rem; }
   .adm-reject input { font-size: 0.95rem; padding: 0.5rem; }
 }
+
+/* 할 일: 최근 3일 방문 (a small table that stays a table on phones). */
+.adm-visits { margin-top: 1.25rem; }
+.adm-visits .adm-table { max-width: 420px; }
+.adm-visits .adm-table td, .adm-visits .adm-table th { white-space: nowrap; }
