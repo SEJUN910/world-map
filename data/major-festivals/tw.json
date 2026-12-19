@@ -3,6 +3,31 @@
   "note": "대표 축제 목록 (.omc/plans/major-festivals.md). 출처: 교통부 관광서 2026-2027 臺灣觀光雙年曆. 날짜가 발표되면 editions에 추가한다.",
   "festivals": [
     {
+      "id": "tw-kaohsiung-lantern-festival",
+      "title": "Kaohsiung Lantern Festival 高雄燈會",
+      "region": { "name": "Kaohsiung", "code": "tw-kaohsiung" },
+      "latitude": 22.6175, "longitude": 120.2885,
+      "venue": "아이허완(애하만, 사랑의 강 하구) 일대", "address": "高雄市苓雅區 愛河灣",
+      "category": "festival",
+      "officialUrl": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019&lid=082070",
+      "usualMonths": [1, 2],
+      "editions": [{ "start": "2027-01-23", "end": "2027-02-14", "source": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019&lid=082070" }],
+      "match": { "sources": ["taiwan_tourism"], "title": "Kaohsiung.*Lantern" },
+      "description": "가오슝 사랑의 강(愛河) 하구에서 열리는 등불 축제. 띠 동물을 주제로 한 예술·디자인 창작 등불이 물가를 밝힙니다."
+    },
+    {
+      "id": "tw-alishan-sunrise-concert",
+      "title": "Alishan Sunrise Impression Concert 阿里山日出印象音樂會",
+      "region": { "name": "Chiayi County", "code": "tw-chiayi-county" },
+      "latitude": 23.5105, "longitude": 120.8065,
+      "venue": "아리산 국가삼림유락구 주산 일출 전망대", "address": "嘉義縣阿里山鄉 阿里山國家森林遊樂區 祝山觀日平台",
+      "category": "performance",
+      "officialUrl": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019&lid=082065",
+      "usualMonths": [1, 1],
+      "match": { "sources": ["taiwan_tourism"], "title": "Alishan.*Sunrise" },
+      "description": "새해 첫날 아리산 주산 전망대에서 첫 일출을 맞으며 듣는 고산 음악회. 매년 1월 1일 새벽에 열립니다."
+    },
+    {
       "id": "tw-taiwan-lantern-festival",
       "title": "Taiwan Lantern Festival 台灣燈會",
       "region": { "name": "Miaoli", "code": "tw-miaoli" },
@@ -58,6 +83,42 @@
       "description": "수십 개국 출판사가 참여하고 일반 관람객도 입장할 수 있는 아시아 대표급 도서 박람회."
     },
     {
+      "id": "tw-matsu-bai-ming",
+      "title": "Matsu Bai Ming Cultural Festival 馬祖擺暝文化祭",
+      "region": { "name": "Lienchiang", "code": "tw-lienchiang" },
+      "latitude": 26.2265, "longitude": 119.9645,
+      "venue": "베이간 친비 톄자위안수이묘(鐵甲元帥廟) 등 마쭈 각 마을 사원", "address": "連江縣北竿鄉芹壁 鐵甲元帥廟",
+      "category": "festival",
+      "officialUrl": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019&lid=082080",
+      "usualMonths": [2, 3],
+      "match": { "sources": ["taiwan_tourism"], "title": "Bai[\\s-]?M(ing|ei|eng)" },
+      "description": "원소절 전후에 마쭈 열도의 사원마다 밤새 제물을 차리고 신상을 모시고 마을을 순행하는 전통 축제. 국가 중요 민속으로 지정된 마쭈 최대의 행사입니다."
+    },
+    {
+      "id": "tw-miaoli-fire-dragon",
+      "title": "Miaoli Hakka Fire Dragon Festival 苗栗火旁龍",
+      "region": { "name": "Miaoli", "code": "tw-miaoli" },
+      "latitude": 24.564, "longitude": 120.818,
+      "venue": "먀오리시 위칭궁·허빈공원 등 시내 일대", "address": "苗栗縣苗栗市 玉清宮、河濱公園",
+      "category": "festival",
+      "officialUrl": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019&lid=082078",
+      "usualMonths": [2, 3],
+      "match": { "sources": ["taiwan_tourism"], "title": "Miaoli.*(Dragon|Huo\\s*Pang|Bombing)" },
+      "description": "원소절을 맞아 객가 마을의 용춤 행렬과 폭죽 세례로 용을 보내는 먀오리의 전통 축제. 용 점안식, 거리 퍼레이드, 밤의 용 축제가 이어집니다."
+    },
+    {
+      "id": "tw-taipei-lantern-festival",
+      "title": "Taipei Lantern Festival 台北燈節",
+      "region": { "name": "Taipei", "code": "tw-taipei" },
+      "latitude": 25.0425, "longitude": 121.5075,
+      "venue": "시먼딩 일대와 화보공원 위안산 구역(해마다 달라짐)", "address": "臺北市中正區 西門町 / 中山區 花博公園圓山園區",
+      "category": "festival",
+      "officialUrl": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019&lid=081923",
+      "usualMonths": [2, 3],
+      "match": { "sources": ["taiwan_tourism"], "title": "Taipei\\s*Lantern" },
+      "description": "원소절 무렵 타이베이 도심을 등불 작품으로 꾸미는 타이베이시의 등불 축제. 2026년에는 시먼과 화보공원 두 구역에서 열렸습니다."
+    },
+    {
       "id": "tw-dajia-mazu-pilgrimage",
       "title": "Dajia Mazu Pilgrimage 大甲媽祖遶境進香",
       "region": { "name": "Taichung", "code": "tw-taichung" },
@@ -71,6 +132,31 @@
       "description": "바다의 여신 마쭈 신상을 모시고 수십만 신도가 9일 동안 약 300km를 걸어서 따르는 대만 최대의 종교 순례. 출발일은 원소절 밤에 정해집니다."
     },
     {
+      "id": "tw-neimen-song-jiang",
+      "title": "Neimen Song Jiang Battle Array 內門宋江陣",
+      "region": { "name": "Kaohsiung", "code": "tw-kaohsiung" },
+      "latitude": 22.954, "longitude": 120.464,
+      "venue": "네이먼 난하이쯔주쓰(南海紫竹寺)", "address": "高雄市內門區內豐里內埔82號 南海紫竹寺",
+      "category": "festival",
+      "officialUrl": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019&lid=082084",
+      "usualMonths": [3, 4],
+      "editions": [{ "start": "2027-03-27", "end": "2027-04-03", "source": "https://khh.travel/zh-tw/event/calendardetail/8196/" }],
+      "match": { "sources": ["taiwan_tourism"], "title": "Neimen|Song\\s*Jiang" },
+      "description": "무술과 춤을 결합한 전통 진법 공연 '송강진(宋江陣)'을 겨루는 가오슝 네이먼의 민속 축제. 2001년부터 해마다 열리며 사원 축제와 공연이 함께합니다."
+    },
+    {
+      "id": "tw-yilan-green-expo",
+      "title": "Yilan Green Expo 宜蘭綠色博覽會",
+      "region": { "name": "Yilan", "code": "tw-yilan" },
+      "latitude": 24.62, "longitude": 121.82,
+      "venue": "쑤아오 우라오컹 레저농업구", "address": "宜蘭縣蘇澳鎮武荖坑路75號",
+      "category": "festival",
+      "officialUrl": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019&lid=082085",
+      "usualMonths": [3, 5],
+      "match": { "sources": ["taiwan_tourism"], "title": "Yilan.*Green" },
+      "description": "2000년 시작된 이란현의 대표 봄 축제. 우라오컹 계곡의 정원과 공연, 생태 체험으로 자연과 농어업을 알립니다."
+    },
+    {
       "id": "tw-penghu-fireworks",
       "title": "Penghu International Fireworks Festival 澎湖國際海上花火節",
       "region": { "name": "Penghu", "code": "tw-penghu" },
@@ -82,6 +168,30 @@
       "editions": [],
       "match": { "sources": ["taiwan_tourism"], "title": "Penghu.*Fireworks" },
       "description": "펑후 관음정 앞바다 위로 봄부터 여름까지 매주 해상 불꽃쇼가 열리는 섬 축제."
+    },
+    {
+      "id": "tw-longgang-rice-noodle",
+      "title": "Taoyuan Longgang Rice Noodle Festival 桃園龍岡米干節",
+      "region": { "name": "Taoyuan", "code": "tw-taoyuan" },
+      "latitude": 24.9215, "longitude": 121.2095,
+      "venue": "핑전 중전신촌 문화공원·윈난 문화공원", "address": "桃園市平鎮區 忠貞新村文化園區",
+      "category": "festival",
+      "officialUrl": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019&lid=081966",
+      "usualMonths": [4, 5],
+      "match": { "sources": ["taiwan_tourism"], "title": "Longgang.*(Rice Noodle|Mi.?Gan)" },
+      "description": "윈난·미얀마계 주민이 모여 사는 룽강 마을의 쌀국수 '미간(米干)'과 소수민족 문화를 즐기는 축제. 골든트라이앵글 지역의 공연과 음식을 선보입니다."
+    },
+    {
+      "id": "tw-pingtung-bluefin-tuna",
+      "title": "Pingtung Bluefin Tuna Cultural Tourism Festival 屏東黑鮪魚文化觀光季",
+      "region": { "name": "Pingtung", "code": "tw-pingtung" },
+      "latitude": 22.46, "longitude": 120.4555,
+      "venue": "둥강 둥룽궁(東隆宮) 일대", "address": "屏東縣東港鎮 東隆宮",
+      "category": "festival",
+      "officialUrl": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019&lid=082092",
+      "usualMonths": [5, 7],
+      "match": { "sources": ["taiwan_tourism"], "title": "Bluefin\\s*Tuna" },
+      "description": "참다랑어 산지 둥강에서 열리는 핑둥의 대표 미식 축제. 첫 참다랑어 경매와 개막 행사 등으로 어촌 문화와 해산물을 알립니다."
     },
     {
       "id": "tw-lukang-dragon-boat",
@@ -149,6 +259,18 @@
       "description": "화롄 원주민 부족과 태평양 섬나라 공연단이 대규모 군무와 의례를 펼치는 여름 풍년제."
     },
     {
+      "id": "tw-hsinchu-city-god-festival",
+      "title": "Hsinchu Zhuqian City God Ghost Festival 竹塹中元城隍祭",
+      "region": { "name": "Hsinchu City", "code": "tw-hsinchu-city" },
+      "latitude": 24.8043, "longitude": 120.966,
+      "venue": "신주 도성황묘(新竹都城隍廟) 일대", "address": "新竹市北區中山路75號",
+      "category": "festival",
+      "officialUrl": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019&lid=082101",
+      "usualMonths": [7, 8],
+      "match": { "sources": ["taiwan_tourism"], "title": "(Hsinchu|Zhuqian|Jhuciang|Chuchien).*City God" },
+      "description": "1748년 세워진 신주 도성황묘의 음력 7월 중원절 제례. 성황신 순행과 야간 순찰 의식에 더해 공연과 체험이 있는 성황 카니발도 열립니다."
+    },
+    {
       "id": "tw-keelung-ghost-festival",
       "title": "Keelung Mid-Summer Ghost Festival 鷄籠中元祭",
       "region": { "name": "Keelung", "code": "tw-keelung" },
@@ -175,6 +297,18 @@
       "description": "대만 최대 호수인 르웨탄의 가을밤, 음악회가 끝나면 호수 위로 불꽃이 올라가는 시리즈 행사."
     },
     {
+      "id": "tw-kinmen-mid-autumn-bobing",
+      "title": "Kinmen Mid-Autumn Bobing Dice Game 金門中秋博狀元餅",
+      "region": { "name": "Kinmen", "code": "tw-kinmen" },
+      "latitude": 24.4337, "longitude": 118.3172,
+      "venue": "진청 청대 진먼진 총병서(總兵署)", "address": "金門縣金城鎮 清金門鎮總兵署",
+      "category": "festival",
+      "officialUrl": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019&lid=082109",
+      "usualMonths": [9, 9],
+      "match": { "sources": ["taiwan_tourism"], "title": "Kinmen.*(Mid-?Autumn|Zhuangyuan|Bo\\s*Bing|Mooncake)" },
+      "description": "과거 시험 장원 급제를 본뜬 주사위 놀이로 월병을 타 가는 300년 넘은 진먼의 추석 풍습. 해마다 9월에 열리며 여행자도 함께 즐길 수 있습니다."
+    },
+    {
       "id": "tw-yunlin-puppetry-festival",
       "title": "Yunlin International Puppets Arts Festival 雲林國際偶戲節",
       "region": { "name": "Yunlin", "code": "tw-yunlin" },
@@ -199,6 +333,54 @@
       "editions": [{ "start": "2026-10-31", "end": "2026-11-01", "source": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019&lid=081983" }],
       "match": { "sources": ["taiwan_tourism"], "title": "PASIWALI" },
       "description": "타이둥 해안 숲 공원에서 대만 원주민과 세계 남도어족 음악가들이 무대에 서는 야외 음악 축제."
+    },
+    {
+      "id": "tw-zuoying-wannian-festival",
+      "title": "Zuoying Wannian Folklore Festival 左營萬年季",
+      "region": { "name": "Kaohsiung", "code": "tw-kaohsiung" },
+      "latitude": 22.6866, "longitude": 120.296,
+      "venue": "쭤잉 공자묘와 롄츠탄(연지담) 일대", "address": "高雄市左營區蓮潭路 左營孔廟",
+      "category": "festival",
+      "officialUrl": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019&lid=082119",
+      "usualMonths": [10, 10],
+      "match": { "sources": ["taiwan_tourism"], "title": "Zuoying|Wannian" },
+      "description": "가오슝 쭤잉의 롄츠탄 호수와 주변 사원에서 열리는 민속 축제. 불사자(火獅) 맞이 등 지역 전통 풍습을 선보이며 해마다 10월에 열립니다."
+    },
+    {
+      "id": "tw-taichung-jazz-festival",
+      "title": "Taichung Jazz Festival 臺中爵士音樂節",
+      "region": { "name": "Taichung", "code": "tw-taichung" },
+      "latitude": 24.1518, "longitude": 120.6639,
+      "venue": "타이중 시민광장과 차오우다오(草悟道)", "address": "臺中市西區 市民廣場",
+      "category": "performance",
+      "officialUrl": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019&lid=082122",
+      "usualMonths": [10, 10],
+      "match": { "sources": ["taiwan_tourism"], "title": "Taichung\\s*Jazz" },
+      "description": "2003년 시작된 아시아 대표 야외 재즈 축제. 10월에 9일 넘게 시민광장과 차오우다오 일대 야외무대에서 다양한 재즈 공연이 열립니다."
+    },
+    {
+      "id": "tw-xinshe-flower-sea",
+      "title": "Xinshe Sea of Flowers & Taichung International Flower Carpet Festival 新社花海暨臺中國際花毯節",
+      "region": { "name": "Taichung", "code": "tw-taichung" },
+      "latitude": 24.171, "longitude": 120.803,
+      "venue": "신서 농업부 종묘개량번식장 제2묘포", "address": "臺中市新社區 種苗改良繁殖場第二苗圃",
+      "category": "festival",
+      "officialUrl": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019&lid=082126",
+      "usualMonths": [10, 11],
+      "match": { "sources": ["taiwan_tourism"], "title": "Xinshe|Sinshe|Flower Carpet" },
+      "description": "타이중 산간 마을 신서의 넓은 들판을 꽃밭과 꽃 카펫으로 꾸미는 대만 중부 최대의 꽃 축제. 늦가을에 열리며 지역 농산물 장터도 함께합니다."
+    },
+    {
+      "id": "tw-kinmen-tunnel-music",
+      "title": "Kinmen Tunnel Music Festival 金門坑道音樂節",
+      "region": { "name": "Kinmen", "code": "tw-kinmen" },
+      "latitude": 24.397, "longitude": 118.318,
+      "venue": "진청 자이산 갱도(翟山坑道)", "address": "金門縣金城鎮 翟山坑道",
+      "category": "performance",
+      "officialUrl": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019&lid=082124",
+      "usualMonths": [10, 10],
+      "match": { "sources": ["taiwan_tourism"], "title": "Kinmen.*Tunnel" },
+      "description": "전쟁 시절 만든 진먼 자이산 갱도 안의 자연 음향 속에서 열리는 음악회. 전쟁 유산과 평화의 의미를 음악으로 전합니다."
     },
     {
       "id": "tw-new-taipei-christmasland",
@@ -238,6 +420,19 @@
       "editions": [{ "start": "2026-12-31", "end": "2027-01-01", "source": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019&lid=081802" }],
       "match": { "sources": ["taiwan_tourism"], "title": "Taipei New Year" },
       "description": "시청 광장 무료 콘서트로 한 해를 마무리하고, 자정에 타이베이 101에서 터지는 불꽃으로 새해를 맞습니다."
+    },
+    {
+      "id": "tw-pingtung-luoshan-wind-art",
+      "title": "Pingtung Luoshan Wind Art Festival 屏東落山風藝術季",
+      "region": { "name": "Pingtung", "code": "tw-pingtung" },
+      "latitude": 22.1, "longitude": 120.702,
+      "venue": "처청 하이커우항 바람 전망지와 해변", "address": "屏東縣車城鄉 海口港看海美術館",
+      "category": "exhibition",
+      "officialUrl": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019&lid=081870",
+      "usualMonths": [12, 3],
+      "editions": [{ "start": "2026-12-20", "end": "2027-03-01", "source": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019&lid=081870" }],
+      "match": { "sources": ["taiwan_tourism"], "title": "Luoshan|Downslope Wind|Pingtung.*Wind" },
+      "description": "헝춘반도의 거센 겨울바람 '낙산풍(落山風)'을 주제로 한 해변 예술제. 처청 하이커우항 바닷가에 대형 설치미술과 공연이 펼쳐집니다."
     }
   ]
 }
