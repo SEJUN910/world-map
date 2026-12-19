@@ -2916,7 +2916,7 @@
       "venue": "더글러스 와이오밍 주 박람회장",
       "address": "400 W Center St, Douglas, WY 82633",
       "category": "festival",
-      "officialUrl": "http://www.wystatefair.com/",
+      "officialUrl": "https://www.wystatefair.com/",
       "usualMonths": [
         8,
         8
@@ -2925,7 +2925,7 @@
         {
           "start": "2027-08-17",
           "end": "2027-08-21",
-          "source": "http://www.wystatefair.com/"
+          "source": "https://www.wystatefair.com/"
         }
       ],
       "timezone": "America/Denver",
