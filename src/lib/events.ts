@@ -28,6 +28,9 @@ export type FestivalEvent = {
   sourceReferenceDate?: string | null;
   sourceImageLicense?: string | null;
   sourceImageCredit?: string | null;
+  /** Who runs it and what it costs, as the importing feed gives them (TourAPI 주최·이용요금 and the like); user events have neither. */
+  organizer?: string | null;
+  priceInfo?: string | null;
   category?: EventCategory;
   tags?: string[];
   eventStatus?: string;

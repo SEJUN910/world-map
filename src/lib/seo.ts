@@ -108,7 +108,56 @@ export function eventStructuredData(event: FestivalEvent, locale: Locale) {
     eventAttendanceMode: "https://schema.org/OfflineEventAttendanceMode",
     image: absoluteUrl(`/images/events/${event.id}`),
     location: { "@type": "Place", name: event.venue || event.address, address: { "@type": "PostalAddress", streetAddress: event.address || undefined, addressRegion: event.region || undefined, addressCountry: countries[event.countryCode || "kr"].iso }, geo: { "@type": "GeoCoordinates", latitude: event.latitude, longitude: event.longitude } },
+    // Only what the source feed states: no organizer, price or performer is ever guessed
+    // (Google treats invented values as misleading markup). Festivals rarely name a performer.
+    ...(organizerName(event.organizer) ? { organizer: { "@type": "Organization", name: organizerName(event.organizer) } } : {}),
+    ...eventOffers(event.priceInfo, countries[event.countryCode || "kr"].currency, event.officialUrl || url),
   };
+}
+
+/** The feed's organizer line as one name: tags and phone numbers out, at most 200 characters. */
+export function organizerName(value: string | null | undefined) {
+  const text = (value || "").replace(/<[^>]+>/g, " ").replace(/\(?\+?\d[\d\s()-]{6,}\d/g, " ").replace(/\s+/g, " ").replace(/^[\s,·/:;-]+|[\s,·/:;-]+$/g, "").trim();
+  return text && text !== "-" ? Array.from(text).slice(0, 200).join("") : "";
+}
+
+// A price counts only with its currency written next to it, so a date, an age or a
+// head count is never read as one.
+const PRICE_PATTERNS: Partial<Record<string, RegExp>> = {
+  KRW: /(\d+(?:\.\d+)?)\s*만\s*(?:(\d+)\s*천\s*|(\d{1,4})\s*)?원|(\d+)\s*천\s*원|(\d{1,3}(?:,\d{3})+|\d+)\s*원/g,
+  TWD: /(?:NT\$|新[台臺]幣)\s*(\d{1,3}(?:,\d{3})+|\d+)|(\d{1,3}(?:,\d{3})+|\d+)\s*元/g,
+  HKD: /(?:HK)?\$\s*(\d{1,3}(?:,\d{3})+|\d+(?:\.\d{1,2})?)/g,
+  EUR: /(\d+(?:[.,]\d{1,2})?)\s*(?:€|euros?\b)|€\s*(\d+(?:[.,]\d{1,2})?)/gi,
+};
+const FREE_ONLY = /^(?:무료|무료\s*(?:입장|관람|참여|참가)|(?:입장|관람|참여|참가)\s*무료|전석\s*무료|free|free\s+(?:entry|admission)|gratuit|entrée\s+libre|免費|免費(?:入場|參加|參觀))$/i;
+const FREE_WORD = /무료|\bfree\b|\bgratuit\b|免費/i;
+const FREE_EXTRA = /무료\s*(?:주차|셔틀)|(?:주차|셔틀)\s*무료|free\s+(?:parking|shuttle)|免費(?:停車|接駁)/i;
+/** Ticket prices named in the feed's price text, lowest first (0 when it also says some entry is free). */
+export function eventPrices(text: string | null | undefined, currency: string) {
+  const clean = (text || "").replace(/\s+/g, " ").trim();
+  if (!clean) return [];
+  // "무료 (사전 예약)" is still free; a note that mentions a charge is not dropped.
+  const bare = clean.replace(/\s*[(（]([^)）]*)[)）]/g, (note, inner: string) => /유료|paid|payant|收費|원|€|\$|元/i.test(inner) ? note : "").replace(/[.!]$/, "").trim();
+  // Paris gives the price type first: "gratuit — Entrée libre…".
+  if (FREE_ONLY.test(bare) || /^gratuit(?: — |$)/i.test(clean)) return [0];
+  const pattern = PRICE_PATTERNS[currency];
+  if (!pattern) return [];
+  const number = (value: string) => Number(value.replace(/,(?=\d{3}\b)/g, "").replace(",", "."));
+  const prices = new Set<number>();
+  for (const match of clean.matchAll(pattern)) {
+    let price: number;
+    if (currency === "KRW" && match[1]) price = number(match[1]) * 10000 + (match[2] ? Number(match[2]) * 1000 : match[3] ? Number(match[3]) : 0);
+    else if (currency === "KRW" && match[4]) price = Number(match[4]) * 1000;
+    else price = number(match.slice(1).find(Boolean) || "");
+    if (Number.isFinite(price) && price > 0 && price < 10_000_000) prices.add(Math.round(price * 100) / 100);
+  }
+  if (prices.size && FREE_WORD.test(clean.replace(FREE_EXTRA, " "))) prices.add(0);
+  return [...prices].sort((a, b) => a - b).slice(0, 6);
+}
+/** schema.org offers from the feed's price text, or nothing when it names no price. */
+export function eventOffers(text: string | null | undefined, currency: string, url: string) {
+  const offers = eventPrices(text, currency).map((price) => ({ "@type": "Offer", price, priceCurrency: currency, url }));
+  return offers.length ? { offers: offers.length === 1 ? offers[0] : offers } : {};
 }
 export function collectionStructuredData(title: string, path: string, events: FestivalEvent[], locale: Locale, page = 1, values: Record<string, string | number | undefined> = {}) {
   return { "@context": "https://schema.org", "@type": "CollectionPage", name: title, url: absoluteUrl(localizedPath(path, locale, { ...values, page: page > 1 ? page : undefined })),

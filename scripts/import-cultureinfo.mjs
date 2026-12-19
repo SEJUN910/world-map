@@ -140,6 +140,7 @@ async function toRow(item) {
     title, slug: slug(title), description, region, region_code: slug(region), venue, address,
     latitude: item.latitude, longitude: item.longitude, start_date: item.startDate, end_date: item.endDate,
     official_url: website(field(detail, "url")) || website(field(detail, "placeUrl")), publication_status: "published",
+    price_info: price ? cut(price.replace(/\s+/g, " "), 500) : null,
   } };
 }
 

@@ -90,6 +90,9 @@ function toRow(event, dates, venues) {
     venue: cut(venue.name, 120), address: cut(`${venue.name}, ${district.name}, Hong Kong`, 200),
     latitude: point[0], longitude: point[1], start_date: span.startDate, end_date: span.endDate,
     official_url: official, event_status: "scheduled", publication_status: "published",
+    // For the event's structured data (organizer, offers).
+    organizer: presenter ? cut(presenter.replace(/\s+/g, " ").trim(), 200) : null,
+    price_info: price ? cut(price.replace(/\s+/g, " ").trim(), 500) : null,
   };
 }
 

@@ -97,6 +97,7 @@ function toRow(record) {
     title, slug: slug(title), description, region: place.region, region_code: place.code, venue, address,
     latitude, longitude, start_date: startDate, end_date: endDate,
     official_url: website(record.WebsiteURL) || website(record.SameAsURLs?.[0]), event_status: status, publication_status: "published",
+    price_info: fee ? cut(fee.replace(/\s+/g, " "), 500) : null,
   };
 }
 
