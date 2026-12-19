@@ -11,7 +11,7 @@ const COMMONS = /^https:\/\/upload\.wikimedia\.org\/wikipedia\/commons\/\S+$/;
 const https = (value) => typeof value === "string" && /^https:\/\/\S+$/.test(value) && value.length <= 1000;
 
 /** Checks one country's list; returns the problems found (empty when the list is usable). */
-export function listProblems(list, country, bounds) {
+export function listProblems(list, country, bounds, timezones = []) {
   const problems = [];
   if (list?.country !== country) problems.push(`country should be ${country}`);
   const seen = new Set();
@@ -26,6 +26,7 @@ export function listProblems(list, country, bounds) {
     const [west, south, east, north] = bounds;
     if (!(festival.latitude >= south && festival.latitude <= north && festival.longitude >= west && festival.longitude <= east)) fail("coordinates are outside the country");
     if (!CATEGORIES.has(festival.category)) fail("unknown category");
+    if (festival.timezone !== undefined && !timezones.includes(festival.timezone)) fail(`timezone must be one of ${timezones.join(", ") || "(none: this country has one time zone)"}`);
     if (!https(festival.officialUrl)) fail("officialUrl must be an https address");
     const months = festival.usualMonths;
     if (!Array.isArray(months) || months.length !== 2 || !months.every((month) => Number.isInteger(month) && month >= 1 && month <= 12)) fail("usualMonths must be [from, to] months");
@@ -88,7 +89,8 @@ export function eventRow(festival, edition, { country, timezone, syncedAt }) {
     longitude: festival.longitude,
     start_date: edition.start,
     end_date: edition.end,
-    timezone,
+    // A country that spans time zones (us) gives each festival its own.
+    timezone: festival.timezone ?? timezone,
     official_url: festival.officialUrl,
     publication_status: "published",
     event_status: "scheduled",

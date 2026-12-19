@@ -13,6 +13,10 @@ export const countries = {
   // Major festivals only for now (no keyless events feed); outline: Natural Earth 10m, small islets dropped.
   // Bounds take in Batanes and Tawi-Tawi, so Sabah's northern tip also counts as the Philippines.
   ph: { path: "/philippines", name: "필리핀", english: "PHILIPPINES", iso: "PH", currency: "PHP", timezone: "Asia/Manila", center: [122.0, 12.3] as [number, number], zoom: 4.6, bounds: [116.9, 4.5, 126.7, 21.2], boundary: "/assets/philippines.json" },
+  // Major festivals only for now (no nationwide open events feed); outline: Natural Earth 50m, the
+  // lower 48 states only (bounds leave out Alaska and Hawaii). "Today" is Eastern time; each
+  // festival keeps its own time zone in the database.
+  us: { path: "/usa", name: "미국", english: "UNITED STATES", iso: "US", currency: "USD", timezone: "America/New_York", center: [-98.5, 39.5] as [number, number], zoom: 3.3, bounds: [-125, 24.4, -66.9, 49.5], boundary: "/assets/usa.json", timezones: ["America/New_York", "America/Chicago", "America/Denver", "America/Phoenix", "America/Los_Angeles"] },
 } as const;
 export type CountryCode = keyof typeof countries;
 export const COUNTRY_CODES = Object.keys(countries) as [CountryCode, ...CountryCode[]];

@@ -99,7 +99,7 @@ test("the shipped lists (data/major-festivals) have no problems", async () => {
     const country = file.slice(0, 2);
     assert.ok(countries[country], `${file}: not a supported country`);
     const list = JSON.parse(await readFile(new URL(file, dir), "utf8"));
-    assert.deepEqual(listProblems(list, country, countries[country].bounds), [], file);
+    assert.deepEqual(listProblems(list, country, countries[country].bounds, countries[country].timezones ?? []), [], file);
   }
 });
 
@@ -116,4 +116,14 @@ test("keepMemberDates keeps a member's dates for this edition only", async () =>
   assert.equal(listed, announced);
   assert.equal(old.start_date, "2027-01-01");
   assert.equal(old.date_approximate, true);
+});
+
+test("a festival in a country with several time zones keeps its own", async () => {
+  const { eventRow, listProblems, nextEdition } = await import("./major-festivals-lib.mjs");
+  const festival = { id: "us-x", title: "X", region: { name: "Texas", code: "us-texas" }, latitude: 30, longitude: -97, category: "festival", officialUrl: "https://example.org/x", usualMonths: [3, 3], timezone: "America/Chicago" };
+  const bounds = [-125, 24.4, -66.9, 49.5];
+  assert.deepEqual(listProblems({ country: "us", festivals: [festival] }, "us", bounds, ["America/New_York", "America/Chicago"]), []);
+  assert.equal(listProblems({ country: "us", festivals: [festival] }, "us", bounds).length, 1);
+  const row = eventRow(festival, nextEdition(festival, "2026-12-19"), { country: "us", timezone: "America/New_York", syncedAt: "2026-12-19T00:00:00Z" });
+  assert.equal(row.timezone, "America/Chicago");
 });
