@@ -68,6 +68,146 @@
       "description": "여름 수도 바기오에서 한 달 가까이 열리는 꽃 축제. 생화로만 꾸민 꽃차 퍼레이드와 거리 춤이 대표 볼거리입니다."
     },
     {
+      "id": "ph-paraw-regatta",
+      "title": "Paraw Regatta",
+      "region": {
+        "name": "Iloilo",
+        "code": "ph-iloilo"
+      },
+      "latitude": 10.6886,
+      "longitude": 122.5155,
+      "venue": "일로일로시와 기마라스섬 사이 해협 (아레발로 해변 일대)",
+      "address": "Strait between Iloilo City and Guimaras Island",
+      "category": "festival",
+      "officialUrl": "https://tpb.gov.ph/events/paraw-regatta/",
+      "usualMonths": [
+        2,
+        2
+      ],
+      "description": "일로일로시와 기마라스섬 사이 해협에서 전통 아웃리거 돛단배 '파라우'들이 경주를 벌이는 축제. 매년 2월 셋째 일요일에 열립니다."
+    },
+    {
+      "id": "ph-ollalion",
+      "title": "Ollalion Festival",
+      "region": {
+        "name": "Kalinga",
+        "code": "ph-kalinga"
+      },
+      "latitude": 17.4189,
+      "longitude": 121.4443,
+      "venue": "타북시 일대",
+      "address": "Tabuk, Kalinga",
+      "category": "festival",
+      "officialUrl": "https://tpb.gov.ph/events/ollalion-festival/",
+      "usualMonths": [
+        2,
+        2
+      ],
+      "description": "칼링가의 원주민 문화를 주제로 체육 경기, 수공예품, 전통 음식을 선보이는 타북시의 축제. 매년 2월 14일에 열립니다."
+    },
+    {
+      "id": "ph-sibug-sibug",
+      "title": "Sibug-Sibug Festival",
+      "region": {
+        "name": "Zamboanga Sibugay",
+        "code": "ph-zamboanga-sibugay"
+      },
+      "latitude": 7.782,
+      "longitude": 122.587,
+      "venue": "삼보앙가시부가이 주 이필 일대",
+      "address": "Province of Zamboanga Sibugay",
+      "category": "festival",
+      "officialUrl": "https://tpb.gov.ph/events/sibug-sibug-festival-and-founding-anniversary-of-zamboanga-sibugay-province/",
+      "usualMonths": [
+        2,
+        2
+      ],
+      "description": "삼보앙가시부가이 주 창립을 기념해 일주일간 열리는 축제로, 혼례·치유 의식과 원주민 생활을 표현한 화려한 거리 춤이 하이라이트입니다. 매년 2월 하순에 열립니다."
+    },
+    {
+      "id": "ph-bamboo-organ-festival",
+      "title": "International Bamboo Organ Festival",
+      "region": {
+        "name": "Metro Manila",
+        "code": "ph-metro-manila"
+      },
+      "latitude": 14.4806,
+      "longitude": 120.9799,
+      "venue": "라스피냐스 성 요셉 성당 (대나무 오르간)",
+      "address": "Las Piñas, Metro Manila",
+      "category": "festival",
+      "officialUrl": "https://bamboo-organ.com/ibof",
+      "usualMonths": [
+        2,
+        2
+      ],
+      "editions": [
+        {
+          "start": "2027-02-14",
+          "end": "2027-02-28",
+          "source": "https://bamboo-organ.com/ibof"
+        }
+      ],
+      "description": "라스피냐스에만 있는 대나무 파이프오르간을 중심으로 50년 넘게 이어져 온 음악 축제로, 오르간 독주회와 음악 공연, 축제 미사가 열립니다. 매년 2월에 열립니다."
+    },
+    {
+      "id": "ph-kalilangan",
+      "title": "Kalilangan Festival",
+      "region": {
+        "name": "South Cotabato",
+        "code": "ph-south-cotabato"
+      },
+      "latitude": 6.1164,
+      "longitude": 125.1716,
+      "venue": "제너럴산토스시 일대",
+      "address": "General Santos City, South Cotabato",
+      "category": "festival",
+      "officialUrl": "https://tpb.gov.ph/events/kalilangan-festival/",
+      "usualMonths": [
+        2,
+        2
+      ],
+      "description": "문화 공연과 농산업 박람회, 스포츠 대회, 미인대회가 열리는 제너럴산토스시의 축제. 매년 2월 하순에 열립니다."
+    },
+    {
+      "id": "ph-hot-air-balloon-fiesta",
+      "title": "Philippine International Hot Air Balloon Fiesta",
+      "region": {
+        "name": "Tarlac",
+        "code": "ph-tarlac"
+      },
+      "latitude": 15.325,
+      "longitude": 120.5375,
+      "venue": "뉴클라크시티 스타디움",
+      "address": "New Clark City Stadium, Tarlac",
+      "category": "festival",
+      "officialUrl": "https://www.caap.gov.ph/caap-backs-growing-interest-in-aerosports-at-26th-pihabf/",
+      "usualMonths": [
+        2,
+        2
+      ],
+      "description": "국내외 열기구 조종사와 애호가들이 모여 열기구를 띄우는 항공 스포츠 축제. 2026년 26회째를 맞았으며 2월에 뉴클라크시티에서 열렸습니다."
+    },
+    {
+      "id": "ph-pamulinawen",
+      "title": "Pamulinawen Festival",
+      "region": {
+        "name": "Ilocos Norte",
+        "code": "ph-ilocos-norte"
+      },
+      "latitude": 18.198,
+      "longitude": 120.594,
+      "venue": "라오아그시 리살 거리 ~ 일로코스노르테 주청사",
+      "address": "Rizal Street, Laoag City, Ilocos Norte",
+      "category": "festival",
+      "officialUrl": "https://laoagcity.gov.ph/tourism/festivals.html",
+      "usualMonths": [
+        2,
+        2
+      ],
+      "description": "라오아그시의 수호성인 성 윌리엄 축일에 열리는 축제로, 리살 거리에서 주청사까지 이어지는 거리 춤 경연과 꽃차·시민 퍼레이드, 음식 축제가 펼쳐집니다. 매년 2월 첫째 주를 중심으로 열립니다."
+    },
+    {
       "id": "ph-moriones",
       "title": "Moriones Festival",
       "region": { "name": "Marinduque", "code": "ph-marinduque" },
@@ -79,6 +219,158 @@
       "officialUrl": "https://tpb.gov.ph/events/moriones-festival/",
       "usualMonths": [3, 4],
       "description": "성주간에 마을 사람들이 로마 병사 가면과 옷을 입고 거리를 다니며 롱기누스 이야기를 재현하는 마린두케의 전통 행사. 날짜는 부활절에 따라 바뀝니다."
+    },
+    {
+      "id": "ph-kaamulan",
+      "title": "Kaamulan Festival",
+      "region": {
+        "name": "Bukidnon",
+        "code": "ph-bukidnon"
+      },
+      "latitude": 8.1543,
+      "longitude": 125.1277,
+      "venue": "말라이발라이시 부키드논 주청사 광장 일대",
+      "address": "Capitol Grounds, Malaybalay City, Bukidnon",
+      "category": "festival",
+      "officialUrl": "https://malaybalaycity.gov.ph/?p=25632",
+      "usualMonths": [
+        3,
+        4
+      ],
+      "description": "부키드논의 일곱 원주민 부족 문화를 기리는 축제로, 거리 춤 경연과 꽃차 퍼레이드, 주청사 광장의 무대 공연이 펼쳐집니다. 매년 3월 말부터 4월까지 말라이발라이시에서 열립니다."
+    },
+    {
+      "id": "ph-anibina-bulawanun",
+      "title": "Anibina Bulawanun Festival",
+      "region": {
+        "name": "Davao de Oro",
+        "code": "ph-davao-de-oro"
+      },
+      "latitude": 7.601,
+      "longitude": 125.966,
+      "venue": "다바오데오로(구 콤포스텔라밸리) 주청사(나분투란) 일대",
+      "address": "Compostela Valley Province (Davao de Oro)",
+      "category": "festival",
+      "officialUrl": "https://tpb.gov.ph/events/anibina-bulawanun-festival/",
+      "usualMonths": [
+        3,
+        3
+      ],
+      "description": "주 창립 기념일까지 8일간 이어지는 축제로, 농산물 수확과 광물 자원, 관광, 주민 문화를 기리며 7일째에는 '부족의 날' 행사가 열립니다. 매년 3월 초에 열립니다."
+    },
+    {
+      "id": "ph-ang-pagtaltal",
+      "title": "Ang Pagtaltal",
+      "region": {
+        "name": "Guimaras",
+        "code": "ph-guimaras"
+      },
+      "latitude": 10.662,
+      "longitude": 122.596,
+      "venue": "호르단 발라안 부키드 성지",
+      "address": "Jordan, Guimaras",
+      "category": "festival",
+      "officialUrl": "https://tpb.gov.ph/events/ang-pagtaltal/",
+      "usualMonths": [
+        3,
+        4
+      ],
+      "description": "성금요일에 기마라스 호르단에서 열리는 수난 행렬로, 성경 속 인물로 분장한 신자와 고행자들이 발라안 부키드 성지까지 행진합니다."
+    },
+    {
+      "id": "ph-bangus-festival",
+      "title": "Bangus Festival",
+      "region": {
+        "name": "Pangasinan",
+        "code": "ph-pangasinan"
+      },
+      "latitude": 16.0497,
+      "longitude": 120.3353,
+      "venue": "다구판시 뉴 데베네시아 로드 연장도로·CSI 스타디아 일대",
+      "address": "New De Venecia Road Extension, Dagupan City, Pangasinan",
+      "category": "festival",
+      "officialUrl": "https://www.dagupan.gov.ph/category/bangus-festival",
+      "usualMonths": [
+        4,
+        5
+      ],
+      "description": "다구판시의 특산물 방구스(밀크피시)를 기리는 축제로, 거리 춤 경연과 수만 마리의 방구스를 거리에서 함께 굽는 '칼루탄 에드 달란', 여러 무대의 거리 파티가 열립니다. 매년 4월 말에서 5월 초에 열립니다."
+    },
+    {
+      "id": "ph-lami-lamihan",
+      "title": "Lami-Lamihan Festival",
+      "region": {
+        "name": "Basilan",
+        "code": "ph-basilan"
+      },
+      "latitude": 6.65,
+      "longitude": 122.133,
+      "venue": "바실란 주 라미탄 일대",
+      "address": "Basilan",
+      "category": "festival",
+      "officialUrl": "https://tpb.gov.ph/events/lami-lamihan-festival/",
+      "usualMonths": [
+        4,
+        4
+      ],
+      "description": "바실란의 야칸족 전통을 기리는 축제로, 퍼레이드와 경마가 주요 행사입니다. 1983년에 시작되어 매년 4월 중순에 열립니다."
+    },
+    {
+      "id": "ph-kadaugan-sa-mactan",
+      "title": "Kadaugan sa Mactan",
+      "region": {
+        "name": "Cebu",
+        "code": "ph-cebu"
+      },
+      "latitude": 10.3101,
+      "longitude": 124.0157,
+      "venue": "라푸라푸시 막탄 성지(리버티 슈라인) 해변",
+      "address": "Mactan, Cebu",
+      "category": "festival",
+      "officialUrl": "https://tpb.gov.ph/events/kadaugan-sa-mactan/",
+      "usualMonths": [
+        4,
+        4
+      ],
+      "description": "막탄 전투를 해변에서 재현하는 세부의 기념 행사. 매년 4월 27일에 열립니다."
+    },
+    {
+      "id": "ph-masbate-rodeo",
+      "title": "Rodeo Festival",
+      "region": {
+        "name": "Masbate",
+        "code": "ph-masbate"
+      },
+      "latitude": 12.37,
+      "longitude": 123.617,
+      "venue": "마스바테시 로데오 경기장 일대",
+      "address": "Masbate",
+      "category": "festival",
+      "officialUrl": "https://tpb.gov.ph/events/rodeo-festival/",
+      "usualMonths": [
+        4,
+        4
+      ],
+      "description": "마스바테의 카우보이들이 황소 타기, 송아지 쓰러뜨리기 등 서부식 로데오 경기를 벌이는 축제로, 물소 경주 같은 지역 경기도 함께 열립니다. 매년 4월에 열립니다."
+    },
+    {
+      "id": "ph-turumba",
+      "title": "Turumba",
+      "region": {
+        "name": "Laguna",
+        "code": "ph-laguna"
+      },
+      "latitude": 14.3807,
+      "longitude": 121.4785,
+      "venue": "팍일 성당(성 베드로 알칸타라 성당) 일대",
+      "address": "Pakil, Laguna",
+      "category": "festival",
+      "officialUrl": "https://tpb.gov.ph/events/turumba/",
+      "usualMonths": [
+        4,
+        4
+      ],
+      "description": "'슬픔의 성모'를 기리는 일주일간의 축제로, 행렬과 함께 투룸바 노래에 맞춘 춤이 펼쳐집니다. 매년 4월 라구나 주 팍일에서 열립니다."
     },
     {
       "id": "ph-pahiyas",
@@ -94,6 +386,196 @@
       "description": "농부들의 수호성인 성 이시도르 축일인 5월 15일, 루크반의 집들이 쌀로 만든 알록달록한 키핑과 채소·과일로 꾸며지는 수확 감사 축제입니다."
     },
     {
+      "id": "ph-pista-y-dayat",
+      "title": "Pista y Dayat Festival",
+      "region": {
+        "name": "Pangasinan",
+        "code": "ph-pangasinan"
+      },
+      "latitude": 16.023,
+      "longitude": 120.233,
+      "venue": "팡가시난 주 해변 일대 (링가옌 만)",
+      "address": "Pangasinan",
+      "category": "festival",
+      "officialUrl": "https://tpb.gov.ph/events/pista-y-dayat-festival/",
+      "usualMonths": [
+        5,
+        5
+      ],
+      "description": "팡가시난 어민들이 한 해의 풍어에 감사하며 바닷가에서 여는 바다 축제. 매년 5월 1일에 열립니다."
+    },
+    {
+      "id": "ph-kaogma",
+      "title": "Kaogma Festival",
+      "region": {
+        "name": "Camarines Sur",
+        "code": "ph-camarines-sur"
+      },
+      "latitude": 13.5833,
+      "longitude": 123.28,
+      "venue": "카마리네스수르 주청사 단지 일대",
+      "address": "Camarines Sur",
+      "category": "festival",
+      "officialUrl": "https://tpb.gov.ph/events/kaogma-festival/",
+      "usualMonths": [
+        5,
+        5
+      ],
+      "description": "카마리네스수르 주 창립 기념일을 맞아 일주일간 열리는 축제로, 문화 전시와 스포츠, 미인대회, 행렬, 대규모 퍼레이드가 이어집니다. 매년 5월 하순에 열립니다."
+    },
+    {
+      "id": "ph-abaca-festival",
+      "title": "Abaca Festival",
+      "region": {
+        "name": "Catanduanes",
+        "code": "ph-catanduanes"
+      },
+      "latitude": 13.581,
+      "longitude": 124.23,
+      "venue": "카탄두아네스 주 비락 일대",
+      "address": "Catanduanes",
+      "category": "festival",
+      "officialUrl": "https://tpb.gov.ph/events/abaca-festival/",
+      "usualMonths": [
+        5,
+        5
+      ],
+      "description": "섬의 아바카 섬유 산업과 주민들의 회복력을 기리는 카탄두아네스의 축제로, 거리 춤 경연과 꽃차 퍼레이드, 무역 박람회, 패션쇼가 열립니다. 매년 5월 말에 열립니다."
+    },
+    {
+      "id": "ph-pulilan-carabao-festival",
+      "title": "Carabao Festival",
+      "region": {
+        "name": "Bulacan",
+        "code": "ph-bulacan"
+      },
+      "latitude": 14.9017,
+      "longitude": 120.8486,
+      "venue": "풀릴란 성당 앞 거리",
+      "address": "Pulilan, Bulacan",
+      "category": "festival",
+      "officialUrl": "https://tpb.gov.ph/events/carabao-festival/",
+      "usualMonths": [
+        5,
+        5
+      ],
+      "description": "농부의 수호성인 산 이시드로 라브라도르를 기리는 풀릴란의 축제로, 물소(카라바오)들이 퍼레이드를 하고 신부의 축복을 받습니다. 매년 5월 15일에 열립니다."
+    },
+    {
+      "id": "ph-aparri-barangay-boat",
+      "title": "Barangay Boat Festival",
+      "region": {
+        "name": "Cagayan",
+        "code": "ph-cagayan"
+      },
+      "latitude": 18.356,
+      "longitude": 121.64,
+      "venue": "아파리 강·해안 일대",
+      "address": "Aparri, Cagayan",
+      "category": "festival",
+      "officialUrl": "https://tpb.gov.ph/events/barangay-boat-festival/",
+      "usualMonths": [
+        5,
+        5
+      ],
+      "description": "아파리의 수호성인 성 베드로 텔모를 기리며 매년 물 위에서 열리는 축제. 5월 11일에 열립니다."
+    },
+    {
+      "id": "ph-parada-ng-lechon",
+      "title": "Parada ng mga Lechon (Parade of Roast Pigs)",
+      "region": {
+        "name": "Batangas",
+        "code": "ph-batangas"
+      },
+      "latitude": 13.937,
+      "longitude": 120.733,
+      "venue": "발라얀 시내 거리",
+      "address": "Balayan, Batangas",
+      "category": "festival",
+      "officialUrl": "https://tpb.gov.ph/events/parada-ng-mga-lechon-parade-of-roast-pigs/",
+      "usualMonths": [
+        6,
+        6
+      ],
+      "description": "통돼지 바비큐 '레촌'을 장식해 거리를 행진하는 발라얀의 축제. 가장 잘 꾸민 레촌을 뽑은 뒤 모두 함께 나눠 먹으며, 매년 6월 24일에 열립니다."
+    },
+    {
+      "id": "ph-pinyasan",
+      "title": "Pinyasan Festival",
+      "region": {
+        "name": "Camarines Norte",
+        "code": "ph-camarines-norte"
+      },
+      "latitude": 14.1122,
+      "longitude": 122.9553,
+      "venue": "다엣 시내 일대",
+      "address": "Daet, Camarines Norte",
+      "category": "festival",
+      "officialUrl": "https://tpb.gov.ph/events/pinyasan-festival/",
+      "usualMonths": [
+        6,
+        6
+      ],
+      "description": "카마리네스노르테의 대표 농산물인 포르모사 파인애플을 기리는 축제로, 꽃차 전시와 거리 춤, 농산물 박람회, 미인대회 등이 열립니다. 매년 6월 중순 다엣에서 열립니다."
+    },
+    {
+      "id": "ph-ormoc-pina",
+      "title": "Ormoc City's Pina Festival Street Dance and Ritual Showdown",
+      "region": {
+        "name": "Leyte",
+        "code": "ph-leyte"
+      },
+      "latitude": 11.0059,
+      "longitude": 124.6075,
+      "venue": "오르목시 시내 거리",
+      "address": "Ormoc City, Leyte",
+      "category": "festival",
+      "officialUrl": "https://tpb.gov.ph/events/ormoc-citys-pina-festival-street-dance-and-ritual-showdown/",
+      "usualMonths": [
+        6,
+        6
+      ],
+      "description": "수백 명 규모의 학교 무용단들이 도시의 수호성인과 오르목의 상징 '퀸 파인애플'을 기리며 거리 춤과 의식 경연을 펼치는 축제. 매년 6월 23일에 열립니다."
+    },
+    {
+      "id": "ph-tacloban-festival",
+      "title": "Tacloban Festival",
+      "region": {
+        "name": "Leyte",
+        "code": "ph-leyte"
+      },
+      "latitude": 11.244,
+      "longitude": 125.004,
+      "venue": "타클로반시 일대 및 산후아니코 해협",
+      "address": "Tacloban, Leyte",
+      "category": "festival",
+      "officialUrl": "https://tpb.gov.ph/events/tacloban-festival/",
+      "usualMonths": [
+        6,
+        6
+      ],
+      "description": "산후아니코 해협의 범선 경주 '수비란 레가타', 성상 교환을 재현하는 '발유안', 몸에 그림을 그리고 대나무 장단에 맞춰 춤추는 '핀타도스'가 어우러진 타클로반의 축제. 매년 6월 마지막 주에 열립니다."
+    },
+    {
+      "id": "ph-naliyagan",
+      "title": "Naliyagan Festival",
+      "region": {
+        "name": "Agusan del Sur",
+        "code": "ph-agusan-del-sur"
+      },
+      "latitude": 8.6057,
+      "longitude": 125.9153,
+      "venue": "아구산델수르 주청사(프로스페리다드) 일대",
+      "address": "Agusan del Sur",
+      "category": "festival",
+      "officialUrl": "https://tpb.gov.ph/events/naliyagan-festival/",
+      "usualMonths": [
+        6,
+        6
+      ],
+      "description": "아구산델수르 주 창립 기념일(6월 17일)에 맞춰 일주일간 열리는 주 전체 축제로, 마노보족의 음악·춤·의식과 전통 놀이, 특산품 박람회가 열립니다. 매년 6월 둘째 주에 열립니다."
+    },
+    {
       "id": "ph-sandugo",
       "title": "Sandugo Festival",
       "region": { "name": "Bohol", "code": "ph-bohol" },
@@ -105,6 +587,120 @@
       "officialUrl": "https://tpb.gov.ph/events/sandugo-festival/",
       "usualMonths": [7, 7],
       "description": "1565년 스페인의 레가스피와 보홀의 족장 시카투나가 맺은 혈맹을 기리는 축제. 혈맹 재현, 거리 춤, 박람회가 이어집니다."
+    },
+    {
+      "id": "ph-sublian-sa-batangas",
+      "title": "Sublian sa Batangas",
+      "region": {
+        "name": "Batangas",
+        "code": "ph-batangas"
+      },
+      "latitude": 13.7565,
+      "longitude": 121.0583,
+      "venue": "바탕가스시 시내 일대",
+      "address": "Batangas City, Batangas",
+      "category": "festival",
+      "officialUrl": "https://tpb.gov.ph/events/sublian-sa-batangas/",
+      "usualMonths": [
+        7,
+        7
+      ],
+      "description": "바탕가스시 창립 기념일에 열리는 축제로, 이 지방 고유의 전통춤 '수블리'를 되살려 선보입니다. 매년 7월 23일에 열립니다."
+    },
+    {
+      "id": "ph-bocaue-pagoda",
+      "title": "Pagoda Festival",
+      "region": {
+        "name": "Bulacan",
+        "code": "ph-bulacan"
+      },
+      "latitude": 14.7987,
+      "longitude": 120.926,
+      "venue": "보카우에강 일대",
+      "address": "Bocaue, Bulacan",
+      "category": "festival",
+      "officialUrl": "https://tpb.gov.ph/events/pagoda-festival/",
+      "usualMonths": [
+        7,
+        7
+      ],
+      "description": "보카우에강에서 발견된 '와와의 성 십자가'를 기리는 종교 축제로, 화려하게 꾸민 배 '파고다'와 작은 배들이 강 위를 행진합니다. 매년 7월 초에 열립니다."
+    },
+    {
+      "id": "ph-kinabayo",
+      "title": "Kinabayo Festival",
+      "region": {
+        "name": "Zamboanga del Norte",
+        "code": "ph-zamboanga-del-norte"
+      },
+      "latitude": 8.6549,
+      "longitude": 123.4243,
+      "venue": "다피탄시 성 야고보 성당 일대",
+      "address": "Dapitan City, Zamboanga del Norte",
+      "category": "festival",
+      "officialUrl": "https://tpb.gov.ph/events/sinulog-and-kinabayo-festival/",
+      "usualMonths": [
+        7,
+        7
+      ],
+      "description": "다피탄시의 수호성인 성 야고보를 기리는 축제로, 성상 행렬과 음악·춤, 그리스도교와 이슬람의 전투를 그린 무용극이 펼쳐집니다. 매년 7월 하순에 열립니다."
+    },
+    {
+      "id": "ph-subayan-keg-subanen",
+      "title": "Subayan Keg Subanen Festival",
+      "region": {
+        "name": "Misamis Occidental",
+        "code": "ph-misamis-occidental"
+      },
+      "latitude": 8.148,
+      "longitude": 123.844,
+      "venue": "오자미스시 시내 거리",
+      "address": "Ozamiz City, Misamis Occidental",
+      "category": "festival",
+      "officialUrl": "https://tpb.gov.ph/events/subayan-keg-subanen-festival/",
+      "usualMonths": [
+        7,
+        7
+      ],
+      "description": "오자미스시 시 승격 기념일에 열리는 축제로, 학교와 51개 바랑가이 참가팀이 수바논족의 생활을 표현한 거리 춤과 타블로 경연을 펼칩니다. 매년 7월 16일에 열립니다."
+    },
+    {
+      "id": "ph-tnalak",
+      "title": "T'nalak Festival",
+      "region": {
+        "name": "South Cotabato",
+        "code": "ph-south-cotabato"
+      },
+      "latitude": 6.5,
+      "longitude": 124.846,
+      "venue": "코로나달시 남코타바토 스포츠 콤플렉스 일대",
+      "address": "South Cotabato Sports Complex, Koronadal City, South Cotabato",
+      "category": "festival",
+      "officialUrl": "https://southcotabato.gov.ph/minda-chief-lauds-gov-tamayos-leadership/",
+      "usualMonths": [
+        7,
+        7
+      ],
+      "description": "티볼리족이 아바카 섬유로 짜는 전통 직물 '트날락'과 남코타바토의 여러 공동체 문화를 기리는 주 축제로, 문화 공연과 무역 박람회, 농업 전시, 스포츠 대회가 일주일간 이어집니다. 매년 7월 주 창립 기념일에 맞춰 열립니다."
+    },
+    {
+      "id": "ph-kahimoan-abayan",
+      "title": "Kahimoan Abayan Festival",
+      "region": {
+        "name": "Agusan del Norte",
+        "code": "ph-agusan-del-norte"
+      },
+      "latitude": 8.948,
+      "longitude": 125.544,
+      "venue": "부투안시 아구산강 일대",
+      "address": "Butuan City, Agusan del Norte",
+      "category": "festival",
+      "officialUrl": "https://tpb.gov.ph/events/kahimoan-abayan-festival/",
+      "usualMonths": [
+        7,
+        7
+      ],
+      "description": "아구산강 주민들을 악어로부터 지켜 준다고 믿는 성 안나를 기리는 부투안시의 축제로, 배 위에서 안전한 항해와 번영을 비는 기도가 열립니다. 매년 7월 마지막 주에 열립니다."
     },
     {
       "id": "ph-kadayawan",
@@ -120,6 +716,101 @@
       "description": "다바오의 열한 개 부족 문화와 꽃·과일 수확을 기리는 축제로, 8월 셋째 주 무렵 거리 춤과 꽃차 퍼레이드가 열립니다."
     },
     {
+      "id": "ph-ibalong",
+      "title": "Ibalong Festival",
+      "region": {
+        "name": "Albay",
+        "code": "ph-albay"
+      },
+      "latitude": 13.1391,
+      "longitude": 123.7438,
+      "venue": "레가스피시 시내 일대",
+      "address": "Legazpi City, Albay",
+      "category": "festival",
+      "officialUrl": "https://tpb.gov.ph/events/ibalong-festival/",
+      "usualMonths": [
+        8,
+        8
+      ],
+      "description": "비콜 지방의 서사시 '이발롱'의 인물들로 지역의 옛 역사를 재현하는 레가스피시의 축제. 거리 공연과 마욘 트라이애슬론이 열리며 매년 8월에 개최됩니다."
+    },
+    {
+      "id": "ph-higalaay",
+      "title": "Higalaay Festival",
+      "region": {
+        "name": "Misamis Oriental",
+        "code": "ph-misamis-oriental"
+      },
+      "latitude": 8.4776,
+      "longitude": 124.6458,
+      "venue": "카가얀데오로시 일대",
+      "address": "Cagayan de Oro City, Misamis Oriental",
+      "category": "festival",
+      "officialUrl": "https://tpb.gov.ph/events/higalaay-festival/",
+      "usualMonths": [
+        8,
+        8
+      ],
+      "description": "카가얀데오로시의 수호성인 성 아우구스티누스를 기리는 연례 축제로, 8월 한 달간 다채로운 문화 행사가 이어지며 마지막 주에 절정을 이룹니다."
+    },
+    {
+      "id": "ph-kalivungan",
+      "title": "Kalivungan Festival",
+      "region": {
+        "name": "Cotabato",
+        "code": "ph-cotabato"
+      },
+      "latitude": 7.0083,
+      "longitude": 125.0894,
+      "venue": "키다파완시 일대",
+      "address": "Kidapawan, Cotabato",
+      "category": "festival",
+      "officialUrl": "https://tpb.gov.ph/events/calubian-leyte/",
+      "usualMonths": [
+        8,
+        8
+      ],
+      "description": "바고보족, 마노보족 등 민다나오의 여러 원주민 공동체가 함께하는 키다파완의 축제로, 말싸움과 마노보 전통 혼례가 주요 볼거리입니다. 매년 8월 중순에 열립니다."
+    },
+    {
+      "id": "ph-pangapog",
+      "title": "Pangapog Festival",
+      "region": {
+        "name": "Davao del Norte",
+        "code": "ph-davao-del-norte"
+      },
+      "latitude": 7.073,
+      "longitude": 125.709,
+      "venue": "사말섬 일대",
+      "address": "Samal Island, Davao",
+      "category": "festival",
+      "officialUrl": "https://tpb.gov.ph/events/pangapog-festival/",
+      "usualMonths": [
+        8,
+        8
+      ],
+      "description": "풍성한 수확에 감사하는 사말섬의 축제로, 섬의 원주민 사마족의 전통 경기와 문화 대회가 열립니다. 매년 8월 초에 열립니다."
+    },
+    {
+      "id": "ph-palu-palo",
+      "title": "Palu-Palo Festival",
+      "region": {
+        "name": "Batanes",
+        "code": "ph-batanes"
+      },
+      "latitude": 20.4487,
+      "longitude": 121.9702,
+      "venue": "바스코 일대",
+      "address": "Basco, Batanes",
+      "category": "festival",
+      "officialUrl": "https://tpb.gov.ph/events/palu-palo-festival/",
+      "usualMonths": [
+        8,
+        8
+      ],
+      "description": "이바탄족의 생활 방식과 역사를 보여 주는 문화 공연이 열리는 바타네스 바스코의 축제. 매년 8월 초 이틀간 열립니다."
+    },
+    {
       "id": "ph-penafrancia",
       "title": "Peñafrancia Fiesta",
       "region": { "name": "Camarines Sur", "code": "ph-camarines-sur" },
@@ -131,6 +822,63 @@
       "officialUrl": "https://tpb.gov.ph/events/penafrancia-fiesta-festival/",
       "usualMonths": [9, 9],
       "description": "비콜 지방의 수호성인 페냐프란시아의 성모를 기리는 축제. 9월 셋째 일요일 전날 나가강을 따라 성모상을 모신 배 행렬이 열립니다."
+    },
+    {
+      "id": "ph-sarakiki",
+      "title": "Sarakiki Festival",
+      "region": {
+        "name": "Samar",
+        "code": "ph-samar"
+      },
+      "latitude": 12.067,
+      "longitude": 124.597,
+      "venue": "칼바요그시 시내 거리",
+      "address": "Calbayog City, Samar",
+      "category": "festival",
+      "officialUrl": "https://tpb.gov.ph/events/sarakiki-festival/",
+      "usualMonths": [
+        9,
+        9
+      ],
+      "description": "수탉 의상을 입은 무용수들이 사마르 전통 악기 리듬에 맞춰 거리 춤을 추는 칼바요그시의 축제. 매년 9월 초에 열립니다."
+    },
+    {
+      "id": "ph-diyandi-iligan",
+      "title": "Diyandi Festival sa Iligan",
+      "region": {
+        "name": "Lanao del Norte",
+        "code": "ph-lanao-del-norte"
+      },
+      "latitude": 8.228,
+      "longitude": 124.245,
+      "venue": "일리간시 시내 일대",
+      "address": "Iligan City, Lanao del Norte",
+      "category": "festival",
+      "officialUrl": "https://tpb.gov.ph/events/diyandi-festival-sa-iligan/",
+      "usualMonths": [
+        9,
+        9
+      ],
+      "description": "대천사 성 미카엘을 기리는 일리간시의 9월 축제로, 미스 일리간 대회와 거리 춤, 타블로 경연, 마라나오족과 히가오논족의 혼례를 재현하는 의식 춤이 펼쳐집니다."
+    },
+    {
+      "id": "ph-megayon",
+      "title": "Megayon Festival",
+      "region": {
+        "name": "Zamboanga del Sur",
+        "code": "ph-zamboanga-del-sur"
+      },
+      "latitude": 7.827,
+      "longitude": 123.437,
+      "venue": "파가디안시 다오 주청사 단지",
+      "address": "Provincial Capitol Complex, Dao, Pagadian City",
+      "category": "festival",
+      "officialUrl": "https://tpb.gov.ph/events/megayon-festival/",
+      "usualMonths": [
+        9,
+        9
+      ],
+      "description": "삼보앙가델수르 주 창립일을 기념해 주정부가 일주일간 여는 축제로, 여러 문화 공동체의 전통과 각 지자체의 축제, 특산품을 한자리에서 선보입니다. 매년 9월 말에 열립니다."
     },
     {
       "id": "ph-masskara",
@@ -159,6 +907,63 @@
       "description": "카미긴섬의 란소네스 열매 수확을 기리는 일주일간의 축제. 거리 퍼레이드, 장면 재현 경연, 특산물 장터가 열립니다."
     },
     {
+      "id": "ph-zamboanga-hermosa",
+      "title": "Zamboanga Hermosa Festival",
+      "region": {
+        "name": "Zamboanga del Sur",
+        "code": "ph-zamboanga-del-sur"
+      },
+      "latitude": 6.9015,
+      "longitude": 122.0819,
+      "venue": "삼보앙가시 필라르 요새 성지 일대",
+      "address": "Zamboanga City",
+      "category": "festival",
+      "officialUrl": "https://tpb.gov.ph/events/zamboanga-hermosa-festival/",
+      "usualMonths": [
+        10,
+        10
+      ],
+      "description": "삼보앙가시의 수호성인 '필라르의 성모'를 기리는 연례 축제로 '피에스타 필라르'라고도 불립니다. 10월 한 달간 이어지며 축일인 10월 12일에 많은 신자가 모입니다."
+    },
+    {
+      "id": "ph-kasanggayahan",
+      "title": "Kasanggayahan Festival",
+      "region": {
+        "name": "Sorsogon",
+        "code": "ph-sorsogon"
+      },
+      "latitude": 12.9733,
+      "longitude": 124.0064,
+      "venue": "소르소곤시 일대",
+      "address": "Sorsogon City, Sorsogon",
+      "category": "festival",
+      "officialUrl": "https://tpb.gov.ph/events/kasanggayahan-festival/",
+      "usualMonths": [
+        10,
+        10
+      ],
+      "description": "소르소곤 주 창립 기념일을 맞아 열리는 주 최대 축제로, 필리 열매 등 지역 특산물을 선보이고 구애 춤 '판토미나 사 티남포'가 거리에서 펼쳐집니다. 매년 10월 한 달간 열립니다."
+    },
+    {
+      "id": "ph-la-naval-de-manila",
+      "title": "Feast of La Naval Manila",
+      "region": {
+        "name": "Metro Manila",
+        "code": "ph-metro-manila"
+      },
+      "latitude": 14.6234,
+      "longitude": 121.0044,
+      "venue": "케손시티 산토도밍고 성당 일대",
+      "address": "Quezon City, Metro Manila",
+      "category": "festival",
+      "officialUrl": "https://tpb.gov.ph/events/feast-of-la-naval-manila/",
+      "usualMonths": [
+        10,
+        10
+      ],
+      "description": "배 모양으로 화려하게 꾸민 수레에 성모상을 모시고 거리를 행진하는 케손시티의 가톨릭 축일 행사. 신자들은 이 성모상이 바닷길 여행자를 지켜 준다고 믿으며, 매년 10월에 열립니다."
+    },
+    {
       "id": "ph-higantes-angono",
       "title": "Higantes Festival",
       "region": { "name": "Rizal", "code": "ph-rizal" },
@@ -172,6 +977,63 @@
       "description": "어부들의 수호성인 성 클레멘스 축일(11월 23일) 무렵, '예술의 수도' 앙고노 거리를 커다란 종이 인형 히간테스가 행진하는 축제입니다."
     },
     {
+      "id": "ph-pintaflores",
+      "title": "Pintaflores",
+      "region": {
+        "name": "Negros Occidental",
+        "code": "ph-negros-occidental"
+      },
+      "latitude": 10.4794,
+      "longitude": 123.4186,
+      "venue": "산카를로스시 시내 거리",
+      "address": "San Carlos City, Negros Occidental",
+      "category": "festival",
+      "officialUrl": "https://tpb.gov.ph/events/pintaflores/",
+      "usualMonths": [
+        11,
+        11
+      ],
+      "description": "몸에 문신이나 꽃 그림을 그린 무용수 '핀타도스'가 거리 춤을 펼치는 산카를로스시의 축제. 매년 11월 초에 열립니다."
+    },
+    {
+      "id": "ph-sanduguan",
+      "title": "Sanduguan Festival",
+      "region": {
+        "name": "Oriental Mindoro",
+        "code": "ph-oriental-mindoro"
+      },
+      "latitude": 13.4114,
+      "longitude": 121.1803,
+      "venue": "칼라판시 일대",
+      "address": "Calapan, Oriental Mindoro",
+      "category": "festival",
+      "officialUrl": "https://tpb.gov.ph/events/sanduguan-festival/",
+      "usualMonths": [
+        11,
+        11
+      ],
+      "description": "민도로 원주민과 중국 상인의 첫 만남을 재현하는 칼라판시의 축제. 매년 11월 15일에 열립니다."
+    },
+    {
+      "id": "ph-sandurot",
+      "title": "Sandurot Festival",
+      "region": {
+        "name": "Negros Oriental",
+        "code": "ph-negros-oriental"
+      },
+      "latitude": 9.3068,
+      "longitude": 123.3054,
+      "venue": "두마게테시 일대",
+      "address": "Dumaguete City, Negros Oriental",
+      "category": "festival",
+      "officialUrl": "https://negor.gov.ph/?p=169",
+      "usualMonths": [
+        11,
+        11
+      ],
+      "description": "두마게테시를 형성한 여러 문화의 영향을 기리는 도시 축제. 매년 11월 셋째 주에 열립니다."
+    },
+    {
       "id": "ph-giant-lantern-festival",
       "title": "Giant Lantern Festival (Ligligan Parul)",
       "region": { "name": "Pampanga", "code": "ph-pampanga" },
@@ -183,6 +1045,44 @@
       "officialUrl": "https://tpb.gov.ph/events/san-fernando-giant-lantern-festival/",
       "usualMonths": [12, 12],
       "description": "'크리스마스의 수도' 산페르난도의 마을들이 지름 4~5m가 넘는 거대한 별 모양 등(파롤)을 만들어 빛의 무늬를 겨루는 12월 축제입니다."
+    },
+    {
+      "id": "ph-sinadya",
+      "title": "Sinadya",
+      "region": {
+        "name": "Capiz",
+        "code": "ph-capiz"
+      },
+      "latitude": 11.585,
+      "longitude": 122.7513,
+      "venue": "록사스시 시내 일대",
+      "address": "Roxas City, Capiz",
+      "category": "festival",
+      "officialUrl": "https://tpb.gov.ph/events/sinadya/",
+      "usualMonths": [
+        12,
+        12
+      ],
+      "description": "불꽃놀이와 대규모 거리 행렬, 음식 축제, 카피스 주를 주제로 한 춤 축제가 이어지는 록사스시의 축제. 매년 12월 초에 며칠간 열립니다."
+    },
+    {
+      "id": "ph-shariff-kabunsuan",
+      "title": "Shariff Kabunsuan Festival",
+      "region": {
+        "name": "Maguindanao del Norte",
+        "code": "ph-maguindanao-del-norte"
+      },
+      "latitude": 7.223,
+      "longitude": 124.245,
+      "venue": "코타바토시 방사모로 정부센터·시내 일대",
+      "address": "Cotabato City",
+      "category": "festival",
+      "officialUrl": "https://bangsamoro.gov.ph/news/latest-news/honoring-traditions-forging-new-horizons-barmm-cotabato-city-lgu-open-weeklong-shariff-kabunsuan-festival",
+      "usualMonths": [
+        12,
+        12
+      ],
+      "description": "약 500년 전 샤리프 카분수안이 리오그란데 데 민다나오강을 따라 코타바토에 도착한 것을 기념하는 축제로, 전통 의상을 입은 꽃차 퍼레이드와 도착 재현 행사가 열립니다. 매년 12월 중순 일주일간 열립니다."
     }
   ]
 }

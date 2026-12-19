@@ -68,6 +68,30 @@
       "description": "벚꽃이 가득한 군항 도시에서 이순신 장군을 기리는 국내 대표 벚꽃 축제."
     },
     {
+      "id": "kr-hampyeong-butterfly",
+      "title": "함평나비대축제",
+      "region": { "name": "전남광주통합특별시", "code": "전남광주통합특별시" },
+      "latitude": 35.066, "longitude": 126.517,
+      "venue": "함평엑스포공원 일원", "address": "전남광주통합특별시 함평군 함평읍 곤재로 27",
+      "category": "festival",
+      "officialUrl": "https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?cmsCntntsId=507598",
+      "usualMonths": [4, 5],
+      "match": { "sources": ["tourapi", "kcisa_culture"], "title": "함평\\s*나비\\s*(대)?\\s*축제" },
+      "description": "봄꽃과 나비를 주제로 한 함평의 대표 봄 축제. 함평엑스포공원에서 나비 날리기와 먹이주기 체험, 공연, 습지 미로 등이 열립니다."
+    },
+    {
+      "id": "kr-icheon-ceramic",
+      "title": "이천도자기축제",
+      "region": { "name": "경기도", "code": "경기도" },
+      "latitude": 37.3085, "longitude": 127.443,
+      "venue": "이천도자예술마을 및 사기막골 도예촌", "address": "경기도 이천시 신둔면 도자예술로5번길 109",
+      "category": "festival",
+      "officialUrl": "https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?cmsCntntsId=527710",
+      "usualMonths": [4, 5],
+      "match": { "sources": ["tourapi", "kcisa_culture"], "title": "이천\\s*도자기\\s*축제" },
+      "description": "도자기의 고장 이천에서 열리는 대표 도자 축제. 물레 체험과 명장 작품 전시, 240여 개 공방의 작품 판매가 열리며 입장은 무료입니다."
+    },
+    {
       "id": "kr-ulsan-onggi",
       "title": "울산옹기축제",
       "region": { "name": "울산광역시", "code": "울산광역시" },
@@ -92,6 +116,66 @@
       "editions": [],
       "match": { "sources": ["tourapi", "kcisa_culture"], "title": "보성\\s*다향" },
       "description": "녹차밭 고장에서 첫물차 수확 시기에 맞춰 여는 차 문화 축제."
+    },
+    {
+      "id": "kr-mungyeong-chasabal",
+      "title": "문경찻사발축제",
+      "region": { "name": "경상북도", "code": "경상북도" },
+      "latitude": 36.772, "longitude": 128.0725,
+      "venue": "문경새재 오픈세트장", "address": "경상북도 문경시 새재로 932",
+      "category": "festival",
+      "officialUrl": "https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?cmsCntntsId=506295",
+      "usualMonths": [5, 5],
+      "match": { "sources": ["tourapi", "kcisa_culture"], "title": "문경\\s*찻\\s*사발\\s*축제" },
+      "description": "망댕이 가마에서 구운 문경 전통 찻사발을 주제로 한 도자기 축제. 찻사발 전시와 공모전, 찻사발 만들기와 다도 체험이 열리며 입장은 무료(체험 별도)입니다."
+    },
+    {
+      "id": "kr-chuncheon-mime",
+      "title": "춘천마임축제",
+      "region": { "name": "강원특별자치도", "code": "강원특별자치도" },
+      "latitude": 37.8735, "longitude": 127.735,
+      "venue": "축제극장몸짓 및 춘천 시내 일원", "address": "강원특별자치도 춘천시 춘천로 112 (효자동)",
+      "category": "festival",
+      "officialUrl": "https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?cmsCntntsId=506942",
+      "usualMonths": [5, 5],
+      "match": { "sources": ["tourapi", "kcisa_culture"], "title": "춘천\\s*마임\\s*축제" },
+      "description": "몸짓으로 감정을 전하는 공연예술 축제로, 세계 3대 마임축제로 꼽힙니다. 매년 5월 마지막 주 춘천 곳곳에서 거리 공연과 극장 공연, 밤샘 공연 도깨비난장이 열립니다."
+    },
+    {
+      "id": "kr-damyang-bamboo",
+      "title": "담양대나무축제",
+      "region": { "name": "전남광주통합특별시", "code": "전남광주통합특별시" },
+      "latitude": 35.327, "longitude": 126.986,
+      "venue": "죽녹원 일원", "address": "전남광주통합특별시 담양군 담양읍 죽녹원로 130",
+      "category": "festival",
+      "officialUrl": "https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?cmsCntntsId=506480",
+      "usualMonths": [5, 5],
+      "match": { "sources": ["tourapi", "kcisa_culture"], "title": "담양\\s*대나무\\s*축제" },
+      "description": "죽녹원 대숲을 무대로 한 담양의 봄 축제. 낮에는 체험과 공연, 밤에는 빛으로 물든 대숲 산책과 대숲 영화관을 즐길 수 있으며 입장은 무료입니다."
+    },
+    {
+      "id": "kr-eumseong-pumba",
+      "title": "음성품바축제",
+      "region": { "name": "충청북도", "code": "충청북도" },
+      "latitude": 36.9385, "longitude": 127.6875,
+      "venue": "설성공원 일원", "address": "충청북도 음성군 음성읍 설성공원길 28",
+      "category": "festival",
+      "officialUrl": "https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?cmsCntntsId=141731",
+      "usualMonths": [6, 6],
+      "match": { "sources": ["tourapi", "kcisa_culture"], "title": "음성\\s*품바\\s*축제" },
+      "description": "걸인들을 돌본 최귀동 할아버지의 나눔 정신을 품바 공연에 담은 축제. 거리 퍼레이드와 품바 공연, 경연과 체험이 열리며 입장은 무료입니다."
+    },
+    {
+      "id": "kr-busan-eobang",
+      "title": "광안리어방축제",
+      "region": { "name": "부산광역시", "code": "부산광역시" },
+      "latitude": 35.1532, "longitude": 129.1186,
+      "venue": "광안리해수욕장 일원", "address": "부산광역시 수영구 광안해변로 219",
+      "category": "festival",
+      "officialUrl": "https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?cmsCntntsId=506545",
+      "usualMonths": [6, 6],
+      "match": { "sources": ["tourapi", "kcisa_culture"], "title": "광안리\\s*어방\\s*축제" },
+      "description": "경상좌수영 수군과 어민의 협업 전통을 되살린 수영구의 축제. 수군 행렬 퍼레이드와 뮤지컬, 맨손 활어잡기와 후리질 체험이 광안리에서 열리며 입장은 무료입니다."
     },
     {
       "id": "kr-daegu-chimac",
@@ -157,6 +241,42 @@
       "editions": [],
       "match": { "sources": ["tourapi", "kcisa_culture"], "title": "부천\\s*국제\\s*만화\\s*축제" },
       "description": "만화·웹툰 전시와 작가 사인회, 코스프레 대회가 열리는 만화 축제."
+    },
+    {
+      "id": "kr-muju-firefly",
+      "title": "무주반딧불축제",
+      "region": { "name": "전북특별자치도", "code": "전북특별자치도" },
+      "latitude": 36.0055, "longitude": 127.6625,
+      "venue": "무주읍 등나무운동장 일원", "address": "전북특별자치도 무주군 무주읍 한풍루로 326-17",
+      "category": "festival",
+      "officialUrl": "https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?cmsCntntsId=506523",
+      "usualMonths": [8, 9],
+      "match": { "sources": ["tourapi", "kcisa_culture"], "title": "무주\\s*반딧불\\s*축제" },
+      "description": "천연기념물 반딧불이와 청정 자연을 주제로 한 환경 축제. 반딧불이 서식지를 찾아가는 신비탐사와 공연, 낙화놀이 등 전통 행사가 매년 8월 말~9월 초에 열립니다."
+    },
+    {
+      "id": "kr-tongyeong-hansan",
+      "title": "통영한산대첩축제",
+      "region": { "name": "경상남도", "code": "경상남도" },
+      "latitude": 34.843, "longitude": 128.424,
+      "venue": "통영 한산대첩광장 일원", "address": "경상남도 통영시 통영해안로 267",
+      "category": "festival",
+      "officialUrl": "https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?cmsCntntsId=507454",
+      "usualMonths": [8, 8],
+      "match": { "sources": ["tourapi", "kcisa_culture"], "title": "통영\\s*한산\\s*대첩\\s*축제" },
+      "description": "이순신 장군의 한산대첩을 기리는 통영의 대표 역사 축제. 한산해전 재현과 삼도수군통제사 행렬, 공연과 해양 체험이 열리며 입장은 무료입니다."
+    },
+    {
+      "id": "kr-daejeon-zero",
+      "title": "대전 0시 축제",
+      "region": { "name": "대전광역시", "code": "대전광역시" },
+      "latitude": 36.3298, "longitude": 127.4276,
+      "venue": "대전역~옛 충남도청 중앙로 일원", "address": "대전광역시 동구·중구 중앙로 일원",
+      "category": "festival",
+      "officialUrl": "https://www.daejeon.go.kr/drh/board/boardNormalView.do?boardId=normal_0189&menuSeq=6825&searchCondition=&searchKeyword=&pageIndex=1&recordCountPerPage=10&ntatcSeq=1493981457",
+      "usualMonths": [8, 8],
+      "match": { "sources": ["tourapi", "kcisa_culture"], "title": "대전\\s*0\\s*시\\s*축제" },
+      "description": "대전역에서 옛 충남도청까지 중앙로를 막고 펼치는 여름밤 도심 축제. 과거·현재·미래 테마 구역에서 퍼레이드와 거리 공연, 체험 행사가 자정까지 열립니다."
     },
     {
       "id": "kr-seoul-fireworks",
@@ -276,6 +396,114 @@
       "description": "김장철을 앞두고 김치 담그기 체험과 남도 음식 장터가 열리는 김치 축제."
     },
     {
+      "id": "kr-gimje-horizon",
+      "title": "김제지평선축제",
+      "region": { "name": "전북특별자치도", "code": "전북특별자치도" },
+      "latitude": 35.764, "longitude": 126.857,
+      "venue": "벽골제 일원", "address": "전북특별자치도 김제시 부량면 벽골제로 442",
+      "category": "festival",
+      "officialUrl": "https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?cmsCntntsId=574285",
+      "usualMonths": [10, 10],
+      "match": { "sources": ["tourapi", "kcisa_culture"], "title": "김제\\s*지평선\\s*축제" },
+      "description": "우리나라 최대 고대 저수지인 벽골제에서 농경문화를 기리는 가을 축제. 농악 경연, 아궁이 밥 짓기와 메뚜기 잡기 같은 농촌 체험, 불꽃놀이가 열리며 입장은 대부분 무료입니다."
+    },
+    {
+      "id": "kr-geumsan-ginseng",
+      "title": "금산세계인삼축제",
+      "region": { "name": "충청남도", "code": "충청남도" },
+      "latitude": 36.1035, "longitude": 127.4895,
+      "venue": "금산인삼광장 일원", "address": "충청남도 금산군 금산읍 인삼광장로 30",
+      "category": "festival",
+      "officialUrl": "https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?cmsCntntsId=506465",
+      "usualMonths": [10, 10],
+      "match": { "sources": ["tourapi", "kcisa_culture"], "title": "금산\\s*(세계\\s*)?인삼\\s*축제" },
+      "description": "1,500년 인삼 역사를 지닌 금산에서 열리는 인삼 축제. 인삼 캐기 체험, 홍삼 족욕, 인삼 요리와 드론 라이트쇼를 즐길 수 있으며 입장은 대부분 무료입니다."
+    },
+    {
+      "id": "kr-jeju-tamna",
+      "title": "탐라문화제",
+      "region": { "name": "제주특별자치도", "code": "제주특별자치도" },
+      "latitude": 33.4893, "longitude": 126.5328,
+      "venue": "제주시민복지타운광장", "address": "제주특별자치도 제주시 연삼로 286 (도남동)",
+      "category": "festival",
+      "officialUrl": "https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?cmsCntntsId=140930",
+      "usualMonths": [10, 10],
+      "match": { "sources": ["tourapi", "kcisa_culture"], "title": "탐라\\s*문화\\s*제" },
+      "description": "제주의 역사와 탐라 문화를 오늘에 되살리는 제주의 대표 문화 축제. 뿌리마당, 놀이마당, 어울마당, 꿈빛마당으로 나뉜 공연과 행사가 열리며 입장은 무료입니다."
+    },
+    {
+      "id": "kr-hoengseong-hanu",
+      "title": "횡성한우축제",
+      "region": { "name": "강원특별자치도", "code": "강원특별자치도" },
+      "latitude": 37.4885, "longitude": 127.9875,
+      "venue": "섬강둔치 일원", "address": "강원특별자치도 횡성군 횡성읍 북천리 221",
+      "category": "festival",
+      "officialUrl": "https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?cmsCntntsId=232325",
+      "usualMonths": [10, 10],
+      "match": { "sources": ["tourapi", "kcisa_culture"], "title": "횡성\\s*한우\\s*축제" },
+      "description": "명품 횡성한우를 맛보고 즐기는 가을 먹거리 축제. 한우 구이터와 판매장, 음악 무대와 불꽃놀이가 열리며 입장은 무료(음식·구매 유료)입니다."
+    },
+    {
+      "id": "kr-incheon-sorae",
+      "title": "소래포구축제",
+      "region": { "name": "인천광역시", "code": "인천광역시" },
+      "latitude": 37.401, "longitude": 126.7395,
+      "venue": "소래포구 해오름광장 및 소래포구 관광벨트", "address": "인천광역시 남동구 소래포구 일원",
+      "category": "festival",
+      "officialUrl": "https://eng-itour.incheon.go.kr/cmn/board/BBSMSTR_000000000080/6249bbsDetail.do",
+      "usualMonths": [10, 10],
+      "match": { "sources": ["tourapi", "kcisa_culture"], "title": "소래\\s*포구\\s*축제" },
+      "description": "제철 꽃게와 새우 등 해산물을 즐기는 인천 소래포구의 가을 축제. 해산물 요리 경연과 가족 체험이 열리며 입장은 무료(일부 체험 유료)입니다."
+    },
+    {
+      "id": "kr-gyeongju-silla",
+      "title": "신라문화제",
+      "region": { "name": "경상북도", "code": "경상북도" },
+      "latitude": 35.8393, "longitude": 129.211,
+      "venue": "봉황대 및 월정교 일원", "address": "경상북도 경주시 봉황대·월정교 일원",
+      "category": "festival",
+      "officialUrl": "https://www.gyeongju.go.kr/sillafestival/page.do?mnu_uid=1888",
+      "usualMonths": [10, 10],
+      "match": { "sources": ["tourapi", "kcisa_culture"], "title": "신라\\s*문화\\s*제" },
+      "description": "천년 고도 경주의 거리와 밤을 무대로 한 신라 문화 축제. 화백제전과 실크로드 페스타, 화랑 힙합 페스타, 달빛난장 야시장이 열립니다."
+    },
+    {
+      "id": "kr-cheonan-dance",
+      "title": "천안흥타령춤축제",
+      "region": { "name": "충청남도", "code": "충청남도" },
+      "latitude": 36.8188, "longitude": 127.1162,
+      "venue": "천안종합운동장 및 천안삼거리공원 일원", "address": "충청남도 천안시 서북구 번영로 208",
+      "category": "festival",
+      "officialUrl": "https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?cmsCntntsId=506935",
+      "usualMonths": [10, 10],
+      "match": { "sources": ["tourapi", "kcisa_culture"], "title": "천안\\s*흥타령\\s*(춤\\s*)?축제" },
+      "description": "국내외 무용단이 참가하는 천안의 대표 춤 축제. 전국·국제 춤 경연과 거리 퍼레이드, 스트리트댄스 대회가 열리며 입장은 무료입니다."
+    },
+    {
+      "id": "kr-sancheong-herb",
+      "title": "산청한방약초축제",
+      "region": { "name": "경상남도", "code": "경상남도" },
+      "latitude": 35.401, "longitude": 127.811,
+      "venue": "동의보감촌 일원", "address": "경상남도 산청군 금서면 동의보감로555번길 45-6",
+      "category": "festival",
+      "officialUrl": "https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?cmsCntntsId=506600",
+      "usualMonths": [10, 10],
+      "match": { "sources": ["tourapi", "kcisa_culture"], "title": "산청\\s*한방\\s*약초\\s*축제" },
+      "description": "동의보감과 지리산 자연을 주제로 한 한방·웰니스 축제. 한방 체험과 전시, 공연, 약초 먹거리가 동의보감촌에서 열리며 입장은 무료입니다."
+    },
+    {
+      "id": "kr-ulsan-whale",
+      "title": "울산고래축제",
+      "region": { "name": "울산광역시", "code": "울산광역시" },
+      "latitude": 35.5045, "longitude": 129.3795,
+      "venue": "장생포 고래문화특구 일원", "address": "울산광역시 남구 장생포고래로 244",
+      "category": "festival",
+      "officialUrl": "https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?cmsCntntsId=553263&Flag=Y",
+      "usualMonths": [10, 10],
+      "match": { "sources": ["tourapi", "kcisa_culture"], "title": "울산\\s*고래\\s*축제" },
+      "description": "포경 기지에서 생태 도시로 거듭난 장생포에서 열리는 고래 축제. 고래 퍼레이드와 불꽃쇼, 시민 합창, 가족 체험이 열리며 입장은 무료입니다."
+    },
+    {
       "id": "kr-busan-fireworks",
       "title": "부산불꽃축제",
       "region": { "name": "부산광역시", "code": "부산광역시" },
@@ -287,6 +515,19 @@
       "editions": [],
       "match": { "sources": ["tourapi", "kcisa_culture"], "title": "^(제\\s*\\d+\\s*회\\s*)?부산\\s*불꽃\\s*축제" },
       "description": "광안대교를 배경으로 바다 위에서 대규모 불꽃쇼가 펼쳐지는 하루 행사."
+    },
+    {
+      "id": "kr-seoul-lantern",
+      "title": "서울빛초롱축제",
+      "region": { "name": "서울특별시", "code": "서울특별시" },
+      "latitude": 37.5694, "longitude": 126.978,
+      "venue": "청계천 일대 (청계광장~삼일교)", "address": "서울특별시 중구 태평로1가 1",
+      "category": "festival",
+      "officialUrl": "https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?cmsCntntsId=1095732",
+      "usualMonths": [12, 1],
+      "editions": [{ "start": "2026-12-11", "end": "2027-01-31", "source": "https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?cmsCntntsId=1095732" }],
+      "match": { "sources": ["tourapi", "kcisa_culture"], "title": "서울\\s*빛\\s*초롱\\s*축제" },
+      "description": "겨울밤 청계천을 한지 등과 미디어아트로 밝히는 서울의 대표 빛 축제. 매일 저녁 청계천 약 1.2km 구간에서 등 전시와 체험 프로그램이 열리며 입장은 무료입니다."
     }
   ]
 }

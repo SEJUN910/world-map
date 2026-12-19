@@ -1,5 +1,13 @@
 # Work Log
 
+## 2026-12-19 - More major festivals for the existing countries
+
+- User: "다른 나라들도 비슷하게 최대한 준비해봐" (after the US list). Prepared on branch `more-festivals` only; no DB change, no PR yet.
+- Added 175 festivals: th 17→56, ph 14→61, fr 20→60, kr 22→42, tw 18→34, hk 17→30. Same rules as the US: each entry's month and place read on an official page (organiser, government or tourism office); editions only where an official page states dates from 2026-12-20 on (20 entries); no lunar/Buddhist or "Nth Sunday" dates computed. Existing entries' text left as it was; lists kept in month order.
+- kr entries all carry `match` (tourapi, kcisa_culture) and each pattern matches its own title. tw entries carry `match` (taiwan_tourism) but the patterns are guesses: most of these festivals are not in the English feed, so they will usually be own rows.
+- Weak spots: most new ph entries rest on Tourism Promotions Board pages first posted 2016–2021; some th entries rest only on TAT monthly calendars; a few fr pages show an older year (Rouen, Beaune, Fête des Loges, Nancy).
+- Left out (no official page, cancelled, biennial, sports or trade): e.g. Rock en Seine 2027 (cancelled), Fête des Remparts (biennial), Taoyuan Land Art (biennial since 2026), 포항국제불빛축제 (month unsettled), Pok Fu Lam fire dragon (no official page).
+
 ## 2026-12-19 - Admin 할 일: 최근 3일 방문
 
 - User: "Admin 할일에 최근3일 방문 조회좀 해줘", then "카드 넣어줘". The 할 일 tab shows visitors, page views and event views for the last 3 days (Korea time) and the top visitor countries, from `admin_analytics_summary` with 7 days (its shortest period, so the country line covers 7 days). No database change.
