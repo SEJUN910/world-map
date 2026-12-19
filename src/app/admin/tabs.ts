@@ -17,3 +17,12 @@ export function adminResultPath(result: string, form?: FormData) {
   const tab = adminTab(form?.get("tab"));
   return `/admin?${new URLSearchParams({ ...(tab !== "todo" ? { tab } : {}), result })}`;
 }
+
+/** "🇭🇰 홍콩" for a site country code; unknown codes stay as they are, upper-cased. */
+export function adminCountryLabel(code: string | null | undefined, names: Record<string, { name: string; iso: string }>) {
+  if (!code) return "";
+  const country = names[code];
+  if (!country) return code.toUpperCase();
+  const flag = [...country.iso.toUpperCase()].map((letter) => String.fromCodePoint(0x1f1e6 + letter.charCodeAt(0) - 65)).join("");
+  return `${flag} ${country.name}`;
+}

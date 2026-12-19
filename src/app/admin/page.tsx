@@ -9,7 +9,8 @@ import { countryName } from "@/lib/requestable-countries";
 import { analyticsRetentionDays } from "@/lib/analytics";
 import { AnalyticsSection, statPeriod, type AnalyticsPages, type AnalyticsSummary } from "./analytics-section";
 import { MajorFestivalsSection, type MajorFestivalRow } from "./major-festivals-section";
-import { ADMIN_TABS, adminTab, type AdminTab } from "./tabs";
+import { ADMIN_TABS, adminCountryLabel, adminTab, type AdminTab } from "./tabs";
+import { AdminTabBar } from "./tab-bar";
 
 export const dynamic = "force-dynamic";
 export const metadata = { title: "Admin", robots: { index: false, follow: false } };
@@ -81,11 +82,11 @@ export default async function AdminPage({ searchParams }: { searchParams: Promis
   return (
     <main className="adm">
       <h1>LukeMap admin</h1>
-      <nav className="adm-tabs" aria-label="관리 메뉴">
+      <AdminTabBar>
         {ADMIN_TABS.map((item) => <Link key={item.id} href={item.id === "todo" ? "/admin" : `/admin?tab=${item.id}`} aria-current={item.id === tab ? "page" : undefined}>
           {item.label}{!!badges[item.id] && <span className="adm-badge">{badges[item.id]}</span>}
         </Link>)}
-      </nav>
+      </AdminTabBar>
       {result && <p role={result.failed ? "alert" : "status"} className="adm-flash">{result.text}</p>}
 
       {tab === "todo" && <TodoTab client={client} counts={counts} flaggedComments={flaggedComments} commentsFailed={!!commentAnswer.error} />}
@@ -291,7 +292,7 @@ async function EventsTab({ client }: { client: Client }) {
         <tbody>
           {rows.map((e) => <tr key={e.id}>
             <td data-label="제목"><Link href={eventLink(e.id, e.country_code)} target="_blank">{e.title}</Link></td>
-            <td data-label="국가">{e.country_code?.toUpperCase()}</td>
+            <td data-label="국가">{adminCountryLabel(e.country_code, countries)}</td>
             <td data-label="상태" className={e.publication_status === "published" ? "adm-ok" : e.publication_status === "deleted" ? "adm-sub" : undefined}>{e.publication_status}</td>
             <td data-label="등록일" className="adm-sub">{day(e.created_at)}</td>
             <td data-label="처리">{e.publication_status !== "deleted" && <form action={adminDeleteEventAction.bind(null, e.id)}>
