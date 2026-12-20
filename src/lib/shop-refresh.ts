@@ -1,8 +1,10 @@
 // One 루크 커뮤니티 shop refresh batch, shared by the daily crons (/api/cron/shop/[run]) and the admin's
 // "지금 받아오기" button. Coupang's search API is reported to allow about 10 calls an hour (more
-// suspends the key), so a batch makes at most PER_HOUR calls minus any made in the last 65
-// minutes, and stops at the first refusal. Today's season comes first, then the items searched
-// longest ago. Keys come from the server's env only.
+// suspends the key), so a cron batch makes at most PER_HOUR calls minus any made in the last 65
+// minutes; today's season comes first, then the items searched longest ago. The admin button has
+// no limit of ours (luke's call): it searches the MANUAL_BATCH items searched longest ago, fresh or
+// not, and if Coupang refuses, the admin shows Coupang's own message. Every batch stops at the
+// first refusal. Keys come from the server's env only.
 import "server-only";
 import { revalidateTag } from "next/cache";
 import { CoupangStop, searchProducts } from "./coupang";
@@ -11,6 +13,8 @@ import { itemFrom, refreshOrder, type ShopItem } from "./shop";
 import type { Json } from "./supabase/database.types";
 
 export const PER_HOUR = 8;
+/** Items one admin press searches: small enough to finish well inside a server action's time. */
+export const MANUAL_BATCH = 10;
 const FRESH_MS = 20 * 3_600_000;
 /** Results stored before this kept no photos (the image host check was too narrow), so fetch those again once. */
 const IMAGE_FIX = Date.parse("2026-12-20T09:30:00Z");
@@ -19,7 +23,7 @@ export type RefreshResult =
   | { ok: false; reason: "no-write-key" | "no-coupang-keys" | "read-failed" | "store-failed"; detail?: string };
 
 /** Every published pick, today's season first (the cards visitors see first). */
-export async function refreshShop(now = new Date()): Promise<RefreshResult> {
+export async function refreshShop(now = new Date(), { manual = false }: { manual?: boolean } = {}): Promise<RefreshResult> {
   const writeKey = process.env.ANALYTICS_WRITE_KEY;
   const accessKey = process.env.COUPANG_ACCESS_KEY?.trim(), secretKey = process.env.COUPANG_SECRET_KEY?.trim();
   if (!writeKey) return { ok: false, reason: "no-write-key" };
@@ -36,11 +40,13 @@ export async function refreshShop(now = new Date()): Promise<RefreshResult> {
   const attempted = new Map((stored ?? []).map((row) => [row.item_key, row.attempted_at ? Date.parse(row.attempted_at) : 0]));
   const recentCalls = [...attempted.values()].filter((at) => now.getTime() - at < 65 * 60_000).length;
   for (const row of stored ?? []) if (noPhotos(row)) attempted.set(row.item_key, 0);
-  const budget = Math.max(0, PER_HOUR - recentCalls);
+  const budget = manual ? MANUAL_BATCH : Math.max(0, PER_HOUR - recentCalls);
   const due = (list: { key: string; keyword: string }[]) => list.filter((item) => now.getTime() - (attempted.get(item.key) ?? 0) > FRESH_MS)
     .sort((a, b) => (attempted.get(a.key) ?? 0) - (attempted.get(b.key) ?? 0));
   const { first, rest } = refreshOrder(items, now);
-  const batch = [...due(first), ...due(rest)].slice(0, budget);
+  const batch = manual
+    ? [...first, ...rest].sort((a, b) => (attempted.get(a.key) ?? 0) - (attempted.get(b.key) ?? 0)).slice(0, budget)
+    : [...due(first), ...due(rest)].slice(0, budget);
   const rows: { key: string; keyword: string; results?: unknown[]; landing_url?: string | null; error?: string }[] = [];
   let stopped: string | null = null;
   for (const item of batch) {

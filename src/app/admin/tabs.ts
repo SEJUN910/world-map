@@ -15,9 +15,10 @@ export function adminTab(value: unknown): AdminTab {
   return ADMIN_TABS.find((tab) => tab.id === value)?.id ?? "todo";
 }
 /** Where a server action sends the admin back to: "/admin?result=…", on the tab the form was on. */
-export function adminResultPath(result: string, form?: FormData) {
+/** detail: a short reason shown after the result's text (e.g. Coupang's own refusal message). */
+export function adminResultPath(result: string, form?: FormData, detail?: string) {
   const tab = adminTab(form?.get("tab"));
-  return `/admin?${new URLSearchParams({ ...(tab !== "todo" ? { tab } : {}), result })}`;
+  return `/admin?${new URLSearchParams({ ...(tab !== "todo" ? { tab } : {}), result, ...(detail ? { detail: detail.slice(0, 160) } : {}) })}`;
 }
 
 /** "🇭🇰 홍콩" for a site country code; unknown codes stay as they are, upper-cased. */

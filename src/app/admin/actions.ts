@@ -101,19 +101,19 @@ export async function adminPinShopProductAction(form: FormData): Promise<void> {
   redirect(adminResultPath("shop-pinned", form));
 }
 
-// 루크 쇼핑: one refresh batch now (same limit as the crons: at most 8 Coupang calls an hour).
+// 루크 쇼핑: one refresh batch now. No limit of ours here; a Coupang refusal is shown as it came.
 export async function adminRefreshShopAction(form: FormData): Promise<void> {
   const client = await requireAdmin();
   if (!client) redirect(adminResultPath("forbidden", form));
-  const result = await refreshShop();
+  const result = await refreshShop(new Date(), { manual: true });
   if (!result.ok) {
     console.error("[admin] shop refresh failed", result.reason, result.detail?.slice(0, 120));
     redirect(adminResultPath(result.reason === "no-coupang-keys" ? "shop-no-keys" : "shop-refresh-failed", form));
   }
   updateTag("shop");
   revalidatePath("/admin");
-  const code = result.stopped ? "shop-refresh-stopped" : result.searched === 0 ? (result.budget === 0 ? "shop-refresh-wait" : "shop-refresh-none") : result.failed ? "shop-refresh-partial" : "shop-refreshed";
-  redirect(adminResultPath(code, form));
+  const code = result.stopped ? "shop-refresh-stopped" : result.searched === 0 ? "shop-refresh-none" : result.failed ? "shop-refresh-partial" : "shop-refreshed";
+  redirect(adminResultPath(code, form, result.stopped ?? undefined));
 }
 
 // 루크 커뮤니티 shop: add or edit one pick (shop_items, RLS admin-only). A new pick goes to the end.
