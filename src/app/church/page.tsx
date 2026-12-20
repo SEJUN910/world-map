@@ -5,6 +5,7 @@ import { BrandSwitch } from "@/components/brand-switch";
 import { ChurchGlobe } from "@/components/church-globe";
 import type { GlobeCountry } from "@/lib/church-globe";
 import { CONTINENT_LABELS, CONTINENTS, churchCountryPath, churchHistory, countryName, hasChurchMap, historyCountry, historyIsos } from "@/lib/church-history";
+import { PICK_COPY } from "@/lib/church-picks";
 import { CHURCH_COUNTRIES, CHURCH_DOT_COUNTRIES, CHURCH_HOME, CHURCH_PATHS, churchBrand, hasChurchDots, type ChurchCountry } from "@/lib/churches";
 import { publicClient } from "@/lib/event-repository";
 import { getLocale, getTranslations } from "@/lib/i18n/server";
@@ -70,6 +71,11 @@ export default async function ChurchHome() {
       <h2>{t("세계 개신교 연표")}</h2>
       <p>{t("{countries}개 나라의 개신교 역사를 연도·주제·대륙으로 모아 봐요.", { countries: histories.length })}</p>
       <Link className="list-view__chip" href={localizedPath("/church/history", locale)}>{t("연표 보기")} →</Link>
+    </section>
+    <section className="church-home__picks">
+      <h2>{PICK_COPY.title[locale]}</h2>
+      <p>{PICK_COPY.intro[locale]}</p>
+      <Link className="list-view__chip" href={localizedPath("/church/picks", locale)}>{PICK_COPY.title[locale]} →</Link>
     </section>
     <section className="church-world__countries church-home__index">
       <h2>{t("나라별 역사")}</h2>

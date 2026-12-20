@@ -30,7 +30,7 @@ const topicCounts = unstable_cache(async (targets: TopicTarget[]) => {
 export const dynamic = "force-dynamic";
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   // LukeMap Church: its home, the world timeline, and each country with a published history (the indexed page).
-  const churchPages = [CHURCH_HOME, "/church/history", ...historyIsos().map(churchCountryPath)];
+  const churchPages = [CHURCH_HOME, "/church/history", "/church/picks", ...historyIsos().map(churchCountryPath)];
   // A country's history page says when its file was last updated.
   const churchUpdated = new Map(historyIsos().map((iso) => [churchCountryPath(iso), churchHistory(iso, "ko")?.updated]));
   const entries: MetadataRoute.Sitemap = ["/", ...COUNTRY_PATHS, "/dart", ...churchPages].map((path) => {

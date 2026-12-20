@@ -1,5 +1,14 @@
 # Work Log
 
+## 2026-12-20 - LukeMap Church seasonal picks (/church/picks), phase 1
+
+- User asked for a page of church-season picks earning affiliate commission from Coupang Partners and Naver Shopping Connect, with an overseas equivalent; plan (Coupang for Korea, Amazon Associates for the US, Shopee affiliate for Taiwan; Naver left out because its channels are Naver blog, Instagram and YouTube and it has no product feed) approved: "시작". Planned in the thread, not with Antigravity (`omc` is not installed here).
+- `/church/picks`: seven seasons of the church year from today's (new year, Lent and Easter, family month, summer, autumn, Thanksgiving, Advent and Christmas). `src/lib/church-picks.ts` computes them: Easter by the Gregorian algorithm, Lent from two weeks before Ash Wednesday, Thanksgiving on the third Sunday of November for Korea and the fourth Thursday for the US, "today" in Seoul, Taipei or New York by shop.
+- Shop per visitor: x-vercel-ip-country (KR Coupang, US Amazon, TW Shopee), else the page language; `?shop=` switches. Each card also links the other two shops.
+- `data/church-picks/picks.json`: 42 hand-picked kinds of item (6 per season) with ko/en/zh-TW names and notes and a search phrase per shop. `affiliates.json` holds the Amazon store id (null until the user joins). With no tracking link an item opens the shop's own search, unsponsored; a `links` entry (link.coupang.com, s.shopee.tw, amzn.to or an Amazon URL with tag, hosts checked) or the Amazon tag makes it sponsored, and each program's disclosure then shows at the top. Sponsored links carry rel="sponsored nofollow".
+- No images or prices (Amazon forbids stale prices; product photos need the programs' own feeds). No DB change: the page counts under "/church" in analytics. Phase 2 (after Coupang's final approval): API keys in Vercel, weekly refresh of images, prices and links, and click counting.
+- Church home links the page; sitemap lists it. Tests: `scripts/church-picks.test.mjs`.
+
 ## 2026-12-20 - Japan, Vietnam, Germany, the United Kingdom and Singapore (major festivals)
 
 - User: "국가 더 늘리기", then on the plan (Japan, Vietnam, Germany, UK, Singapore): "어라 일본 없규나? 다해줘". Like Thailand, the Philippines and the US, major festivals only: none has a nationwide open events feed without a key (Japan and Germany have prefecture or state open data only; Singapore's Tourism Information & Services Hub API needs a developer key, so that feed waits until the user has one).
