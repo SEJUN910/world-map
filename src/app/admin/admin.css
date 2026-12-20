@@ -98,3 +98,8 @@
 .adm-pick__delete { margin-top: 14px; }
 .adm-pick__delete summary { cursor: pointer; color: #b42318; font-size: 13px; }
 .adm-pick__delete button { margin-top: 8px; background: #b42318; }
+
+/* 룩픽 블로그 tab */
+.adm-blog { list-style: none; padding: 0; margin: 16px 0; display: grid; gap: 10px; }
+.adm-blog li { padding: 10px 0; border-bottom: 1px solid #e5e7eb; line-height: 1.5; }
+.adm-blog a { font-weight: 600; }

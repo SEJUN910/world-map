@@ -569,3 +569,27 @@ export async function getMapWeather(country: CountryCode, day: string): Promise<
   if (error) throw new Error("Weather unavailable");
   return (data || []).map((row) => ({ lat: Number(row.cell_lat), lon: Number(row.cell_lon), code: row.weather_code, tmax: row.temp_max === null ? null : Number(row.temp_max), tmin: row.temp_min === null ? null : Number(row.temp_min), pop: row.precip_prob }));
 }
+
+/**
+ * 룩픽 블로그's [[축제:…]] card: a major festival by its id (data/major-festivals, e.g.
+ * "kr-jinju-namgang-lantern") or, failing that, the first published major festival whose title
+ * contains the words. The next edition first.
+ */
+export async function findMajorFestival(ref: string): Promise<FestivalEvent | null> {
+  const client = publicClient();
+  const words = ref.trim().slice(0, 80);
+  if (!words) return null;
+  const base = () => client.from("events").select("*, event_images(storage_path)").eq("publication_status", "published").not("major_festival", "is", null);
+  const byId = /^[a-z]{2}-[a-z0-9-]{2,80}$/.test(words)
+    ? await base().eq("major_festival", words).order("start_date", { ascending: false }).limit(1)
+    : { data: [], error: null };
+  let rows = byId.data ?? [];
+  if (!rows.length) {
+    const pattern = `%${words.replace(/[\\%_]/g, (char) => `\\${char}`)}%`;
+    const byTitle = await base().ilike("title", pattern).order("start_date", { ascending: false }).limit(1);
+    if (byTitle.error) return null;
+    rows = byTitle.data ?? [];
+  }
+  if (!rows.length) return null;
+  return (await mapEvents(client, rows)).map(publicEvent)[0] ?? null;
+}

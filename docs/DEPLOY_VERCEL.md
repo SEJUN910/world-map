@@ -29,6 +29,8 @@
 | `CRON_SECRET` | 임의의 긴 문자열, 서버 전용. 없으면 매일 도는 통계 집계·정리 cron과 날씨 cron(06:00 KST, Open-Meteo 예보 → `weather_daily`)이 401로 실패 |
 | `ANALYTICS_RETENTION_DAYS` | 선택. 원본 통계 기록 보관 일수(30~365, 기본 90). 일별 집계는 계속 보관 |
 | `ADMIN_USER_ID` | `/admin`을 쓸 Supabase 계정 ID. 그 계정에 `app_metadata.role = "admin"`도 필요 |
+| `NOTION_TOKEN` | 룩픽 블로그. 노션 내부 연결(integration)의 키, 서버 전용. "룩픽 블로그" 데이터베이스의 연결에 이 연결을 추가해야 읽을 수 있음. 없으면 블로그 가져오기만 꺼짐 |
+| `NOTION_BLOG_DATABASE_ID` | 룩픽 블로그 노션 데이터베이스 ID(주소의 32자리) |
 
 첫 배포에서 주소를 아직 모르면 `NEXT_PUBLIC_SITE_URL`은 생략하고 Vercel이 제공하는 프로덕션 도메인을 사용합니다. 주소 확인 후 정확한 HTTPS 원점을 설정하고 재배포합니다. 미리보기 주소를 프로덕션 기준 주소로 쓰지 않습니다.
 

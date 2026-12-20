@@ -50,6 +50,12 @@ export type Database = {
         Update: { name?: string; note?: string; keyword?: string; category?: string; tags?: string[]; season?: string | null; featured?: boolean; status?: string; coupang_link?: string | null; sort?: number; updated_at?: string };
         Relationships: [];
       };
+      blog_posts: {
+        Row: { notion_id: string; slug: string; title: string; summary: string; topic: string | null; sources: string; published_on: string | null; has_cover: boolean; blocks: Json; image_keys: string[]; edited_at: string; synced_at: string };
+        Insert: never;
+        Update: never;
+        Relationships: [];
+      };
       shop_products: {
         Row: { item_key: string; keyword: string; results: Json; landing_url: string | null; pinned_product_id: string | null; fetched_at: string | null; attempted_at: string | null; error: string | null };
         Insert: never;
@@ -376,6 +382,7 @@ export type Database = {
       weather_cells: { Args: never; Returns: { cell_lat: number; cell_lon: number }[] };
       store_weather: { Args: { p_key: string; p_rows: Json }; Returns: number };
       store_shop_products: { Args: { p_key: string; p_rows: Json }; Returns: number };
+      store_blog_posts: { Args: { p_key: string; p_rows: Json; p_keep: string[] }; Returns: number };
       admin_pin_shop_product: { Args: { p_item_key: string; p_product_id: string | null }; Returns: boolean };
       now_picks: { Args: { p_country: string; p_today: string; p_until: string; p_limit?: number }; Returns: { id: string; when_code: string; weather: string | null; temp_max: number | null; setting: string }[] };
       popular_now: { Args: { p_country: string; p_today: string; p_limit?: number }; Returns: string[] };

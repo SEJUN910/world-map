@@ -15,6 +15,8 @@ const PUBLIC_POSTER_SOURCES = ["https://tong.visitkorea.or.kr", "https://*.gov.t
 const WIKIMEDIA_UPLOADS = ["https://upload.wikimedia.org", "https://thumb.wikimedia.org"];
 // 루크 쇼핑 product photos from Coupang Partners search results (src/lib/shop.ts isProductImage).
 const COUPANG_IMAGES = ["https://*.coupangcdn.com", "https://*.coupang.com"];
+// 룩픽 블로그 photos uploaded to Notion: /images/blog/[key] sends the browser to Notion's signed file link.
+export const NOTION_FILES = ["https://prod-files-secure.s3.us-west-2.amazonaws.com", "https://s3.us-west-2.amazonaws.com", "https://file.notion.so"];
 const SUPABASE_FALLBACK = ["https://*.supabase.co", "https://*.supabase.in"];
 
 export type CspEnv = { supabaseUrl?: string; mapTileUrl?: string };
@@ -41,7 +43,7 @@ export function buildCsp({ supabaseUrl, mapTileUrl }: CspEnv = {}): string {
   const supabaseSources = supabase ? [supabase] : SUPABASE_FALLBACK;
   // map-config only accepts https tile URLs; ignore anything else here too.
   const tileOrigin = mapTileUrl?.trim().toLowerCase().startsWith("https://") ? originOf(mapTileUrl) : null;
-  const imgSrc = unique(["'self'", "data:", "blob:", ...OSM_TILES, tileOrigin, ...supabaseSources, ...PUBLIC_POSTER_SOURCES, ...WIKIMEDIA_UPLOADS, ...COUPANG_IMAGES]);
+  const imgSrc = unique(["'self'", "data:", "blob:", ...OSM_TILES, tileOrigin, ...supabaseSources, ...PUBLIC_POSTER_SOURCES, ...WIKIMEDIA_UPLOADS, ...COUPANG_IMAGES, ...NOTION_FILES]);
   const connectSrc = unique(["'self'", ...supabaseSources, ...OSM_TILES, OPENFREEMAP, tileOrigin]);
   return [
     "default-src 'self'",

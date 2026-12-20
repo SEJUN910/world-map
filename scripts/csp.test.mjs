@@ -38,7 +38,7 @@ test("MAP_TILE_URL origin is added to img-src and connect-src", () => {
   assert.ok(!csp.includes("{z}"));
   // Non-https tile URLs are rejected by map-config and must not widen the CSP.
   assert.ok(!buildCsp({ mapTileUrl: "http://tiles.example.com/{z}/{x}/{y}.png" }).includes("tiles.example.com"));
-  assert.ok(!buildCsp({ mapTileUrl: "not a url" }).includes("not"));
+  assert.ok(!buildCsp({ mapTileUrl: "not a url" }).includes("not a url")) // "notion.so" now contains "not";
 });
 
 test("Supabase URL uses its exact origin, including local http URLs, with a wildcard fallback", () => {

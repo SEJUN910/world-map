@@ -1,5 +1,14 @@
 # Work Log
 
+## 2026-12-20 - 룩픽 블로그: written in Notion, shown on the site
+
+- User: wants the 룩픽 blog to read like a professional blog (structure and photos together), updated on set topics; no API key, Claude writes drafts on his own subscription; then "듀엣이 내 노션에 적어놓으면 내가 편집하까? 에디터 두는건 글쎄" (no editor on the site), plan approved "만들어".
+- Notion database "룩픽 블로그": 제목, 상태 (초안/발행), 주제, 요약, 커버, 출처, 발행일, 슬러그. Only 발행 pages come to the site. Env: `NOTION_TOKEN` (an internal integration invited to the database) and `NOTION_BLOG_DATABASE_ID`.
+- `src/lib/blog-sync.ts` copies published pages into `blog_posts` (migration 202612200004, write through `store_blog_posts` with the analytics write key): daily cron `/api/cron/blog` at 06:40 KST and the admin tab 블로그 ("노션에서 지금 반영", "전부 다시 읽기"). Unpublished posts are removed. Only pages edited since the last sync are re-read.
+- Photos stay in Notion; `/images/blog/[key]` asks Notion for a fresh file link and redirects (CDN keeps it 45 min), or passes an external photo through (≤ 4 MB). Notion's file hosts are in the CSP.
+- Body (`src/lib/blog.ts` → `src/app/community/blog/blocks.tsx`): headings, paragraphs, photos with captions, quotes, callouts, lists, toggles, links. A line `[[추천템:…]]`, `[[축제:…]]` or `[[교회사:…]]` becomes a 룩픽 pick, a major festival or a church-history card (`src/lib/blog-cards.ts`); the admin tab lists lines that found nothing. Posts with picks show the Coupang notice at the top.
+- Pages: `/community/blog` (newest large, then rows), `/community/blog/[slug]` (BlogPosting data, sources, three other posts), 룩픽 home shows the three newest. Sitemap lists posts.
+
 ## 2026-12-20 - 룩픽: hide picks without a product, site menu on screen
 
 - User: "준비중이면 안나와야되는거 아니여??" and "오류수정" (phone screenshot: a "상품 준비 중" card, and the LukeMap site menu cut off at the right edge).

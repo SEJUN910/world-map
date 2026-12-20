@@ -5,6 +5,7 @@ import { redirect } from "next/navigation";
 import { requireAdmin } from "@/lib/admin";
 import { adminResultPath } from "./tabs";
 import { refreshShop } from "@/lib/shop-refresh";
+import { syncBlog } from "@/lib/blog-sync";
 import { isItemId, itemInput } from "@/lib/shop";
 
 const UUID = /^[0-9a-f-]{36}$/i;
@@ -155,4 +156,18 @@ export async function adminDeleteShopItemAction(form: FormData): Promise<void> {
   updateTag("shop");
   revalidatePath("/admin");
   redirect(adminResultPath("shop-item-deleted", form));
+}
+
+// 룩픽 블로그: bring the posts marked 발행 in Notion over now ("전부 다시 읽기" re-reads every post).
+export async function adminSyncBlogAction(form: FormData): Promise<void> {
+  const client = await requireAdmin();
+  if (!client) redirect(adminResultPath("forbidden", form));
+  const result = await syncBlog({ force: form.get("force") === "1" });
+  if (!result.ok) {
+    console.error("[admin] blog sync failed", result.reason, result.detail?.slice(0, 120));
+    redirect(adminResultPath(result.reason === "no-notion" ? "blog-no-notion" : result.reason === "notion-denied" ? "blog-notion-denied" : "blog-sync-failed", form));
+  }
+  updateTag("blog");
+  revalidatePath("/admin");
+  redirect(adminResultPath(result.left ? "blog-synced-more" : "blog-synced", form));
 }

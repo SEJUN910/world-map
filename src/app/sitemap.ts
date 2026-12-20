@@ -8,6 +8,8 @@ import { regionPath, sitemapEntry, sitemapTopics, topicFilters, TOPIC_MIN_EVENTS
 import type { CountryCode } from "@/lib/countries";
 import { CHURCH_HOME } from "@/lib/churches";
 import { churchCountryPath, churchHistory, historyIsos } from "@/lib/church-history";
+import { blogPosts } from "@/lib/blog-data";
+import { postPath } from "@/lib/blog";
 // topic null = the plain district page; counted the same way as the page itself.
 type TopicTarget = { country: CountryCode; region: string; district?: string; path: string; topic: PageTopic | null };
 // One failed count leaves only that page out (-1), not every topic page.
@@ -37,6 +39,9 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     const updated = churchUpdated.get(path);
     return updated ? { ...sitemapEntry(path), lastModified: updated } : sitemapEntry(path);
   });
+  // 룩픽 블로그: the list once there is a post, and every post.
+  const posts = await blogPosts().catch(() => []);
+  if (posts.length) entries.push(sitemapEntry("/community/blog"), ...posts.map((post) => ({ ...sitemapEntry(postPath(post)), lastModified: post.editedAt })));
   const client = publicClient();
   const regions = new Map<string,string>();
   const regionCodes = new Set<string>();
