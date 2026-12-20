@@ -16,7 +16,7 @@ import { localizedPath, pageMetadata } from "@/lib/seo";
 // country's history by continent (.omc/plans/church-history-world.md).
 export const dynamic = "force-dynamic";
 const SHOP_SEASONS_TITLE = { ko: "교회 시즌별 추천템", en: "Church season picks", "zh-TW": "教會節期推薦好物" } as const;
-const SHOP_SEASONS_NOTE = { ko: "대림절부터 추수감사절까지, 시즌마다 교회와 교회 학교에서 쓰는 것들을 루크 커뮤니티 쇼핑에 모아 두었어요.", en: "What churches and Sunday schools use each season, from Advent to Thanksgiving, in LukeMap Community.", "zh-TW": "從將臨期到感恩節，教會與主日學每個節期用得到的東西，都整理在路克社群。" } as const;
+const SHOP_SEASONS_NOTE = { ko: "대림절부터 추수감사절까지, 시즌마다 교회와 교회 학교에서 쓰는 것들을 룩픽에 모아 두었어요.", en: "What churches and Sunday schools use each season, from Advent to Thanksgiving, in LOOKPICK.", "zh-TW": "從將臨期到感恩節，教會與主日學每個節期用得到的東西，都整理在 LOOKPICK。" } as const;
 
 // Church counts change weekly (import) or on an approval: an hour is fine.
 const churchCounts = unstable_cache(async (): Promise<Record<ChurchCountry, number | null>> => {

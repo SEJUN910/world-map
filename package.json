@@ -15,6 +15,7 @@
     "import:tourapi": "node scripts/import-tourapi.mjs"
   },
   "dependencies": {
+    "@fontsource/gowun-batang": "^5.3.1",
     "@supabase/ssr": "^0.12.7",
     "@supabase/supabase-js": "^2.118.0",
     "@tiptap/pm": "^3.33.0",

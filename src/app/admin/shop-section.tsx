@@ -54,7 +54,7 @@ function Results({ item, row }: { item: ShopItem; row: Row | undefined }) {
 export function ShopSection({ items, rows, failed }: { items: ShopItem[]; rows: Record<string, Row>; failed: boolean }) {
   const filled = items.filter((item) => chosenProduct(rows[item.id])).length;
   return <section>
-    <h2>루크 커뮤니티 추천템</h2>
+    <h2>룩픽 추천템</h2>
     <p className="adm-muted">
       {failed ? "추천템 표를 불러오지 못했어요. DB 변경(202612200003)이 아직 적용되지 않았을 수 있어요."
         : `추천템 ${items.length}개 중 ${filled}개에 쿠팡 상품이 있어요. 매일 새벽 쿠팡 검색 결과를 받아 와요(한 번에 8개씩). 고르지 않으면 1위가 보여요.`}
