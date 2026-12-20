@@ -1,5 +1,6 @@
 import "server-only";
 import { cache } from "react";
+import { unstable_cache } from "next/cache";
 import { notFound, redirect } from "next/navigation";
 import { Explorer } from "@/components/explorer";
 import { StructuredData } from "@/components/structured-data";
@@ -66,6 +67,10 @@ const load = cache(async (country: CountryCode, region: string, district: string
   const areaSummary = summarize && points.length === result.total ? await areaSummaryFor(points, country) : null;
   return { result, regions, districts, mapPoints, initialEvent: null, tagChips, featured, zeroResult, chipCounts, quickCounts, weekendShort, nowPicks: nowPicks.filter(({ event }) => event.poster), hot, recentComments, majors, areaSummary };
 });
+// The plain first page of a country (no place, search, filter or sort) is what most visitors and
+// crawlers open, and it runs the most queries. It is shared by everyone for 5 minutes, so those
+// queries and their processing run about once per 5 minutes per country instead of per visit.
+const loadPlain = unstable_cache((country: CountryCode, filterKey: string) => load(country, "", "", "", 1, "", filterKey, DEFAULT_SORT), ["explorer-plain-v1"], { revalidate: 300 });
 /** Groups of the chosen area and the events of their previews; null when there is nothing to group or loading fails. */
 export type AreaSummaryData = { groups: AreaGroup[]; events: FestivalEvent[] };
 async function areaSummaryFor(points: Parameters<typeof buildAreaSummary>[0], country: CountryCode): Promise<AreaSummaryData | null> {
@@ -124,7 +129,9 @@ async function zeroResultHelp(country: CountryCode, region: string, district: st
 }
 async function context(country: CountryCode, params: ExplorerParams, routePath?: string, districtRoute = false) {
   const value = normalized(params);
-  const [data, locale, t] = await Promise.all([load(country, value.region, value.district, value.query, value.page, value.eventId, JSON.stringify(value.filters), value.sort), getLocale(), getTranslations()]);
+  const plainView = !value.region && !value.district && !value.query && value.page === 1 && !value.eventId && value.sort === DEFAULT_SORT && !Object.keys(discoveryParams(value.filters)).length;
+  const filterKey = JSON.stringify(value.filters);
+  const [data, locale, t] = await Promise.all([plainView ? loadPlain(country, filterKey) : load(country, value.region, value.district, value.query, value.page, value.eventId, filterKey, value.sort), getLocale(), getTranslations()]);
   const region = data.regions.find((item) => item.code === value.region);
   if (routePath && !region) notFound();
   // A district is real when the 시·도 lists it; a district route without one is a 404, like a 시·도 route.

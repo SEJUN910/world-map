@@ -1,5 +1,12 @@
 # Work Log
 
+## 2026-12-20 - Cut Vercel Active CPU
+
+- Vercel mailed the user: the Hobby team used 75% of the month's 4 hours of Fluid Active CPU (projects pause at 100%). User: "1부터 ㄱㄱ" (reduce usage first, Pro later if needed). The Vercel usage dashboard is not visible to us, so the causes are read from the code.
+- The globe on `/` loaded up to 5,000 markers (five queries) on every visit, and each country page's plain first view ran about twenty queries plus up to 5,000 markers. Both are now shared for 5 minutes (`unstable_cache`, keys `globe-points-v1`, `explorer-plain-v1`); filtered, searched and paged views are unchanged.
+- `src/proxy.ts` ran a Supabase client and token check on every request; now only when an `sb-` auth cookie is present, and it no longer runs for images, `/images/`, `/api/cron/` and other static files.
+- robots.txt asks crawlers to skip map and list variations (bounds, sort, view, swipe, page, q, from, to, event), which already carry noindex.
+
 ## 2026-12-20 - 루크 커뮤니티: a warm design of its own
 
 - User: the first /community design felt plain and stiff, "그냥 뿌리는 느낌", and should differ from the map and church history with colour and a nicer UI; "좋은 디자인 소스를 가져와서 반영". Direction taken from Korean lifestyle curation shops (warm paper, colour blocks, rounded cards), no copied assets.
