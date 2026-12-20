@@ -14,7 +14,7 @@ const PUBLIC_POSTER_SOURCES = ["https://tong.visitkorea.or.kr", "https://*.gov.t
 // LukeMap Church history photos: Wikimedia Commons' own sized copies (scripts/church-history-images.mjs).
 const WIKIMEDIA_UPLOADS = ["https://upload.wikimedia.org", "https://thumb.wikimedia.org"];
 // 루크 쇼핑 product photos from Coupang Partners search results (src/lib/shop.ts isProductImage).
-const COUPANG_IMAGES = ["https://*.coupangcdn.com"];
+const COUPANG_IMAGES = ["https://*.coupangcdn.com", "https://*.coupang.com"];
 const SUPABASE_FALLBACK = ["https://*.supabase.co", "https://*.supabase.in"];
 
 export type CspEnv = { supabaseUrl?: string; mapTileUrl?: string };
