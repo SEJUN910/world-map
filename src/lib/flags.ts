@@ -48,6 +48,15 @@ const FLAGS: Record<CountryCode, string> = {
   us: `<rect width="100" height="100" fill="#fff"/>${[0, 2, 4, 6, 8, 10, 12].map((stripe) => `<rect y="${(stripe * 100 / 13).toFixed(2)}" width="100" height="${(100 / 13).toFixed(2)}" fill="#b22234"/>`).join("")}`
     + `<rect width="46" height="${(700 / 13).toFixed(2)}" fill="#3c3b6e"/>`
     + `<g fill="#fff">${[0, 1, 2, 3].flatMap((row) => [0, 1, 2, 3, 4].map((col) => `<polygon points="${star(7 + col * 8.5, 8 + row * 12, 5, 2.8, 1.1)}"/>`)).join("")}</g>`,
+  jp: `<rect width="100" height="100" fill="#fff"/><circle cx="50" cy="50" r="27" fill="#bc002d"/>`,
+  vn: `<rect width="100" height="100" fill="#da251d"/><polygon points="${star(50, 52, 5, 30, 12)}" fill="#ffcd00"/>`,
+  de: `<rect width="100" height="33.4" fill="#000"/><rect y="33.3" width="100" height="33.4" fill="#dd0000"/><rect y="66.6" width="100" height="33.4" fill="#ffce00"/>`,
+  // The Union Flag without the counterchange of the red diagonals (too fine at about 30 px).
+  gb: `<rect width="100" height="100" fill="#012169"/><path d="M0,0 100,100 M100,0 0,100" stroke="#fff" stroke-width="18"/><path d="M0,0 100,100 M100,0 0,100" stroke="#c8102e" stroke-width="6"/>`
+    + `<path d="M50,0 v100 M0,50 h100" stroke="#fff" stroke-width="30"/><path d="M50,0 v100 M0,50 h100" stroke="#c8102e" stroke-width="18"/>`,
+  // Red over white, the crescent and five stars moved in from the hoist so they stay inside the circle.
+  sg: `<rect width="100" height="50" fill="#ef3340"/><rect y="50" width="100" height="50" fill="#fff"/><circle cx="34" cy="26" r="13" fill="#fff"/><circle cx="39" cy="26" r="12" fill="#ef3340"/>`
+    + `<g fill="#fff">${[0, 1, 2, 3, 4].map((tip) => { const angle = (Math.PI * 2 * tip) / 5 - Math.PI / 2; return `<polygon points="${star(48 + 7 * Math.cos(angle), 26 + 7 * Math.sin(angle), 5, 2.6, 1)}"/>`; }).join("")}</g>`,
 };
 
 /** The country's round flag as an SVG document (100×100, clipped to a circle). */

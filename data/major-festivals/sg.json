@@ -1,0 +1,447 @@
+{
+  "country": "sg",
+  "note": "대표 축제 목록 (.omc/plans/major-festivals.md). 싱가포르 5개 권역. 시기·장소·날짜는 싱가포르 정부(.gov.sg)와 주최 측 페이지에서 확인했다(officialUrl, editions의 source). 음력·종교력 축제의 날짜는 계산하지 않고 보통 열리는 달만 적었다. 좌표는 행사장 기준의 대략적인 위치다.",
+  "festivals": [
+    {
+      "id": "sg-thaipusam",
+      "title": "Thaipusam",
+      "region": {
+        "name": "Central",
+        "code": "sg-central"
+      },
+      "latitude": 1.2934,
+      "longitude": 103.8441,
+      "venue": "스리 스리니바사 페루말 사원(세랑군 로드)에서 스리 텐다유타파니 사원(탱크 로드)까지 약 4km 행렬",
+      "address": "Sri Thendayuthapani Temple, 15 Tank Road, Singapore 238065",
+      "category": "festival",
+      "officialUrl": "https://roots.gov.sg/ich-landing/ich/thaipusam",
+      "usualMonths": [
+        1,
+        2
+      ],
+      "description": "무루간 신을 기리는 힌두교 축제로, 카바디를 멘 신자들이 맨발로 세랑군 로드에서 탱크 로드의 사원까지 약 4km를 행진합니다. 타밀력 타이 달 보름날(1~2월)에 열립니다."
+    },
+    {
+      "id": "sg-singapore-art-week",
+      "title": "Singapore Art Week",
+      "region": {
+        "name": "Central",
+        "code": "sg-central"
+      },
+      "latitude": 1.2903,
+      "longitude": 103.8515,
+      "venue": "싱가포르 전역 미술관·갤러리·공공장소 (내셔널 갤러리 등)",
+      "address": "Singapore (island-wide)",
+      "category": "exhibition",
+      "officialUrl": "https://www.nac.gov.sg/singapore-arts-scene/art-forms/visual-arts/saw-2027-open-call",
+      "usualMonths": [
+        1,
+        1
+      ],
+      "editions": [
+        {
+          "start": "2027-01-21",
+          "end": "2027-01-31",
+          "source": "https://www.nac.gov.sg/singapore-arts-scene/art-forms/visual-arts/saw-2027-open-call"
+        }
+      ],
+      "description": "국립예술위원회가 주관하는 시각예술 주간으로, 매년 1월 미술관과 갤러리, 거리 곳곳에서 전시와 아트페어, 공공 미술 행사가 열립니다."
+    },
+    {
+      "id": "sg-pongal-little-india",
+      "title": "Pongal in Little India",
+      "region": {
+        "name": "Central",
+        "code": "sg-central"
+      },
+      "latitude": 1.3066,
+      "longitude": 103.8518,
+      "venue": "리틀 인디아 캠벨 레인 일대",
+      "address": "Campbell Lane, Little India, Singapore",
+      "category": "festival",
+      "officialUrl": "https://www.roots.gov.sg/en/ich-landing/ich/pongal",
+      "usualMonths": [
+        1,
+        1
+      ],
+      "description": "타밀족의 추수 감사 축제 퐁갈을 맞아 리틀 인디아 거리에 조명이 켜지고 캠벨 레인에 장터가 열립니다. 소와 송아지를 직접 만나 볼 수 있는 미니 농장과 요리 시연도 마련됩니다."
+    },
+    {
+      "id": "sg-chingay-parade",
+      "title": "Chingay Parade",
+      "region": {
+        "name": "Central",
+        "code": "sg-central"
+      },
+      "latitude": 1.2913,
+      "longitude": 103.8636,
+      "venue": "F1 피트 빌딩",
+      "address": "F1 Pit Building, 1 Republic Boulevard, Singapore 038975",
+      "category": "festival",
+      "officialUrl": "https://www.chingay.gov.sg/chingay-2027/chingay-2027-ticketing/",
+      "usualMonths": [
+        2,
+        2
+      ],
+      "editions": [
+        {
+          "start": "2027-02-19",
+          "end": "2027-02-20",
+          "source": "https://www.chingay.gov.sg/chingay-2027/chingay-2027-ticketing/"
+        }
+      ],
+      "description": "화려한 플로트와 수천 명의 공연자가 함께하는 싱가포르의 대표 거리 퍼레이드. 음력설 무렵 F1 피트 빌딩 일대에서 열리며 관람석은 유료 티켓으로 운영됩니다."
+    },
+    {
+      "id": "sg-river-hongbao",
+      "title": "River Hongbao",
+      "region": {
+        "name": "Central",
+        "code": "sg-central"
+      },
+      "latitude": 1.283,
+      "longitude": 103.8645,
+      "venue": "가든스 바이 더 베이",
+      "address": "Gardens by the Bay, 18 Marina Gardens Drive, Singapore 018953",
+      "category": "festival",
+      "officialUrl": "https://www.riverhongbao.sg/faqs.html",
+      "usualMonths": [
+        2,
+        2
+      ],
+      "description": "싱가포르를 대표하는 음력설 축제로, 대형 등불 전시와 문화 공연을 즐길 수 있습니다. 매년 2월 무렵 가든스 바이 더 베이에서 열리며 입장은 무료입니다."
+    },
+    {
+      "id": "sg-geylang-serai-hari-raya-light-up",
+      "title": "Geylang Serai Hari Raya Light-Up",
+      "region": {
+        "name": "Central",
+        "code": "sg-central"
+      },
+      "latitude": 1.3172,
+      "longitude": 103.8985,
+      "venue": "위스마 게일랑 세라이 일대",
+      "address": "Wisma Geylang Serai, 1 Engku Aman Turn, Singapore 408528",
+      "category": "festival",
+      "officialUrl": "https://www.sg101.gov.sg/resources/archives/geylang-serai-lightup-1985/",
+      "usualMonths": [
+        2,
+        3
+      ],
+      "description": "1985년부터 이어진 하리 라야 조명 행사로, 라마단 기간 게일랑 세라이 거리가 빛으로 장식됩니다. 라마단 바자와 함께 열려 누구나 이프타르(금식 후 식사)를 함께할 수 있습니다."
+    },
+    {
+      "id": "sg-vesak-day-kong-meng-san",
+      "title": "Vesak Day at Kong Meng San Phor Kark See Monastery",
+      "region": {
+        "name": "Central",
+        "code": "sg-central"
+      },
+      "latitude": 1.361,
+      "longitude": 103.836,
+      "venue": "광명산 보각사 (브라이트 힐 로드)",
+      "address": "Kong Meng San Phor Kark See Monastery, 88 Bright Hill Road, Singapore 574117",
+      "category": "festival",
+      "officialUrl": "https://www.roots.gov.sg/en/ich-landing/ich/vesak-day",
+      "usualMonths": [
+        4,
+        5
+      ],
+      "description": "부처님의 탄생·성도·열반을 기리는 웨삭 데이 행사. 광명산 보각사에서는 세 걸음마다 절하며 사원을 도는 '삼보일배' 의식이 약 2시간 반 동안 이어지고 신자들이 촛불을 들고 경내를 돕니다."
+    },
+    {
+      "id": "sg-i-light-singapore",
+      "title": "i Light Singapore",
+      "region": {
+        "name": "Central",
+        "code": "sg-central"
+      },
+      "latitude": 1.285,
+      "longitude": 103.858,
+      "venue": "마리나 베이 일대 (래플스 플레이스 위성 행사장)",
+      "address": "Marina Bay, Singapore",
+      "category": "festival",
+      "officialUrl": "https://www.ura.gov.sg/news/media/pr26-34/",
+      "usualMonths": [
+        5,
+        6
+      ],
+      "description": "마리나 베이 수변을 따라 빛 예술 작품을 설치하는 싱가포르의 빛 축제. 매일 저녁 7시 30분부터 열리며 입장은 무료이고 일부 프로그램만 유료입니다."
+    },
+    {
+      "id": "sg-singapore-international-festival-of-arts",
+      "title": "Singapore International Festival of Arts",
+      "region": {
+        "name": "Central",
+        "code": "sg-central"
+      },
+      "latitude": 1.2875,
+      "longitude": 103.8522,
+      "venue": "엠프레스 론 페스티벌 빌리지 등 시빅 디스트릭트 일대",
+      "address": "Empress Lawn, Empress Place, Singapore",
+      "category": "festival",
+      "officialUrl": "https://sifa.sg/media-release-detail/high-octane-works-and-electrifying-festival-village-define-singapore-international-festival-of-arts-2026-with-strong-audience-growth",
+      "usualMonths": [
+        5,
+        6
+      ],
+      "editions": [
+        {
+          "start": "2027-05-21",
+          "end": "2027-06-05",
+          "source": "https://sifa.sg/media-release-detail/high-octane-works-and-electrifying-festival-village-define-singapore-international-festival-of-arts-2026-with-strong-audience-growth"
+        }
+      ],
+      "description": "연극·무용·음악 등 국내외 공연을 선보이는 싱가포르 국제 예술 축제. 엠프레스 론에 페스티벌 빌리지가 차려지며 2027년에는 50주년 에디션이 열립니다."
+    },
+    {
+      "id": "sg-singapore-heritagefest",
+      "title": "Singapore HeritageFest",
+      "region": {
+        "name": "Central",
+        "code": "sg-central"
+      },
+      "latitude": 1.2875,
+      "longitude": 103.8513,
+      "venue": "아시아 문명 박물관 ACM 그린 등 싱가포르 곳곳",
+      "address": "ACM Green, Asian Civilisations Museum, 1 Empress Place, Singapore 179555",
+      "category": "festival",
+      "officialUrl": "https://www.heritage.sg/sgheritagefest",
+      "usualMonths": [
+        5,
+        5
+      ],
+      "description": "국가유산위원회가 여는 문화유산 축제로, 5월 한 달간 싱가포르 곳곳에서 투어와 전시, 공연 등 100여 개 프로그램이 열립니다. ACM 그린에서는 금·토요일 저녁 중심 행사가 펼쳐집니다."
+    },
+    {
+      "id": "sg-pesta-ubin",
+      "title": "Pesta Ubin",
+      "region": {
+        "name": "North-East",
+        "code": "sg-north-east"
+      },
+      "latitude": 1.4042,
+      "longitude": 103.9674,
+      "venue": "풀라우 우빈 섬 일대",
+      "address": "Pulau Ubin, Singapore",
+      "category": "festival",
+      "officialUrl": "https://pulau-ubin.nparks.gov.sg/pesta-ubin-ubin-day/",
+      "usualMonths": [
+        6,
+        6
+      ],
+      "description": "2017년부터 매년 열리는 풀라우 우빈 섬의 자연·문화유산 축제. 6월에 자원봉사자와 주민들이 마련한 투어와 체험 프로그램이 열리고 '우빈 데이' 행사도 함께 진행됩니다."
+    },
+    {
+      "id": "sg-sentosa-grillfest",
+      "title": "Sentosa GrillFest",
+      "region": {
+        "name": "Central",
+        "code": "sg-central"
+      },
+      "latitude": 1.255,
+      "longitude": 103.811,
+      "venue": "센토사 실로소 비치",
+      "address": "Siloso Beachfront, Sentosa, Singapore",
+      "category": "festival",
+      "officialUrl": "https://www.sentosa.gov.sg/resources/sentosa-grillfest-2026-returns/",
+      "usualMonths": [
+        7,
+        8
+      ],
+      "description": "센토사 실로소 해변에서 열리는 바비큐·그릴 음식 축제. 7월 말부터 8월 중순까지 목요일부터 일요일 저녁에 열립니다."
+    },
+    {
+      "id": "sg-national-day-parade",
+      "title": "National Day Parade",
+      "region": {
+        "name": "Central",
+        "code": "sg-central"
+      },
+      "latitude": 1.2901,
+      "longitude": 103.8522,
+      "venue": "파당 (2027년)",
+      "address": "The Padang, St Andrew's Road, Singapore",
+      "category": "performance",
+      "officialUrl": "https://www.mindef.gov.sg/news-and-events/latest-releases/25aug26-speech/",
+      "usualMonths": [
+        8,
+        8
+      ],
+      "description": "8월 9일 싱가포르 독립기념일을 기념하는 국가 퍼레이드. 군 퍼레이드와 공연, 불꽃놀이가 펼쳐지며 2027년에는 파당에서 열립니다."
+    },
+    {
+      "id": "sg-singapore-night-festival",
+      "title": "Singapore Night Festival",
+      "region": {
+        "name": "Central",
+        "code": "sg-central"
+      },
+      "latitude": 1.2966,
+      "longitude": 103.8485,
+      "venue": "브라스 바사·부기스 문화예술 지구",
+      "address": "Bras Basah.Bugis, Singapore",
+      "category": "festival",
+      "officialUrl": "https://www.heritage.sg/sgnightfest/visit",
+      "usualMonths": [
+        8,
+        9
+      ],
+      "description": "브라스 바사·부기스 지구의 건물과 거리를 빛 설치작품과 공연으로 채우는 야간 예술 축제. 8월 말에서 9월 초에 열리며 대부분의 프로그램은 무료입니다."
+    },
+    {
+      "id": "sg-deepavali-little-india-light-up",
+      "title": "Deepavali Light-Up in Little India",
+      "region": {
+        "name": "Central",
+        "code": "sg-central"
+      },
+      "latitude": 1.308,
+      "longitude": 103.853,
+      "venue": "리틀 인디아 세랑군 로드 일대",
+      "address": "Serangoon Road, Little India, Singapore",
+      "category": "festival",
+      "officialUrl": "https://www.roots.gov.sg/en/ich-landing/ich/deepavali",
+      "usualMonths": [
+        9,
+        11
+      ],
+      "description": "빛의 축제 디파발리를 맞아 리틀 인디아 세랑군 로드 거리에 화려한 조명이 켜지는 행사. 거리를 따라 전통 의상과 장식, 간식을 파는 디파발리 바자도 열립니다."
+    },
+    {
+      "id": "sg-lights-by-the-lake",
+      "title": "Lights by the Lake",
+      "region": {
+        "name": "West",
+        "code": "sg-west"
+      },
+      "latitude": 1.3395,
+      "longitude": 103.729,
+      "venue": "주롱 레이크 가든스",
+      "address": "Jurong Lake Gardens, Singapore",
+      "category": "festival",
+      "officialUrl": "https://lightsbythelake.nparks.gov.sg/about/",
+      "usualMonths": [
+        9,
+        10
+      ],
+      "description": "중추절을 맞아 주롱 레이크 가든스에서 열리는 연례 빛 축제. 등불 전시와 음악, 투어, 가족 체험 프로그램을 즐길 수 있습니다."
+    },
+    {
+      "id": "sg-botanic-gardens-fort-canning-heritage-festival",
+      "title": "Singapore Botanic Gardens-Fort Canning Park Heritage Festival",
+      "region": {
+        "name": "Central",
+        "code": "sg-central"
+      },
+      "latitude": 1.3138,
+      "longitude": 103.8159,
+      "venue": "싱가포르 보타닉 가든·포트 캐닝 파크",
+      "address": "Singapore Botanic Gardens, 1 Cluny Road, Singapore 259569",
+      "category": "festival",
+      "officialUrl": "https://www.nparks.gov.sg/news/news-detail/from-glowing-fungi-to-creepy-crawlies--discover-the-hidden-worlds-of-nature-and-history-at-the-singapore-botanic-gardens-fort-canning-park-heritage-festival-2026",
+      "usualMonths": [
+        9,
+        9
+      ],
+      "description": "유네스코 세계유산인 싱가포르 보타닉 가든과 포트 캐닝 파크에서 열리는 유산 축제. 9월에 전시와 음악, 영화 상영, 가이드 투어, 워크숍 등 50여 개 프로그램이 열리며 대부분 무료입니다."
+    },
+    {
+      "id": "sg-singapore-writers-festival",
+      "title": "Singapore Writers Festival",
+      "region": {
+        "name": "Central",
+        "code": "sg-central"
+      },
+      "latitude": 1.2881,
+      "longitude": 103.8517,
+      "venue": "빅토리아 극장 등 시빅 디스트릭트 일대",
+      "address": "Victoria Theatre, 9 Empress Place, Singapore 179556",
+      "category": "festival",
+      "officialUrl": "https://www.mccy.gov.sg/about-us/news-and-resources/opening-of-singapore-writers--festival-2025/",
+      "usualMonths": [
+        11,
+        11
+      ],
+      "description": "40년 가까이 이어진 싱가포르의 문학 축제로, 작가 대담과 낭독, 강연 등이 열립니다. 매년 11월 시빅 디스트릭트 일대에서 개최됩니다."
+    },
+    {
+      "id": "sg-christmas-on-a-great-street",
+      "title": "Christmas on A Great Street",
+      "region": {
+        "name": "Central",
+        "code": "sg-central"
+      },
+      "latitude": 1.3025,
+      "longitude": 103.8345,
+      "venue": "오차드 로드 일대 (니안 시티 시빅 플라자, 쇼 하우스 어반 플라자)",
+      "address": "Orchard Road, Singapore",
+      "category": "festival",
+      "officialUrl": "https://christmas.orchardroad.org",
+      "usualMonths": [
+        11,
+        1
+      ],
+      "editions": [
+        {
+          "start": "2026-11-17",
+          "end": "2027-01-03",
+          "source": "https://christmas.orchardroad.org"
+        }
+      ],
+      "description": "오차드 로드 전체를 크리스마스 조명으로 장식하는 연말 행사. 크리스마스 빌리지와 프로젝션 쇼, 크리스마스이브 거리 파티가 열립니다."
+    },
+    {
+      "id": "sg-christmas-wonderland-gardens-by-the-bay",
+      "title": "Christmas Wonderland",
+      "region": {
+        "name": "Central",
+        "code": "sg-central"
+      },
+      "latitude": 1.2816,
+      "longitude": 103.8636,
+      "venue": "가든스 바이 더 베이 슈퍼트리 그로브·메도우",
+      "address": "Supertree Grove, Gardens by the Bay, 18 Marina Gardens Drive, Singapore 018953",
+      "category": "festival",
+      "officialUrl": "https://www.gardensbythebay.com.sg/en/things-to-do/calendar-of-events/river-hongbao-2026.html",
+      "usualMonths": [
+        11,
+        1
+      ],
+      "editions": [
+        {
+          "start": "2026-11-27",
+          "end": "2027-01-03",
+          "source": "https://www.gardensbythebay.com.sg/en/things-to-do/calendar-of-events/river-hongbao-2026.html"
+        }
+      ],
+      "description": "가든스 바이 더 베이의 슈퍼트리 그로브와 메도우를 크리스마스 조명과 장식으로 꾸미는 연말 축제. 행사 기간 저녁에는 유료 티켓으로 입장하며, 가든 랩소디 조명 쇼도 추가 회차로 열립니다."
+    },
+    {
+      "id": "sg-marina-bay-singapore-countdown",
+      "title": "Marina Bay Singapore Countdown",
+      "region": {
+        "name": "Central",
+        "code": "sg-central"
+      },
+      "latitude": 1.2845,
+      "longitude": 103.8575,
+      "venue": "마리나 베이 수변 일대 (베이프런트 이벤트 스페이스, 풀러턴 호텔 등)",
+      "address": "Marina Bay, Singapore",
+      "category": "festival",
+      "officialUrl": "https://www.ura.gov.sg/news/media/pr26-82/",
+      "usualMonths": [
+        12,
+        12
+      ],
+      "editions": [
+        {
+          "start": "2026-12-23",
+          "end": "2026-12-31",
+          "source": "https://www.ura.gov.sg/news/media/pr26-82/"
+        }
+      ],
+      "description": "마리나 베이에서 열리는 새해맞이 축제로, 12월 내내 조명 프로젝션과 공연이 이어지고 12월 31일 자정에 불꽃놀이가 펼쳐집니다. 아시아 팝 컬처 행사는 무료로 입장할 수 있습니다."
+    }
+  ]
+}

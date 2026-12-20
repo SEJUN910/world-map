@@ -36,7 +36,9 @@ test("zoom, labels, country and circle", () => {
   assert.equal(countryAt(cityHall), "kr");
   assert.equal(countryAt({ latitude: 48.8566, longitude: 2.3522 }), "fr");
   assert.equal(countryAt({ latitude: 25.03, longitude: 121.56 }), "tw");
-  assert.equal(countryAt({ latitude: 35.68, longitude: 139.69 }), null);
+  assert.equal(countryAt({ latitude: 35.68, longitude: 139.69 }), "jp");
+  assert.equal(countryAt({ latitude: 37.57, longitude: 126.98 }), "kr", "Korea comes before the Japan box around it");
+  assert.equal(countryAt({ latitude: -33.87, longitude: 151.21 }), null);
   assert.equal(accuracyCircle({ ...cityHall, accuracy: 10 }), null);
   assert.equal(accuracyCircle({ ...cityHall, accuracy: 50_000 }), null);
   const ring = accuracyCircle({ ...cityHall, accuracy: 500 }).geometry.coordinates[0];

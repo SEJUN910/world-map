@@ -17,6 +17,16 @@ export const countries = {
   // lower 48 states only (bounds leave out Alaska and Hawaii). "Today" is Eastern time; each
   // festival keeps its own time zone in the database.
   us: { path: "/usa", name: "미국", english: "UNITED STATES", iso: "US", currency: "USD", timezone: "America/New_York", center: [-98.5, 39.5] as [number, number], zoom: 3.3, bounds: [-125, 24.4, -66.9, 49.5], boundary: "/assets/usa.json", timezones: ["America/New_York", "America/Chicago", "America/Denver", "America/Phoenix", "America/Los_Angeles"] },
+  // Major festivals only for now (prefecture open data only, no nationwide feed); outline: Natural Earth 50m.
+  jp: { path: "/japan", name: "일본", english: "JAPAN", iso: "JP", currency: "JPY", timezone: "Asia/Tokyo", center: [137.5, 36.8] as [number, number], zoom: 4.4, bounds: [122.9, 24.0, 146.0, 45.6], boundary: "/assets/japan.json" },
+  // Major festivals only for now; outline: Natural Earth 50m (no offshore archipelagos).
+  vn: { path: "/vietnam", name: "베트남", english: "VIETNAM", iso: "VN", currency: "VND", timezone: "Asia/Ho_Chi_Minh", center: [106.0, 16.0] as [number, number], zoom: 4.6, bounds: [102.1, 8.4, 109.5, 23.4], boundary: "/assets/vietnam.json" },
+  // Major festivals only for now (state open data only); outline: Natural Earth 50m.
+  de: { path: "/germany", name: "독일", english: "GERMANY", iso: "DE", currency: "EUR", timezone: "Europe/Berlin", center: [10.4, 51.1] as [number, number], zoom: 5.2, bounds: [5.8, 47.2, 15.1, 55.1], boundary: "/assets/germany.json" },
+  // Great Britain and Northern Ireland (no Channel Islands or Isle of Man); outline: Natural Earth 50m.
+  gb: { path: "/uk", name: "영국", english: "UNITED KINGDOM", iso: "GB", currency: "GBP", timezone: "Europe/London", center: [-2.5, 54.3] as [number, number], zoom: 4.8, bounds: [-8.7, 49.8, 1.8, 60.9], boundary: "/assets/uk.json" },
+  // Major festivals only for now (the tourism board's API needs a key); outline: Natural Earth 10m.
+  sg: { path: "/singapore", name: "싱가포르", english: "SINGAPORE", iso: "SG", currency: "SGD", timezone: "Asia/Singapore", center: [103.82, 1.35] as [number, number], zoom: 10.3, bounds: [103.6, 1.15, 104.1, 1.48], boundary: "/assets/singapore.json" },
 } as const;
 export type CountryCode = keyof typeof countries;
 export const COUNTRY_CODES = Object.keys(countries) as [CountryCode, ...CountryCode[]];
