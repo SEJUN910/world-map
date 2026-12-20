@@ -11,6 +11,8 @@ import { AnalyticsSection, statPeriod, type AnalyticsPages, type AnalyticsSummar
 import { MajorFestivalsSection, type MajorFestivalRow } from "./major-festivals-section";
 import { ADMIN_TABS, adminCountryLabel, adminTab, type AdminTab } from "./tabs";
 import { AdminTabBar } from "./tab-bar";
+import { ShopSection } from "./shop-section";
+import { SHOP_COLLECTIONS } from "@/lib/shop-data";
 
 export const dynamic = "force-dynamic";
 export const metadata = { title: "Admin", robots: { index: false, follow: false } };
@@ -29,6 +31,8 @@ const RESULTS: Record<string, { text: string; failed: boolean }> = {
   "church-hidden": { text: "교회를 지도에서 숨겼어요.", failed: false },
   "church-shown": { text: "교회를 다시 보이게 했어요.", failed: false },
   "church-failed": { text: "교회 요청을 처리하지 못했어요. 이미 처리됐는지 확인해주세요.", failed: true },
+  "shop-pinned": { text: "보여 줄 상품을 바꿨어요.", failed: false },
+  "shop-failed": { text: "상품을 바꾸지 못했어요. 검색 결과가 바뀌었는지 확인해주세요.", failed: true },
 };
 
 type Client = NonNullable<Awaited<ReturnType<typeof requireAdmin>>>;
@@ -99,6 +103,7 @@ export default async function AdminPage({ searchParams }: { searchParams: Promis
       </>}
       {tab === "events" && <EventsTab client={client} />}
       {tab === "requests" && <RequestsTab client={client} sortRecent={reqSort === "30d"} />}
+      {tab === "shop" && <ShopTab client={client} />}
     </main>
   );
 }
@@ -296,6 +301,11 @@ async function StatsTab({ client, period }: { client: Client; period: ReturnType
   return <div className="adm-scroll">
     <AnalyticsSection summary={summaryError || !summary ? null : summary as unknown as AnalyticsSummary} pages={pagesError || !Array.isArray(pages) ? null : pages as unknown as AnalyticsPages} failed={!!summaryError} period={period} />
   </div>;
+}
+
+async function ShopTab({ client }: { client: Client }) {
+  const { data, error } = await client.from("shop_products").select("item_key, results, pinned_product_id, fetched_at, attempted_at, error");
+  return <ShopSection collections={SHOP_COLLECTIONS} rows={Object.fromEntries((data ?? []).map((row) => [row.item_key, row]))} failed={!!error} />;
 }
 
 async function FestivalsTab({ client }: { client: Client }) {

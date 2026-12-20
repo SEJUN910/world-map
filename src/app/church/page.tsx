@@ -5,7 +5,7 @@ import { BrandSwitch } from "@/components/brand-switch";
 import { ChurchGlobe } from "@/components/church-globe";
 import type { GlobeCountry } from "@/lib/church-globe";
 import { CONTINENT_LABELS, CONTINENTS, churchCountryPath, churchHistory, countryName, hasChurchMap, historyCountry, historyIsos } from "@/lib/church-history";
-import { PICK_COPY } from "@/lib/church-picks";
+import { SHOP_BRAND } from "@/lib/shop";
 import { CHURCH_COUNTRIES, CHURCH_DOT_COUNTRIES, CHURCH_HOME, CHURCH_PATHS, churchBrand, hasChurchDots, type ChurchCountry } from "@/lib/churches";
 import { publicClient } from "@/lib/event-repository";
 import { getLocale, getTranslations } from "@/lib/i18n/server";
@@ -15,6 +15,8 @@ import { localizedPath, pageMetadata } from "@/lib/seo";
 // (.omc/plans/church-globe.md), then a card per church-map country, the world timeline and every
 // country's history by continent (.omc/plans/church-history-world.md).
 export const dynamic = "force-dynamic";
+const SHOP_SEASONS_TITLE = { ko: "교회 시즌별 추천템", en: "Church season picks", "zh-TW": "教會節期推薦好物" } as const;
+const SHOP_SEASONS_NOTE = { ko: "대림절부터 추수감사절까지, 시즌마다 교회와 교회 학교에서 쓰는 것들을 루크 쇼핑에 모아 두었어요.", en: "What churches and Sunday schools use each season, from Advent to Thanksgiving, in Luke Shopping.", "zh-TW": "從將臨期到感恩節，教會與主日學每個節期用得到的東西，都整理在路克購物。" } as const;
 
 // Church counts change weekly (import) or on an approval: an hour is fine.
 const churchCounts = unstable_cache(async (): Promise<Record<ChurchCountry, number | null>> => {
@@ -73,9 +75,9 @@ export default async function ChurchHome() {
       <Link className="list-view__chip" href={localizedPath("/church/history", locale)}>{t("연표 보기")} →</Link>
     </section>
     <section className="church-home__picks">
-      <h2>{PICK_COPY.title[locale]}</h2>
-      <p>{PICK_COPY.intro[locale]}</p>
-      <Link className="list-view__chip" href={localizedPath("/church/picks", locale)}>{PICK_COPY.title[locale]} →</Link>
+      <h2>{SHOP_SEASONS_TITLE[locale]}</h2>
+      <p>{SHOP_SEASONS_NOTE[locale]}</p>
+      <Link className="list-view__chip" href={localizedPath("/shop/church-seasons", locale)}>{SHOP_BRAND[locale]} →</Link>
     </section>
     <section className="church-world__countries church-home__index">
       <h2>{t("나라별 역사")}</h2>

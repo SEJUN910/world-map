@@ -1,8 +1,9 @@
 import { countryByPath } from "./countries";
 // "/dart" is the map dart game (.omc/plans/map-dart.md). Every LukeMap Church page counts as one
-// path, "/church" (same test as isChurchPath in ./churches, kept here so this file stays light).
+// path, "/church"; every 루크 쇼핑 page is "/shop" (same test as isChurchPath in ./churches, kept here so this file stays light).
 export function analyticsPath(path: string) {
   if (path === "/church" || path.startsWith("/church/")) return "/church";
+  if (path === "/shop" || path.startsWith("/shop/")) return "/shop";
   return path === "/" || path === "/dart" || countryByPath(path) ? path : path.startsWith("/regions/") ? "/regions" : null;
 }
 export function isLocalHost(host: string) { return /^(localhost|127\.0\.0\.1|\[::1\])(?::\d+)?$/i.test(host); }

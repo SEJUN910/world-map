@@ -1,8 +1,22 @@
 {
+  "id": "church-seasons",
+  "emoji": "⛪",
+  "accent": "#6d4bd8",
+  "kind": "seasons",
+  "title": {
+    "ko": "교회 시즌별 추천템",
+    "en": "Church season picks",
+    "zh-TW": "教會節期推薦好物"
+  },
+  "summary": {
+    "ko": "대림절부터 추수감사절까지, 교회와 교회 학교에서 시즌마다 쓰는 것들.",
+    "en": "From Advent to Thanksgiving: what churches and Sunday schools use each season.",
+    "zh-TW": "從將臨期到感恩節，教會與主日學每個節期用得到的東西。"
+  },
   "items": [
     {
       "id": "advent-candles",
-      "season": "advent-christmas",
+      "section": "advent-christmas",
       "name": {
         "ko": "대림절 초 세트",
         "en": "Advent candle set",
@@ -13,16 +27,11 @@
         "en": "Four purple and pink candles to light each Sunday, plus a Christ candle.",
         "zh-TW": "每主日點一支的紫色與粉紅色蠟燭，加上基督蠟燭。"
       },
-      "query": {
-        "coupang": "대림절 초 세트",
-        "amazon": "advent candle set",
-        "shopee": "將臨期蠟燭"
-      },
-      "links": {}
+      "keyword": "대림절 초 세트"
     },
     {
       "id": "advent-wreath",
-      "season": "advent-christmas",
+      "section": "advent-christmas",
       "name": {
         "ko": "대림절 화환 받침",
         "en": "Advent wreath",
@@ -33,16 +42,11 @@
         "en": "A round wreath that holds four candles, for the altar or a classroom table.",
         "zh-TW": "可插四支蠟燭的圓形花環，適合放在講台或教室桌上。"
       },
-      "query": {
-        "coupang": "대림절 화환",
-        "amazon": "advent wreath",
-        "shopee": "將臨期花環"
-      },
-      "links": {}
+      "keyword": "대림절 화환"
     },
     {
       "id": "nativity-set",
-      "season": "advent-christmas",
+      "section": "advent-christmas",
       "name": {
         "ko": "성탄 구유 세트",
         "en": "Nativity set",
@@ -53,16 +57,11 @@
         "en": "Baby Jesus, shepherds and wise men to tell the Christmas story.",
         "zh-TW": "用聖嬰、牧羊人和東方博士人偶講述聖誕故事。"
       },
-      "query": {
-        "coupang": "성탄 구유 세트",
-        "amazon": "nativity set",
-        "shopee": "聖誕馬槽"
-      },
-      "links": {}
+      "keyword": "성탄 구유 세트"
     },
     {
       "id": "advent-calendar",
-      "season": "advent-christmas",
+      "section": "advent-christmas",
       "name": {
         "ko": "성경 대림절 달력",
         "en": "Bible advent calendar",
@@ -73,16 +72,11 @@
         "en": "One verse a day through December, a good gift for Sunday school families.",
         "zh-TW": "十二月每天打開一節經文，適合送給主日學家庭。"
       },
-      "query": {
-        "coupang": "성경 어드벤트 캘린더",
-        "amazon": "bible advent calendar",
-        "shopee": "聖經 降臨曆"
-      },
-      "links": {}
+      "keyword": "성경 어드벤트 캘린더"
     },
     {
       "id": "christmas-gift-kids",
-      "season": "advent-christmas",
+      "section": "advent-christmas",
       "name": {
         "ko": "교회 학교 성탄 선물",
         "en": "Sunday school Christmas gifts",
@@ -93,16 +87,11 @@
         "en": "Small Christmas gifts in bulk, easy to hand out to a whole class.",
         "zh-TW": "適合分送全班的小型聖誕禮物組。"
       },
-      "query": {
-        "coupang": "어린이 성탄 선물 단체",
-        "amazon": "christmas gifts for kids bulk",
-        "shopee": "聖誕節 小禮物 兒童 團購"
-      },
-      "links": {}
+      "keyword": "어린이 성탄 선물 단체"
     },
     {
       "id": "christmas-craft",
-      "season": "advent-christmas",
+      "section": "advent-christmas",
       "name": {
         "ko": "성탄 만들기 재료",
         "en": "Christmas craft kit",
@@ -113,16 +102,11 @@
         "en": "Star, angel and tree craft kits for a Christmas lesson.",
         "zh-TW": "星星、天使、聖誕樹造型的手作組，適合聖誕課程。"
       },
-      "query": {
-        "coupang": "크리스마스 만들기 키트 어린이",
-        "amazon": "christmas craft kit kids",
-        "shopee": "聖誕節 手作 材料包 兒童"
-      },
-      "links": {}
+      "keyword": "크리스마스 만들기 키트 어린이"
     },
     {
       "id": "bible-reading-plan",
-      "season": "new-year",
+      "section": "new-year",
       "name": {
         "ko": "성경 통독표·노트",
         "en": "Bible reading plan journal",
@@ -133,16 +117,11 @@
         "en": "A journal with a one-year reading checklist for New Year resolutions.",
         "zh-TW": "附一年讀經打勾表的筆記本，開始新年決心。"
       },
-      "query": {
-        "coupang": "성경 통독 노트",
-        "amazon": "bible reading plan journal",
-        "shopee": "讀經 筆記本"
-      },
-      "links": {}
+      "keyword": "성경 통독 노트"
     },
     {
       "id": "bible-highlighters",
-      "season": "new-year",
+      "section": "new-year",
       "name": {
         "ko": "성경 형광펜",
         "en": "Bible highlighters",
@@ -153,16 +132,11 @@
         "en": "Highlighters and pens that don't bleed through thin Bible paper.",
         "zh-TW": "不會透到聖經紙背面的螢光筆與筆組。"
       },
-      "query": {
-        "coupang": "성경 형광펜",
-        "amazon": "bible highlighters no bleed",
-        "shopee": "聖經 螢光筆"
-      },
-      "links": {}
+      "keyword": "성경 형광펜"
     },
     {
       "id": "devotional-diary",
-      "season": "new-year",
+      "section": "new-year",
       "name": {
         "ko": "큐티 다이어리",
         "en": "Devotional diary",
@@ -173,16 +147,11 @@
         "en": "A diary for writing down daily devotions.",
         "zh-TW": "每天記錄靈修默想的日記。"
       },
-      "query": {
-        "coupang": "큐티 다이어리",
-        "amazon": "devotional journal",
-        "shopee": "靈修 日記"
-      },
-      "links": {}
+      "keyword": "큐티 다이어리"
     },
     {
       "id": "name-tags",
-      "season": "new-year",
+      "section": "new-year",
       "name": {
         "ko": "교회 학교 이름표",
         "en": "Sunday school name tags",
@@ -193,16 +162,11 @@
         "en": "Lanyard name tags for the first week of a new class.",
         "zh-TW": "新班級第一週用的掛繩名牌。"
       },
-      "query": {
-        "coupang": "어린이 목걸이 이름표",
-        "amazon": "lanyard name tags kids",
-        "shopee": "兒童 名牌 掛繩"
-      },
-      "links": {}
+      "keyword": "어린이 목걸이 이름표"
     },
     {
       "id": "attendance-stickers",
-      "season": "new-year",
+      "section": "new-year",
       "name": {
         "ko": "출석 스티커·칭찬 스티커",
         "en": "Attendance stickers",
@@ -213,16 +177,11 @@
         "en": "Stickers for attendance charts and reward boards.",
         "zh-TW": "貼在出席表和獎勵板上的貼紙。"
       },
-      "query": {
-        "coupang": "출석 스티커 교회",
-        "amazon": "reward stickers kids",
-        "shopee": "獎勵貼紙 兒童"
-      },
-      "links": {}
+      "keyword": "출석 스티커 교회"
     },
     {
       "id": "verse-cards",
-      "season": "new-year",
+      "section": "new-year",
       "name": {
         "ko": "말씀 카드",
         "en": "Bible verse cards",
@@ -233,16 +192,11 @@
         "en": "Verse cards to draw and share a word for the year.",
         "zh-TW": "抽出並分享新年經文的卡片。"
       },
-      "query": {
-        "coupang": "말씀 카드",
-        "amazon": "bible verse cards",
-        "shopee": "經文卡"
-      },
-      "links": {}
+      "keyword": "말씀 카드"
     },
     {
       "id": "lent-devotional",
-      "season": "lent-easter",
+      "section": "lent-easter",
       "name": {
         "ko": "사순절 묵상집",
         "en": "Lent devotional",
@@ -253,16 +207,11 @@
         "en": "A devotional with one reading for each of the forty days.",
         "zh-TW": "四十天每天一篇的靈修書。"
       },
-      "query": {
-        "coupang": "사순절 묵상집",
-        "amazon": "lent devotional",
-        "shopee": "大齋期 靈修"
-      },
-      "links": {}
+      "keyword": "사순절 묵상집"
     },
     {
       "id": "easter-eggs",
-      "season": "lent-easter",
+      "section": "lent-easter",
       "name": {
         "ko": "부활절 달걀 꾸미기 키트",
         "en": "Easter egg decorating kit",
@@ -273,16 +222,11 @@
         "en": "Dyes and stickers for decorating Easter eggs.",
         "zh-TW": "用染料和貼紙裝飾復活節彩蛋。"
       },
-      "query": {
-        "coupang": "부활절 달걀 꾸미기",
-        "amazon": "easter egg decorating kit",
-        "shopee": "復活節 彩蛋 彩繪"
-      },
-      "links": {}
+      "keyword": "부활절 달걀 꾸미기"
     },
     {
       "id": "resurrection-eggs",
-      "season": "lent-easter",
+      "section": "lent-easter",
       "name": {
         "ko": "부활 이야기 달걀",
         "en": "Resurrection eggs",
@@ -293,16 +237,11 @@
         "en": "Twelve eggs with small objects that tell the Easter story.",
         "zh-TW": "十二顆彩蛋裡的小物，講述受難與復活的故事。"
       },
-      "query": {
-        "coupang": "부활 이야기 달걀",
-        "amazon": "resurrection eggs",
-        "shopee": "復活節 故事蛋"
-      },
-      "links": {}
+      "keyword": "부활 이야기 달걀"
     },
     {
       "id": "palm-branches",
-      "season": "lent-easter",
+      "section": "lent-easter",
       "name": {
         "ko": "종려나무 가지",
         "en": "Palm branches",
@@ -313,16 +252,11 @@
         "en": "Branches for the Palm Sunday procession.",
         "zh-TW": "棕枝主日遊行用的枝條。"
       },
-      "query": {
-        "coupang": "종려주일 가지",
-        "amazon": "palm sunday palm branches",
-        "shopee": "棕枝主日 棕枝"
-      },
-      "links": {}
+      "keyword": "종려주일 가지"
     },
     {
       "id": "easter-cards",
-      "season": "lent-easter",
+      "section": "lent-easter",
       "name": {
         "ko": "부활절 카드",
         "en": "Easter cards",
@@ -333,16 +267,11 @@
         "en": "A pack of cards for Easter greetings.",
         "zh-TW": "傳達復活節問候的卡片組。"
       },
-      "query": {
-        "coupang": "부활절 카드",
-        "amazon": "christian easter cards",
-        "shopee": "復活節 卡片"
-      },
-      "links": {}
+      "keyword": "부활절 카드"
     },
     {
       "id": "cross-craft",
-      "season": "lent-easter",
+      "section": "lent-easter",
       "name": {
         "ko": "십자가 만들기 재료",
         "en": "Cross craft kit",
@@ -353,16 +282,11 @@
         "en": "Cross craft kits for Holy Week lessons.",
         "zh-TW": "受難週課程用的十字架手作組。"
       },
-      "query": {
-        "coupang": "십자가 만들기 어린이",
-        "amazon": "cross craft kit kids",
-        "shopee": "十字架 手作 兒童"
-      },
-      "links": {}
+      "keyword": "십자가 만들기 어린이"
     },
     {
       "id": "carnations",
-      "season": "family",
+      "section": "family",
       "name": {
         "ko": "카네이션",
         "en": "Carnations",
@@ -373,16 +297,11 @@
         "en": "Carnations for Parents' or Mother's Day services.",
         "zh-TW": "母親節或雙親主日獻上的康乃馨。"
       },
-      "query": {
-        "coupang": "카네이션 코사지",
-        "amazon": "artificial carnation corsage",
-        "shopee": "康乃馨 胸花"
-      },
-      "links": {}
+      "keyword": "카네이션 코사지"
     },
     {
       "id": "family-devotional",
-      "season": "family",
+      "section": "family",
       "name": {
         "ko": "가정 예배 책",
         "en": "Family devotional",
@@ -393,16 +312,11 @@
         "en": "Short family devotions to read with children.",
         "zh-TW": "和孩子一起讀的簡短家庭靈修書。"
       },
-      "query": {
-        "coupang": "가정예배 책",
-        "amazon": "family devotional book",
-        "shopee": "家庭禮拜 靈修"
-      },
-      "links": {}
+      "keyword": "가정예배 책"
     },
     {
       "id": "kids-bible",
-      "season": "family",
+      "section": "family",
       "name": {
         "ko": "어린이 그림 성경",
         "en": "Children's picture Bible",
@@ -413,16 +327,11 @@
         "en": "A picture Bible, a good gift for Children's Sunday.",
         "zh-TW": "適合兒童主日送禮的圖畫聖經。"
       },
-      "query": {
-        "coupang": "어린이 그림 성경",
-        "amazon": "children's picture bible",
-        "shopee": "兒童 聖經 繪本"
-      },
-      "links": {}
+      "keyword": "어린이 그림 성경"
     },
     {
       "id": "thank-you-cards",
-      "season": "family",
+      "section": "family",
       "name": {
         "ko": "감사 카드",
         "en": "Thank-you cards",
@@ -433,16 +342,11 @@
         "en": "Cards for thanking parents and teachers.",
         "zh-TW": "寫給父母和老師的感謝卡。"
       },
-      "query": {
-        "coupang": "감사 카드",
-        "amazon": "thank you cards",
-        "shopee": "感謝卡"
-      },
-      "links": {}
+      "keyword": "감사 카드"
     },
     {
       "id": "balloons",
-      "season": "family",
+      "section": "family",
       "name": {
         "ko": "행사 풍선",
         "en": "Party balloons",
@@ -453,16 +357,11 @@
         "en": "For decorating the sanctuary and classrooms on Children's Sunday.",
         "zh-TW": "兒童主日佈置禮堂與教室。"
       },
-      "query": {
-        "coupang": "풍선 장식 세트",
-        "amazon": "balloon decoration kit",
-        "shopee": "氣球 佈置"
-      },
-      "links": {}
+      "keyword": "풍선 장식 세트"
     },
     {
       "id": "kids-gift-bulk",
-      "season": "family",
+      "section": "family",
       "name": {
         "ko": "어린이 단체 선물",
         "en": "Kids' gifts in bulk",
@@ -473,16 +372,11 @@
         "en": "Small gifts in bulk to hand out on Children's Sunday.",
         "zh-TW": "兒童主日分送的小禮物組。"
       },
-      "query": {
-        "coupang": "어린이 단체 선물",
-        "amazon": "kids party favors bulk",
-        "shopee": "兒童 小禮物 團購"
-      },
-      "links": {}
+      "keyword": "어린이 단체 선물"
     },
     {
       "id": "vbs-tshirts",
-      "season": "summer",
+      "section": "summer",
       "name": {
         "ko": "단체 티셔츠",
         "en": "Group T-shirts",
@@ -493,16 +387,11 @@
         "en": "Matching shirts for VBS and camp.",
         "zh-TW": "暑期聖經學校與夏令營的團體服。"
       },
-      "query": {
-        "coupang": "단체 티셔츠",
-        "amazon": "youth group t-shirts",
-        "shopee": "團體 T恤"
-      },
-      "links": {}
+      "keyword": "단체 티셔츠"
     },
     {
       "id": "craft-supplies",
-      "season": "summer",
+      "section": "summer",
       "name": {
         "ko": "공작 재료 세트",
         "en": "Craft supply set",
@@ -513,16 +402,11 @@
         "en": "Paper, felt, pipe cleaners and other lesson supplies.",
         "zh-TW": "色紙、不織布、毛根等課程材料。"
       },
-      "query": {
-        "coupang": "어린이 만들기 재료 세트",
-        "amazon": "kids craft supplies set",
-        "shopee": "兒童 手作 材料"
-      },
-      "links": {}
+      "keyword": "어린이 만들기 재료 세트"
     },
     {
       "id": "water-bottles",
-      "season": "summer",
+      "section": "summer",
       "name": {
         "ko": "물병·텀블러",
         "en": "Water bottles",
@@ -533,16 +417,11 @@
         "en": "Good to hand out at camp with name stickers.",
         "zh-TW": "貼上營會名字貼紙後分送。"
       },
-      "query": {
-        "coupang": "어린이 물병 단체",
-        "amazon": "kids water bottles bulk",
-        "shopee": "兒童 水壺"
-      },
-      "links": {}
+      "keyword": "어린이 물병 단체"
     },
     {
       "id": "camp-games",
-      "season": "summer",
+      "section": "summer",
       "name": {
         "ko": "레크리에이션 게임 용품",
         "en": "Camp game supplies",
@@ -553,16 +432,11 @@
         "en": "Balls, cones and tug-of-war rope for games.",
         "zh-TW": "球、角錐、拔河繩等遊戲用品。"
       },
-      "query": {
-        "coupang": "레크리에이션 용품",
-        "amazon": "camp game supplies",
-        "shopee": "團康 遊戲 用品"
-      },
-      "links": {}
+      "keyword": "레크리에이션 용품"
     },
     {
       "id": "first-aid",
-      "season": "summer",
+      "section": "summer",
       "name": {
         "ko": "구급 상자",
         "en": "First aid kit",
@@ -573,16 +447,11 @@
         "en": "A first aid kit to bring to camp and mission trips.",
         "zh-TW": "營會與短宣必備的急救箱。"
       },
-      "query": {
-        "coupang": "구급상자",
-        "amazon": "first aid kit",
-        "shopee": "急救箱"
-      },
-      "links": {}
+      "keyword": "구급상자"
     },
     {
       "id": "sunscreen-hats",
-      "season": "summer",
+      "section": "summer",
       "name": {
         "ko": "모자·쿨토시",
         "en": "Hats and cooling sleeves",
@@ -593,16 +462,11 @@
         "en": "Hats and cooling sleeves for outdoor activities.",
         "zh-TW": "戶外活動用的帽子和涼感袖套。"
       },
-      "query": {
-        "coupang": "쿨토시 모자",
-        "amazon": "cooling arm sleeves",
-        "shopee": "涼感袖套"
-      },
-      "links": {}
+      "keyword": "쿨토시 모자"
     },
     {
       "id": "reformation-books",
-      "season": "autumn",
+      "section": "autumn",
       "name": {
         "ko": "종교개혁 어린이 책",
         "en": "Reformation books for kids",
@@ -613,16 +477,11 @@
         "en": "Easy books about Luther and the Reformation.",
         "zh-TW": "淺顯講述路德與宗教改革的書。"
       },
-      "query": {
-        "coupang": "종교개혁 어린이 책",
-        "amazon": "reformation books for kids",
-        "shopee": "宗教改革 兒童"
-      },
-      "links": {}
+      "keyword": "종교개혁 어린이 책"
     },
     {
       "id": "bible-cover",
-      "season": "autumn",
+      "section": "autumn",
       "name": {
         "ko": "성경 커버",
         "en": "Bible cover",
@@ -633,16 +492,11 @@
         "en": "A zippered Bible cover for the new term.",
         "zh-TW": "新學期用的拉鍊聖經套。"
       },
-      "query": {
-        "coupang": "성경 커버",
-        "amazon": "bible cover",
-        "shopee": "聖經套"
-      },
-      "links": {}
+      "keyword": "성경 커버"
     },
     {
       "id": "bible-tabs",
-      "season": "autumn",
+      "section": "autumn",
       "name": {
         "ko": "성경 인덱스 탭",
         "en": "Bible tabs",
@@ -653,16 +507,11 @@
         "en": "Tabs for finding the 66 books quickly.",
         "zh-TW": "快速找到聖經六十六卷的索引貼。"
       },
-      "query": {
-        "coupang": "성경 인덱스",
-        "amazon": "bible tabs",
-        "shopee": "聖經 索引貼"
-      },
-      "links": {}
+      "keyword": "성경 인덱스"
     },
     {
       "id": "whiteboard",
-      "season": "autumn",
+      "section": "autumn",
       "name": {
         "ko": "공과용 화이트보드",
         "en": "Classroom whiteboard",
@@ -673,16 +522,11 @@
         "en": "A portable whiteboard for lessons.",
         "zh-TW": "課程用的可移動白板。"
       },
-      "query": {
-        "coupang": "이동식 화이트보드",
-        "amazon": "portable whiteboard",
-        "shopee": "白板 移動式"
-      },
-      "links": {}
+      "keyword": "이동식 화이트보드"
     },
     {
       "id": "coloring-pages",
-      "season": "autumn",
+      "section": "autumn",
       "name": {
         "ko": "성경 색칠북",
         "en": "Bible coloring book",
@@ -693,16 +537,11 @@
         "en": "A coloring book for preschoolers after the lesson.",
         "zh-TW": "適合幼兒課程後使用的著色本。"
       },
-      "query": {
-        "coupang": "성경 색칠공부",
-        "amazon": "bible coloring book kids",
-        "shopee": "聖經 著色本"
-      },
-      "links": {}
+      "keyword": "성경 색칠공부"
     },
     {
       "id": "puppets",
-      "season": "autumn",
+      "section": "autumn",
       "name": {
         "ko": "성경 인형극 인형",
         "en": "Bible puppets",
@@ -713,16 +552,11 @@
         "en": "Hand puppets for telling Bible stories.",
         "zh-TW": "講聖經故事用的手偶。"
       },
-      "query": {
-        "coupang": "손인형 인형극",
-        "amazon": "bible puppets",
-        "shopee": "手偶 布偶劇"
-      },
-      "links": {}
+      "keyword": "손인형 인형극"
     },
     {
       "id": "harvest-decor",
-      "season": "thanksgiving",
+      "section": "thanksgiving",
       "name": {
         "ko": "추수감사절 장식",
         "en": "Harvest decorations",
@@ -733,16 +567,11 @@
         "en": "Pumpkins, grain and leaves for the altar.",
         "zh-TW": "用南瓜、穀物、落葉佈置講台。"
       },
-      "query": {
-        "coupang": "추수감사절 장식",
-        "amazon": "harvest decorations",
-        "shopee": "感恩節 佈置"
-      },
-      "links": {}
+      "keyword": "추수감사절 장식"
     },
     {
       "id": "thankful-tree",
-      "season": "thanksgiving",
+      "section": "thanksgiving",
       "name": {
         "ko": "감사 나무 만들기",
         "en": "Thankful tree kit",
@@ -753,16 +582,11 @@
         "en": "Leaves to write thanks on and hang on a tree.",
         "zh-TW": "在葉子上寫下感恩事項並掛上的手作組。"
       },
-      "query": {
-        "coupang": "감사나무 만들기",
-        "amazon": "thankful tree kit",
-        "shopee": "感恩樹 手作"
-      },
-      "links": {}
+      "keyword": "감사나무 만들기"
     },
     {
       "id": "fruit-basket",
-      "season": "thanksgiving",
+      "section": "thanksgiving",
       "name": {
         "ko": "과일 바구니",
         "en": "Fruit basket",
@@ -773,16 +597,11 @@
         "en": "Baskets for thanksgiving offerings and sharing.",
         "zh-TW": "感恩奉獻與分享用的籃子。"
       },
-      "query": {
-        "coupang": "과일 바구니",
-        "amazon": "wicker fruit basket",
-        "shopee": "水果籃 編織"
-      },
-      "links": {}
+      "keyword": "과일 바구니"
     },
     {
       "id": "gratitude-journal",
-      "season": "thanksgiving",
+      "section": "thanksgiving",
       "name": {
         "ko": "감사 일기",
         "en": "Gratitude journal",
@@ -793,16 +612,11 @@
         "en": "A journal for three thanks a day.",
         "zh-TW": "每天寫下三件感恩事項的日記。"
       },
-      "query": {
-        "coupang": "감사일기",
-        "amazon": "gratitude journal",
-        "shopee": "感恩日記"
-      },
-      "links": {}
+      "keyword": "감사일기"
     },
     {
       "id": "thanksgiving-cards",
-      "season": "thanksgiving",
+      "section": "thanksgiving",
       "name": {
         "ko": "감사 카드 세트",
         "en": "Thanksgiving cards",
@@ -813,16 +627,11 @@
         "en": "Cards to thank church members and neighbors.",
         "zh-TW": "送給弟兄姊妹與鄰居的感恩卡。"
       },
-      "query": {
-        "coupang": "추수감사 카드",
-        "amazon": "thanksgiving cards",
-        "shopee": "感恩節 卡片"
-      },
-      "links": {}
+      "keyword": "추수감사 카드"
     },
     {
       "id": "table-runner",
-      "season": "thanksgiving",
+      "section": "thanksgiving",
       "name": {
         "ko": "강단 테이블보",
         "en": "Altar table runner",
@@ -833,12 +642,7 @@
         "en": "A table runner in the season's color.",
         "zh-TW": "配合節期顏色的桌巾。"
       },
-      "query": {
-        "coupang": "강대상 테이블보",
-        "amazon": "church altar table runner",
-        "shopee": "講台 桌巾"
-      },
-      "links": {}
+      "keyword": "강대상 테이블보"
     }
   ]
 }

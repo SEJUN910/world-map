@@ -81,3 +81,19 @@ export async function adminChurchStatusAction(churchId: string, status: "publish
   revalidatePath("/admin");
   redirect(adminResultPath(status === "hidden" ? "church-hidden" : "church-shown", form));
 }
+
+// 루크 쇼핑: which stored Coupang result an item shows ("" goes back to the first).
+export async function adminPinShopProductAction(form: FormData): Promise<void> {
+  const key = String(form.get("key") ?? ""), product = String(form.get("product") ?? "");
+  if (!/^[a-z0-9-]{1,60}\/[a-z0-9-]{1,60}$/.test(key) || !/^[0-9]{0,20}$/.test(product)) redirect(adminResultPath("shop-failed", form));
+  const client = await requireAdmin();
+  if (!client) redirect(adminResultPath("forbidden", form));
+  const { data, error } = await client.rpc("admin_pin_shop_product", { p_item_key: key, p_product_id: product || null });
+  if (error || !data) {
+    if (error) console.error("[admin] shop pin failed", error.code);
+    redirect(adminResultPath("shop-failed", form));
+  }
+  updateTag("shop");
+  revalidatePath("/admin");
+  redirect(adminResultPath("shop-pinned", form));
+}

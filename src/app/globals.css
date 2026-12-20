@@ -3214,21 +3214,6 @@ body:has(.site-header) .site-tools { top: auto; bottom: 16px; }
 .church-card__links { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 4px; }
 .church-card__links a { display: inline-flex; align-items: center; text-decoration: none; }
 .church-home__note { margin: 28px 0 0; color: #777; font-size: 12.5px; line-height: 1.6; }
-/* Church seasonal picks (/church/picks): reuses the church home grid and cards. */
-.church-picks__crumb { margin: 0 0 6px !important; font-size: 13px !important; }
-.church-picks__crumb a { color: #1f5fd1; text-decoration: none; }
-.church-picks__disclosure { margin: 10px 0 0 !important; padding: 8px 12px; border-radius: 8px; background: #f6f6f6; color: #555 !important; font-size: 12.5px !important; }
-.church-picks__shops { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin: 0 0 8px; color: #555; font-size: 13px; }
-.church-picks__shops a { display: inline-flex; align-items: center; text-decoration: none; }
-.church-picks__shops a[aria-current="true"] { background: #1f5fd1; color: #fff; }
-.church-picks__season { margin: 28px 0 0; }
-.church-picks__season h2 { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 0 0 4px; color: #111; font-size: 21px; font-weight: 800; }
-.church-picks__now { padding: 2px 8px; border-radius: 10px; background: #1f5fd1; color: #fff; font-size: 12px; font-weight: 700; }
-.church-picks__range { margin: 0 0 12px; color: #666; font-size: 13.5px; line-height: 1.5; }
-.church-picks .church-card h3 { margin: 0; color: #111; font-size: 16.5px; font-weight: 700; }
-.church-picks__buy { font-size: 13px; }
-.church-picks__also { margin: 0; color: #777; font-size: 12px; }
-.church-picks__also a { color: #555; }
 .church-home__picks { display: grid; justify-items: start; gap: 6px; margin: 16px 0 0; padding: 18px; border: 1px solid #e8e2f6; border-radius: 12px; background: #faf7ff; }
 .church-home__picks h2 { margin: 0; color: #111; font-size: 19px; font-weight: 800; }
 .church-home__picks p { margin: 0; color: #555; font-size: 13.5px; }
@@ -3350,7 +3335,7 @@ body:has(.site-header) .site-tools { top: auto; bottom: 16px; }
 /* LukeMap Church on phones: account and language sit at the top right and scroll away with the
    page, instead of floating over the text at the bottom. */
 @media (max-width: 700px) {
-  body:has(.church-home, .church-page) .site-tools { position: absolute; top: calc(10px + env(safe-area-inset-top)); bottom: auto; right: 10px; }
+  body:has(.church-home, .church-page, .shop) .site-tools { position: absolute; top: calc(10px + env(safe-area-inset-top)); bottom: auto; right: 10px; }
   .church-home { padding-top: calc(66px + env(safe-area-inset-top)); }
   .church-home__masthead .home-wordmark { font-size: 28px; }
   body:has(.church-page) .site-tools .language-select select { max-width: 76px; }

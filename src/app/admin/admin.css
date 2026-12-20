@@ -74,3 +74,14 @@
 .adm-visits { margin-top: 1.25rem; }
 .adm-visits .adm-table { max-width: 420px; }
 .adm-visits .adm-table td, .adm-visits .adm-table th { white-space: nowrap; }
+
+/* 루크 쇼핑 tab */
+.adm-shop { margin-top: 18px; }
+.adm-shop h3 { margin: 0 0 8px; font-size: 16px; }
+.adm-shop__item { margin: 6px 0; padding: 10px 12px; border: 1px solid #e3e3e3; border-radius: 10px; background: #fff; }
+.adm-shop__item summary { cursor: pointer; line-height: 1.5; }
+.adm-shop__results { display: grid; gap: 8px; margin: 10px 0 0; padding: 0; list-style: none; }
+.adm-shop__results li { display: grid; grid-template-columns: 72px 1fr auto; align-items: center; gap: 10px; padding: 6px; border-radius: 8px; }
+.adm-shop__results li.is-shown { background: #eef4ff; }
+.adm-shop__results img, .adm-shop__noimg { width: 72px; height: 72px; object-fit: contain; border-radius: 6px; background: #f5f5f5; }
+.adm-shop__results button { min-height: 36px; padding: 0 12px; border: 1px solid #1f5fd1; border-radius: 8px; background: #fff; color: #1f5fd1; font: inherit; font-weight: 600; cursor: pointer; }
