@@ -1,5 +1,12 @@
 # Work Log
 
+## 2026-12-20 - 루크 커뮤니티: a warm design of its own
+
+- User: the first /community design felt plain and stiff, "그냥 뿌리는 느낌", and should differ from the map and church history with colour and a nicer UI; "좋은 디자인 소스를 가져와서 반영". Direction taken from Korean lifestyle curation shops (warm paper, colour blocks, rounded cards), no copied assets.
+- `community.css`: cream paper, deep forest green brand, coral actions, butter accents; a tint and tone per category (`data-cat`) and a colour per church season (`data-season`). Pretendard (npm `pretendard`, self-hosted dynamic subset) for the community pages only.
+- Home: a season banner in that season's colour with the first four picks, category tiles with line icons (`icons.tsx`), the season's picks, "루크의 노트" card for the blog, popular tags. Shop: green header with a round search, pill tabs, season and category chips in their colours, tag pills. Cards: tinted square with the category icon until a Coupang photo comes, "추천" badge, rocket pill, bold price.
+- Screenshots checked locally with fixture data (not committed) at 1280 and 390 wide.
+
 ## 2026-12-20 - 루크 커뮤니티 (/community): blog and shop, new design (phase 1)
 
 - User, looking at /shop: "ui 엉망이고 Ai 스러워", wants a clean design system, browsing by 추천템/시즌템/카테고리/검색/태그, and "샵보다는 커뮤니티로 해서 블로깅 / 샵 등등 좀 나눠보자". Plan (community with 홈·블로그·쇼핑; phase 1 shop and design, phase 2 blog editor) approved: "만들어". Blog writing will be the user's only (admin).

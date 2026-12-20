@@ -228,6 +228,15 @@ export const COPY = {
   buy: { ko: "쿠팡에서 보기", en: "See on Coupang", "zh-TW": "在 Coupang 查看" },
   soon: { ko: "상품 준비 중", en: "Coming soon", "zh-TW": "準備中" },
   rocket: { ko: "로켓배송", en: "Rocket", "zh-TW": "火箭配送" },
+  thisSeason: { ko: "이번 시즌", en: "This season", "zh-TW": "本季" },
+  seeSeason: { ko: "이번 시즌 추천템 보기", en: "See this season's picks", "zh-TW": "查看本季推薦" },
+  browseAll: { ko: "전체 둘러보기", en: "Browse all", "zh-TW": "瀏覽全部" },
+  shopIntro: { ko: "교회와 교회 학교, 일상에서 쓰기 좋은 것들을 골라 두었어요.", en: "Hand-picked things for church, Sunday school and everyday life.", "zh-TW": "為教會、主日學與日常生活挑選的好物。" },
+  noteTitle: { ko: "루크의 노트", en: "Luke's notes", "zh-TW": "路克的筆記" },
+  noteBody: { ko: "교회 학교 준비, 절기 행사, 써 보고 좋았던 것들을 글로 나눌 거예요.", en: "Notes on Sunday school prep, church seasons and things worth using.", "zh-TW": "分享主日學準備、節期活動與好用的東西。" },
+  popularTags: { ko: "많이 찾는 태그", en: "Popular tags", "zh-TW": "熱門標籤" },
+  pick: { ko: "추천", en: "Pick", "zh-TW": "推薦" },
+  toShop: { ko: "쇼핑 둘러보기", en: "Go to the shop", "zh-TW": "前往購物" },
   prices: { ko: "가격과 재고는 쿠팡에서 바뀔 수 있어요. 쿠팡은 한국에서 주문·배송돼요.", en: "Prices and stock can change on Coupang, which ships within Korea.", "zh-TW": "價格與庫存可能變動，Coupang 僅於韓國配送。" },
 } as const satisfies Record<string, Text>;
 export const fill = (text: string, values: Record<string, string | number>) => text.replace(/\{(\w+)\}/g, (match, name: string) => String(values[name] ?? match));
