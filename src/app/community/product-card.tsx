@@ -15,11 +15,15 @@ export function ProductPhoto({ item, product, size = 40 }: { item: ShopItem; pro
   </div>;
 }
 
+/** The name a card shows: the Coupang product's own name, so the card never says more than the
+ *  product is (luke, 2026-12-20: "1번 카드 이름"); the pick's name only while no product is fetched. */
+export const cardName = (item: ShopItem, product: ShopProduct | null) => product?.name || item.name;
+
 /** A link to the pick's Coupang product when there is one, else a plain block. */
 export function PickLink({ item, product, locale, className, children }: { item: ShopItem; product: ShopProduct | null; locale: Locale; className: string; children: React.ReactNode }) {
   const href = buyLink(item, product);
   return href
-    ? <a className={className} href={href} target="_blank" rel="sponsored nofollow noopener" aria-label={`${item.name} · ${COPY.buy[locale]}`}>{children}</a>
+    ? <a className={className} href={href} target="_blank" rel="sponsored nofollow noopener" aria-label={`${cardName(item, product)} · ${COPY.buy[locale]}`}>{children}</a>
     : <div className={`${className} is-waiting`}>{children}</div>;
 }
 
@@ -28,13 +32,12 @@ function Price({ item, product, locale }: { item: ShopItem; product: ShopProduct
   return buyLink(item, product) ? null : <p className="cm-soon">{COPY.soon[locale]}</p>;
 }
 
-/** One pick in a grid: photo, category in small capitals, name, the Coupang product's name, price. */
+/** One pick in a grid: photo, category in small capitals, the Coupang product's name, price. */
 export function ProductCard({ item, product, locale }: { item: ShopItem; product: ShopProduct | null; locale: Locale }) {
   return <PickLink item={item} product={product} locale={locale} className="cm-card">
     <ProductPhoto item={item} product={product} />
     <p className="cm-kicker">{CATEGORY_TEXT[item.category][locale]}</p>
-    <h3 className="cm-card__title">{item.name}</h3>
-    {product && <p className="cm-card__product">{product.name}</p>}
+    <h3 className="cm-card__title">{cardName(item, product)}</h3>
     <Price item={item} product={product} locale={locale} />
   </PickLink>;
 }
@@ -45,7 +48,7 @@ export function StoryRow({ item, product, locale, index }: { item: ShopItem; pro
     <ProductPhoto item={item} product={product} size={32} />
     <div className="cm-story__text">
       <p className="cm-no">NO. {String(index + 1).padStart(2, "0")}</p>
-      <h3>{item.name}</h3>
+      <h3>{cardName(item, product)}</h3>
       {item.note && <p className="cm-story__note">{item.note}</p>}
       <Price item={item} product={product} locale={locale} />
     </div>
