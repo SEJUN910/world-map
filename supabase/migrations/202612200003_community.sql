@@ -24,6 +24,8 @@ create policy shop_items_admin_update on public.shop_items for update to authent
 create policy shop_items_admin_delete on public.shop_items for delete to authenticated using (public.is_admin());
 grant select on public.shop_items to anon, authenticated;
 grant insert, update, delete on public.shop_items to authenticated;
+-- Supabase's default privileges give anon every right on new tables; RLS already blocks writes, but take them away too.
+revoke insert, update, delete, truncate, references, trigger on public.shop_items from anon;
 
 -- The 42 church-season picks from data/shop/church-seasons.json.
 insert into public.shop_items (id, name, note, keyword, category, tags, season, featured, sort) values
