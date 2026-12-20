@@ -13,6 +13,8 @@ import { EventMapPosters, type MapPosterGroup } from "./event-map-posters";
 import { MapWeather } from "./map-weather";
 import { eventPath, type FestivalEvent } from "@/lib/events";
 import { EventPosterDialog } from "./event-poster-dialog";
+import { MapChurches } from "./map-churches";
+import { churchLayerKind } from "@/lib/churches";
 import type { MapBounds } from "@/lib/discovery-filters";
 import { CATEGORY_COLORS, EVENT_CATEGORIES, type EventCategory } from "@/lib/event-categories";
 import { BASEMAP_ATTACH_ZOOM, BASEMAP_BACKGROUND, BASEMAP_FADE, BASEMAP_GLYPHS, BASEMAP_LABEL_LAYERS, BASEMAP_SOURCE, LOCAL_IDEOGRAPH_FONTS, basemapLayers, basemapSource, fadeOut, globeZoom, labelField, BASEMAP_CREDITS } from "@/lib/map-style";
@@ -113,6 +115,7 @@ function coordinateGrid(map: MapLibreMap): FeatureCollection<LineString> {
 }
 
 const WEATHER_KEY = "festiva-map-weather";
+const CHURCHES_KEY = "festiva-map-churches";
 export function EventMap({ points, point, onPick, fitToPoints = false, country = "kr", overview = false, onReady, onCountryFocused, onSelectEvents, onSelectGroup, selectedEventId, onViewportChange, onEventHighlight, highlightedId, onCountryClick, focusTarget, onLocate, locating = false, userLocation = null, weatherDay }: Props) {
   const locate = useRef(onLocate);
   locate.current = onLocate;
@@ -167,6 +170,20 @@ export function EventMap({ points, point, onPick, fitToPoints = false, country =
     const next = !weatherOn;
     setWeatherOn(next);
     try { if (next) localStorage.setItem(WEATHER_KEY, "1"); else localStorage.removeItem(WEATHER_KEY); } catch { /* storage blocked */ }
+  };
+  // Church layer (countries with church data): off by default, on with ?churches=1 (the trip
+  // finder's link) or when turned on before in this browser.
+  const hasChurches = useRef(false);
+  hasChurches.current = !onPick && !overview && !!churchLayerKind(country);
+  const [churchesOn, setChurchesOn] = useState(false);
+  useEffect(() => {
+    try { setChurchesOn(new URLSearchParams(window.location.search).get("churches") === "1" || localStorage.getItem(CHURCHES_KEY) === "1"); } catch { /* storage blocked */ }
+  }, []);
+  const toggleChurches = useRef(() => {});
+  toggleChurches.current = () => {
+    const next = !churchesOn;
+    setChurchesOn(next);
+    try { if (next) localStorage.setItem(CHURCHES_KEY, "1"); else localStorage.removeItem(CHURCHES_KEY); } catch { /* storage blocked */ }
   };
   const isPicker = !!onPick;
   const ready = useRef(onReady);
@@ -269,6 +286,18 @@ export function EventMap({ points, point, onPick, fitToPoints = false, country =
           weather.innerHTML = '<svg width="19" height="19" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="9" cy="8.5" r="3.2" stroke="currentColor" stroke-width="1.6"/><path d="M9 2.5v1.3M3 8.5h1.3M4.8 4.3l.9.9M13.2 4.3l-.9.9" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><path d="M8.5 19.5h9a3.5 3.5 0 0 0 .3-7 4.6 4.6 0 0 0-8.6 1.3 2.9 2.9 0 0 0-.7 5.7Z" fill="#fff" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>';
           weather.onclick = () => toggleWeather.current();
           control.appendChild(weather);
+        }
+        if (!overview && hasChurches.current) {
+          const churches = document.createElement("button");
+          churches.type = "button";
+          churches.dataset.churches = "true";
+          churches.className = "map-churches-toggle";
+          churches.title = t("교회 보기");
+          churches.setAttribute("aria-label", churches.title);
+          churches.setAttribute("aria-pressed", "false");
+          churches.innerHTML = '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 2v4M10 4h4M12 6l-6 5v10h12V11l-6-5Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M10 21v-4a2 2 0 0 1 4 0v4" stroke="currentColor" stroke-width="1.6"/></svg>';
+          churches.onclick = () => toggleChurches.current();
+          control.appendChild(churches);
         }
         const button = document.createElement("button");
         button.type = "button";
@@ -694,6 +723,13 @@ export function EventMap({ points, point, onPick, fitToPoints = false, country =
   }, [weatherOn, posterMap]);
 
   useEffect(() => {
+    const button = container.current?.querySelector<HTMLButtonElement>("[data-churches]");
+    if (!button) return;
+    button.setAttribute("aria-pressed", String(churchesOn));
+    button.classList.toggle("is-active", churchesOn);
+  }, [churchesOn, posterMap]);
+
+  useEffect(() => {
     const button = container.current?.querySelector<HTMLButtonElement>("[data-locate-me]");
     if (!button) return;
     button.setAttribute("aria-busy", String(locating));
@@ -707,7 +743,7 @@ export function EventMap({ points, point, onPick, fitToPoints = false, country =
 
   useEffect(() => {
     const root = container.current;
-    for (const [selector, label] of [[".maplibregl-ctrl-zoom-in", t("확대")], [".maplibregl-ctrl-zoom-out", t("축소")], ["[data-globe-reset]", t("지구 전체 보기")], ["[data-locate-me]", t("내 주변 보기")], ["[data-weather]", t("날씨 보기")]]) {
+    for (const [selector, label] of [[".maplibregl-ctrl-zoom-in", t("확대")], [".maplibregl-ctrl-zoom-out", t("축소")], ["[data-globe-reset]", t("지구 전체 보기")], ["[data-locate-me]", t("내 주변 보기")], ["[data-weather]", t("날씨 보기")], ["[data-churches]", t("교회 보기")]]) {
       const button = root?.querySelector<HTMLElement>(selector);
       if (button) { button.title = label; button.setAttribute("aria-label", label); }
     }
@@ -739,6 +775,7 @@ export function EventMap({ points, point, onPick, fitToPoints = false, country =
       <div ref={container} className={`event-map${isPicker ? " event-map--picker" : ""}`} role="region" aria-label={isPicker ? t("행사 위치 선택 지도") : t("행사 지도")} />
       {!isPicker && posterMap && <EventMapPosters map={posterMap} points={points || []} selectedEventId={selectedEventId} onSelectEvent={onSelectEvents ? event => selection.current?.([event.id]) : undefined} onOpenGroup={(group) => openGroup.current?.(group)} onHoverGroup={(group, position) => hoverGroup.current?.(group, position)} onLeaveGroup={() => leaveGroup.current?.()} onEventHighlight={onEventHighlightRef.current} highlightedId={highlightedId} />}
       {!isPicker && !overview && posterMap && weatherDay && <MapWeather map={posterMap} country={country} day={weatherDay} enabled={weatherOn} />}
+      {!isPicker && !overview && posterMap && churchLayerKind(country) && <MapChurches map={posterMap} country={country} enabled={churchesOn} />}
       {!isPicker && <output ref={coordinates} className="event-map__coordinates" aria-hidden="true" />}
       {phoneCredits && <div className="map-credits">
         <button type="button" className="map-credits__toggle" aria-expanded={creditsOpen} aria-label={t("지도 출처")} title={t("지도 출처")} onClick={() => setCreditsOpen((value) => !value)}>i</button>

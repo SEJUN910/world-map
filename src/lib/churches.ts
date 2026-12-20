@@ -10,6 +10,29 @@ export type ChurchCountry = (typeof CHURCH_COUNTRIES)[number];
 export const CHURCH_DOT_COUNTRIES = ["jp", "ph", "nl", "ch"] as const;
 export type ChurchDotCountry = (typeof CHURCH_DOT_COUNTRIES)[number];
 export function hasChurchDots(iso: string): iso is ChurchDotCountry { return (CHURCH_DOT_COUNTRIES as readonly string[]).includes(iso); }
+/**
+ * What the festival map of a country can show of its churches:
+ * "full" = dots with names (a church map country), "dots" = positions only, null = none.
+ */
+export function churchLayerKind(code: string): "full" | "dots" | null {
+  return (CHURCH_COUNTRIES as readonly string[]).includes(code) ? "full" : hasChurchDots(code) ? "dots" : null;
+}
+/** Churches listed under a festival: this many, within this radius. */
+export const NEARBY_CHURCH_LIMIT = 3;
+export const NEARBY_CHURCH_KM = 10;
+/** One church near a spot, as /api/churches?near= serves it. */
+export type NearbyChurch = { id: string; name: string; denomination: Denomination | null; address: string | null; latitude: number; longitude: number; km: number };
+/** The nearest churches to a spot, nearest first, within maxKm. */
+export function nearestChurches<T extends { latitude: number; longitude: number }>(churches: readonly T[], spot: { latitude: number; longitude: number }, limit = NEARBY_CHURCH_LIMIT, maxKm = NEARBY_CHURCH_KM): (T & { km: number })[] {
+  const out: (T & { km: number })[] = [];
+  for (const church of churches) {
+    // Cheap box check first: a degree of latitude is about 111 km.
+    if (Math.abs(church.latitude - spot.latitude) > maxKm / 100) continue;
+    const km = kmBetween(spot, church);
+    if (km <= maxKm) out.push({ ...church, km });
+  }
+  return out.sort((a, b) => a.km - b.km).slice(0, limit);
+}
 export const CHURCH_HOME = "/church";
 export const CHURCH_PATHS = { kr: "/church/korea", tw: "/church/taiwan", fr: "/church/france" } as const satisfies Record<ChurchCountry, string>;
 const SLUGS: Record<string, ChurchCountry> = { korea: "kr", taiwan: "tw", france: "fr" };

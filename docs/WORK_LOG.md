@@ -1,5 +1,14 @@
 # Work Log
 
+## 2026-12-20 - Trip dates: festivals and churches on one map
+
+- User picked "여행 날짜로 찾기" (pick a country and trip dates, see that period's festivals and nearby churches on one map), asked for a plan first ("계획 정리해줘"), then "만들기 시작". No database change.
+- A chosen date range (`when=custom`) now keeps major festivals known only by their usual months when those months overlap the range; they list as "날짜 발표 전" with the months. Today/weekend/ending/month still leave them out (`applyDiscoveryFilters`).
+- Home: a "여행 날짜로 찾기" card (corner on a computer, beside the church row in the phone dock) opens a small form: country, start, end. It goes to the country page with `?when=custom&from&to` and `churches=1` where there is church data.
+- Festival maps get a church button (Korea, Taiwan, France with names; the Philippines as position dots only; none for the US, Thailand, Hong Kong). On = `/api/churches?shape=points` drawn as small purple dots under the festival markers; the choice is remembered in the browser, and `?churches=1` turns it on. In a church map country a tapped dot opens a card (name, denomination, address, link to `/church/<country>?at=`).
+- A festival's window lists up to 3 churches within 10 km (Korea, Taiwan, France) from the new `/api/churches?country=&near=lat,lng`, which picks them from the cached country list on the server.
+- Not done: church data for the US, Thailand, Hong Kong and names for the Philippines (a separate OSM import job).
+
 ## 2026-12-19 - More major festivals for the existing countries
 
 - User: "다른 나라들도 비슷하게 최대한 준비해봐" (after the US list), then "다해": rows inserted in production and PR opened. Rows went in on Dec 19 through the Supabase SQL editor with the importer's ids: 173 own rows published (th 39, ph 47, fr 40, kr 19, tw 15, hk 13). kr-seoul-lantern and tw-pingtung-luoshan-wind-art already had a matching feed event (tourapi 서울빛초롱축제, taiwan_tourism Luoshanfeng Art Festival), so those two events were marked major_festival instead, as the importer does. Merge before the Monday sync: the importer hides own rows and clears marks for ids missing from main's lists.
