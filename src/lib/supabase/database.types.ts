@@ -44,6 +44,12 @@ export type Database = {
         Relationships: [];
       };
       // Public read; written only by store_weather (supabase/migrations/202611300004_now_picks.sql).
+      shop_products: {
+        Row: { item_key: string; keyword: string; results: Json; landing_url: string | null; pinned_product_id: string | null; fetched_at: string | null; attempted_at: string | null; error: string | null };
+        Insert: never;
+        Update: never;
+        Relationships: [];
+      };
       weather_daily: {
         Row: { cell_lat: number; cell_lon: number; day: string; weather_code: number; temp_max: number | null; temp_min: number | null; precip_prob: number | null; fetched_at: string };
         Insert: never;
@@ -363,6 +369,8 @@ export type Database = {
       category_counts: { Args: { p_country: string; p_today: string }; Returns: { category: string; n: number }[] };
       weather_cells: { Args: never; Returns: { cell_lat: number; cell_lon: number }[] };
       store_weather: { Args: { p_key: string; p_rows: Json }; Returns: number };
+      store_shop_products: { Args: { p_key: string; p_rows: Json }; Returns: number };
+      admin_pin_shop_product: { Args: { p_item_key: string; p_product_id: string | null }; Returns: boolean };
       now_picks: { Args: { p_country: string; p_today: string; p_until: string; p_limit?: number }; Returns: { id: string; when_code: string; weather: string | null; temp_max: number | null; setting: string }[] };
       popular_now: { Args: { p_country: string; p_today: string; p_limit?: number }; Returns: string[] };
       hot_events: { Args: { p_country: string; p_today: string; p_limit?: number }; Returns: { event_id: string; score: number; views: number }[] };

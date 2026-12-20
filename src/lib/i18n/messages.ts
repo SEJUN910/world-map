@@ -740,6 +740,7 @@ export const messages: [string, string, string][] = [
   ["요청 보내기", "Send request", "送出要求"],
   ["축제와 동네 행사", "Festivals and local events", "慶典與在地活動"],
   ["나라별 교회 역사와 교회 지도", "Church history and church maps by country", "各國教會歷史與教會地圖"],
+  ["테마별 추천 쇼핑", "Themed shopping picks", "主題推薦購物"],
   ["{brand} · 서비스 바꾸기", "{brand} · switch service", "{brand} · 切換服務"],
   ["세계 여러 나라의 개신교 역사와 지금의 이슈를 읽고, 한국·대만·프랑스는 지도에서 교회를 찾아보세요.", "Read the Protestant history and current issues of countries around the world, and find churches on the map in Korea, Taiwan and France.", "閱讀世界各國的基督新教歷史與現今議題，並在地圖上尋找韓國、台灣、法國的教會。"],
   // World Protestant history (.omc/plans/church-history-world.md)
