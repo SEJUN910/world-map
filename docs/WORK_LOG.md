@@ -1,5 +1,12 @@
 # Work Log
 
+## 2026-12-20 - 룩픽: church as one theme, theme strip, 추천템 and 신상
+
+- User (voice call): church is only one theme; general products will be added too. Then: keep shortcuts at the top like "this season" and keyword themes such as "요즘 핫한", small (one image and a tag), and below them 추천템 and 신상.
+- Home: a horizontal strip of round theme tiles (this church season, then the most used tags, each with one product photo), then 추천템 (featured) and 신상 (newest by `created_at`), then the category index. The season cover, numbered picks and note quote are gone from the home.
+- Shop: new tab 신상 (`tab=new`, newest first). Category labels are general (교회, 교육·교구, 책, 파티·장식, 생활·리빙); copy no longer assumes church. A pick can already have no season ("시즌 없음" in admin); a new keyword theme is just a tag on picks.
+- No DB change; `shop_items.created_at` already existed and is now read.
+
 ## 2026-12-20 - 룩픽 (LOOKPICK): magazine design and new name
 
 - User on the warm redesign: "디자인은 이게 최선이니.. 다시 고민좀". Three static phone mockups (magazine, colour curation, warm lifestyle shop) were shown; user picked "1번 매거진". Then: "텍스트 너무 많고 안이쁨" and the name "커뮤니티" felt off; user chose "룩픽" (logo LOOKPICK, 룩픽 in Korean text).
