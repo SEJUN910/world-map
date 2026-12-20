@@ -5,6 +5,9 @@ import { CATEGORIES, CATEGORY_TEXT, COMMUNITY_BRAND, COPY, DISCLOSURE, SEASON_TE
 import { shopItems, shopRows } from "@/lib/shop-data";
 import { localizedPath, pageMetadata } from "@/lib/seo";
 import { ProductCard, ProductPhoto } from "./product-card";
+import { BLOG_COPY } from "@/lib/blog";
+import { blogPosts } from "@/lib/blog-data";
+import { PostRow } from "./blog/post-card";
 
 // 룩픽 home (docs/WORK_LOG.md 2026-12-20): a small strip of theme shortcuts at the top (this church
 // season, then the most used tags, each one photo and a label), then the product feeds: 추천템
@@ -17,7 +20,7 @@ export async function generateMetadata(): Promise<Metadata> {
 }
 
 export default async function CommunityHome() {
-  const [locale, allItems, rows] = await Promise.all([getLocale(), shopItems().catch(() => []), shopRows().catch((): Record<string, StoredRow> => ({}))]);
+  const [locale, allItems, rows, posts] = await Promise.all([getLocale(), shopItems().catch(() => []), shopRows().catch((): Record<string, StoredRow> => ({})), blogPosts().catch(() => [])]);
   const items = readyItems(allItems, rows);
   const product = (item: ShopItem) => chosenProduct(rows[item.id]);
   /** The first of these items with a photo, else the first, as a theme tile's picture. */
@@ -42,6 +45,11 @@ export default async function CommunityHome() {
     {picks.length > 0 && <section className="cm-section" aria-labelledby="cm-picks">
       <div className="cm-section__head"><h2 id="cm-picks">{COPY.picksTitle[locale]}</h2><Link href={localizedPath("/community/shop", locale, { tab: "picks" })}>{COPY.more[locale]}</Link></div>
       <div className="cm-grid">{picks.map((item) => <ProductCard key={item.id} item={item} product={product(item)} locale={locale} />)}</div>
+    </section>}
+
+    {posts.length > 0 && <section className="cm-section" aria-labelledby="cm-notes">
+      <div className="cm-section__head"><h2 id="cm-notes">{BLOG_COPY.title[locale]}</h2><Link href={localizedPath("/community/blog", locale)}>{COPY.more[locale]}</Link></div>
+      <div className="bl-rows">{posts.slice(0, 3).map((post) => <PostRow key={post.notionId} post={post} locale={locale} />)}</div>
     </section>}
 
     {newest.length > 0 && <section className="cm-section" aria-labelledby="cm-new">

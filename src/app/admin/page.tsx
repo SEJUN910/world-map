@@ -1,5 +1,6 @@
 import "./admin.css";
 import { notFound } from "next/navigation";
+import { notionConfig } from "@/lib/notion";
 import { requireAdmin } from "@/lib/admin";
 import { adminChurchRequestAction, adminChurchStatusAction, adminCommentStatusAction, adminDeleteEventAction, adminResolveReportAction } from "./actions";
 import { CHURCH_PATHS, DENOMINATION_LABELS, isDenomination, ROLE_LABELS, type ChurchCountry } from "@/lib/churches";
@@ -12,6 +13,7 @@ import { MajorFestivalsSection, type MajorFestivalRow } from "./major-festivals-
 import { ADMIN_TABS, adminCountryLabel, adminTab, type AdminTab } from "./tabs";
 import { AdminTabBar } from "./tab-bar";
 import { ShopSection } from "./shop-section";
+import { BlogSection } from "./blog-section";
 import { itemFrom, type ShopItem } from "@/lib/shop";
 
 export const dynamic = "force-dynamic";
@@ -45,6 +47,11 @@ const RESULTS: Record<string, { text: string; failed: boolean }> = {
   "shop-refresh-none": { text: "받아 올 상품이 없어요. 모두 최근 20시간 안에 받아 왔어요.", failed: false },
   "shop-no-keys": { text: "쿠팡 키가 서버에 없어요. Vercel 환경 변수 COUPANG_ACCESS_KEY와 COUPANG_SECRET_KEY를 넣고 다시 배포해주세요.", failed: true },
   "shop-refresh-failed": { text: "상품을 받아 오지 못했어요. 잠시 뒤에 다시 해주세요.", failed: true },
+  "blog-synced": { text: "노션에서 발행한 글을 가져왔어요. 블로그에 바로 보여요.", failed: false },
+  "blog-synced-more": { text: "노션 글 일부를 가져왔어요. 글이 많아 나머지는 한 번 더 누르면 가져와요.", failed: false },
+  "blog-no-notion": { text: "노션 키가 서버에 없어요. Vercel 환경 변수 NOTION_TOKEN과 NOTION_BLOG_DATABASE_ID를 넣고 다시 배포해주세요.", failed: true },
+  "blog-notion-denied": { text: "노션이 접근을 거절했어요. 키가 맞는지, 룩픽 블로그 데이터베이스의 연결에 이 키가 추가됐는지 확인해주세요.", failed: true },
+  "blog-sync-failed": { text: "노션 글을 가져오지 못했어요. 잠시 뒤에 다시 해주세요.", failed: true },
 };
 
 type Client = NonNullable<Awaited<ReturnType<typeof requireAdmin>>>;
@@ -116,6 +123,7 @@ export default async function AdminPage({ searchParams }: { searchParams: Promis
       {tab === "events" && <EventsTab client={client} />}
       {tab === "requests" && <RequestsTab client={client} sortRecent={reqSort === "30d"} />}
       {tab === "shop" && <ShopTab client={client} />}
+      {tab === "blog" && <BlogTab client={client} />}
     </main>
   );
 }
@@ -322,6 +330,11 @@ async function ShopTab({ client }: { client: Client }) {
     client.from("shop_items").select("*").order("sort"),
   ]);
   return <ShopSection items={(items.data ?? []).map(itemFrom).filter((item): item is ShopItem => !!item)} rows={Object.fromEntries((data ?? []).map((row) => [row.item_key, row]))} failed={!!error || !!items.error} />;
+}
+
+async function BlogTab({ client }: { client: Client }) {
+  const { data, error } = await client.from("blog_posts").select("notion_id, slug, title, topic, published_on, has_cover, blocks, edited_at, synced_at").order("published_on", { ascending: false, nullsFirst: false });
+  return <BlogSection rows={data ?? []} failed={!!error} notion={!!notionConfig()} />;
 }
 
 async function FestivalsTab({ client }: { client: Client }) {
