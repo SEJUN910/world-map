@@ -1,4 +1,4 @@
-import { adminPinShopProductAction } from "./actions";
+import { adminPinShopProductAction, adminRefreshShopAction } from "./actions";
 import { chosenProduct, itemKey, productFrom, type ShopProduct, type StoredRow } from "@/lib/shop";
 import type { ShopCollection } from "@/lib/shop";
 
@@ -14,6 +14,11 @@ export function ShopSection({ collections, rows, failed }: { collections: ShopCo
       {failed ? "상품 표를 불러오지 못했어요. DB 변경이 아직 적용되지 않았을 수 있어요."
         : `${all.length}개 중 ${filled}개에 쿠팡 상품이 있어요. 매일 새벽 쿠팡 검색 결과를 받아 와요(한 번에 8개씩). 상품마다 검색 결과 10개 중 보여 줄 것을 고를 수 있고, 고르지 않으면 1위가 보여요.`}
     </p>
+    {!failed && <form action={adminRefreshShopAction} className="adm-shop__refresh">
+      <input type="hidden" name="tab" value="shop" />
+      <button type="submit">지금 받아오기 (최대 8개)</button>
+      <span className="adm-sub">지금 시즌 상품부터 받아요. 쿠팡 호출 한도 때문에 1시간에 8개까지예요.</span>
+    </form>}
     {collections.map((collection) => <div key={collection.id} className="adm-shop">
       <h3>{collection.emoji} {collection.title.ko}</h3>
       {collection.items.map((item) => {
