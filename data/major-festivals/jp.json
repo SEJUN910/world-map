@@ -1,0 +1,1950 @@
+{
+  "country": "jp",
+  "note": "대표 축제 목록 (.omc/plans/major-festivals.md). 일본 47개 도도부현. 시기·장소·날짜는 주최 측, 시·현 정부, 현 관광협회, 일본정부관광국(JNTO) 페이지에서 확인했다(officialUrl, editions의 source). 음력·요일 규칙으로 계산되는 날짜는 공식 발표가 아니라서 editions에 넣지 않는다. 좌표는 행사장 기준의 대략적인 위치다.",
+  "festivals": [
+    {
+      "id": "jp-lake-shikotsu-hyoto",
+      "title": "Lake Shikotsu Hyoto Festival 支笏湖氷濤まつり",
+      "region": {
+        "name": "Hokkaido",
+        "code": "jp-hokkaido"
+      },
+      "latitude": 42.7745,
+      "longitude": 141.403,
+      "venue": "시코쓰호 호숫가",
+      "address": "Chitose-shi, Hokkaido",
+      "category": "festival",
+      "officialUrl": "https://www.japan.travel/en/sports/snow/snow-travel/lake-shikotsu-hyoto-festival/",
+      "usualMonths": [
+        1,
+        2
+      ],
+      "description": "맑은 시코쓰호 물을 뿌려 얼린 얼음 기둥과 얼음 조형물이 늘어서는 겨울 축제입니다. 1월 하순부터 2월 중순까지 열립니다."
+    },
+    {
+      "id": "jp-nozawa-fire-festival",
+      "title": "Nozawa Fire Festival 野沢温泉 道祖神祭り",
+      "region": {
+        "name": "Nagano",
+        "code": "jp-nagano"
+      },
+      "latitude": 36.9225,
+      "longitude": 138.44,
+      "venue": "노자와 온천 도소진 광장",
+      "address": "Toyosato, Nozawaonsen-mura, Shimotakai-gun, Nagano-ken",
+      "category": "festival",
+      "officialUrl": "https://www.japan.travel/en/spot/2218/",
+      "usualMonths": [
+        1,
+        1
+      ],
+      "description": "거대한 나무 사당을 둘러싸고 횃불을 든 마을 사람들이 맞붙는 노자와 온천의 불 축제입니다. 매년 1월 15일에 열립니다."
+    },
+    {
+      "id": "jp-kobe-luminarie",
+      "title": "Kobe Luminarie 神戸ルミナリエ",
+      "region": {
+        "name": "Hyogo",
+        "code": "jp-hyogo"
+      },
+      "latitude": 34.6895,
+      "longitude": 135.1955,
+      "venue": "히가시유엔치·메리켄 파크·구 외국인 거류지",
+      "address": "神戸市中央区 東遊園地・メリケンパーク・旧居留地",
+      "category": "festival",
+      "officialUrl": "https://www.city.kobe.lg.jp/a64051/284690987078.html",
+      "usualMonths": [
+        1,
+        2
+      ],
+      "editions": [
+        {
+          "start": "2027-01-29",
+          "end": "2027-02-07",
+          "source": "https://www.city.kobe.lg.jp/a64051/284690987078.html"
+        }
+      ],
+      "description": "1995년 한신·아와지 대지진 희생자를 추모하고 기억을 이어가는 고베의 빛 축제입니다. 메리켄 파크 일부 구역은 유료입니다."
+    },
+    {
+      "id": "jp-toka-ebisu",
+      "title": "Toka Ebisu Festival 十日恵比須大祭",
+      "region": {
+        "name": "Fukuoka",
+        "code": "jp-fukuoka"
+      },
+      "latitude": 33.5978,
+      "longitude": 130.4162,
+      "venue": "도카에비스 신사",
+      "address": "福岡市博多区東公園7-1 十日恵比須神社",
+      "category": "festival",
+      "officialUrl": "https://gofukuoka.jp/f-festival.html",
+      "usualMonths": [
+        1,
+        1
+      ],
+      "description": "매년 1월 8~11일 도카에비스 신사에서 열리는 후쿠오카의 새해 축제입니다."
+    },
+    {
+      "id": "jp-nagasaki-lantern-festival",
+      "title": "Nagasaki Lantern Festival 長崎ランタンフェスティバル",
+      "region": {
+        "name": "Nagasaki",
+        "code": "jp-nagasaki"
+      },
+      "latitude": 32.7414,
+      "longitude": 129.874,
+      "venue": "신치 차이나타운(미나토 공원)·주오 공원 등 시내 곳곳",
+      "address": "長崎市新地町10-13 湊公園 ほか",
+      "category": "festival",
+      "officialUrl": "https://www.discover-nagasaki.com/en/featured-topics/nagasaki_lantern/point",
+      "usualMonths": [
+        1,
+        2
+      ],
+      "editions": [
+        {
+          "start": "2027-02-05",
+          "end": "2027-02-21",
+          "source": "https://www.discover-nagasaki.com/en/featured-topics/nagasaki_lantern/point"
+        }
+      ],
+      "description": "음력 설을 기념해 나가사키 시내를 수많은 등롱과 오브제로 장식하는 겨울 축제로, 무대 공연과 먹거리 노점도 열립니다."
+    },
+    {
+      "id": "jp-motobu-yaedake-sakura",
+      "title": "Motobu Yaedake Cherry Blossom Festival 本部八重岳桜まつり",
+      "region": {
+        "name": "Okinawa",
+        "code": "jp-okinawa"
+      },
+      "latitude": 26.64,
+      "longitude": 127.93,
+      "venue": "야에다케 사쿠라노모리 공원",
+      "address": "沖縄県国頭郡本部町 八重岳桜の森公園",
+      "category": "festival",
+      "officialUrl": "https://visitokinawajapan.com/discover/events/yaedake-cherry-blossom-festival/",
+      "usualMonths": [
+        1,
+        1
+      ],
+      "editions": [
+        {
+          "start": "2027-01-16",
+          "end": "2027-01-31",
+          "source": "https://visitokinawajapan.com/discover/events/yaedake-cherry-blossom-festival/"
+        }
+      ],
+      "description": "일본에서 가장 이른 벚꽃 축제 중 하나로, 야에다케 산길을 따라 핀 분홍빛 벚꽃을 보며 정상까지 오를 수 있습니다. 입장과 주차는 무료입니다."
+    },
+    {
+      "id": "jp-nago-sakura-matsuri",
+      "title": "Nago Cherry Blossom Festival 名護さくらまつり",
+      "region": {
+        "name": "Okinawa",
+        "code": "jp-okinawa"
+      },
+      "latitude": 26.59,
+      "longitude": 127.98,
+      "venue": "나고 중앙공원·나고성터",
+      "address": "沖縄県名護市 名護中央公園",
+      "category": "festival",
+      "officialUrl": "https://visitokinawajapan.com/discover/events/nago-cherry-blossom-festival/",
+      "usualMonths": [
+        1,
+        2
+      ],
+      "editions": [
+        {
+          "start": "2027-01-30",
+          "end": "2027-01-31",
+          "source": "https://visitokinawajapan.com/discover/events/nago-cherry-blossom-festival/"
+        }
+      ],
+      "description": "나고 중앙공원의 벚꽃 아래에서 에이사와 류큐 무용 공연이 열리는 벚꽃 축제입니다. 입장은 무료입니다."
+    },
+    {
+      "id": "jp-shurijo-new-year",
+      "title": "Shurijo Castle Park New Year's Banquet 首里城公園 新春の宴",
+      "region": {
+        "name": "Okinawa",
+        "code": "jp-okinawa"
+      },
+      "latitude": 26.217,
+      "longitude": 127.7195,
+      "venue": "슈리성 공원",
+      "address": "沖縄県那覇市首里金城町1-2 首里城公園",
+      "category": "festival",
+      "officialUrl": "https://visitokinawajapan.com/discover/events/shurijo-castle-new-year-celebration/",
+      "usualMonths": [
+        1,
+        1
+      ],
+      "editions": [
+        {
+          "start": "2027-01-01",
+          "end": "2027-01-03",
+          "source": "https://visitokinawajapan.com/discover/events/shurijo-castle-new-year-celebration/"
+        }
+      ],
+      "description": "새해 첫날부터 사흘간 슈리성 공원에서 류큐 왕국의 궁중 신년 의식을 재현하는 행사입니다. 입장은 유료입니다."
+    },
+    {
+      "id": "jp-sapporo-snow-festival",
+      "title": "Sapporo Snow Festival さっぽろ雪まつり",
+      "region": {
+        "name": "Hokkaido",
+        "code": "jp-hokkaido"
+      },
+      "latitude": 43.0598,
+      "longitude": 141.3505,
+      "venue": "오도리 공원·스스키노·쓰도무",
+      "address": "Odori Park, Chuo-ku, Sapporo, Hokkaido",
+      "category": "festival",
+      "officialUrl": "https://www.sapporo.travel/en/event/event-list/sapporo-snow-festival/",
+      "usualMonths": [
+        2,
+        2
+      ],
+      "editions": [
+        {
+          "start": "2027-02-04",
+          "end": "2027-02-11",
+          "source": "https://www.sapporo.travel/en/event/event-list/sapporo-snow-festival/"
+        }
+      ],
+      "description": "오도리 공원 1.5km 구간에 거대한 눈 조각이 늘어서고, 스스키노에서는 얼음 조각, 쓰도무에서는 눈 미끄럼틀을 즐길 수 있는 삿포로의 대표 겨울 축제입니다. 눈 조각은 해 질 녘부터 밤 10시까지 조명이 켜집니다."
+    },
+    {
+      "id": "jp-otaru-snow-light-path",
+      "title": "Otaru Snow Light Path 小樽雪あかりの路",
+      "region": {
+        "name": "Hokkaido",
+        "code": "jp-hokkaido"
+      },
+      "latitude": 43.1975,
+      "longitude": 140.9992,
+      "venue": "오타루 운하·옛 데미야선 철길·아사리가와 온천",
+      "address": "Otaru Canal, Otaru-shi, Hokkaido",
+      "category": "festival",
+      "officialUrl": "https://www.japan.travel/en/spot/1853/",
+      "usualMonths": [
+        2,
+        2
+      ],
+      "description": "오타루 운하와 옛 철길을 따라 눈 위에 작은 촛불 등을 놓아 밝히는 겨울 등불 축제입니다. 매년 2월 삿포로 눈축제와 비슷한 시기에 열립니다."
+    },
+    {
+      "id": "jp-asahikawa-winter-festival",
+      "title": "Asahikawa Winter Festival 旭川冬まつり",
+      "region": {
+        "name": "Hokkaido",
+        "code": "jp-hokkaido"
+      },
+      "latitude": 43.779,
+      "longitude": 142.364,
+      "venue": "아사히바시 강변 행사장·헤이와도리",
+      "address": "8-3 Miyashitadori, Asahikawa-shi, Hokkaido",
+      "category": "festival",
+      "officialUrl": "https://www.japan.travel/en/spot/470/",
+      "usualMonths": [
+        2,
+        2
+      ],
+      "description": "대형 눈 조각과 눈 미끄럼틀, 스노모빌, 무료 공연이 있는 아사히카와의 겨울 축제입니다. 2월 초 약 일주일 동안 열리며 헤이와도리에는 얼음 조각이 늘어섭니다."
+    },
+    {
+      "id": "jp-namahage-sedo",
+      "title": "Namahage Sedo Festival なまはげ柴灯まつり",
+      "region": {
+        "name": "Akita",
+        "code": "jp-akita"
+      },
+      "latitude": 39.945,
+      "longitude": 139.761,
+      "venue": "오가 신잔 신사",
+      "address": "Kitaura Shinzan, Oga-shi, Akita-ken",
+      "category": "festival",
+      "officialUrl": "https://www.japan.travel/en/spot/515/",
+      "usualMonths": [
+        2,
+        2
+      ],
+      "description": "횃불을 든 도깨비 나마하게가 눈 덮인 산에서 내려와 화톳불 주위를 도는 오가반도의 겨울 축제입니다. 매년 2월 둘째 금·토·일요일에 열립니다."
+    },
+    {
+      "id": "jp-ouchi-juku-snow-festival",
+      "title": "Ouchi-juku Snow Festival 大内宿雪まつり",
+      "region": {
+        "name": "Fukushima",
+        "code": "jp-fukushima"
+      },
+      "latitude": 37.3346,
+      "longitude": 139.861,
+      "venue": "오우치주쿠 옛 숙장 마을",
+      "address": "Shimogo-machi, Minamiaizu-gun, Fukushima-ken",
+      "category": "festival",
+      "officialUrl": "https://www.japan.travel/en/sports/snow/snow-travel/ouchi-juku-snow-festival/",
+      "usualMonths": [
+        2,
+        2
+      ],
+      "description": "초가지붕 집이 늘어선 옛 역참 마을 오우치주쿠를 눈 등롱으로 밝히는 겨울 축제입니다. 매년 2월 둘째 토·일요일에 열립니다."
+    },
+    {
+      "id": "jp-mito-plum-blossom-festival",
+      "title": "Mito Plum Blossom Festival 水戸の梅まつり",
+      "region": {
+        "name": "Ibaraki",
+        "code": "jp-ibaraki"
+      },
+      "latitude": 36.3735,
+      "longitude": 140.452,
+      "venue": "가이라쿠엔 정원",
+      "address": "1-3-3 Tokiwa-cho, Mito-shi, Ibaraki-ken",
+      "category": "festival",
+      "officialUrl": "https://www.japan.travel/en/spot/1466/",
+      "usualMonths": [
+        2,
+        3
+      ],
+      "description": "일본 3대 정원 가이라쿠엔에 핀 매화를 즐기는 봄맞이 축제입니다. 2월 하순부터 3월 하순까지 열립니다."
+    },
+    {
+      "id": "jp-tokamachi-snow-festival",
+      "title": "Tokamachi Snow Festival 十日町雪まつり",
+      "region": {
+        "name": "Niigata",
+        "code": "jp-niigata"
+      },
+      "latitude": 37.129,
+      "longitude": 138.757,
+      "venue": "도카마치시 중심가 일대",
+      "address": "新潟県十日町市",
+      "category": "festival",
+      "officialUrl": "https://niigata-kankou.or.jp/event/3599",
+      "usualMonths": [
+        2,
+        2
+      ],
+      "editions": [
+        {
+          "start": "2027-02-19",
+          "end": "2027-02-21",
+          "source": "https://niigata-kankou.or.jp/event/3599"
+        }
+      ],
+      "description": "폭설 지대 도카마치 곳곳에 눈 조각과 눈 무대가 세워지고 먹거리 장터가 열리는 겨울 축제입니다. 사흘간 시내 여러 곳에서 열립니다."
+    },
+    {
+      "id": "jp-katsuyama-sagicho",
+      "title": "Katsuyama Sagicho Festival 勝山左義長まつり",
+      "region": {
+        "name": "Fukui",
+        "code": "jp-fukui"
+      },
+      "latitude": 36.0607,
+      "longitude": 136.5003,
+      "venue": "가쓰야마 시내 일대·벤텐 강변 녹지",
+      "address": "福井県勝山市",
+      "category": "festival",
+      "officialUrl": "https://fuku-iro.jp/event/detail_11182.html",
+      "usualMonths": [
+        2,
+        2
+      ],
+      "description": "가쓰야마 시내 곳곳에서 북과 장단이 울려 퍼지는 겨울 축제입니다. 매년 2월에 열리며 마지막 날 밤에는 벤텐 강변 녹지에서 큰 불을 피우는 돈도야키가 열립니다."
+    },
+    {
+      "id": "jp-saidaiji-eyo",
+      "title": "Saidaiji Eyo 西大寺会陽",
+      "region": {
+        "name": "Okayama",
+        "code": "jp-okayama"
+      },
+      "latitude": 34.6522,
+      "longitude": 134.0442,
+      "venue": "사이다이지 관음원",
+      "address": "岡山市東区西大寺中3-8-8 西大寺観音院",
+      "category": "festival",
+      "officialUrl": "https://www.okayama-kanko.jp/event/12845",
+      "usualMonths": [
+        2,
+        2
+      ],
+      "description": "매년 2월 셋째 토요일 밤 약 1만 명의 남성이 사이다이지 관음원에서 신목(宝木)을 차지하려 다투는 '알몸 축제'입니다."
+    },
+    {
+      "id": "jp-todaiji-shunie-omizutori",
+      "title": "Todaiji Shuni-e (Omizutori) 東大寺修二会(お水取り)",
+      "region": {
+        "name": "Nara",
+        "code": "jp-nara"
+      },
+      "latitude": 34.6893,
+      "longitude": 135.8445,
+      "venue": "도다이지 니가쓰도",
+      "address": "奈良市雑司町406-1 東大寺二月堂",
+      "category": "festival",
+      "officialUrl": "https://narashikanko.or.jp/en/spot/detail_10278.html",
+      "usualMonths": [
+        3,
+        3
+      ],
+      "description": "매년 3월 1일부터 14일까지 도다이지 니가쓰도에서 열리는 불교 의식으로, 밤마다 큰 횃불이 회랑을 달립니다. 관람은 무료입니다."
+    },
+    {
+      "id": "jp-kamakura-festival",
+      "title": "Kamakura Festival 鎌倉まつり",
+      "region": {
+        "name": "Kanagawa",
+        "code": "jp-kanagawa"
+      },
+      "latitude": 35.326,
+      "longitude": 139.5565,
+      "venue": "쓰루가오카 하치만구 등 가마쿠라 시내",
+      "address": "2-1-31 Yukinoshita, Kamakura-shi, Kanagawa-ken",
+      "category": "festival",
+      "officialUrl": "https://www.japan.travel/en/spot/1587/",
+      "usualMonths": [
+        4,
+        4
+      ],
+      "description": "쓰루가오카 하치만구를 중심으로 행렬과 전통 공연이 펼쳐지는 가마쿠라의 봄 축제입니다. 4월 둘째 일요일부터 일주일간 열립니다."
+    },
+    {
+      "id": "jp-shingen-ko-festival",
+      "title": "Shingen-ko Festival 信玄公祭り",
+      "region": {
+        "name": "Yamanashi",
+        "code": "jp-yamanashi"
+      },
+      "latitude": 35.6645,
+      "longitude": 138.57,
+      "venue": "마이즈루성(고후성 터) 공원·고후역 주변",
+      "address": "Marunouchi, Kofu-shi, Yamanashi-ken",
+      "category": "festival",
+      "officialUrl": "https://www.yamanashi-kankou.jp/shingen/",
+      "usualMonths": [
+        4,
+        4
+      ],
+      "editions": [
+        {
+          "start": "2027-04-02",
+          "end": "2027-04-04",
+          "source": "https://www.yamanashi-kankou.jp/shingen/"
+        }
+      ],
+      "description": "다케다 신겐의 출진을 재현하는 갑옷 차림의 대규모 무사 행렬이 고후 시내를 행진하는 축제입니다. 퍼레이드와 먹거리 장터, 전통 공연도 함께 열립니다."
+    },
+    {
+      "id": "jp-takayama-spring-festival",
+      "title": "Takayama Spring Festival 春の高山祭",
+      "region": {
+        "name": "Gifu",
+        "code": "jp-gifu"
+      },
+      "latitude": 36.134,
+      "longitude": 137.263,
+      "venue": "다카야마 히에 신사와 옛 시가지",
+      "address": "156 Shiroyama, Takayama-shi, Gifu-ken",
+      "category": "festival",
+      "officialUrl": "https://www.japan.travel/en/spot/151/",
+      "usualMonths": [
+        4,
+        4
+      ],
+      "description": "정교한 장식 수레와 꼭두각시 공연이 옛 거리를 채우는 다카야마의 봄 축제입니다. 매년 4월 14일과 15일에 열립니다."
+    },
+    {
+      "id": "jp-beppu-hatto-onsen",
+      "title": "Beppu Hatto Onsen Festival 別府八湯温泉まつり",
+      "region": {
+        "name": "Oita",
+        "code": "jp-oita"
+      },
+      "latitude": 33.2795,
+      "longitude": 131.5,
+      "venue": "벳푸 시내와 오기야마",
+      "address": "大分県別府市",
+      "category": "festival",
+      "officialUrl": "https://beppu-tourism.com/en/",
+      "usualMonths": [
+        4,
+        4
+      ],
+      "description": "4월 1일과 첫 주말을 중심으로 열리는 벳푸 온천 축제로, 오기야마 불 축제가 대표 행사입니다."
+    },
+    {
+      "id": "jp-ryukyu-kaiensai",
+      "title": "Ryukyu Kaiensai Fireworks 琉球海炎祭",
+      "region": {
+        "name": "Okinawa",
+        "code": "jp-okinawa"
+      },
+      "latitude": 26.283,
+      "longitude": 127.731,
+      "venue": "기노완 트로피컬 비치",
+      "address": "沖縄県宜野湾市 宜野湾トロピカルビーチ",
+      "category": "festival",
+      "officialUrl": "https://visitokinawajapan.com/discover/events/ryukyu-kaiensai-fireworks/",
+      "usualMonths": [
+        4,
+        4
+      ],
+      "editions": [
+        {
+          "start": "2027-04-17",
+          "end": "2027-04-17",
+          "source": "https://visitokinawajapan.com/discover/events/ryukyu-kaiensai-fireworks/"
+        }
+      ],
+      "description": "매년 4월 기노완 해변에서 음악에 맞춰 불꽃을 쏘아 올리는 오키나와의 봄 불꽃 축제입니다. 입장은 유료입니다."
+    },
+    {
+      "id": "jp-soma-nomaoi",
+      "title": "Soma Nomaoi 相馬野馬追",
+      "region": {
+        "name": "Fukushima",
+        "code": "jp-fukushima"
+      },
+      "latitude": 37.637,
+      "longitude": 140.9545,
+      "venue": "히바리가하라 제장",
+      "address": "4-13-27 Hashimoto-cho, Haramachi-ku, Minamisoma-shi, Fukushima-ken",
+      "category": "festival",
+      "officialUrl": "https://www.japan.travel/en/spot/1740/",
+      "usualMonths": [
+        5,
+        5
+      ],
+      "description": "갑옷 차림의 기마 무사 수백 명이 행진하고 깃발 쟁탈전과 말 경주를 펼치는 후쿠시마 소마 지방의 전통 축제입니다. 보통 5월 마지막 토·일·월요일에 열립니다."
+    },
+    {
+      "id": "jp-nikko-toshogu-spring",
+      "title": "Nikko Toshogu Grand Spring Festival 日光東照宮春季例大祭",
+      "region": {
+        "name": "Tochigi",
+        "code": "jp-tochigi"
+      },
+      "latitude": 36.7581,
+      "longitude": 139.5989,
+      "venue": "닛코 도쇼구",
+      "address": "2301 Sannai, Nikko-shi, Tochigi-ken",
+      "category": "festival",
+      "officialUrl": "https://www.japan.travel/en/spot/296/",
+      "usualMonths": [
+        5,
+        5
+      ],
+      "description": "닛코 도쇼구의 봄 대제로, 무사 차림 행렬과 아악 공연이 펼쳐집니다. 매년 5월 17일과 18일에 열립니다."
+    },
+    {
+      "id": "jp-kanda-matsuri",
+      "title": "Kanda Matsuri 神田祭",
+      "region": {
+        "name": "Tokyo",
+        "code": "jp-tokyo"
+      },
+      "latitude": 35.702,
+      "longitude": 139.768,
+      "venue": "간다묘진(간다 신사)과 주변 지역",
+      "address": "2-16-2 Sotokanda, Chiyoda-ku, Tokyo",
+      "category": "festival",
+      "officialUrl": "https://www.japan.travel/en/spot/392/",
+      "usualMonths": [
+        5,
+        5
+      ],
+      "description": "간다 신사의 신령을 모신 행렬과 수많은 미코시가 간다·오테마치·니혼바시 일대를 누비는 에도 3대 축제 중 하나입니다. 홀수 해 5월 15일 전 주말을 중심으로 약 일주일간 열립니다."
+    },
+    {
+      "id": "jp-sanja-matsuri",
+      "title": "Sanja Matsuri 三社祭",
+      "region": {
+        "name": "Tokyo",
+        "code": "jp-tokyo"
+      },
+      "latitude": 35.715,
+      "longitude": 139.7975,
+      "venue": "아사쿠사 신사·센소지 일대",
+      "address": "2-3-1 Asakusa, Taito-ku, Tokyo",
+      "category": "festival",
+      "officialUrl": "https://www.japan.travel/en/spot/1705/",
+      "usualMonths": [
+        5,
+        5
+      ],
+      "description": "아사쿠사 일대를 수많은 미코시(가마)가 메고 행진하는 도쿄의 대표 신사 축제입니다. 매년 5월 셋째 주말에 열립니다."
+    },
+    {
+      "id": "jp-odawara-hojo-godai",
+      "title": "Odawara Hojo Godai Festival 小田原北條五代祭り",
+      "region": {
+        "name": "Kanagawa",
+        "code": "jp-kanagawa"
+      },
+      "latitude": 35.251,
+      "longitude": 139.154,
+      "venue": "오다와라성 일대",
+      "address": "6-1 Jonai, Odawara-shi, Kanagawa-ken",
+      "category": "festival",
+      "officialUrl": "https://www.japan.travel/en/spot/345/",
+      "usualMonths": [
+        5,
+        5
+      ],
+      "description": "오다와라를 다스린 호조 가문 5대를 기리며 무사 차림 행렬이 오다와라성에서 출발해 시내를 행진하는 축제입니다. 매년 5월 초에 열립니다."
+    },
+    {
+      "id": "jp-takaoka-mikurumayama",
+      "title": "Takaoka Mikurumayama Festival 高岡御車山祭",
+      "region": {
+        "name": "Toyama",
+        "code": "jp-toyama"
+      },
+      "latitude": 36.747,
+      "longitude": 137.0195,
+      "venue": "다카오카 야마초스지·가타하라마치 일대",
+      "address": "Yamamachi-suji, Takaoka-shi, Toyama-ken",
+      "category": "festival",
+      "officialUrl": "https://www.japan.travel/en/japans-local-treasures/takaoka-mikurumayama-festival-2022/",
+      "usualMonths": [
+        5,
+        5
+      ],
+      "description": "호화롭게 장식한 수레 미쿠루마야마가 옛 거리를 행진하는 다카오카의 봄 축제입니다. 매년 5월 1일에 열립니다."
+    },
+    {
+      "id": "jp-seihakusai-dekayama",
+      "title": "Seihakusai Dekayama Festival 青柏祭",
+      "region": {
+        "name": "Ishikawa",
+        "code": "jp-ishikawa"
+      },
+      "latitude": 37.046,
+      "longitude": 136.965,
+      "venue": "나나오시 중심가",
+      "address": "1-13 Sanno-machi, Nanao-shi, Ishikawa-ken",
+      "category": "festival",
+      "officialUrl": "https://www.japan.travel/en/spot/234/",
+      "usualMonths": [
+        5,
+        5
+      ],
+      "description": "'데카야마'라 불리는 거대한 수레를 끌고 나나오 거리를 누비는 축제입니다. 매년 골든위크인 5월 3일부터 5일까지 열립니다."
+    },
+    {
+      "id": "jp-mikuni-festival",
+      "title": "Mikuni Festival 三国祭",
+      "region": {
+        "name": "Fukui",
+        "code": "jp-fukui"
+      },
+      "latitude": 36.2175,
+      "longitude": 136.1545,
+      "venue": "미쿠니 신사와 미쿠니 거리",
+      "address": "福井県坂井市三国町山王6丁目2-80",
+      "category": "festival",
+      "officialUrl": "https://fuku-iro.jp/event/detail_11055.html",
+      "usualMonths": [
+        5,
+        5
+      ],
+      "description": "미쿠니 신사의 예대제로, 장식 수레들이 미쿠니 거리를 행진합니다. 매년 5월에 사흘간 열립니다."
+    },
+    {
+      "id": "jp-hamamatsu-festival",
+      "title": "Hamamatsu Festival 浜松まつり",
+      "region": {
+        "name": "Shizuoka",
+        "code": "jp-shizuoka"
+      },
+      "latitude": 34.66,
+      "longitude": 137.765,
+      "venue": "나카타지마 연싸움 행사장",
+      "address": "2832 Shirowa-cho, Minami-ku, Hamamatsu-shi, Shizuoka-ken",
+      "category": "festival",
+      "officialUrl": "https://www.japan.travel/en/spot/2043/",
+      "usualMonths": [
+        5,
+        5
+      ],
+      "description": "수많은 대형 연이 하늘에서 맞붙는 연싸움으로 유명한 하마마쓰의 축제입니다. 골든위크 기간에 열리며 5월 5일 어린이날에 절정을 맞습니다."
+    },
+    {
+      "id": "jp-aoi-matsuri",
+      "title": "Aoi Matsuri 葵祭",
+      "region": {
+        "name": "Kyoto",
+        "code": "jp-kyoto"
+      },
+      "latitude": 35.0389,
+      "longitude": 135.773,
+      "venue": "교토 고쇼에서 시모가모 신사를 거쳐 가미가모 신사까지",
+      "address": "京都市左京区下鴨泉川町59 下鴨神社 ほか",
+      "category": "festival",
+      "officialUrl": "https://www.japan.travel/en/spot/77/",
+      "usualMonths": [
+        5,
+        5
+      ],
+      "description": "매년 5월 15일 헤이안 시대 의상을 입은 행렬이 교토 고쇼를 출발해 시모가모 신사와 가미가모 신사로 향하는 교토의 봄 축제입니다."
+    },
+    {
+      "id": "jp-hiroshima-flower-festival",
+      "title": "Hiroshima Flower Festival ひろしまフラワーフェスティバル",
+      "region": {
+        "name": "Hiroshima",
+        "code": "jp-hiroshima"
+      },
+      "latitude": 34.3915,
+      "longitude": 132.4535,
+      "venue": "평화기념공원과 평화대로",
+      "address": "広島市中区中島町 平和記念公園・平和大通り",
+      "category": "festival",
+      "officialUrl": "https://dive-hiroshima.com/en/events/events-38418/",
+      "usualMonths": [
+        5,
+        5
+      ],
+      "description": "5월 초 황금연휴에 평화기념공원과 평화대로 일대에서 열리는 히로시마의 대표 시민 축제입니다."
+    },
+    {
+      "id": "jp-hakata-dontaku",
+      "title": "Hakata Dontaku Port Festival 博多どんたく港まつり",
+      "region": {
+        "name": "Fukuoka",
+        "code": "jp-fukuoka"
+      },
+      "latitude": 33.592,
+      "longitude": 130.404,
+      "venue": "후쿠오카 시내 (메이지도리 등)",
+      "address": "福岡市博多区・中央区 市内一円",
+      "category": "festival",
+      "officialUrl": "https://gofukuoka.jp/f-festival.html",
+      "usualMonths": [
+        5,
+        5
+      ],
+      "description": "매년 5월 3~4일 후쿠오카 시내 곳곳에서 열리는 대형 항구 축제입니다."
+    },
+    {
+      "id": "jp-yosakoi-soran",
+      "title": "YOSAKOI Soran Festival YOSAKOIソーラン祭り",
+      "region": {
+        "name": "Hokkaido",
+        "code": "jp-hokkaido"
+      },
+      "latitude": 43.0595,
+      "longitude": 141.346,
+      "venue": "오도리 공원 등 삿포로 시내 특설 무대",
+      "address": "大通公園ほか 札幌市内各所",
+      "category": "festival",
+      "officialUrl": "https://www.visit-hokkaido.jp/event/detail_11007.html",
+      "usualMonths": [
+        6,
+        6
+      ],
+      "description": "나루코를 든 팀들이 소란부시 가락에 맞춰 군무를 펼치는 초여름 삿포로의 춤 축제입니다. 오도리 공원을 비롯한 시내 여러 무대에서 열립니다."
+    },
+    {
+      "id": "jp-chagu-chagu-umakko",
+      "title": "Chagu Chagu Umakko チャグチャグ馬コ",
+      "region": {
+        "name": "Iwate",
+        "code": "jp-iwate"
+      },
+      "latitude": 39.744,
+      "longitude": 141.08,
+      "venue": "다키자와 오니코시 소젠 신사 → 모리오카 하치만구",
+      "address": "46-2 Ukaisotokubo, Takizawa-shi, Iwate-ken",
+      "category": "festival",
+      "officialUrl": "https://www.japan.travel/en/spot/494/",
+      "usualMonths": [
+        6,
+        6
+      ],
+      "description": "방울과 화려한 장식을 단 말들이 다키자와의 소젠 신사에서 모리오카 하치만구까지 행진하는 6월의 전통 행사입니다. 말방울 소리가 '차구차구' 울린다고 해서 이런 이름이 붙었습니다."
+    },
+    {
+      "id": "jp-kanazawa-hyakumangoku",
+      "title": "Kanazawa Hyakumangoku Festival 金沢百万石まつり",
+      "region": {
+        "name": "Ishikawa",
+        "code": "jp-ishikawa"
+      },
+      "latitude": 36.564,
+      "longitude": 136.659,
+      "venue": "가나자와역~가나자와성 일대",
+      "address": "1-1 Kinoshinbo-machi, Kanazawa-shi, Ishikawa-ken",
+      "category": "festival",
+      "officialUrl": "https://www.japan.travel/en/spot/237/",
+      "usualMonths": [
+        6,
+        6
+      ],
+      "description": "가가번 시조 마에다 도시이에의 입성을 재현하는 무사 행렬이 가나자와역에서 가나자와성까지 행진하는 축제입니다. 매년 6월 첫째 주말에 열립니다."
+    },
+    {
+      "id": "jp-atsuta-festival",
+      "title": "Atsuta Festival 熱田まつり",
+      "region": {
+        "name": "Aichi",
+        "code": "jp-aichi"
+      },
+      "latitude": 35.128,
+      "longitude": 136.909,
+      "venue": "아쓰타 신궁",
+      "address": "1-1-1 Jingu, Atsuta-ku, Nagoya-shi, Aichi-ken",
+      "category": "festival",
+      "officialUrl": "https://www.japan.travel/en/spot/1232/",
+      "usualMonths": [
+        6,
+        6
+      ],
+      "description": "나고야 아쓰타 신궁에서 열리는 연례 대제(상무제)로, 신궁 안팎이 참배객과 노점으로 붐빕니다. 매년 6월 5일에 열립니다."
+    },
+    {
+      "id": "jp-tenjin-matsuri",
+      "title": "Tenjin Matsuri 天神祭",
+      "region": {
+        "name": "Osaka",
+        "code": "jp-osaka"
+      },
+      "latitude": 34.696,
+      "longitude": 135.5124,
+      "venue": "오사카 텐만구와 오카와 강 일대",
+      "address": "大阪市北区天神橋2-1-8 大阪天満宮 周辺",
+      "category": "festival",
+      "officialUrl": "https://osaka-info.jp/en/event/osakatenmangu-tenjinsai/",
+      "usualMonths": [
+        6,
+        7
+      ],
+      "description": "오사카 텐만구의 여름 축제로 약 한 달간 행사가 이어지며, 7월 24일 요미야(호코나가시 의식)와 25일 본 축제로 절정을 이룹니다."
+    },
+    {
+      "id": "jp-hachinohe-sansha-taisai",
+      "title": "Hachinohe Sansha Taisai 八戸三社大祭",
+      "region": {
+        "name": "Aomori",
+        "code": "jp-aomori"
+      },
+      "latitude": 40.5124,
+      "longitude": 141.4886,
+      "venue": "하치노헤시 중심가",
+      "address": "Hachinohe-shi, Aomori-ken",
+      "category": "festival",
+      "officialUrl": "https://www.japan.travel/en/japans-local-treasures/hachinohe-sansha-taisai-2020/",
+      "usualMonths": [
+        7,
+        8
+      ],
+      "description": "세 신사의 신령을 모신 행렬과 화려한 대형 수레가 북·피리 소리와 함께 시내를 누비는 하치노헤의 여름 축제입니다. 매년 7월 31일부터 8월 4일까지 열립니다."
+    },
+    {
+      "id": "jp-sawara-summer-festival",
+      "title": "Sawara Grand Festival (Summer) 佐原の大祭 夏祭り",
+      "region": {
+        "name": "Chiba",
+        "code": "jp-chiba"
+      },
+      "latitude": 35.893,
+      "longitude": 140.5,
+      "venue": "가토리시 사와라 옛 거리 (혼주쿠)",
+      "address": "1903-1 I, Sawara, Katori-shi, Chiba-ken",
+      "category": "festival",
+      "officialUrl": "https://www.japan.travel/en/japans-local-treasures/experience-sawara-grand-festival-2024/",
+      "usualMonths": [
+        7,
+        7
+      ],
+      "description": "장식 수레들이 옛 상가 거리를 누비는 사와라 대제의 여름 축제입니다. 7월 10일 이후 첫 주말을 포함한 사흘간 열립니다."
+    },
+    {
+      "id": "jp-sumidagawa-fireworks",
+      "title": "Sumidagawa Fireworks Festival 隅田川花火大会",
+      "region": {
+        "name": "Tokyo",
+        "code": "jp-tokyo"
+      },
+      "latitude": 35.716,
+      "longitude": 139.802,
+      "venue": "스미다강 강변 (아사쿠사 일대)",
+      "address": "Sumida-ku, Tokyo",
+      "category": "festival",
+      "officialUrl": "https://www.japan.travel/en/spot/385/",
+      "usualMonths": [
+        7,
+        7
+      ],
+      "description": "스미다강 위로 수많은 불꽃이 쏘아 올려지는 도쿄의 대표 여름 불꽃놀이입니다. 매년 7월 마지막 토요일에 열립니다."
+    },
+    {
+      "id": "jp-gujo-odori",
+      "title": "Gujo Odori 郡上おどり",
+      "region": {
+        "name": "Gifu",
+        "code": "jp-gifu"
+      },
+      "latitude": 35.748,
+      "longitude": 136.964,
+      "venue": "군조하치만 시가지 일대",
+      "address": "520-1 Hachiman-cho Shimadani, Gujo-shi, Gifu-ken",
+      "category": "festival",
+      "officialUrl": "https://www.japan.travel/en/spot/156/",
+      "usualMonths": [
+        7,
+        9
+      ],
+      "description": "옛 성곽 마을 군조하치만에서 7월부터 9월까지 약 30일 밤 동안 누구나 함께 추는 봉오도리 축제입니다. 8월 중순 오봉 무렵에는 밤새 춤이 이어집니다."
+    },
+    {
+      "id": "jp-owari-tsushima-tenno",
+      "title": "Owari Tsushima Tenno Festival 尾張津島天王祭",
+      "region": {
+        "name": "Aichi",
+        "code": "jp-aichi"
+      },
+      "latitude": 35.1785,
+      "longitude": 136.731,
+      "venue": "쓰시마 덴노강 공원",
+      "address": "Shinmei-cho 1, Tsushima-shi, Aichi-ken",
+      "category": "festival",
+      "officialUrl": "https://www.japan.travel/en/spot/145/",
+      "usualMonths": [
+        7,
+        7
+      ],
+      "description": "등롱으로 장식한 배들이 덴노강 위를 떠가는 쓰시마의 여름 강 축제입니다. 매년 7월 마지막 주말에 열립니다."
+    },
+    {
+      "id": "jp-toyohashi-gion",
+      "title": "Toyohashi Gion Festival 豊橋祇園祭",
+      "region": {
+        "name": "Aichi",
+        "code": "jp-aichi"
+      },
+      "latitude": 34.7685,
+      "longitude": 137.388,
+      "venue": "요시다 신사·도요강 강변",
+      "address": "2 Sekiya-cho, Toyohashi-shi, Aichi-ken",
+      "category": "festival",
+      "officialUrl": "https://www.japan.travel/en/spot/128/",
+      "usualMonths": [
+        7,
+        7
+      ],
+      "description": "요시다 신사에서 손으로 드는 대나무 통 불꽃 데즈쓰를 터뜨리고 도요강변에서 불꽃놀이가 이어지는 도요하시의 여름 축제입니다. 매년 7월 셋째 금·토·일요일에 열립니다."
+    },
+    {
+      "id": "jp-gion-matsuri",
+      "title": "Gion Matsuri 祇園祭",
+      "region": {
+        "name": "Kyoto",
+        "code": "jp-kyoto"
+      },
+      "latitude": 35.0037,
+      "longitude": 135.7785,
+      "venue": "야사카 신사와 시조·가와라마치·오이케 거리 일대",
+      "address": "京都市東山区祇園町北側625 八坂神社 周辺",
+      "category": "festival",
+      "officialUrl": "https://kyoto.travel/en/season_festivals/gion_matsuri.html",
+      "usualMonths": [
+        7,
+        7
+      ],
+      "description": "7월 한 달 동안 이어지는 야사카 신사의 여름 축제입니다. 7월 17일과 24일에 거대한 야마보코 수레가 시내를 행진하고, 그 전 며칠 밤에는 요이야마 행사가 열립니다."
+    },
+    {
+      "id": "jp-nachi-fire-festival",
+      "title": "Nachi Fire Festival 那智の扇祭り",
+      "region": {
+        "name": "Wakayama",
+        "code": "jp-wakayama"
+      },
+      "latitude": 33.6747,
+      "longitude": 135.8878,
+      "venue": "구마노 나치 다이샤와 나치 폭포",
+      "address": "和歌山県東牟婁郡那智勝浦町那智山1 熊野那智大社",
+      "category": "festival",
+      "officialUrl": "https://visitwakayama.jp/en/events/detail_79.html",
+      "usualMonths": [
+        7,
+        7
+      ],
+      "description": "매년 7월 14일 구마노 나치 다이샤에서 나치 폭포까지 큰 횃불을 든 행렬이 내려가며 길을 정화하는 불 축제입니다."
+    },
+    {
+      "id": "jp-uwajima-ushioni",
+      "title": "Uwajima Ushioni Festival うわじま牛鬼まつり",
+      "region": {
+        "name": "Ehime",
+        "code": "jp-ehime"
+      },
+      "latitude": 33.2205,
+      "longitude": 132.565,
+      "venue": "와레이 신사와 스카강 일대",
+      "address": "愛媛県宇和島市 和霊神社 周辺",
+      "category": "festival",
+      "officialUrl": "https://shikoku-tourism.com/en/see-and-do/13023",
+      "usualMonths": [
+        7,
+        7
+      ],
+      "description": "7월 하순 사흘간 열리며, 소 몸통에 도깨비 얼굴을 한 거대한 우시오니 수레 행렬과 춤, 불꽃놀이가 이어집니다."
+    },
+    {
+      "id": "jp-hakata-gion-yamakasa",
+      "title": "Hakata Gion Yamakasa 博多祇園山笠",
+      "region": {
+        "name": "Fukuoka",
+        "code": "jp-fukuoka"
+      },
+      "latitude": 33.593,
+      "longitude": 130.4105,
+      "venue": "구시다 신사와 하카타 시내",
+      "address": "福岡市博多区上川端町1-41 櫛田神社",
+      "category": "festival",
+      "officialUrl": "https://www.crossroadfukuoka.jp/en/event/11429",
+      "usualMonths": [
+        7,
+        7
+      ],
+      "description": "매년 7월 1~15일 열리며, 장식 야마카사가 시내에 전시되고 15일 새벽 4시 59분 가마를 메고 달리는 오이야마로 절정을 이룹니다."
+    },
+    {
+      "id": "jp-kokura-gion-daiko",
+      "title": "Kokura Gion Daiko 小倉祇園太鼓",
+      "region": {
+        "name": "Fukuoka",
+        "code": "jp-fukuoka"
+      },
+      "latitude": 33.8846,
+      "longitude": 130.8742,
+      "venue": "고쿠라성 주변 (오테몬 광장)",
+      "address": "北九州市小倉北区 小倉城 周辺",
+      "category": "festival",
+      "officialUrl": "https://www.crossroadfukuoka.jp/en/event/13137",
+      "usualMonths": [
+        7,
+        7
+      ],
+      "description": "매년 7월 셋째 토요일 전후 사흘간 북을 실은 수레를 치며 고쿠라 거리를 도는 400년 역사의 북 축제로, 오테몬 광장에서 경연이 열립니다."
+    },
+    {
+      "id": "jp-omuta-daijayama",
+      "title": "Omuta Daijayama Festival おおむた大蛇山まつり",
+      "region": {
+        "name": "Fukuoka",
+        "code": "jp-fukuoka"
+      },
+      "latitude": 33.03,
+      "longitude": 130.445,
+      "venue": "다이쇼마치 오마쓰리 광장 일대",
+      "address": "福岡県大牟田市 大正町 周辺",
+      "category": "festival",
+      "officialUrl": "https://www.crossroadfukuoka.jp/en/event/13542",
+      "usualMonths": [
+        7,
+        7
+      ],
+      "description": "7월 오무타에서 열리며, 불꽃을 내뿜는 큰 뱀 수레 다이자야마가 거리를 행진하고 불꽃놀이와 총춤이 이어집니다."
+    },
+    {
+      "id": "jp-aomori-nebuta",
+      "title": "Aomori Nebuta Festival 青森ねぶた祭",
+      "region": {
+        "name": "Aomori",
+        "code": "jp-aomori"
+      },
+      "latitude": 40.8255,
+      "longitude": 140.739,
+      "venue": "아오모리시 중심가 (와랏세 일대)",
+      "address": "1-1 Yanakawa, Aomori-shi, Aomori-ken",
+      "category": "festival",
+      "officialUrl": "https://www.japan.travel/en/spot/465/",
+      "usualMonths": [
+        8,
+        8
+      ],
+      "description": "무사와 신화를 그린 거대한 등롱 수레 네부타가 시내를 행진하고, 하네토 무용수들이 함께 뛰며 춤추는 아오모리의 여름 축제입니다. 매년 8월 2일부터 7일까지 열립니다."
+    },
+    {
+      "id": "jp-hirosaki-neputa",
+      "title": "Hirosaki Neputa Festival 弘前ねぷたまつり",
+      "region": {
+        "name": "Aomori",
+        "code": "jp-aomori"
+      },
+      "latitude": 40.604,
+      "longitude": 140.469,
+      "venue": "히로사키성 주변 거리",
+      "address": "Hirosaki-shi, Aomori-ken",
+      "category": "festival",
+      "officialUrl": "https://www.japan.travel/en/spot/457/",
+      "usualMonths": [
+        8,
+        8
+      ],
+      "description": "부채 모양 등롱 수레 네푸타가 히로사키성 주변 거리를 행진하는 여름 축제입니다. 보통 8월 초에 열립니다."
+    },
+    {
+      "id": "jp-morioka-sansa-odori",
+      "title": "Morioka Sansa Odori 盛岡さんさ踊り",
+      "region": {
+        "name": "Iwate",
+        "code": "jp-iwate"
+      },
+      "latitude": 39.7015,
+      "longitude": 141.1485,
+      "venue": "모리오카 주오도리",
+      "address": "Chuodori, Morioka-shi, Iwate-ken",
+      "category": "festival",
+      "officialUrl": "https://www.japan.travel/en/spot/489/",
+      "usualMonths": [
+        8,
+        8
+      ],
+      "description": "수많은 북 연주자와 무용수가 주오도리를 행진하며 산사 춤을 추는 모리오카의 여름 축제입니다. 매년 8월 1일부터 4일까지 저녁에 열립니다."
+    },
+    {
+      "id": "jp-sendai-tanabata",
+      "title": "Sendai Tanabata Festival 仙台七夕まつり",
+      "region": {
+        "name": "Miyagi",
+        "code": "jp-miyagi"
+      },
+      "latitude": 38.2605,
+      "longitude": 140.875,
+      "venue": "센다이 중심 상점가 아케이드",
+      "address": "1-10-10 Chuo, Aoba-ku, Sendai-shi, Miyagi-ken",
+      "category": "festival",
+      "officialUrl": "https://www.japan.travel/en/spot/423/",
+      "usualMonths": [
+        8,
+        8
+      ],
+      "description": "상점가 아케이드마다 화려한 대나무 칠석 장식이 걸리는 센다이의 대표 여름 축제입니다. 매년 8월 6일부터 8일까지 열립니다."
+    },
+    {
+      "id": "jp-akita-kanto",
+      "title": "Akita Kanto Festival 秋田竿燈まつり",
+      "region": {
+        "name": "Akita",
+        "code": "jp-akita"
+      },
+      "latitude": 39.7205,
+      "longitude": 140.1195,
+      "venue": "간토오도리 거리",
+      "address": "Kanto-odori, Akita-shi, Akita-ken",
+      "category": "festival",
+      "officialUrl": "https://www.japan.travel/en/spot/1829/",
+      "usualMonths": [
+        8,
+        8
+      ],
+      "description": "수십 개의 등롱을 매단 긴 장대 간토를 이마·어깨·허리에 올려 균형을 잡는 묘기를 펼치는 아키타의 여름 축제입니다. 매년 8월 초에 열립니다."
+    },
+    {
+      "id": "jp-omagari-fireworks",
+      "title": "Omagari Fireworks 大曲の花火",
+      "region": {
+        "name": "Akita",
+        "code": "jp-akita"
+      },
+      "latitude": 39.456,
+      "longitude": 140.471,
+      "venue": "오마가리 오모노강 강변",
+      "address": "Shimotateno, Daisen-shi, Akita-ken",
+      "category": "festival",
+      "officialUrl": "https://www.japan.travel/en/spot/500/",
+      "usualMonths": [
+        8,
+        8
+      ],
+      "description": "전국의 불꽃 장인들이 기량을 겨루는 일본 3대 불꽃놀이 경연 대회입니다. 매년 8월 말 다이센시 오마가리에서 열립니다."
+    },
+    {
+      "id": "jp-yamagata-hanagasa",
+      "title": "Yamagata Hanagasa Festival 山形花笠まつり",
+      "region": {
+        "name": "Yamagata",
+        "code": "jp-yamagata"
+      },
+      "latitude": 38.2545,
+      "longitude": 140.3395,
+      "venue": "야마가타 시내 (도카마치~분쇼칸)",
+      "address": "1-7 Hon-cho, Yamagata-shi, Yamagata-ken",
+      "category": "festival",
+      "officialUrl": "https://www.japan.travel/en/spot/476/",
+      "usualMonths": [
+        8,
+        8
+      ],
+      "description": "꽃 장식 삿갓 하나가사를 든 무용수들이 구호에 맞춰 시내를 행진하며 춤추는 축제입니다. 매년 8월 5일부터 7일까지 열립니다."
+    },
+    {
+      "id": "jp-kiryu-yagibushi",
+      "title": "Kiryu Yagibushi Festival 桐生八木節まつり",
+      "region": {
+        "name": "Gunma",
+        "code": "jp-gunma"
+      },
+      "latitude": 36.4125,
+      "longitude": 139.3345,
+      "venue": "기류 혼초도리 일대",
+      "address": "Honcho-dori, Kiryu-shi, Gunma-ken",
+      "category": "festival",
+      "officialUrl": "https://www.japan.travel/en/spot/306/",
+      "usualMonths": [
+        8,
+        8
+      ],
+      "description": "시내 곳곳에 세운 망루를 둘러싸고 야기부시 가락에 맞춰 모두가 원을 그리며 춤추는 기류의 여름 축제입니다. 매년 8월 첫째 금·토·일요일에 열립니다."
+    },
+    {
+      "id": "jp-asakusa-samba-carnival",
+      "title": "Asakusa Samba Carnival 浅草サンバカーニバル",
+      "region": {
+        "name": "Tokyo",
+        "code": "jp-tokyo"
+      },
+      "latitude": 35.712,
+      "longitude": 139.7965,
+      "venue": "아사쿠사 우마미치도리 일대",
+      "address": "Asakusa, Taito City, Tokyo",
+      "category": "festival",
+      "officialUrl": "https://www.gotokyo.org/en/spot/ev028/index.html",
+      "usualMonths": [
+        8,
+        8
+      ],
+      "description": "화려한 의상의 삼바 팀들이 아사쿠사 거리를 행진하며 퍼레이드 경연을 벌이는 축제입니다. 관람은 무료입니다."
+    },
+    {
+      "id": "jp-nagaoka-fireworks",
+      "title": "Nagaoka Fireworks Festival 長岡まつり大花火大会",
+      "region": {
+        "name": "Niigata",
+        "code": "jp-niigata"
+      },
+      "latitude": 37.444,
+      "longitude": 138.838,
+      "venue": "시나노강 강변 (오테대교 부근)",
+      "address": "Okamuramachi, Nagaoka-shi, Niigata-ken",
+      "category": "festival",
+      "officialUrl": "https://www.japan.travel/en/spot/256/",
+      "usualMonths": [
+        8,
+        8
+      ],
+      "description": "시나노강 위로 초대형 불꽃과 피닉스 불꽃이 펼쳐지는 일본 3대 불꽃놀이 중 하나입니다. 매년 8월 2일과 3일에 열립니다."
+    },
+    {
+      "id": "jp-nippon-domannaka",
+      "title": "Nippon Domannaka Festival にっぽんど真ん中祭り",
+      "region": {
+        "name": "Aichi",
+        "code": "jp-aichi"
+      },
+      "latitude": 35.172,
+      "longitude": 136.909,
+      "venue": "히사야오도리 공원 등 나고야 시내 20여 곳",
+      "address": "3 Chome Marunouchi, Naka-ku, Nagoya-shi, Aichi-ken",
+      "category": "festival",
+      "officialUrl": "https://www.japan.travel/en/spot/2030/",
+      "usualMonths": [
+        8,
+        8
+      ],
+      "description": "전국에서 모인 팀들이 나고야 시내 곳곳에서 군무를 겨루는 대규모 춤 축제입니다. 매년 8월 말 나흘간 열립니다."
+    },
+    {
+      "id": "jp-gozan-okuribi",
+      "title": "Kyoto Gozan Okuribi 京都五山送り火",
+      "region": {
+        "name": "Kyoto",
+        "code": "jp-kyoto"
+      },
+      "latitude": 35.023,
+      "longitude": 135.803,
+      "venue": "교토를 둘러싼 다섯 산 (다이몬지 등)",
+      "address": "京都市左京区 如意ヶ嶽 ほか",
+      "category": "festival",
+      "officialUrl": "https://kyoto.travel/en/travel-inspiration/gozan-okuribi-bonfire/",
+      "usualMonths": [
+        8,
+        8
+      ],
+      "description": "매년 8월 16일 밤 8시부터 교토 주변 다섯 산에 '大' 자와 배·도리이 모양의 불을 차례로 밝혀 조상의 영혼을 배웅하는 행사입니다."
+    },
+    {
+      "id": "jp-nara-tokae",
+      "title": "Nara Tokae なら燈花会",
+      "region": {
+        "name": "Nara",
+        "code": "jp-nara"
+      },
+      "latitude": 34.6851,
+      "longitude": 135.843,
+      "venue": "나라 공원 일대 9개 회장",
+      "address": "奈良市 奈良公園 一帯",
+      "category": "festival",
+      "officialUrl": "https://narashikanko.or.jp/en/spot/detail_10194.html",
+      "usualMonths": [
+        8,
+        8
+      ],
+      "description": "8월 5일부터 14일까지 열흘 동안 저녁마다 나라 공원 곳곳에 촛불을 밝히는 빛 행사입니다. 직접 촛불 컵을 놓고 불을 켜 볼 수도 있습니다."
+    },
+    {
+      "id": "jp-kasuga-chugen-mantoro",
+      "title": "Kasuga Taisha Chugen Mantoro 春日大社中元万燈籠",
+      "region": {
+        "name": "Nara",
+        "code": "jp-nara"
+      },
+      "latitude": 34.6813,
+      "longitude": 135.8484,
+      "venue": "가스가타이샤",
+      "address": "奈良市春日野町160 春日大社",
+      "category": "festival",
+      "officialUrl": "https://narashikanko.or.jp/en/spot/detail_10262.html",
+      "usualMonths": [
+        8,
+        8
+      ],
+      "description": "매년 8월 14~15일 저녁 가스가타이샤 경내의 등롱 약 3,000개에 일제히 불을 밝히는 행사입니다."
+    },
+    {
+      "id": "jp-kumano-fireworks",
+      "title": "Kumano Fireworks Festival 熊野大花火大会",
+      "region": {
+        "name": "Mie",
+        "code": "jp-mie"
+      },
+      "latitude": 33.888,
+      "longitude": 136.1015,
+      "venue": "시치리미하마 해안 (오니가조 일대)",
+      "address": "三重県熊野市 七里御浜海岸",
+      "category": "festival",
+      "officialUrl": "https://www.kankomie.or.jp/event/5207?wovn=en",
+      "usualMonths": [
+        8,
+        8
+      ],
+      "description": "300년 넘는 역사의 구마노 불꽃놀이로, 바다에 떨어뜨리는 불꽃과 오니가조 바위를 이용한 연출 등 약 1만 발을 쏘아 올립니다."
+    },
+    {
+      "id": "jp-tottori-shan-shan",
+      "title": "Tottori Shan Shan Festival 鳥取しゃんしゃん祭",
+      "region": {
+        "name": "Tottori",
+        "code": "jp-tottori"
+      },
+      "latitude": 35.5005,
+      "longitude": 134.2325,
+      "venue": "돗토리 시내 중심가",
+      "address": "鳥取県鳥取市 中心市街地",
+      "category": "festival",
+      "officialUrl": "https://www.torican.jp/en/festival/detail_1090.html",
+      "usualMonths": [
+        8,
+        8
+      ],
+      "description": "매년 8월 13~15일 돗토리 시내에서 방울 달린 우산을 든 약 3,000명이 함께 춤추는 여름 축제입니다."
+    },
+    {
+      "id": "jp-matsue-suigosai",
+      "title": "Matsue Suigosai 松江水郷祭",
+      "region": {
+        "name": "Shimane",
+        "code": "jp-shimane"
+      },
+      "latitude": 35.468,
+      "longitude": 133.048,
+      "venue": "신지호 호숫가 (마쓰에 시내)",
+      "address": "島根県松江市 宍道湖畔",
+      "category": "festival",
+      "officialUrl": "https://www.visit-matsue.com/calendar/august/matsue_suigosai_fireworks_festival",
+      "usualMonths": [
+        8,
+        8
+      ],
+      "description": "8월 신지호 위로 수천 발의 불꽃을 쏘아 올리는 마쓰에의 여름 축제로, 시청 무대 공연과 먹거리 노점도 함께 열립니다."
+    },
+    {
+      "id": "jp-awa-odori",
+      "title": "Awa Odori 阿波おどり",
+      "region": {
+        "name": "Tokushima",
+        "code": "jp-tokushima"
+      },
+      "latitude": 34.0727,
+      "longitude": 134.552,
+      "venue": "도쿠시마 시내 중심가",
+      "address": "徳島市南内町1-4 ほか 市内中心部",
+      "category": "festival",
+      "officialUrl": "https://www.city.tokushima.tokushima.jp/multilingual/english_portal/tourism_culture/awa_odori/awaodori.html",
+      "usualMonths": [
+        8,
+        8
+      ],
+      "description": "매년 8월 12~15일 도쿠시마 시내 거리를 춤추는 사람들이 가득 메우는 일본 대표 춤 축제입니다."
+    },
+    {
+      "id": "jp-sanuki-takamatsu-matsuri",
+      "title": "Sanuki Takamatsu Matsuri さぬき高松まつり",
+      "region": {
+        "name": "Kagawa",
+        "code": "jp-kagawa"
+      },
+      "latitude": 34.3525,
+      "longitude": 134.0475,
+      "venue": "선포트 다카마쓰·아나부키 아레나 가가와",
+      "address": "香川県高松市 サンポート高松 周辺",
+      "category": "festival",
+      "officialUrl": "https://www.city.takamatsu.kagawa.jp/kanko/takamatsumatsuri/matsurienglish.html",
+      "usualMonths": [
+        8,
+        8
+      ],
+      "description": "8월 중순 다카마쓰항에서 열리는 여름 축제로, 약 6,000발의 불꽃놀이와 단체 춤 공연이 열립니다. 불꽃은 무료로 볼 수 있는 구역이 있습니다."
+    },
+    {
+      "id": "jp-yosakoi-matsuri",
+      "title": "Yosakoi Matsuri よさこい祭り",
+      "region": {
+        "name": "Kochi",
+        "code": "jp-kochi"
+      },
+      "latitude": 33.5612,
+      "longitude": 133.538,
+      "venue": "오테스지와 고치 시내 경연장",
+      "address": "高知県高知市追手筋2丁目 ほか",
+      "category": "festival",
+      "officialUrl": "https://shikoku-tourism.com/en/see-and-do/10066",
+      "usualMonths": [
+        8,
+        8
+      ],
+      "description": "매년 8월 9~12일 수많은 팀이 고치 시내 곳곳에서 춤을 겨루는 요사코이의 본고장 축제입니다."
+    },
+    {
+      "id": "jp-yamaga-toro-matsuri",
+      "title": "Yamaga Lantern Festival 山鹿灯籠まつり",
+      "region": {
+        "name": "Kumamoto",
+        "code": "jp-kumamoto"
+      },
+      "latitude": 33.017,
+      "longitude": 130.69,
+      "venue": "오미야 신사와 야마가 시내",
+      "address": "熊本県山鹿市 大宮神社 周辺",
+      "category": "festival",
+      "officialUrl": "https://www.mlit.go.jp/tagengo-db/en/R5-00350.html",
+      "usualMonths": [
+        8,
+        8
+      ],
+      "description": "매년 8월 15~16일 열리며, 16일 밤 금빛 종이 등롱을 머리에 인 약 1,000명의 여성이 함께 춤추는 '천인 등롱 춤'이 하이라이트입니다."
+    },
+    {
+      "id": "jp-okinawa-zento-eisa",
+      "title": "Okinawa Zento Eisa Matsuri 沖縄全島エイサーまつり",
+      "region": {
+        "name": "Okinawa",
+        "code": "jp-okinawa"
+      },
+      "latitude": 26.326,
+      "longitude": 127.805,
+      "venue": "코자 운동공원 육상경기장·고야 교차로",
+      "address": "沖縄県沖縄市 コザ運動公園陸上競技場",
+      "category": "festival",
+      "officialUrl": "https://www.zentoeisa.com/en/info.html",
+      "usualMonths": [
+        8,
+        9
+      ],
+      "description": "오봉 직후 주말 오키나와시에 오키나와 각지의 에이사 단체가 모여 북과 춤을 선보이는 최대 규모의 에이사 축제입니다."
+    },
+    {
+      "id": "jp-morioka-autumn-festival",
+      "title": "Morioka Autumn Festival 盛岡秋まつり",
+      "region": {
+        "name": "Iwate",
+        "code": "jp-iwate"
+      },
+      "latitude": 39.6995,
+      "longitude": 141.1585,
+      "venue": "모리오카 시내·모리오카 하치만구",
+      "address": "13-1 Hachiman-cho, Morioka-shi, Iwate-ken",
+      "category": "festival",
+      "officialUrl": "https://www.japan.travel/en/spot/492/",
+      "usualMonths": [
+        9,
+        9
+      ],
+      "description": "장식 수레가 모리오카 거리를 행진하고 마지막 날 하치만구에서 야부사메(기마 궁술)를 펼치는 가을 축제입니다. 매년 9월 사흘간 열리며 무료로 볼 수 있습니다."
+    },
+    {
+      "id": "jp-tsurugaoka-hachimangu-reitaisai",
+      "title": "Tsurugaoka Hachimangu Reitaisai 鶴岡八幡宮例大祭",
+      "region": {
+        "name": "Kanagawa",
+        "code": "jp-kanagawa"
+      },
+      "latitude": 35.3262,
+      "longitude": 139.556,
+      "venue": "쓰루가오카 하치만구",
+      "address": "2-1-31 Yukinoshita, Kamakura-shi, Kanagawa-ken",
+      "category": "festival",
+      "officialUrl": "https://www.japan.travel/en/spot/359/",
+      "usualMonths": [
+        9,
+        9
+      ],
+      "description": "가마쿠라 쓰루가오카 하치만구의 연례 대제로, 신여 행렬과 말을 달리며 활을 쏘는 야부사메가 펼쳐집니다. 매년 9월 14일부터 16일까지 열립니다."
+    },
+    {
+      "id": "jp-owara-kaze-no-bon",
+      "title": "Owara Kaze no Bon おわら風の盆",
+      "region": {
+        "name": "Toyama",
+        "code": "jp-toyama"
+      },
+      "latitude": 36.5605,
+      "longitude": 137.137,
+      "venue": "도야마시 야쓰오 거리",
+      "address": "2898-1 Yatsuomachi Kamishin-machi, Toyama-shi, Toyama-ken",
+      "category": "festival",
+      "officialUrl": "https://www.japan.travel/en/spot/246/",
+      "usualMonths": [
+        9,
+        9
+      ],
+      "description": "삿갓을 쓴 무용수들이 민요 가락에 맞춰 야쓰오의 옛 거리를 춤추며 지나가는 축제입니다. 매년 9월 1일부터 3일까지 열립니다."
+    },
+    {
+      "id": "jp-kishiwada-danjiri",
+      "title": "Kishiwada Danjiri Matsuri 岸和田だんじり祭",
+      "region": {
+        "name": "Osaka",
+        "code": "jp-osaka"
+      },
+      "latitude": 34.4612,
+      "longitude": 135.3707,
+      "venue": "기시와다성 주변 시가지",
+      "address": "大阪府岸和田市 岸和田城 周辺",
+      "category": "festival",
+      "officialUrl": "https://www.japan.travel/en/spot/27/",
+      "usualMonths": [
+        9,
+        9
+      ],
+      "description": "보통 9월 중순 주말에 기시와다성 주변에서 열리며, 사람들이 나무 수레 단지리를 끌고 거리를 달리는 박력 있는 축제입니다."
+    },
+    {
+      "id": "jp-hakozakigu-hojoya",
+      "title": "Hakozakigu Hojoya 筥崎宮放生会",
+      "region": {
+        "name": "Fukuoka",
+        "code": "jp-fukuoka"
+      },
+      "latitude": 33.6146,
+      "longitude": 130.4232,
+      "venue": "하코자키구",
+      "address": "福岡市東区箱崎1-22-1 筥崎宮",
+      "category": "festival",
+      "officialUrl": "https://gofukuoka.jp/f-festival.html",
+      "usualMonths": [
+        9,
+        9
+      ],
+      "description": "매년 9월 12~18일 하코자키구에서 열리는 후쿠오카의 대표적인 가을 제례입니다."
+    },
+    {
+      "id": "jp-marimo-festival",
+      "title": "Marimo Festival まりも祭り",
+      "region": {
+        "name": "Hokkaido",
+        "code": "jp-hokkaido"
+      },
+      "latitude": 43.4337,
+      "longitude": 144.095,
+      "venue": "아칸코 온천 거리",
+      "address": "Akan-cho, Kushiro-shi, Hokkaido",
+      "category": "festival",
+      "officialUrl": "https://www.japan.travel/en/spot/538/",
+      "usualMonths": [
+        10,
+        10
+      ],
+      "description": "아칸호의 명물인 둥근 녹조류 마리모를 기리는 축제입니다. 매년 가을 아칸코 온천 거리에서 열립니다."
+    },
+    {
+      "id": "jp-nikko-toshogu-autumn",
+      "title": "Nikko Toshogu Grand Autumn Festival 日光東照宮秋季大祭",
+      "region": {
+        "name": "Tochigi",
+        "code": "jp-tochigi"
+      },
+      "latitude": 36.7581,
+      "longitude": 139.5989,
+      "venue": "닛코 도쇼구",
+      "address": "2301 Sannai, Nikko-shi, Tochigi-ken",
+      "category": "festival",
+      "officialUrl": "https://www.japan.travel/en/spot/297/",
+      "usualMonths": [
+        10,
+        10
+      ],
+      "description": "단풍철 닛코 도쇼구에서 열리는 가을 대제로, 옛 무사 행렬이 경내와 참배길을 행진합니다. 매년 10월 16일과 17일에 열립니다."
+    },
+    {
+      "id": "jp-kawagoe-festival",
+      "title": "Kawagoe Festival 川越氷川祭",
+      "region": {
+        "name": "Saitama",
+        "code": "jp-saitama"
+      },
+      "latitude": 35.922,
+      "longitude": 139.4835,
+      "venue": "가와고에 구라즈쿠리 거리",
+      "address": "2-11-3 Miyashita-machi, Kawagoe-shi, Saitama-ken",
+      "category": "festival",
+      "officialUrl": "https://www.japan.travel/en/spot/325/",
+      "usualMonths": [
+        10,
+        10
+      ],
+      "description": "에도 시대 분위기의 창고 거리를 장식 수레들이 누비는 가와고에의 가을 축제입니다. 매년 10월 셋째 주말에 열립니다."
+    },
+    {
+      "id": "jp-sawara-autumn-festival",
+      "title": "Sawara Grand Festival (Autumn) 佐原の大祭 秋祭り",
+      "region": {
+        "name": "Chiba",
+        "code": "jp-chiba"
+      },
+      "latitude": 35.889,
+      "longitude": 140.499,
+      "venue": "가토리시 사와라 옛 거리 (신주쿠)",
+      "address": "466 I, Sawara, Katori-shi, Chiba-ken",
+      "category": "festival",
+      "officialUrl": "https://www.japan.travel/en/japans-local-treasures/experience-sawara-grand-festival-2024/",
+      "usualMonths": [
+        10,
+        10
+      ],
+      "description": "장식 수레들이 옛 상가 거리를 누비는 사와라 대제의 가을 축제입니다. 매년 10월 둘째 주말에 열립니다."
+    },
+    {
+      "id": "jp-takayama-autumn-festival",
+      "title": "Takayama Autumn Festival 秋の高山祭",
+      "region": {
+        "name": "Gifu",
+        "code": "jp-gifu"
+      },
+      "latitude": 36.149,
+      "longitude": 137.261,
+      "venue": "사쿠라야마 하치만구와 옛 시가지",
+      "address": "178 Sakura-machi, Takayama-shi, Gifu-ken",
+      "category": "festival",
+      "officialUrl": "https://www.japan.travel/en/spot/150/",
+      "usualMonths": [
+        10,
+        10
+      ],
+      "description": "사쿠라야마 하치만구를 중심으로 화려한 장식 수레가 늘어서고 행진하는 다카야마의 가을 축제입니다. 매년 10월 9일과 10일에 열립니다."
+    },
+    {
+      "id": "jp-nagoya-festival",
+      "title": "Nagoya Festival 名古屋まつり",
+      "region": {
+        "name": "Aichi",
+        "code": "jp-aichi"
+      },
+      "latitude": 35.169,
+      "longitude": 136.908,
+      "venue": "히사야오도리 공원 등 나고야 시내",
+      "address": "Naka-ku, Nagoya-shi, Aichi-ken",
+      "category": "festival",
+      "officialUrl": "https://www.aichinow.pref.aichi.jp/j-heartland/en/nagoya/e_1.html",
+      "usualMonths": [
+        10,
+        10
+      ],
+      "description": "나고야 시내 곳곳에서 퍼레이드와 춤, 공연이 펼쳐지는 나고야의 가을 축제입니다. 매년 10월 중순에 열립니다."
+    },
+    {
+      "id": "jp-jidai-matsuri",
+      "title": "Jidai Matsuri 時代祭",
+      "region": {
+        "name": "Kyoto",
+        "code": "jp-kyoto"
+      },
+      "latitude": 35.016,
+      "longitude": 135.7824,
+      "venue": "교토 고쇼에서 헤이안 신궁까지",
+      "address": "京都市左京区岡崎西天王町97 平安神宮 ほか",
+      "category": "festival",
+      "officialUrl": "https://kyoto.travel/en/travel-inspiration/jidai-matsuri-festival/",
+      "usualMonths": [
+        10,
+        10
+      ],
+      "description": "매년 10월 22일 시대별 의상을 입은 약 2,000명의 행렬이 교토 고쇼에서 헤이안 신궁까지 걷는 축제입니다."
+    },
+    {
+      "id": "jp-nada-kenka-matsuri",
+      "title": "Nada Kenka Matsuri 灘のけんか祭り",
+      "region": {
+        "name": "Hyogo",
+        "code": "jp-hyogo"
+      },
+      "latitude": 34.7815,
+      "longitude": 134.7236,
+      "venue": "마쓰바라 하치만 신사 (히메지시 시라하마)",
+      "address": "兵庫県姫路市白浜町399 松原八幡神社",
+      "category": "festival",
+      "officialUrl": "https://www.japan.travel/en/spot/26/",
+      "usualMonths": [
+        10,
+        10
+      ],
+      "description": "매년 10월 14~15일 히메지 마쓰바라 하치만 신사에서 미코시를 서로 부딪치게 하는 '싸움 축제'입니다."
+    },
+    {
+      "id": "jp-otsu-matsuri",
+      "title": "Otsu Matsuri 大津祭",
+      "region": {
+        "name": "Shiga",
+        "code": "jp-shiga"
+      },
+      "latitude": 35.0072,
+      "longitude": 135.864,
+      "venue": "덴손 신사와 오쓰역 주변 시가지",
+      "address": "滋賀県大津市中央1-2-27 天孫神社 周辺",
+      "category": "festival",
+      "officialUrl": "https://www.japan.travel/en/spot/1061/",
+      "usualMonths": [
+        10,
+        10
+      ],
+      "description": "10월 체육의 날 연휴 무렵 오쓰역 근처 덴손 신사 주변에서 열리는 오쓰의 가을 축제입니다."
+    },
+    {
+      "id": "jp-saijo-festival",
+      "title": "Saijo Festival 西条まつり",
+      "region": {
+        "name": "Ehime",
+        "code": "jp-ehime"
+      },
+      "latitude": 33.918,
+      "longitude": 133.183,
+      "venue": "사이조 시내 네 신사 일대",
+      "address": "愛媛県西条市",
+      "category": "festival",
+      "officialUrl": "https://shikoku-tourism.com/en/see-and-do/10019",
+      "usualMonths": [
+        10,
+        10
+      ],
+      "description": "10월 중순 사이조시 네 신사의 가을 제례를 합친 축제로, 수백 대의 단지리와 미코시·다이코다이가 시내에 모입니다."
+    },
+    {
+      "id": "jp-saga-balloon-fiesta",
+      "title": "Saga International Balloon Fiesta 佐賀インターナショナルバルーンフェスタ",
+      "region": {
+        "name": "Saga",
+        "code": "jp-saga"
+      },
+      "latitude": 33.24,
+      "longitude": 130.276,
+      "venue": "가세강 하천부지",
+      "address": "佐賀市嘉瀬町大字荻野 嘉瀬川河川敷",
+      "category": "festival",
+      "officialUrl": "https://www.japan.travel/en/spot/334/",
+      "usualMonths": [
+        10,
+        11
+      ],
+      "description": "10월 말~11월 초 가세강 둔치에서 수많은 열기구가 하늘로 떠오르는 국제 열기구 대회입니다."
+    },
+    {
+      "id": "jp-nagasaki-kunchi",
+      "title": "Nagasaki Kunchi 長崎くんち",
+      "region": {
+        "name": "Nagasaki",
+        "code": "jp-nagasaki"
+      },
+      "latitude": 32.756,
+      "longitude": 129.8808,
+      "venue": "스와 신사와 나가사키 시내",
+      "address": "長崎市上西山町18-15 諏訪神社 周辺",
+      "category": "festival",
+      "officialUrl": "https://www.city.nagasaki.lg.jp/site/kodomo/66343.html",
+      "usualMonths": [
+        10,
+        10
+      ],
+      "description": "매년 10월 7~9일 열리는 스와 신사의 가을 제례로, 각 마을이 화려한 봉납 춤과 수레를 선보입니다."
+    },
+    {
+      "id": "jp-naha-great-tug-of-war",
+      "title": "Naha Great Tug-of-War 那覇大綱挽まつり",
+      "region": {
+        "name": "Okinawa",
+        "code": "jp-okinawa"
+      },
+      "latitude": 26.215,
+      "longitude": 127.679,
+      "venue": "구모지 교차로(국도 58호)·국제거리",
+      "address": "沖縄県那覇市 久茂地交差点・国際通り",
+      "category": "festival",
+      "officialUrl": "https://visitokinawajapan.com/?p=489",
+      "usualMonths": [
+        10,
+        10
+      ],
+      "description": "10월 나하에서 거대한 줄로 줄다리기를 벌이는 축제로, 국제거리 전통 예능 퍼레이드와 깃발 행렬도 열립니다. 무료입니다."
+    },
+    {
+      "id": "jp-tsuchiura-fireworks",
+      "title": "Tsuchiura All Japan Fireworks Competition 土浦全国花火競技大会",
+      "region": {
+        "name": "Ibaraki",
+        "code": "jp-ibaraki"
+      },
+      "latitude": 36.0865,
+      "longitude": 140.176,
+      "venue": "사쿠라강 둑 (가쿠엔대교 부근)",
+      "address": "Sakuragawa embankment, Tsuchiura-shi, Ibaraki-ken",
+      "category": "festival",
+      "officialUrl": "https://www.japan.travel/en/japans-local-treasures/tsuchiura-all-japan-fireworks-competition-2022/",
+      "usualMonths": [
+        11,
+        11
+      ],
+      "description": "전국의 불꽃 장인들이 실력을 겨루는 일본 3대 불꽃놀이 경연 대회 중 하나입니다. 매년 11월 초 저녁에 약 두 시간 반 동안 열립니다."
+    },
+    {
+      "id": "jp-karatsu-kunchi",
+      "title": "Karatsu Kunchi 唐津くんち",
+      "region": {
+        "name": "Saga",
+        "code": "jp-saga"
+      },
+      "latitude": 33.45,
+      "longitude": 129.97,
+      "venue": "가라쓰 신사와 니시노하마 오타비쇼",
+      "address": "佐賀県唐津市 唐津神社 周辺",
+      "category": "festival",
+      "officialUrl": "https://karatsu-kankou.jp/en/feature/karatsukunchi",
+      "usualMonths": [
+        11,
+        11
+      ],
+      "description": "매년 11월 2~4일 14대의 거대한 히키야마 수레가 가라쓰 시내를 끌려 다니는 가라쓰 신사의 가을 축제입니다."
+    },
+    {
+      "id": "jp-takachiho-yokagura",
+      "title": "Takachiho Yokagura Festival 高千穂の夜神楽",
+      "region": {
+        "name": "Miyazaki",
+        "code": "jp-miyazaki"
+      },
+      "latitude": 32.711,
+      "longitude": 131.306,
+      "venue": "다카치호 신사와 마을 신사들",
+      "address": "宮崎県西臼杵郡高千穂町三田井1037 高千穂神社",
+      "category": "festival",
+      "officialUrl": "https://www.japan.travel/en/spot/504/",
+      "usualMonths": [
+        11,
+        2
+      ],
+      "description": "11월 중순부터 2월 초까지 다카치호 마을 신사들에서 밤새 가구라를 추며, 11월 22~23일이 본 축제입니다. 다카치호 신사에서는 매일 밤 짧은 공연(1,000엔)도 볼 수 있습니다."
+    },
+    {
+      "id": "jp-ohara-matsuri",
+      "title": "Ohara Matsuri おはら祭",
+      "region": {
+        "name": "Kagoshima",
+        "code": "jp-kagoshima"
+      },
+      "latitude": 31.5905,
+      "longitude": 130.555,
+      "venue": "덴몬칸 일대",
+      "address": "鹿児島市 天文館 周辺",
+      "category": "festival",
+      "officialUrl": "https://www.pref.kagoshima.jp/af09/kyoiku-bunka/kokusai/koryu/documents/49050_20251226115710-1.pdf",
+      "usualMonths": [
+        11,
+        11
+      ],
+      "description": "매년 11월 2~3일 가고시마 덴몬칸 거리에서 총춤과 오고조 북 공연이 열리는 축제로, 2일은 밤 축제, 3일은 본 축제입니다."
+    },
+    {
+      "id": "jp-sendai-pageant-of-starlight",
+      "title": "SENDAI Pageant of Starlight SENDAI光のページェント",
+      "region": {
+        "name": "Miyagi",
+        "code": "jp-miyagi"
+      },
+      "latitude": 38.2665,
+      "longitude": 140.87,
+      "venue": "조젠지도리 거리",
+      "address": "Jozenji-dori, Aoba-ku, Sendai-shi, Miyagi-ken",
+      "category": "festival",
+      "officialUrl": "https://www.japan.travel/en/spot/1777/",
+      "usualMonths": [
+        12,
+        12
+      ],
+      "description": "조젠지도리의 느티나무 가로수에 수십만 개의 전구를 밝히는 센다이의 겨울 일루미네이션입니다. 매년 12월에 열립니다."
+    },
+    {
+      "id": "jp-chichibu-night-festival",
+      "title": "Chichibu Night Festival 秩父夜祭",
+      "region": {
+        "name": "Saitama",
+        "code": "jp-saitama"
+      },
+      "latitude": 35.9978,
+      "longitude": 139.0855,
+      "venue": "지치부 시내 (지치부 신사 일대)",
+      "address": "1-3 Banba-machi, Chichibu-shi, Saitama-ken",
+      "category": "festival",
+      "officialUrl": "https://www.japan.travel/en/spot/330/",
+      "usualMonths": [
+        12,
+        12
+      ],
+      "description": "등불을 밝힌 화려한 수레가 겨울밤 거리를 끌려 다니고 불꽃놀이가 하늘을 수놓는 일본 3대 수레 축제 중 하나입니다. 매년 12월 2일과 3일에 열립니다."
+    },
+    {
+      "id": "jp-kasuga-wakamiya-onmatsuri",
+      "title": "Kasuga Wakamiya Onmatsuri 春日若宮おん祭",
+      "region": {
+        "name": "Nara",
+        "code": "jp-nara"
+      },
+      "latitude": 34.6795,
+      "longitude": 135.8501,
+      "venue": "가스가타이샤 와카미야 신사와 나라 시내",
+      "address": "奈良市春日野町160 春日大社 若宮",
+      "category": "festival",
+      "officialUrl": "https://narashikanko.or.jp/en/spot/detail_10230.html",
+      "usualMonths": [
+        12,
+        12
+      ],
+      "description": "1136년부터 이어진 가스가타이샤 와카미야 신사의 제례로 매년 12월 15~18일에 열립니다. 17일 정오에는 헤이안~에도 시대 의상의 행렬이 시내를 걷습니다."
+    }
+  ]
+}

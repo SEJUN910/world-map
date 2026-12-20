@@ -10,7 +10,7 @@ const { churchLayerKind, nearestChurches, NEARBY_CHURCH_KM } = await import(comp
 
 test("festival maps show named churches in church map countries, dots in dot countries, none elsewhere", () => {
   for (const code of ["kr", "tw", "fr"]) assert.equal(churchLayerKind(code), "full");
-  assert.equal(churchLayerKind("ph"), "dots");
+  for (const code of ["ph", "jp"]) assert.equal(churchLayerKind(code), "dots");
   for (const code of ["us", "th", "hk", "xx"]) assert.equal(churchLayerKind(code), null);
 });
 

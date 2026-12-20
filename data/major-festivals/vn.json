@@ -1,0 +1,659 @@
+{
+  "country": "vn",
+  "note": "대표 축제 목록 (.omc/plans/major-festivals.md). 베트남 34개 성·중앙직할시 (2025년 통합 기준). 시기·장소는 베트남 관광청(VNAT)과 성·시 정부 페이지에서 확인했다. 음력 축제의 날짜는 계산하지 않고 보통 열리는 달만 적었다. 좌표는 행사장 기준의 대략적인 위치다.",
+  "festivals": [
+    {
+      "id": "vn-lang-son-peach-blossom-festival",
+      "title": "Lang Son Peach Blossom Festival Lễ hội Hoa Đào Xứ Lạng",
+      "region": {
+        "name": "Lang Son",
+        "code": "vn-lang-son"
+      },
+      "latitude": 21.853,
+      "longitude": 106.761,
+      "venue": "랑선 성 일대",
+      "address": "Lạng Sơn",
+      "category": "festival",
+      "officialUrl": "https://vietnam.travel/things-to-do/festival-event/opening-ceremony-lang-son-peach-blossom-festival-2026/",
+      "usualMonths": [
+        1,
+        3
+      ],
+      "description": "랑선의 봄을 알리는 복숭아꽃 축제. 1월부터 3월 중순까지 개막 공연과 문화·체육·관광 행사가 이어집니다."
+    },
+    {
+      "id": "vn-muong-phang-cherry-blossom-festival",
+      "title": "Muong Phang Cherry Blossom Festival Lễ hội Hoa Anh Đào Mường Phăng",
+      "region": {
+        "name": "Dien Bien",
+        "code": "vn-dien-bien"
+      },
+      "latitude": 21.442,
+      "longitude": 103.15,
+      "venue": "므엉팡 승리 기념공원과 꽃섬",
+      "address": "Xã Mường Phăng, Điện Biên",
+      "category": "festival",
+      "officialUrl": "https://vietnam.travel/things-to-do/festival-event/muong-phang-cherry-blossom-festival/",
+      "usualMonths": [
+        1,
+        1
+      ],
+      "description": "므엉팡 숲에 벚꽃이 피는 1월에 열리는 봄꽃 축제. 공연과 소수민족 문화 공간, 전통 민속놀이를 즐길 수 있습니다."
+    },
+    {
+      "id": "vn-da-lat-mai-anh-dao-festival",
+      "title": "Da Lat Mai Anh Dao Festival Lễ hội Mai Anh Đào Đà Lạt",
+      "region": {
+        "name": "Lam Dong",
+        "code": "vn-lam-dong"
+      },
+      "latitude": 11.944,
+      "longitude": 108.44,
+      "venue": "달랏 시내(쑤언흐엉 호수 일대)",
+      "address": "Đà Lạt, Lâm Đồng",
+      "category": "festival",
+      "officialUrl": "https://vietnam.travel/things-to-do/festival-event/da-lat-mai-anh-dao-flower-festival-2026/",
+      "usualMonths": [
+        1,
+        2
+      ],
+      "description": "달랏의 봄을 상징하는 분홍빛 마이아인다오(벚꽃)를 주제로 한 축제. 1월 중순부터 2월 중순까지 열립니다."
+    },
+    {
+      "id": "vn-lim-festival",
+      "title": "Lim Festival Hội Lim",
+      "region": {
+        "name": "Bac Ninh",
+        "code": "vn-bac-ninh"
+      },
+      "latitude": 21.145,
+      "longitude": 106.0185,
+      "venue": "림 언덕과 림 사원 일대",
+      "address": "Đồi Lim, Tiên Du, Bắc Ninh",
+      "category": "festival",
+      "officialUrl": "https://vietnamtourism.vn/en/index.php/tourism/items/556",
+      "usualMonths": [
+        2,
+        2
+      ],
+      "description": "꽌호 민요의 시조를 기리는 박닌의 대표 봄 축제. 음력 1월 13일 무렵 림 사원 일대에서 꽌호 노래 공연과 베 짜기 겨루기, 전통 의례가 열립니다."
+    },
+    {
+      "id": "vn-co-loa-festival",
+      "title": "Co Loa Festival Lễ hội Cổ Loa",
+      "region": {
+        "name": "Ha Noi",
+        "code": "vn-ha-noi"
+      },
+      "latitude": 21.1153,
+      "longitude": 105.8725,
+      "venue": "꼬로아 성 트엉 사원",
+      "address": "Cổ Loa, Đông Anh, Hà Nội",
+      "category": "festival",
+      "officialUrl": "https://vietnamtourism.vn/en/index.php/tourism/items/551",
+      "usualMonths": [
+        2,
+        2
+      ],
+      "description": "안즈엉브엉 왕을 기리는 꼬로아 옛 성터의 정월 축제. 음력 1월 6~16일 주변 마을의 행렬과 제례, 민속놀이와 전통 공연이 열립니다."
+    },
+    {
+      "id": "vn-huong-pagoda-festival",
+      "title": "Huong Pagoda Festival Lễ hội Chùa Hương",
+      "region": {
+        "name": "Ha Noi",
+        "code": "vn-ha-noi"
+      },
+      "latitude": 20.6185,
+      "longitude": 105.7465,
+      "venue": "흐엉 사원(티엔쭈 사원·흐엉띡 동굴)",
+      "address": "Hương Sơn, Mỹ Đức, Hà Nội",
+      "category": "festival",
+      "officialUrl": "https://vietnamtourism.vn/en/index.php/tourism/items/545",
+      "usualMonths": [
+        2,
+        4
+      ],
+      "description": "하노이 남서쪽 석회암 산속 사원과 동굴을 순례하는 베트남 최대의 불교 순례 축제. 음력 1월 6일부터 3월 15일까지 이어지며 배를 타고 사원으로 향합니다."
+    },
+    {
+      "id": "vn-yen-tu-festival",
+      "title": "Yen Tu Festival Lễ hội Xuân Yên Tử",
+      "region": {
+        "name": "Quang Ninh",
+        "code": "vn-quang-ninh"
+      },
+      "latitude": 21.1555,
+      "longitude": 106.717,
+      "venue": "옌뚜 산 사원군(동 사원)",
+      "address": "Yên Tử, Quảng Ninh",
+      "category": "festival",
+      "officialUrl": "https://vietnam.travel/things-to-do/festival-event/yen-tu-festival",
+      "usualMonths": [
+        2,
+        4
+      ],
+      "description": "베트남 선불교 쭉럼파의 발상지 옌뚜 산을 순례하는 봄 축제. 음력 정월 초하루부터 3월 말까지 이어지며 산 정상 동 사원까지 오르는 행렬과 의식이 열립니다."
+    },
+    {
+      "id": "vn-thu-dau-mot-ba-pagoda-festival",
+      "title": "Ba Pagoda Festival Lễ hội Chùa Bà Thiên Hậu Thủ Dầu Một",
+      "region": {
+        "name": "Ho Chi Minh City",
+        "code": "vn-ho-chi-minh-city"
+      },
+      "latitude": 10.98,
+      "longitude": 106.652,
+      "venue": "투저우못 바 사원(티엔허우 사원)",
+      "address": "Chùa Bà, Thủ Dầu Một, TP. Hồ Chí Minh",
+      "category": "festival",
+      "officialUrl": "https://vietnamtourism.vn/en/index.php/tourism/items/567",
+      "usualMonths": [
+        2,
+        3
+      ],
+      "description": "화교 공동체가 음력 1월 15일에 여는 바 사원 축제. 등 경매와 사자춤 경연, 가마 행렬이 거리를 지납니다."
+    },
+    {
+      "id": "vn-ba-den-mountain-festival",
+      "title": "Ba Den Mountain Festival Lễ hội Núi Bà Đen",
+      "region": {
+        "name": "Tay Ninh",
+        "code": "vn-tay-ninh"
+      },
+      "latitude": 11.364,
+      "longitude": 106.152,
+      "venue": "바덴 산",
+      "address": "Núi Bà Đen, Tây Ninh",
+      "category": "festival",
+      "officialUrl": "https://vietnamtourism.vn/en/index.php/tourism/items/570",
+      "usualMonths": [
+        2,
+        3
+      ],
+      "description": "남부 최고봉 바덴 산의 성모를 기리는 순례 축제. 음력 1월 18~19일 봄 축제에 많은 순례객과 여행객이 산을 찾습니다."
+    },
+    {
+      "id": "vn-phu-day-festival",
+      "title": "Phu Day Festival Lễ hội Phủ Dày",
+      "region": {
+        "name": "Ninh Binh",
+        "code": "vn-ninh-binh"
+      },
+      "latitude": 20.365,
+      "longitude": 106.095,
+      "venue": "푸자이 사당",
+      "address": "Kim Thái, Vụ Bản, Ninh Bình",
+      "category": "festival",
+      "officialUrl": "https://vietnamtourism.vn/en/index.php/tourism/items/558",
+      "usualMonths": [
+        3,
+        4
+      ],
+      "description": "성모 리에우하인 공주를 기리는 모신 신앙 축제. 음력 3월 1~10일 행렬과 허우동(신내림) 의식, 전통 공연과 장터가 열립니다."
+    },
+    {
+      "id": "vn-dien-bien-ban-flower-festival",
+      "title": "Dien Bien Ban Flower Festival Lễ hội Hoa Ban",
+      "region": {
+        "name": "Dien Bien",
+        "code": "vn-dien-bien"
+      },
+      "latitude": 21.386,
+      "longitude": 103.023,
+      "venue": "디엔비엔 성 일대",
+      "address": "Điện Biên",
+      "category": "festival",
+      "officialUrl": "https://vietnam.travel/things-to-do/festival-event/dien-bien-ban-flower-festival-2026/",
+      "usualMonths": [
+        3,
+        3
+      ],
+      "description": "산간 소수민족의 상징인 하얀 반꽃이 필 무렵 열리는 디엔비엔의 대표 축제. 3월에 문화·체육·관광 행사가 열립니다."
+    },
+    {
+      "id": "vn-quan-the-am-festival",
+      "title": "Quan The Am Festival Lễ hội Quán Thế Âm Ngũ Hành Sơn",
+      "region": {
+        "name": "Da Nang",
+        "code": "vn-da-nang"
+      },
+      "latitude": 16.004,
+      "longitude": 108.263,
+      "venue": "응우하인선(마블 마운틴) 관세음 사원",
+      "address": "Ngũ Hành Sơn, Đà Nẵng",
+      "category": "festival",
+      "officialUrl": "https://vietnamtourism.vn/en/index.php/tourism/items/572",
+      "usualMonths": [
+        3,
+        4
+      ],
+      "description": "마블 마운틴의 관세음 사원에서 열리는 불교 축제. 음력 2월 18~20일 관음상 행렬과 강 위 등불 띄우기, 독경 의식이 열립니다."
+    },
+    {
+      "id": "vn-buon-ma-thuot-coffee-festival",
+      "title": "Buon Ma Thuot Coffee Festival Lễ hội Cà phê Buôn Ma Thuột",
+      "region": {
+        "name": "Dak Lak",
+        "code": "vn-dak-lak"
+      },
+      "latitude": 12.668,
+      "longitude": 108.038,
+      "venue": "부온마투옷 시내",
+      "address": "Buôn Ma Thuột, Đắk Lắk",
+      "category": "festival",
+      "officialUrl": "https://vietnam.travel/things-to-do/festival-event/9th-buon-ma-thuot-coffee-festival",
+      "usualMonths": [
+        3,
+        3
+      ],
+      "description": "베트남 커피 수도 부온마투옷의 커피 축제. 3월에 커피 박람회와 거리 축제, 무료 시음, 코끼리 축제 등 전통 행사가 열립니다."
+    },
+    {
+      "id": "vn-ho-chi-minh-city-ao-dai-festival",
+      "title": "Ho Chi Minh City Ao Dai Festival Lễ hội Áo dài TP. Hồ Chí Minh",
+      "region": {
+        "name": "Ho Chi Minh City",
+        "code": "vn-ho-chi-minh-city"
+      },
+      "latitude": 10.774,
+      "longitude": 106.7035,
+      "venue": "호찌민시 명소와 문화 공간 곳곳",
+      "address": "TP. Hồ Chí Minh",
+      "category": "festival",
+      "officialUrl": "https://vietnam.travel/things-to-do/festival-event/12th-ho-chi-minh-city-ao-dai-festival-2026/",
+      "usualMonths": [
+        3,
+        3
+      ],
+      "description": "베트남 전통 의상 아오자이를 알리는 호찌민시의 축제. 3월에 아오자이 퍼레이드와 공연, 경연 대회가 열립니다."
+    },
+    {
+      "id": "vn-hung-kings-temple-festival",
+      "title": "Hung Kings Temple Festival Lễ hội Đền Hùng",
+      "region": {
+        "name": "Phu Tho",
+        "code": "vn-phu-tho"
+      },
+      "latitude": 21.3697,
+      "longitude": 105.3236,
+      "venue": "응이아린 산 훙 사원",
+      "address": "Đền Hùng, núi Nghĩa Lĩnh, Việt Trì, Phú Thọ",
+      "category": "festival",
+      "officialUrl": "https://vietnamtourism.vn/en/index.php/tourism/items/553",
+      "usualMonths": [
+        4,
+        5
+      ],
+      "description": "베트남 건국 시조 훙왕들을 기리는 국가적 제례 축제. 음력 3월 8~11일 비엣찌 훙 사원에서 행렬과 분향 의식, 쏘안 민요 공연과 전통 놀이가 열립니다."
+    },
+    {
+      "id": "vn-ha-long-carnival",
+      "title": "Ha Long Carnival Carnaval Hạ Long",
+      "region": {
+        "name": "Quang Ninh",
+        "code": "vn-quang-ninh"
+      },
+      "latitude": 20.953,
+      "longitude": 107.0465,
+      "venue": "바이짜이 선 카니발 광장",
+      "address": "Quảng trường Sun Carnival, phường Bãi Cháy, Quảng Ninh",
+      "category": "festival",
+      "officialUrl": "https://vietnam.travel/things-to-do/festival-event/ha-long-carnival-2026/",
+      "usualMonths": [
+        4,
+        5
+      ],
+      "description": "하롱베이 바이짜이에서 열리는 대형 거리 퍼레이드 축제. 4월 말부터 5월 초까지 광산과 바다 문화를 담은 퍼레이드와 공연이 펼쳐집니다."
+    },
+    {
+      "id": "vn-do-temple-festival",
+      "title": "Do Temple Festival Lễ hội Đền Đô",
+      "region": {
+        "name": "Bac Ninh",
+        "code": "vn-bac-ninh"
+      },
+      "latitude": 21.1075,
+      "longitude": 105.9585,
+      "venue": "딘방 마을 도 사원",
+      "address": "Đình Bảng, Từ Sơn, Bắc Ninh",
+      "category": "festival",
+      "officialUrl": "https://vietnamtourism.vn/en/index.php/tourism/items/550",
+      "usualMonths": [
+        4,
+        5
+      ],
+      "description": "리 왕조 여덟 왕을 기리는 사원 축제. 음력 3월 14~16일 딘방 마을에서 가마 행렬과 제례, 쩨오·뚜엉 공연과 민속놀이가 열립니다."
+    },
+    {
+      "id": "vn-xen-xo-phon-festival",
+      "title": "Xen Xo Phon Festival Lễ hội Xến Xó Phốn",
+      "region": {
+        "name": "Phu Tho",
+        "code": "vn-phu-tho"
+      },
+      "latitude": 20.66,
+      "longitude": 105.08,
+      "venue": "마이쩌우 계곡 마을",
+      "address": "Mai Châu, Phú Thọ",
+      "category": "festival",
+      "officialUrl": "https://vietnam.travel/things-to-do/top-festivals-vietnam",
+      "usualMonths": [
+        4,
+        5
+      ],
+      "description": "마이쩌우 계곡의 백타이족이 비를 부르는 전통 의례 축제. 음력 4월에 노래와 마을 제물 의식이 열립니다."
+    },
+    {
+      "id": "vn-hue-festival",
+      "title": "Hue Festival Festival Huế",
+      "region": {
+        "name": "Hue",
+        "code": "vn-hue"
+      },
+      "latitude": 16.4695,
+      "longitude": 107.578,
+      "venue": "후에 황성과 시내 곳곳",
+      "address": "Đại Nội Huế, Huế",
+      "category": "festival",
+      "officialUrl": "https://vietnam.travel/things-to-do/top-festivals-vietnam",
+      "usualMonths": [
+        4,
+        5
+      ],
+      "description": "옛 왕도 후에의 황성과 시내에서 열리는 대표 문화예술 축제. 4월 말부터 5월 초까지 다양한 문화예술 행사가 펼쳐지며, 수공예 마을 축제와 번갈아 열립니다."
+    },
+    {
+      "id": "vn-giong-festival",
+      "title": "Giong Festival Hội Gióng đền Phù Đổng",
+      "region": {
+        "name": "Ha Noi",
+        "code": "vn-ha-noi"
+      },
+      "latitude": 21.0612,
+      "longitude": 105.959,
+      "venue": "푸동 사원(지아럼)",
+      "address": "Phù Đổng, Gia Lâm, Hà Nội",
+      "category": "festival",
+      "officialUrl": "https://vietnamtourism.vn/en/index.php/tourism/items/555",
+      "usualMonths": [
+        5,
+        6
+      ],
+      "description": "외적을 물리친 전설의 영웅 타인지옹을 기리는 하노이 근교의 전통 축제. 음력 4월 6~12일 푸동에서 행렬과 모의 전투를 재현합니다."
+    },
+    {
+      "id": "vn-ninh-binh-tourism-week",
+      "title": "Ninh Binh Tourism Week Tuần Du lịch Ninh Bình",
+      "region": {
+        "name": "Ninh Binh",
+        "code": "vn-ninh-binh"
+      },
+      "latitude": 20.2535,
+      "longitude": 105.914,
+      "venue": "닌빈 일대(짱안 등)",
+      "address": "Ninh Bình",
+      "category": "festival",
+      "officialUrl": "https://vietnam.travel/things-to-do/festival-event/ninh-binh-tourism-week-2026/",
+      "usualMonths": [
+        5,
+        6
+      ],
+      "description": "닌빈의 자연 경관과 역사, 전통을 알리는 관광 주간 축제. 5월 말부터 6월 초까지 각종 문화관광 행사가 열립니다."
+    },
+    {
+      "id": "vn-da-nang-international-fireworks-festival",
+      "title": "Da Nang International Fireworks Festival Lễ hội Pháo hoa Quốc tế Đà Nẵng",
+      "region": {
+        "name": "Da Nang",
+        "code": "vn-da-nang"
+      },
+      "latitude": 16.061,
+      "longitude": 108.229,
+      "venue": "한강 변 불꽃놀이 무대",
+      "address": "Sông Hàn, Đà Nẵng",
+      "category": "festival",
+      "officialUrl": "https://vietnam.travel/things-to-do/festival-event/da-nang-international-fireworks-festival-diff-2026/",
+      "usualMonths": [
+        5,
+        7
+      ],
+      "description": "여러 나라 팀이 밤하늘 불꽃놀이 실력을 겨루는 다낭의 대표 여름 축제. 5월 말부터 7월까지 여러 밤에 걸쳐 경연이 열립니다."
+    },
+    {
+      "id": "vn-ba-chua-xu-festival",
+      "title": "Ba Chua Xu Festival Lễ hội Vía Bà Chúa Xứ Núi Sam",
+      "region": {
+        "name": "An Giang",
+        "code": "vn-an-giang"
+      },
+      "latitude": 10.682,
+      "longitude": 105.082,
+      "venue": "샘 산 기슭 바쭈어쓰 사원",
+      "address": "Miếu Bà Chúa Xứ, Núi Sam, Châu Đốc, An Giang",
+      "category": "festival",
+      "officialUrl": "https://vietnamtourism.vn/en/index.php/tourism/items/566",
+      "usualMonths": [
+        5,
+        6
+      ],
+      "description": "메콩 델타의 수호 여신 바쭈어쓰를 기리는 순례 축제. 음력 4월 23~27일 신상 목욕 의식과 행렬, 전통 공연이 열립니다."
+    },
+    {
+      "id": "vn-dong-thap-lotus-festival",
+      "title": "Dong Thap Lotus Festival Lễ hội Sen Đồng Tháp",
+      "region": {
+        "name": "Dong Thap",
+        "code": "vn-dong-thap"
+      },
+      "latitude": 10.55,
+      "longitude": 105.84,
+      "venue": "동탑 성 일대(탑므어이 연꽃 들판)",
+      "address": "Đồng Tháp",
+      "category": "festival",
+      "officialUrl": "https://vietnam.travel/things-to-do/festival-event/3rd-dong-thap-lotus-festival/",
+      "usualMonths": [
+        5,
+        5
+      ],
+      "description": "동탑의 상징 연꽃을 주제로 한 축제. 5월 한 달간 연꽃과 메콩 델타 문화를 체험하는 행사가 열립니다."
+    },
+    {
+      "id": "vn-hanoi-autumn-festival",
+      "title": "Hanoi Autumn Festival Lễ hội Thu Hà Nội",
+      "region": {
+        "name": "Ha Noi",
+        "code": "vn-ha-noi"
+      },
+      "latitude": 21.0287,
+      "longitude": 105.8524,
+      "venue": "하노이 구시가지 일대",
+      "address": "Hà Nội",
+      "category": "festival",
+      "officialUrl": "https://vietnam.travel/things-to-do/festival-event/hanoi-autumn-festival-2026/",
+      "usualMonths": [
+        9,
+        9
+      ],
+      "description": "하노이의 가을을 주제로 한 문화관광 축제. 9월에 유산 공간에서 공연과 전통 음식 행사가 열립니다."
+    },
+    {
+      "id": "vn-kiep-bac-temple-festival",
+      "title": "Kiep Bac Temple Festival Lễ hội Đền Kiếp Bạc",
+      "region": {
+        "name": "Hai Phong",
+        "code": "vn-hai-phong"
+      },
+      "latitude": 21.093,
+      "longitude": 106.469,
+      "venue": "끼엡박 사원",
+      "address": "Đền Kiếp Bạc, Hưng Đạo, Chí Linh, Hải Phòng",
+      "category": "festival",
+      "officialUrl": "https://vietnamtourism.vn/en/index.php/tourism/items/554",
+      "usualMonths": [
+        9,
+        10
+      ],
+      "description": "몽골군을 물리친 쩐흥다오 장군을 기리는 가을 축제. 음력 8월 15~20일 가마 행렬과 룩더우 강 보트 경주가 열립니다."
+    },
+    {
+      "id": "vn-hoi-an-mid-autumn-festival",
+      "title": "Hoi An Mid-Autumn Festival Tết Trung thu Hội An",
+      "region": {
+        "name": "Da Nang",
+        "code": "vn-da-nang"
+      },
+      "latitude": 15.877,
+      "longitude": 108.327,
+      "venue": "호이안 구시가지 투본 강변",
+      "address": "Phố cổ Hội An, Đà Nẵng",
+      "category": "festival",
+      "officialUrl": "https://vietnam.travel/things-to-do/top-festivals-vietnam",
+      "usualMonths": [
+        9,
+        10
+      ],
+      "description": "음력 8월 15일 추석에 호이안 구시가지를 등불로 밝히는 축제. 투본 강에 배와 등불이 떠다닙니다."
+    },
+    {
+      "id": "vn-kate-festival",
+      "title": "Kate Festival Lễ hội Katê",
+      "region": {
+        "name": "Lam Dong",
+        "code": "vn-lam-dong"
+      },
+      "latitude": 10.932,
+      "longitude": 108.2875,
+      "venue": "옛 빈투언 지역 참족 사원 탑",
+      "address": "Bình Thuận, Lâm Đồng",
+      "category": "festival",
+      "officialUrl": "https://vietnam.travel/things-to-do/festival-event/kate-festival-0/",
+      "usualMonths": [
+        9,
+        10
+      ],
+      "description": "참족 브라만교도의 가장 큰 연례 종교 축제. 9월 말~10월 초 신상 목욕·옷 입히기 의식과 전통 음악·춤, 제물 의식이 열립니다."
+    },
+    {
+      "id": "vn-can-gio-whale-worship-festival",
+      "title": "Can Gio Whale Worship Festival Lễ hội Nghinh Ông Cần Giờ",
+      "region": {
+        "name": "Ho Chi Minh City",
+        "code": "vn-ho-chi-minh-city"
+      },
+      "latitude": 10.411,
+      "longitude": 106.958,
+      "venue": "껀저 고래 사원과 껀타인 공동회관",
+      "address": "Cần Giờ, TP. Hồ Chí Minh",
+      "category": "festival",
+      "officialUrl": "https://vietnamtourism.vn/en/index.php/news/items/18751",
+      "usualMonths": [
+        9,
+        10
+      ],
+      "description": "어민들이 고래신에게 풍어와 안전을 비는 껀저 바닷가의 연례 축제. 음력 8월에 바다로 향하는 가마 행렬과 등불 띄우기, 뚜엉 공연이 열립니다."
+    },
+    {
+      "id": "vn-keo-pagoda-festival",
+      "title": "Keo Pagoda Festival Lễ hội Chùa Keo",
+      "region": {
+        "name": "Hung Yen",
+        "code": "vn-hung-yen"
+      },
+      "latitude": 20.356,
+      "longitude": 106.28,
+      "venue": "께오 사원",
+      "address": "Chùa Keo, Duy Nhất, Vũ Thư, Hưng Yên",
+      "category": "festival",
+      "officialUrl": "https://vietnamtourism.vn/en/index.php/tourism/items/547",
+      "usualMonths": [
+        10,
+        11
+      ],
+      "description": "고승 콩로를 기리는 께오 사원의 가을 축제. 음력 9월 13~15일 전설을 재현하는 행렬과 강 보트 경주, 노 젓기 춤이 열립니다."
+    },
+    {
+      "id": "vn-chu-dang-ya-wild-sunflower-festival",
+      "title": "Chu Dang Ya Wild Sunflower Festival Lễ hội Hoa Dã Quỳ Núi lửa Chư Đăng Ya",
+      "region": {
+        "name": "Gia Lai",
+        "code": "vn-gia-lai"
+      },
+      "latitude": 14.095,
+      "longitude": 108.07,
+      "venue": "쯔당야 화산",
+      "address": "Núi lửa Chư Đăng Ya, Gia Lai",
+      "category": "festival",
+      "officialUrl": "https://vietnam.travel/things-to-do/festival-event/chu-dang-ya-volcano-wild-sunflower-week/",
+      "usualMonths": [
+        11,
+        11
+      ],
+      "description": "11월 쯔당야 화산을 노랗게 물들이는 야생 해바라기(자뀌꽃) 축제. 징 공연과 직조·조각 시연 등 고원 문화 행사가 열립니다."
+    },
+    {
+      "id": "vn-ok-om-bok-festival",
+      "title": "Ok Om Bok Festival Lễ hội Oóc Om Bóc",
+      "region": {
+        "name": "Can Tho",
+        "code": "vn-can-tho"
+      },
+      "latitude": 9.603,
+      "longitude": 105.974,
+      "venue": "속짱 마스페로 강",
+      "address": "Sóc Trăng, Cần Thơ",
+      "category": "festival",
+      "officialUrl": "https://vietnam.travel/things-to-do/top-festivals-vietnam",
+      "usualMonths": [
+        11,
+        12
+      ],
+      "description": "크메르족이 달에 감사하며 한 해를 마무리하는 축제. 음력 10월 보름 무렵 열리며 긴 응오 배 경주가 하이라이트입니다."
+    },
+    {
+      "id": "vn-mong-khen-to-day-flower-festival",
+      "title": "Mong Khen and To Day Flower Festival Lễ hội Khèn Mông và Hoa Tớ Dày",
+      "region": {
+        "name": "Lao Cai",
+        "code": "vn-lao-cai"
+      },
+      "latitude": 21.851,
+      "longitude": 104.088,
+      "venue": "무깡짜이 일대",
+      "address": "Xã Mù Cang Chải, Lào Cai",
+      "category": "festival",
+      "officialUrl": "https://vietnam.travel/things-to-do/festival-event/mong-khen-festival-and-day-flower-festival-2026/",
+      "usualMonths": [
+        12,
+        1
+      ],
+      "description": "몽족 전통 악기 켄 연주와 분홍빛 또자이(산벚꽃)를 즐기는 무깡짜이의 봄맞이 축제. 12월 말부터 1월까지 민속놀이와 장터가 열립니다."
+    },
+    {
+      "id": "vn-da-lat-flower-festival",
+      "title": "Da Lat Flower Festival Festival Hoa Đà Lạt",
+      "region": {
+        "name": "Lam Dong",
+        "code": "vn-lam-dong"
+      },
+      "latitude": 11.9375,
+      "longitude": 108.445,
+      "venue": "달랏 시내와 주변 지역",
+      "address": "Đà Lạt, Lâm Đồng",
+      "category": "festival",
+      "officialUrl": "https://vietnam.travel/things-to-do/festival-event/11th-da-lat-flower-festival-2026/",
+      "usualMonths": [
+        12,
+        12
+      ],
+      "editions": [
+        {
+          "start": "2026-12-01",
+          "end": "2026-12-31",
+          "source": "https://vietnam.travel/things-to-do/festival-event/11th-da-lat-flower-festival-2026/"
+        }
+      ],
+      "description": "'천 가지 꽃의 도시' 달랏에서 열리는 베트남 최대의 꽃 축제. 12월 한 달간 시내와 주변 곳곳이 꽃으로 꾸며집니다."
+    }
+  ]
+}

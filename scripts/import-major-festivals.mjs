@@ -23,6 +23,11 @@ const COUNTRIES = {
   ph: { timezone: "Asia/Manila", bounds: [116.9, 4.5, 126.7, 21.2] },
   // Several time zones: each festival names its own (festival.timezone); Eastern is the default.
   us: { timezone: "America/New_York", bounds: [-125, 24.4, -66.9, 49.5], timezones: ["America/New_York", "America/Chicago", "America/Denver", "America/Phoenix", "America/Los_Angeles"] },
+  jp: { timezone: "Asia/Tokyo", bounds: [122.9, 24.0, 146.0, 45.6] },
+  vn: { timezone: "Asia/Ho_Chi_Minh", bounds: [102.1, 8.4, 109.5, 23.4] },
+  de: { timezone: "Europe/Berlin", bounds: [5.8, 47.2, 15.1, 55.1] },
+  gb: { timezone: "Europe/London", bounds: [-8.7, 49.8, 1.8, 60.9] },
+  sg: { timezone: "Asia/Singapore", bounds: [103.6, 1.15, 104.1, 1.48] },
 };
 const only = args.includes("--country") ? (args[args.indexOf("--country") + 1] ?? "").split(",").map((code) => code.trim()).filter(Boolean) : null;
 if (only && (!only.length || only.some((code) => !COUNTRIES[code]))) throw new Error(`--country takes a list of ${Object.keys(COUNTRIES).join(", ")}`);
