@@ -165,31 +165,42 @@ a:hover .cm-photo img { transform: scale(1.04); }
 .bl-post__cover { margin: 0 -20px 8px; }
 .bl-post__cover img { width: 100%; max-height: 72vh; object-fit: cover; display: block; }
 
-.bl-body { font-size: 16.5px; line-height: 1.85; letter-spacing: -0.005em; word-break: keep-all; overflow-wrap: anywhere; }
-.bl-body > * + * { margin-top: 1.15em; }
-.bl-body h2 { font-family: var(--cm-serif); font-size: 24px; line-height: 1.4; letter-spacing: -0.02em; margin-top: 2.2em; padding-top: 18px; border-top: 1px solid var(--cm-ink); }
-.bl-body h3 { font-family: var(--cm-serif); font-size: 19.5px; line-height: 1.45; margin-top: 1.8em; }
-.bl-body h4 { font-size: 16.5px; font-weight: 700; margin-top: 1.5em; }
+/* Spacing is set under .cm .bl-body: ".cm p" and ".cm h2" zero every margin. A heading sits close
+   to the text it introduces and far from the section before it; paragraphs keep one clear gap. */
+.cm .bl-body { font-size: 16.5px; line-height: 1.75; letter-spacing: -0.005em; word-break: keep-all; overflow-wrap: anywhere; }
+.cm .bl-body > * { margin: 0; }
+.cm .bl-body > * + * { margin-top: 1.15em; }
+.cm .bl-body p { white-space: pre-line; }
+.cm .bl-body > h2 { font-family: var(--cm-serif); font-size: 23px; line-height: 1.42; letter-spacing: -0.02em; margin-top: 2.1em; padding-top: 20px; border-top: 1px solid var(--cm-ink); }
+.cm .bl-body > h3 { font-family: var(--cm-serif); font-size: 19.5px; line-height: 1.45; margin-top: 1.9em; }
+.cm .bl-body > h4 { font-size: 16.5px; font-weight: 700; line-height: 1.5; margin-top: 1.6em; }
+.cm .bl-body > :is(h2, h3, h4) + * { margin-top: 0.7em; }
+.cm .bl-body > :first-child { margin-top: 0; }
+.cm .bl-body > h2:first-child { border-top: 0; padding-top: 0; }
 .bl-body a { color: var(--cm-accent); text-decoration: underline; text-underline-offset: 3px; }
-.bl-body ul, .bl-body ol { padding-left: 1.3em; }
-.bl-body li + li { margin-top: 0.4em; }
+.cm .bl-body ul, .cm .bl-body ol { padding-left: 1.3em; }
+.cm .bl-body li + li { margin-top: 0.45em; }
+.cm .bl-body li > :is(ul, ol) { margin-top: 0.45em; }
 .bl-body code { font-size: 0.92em; background: var(--cm-panel); padding: 1px 5px; border-radius: 3px; }
-.bl-body blockquote { margin: 1.8em 0; padding: 4px 0 4px 20px; border-left: 3px solid var(--cm-accent); font-family: var(--cm-serif); font-size: 19px; line-height: 1.7; color: var(--cm-ink); }
-.bl-body hr { border: 0; text-align: center; margin: 2.2em 0; }
+.cm .bl-body > blockquote { margin: 1.7em 0; padding: 2px 0 2px 18px; border-left: 3px solid var(--cm-accent); font-family: var(--cm-serif); font-size: 18.5px; line-height: 1.65; color: var(--cm-ink); }
+.cm .bl-body > hr { border: 0; text-align: center; margin: 2em 0; }
 .bl-body hr::after { content: "· · ·"; letter-spacing: 0.6em; color: var(--cm-mute); }
-.bl-callout { display: flex; gap: 12px; padding: 16px 18px; background: var(--cm-panel); font-size: 15px; line-height: 1.7; }
+.cm .bl-body > .bl-callout { display: flex; gap: 12px; padding: 16px 18px; background: var(--cm-panel); font-size: 15px; line-height: 1.7; }
 .bl-toggle summary { cursor: pointer; font-weight: 600; }
 .bl-toggle > :not(summary) { margin-top: 0.8em; }
-.bl-figure { margin: 1.8em -20px; }
+.cm .bl-body > .bl-figure { margin: 1.7em -20px; }
 .bl-figure img { width: 100%; height: auto; display: block; background: var(--cm-panel); }
-.bl-figure figcaption { padding: 8px 20px 0; font-size: 12.5px; line-height: 1.55; color: var(--cm-mute); }
+.cm .bl-figure figcaption { padding: 8px 20px 0; font-size: 12.5px; line-height: 1.55; color: var(--cm-mute); }
+.cm .bl-body > :is(.bl-figure, blockquote, .bl-picks, .bl-card, hr) + * { margin-top: 0; }
+.cm .bl-body > :is(.bl-figure, blockquote, .bl-picks, .bl-card, hr) + :is(h2, h3, h4) { margin-top: 1.4em; }
 .bl-link a { font-size: 14px; }
-.bl-body .bl-picks { margin: 1.8em 0; padding: 20px 0; border-top: 1px solid var(--cm-line); border-bottom: 1px solid var(--cm-line); }
+.cm .bl-body > .bl-picks { margin: 1.7em 0; padding: 20px 0; border-top: 1px solid var(--cm-line); border-bottom: 1px solid var(--cm-line); }
 .bl-picks.is-single { grid-template-columns: minmax(0, 220px); justify-content: center; }
 .bl-body .bl-picks a { text-decoration: none; color: inherit; }
 
 .bl-card { display: grid; grid-template-columns: 112px minmax(0, 1fr); gap: 16px; align-items: stretch; margin: 1.8em 0; padding: 14px; background: #fff; border: 1px solid var(--cm-line); color: inherit; }
 .bl-body a.bl-card { text-decoration: none; color: inherit; }
+.cm .bl-body > .bl-card { margin: 1.7em 0; }
 .bl-card img, .bl-card__mark { width: 112px; height: 112px; object-fit: cover; background: var(--cm-panel); display: grid; place-items: center; font-size: 30px; color: var(--cm-mute); }
 .bl-card__text { display: grid; gap: 4px; align-content: center; font-size: 13.5px; line-height: 1.5; color: var(--cm-soft); }
 .bl-card__text strong { font-family: var(--cm-serif); font-size: 17px; line-height: 1.4; color: var(--cm-ink); }
@@ -204,6 +215,6 @@ a:hover .cm-photo img { transform: scale(1.04); }
 @media (min-width: 760px) {
   .bl-lead { grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr); align-items: center; gap: 32px; }
   .bl-row { grid-template-columns: 180px minmax(0, 1fr); }
-  .bl-post__cover, .bl-figure { margin-left: 0; margin-right: 0; }
-  .bl-figure figcaption { padding-left: 0; }
+  .bl-post__cover, .cm .bl-body > .bl-figure { margin-left: 0; margin-right: 0; }
+  .cm .bl-figure figcaption { padding-left: 0; }
 }

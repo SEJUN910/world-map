@@ -41,7 +41,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   });
   // 룩픽 블로그: the list once there is a post, and every post.
   const posts = await blogPosts().catch(() => []);
-  if (posts.length) entries.push(sitemapEntry("/community/blog"), ...posts.map((post) => ({ ...sitemapEntry(postPath(post)), lastModified: post.editedAt })));
+  if (posts.length) entries.push(sitemapEntry("/community/blog"), ...posts.map((post) => ({ url: sitemapEntry(postPath(post)).url, lastModified: post.editedAt })) /* Korean only: no language alternates */);
   const client = publicClient();
   const regions = new Map<string,string>();
   const regionCodes = new Set<string>();
