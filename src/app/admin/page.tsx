@@ -93,7 +93,7 @@ export default async function AdminPage({ searchParams }: { searchParams: Promis
   return (
     <main className="adm">
       <h1>LukeMap admin</h1>
-      <AdminTabBar>
+      <AdminTabBar current={tab}>
         {ADMIN_TABS.map((item) => <Link key={item.id} href={item.id === "todo" ? "/admin" : `/admin?tab=${item.id}`} aria-current={item.id === tab ? "page" : undefined}>
           {item.label}{!!badges[item.id] && <span className="adm-badge">{badges[item.id]}</span>}
         </Link>)}
