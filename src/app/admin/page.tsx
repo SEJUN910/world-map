@@ -12,7 +12,7 @@ import { MajorFestivalsSection, type MajorFestivalRow } from "./major-festivals-
 import { ADMIN_TABS, adminCountryLabel, adminTab, type AdminTab } from "./tabs";
 import { AdminTabBar } from "./tab-bar";
 import { ShopSection } from "./shop-section";
-import { SHOP_COLLECTIONS } from "@/lib/shop-data";
+import { itemFrom, type ShopItem } from "@/lib/shop";
 
 export const dynamic = "force-dynamic";
 export const metadata = { title: "Admin", robots: { index: false, follow: false } };
@@ -31,6 +31,11 @@ const RESULTS: Record<string, { text: string; failed: boolean }> = {
   "church-hidden": { text: "교회를 지도에서 숨겼어요.", failed: false },
   "church-shown": { text: "교회를 다시 보이게 했어요.", failed: false },
   "church-failed": { text: "교회 요청을 처리하지 못했어요. 이미 처리됐는지 확인해주세요.", failed: true },
+  "shop-item-saved": { text: "추천템을 저장했어요. 쇼핑 화면에 곧 보여요.", failed: false },
+  "shop-item-deleted": { text: "추천템을 지웠어요.", failed: false },
+  "shop-item-invalid": { text: "추천템을 저장하지 못했어요. 이름, 검색어(2자 이상), 카테고리를 확인하고, 쿠팡 링크는 link.coupang.com 주소만 넣어주세요.", failed: true },
+  "shop-item-exists": { text: "같은 주소 이름(id)의 추천템이 이미 있어요. 다른 이름으로 넣어주세요.", failed: true },
+  "shop-item-failed": { text: "추천템을 저장하거나 지우지 못했어요. 이미 지워졌는지 확인해주세요.", failed: true },
   "shop-pinned": { text: "보여 줄 상품을 바꿨어요.", failed: false },
   "shop-failed": { text: "상품을 바꾸지 못했어요. 검색 결과가 바뀌었는지 확인해주세요.", failed: true },
   "shop-refreshed": { text: "쿠팡에서 상품을 받아 왔어요. 지금 시즌 상품부터 채워요.", failed: false },
@@ -311,8 +316,12 @@ async function StatsTab({ client, period }: { client: Client; period: ReturnType
 }
 
 async function ShopTab({ client }: { client: Client }) {
-  const { data, error } = await client.from("shop_products").select("item_key, results, pinned_product_id, fetched_at, attempted_at, error");
-  return <ShopSection collections={SHOP_COLLECTIONS} rows={Object.fromEntries((data ?? []).map((row) => [row.item_key, row]))} failed={!!error} />;
+  // Hidden picks too: the admin reads shop_items directly (RLS lets admins see every row).
+  const [{ data, error }, items] = await Promise.all([
+    client.from("shop_products").select("item_key, results, pinned_product_id, fetched_at, attempted_at, error"),
+    client.from("shop_items").select("*").order("sort"),
+  ]);
+  return <ShopSection items={(items.data ?? []).map(itemFrom).filter((item): item is ShopItem => !!item)} rows={Object.fromEntries((data ?? []).map((row) => [row.item_key, row]))} failed={!!error || !!items.error} />;
 }
 
 async function FestivalsTab({ client }: { client: Client }) {

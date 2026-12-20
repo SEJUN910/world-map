@@ -3,12 +3,12 @@ import Link from "next/link";
 import { useEffect, useId, useRef, useState } from "react";
 import { CHURCH_HOME, churchBrand } from "@/lib/churches";
 import { localizedPath } from "@/lib/seo";
-import { SHOP_BRAND } from "@/lib/shop";
+import { COMMUNITY_BRAND } from "@/lib/shop";
 import { useTranslations } from "./language-provider";
 
 // The wordmark opens a small menu: 루크맵 (events) or 루크맵 처치 (churches)
 // (.omc/plans/christian-map.md). It closes on a pick, a tap outside it or Escape.
-export function BrandSwitch({ current }: { current: "events" | "church" | "shop" }) {
+export function BrandSwitch({ current }: { current: "events" | "church" | "community" }) {
   const { t, locale } = useTranslations();
   const [open, setOpen] = useState(false);
   const root = useRef<HTMLDivElement | null>(null);
@@ -25,12 +25,12 @@ export function BrandSwitch({ current }: { current: "events" | "church" | "shop"
   const items = [
     { key: "events", href: localizedPath("/", locale), name: "LukeMap", note: t("축제와 동네 행사") },
     { key: "church", href: localizedPath(CHURCH_HOME, locale), name: "LukeMap Church", note: t("나라별 교회 역사와 교회 지도") },
-    { key: "shop", href: localizedPath("/shop", locale), name: SHOP_BRAND[locale], note: t("테마별 추천 쇼핑") },
+    { key: "community", href: localizedPath("/community", locale), name: COMMUNITY_BRAND[locale], note: t("블로그와 추천 쇼핑") },
   ] as const;
   return <div ref={root} className="brand-switch">
     <button ref={button} type="button" className="home-wordmark brand-switch__button" aria-expanded={open} aria-controls={menu}
-      aria-label={t("{brand} · 서비스 바꾸기", { brand: current === "church" ? churchBrand(locale) : current === "shop" ? SHOP_BRAND[locale] : t("루크맵") })} onClick={() => setOpen((value) => !value)}>
-      LukeMap{current === "church" && <span className="brand-switch__church">Church</span>}{current === "shop" && <span className="brand-switch__church">Shop</span>}<span className="home-brand-mark" aria-hidden="true">✳</span>
+      aria-label={t("{brand} · 서비스 바꾸기", { brand: current === "church" ? churchBrand(locale) : current === "community" ? COMMUNITY_BRAND[locale] : t("루크맵") })} onClick={() => setOpen((value) => !value)}>
+      LukeMap{current === "church" && <span className="brand-switch__church">Church</span>}{current === "community" && <span className="brand-switch__church">Community</span>}<span className="home-brand-mark" aria-hidden="true">✳</span>
       <svg className="brand-switch__caret" width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m6 9 6 6 6-6" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" /></svg>
     </button>
     {open && <ul id={menu} className="brand-switch__menu">

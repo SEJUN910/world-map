@@ -1,5 +1,13 @@
 # Work Log
 
+## 2026-12-20 - 루크 커뮤니티 (/community): blog and shop, new design (phase 1)
+
+- User, looking at /shop: "ui 엉망이고 Ai 스러워", wants a clean design system, browsing by 추천템/시즌템/카테고리/검색/태그, and "샵보다는 커뮤니티로 해서 블로깅 / 샵 등등 좀 나눠보자". Plan (community with 홈·블로그·쇼핑; phase 1 shop and design, phase 2 blog editor) approved: "만들어". Blog writing will be the user's only (admin).
+- Cause of the messy look: site-chrome treated /shop as an ordinary page, so the events header, footer and floating saved/account buttons stacked over the shop's own header; plus a gradient cover and emoji as pictures. `/community` now gets only its own header (site-chrome `isCommunity`), and `src/app/community/community.css` is a small neutral system: gray scale, one blue accent, 13/15/17/22/28 type, square product photos on a 4-column grid (2 on phones), no gradients, shadows or emoji.
+- Pages: `/community` (intro, 8 picks of today's season, blog teaser, category tiles), `/community/shop` (tabs 추천·이번 시즌·전체, search, season chips, category chips, top tags, result count, grid; plain links and a GET form so every view has an address), `/community/blog` (placeholder, noindex). Old `/shop`, `/shop/[collection]` and `/church/picks` redirect permanently to the shop. The wordmark menu says "루크 커뮤니티 · 블로그와 추천 쇼핑".
+- Picks moved from `data/shop/church-seasons.json` into table `shop_items` (name, note, Coupang keyword, category of 8, up to 8 tags, optional season, featured, published/hidden, optional partner link, sort) so the admin can add and edit them. Admin tab "추천템": add, edit, hide or delete a pick (`adminSaveShopItemAction`, `adminDeleteShopItemAction`, RLS admin-only) and choose among its stored Coupang results; "지금 받아오기" stays. The refresh puts published picks of today's season first.
+- Migration `202612200003_community.sql`: `shop_items` with RLS (public reads published, admins everything), the 42 picks seeded (all Advent and Christmas picks plus one per other season featured), `shop_products.item_key` rekeyed from `church-seasons/<id>` to `<id>`, `/community` added to the analytics path check. Tests: `scripts/shop.test.mjs` (seed, form checks, browsing, refresh order, signing, analytics path).
+
 ## 2026-12-20 - 루크 쇼핑: "지금 받아오기" in admin
 
 - User: "지금부터 좀 담아봐" (fill products now, not at the first night run). The crons need CRON_SECRET, which only Vercel holds, so the admin's 루크 쇼핑 tab gets a "지금 받아오기" button that runs one refresh batch on the server with the env keys.
