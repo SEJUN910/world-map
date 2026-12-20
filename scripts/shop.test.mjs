@@ -100,6 +100,11 @@ test("only Coupang partner links and Coupang images are kept", () => {
   assert.equal(shop.isPartnerLink("https://link.coupang.com.evil.example/a"), false);
   assert.equal(shop.isProductImage("https://thumbnail6.coupangcdn.com/thumbnails/remote/512x512ex/image/x.jpg"), true);
   assert.equal(shop.isProductImage("https://evil.example/coupangcdn.com.jpg"), false);
+  assert.equal(shop.isProductImage("https://ads-partners.coupang.com/image1/abc.jpg"), true);
+  assert.equal(shop.isProductImage("https://coupang.com.evil.example/a.jpg"), false);
+  assert.equal(shop.isProductImage("https://evilcoupang.com/a.jpg"), false);
+  assert.equal(shop.productImage("http://thumbnail7.coupangcdn.com/a.jpg"), "https://thumbnail7.coupangcdn.com/a.jpg");
+  assert.equal(shop.productImage("http://evil.example/a.jpg"), null);
   const good = { id: "123", name: "대림절 초", price: 12900, image: "https://thumbnail1.coupangcdn.com/a.jpg", url: "https://link.coupang.com/re/AFFSDP?x=1", rocket: true, freeShipping: false };
   const other = { ...good, id: "456", name: "다른 초" };
   assert.equal(shop.chosenProduct({ item_key: "a/b", results: [good, other], pinned_product_id: null, fetched_at: null }).id, "123");

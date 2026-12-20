@@ -42,13 +42,18 @@ export function isPartnerLink(value: unknown): value is string {
     return url.protocol === "https:" && url.hostname === "link.coupang.com" && !url.username && !url.password && !url.port;
   } catch { return false; }
 }
-/** Coupang's image CDN (thumbnail*.coupangcdn.com, image*.coupangcdn.com). */
+/** Coupang's own image hosts (*.coupangcdn.com, and *.coupang.com such as the Partners image proxy). */
 export function isProductImage(value: unknown): value is string {
   if (typeof value !== "string") return false;
   try {
     const url = new URL(value);
-    return url.protocol === "https:" && /^[a-z0-9-]+\.coupangcdn\.com$/.test(url.hostname) && !url.username && !url.port;
+    return url.protocol === "https:" && /^([a-z0-9-]+\.)+coupang(cdn)?\.com$/.test(url.hostname) && !url.username && !url.port;
   } catch { return false; }
+}
+/** A product photo address as Coupang may send it (sometimes http://), upgraded to https, or null. */
+export function productImage(value: unknown) {
+  const upgraded = typeof value === "string" ? value.trim().replace(/^http:\/\//i, "https://") : value;
+  return isProductImage(upgraded) ? upgraded : null;
 }
 /** A database row, or null when it isn't a usable pick. */
 export function itemFrom(value: unknown): ShopItem | null {
@@ -74,7 +79,7 @@ export function productFrom(value: unknown): ShopProduct | null {
   const name = typeof row.name === "string" ? row.name.trim().slice(0, 200) : "";
   if (!/^[0-9]{1,20}$/.test(id) || !name || !isPartnerLink(row.url)) return null;
   const price = typeof row.price === "number" && Number.isFinite(row.price) && row.price > 0 ? Math.round(row.price) : null;
-  return { id, name, price, image: isProductImage(row.image) ? row.image : null, url: row.url, rocket: row.rocket === true, freeShipping: row.freeShipping === true };
+  return { id, name, price, image: productImage(row.image), url: row.url, rocket: row.rocket === true, freeShipping: row.freeShipping === true };
 }
 /** What an item's card shows: the admin's pick among the stored results, else the first. */
 export function chosenProduct(row: StoredRow | undefined): ShopProduct | null {

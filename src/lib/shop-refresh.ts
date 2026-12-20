@@ -12,6 +12,8 @@ import type { Json } from "./supabase/database.types";
 
 export const PER_HOUR = 8;
 const FRESH_MS = 20 * 3_600_000;
+/** Results stored before this kept no photos (the image host check was too narrow), so fetch those again once. */
+const IMAGE_FIX = Date.parse("2026-12-20T09:30:00Z");
 export type RefreshResult =
   | { ok: true; items: number; budget: number; searched: number; failed: number; stopped: string | null }
   | { ok: false; reason: "no-write-key" | "no-coupang-keys" | "read-failed" | "store-failed"; detail?: string };
@@ -24,13 +26,16 @@ export async function refreshShop(now = new Date()): Promise<RefreshResult> {
   if (!accessKey || !secretKey) return { ok: false, reason: "no-coupang-keys" };
   const client = publicClient();
   const [{ data: stored, error }, picks] = await Promise.all([
-    client.from("shop_products").select("item_key, attempted_at, fetched_at"),
+    client.from("shop_products").select("item_key, attempted_at, fetched_at, results"),
     client.from("shop_items").select("id, name, note, keyword, category, tags, season, featured, status, coupang_link, sort").eq("status", "published"),
   ]);
   if (error || picks.error) return { ok: false, reason: "read-failed", detail: (error ?? picks.error)?.message };
   const items = (picks.data ?? []).map(itemFrom).filter((item): item is ShopItem => !!item);
+  const noPhotos = (row: { fetched_at: string | null; results: unknown }) => !!row.fetched_at && Date.parse(row.fetched_at) < IMAGE_FIX
+    && Array.isArray(row.results) && !row.results.some((result) => !!(result as { image?: unknown } | null)?.image);
   const attempted = new Map((stored ?? []).map((row) => [row.item_key, row.attempted_at ? Date.parse(row.attempted_at) : 0]));
   const recentCalls = [...attempted.values()].filter((at) => now.getTime() - at < 65 * 60_000).length;
+  for (const row of stored ?? []) if (noPhotos(row)) attempted.set(row.item_key, 0);
   const budget = Math.max(0, PER_HOUR - recentCalls);
   const due = (list: { key: string; keyword: string }[]) => list.filter((item) => now.getTime() - (attempted.get(item.key) ?? 0) > FRESH_MS)
     .sort((a, b) => (attempted.get(a.key) ?? 0) - (attempted.get(b.key) ?? 0));
