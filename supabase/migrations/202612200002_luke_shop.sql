@@ -57,6 +57,7 @@ begin
 end;
 $$;
 revoke all on function public.admin_pin_shop_product(text, text) from public;
+revoke execute on function public.admin_pin_shop_product(text, text) from anon;
 grant execute on function public.admin_pin_shop_product(text, text) to authenticated;
 
 -- Every 루크 쇼핑 page counts as one path, "/shop".
