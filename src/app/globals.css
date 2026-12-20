@@ -3339,8 +3339,9 @@ body:has(.site-header) .site-tools { top: auto; bottom: 16px; }
 .home-church strong { font-size: 14px; font-weight: 700; }
 .home-church small { overflow: hidden; color: #60759a; font-size: 12px; white-space: nowrap; text-overflow: ellipsis; }
 .home-church__go { flex: none; margin-left: auto; color: #8193ad; }
-.home-church-corner { position: absolute; z-index: 3; left: 24px; bottom: 24px; box-shadow: 0 6px 20px #182c4c14; border-radius: 12px; }
-.home-dock .home-church { display: none; }
+.home-church-corner { position: absolute; z-index: 3; left: 24px; bottom: 24px; display: grid; gap: 8px; }
+.home-church-corner > * { box-shadow: 0 6px 20px #182c4c14; }
+.home-dock .home-church, .home-dock__links { display: none; }
 @media (max-width: 700px) {
   .home-church-corner { display: none; }
   .home-dock .home-church { display: flex; margin-top: 4px; padding: 8px 12px; }
@@ -3355,3 +3356,50 @@ body:has(.site-header) .site-tools { top: auto; bottom: 16px; }
   body:has(.church-page) .site-tools .language-select select { max-width: 76px; }
   .church-page .split-panel .home-wordmark { font-size: 17px; }
 }
+
+/* "여행 날짜로 찾기" (src/components/trip-finder.tsx): a card like the church one, and its dialog. */
+.home-trip { display: flex; align-items: center; gap: 10px; width: 100%; padding: 10px 12px; border: 1px solid #d5e0ef; border-radius: 12px; background: #fff; color: #12233f; font: inherit; text-align: left; cursor: pointer; transition: border-color .18s, background .18s; }
+.home-trip:hover { border-color: #9dbdf0; background: #f5f9ff; }
+.home-trip:focus-visible { outline: 2px solid #1f5fd1; outline-offset: 2px; }
+.home-trip__icon { flex: none; color: #1f5fd1; }
+.home-trip > span { display: grid; gap: 1px; min-width: 0; }
+.home-trip strong { font-size: 14px; font-weight: 700; }
+.home-trip small { overflow: hidden; color: #60759a; font-size: 12px; white-space: nowrap; text-overflow: ellipsis; }
+.home-trip__go { flex: none; margin-left: auto; color: #8193ad; }
+@media (max-width: 700px) {
+  .home-dock__links { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 4px; }
+  .home-dock__links .home-church { margin-top: 0; }
+  .home-dock__links .home-trip, .home-dock__links .home-church { padding: 8px 10px; }
+  .home-dock__links .home-trip__go, .home-dock__links .home-church__go { display: none; }
+}
+.trip-dialog__field { display: grid; gap: 4px; margin-top: 12px; color: #33415c; font-size: 13px; font-weight: 600; }
+.trip-dialog__field select, .trip-dialog__field input { min-height: 44px; padding: 0 10px; border: 1px solid #d5e0ef; border-radius: 10px; background: #fff; color: #12233f; font: inherit; font-size: 15px; font-weight: 400; }
+.trip-dialog__dates { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.trip-dialog__note { margin: 12px 0 0; color: #60759a; font-size: 13px; }
+
+/* Church layer on a festival map (src/components/map-churches.tsx) and churches in a festival's window. */
+.maplibregl-ctrl-group button.map-churches-toggle { display: grid; place-items: center; color: #7c4dcc; }
+.maplibregl-ctrl-group button.map-churches-toggle.is-active { color: #6a3cb8; background: #f3eefc; }
+.map-churches-caption { position: absolute; left: 12px; bottom: 46px; z-index: 3; display: flex; align-items: center; gap: 6px; margin: 0; padding: 5px 10px; border-radius: 12px; background: #ffffffeb; box-shadow: 0 1px 4px #0000002e; color: #334155; font-size: 12px; font-weight: 600; }
+.map-churches-caption__dot { width: 8px; height: 8px; border-radius: 50%; background: #7c4dcc; }
+.split-map .map-churches-caption { bottom: 64px; }
+.is-mobile-atlas .map-churches-caption { left: 48px; bottom: calc(var(--mobile-sheet-height, 144px) + 52px); }
+.map-church-card { position: absolute; left: 12px; bottom: 82px; z-index: 4; display: grid; gap: 4px; width: min(320px, calc(100% - 24px)); padding: 12px 36px 12px 14px; border: 1px solid #e4dbf6; border-radius: 14px; background: #fff; box-shadow: 0 6px 20px #182c4c26; color: #12233f; }
+.map-church-card p { margin: 0; font-size: 13px; }
+.map-church-card strong { font-size: 15px; }
+.map-church-card small { color: #60759a; font-size: 12px; }
+.map-church-card a { color: #6a3cb8; font-size: 13px; font-weight: 600; }
+.map-church-card__close { position: absolute; top: 6px; right: 6px; width: 32px; height: 32px; border: 0; border-radius: 50%; background: none; color: #60759a; font-size: 20px; cursor: pointer; }
+.split-map .map-church-card { bottom: 100px; }
+.is-mobile-atlas .map-church-card { left: 12px; right: 12px; width: auto; bottom: calc(var(--mobile-sheet-height, 144px) + 88px); }
+@media (max-width: 700px) {
+  .is-mobile-atlas .country-map .maplibregl-ctrl-group:has(.map-churches-toggle) { border-radius: 22px; }
+  .is-mobile-atlas .country-map .maplibregl-ctrl-group button.map-churches-toggle { width: 44px; height: 44px; border-radius: 50%; }
+}
+.nearby-churches { margin: 18px 0 0; padding: 12px 14px; border: 1px solid #ece5f8; border-radius: 12px; background: #faf8fe; }
+.nearby-churches h3 { margin: 0 0 6px; color: #4b2d86; font-size: 14px; }
+.nearby-churches ul { display: grid; gap: 2px; margin: 0; padding: 0; list-style: none; }
+.nearby-churches a { display: grid; gap: 1px; padding: 6px 0; color: #12233f; text-decoration: none; }
+.nearby-churches a:hover strong { text-decoration: underline; }
+.nearby-churches strong { font-size: 14px; font-weight: 600; }
+.nearby-churches small, .nearby-churches p { margin: 0; color: #60759a; font-size: 12px; }

@@ -13,6 +13,7 @@ import { useRouter } from "next/navigation";
 import { RichTextView } from "./rich-text-view";
 import { SaveEventButton, ShareEventButton } from "./saved-events";
 import { EventComments, HeartButton, useEventReactions } from "./event-reactions";
+import { NearbyChurches } from "./map-churches";
 
 export function LinkedEventDialog({ event }: { event: FestivalEvent }) {
   const opener = useRef<HTMLAnchorElement | null>(null);
@@ -94,6 +95,8 @@ export function EventPosterDialog({ event, opener, onDismiss, initiallyOpen = fa
               </dl>
               <FestivalDateEditor key={`dates-${event.id}`} event={event} />
               <EventDetailActions key={event.id} event={event} />
+              {/* Korea, Taiwan, France: the closest churches within 10 km (for a trip's Sunday). */}
+              <NearbyChurches key={`churches-${event.id}`} country={event.countryCode} latitude={event.latitude} longitude={event.longitude} />
               {/* Some imported listings carry no description; the official link covers them. */}
               {(event.description.trim() || event.descriptionContent) && <div className="poster-modal__description" lang={textLang}>
                 <h3>{t("행사 소개")}</h3>

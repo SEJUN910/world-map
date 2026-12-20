@@ -39,7 +39,7 @@ test("catalog and map filters use inclusive event overlap and exclude undated ev
   assert.deepEqual(calls,[
     ["lte","start_date","2026-11-15"],
     ["or","end_date.gte.2026-11-14,and(end_date.is.null,start_date.gte.2026-11-14)"],
-    ["or","date_approximate.is.false"],
+    // A chosen range (a trip) keeps major festivals known only by their usual months.
     ["gte","longitude",120],["lte","longitude",122],["gte","latitude",22],["lte","latitude",25]
   ]);
 });

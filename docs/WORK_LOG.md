@@ -9,6 +9,15 @@
 - No images or prices (Amazon forbids stale prices; product photos need the programs' own feeds). No DB change: the page counts under "/church" in analytics. Phase 2 (after Coupang's final approval): API keys in Vercel, weekly refresh of images, prices and links, and click counting.
 - Church home links the page; sitemap lists it. Tests: `scripts/church-picks.test.mjs`.
 
+## 2026-12-20 - Trip dates: festivals and churches on one map
+
+- User picked "여행 날짜로 찾기" (pick a country and trip dates, see that period's festivals and nearby churches on one map), asked for a plan first ("계획 정리해줘"), then "만들기 시작". No database change.
+- A chosen date range (`when=custom`) now keeps major festivals known only by their usual months when those months overlap the range; they list as "날짜 발표 전" with the months. Today/weekend/ending/month still leave them out (`applyDiscoveryFilters`).
+- Home: a "여행 날짜로 찾기" card (corner on a computer, beside the church row in the phone dock) opens a small form: country, start, end. It goes to the country page with `?when=custom&from&to` and `churches=1` where there is church data.
+- Festival maps get a church button (Korea, Taiwan, France with names; the Philippines and Japan as position dots only; none for the other festival countries). On = `/api/churches?shape=points` drawn as small purple dots under the festival markers; the choice is remembered in the browser, and `?churches=1` turns it on. In a church map country a tapped dot opens a card (name, denomination, address, link to `/church/<country>?at=`).
+- A festival's window lists up to 3 churches within 10 km (Korea, Taiwan, France) from the new `/api/churches?country=&near=lat,lng`, which picks them from the cached country list on the server.
+- Not done: church data for the US, Thailand, Hong Kong, Vietnam, Germany, the UK, Singapore and names for the Philippines and Japan (a separate OSM import job).
+
 ## 2026-12-20 - Japan, Vietnam, Germany, the United Kingdom and Singapore (major festivals)
 
 - User: "국가 더 늘리기", then on the plan (Japan, Vietnam, Germany, UK, Singapore): "어라 일본 없규나? 다해줘". Like Thailand, the Philippines and the US, major festivals only: none has a nationwide open events feed without a key (Japan and Germany have prefecture or state open data only; Singapore's Tourism Information & Services Hub API needs a developer key, so that feed waits until the user has one).
