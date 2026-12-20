@@ -90,6 +90,11 @@ export function chosenProduct(row: StoredRow | undefined): ShopProduct | null {
   const products = row.results.map(productFrom).filter((product): product is ShopProduct => !!product);
   return products.find((product) => product.id === row.pinned_product_id) ?? products[0] ?? null;
 }
+/** The picks the public pages show: only those with a fetched Coupang product (a pick still
+ *  waiting for one stays hidden, from lists, counts, tags and themes alike). */
+export function readyItems(items: ShopItem[], rows: Record<string, StoredRow>) {
+  return items.filter((item) => !!chosenProduct(rows[item.id]));
+}
 /** The card's buy link: the stored product, else a hand-made partner link, else none. */
 export function buyLink(item: ShopItem, product: ShopProduct | null) {
   return product?.url ?? item.coupang_link ?? null;

@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { getLocale } from "@/lib/i18n/server";
-import { CATEGORIES, CATEGORY_TEXT, COMMUNITY_BRAND, COPY, DISCLOSURE, SEASON_TEXT, chosenProduct, newestFirst, seasonsFrom, topTags, type ShopItem, type StoredRow } from "@/lib/shop";
+import { CATEGORIES, CATEGORY_TEXT, COMMUNITY_BRAND, COPY, DISCLOSURE, SEASON_TEXT, chosenProduct, newestFirst, readyItems, seasonsFrom, topTags, type ShopItem, type StoredRow } from "@/lib/shop";
 import { shopItems, shopRows } from "@/lib/shop-data";
 import { localizedPath, pageMetadata } from "@/lib/seo";
 import { ProductCard, ProductPhoto } from "./product-card";
@@ -17,7 +17,8 @@ export async function generateMetadata(): Promise<Metadata> {
 }
 
 export default async function CommunityHome() {
-  const [locale, items, rows] = await Promise.all([getLocale(), shopItems().catch(() => []), shopRows().catch((): Record<string, StoredRow> => ({}))]);
+  const [locale, allItems, rows] = await Promise.all([getLocale(), shopItems().catch(() => []), shopRows().catch((): Record<string, StoredRow> => ({}))]);
+  const items = readyItems(allItems, rows);
   const product = (item: ShopItem) => chosenProduct(rows[item.id]);
   /** The first of these items with a photo, else the first, as a theme tile's picture. */
   const face = (list: ShopItem[]) => list.find((item) => product(item)?.image) ?? list[0];
@@ -51,7 +52,7 @@ export default async function CommunityHome() {
     <section className="cm-section" aria-labelledby="cm-browse">
       <div className="cm-section__head"><h2 id="cm-browse">{COPY.browse[locale]}</h2></div>
       <ol className="cm-index">
-        {CATEGORIES.map((category, index) => <li key={category}>
+        {CATEGORIES.filter((category) => items.some((item) => item.category === category)).map((category, index) => <li key={category}>
           <Link href={localizedPath("/community/shop", locale, { tab: "all", cat: category })}>
             {CATEGORY_TEXT[category][locale]}<span>{String(index + 1).padStart(2, "0")}</span>
           </Link>

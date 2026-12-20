@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { getLocale } from "@/lib/i18n/server";
 import {
-  CATEGORIES, CATEGORY_TEXT, COMMUNITY_BRAND, COPY, DISCLOSURE, SEASON_TEXT, TABS, chosenProduct, fill, filterItems, readBrowse, seasonsFrom, topTags,
+  CATEGORIES, CATEGORY_TEXT, COMMUNITY_BRAND, COPY, DISCLOSURE, SEASON_TEXT, TABS, chosenProduct, fill, filterItems, readBrowse, readyItems, seasonsFrom, topTags,
   type Browse, type StoredRow,
 } from "@/lib/shop";
 import { shopItems, shopRows } from "@/lib/shop-data";
@@ -21,7 +21,8 @@ export async function generateMetadata(): Promise<Metadata> {
 }
 
 export default async function CommunityShop({ searchParams }: Props) {
-  const [locale, search, items, rows] = await Promise.all([getLocale(), searchParams, shopItems().catch(() => []), shopRows().catch((): Record<string, StoredRow> => ({}))]);
+  const [locale, search, allItems, rows] = await Promise.all([getLocale(), searchParams, shopItems().catch(() => []), shopRows().catch((): Record<string, StoredRow> => ({}))]);
+  const items = readyItems(allItems, rows);
   const seasons = seasonsFrom(new Date());
   const browse = readBrowse(search, seasons[0].season);
   const shown = filterItems(items, browse, (item) => chosenProduct(rows[item.id])?.name);
@@ -56,7 +57,7 @@ export default async function CommunityShop({ searchParams }: Props) {
       </nav>}
       <nav className="cm-textnav" aria-label={COPY.categories[locale]}>
         <Link href={href({ cat: null })} aria-current={!browse.category ? "true" : undefined}>{COPY.all[locale]}</Link>
-        {CATEGORIES.map((category) => <Link key={category} href={href({ cat: category })} aria-current={browse.category === category ? "true" : undefined}>{CATEGORY_TEXT[category][locale]}</Link>)}
+        {CATEGORIES.filter((category) => items.some((item) => item.category === category)).map((category) => <Link key={category} href={href({ cat: category })} aria-current={browse.category === category ? "true" : undefined}>{CATEGORY_TEXT[category][locale]}</Link>)}
       </nav>
       <nav className="cm-textnav cm-textnav--tags" aria-label={COPY.popularTags[locale]}>
         {topTags(items, 8).map((tag) => <Link key={tag} href={href({ tag: browse.tag === tag ? null : tag })} aria-current={browse.tag === tag ? "true" : undefined}>#{tag}</Link>)}

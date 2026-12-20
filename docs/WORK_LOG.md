@@ -1,5 +1,11 @@
 # Work Log
 
+## 2026-12-20 - 룩픽: hide picks without a product, site menu on screen
+
+- User: "준비중이면 안나와야되는거 아니여??" and "오류수정" (phone screenshot: a "상품 준비 중" card, and the LukeMap site menu cut off at the right edge).
+- `readyItems` (src/lib/shop.ts): the home and shop show only picks with a fetched Coupang product, so counts, tags, themes and category lists skip the rest; empty categories are hidden too. The admin still lists every pick.
+- The site menu in the 룩픽 masthead now opens leftward from the right edge (community.css).
+
 ## 2026-12-20 - 룩픽: church as one theme, theme strip, 추천템 and 신상
 
 - User (voice call): church is only one theme; general products will be added too. Then: keep shortcuts at the top like "this season" and keyword themes such as "요즘 핫한", small (one image and a tag), and below them 추천템 and 신상.
