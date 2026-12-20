@@ -33,6 +33,13 @@ const RESULTS: Record<string, { text: string; failed: boolean }> = {
   "church-failed": { text: "교회 요청을 처리하지 못했어요. 이미 처리됐는지 확인해주세요.", failed: true },
   "shop-pinned": { text: "보여 줄 상품을 바꿨어요.", failed: false },
   "shop-failed": { text: "상품을 바꾸지 못했어요. 검색 결과가 바뀌었는지 확인해주세요.", failed: true },
+  "shop-refreshed": { text: "쿠팡에서 상품을 받아 왔어요. 지금 시즌 상품부터 채워요.", failed: false },
+  "shop-refresh-partial": { text: "상품을 받아 왔는데 일부는 실패했어요. 아래 목록에 실패 이유가 보여요.", failed: true },
+  "shop-refresh-stopped": { text: "쿠팡이 요청을 거절해서 멈췄어요. 아래 목록의 실패 이유를 확인해주세요(호출 한도나 키 문제일 수 있어요).", failed: true },
+  "shop-refresh-wait": { text: "최근 1시간 안에 쿠팡을 8번 불러서 지금은 쉬어요. 1시간쯤 뒤에 다시 눌러주세요.", failed: false },
+  "shop-refresh-none": { text: "받아 올 상품이 없어요. 모두 최근 20시간 안에 받아 왔어요.", failed: false },
+  "shop-no-keys": { text: "쿠팡 키가 서버에 없어요. Vercel 환경 변수 COUPANG_ACCESS_KEY와 COUPANG_SECRET_KEY를 넣고 다시 배포해주세요.", failed: true },
+  "shop-refresh-failed": { text: "상품을 받아 오지 못했어요. 잠시 뒤에 다시 해주세요.", failed: true },
 };
 
 type Client = NonNullable<Awaited<ReturnType<typeof requireAdmin>>>;

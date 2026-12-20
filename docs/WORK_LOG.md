@@ -1,5 +1,10 @@
 # Work Log
 
+## 2026-12-20 - 루크 쇼핑: "지금 받아오기" in admin
+
+- User: "지금부터 좀 담아봐" (fill products now, not at the first night run). The crons need CRON_SECRET, which only Vercel holds, so the admin's 루크 쇼핑 tab gets a "지금 받아오기" button that runs one refresh batch on the server with the env keys.
+- The batch moved to `src/lib/shop-refresh.ts` (crons and button share it): still at most 8 Coupang calls minus those in the last 65 minutes, stopping at a refusal; today's season of each collection now comes first, then the items searched longest ago. The admin sees how it went (filled, partly failed, stopped by Coupang, wait an hour, no keys).
+
 ## 2026-12-20 - 루크 쇼핑 (/shop): Coupang Partners collections
 
 - User, after phase 1 of /church/picks: plain Coupang search links earn nothing, so Coupang Partners links only ("쿠팡만 두고 나머지는 다 빼줘"); the user has Partners API access; the picks move out of LukeMap Church into a new tab "루크 쇼핑" with its own UI ("새로운 탭에 새로운 UI와 새로운 구성"), with more themed collections to come; design may borrow from good curation shops. Plan approved: "만들고". Amazon and Shopee removed; Naver Shopping Connect not built (an item's `links` can take another program's link later).

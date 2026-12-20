@@ -85,3 +85,5 @@
 .adm-shop__results li.is-shown { background: #eef4ff; }
 .adm-shop__results img, .adm-shop__noimg { width: 72px; height: 72px; object-fit: contain; border-radius: 6px; background: #f5f5f5; }
 .adm-shop__results button { min-height: 36px; padding: 0 12px; border: 1px solid #1f5fd1; border-radius: 8px; background: #fff; color: #1f5fd1; font: inherit; font-weight: 600; cursor: pointer; }
+.adm-shop__refresh { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin: 12px 0 4px; }
+.adm-shop__refresh button { min-height: 40px; padding: 0 16px; border: 0; border-radius: 10px; background: #1f5fd1; color: #fff; font: inherit; font-weight: 700; cursor: pointer; }
