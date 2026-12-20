@@ -10,7 +10,6 @@ const shop = await import(shopUrl);
 const coupang = await import(compile((await read("src/lib/coupang.ts")).replace('"./shop"', JSON.stringify(shopUrl))));
 const countries = compile(await read("src/lib/countries.ts"));
 const { analyticsPath } = await import(compile((await read("src/lib/analytics-path.ts")).replace('"./countries"', JSON.stringify(countries))));
-const church = JSON.parse(await read("data/shop/church-seasons.json"));
 const ymd = (date) => date.toISOString().slice(0, 10);
 
 test("Easter and Korean Thanksgiving Sunday", () => {
@@ -35,11 +34,63 @@ test("the seasons cover every day once and start from today's (Seoul)", () => {
   assert.equal(shop.seasonsFrom(new Date("2026-06-15T00:00:00Z")).length, 7);
 });
 
-test("the church collection file is complete", () => {
-  assert.deepEqual(shop.collectionProblems(church), []);
-  for (const season of shop.SEASONS) assert.ok(church.items.filter((item) => item.section === season).length >= 4, season);
-  assert.deepEqual(shop.collectionProblems({ ...church, items: [...church.items, { ...church.items[0] }] }).length > 0, true);
-  assert.ok(shop.collectionProblems({ ...church, items: [{ ...church.items[0], links: { coupang: "https://www.coupang.com/np/search?q=x" } }] }).some((problem) => problem.includes("link")));
+// The picks the migration seeds, read back from its insert (one row per line).
+const seedSql = await read("supabase/migrations/202612200003_community.sql");
+const seed = [...seedSql.matchAll(/^\s*\('([a-z0-9-]+)', '([^']+)', '([^']*)', '([^']+)', '([a-z]+)', array\[([^\]]*)\]::text\[\], (?:'([a-z-]+)'|null), (true|false), (\d+)\)/gm)]
+  .map((match) => shop.itemFrom({ id: match[1], name: match[2], note: match[3], keyword: match[4], category: match[5], tags: [...match[6].matchAll(/'([^']+)'/g)].map((tag) => tag[1]), season: match[7] ?? null, featured: match[8] === "true", status: "published", coupang_link: null, sort: Number(match[9]) }));
+const item = (values) => ({ id: "x", name: "이름", note: "", keyword: "검색어", category: "church", tags: [], season: null, featured: false, status: "published", coupang_link: null, sort: 0, ...values });
+
+test("the seeded picks are complete and valid", () => {
+  assert.equal(seed.length, 42);
+  assert.ok(seed.every(Boolean));
+  assert.equal(new Set(seed.map((pick) => pick.id)).size, 42);
+  for (const season of shop.SEASONS) assert.ok(seed.filter((pick) => pick.season === season).length >= 4, season);
+  for (const season of shop.SEASONS) assert.ok(seed.some((pick) => pick.season === season && pick.featured), season);
+  assert.ok(seed.every((pick) => pick.tags.length <= 8 && pick.keyword.length >= 2 && pick.name.length <= 80));
+  assert.equal(shop.buyLink(seed[0], null), null);
+  assert.equal(shop.buyLink({ ...seed[0], coupang_link: "https://link.coupang.com/a/b" }, null), "https://link.coupang.com/a/b");
+});
+
+test("database rows and the admin form are checked", () => {
+  assert.equal(shop.itemFrom({ ...item(), id: "Bad Id" }), null);
+  assert.equal(shop.itemFrom({ ...item(), category: "toys" }), null);
+  assert.equal(shop.itemFrom({ ...item(), coupang_link: "https://www.coupang.com/vp/products/1" }).coupang_link, null);
+  assert.equal(shop.itemFrom({ ...item(), season: "winter" }).season, null);
+  assert.deepEqual(shop.parseTags("#유치부, 성탄  유치부,,아주아주아주아주아주아주아주아주긴태그이름입니다"), ["유치부", "성탄"]);
+  const form = (values) => ({ get: (name) => values[name] ?? null });
+  const good = { name: " 대림절 초 ", keyword: "대림절 초", category: "church", season: "advent-christmas", tags: "성탄, 예배", featured: "on", coupang_link: "" };
+  assert.deepEqual(shop.itemInput(form(good), () => "item-abc"), { id: "item-abc", name: "대림절 초", note: "", keyword: "대림절 초", category: "church", tags: ["성탄", "예배"], season: "advent-christmas", featured: true, status: "published", coupang_link: null });
+  assert.equal(shop.itemInput(form({ ...good, id: "advent-candles", status: "hidden" }), () => "x").status, "hidden");
+  assert.equal(shop.itemInput(form({ ...good, keyword: "초" }), () => "x"), null);
+  assert.equal(shop.itemInput(form({ ...good, category: "toys" }), () => "x"), null);
+  assert.equal(shop.itemInput(form({ ...good, season: "winter" }), () => "x"), null);
+  assert.equal(shop.itemInput(form({ ...good, coupang_link: "https://evil.example/x" }), () => "x"), null);
+  assert.equal(shop.itemInput(form({ ...good, id: "../x" }), () => "x"), null);
+});
+
+test("browsing: tabs, season, category, tag and search", () => {
+  const picks = [
+    item({ id: "a", name: "대림절 초", featured: true, season: "advent-christmas", category: "church", tags: ["성탄"], sort: 2 }),
+    item({ id: "b", name: "색칠 공부", season: "advent-christmas", category: "class", tags: ["유치부", "성탄"], sort: 1 }),
+    item({ id: "c", name: "부활절 달걀", season: "lent-easter", category: "craft", tags: ["유치부"], sort: 3 }),
+    item({ id: "d", name: "숨긴 것", featured: true, status: "hidden", sort: 0 }),
+  ];
+  const ids = (search, name) => shop.filterItems(picks, shop.readBrowse(search, "advent-christmas"), name).map((pick) => pick.id);
+  assert.deepEqual(shop.readBrowse({}, "summer"), { tab: "picks", category: null, tag: null, season: null, query: "" });
+  assert.equal(shop.readBrowse({ tab: "season" }, "summer").season, "summer");
+  assert.equal(shop.readBrowse({ tab: "nope", cat: "toys" }, "summer").tab, "picks");
+  assert.deepEqual(ids({}), ["a"]);
+  assert.deepEqual(ids({ tab: "season" }), ["b", "a"]);
+  assert.deepEqual(ids({ tab: "season", season: "lent-easter" }), ["c"]);
+  assert.deepEqual(ids({ tab: "all" }), ["b", "a", "c"]);
+  assert.deepEqual(ids({ tab: "all", cat: "class" }), ["b"]);
+  assert.deepEqual(ids({ tag: "유치부" }), ["b", "c"]);
+  assert.deepEqual(ids({ q: "달걀" }), ["c"]);
+  assert.deepEqual(ids({ q: "향초" }, (pick) => pick.id === "a" ? "향초 세트" : undefined), ["a"]);
+  assert.deepEqual(shop.topTags(picks), ["성탄", "유치부"]);
+  const order = shop.refreshOrder(picks, new Date("2026-12-20T04:00:00Z"));
+  assert.deepEqual(order.first.map((pick) => pick.key), ["a", "b"]);
+  assert.deepEqual(order.rest.map((pick) => pick.key), ["c"]);
 });
 
 test("only Coupang partner links and Coupang images are kept", () => {
@@ -56,7 +107,6 @@ test("only Coupang partner links and Coupang images are kept", () => {
   assert.equal(shop.chosenProduct({ item_key: "a/b", results: [good], pinned_product_id: "999", fetched_at: null }).id, "123");
   assert.equal(shop.chosenProduct({ item_key: "a/b", results: [{ ...good, url: "https://evil.example" }], pinned_product_id: null, fetched_at: null }), null);
   assert.equal(shop.productFrom({ ...good, image: "https://evil.example/x.jpg" }).image, null);
-  assert.equal(shop.buyLink(church.items[0], null), null);
 });
 
 test("Coupang request signing and answers", () => {
@@ -76,8 +126,9 @@ test("Coupang request signing and answers", () => {
   assert.throws(() => coupang.parseSearch({ rCode: "400", rMessage: "bad" }), /Coupang 400/);
 });
 
-test("every shop page counts as /shop", () => {
-  assert.equal(analyticsPath("/shop"), "/shop");
-  assert.equal(analyticsPath("/shop/church-seasons"), "/shop");
+test("every community page counts as /community", () => {
+  assert.equal(analyticsPath("/community"), "/community");
+  assert.equal(analyticsPath("/community/shop"), "/community");
+  assert.equal(analyticsPath("/community/blog"), "/community");
   assert.equal(analyticsPath("/church/picks"), "/church");
 });

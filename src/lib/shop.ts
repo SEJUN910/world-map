@@ -1,7 +1,8 @@
-// 루크 쇼핑 (/shop, docs/WORK_LOG.md 2026-12-20): themed collections of hand-picked items. Each
-// item has a Coupang search keyword; /api/cron/shop/[run] stores Coupang Partners search results
-// for it (shop_products) and the page shows the admin's pick among them, or the first.
-// Coupang only: an item with no stored partner link has no buy button.
+// 루크 커뮤니티's shop (docs/WORK_LOG.md 2026-12-20): hand-picked items (shop_items) with a Coupang
+// search keyword, a category, tags, an optional church season and a "recommended" flag. The crons
+// and the admin's button store Coupang Partners search results per item (shop_products, src/lib/
+// shop-refresh.ts); a card shows the admin's pick among them, or the first. Coupang only: an item
+// with no partner link has no buy button.
 import type { Locale } from "./i18n";
 
 export type Text = Record<Locale, string>;
@@ -9,24 +10,29 @@ export const SEASONS = ["new-year", "lent-easter", "family", "summer", "autumn",
 export type Season = (typeof SEASONS)[number];
 export function isSeason(value: unknown): value is Season { return typeof value === "string" && (SEASONS as readonly string[]).includes(value); }
 
-export type ShopItem = {
-  id: string; section: string; name: Text; note: Text; keyword: string;
-  /** Hand-made partner links: Coupang now; room for another program's link later. */
-  links?: { coupang?: string };
+export const CATEGORIES = ["church", "class", "craft", "stationery", "book", "gift", "event", "life"] as const;
+export type Category = (typeof CATEGORIES)[number];
+export function isCategory(value: unknown): value is Category { return typeof value === "string" && (CATEGORIES as readonly string[]).includes(value); }
+export const CATEGORY_TEXT: Record<Category, Text> = {
+  church: { ko: "교회 용품", en: "Church supplies", "zh-TW": "教會用品" },
+  class: { ko: "교회 학교·교구", en: "Sunday school", "zh-TW": "主日學教具" },
+  craft: { ko: "만들기", en: "Crafts", "zh-TW": "手作" },
+  stationery: { ko: "문구·카드", en: "Stationery", "zh-TW": "文具卡片" },
+  book: { ko: "책·묵상", en: "Books", "zh-TW": "書籍靈修" },
+  gift: { ko: "선물", en: "Gifts", "zh-TW": "禮物" },
+  event: { ko: "행사·장식", en: "Events and decor", "zh-TW": "活動佈置" },
+  life: { ko: "생활", en: "Everyday", "zh-TW": "生活" },
 };
-export type ShopSection = { id: string; title: Text; summary: Text };
-export type ShopCollection = {
-  id: string; emoji: string; accent: string; title: Text; summary: Text;
-  /** "seasons": sections are the church year's seasons, today's first. "list": sections in file order. */
-  kind: "seasons" | "list";
-  sections?: ShopSection[]; items: ShopItem[];
+
+/** One pick, as shop_items stores it (202612200003_community.sql). */
+export type ShopItem = {
+  id: string; name: string; note: string; keyword: string; category: Category; tags: string[];
+  season: Season | null; featured: boolean; status: "published" | "hidden"; coupang_link: string | null; sort: number;
 };
 export type ShopProduct = { id: string; name: string; price: number | null; image: string | null; url: string; rocket: boolean; freeShipping: boolean };
 export type StoredRow = { item_key: string; results: unknown; pinned_product_id: string | null; fetched_at: string | null };
-
-export const itemKey = (collection: string, item: string) => `${collection}/${item}`;
 const SLUG = /^[a-z0-9-]{1,60}$/;
-const isText = (value: unknown): value is Text => typeof value === "object" && value !== null && ["ko", "en", "zh-TW"].every((key) => typeof (value as Record<string, unknown>)[key] === "string" && (value as Record<string, string>)[key].trim() !== "");
+export const isItemId = (value: unknown): value is string => typeof value === "string" && SLUG.test(value);
 
 /** Partner links only: Coupang's tracking host. */
 export function isPartnerLink(value: unknown): value is string {
@@ -44,26 +50,20 @@ export function isProductImage(value: unknown): value is string {
     return url.protocol === "https:" && /^[a-z0-9-]+\.coupangcdn\.com$/.test(url.hostname) && !url.username && !url.port;
   } catch { return false; }
 }
-
-/** Problems in a collection file, for the test; the page drops what fails. */
-export function collectionProblems(collection: ShopCollection) {
-  const problems: string[] = [];
-  if (!SLUG.test(collection.id)) problems.push(`bad id ${collection.id}`);
-  if (!isText(collection.title) || !isText(collection.summary)) problems.push(`${collection.id}: title or summary`);
-  if (!/^#[0-9a-f]{6}$/i.test(collection.accent)) problems.push(`${collection.id}: accent`);
-  const sections = collection.kind === "seasons" ? [...SEASONS] : (collection.sections ?? []).map((section) => section.id);
-  if (collection.kind === "list") for (const section of collection.sections ?? []) if (!SLUG.test(section.id) || !isText(section.title) || !isText(section.summary)) problems.push(`${collection.id}: section ${section.id}`);
-  const ids = new Set<string>();
-  for (const item of collection.items) {
-    const where = `${collection.id}/${item.id}`;
-    if (!SLUG.test(item.id) || ids.has(item.id)) problems.push(`${where}: id`);
-    ids.add(item.id);
-    if (!sections.includes(item.section)) problems.push(`${where}: section ${item.section}`);
-    if (!isText(item.name) || !isText(item.note)) problems.push(`${where}: text`);
-    if (typeof item.keyword !== "string" || item.keyword.trim().length < 2 || item.keyword.length > 100) problems.push(`${where}: keyword`);
-    if (item.links?.coupang !== undefined && !isPartnerLink(item.links.coupang)) problems.push(`${where}: link`);
-  }
-  return problems;
+/** A database row, or null when it isn't a usable pick. */
+export function itemFrom(value: unknown): ShopItem | null {
+  const row = value as Record<string, unknown> | null;
+  if (!row || !isItemId(row.id) || typeof row.name !== "string" || !row.name.trim() || typeof row.keyword !== "string" || !isCategory(row.category)) return null;
+  return {
+    id: row.id, name: row.name.trim(), note: typeof row.note === "string" ? row.note : "", keyword: row.keyword, category: row.category,
+    tags: Array.isArray(row.tags) ? row.tags.filter((tag): tag is string => typeof tag === "string" && !!tag.trim()).map((tag) => tag.trim()) : [],
+    season: isSeason(row.season) ? row.season : null, featured: row.featured === true, status: row.status === "hidden" ? "hidden" : "published",
+    coupang_link: isPartnerLink(row.coupang_link) ? row.coupang_link : null, sort: typeof row.sort === "number" ? row.sort : 0,
+  };
+}
+/** Tags as the admin types them: comma or space separated, # optional, at most 8 of up to 20 characters. */
+export function parseTags(value: string) {
+  return [...new Set(value.split(/[,\s]+/).map((tag) => tag.replace(/^#/, "").trim()).filter((tag) => tag && tag.length <= 20))].slice(0, 8);
 }
 
 /** One stored result, or null when it isn't a usable partner product. */
@@ -84,10 +84,47 @@ export function chosenProduct(row: StoredRow | undefined): ShopProduct | null {
 }
 /** The card's buy link: the stored product, else a hand-made partner link, else none. */
 export function buyLink(item: ShopItem, product: ShopProduct | null) {
-  return product?.url ?? (isPartnerLink(item.links?.coupang) ? item.links!.coupang : null);
+  return product?.url ?? item.coupang_link ?? null;
 }
 
-// ---- The church year (the "seasons" collections) ----
+// ---- Browsing: /community/shop?tab=…&cat=…&tag=…&q=… ----
+export const TABS = ["picks", "season", "all"] as const;
+export type Tab = (typeof TABS)[number];
+export type Browse = { tab: Tab; category: Category | null; tag: string | null; season: Season | null; query: string };
+const one = (value: string | string[] | undefined) => (Array.isArray(value) ? value[0] : value) ?? "";
+/** The address's filters, cleaned; the season tab defaults to today's season. */
+export function readBrowse(search: Record<string, string | string[] | undefined>, currentSeason: Season): Browse {
+  const tab = (TABS as readonly string[]).includes(one(search.tab)) ? one(search.tab) as Tab : "picks";
+  const category = isCategory(one(search.cat)) ? one(search.cat) as Category : null;
+  const tag = one(search.tag).trim().slice(0, 20) || null;
+  const query = one(search.q).trim().slice(0, 40);
+  const season = tab === "season" ? (isSeason(one(search.season)) ? one(search.season) as Season : currentSeason) : null;
+  return { tab, category, tag, season, query };
+}
+/** The items a browse shows, in the admin's order. A search looks at our name, note, tags and the shown product's name. */
+export function filterItems(items: ShopItem[], browse: Browse, productName: (item: ShopItem) => string | undefined = () => undefined) {
+  const words = browse.query.toLowerCase().split(/\s+/).filter(Boolean);
+  return items.filter((item) => {
+    if (item.status !== "published") return false;
+    if (browse.tab === "picks" && !item.featured && !words.length && !browse.category && !browse.tag) return false;
+    if (browse.season && item.season !== browse.season) return false;
+    if (browse.category && item.category !== browse.category) return false;
+    if (browse.tag && !item.tags.includes(browse.tag)) return false;
+    if (words.length) {
+      const text = [item.name, item.note, item.keyword, ...item.tags, productName(item) ?? ""].join(" ").toLowerCase();
+      if (!words.every((word) => text.includes(word))) return false;
+    }
+    return true;
+  }).sort((a, b) => a.sort - b.sort || a.name.localeCompare(b.name, "ko"));
+}
+/** The most used tags, for the tag row. */
+export function topTags(items: ShopItem[], limit = 12) {
+  const counts = new Map<string, number>();
+  for (const item of items) if (item.status === "published") for (const tag of item.tags) counts.set(tag, (counts.get(tag) ?? 0) + 1);
+  return [...counts.entries()].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0], "ko")).slice(0, limit).map(([tag]) => tag);
+}
+
+// ---- The church year ----
 const day = (year: number, month: number, date: number) => new Date(Date.UTC(year, month - 1, date));
 const addDays = (value: Date, days: number) => new Date(value.getTime() + days * 86_400_000);
 /** Western (Gregorian) Easter Sunday: the anonymous Gregorian algorithm (Meeus/Jones/Butcher). */
@@ -157,31 +194,54 @@ export function rangeLabel(range: SeasonRange, locale: Locale) {
   return `${format.format(range.start)} – ${format.format(range.end)}`;
 }
 
-/** A collection's sections in display order, with today's season first and marked. */
-export function collectionSections(collection: ShopCollection, now: Date) {
-  if (collection.kind === "seasons") return seasonsFrom(now).map((range, index) => ({ id: range.season, title: SEASON_TEXT[range.season].title, summary: SEASON_TEXT[range.season].summary, range, now: index === 0 }));
-  return (collection.sections ?? []).map((section) => ({ ...section, range: null as SeasonRange | null, now: false }));
-}
-
-export const SHOP_BRAND: Text = { ko: "루크 쇼핑", en: "Luke Shopping", "zh-TW": "路克購物" };
+export const COMMUNITY_BRAND: Text = { ko: "루크 커뮤니티", en: "LukeMap Community", "zh-TW": "路克社群" };
 /** Coupang Partners' disclosure sentence (ko is the program's recommended wording). */
 export const DISCLOSURE: Text = {
   ko: "이 게시물은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
   en: "This page is part of the Coupang Partners program, and LukeMap receives a commission on purchases made through its links.",
   "zh-TW": "本頁面為 Coupang Partners 推廣活動的一部分，透過連結購買時本站會獲得一定佣金。",
 };
-export const SHOP_COPY = {
-  intro: { ko: "교회와 일상에 필요한 것들을 테마별로 골라 두었어요.", en: "Hand-picked things for church and everyday life, by theme.", "zh-TW": "依主題挑選教會與日常生活的好物。" },
-  all: { ko: "전체 보기", en: "See all", "zh-TW": "查看全部" },
-  items: { ko: "{count}개 추천템", en: "{count} picks", "zh-TW": "{count} 件推薦" },
-  now: { ko: "지금 시즌", en: "Now", "zh-TW": "目前節期" },
+export const COPY = {
+  intro: { ko: "교회와 일상에서 쓰는 것들을 고르고, 이야기를 나누는 곳이에요.", en: "Picks and stories for church and everyday life.", "zh-TW": "分享教會與日常生活的好物與故事。" },
+  home: { ko: "홈", en: "Home", "zh-TW": "首頁" },
+  blog: { ko: "블로그", en: "Blog", "zh-TW": "部落格" },
+  shop: { ko: "쇼핑", en: "Shop", "zh-TW": "購物" },
+  picks: { ko: "추천", en: "Picks", "zh-TW": "推薦" },
+  season: { ko: "이번 시즌", en: "This season", "zh-TW": "本季" },
+  all: { ko: "전체", en: "All", "zh-TW": "全部" },
+  allCategories: { ko: "전체 카테고리", en: "All categories", "zh-TW": "全部分類" },
+  search: { ko: "추천템 검색", en: "Search picks", "zh-TW": "搜尋推薦" },
+  searchButton: { ko: "검색", en: "Search", "zh-TW": "搜尋" },
+  results: { ko: "{count}개", en: "{count} items", "zh-TW": "{count} 件" },
+  none: { ko: "조건에 맞는 추천템이 없어요.", en: "No picks match.", "zh-TW": "沒有符合的推薦。" },
+  clear: { ko: "조건 지우기", en: "Clear filters", "zh-TW": "清除條件" },
+  seasonNow: { ko: "지금 시즌", en: "Now", "zh-TW": "目前" },
+  seasonPicks: { ko: "이번 시즌 추천템", en: "Picks for this season", "zh-TW": "本季推薦" },
+  more: { ko: "더 보기", en: "See more", "zh-TW": "查看更多" },
+  blogSoon: { ko: "첫 글을 준비하고 있어요.", en: "The first post is on its way.", "zh-TW": "第一篇文章準備中。" },
+  categories: { ko: "카테고리", en: "Categories", "zh-TW": "分類" },
   buy: { ko: "쿠팡에서 보기", en: "See on Coupang", "zh-TW": "在 Coupang 查看" },
   soon: { ko: "상품 준비 중", en: "Coming soon", "zh-TW": "準備中" },
-  rocket: { ko: "로켓배송", en: "Rocket delivery", "zh-TW": "火箭配送" },
-  free: { ko: "무료배송", en: "Free shipping", "zh-TW": "免運" },
-  priceAt: { ko: "{date} 기준 가격", en: "Price as of {date}", "zh-TW": "{date} 的價格" },
-  prices: { ko: "가격과 재고, 배송은 쿠팡에서 바뀔 수 있어요. 구매 전에 쿠팡에서 확인해 주세요.", en: "Prices, stock and delivery can change on Coupang. Please check there before buying.", "zh-TW": "價格、庫存與配送可能隨時變動，購買前請在 Coupang 確認。" },
-  home: { ko: "루크 쇼핑 홈", en: "Luke Shopping home", "zh-TW": "路克購物首頁" },
-  korea: { ko: "쿠팡은 한국에서 주문·배송돼요.", en: "Coupang ships within Korea.", "zh-TW": "Coupang 僅於韓國配送。" },
+  rocket: { ko: "로켓배송", en: "Rocket", "zh-TW": "火箭配送" },
+  prices: { ko: "가격과 재고는 쿠팡에서 바뀔 수 있어요. 쿠팡은 한국에서 주문·배송돼요.", en: "Prices and stock can change on Coupang, which ships within Korea.", "zh-TW": "價格與庫存可能變動，Coupang 僅於韓國配送。" },
 } as const satisfies Record<string, Text>;
 export const fill = (text: string, values: Record<string, string | number>) => text.replace(/\{(\w+)\}/g, (match, name: string) => String(values[name] ?? match));
+
+/** The admin's add/edit form, checked the same way the table's constraints check it; null if not usable. */
+export function itemInput(form: { get(name: string): unknown }, newId: () => string): Omit<ShopItem, "sort"> | null {
+  const text = (name: string) => String(form.get(name) ?? "").trim();
+  const id = text("id") || newId();
+  const name = text("name"), note = text("note"), keyword = text("keyword"), category = text("category"), season = text("season"), link = text("coupang_link");
+  const tags = parseTags(text("tags"));
+  if (!isItemId(id) || !name || name.length > 80 || note.length > 300 || keyword.length < 2 || keyword.length > 100 || !isCategory(category)) return null;
+  if (season && !isSeason(season)) return null;
+  if (link && !isPartnerLink(link)) return null;
+  return { id, name, note, keyword, category, tags, season: season ? season as Season : null, featured: form.get("featured") === "on", status: form.get("status") === "hidden" ? "hidden" : "published", coupang_link: link || null };
+}
+
+/** Refresh order: published picks of today's season first (Seoul), then the rest. */
+export function refreshOrder(items: ShopItem[], now: Date) {
+  const current = seasonsFrom(now)[0]?.season;
+  const all = items.filter((item) => item.status === "published").map((item) => ({ key: item.id, keyword: item.keyword, now: item.season === current }));
+  return { first: all.filter((item) => item.now), rest: all.filter((item) => !item.now) };
+}

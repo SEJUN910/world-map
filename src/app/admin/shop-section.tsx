@@ -1,48 +1,97 @@
-import { adminPinShopProductAction, adminRefreshShopAction } from "./actions";
-import { chosenProduct, itemKey, productFrom, type ShopProduct, type StoredRow } from "@/lib/shop";
-import type { ShopCollection } from "@/lib/shop";
+import { adminDeleteShopItemAction, adminPinShopProductAction, adminRefreshShopAction, adminSaveShopItemAction } from "./actions";
+import { CATEGORIES, CATEGORY_TEXT, chosenProduct, productFrom, SEASONS, SEASON_TEXT, type ShopItem, type ShopProduct, type StoredRow } from "@/lib/shop";
 
-// 루크 쇼핑 (202612200002_luke_shop.sql): each item's stored Coupang results; the admin picks the
-// one the shop shows (default: the first). One small form per result, so it works without JavaScript.
+// 루크 커뮤니티 shop (202612200003_community.sql): the picks themselves (add, edit, hide, delete) and,
+// per pick, the stored Coupang results to choose from (default: the first). Plain forms, no JavaScript.
+type Row = StoredRow & { error?: string | null; attempted_at?: string | null };
 const won = (value: number | null) => value ? `${value.toLocaleString("ko-KR")}원` : "가격 없음";
-export function ShopSection({ collections, rows, failed }: { collections: ShopCollection[]; rows: Record<string, StoredRow & { error?: string | null; attempted_at?: string | null }>; failed: boolean }) {
-  const all = collections.flatMap((collection) => collection.items.map((item) => ({ collection, item, row: rows[itemKey(collection.id, item.id)] })));
-  const filled = all.filter(({ row }) => chosenProduct(row)).length;
+
+function ItemForm({ item }: { item?: ShopItem }) {
+  return <form action={adminSaveShopItemAction} className="adm-pick">
+    <input type="hidden" name="tab" value="shop" />
+    {item ? <input type="hidden" name="id" value={item.id} /> : <input type="hidden" name="new" value="1" />}
+    <label>이름<input name="name" required maxLength={80} defaultValue={item?.name} placeholder="예: 대림절 초 세트" /></label>
+    <label>쿠팡 검색어<input name="keyword" required minLength={2} maxLength={100} defaultValue={item?.keyword} placeholder="쿠팡에서 찾을 말" /></label>
+    <label>한 줄 소개<input name="note" maxLength={300} defaultValue={item?.note} placeholder="어디에 쓰면 좋은지" /></label>
+    <div className="adm-pick__row">
+      <label>카테고리<select name="category" defaultValue={item?.category ?? "church"}>
+        {CATEGORIES.map((category) => <option key={category} value={category}>{CATEGORY_TEXT[category].ko}</option>)}
+      </select></label>
+      <label>시즌<select name="season" defaultValue={item?.season ?? ""}>
+        <option value="">시즌 없음</option>
+        {SEASONS.map((season) => <option key={season} value={season}>{SEASON_TEXT[season].title.ko}</option>)}
+      </select></label>
+    </div>
+    <label>태그<input name="tags" defaultValue={item?.tags.join(", ")} placeholder="쉼표로 나눠요. 예: 유치부, 성탄" /></label>
+    <label>쿠팡 파트너스 링크 (선택)<input name="coupang_link" type="url" defaultValue={item?.coupang_link ?? ""} placeholder="https://link.coupang.com/…" /></label>
+    <div className="adm-pick__row">
+      <label className="adm-pick__check"><input type="checkbox" name="featured" defaultChecked={item?.featured} /> 추천 탭에 보이기</label>
+      <label className="adm-pick__check"><input type="checkbox" name="status" value="hidden" defaultChecked={item?.status === "hidden"} /> 숨기기</label>
+    </div>
+    <button type="submit">{item ? "저장" : "추천템 추가"}</button>
+  </form>;
+}
+
+function Results({ item, row }: { item: ShopItem; row: Row | undefined }) {
+  const results = (Array.isArray(row?.results) ? row.results : []).map(productFrom).filter((product): product is ShopProduct => !!product);
+  const shown = chosenProduct(row);
+  const pin = (product: string, label: string) => <form action={adminPinShopProductAction}>
+    <input type="hidden" name="tab" value="shop" /><input type="hidden" name="key" value={item.id} /><input type="hidden" name="product" value={product} />
+    <button type="submit">{label}</button>
+  </form>;
+  if (!results.length) return <p className="adm-muted">{row?.error ? `쿠팡 검색 실패: ${row.error.slice(0, 80)}` : "쿠팡 검색 결과가 아직 없어요."}</p>;
+  return <ul className="adm-shop__results">
+    {results.map((product, index) => <li key={product.id} className={product.id === shown?.id ? "is-shown" : undefined}>
+      {/* eslint-disable-next-line @next/next/no-img-element */}
+      {product.image ? <img src={product.image} alt="" width={72} height={72} loading="lazy" referrerPolicy="no-referrer" /> : <span className="adm-shop__noimg" />}
+      <span><b>{index + 1}.</b> {product.name}<br /><span className="adm-sub">{won(product.price)}{product.rocket ? " · 로켓배송" : ""}</span></span>
+      {product.id === shown?.id ? <span className="adm-sub">보이는 중</span> : pin(product.id, "이걸로")}
+    </li>)}
+    {row?.pinned_product_id && <li>{pin("", "1위로 되돌리기")}</li>}
+  </ul>;
+}
+
+export function ShopSection({ items, rows, failed }: { items: ShopItem[]; rows: Record<string, Row>; failed: boolean }) {
+  const filled = items.filter((item) => chosenProduct(rows[item.id])).length;
   return <section>
-    <h2>루크 쇼핑 상품 고르기</h2>
+    <h2>루크 커뮤니티 추천템</h2>
     <p className="adm-muted">
-      {failed ? "상품 표를 불러오지 못했어요. DB 변경이 아직 적용되지 않았을 수 있어요."
-        : `${all.length}개 중 ${filled}개에 쿠팡 상품이 있어요. 매일 새벽 쿠팡 검색 결과를 받아 와요(한 번에 8개씩). 상품마다 검색 결과 10개 중 보여 줄 것을 고를 수 있고, 고르지 않으면 1위가 보여요.`}
+      {failed ? "추천템 표를 불러오지 못했어요. DB 변경(202612200003)이 아직 적용되지 않았을 수 있어요."
+        : `추천템 ${items.length}개 중 ${filled}개에 쿠팡 상품이 있어요. 매일 새벽 쿠팡 검색 결과를 받아 와요(한 번에 8개씩). 고르지 않으면 1위가 보여요.`}
     </p>
-    {!failed && <form action={adminRefreshShopAction} className="adm-shop__refresh">
-      <input type="hidden" name="tab" value="shop" />
-      <button type="submit">지금 받아오기 (최대 8개)</button>
-      <span className="adm-sub">지금 시즌 상품부터 받아요. 쿠팡 호출 한도 때문에 1시간에 8개까지예요.</span>
-    </form>}
-    {collections.map((collection) => <div key={collection.id} className="adm-shop">
-      <h3>{collection.emoji} {collection.title.ko}</h3>
-      {collection.items.map((item) => {
-        const key = itemKey(collection.id, item.id);
-        const row = rows[key];
-        const results = (Array.isArray(row?.results) ? row.results : []).map(productFrom).filter((product): product is ShopProduct => !!product);
-        const shown = chosenProduct(row);
-        return <details key={item.id} className="adm-shop__item">
-          <summary>
-            <strong>{item.name.ko}</strong> <span className="adm-sub">검색어 “{item.keyword}”</span>
-            {" · "}{shown ? <span>{shown.name.slice(0, 40)}{row?.pinned_product_id ? " (고름)" : " (1위)"}</span> : <span className="adm-sub">{row?.error ? `실패: ${row.error.slice(0, 60)}` : "아직 없음"}</span>}
-          </summary>
-          {results.length ? <ul className="adm-shop__results">
-            {results.map((product, index) => <li key={product.id} className={product.id === shown?.id ? "is-shown" : undefined}>
-              {/* eslint-disable-next-line @next/next/no-img-element */}
-              {product.image ? <img src={product.image} alt="" width={72} height={72} loading="lazy" referrerPolicy="no-referrer" /> : <span className="adm-shop__noimg" />}
-              <span><b>{index + 1}.</b> {product.name}<br /><span className="adm-sub">{won(product.price)}{product.rocket ? " · 로켓배송" : ""}</span></span>
-              {product.id === shown?.id ? <span className="adm-sub">보이는 중</span>
-                : <form action={adminPinShopProductAction}><input type="hidden" name="tab" value="shop" /><input type="hidden" name="key" value={key} /><input type="hidden" name="product" value={product.id} /><button type="submit">이걸로</button></form>}
-            </li>)}
-            {row?.pinned_product_id && <li><form action={adminPinShopProductAction}><input type="hidden" name="tab" value="shop" /><input type="hidden" name="key" value={key} /><input type="hidden" name="product" value="" /><button type="submit">1위로 되돌리기</button></form></li>}
-          </ul> : <p className="adm-muted">검색 결과가 아직 없어요.</p>}
-        </details>;
-      })}
-    </div>)}
+    {!failed && <>
+      <form action={adminRefreshShopAction} className="adm-shop__refresh">
+        <input type="hidden" name="tab" value="shop" />
+        <button type="submit">지금 받아오기 (최대 8개)</button>
+        <span className="adm-sub">지금 시즌 추천템부터 받아요. 쿠팡 호출 한도 때문에 1시간에 8개까지예요.</span>
+      </form>
+      <details className="adm-shop__item adm-shop__new">
+        <summary><strong>+ 새 추천템 추가</strong></summary>
+        <ItemForm />
+      </details>
+      <div className="adm-shop">
+        {items.map((item) => {
+          const row = rows[item.id];
+          const shown = chosenProduct(row);
+          return <details key={item.id} className="adm-shop__item">
+            <summary>
+              <strong>{item.name}</strong>
+              <span className="adm-sub"> · {CATEGORY_TEXT[item.category].ko}{item.season ? ` · ${SEASON_TEXT[item.season].title.ko}` : ""}{item.featured ? " · 추천" : ""}{item.status === "hidden" ? " · 숨김" : ""}</span>
+              <br /><span className="adm-sub">{shown ? `${shown.name.slice(0, 40)}${row?.pinned_product_id ? " (고름)" : " (1위)"}` : row?.error ? "쿠팡 검색 실패" : "쿠팡 상품 아직 없음"}</span>
+            </summary>
+            <ItemForm item={item} />
+            <h4>보여 줄 쿠팡 상품</h4>
+            <Results item={item} row={row} />
+            <details className="adm-pick__delete">
+              <summary>추천템 지우기</summary>
+              <form action={adminDeleteShopItemAction}>
+                <input type="hidden" name="tab" value="shop" /><input type="hidden" name="id" value={item.id} />
+                <button type="submit">“{item.name}” 지우기 (받아 온 쿠팡 상품도 지워져요)</button>
+              </form>
+            </details>
+          </details>;
+        })}
+      </div>
+    </>}
   </section>;
 }

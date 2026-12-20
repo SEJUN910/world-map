@@ -16,14 +16,16 @@ export function SiteChrome({ children }: { children: React.ReactNode }) {
   const isGame = pathname === "/dart";
   // LukeMap Church: its own pages (no LukeMap header or footer), with account and language.
   const isChurch = isChurchPath(pathname);
-  const isHome = pathname === "/" || isAtlas || isGame || isChurch;
+  // 루크 커뮤니티: its own header, and no floating saved/account buttons over it.
+  const isCommunity = pathname === "/community" || pathname.startsWith("/community/");
+  const isHome = pathname === "/" || isAtlas || isGame || isChurch || isCommunity;
   // The admin page has its own tab bar; the floating saved/account buttons would cover its lists.
   const isAdmin = pathname === "/admin" || pathname.startsWith("/admin/");
   return (
     <>
       <AnalyticsTracker />
       {pathname === "/" && <TrafficCounter />}
-      {!isAtlas && !isGame && !isAdmin && <SiteTools language={pathname === "/" || isChurch} />}
+      {!isAtlas && !isGame && !isAdmin && !isCommunity && <SiteTools language={pathname === "/" || isChurch} />}
       {!isHome && <Header />}
       {children}
       {!isHome && (

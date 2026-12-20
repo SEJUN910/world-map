@@ -5,6 +5,7 @@ import { redirect } from "next/navigation";
 import { requireAdmin } from "@/lib/admin";
 import { adminResultPath } from "./tabs";
 import { refreshShop } from "@/lib/shop-refresh";
+import { isItemId, itemInput } from "@/lib/shop";
 
 const UUID = /^[0-9a-f-]{36}$/i;
 
@@ -83,10 +84,10 @@ export async function adminChurchStatusAction(churchId: string, status: "publish
   redirect(adminResultPath(status === "hidden" ? "church-hidden" : "church-shown", form));
 }
 
-// 루크 쇼핑: which stored Coupang result an item shows ("" goes back to the first).
+// 루크 커뮤니티 shop: which stored Coupang result an item shows ("" goes back to the first).
 export async function adminPinShopProductAction(form: FormData): Promise<void> {
   const key = String(form.get("key") ?? ""), product = String(form.get("product") ?? "");
-  if (!/^[a-z0-9-]{1,60}\/[a-z0-9-]{1,60}$/.test(key) || !/^[0-9]{0,20}$/.test(product)) redirect(adminResultPath("shop-failed", form));
+  if (!isItemId(key) || !/^[0-9]{0,20}$/.test(product)) redirect(adminResultPath("shop-failed", form));
   const client = await requireAdmin();
   if (!client) redirect(adminResultPath("forbidden", form));
   const { data, error } = await client.rpc("admin_pin_shop_product", { p_item_key: key, p_product_id: product || null });
@@ -112,4 +113,46 @@ export async function adminRefreshShopAction(form: FormData): Promise<void> {
   revalidatePath("/admin");
   const code = result.stopped ? "shop-refresh-stopped" : result.searched === 0 ? (result.budget === 0 ? "shop-refresh-wait" : "shop-refresh-none") : result.failed ? "shop-refresh-partial" : "shop-refreshed";
   redirect(adminResultPath(code, form));
+}
+
+// 루크 커뮤니티 shop: add or edit one pick (shop_items, RLS admin-only). A new pick goes to the end.
+export async function adminSaveShopItemAction(form: FormData): Promise<void> {
+  const item = itemInput(form, () => `item-${Date.now().toString(36)}`);
+  if (!item) redirect(adminResultPath("shop-item-invalid", form));
+  const client = await requireAdmin();
+  if (!client) redirect(adminResultPath("forbidden", form));
+  const isNew = form.get("new") === "1";
+  let error;
+  if (isNew) {
+    const { data: last } = await client.from("shop_items").select("sort").order("sort", { ascending: false }).limit(1).maybeSingle();
+    ({ error } = await client.from("shop_items").insert({ ...item, sort: (last?.sort ?? 0) + 1 }));
+  } else {
+    const { id, ...fields } = item;
+    const { data, error: updateError } = await client.from("shop_items").update({ ...fields, updated_at: new Date().toISOString() }).eq("id", id).select("id");
+    error = updateError ?? (data?.length ? null : { code: "0 rows" });
+  }
+  if (error) {
+    console.error("[admin] shop item save failed", error.code);
+    redirect(adminResultPath(error.code === "23505" ? "shop-item-exists" : "shop-item-failed", form));
+  }
+  updateTag("shop");
+  revalidatePath("/admin");
+  redirect(adminResultPath("shop-item-saved", form));
+}
+
+// 루크 커뮤니티 shop: remove a pick and its stored Coupang results.
+export async function adminDeleteShopItemAction(form: FormData): Promise<void> {
+  const id = String(form.get("id") ?? "");
+  if (!isItemId(id)) redirect(adminResultPath("shop-item-failed", form));
+  const client = await requireAdmin();
+  if (!client) redirect(adminResultPath("forbidden", form));
+  const { data, error } = await client.from("shop_items").delete().eq("id", id).select("id");
+  if (error || !data?.length) {
+    if (error) console.error("[admin] shop item delete failed", error.code);
+    redirect(adminResultPath("shop-item-failed", form));
+  }
+  await client.from("shop_products").delete().eq("item_key", id);
+  updateTag("shop");
+  revalidatePath("/admin");
+  redirect(adminResultPath("shop-item-deleted", form));
 }

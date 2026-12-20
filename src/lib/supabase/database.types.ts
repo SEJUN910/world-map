@@ -44,6 +44,12 @@ export type Database = {
         Relationships: [];
       };
       // Public read; written only by store_weather (supabase/migrations/202611300004_now_picks.sql).
+      shop_items: {
+        Row: { id: string; name: string; note: string; keyword: string; category: string; tags: string[]; season: string | null; featured: boolean; status: string; coupang_link: string | null; sort: number; created_at: string; updated_at: string };
+        Insert: { id: string; name: string; note?: string; keyword: string; category: string; tags?: string[]; season?: string | null; featured?: boolean; status?: string; coupang_link?: string | null; sort?: number; updated_at?: string };
+        Update: { name?: string; note?: string; keyword?: string; category?: string; tags?: string[]; season?: string | null; featured?: boolean; status?: string; coupang_link?: string | null; sort?: number; updated_at?: string };
+        Relationships: [];
+      };
       shop_products: {
         Row: { item_key: string; keyword: string; results: Json; landing_url: string | null; pinned_product_id: string | null; fetched_at: string | null; attempted_at: string | null; error: string | null };
         Insert: never;

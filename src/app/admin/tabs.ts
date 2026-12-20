@@ -7,7 +7,7 @@ export const ADMIN_TABS = [
   { id: "comments", label: "댓글" },
   { id: "events", label: "최근 행사" },
   { id: "requests", label: "나라 요청" },
-  { id: "shop", label: "루크 쇼핑" },
+  { id: "shop", label: "추천템" },
 ] as const;
 export type AdminTab = (typeof ADMIN_TABS)[number]["id"];
 export function adminTab(value: unknown): AdminTab {

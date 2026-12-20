@@ -87,3 +87,14 @@
 .adm-shop__results button { min-height: 36px; padding: 0 12px; border: 1px solid #1f5fd1; border-radius: 8px; background: #fff; color: #1f5fd1; font: inherit; font-weight: 600; cursor: pointer; }
 .adm-shop__refresh { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin: 12px 0 4px; }
 .adm-shop__refresh button { min-height: 40px; padding: 0 16px; border: 0; border-radius: 10px; background: #1f5fd1; color: #fff; font: inherit; font-weight: 700; cursor: pointer; }
+.adm-shop__new { margin-top: 12px; }
+.adm-shop__item h4 { margin: 14px 0 0; font-size: 14px; }
+.adm-pick { display: grid; gap: 10px; margin-top: 12px; }
+.adm-pick label { display: grid; gap: 4px; font-size: 13px; font-weight: 600; color: #444; }
+.adm-pick input:not([type="checkbox"]), .adm-pick select { min-height: 40px; padding: 0 10px; border: 1px solid #d6d6d6; border-radius: 8px; font: inherit; font-weight: 400; color: #111; background: #fff; }
+.adm-pick__row { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.adm-pick__check { display: flex !important; align-items: center; gap: 8px; font-weight: 500 !important; }
+.adm-pick button, .adm-pick__delete button { justify-self: start; min-height: 40px; padding: 0 16px; border: 0; border-radius: 8px; background: #1f5fd1; color: #fff; font: inherit; font-weight: 600; cursor: pointer; }
+.adm-pick__delete { margin-top: 14px; }
+.adm-pick__delete summary { cursor: pointer; color: #b42318; font-size: 13px; }
+.adm-pick__delete button { margin-top: 8px; background: #b42318; }

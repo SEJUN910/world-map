@@ -7,7 +7,6 @@ import { COUNTRY_CODES, COUNTRY_PATHS, countries, isCountryCode } from "@/lib/co
 import { regionPath, sitemapEntry, sitemapTopics, topicFilters, TOPIC_MIN_EVENTS, type PageTopic } from "@/lib/seo";
 import type { CountryCode } from "@/lib/countries";
 import { CHURCH_HOME } from "@/lib/churches";
-import { SHOP_COLLECTIONS } from "@/lib/shop-data";
 import { churchCountryPath, churchHistory, historyIsos } from "@/lib/church-history";
 // topic null = the plain district page; counted the same way as the page itself.
 type TopicTarget = { country: CountryCode; region: string; district?: string; path: string; topic: PageTopic | null };
@@ -34,7 +33,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const churchPages = [CHURCH_HOME, "/church/history", ...historyIsos().map(churchCountryPath)];
   // A country's history page says when its file was last updated.
   const churchUpdated = new Map(historyIsos().map((iso) => [churchCountryPath(iso), churchHistory(iso, "ko")?.updated]));
-  const entries: MetadataRoute.Sitemap = ["/", ...COUNTRY_PATHS, "/dart", ...churchPages, "/shop", ...SHOP_COLLECTIONS.map((collection) => `/shop/${collection.id}`)].map((path) => {
+  const entries: MetadataRoute.Sitemap = ["/", ...COUNTRY_PATHS, "/dart", ...churchPages, "/community", "/community/shop"].map((path) => {
     const updated = churchUpdated.get(path);
     return updated ? { ...sitemapEntry(path), lastModified: updated } : sitemapEntry(path);
   });
