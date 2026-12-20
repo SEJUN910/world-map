@@ -1,5 +1,12 @@
 # Work Log
 
+## 2026-12-20 - 룩픽 (LOOKPICK): magazine design and new name
+
+- User on the warm redesign: "디자인은 이게 최선이니.. 다시 고민좀". Three static phone mockups (magazine, colour curation, warm lifestyle shop) were shown; user picked "1번 매거진". Then: "텍스트 너무 많고 안이쁨" and the name "커뮤니티" felt off; user chose "룩픽" (logo LOOKPICK, 룩픽 in Korean text).
+- The name lives in one place, `COMMUNITY_BRAND` / `COMMUNITY_WORDMARK` in `src/lib/shop.ts`; the path stays `/community`.
+- Design (`src/app/community/community.css`): paper tones, Gowun Batang headlines (`@fontsource/gowun-batang`, self-hosted) over Pretendard, thin black rules, photos on paper panels with `mix-blend-mode: multiply` so Coupang's white backgrounds blend in, little body text.
+- Home: the season as a cover (its first pick's photo and the season name), three numbered picks, Luke's note as a pull quote, four more season picks, a category index. Shop: serif title, underlined search, filters as text links, two-column grid (four on desktop).
+
 ## 2026-12-20 - Cut Vercel Active CPU
 
 - Vercel mailed the user: the Hobby team used 75% of the month's 4 hours of Fluid Active CPU (projects pause at 100%). User: "1부터 ㄱㄱ" (reduce usage first, Pro later if needed). The Vercel usage dashboard is not visible to us, so the causes are read from the code.

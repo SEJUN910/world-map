@@ -30,7 +30,7 @@ export function BrandSwitch({ current }: { current: "events" | "church" | "commu
   return <div ref={root} className="brand-switch">
     <button ref={button} type="button" className="home-wordmark brand-switch__button" aria-expanded={open} aria-controls={menu}
       aria-label={t("{brand} · 서비스 바꾸기", { brand: current === "church" ? churchBrand(locale) : current === "community" ? COMMUNITY_BRAND[locale] : t("루크맵") })} onClick={() => setOpen((value) => !value)}>
-      LukeMap{current === "church" && <span className="brand-switch__church">Church</span>}{current === "community" && <span className="brand-switch__church">Community</span>}<span className="home-brand-mark" aria-hidden="true">✳</span>
+      LukeMap{current === "church" && <span className="brand-switch__church">Church</span>}{current === "community" && <span className="brand-switch__church">LookPick</span>}<span className="home-brand-mark" aria-hidden="true">✳</span>
       <svg className="brand-switch__caret" width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m6 9 6 6 6-6" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" /></svg>
     </button>
     {open && <ul id={menu} className="brand-switch__menu">

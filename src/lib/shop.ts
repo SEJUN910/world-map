@@ -199,7 +199,10 @@ export function rangeLabel(range: SeasonRange, locale: Locale) {
   return `${format.format(range.start)} – ${format.format(range.end)}`;
 }
 
-export const COMMUNITY_BRAND: Text = { ko: "루크 커뮤니티", en: "LukeMap Community", "zh-TW": "路克社群" };
+// The section's name, in one place so it can be renamed (luke chose 룩픽 on 2026-12-20; the path stays /community):
+// 룩픽 in Korean text, LOOKPICK as the logo and in other languages.
+export const COMMUNITY_BRAND: Text = { ko: "룩픽", en: "LOOKPICK", "zh-TW": "LOOKPICK" };
+export const COMMUNITY_WORDMARK = "LOOKPICK";
 /** Coupang Partners' disclosure sentence (ko is the program's recommended wording). */
 export const DISCLOSURE: Text = {
   ko: "이 게시물은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
@@ -237,6 +240,11 @@ export const COPY = {
   popularTags: { ko: "많이 찾는 태그", en: "Popular tags", "zh-TW": "熱門標籤" },
   pick: { ko: "추천", en: "Pick", "zh-TW": "推薦" },
   toShop: { ko: "쇼핑 둘러보기", en: "Go to the shop", "zh-TW": "前往購物" },
+  lukePicks: { ko: "루크가 고른 것", en: "Luke's picks", "zh-TW": "路克精選" },
+  moreSeason: { ko: "이번 시즌 더 보기", en: "More for this season", "zh-TW": "更多本季推薦" },
+  browse: { ko: "둘러보기", en: "Browse", "zh-TW": "瀏覽" },
+  shopTitle: { ko: "교회와 교실을 위한 작은 셀렉션", en: "A small selection for church and class", "zh-TW": "為教會與教室挑選的小選品" },
+  sort: { ko: "정렬", en: "Sort", "zh-TW": "排序" },
   prices: { ko: "가격과 재고는 쿠팡에서 바뀔 수 있어요. 쿠팡은 한국에서 주문·배송돼요.", en: "Prices and stock can change on Coupang, which ships within Korea.", "zh-TW": "價格與庫存可能變動，Coupang 僅於韓國配送。" },
 } as const satisfies Record<string, Text>;
 export const fill = (text: string, values: Record<string, string | number>) => text.replace(/\{(\w+)\}/g, (match, name: string) => String(values[name] ?? match));
