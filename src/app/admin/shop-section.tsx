@@ -62,8 +62,8 @@ export function ShopSection({ items, rows, failed }: { items: ShopItem[]; rows: 
     {!failed && <>
       <form action={adminRefreshShopAction} className="adm-shop__refresh">
         <input type="hidden" name="tab" value="shop" />
-        <button type="submit">지금 받아오기 (최대 8개)</button>
-        <span className="adm-sub">지금 시즌 추천템부터 받아요. 쿠팡 호출 한도 때문에 1시간에 8개까지예요.</span>
+        <button type="submit">지금 받아오기 (10개씩)</button>
+        <span className="adm-sub">가장 오래전에 받은 추천템부터 10개씩 받아요. 횟수 제한은 없고, 쿠팡이 거절하면 그 이유가 위에 떠요.</span>
       </form>
       <details className="adm-shop__item adm-shop__new">
         <summary><strong>+ 새 추천템 추가</strong></summary>

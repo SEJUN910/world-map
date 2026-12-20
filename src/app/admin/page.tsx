@@ -40,11 +40,10 @@ const RESULTS: Record<string, { text: string; failed: boolean }> = {
   "shop-item-failed": { text: "추천템을 저장하거나 지우지 못했어요. 이미 지워졌는지 확인해주세요.", failed: true },
   "shop-pinned": { text: "보여 줄 상품을 바꿨어요.", failed: false },
   "shop-failed": { text: "상품을 바꾸지 못했어요. 검색 결과가 바뀌었는지 확인해주세요.", failed: true },
-  "shop-refreshed": { text: "쿠팡에서 상품을 받아 왔어요. 지금 시즌 상품부터 채워요.", failed: false },
+  "shop-refreshed": { text: "쿠팡에서 상품을 받아 왔어요. 가장 오래전에 받은 추천템부터 10개씩 채워요.", failed: false },
   "shop-refresh-partial": { text: "상품을 받아 왔는데 일부는 실패했어요. 아래 목록에 실패 이유가 보여요.", failed: true },
-  "shop-refresh-stopped": { text: "쿠팡이 요청을 거절해서 멈췄어요. 아래 목록의 실패 이유를 확인해주세요(호출 한도나 키 문제일 수 있어요).", failed: true },
-  "shop-refresh-wait": { text: "최근 1시간 안에 쿠팡을 8번 불러서 지금은 쉬어요. 1시간쯤 뒤에 다시 눌러주세요.", failed: false },
-  "shop-refresh-none": { text: "받아 올 상품이 없어요. 모두 최근 20시간 안에 받아 왔어요.", failed: false },
+  "shop-refresh-stopped": { text: "쿠팡이 요청을 거절해서 멈췄어요(호출 한도나 키 문제일 수 있어요). 쿠팡이 보낸 이유:", failed: true },
+  "shop-refresh-none": { text: "받아 올 추천템이 없어요. 공개된 추천템이 있는지 확인해주세요.", failed: false },
   "shop-no-keys": { text: "쿠팡 키가 서버에 없어요. Vercel 환경 변수 COUPANG_ACCESS_KEY와 COUPANG_SECRET_KEY를 넣고 다시 배포해주세요.", failed: true },
   "shop-refresh-failed": { text: "상품을 받아 오지 못했어요. 잠시 뒤에 다시 해주세요.", failed: true },
   "blog-synced": { text: "노션에서 발행한 글을 가져왔어요. 블로그에 바로 보여요.", failed: false },
@@ -68,7 +67,7 @@ const eventLink = (id: string, country: string) => `${countries[isCountryCode(co
 const TabField = ({ tab }: { tab: AdminTab }) => <input type="hidden" name="tab" value={tab} />;
 const count = (value: number | null) => value === null ? "?" : value;
 
-type Search = { result?: string | string[]; reqSort?: string | string[]; stats?: string | string[]; tab?: string | string[] };
+type Search = { result?: string | string[]; detail?: string | string[]; reqSort?: string | string[]; stats?: string | string[]; tab?: string | string[] };
 type Counts = Record<"reports" | "churches" | "festivals" | "comments", number | null>;
 
 // One tab at a time: "할 일" first with what waits on the admin,
@@ -76,9 +75,10 @@ type Counts = Record<"reports" | "churches" | "festivals" | "comments", number |
 export default async function AdminPage({ searchParams }: { searchParams: Promise<Search> }) {
   const client = await requireAdmin();
   if (!client) notFound();
-  const { result: resultParam, reqSort, stats, tab: tabParam } = await searchParams;
+  const { result: resultParam, detail: detailParam, reqSort, stats, tab: tabParam } = await searchParams;
   const tab = adminTab(tabParam);
   const result = typeof resultParam === "string" ? RESULTS[resultParam] : undefined;
+  const detail = result?.failed && typeof detailParam === "string" ? detailParam.slice(0, 160) : "";
 
   // Counts for the tab badges and the to-do tiles; each on its own, so a failure shows as "?".
   const [openReports, pendingChurches, datelessFestivals, commentAnswer] = await Promise.all([
@@ -110,7 +110,7 @@ export default async function AdminPage({ searchParams }: { searchParams: Promis
           {item.label}{!!badges[item.id] && <span className="adm-badge">{badges[item.id]}</span>}
         </Link>)}
       </AdminTabBar>
-      {result && <p role={result.failed ? "alert" : "status"} className="adm-flash">{result.text}</p>}
+      {result && <p role={result.failed ? "alert" : "status"} className="adm-flash">{result.text}{detail && <> <code>{detail}</code></>}</p>}
 
       {tab === "todo" && <TodoTab client={client} counts={counts} flaggedComments={flaggedComments} commentsFailed={!!commentAnswer.error} />}
       {tab === "stats" && <StatsTab client={client} period={statPeriod(stats)} />}
