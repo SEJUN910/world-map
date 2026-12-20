@@ -145,3 +145,10 @@ test("신상 lists the newest picks first", () => {
   assert.deepEqual(shop.filterItems(picks, shop.readBrowse({ tab: "new" }, "summer")).map((item) => item.id), ["new", "mid", "old"]);
   assert.equal(shop.itemFrom({ id: "a", name: "A", keyword: "ab", category: "life", created_at: "2026-12-20T00:00:00Z" }).created, "2026-12-20T00:00:00Z");
 });
+
+test("picks without a fetched product stay off the public pages", () => {
+  const pick = (id) => ({ id, name: id, note: "", keyword: id, category: "life", tags: [], season: null, featured: true, status: "published", coupang_link: null, sort: 0 });
+  const product = { id: "1", name: "상품", price: 1000, image: null, url: "https://link.coupang.com/re/AFFSDP?x=1", rocket: false, freeShipping: false };
+  const rows = { has: { item_key: "has", results: [product], pinned_product_id: null, fetched_at: null }, empty: { item_key: "empty", results: [], pinned_product_id: null, fetched_at: null } };
+  assert.deepEqual(shop.readyItems([pick("has"), pick("empty"), pick("none")], rows).map((item) => item.id), ["has"]);
+});

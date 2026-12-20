@@ -28,6 +28,8 @@
 .cm-logo { font-family: var(--cm-serif); font-weight: 700; font-size: 25px; letter-spacing: 0.14em; white-space: nowrap; }
 .cm-top .brand-switch__button { font-family: var(--cm-sans); font-size: 12px; font-weight: 600; letter-spacing: 0; gap: 4px; color: var(--cm-mute); }
 .cm-top .brand-switch__church, .cm-top .home-brand-mark { display: none; }
+/* The switch sits at the right edge here, so its menu opens leftward and stays on screen. */
+.cm .cm-top .brand-switch__menu { left: auto; right: 0; transform: none; width: min(280px, calc(100vw - 40px)); }
 .cm-top__nav { display: flex; gap: 22px; border-bottom: 1px solid var(--cm-ink); font-size: 14px; }
 .cm-top__nav a { padding: 10px 0 12px; color: var(--cm-mute); border-bottom: 2px solid transparent; margin-bottom: -1px; }
 .cm-top__nav a[aria-current="page"] { color: var(--cm-ink); font-weight: 600; border-bottom-color: var(--cm-ink); }
