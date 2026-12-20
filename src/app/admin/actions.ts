@@ -127,7 +127,8 @@ export async function adminSaveShopItemAction(form: FormData): Promise<void> {
     const { data: last } = await client.from("shop_items").select("sort").order("sort", { ascending: false }).limit(1).maybeSingle();
     ({ error } = await client.from("shop_items").insert({ ...item, sort: (last?.sort ?? 0) + 1 }));
   } else {
-    const { data, error: updateError } = await client.from("shop_items").update({ ...item, updated_at: new Date().toISOString() }).eq("id", item.id).select("id");
+    const { id, ...fields } = item;
+    const { data, error: updateError } = await client.from("shop_items").update({ ...fields, updated_at: new Date().toISOString() }).eq("id", id).select("id");
     error = updateError ?? (data?.length ? null : { code: "0 rows" });
   }
   if (error) {
