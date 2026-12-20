@@ -14,20 +14,22 @@ export const CATEGORIES = ["church", "class", "craft", "stationery", "book", "gi
 export type Category = (typeof CATEGORIES)[number];
 export function isCategory(value: unknown): value is Category { return typeof value === "string" && (CATEGORIES as readonly string[]).includes(value); }
 export const CATEGORY_TEXT: Record<Category, Text> = {
-  church: { ko: "교회 용품", en: "Church supplies", "zh-TW": "教會用品" },
-  class: { ko: "교회 학교·교구", en: "Sunday school", "zh-TW": "主日學教具" },
+  church: { ko: "교회", en: "Church", "zh-TW": "教會" },
+  class: { ko: "교육·교구", en: "Learning", "zh-TW": "教育教具" },
   craft: { ko: "만들기", en: "Crafts", "zh-TW": "手作" },
   stationery: { ko: "문구·카드", en: "Stationery", "zh-TW": "文具卡片" },
-  book: { ko: "책·묵상", en: "Books", "zh-TW": "書籍靈修" },
+  book: { ko: "책", en: "Books", "zh-TW": "書籍" },
   gift: { ko: "선물", en: "Gifts", "zh-TW": "禮物" },
-  event: { ko: "행사·장식", en: "Events and decor", "zh-TW": "活動佈置" },
-  life: { ko: "생활", en: "Everyday", "zh-TW": "生活" },
+  event: { ko: "파티·장식", en: "Party and decor", "zh-TW": "派對佈置" },
+  life: { ko: "생활·리빙", en: "Living", "zh-TW": "生活居家" },
 };
 
 /** One pick, as shop_items stores it (202612200003_community.sql). */
 export type ShopItem = {
   id: string; name: string; note: string; keyword: string; category: Category; tags: string[];
   season: Season | null; featured: boolean; status: "published" | "hidden"; coupang_link: string | null; sort: number;
+  /** When the pick was added (created_at), for 신상; null when not read. */
+  created?: string | null;
 };
 export type ShopProduct = { id: string; name: string; price: number | null; image: string | null; url: string; rocket: boolean; freeShipping: boolean };
 export type StoredRow = { item_key: string; results: unknown; pinned_product_id: string | null; fetched_at: string | null };
@@ -64,6 +66,7 @@ export function itemFrom(value: unknown): ShopItem | null {
     tags: Array.isArray(row.tags) ? row.tags.filter((tag): tag is string => typeof tag === "string" && !!tag.trim()).map((tag) => tag.trim()) : [],
     season: isSeason(row.season) ? row.season : null, featured: row.featured === true, status: row.status === "hidden" ? "hidden" : "published",
     coupang_link: isPartnerLink(row.coupang_link) ? row.coupang_link : null, sort: typeof row.sort === "number" ? row.sort : 0,
+    created: typeof row.created_at === "string" ? row.created_at : null,
   };
 }
 /** Tags as the admin types them: comma or space separated, # optional, at most 8 of up to 20 characters. */
@@ -93,7 +96,7 @@ export function buyLink(item: ShopItem, product: ShopProduct | null) {
 }
 
 // ---- Browsing: /community/shop?tab=…&cat=…&tag=…&q=… ----
-export const TABS = ["picks", "season", "all"] as const;
+export const TABS = ["picks", "new", "season", "all"] as const;
 export type Tab = (typeof TABS)[number];
 export type Browse = { tab: Tab; category: Category | null; tag: string | null; season: Season | null; query: string };
 const one = (value: string | string[] | undefined) => (Array.isArray(value) ? value[0] : value) ?? "";
@@ -120,8 +123,10 @@ export function filterItems(items: ShopItem[], browse: Browse, productName: (ite
       if (!words.every((word) => text.includes(word))) return false;
     }
     return true;
-  }).sort((a, b) => a.sort - b.sort || a.name.localeCompare(b.name, "ko"));
+  }).sort(browse.tab === "new" ? newestFirst : (a, b) => a.sort - b.sort || a.name.localeCompare(b.name, "ko"));
 }
+/** 신상: the most recently added picks first (then the admin's order). */
+export const newestFirst = (a: ShopItem, b: ShopItem) => (b.created ?? "").localeCompare(a.created ?? "") || b.sort - a.sort;
 /** The most used tags, for the tag row. */
 export function topTags(items: ShopItem[], limit = 12) {
   const counts = new Map<string, number>();
@@ -210,7 +215,7 @@ export const DISCLOSURE: Text = {
   "zh-TW": "本頁面為 Coupang Partners 推廣活動的一部分，透過連結購買時本站會獲得一定佣金。",
 };
 export const COPY = {
-  intro: { ko: "교회와 일상에서 쓰는 것들을 고르고, 이야기를 나누는 곳이에요.", en: "Picks and stories for church and everyday life.", "zh-TW": "分享教會與日常生活的好物與故事。" },
+  intro: { ko: "루크가 직접 고른 물건과 짧은 이야기를 모아 두는 곳이에요.", en: "Things Luke picked, with a few words on why.", "zh-TW": "路克親自挑選的好物與簡短故事。" },
   home: { ko: "홈", en: "Home", "zh-TW": "首頁" },
   blog: { ko: "블로그", en: "Blog", "zh-TW": "部落格" },
   shop: { ko: "쇼핑", en: "Shop", "zh-TW": "購物" },
@@ -234,23 +239,26 @@ export const COPY = {
   thisSeason: { ko: "이번 시즌", en: "This season", "zh-TW": "本季" },
   seeSeason: { ko: "이번 시즌 추천템 보기", en: "See this season's picks", "zh-TW": "查看本季推薦" },
   browseAll: { ko: "전체 둘러보기", en: "Browse all", "zh-TW": "瀏覽全部" },
-  shopIntro: { ko: "교회와 교회 학교, 일상에서 쓰기 좋은 것들을 골라 두었어요.", en: "Hand-picked things for church, Sunday school and everyday life.", "zh-TW": "為教會、主日學與日常生活挑選的好物。" },
+  shopIntro: { ko: "루크가 직접 고른 것들이에요.", en: "Hand-picked by Luke.", "zh-TW": "路克親自挑選。" },
   noteTitle: { ko: "루크의 노트", en: "Luke's notes", "zh-TW": "路克的筆記" },
-  noteBody: { ko: "교회 학교 준비, 절기 행사, 써 보고 좋았던 것들을 글로 나눌 거예요.", en: "Notes on Sunday school prep, church seasons and things worth using.", "zh-TW": "分享主日學準備、節期活動與好用的東西。" },
+  noteBody: { ko: "써 보고 좋았던 것들과 고른 이유를 짧게 나눌 거예요.", en: "Short notes on things worth using and why they were picked.", "zh-TW": "簡短分享好用的東西與挑選的理由。" },
   popularTags: { ko: "많이 찾는 태그", en: "Popular tags", "zh-TW": "熱門標籤" },
   pick: { ko: "추천", en: "Pick", "zh-TW": "推薦" },
   toShop: { ko: "쇼핑 둘러보기", en: "Go to the shop", "zh-TW": "前往購物" },
   lukePicks: { ko: "루크가 고른 것", en: "Luke's picks", "zh-TW": "路克精選" },
   moreSeason: { ko: "이번 시즌 더 보기", en: "More for this season", "zh-TW": "更多本季推薦" },
   browse: { ko: "둘러보기", en: "Browse", "zh-TW": "瀏覽" },
-  shopTitle: { ko: "교회와 교실을 위한 작은 셀렉션", en: "A small selection for church and class", "zh-TW": "為教會與教室挑選的小選品" },
+  shopTitle: { ko: "루크가 고른 것들", en: "Things Luke picked", "zh-TW": "路克挑選的好物" },
+  newest: { ko: "신상", en: "New", "zh-TW": "新品" },
+  picksTitle: { ko: "추천템", en: "Picks", "zh-TW": "推薦" },
+  themes: { ko: "테마", en: "Themes", "zh-TW": "主題" },
   sort: { ko: "정렬", en: "Sort", "zh-TW": "排序" },
   prices: { ko: "가격과 재고는 쿠팡에서 바뀔 수 있어요. 쿠팡은 한국에서 주문·배송돼요.", en: "Prices and stock can change on Coupang, which ships within Korea.", "zh-TW": "價格與庫存可能變動，Coupang 僅於韓國配送。" },
 } as const satisfies Record<string, Text>;
 export const fill = (text: string, values: Record<string, string | number>) => text.replace(/\{(\w+)\}/g, (match, name: string) => String(values[name] ?? match));
 
 /** The admin's add/edit form, checked the same way the table's constraints check it; null if not usable. */
-export function itemInput(form: { get(name: string): unknown }, newId: () => string): Omit<ShopItem, "sort"> | null {
+export function itemInput(form: { get(name: string): unknown }, newId: () => string): Omit<ShopItem, "sort" | "created"> | null {
   const text = (name: string) => String(form.get(name) ?? "").trim();
   const id = text("id") || newId();
   const name = text("name"), note = text("note"), keyword = text("keyword"), category = text("category"), season = text("season"), link = text("coupang_link");

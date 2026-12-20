@@ -137,3 +137,11 @@ test("every community page counts as /community", () => {
   assert.equal(analyticsPath("/community/blog"), "/community");
   assert.equal(analyticsPath("/church/picks"), "/church");
 });
+
+test("신상 lists the newest picks first", () => {
+  const pick = (id, created, sort) => ({ id, name: id, note: "", keyword: id, category: "life", tags: [], season: null, featured: false, status: "published", coupang_link: null, sort, created });
+  const picks = [pick("old", "2026-12-01T00:00:00Z", 0), pick("new", "2026-12-20T00:00:00Z", 1), pick("mid", "2026-12-10T00:00:00Z", 2)];
+  assert.equal(shop.readBrowse({ tab: "new" }, "summer").tab, "new");
+  assert.deepEqual(shop.filterItems(picks, shop.readBrowse({ tab: "new" }, "summer")).map((item) => item.id), ["new", "mid", "old"]);
+  assert.equal(shop.itemFrom({ id: "a", name: "A", keyword: "ab", category: "life", created_at: "2026-12-20T00:00:00Z" }).created, "2026-12-20T00:00:00Z");
+});

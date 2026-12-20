@@ -6,7 +6,7 @@ import { publicClient } from "./event-repository";
 import { itemFrom, type ShopItem, type StoredRow } from "./shop";
 
 export const shopItems = unstable_cache(async (): Promise<ShopItem[]> => {
-  const { data, error } = await publicClient().from("shop_items").select("id, name, note, keyword, category, tags, season, featured, status, coupang_link, sort").eq("status", "published").order("sort");
+  const { data, error } = await publicClient().from("shop_items").select("id, name, note, keyword, category, tags, season, featured, status, coupang_link, sort, created_at").eq("status", "published").order("sort");
   if (error) { console.error("[shop] items read failed", error.code); return []; }
   return (data ?? []).map(itemFrom).filter((item): item is ShopItem => !!item);
 }, ["shop-items"], { revalidate: 3600, tags: ["shop"] });

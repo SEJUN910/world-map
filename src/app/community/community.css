@@ -52,7 +52,16 @@ a:hover .cm-photo img { transform: scale(1.04); }
 .cm-arrow { display: inline-flex; align-items: center; gap: 6px; font-size: 13px; border-bottom: 1px solid currentColor; padding-bottom: 2px; }
 .cm-arrow::after { content: "→"; }
 
-/* ---- Home ---- */
+/* ---- Home: theme shortcuts (one photo and a label each), then the feeds ---- */
+.cm-themes { display: flex; gap: 12px; overflow-x: auto; scrollbar-width: none; padding: 18px 20px 4px; margin: 0 -20px; }
+.cm-themes::-webkit-scrollbar { display: none; }
+.cm-theme { flex: 0 0 76px; display: grid; gap: 7px; justify-items: center; }
+.cm-theme .cm-photo { width: 76px; aspect-ratio: 1 / 1; border-radius: 50%; }
+.cm-theme .cm-photo img { width: 78%; height: 78%; }
+.cm-theme span { font-size: 11.5px; line-height: 1.3; text-align: center; color: var(--cm-soft); max-width: 76px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.cm-themes + .cm-section { margin-top: 28px; }
+
+/* ---- (older home blocks, still used by the blog) ---- */
 .cm-issue { display: flex; justify-content: space-between; gap: 12px; padding: 14px 0; font-size: 11px; letter-spacing: 0.14em; color: var(--cm-mute); }
 .cm-cover { display: grid; gap: 18px; }
 .cm-cover__photo .cm-photo { aspect-ratio: 1 / 1; }

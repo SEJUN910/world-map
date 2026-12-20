@@ -32,7 +32,7 @@ export default async function CommunityShop({ searchParams }: Props) {
     if (current.tab !== "season") current.season = undefined;
     return localizedPath("/community/shop", locale, current);
   };
-  const tabLabel: Record<Browse["tab"], string> = { picks: COPY.picks[locale], season: COPY.season[locale], all: COPY.all[locale] };
+  const tabLabel: Record<Browse["tab"], string> = { picks: COPY.picks[locale], new: COPY.newest[locale], season: COPY.season[locale], all: COPY.all[locale] };
   const filtered = !!(browse.category || browse.tag || browse.query);
   return <main id="main" className="cm-main">
     <section className="cm-page-head">
