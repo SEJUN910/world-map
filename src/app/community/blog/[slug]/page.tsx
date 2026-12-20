@@ -22,7 +22,12 @@ const slugOf = async (params: Props["params"]) => decodeRouteSegment((await para
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const [locale, post] = await Promise.all([getLocale(), slugOf(params).then(blogPost)]);
   if (!post) return {};
-  return pageMetadata({ title: post.title, description: post.summary || firstText(post.blocks) || BLOG_COPY.intro[locale], path: postPath(post), locale, brand: COMMUNITY_BRAND[locale], ...(post.hasCover ? { image: coverPath(post) } : {}) });
+  const meta = pageMetadata({ title: post.title, description: post.summary || firstText(post.blocks) || BLOG_COPY.intro[locale], path: postPath(post), locale, brand: COMMUNITY_BRAND[locale], ...(post.hasCover ? { image: coverPath(post) } : {}) });
+  // Posts are written in Korean only: the Korean address is the one address for every reader (no
+  // hreflang pairs that would claim translations), and Open Graph says it is an article.
+  const url = absoluteUrl(localizedPath(postPath(post), "ko"));
+  return { ...meta, alternates: { canonical: url, languages: { ko: url, "x-default": url } },
+    openGraph: { ...meta.openGraph, url, type: "article", locale: "ko_KR", ...(post.publishedOn ? { publishedTime: post.publishedOn } : {}), modifiedTime: post.editedAt, ...(post.topic ? { section: post.topic } : {}), authors: ["Luke"] } };
 }
 
 /** 출처: one source a line; a line that is only an address becomes a link. */
@@ -39,11 +44,12 @@ export default async function BlogPostPage({ params }: Props) {
   if (!post) notFound();
   const { cards } = await resolveCards(post.blocks, locale);
   const others = posts.filter((other) => other.notionId !== post.notionId).slice(0, 3);
-  const url = absoluteUrl(localizedPath(postPath(post), locale));
+  const url = absoluteUrl(localizedPath(postPath(post), "ko"));
   return <main id="main" className="cm-main">
     <StructuredData value={{ "@context": "https://schema.org", "@type": "BlogPosting", headline: post.title, description: post.summary || firstText(post.blocks), url, mainEntityOfPage: url, inLanguage: "ko",
       ...(post.publishedOn ? { datePublished: post.publishedOn } : {}), dateModified: post.editedAt, author: { "@type": "Person", name: "Luke" },
-      publisher: { "@type": "Organization", name: COMMUNITY_BRAND.ko }, ...(post.hasCover ? { image: absoluteUrl(coverPath(post)) } : {}) }} />
+      publisher: { "@type": "Organization", name: COMMUNITY_BRAND.ko, url: absoluteUrl("/community") }, ...(post.topic ? { articleSection: post.topic } : {}),
+      ...(post.hasCover ? { image: absoluteUrl(coverPath(post)) } : {}) }} />
     <article className="bl-post" lang="ko">
       <header className="bl-post__head">
         <p className="cm-kicker"><Link href={localizedPath("/community/blog", locale)}>{BLOG_COPY.title[locale]}</Link>{post.topic ? ` · ${post.topic}` : ""}</p>
@@ -56,7 +62,7 @@ export default async function BlogPostPage({ params }: Props) {
       </header>
       {post.hasCover && <div className="bl-post__cover">
         {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img src={coverPath(post)} alt="" decoding="async" fetchPriority="high" />
+        <img src={coverPath(post)} alt={post.title} decoding="async" fetchPriority="high" />
       </div>}
       <div className="bl-body">
         <BlogBlocks blocks={post.blocks} cards={cards} editedAt={post.editedAt} locale={locale} />
