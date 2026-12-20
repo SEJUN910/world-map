@@ -10,6 +10,7 @@ import { useRouter } from "next/navigation";
 import { EventMap, type EventMapPoint } from "./event-map";
 import { CountryRequestDialog } from "./country-request-dialog";
 import { EventCreateButton } from "./event-create-button";
+import { TripFinder } from "./trip-finder";
 
 // Value of the last option in the country select; it opens the request dialog instead of navigating.
 const REQUEST_OPTION = "__request__";
@@ -79,7 +80,7 @@ export function Globe({ points }: { points: EventMapPoint[] }) {
           onCountryClick={go}
         />
       </div>
-      <div className="home-church-corner">{church}</div>
+      <div className="home-church-corner"><TripFinder />{church}</div>
       {/* Phones: what this is, one tap to a country, and a labelled add button. */}
       <section className="home-dock" aria-label={t("나라 선택")}>
         <h2>{t("지도로 만나는 우리 동네 행사")}</h2>
@@ -90,7 +91,8 @@ export function Globe({ points }: { points: EventMapPoint[] }) {
           </button>)}
           <button ref={requestButton} type="button" className="home-dock__request" onClick={() => setRequesting("dock")}>{t("다른 나라 요청")}</button>
         </div>
-        {church}
+        {/* Two side by side, so the globe keeps its height. */}
+        <div className="home-dock__links"><TripFinder className="home-trip--dock" />{church}</div>
         <EventCreateButton className="button home-dock__add">{t("＋ 행사 올리기")}</EventCreateButton>
       </section>
     </>
