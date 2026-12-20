@@ -15,7 +15,7 @@ export default async function Home() {
     <main id="main" className="minimal-home">
       <h1 className="visually-hidden">{brandName(locale)}</h1>
       <StructuredData value={{ "@context": "https://schema.org", "@type": "WebSite", name: "LukeMap", alternateName: ["루크맵", "festiva"], url: absoluteUrl("/"), inLanguage: ["ko", "en", "zh-TW"] }} />
-      <noscript><nav className="no-script-countries" aria-label="Countries"><a href={localizedPath("/korea", locale)}>South Korea</a><a href={localizedPath("/taiwan", locale)}>Taiwan</a><a href={localizedPath("/france", locale)}>France</a><a href={localizedPath("/hongkong", locale)}>Hong Kong</a><a href={localizedPath("/thailand", locale)}>Thailand</a><a href={localizedPath("/philippines", locale)}>Philippines</a><a href={localizedPath("/usa", locale)}>United States</a></nav></noscript>
+      <noscript><nav className="no-script-countries" aria-label="Countries"><a href={localizedPath("/korea", locale)}>South Korea</a><a href={localizedPath("/taiwan", locale)}>Taiwan</a><a href={localizedPath("/france", locale)}>France</a><a href={localizedPath("/hongkong", locale)}>Hong Kong</a><a href={localizedPath("/thailand", locale)}>Thailand</a><a href={localizedPath("/philippines", locale)}>Philippines</a><a href={localizedPath("/usa", locale)}>United States</a><a href={localizedPath("/japan", locale)}>Japan</a><a href={localizedPath("/vietnam", locale)}>Vietnam</a><a href={localizedPath("/germany", locale)}>Germany</a><a href={localizedPath("/uk", locale)}>United Kingdom</a><a href={localizedPath("/singapore", locale)}>Singapore</a></nav></noscript>
       <MinimalMasthead />
       <Globe points={points} />
     </main>

@@ -46,9 +46,11 @@ export function formatDistance(meters: number): string {
 }
 
 /**
- * The supported country the position is in, if any (countries' boxes do not overlap).
- * Known limit: these are bounding boxes, so e.g. Fukuoka counts as Korea and
- * Barcelona as France; such visitors get an empty-nearby or a "go to France" notice.
+ * The supported country the position is in, if any: the first box in list order. Boxes overlap
+ * (Korea sits inside Japan's, France's reaches into Germany and southern England, Thailand's
+ * into Vietnam), so the older, smaller countries come first in src/lib/countries.ts.
+ * Known limit: these are bounding boxes, so e.g. Fukuoka counts as Korea, Barcelona and
+ * Cologne as France; such visitors get an empty-nearby or a "go to France" notice.
  */
 export function countryAt(position: { latitude: number; longitude: number }): CountryCode | null {
   return COUNTRY_CODES.find((code) => pointInCountry(code, position)) ?? null;

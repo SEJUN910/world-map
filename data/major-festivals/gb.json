@@ -1,0 +1,1464 @@
+{
+  "country": "gb",
+  "note": "대표 축제 목록 (.omc/plans/major-festivals.md). 영국 (그레이트브리튼과 북아일랜드, 12개 지역). 시기·장소·날짜는 주최 측, 시·카운슬, VisitBritain·VisitScotland·Visit Wales·Discover Northern Ireland 페이지에서 확인했다(officialUrl, editions의 source). 요일 규칙으로 계산되는 날짜는 공식 발표가 아니라서 editions에 넣지 않는다. 좌표는 행사장 기준의 대략적인 위치다.",
+  "festivals": [
+    {
+      "id": "gb-up-helly-aa",
+      "title": "Up Helly Aa",
+      "region": {
+        "name": "Scotland",
+        "code": "gb-scotland"
+      },
+      "latitude": 60.1546,
+      "longitude": -1.1494,
+      "venue": "셰틀랜드 러윅 시내",
+      "address": "Lerwick, Shetland",
+      "category": "festival",
+      "officialUrl": "https://www.uphellyaa.org/",
+      "usualMonths": [
+        1,
+        1
+      ],
+      "editions": [
+        {
+          "start": "2027-01-26",
+          "end": "2027-01-26",
+          "source": "https://www.uphellyaa.org/up-helly-aa-2027/"
+        }
+      ],
+      "description": "바이킹 복장을 한 행렬이 횃불을 들고 행진한 뒤 바이킹 배를 불태우는 셰틀랜드의 불 축제. 매년 1월 마지막 화요일에 러윅에서 열립니다."
+    },
+    {
+      "id": "gb-celtic-connections",
+      "title": "Celtic Connections",
+      "region": {
+        "name": "Scotland",
+        "code": "gb-scotland"
+      },
+      "latitude": 55.8645,
+      "longitude": -4.2525,
+      "venue": "글래스고 로열 콘서트홀 등 시내 공연장",
+      "address": "Glasgow Royal Concert Hall, 2 Sauchiehall Street, Glasgow",
+      "category": "performance",
+      "officialUrl": "https://www.celticconnections.com/",
+      "usualMonths": [
+        1,
+        1
+      ],
+      "editions": [
+        {
+          "start": "2027-01-14",
+          "end": "2027-01-31",
+          "source": "https://www.celticconnections.com/"
+        }
+      ],
+      "description": "켈트 전통 음악과 포크, 월드뮤직 공연이 이어지는 글래스고의 겨울 음악 축제. 매년 1월에 열립니다."
+    },
+    {
+      "id": "gb-london-new-years-day-parade",
+      "title": "London New Year's Day Parade",
+      "region": {
+        "name": "London",
+        "code": "gb-london"
+      },
+      "latitude": 51.508,
+      "longitude": -0.1281,
+      "venue": "런던 웨스트엔드 도심 행진 경로",
+      "address": "Central London",
+      "category": "festival",
+      "officialUrl": "https://londonparade.com/",
+      "usualMonths": [
+        1,
+        1
+      ],
+      "editions": [
+        {
+          "start": "2027-01-01",
+          "end": "2027-01-01",
+          "source": "https://londonparade.com/"
+        }
+      ],
+      "description": "마칭밴드와 치어리더, 퍼레이드 카가 런던 도심을 행진하는 새해 첫날 퍼레이드. 매년 1월 1일 오후 1시에 시작합니다."
+    },
+    {
+      "id": "gb-jorvik-viking-festival",
+      "title": "JORVIK Viking Festival",
+      "region": {
+        "name": "Yorkshire and the Humber",
+        "code": "gb-yorkshire-and-the-humber"
+      },
+      "latitude": 53.9573,
+      "longitude": -1.0805,
+      "venue": "요크 시내 (요빅 바이킹 센터 일대)",
+      "address": "Coppergate, York",
+      "category": "festival",
+      "officialUrl": "https://www.jorvikvikingfestival.co.uk/",
+      "usualMonths": [
+        2,
+        2
+      ],
+      "editions": [
+        {
+          "start": "2027-02-08",
+          "end": "2027-02-14",
+          "source": "https://www.jorvikvikingfestival.co.uk/"
+        }
+      ],
+      "description": "바이킹 도시였던 요크의 역사를 되살려 전투 재현과 행진, 체험 행사를 여는 유럽 최대의 바이킹 축제. 매년 2월 중순 방학 기간에 열립니다."
+    },
+    {
+      "id": "gb-belfast-st-patricks-day",
+      "title": "St Patrick's Day Carnival Parade, Belfast",
+      "region": {
+        "name": "Northern Ireland",
+        "code": "gb-northern-ireland"
+      },
+      "latitude": 54.5967,
+      "longitude": -5.9301,
+      "venue": "벨파스트 도심",
+      "address": "Belfast city centre",
+      "category": "festival",
+      "officialUrl": "https://www.belfastcity.gov.uk/events/st-patricks-day-parade",
+      "usualMonths": [
+        3,
+        3
+      ],
+      "description": "성 패트릭의 날을 맞아 벨파스트 도심을 행진하는 카니발 퍼레이드. 매년 3월 17일에 열리며 무료입니다."
+    },
+    {
+      "id": "gb-spirit-of-speyside-whisky-festival",
+      "title": "Spirit of Speyside Whisky Festival",
+      "region": {
+        "name": "Scotland",
+        "code": "gb-scotland"
+      },
+      "latitude": 57.4475,
+      "longitude": -3.129,
+      "venue": "스페이사이드 지역 증류소와 마을 곳곳",
+      "address": "Speyside, Moray",
+      "category": "festival",
+      "officialUrl": "https://www.spiritofspeyside.com/",
+      "usualMonths": [
+        4,
+        5
+      ],
+      "editions": [
+        {
+          "start": "2027-04-28",
+          "end": "2027-05-03",
+          "source": "https://www.spiritofspeyside.com/"
+        }
+      ],
+      "description": "스코틀랜드 최대 위스키 산지 스페이사이드의 증류소 투어, 시음, 음식 행사가 이어지는 위스키 축제. 매년 봄에 열립니다."
+    },
+    {
+      "id": "gb-cheltenham-jazz-festival",
+      "title": "Cheltenham Jazz Festival",
+      "region": {
+        "name": "South West England",
+        "code": "gb-south-west-england"
+      },
+      "latitude": 51.8994,
+      "longitude": -2.0783,
+      "venue": "첼트넘 시내 일대",
+      "address": "Cheltenham, Gloucestershire",
+      "category": "performance",
+      "officialUrl": "https://www.cheltenhamfestivals.org/",
+      "usualMonths": [
+        4,
+        5
+      ],
+      "editions": [
+        {
+          "start": "2027-04-28",
+          "end": "2027-05-03",
+          "source": "https://www.cheltenhamfestivals.org/"
+        }
+      ],
+      "description": "국내외 재즈·소울 뮤지션의 공연이 이어지는 첼트넘의 봄 음악 축제. 매년 4월 말부터 5월 초까지 열립니다."
+    },
+    {
+      "id": "gb-shakespeares-birthday-celebrations",
+      "title": "Shakespeare's Birthday Celebrations",
+      "region": {
+        "name": "West Midlands",
+        "code": "gb-west-midlands"
+      },
+      "latitude": 52.1942,
+      "longitude": -1.708,
+      "venue": "스트랫퍼드어폰에이번 셰익스피어 생가(헨리 스트리트) 일대",
+      "address": "Henley Street, Stratford-upon-Avon",
+      "category": "festival",
+      "officialUrl": "https://www.shakespeare.org.uk/visit/whats-on/shakespeares-birthday-celebrations/",
+      "usualMonths": [
+        4,
+        4
+      ],
+      "description": "셰익스피어 고향 스트랫퍼드어폰에이번에서 생일을 기념해 퍼레이드와 거리 공연을 여는 행사. 매년 4월에 열리며 대부분의 행사는 무료입니다."
+    },
+    {
+      "id": "gb-whitby-goth-weekend",
+      "title": "Whitby Goth Weekend",
+      "region": {
+        "name": "Yorkshire and the Humber",
+        "code": "gb-yorkshire-and-the-humber"
+      },
+      "latitude": 54.489,
+      "longitude": -0.621,
+      "venue": "노스요크셔 휘트비 시내",
+      "address": "Whitby, North Yorkshire",
+      "category": "festival",
+      "officialUrl": "https://www.whitbygothweekend.co.uk/",
+      "usualMonths": [
+        4,
+        5
+      ],
+      "editions": [
+        {
+          "start": "2027-04-30",
+          "end": "2027-05-02",
+          "source": "https://www.whitbygothweekend.co.uk/"
+        }
+      ],
+      "description": "고딕 패션을 차려입은 방문객이 모여 음악 공연과 마켓을 즐기는 휘트비의 고스 축제. 봄과 가을 두 차례 열립니다."
+    },
+    {
+      "id": "gb-rhs-chelsea-flower-show",
+      "title": "RHS Chelsea Flower Show",
+      "region": {
+        "name": "London",
+        "code": "gb-london"
+      },
+      "latitude": 51.4873,
+      "longitude": -0.159,
+      "venue": "런던 첼시 왕립 병원 정원",
+      "address": "Royal Hospital Chelsea, Royal Hospital Road, London, SW3 4SR",
+      "category": "exhibition",
+      "officialUrl": "https://www.rhs.org.uk/shows-events/rhs-chelsea-flower-show",
+      "usualMonths": [
+        5,
+        5
+      ],
+      "editions": [
+        {
+          "start": "2027-05-18",
+          "end": "2027-05-22",
+          "source": "https://www.rhs.org.uk/shows-events/rhs-chelsea-flower-show"
+        }
+      ],
+      "description": "영국 왕립원예협회가 주최하는 세계적인 꽃·정원 박람회. 매년 5월 첼시 왕립 병원 정원에 쇼 가든이 꾸며집니다."
+    },
+    {
+      "id": "gb-brighton-festival",
+      "title": "Brighton Festival",
+      "region": {
+        "name": "South East England",
+        "code": "gb-south-east-england"
+      },
+      "latitude": 50.8236,
+      "longitude": -0.1381,
+      "venue": "브라이턴 돔 등 브라이턴 시내 곳곳",
+      "address": "Brighton Dome, Church Street, Brighton",
+      "category": "festival",
+      "officialUrl": "https://brightonfestival.org/",
+      "usualMonths": [
+        5,
+        5
+      ],
+      "editions": [
+        {
+          "start": "2027-05-01",
+          "end": "2027-05-23",
+          "source": "https://brightonfestival.org/"
+        }
+      ],
+      "description": "연극·음악·무용·문학 공연이 도시 곳곳에서 펼쳐지는 잉글랜드 최대 규모의 종합 예술 축제. 매년 5월에 열립니다."
+    },
+    {
+      "id": "gb-norfolk-and-norwich-festival",
+      "title": "Norfolk & Norwich Festival",
+      "region": {
+        "name": "East of England",
+        "code": "gb-east-of-england"
+      },
+      "latitude": 52.627,
+      "longitude": 1.289,
+      "venue": "노리치 시내 (빅 톱, 더 홀스 등)",
+      "address": "Norwich, Norfolk",
+      "category": "festival",
+      "officialUrl": "https://nnfestival.org.uk/",
+      "usualMonths": [
+        5,
+        5
+      ],
+      "editions": [
+        {
+          "start": "2027-05-14",
+          "end": "2027-05-30",
+          "source": "https://nnfestival.org.uk/"
+        }
+      ],
+      "description": "음악·연극·서커스·문학 공연이 펼쳐지는 노리치의 종합 예술 축제. 매년 5월에 열립니다."
+    },
+    {
+      "id": "gb-the-late-shows",
+      "title": "The Late Shows",
+      "region": {
+        "name": "North East England",
+        "code": "gb-north-east-england"
+      },
+      "latitude": 54.974,
+      "longitude": -1.59,
+      "venue": "뉴캐슬 우즈번 밸리와 뉴캐슬·게이츠헤드 도심 문화시설",
+      "address": "Ouseburn Valley, Newcastle upon Tyne",
+      "category": "festival",
+      "officialUrl": "https://newcastlegateshead.com/blog/whats-on-in-newcastlegateshead-in-2027",
+      "usualMonths": [
+        5,
+        5
+      ],
+      "editions": [
+        {
+          "start": "2027-05-21",
+          "end": "2027-05-22",
+          "source": "https://newcastlegateshead.com/blog/whats-on-in-newcastlegateshead-in-2027"
+        }
+      ],
+      "description": "미술관·박물관·작업실이 밤늦게 문을 열고 체험 행사를 여는 무료 문화 축제. 5월에 이틀 밤 동안 열립니다."
+    },
+    {
+      "id": "gb-hay-festival",
+      "title": "Hay Festival",
+      "region": {
+        "name": "Wales",
+        "code": "gb-wales"
+      },
+      "latitude": 52.07,
+      "longitude": -3.135,
+      "venue": "헤이온와이 축제장",
+      "address": "Hay-on-Wye, Powys",
+      "category": "festival",
+      "officialUrl": "https://www.hayfestival.com/wales",
+      "usualMonths": [
+        5,
+        6
+      ],
+      "editions": [
+        {
+          "start": "2027-05-27",
+          "end": "2027-06-06",
+          "source": "https://www.hayfestival.com/wales"
+        }
+      ],
+      "description": "작가·사상가들의 강연과 토론이 열리는 세계적인 문학·아이디어 축제. 매년 늦봄 책마을 헤이온와이에서 열립니다."
+    },
+    {
+      "id": "gb-royal-highland-show",
+      "title": "Royal Highland Show",
+      "region": {
+        "name": "Scotland",
+        "code": "gb-scotland"
+      },
+      "latitude": 55.9406,
+      "longitude": -3.37,
+      "venue": "에든버러 잉글리스턴 로열 하이랜드 센터",
+      "address": "Royal Highland Centre, Ingliston, Edinburgh, EH28 8NB",
+      "category": "festival",
+      "officialUrl": "https://www.royalhighlandshow.org/",
+      "usualMonths": [
+        6,
+        6
+      ],
+      "editions": [
+        {
+          "start": "2027-06-17",
+          "end": "2027-06-20",
+          "source": "https://www.royalhighlandshow.org/"
+        }
+      ],
+      "description": "가축 품평회와 승마 경기, 스코틀랜드 음식·공예 시장이 어우러지는 스코틀랜드 최대의 농업 박람회. 매년 6월에 열립니다."
+    },
+    {
+      "id": "gb-trooping-the-colour",
+      "title": "Trooping the Colour (The King's Birthday Parade)",
+      "region": {
+        "name": "London",
+        "code": "gb-london"
+      },
+      "latitude": 51.5048,
+      "longitude": -0.1286,
+      "venue": "런던 호스 가즈 퍼레이드",
+      "address": "Horse Guards Parade, London SW1A 2AX",
+      "category": "other",
+      "officialUrl": "https://www.householddivision.org.uk/trooping-the-colour",
+      "usualMonths": [
+        6,
+        6
+      ],
+      "description": "국왕의 공식 생일을 기념해 근위대가 군기 분열식을 펼치는 왕실 행사. 매년 6월 호스 가즈 퍼레이드에서 열립니다."
+    },
+    {
+      "id": "gb-isle-of-wight-festival",
+      "title": "Isle of Wight Festival",
+      "region": {
+        "name": "South East England",
+        "code": "gb-south-east-england"
+      },
+      "latitude": 50.7065,
+      "longitude": -1.286,
+      "venue": "와이트섬 뉴포트 시클로즈 파크",
+      "address": "Seaclose Park, Newport, Isle of Wight",
+      "category": "performance",
+      "officialUrl": "https://www.isleofwightfestival.com/",
+      "usualMonths": [
+        6,
+        6
+      ],
+      "editions": [
+        {
+          "start": "2027-06-17",
+          "end": "2027-06-20",
+          "source": "https://www.isleofwightfestival.com/"
+        }
+      ],
+      "description": "와이트섬에서 열리는 영국의 대표적인 록·팝 음악 페스티벌. 매년 6월 나흘간 열립니다."
+    },
+    {
+      "id": "gb-glastonbury-festival",
+      "title": "Glastonbury Festival",
+      "region": {
+        "name": "South West England",
+        "code": "gb-south-west-england"
+      },
+      "latitude": 51.1543,
+      "longitude": -2.587,
+      "venue": "서머싯 필턴 워디 농장",
+      "address": "Worthy Farm, Pilton, Somerset",
+      "category": "performance",
+      "officialUrl": "https://www.glastonburyfestivals.co.uk/",
+      "usualMonths": [
+        6,
+        6
+      ],
+      "editions": [
+        {
+          "start": "2027-06-23",
+          "end": "2027-06-27",
+          "source": "https://www.glastonburyfestivals.co.uk/news/glastonbury-2027-ticket-information-confirmed/"
+        }
+      ],
+      "description": "세계적인 아티스트들이 수십 개 무대에 오르는 영국 최대의 야외 음악·공연 예술 축제. 6월에 닷새간 열리며 입장권이 필요합니다."
+    },
+    {
+      "id": "gb-aldeburgh-festival",
+      "title": "Aldeburgh Festival",
+      "region": {
+        "name": "East of England",
+        "code": "gb-east-of-england"
+      },
+      "latitude": 52.157,
+      "longitude": 1.505,
+      "venue": "스네이프 몰팅스 콘서트홀 및 올드버러",
+      "address": "Snape Maltings, Snape, Suffolk IP17 1SP",
+      "category": "performance",
+      "officialUrl": "https://www.snapemaltings.co.uk/landing-pages/aldeburgh-festival",
+      "usualMonths": [
+        6,
+        6
+      ],
+      "editions": [
+        {
+          "start": "2027-06-11",
+          "end": "2027-06-27",
+          "source": "https://www.snapemaltings.co.uk/landing-pages/aldeburgh-festival"
+        }
+      ],
+      "description": "작곡가 벤저민 브리튼이 세운 클래식 음악 축제. 매년 6월 스네이프 몰팅스와 올드버러 일대에서 열립니다."
+    },
+    {
+      "id": "gb-africa-oye",
+      "title": "Africa Oyé",
+      "region": {
+        "name": "North West England",
+        "code": "gb-north-west-england"
+      },
+      "latitude": 53.382,
+      "longitude": -2.937,
+      "venue": "리버풀 세프턴 파크",
+      "address": "Sefton Park, Liverpool",
+      "category": "performance",
+      "officialUrl": "https://www.africaoye.com/",
+      "usualMonths": [
+        6,
+        6
+      ],
+      "editions": [
+        {
+          "start": "2027-06-19",
+          "end": "2027-06-20",
+          "source": "https://www.africaoye.com/"
+        }
+      ],
+      "description": "아프리카와 카리브해 음악, 춤, 음식을 소개하는 영국 최대의 아프리카 음악 축제. 리버풀 세프턴 파크에서 열립니다."
+    },
+    {
+      "id": "gb-the-hoppings",
+      "title": "The Hoppings",
+      "region": {
+        "name": "North East England",
+        "code": "gb-north-east-england"
+      },
+      "latitude": 54.988,
+      "longitude": -1.623,
+      "venue": "뉴캐슬 타운 무어",
+      "address": "Town Moor, Newcastle upon Tyne",
+      "category": "festival",
+      "officialUrl": "https://newcastlegateshead.com/blog/whats-on-in-newcastlegateshead-in-2027",
+      "usualMonths": [
+        6,
+        6
+      ],
+      "description": "뉴캐슬 타운 무어에 놀이기구와 노점이 들어서는 대형 이동 놀이공원 축제. 6월 말에 열흘간 열립니다."
+    },
+    {
+      "id": "gb-cowes-week",
+      "title": "Cowes Week",
+      "region": {
+        "name": "South East England",
+        "code": "gb-south-east-england"
+      },
+      "latitude": 50.7624,
+      "longitude": -1.2973,
+      "venue": "와이트섬 카우스 해안",
+      "address": "Cowes, Isle of Wight",
+      "category": "festival",
+      "officialUrl": "https://www.cowesweek.co.uk/",
+      "usualMonths": [
+        7,
+        8
+      ],
+      "editions": [
+        {
+          "start": "2027-07-31",
+          "end": "2027-08-06",
+          "source": "https://www.cowesweek.co.uk/"
+        }
+      ],
+      "description": "솔런트 해협에서 수백 척의 요트가 경주를 벌이는 세계적인 요트 축제. 매년 7월 말~8월 초 카우스 일대에서 열립니다."
+    },
+    {
+      "id": "gb-bristol-harbour-festival",
+      "title": "Bristol Harbour Festival",
+      "region": {
+        "name": "South West England",
+        "code": "gb-south-west-england"
+      },
+      "latitude": 51.45,
+      "longitude": -2.599,
+      "venue": "브리스틀 항구 일대 (퀸 스퀘어·밀레니엄 스퀘어 등)",
+      "address": "Harbourside, Bristol",
+      "category": "festival",
+      "officialUrl": "https://www.bristolharbourfestival.co.uk/",
+      "usualMonths": [
+        7,
+        7
+      ],
+      "description": "브리스틀 항구를 따라 여러 무대에서 음악 공연과 수상 행사, 먹거리 시장이 펼쳐지는 여름 축제. 매년 7월에 열립니다."
+    },
+    {
+      "id": "gb-cambridge-folk-festival",
+      "title": "Cambridge Folk Festival",
+      "region": {
+        "name": "East of England",
+        "code": "gb-east-of-england"
+      },
+      "latitude": 52.188,
+      "longitude": 0.164,
+      "venue": "케임브리지 체리 힌턴 홀",
+      "address": "Cherry Hinton Hall, Cambridge",
+      "category": "performance",
+      "officialUrl": "https://www.cambridgefolkfestival.co.uk/",
+      "usualMonths": [
+        7,
+        8
+      ],
+      "editions": [
+        {
+          "start": "2027-07-30",
+          "end": "2027-08-01",
+          "source": "https://www.cambridgefolkfestival.co.uk/"
+        }
+      ],
+      "description": "포크·루츠 음악 뮤지션들이 공연하는 오랜 전통의 음악 축제. 매년 7월 말~8월 초 체리 힌턴 홀에서 사흘간 열립니다."
+    },
+    {
+      "id": "gb-latitude-festival",
+      "title": "Latitude Festival",
+      "region": {
+        "name": "East of England",
+        "code": "gb-east-of-england"
+      },
+      "latitude": 52.336,
+      "longitude": 1.605,
+      "venue": "서퍽 헨햄 파크",
+      "address": "Henham Park, Suffolk",
+      "category": "performance",
+      "officialUrl": "https://www.latitudefestival.com/",
+      "usualMonths": [
+        7,
+        7
+      ],
+      "editions": [
+        {
+          "start": "2027-07-22",
+          "end": "2027-07-25",
+          "source": "https://www.latitudefestival.com/"
+        }
+      ],
+      "description": "음악과 코미디, 연극, 문학 무대가 어우러지는 서퍽의 야외 페스티벌. 매년 7월 헨햄 파크에서 열립니다."
+    },
+    {
+      "id": "gb-buxton-international-festival",
+      "title": "Buxton International Festival",
+      "region": {
+        "name": "East Midlands",
+        "code": "gb-east-midlands"
+      },
+      "latitude": 53.259,
+      "longitude": -1.914,
+      "venue": "피크 디스트릭트 벅스턴 시내 공연장",
+      "address": "Buxton, Derbyshire",
+      "category": "performance",
+      "officialUrl": "https://www.buxtonfestival.co.uk/",
+      "usualMonths": [
+        7,
+        7
+      ],
+      "editions": [
+        {
+          "start": "2027-07-07",
+          "end": "2027-07-25",
+          "source": "https://www.buxtonfestival.co.uk/"
+        }
+      ],
+      "description": "오페라와 클래식 음악, 문학 강연이 이어지는 피크 디스트릭트 온천 마을 벅스턴의 여름 예술 축제. 매년 7월에 열립니다."
+    },
+    {
+      "id": "gb-durham-miners-gala",
+      "title": "Durham Miners' Gala",
+      "region": {
+        "name": "North East England",
+        "code": "gb-north-east-england"
+      },
+      "latitude": 54.777,
+      "longitude": -1.565,
+      "venue": "더럼 시내와 더럼 레이스코스",
+      "address": "The Racecourse, Durham",
+      "category": "festival",
+      "officialUrl": "https://www.thisisdurham.com/blog/read/2026/07/discover-durhams-proud-mining-heritage-b222",
+      "usualMonths": [
+        7,
+        7
+      ],
+      "description": "탄광 마을 브라스 밴드가 깃발을 들고 더럼 시내를 행진해 레이스코스에 모이는 광부들의 축제. 1871년부터 매년 7월 둘째 토요일에 열립니다."
+    },
+    {
+      "id": "gb-newcastle-pride",
+      "title": "Newcastle Pride",
+      "region": {
+        "name": "North East England",
+        "code": "gb-north-east-england"
+      },
+      "latitude": 54.967,
+      "longitude": -1.62,
+      "venue": "뉴캐슬 도심과 타임스 스퀘어",
+      "address": "Times Square, Newcastle upon Tyne",
+      "category": "festival",
+      "officialUrl": "https://newcastlegateshead.com/blog/whats-on-in-newcastlegateshead-in-2027",
+      "usualMonths": [
+        7,
+        7
+      ],
+      "editions": [
+        {
+          "start": "2027-07-24",
+          "end": "2027-07-24",
+          "source": "https://newcastlegateshead.com/blog/whats-on-in-newcastlegateshead-in-2027"
+        }
+      ],
+      "description": "도심 퍼레이드와 공연이 열리는 뉴캐슬의 성소수자 프라이드 축제. 7월에 열리며 타임스 스퀘어 공연장은 유료입니다."
+    },
+    {
+      "id": "gb-great-yorkshire-show",
+      "title": "Great Yorkshire Show",
+      "region": {
+        "name": "Yorkshire and the Humber",
+        "code": "gb-yorkshire-and-the-humber"
+      },
+      "latitude": 53.987,
+      "longitude": -1.51,
+      "venue": "해러게이트 그레이트 요크셔 쇼그라운드",
+      "address": "Great Yorkshire Showground, Railway Road, Harrogate, HG2 8NZ",
+      "category": "festival",
+      "officialUrl": "https://greatyorkshireshow.co.uk/",
+      "usualMonths": [
+        7,
+        7
+      ],
+      "editions": [
+        {
+          "start": "2027-07-13",
+          "end": "2027-07-16",
+          "source": "https://greatyorkshireshow.co.uk/"
+        }
+      ],
+      "description": "가축 품평회와 승마 경기, 지역 음식 시장이 열리는 잉글랜드 최대 규모의 농업 박람회. 매년 7월 해러게이트에서 열립니다."
+    },
+    {
+      "id": "gb-national-eisteddfod",
+      "title": "National Eisteddfod of Wales (Eisteddfod Genedlaethol)",
+      "region": {
+        "name": "Wales",
+        "code": "gb-wales"
+      },
+      "latitude": 52.64,
+      "longitude": -3.72,
+      "venue": "2027년 개최지: 다이피강 변 케마이스 (매년 개최지 변경)",
+      "address": "Cemaes, Maldwyn Meirionnydd",
+      "category": "festival",
+      "officialUrl": "https://eisteddfod.wales/",
+      "usualMonths": [
+        7,
+        8
+      ],
+      "editions": [
+        {
+          "start": "2027-07-31",
+          "end": "2027-08-07",
+          "source": "https://eisteddfod.wales/"
+        }
+      ],
+      "description": "웨일스어로 진행되는 음악·문학·공연 경연 축제로, 매년 웨일스 각지를 옮겨 가며 열립니다. 8월 초에 일주일간 열립니다."
+    },
+    {
+      "id": "gb-llangollen-international-eisteddfod",
+      "title": "Llangollen International Musical Eisteddfod",
+      "region": {
+        "name": "Wales",
+        "code": "gb-wales"
+      },
+      "latitude": 52.972,
+      "longitude": -3.165,
+      "venue": "랑골렌 파빌리온",
+      "address": "Llangollen, Denbighshire",
+      "category": "performance",
+      "officialUrl": "https://international-eisteddfod.co.uk/",
+      "usualMonths": [
+        7,
+        7
+      ],
+      "editions": [
+        {
+          "start": "2027-07-07",
+          "end": "2027-07-11",
+          "source": "https://international-eisteddfod.co.uk/"
+        }
+      ],
+      "description": "세계 각국의 합창단과 민속 무용단이 경연과 공연을 펼치는 국제 음악 축제. 매년 7월 랑골렌에서 열립니다."
+    },
+    {
+      "id": "gb-royal-welsh-show",
+      "title": "Royal Welsh Show",
+      "region": {
+        "name": "Wales",
+        "code": "gb-wales"
+      },
+      "latitude": 52.153,
+      "longitude": -3.397,
+      "venue": "빌스웰스 란엘웨드 로열 웨일스 쇼그라운드",
+      "address": "Royal Welsh Showground, Llanelwedd, Builth Wells",
+      "category": "festival",
+      "officialUrl": "https://rwas.wales/royal-welsh/",
+      "usualMonths": [
+        7,
+        7
+      ],
+      "description": "가축 품평회와 승마 경기, 웨일스 음식과 공예품 시장이 열리는 웨일스 최대의 농업 박람회. 매년 7월에 열립니다."
+    },
+    {
+      "id": "gb-feile-an-phobail",
+      "title": "Féile an Phobail",
+      "region": {
+        "name": "Northern Ireland",
+        "code": "gb-northern-ireland"
+      },
+      "latitude": 54.588,
+      "longitude": -5.975,
+      "venue": "웨스트 벨파스트 (폴스 파크 등)",
+      "address": "Falls Park, West Belfast",
+      "category": "festival",
+      "officialUrl": "https://www.feilebelfast.com/",
+      "usualMonths": [
+        7,
+        8
+      ],
+      "description": "콘서트와 토론, 거리 행사가 열리는 아일랜드 최대 규모의 공동체 축제. 매년 8월 초를 중심으로 웨스트 벨파스트에서 열립니다."
+    },
+    {
+      "id": "gb-edinburgh-festival-fringe",
+      "title": "Edinburgh Festival Fringe",
+      "region": {
+        "name": "Scotland",
+        "code": "gb-scotland"
+      },
+      "latitude": 55.9496,
+      "longitude": -3.1904,
+      "venue": "에든버러 시내 공연장 곳곳 (로열 마일 일대)",
+      "address": "Royal Mile, Edinburgh",
+      "category": "festival",
+      "officialUrl": "https://www.edfringe.com/",
+      "usualMonths": [
+        8,
+        8
+      ],
+      "editions": [
+        {
+          "start": "2027-08-06",
+          "end": "2027-08-30",
+          "source": "https://www.edfringe.com/"
+        }
+      ],
+      "description": "세계 최대 규모의 공연 예술 축제. 8월 한 달 동안 에든버러 곳곳의 극장·거리에서 연극, 코미디, 음악 공연이 열립니다."
+    },
+    {
+      "id": "gb-edinburgh-international-festival",
+      "title": "Edinburgh International Festival",
+      "region": {
+        "name": "Scotland",
+        "code": "gb-scotland"
+      },
+      "latitude": 55.9488,
+      "longitude": -3.1951,
+      "venue": "에든버러 시내 주요 공연장",
+      "address": "Edinburgh",
+      "category": "performance",
+      "officialUrl": "https://www.eif.co.uk/",
+      "usualMonths": [
+        8,
+        9
+      ],
+      "editions": [
+        {
+          "start": "2027-08-06",
+          "end": "2027-09-04",
+          "source": "https://www.eif.co.uk/"
+        }
+      ],
+      "description": "세계 정상급 오케스트라·오페라·연극·무용 공연을 선보이는 에든버러의 국제 예술 축제. 매년 8월에 열립니다."
+    },
+    {
+      "id": "gb-royal-edinburgh-military-tattoo",
+      "title": "The Royal Edinburgh Military Tattoo",
+      "region": {
+        "name": "Scotland",
+        "code": "gb-scotland"
+      },
+      "latitude": 55.9497,
+      "longitude": -3.1987,
+      "venue": "에든버러 성 에스플러네이드",
+      "address": "Castle Esplanade, Edinburgh Castle, Edinburgh",
+      "category": "performance",
+      "officialUrl": "https://www.edintattoo.co.uk/",
+      "usualMonths": [
+        8,
+        8
+      ],
+      "editions": [
+        {
+          "start": "2027-08-06",
+          "end": "2027-08-28",
+          "source": "https://www.edintattoo.co.uk/"
+        }
+      ],
+      "description": "에든버러 성 앞 광장에서 군악대와 백파이프 연주, 무용 공연이 펼쳐지는 야간 공연. 매년 8월에 열립니다."
+    },
+    {
+      "id": "gb-notting-hill-carnival",
+      "title": "Notting Hill Carnival",
+      "region": {
+        "name": "London",
+        "code": "gb-london"
+      },
+      "latitude": 51.517,
+      "longitude": -0.21,
+      "venue": "런던 노팅힐 거리 일대",
+      "address": "Notting Hill, London W11",
+      "category": "festival",
+      "officialUrl": "https://nhcarnival.org/",
+      "usualMonths": [
+        8,
+        8
+      ],
+      "editions": [
+        {
+          "start": "2027-08-29",
+          "end": "2027-08-30",
+          "source": "https://nhcarnival.org/"
+        }
+      ],
+      "description": "카리브해 문화를 기리는 유럽 최대의 거리 카니발. 8월 말 연휴에 화려한 의상 퍼레이드와 스틸밴드, 사운드 시스템이 노팅힐 거리를 채웁니다."
+    },
+    {
+      "id": "gb-reading-festival",
+      "title": "Reading Festival",
+      "region": {
+        "name": "South East England",
+        "code": "gb-south-east-england"
+      },
+      "latitude": 51.464,
+      "longitude": -0.987,
+      "venue": "레딩 리치필드 애비뉴 축제장",
+      "address": "Richfield Avenue, Reading",
+      "category": "performance",
+      "officialUrl": "https://www.readingfestival.com/",
+      "usualMonths": [
+        8,
+        8
+      ],
+      "editions": [
+        {
+          "start": "2027-08-26",
+          "end": "2027-08-29",
+          "source": "https://www.readingfestival.com/"
+        }
+      ],
+      "description": "록·인디·힙합 아티스트가 무대에 오르는 영국의 대표적인 여름 음악 페스티벌. 매년 8월 말 연휴에 레딩에서 열립니다."
+    },
+    {
+      "id": "gb-bristol-international-balloon-fiesta",
+      "title": "Bristol International Balloon Fiesta",
+      "region": {
+        "name": "South West England",
+        "code": "gb-south-west-england"
+      },
+      "latitude": 51.443,
+      "longitude": -2.638,
+      "venue": "브리스틀 애시턴 코트 에스테이트",
+      "address": "Ashton Court Estate, Bristol",
+      "category": "festival",
+      "officialUrl": "https://www.bristolballoonfiesta.co.uk/",
+      "usualMonths": [
+        8,
+        8
+      ],
+      "editions": [
+        {
+          "start": "2027-08-13",
+          "end": "2027-08-15",
+          "source": "https://www.bristolballoonfiesta.co.uk/"
+        }
+      ],
+      "description": "수많은 열기구가 한꺼번에 하늘로 떠오르는 유럽 최대의 열기구 축제. 매년 8월 애시턴 코트에서 열리며 입장은 무료입니다."
+    },
+    {
+      "id": "gb-leicester-caribbean-carnival",
+      "title": "Leicester Caribbean Carnival",
+      "region": {
+        "name": "East Midlands",
+        "code": "gb-east-midlands"
+      },
+      "latitude": 52.625,
+      "longitude": -1.119,
+      "venue": "레스터 빅토리아 파크",
+      "address": "Victoria Park, London Road, Leicester, LE1 7RY",
+      "category": "festival",
+      "officialUrl": "https://visitleicester.info/event/leicester-caribbean-carnival/",
+      "usualMonths": [
+        8,
+        8
+      ],
+      "description": "화려한 의상 퍼레이드와 카리브해 음악·음식이 어우러지는 레스터의 카니발. 8월에 빅토리아 파크를 중심으로 열립니다."
+    },
+    {
+      "id": "gb-international-beatleweek",
+      "title": "International Beatleweek Festival",
+      "region": {
+        "name": "North West England",
+        "code": "gb-north-west-england"
+      },
+      "latitude": 53.4064,
+      "longitude": -2.9876,
+      "venue": "리버풀 캐번 클럽 등 시내 공연장",
+      "address": "The Cavern Club, Mathew Street, Liverpool",
+      "category": "performance",
+      "officialUrl": "https://www.internationalbeatleweek.com/",
+      "usualMonths": [
+        8,
+        8
+      ],
+      "editions": [
+        {
+          "start": "2027-08-25",
+          "end": "2027-08-31",
+          "source": "https://www.internationalbeatleweek.com/"
+        }
+      ],
+      "description": "세계 각국의 비틀스 트리뷰트 밴드가 캐번 클럽 등 리버풀 곳곳에서 공연하는 비틀스 축제. 8월 말에 열립니다."
+    },
+    {
+      "id": "gb-leeds-west-indian-carnival",
+      "title": "Leeds West Indian Carnival",
+      "region": {
+        "name": "Yorkshire and the Humber",
+        "code": "gb-yorkshire-and-the-humber"
+      },
+      "latitude": 53.821,
+      "longitude": -1.53,
+      "venue": "리즈 포터뉴턴 파크",
+      "address": "Potternewton Park, Harehills Lane, Leeds, LS7 4HA",
+      "category": "festival",
+      "officialUrl": "https://www.leedscarnival.co.uk/",
+      "usualMonths": [
+        8,
+        8
+      ],
+      "editions": [
+        {
+          "start": "2027-08-30",
+          "end": "2027-08-30",
+          "source": "https://www.leedscarnival.co.uk/"
+        }
+      ],
+      "description": "유럽에서 가장 오래된 서인도 카니발 가운데 하나로, 화려한 의상 퍼레이드와 카리브해 음악이 펼쳐집니다. 8월 말 연휴에 열립니다."
+    },
+    {
+      "id": "gb-green-man-festival",
+      "title": "Green Man",
+      "region": {
+        "name": "Wales",
+        "code": "gb-wales"
+      },
+      "latitude": 51.858,
+      "longitude": -3.17,
+      "venue": "브레콘 비컨스(바난 브리체이니오그) 축제장",
+      "address": "Glanusk Park, Crickhowell, Powys",
+      "category": "performance",
+      "officialUrl": "https://www.greenman.net/",
+      "usualMonths": [
+        8,
+        8
+      ],
+      "editions": [
+        {
+          "start": "2027-08-19",
+          "end": "2027-08-22",
+          "source": "https://www.greenman.net/"
+        }
+      ],
+      "description": "브레콘 비컨스 산자락에서 인디·포크 음악 공연과 예술 프로그램이 펼쳐지는 웨일스의 야외 음악 페스티벌. 8월에 나흘간 열립니다."
+    },
+    {
+      "id": "gb-belfast-mela",
+      "title": "Belfast Mela",
+      "region": {
+        "name": "Northern Ireland",
+        "code": "gb-northern-ireland"
+      },
+      "latitude": 54.583,
+      "longitude": -5.933,
+      "venue": "벨파스트 보태닉 가든 및 도심",
+      "address": "Botanic Gardens, Belfast",
+      "category": "festival",
+      "officialUrl": "https://belfastmela.org.uk/",
+      "usualMonths": [
+        8,
+        8
+      ],
+      "description": "세계 각국의 음악·춤·음식을 소개하는 북아일랜드 최대의 다문화 축제. 8월에 카니발 퍼레이드와 보태닉 가든 '멜라 데이'가 열립니다."
+    },
+    {
+      "id": "gb-ould-lammas-fair",
+      "title": "Ould Lammas Fair",
+      "region": {
+        "name": "Northern Ireland",
+        "code": "gb-northern-ireland"
+      },
+      "latitude": 55.204,
+      "longitude": -6.244,
+      "venue": "밸리캐슬 시내와 해변",
+      "address": "Ballycastle, County Antrim",
+      "category": "festival",
+      "officialUrl": "https://www.visitcausewaycoastandglens.com/whats-on/ould-lammas-fair",
+      "usualMonths": [
+        8,
+        8
+      ],
+      "description": "아일랜드에서 가장 오래된 전통 장터로, 노점 거래와 말 시장, 전통 음악과 불꽃놀이가 열립니다. 매년 8월 말 밸리캐슬에서 열립니다."
+    },
+    {
+      "id": "gb-braemar-gathering",
+      "title": "Braemar Gathering",
+      "region": {
+        "name": "Scotland",
+        "code": "gb-scotland"
+      },
+      "latitude": 57.0047,
+      "longitude": -3.396,
+      "venue": "브레이마 프린세스 로열 앤드 듀크 오브 파이프 기념공원",
+      "address": "The Princess Royal and Duke of Fife Memorial Park, Braemar, Aberdeenshire",
+      "category": "festival",
+      "officialUrl": "https://www.braemargathering.org/",
+      "usualMonths": [
+        9,
+        9
+      ],
+      "editions": [
+        {
+          "start": "2027-09-04",
+          "end": "2027-09-04",
+          "source": "https://www.braemargathering.org/"
+        }
+      ],
+      "description": "통나무 던지기, 해머 던지기, 하이랜드 댄스와 백파이프 경연이 열리는 전통 하이랜드 게임. 매년 9월 첫 토요일에 열립니다."
+    },
+    {
+      "id": "gb-nottingham-goose-fair",
+      "title": "Nottingham Goose Fair",
+      "region": {
+        "name": "East Midlands",
+        "code": "gb-east-midlands"
+      },
+      "latitude": 52.965,
+      "longitude": -1.163,
+      "venue": "노팅엄 포레스트 레크리에이션 그라운드",
+      "address": "Forest Recreation Ground, Gregory Boulevard, Nottingham, NG7 6HB",
+      "category": "festival",
+      "officialUrl": "https://www.visit-nottinghamshire.co.uk/whats-on/goose-fair-p358771",
+      "usualMonths": [
+        9,
+        10
+      ],
+      "description": "수백 년 역사를 지닌 노팅엄의 대형 이동 놀이공원 축제. 매년 9월 말~10월 초에 열리며 입장은 무료입니다."
+    },
+    {
+      "id": "gb-ludlow-food-festival",
+      "title": "Ludlow Food Festival",
+      "region": {
+        "name": "West Midlands",
+        "code": "gb-west-midlands"
+      },
+      "latitude": 52.3672,
+      "longitude": -2.723,
+      "venue": "슈롭셔 러들로 시내",
+      "address": "Ludlow, Shropshire",
+      "category": "festival",
+      "officialUrl": "https://www.ludlowfoodfestival.co.uk/",
+      "usualMonths": [
+        9,
+        9
+      ],
+      "description": "지역 생산자의 음식과 음료 시식, 요리 시연이 열리는 영국의 대표적인 음식 축제. 매년 9월 러들로에서 열립니다."
+    },
+    {
+      "id": "gb-abergavenny-food-festival",
+      "title": "Abergavenny Food Festival",
+      "region": {
+        "name": "Wales",
+        "code": "gb-wales"
+      },
+      "latitude": 51.8215,
+      "longitude": -3.018,
+      "venue": "애버개버니 시내 (마켓 홀, 성 부지 등)",
+      "address": "Abergavenny town centre, Monmouthshire",
+      "category": "festival",
+      "officialUrl": "https://www.abergavennyfoodfestival.com/",
+      "usualMonths": [
+        9,
+        9
+      ],
+      "description": "마켓 홀과 성 부지 등 도심 곳곳에서 시식과 요리 시연, 음식 시장이 열리는 웨일스의 대표 음식 축제. 매년 9월에 열립니다."
+    },
+    {
+      "id": "gb-cheltenham-literature-festival",
+      "title": "The Times and Sunday Times Cheltenham Literature Festival",
+      "region": {
+        "name": "South West England",
+        "code": "gb-south-west-england"
+      },
+      "latitude": 51.8975,
+      "longitude": -2.077,
+      "venue": "첼트넘 시내 일대",
+      "address": "Cheltenham, Gloucestershire",
+      "category": "festival",
+      "officialUrl": "https://www.cheltenhamfestivals.org/",
+      "usualMonths": [
+        10,
+        10
+      ],
+      "editions": [
+        {
+          "start": "2027-10-08",
+          "end": "2027-10-17",
+          "source": "https://www.cheltenhamfestivals.org/"
+        }
+      ],
+      "description": "작가 강연과 토론, 낭독회가 열흘간 이어지는 영국의 대표적인 문학 축제. 매년 10월 첼트넘에서 열립니다."
+    },
+    {
+      "id": "gb-leicester-diwali",
+      "title": "Diwali in Leicester",
+      "region": {
+        "name": "East Midlands",
+        "code": "gb-east-midlands"
+      },
+      "latitude": 52.651,
+      "longitude": -1.127,
+      "venue": "레스터 벨그레이브 로드 '골든 마일'과 코싱턴 레크리에이션 그라운드",
+      "address": "Belgrave Road (Golden Mile), Leicester, LE4 6AS",
+      "category": "festival",
+      "officialUrl": "https://www.visitleicester.info/diwali",
+      "usualMonths": [
+        10,
+        11
+      ],
+      "description": "인도 밖에서 가장 큰 규모로 꼽히는 레스터의 디왈리 축제. 골든 마일에 조명이 켜지고 디왈리 당일에는 불꽃놀이와 공연이 열립니다."
+    },
+    {
+      "id": "gb-river-of-light",
+      "title": "River of Light",
+      "region": {
+        "name": "North West England",
+        "code": "gb-north-west-england"
+      },
+      "latitude": 53.405,
+      "longitude": -2.996,
+      "venue": "리버풀 워터프런트",
+      "address": "Liverpool Waterfront, Liverpool",
+      "category": "festival",
+      "officialUrl": "https://www.visitliverpool.com/",
+      "usualMonths": [
+        10,
+        10
+      ],
+      "editions": [
+        {
+          "start": "2027-10-22",
+          "end": "2027-10-31",
+          "source": "https://www.visitliverpool.com/"
+        }
+      ],
+      "description": "리버풀 워터프런트를 따라 빛 예술 작품을 전시하는 빛 축제. 가을에 열립니다."
+    },
+    {
+      "id": "gb-derry-halloween",
+      "title": "Derry Halloween",
+      "region": {
+        "name": "Northern Ireland",
+        "code": "gb-northern-ireland"
+      },
+      "latitude": 54.9966,
+      "longitude": -7.3195,
+      "venue": "데리 성벽 도시와 도심 일대",
+      "address": "Derry~Londonderry city centre",
+      "category": "festival",
+      "officialUrl": "https://derryhalloween.com/about/faqs/",
+      "usualMonths": [
+        10,
+        11
+      ],
+      "description": "성벽 도시를 무대로 한 야간 트레일과 카니발 퍼레이드, 불꽃놀이가 열리는 유럽 최대 규모의 핼러윈 축제. 주요 행사는 무료입니다."
+    },
+    {
+      "id": "gb-belfast-international-arts-festival",
+      "title": "Belfast International Arts Festival",
+      "region": {
+        "name": "Northern Ireland",
+        "code": "gb-northern-ireland"
+      },
+      "latitude": 54.5973,
+      "longitude": -5.9301,
+      "venue": "벨파스트 시내 30여 개 공연장",
+      "address": "Belfast city centre",
+      "category": "festival",
+      "officialUrl": "https://belfastinternationalartsfestival.com/",
+      "usualMonths": [
+        10,
+        11
+      ],
+      "description": "연극·무용·음악·시각 예술 프로그램이 도시 곳곳에서 열리는 벨파스트의 국제 예술 축제. 10월 중순부터 11월 초까지 열립니다."
+    },
+    {
+      "id": "gb-lord-mayors-show",
+      "title": "The Lord Mayor's Show",
+      "region": {
+        "name": "London",
+        "code": "gb-london"
+      },
+      "latitude": 51.5131,
+      "longitude": -0.0894,
+      "venue": "런던 시티 맨션 하우스 출발 행진 경로",
+      "address": "Mansion House, City of London",
+      "category": "festival",
+      "officialUrl": "https://www.lordmayorsshow.london/",
+      "usualMonths": [
+        11,
+        11
+      ],
+      "description": "새로 취임한 런던 시티 시장이 마차를 타고 시티를 행진하는 800년 전통의 퍼레이드. 매년 11월 맨션 하우스에서 출발합니다."
+    },
+    {
+      "id": "gb-lewes-bonfire",
+      "title": "Lewes Bonfire",
+      "region": {
+        "name": "South East England",
+        "code": "gb-south-east-england"
+      },
+      "latitude": 50.8735,
+      "longitude": 0.009,
+      "venue": "루이스 시내 거리",
+      "address": "Lewes, East Sussex",
+      "category": "festival",
+      "officialUrl": "https://www.lewes-eastbourne.gov.uk/lewesbonfire",
+      "usualMonths": [
+        11,
+        11
+      ],
+      "description": "마을의 여섯 개 본파이어 협회가 횃불 행진과 모닥불, 불꽃놀이를 벌이는 영국 최대의 가이 포크스 밤 행사. 매년 11월 5일 밤에 열립니다."
+    },
+    {
+      "id": "gb-bath-christmas-market",
+      "title": "Bath Christmas Market",
+      "region": {
+        "name": "South West England",
+        "code": "gb-south-west-england"
+      },
+      "latitude": 51.3813,
+      "longitude": -2.3587,
+      "venue": "바스 애비 주변 구시가지 거리",
+      "address": "Bath city centre (around Bath Abbey), Bath",
+      "category": "festival",
+      "officialUrl": "https://bathchristmasmarket.co.uk/",
+      "usualMonths": [
+        11,
+        12
+      ],
+      "description": "바스 애비 주변 돌길을 따라 수공예품과 먹거리 노점이 늘어서는 크리스마스 마켓. 매년 11월 말부터 12월 중순까지 열립니다."
+    },
+    {
+      "id": "gb-birmingham-frankfurt-christmas-market",
+      "title": "Birmingham Frankfurt Christmas Market",
+      "region": {
+        "name": "West Midlands",
+        "code": "gb-west-midlands"
+      },
+      "latitude": 52.4797,
+      "longitude": -1.9028,
+      "venue": "버밍엄 빅토리아 스퀘어와 뉴 스트리트",
+      "address": "Victoria Square and New Street, Birmingham",
+      "category": "festival",
+      "officialUrl": "https://www.birmingham.gov.uk/frankfurtmarket",
+      "usualMonths": [
+        11,
+        12
+      ],
+      "description": "독일 프랑크푸르트식 목조 노점이 버밍엄 도심을 채우는 크리스마스 마켓. 11월 중순부터 12월 말까지 열립니다."
+    },
+    {
+      "id": "gb-blackpool-illuminations",
+      "title": "Blackpool Illuminations",
+      "region": {
+        "name": "North West England",
+        "code": "gb-north-west-england"
+      },
+      "latitude": 53.8159,
+      "longitude": -3.0553,
+      "venue": "블랙풀 해안 산책로 (스타 게이트~레드 뱅크 로드)",
+      "address": "Promenade, Blackpool",
+      "category": "festival",
+      "officialUrl": "https://www.visitblackpool.com/illuminations/",
+      "usualMonths": [
+        11,
+        1
+      ],
+      "editions": [
+        {
+          "start": "2026-11-20",
+          "end": "2027-01-03",
+          "source": "https://www.visitblackpool.com/illuminations/"
+        }
+      ],
+      "description": "블랙풀 해안 산책로를 따라 수 킬로미터에 걸쳐 조명 장식이 켜지는 빛 축제. 무료로 즐길 수 있습니다."
+    },
+    {
+      "id": "gb-manchester-christmas-markets",
+      "title": "Manchester Christmas Markets",
+      "region": {
+        "name": "North West England",
+        "code": "gb-north-west-england"
+      },
+      "latitude": 53.4794,
+      "longitude": -2.2451,
+      "venue": "맨체스터 도심 (앨버트 스퀘어, 캐서드럴 가든 등)",
+      "address": "Albert Square, Manchester",
+      "category": "festival",
+      "officialUrl": "https://www.visitmanchester.com/christmas",
+      "usualMonths": [
+        11,
+        1
+      ],
+      "editions": [
+        {
+          "start": "2026-11-06",
+          "end": "2027-01-03",
+          "source": "https://www.visitmanchester.com/christmas"
+        }
+      ],
+      "description": "맨체스터 도심 여러 광장에 200여 개의 노점이 들어서는 크리스마스 마켓. 11월 초부터 열리며 일부 장소는 새해 초까지 운영합니다."
+    },
+    {
+      "id": "gb-york-christmas-market",
+      "title": "York Christmas Market",
+      "region": {
+        "name": "Yorkshire and the Humber",
+        "code": "gb-yorkshire-and-the-humber"
+      },
+      "latitude": 53.959,
+      "longitude": -1.082,
+      "venue": "요크 팔러먼트 스트리트와 세인트 샘슨 광장",
+      "address": "Parliament Street and St Sampson's Square, York",
+      "category": "festival",
+      "officialUrl": "https://www.visityork.org/christmas",
+      "usualMonths": [
+        11,
+        12
+      ],
+      "description": "요크 구시가지 거리에 목조 노점이 늘어서는 크리스마스 마켓. 11월 중순부터 12월 하순까지 열립니다."
+    },
+    {
+      "id": "gb-edinburghs-hogmanay",
+      "title": "Edinburgh's Hogmanay",
+      "region": {
+        "name": "Scotland",
+        "code": "gb-scotland"
+      },
+      "latitude": 55.9512,
+      "longitude": -3.2,
+      "venue": "에든버러 성 아래 프린세스 스트리트 가든 및 구시가지",
+      "address": "Princes Street Gardens, Edinburgh",
+      "category": "festival",
+      "officialUrl": "https://edwinterfest.com/hogmanay",
+      "usualMonths": [
+        12,
+        12
+      ],
+      "editions": [
+        {
+          "start": "2026-12-29",
+          "end": "2026-12-31",
+          "source": "https://edwinterfest.com/hogmanay"
+        }
+      ],
+      "description": "횃불 행진과 거리 파티, 성 아래 콘서트로 새해를 맞는 에든버러의 연말 축제. 12월 31일 밤 도심에서 대규모 스트리트 파티가 열립니다."
+    }
+  ]
+}
