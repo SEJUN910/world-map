@@ -84,11 +84,17 @@ export function isEventTheme(value: unknown): value is EventTheme {
 // Same characters src/lib/event-search.ts keeps out of PostgREST filters.
 const UNSAFE = /[\\%_,()."'{}*:\u0000-\u001f\u007f]/;
 
+const safeWords = (theme: EventTheme) => EVENT_THEMES[theme].words.filter((word) => word && !UNSAFE.test(word));
+
 /** One PostgREST `or` value: any tag of the theme, or any of its words in the title. */
 export function themeClause(theme: EventTheme): string {
-  const { tags, words } = EVENT_THEMES[theme];
   return [
-    ...tags.map((tag) => `tags.cs.{${tag}}`),
-    ...words.filter((word) => word && !UNSAFE.test(word)).map((word) => `title.ilike.*${word}*`),
+    ...EVENT_THEMES[theme].tags.map((tag) => `tags.cs.{${tag}}`),
+    ...safeWords(theme).map((word) => `title.ilike.*${word}*`),
   ].join(",");
+}
+
+/** The same match as themeClause, as the p_themes argument of the theme_counts database function. */
+export function themeCountsArgument(themes: readonly EventTheme[]) {
+  return themes.map((key) => ({ key, tags: [...EVENT_THEMES[key].tags], words: safeWords(key) }));
 }

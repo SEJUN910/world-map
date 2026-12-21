@@ -8,7 +8,7 @@ const countries = compile(await file("countries"));
 const eventTags = compile(await file("event-tags"));
 const { selectVisibleTags, countTags } = await import(eventTags);
 const eventThemes = compile(await file("event-themes"));
-const { EVENT_THEMES, themeClause, isEventTheme, seasonThemesOn, YEAR_ROUND_THEMES } = await import(eventThemes);
+const { EVENT_THEMES, themeClause, themeCountsArgument, isEventTheme, seasonThemesOn, YEAR_ROUND_THEMES } = await import(eventThemes);
 const events = compile((await file("events")).replace('"./countries"', JSON.stringify(countries)));
 const { normalizeDiscoveryFilters, discoveryDateRange, parseBounds, discoveryParams, applyDiscoveryFilters } = await import(compile((await file("discovery-filters")).replace('"./event-categories"', JSON.stringify(compile(await file("event-categories")))).replace('"./event-tags"', JSON.stringify(eventTags)).replace('"./event-themes"', JSON.stringify(eventThemes)).replace('"./events"', JSON.stringify(events))));
 const filter = when => normalizeDiscoveryFilters({ when });
@@ -115,6 +115,15 @@ test("every theme has a label, known tags and words that are safe inside a Postg
     assert.ok(!/[()"']/.test(clause), clause);
   }
   assert.equal(isEventTheme("toString"), false);
+});
+
+test("theme_counts gets the same tags and words as the theme filter", () => {
+  const argument = themeCountsArgument(YEAR_ROUND_THEMES);
+  assert.deepEqual(argument.map((theme) => theme.key), [...YEAR_ROUND_THEMES]);
+  for (const { key, tags, words } of argument) {
+    const clause = [...tags.map((tag) => `tags.cs.{${tag}}`), ...words.map((word) => `title.ilike.*${word}*`)].join(",");
+    assert.equal(clause, themeClause(key), key);
+  }
 });
 
 test("season themes appear only in their window, which may wrap the new year", () => {

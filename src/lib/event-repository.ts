@@ -11,11 +11,12 @@ import type { FestivalEvent } from "./events";
 import { isEventId, todayInCountry } from "./events";
 import { isEventCategory, type EventCategory } from "./event-categories";
 import { cache } from "react";
+import { unstable_cache } from "next/cache";
 import { normalizeRichText } from "./rich-text";
 import { applySearch } from "./event-search";
 import { applyDiscoveryFilters, DEFAULT_SORT, discoveryDateRange, emptyDiscoveryFilters, type DiscoveryFilters, type EventSort } from "./discovery-filters";
 import { eventHasEnded, SAVED_EVENTS_LIMIT } from "./saved-events";
-import { themeClause, YEAR_ROUND_THEMES, type EventTheme } from "./event-themes";
+import { isEventTheme, themeCountsArgument, YEAR_ROUND_THEMES, type EventTheme } from "./event-themes";
 import { weekendEnd, type MapWeatherCell, type NowPick, type WeatherCode, type WhenCode } from "./weather";
 
 /** A 시·도 and, within it, a 시·군·구 (events.district; .omc/plans/district-pages.md). */
@@ -404,17 +405,23 @@ export async function getCategoryCounts(country: CountryCode): Promise<Partial<R
   return Object.fromEntries(data.map((row) => [row.category, row.n]));
 }
 
-/** Listed events per year-round theme in a country (head counts); null when unknown. */
+/**
+ * Listed events per year-round theme in a country; null when unknown. One theme_counts call
+ * (supabase/migrations/202612180001_theme_counts.sql) instead of a HEAD count per theme, which
+ * piled up and timed out under a crawl. The numbers are the same for every visitor of a country
+ * on a day, so they are kept for 5 minutes.
+ */
+const themeCountsFor = unstable_cache(async (country: CountryCode, today: string) => {
+  const { data, error } = await publicClient().rpc("theme_counts", { p_country: country, p_today: today, p_themes: themeCountsArgument(YEAR_ROUND_THEMES) });
+  // Thrown, so a failure is not kept for 5 minutes.
+  if (error || !data) throw new Error("테마별 행사 수를 세지 못했어요.");
+  const counts: Partial<Record<EventTheme, number>> = {};
+  for (const row of data) if (isEventTheme(row.theme)) counts[row.theme] = row.n;
+  return counts;
+}, ["theme-counts"], { revalidate: 300 });
 export async function getThemeCounts(country: CountryCode): Promise<Partial<Record<EventTheme, number>> | null> {
-  const client = publicClient();
   try {
-    const counts = await Promise.all(YEAR_ROUND_THEMES.map(async (theme) => {
-      const { count, error } = await client.from("events").select("id", { count: "exact", head: true })
-        .eq("country_code", country).eq("publication_status", "published").or(activeSourceFilter()).or(themeClause(theme));
-      if (error) throw error;
-      return [theme, count || 0] as const;
-    }));
-    return Object.fromEntries(counts);
+    return await themeCountsFor(country, todayInCountry(country));
   } catch {
     return null;
   }
