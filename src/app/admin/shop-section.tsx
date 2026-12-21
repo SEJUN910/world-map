@@ -1,4 +1,4 @@
-import { adminDeleteShopItemAction, adminPinShopProductAction, adminRefreshShopAction, adminSaveShopItemAction } from "./actions";
+import { adminDeleteShopItemAction, adminPinShopProductAction, adminPublishShopItemAction, adminRefreshShopAction, adminSaveShopItemAction } from "./actions";
 import { CATEGORIES, CATEGORY_TEXT, chosenProduct, productFrom, SEASONS, SEASON_TEXT, type ShopItem, type ShopProduct, type StoredRow } from "@/lib/shop";
 
 // 루크 커뮤니티 shop (202612200003_community.sql): the picks themselves (add, edit, hide, delete) and,
@@ -26,16 +26,19 @@ function ItemForm({ item }: { item?: ShopItem }) {
     <label>쿠팡 파트너스 링크 (선택)<input name="coupang_link" type="url" defaultValue={item?.coupang_link ?? ""} placeholder="https://link.coupang.com/…" /></label>
     <div className="adm-pick__row">
       <label className="adm-pick__check"><input type="checkbox" name="featured" defaultChecked={item?.featured} /> 추천 탭에 보이기</label>
-      <label className="adm-pick__check"><input type="checkbox" name="status" value="hidden" defaultChecked={item?.status === "hidden"} /> 숨기기</label>
+      {item?.status === "published"
+        ? <label className="adm-pick__check"><input type="checkbox" name="status" value="hidden" /> 비공개로 전환</label>
+        : <span className="adm-sub">비공개 · 쿠팡 상품을 골라야 공개돼요.</span>}
     </div>
-    <button type="submit">{item ? "저장" : "추천템 추가"}</button>
+    <button type="submit">{item ? "저장" : "비공개 추천템 추가"}</button>
   </form>;
 }
 
 function Results({ item, row }: { item: ShopItem; row: Row | undefined }) {
   const results = (Array.isArray(row?.results) ? row.results : []).map(productFrom).filter((product): product is ShopProduct => !!product);
-  const shown = chosenProduct(row);
-  const pin = (product: string, label: string) => <form action={adminPinShopProductAction}>
+  const draft = item.status === "hidden";
+  const shown = draft ? null : chosenProduct(row);
+  const pin = (product: string, label: string) => <form action={draft ? adminPublishShopItemAction : adminPinShopProductAction}>
     <input type="hidden" name="tab" value="shop" /><input type="hidden" name="key" value={item.id} /><input type="hidden" name="product" value={product} />
     <button type="submit">{label}</button>
   </form>;
@@ -45,9 +48,11 @@ function Results({ item, row }: { item: ShopItem; row: Row | undefined }) {
       {/* eslint-disable-next-line @next/next/no-img-element */}
       {product.image ? <img src={product.image} alt="" width={72} height={72} loading="lazy" referrerPolicy="no-referrer" /> : <span className="adm-shop__noimg" />}
       <span><b>{index + 1}.</b> {product.name}<br /><span className="adm-sub">{won(product.price)}{product.rocket ? " · 로켓배송" : ""}</span></span>
-      {product.id === shown?.id ? <span className="adm-sub">보이는 중</span> : pin(product.id, "이걸로")}
+      {draft && row?.error ? <span className="adm-muted">다시 수집 후 공개 가능</span>
+        : product.id === shown?.id ? <span className="adm-sub">보이는 중</span>
+        : pin(product.id, draft ? "이 상품으로 공개" : "이걸로")}
     </li>)}
-    {row?.pinned_product_id && <li>{pin("", "1위로 되돌리기")}</li>}
+    {!draft && row?.pinned_product_id && <li>{!shown && <span className="adm-muted">선택한 상품이 검색 결과에 없어요. 다른 상품을 고르기 전에는 목록에 나오지 않아요.</span>}{pin("", "1위로 되돌리기")}</li>}
   </ul>;
 }
 
@@ -57,13 +62,19 @@ export function ShopSection({ items, rows, failed }: { items: ShopItem[]; rows: 
     <h2>룩픽 추천템</h2>
     <p className="adm-muted">
       {failed ? "추천템 표를 불러오지 못했어요. DB 변경(202612200003)이 아직 적용되지 않았을 수 있어요."
-        : `추천템 ${items.length}개 중 ${filled}개에 쿠팡 상품이 있어요. 매일 새벽 쿠팡 검색 결과를 받아 와요(한 번에 8개씩). 고르지 않으면 1위가 보여요.`}
+        : `추천템 ${items.length}개 중 ${filled}개에 쿠팡 상품이 있어요. 매일 새벽 쿠팡 검색 결과를 받아 와요(한 번에 8개씩). 비공개 추천템은 수집과 공개를 따로 해요.`}
     </p>
     {!failed && <>
       <form action={adminRefreshShopAction} className="adm-shop__refresh">
         <input type="hidden" name="tab" value="shop" />
-        <button type="submit">지금 받아오기 (10개씩)</button>
+        <button type="submit">공개 추천템 갱신 (10개씩)</button>
         <span className="adm-sub">가장 오래전에 받은 추천템부터 10개씩 받아요. 횟수 제한은 없고, 쿠팡이 거절하면 그 이유가 위에 떠요.</span>
+      </form>
+      <form action={adminRefreshShopAction} className="adm-shop__refresh">
+        <input type="hidden" name="tab" value="shop" />
+        <input type="hidden" name="queue" value="hidden" />
+        <button type="submit">비공개 추천템 수집 (10개씩)</button>
+        <span className="adm-sub">결과는 관리자에게만 보여요. 아래에서 상품을 하나 골라 공개하세요.</span>
       </form>
       <details className="adm-shop__item adm-shop__new">
         <summary><strong>+ 새 추천템 추가</strong></summary>
@@ -77,10 +88,10 @@ export function ShopSection({ items, rows, failed }: { items: ShopItem[]; rows: 
             <summary>
               <strong>{item.name}</strong>
               <span className="adm-sub"> · {CATEGORY_TEXT[item.category].ko}{item.season ? ` · ${SEASON_TEXT[item.season].title.ko}` : ""}{item.featured ? " · 추천" : ""}{item.status === "hidden" ? " · 숨김" : ""}</span>
-              <br /><span className="adm-sub">{shown ? `${shown.name.slice(0, 40)}${row?.pinned_product_id ? " (고름)" : " (1위)"}` : row?.error ? "쿠팡 검색 실패" : "쿠팡 상품 아직 없음"}</span>
+              <br /><span className="adm-sub">{item.status === "hidden" && shown ? "수집 완료 · 공개 대기" : shown ? `${shown.name.slice(0, 40)}${row?.pinned_product_id ? " (고름)" : " (1위)"}` : row?.error ? "쿠팡 검색 실패" : "쿠팡 상품 아직 없음"}</span>
             </summary>
             <ItemForm item={item} />
-            <h4>보여 줄 쿠팡 상품</h4>
+            <h4>{item.status === "hidden" ? "비공개 쿠팡 후보" : "보여 줄 쿠팡 상품"}</h4>
             <Results item={item} row={row} />
             <details className="adm-pick__delete">
               <summary>추천템 지우기</summary>

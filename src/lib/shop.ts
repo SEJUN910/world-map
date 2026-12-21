@@ -88,12 +88,14 @@ export function productFrom(value: unknown): ShopProduct | null {
 export function chosenProduct(row: StoredRow | undefined): ShopProduct | null {
   if (!row || !Array.isArray(row.results)) return null;
   const products = row.results.map(productFrom).filter((product): product is ShopProduct => !!product);
-  return products.find((product) => product.id === row.pinned_product_id) ?? products[0] ?? null;
+  return row.pinned_product_id
+    ? products.find((product) => product.id === row.pinned_product_id) ?? null
+    : products[0] ?? null;
 }
 /** The picks the public pages show: only those with a fetched Coupang product (a pick still
  *  waiting for one stays hidden, from lists, counts, tags and themes alike). */
 export function readyItems(items: ShopItem[], rows: Record<string, StoredRow>) {
-  return items.filter((item) => !!chosenProduct(rows[item.id]));
+  return items.filter((item) => item.status === "published" && !!chosenProduct(rows[item.id]));
 }
 /** The card's buy link: the stored product, else a hand-made partner link, else none. */
 export function buyLink(item: ShopItem, product: ShopProduct | null) {
@@ -275,8 +277,8 @@ export function itemInput(form: { get(name: string): unknown }, newId: () => str
 }
 
 /** Refresh order: published picks of today's season first (Seoul), then the rest. */
-export function refreshOrder(items: ShopItem[], now: Date) {
+export function refreshOrder(items: ShopItem[], now: Date, status: ShopItem["status"] = "published") {
   const current = seasonsFrom(now)[0]?.season;
-  const all = items.filter((item) => item.status === "published").map((item) => ({ key: item.id, keyword: item.keyword, now: item.season === current }));
+  const all = items.filter((item) => item.status === status).map((item) => ({ key: item.id, keyword: item.keyword, now: item.season === current }));
   return { first: all.filter((item) => item.now), rest: all.filter((item) => !item.now) };
 }

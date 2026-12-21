@@ -109,7 +109,7 @@ test("only Coupang partner links and Coupang images are kept", () => {
   const other = { ...good, id: "456", name: "다른 초" };
   assert.equal(shop.chosenProduct({ item_key: "a/b", results: [good, other], pinned_product_id: null, fetched_at: null }).id, "123");
   assert.equal(shop.chosenProduct({ item_key: "a/b", results: [good, other], pinned_product_id: "456", fetched_at: null }).id, "456");
-  assert.equal(shop.chosenProduct({ item_key: "a/b", results: [good], pinned_product_id: "999", fetched_at: null }).id, "123");
+  assert.equal(shop.chosenProduct({ item_key: "a/b", results: [good], pinned_product_id: "999", fetched_at: null }), null);
   assert.equal(shop.chosenProduct({ item_key: "a/b", results: [{ ...good, url: "https://evil.example" }], pinned_product_id: null, fetched_at: null }), null);
   assert.equal(shop.productFrom({ ...good, image: "https://evil.example/x.jpg" }).image, null);
 });
@@ -151,4 +151,5 @@ test("picks without a fetched product stay off the public pages", () => {
   const product = { id: "1", name: "상품", price: 1000, image: null, url: "https://link.coupang.com/re/AFFSDP?x=1", rocket: false, freeShipping: false };
   const rows = { has: { item_key: "has", results: [product], pinned_product_id: null, fetched_at: null }, empty: { item_key: "empty", results: [], pinned_product_id: null, fetched_at: null } };
   assert.deepEqual(shop.readyItems([pick("has"), pick("empty"), pick("none")], rows).map((item) => item.id), ["has"]);
+  assert.deepEqual(shop.readyItems([{ ...pick("has"), status: "hidden" }], rows), []);
 });

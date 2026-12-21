@@ -11,6 +11,9 @@ import { CoupangStop, searchProducts } from "./coupang";
 import { publicClient } from "./event-repository";
 import { itemFrom, refreshOrder, type ShopItem } from "./shop";
 import type { Json } from "./supabase/database.types";
+import type { createClient } from "./supabase/server";
+
+type RefreshOptions = { manual?: boolean; draftClient?: Awaited<ReturnType<typeof createClient>> };
 
 export const PER_HOUR = 8;
 /** Items one admin press searches: small enough to finish well inside a server action's time. */
@@ -22,16 +25,22 @@ export type RefreshResult =
   | { ok: true; items: number; budget: number; searched: number; failed: number; stopped: string | null }
   | { ok: false; reason: "no-write-key" | "no-coupang-keys" | "read-failed" | "store-failed"; detail?: string };
 
-/** Every published pick, today's season first (the cards visitors see first). */
-export async function refreshShop(now = new Date(), { manual = false }: { manual?: boolean } = {}): Promise<RefreshResult> {
+/** Cron and normal refresh see published picks only. The admin draft queue is separate. */
+export async function refreshShop(now = new Date(), { manual = false, draftClient }: RefreshOptions = {}): Promise<RefreshResult> {
   const writeKey = process.env.ANALYTICS_WRITE_KEY;
   const accessKey = process.env.COUPANG_ACCESS_KEY?.trim(), secretKey = process.env.COUPANG_SECRET_KEY?.trim();
   if (!writeKey) return { ok: false, reason: "no-write-key" };
   if (!accessKey || !secretKey) return { ok: false, reason: "no-coupang-keys" };
-  const client = publicClient();
+  const client = draftClient ?? publicClient();
+  const status = draftClient ? "hidden" : "published";
+  // If the privacy migration is missing, fail before calling Coupang.
+  if (draftClient) {
+    const check = await draftClient.rpc("admin_store_hidden_shop_products", { p_key: writeKey, p_rows: [] });
+    if (check.error) return { ok: false, reason: "store-failed", detail: check.error.message };
+  }
   const [{ data: stored, error }, picks] = await Promise.all([
     client.from("shop_products").select("item_key, attempted_at, fetched_at, results"),
-    client.from("shop_items").select("id, name, note, keyword, category, tags, season, featured, status, coupang_link, sort").eq("status", "published"),
+    client.from("shop_items").select("id, name, note, keyword, category, tags, season, featured, status, coupang_link, sort").eq("status", status),
   ]);
   if (error || picks.error) return { ok: false, reason: "read-failed", detail: (error ?? picks.error)?.message };
   const items = (picks.data ?? []).map(itemFrom).filter((item): item is ShopItem => !!item);
@@ -43,7 +52,7 @@ export async function refreshShop(now = new Date(), { manual = false }: { manual
   const budget = manual ? MANUAL_BATCH : Math.max(0, PER_HOUR - recentCalls);
   const due = (list: { key: string; keyword: string }[]) => list.filter((item) => now.getTime() - (attempted.get(item.key) ?? 0) > FRESH_MS)
     .sort((a, b) => (attempted.get(a.key) ?? 0) - (attempted.get(b.key) ?? 0));
-  const { first, rest } = refreshOrder(items, now);
+  const { first, rest } = refreshOrder(items, now, status);
   const batch = manual
     ? [...first, ...rest].sort((a, b) => (attempted.get(a.key) ?? 0) - (attempted.get(b.key) ?? 0)).slice(0, budget)
     : [...due(first), ...due(rest)].slice(0, budget);
@@ -60,9 +69,12 @@ export async function refreshShop(now = new Date(), { manual = false }: { manual
     }
   }
   if (rows.length) {
-    const saved = await client.rpc("store_shop_products", { p_key: writeKey, p_rows: rows as unknown as Json });
+    const args = { p_key: writeKey, p_rows: rows as unknown as Json };
+    const saved = draftClient
+      ? await draftClient.rpc("admin_store_hidden_shop_products", args)
+      : await client.rpc("store_shop_products", args);
     if (saved.error) return { ok: false, reason: "store-failed", detail: saved.error.message };
-    revalidateTag("shop", "max");
+    if (!draftClient) revalidateTag("shop", "max");
   }
   return { ok: true, items: first.length + rest.length, budget, searched: rows.length, failed: rows.filter((row) => row.error).length, stopped };
 }
