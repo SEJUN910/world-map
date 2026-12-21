@@ -6,6 +6,8 @@ import { requireAdmin } from "@/lib/admin";
 import { adminResultPath } from "./tabs";
 import { refreshShop } from "@/lib/shop-refresh";
 import { syncBlog } from "@/lib/blog-sync";
+import { createHash } from "node:crypto";
+import { draftKey, parseDraftBatch } from "@/lib/shop-draft-import";
 import { isItemId, itemInput } from "@/lib/shop";
 
 const UUID = /^[0-9a-f-]{36}$/i;
@@ -130,6 +132,33 @@ export async function adminPublishShopItemAction(form: FormData): Promise<void> 
   updateTag("shop");
   revalidatePath("/admin");
   redirect(adminResultPath("shop-published", form));
+}
+
+// AI or human suggestions are imported only into the private queue.
+export async function adminImportShopDraftsAction(form: FormData): Promise<void> {
+  const client = await requireAdmin();
+  if (!client) redirect(adminResultPath("forbidden", form));
+  const batch = parseDraftBatch(form.get("drafts"));
+  if (!batch) redirect(adminResultPath("shop-batch-invalid", form));
+  const [byName, byKeyword, last] = await Promise.all([
+    client.from("shop_items").select("name,keyword").in("name", batch.map((row) => row.name)),
+    client.from("shop_items").select("name,keyword").in("keyword", batch.map((row) => row.keyword)),
+    client.from("shop_items").select("sort").order("sort", { ascending: false }).limit(1).maybeSingle(),
+  ]);
+  if (byName.error || byKeyword.error || last.error) redirect(adminResultPath("shop-item-failed", form));
+  const existing = [...(byName.data ?? []), ...(byKeyword.data ?? [])];
+  const names = new Set(existing.map((row) => draftKey(row.name)));
+  const keywords = new Set(existing.map((row) => draftKey(row.keyword)));
+  const fresh = batch.filter((row) => !names.has(draftKey(row.name)) && !keywords.has(draftKey(row.keyword)));
+  if (!fresh.length) redirect(adminResultPath("shop-batch-duplicate", form));
+  const records = fresh.map((row, i) => ({
+    ...row, id: "idea-" + createHash("sha256").update(draftKey(row.keyword)).digest("hex").slice(0, 24),
+    status: "hidden", featured: false, season: null, coupang_link: null, sort: (last.data?.sort ?? 0) + i + 1,
+  }));
+  const { data, error } = await client.from("shop_items").upsert(records, { onConflict: "id", ignoreDuplicates: true }).select("id");
+  if (error) redirect(adminResultPath("shop-item-failed", form));
+  revalidatePath("/admin");
+  redirect(adminResultPath(data?.length ? "shop-batch-saved" : "shop-batch-duplicate", form));
 }
 
 // New picks are always drafts. Editing can hide a pick but never publish one.

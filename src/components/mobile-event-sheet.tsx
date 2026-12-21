@@ -45,7 +45,7 @@ type Props = {
   // "Good to go now" (falls back to this weekend's picks), "실시간 HOT" and the newest comments.
   nowPicks?: { event: FestivalEvent; pick: NowPick }[]; hot?: HotEvent[]; recentComments?: RecentComment[]; majors?: FestivalEvent[];
   // "동네별로 보기" (rendered by the explorer) and the place's name ("서울특별시 종로구").
-  districtNav?: ReactNode; placeName?: string;
+  districtNav?: ReactNode; placeName?: string; relatedGuide?: ReactNode;
 };
 function TrackHeight({ onHeight }: { onHeight: Props["onHeight"] }) {
   const { yInverted } = Sheet.useContext();
@@ -59,7 +59,7 @@ function TrackHeight({ onHeight }: { onHeight: Props["onHeight"] }) {
 const SNAP_MIN = 84, SNAP_PREVIEW = 188, LIST = 4;
 
 export function MobileEventSheet(props: Props) {
-  const { country, events, total, page, regions, region, query, filters, pending, tagChips, selectedIds, selectedId, onSelect, onApply, onSelectionClear, pageHref, onHeight, view, onViewChange, sort, onSort, onShowOnMap, selectionLabel, distanceOf, featured = [], zeroResult = null, onSearchInstead, themeCounts = null, weekendShort = null, nowPicks = [], hot = [], recentComments = [], majors = [], areaSummary = null, districtNav = null, placeName } = props;
+  const { country, events, total, page, regions, region, query, filters, pending, tagChips, selectedIds, selectedId, onSelect, onApply, onSelectionClear, pageHref, onHeight, view, onViewChange, sort, onSort, onShowOnMap, selectionLabel, distanceOf, featured = [], zeroResult = null, onSearchInstead, themeCounts = null, weekendShort = null, nowPicks = [], hot = [], recentComments = [], majors = [], areaSummary = null, districtNav = null, placeName, relatedGuide } = props;
   const { t } = useTranslations();
   const reduced = useReducedMotion();
   const sheet = useRef<SheetRef>(null);
@@ -235,6 +235,7 @@ export function MobileEventSheet(props: Props) {
               {page * 24 < total && <Link prefetch={false} href={pageHref(page + 1)}>{t("다음 →")}</Link>}
             </>}
           </nav>}
+          {snap === LIST && !selectedIds && !narrowed && !filters.category && page === 1 && relatedGuide}
           <SourceNotice country={country} />
           <TrafficCounter inline />
         </Sheet.Content>

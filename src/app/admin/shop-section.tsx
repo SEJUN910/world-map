@@ -1,4 +1,4 @@
-import { adminDeleteShopItemAction, adminPinShopProductAction, adminPublishShopItemAction, adminRefreshShopAction, adminSaveShopItemAction } from "./actions";
+import { adminImportShopDraftsAction, adminDeleteShopItemAction, adminPinShopProductAction, adminPublishShopItemAction, adminRefreshShopAction, adminSaveShopItemAction } from "./actions";
 import { CATEGORIES, CATEGORY_TEXT, chosenProduct, productFrom, SEASONS, SEASON_TEXT, type ShopItem, type ShopProduct, type StoredRow } from "@/lib/shop";
 
 // 루크 커뮤니티 shop (202612200003_community.sql): the picks themselves (add, edit, hide, delete) and,
@@ -79,6 +79,17 @@ export function ShopSection({ items, rows, failed }: { items: ShopItem[]; rows: 
       <details className="adm-shop__item adm-shop__new">
         <summary><strong>+ 새 추천템 추가</strong></summary>
         <ItemForm />
+      </details>
+      <details className="adm-shop__item adm-shop__new">
+        <summary><strong>AI 후보 한 번에 넣기</strong></summary>
+        <form action={adminImportShopDraftsAction} className="adm-pick">
+          <input type="hidden" name="tab" value="shop" />
+          <label>비공개 후보 JSON (최대 10개)
+            <textarea name="drafts" required maxLength={14000} rows={7} spellCheck={false} placeholder={'[{"name":"여벌 방한장갑","keyword":"아동용 방한장갑 손목 조임","note":"손바닥 폭과 손목 조임을 확인하세요.","category":"life","tags":["겨울야외"]}]'} />
+          </label>
+          <p className="adm-sub">중복은 건너뛰며, 링크·가격 없이 비공개 후보만 추가해요. 쿠팡 검색이나 공개는 실행하지 않아요.</p>
+          <button type="submit">비공개 후보 추가</button>
+        </form>
       </details>
       <div className="adm-shop">
         {items.map((item) => {

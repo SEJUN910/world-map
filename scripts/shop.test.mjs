@@ -153,3 +153,30 @@ test("picks without a fetched product stay off the public pages", () => {
   assert.deepEqual(shop.readyItems([pick("has"), pick("empty"), pick("none")], rows).map((item) => item.id), ["has"]);
   assert.deepEqual(shop.readyItems([{ ...pick("has"), status: "hidden" }], rows), []);
 });
+
+test("editorial guide links accept only available reviewed products; hidden or stale pins stay hidden", async () => {
+  const guides = await import(compile((await read("src/lib/shop-guides.ts")).replace('"./shop"', JSON.stringify(shopUrl))));
+  assert.equal(guides.surfaceGuide("korea").slug, "winter-family-outing");
+  assert.equal(guides.surfaceGuide("history").slug, "church-history-reading-kit");
+  assert.equal(guides.shopGuide("not-a-guide"), undefined);
+  assert.equal(guides.productGuide("kids-waterproof-ski-gloves").guide.slug, "winter-family-outing");
+  assert.equal(guides.productGuide("unknown"), null);
+  const partner = { id: "123", name: "확인한 상품", url: "https://link.coupang.com/a/pick" };
+  const items = [item({ id: "hidden", status: "hidden" }), item({ id: "unpinned" }), item({ id: "stale" }), item({ id: "approved" }), item({ id: "another" })];
+  const row = (id, pinned_product_id) => ({ item_key: id, results: [partner], pinned_product_id, fetched_at: null });
+  const rows = { hidden: row("hidden", "123"), unpinned: row("unpinned", null), stale: row("stale", "555"), approved: row("approved", "123"), another: row("another", "123") };
+  const ids = ["hidden", "unpinned", "stale", "approved", "approved", "another"];
+  assert.deepEqual(guides.reviewedGuidePicks(ids, items, rows).map(({ item }) => item.id), ["approved"]);
+  assert.deepEqual(guides.reviewedGuidePicks(ids, items, rows, 3).map(({ item }) => item.id), ["approved", "another"]);
+});
+
+test("AI imports accept bounded editorial drafts, dedupe and reject publication fields or links", async () => {
+  const { parseDraftBatch } = await import(compile((await read("src/lib/shop-draft-import.ts")).replace('"./shop"', JSON.stringify(shopUrl))));
+  const first = { name: "방한 장갑", keyword: "아동 방한 장갑", note: "손목 조임과 안감 두께를 확인하세요.", category: "life", tags: ["겨울"] };
+  const input = (items) => parseDraftBatch(JSON.stringify(items));
+  assert.deepEqual(input([first, { ...first, keyword: "아동  방한 장갑" }]), [first]);
+  assert.equal(input([{ ...first, status: "published" }]), null);
+  assert.equal(input([{ ...first, note: "구매는 https://link.coupang.com/a/ 에서" }]), null);
+  assert.equal(input([{ ...first, category: "unknown" }]), null);
+  assert.equal(input(Array(11).fill(first)), null);
+});
