@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { ShopGuideLink } from "@/components/shop-guide-link";
 import { BrandSwitch } from "@/components/brand-switch";
 import { HistoryPhoto } from "@/components/church-history-view";
 import {
@@ -130,6 +131,7 @@ export default async function WorldHistoryPage({ searchParams }: Props) {
       <h2>{continent ? t("{continent}의 나라별 역사", { continent: t(CONTINENT_LABELS[continent]) }) : t("나라별 역사")}</h2>
       <ul>{countries.map((iso) => <li key={iso}><Link href={localizedPath(churchCountryPath(iso), locale)}>{countryName(iso, locale)}</Link></li>)}</ul>
     </section>
+    {locale === "ko" && page === 1 && !tag && !continent && !century && !words && <ShopGuideLink context="history" />}
     <p className="church-home__note">{t("각 나라의 기록은 공개된 자료를 바탕으로 정리했고, 기록마다 출처를 달았어요. 사진은 위키미디어 공용의 자유 이용 사진이에요.")}</p>
   </main>;
 }

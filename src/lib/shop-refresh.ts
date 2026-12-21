@@ -10,10 +10,11 @@ import { revalidateTag } from "next/cache";
 import { CoupangStop, searchProducts } from "./coupang";
 import { publicClient } from "./event-repository";
 import { itemFrom, refreshOrder, type ShopItem } from "./shop";
+import { hiddenShopThemeItems } from "./shop-themes";
 import type { Json } from "./supabase/database.types";
 import type { createClient } from "./supabase/server";
 
-type RefreshOptions = { manual?: boolean; draftClient?: Awaited<ReturnType<typeof createClient>> };
+type RefreshOptions = { manual?: boolean; draftClient?: Awaited<ReturnType<typeof createClient>>; draftTheme?: string | null };
 
 export const PER_HOUR = 8;
 /** Items one admin press searches: small enough to finish well inside a server action's time. */
@@ -26,7 +27,7 @@ export type RefreshResult =
   | { ok: false; reason: "no-write-key" | "no-coupang-keys" | "read-failed" | "store-failed"; detail?: string };
 
 /** Cron and normal refresh see published picks only. The admin draft queue is separate. */
-export async function refreshShop(now = new Date(), { manual = false, draftClient }: RefreshOptions = {}): Promise<RefreshResult> {
+export async function refreshShop(now = new Date(), { manual = false, draftClient, draftTheme = null }: RefreshOptions = {}): Promise<RefreshResult> {
   const writeKey = process.env.ANALYTICS_WRITE_KEY;
   const accessKey = process.env.COUPANG_ACCESS_KEY?.trim(), secretKey = process.env.COUPANG_SECRET_KEY?.trim();
   if (!writeKey) return { ok: false, reason: "no-write-key" };
@@ -52,7 +53,8 @@ export async function refreshShop(now = new Date(), { manual = false, draftClien
   const budget = manual ? MANUAL_BATCH : Math.max(0, PER_HOUR - recentCalls);
   const due = (list: { key: string; keyword: string }[]) => list.filter((item) => now.getTime() - (attempted.get(item.key) ?? 0) > FRESH_MS)
     .sort((a, b) => (attempted.get(a.key) ?? 0) - (attempted.get(b.key) ?? 0));
-  const { first, rest } = refreshOrder(items, now, status);
+  const scoped = draftClient ? hiddenShopThemeItems(items, draftTheme) : items;
+  const { first, rest } = refreshOrder(scoped, now, status);
   const batch = manual
     ? [...first, ...rest].sort((a, b) => (attempted.get(a.key) ?? 0) - (attempted.get(b.key) ?? 0)).slice(0, budget)
     : [...due(first), ...due(rest)].slice(0, budget);

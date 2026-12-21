@@ -10,6 +10,8 @@ import { CHURCH_HOME } from "@/lib/churches";
 import { churchCountryPath, churchHistory, historyIsos } from "@/lib/church-history";
 import { blogPosts } from "@/lib/blog-data";
 import { postPath } from "@/lib/blog";
+import { SHOP_GUIDES, guideItemPath, guidePath, reviewedGuidePicks } from "@/lib/shop-guides";
+import { shopItems, shopRows } from "@/lib/shop-data";
 // topic null = the plain district page; counted the same way as the page itself.
 type TopicTarget = { country: CountryCode; region: string; district?: string; path: string; topic: PageTopic | null };
 // One failed count leaves only that page out (-1), not every topic page.
@@ -42,6 +44,14 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   // 룩픽 블로그: the list once there is a post, and every post.
   const posts = await blogPosts().catch(() => []);
   if (posts.length) entries.push(sitemapEntry("/community/blog"), ...posts.map((post) => ({ url: sitemapEntry(postPath(post)).url, lastModified: post.editedAt })) /* Korean only: no language alternates */);
+  const [items, rows] = await Promise.all([shopItems().catch(() => []), shopRows().catch(() => ({}))]);
+  for (const guide of SHOP_GUIDES) {
+    entries.push({ url: sitemapEntry(guidePath(guide.slug)).url });
+    for (const section of guide.sections) {
+      const [pick] = reviewedGuidePicks(section.itemIds, items, rows);
+      if (pick?.item.note) entries.push({ url: sitemapEntry(guideItemPath(pick.item.id)).url });
+    }
+  }
   const client = publicClient();
   const regions = new Map<string,string>();
   const regionCodes = new Set<string>();

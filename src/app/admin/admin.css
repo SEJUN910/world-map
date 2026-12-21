@@ -103,3 +103,11 @@
 .adm-blog { list-style: none; padding: 0; margin: 16px 0; display: grid; gap: 10px; }
 .adm-blog li { padding: 10px 0; border-bottom: 1px solid #e5e7eb; line-height: 1.5; }
 .adm-blog a { font-weight: 600; }
+
+.adm-theme-queue { margin: 16px 0; padding: 14px; border: 1px solid #d8e1ef; border-radius: 12px; background: #f7faff; }
+.adm-theme-queue h3 { margin: 0 0 10px; font-size: 16px; }
+.adm-theme-queue__picker { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.adm-theme-queue__picker label { font-weight: 650; font-size: 13px; }
+.adm-theme-queue__picker :is(select, button) { min-height: 44px; max-width: 100%; padding: 0 10px; border: 1px solid #b6c7df; border-radius: 8px; color: #233954; background: #fff; font: inherit; }
+.adm-theme-queue__picker button { cursor: pointer; font-weight: 650; }
+.adm-theme-queue .adm-shop__refresh button:disabled { background: #63758c; cursor: not-allowed; }

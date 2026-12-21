@@ -41,7 +41,7 @@ import { APPROXIMATE_METERS, NO_DISTANCE_METERS, countryAt, formatDistance, hand
 const MobileEventSheet = dynamic(() => import("./mobile-event-sheet").then(module => module.MobileEventSheet), { ssr: false });
 const PosterSwipe = dynamic(() => import("./poster-swipe").then(module => module.PosterSwipe), { ssr: false });
 
-export function Explorer({ country = "kr", events, mapPoints, total, regions, initialRegion = "", initialQuery = "", page = 1, initialEvent = null, filters = emptyDiscoveryFilters, initialView = "map", sort = DEFAULT_SORT, tagChips = [], featured = [], zeroResult = null, chipCounts = null, quickCounts = null, seasons = [], weekendShort = null, areaSummary = null, nowPicks = [], hot = [], recentComments = [], majors = [], districts = [], initialDistrict = "" }: {
+export function Explorer({ country = "kr", events, mapPoints, total, regions, initialRegion = "", initialQuery = "", page = 1, initialEvent = null, filters = emptyDiscoveryFilters, initialView = "map", sort = DEFAULT_SORT, tagChips = [], featured = [], zeroResult = null, chipCounts = null, quickCounts = null, seasons = [], weekendShort = null, areaSummary = null, nowPicks = [], hot = [], recentComments = [], majors = [], districts = [], initialDistrict = "", relatedGuide }: {
   country?: CountryCode; events: FestivalEvent[]; mapPoints: EventMapPoint[]; total: number;
   regions: { code: string; name: string }[]; initialRegion?: string; initialQuery?: string; page?: number;
   initialEvent?: FestivalEvent | null; filters?: DiscoveryFilters; initialView?: ExplorerView; sort?: EventSort; tagChips?: EventTag[]; featured?: FestivalEvent[];
@@ -59,7 +59,7 @@ export function Explorer({ country = "kr", events, mapPoints, total, regions, in
   /** Plain first page: "good to go now" (weather-aware), "실시간 HOT" and the newest comments. */
   nowPicks?: { event: FestivalEvent; pick: NowPick }[]; hot?: HotEvent[]; recentComments?: RecentComment[]; majors?: FestivalEvent[];
   /** The 시·도's 시·군·구 with listed events, and the one this page shows (.omc/plans/district-pages.md). */
-  districts?: { name: string; count: number }[]; initialDistrict?: string;
+  districts?: { name: string; count: number }[]; initialDistrict?: string; relatedGuide?: React.ReactNode;
 }) {
   const { t, locale } = useTranslations();
   const router = useRouter();
@@ -455,6 +455,7 @@ export function Explorer({ country = "kr", events, mapPoints, total, regions, in
             {page * 24 < total && <Link className="button button-secondary" href={pageHref(page + 1)}>{t("다음 →")}</Link>}
           </nav>}
           </>}
+          {!selectedIds && !selectedId && !filtered && page === 1 && sort === DEFAULT_SORT && relatedGuide}
           <SourceNotice country={country} />
           <TrafficCounter inline />
         </div>
@@ -483,7 +484,7 @@ export function Explorer({ country = "kr", events, mapPoints, total, regions, in
       </div>
     </div>
     {isMobile ? <>
-      <MobileEventSheet country={country} events={events} total={total} page={page} regions={options} region={initialRegion} query={initialQuery} filters={filters} pending={pending} tagChips={tagChips} featured={featured} zeroResult={zeroResult} onSearchInstead={searchInstead} themeCounts={chipCounts?.themes} weekendShort={weekendShort} nowPicks={nowPicks} hot={hot} recentComments={recentComments} majors={majors} areaSummary={areaSummary} districtNav={districtNav} placeName={placeName}
+      <MobileEventSheet country={country} events={events} total={total} page={page} regions={options} region={initialRegion} query={initialQuery} filters={filters} pending={pending} tagChips={tagChips} featured={featured} zeroResult={zeroResult} onSearchInstead={searchInstead} themeCounts={chipCounts?.themes} weekendShort={weekendShort} nowPicks={nowPicks} hot={hot} recentComments={recentComments} majors={majors} areaSummary={areaSummary} districtNav={districtNav} placeName={placeName} relatedGuide={!initialEvent && !selectedId && !filtered && sort === DEFAULT_SORT ? relatedGuide : null}
         selectedIds={selectedIds} selectedId={selectedId} onSelect={setSelectedId}
         selectionLabel={nearbyActive ? t("내 주변 {km}km", { km: nearby!.radiusKm }) : undefined}
         distanceOf={nearbyActive && nearby!.distances ? (id) => nearby!.distances!.get(id) : undefined} onSelectionClear={() => { setSelectedIds(null); setSelectedId(""); }}

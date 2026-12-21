@@ -7,6 +7,7 @@ import {
 } from "@/lib/shop";
 import { shopItems, shopRows } from "@/lib/shop-data";
 import { localizedPath, pageMetadata } from "@/lib/seo";
+import { SHOP_GUIDES, guidePath } from "@/lib/shop-guides";
 import { ProductCard } from "../product-card";
 
 // The shop, magazine style: a serif title, an underlined search, filters as plain text links
@@ -15,9 +16,14 @@ import { ProductCard } from "../product-card";
 export const dynamic = "force-dynamic";
 type Props = { searchParams: Promise<Record<string, string | string[] | undefined>> };
 
-export async function generateMetadata(): Promise<Metadata> {
-  const locale = await getLocale();
-  return pageMetadata({ title: `${COPY.shop[locale]} | ${COMMUNITY_BRAND[locale]}`, description: COPY.intro[locale], path: "/community/shop", locale, brand: COMMUNITY_BRAND[locale] });
+export async function generateMetadata({ searchParams }: Props): Promise<Metadata> {
+  const [locale, search] = await Promise.all([getLocale(), searchParams]);
+  const filtered = ["tab", "cat", "tag", "season", "q"].some((key) => !!search[key]);
+  return pageMetadata({
+    title: locale === "ko" ? "룩픽 추천템 | 아이와 나들이·교회학교 준비물" : `${COPY.shop[locale]} | ${COMMUNITY_BRAND[locale]}`,
+    description: locale === "ko" ? "아이와 겨울축제 준비물부터 교회학교 활동에 필요한 교구까지, 상황별 체크리스트와 추천템을 살펴보세요." : COPY.intro[locale],
+    path: "/community/shop", locale, brand: COMMUNITY_BRAND[locale], noindex: filtered,
+  });
 }
 
 export default async function CommunityShop({ searchParams }: Props) {
@@ -64,6 +70,10 @@ export default async function CommunityShop({ searchParams }: Props) {
       </nav>
     </div>
 
+    {locale === "ko" && !filtered && browse.tab === "picks" && <section className="cm-guide-shelf" aria-labelledby="shop-guides">
+      <h2 id="shop-guides">상황별 준비 가이드</h2>
+      <ul>{SHOP_GUIDES.map((guide) => <li key={guide.slug}><Link href={localizedPath(guidePath(guide.slug), "ko")}>{guide.label} <span aria-hidden="true">→</span></Link></li>)}</ul>
+    </section>}
     <div className="cm-count">
       <span>{fill(COPY.results[locale], { count: shown.length })}</span>
       {filtered && <Link href={href({ cat: null, tag: null, q: null })}>{COPY.clear[locale]}</Link>}

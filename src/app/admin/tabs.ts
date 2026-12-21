@@ -1,3 +1,5 @@
+import { readShopTheme } from "@/lib/shop-themes";
+
 // The /admin tabs. "todo" (할 일) is the default: what waits on the admin, before statistics.
 export const ADMIN_TABS = [
   { id: "todo", label: "할 일" },
@@ -18,7 +20,8 @@ export function adminTab(value: unknown): AdminTab {
 /** detail: a short reason shown after the result's text (e.g. Coupang's own refusal message). */
 export function adminResultPath(result: string, form?: FormData, detail?: string) {
   const tab = adminTab(form?.get("tab"));
-  return `/admin?${new URLSearchParams({ ...(tab !== "todo" ? { tab } : {}), result, ...(detail ? { detail: detail.slice(0, 160) } : {}) })}`;
+  const shopTheme = tab === "shop" ? readShopTheme(form?.get("shopTheme")) : null;
+  return `/admin?${new URLSearchParams({ ...(tab !== "todo" ? { tab } : {}), ...(shopTheme ? { shopTheme } : {}), result, ...(detail ? { detail: detail.slice(0, 160) } : {}) })}`;
 }
 
 /** "🇭🇰 홍콩" for a site country code; unknown codes stay as they are, upper-cased. */
