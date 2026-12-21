@@ -36,9 +36,10 @@ export async function resolveCards(blocks: Block[], locale: Locale): Promise<{ c
   await Promise.all(lines.map(async ({ kind, ref }) => {
     if (kind === "pick") {
       const item = findPick(items, ref);
-      const product = item ? chosenProduct((rows as Awaited<ReturnType<typeof shopRows>>)[item.id]) : null;
-      // A pick with no Coupang product yet is left out, as on the shop pages (readyItems).
-      if (item && buyLink(item, product)) cards.pick.set(ref, { item, product });
+      const row = item ? (rows as Awaited<ReturnType<typeof shopRows>>)[item.id] : undefined;
+      const product = chosenProduct(row);
+      // If the selected product disappears, do not substitute a different link.
+      if (item && (!row?.pinned_product_id || product) && buyLink(item, product)) cards.pick.set(ref, { item, product });
       else if (!item) missing.push({ kind, ref });
     } else if (kind === "festival") {
       const event = await findMajorFestival(ref).catch(() => null);

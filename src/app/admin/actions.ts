@@ -105,18 +105,34 @@ export async function adminPinShopProductAction(form: FormData): Promise<void> {
 export async function adminRefreshShopAction(form: FormData): Promise<void> {
   const client = await requireAdmin();
   if (!client) redirect(adminResultPath("forbidden", form));
-  const result = await refreshShop(new Date(), { manual: true });
+  const drafts = form.get("queue") === "hidden";
+  const result = await refreshShop(new Date(), { manual: true, draftClient: drafts ? client : undefined });
   if (!result.ok) {
     console.error("[admin] shop refresh failed", result.reason, result.detail?.slice(0, 120));
     redirect(adminResultPath(result.reason === "no-coupang-keys" ? "shop-no-keys" : "shop-refresh-failed", form));
   }
-  updateTag("shop");
+  if (!drafts) updateTag("shop");
   revalidatePath("/admin");
-  const code = result.stopped ? "shop-refresh-stopped" : result.searched === 0 ? "shop-refresh-none" : result.failed ? "shop-refresh-partial" : "shop-refreshed";
+  const code = result.stopped ? "shop-refresh-stopped"
+    : result.searched === 0 ? (drafts ? "shop-drafts-none" : "shop-refresh-none")
+    : result.failed ? "shop-refresh-partial" : drafts ? "shop-drafts-refreshed" : "shop-refreshed";
   redirect(adminResultPath(code, form, result.stopped ?? undefined));
 }
 
-// 루크 커뮤니티 shop: add or edit one pick (shop_items, RLS admin-only). A new pick goes to the end.
+// Selection and publication are one DB operation; stale or unlinked results are rejected.
+export async function adminPublishShopItemAction(form: FormData): Promise<void> {
+  const key = String(form.get("key") ?? ""), product = String(form.get("product") ?? "");
+  if (!isItemId(key) || !/^[0-9]{1,20}$/.test(product)) redirect(adminResultPath("shop-publish-failed", form));
+  const client = await requireAdmin();
+  if (!client) redirect(adminResultPath("forbidden", form));
+  const { data, error } = await client.rpc("admin_publish_shop_item", { p_item_key: key, p_product_id: product });
+  if (error || !data) redirect(adminResultPath("shop-publish-failed", form));
+  updateTag("shop");
+  revalidatePath("/admin");
+  redirect(adminResultPath("shop-published", form));
+}
+
+// New picks are always drafts. Editing can hide a pick but never publish one.
 export async function adminSaveShopItemAction(form: FormData): Promise<void> {
   const item = itemInput(form, () => `item-${Date.now().toString(36)}`);
   if (!item) redirect(adminResultPath("shop-item-invalid", form));
@@ -126,10 +142,11 @@ export async function adminSaveShopItemAction(form: FormData): Promise<void> {
   let error;
   if (isNew) {
     const { data: last } = await client.from("shop_items").select("sort").order("sort", { ascending: false }).limit(1).maybeSingle();
-    ({ error } = await client.from("shop_items").insert({ ...item, sort: (last?.sort ?? 0) + 1 }));
+    ({ error } = await client.from("shop_items").insert({ ...item, status: "hidden", sort: (last?.sort ?? 0) + 1 }));
   } else {
-    const { id, ...fields } = item;
-    const { data, error: updateError } = await client.from("shop_items").update({ ...fields, updated_at: new Date().toISOString() }).eq("id", id).select("id");
+    const { id, status, ...fields } = item;
+    const visibility = status === "hidden" ? { status } : {};
+    const { data, error: updateError } = await client.from("shop_items").update({ ...fields, ...visibility, updated_at: new Date().toISOString() }).eq("id", id).select("id");
     error = updateError ?? (data?.length ? null : { code: "0 rows" });
   }
   if (error) {
