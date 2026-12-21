@@ -180,3 +180,62 @@ test("AI imports accept bounded editorial drafts, dedupe and reject publication 
   assert.equal(input([{ ...first, category: "unknown" }]), null);
   assert.equal(input(Array(11).fill(first)), null);
 });
+
+test("draft theme scopes collection to exact tags, with no published candidates or fuzzy matches", async () => {
+  const { readShopTheme, hiddenShopThemeItems, hiddenShopThemes } = await import(compile(await read("src/lib/shop-themes.ts")));
+  const theme = "겨울방학기차놀이";
+  const items = [
+    item({ id: "test-1", status: "hidden", tags: [theme, theme] }),
+    item({ id: "test-2", status: "hidden", tags: [theme + "2"] }),
+    item({ id: "test-3", status: "published", tags: [theme] }),
+    item({ id: "test-4", status: "hidden", tags: [] }),
+    item({ id: "test-5", status: "hidden", tags: [theme, "역할놀이"] }),
+  ];
+  assert.deepEqual(hiddenShopThemeItems(items, theme).map((row) => row.id), ["test-1", "test-5"]);
+  assert.equal(hiddenShopThemeItems(items, "없는테마").length, 0);
+  assert.equal(hiddenShopThemeItems(items, null).length, 4);
+  assert.deepEqual(hiddenShopThemes(items, "빈테마")[0], [theme, 2]);
+  assert.ok(hiddenShopThemes(items, "빈테마").some(([tag, count]) => tag === "빈테마" && count === 0));
+  for (const bad of [null, [], ",", " ", "하나,둘", "줄\n바꿈", "a".repeat(21)]) assert.equal(readShopTheme(bad), null);
+  assert.equal(readShopTheme(theme), theme);
+});
+
+test("a themed refresh sends only matching hidden searches to the private store", async () => {
+  const themeUrl = compile(await read("src/lib/shop-themes.ts"));
+  const src = (await read("src/lib/shop-refresh.ts"))
+    .replace('import "server-only";', "")
+    .replace('"next/cache"', JSON.stringify(compile("export const revalidateTag = () => {throw Error('draft must not revalidate public shop')};")))
+    .replace('"./event-repository"', JSON.stringify(compile("export const publicClient = () => {throw Error('draft must not use the public client')};")))
+    .replace('"./coupang"', JSON.stringify(compile("export class CoupangStop extends Error {}\nexport const searchProducts = async (keyword) => ({ products: [{ keyword }], landingUrl: null });")))
+    .replace('"./shop"', JSON.stringify(shopUrl))
+    .replace('"./shop-themes"', JSON.stringify(themeUrl));
+  const { refreshShop } = await import(compile(src));
+  const privateData = [
+    item({ id: "winter-train", keyword: "기차 책", status: "hidden", tags: ["기차놀이"] }),
+    item({ id: "winter-boots", keyword: "겨울 부츠", status: "hidden", tags: ["겨울야외"] }),
+    item({ id: "public-train", keyword: "레일 세트", status: "published", tags: ["기차놀이"] }),
+  ];
+  const calls = [];
+  const draftClient = {
+    from: (table) => table === "shop_products"
+      ? { select: async () => ({ data: [], error: null }) }
+      : { select: () => ({ eq: async (column, value) => { assert.equal(column, "status"); assert.equal(value, "hidden"); return { data: privateData, error: null }; } }) },
+    rpc: async (name, args) => { calls.push({ name, rows: args.p_rows }); return { error: null }; },
+  };
+  const names = ["ANALYTICS_WRITE_KEY", "COUPANG_ACCESS_KEY", "COUPANG_SECRET_KEY"];
+  const previous = names.map((name) => process.env[name]);
+  for (const name of names) process.env[name] = "test-fixture";
+  try {
+    const result = await refreshShop(new Date("2026-12-22T00:00:00Z"), { manual: true, draftClient, draftTheme: "기차놀이" });
+    assert.equal(result.searched, 1);
+    assert.equal(result.items, 1);
+    assert.deepEqual(calls.map(({ name, rows }) => [name, rows.map((row) => row.key)]), [
+      ["admin_store_hidden_shop_products", []], ["admin_store_hidden_shop_products", ["winter-train"]],
+    ]);
+    const empty = await refreshShop(new Date("2026-12-22T00:00:00Z"), { manual: true, draftClient, draftTheme: "없는테마" });
+    assert.equal(empty.searched, 0);
+    assert.equal(calls.length, 3); // A permission check only, no results written.
+  } finally {
+    names.forEach((name, i) => { if (previous[i] === undefined) delete process.env[name]; else process.env[name] = previous[i]; });
+  }
+});

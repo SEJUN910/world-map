@@ -12,6 +12,7 @@ import { AnalyticsSection, statPeriod, type AnalyticsPages, type AnalyticsSummar
 import { MajorFestivalsSection, type MajorFestivalRow } from "./major-festivals-section";
 import { ADMIN_TABS, adminCountryLabel, adminTab, type AdminTab } from "./tabs";
 import { AdminTabBar } from "./tab-bar";
+import { readShopTheme } from "@/lib/shop-themes";
 import { ShopSection } from "./shop-section";
 import { BlogSection } from "./blog-section";
 import { itemFrom, type ShopItem } from "@/lib/shop";
@@ -38,6 +39,7 @@ const RESULTS: Record<string, { text: string; failed: boolean }> = {
   "shop-batch-duplicate": { text: "모두 이미 있는 후보라서 새로 저장한 항목이 없어요.", failed: false },
   "shop-item-saved": { text: "추천템을 저장했어요. 새 추천템은 비공개예요.", failed: false },
   "shop-drafts-refreshed": { text: "비공개 추천템의 쿠팡 상품을 받아 왔어요. 골라서 공개하기 전에는 관리자에게만 보여요.", failed: false },
+  "shop-theme-invalid": { text: "테마를 다시 선택해 주세요. 쿠팡 검색은 실행하지 않았어요.", failed: true },
   "shop-drafts-none": { text: "수집할 비공개 추천템이 없어요. 비공개 추천템을 먼저 추가해주세요.", failed: false },
   "shop-published": { text: "선택한 상품으로 추천템을 공개했어요.", failed: false },
   "shop-publish-failed": { text: "공개하지 못했어요. 현재 검색어로 상품을 다시 받아오고 구매 링크를 확인해주세요.", failed: true },
@@ -74,7 +76,7 @@ const eventLink = (id: string, country: string) => `${countries[isCountryCode(co
 const TabField = ({ tab }: { tab: AdminTab }) => <input type="hidden" name="tab" value={tab} />;
 const count = (value: number | null) => value === null ? "?" : value;
 
-type Search = { result?: string | string[]; detail?: string | string[]; reqSort?: string | string[]; stats?: string | string[]; tab?: string | string[] };
+type Search = { result?: string | string[]; detail?: string | string[]; reqSort?: string | string[]; stats?: string | string[]; shopTheme?: string | string[]; tab?: string | string[] };
 type Counts = Record<"reports" | "churches" | "festivals" | "comments", number | null>;
 
 // One tab at a time: "할 일" first with what waits on the admin,
@@ -82,7 +84,7 @@ type Counts = Record<"reports" | "churches" | "festivals" | "comments", number |
 export default async function AdminPage({ searchParams }: { searchParams: Promise<Search> }) {
   const client = await requireAdmin();
   if (!client) notFound();
-  const { result: resultParam, detail: detailParam, reqSort, stats, tab: tabParam } = await searchParams;
+  const { result: resultParam, detail: detailParam, reqSort, stats, shopTheme, tab: tabParam } = await searchParams;
   const tab = adminTab(tabParam);
   const result = typeof resultParam === "string" ? RESULTS[resultParam] : undefined;
   const detail = result?.failed && typeof detailParam === "string" ? detailParam.slice(0, 160) : "";
@@ -129,7 +131,7 @@ export default async function AdminPage({ searchParams }: { searchParams: Promis
       </>}
       {tab === "events" && <EventsTab client={client} />}
       {tab === "requests" && <RequestsTab client={client} sortRecent={reqSort === "30d"} />}
-      {tab === "shop" && <ShopTab client={client} />}
+      {tab === "shop" && <ShopTab client={client} theme={readShopTheme(shopTheme)} />}
       {tab === "blog" && <BlogTab client={client} />}
     </main>
   );
@@ -330,13 +332,13 @@ async function StatsTab({ client, period }: { client: Client; period: ReturnType
   </div>;
 }
 
-async function ShopTab({ client }: { client: Client }) {
+async function ShopTab({ client, theme }: { client: Client; theme: string | null }) {
   // Hidden picks too: the admin reads shop_items directly (RLS lets admins see every row).
   const [{ data, error }, items] = await Promise.all([
     client.from("shop_products").select("item_key, results, pinned_product_id, fetched_at, attempted_at, error"),
     client.from("shop_items").select("*").order("sort"),
   ]);
-  return <ShopSection items={(items.data ?? []).map(itemFrom).filter((item): item is ShopItem => !!item)} rows={Object.fromEntries((data ?? []).map((row) => [row.item_key, row]))} failed={!!error || !!items.error} />;
+  return <ShopSection theme={theme} items={(items.data ?? []).map(itemFrom).filter((item): item is ShopItem => !!item)} rows={Object.fromEntries((data ?? []).map((row) => [row.item_key, row]))} failed={!!error || !!items.error} />;
 }
 
 async function BlogTab({ client }: { client: Client }) {

@@ -7,6 +7,7 @@ import { adminResultPath } from "./tabs";
 import { refreshShop } from "@/lib/shop-refresh";
 import { syncBlog } from "@/lib/blog-sync";
 import { createHash } from "node:crypto";
+import { readShopTheme } from "@/lib/shop-themes";
 import { draftKey, parseDraftBatch } from "@/lib/shop-draft-import";
 import { isItemId, itemInput } from "@/lib/shop";
 
@@ -108,7 +109,13 @@ export async function adminRefreshShopAction(form: FormData): Promise<void> {
   const client = await requireAdmin();
   if (!client) redirect(adminResultPath("forbidden", form));
   const drafts = form.get("queue") === "hidden";
-  const result = await refreshShop(new Date(), { manual: true, draftClient: drafts ? client : undefined });
+  const requested = form.get("shopTheme");
+  const draftTheme = drafts ? readShopTheme(requested) : null;
+  // An invalid theme must never fall back to collecting the whole queue.
+  if (drafts && requested !== null && requested !== "" && !draftTheme) {
+    redirect(adminResultPath("shop-theme-invalid", form));
+  }
+  const result = await refreshShop(new Date(), { manual: true, draftClient: drafts ? client : undefined, draftTheme });
   if (!result.ok) {
     console.error("[admin] shop refresh failed", result.reason, result.detail?.slice(0, 120));
     redirect(adminResultPath(result.reason === "no-coupang-keys" ? "shop-no-keys" : "shop-refresh-failed", form));
