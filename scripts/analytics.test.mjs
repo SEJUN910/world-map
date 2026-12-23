@@ -38,7 +38,18 @@ test("client avoids refresh/language/reopen inflation and honors tracking opt-ou
   globalThis.location = { pathname: "/taiwan", host: "festiva.test" };
   globalThis.fetch = async (_url, options) => { calls.push(JSON.parse(options.body)); return { ok: true }; };
   const source = await readFile(new URL("../src/lib/analytics-client.ts", import.meta.url), "utf8");
-  const { sendAnalytics, leaveAnalyticsPage } = await import(compile(withCountries(source).replace('"./analytics-path"', JSON.stringify(pathModule))));
+  const { sendAnalytics, leaveAnalyticsPage, sendFilter, sendSearch, sendOutbound } = await import(compile(withCountries(source).replace('"./analytics-path"', JSON.stringify(pathModule))));
+  for (const agent of ["Mozilla/5.0 meta-webindexer/1.1", "Meta-ExternalAgent/1.1", "seranking-backlinks"]) {
+    navigator.userAgent = agent;
+    sendAnalytics("page_view", "ko");
+    sendAnalytics("event_view", "ko", crypto.randomUUID());
+    sendFilter("ko", "when", "today");
+    sendSearch("ko", "festival", 1);
+    sendOutbound("ko", crypto.randomUUID(), "official");
+  }
+  await new Promise(setImmediate);
+  assert.equal(calls.length, 0);
+  navigator.userAgent = "Mozilla/5.0";
   sendAnalytics("page_view", "ko"); sendAnalytics("page_view", "en");
   const id = crypto.randomUUID(); sendAnalytics("event_view", "en", id); sendAnalytics("event_view", "zh-TW", id);
   await new Promise(setImmediate);

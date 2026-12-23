@@ -42,13 +42,20 @@ export type FestivalEvent = {
   hearts?: number;
   comments?: number;
 };
+// Reuse the formatter, never the date. Long-lived workers must cross local midnight.
+const dateFormatters = new Map<CountryCode, Intl.DateTimeFormat>();
 export function todayInCountry(country: CountryCode = "kr") {
-  return new Intl.DateTimeFormat("en-CA", {
-    timeZone: countries[country].timezone,
-    year: "numeric",
-    month: "2-digit",
-    day: "2-digit",
-  }).format(new Date());
+  let formatter = dateFormatters.get(country);
+  if (!formatter) {
+    formatter = new Intl.DateTimeFormat("en-CA", {
+      timeZone: countries[country].timezone,
+      year: "numeric",
+      month: "2-digit",
+      day: "2-digit",
+    });
+    dateFormatters.set(country, formatter);
+  }
+  return formatter.format(new Date());
 }
 export function todayInSeoul() { return todayInCountry("kr"); }
 export function eventPath(event: Pick<FestivalEvent, "id" | "countryCode">) {

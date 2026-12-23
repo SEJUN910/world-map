@@ -50,10 +50,11 @@ const load = cache(async (country: CountryCode, region: string, district: string
   // A 시·도's districts for the "동네별로 보기" row (Korea). With a district asked for, a failed
   // lookup must be an error (retried by crawlers), not an empty list that turns the page into a 404.
   const districtList = country === "kr" && region ? (district ? getDistricts(region) : getDistricts(region).catch(() => [])) : [];
+  const countryCounts = chipCountsFor(country);
   const [result, regions, points, tagged, weekend, chipCounts, nowPicks, hot, quickCounts, recentComments, districts, majors] = await Promise.all([
     listEvents({ country, region, district, query, page, filters, sort }), getRegions(country),
     tagScope && !filters.tag ? tagScope : listEventMapPoints({ country, region, district, query, filters, withTags: summarize }),
-    tagScope, picks, chipCountsFor(country), now, hotNow, quickCountsFor(country, region, district, query, filters), recent, districtList, majorList,
+    tagScope, picks, countryCounts, now, hotNow, quickCountsFor(country, region, district, query, filters, countryCounts), recent, districtList, majorList,
   ]);
   if (page > 1 && !result.events.length) notFound();
   const tagChips = tagged ? selectVisibleTags(countTags(tagged), tagged.length, filters.tag) : [];
@@ -87,8 +88,21 @@ async function areaSummaryFor(points: Parameters<typeof buildAreaSummary>[0], co
 }
 /** Per-country counts that hide empty category and theme chips; null = show every chip. */
 export type ChipCounts = { categories: Partial<Record<string, number>> | null; themes: Partial<Record<string, number>> | null };
+// Only public, country-wide counters. Keep search text, map coordinates and user state out
+// of persistent cache keys. A failed counter must not be cached as an empty country.
+const cachedCategories = unstable_cache(async (country: CountryCode, _day: string) => {
+  const counts = await getCategoryCounts(country);
+  if (!counts) throw new Error("Category counts unavailable");
+  return counts;
+}, ["explorer-categories-v1"], { revalidate: 300 });
+const cachedThemes = unstable_cache(async (country: CountryCode, _day: string) => {
+  const counts = await getThemeCounts(country);
+  if (!counts) throw new Error("Theme counts unavailable");
+  return counts;
+}, ["explorer-themes-v1"], { revalidate: 300 });
 async function chipCountsFor(country: CountryCode): Promise<ChipCounts | null> {
-  const [categories, themes] = await Promise.all([getCategoryCounts(country).catch(() => null), getThemeCounts(country).catch(() => null)]);
+  const day = todayInCountry(country);
+  const [categories, themes] = await Promise.all([cachedCategories(country, day).catch(() => null), cachedThemes(country, day).catch(() => null)]);
   return categories || themes ? { categories, themes } : null;
 }
 /**
@@ -99,13 +113,18 @@ async function chipCountsFor(country: CountryCode): Promise<ChipCounts | null> {
  */
 export type QuickWhen = "today" | "weekend" | "ending";
 export type QuickCounts = { when: Record<QuickWhen, number>; themes: Partial<Record<EventTheme, number>> };
-async function quickCountsFor(country: CountryCode, region: string, district: string, query: string, filters: DiscoveryFilters): Promise<QuickCounts | null> {
+async function quickCountsFor(country: CountryCode, region: string, district: string, query: string, filters: DiscoveryFilters, countryCounts: Promise<ChipCounts | null>): Promise<QuickCounts | null> {
   const whens: QuickWhen[] = ["today", "weekend", "ending"];
   const themeKeys = [...YEAR_ROUND_THEMES, ...seasonThemesOn(todayInCountry(country))];
+  // The selected theme is replaced per chip. Any other restriction changes the count.
+  const nationwide = !region && !district && !query && !filters.bounds && !filters.category && !filters.tag && filters.when === "all";
   try {
     const [dates, themes] = await Promise.all([
       Promise.all(whens.map((when) => countEvents({ country, region, district, query, filters: { ...filters, when, from: "", to: "" } }))),
-      Promise.all(themeKeys.map((theme) => countEvents({ country, region, district, query, filters: { ...filters, theme } }))),
+      Promise.all(themeKeys.map(async (theme) => {
+        const shared = nationwide && YEAR_ROUND_THEMES.includes(theme) ? (await countryCounts)?.themes?.[theme] : undefined;
+        return shared ?? countEvents({ country, region, district, query, filters: { ...filters, theme } });
+      })),
     ]);
     return { when: Object.fromEntries(whens.map((when, i) => [when, dates[i]])) as Record<QuickWhen, number>, themes: Object.fromEntries(themeKeys.map((theme, i) => [theme, themes[i]])) };
   } catch {

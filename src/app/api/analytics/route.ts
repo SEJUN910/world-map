@@ -2,6 +2,7 @@ import { NextRequest, NextResponse } from "next/server";
 import { createHmac, randomUUID } from "node:crypto";
 import { analyticsInput, deviceFromUserAgent, isLocalHost, normalizeSearchQuery, visitorCountryFromHeader } from "@/lib/analytics";
 import { publicClient } from "@/lib/event-repository";
+import { isAnalyticsCrawler } from "@/lib/analytics-path";
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
 const headers = { "Cache-Control": "no-store" };
@@ -11,7 +12,8 @@ export async function POST(request: NextRequest) {
   let sameOrigin = false;
   try { sameOrigin = new URL(request.headers.get("origin") || "").host === host; } catch { /* Missing/invalid Origin */ }
   if (!sameOrigin) return new NextResponse(null, { status: 403, headers });
-  if (request.headers.get("dnt") === "1" || request.headers.get("sec-gpc") === "1" || /bot|crawler|spider|headless|lighthouse|preview|slurp/i.test(request.headers.get("user-agent") || "")) return new NextResponse(null, { status: 204, headers });
+  const agent = request.headers.get("user-agent") || "";
+  if (request.headers.get("dnt") === "1" || request.headers.get("sec-gpc") === "1" || isAnalyticsCrawler(agent) || /bot|crawler|spider|headless|lighthouse|preview|slurp/i.test(agent)) return new NextResponse(null, { status: 204, headers });
   if ((isLocalHost(host) && process.env.ANALYTICS_INCLUDE_LOCAL !== "true") || (process.env.VERCEL_ENV && process.env.VERCEL_ENV !== "production")) return new NextResponse(null, { status: 204, headers });
   const key = process.env.ANALYTICS_WRITE_KEY;
   if (!key) return new NextResponse(null, { status: 503, headers });

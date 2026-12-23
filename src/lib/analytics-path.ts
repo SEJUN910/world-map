@@ -1,4 +1,9 @@
 import { countryByPath } from "./countries";
+
+// Only suppress telemetry. Do not alter page access, indexing or link previews.
+export function isAnalyticsCrawler(userAgent: string) {
+  return /\b(?:meta-webindexer|meta-externalagent|seranking-backlinks)\b/i.test(userAgent);
+}
 // "/dart" is the map dart game (.omc/plans/map-dart.md). Every LukeMap Church page counts as one
 // path, "/church"; every 루크 커뮤니티 page is "/community" (same test as isChurchPath in ./churches, kept here so this file stays light).
 export function analyticsPath(path: string) {

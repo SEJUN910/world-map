@@ -24,8 +24,10 @@ function applyPlace<T extends { eq(column: string, value: string): T }>(request:
   if (region && district) request = request.eq("district", district);
   return request;
 }
-function activeSourceFilter() {
+function activeSourceFilter(country?: CountryCode) {
   // Imported events disappear once they end, by the date in their own country.
+  // Only use this shortcut when the query already has an exact country filter.
+  if (country) return `source_name.is.null,end_date.gte.${todayInCountry(country)}`;
   return ["source_name.is.null", ...COUNTRY_CODES.map((code) => `and(country_code.eq.${code},end_date.gte.${todayInCountry(code)})`)].join(",");
 }
 
@@ -138,7 +140,7 @@ export async function listEvents({
     .select("*, event_images(storage_path)", { count: "exact" })
     .eq("country_code", country)
     .eq("publication_status", "published")
-    .or(activeSourceFilter());
+    .or(activeSourceFilter(country));
   if (sort === "latest") request = request.order("created_at", { ascending: false });
   else {
     // Date orders only list events that have not ended yet (undated ones drop out).
@@ -173,7 +175,7 @@ export async function listEventMapPoints({ country, region = "", district = "", 
     let request = client.from("events")
       .select("id,slug,title,latitude,longitude,country_code,tags,category,start_date,end_date,major_festival")
       .eq("publication_status", "published")
-      .or(activeSourceFilter())
+      .or(activeSourceFilter(country))
       .order("created_at", { ascending: false }).order("id");
     if (country) request = request.eq("country_code", country);
     request = applyPlace(request, region, district);
@@ -316,7 +318,7 @@ export async function getDistricts(region: string): Promise<{ name: string; coun
 export async function countEvents({ country, region = "", district = "", query = "", filters = emptyDiscoveryFilters }: { country: CountryCode; region?: string; district?: string; query?: string; filters?: DiscoveryFilters }) {
   const client = publicClient();
   let request = client.from("events").select("id", { count: "exact", head: true })
-    .eq("country_code", country).eq("publication_status", "published").or(activeSourceFilter());
+    .eq("country_code", country).eq("publication_status", "published").or(activeSourceFilter(country));
   request = applyPlace(request, region, district);
   request = applySearch(request, query);
   request = applyDiscoveryFilters(request, filters, country);
@@ -330,7 +332,7 @@ export async function listNewestEvents(country: CountryCode, limit = 50) {
   const today = todayInCountry(country);
   const { data, error } = await publicClient().from("events")
     .select("id,title,description,venue,region,address,start_date,end_date,created_at")
-    .eq("country_code", country).eq("publication_status", "published").or(activeSourceFilter())
+    .eq("country_code", country).eq("publication_status", "published").or(activeSourceFilter(country))
     // Same "not ended" rule as the lists: an event without an end date ends on its start day.
     .or(`end_date.gte.${today},and(end_date.is.null,start_date.gte.${today})`)
     .order("created_at", { ascending: false }).order("id").limit(limit);
@@ -374,7 +376,7 @@ async function listRecommendedPage({ client, country, region, district, query, p
   const ids: string[] = [];
   for (let offset = 0; offset < RANK_LIMIT; offset += 1000) {
     let request = client.from("events").select("id").eq("country_code", country).eq("publication_status", "published")
-      .or(activeSourceFilter()).order("id");
+      .or(activeSourceFilter(country)).order("id");
     request = applyPlace(request, region, district);
     request = applySearch(request, query);
     request = applyDiscoveryFilters(request, filters, country);
@@ -410,7 +412,7 @@ export async function getThemeCounts(country: CountryCode): Promise<Partial<Reco
   try {
     const counts = await Promise.all(YEAR_ROUND_THEMES.map(async (theme) => {
       const { count, error } = await client.from("events").select("id", { count: "exact", head: true })
-        .eq("country_code", country).eq("publication_status", "published").or(activeSourceFilter()).or(themeClause(theme));
+        .eq("country_code", country).eq("publication_status", "published").or(activeSourceFilter(country)).or(themeClause(theme));
       if (error) throw error;
       return [theme, count || 0] as const;
     }));
@@ -481,7 +483,7 @@ export async function listSwipeCandidates({ country, region = "", district = "",
       .select("id,category,region_code,start_date,source_image_url,event_images(storage_path)")
       .eq("country_code", country)
       .eq("publication_status", "published")
-      .or(activeSourceFilter())
+      .or(activeSourceFilter(country))
       .or(`end_date.gte.${today},and(end_date.is.null,start_date.gte.${today})`)
       .order("id");
     request = applyPlace(request, region, district);
@@ -520,7 +522,7 @@ export async function listDartPoints(country: CountryCode): Promise<DartEventPoi
       .select("id,latitude,longitude,category,region_code,start_date,end_date,date_approximate")
       .eq("country_code", country)
       .eq("publication_status", "published")
-      .or(activeSourceFilter())
+      .or(activeSourceFilter(country))
       .or(`end_date.gte.${today},and(end_date.is.null,start_date.gte.${today})`)
       .order("id")
       .range(offset, offset + 999);

@@ -1,5 +1,5 @@
 "use client";
-import { analyticsPath } from "./analytics-path";
+import { analyticsPath, isAnalyticsCrawler } from "./analytics-path";
 import { countryByPath } from "./countries";
 import type { Locale } from "./i18n";
 let lastPage = "";
@@ -28,7 +28,7 @@ function send(locale: Locale, path: string, extra: Extra) {
   pending = pending.then(() => fetch("/api/analytics", { method: "POST", headers: { "Content-Type": "application/json" }, body, keepalive: true })).then(() => {}).catch(() => { /* Analytics must never block the UI. */ });
 }
 function trackedPath() {
-  if (optedOut()) return null;
+  if (optedOut() || isAnalyticsCrawler(navigator.userAgent)) return null;
   const path = analyticsPath(location.pathname);
   return path && document.visibilityState === "visible" ? path : null;
 }
