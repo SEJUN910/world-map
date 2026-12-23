@@ -9,7 +9,7 @@ import { isResizablePoster } from "./poster-hosts";
 const SIZES = { thumb: { width: 84, height: 112 }, card: { width: 240, height: 340 } } as const;
 
 export function posterSrc(url: string, size: keyof typeof SIZES): string {
-  if (!url || !isResizablePoster(url)) return url;
+  if (process.env.NEXT_PUBLIC_CF_WORKER === "1" || !url || !isResizablePoster(url)) return url;
   return getImageProps({ src: url, alt: "", quality: 70, ...SIZES[size] }).props.src;
 }
 

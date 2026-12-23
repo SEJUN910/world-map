@@ -21,7 +21,10 @@ export function localeAlternates(path: string, values: Record<string, string | n
 }
 // Next.js writes sitemap URLs into the XML as given, and our URLs carry "&" (?event=…&lang=…).
 // An unescaped "&" makes the whole sitemap unreadable to search engines.
-export function sitemapUrl(url: string) { return url.replace(/&(?!amp;)/g, "&amp;"); }
+export function sitemapUrl(url: string) {
+  // vinext's metadata serializer already escapes the XML attributes and text.
+  return process.env.NEXT_PUBLIC_CF_WORKER === "1" ? url : url.replace(/&(?!amp;)/g, "&amp;");
+}
 export function sitemapEntry(path: string, values: Record<string, string | number | undefined> = {}) {
   return { url: sitemapUrl(absoluteUrl(localizedPath(path, "ko", values))), alternates: { languages: Object.fromEntries(Object.entries(localeAlternates(path, values)).map(([language, url]) => [language, sitemapUrl(String(url))])) } };
 }

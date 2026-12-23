@@ -1,7 +1,7 @@
 import type { MetadataRoute } from "next";
-import { unstable_cache } from "next/cache";
-import { countEvents, publicClient } from "@/lib/event-repository";
-import { discoveryParams, emptyDiscoveryFilters } from "@/lib/discovery-filters";
+import { createTopicIndex } from "@/lib/sitemap-topics";
+import { publicClient } from "@/lib/event-repository";
+import { discoveryParams } from "@/lib/discovery-filters";
 import { todayInCountry } from "@/lib/events";
 import { COUNTRY_CODES, COUNTRY_PATHS, countries, isCountryCode } from "@/lib/countries";
 import { regionPath, sitemapEntry, sitemapTopics, topicFilters, TOPIC_MIN_EVENTS, type PageTopic } from "@/lib/seo";
@@ -14,23 +14,6 @@ import { SHOP_GUIDES, guideItemPath, guidePath, reviewedGuidePicks } from "@/lib
 import { shopItems, shopRows } from "@/lib/shop-data";
 // topic null = the plain district page; counted the same way as the page itself.
 type TopicTarget = { country: CountryCode; region: string; district?: string; path: string; topic: PageTopic | null };
-// One failed count leaves only that page out (-1), not every topic page.
-async function countTargets(targets: TopicTarget[]) {
-  const counts: number[] = [];
-  let failed = false;
-  for (let i = 0; i < targets.length; i += 12) {
-    const settled = await Promise.allSettled(targets.slice(i, i + 12).map(({ country, region, district, topic }) => countEvents({ country, region, district, filters: topic ? topicFilters(topic) : emptyDiscoveryFilters })));
-    for (const result of settled) { failed ||= result.status === "rejected"; counts.push(result.status === "fulfilled" ? result.value : -1); }
-  }
-  return { counts, failed };
-}
-// A few hundred counts, so they are kept for an hour instead of rerun on every sitemap request.
-// A run with a failed count throws, so it is not cached; the sitemap then uses that run's partial counts.
-const topicCounts = unstable_cache(async (targets: TopicTarget[]) => {
-  const { counts, failed } = await countTargets(targets);
-  if (failed) throw Object.assign(new Error("Some sitemap topic counts failed"), { counts });
-  return counts;
-}, ["sitemap-topic-counts"], { revalidate: 3600 });
 export const dynamic = "force-dynamic";
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   // LukeMap Church: its home, the world timeline, and each country with a published history (the indexed page).
@@ -53,16 +36,24 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     }
   }
   const client = publicClient();
+  const today = new Map(COUNTRY_CODES.map(code => [code, todayInCountry(code)]));
+  const topics = createTopicIndex(today);
   const regions = new Map<string,string>();
   const regionCodes = new Set<string>();
   for (let offset = 0; ; offset += 1000) {
-    const { data, error } = await client.from("events").select("id,country_code,region_code,region,updated_at")
+    const { data, error } = await client.from("events").select("id,country_code,region_code,region,updated_at,district,source_name,category,title,tags,start_date,end_date,date_approximate")
       .eq("publication_status","published")
-      .or(["end_date.is.null", ...COUNTRY_CODES.map((code) => `and(country_code.eq.${code},end_date.gte.${todayInCountry(code)})`)].join(","))
+      .or(["source_name.is.null", "end_date.is.null", ...COUNTRY_CODES.map((code) => `and(country_code.eq.${code},end_date.gte.${todayInCountry(code)})`)].join(","))
       .order("id").range(offset,offset+999);
     if (error) throw Error("Could not generate sitemap");
     for (const event of data || []) {
-      const path = countries[isCountryCode(event.country_code) ? event.country_code : "kr"].path;
+      const country = isCountryCode(event.country_code) ? event.country_code : "kr";
+      const current = event.end_date !== null && event.end_date >= today.get(country)!;
+      // Imported listings need an active end date for topic counts. Detail URLs
+      // include undated listings, but never past events (including local ones).
+      if (event.source_name === null || current) topics.add(country, event);
+      if (event.end_date !== null && !current) continue;
+      const path = countries[country].path;
       entries.push({ ...sitemapEntry(path, { event: event.id }), lastModified: event.updated_at });
       if (event.country_code === "kr" && event.region.trim()) {
         const path = regionPath(event.region_code);
@@ -83,8 +74,11 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     // District pages and their topics (.omc/plans/district-pages.md), for districts with enough events.
     ...districts.flatMap(({ region, district }) => [null, ...sitemapTopics(todayInCountry("kr"), false)].map((topic) => ({ country: "kr" as const, region, district, path: regionPath(region, district), topic }))),
   ];
-  const counts = await topicCounts(targets).catch((error: { counts?: number[] }) => { console.error("Sitemap topic counts failed", error); return error?.counts || []; });
-  targets.forEach(({ path, topic }, i) => { if (counts[i] >= TOPIC_MIN_EVENTS) entries.push(sitemapEntry(path, topic ? discoveryParams(topicFilters(topic)) : {})); });
+  for (const target of targets) {
+    if (topics.matches(target, TOPIC_MIN_EVENTS)) {
+      entries.push(sitemapEntry(target.path, target.topic ? discoveryParams(topicFilters(target.topic)) : {}));
+    }
+  }
   if (entries.length > 50000) throw Error("Sitemap requires partitioning");
   return entries;
 }

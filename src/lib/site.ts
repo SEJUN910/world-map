@@ -6,4 +6,4 @@ export function resolveSiteUrl(configured?: string, productionDomain?: string) {
   return "http://localhost:3000";
 }
 export const siteUrl = resolveSiteUrl(process.env.NEXT_PUBLIC_SITE_URL, process.env.VERCEL_PROJECT_PRODUCTION_URL);
-export const searchIndexingEnabled = !siteUrl.startsWith("http://localhost") && process.env.VERCEL_ENV !== "preview";
+export const searchIndexingEnabled = !siteUrl.startsWith("http://localhost") && process.env.VERCEL_ENV !== "preview" && process.env.LUKEMAP_STAGE !== "preview";

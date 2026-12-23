@@ -13,3 +13,7 @@ dist/
 .omc/*
 !.omc/skills/
 /.next-verify/
+.vinext/
+.wrangler/
+.dev.vars*
+.wrangler-*

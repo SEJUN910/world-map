@@ -19,6 +19,28 @@ let filtersSource = await file("discovery-filters");
 for (const [name, value] of [["./events",events],["./event-categories",eventCategories],["./event-tags",eventTags],["./event-themes",eventThemes]]) filtersSource = filtersSource.replace(JSON.stringify(name), JSON.stringify(value));
 const discoveryFilters = compile(filtersSource);
 const { normalizeDiscoveryFilters } = await import(discoveryFilters);
+const { createTopicIndex } = await import(compile((await file("sitemap-topics"))
+  .replace('"./discovery-filters"', JSON.stringify(discoveryFilters))
+  .replace('"./event-themes"', JSON.stringify(eventThemes))));
+test("sitemap thresholds isolate districts, count each theme once and exclude approximate weekends", () => {
+  const index = createTopicIndex(new Map([["kr", "2026-12-23"]]));
+  const row = { region_code: "11", district: "A", tags: ["kids"], title: "FAMILLE",
+    category: "festival", start_date: "2026-12-26", end_date: null, date_approximate: false };
+  index.add("kr", row);
+  index.add("kr", { ...row, date_approximate: true });
+  index.add("kr", { ...row, district: "B", tags: [], start_date: "2026-12-18", end_date: "2026-12-26" });
+  const target = { country: "kr", region: "11", topic: null };
+  assert.equal(index.matches(target, 3), true);
+  assert.equal(index.matches({ ...target, district: "A" }, 3), false);
+  assert.equal(index.matches({ ...target, country: "fr", region: "" }, 1), false);
+  assert.equal(index.matches({ ...target, topic: { kind: "category", value: "festival" } }, 3), true);
+  const weekend = { ...target, topic: { kind: "weekend" } };
+  assert.equal(index.matches(weekend, 2), true);
+  assert.equal(index.matches(weekend, 3), false);
+  const kids = { ...target, region: "", topic: { kind: "theme", value: "kids" } };
+  assert.equal(index.matches(kids, 3), true);
+  assert.equal(index.matches(kids, 4), false);
+});
 const { translate } = await import(i18n);
 let source = await file("seo");
 for (const [name, value] of [["./i18n",i18n],["./site",site],["./countries",countries],["./events",events],["./discovery-filters",discoveryFilters],["./event-themes",eventThemes]]) source = source.replace(JSON.stringify(name), JSON.stringify(value));

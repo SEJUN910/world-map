@@ -1,0 +1,66 @@
+import app from "vinext/server/fetch-handler";
+import { cronPath } from "./schedules.mjs";
+
+export default {
+  async fetch(request, env, ctx) {
+    const preview = env.LUKEMAP_STAGE !== "production";
+    const path = new URL(request.url).pathname;
+    if (preview) {
+      const headers = { "X-Robots-Tag": "noindex, nofollow", "Cache-Control": "no-store" };
+      if (path === "/robots.txt") return new Response("User-agent: *\nDisallow: /\n", { headers });
+      if (!["GET", "HEAD"].includes(request.method) ||
+          /^\/(?:admin|auth|me|api\/cron|api\/traffic)(?:\/|$)/i.test(path)) {
+        return new Response(null, { status: 403, headers });
+      }
+      const clean = new Headers(request.headers);
+      clean.delete("authorization");
+      clean.delete("cookie");
+      request = new Request(request, { headers: clean });
+    }
+    if (!preview && path === "/api/analytics") {
+      const headers = new Headers(request.headers);
+      // Ignore visitor-supplied Vercel headers on the Cloudflare endpoint.
+      headers.set("x-vercel-ip-country", request.cf?.country ?? "");
+      request = new Request(request, { headers });
+    }
+    // Sitemap contents are public and independent of the visitor. Never vary
+    // this cached response by a browser's cookies or other incoming headers.
+    if (path === "/sitemap.xml" && request.method === "GET") {
+      const canonical = new Request(new URL(path, request.url));
+      const cacheKey = new URL("?format=2", canonical.url).href;
+      const hit = await caches.default.match(cacheKey);
+      if (hit) return hit;
+      const result = await app.fetch(canonical, env, ctx);
+      if (result.status === 200 && result.headers.get("content-type")?.includes("xml")) {
+        const response = new Response(result.body, result);
+        response.headers.delete("set-cookie");
+        response.headers.set("Cache-Control", "public, max-age=300, s-maxage=3600");
+        if (preview) response.headers.set("X-Robots-Tag", "noindex, nofollow");
+        ctx.waitUntil(caches.default.put(cacheKey, response.clone()));
+        return response;
+      }
+      return result;
+    }
+    const result = await app.fetch(request, env, ctx);
+    if (!preview) return result;
+    const response = new Response(result.body, result);
+    response.headers.set("X-Robots-Tag", "noindex, nofollow");
+    response.headers.delete("set-cookie");
+    return response;
+  },
+
+  async scheduled(controller, env, ctx) {
+    if (env.LUKEMAP_STAGE !== "production" || env.CRON_OWNER !== "cloudflare" || !env.CRON_SECRET) {
+      throw new Error("Cron disabled");
+    }
+    const path = cronPath(controller.cron, controller.scheduledTime);
+    const request = new Request(new URL(path, env.NEXT_PUBLIC_SITE_URL), {
+      headers: { authorization: "Bearer " + env.CRON_SECRET },
+    });
+    const response = await app.fetch(request, env, ctx);
+    const result = await response.json().catch(() => null);
+    if (!response.ok || !result || result.ok === false || result.failed || result.stopped) {
+      throw new Error("Scheduled job failed: " + path);
+    }
+  },
+};
