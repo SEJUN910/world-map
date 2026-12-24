@@ -1,6 +1,44 @@
-# 루크맵 Cloudflare 시험 배포
+# 루크맵 Cloudflare 배포
 
-시험 주소는 https://lukemap-stage.dowoon-app.workers.dev 이다. 현재 운영 주소 https://lukearound.com 과 예약 작업은 Vercel에서 유지한다. 이 저장소의 Wrangler 설정은 시험용이며 DNS 연결이나 예약 트리거가 없다. Git 연결 없이 Wrangler로 직접 배포한다.
+시험 주소는 https://lukemap-stage.dowoon-app.workers.dev 이다. 현재 운영 주소 https://lukearound.com 과 예약 작업은 Vercel에서 유지한다. Git 연결 없이 Wrangler로 직접 배포한다.
+
+## 도메인이 연결되지 않은 운영 후보
+
+2026-12-24에 코드 커밋 `22fa822`에서 `lukemap-production` 버전 `082144c3-20b9-4f32-9e60-dd20329b0949`를 배포했다. 버전 태그는 `git-22fa822`다. 시험 Worker는 이전 배포 `f8891870`을 유지한다. 두 설정을 구분한다.
+
+| 대상 | 설정 | 결과 폴더 | 외부 연결 |
+| --- | --- | --- | --- |
+| lukemap-stage | wrangler.jsonc | dist | 공개 읽기 전용 workers.dev |
+| lukemap-production | wrangler.production.jsonc | dist-production | workers.dev, preview URL, routes, cron 모두 비활성 |
+
+운영 후보 빌드에는 아래 공개 변수 세 개만 사용한다. Vite는 cf-production 모드로 실행한다. 일반적인 wrangler deploy는 직전 빌드의 자동 설정을 선택할 수 있으므로 아래 검사와 대상별 명령을 사용한다.
+
+```sh
+npm run build:cf:prod
+npm run check:cf:prod
+node scripts/smoke-production-local.mjs
+npm run typecheck
+npm test
+```
+
+로컬 검사는 인증 취소, 잘못된 콜백, 익명 관리자 차단, 크론 차단, 대표 주소, 검색 정책을 확인한다. 실제 로그인 성공이나 원격 DB 쓰기를 검사하지 않는다.
+
+재배포 명령은 `npm run deploy:cf:prod -- --tag git-<커밋>`이다. 이 명령은 도메인을 붙이기 전 후보용이다. 현재 설정은 routes와 crons가 비어 있고 CRON_OWNER가 vercel이다. **웹 전환 이후에 이 설정으로 재배포하면 안 된다.** 전환할 때 별도 운영 설정에 연결 상태를 반영하고 검사 스크립트의 기대값을 갱신한다.
+
+## 운영 설정 인계
+
+Cloudflare 대시보드에서 Workers & Pages → lukemap-production → Settings → Variables and Secrets를 연다. 도메인과 외부 URL이 없는지 먼저 확인한다. 키 값은 대시보드 보안 입력란에만 입력한다. 시험 Worker, 채팅, Git, 빌드 로그에 넣지 않는다.
+
+| 시점 | 이름 | 용도 |
+| --- | --- | --- |
+| 웹 전환 전 | ADMIN_USER_ID, ANALYTICS_WRITE_KEY | 관리자 식별, 방문 통계 및 저장 |
+| 웹 전환 전 | NOTION_TOKEN, NOTION_BLOG_DATABASE_ID | 블로그 원본 사진 |
+| 웹 전환 전 | GEOAPIFY_API_KEY | 주소 검색 |
+| 검색 인증 유지 | GOOGLE_SITE_VERIFICATION, NAVER_SITE_VERIFICATION | 기존 공개 메타 태그와 일치 확인 |
+| 관리자 수동 수집을 열기 전 | COUPANG_ACCESS_KEY, COUPANG_SECRET_KEY | 쿠팡 상품 검색 |
+| 예약 인계 직전 | CRON_SECRET | 내부 예약 요청 인증 |
+
+인증 공급자의 Google Client Secret은 Supabase에 유지한다. GOOGLE_AUTH_ENABLED는 이미 설정했다. CRON_OWNER가 vercel일 때는 외부에서 이 Worker의 /api/cron/* 를 호출해도 404다. 운영 도메인을 전환하기 전에 Vercel Cron이 실제로 호출하는 호스트가 Vercel 배포를 계속 가리키는지 확인한다. 이관 중 두 플랫폼에서 같은 작업을 실행하지 않는다.
 
 ## 빌드와 검증
 
