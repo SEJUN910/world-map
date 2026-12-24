@@ -89,6 +89,24 @@ try {
   const seo = await local("/church/history");
   test("SEO tags", seo.status === 200 && ["google-site-verification", "offline-google", "naver-site-verification", "offline-naver"].every(v => seo.body.includes(v)));
   test("server placeholders absent from public HTML", ![opts.NOTION_TOKEN, opts.ANALYTICS_WRITE_KEY, opts.GEOAPIFY_API_KEY].some(v => seo.body.includes(v)));
+  const timeline = r => r.body.match(/<main id="main" class="church-home church-world">[\s\S]*?<\/main>/)?.[0] ?? "";
+  const rowCount = r => (timeline(r).match(/<li class="church-world__item/g) ?? []).length;
+  test("timeline renders all 80 rows and links in the initial HTML",
+    rowCount(seo) === 80 && timeline(seo).includes("church-world__country") && timeline(seo).includes("page=2"));
+  const english = await local("/church/history", { headers: { cookie: "festiva-language=en" } });
+  const chinese = await local("/church/history?lang=zh-TW", { headers: { cookie: "festiva-language=en" } });
+  test("language variants remain separate and explicit language wins",
+    rowCount(english) === 80 && rowCount(chinese) === 80 &&
+    timeline(english).includes("lang=en") && timeline(chinese).includes("lang=zh-TW") &&
+    !timeline(english).includes("lang=zh-TW") && !timeline(chinese).includes("lang=en"));
+  const second = await local("/church/history?page=2");
+  const empty = await local("/church/history?q=offlineUniqueSearchString");
+  const century = await local("/church/history?century=16");
+  test("timeline pagination, search and century filters stay request-local",
+    rowCount(second) > 0 && timeline(second) !== timeline(seo) &&
+    rowCount(empty) === 0 && timeline(empty).includes("church-world__empty") &&
+    rowCount(century) > 0 && (timeline(century).match(/<h2 class="church-world__century"/g) ?? []).length === 1 &&
+    !timeline(century).includes("offlineUniqueSearchString"));
   const map = await local("/api/map-config");
   test("map config", map.status === 200 && !!JSON.parse(map.body).tiles);
   const geo = await local("/api/geocode", { method: "POST", headers: { "content-type": "application/json", origin }, body: JSON.stringify({ text: "Seoul", country: "kr" }) });
@@ -111,6 +129,11 @@ try {
   const cookie = login.headers.getSetCookie().map(t => t.split(";")[0]).filter(t => t.startsWith(cookieName + "=")).join("; ");
   test("mock OAuth session and return path", login.location === origin + "/korea" && !!cookie);
   if (cookie) {
+    const member = await local("/church/history", { headers: { cookie } });
+    const guest = await local("/church/history");
+    test("shared timeline data never reuses a signed-in page for a guest",
+      member.body.includes(admin) && !guest.body.includes(admin) &&
+      timeline(guest) === timeline(seo) && /no-store/i.test(member.headers.get("cache-control") ?? ""));
     const flags = login.headers.getSetCookie().filter(v => v.startsWith(cookieName + "=")).map(v => v.split(";").slice(1).map(a => a.trim().split("=")[0].toLowerCase()));
     test("session cookie Secure flag", flags.length > 0 && flags.every(f => f.includes("secure")));
     test("session scope", login.headers.getSetCookie().filter(v => v.startsWith(cookieName)).every(v => /; Secure/i.test(v) && /; Path=\/(?:;|$)/i.test(v) && /; SameSite=Lax/i.test(v) && !/; Domain=/i.test(v)));
@@ -137,5 +160,5 @@ finally {
   await mf.dispose();
 }
 console.log("Total", checks, "passed", checks - failures, "failed", failures);
-if (failures || checks < 19)
+if (failures || checks < 23)
   process.exitCode = 1;
