@@ -28,7 +28,9 @@ test("analytics allowlists public routes and bounded non-sensitive payloads", ()
   assert.equal(analyticsInput.safeParse(valid).success, true);
   assert.equal(analyticsInput.safeParse({ ...valid, path: "/france", country: "fr" }).success, true);
   assert.equal(analyticsInput.safeParse({ ...valid, path: "/church", country: null }).success, true);
-  assert.equal(analyticsInput.safeParse({ ...valid, country: "jp" }).success, false);
+  assert.equal(analyticsInput.safeParse({ ...valid, path: "/japan", country: "jp" }).success, true);
+  assert.equal(analyticsInput.safeParse({ ...valid, country: "zz" }).success, false);
+  assert.equal(analyticsInput.safeParse({ ...valid, path: analyticsPath("/community/shop"), country: null }).success, true);
   for (const override of [{ eventId: crypto.randomUUID() }, { kind: "event_view" }, { path: "/admin" }, { locale: "x" }, { referrer: "https://example.com/?secret=x" }, { userIp: "127.0.0.1" }]) assert.equal(analyticsInput.safeParse({ ...valid, ...override }).success, false);
 });
 test("client avoids refresh/language/reopen inflation and honors tracking opt-out", async () => {

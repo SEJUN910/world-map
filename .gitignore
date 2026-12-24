@@ -5,6 +5,7 @@ node_modules/
 *.log
 out/
 dist/
+dist-production/
 *.tsbuildinfo
 .env*
 !.env.example

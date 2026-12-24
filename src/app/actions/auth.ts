@@ -11,7 +11,7 @@ export async function startGoogleAuth(form: FormData) {
   const mode = form.get("mode") === "existing" ? "existing" : "link";
   if (process.env.GOOGLE_AUTH_ENABLED !== "true") redirect("/auth/error?reason=unavailable");
   const h = await headers();
-  const origin = authOrigin(siteUrl,h.get("host"),!process.env.VERCEL);
+  const origin = authOrigin(siteUrl,h.get("host"),!process.env.VERCEL && !process.env.LUKEMAP_STAGE);
   const callback = new URL("/auth/callback",origin); callback.searchParams.set("next",next);
   if (user?.is_anonymous) {
     const { data, error } = await client.rpc("begin_event_account_handoff");

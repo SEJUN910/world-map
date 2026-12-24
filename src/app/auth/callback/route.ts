@@ -6,7 +6,7 @@ import { siteUrl } from "@/lib/site";
 export const dynamic="force-dynamic";
 export async function GET(request:Request) {
   const url=new URL(request.url); const code=url.searchParams.get("code");
-  const origin=authOrigin(siteUrl,(await headers()).get("host"),!process.env.VERCEL);
+  const origin=authOrigin(siteUrl,(await headers()).get("host"),!process.env.VERCEL && !process.env.LUKEMAP_STAGE);
   const responseHeaders={"Cache-Control":"no-store","X-Robots-Tag":"noindex, nofollow","Referrer-Policy":"no-referrer"};
   const failure=(reason:string)=>NextResponse.redirect(new URL(`/auth/error?reason=${reason}`,origin),{headers:responseHeaders});
   if (url.searchParams.has("error")) {

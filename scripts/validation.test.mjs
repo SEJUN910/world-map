@@ -146,10 +146,11 @@ test("Taiwan location validation rejects country-coordinate mismatches", () => {
   assert.equal(eventInputSchema.safeParse({ ...valid, countryCode: "tw" }).success, false);
   assert.equal(eventInputSchema.safeParse({ ...valid, countryCode: "fr", latitude: 48.8566, longitude: 2.3522 }).success, true);
   assert.equal(eventInputSchema.safeParse({ ...valid, countryCode: "fr" }).success, false);
-  assert.equal(eventInputSchema.safeParse({ ...valid, countryCode: "jp" }).success, false);
+  assert.equal(eventInputSchema.safeParse({ ...valid, countryCode: "jp", latitude: 35.68, longitude: 139.76 }).success, true);
+  assert.equal(eventInputSchema.safeParse({ ...valid, countryCode: "jp", latitude: 48.85, longitude: 2.35 }).success, false);
   assert.equal(eventInputSchema.parse(valid).category, "other");
   assert.equal(eventInputSchema.parse({ ...valid, category: "exhibition" }).category, "exhibition");
   assert.equal(eventInputSchema.safeParse({ ...valid, category: "music" }).success, false);
   assert.equal(eventInputSchema.safeParse({ ...valid, countryCode: "kr", latitude: 25.0379, longitude: 121.5631 }).success, false);
-  assert.equal(eventInputSchema.safeParse({ ...valid, countryCode: "jp" }).success, false);
+  assert.equal(eventInputSchema.safeParse({ ...valid, countryCode: "zz" }).success, false);
 });

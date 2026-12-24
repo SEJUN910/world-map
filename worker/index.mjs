@@ -1,9 +1,13 @@
 import app from "vinext/server/fetch-handler";
 import { cronPath } from "./schedules.mjs";
+import { productionRequest } from "./ingress.mjs";
+
+const target = import.meta.env.MODE === "cf-production" ? "production" : "preview";
 
 export default {
   async fetch(request, env, ctx) {
-    const preview = env.LUKEMAP_STAGE !== "production";
+    if (env.LUKEMAP_STAGE !== target) return new Response(null, { status: 503 });
+    const preview = target === "preview";
     const path = new URL(request.url).pathname;
     if (preview) {
       const headers = { "X-Robots-Tag": "noindex, nofollow", "Cache-Control": "no-store" };
@@ -17,11 +21,10 @@ export default {
       clean.delete("cookie");
       request = new Request(request, { headers: clean });
     }
-    if (!preview && path === "/api/analytics") {
-      const headers = new Headers(request.headers);
-      // Ignore visitor-supplied Vercel headers on the Cloudflare endpoint.
-      headers.set("x-vercel-ip-country", request.cf?.country ?? "");
-      request = new Request(request, { headers });
+    if (!preview) {
+      const incoming = productionRequest(request, env);
+      if (incoming instanceof Response) return incoming;
+      request = incoming;
     }
     // Sitemap contents are public and independent of the visitor. Never vary
     // this cached response by a browser's cookies or other incoming headers.
@@ -50,7 +53,7 @@ export default {
   },
 
   async scheduled(controller, env, ctx) {
-    if (env.LUKEMAP_STAGE !== "production" || env.CRON_OWNER !== "cloudflare" || !env.CRON_SECRET) {
+    if (target !== "production" || env.LUKEMAP_STAGE !== target || env.CRON_OWNER !== "cloudflare" || !env.CRON_SECRET) {
       throw new Error("Cron disabled");
     }
     const path = cronPath(controller.cron, controller.scheduledTime);

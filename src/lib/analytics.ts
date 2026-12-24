@@ -5,7 +5,7 @@ import { COUNTRY_CODES, COUNTRY_PATHS } from "./countries";
 // visitor country and device class itself and never trusts the client for them.
 const base = {
   id: z.uuid(),
-  path: z.enum(["/", ...COUNTRY_PATHS, "/regions", "/dart", "/church"]), country: z.enum(COUNTRY_CODES).nullable(),
+  path: z.enum(["/", ...COUNTRY_PATHS, "/regions", "/dart", "/church", "/community"]), country: z.enum(COUNTRY_CODES).nullable(),
   locale: z.enum(["ko", "en", "zh-TW"]), referrer: z.string().max(253).regex(/^$|^[a-zA-Z0-9.-]+$/),
 };
 export const FILTER_KEYS = ["when", "category", "tag", "theme", "sort", "view"] as const;
