@@ -9,7 +9,10 @@ export const maxDuration = 60;
 export async function GET(request: NextRequest) {
   const secret = process.env.CRON_SECRET;
   if (!secret || request.headers.get("authorization") !== `Bearer ${secret}`) return new NextResponse(null, { status: 401 });
-  const result = await refreshShop();
-  if (!result.ok) return NextResponse.json(result, { status: result.reason === "no-coupang-keys" ? 200 : result.reason === "no-write-key" ? 503 : 500 });
+  const slot = /^\/api\/cron\/shop\/([1-6])\/?$/.exec(request.nextUrl.pathname)?.[1];
+  if (!slot) return new NextResponse(null, { status: 404 });
+  const result = await refreshShop(new Date(), { slot: Number(slot) });
+  if (!result.ok && result.reason === "duplicate") return NextResponse.json({ ok: true, skipped: "duplicate" });
+  if (!result.ok) return NextResponse.json(result, { status: result.reason === "wrong_slot" ? 409 : 503 });
   return NextResponse.json(result);
 }

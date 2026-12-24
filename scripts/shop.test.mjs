@@ -216,25 +216,36 @@ test("a themed refresh sends only matching hidden searches to the private store"
     item({ id: "public-train", keyword: "레일 세트", status: "published", tags: ["기차놀이"] }),
   ];
   const calls = [];
+  let claimStatus = "claimed";
   const draftClient = {
     from: (table) => table === "shop_products"
       ? { select: async () => ({ data: [], error: null }) }
       : { select: () => ({ eq: async (column, value) => { assert.equal(column, "status"); assert.equal(value, "hidden"); return { data: privateData, error: null }; } }) },
-    rpc: async (name, args) => { calls.push({ name, rows: args.p_rows }); return { error: null }; },
+    rpc: async (name, args) => {
+      calls.push({ name, args });
+      const data = name === "claim_shop_run" ? { id: "test", status: claimStatus, budget: 10 } : { status: "success" };
+      return { error: null, data };
+    },
   };
   const names = ["ANALYTICS_WRITE_KEY", "COUPANG_ACCESS_KEY", "COUPANG_SECRET_KEY"];
   const previous = names.map((name) => process.env[name]);
   for (const name of names) process.env[name] = "test-fixture";
   try {
-    const result = await refreshShop(new Date("2026-12-22T00:00:00Z"), { manual: true, draftClient, draftTheme: "기차놀이" });
+    const result = await refreshShop(new Date("2026-12-22T00:00:00Z"), { manual: true, client: draftClient, drafts: true, requestId: "test", draftTheme: "기차놀이" });
     assert.equal(result.searched, 1);
     assert.equal(result.items, 1);
-    assert.deepEqual(calls.map(({ name, rows }) => [name, rows.map((row) => row.key)]), [
-      ["admin_store_hidden_shop_products", []], ["admin_store_hidden_shop_products", ["winter-train"]],
-    ]);
-    const empty = await refreshShop(new Date("2026-12-22T00:00:00Z"), { manual: true, draftClient, draftTheme: "없는테마" });
+    assert.deepEqual(calls.map(call => call.name), ["claim_shop_run", "finish_shop_run"]);
+    assert.equal(calls[0].args.p_source, "admin_hidden");
+    assert.deepEqual(calls[1].args.p_rows.map(row => row.key), ["winter-train"]);
+    const empty = await refreshShop(new Date("2026-12-22T00:00:00Z"), { manual: true, client: draftClient, drafts: true, requestId: "test", draftTheme: "없는테마" });
     assert.equal(empty.searched, 0);
-    assert.equal(calls.length, 3); // A permission check only, no results written.
+    assert.equal(calls[3].args.p_outcome, "no_target");
+    assert.deepEqual(calls[3].args.p_rows, []);
+    for (claimStatus of ["busy", "duplicate", "wrong_slot"]) {
+      const refused = await refreshShop(new Date(), { manual: true, client: draftClient, drafts: true, requestId: "retry" });
+      assert.deepEqual(refused, { ok: false, reason: claimStatus });
+    }
+    assert.equal(calls.filter(call => call.name === "finish_shop_run").length, 2);
   } finally {
     names.forEach((name, i) => { if (previous[i] === undefined) delete process.env[name]; else process.env[name] = previous[i]; });
   }

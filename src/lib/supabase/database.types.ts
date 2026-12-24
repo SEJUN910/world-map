@@ -381,6 +381,9 @@ export type Database = {
       category_counts: { Args: { p_country: string; p_today: string }; Returns: { category: string; n: number }[] };
       weather_cells: { Args: never; Returns: { cell_lat: number; cell_lon: number }[] };
       store_weather: { Args: { p_key: string; p_rows: Json }; Returns: number };
+      claim_shop_run: { Args: { p_key: string; p_source: string; p_platform: string; p_slot: number | null; p_request: string | null }; Returns: Json };
+      finish_shop_run: { Args: { p_key: string; p_id: string; p_outcome: string; p_rows: Json }; Returns: Json };
+      admin_shop_runs: { Args: never; Returns: { source: string; platform: string; slot: number | null; started_at: string; finished_at: string | null; status: string; attempted: number; failed: number; saved: number; empty_results: number; products: number }[] };
       store_shop_products: { Args: { p_key: string; p_rows: Json }; Returns: number };
       admin_store_hidden_shop_products: { Args: { p_key: string; p_rows: Json }; Returns: number };
       admin_publish_shop_item: { Args: { p_item_key: string; p_product_id: string }; Returns: boolean };

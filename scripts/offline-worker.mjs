@@ -153,6 +153,8 @@ try {
     user.id = admin;
     const allowed = await panel();
     test("authorized admin", allowed.status === 200 && allowed.body.includes("adm-"));
+    test("Cloudflare shop is read-only for manual collection",
+      allowed.body.includes("수동 수집이 꺼져 있어요") && !allowed.body.includes('name="shopRequest"'));
   }
   test("no unexpected destinations", pending.length === 0);
 }
@@ -160,5 +162,5 @@ finally {
   await mf.dispose();
 }
 console.log("Total", checks, "passed", checks - failures, "failed", failures);
-if (failures || checks < 23)
+if (failures || checks < 24)
   process.exitCode = 1;

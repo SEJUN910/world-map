@@ -104,10 +104,14 @@ export async function adminPinShopProductAction(form: FormData): Promise<void> {
   redirect(adminResultPath("shop-pinned", form));
 }
 
-// 루크 쇼핑: one refresh batch now. No limit of ours here; a Coupang refusal is shown as it came.
+// Only an enabled collector can accept a manual run.
 export async function adminRefreshShopAction(form: FormData): Promise<void> {
   const client = await requireAdmin();
   if (!client) redirect(adminResultPath("forbidden", form));
+  const requestId = form.get("shopRequest");
+  if (process.env.NEXT_PUBLIC_CF_WORKER === "1" || typeof requestId !== "string" || !/^[a-f0-9-]{36}$/i.test(requestId)) {
+    redirect(adminResultPath("shop-unavailable", form));
+  }
   const drafts = form.get("queue") === "hidden";
   const requested = form.get("shopTheme");
   const draftTheme = drafts ? readShopTheme(requested) : null;
@@ -115,14 +119,15 @@ export async function adminRefreshShopAction(form: FormData): Promise<void> {
   if (drafts && requested !== null && requested !== "" && !draftTheme) {
     redirect(adminResultPath("shop-theme-invalid", form));
   }
-  const result = await refreshShop(new Date(), { manual: true, draftClient: drafts ? client : undefined, draftTheme });
+  const result = await refreshShop(new Date(), { manual: true, client, requestId, drafts, draftTheme });
   if (!result.ok) {
-    console.error("[admin] shop refresh failed", result.reason, result.detail?.slice(0, 120));
+    if (result.reason === "duplicate" || result.reason === "busy") redirect(adminResultPath("shop-busy", form));
     redirect(adminResultPath(result.reason === "no-coupang-keys" ? "shop-no-keys" : "shop-refresh-failed", form));
   }
   if (!drafts) updateTag("shop");
   revalidatePath("/admin");
   const code = result.stopped ? "shop-refresh-stopped"
+    : result.budget === 0 ? "shop-budget"
     : result.searched === 0 ? (drafts ? "shop-drafts-none" : "shop-refresh-none")
     : result.failed ? "shop-refresh-partial" : drafts ? "shop-drafts-refreshed" : "shop-refreshed";
   redirect(adminResultPath(code, form, result.stopped ?? undefined));

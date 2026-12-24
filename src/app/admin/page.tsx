@@ -52,6 +52,9 @@ const RESULTS: Record<string, { text: string; failed: boolean }> = {
   "shop-refreshed": { text: "쿠팡에서 상품을 받아 왔어요. 가장 오래전에 받은 추천템부터 10개씩 채워요.", failed: false },
   "shop-refresh-partial": { text: "상품을 받아 왔는데 일부는 실패했어요. 아래 목록에 실패 이유가 보여요.", failed: true },
   "shop-refresh-stopped": { text: "쿠팡이 요청을 거절해서 멈췄어요(호출 한도나 키 문제일 수 있어요). 쿠팡이 보낸 이유:", failed: true },
+  "shop-unavailable": { text: "이 서버에서는 수동 수집을 사용할 수 없어요.", failed: true },
+  "shop-busy": { text: "이미 처리한 요청이거나 다른 수집이 진행 중이에요. 아래 이력을 확인하세요.", failed: false },
+  "shop-budget": { text: "최근 65분의 검색 한도를 모두 사용했어요.", failed: false },
   "shop-refresh-none": { text: "받아 올 추천템이 없어요. 공개된 추천템이 있는지 확인해주세요.", failed: false },
   "shop-no-keys": { text: "쿠팡 키가 서버에 없어요. Vercel 환경 변수 COUPANG_ACCESS_KEY와 COUPANG_SECRET_KEY를 넣고 다시 배포해주세요.", failed: true },
   "shop-refresh-failed": { text: "상품을 받아 오지 못했어요. 잠시 뒤에 다시 해주세요.", failed: true },
@@ -334,11 +337,12 @@ async function StatsTab({ client, period }: { client: Client; period: ReturnType
 
 async function ShopTab({ client, theme }: { client: Client; theme: string | null }) {
   // Hidden picks too: the admin reads shop_items directly (RLS lets admins see every row).
-  const [{ data, error }, items] = await Promise.all([
+  const [{ data, error }, items, runs] = await Promise.all([
     client.from("shop_products").select("item_key, results, pinned_product_id, fetched_at, attempted_at, error"),
     client.from("shop_items").select("*").order("sort"),
+    client.rpc("admin_shop_runs"),
   ]);
-  return <ShopSection theme={theme} items={(items.data ?? []).map(itemFrom).filter((item): item is ShopItem => !!item)} rows={Object.fromEntries((data ?? []).map((row) => [row.item_key, row]))} failed={!!error || !!items.error} />;
+  return <ShopSection runs={runs.data} theme={theme} items={(items.data ?? []).map(itemFrom).filter((item): item is ShopItem => !!item)} rows={Object.fromEntries((data ?? []).map((row) => [row.item_key, row]))} failed={!!error || !!items.error} />;
 }
 
 async function BlogTab({ client }: { client: Client }) {

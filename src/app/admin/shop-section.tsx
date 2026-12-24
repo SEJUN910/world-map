@@ -1,3 +1,4 @@
+import type { Database } from "@/lib/supabase/database.types";
 import { adminImportShopDraftsAction, adminDeleteShopItemAction, adminPinShopProductAction, adminPublishShopItemAction, adminRefreshShopAction, adminSaveShopItemAction } from "./actions";
 import { hiddenShopThemeItems, hiddenShopThemes } from "@/lib/shop-themes";
 import { CATEGORIES, CATEGORY_TEXT, chosenProduct, productFrom, SEASONS, SEASON_TEXT, type ShopItem, type ShopProduct, type StoredRow } from "@/lib/shop";
@@ -63,7 +64,27 @@ function Results({ item, row, theme }: { item: ShopItem; row: Row | undefined; t
   </ul>;
 }
 
-export function ShopSection({ items, rows, failed, theme }: { items: ShopItem[]; rows: Record<string, Row>; failed: boolean; theme: string | null }) {
+type Run = Database["public"]["Functions"]["admin_shop_runs"]["Returns"][number];
+const statuses: Record<string, string> = {
+  running: "진행 중", unknown: "완료 미확인", success: "성공", empty: "검색 결과 없음", partial: "일부 실패",
+  failed: "검색 실패", stopped: "호출 중단", no_target: "대상 없음", budget: "한도 소진", missing_keys: "키 미설정",
+  read_failed: "조회 실패", store_failed: "저장 실패",
+};
+function RunHistory({ runs }: { runs: Run[] | null }) {
+  return <details className="adm-shop__item">
+    <summary>최근 수집 이력 (한국 시간)</summary>
+    {!runs ? <p>이력을 확인할 수 없어요.</p> : !runs.length ? <p>아직 기록된 수집이 없어요.</p> :
+      <ol>{runs.map(run => <li key={run.started_at}>
+        {new Date(run.started_at).toLocaleString("ko-KR", { timeZone: "Asia/Seoul" })} · {run.platform} ·{" "}
+        {run.source === "cron" ? `자동 ${run.slot}번` : run.source === "admin_hidden" ? "비공개 수동" : "공개 수동"} ·{" "}
+        <strong>{statuses[run.status] ?? run.status}</strong>
+        <p className="adm-sub">검색 {run.attempted} · 검색 실패 {run.failed} · 저장 {run.saved}건 (빈 결과 {run.empty_results}) · 상품 {run.products}개</p>
+      </li>)}</ol>}
+  </details>;
+}
+
+export function ShopSection({ items, rows, failed, theme, runs }: { runs: Run[] | null; items: ShopItem[]; rows: Record<string, Row>; failed: boolean; theme: string | null }) {
+  const manual = process.env.NEXT_PUBLIC_CF_WORKER !== "1";
   const themes = hiddenShopThemes(items, theme);
   const drafts = hiddenShopThemeItems(items, theme);
   const hasResults = drafts.filter((item) => !rows[item.id]?.error && chosenProduct(rows[item.id])).length;
@@ -71,16 +92,19 @@ export function ShopSection({ items, rows, failed, theme }: { items: ShopItem[];
   const filled = items.filter((item) => chosenProduct(rows[item.id])).length;
   return <section>
     <h2>룩픽 추천템</h2>
+    <RunHistory runs={runs} />
+    {!manual && <p className="adm-muted">저장된 상품을 조회합니다. 이 서버에서는 수동 수집이 꺼져 있어요.</p>}
     <p className="adm-muted">
       {failed ? "추천템 표를 불러오지 못했어요. DB 변경(202612200003)이 아직 적용되지 않았을 수 있어요."
         : `추천템 ${items.length}개 중 ${filled}개에 쿠팡 상품이 있어요. 매일 새벽 쿠팡 검색 결과를 받아 와요(한 번에 8개씩). 비공개 추천템은 수집과 공개를 따로 해요.`}
     </p>
     {!failed && <>
-      <form action={adminRefreshShopAction} className="adm-shop__refresh">
+      {manual && <form action={adminRefreshShopAction} className="adm-shop__refresh">
+          <input type="hidden" name="shopRequest" value={crypto.randomUUID()} />
         <input type="hidden" name="tab" value="shop" />
         <button type="submit">공개 추천템 갱신 (10개씩)</button>
-        <span className="adm-sub">가장 오래전에 받은 추천템부터 10개씩 받아요. 횟수 제한은 없고, 쿠팡이 거절하면 그 이유가 위에 떠요.</span>
-      </form>
+        <span className="adm-sub">최근 65분간의 자동·수동 검색을 합산해 남은 범위에서 최대 10개를 받아요.</span>
+      </form>}
       <section className="adm-theme-queue" aria-labelledby="draft-theme-title">
         <h3 id="draft-theme-title">비공개 후보 · 테마별 수집</h3>
         <form action="/admin" method="get" className="adm-theme-queue__picker">
@@ -93,13 +117,14 @@ export function ShopSection({ items, rows, failed, theme }: { items: ShopItem[];
           <button type="submit">테마 보기</button>
         </form>
         <p className="adm-sub">{theme ? <strong>#{theme} · </strong> : null}비공개 {drafts.length}개 · 검색 결과 있음 {hasResults}개</p>
-        <form action={adminRefreshShopAction} className="adm-shop__refresh">
+        {manual && <form action={adminRefreshShopAction} className="adm-shop__refresh">
+          <input type="hidden" name="shopRequest" value={crypto.randomUUID()} />
           <input type="hidden" name="tab" value="shop" />
           <input type="hidden" name="queue" value="hidden" />
           <ThemeField theme={theme} />
           <button type="submit" disabled={!drafts.length}>{theme ? "이 테마만 수집 (최대 10개)" : "전체 비공개 후보 수집 (최대 10개)"}</button>
           <span className="adm-sub">선택한 범위에서 오래전에 검색한 후보부터 조회해요. 공개는 따로 골라야 해요.</span>
-        </form>
+        </form>}
       </section>
       <details className="adm-shop__item adm-shop__new">
         <summary><strong>+ 새 추천템 추가</strong></summary>

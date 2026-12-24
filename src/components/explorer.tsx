@@ -1,5 +1,6 @@
 "use client";
-import { useCallback, useEffect, useRef, useState, useTransition } from "react";
+import { decodeMarkers } from "@/lib/map-wire";
+import { useMemo, useCallback, useEffect, useRef, useState, useTransition } from "react";
 import dynamic from "next/dynamic";
 import Link from "next/link";
 import { useRouter, useSearchParams } from "next/navigation";
@@ -11,7 +12,7 @@ import { todayInCountry, type FestivalEvent } from "@/lib/events";
 import { mapWeatherDay } from "@/lib/weather";
 import { DEFAULT_SORT, discoveryDateRange, discoveryParams, emptyDiscoveryFilters, normalizeView, validDate, viewParams, type DateChoice, type DiscoveryFilters, type EventSort, type ExplorerView, type MapBounds } from "@/lib/discovery-filters";
 import { EventListItem } from "./event-list-item";
-import { EventMap, type EventMapPoint, type MapFocusTarget } from "./event-map";
+import { EventMap, type MapFocusTarget } from "./event-map";
 import { MinimalMasthead } from "./minimal-masthead";
 import { LinkedEventDialog } from "./event-poster-dialog";
 import { TrafficCounter } from "./traffic-counter";
@@ -41,8 +42,8 @@ import { APPROXIMATE_METERS, NO_DISTANCE_METERS, countryAt, formatDistance, hand
 const MobileEventSheet = dynamic(() => import("./mobile-event-sheet").then(module => module.MobileEventSheet), { ssr: false });
 const PosterSwipe = dynamic(() => import("./poster-swipe").then(module => module.PosterSwipe), { ssr: false });
 
-export function Explorer({ country = "kr", events, mapPoints, total, regions, initialRegion = "", initialQuery = "", page = 1, initialEvent = null, filters = emptyDiscoveryFilters, initialView = "map", sort = DEFAULT_SORT, tagChips = [], featured = [], zeroResult = null, chipCounts = null, quickCounts = null, seasons = [], weekendShort = null, areaSummary = null, nowPicks = [], hot = [], recentComments = [], majors = [], districts = [], initialDistrict = "", relatedGuide }: {
-  country?: CountryCode; events: FestivalEvent[]; mapPoints: EventMapPoint[]; total: number;
+export function Explorer({ country = "kr", events, mapPoints: encodedMarkers, total, regions, initialRegion = "", initialQuery = "", page = 1, initialEvent = null, filters = emptyDiscoveryFilters, initialView = "map", sort = DEFAULT_SORT, tagChips = [], featured = [], zeroResult = null, chipCounts = null, quickCounts = null, seasons = [], weekendShort = null, areaSummary = null, nowPicks = [], hot = [], recentComments = [], majors = [], districts = [], initialDistrict = "", relatedGuide }: {
+  country?: CountryCode; events: FestivalEvent[]; mapPoints: string; total: number;
   regions: { code: string; name: string }[]; initialRegion?: string; initialQuery?: string; page?: number;
   initialEvent?: FestivalEvent | null; filters?: DiscoveryFilters; initialView?: ExplorerView; sort?: EventSort; tagChips?: EventTag[]; featured?: FestivalEvent[];
   zeroResult?: ZeroResult | null;
@@ -66,6 +67,7 @@ export function Explorer({ country = "kr", events, mapPoints, total, regions, in
   const isMobile = useMobileAtlas();
   const root = useRef<HTMLDivElement>(null);
   const createOpener = useRef<HTMLSpanElement>(null);
+  const mapPoints = useMemo(() => decodeMarkers(encodedMarkers), [encodedMarkers]);
   const latestPoints = useRef(mapPoints); latestPoints.current = mapPoints;
   const [query, setQuery] = useState(initialQuery);
   const [catalogOpen, setCatalogOpen] = useState(true);

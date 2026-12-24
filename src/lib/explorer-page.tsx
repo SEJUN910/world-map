@@ -1,3 +1,4 @@
+import { encodeMarkers } from "./map-wire";
 import { ShopGuideLink } from "@/components/shop-guide-link";
 import "server-only";
 import { cache } from "react";
@@ -28,7 +29,7 @@ const load = cache(async (country: CountryCode, region: string, district: string
   if (eventId) {
     const event = await getPublicEvent(eventId);
     if (!event || event.countryCode !== country) notFound();
-    return { result: { events: [event], total: 1 }, regions: [], districts: [] as { name: string; count: number }[], mapPoints: [event], initialEvent: event, tagChips: [] as EventTag[], featured: [] as FestivalEvent[], zeroResult: null as ZeroResult | null, chipCounts: null as ChipCounts | null, quickCounts: null as QuickCounts | null, weekendShort: null as number | null, nowPicks: [] as { event: FestivalEvent; pick: NowPick }[], hot: [] as HotEvent[], recentComments: [] as RecentComment[], majors: [] as FestivalEvent[], areaSummary: null as AreaSummaryData | null };
+    return { result: { events: [event], total: 1 }, regions: [], districts: [] as { name: string; count: number }[], mapPoints: encodeMarkers([event]), initialEvent: event, tagChips: [] as EventTag[], featured: [] as FestivalEvent[], zeroResult: null as ZeroResult | null, chipCounts: null as ChipCounts | null, quickCounts: null as QuickCounts | null, weekendShort: null as number | null, nowPicks: [] as { event: FestivalEvent; pick: NowPick }[], hot: [] as HotEvent[], recentComments: [] as RecentComment[], majors: [] as FestivalEvent[], areaSummary: null as AreaSummaryData | null };
   }
   // Tag chips count the category's events under every filter except the tag
   // itself, so choosing one tag keeps the others. Without a tag that is the
@@ -58,7 +59,7 @@ const load = cache(async (country: CountryCode, region: string, district: string
   ]);
   if (page > 1 && !result.events.length) notFound();
   const tagChips = tagged ? selectVisibleTags(countTags(tagged), tagged.length, filters.tag) : [];
-  const mapPoints = points.map(({ tags: _tags, startDate: _start, endDate: _end, ...point }) => point);
+  const mapPoints = encodeMarkers(points);
   // "This weekend": how many of the matches are short events (3 days or less), not months-long runs.
   const weekendShort = filters.when === "weekend" ? points.filter((point) => isShortEvent(point.startDate, point.endDate)).length : null;
   const featured = (weekend?.events || []).filter((event) => event.poster).slice(0, 10);
@@ -72,7 +73,7 @@ const load = cache(async (country: CountryCode, region: string, district: string
 // The plain first page of a country (no place, search, filter or sort) is what most visitors and
 // crawlers open, and it runs the most queries. It is shared by everyone for 5 minutes, so those
 // queries and their processing run about once per 5 minutes per country instead of per visit.
-const loadPlain = unstable_cache((country: CountryCode, filterKey: string) => load(country, "", "", "", 1, "", filterKey, DEFAULT_SORT), ["explorer-plain-v1"], { revalidate: 300 });
+const loadPlain = cache(unstable_cache((country: CountryCode, filterKey: string) => load(country, "", "", "", 1, "", filterKey, DEFAULT_SORT), ["explorer-plain-v2"], { revalidate: 300 }));
 /** Groups of the chosen area and the events of their previews; null when there is nothing to group or loading fails. */
 export type AreaSummaryData = { groups: AreaGroup[]; events: FestivalEvent[] };
 async function areaSummaryFor(points: Parameters<typeof buildAreaSummary>[0], country: CountryCode): Promise<AreaSummaryData | null> {
