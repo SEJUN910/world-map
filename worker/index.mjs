@@ -1,6 +1,9 @@
 import app from "vinext/server/fetch-handler";
 import { cronPath } from "./schedules.mjs";
 import { productionRequest } from "./ingress.mjs";
+import { landingRenderer, landingUrl } from "./public-pages.mjs";
+
+const renderLanding = landingRenderer();
 
 const phase = import.meta.env.MODE.startsWith("cf-") ? import.meta.env.MODE.slice(3) : "preview";
 const target = phase === "preview" ? "preview" : "production";
@@ -13,6 +16,8 @@ export default {
       return new Response(null, { status: 503 });
     }
     const preview = target === "preview";
+    // Check the original headers before preview/production remove credentials.
+    const guestPage = landingUrl(request, preview);
     const path = new URL(request.url).pathname;
     if (preview) {
       const headers = { "X-Robots-Tag": "noindex, nofollow", "Cache-Control": "no-store" };
@@ -49,7 +54,9 @@ export default {
       }
       return result;
     }
-    const result = await app.fetch(request, env, ctx);
+    const result = guestPage
+      ? await renderLanding(guestPage, clean => app.fetch(clean, env, ctx), work => ctx.waitUntil(work))
+      : await app.fetch(request, env, ctx);
     if (!preview) return result;
     const response = new Response(result.body, result);
     response.headers.set("X-Robots-Tag", "noindex, nofollow");

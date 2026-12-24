@@ -1,20 +1,6 @@
-// Execute only synthetic builds under an intercepted Miniflare transport.
-import { Miniflare, Response, convertV4MiniflareOptions, Log, LogLevel } from "miniflare";
-import { readFileSync, readdirSync } from "node:fs";
-import { fileURLToPath } from "node:url";
-import { join } from "node:path";
 import assert from "node:assert/strict";
-const project = new URL("../", import.meta.url);
-const root = fileURLToPath(new URL("dist-offline/server/", project));
-const config = JSON.parse(readFileSync(join(root, "wrangler.json"), "utf8"));
-assert.equal(config.name, "lukemap-offline");
-const names = readdirSync(root, { recursive: true }).filter(n => /\.(js|wasm)$/.test(n));
-const modules = ["index.js", ...names.filter(n => n !== "index.js")].map(name => ({
-  path: name.replaceAll("\\", "/"), type: name.endsWith(".js") ? "ESModule" : "CompiledWasm",
-  contents: readFileSync(join(root, name))
-}));
-const ref = modules.map(m => m.type === "ESModule" && m.contents.toString().match(/https:\/\/([a-z0-9]+)\.supabase\.co/)?.[1]).find(Boolean);
-assert.ok(ref === "offlinefixture000001");
+import { Response } from "miniflare";
+import { fixtureWorker, ref } from "./fixture-worker.mjs";
 const admin = "00000000-0000-4000-8000-000000000001";
 const origin = "https://lukearound.com";
 const image = "https://file.notion.so/local-test-only";
@@ -67,13 +53,7 @@ async function mock(req) {
   pending.push("unexpected request");
   return new Response(null, { status: 502 });
 }
-const options = convertV4MiniflareOptions({
-  name: "local-luke", modules, bindings: { ...config.vars, ...opts },
-  compatibilityDate: config.compatibility_date, compatibilityFlags: config.compatibility_flags,
-  outboundService: mock, host: "127.0.0.1", port: 0, cf: false, log: new Log(LogLevel.NONE),
-});
-assert.equal(options.workers[0].dev.outboundService?.type, "fetcher");
-const mf = new Miniflare(options);
+const mf = fixtureWorker(opts, mock);
 let failures = 0, checks = 0;
 function test(label, value) {
   checks++;
@@ -113,6 +93,15 @@ try {
   test("address search", geo.status === 200 && counts.has("geo") && geo.body.includes("MapFixture"));
   const history = await local("/korea");
   test("map page", history.status === 200 && !history.body.includes('__next_error__') && counts.has("events"));
+  for (const path of ["/france", "/korea", "/church/history"]) {
+    const initial = await local(path);
+    const repeat = await local(path);
+    const filtered = await local(path + "?lang=en");
+    test("anonymous snapshot and locale bypass " + path,
+      repeat.headers.get("x-lukemap-cache") === "HIT" && repeat.body === initial.body &&
+      !repeat.headers.has("set-cookie") && !filtered.headers.has("x-lukemap-cache") &&
+      filtered.body.includes('<html lang="en"'));
+  }
   const view = await local("/community/shop?tab=all");
   test("public shop with fixture product", view.status === 200 && view.body.includes(product) && view.body.includes("https://link.coupang.com/a/local-only"));
   const post = await local("/api/analytics", { method: "POST", headers: { "content-type": "application/json", origin, "user-agent": "Mozilla/5.0" },
@@ -132,7 +121,7 @@ try {
     const member = await local("/church/history", { headers: { cookie } });
     const guest = await local("/church/history");
     test("shared timeline data never reuses a signed-in page for a guest",
-      member.body.includes(admin) && !guest.body.includes(admin) &&
+      !member.headers.has("x-lukemap-cache") && member.body.includes(admin) && !guest.body.includes(admin) &&
       timeline(guest) === timeline(seo) && /no-store/i.test(member.headers.get("cache-control") ?? ""));
     const flags = login.headers.getSetCookie().filter(v => v.startsWith(cookieName + "=")).map(v => v.split(";").slice(1).map(a => a.trim().split("=")[0].toLowerCase()));
     test("session cookie Secure flag", flags.length > 0 && flags.every(f => f.includes("secure")));
@@ -162,5 +151,5 @@ finally {
   await mf.dispose();
 }
 console.log("Total", checks, "passed", checks - failures, "failed", failures);
-if (failures || checks < 24)
+if (failures || checks < 27)
   process.exitCode = 1;

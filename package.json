@@ -19,6 +19,7 @@
     "check:cf:prod": "node scripts/check-worker.mjs production && wrangler deploy --dry-run --config dist-production/server/wrangler.json",
     "build:cf:web": "node scripts/build-worker.mjs web",
     "build:cf:live": "node scripts/build-worker.mjs live",
+    "test:cf:private": "node scripts/private-auth.mjs",
     "test:cf:offline": "node scripts/build-worker.mjs offline",
     "start:vinext": "wrangler dev --config dist/server/wrangler.json",
     "deploy:vinext": "node scripts/check-worker.mjs preview && wrangler deploy --config dist/server/wrangler.json"

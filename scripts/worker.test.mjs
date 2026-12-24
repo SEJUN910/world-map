@@ -4,6 +4,57 @@ import { readFile } from "node:fs/promises";
 import { schedules, cronPath } from "../worker/schedules.mjs";
 import { productionRequest } from "../worker/ingress.mjs";
 import { verifyWorker, workerFiles } from "./worker-config.mjs";
+import { landingRenderer, landingUrl } from "../worker/public-pages.mjs";
+
+test("only exact anonymous document requests can reuse a public rendering", () => {
+  const origin = "https://lukearound.com";
+  const url = origin + "/france";
+  assert.equal(landingUrl(new Request(url), false), url);
+  assert.equal(landingUrl(new Request(url), true), undefined);
+  for (const path of ["/", "/france?lang=en", "/france?", "/france/", "/korea?event=a",
+    "/community/shop", "/auth/callback", "/admin", "/api/cron/shop/1", "/church/history?page=2"]) {
+    assert.equal(landingUrl(new Request(origin + path), false), undefined);
+  }
+  for (const name of ["cookie", "authorization", "rsc", "next-router-state-tree", "next-url",
+    "x-festiva-locale", "x-vinext-rsc-render-mode", "range", "if-none-match", "purpose"]) {
+    assert.equal(landingUrl(new Request(url, { headers: { [name]: "x" } }), false), undefined);
+  }
+  for (const init of [{method:"POST"}, {method:"HEAD"}, {headers:{accept:"text/x-component"}},
+    {headers:{"cache-control":"no-cache"}}, {headers:{"sec-fetch-dest":"iframe"}}]) {
+    assert.equal(landingUrl(new Request(url, init), false), undefined);
+  }
+});
+
+test("public renderer only holds completed guest HTML and expires after 45 seconds", async t => {
+  t.mock.timers.enable({ apis: ["Date"], now: 1_000_000 });
+  const url = "https://lukearound.com/france";
+  const html = '<html lang="ko"><main id="main">\\"initialAccount\\":null,\\"initialIds\\":[]</main></html>';
+  const headers = { "content-type": "text/html", "content-security-policy": "default-src 'self'" };
+  const pending = [];
+  const render = landingRenderer();
+  const get = async (body, init) => {
+    const result = await render(url, req => {
+      assert.deepEqual([...req.headers.keys()], ["accept"]);
+      return new Response(body, {headers, ...init});
+    }, p => pending.push(p));
+    await result.text();
+    await Promise.all(pending);
+    return result;
+  };
+  for (const [body, init] of [
+    [html, {status:500}], [html, {headers:{...headers,"set-cookie":"fixture=1"}}],
+    [html.replace("null", "{}")], [html.replace("[]", "[1]")], [html.replace("</html>", "")],
+    [html.replace("<main", '<main nonce="fixture"')], [html.replace("<main", "<main data-dgst=1")],
+    [html.replace('lang="ko"', 'lang="en"')], ["x".repeat(1024 * 1024) + html],
+  ]) assert.notEqual((await get(body, init)).headers.get("x-lukemap-cache"), "HIT");
+  assert.equal((await get(html)).headers.get("x-lukemap-cache"), "MISS");
+  const cached = await get("unused");
+  assert.equal(cached.headers.get("x-lukemap-cache"), "HIT");
+  assert.match(cached.headers.get("cache-control"), /no-store/);
+  assert.equal(cached.headers.get("content-security-policy"), headers["content-security-policy"]);
+  t.mock.timers.tick(45_000);
+  assert.equal((await get(html)).headers.get("x-lukemap-cache"), "MISS");
+});
 
 const read = path => readFile(new URL("../" + path, import.meta.url), "utf8");
 test("four Cloudflare schedules dispatch exactly the nine Vercel routes in UTC", async () => {
