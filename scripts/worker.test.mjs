@@ -3,6 +3,7 @@ import assert from "node:assert/strict";
 import { readFile } from "node:fs/promises";
 import { schedules, cronPath } from "../worker/schedules.mjs";
 import { productionRequest } from "../worker/ingress.mjs";
+import { verifyWorker, workerFiles } from "./worker-config.mjs";
 
 const read = path => readFile(new URL("../" + path, import.meta.url), "utf8");
 test("four Cloudflare schedules dispatch exactly the nine Vercel routes in UTC", async () => {
@@ -20,6 +21,34 @@ test("four Cloudflare schedules dispatch exactly the nine Vercel routes in UTC",
   assert.equal(Object.keys(schedules).length, 4);
   assert.deepEqual(minutes.sort(byPath), crons.sort(byPath));
   assert.throws(() => cronPath("unknown", 0));
+  for (const cron of Object.keys(schedules)) {
+    assert.throws(() => cronPath(cron, undefined));
+    assert.throws(() => cronPath(cron, Date.UTC(2026, 11, 23, 15, 45)));
+    assert.throws(() => cronPath(cron, Date.UTC(2026, 11, 23, 6, Number(cron.split(" ")[0]))));
+  }
+});
+
+test("only the matching deployment phase can pass the config check", async () => {
+  assert.throws(() => workerFiles("unexpected"));
+  const phases = ["preview", "production", "web", "live"];
+  for (const phase of phases) {
+    const { source } = workerFiles(phase);
+    const config = JSON.parse(await read(source));
+    verifyWorker(phase, config);
+    for (const other of phases.filter(other => other !== phase)) {
+      assert.throws(() => verifyWorker(other, config));
+    }
+    const invalid = [
+      { workers_dev: !config.workers_dev }, { preview_urls: true },
+      { route: "lukearound.com/*" }, { routes: [{ pattern: "www.lukearound.com", custom_domain: true }] },
+      { triggers: { crons: ["* * * * *"] } },
+      { vars: { ...config.vars, GOOGLE_SITE_VERIFICATION: "example" } },
+      { vars: { ...config.vars, CRON_OWNER: "invalid" } },
+      { assets: { ...config.assets, directory: "dist-offline/client" } },
+    ];
+    if (phase !== "preview") invalid.push({ keep_vars: false });
+    for (const override of invalid) assert.throws(() => verifyWorker(phase, { ...config, ...override }));
+  }
 });
 
 test("staging has no production routes, triggers or secrets", async () => {

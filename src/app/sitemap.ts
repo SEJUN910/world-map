@@ -25,9 +25,10 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     return updated ? { ...sitemapEntry(path), lastModified: updated } : sitemapEntry(path);
   });
   // 룩픽 블로그: the list once there is a post, and every post.
-  const posts = await blogPosts().catch(() => []);
+  // Avoid caching an incomplete sitemap during a shop or blog outage.
+  const posts = await blogPosts();
   if (posts.length) entries.push(sitemapEntry("/community/blog"), ...posts.map((post) => ({ url: sitemapEntry(postPath(post)).url, lastModified: post.editedAt })) /* Korean only: no language alternates */);
-  const [items, rows] = await Promise.all([shopItems().catch(() => []), shopRows().catch(() => ({}))]);
+  const [items, rows] = await Promise.all([shopItems(), shopRows()]);
   for (const guide of SHOP_GUIDES) {
     entries.push({ url: sitemapEntry(guidePath(guide.slug)).url });
     for (const section of guide.sections) {

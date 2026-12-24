@@ -6,6 +6,9 @@ node_modules/
 out/
 dist/
 dist-production/
+dist-web/
+dist-live/
+dist-offline/
 *.tsbuildinfo
 .env*
 !.env.example

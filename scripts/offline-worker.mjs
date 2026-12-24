@@ -1,0 +1,141 @@
+// Execute only synthetic builds under an intercepted Miniflare transport.
+import { Miniflare, Response, convertV4MiniflareOptions, Log, LogLevel } from "miniflare";
+import { readFileSync, readdirSync } from "node:fs";
+import { fileURLToPath } from "node:url";
+import { join } from "node:path";
+import assert from "node:assert/strict";
+const project = new URL("../", import.meta.url);
+const root = fileURLToPath(new URL("dist-offline/server/", project));
+const config = JSON.parse(readFileSync(join(root, "wrangler.json"), "utf8"));
+assert.equal(config.name, "lukemap-offline");
+const names = readdirSync(root, { recursive: true }).filter(n => /\.(js|wasm)$/.test(n));
+const modules = ["index.js", ...names.filter(n => n !== "index.js")].map(name => ({
+  path: name.replaceAll("\\", "/"), type: name.endsWith(".js") ? "ESModule" : "CompiledWasm",
+  contents: readFileSync(join(root, name))
+}));
+const ref = modules.map(m => m.type === "ESModule" && m.contents.toString().match(/https:\/\/([a-z0-9]+)\.supabase\.co/)?.[1]).find(Boolean);
+assert.ok(ref === "offlinefixture000001");
+const admin = "00000000-0000-4000-8000-000000000001";
+const origin = "https://lukearound.com";
+const image = "https://file.notion.so/local-test-only";
+const blog = "a".repeat(32);
+const product = "OfflineFixtureProduct";
+const shop = "OfflineFixtureItem";
+// All identifiers, credentials and service responses below are fictional.
+const opts = {
+  ADMIN_USER_ID: admin, ANALYTICS_WRITE_KEY: "local-placeholder-analytics",
+  NOTION_TOKEN: "local-placeholder-notion", NOTION_BLOG_DATABASE_ID: blog,
+  GEOAPIFY_API_KEY: "local-placeholder-geocode", GOOGLE_SITE_VERIFICATION: "offline-google", NAVER_SITE_VERIFICATION: "offline-naver"
+};
+const user = { id: admin, app_metadata: { provider: "google", role: "admin" }, user_metadata: { full_name: "Fixture" }, is_anonymous: false };
+const counts = new Map();
+const pending = [];
+const json = data => new Response(JSON.stringify(data), { headers: { "content-type": "application/json" } });
+// No network fallback. Miniflare directs every subrequest to this handler.
+async function mock(req) {
+  const url = new URL(req.url);
+  const path = url.pathname;
+  const kind = path.startsWith("/rest/v1/") ? path.split("/")[3] : url.host === "api.notion.com" ? "notion" : url.host === "api.geoapify.com" ? "geo" : path;
+  counts.set(kind, (counts.get(kind) || 0) + 1);
+  if (url.hostname === ref + ".supabase.co") {
+    if (path === "/auth/v1/user")
+      return json(user);
+    if (path === "/auth/v1/token")
+      return json({ access_token: "local-fixture", refresh_token: "local-refresh", token_type: "bearer", expires_in: 3600, user });
+    if (req.method === "HEAD")
+      return new Response(null, { headers: { "content-range": "*/0" } });
+    if (path === "/rest/v1/rpc/record_analytics_v2") {
+      const payload = await req.json();
+      const valid = payload.p_key === opts.ANALYTICS_WRITE_KEY && payload.p_path === "/community";
+      if (valid)
+        counts.set("correctAnalytics", 1);
+      return valid ? json(true) : new Response(null, { status: 403 });
+    }
+    if (path === "/rest/v1/shop_items")
+      return json([{ id: "local-item", category: "book", status: "published", name: shop, note: "local", keyword: "test", tags: [], sort: 1 }]);
+    if (path === "/rest/v1/shop_products")
+      return json([{ item_key: "local-item", results: [{ id: "123", name: product, price: 15000, url: "https://link.coupang.com/a/local-only" }], pinned_product_id: null, fetched_at: "2026-12-22T00:00:00Z" }]);
+    if (path === "/rest/v1/blog_posts")
+      return json([{ notion_id: blog }]);
+    if (path.startsWith("/rest/v1/"))
+      return json([]);
+  }
+  if (url.host === "api.notion.com")
+    return json({ properties: {}, cover: { type: "file", file: { url: image } } });
+  if (url.host === "api.geoapify.com")
+    return json({ results: [{ lat: 37.55, lon: 126.98, country_code: "kr", formatted: "MapFixture" }] });
+  pending.push("unexpected request");
+  return new Response(null, { status: 502 });
+}
+const options = convertV4MiniflareOptions({
+  name: "local-luke", modules, bindings: { ...config.vars, ...opts },
+  compatibilityDate: config.compatibility_date, compatibilityFlags: config.compatibility_flags,
+  outboundService: mock, host: "127.0.0.1", port: 0, cf: false, log: new Log(LogLevel.NONE),
+});
+assert.equal(options.workers[0].dev.outboundService?.type, "fetcher");
+const mf = new Miniflare(options);
+let failures = 0, checks = 0;
+function test(label, value) {
+  checks++;
+  console.log(value ? "OK" : "FAIL", label);
+  if (!value) failures++;
+}
+async function local(path, init = {}) {
+  const r = await mf.dispatchFetch(new URL(path, origin).href, { redirect: "manual", ...init });
+  const body = await r.text();
+  return { status: r.status, body, location: r.headers.get("location"), headers: r.headers };
+}
+try {
+  const seo = await local("/church/history");
+  test("SEO tags", seo.status === 200 && ["google-site-verification", "offline-google", "naver-site-verification", "offline-naver"].every(v => seo.body.includes(v)));
+  test("server placeholders absent from public HTML", ![opts.NOTION_TOKEN, opts.ANALYTICS_WRITE_KEY, opts.GEOAPIFY_API_KEY].some(v => seo.body.includes(v)));
+  const map = await local("/api/map-config");
+  test("map config", map.status === 200 && !!JSON.parse(map.body).tiles);
+  const geo = await local("/api/geocode", { method: "POST", headers: { "content-type": "application/json", origin }, body: JSON.stringify({ text: "Seoul", country: "kr" }) });
+  test("address search", geo.status === 200 && counts.has("geo") && geo.body.includes("MapFixture"));
+  const history = await local("/korea");
+  test("map page", history.status === 200 && !history.body.includes('__next_error__') && counts.has("events"));
+  const view = await local("/community/shop?tab=all");
+  test("public shop with fixture product", view.status === 200 && view.body.includes(product) && view.body.includes("https://link.coupang.com/a/local-only"));
+  const post = await local("/api/analytics", { method: "POST", headers: { "content-type": "application/json", origin, "user-agent": "Mozilla/5.0" },
+    body: JSON.stringify({ id: "11111111-1111-4111-8111-111111111111", kind: "page_view", path: "/community", country: null, referrer: "", eventId: null, locale: "ko" }) });
+  test("mock shop analytics RPC", post.status === 204 && counts.has("correctAnalytics"));
+  const photo = await local("/images/blog/c" + blog);
+  test("published Notion cover redirect", photo.status === 302 && photo.location === image && counts.has("notion"));
+  test("anonymous admin denied", (await local("/admin")).status === 404);
+  test("external cron denied", (await local("/api/cron/shop/5")).status === 404);
+  const cancel = await local("/auth/callback?error=cancelled");
+  test("cancelled login", cancel.location === origin + "/auth/error?reason=cancelled");
+  const cookieName = "sb-" + ref + "-auth-token";
+  const login = await local("/auth/callback?code=offline&next=%2Fkorea", { headers: { cookie: cookieName + "-code-verifier=base64-" + Buffer.from(JSON.stringify("fixture".repeat(9))).toString("base64url") } });
+  const cookie = login.headers.getSetCookie().map(t => t.split(";")[0]).filter(t => t.startsWith(cookieName + "=")).join("; ");
+  test("mock OAuth session and return path", login.location === origin + "/korea" && !!cookie);
+  if (cookie) {
+    const flags = login.headers.getSetCookie().filter(v => v.startsWith(cookieName + "=")).map(v => v.split(";").slice(1).map(a => a.trim().split("=")[0].toLowerCase()));
+    test("session cookie Secure flag", flags.length > 0 && flags.every(f => f.includes("secure")));
+    test("session scope", login.headers.getSetCookie().filter(v => v.startsWith(cookieName)).every(v => /; Secure/i.test(v) && /; Path=\/(?:;|$)/i.test(v) && /; SameSite=Lax/i.test(v) && !/; Domain=/i.test(v)));
+    const before = counts.get("/auth/v1/token");
+    const expired = { access_token: "fixture", refresh_token: "old", expires_at: 1, expires_in: 1, user };
+    const renewed = await local("/korea", { headers: {
+        cookie: cookieName + "=base64-" + Buffer.from(JSON.stringify(expired)).toString("base64url"),
+      } });
+    test("expired session refreshed securely by proxy", renewed.status === 200 &&
+      counts.get("/auth/v1/token") > before && renewed.headers.getSetCookie().some(line => line.startsWith(cookieName + "=") && /; Secure/i.test(line) && /; SameSite=Lax/i.test(line)));
+    const panel = () => local("/admin?tab=shop", { headers: { cookie } });
+    user.app_metadata.role = "member";
+    test("correct ID without role denied", (await panel()).status === 404);
+    user.app_metadata.role = "admin";
+    user.id = "00000000-0000-4000-8000-000000000002";
+    test("incorrect ID with role denied", (await panel()).status === 404);
+    user.id = admin;
+    const allowed = await panel();
+    test("authorized admin", allowed.status === 200 && allowed.body.includes("adm-"));
+  }
+  test("no unexpected destinations", pending.length === 0);
+}
+finally {
+  await mf.dispose();
+}
+console.log("Total", checks, "passed", checks - failures, "failed", failures);
+if (failures || checks < 19)
+  process.exitCode = 1;

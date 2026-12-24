@@ -4,7 +4,12 @@ import vinext from "vinext";
 import { cloudflare } from "@cloudflare/vite-plugin";
 
 export default defineConfig(({ mode }) => {
-  const productionWorker = mode === "cf-production";
+  const phase = mode.startsWith("cf-") ? mode.slice(3) : "preview";
+  if (!["preview", "production", "web", "live", "offline"].includes(phase)) {
+    throw new Error("Unknown Worker build phase");
+  }
+  const productionWorker = phase !== "preview";
+  const offline = phase === "offline";
   const env = loadEnv(mode, process.cwd(), "NEXT_PUBLIC_");
   for (const name of ["NEXT_PUBLIC_SUPABASE_URL", "NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY", "NEXT_PUBLIC_SITE_URL"]) {
     if (!env[name]) throw new Error("Worker build requires " + name);
@@ -12,11 +17,16 @@ export default defineConfig(({ mode }) => {
   if (productionWorker && env.NEXT_PUBLIC_SITE_URL !== "https://lukearound.com") {
     throw new Error("Production Worker requires the canonical LukeMap URL");
   }
+  const fixtureUrl = env.NEXT_PUBLIC_SUPABASE_URL === "https://offlinefixture000001.supabase.co";
+  const fixtureKey = env.NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY === "sb_publishable_offlinefixture0000000000000000";
+  if (fixtureUrl !== offline || fixtureKey !== offline) {
+    throw new Error("Offline builds require isolated fixtures. Never use them for deployment.");
+  }
   return {
     // The existing CSP permits same-origin fonts. Keep small font subsets
     // in static files as well, so the browser never needs data: for fonts.
     build: {
-      outDir: productionWorker ? "dist-production" : "dist",
+      outDir: productionWorker ? "dist-" + phase : "dist",
       assetsInlineLimit: (file) => /\.woff2?$/i.test(file) ? false : undefined,
     },
     resolve: { alias: { sharp: fileURLToPath(new URL("./worker/no-sharp.mjs", import.meta.url)) } },
@@ -27,7 +37,8 @@ export default defineConfig(({ mode }) => {
     plugins: [
       vinext(),
       cloudflare({
-        configPath: productionWorker ? "wrangler.production.jsonc" : "wrangler.jsonc",
+        configPath: productionWorker ? `wrangler.${offline ? "production" : phase}.jsonc` : "wrangler.jsonc",
+        ...(offline && { config: { name: "lukemap-offline", vars: { LUKEMAP_PHASE: "offline" } } }),
         viteEnvironment: {
           name: "rsc",
           childEnvironments: ["ssr"],

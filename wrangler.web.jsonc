@@ -1,0 +1,32 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "lukemap-production",
+  "compatibility_date": "2026-12-23",
+  "main": "./worker/index.mjs",
+  "compatibility_flags": ["nodejs_compat"],
+  "workers_dev": false,
+  "preview_urls": false,
+  "routes": [{ "pattern": "lukearound.com", "custom_domain": true }],
+  "triggers": { "crons": [] },
+  "keep_vars": true,
+  "vars": {
+    "LUKEMAP_STAGE": "production",
+    "LUKEMAP_PHASE": "web",
+    "NEXT_PUBLIC_SITE_URL": "https://lukearound.com",
+    "CRON_OWNER": "vercel",
+    "GOOGLE_AUTH_ENABLED": "true"
+  },
+  "observability": { "enabled": true, "head_sampling_rate": 0.1 },
+  "assets": {
+    "directory": "dist-web/client",
+    "html_handling": "none",
+    "not_found_handling": "none",
+    "binding": "ASSETS",
+    "run_worker_first": [
+      "/*",
+      "!/assets/*",
+      "!/_next/static/*",
+      "!/*/_next/static/*"
+    ]
+  }
+}

@@ -4,12 +4,17 @@
 
 ## 도메인이 연결되지 않은 운영 후보
 
-2026-12-24에 코드 커밋 `22fa822`에서 `lukemap-production` 버전 `082144c3-20b9-4f32-9e60-dd20329b0949`를 배포했다. 버전 태그는 `git-22fa822`다. 시험 Worker는 이전 배포 `f8891870`을 유지한다. 두 설정을 구분한다.
+2026-12-24 Aside 점검 기준으로 `lukemap-production` 최초 버전은 `082144c3`(git-22fa822), 변수 등록 후 활성 버전은 `58d2719a`다. 이 문서와 함께 수정한 쿠키·캐시·단계 설정은 아직 로컬에 있다. [실전환 준비 요청서](Aside-LukeMap-Cutover-Ready.md)에서 남은 조건을 확인한다.
 
 | 대상 | 설정 | 결과 폴더 | 외부 연결 |
 | --- | --- | --- | --- |
 | lukemap-stage | wrangler.jsonc | dist | 공개 읽기 전용 workers.dev |
 | lukemap-production | wrangler.production.jsonc | dist-production | workers.dev, preview URL, routes, cron 모두 비활성 |
+| 웹 전환 예정 | wrangler.web.jsonc | dist-web | 루트 Custom Domain 1개, 예약 0개 |
+| 예약 인계 예정 | wrangler.live.jsonc | dist-live | 루트 유지, 예약 4개 |
+| 로컬 모의 시험 | 후보 설정에 오프라인 전용 이름·단계 적용 | dist-offline | 외부 요청 모의 처리, 배포 금지 |
+
+Node 24에서 비밀 파일 없는 독립 작업 폴더를 사용한다. `npm run test:cf:offline`은 가상 공개 변수로 빌드하고 Miniflare에서 인증·지도·쇼핑·블로그·검색·통계를 검사한다. `npm test`는 세션 분할·삭제 및 잘못된 배포 설정에 대한 회귀 검사도 포함한다.
 
 운영 후보 빌드에는 아래 공개 변수 세 개만 사용한다. Vite는 cf-production 모드로 실행한다. 일반적인 wrangler deploy는 직전 빌드의 자동 설정을 선택할 수 있으므로 아래 검사와 대상별 명령을 사용한다.
 
@@ -23,7 +28,9 @@ npm test
 
 로컬 검사는 인증 취소, 잘못된 콜백, 익명 관리자 차단, 크론 차단, 대표 주소, 검색 정책을 확인한다. 실제 로그인 성공이나 원격 DB 쓰기를 검사하지 않는다.
 
-재배포 명령은 `npm run deploy:cf:prod -- --tag git-<커밋>`이다. 이 명령은 도메인을 붙이기 전 후보용이다. 현재 설정은 routes와 crons가 비어 있고 CRON_OWNER가 vercel이다. **웹 전환 이후에 이 설정으로 재배포하면 안 된다.** 전환할 때 별도 운영 설정에 연결 상태를 반영하고 검사 스크립트의 기대값을 갱신한다.
+웹 전환용 빌드는 `npm run build:cf:web`, 예약 인계용 빌드는 `npm run build:cf:live`다. 세 빌드는 입력 설정 및 생성된 wrangler.json을 검사하고 기존 Wrangler 자동 대상 파일을 복원한다. 기존 후보 배포 명령 `deploy:cf:prod`는 제거했다. 일반 `wrangler deploy`나 설정 파일을 직접 지정한 수동 실행은 저장소의 검사 단계를 우회할 수 있다. 로컬 검사는 원격 연결 상태까지 판단하지 못한다.
+
+승인 후에도 배포 직전 실제 도메인·예약·버전과 승인된 단계가 일치하는지 확인하고, 해당 빌드 폴더의 server/wrangler.json만 사용한다. [keep_vars](https://developers.cloudflare.com/workers/wrangler/configuration/)로 대시보드의 추가 Text 변수를 보존한다. 같은 키를 설정에 정의하면 설정값이 적용된다. 라우트와 예약은 각 단계에 명시한다. 새 빌드에는 코드가 관리하는 LUKEMAP_PHASE가 추가되며 기존 버전의 대시보드에 직접 입력하지 않는다. 초기 후보에는 production, 웹은 web, 인계 후에는 live가 들어간다. 잘못된 단계 또는 실행 주체로 요청하면 503으로 중단한다.
 
 ## 운영 설정 인계
 
@@ -72,6 +79,6 @@ node scripts/smoke-worker.mjs
 
 1. 시험 환경에서 새 배포의 로그, CPU 한도 초과, 요청량, 포스터 및 검색 결과를 점검한다. 별도 테스트 DB와 테스트 계정으로 로그인, 세션 갱신, 관리자 및 쓰기 기능을 확인한다. 현재 공개 미리보기의 쓰기 차단을 풀지 않는다.
 2. 별도 운영 Worker는 외부 공개를 막은 상태에서 준비한다. 운영용 비밀값은 Cloudflare Secrets에만 등록한다. OAuth 콜백, CSP, 검색 인증, www 리디렉션과 기존 도메인의 동작을 비교한다. 시험용 LUKEMAP_STAGE 값을 운영 설정으로 재사용하지 않는다.
-3. 운영 도메인 변경 전에 루트와 www의 기존 레코드 유형, 값, 프록시 상태를 기록한다. 승인 후 두 웹 주소만 전환하고 Google 인증 TXT, 네임서버 및 다른 서비스는 유지한다. 장애 시 Worker 연결을 해제하고 기존 웹 레코드와 프록시 상태를 복원한다. Vercel은 복구 검증까지 보존한다.
+3. 운영 도메인 변경 전에 루트와 www의 기존 레코드 유형, 값, 프록시 상태를 기록한다. 승인 후 루트만 전환하고 www의 기존 308, Google 인증 TXT, 네임서버 및 다른 서비스는 유지한다. 장애 시 Worker의 루트 연결을 해제하고 관리형 레코드 제거를 확인한 뒤 기존 루트 레코드와 프록시 상태를 복원한다. Vercel은 복구 검증까지 보존한다.
 4. 웹 전환 후 별도로 예약 작업을 인계한다. worker/schedules.mjs의 네 UTC 식은 기존 아홉 실행 시각과 대응한다. Vercel 실행 종료와 스케줄 중단, 중복 실행 방지, 작업별 시간 한도를 확인한다. 그 뒤에만 운영 Worker에서 CRON_SECRET, LUKEMAP_STAGE=production, CRON_OWNER=cloudflare 및 트리거를 적용한다. 복구할 때는 Cloudflare 쪽을 먼저 중단한다.
 5. 룩픽 여섯 슬롯의 실제 갱신 결과, 블로그 동기화, 날씨 저장, 통계 집계까지 확인한 뒤 Vercel 유지 범위를 결정한다. AdSense 설정은 별도 작업으로 진행한다.

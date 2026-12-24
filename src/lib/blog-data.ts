@@ -1,5 +1,5 @@
-// 룩픽 블로그 posts as stored by the sync (blog_posts), read with the public key and cached for an
-// hour; the sync clears the "blog" tag. Festival and church-history cards are looked up here too.
+// Recheck public data after five minutes even when another platform wrote it.
+// Throw inside unstable_cache so a failed refresh never stores a false empty result.
 import "server-only";
 import { unstable_cache } from "next/cache";
 import type { Block, Post, PostSummary } from "./blog";
@@ -12,13 +12,13 @@ const summaryFrom = (row: SummaryRow): PostSummary => ({ notionId: row.notion_id
 /** Every post, newest first. */
 export const blogPosts = unstable_cache(async (): Promise<PostSummary[]> => {
   const { data, error } = await publicClient().from("blog_posts").select(SUMMARY).order("published_on", { ascending: false, nullsFirst: false }).order("edited_at", { ascending: false });
-  if (error) { console.error("[blog] list read failed", error.code); return []; }
+  if (error) throw new Error("[blog] list read failed");
   return (data ?? []).map(summaryFrom);
-}, ["blog-posts"], { revalidate: 3600, tags: ["blog"] });
+}, ["blog-posts"], { revalidate: 300, tags: ["blog"] });
 
 export const blogPost = unstable_cache(async (slug: string): Promise<Post | null> => {
   const { data, error } = await publicClient().from("blog_posts").select(`${SUMMARY}, sources, blocks`).eq("slug", slug).maybeSingle();
-  if (error) { console.error("[blog] post read failed", error.code); return null; }
+  if (error) throw new Error("[blog] post read failed");
   if (!data) return null;
   return { ...summaryFrom(data), sources: data.sources, blocks: Array.isArray(data.blocks) ? data.blocks as unknown as Block[] : [] };
-}, ["blog-post"], { revalidate: 3600, tags: ["blog"] });
+}, ["blog-post"], { revalidate: 300, tags: ["blog"] });

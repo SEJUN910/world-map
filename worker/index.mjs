@@ -2,11 +2,16 @@ import app from "vinext/server/fetch-handler";
 import { cronPath } from "./schedules.mjs";
 import { productionRequest } from "./ingress.mjs";
 
-const target = import.meta.env.MODE === "cf-production" ? "production" : "preview";
+const phase = import.meta.env.MODE.startsWith("cf-") ? import.meta.env.MODE.slice(3) : "preview";
+const target = phase === "preview" ? "preview" : "production";
 
 export default {
   async fetch(request, env, ctx) {
     if (env.LUKEMAP_STAGE !== target) return new Response(null, { status: 503 });
+    if (target === "production" && (env.LUKEMAP_PHASE !== phase ||
+        env.CRON_OWNER !== (phase === "live" ? "cloudflare" : "vercel"))) {
+      return new Response(null, { status: 503 });
+    }
     const preview = target === "preview";
     const path = new URL(request.url).pathname;
     if (preview) {
@@ -53,7 +58,7 @@ export default {
   },
 
   async scheduled(controller, env, ctx) {
-    if (target !== "production" || env.LUKEMAP_STAGE !== target || env.CRON_OWNER !== "cloudflare" || !env.CRON_SECRET) {
+    if (phase !== "live" || env.LUKEMAP_PHASE !== phase || env.LUKEMAP_STAGE !== target || env.CRON_OWNER !== "cloudflare" || !env.CRON_SECRET) {
       throw new Error("Cron disabled");
     }
     const path = cronPath(controller.cron, controller.scheduledTime);

@@ -13,7 +13,8 @@ type Props = { params: Promise<{ id: string }> };
 const detail = cache(async (id: string) => {
   const editorial = productGuide(id);
   if (!editorial) return null;
-  const [items, rows] = await Promise.all([shopItems().catch(() => []), shopRows().catch(() => ({}))]);
+  // A transient database failure must not become a product 404.
+  const [items, rows] = await Promise.all([shopItems(), shopRows()]);
   const [pick] = reviewedGuidePicks([id], items, rows);
   return pick && pick.item.note ? { ...editorial, ...pick } : null;
 });

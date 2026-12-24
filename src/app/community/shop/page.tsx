@@ -3,7 +3,7 @@ import Link from "next/link";
 import { getLocale } from "@/lib/i18n/server";
 import {
   CATEGORIES, CATEGORY_TEXT, COMMUNITY_BRAND, COPY, DISCLOSURE, SEASON_TEXT, TABS, chosenProduct, fill, filterItems, readBrowse, readyItems, seasonsFrom, topTags,
-  type Browse, type StoredRow,
+  type Browse,
 } from "@/lib/shop";
 import { shopItems, shopRows } from "@/lib/shop-data";
 import { localizedPath, pageMetadata } from "@/lib/seo";
@@ -27,7 +27,7 @@ export async function generateMetadata({ searchParams }: Props): Promise<Metadat
 }
 
 export default async function CommunityShop({ searchParams }: Props) {
-  const [locale, search, allItems, rows] = await Promise.all([getLocale(), searchParams, shopItems().catch(() => []), shopRows().catch((): Record<string, StoredRow> => ({}))]);
+  const [locale, search, allItems, rows] = await Promise.all([getLocale(), searchParams, shopItems(), shopRows()]);
   const items = readyItems(allItems, rows);
   const seasons = seasonsFrom(new Date());
   const browse = readBrowse(search, seasons[0].season);

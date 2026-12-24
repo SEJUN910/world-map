@@ -9,6 +9,12 @@ export const schedules = {
 
 export function cronPath(cron, scheduledTime) {
   if (!Object.hasOwn(schedules, cron)) throw new Error("Unknown schedule");
+  const [minute, hours] = cron.split(" ");
+  const time = new Date(scheduledTime);
+  if (!Number.isSafeInteger(scheduledTime) || time.getUTCMinutes() !== Number(minute) ||
+      !hours.split(",").map(Number).includes(time.getUTCHours())) {
+    throw new Error("Unexpected scheduled time");
+  }
   const job = schedules[cron];
   if (job !== "shop") return "/api/cron/" + job;
   const slot = [15, 17, 19, 21, 23, 1].indexOf(new Date(scheduledTime).getUTCHours());
