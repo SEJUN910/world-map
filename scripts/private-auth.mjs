@@ -113,21 +113,28 @@ try {
       select coalesce(auth.jwt()->'app_metadata'->>'role'='admin',false) $$;
     create table public.analytics_settings(write_key_hash text);
     create table public.shop_items(id text, keyword text, status text);
+    create table public.shop_products(item_key text, attempted_at timestamptz);
+    create function public.store_shop_products(text,jsonb) returns int language sql as $$
+      select jsonb_array_length($2) $$;
     insert into public.analytics_settings values(encode(sha256(convert_to('local-test','UTF8')), 'hex'));
   `);
   sql(migration("202612240001_shop_run_history"));
   sql(migration("202612240002_shop_history_admin_policy"));
   sql(migration("202612240003_shop_full_day"));
+  sql(migration("202612240004_shop_spare_candidates"));
   // Exercise the real claim function against all hours in this disposable DB.
   // The transaction rolls back the clock fixture as well as all test receipts.
   sql(`
     begin;
     create function shop_internal.fixture_clock() returns timestamptz language sql stable
       as $$select current_setting('fixture.instant')::timestamptz$$;
-    ${migration("202612240003_shop_full_day").slice(migration("202612240003_shop_full_day").indexOf("create or replace function")).replaceAll("now()", "shop_internal.fixture_clock()")}
+    alter table shop_internal.runs alter column started_at set default shop_internal.fixture_clock();
+    ${migration("202612240004_shop_spare_candidates").slice(migration("202612240004_shop_spare_candidates").indexOf("create or replace function")).replaceAll("now()", "shop_internal.fixture_clock()")}
     do $test$
     declare j integer; detail jsonb;
     begin
+      insert into public.shop_items values ('pub','one','published'),('private','two','hidden'),('fresh','three','hidden');
+      insert into public.shop_products values('fresh',timestamptz '2026-12-24 23:00+09');
       for j in 1..12 loop
         perform set_config('fixture.instant', (timestamptz '2026-12-25 00:10+09' + (j-1)*interval '2 hours')::text, true);
         detail := public.claim_shop_run('local-test','cron','cloudflare',j%12+1,null);
@@ -135,7 +142,25 @@ try {
         detail := public.claim_shop_run('local-test','cron','cloudflare',j,gen_random_uuid());
         if detail->>'status' <> 'claimed' or (detail->>'budget')::int <> 8 then raise exception 'claim failed'; end if;
         if not exists (select from shop_internal.runs where slot=j and catch_up) then raise exception 'catch-up missing'; end if;
-        perform public.finish_shop_run('local-test',(detail->>'id')::uuid,'no_target','[]');
+        if detail->'candidates' <> '[{"key":"private","keyword":"two"}]'::jsonb then
+          raise exception 'invalid candidate selection';
+        end if;
+        if j=1 then
+          perform public.finish_shop_run('local-test',(detail->>'id')::uuid,'completed',
+            '[{"key":"pub","keyword":"one","results":[]},{"key":"private","keyword":"two","private_candidate":true,"results":[]}]');
+          if not exists(select from shop_internal.runs where slot=1 and saved=2 and hidden_attempted=1)
+            or exists(select from public.shop_items where id='private' and status<>'hidden') then
+            raise exception 'mixed batch failed';
+          end if;
+        elsif j=2 then
+          perform public.finish_shop_run('local-test',(detail->>'id')::uuid,'completed',
+            '[{"key":"fresh","keyword":"three","private_candidate":true,"results":[]}]');
+          if not exists(select from shop_internal.runs where slot=2 and status='store_failed') then
+            raise exception 'unclaimed draft accepted';
+          end if;
+        else
+          perform public.finish_shop_run('local-test',(detail->>'id')::uuid,'no_target','[]');
+        end if;
         detail := public.claim_shop_run('local-test','cron','cloudflare',j,null);
         if detail->>'status' <> 'duplicate' then raise exception 'duplicate executed'; end if;
       end loop;

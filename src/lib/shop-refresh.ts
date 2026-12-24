@@ -24,7 +24,7 @@ export type RefreshResult =
   | { ok: true; items: number; budget: number; searched: number; failed: number; stopped: string | null }
   | { ok: false; reason: "duplicate" | "busy" | "wrong_slot" | "claim-failed" | "no-write-key" | "no-coupang-keys" | "read-failed" | "store-failed"; detail?: string };
 
-/** Cron and normal refresh see published picks only. The admin draft queue is separate. */
+/** Fill spare scheduled capacity with private candidates from this run's DB claim. */
 export async function refreshShop(now: Date, options: RefreshOptions): Promise<RefreshResult> {
   const writeKey = process.env.ANALYTICS_WRITE_KEY;
   if (!writeKey) return { ok: false, reason: "no-write-key" };
@@ -73,23 +73,35 @@ export async function refreshShop(now: Date, options: RefreshOptions): Promise<R
     .sort((a, b) => (attempted.get(a.key) ?? 0) - (attempted.get(b.key) ?? 0));
   const scoped = options.manual && options.drafts ? hiddenShopThemeItems(items, options.draftTheme ?? null) : items;
   const { first, rest } = refreshOrder(scoped, now, status);
-  const batch = manual
+  const batch: { key: string; keyword: string; private_candidate?: true }[] = manual
     ? [...first, ...rest].sort((a, b) => (attempted.get(a.key) ?? 0) - (attempted.get(b.key) ?? 0)).slice(0, budget)
     : [...due(first), ...due(rest)].slice(0, budget);
-  const rows: { key: string; keyword: string; results?: unknown[]; landing_url?: string | null; error?: string }[] = [];
+  const publicBatchSize = drafts ? 0 : batch.length;
+  if (!manual && batch.length < budget && Array.isArray(claim.candidates)) {
+    const terms = new Set(batch.map(item => item.keyword.trim()));
+    for (const row of claim.candidates) {
+      if (batch.length >= budget) break;
+      if (!row || typeof row !== "object" || Array.isArray(row) ||
+          typeof row.key !== "string" || typeof row.keyword !== "string" ||
+          !row.keyword.trim() || terms.has(row.keyword.trim())) continue;
+      batch.push({ key: row.key, keyword: row.keyword, private_candidate: true });
+      terms.add(row.keyword.trim());
+    }
+  }
+  const rows: { key: string; keyword: string; private_candidate?: true; results?: unknown[]; landing_url?: string | null; error?: string }[] = [];
   let stopped: string | null = null;
   for (const item of batch) {
     try {
       const { products, landingUrl } = await searchProducts(item.keyword, accessKey, secretKey);
-      rows.push({ key: item.key, keyword: item.keyword, results: products, landing_url: landingUrl });
+      rows.push({ key: item.key, keyword: item.keyword, private_candidate: item.private_candidate, results: products, landing_url: landingUrl });
     } catch (failure) {
       const message = failure instanceof Error ? failure.message : "Coupang call failed";
-      rows.push({ key: item.key, keyword: item.keyword, error: message });
+      rows.push({ key: item.key, keyword: item.keyword, private_candidate: item.private_candidate, error: message });
       if (failure instanceof CoupangStop) { stopped = message; break; }
     }
   }
   const outcome = stopped ? "stopped" : rows.length ? "completed" : !budget ? "budget" : "no_target";
   if (!await finish(outcome, rows as unknown as Json)) return { ok: false, reason: "store-failed" };
-  if (rows.length && !drafts) revalidateTag("shop", "max");
+  if (rows.length && publicBatchSize > 0) revalidateTag("shop", "max");
   return { ok: true, items: first.length + rest.length, budget, searched: rows.length, failed: rows.filter((row) => row.error).length, stopped };
 }

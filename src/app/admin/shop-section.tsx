@@ -96,7 +96,7 @@ export function ShopSection({ items, rows, failed, theme, runs }: { runs: Run[] 
     {!manual && <p className="adm-muted">저장된 상품을 조회합니다. 이 서버에서는 수동 수집이 꺼져 있어요.</p>}
     <p className="adm-muted">
       {failed ? "추천템 표를 불러오지 못했어요. DB 변경(202612200003)이 아직 적용되지 않았을 수 있어요."
-        : `추천템 ${items.length}개 중 ${filled}개에 쿠팡 상품이 있어요. 00시 10분부터 두 시간마다 최대 8개를 검색해요. 비공개 추천템은 자동으로 공개되지 않아요.`}
+        : `추천템 ${items.length}개 중 ${filled}개에 쿠팡 상품이 있어요. 00시 10분부터 두 시간마다 최대 8개를 검색해요. 공개 상품을 먼저 갱신하고 남는 한도로 비공개 후보를 검색해요. 공개 여부는 관리자가 결정해요.`}
     </p>
     {!failed && <>
       {manual && <form action={adminRefreshShopAction} className="adm-shop__refresh">

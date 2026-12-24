@@ -16,16 +16,36 @@ const mock = async (req) => {
         const b = req.method === 'POST' ? await req.json() : {};
         if (key === 'claim_shop_run') {
             seen.push([b.p_source, b.p_platform, b.p_slot].join('-'));
+            if (mode === 'mixed' || mode === 'private' || mode === 'full') {
+                return json({status:'claimed',budget:mode==='full'?8:3,id:'00000000-1111-2222-3333-444444444444',
+                    candidates:[1,2,3].map(i=>({key:'draft-'+i,keyword:'draft-'+i}))});
+            }
             if (['duplicate', 'busy', 'wrong_slot'].includes(mode))
                 return json({ status: mode });
             return json({ status: 'claimed', budget: 1, id: '00000000-1111-2222-3333-444444444444' });
         }
         if (key === 'finish_shop_run') {
+            if (mode === 'full') {
+                assert.equal(b.p_rows.length, 8);
+                assert.equal(new Set(b.p_rows.map(r => r.key)).size, 8);
+                assert.ok(b.p_rows.every(r => r.key !== 'item-0'));
+                assert.ok(b.p_rows.every(r => !r.private_candidate));
+            }
+            if (mode === 'mixed' || mode === 'private') {
+                assert.deepEqual(b.p_rows.map(r=>r.key),mode==='mixed' ?
+                    ['local-item','draft-1','draft-2'] : ['draft-1','draft-2','draft-3']);
+                assert.ok(b.p_rows.every(r => !!r.private_candidate === r.key.startsWith('draft-')));
+            }
             seen.push(b.p_outcome + '-' + b.p_rows?.[0]?.results?.length);
             if (mode === 'finish_error')
                 return json({ status: 'store_failed' });
             return json({ status: 'completed' });
         }
+        if (key === 'shop_items' && mode === 'private') return json([]);
+        if (key === 'shop_items' && mode === 'full')
+            return json(Array.from({length: 11}, (_, i) => ({id: 'item-'+i, keyword:'query-'+i, category:'book',status:'published', name:'test',tags:[],sort:i})));
+        if (key === 'shop_products' && mode === 'full')
+            return json([{item_key:'item-0', attempted_at:new Date(Date.now()-10*3600000).toISOString()}]);
         if (key === 'shop_items')
             return json([{ id: 'local-item', category: 'book', status: 'published', name: 'internal', note: 'test', keyword: 'test', tags: [], sort: 1 }]);
         if (key === 'weather_cells') {
@@ -78,6 +98,21 @@ try {
         }
     }
     const cron = config.triggers.crons.find(c => c.startsWith('10 '));
+    mode = 'full';
+    seen = [];
+    const full = await worker.scheduled({cron, scheduledTime: new Date(Date.UTC(2026,11,24,7,10))});
+    assert.equal(full.outcome, 'ok');
+    assert.equal(seen.filter(entry => entry === 'search').length, 8);
+    console.log('full batch, shared budget and fresh item exclusion OK');
+    for (const kind of ['mixed','private']) {
+        mode = kind;
+        seen = [];
+        const run = await worker.scheduled({cron, scheduledTime: new Date(Date.UTC(2026,11,24,9,10))});
+        assert.equal(run.outcome,'ok');
+        assert.equal(seen.filter(entry => entry === 'search').length,3);
+        assert.ok(seen.includes('completed-1'));
+        console.log(kind,'spare candidate selection OK');
+    }
     for (const kind of ['duplicate', 'busy', 'wrong_slot', 'rate_limit', 'finish_error', 'empty_result']) {
         mode = kind;
         seen = [];
