@@ -6,7 +6,10 @@
   "compatibility_flags": ["nodejs_compat"],
   "workers_dev": false,
   "preview_urls": false,
-  "routes": [{ "pattern": "lukearound.com", "custom_domain": true }],
+  "routes": [
+    { "pattern": "lukearound.com/*", "zone_name": "lukearound.com" },
+    { "pattern": "www.lukearound.com/*", "zone_name": "lukearound.com" }
+  ],
   "triggers": { "crons": ["0 18 * * *", "0 21 * * *", "10 1,15,17,19,21,23 * * *", "40 21 * * *"] },
   "keep_vars": true,
   "vars": {

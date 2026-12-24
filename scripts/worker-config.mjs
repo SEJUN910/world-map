@@ -28,7 +28,7 @@ export function verifyWorker(phase, config, built = false) {
   if (!preview) assert.equal(config.keep_vars, true);
   assert.ok(!config.route && !config.env, "Unexpected route or environment override");
   assert.deepEqual(config.routes ?? (preview ? [] : null),
-    web ? [{ pattern: "lukearound.com", custom_domain: true }] : []);
+    web ? ["lukearound.com/*", "www.lukearound.com/*"].map(pattern => ({ pattern, zone_name: "lukearound.com" })) : []);
   assert.deepEqual(config.triggers?.crons ?? (preview ? [] : null), live ? Object.keys(schedules) : []);
   assert.deepEqual(Object.keys(config.vars).sort(), Object.keys(vars).sort());
   for (const [key, value] of Object.entries(vars)) {

@@ -2,6 +2,14 @@
 // never turn the public test build into a writable application.
 export function productionRequest(request, env) {
   const url = new URL(request.url);
+  // Keep path and query on the canonical HTTPS origin, even for paths starting with //.
+  if (env.NEXT_PUBLIC_SITE_URL === "https://lukearound.com" &&
+      (env.LUKEMAP_PHASE === "web" || env.LUKEMAP_PHASE === "live") &&
+      ["http://lukearound.com", "http://www.lukearound.com", "https://www.lukearound.com"].includes(url.origin)) {
+    url.protocol = "https:";
+    url.hostname = "lukearound.com";
+    return Response.redirect(url.href, 308);
+  }
   if (url.origin !== "https://lukearound.com" || env.NEXT_PUBLIC_SITE_URL !== url.origin ||
       /^\/api\/cron(?:\/|$)/i.test(url.pathname)) {
     return new Response(null, { status: 404, headers: { "Cache-Control": "no-store" } });

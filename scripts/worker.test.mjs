@@ -125,6 +125,19 @@ test("production candidate has no public attachment or Cloudflare jobs", async (
   assert.equal(config.vars.CRON_SECRET, undefined);
 });
 
+test("web and live canonicalize www and HTTP without following a path as a host", () => {
+  for (const LUKEMAP_PHASE of ["web","live"]) {
+    const env = { LUKEMAP_PHASE, NEXT_PUBLIC_SITE_URL: "https://lukearound.com" };
+    for (const origin of ["http://lukearound.com","http://www.lukearound.com","https://www.lukearound.com"]) {
+      const r = productionRequest(new Request(origin+"//example.org/a?x=1&lang=en"),env);
+      assert.equal(r.status,308);
+      assert.equal(r.headers.get("location"),"https://lukearound.com//example.org/a?x=1&lang=en");
+    }
+    assert.equal(productionRequest(new Request("https://www.lukearound.com.example/"),env).status,404);
+    assert.equal(productionRequest(new Request("https://lukearound.com/api/cron/shop/1"),env).status,404);
+  }
+});
+
 test("production guard rejects unexpected hosts and public cron calls but keeps session and body", async () => {
   const origin = "https://lukearound.com";
   const env = { NEXT_PUBLIC_SITE_URL: origin };
