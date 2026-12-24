@@ -1,17 +1,26 @@
 # 루크맵 Cloudflare 배포
 
-2026-12-24 KST에 https://lukearound.com 웹을 Cloudflare Workers로 전환했다. 시험 주소는 https://lukemap-stage.dowoon-app.workers.dev 이다. Cloudflare는 Git 연결 없이 Wrangler로 직접 배포한다. 예약 9개는 Vercel에 남겨 두었다. 전환 직전 Vercel에서 402 DEPLOYMENT_DISABLED가 발생해 다음 자동 실행의 성공 여부는 별도로 확인해야 한다.
+2026-12-24 KST에 https://lukearound.com 웹과 예약 작업을 Cloudflare Workers로 이전했다. 시험 주소는 https://lukemap-stage.dowoon-app.workers.dev 이다. Cloudflare는 Git 연결 없이 Wrangler로 직접 배포한다. Vercel 프로젝트 world-map-imtc의 Cron Jobs는 중지했다. vercel.json의 아홉 항목은 시각 대조와 복구용으로 보존한다. [Vercel 프로젝트의 중지 설정](https://vercel.com/docs/schedules/cron-jobs/manage-cron-jobs)은 배포나 롤백 후에도 유지된다. 별도의 GitHub Actions 동기화는 변경하지 않았다.
 
 ## 현재 운영 단계
 
-웹 전환 버전은 `lukemap-production`의 `abb9e9f4-3050-468d-ae4d-348850359f34` (git-facc0f0)이다. 현재 운영 재배포에는 `npm run build:cf:web`과 `node scripts/check-worker.mjs web`을 사용하고 `dist-web/server/wrangler.json`을 명시한다. `production` 후보 설정은 라우트가 비어 있어 그대로 배포하면 웹 연결이 해제된다. `live`는 예약 인계를 결정한 이후에만 사용한다.
+예약 인계 버전은 `lukemap-production`의 `9c01effd-de9e-43d1-bb6b-1c94b34185cd` (git-97d7571)이다. 2026-12-24 16시 25분 KST 배포 시 설정은 LUKEMAP_PHASE=live, CRON_OWNER=cloudflare다. 운영 재배포는 `npm run build:cf:live`, `node scripts/check-worker.mjs live`, `npx wrangler deploy --dry-run --keep-vars --config dist-live/server/wrangler.json` 순으로 검사한 뒤 같은 설정 파일로 진행한다. 배포 후 라우트 2개, 트리거 4개, Secret 8개, 루트와 www를 대조한다. `web`을 배포하면 예약이 사라지고 `production`은 라우트까지 해제한다.
+
+| 작업 | 한국 시간 | 확인할 증거 |
+| --- | --- | --- |
+| 룩픽 1~6 | 00시, 02시, 04시, 06시, 08시, 10시 각 10분 | shop_internal.runs에서 source=cron, platform=cloudflare, 슬롯별 상태와 저장 수, 빈 결과, 오류 |
+| 방문 통계 | 03시 00분 | 실행 결과와 analytics_daily의 최근 집계일 |
+| 날씨 | 06시 00분 | 실행 결과와 weather_daily.fetched_at |
+| 블로그 | 06시 40분 | 실행 결과와 blog_posts.synced_at. 원본 변경이 없으면 새 저장이 없을 수 있다 |
+
+첫 운영 주기는 12월 25일이다. 모의 시험과 등록 확인만으로 실제 저장 성공을 판단하지 않는다. Worker 예약 이벤트와 DB 결과를 함께 비교한다. [Open-Meteo 약관](https://open-meteo.com/en/terms)에 따라 제휴·광고 운영 시 무료 날씨 API 사용 자격을 검토한다.
 
 | 대상 | 설정 | 결과 폴더 | 외부 연결 |
 | --- | --- | --- | --- |
 | lukemap-stage | wrangler.jsonc | dist | 공개 읽기 전용 workers.dev |
 | lukemap-production | wrangler.production.jsonc | dist-production | workers.dev, preview URL, routes, cron 모두 비활성 |
-| 웹 운영 중 | wrangler.web.jsonc | dist-web | 루트와 www 라우트 2개, 예약 0개 |
-| 예약 인계 예정 | wrangler.live.jsonc | dist-live | 두 라우트 유지, 예약 4개 |
+| 웹만 복구할 때 | wrangler.web.jsonc | dist-web | 루트와 www 라우트 2개, 예약 0개 |
+| 웹과 예약 운영 중 | wrangler.live.jsonc | dist-live | 두 라우트 유지, 예약 4개 |
 | 로컬 모의 시험 | 후보 설정에 오프라인 전용 이름·단계 적용 | dist-offline | 외부 요청 모의 처리, 배포 금지 |
 
 Node 24에서 비밀 파일 없는 독립 작업 폴더를 사용한다. `npm run test:cf:offline`은 가상 공개 변수로 빌드하고 Miniflare에서 인증·지도·쇼핑·블로그·검색·통계를 검사한다. `npm test`는 세션 분할·삭제 및 잘못된 배포 설정에 대한 회귀 검사도 포함한다.
@@ -34,7 +43,7 @@ npm test
 
 ## 운영 설정 인계
 
-Cloudflare 대시보드에서 Workers & Pages → lukemap-production → Settings → Variables and Secrets를 연다. 도메인과 외부 URL이 없는지 먼저 확인한다. 키 값은 대시보드 보안 입력란에만 입력한다. 시험 Worker, 채팅, Git, 빌드 로그에 넣지 않는다.
+Cloudflare 대시보드에서 Workers & Pages → lukemap-production → Settings → Variables and Secrets를 연다. 운영 라우트 2개와 workers.dev 및 Preview URL 비활성 상태를 확인한다. 키 값은 대시보드 보안 입력란에만 입력한다. 시험 Worker, 채팅, Git, 빌드 로그에 넣지 않는다.
 
 | 시점 | 이름 | 용도 |
 | --- | --- | --- |
@@ -45,7 +54,7 @@ Cloudflare 대시보드에서 Workers & Pages → lukemap-production → Setting
 | 관리자 수동 수집을 열기 전 | COUPANG_ACCESS_KEY, COUPANG_SECRET_KEY | 쿠팡 상품 검색 |
 | 예약 인계 직전 | CRON_SECRET | 내부 예약 요청 인증 |
 
-인증 공급자의 Google Client Secret은 Supabase에 유지한다. GOOGLE_AUTH_ENABLED는 이미 설정했다. CRON_OWNER가 vercel일 때는 외부에서 이 Worker의 /api/cron/* 를 호출해도 404다. 운영 도메인을 전환하기 전에 Vercel Cron이 실제로 호출하는 호스트가 Vercel 배포를 계속 가리키는지 확인한다. 이관 중 두 플랫폼에서 같은 작업을 실행하지 않는다.
+인증 공급자의 Google Client Secret은 Supabase에 유지한다. GOOGLE_AUTH_ENABLED는 이미 설정했다. /api/cron/* 외부 요청은 live에서도 404다. 예약 핸들러는 Worker 내부에서만 호출한다. 이관 중 두 플랫폼에서 같은 작업을 실행하지 않는다.
 
 ## 빌드와 검증
 
@@ -80,5 +89,5 @@ node scripts/smoke-worker.mjs
 1. 시험 환경에서 새 배포의 로그, CPU 한도 초과, 요청량, 포스터 및 검색 결과를 점검한다. 별도 테스트 DB와 테스트 계정으로 로그인, 세션 갱신, 관리자 및 쓰기 기능을 확인한다. 현재 공개 미리보기의 쓰기 차단을 풀지 않는다.
 2. 별도 운영 Worker는 외부 공개를 막은 상태에서 준비한다. 운영용 비밀값은 Cloudflare Secrets에만 등록한다. OAuth 콜백, CSP, 검색 인증, www 리디렉션과 기존 도메인의 동작을 비교한다. 시험용 LUKEMAP_STAGE 값을 운영 설정으로 재사용하지 않는다.
 3. 두 호스트의 CNAME 대상과 TTL Auto를 보존하고 DNS only에서 Proxied로 변경했다. Worker가 두 라우트의 요청을 처리하고 www는 경로와 쿼리를 보존해 대표 HTTPS 주소로 308 응답한다. Google 인증 TXT와 네임서버는 유지한다. 장애 시 먼저 정상 웹 버전으로 복구한다. Vercel 복귀는 기존 대상에서 두 호스트의 정상 응답과 리디렉션을 확인한 뒤에만 두 레코드를 DNS only로 되돌린다. 전파가 끝날 때까지 Worker 라우트를 유지한다.
-4. 웹 전환 후 별도로 예약 작업을 인계한다. worker/schedules.mjs의 네 UTC 식은 기존 아홉 실행 시각과 대응한다. Vercel 실행 종료와 스케줄 중단, 중복 실행 방지, 작업별 시간 한도를 확인한다. 그 뒤에만 운영 Worker에서 CRON_SECRET, LUKEMAP_STAGE=production, CRON_OWNER=cloudflare 및 트리거를 적용한다. 복구할 때는 Cloudflare 쪽을 먼저 중단한다.
+4. 예약만 중지하는 경우 웹 전용 설정을 배포하고 두 라우트와 트리거 0개를 직접 확인한다. 직전 웹 버전은 abb9e9f4-3050-468d-ae4d-348850359f34였다. 버전 롤백만으로 예약 설정이 바뀐다고 가정하지 않는다. [Cloudflare 변경 전파](https://developers.cloudflare.com/workers/configuration/cron-triggers/)와 실행 중인 작업 종료를 확인한 뒤에만 다른 실행 주체를 켠다. 이전 Vercel 배포에서 402가 발생했으므로 복구 전 정상 응답부터 확인한다.
 5. 룩픽 여섯 슬롯의 실제 갱신 결과, 블로그 동기화, 날씨 저장, 통계 집계까지 확인한 뒤 Vercel 유지 범위를 결정한다. AdSense 설정은 별도 작업으로 진행한다.
