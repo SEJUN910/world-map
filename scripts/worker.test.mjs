@@ -1,7 +1,7 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { readFile } from "node:fs/promises";
-import { schedules, cronPath } from "../worker/schedules.mjs";
+import { schedules, cronPath, currentShopSlot } from "../worker/schedules.mjs";
 import { productionRequest } from "../worker/ingress.mjs";
 import { verifyWorker, workerFiles } from "./worker-config.mjs";
 import { landingRenderer, landingUrl } from "../worker/public-pages.mjs";
@@ -57,7 +57,7 @@ test("public renderer only holds completed guest HTML and expires after 45 secon
 });
 
 const read = path => readFile(new URL("../" + path, import.meta.url), "utf8");
-test("four Cloudflare schedules dispatch exactly the nine Vercel routes in UTC", async () => {
+test("four schedules retain nine legacy jobs and cover all twelve shop slots", async () => {
   const { crons } = JSON.parse(await read("vercel.json"));
   const minutes = [];
   for (const cron of Object.keys(schedules)) {
@@ -70,7 +70,17 @@ test("four Cloudflare schedules dispatch exactly the nine Vercel routes in UTC",
   }
   const byPath = (a, b) => a.path.localeCompare(b.path);
   assert.equal(Object.keys(schedules).length, 4);
-  assert.deepEqual(minutes.sort(byPath), crons.sort(byPath));
+  const extra = Array.from({length: 6}, (_, i) => ({
+    schedule: "10 " + (3 + i * 2) + " * * *", path: "/api/cron/shop/" + (7+i)
+  }));
+  assert.deepEqual(minutes.sort(byPath), [...crons, ...extra].sort(byPath));
+  for (let hour=0; hour<24; hour++) {
+    const time = new Date(Date.UTC(2026,11,24,hour,9));
+    assert.equal(currentShopSlot(time),null);
+    time.setUTCMinutes(10);
+    const kst = (hour+9)%24;
+    assert.equal(currentShopSlot(time),kst%2 ? null : kst/2+1);
+  }
   assert.throws(() => cronPath("unknown", 0));
   for (const cron of Object.keys(schedules)) {
     assert.throws(() => cronPath(cron, undefined));

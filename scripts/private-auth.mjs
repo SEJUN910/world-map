@@ -117,6 +117,31 @@ try {
   `);
   sql(migration("202612240001_shop_run_history"));
   sql(migration("202612240002_shop_history_admin_policy"));
+  sql(migration("202612240003_shop_full_day"));
+  // Exercise the real claim function against all hours in this disposable DB.
+  // The transaction rolls back the clock fixture as well as all test receipts.
+  sql(`
+    begin;
+    create function shop_internal.fixture_clock() returns timestamptz language sql stable
+      as $$select current_setting('fixture.instant')::timestamptz$$;
+    ${migration("202612240003_shop_full_day").slice(migration("202612240003_shop_full_day").indexOf("create or replace function")).replaceAll("now()", "shop_internal.fixture_clock()")}
+    do $test$
+    declare j integer; detail jsonb;
+    begin
+      for j in 1..12 loop
+        perform set_config('fixture.instant', (timestamptz '2026-12-25 00:10+09' + (j-1)*interval '2 hours')::text, true);
+        detail := public.claim_shop_run('local-test','cron','cloudflare',j%12+1,null);
+        if detail->>'status' <> 'wrong_slot' then raise exception 'wrong slot accepted'; end if;
+        detail := public.claim_shop_run('local-test','cron','cloudflare',j,gen_random_uuid());
+        if detail->>'status' <> 'claimed' or (detail->>'budget')::int <> 8 then raise exception 'claim failed'; end if;
+        if not exists (select from shop_internal.runs where slot=j and catch_up) then raise exception 'catch-up missing'; end if;
+        perform public.finish_shop_run('local-test',(detail->>'id')::uuid,'no_target','[]');
+        detail := public.claim_shop_run('local-test','cron','cloudflare',j,null);
+        if detail->>'status' <> 'duplicate' then raise exception 'duplicate executed'; end if;
+      end loop;
+    end $test$;
+    rollback;
+  `);
   const historyCount = async who => {
     const { data, error } = await who.client.auth.getClaims();
     assert.ok(!error && data?.claims.sub === who.id);

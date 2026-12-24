@@ -11,12 +11,13 @@ import type { createClient } from "./supabase/server";
 
 type RefreshOptions =
   | { manual: true; client: Awaited<ReturnType<typeof createClient>>; requestId: string; drafts: boolean; draftTheme?: string | null }
-  | { manual?: false; slot: number };
+  | { manual?: false; slot: number; catchUp?: boolean };
 
 export const PER_HOUR = 8;
 /** Items one admin press searches: small enough to finish well inside a server action's time. */
 export const MANUAL_BATCH = 10;
-const FRESH_MS = 20 * 3_600_000;
+// Allow a small amount of scheduling jitter between twice-daily refreshes.
+const FRESH_MS = (12 * 60 - 15) * 60_000;
 /** Results stored before this kept no photos (the image host check was too narrow), so fetch those again once. */
 const IMAGE_FIX = Date.parse("2026-12-20T09:30:00Z");
 export type RefreshResult =
@@ -35,7 +36,7 @@ export async function refreshShop(now: Date, options: RefreshOptions): Promise<R
     p_source: options.manual ? (drafts ? "admin_hidden" : "admin_public") : "cron",
     p_platform: process.env.NEXT_PUBLIC_CF_WORKER === "1" ? "cloudflare" : process.env.VERCEL ? "vercel" : "local",
     p_slot: options.manual ? null : options.slot,
-    p_request: options.manual ? options.requestId : null,
+    p_request: options.manual ? options.requestId : options.catchUp ? crypto.randomUUID() : null,
   });
   if (rejected || !claim || typeof claim !== "object" || Array.isArray(claim)) return { ok: false, reason: "claim-failed" };
   if (claim.status === "busy" || claim.status === "duplicate" || claim.status === "wrong_slot") {

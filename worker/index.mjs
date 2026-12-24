@@ -1,5 +1,6 @@
 import app from "vinext/server/fetch-handler";
-import { cronPath } from "./schedules.mjs";
+import { WorkerEntrypoint } from "cloudflare:workers";
+import { cronPath, currentShopSlot } from "./schedules.mjs";
 import { productionRequest } from "./ingress.mjs";
 import { landingRenderer, landingUrl } from "./public-pages.mjs";
 
@@ -7,6 +8,34 @@ const renderLanding = landingRenderer();
 
 const phase = import.meta.env.MODE.startsWith("cf-") ? import.meta.env.MODE.slice(3) : "preview";
 const target = phase === "preview" ? "preview" : "production";
+
+function schedulerReady(env) {
+  return phase === "live" && env.LUKEMAP_PHASE === phase && env.LUKEMAP_STAGE === target &&
+    env.CRON_OWNER === "cloudflare" && !!env.CRON_SECRET;
+}
+
+async function invokeJob(path, env, ctx, catchUp = false) {
+  if (!schedulerReady(env)) throw new Error("Cron disabled");
+  const request = new Request(new URL(path, env.NEXT_PUBLIC_SITE_URL), {
+    headers: { authorization: "Bearer " + env.CRON_SECRET, ...(catchUp && { "x-lukemap-catch-up": "1" }) },
+  });
+  const response = await app.fetch(request, env, ctx);
+  const result = await response.json().catch(() => null);
+  if (!response.ok || !result || result.ok === false || result.failed || result.stopped) {
+    throw new Error("Scheduled job failed: " + path);
+  }
+  return result;
+}
+
+// Private service binding only. Never add this method to the public fetch handler.
+export class ShopCatchUp extends WorkerEntrypoint {
+  async runCurrentSlot() {
+    const slot = currentShopSlot(new Date());
+    if (!slot || !schedulerReady(this.env)) return { available: false };
+    const result = await invokeJob("/api/cron/shop/" + slot, this.env, this.ctx, true);
+    return { slot, duplicate: result.skipped === "duplicate", searched: result.searched ?? 0 };
+  }
+}
 
 export default {
   async fetch(request, env, ctx) {
@@ -65,17 +94,7 @@ export default {
   },
 
   async scheduled(controller, env, ctx) {
-    if (phase !== "live" || env.LUKEMAP_PHASE !== phase || env.LUKEMAP_STAGE !== target || env.CRON_OWNER !== "cloudflare" || !env.CRON_SECRET) {
-      throw new Error("Cron disabled");
-    }
     const path = cronPath(controller.cron, controller.scheduledTime);
-    const request = new Request(new URL(path, env.NEXT_PUBLIC_SITE_URL), {
-      headers: { authorization: "Bearer " + env.CRON_SECRET },
-    });
-    const response = await app.fetch(request, env, ctx);
-    const result = await response.json().catch(() => null);
-    if (!response.ok || !result || result.ok === false || result.failed || result.stopped) {
-      throw new Error("Scheduled job failed: " + path);
-    }
+    await invokeJob(path, env, ctx);
   },
 };

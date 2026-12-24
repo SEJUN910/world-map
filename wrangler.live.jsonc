@@ -10,7 +10,7 @@
     { "pattern": "lukearound.com/*", "zone_name": "lukearound.com" },
     { "pattern": "www.lukearound.com/*", "zone_name": "lukearound.com" }
   ],
-  "triggers": { "crons": ["0 18 * * *", "0 21 * * *", "10 1,15,17,19,21,23 * * *", "40 21 * * *"] },
+  "triggers": { "crons": ["0 18 * * *", "0 21 * * *", "10 1,3,5,7,9,11,13,15,17,19,21,23 * * *", "40 21 * * *"] },
   "keep_vars": true,
   "vars": {
     "LUKEMAP_STAGE": "production",
