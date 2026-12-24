@@ -11,6 +11,9 @@ test('OAuth returns allow only internal application pages, removing authorizatio
   assert.equal(safeAuthReturn('/me/events/abc'),'/me/events/abc');
   assert.equal(safeAuthReturn('/church/korea?tab=churches&lang=en'),'/church/korea?tab=churches&lang=en');
   assert.equal(safeAuthReturn('/me/churches'),'/me/churches');
+  assert.equal(safeAuthReturn('/me/saved'),'/me/saved');
+  assert.equal(safeAuthReturn('/me/saved/?lang=en&code=test'),'/me/saved/?lang=en');
+  assert.equal(safeAuthReturn('/me/saved/other'),'/me/events');
   assert.equal(safeAuthReturn('/church/japan'),'/me/events');
 });
 test('OAuth redirect origins ignore public Host spoofing and permit explicit local development',()=>{
