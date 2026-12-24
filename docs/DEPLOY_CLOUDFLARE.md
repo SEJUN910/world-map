@@ -1,17 +1,17 @@
 # 루크맵 Cloudflare 배포
 
-시험 주소는 https://lukemap-stage.dowoon-app.workers.dev 이다. 현재 운영 주소 https://lukearound.com 과 예약 작업은 Vercel에서 유지한다. Git 연결 없이 Wrangler로 직접 배포한다.
+2026-12-24 KST에 https://lukearound.com 웹을 Cloudflare Workers로 전환했다. 시험 주소는 https://lukemap-stage.dowoon-app.workers.dev 이다. Cloudflare는 Git 연결 없이 Wrangler로 직접 배포한다. 예약 9개는 Vercel에 남겨 두었다. 전환 직전 Vercel에서 402 DEPLOYMENT_DISABLED가 발생해 다음 자동 실행의 성공 여부는 별도로 확인해야 한다.
 
-## 도메인이 연결되지 않은 운영 후보
+## 현재 운영 단계
 
-2026-12-24 Aside 점검 기준으로 `lukemap-production` 최초 버전은 `082144c3`(git-22fa822), 변수 등록 후 활성 버전은 `58d2719a`다. 이 문서와 함께 수정한 쿠키·캐시·단계 설정은 아직 로컬에 있다. [실전환 준비 요청서](Aside-LukeMap-Cutover-Ready.md)에서 남은 조건을 확인한다.
+웹 전환 버전은 `lukemap-production`의 `abb9e9f4-3050-468d-ae4d-348850359f34` (git-facc0f0)이다. 현재 운영 재배포에는 `npm run build:cf:web`과 `node scripts/check-worker.mjs web`을 사용하고 `dist-web/server/wrangler.json`을 명시한다. `production` 후보 설정은 라우트가 비어 있어 그대로 배포하면 웹 연결이 해제된다. `live`는 예약 인계를 결정한 이후에만 사용한다.
 
 | 대상 | 설정 | 결과 폴더 | 외부 연결 |
 | --- | --- | --- | --- |
 | lukemap-stage | wrangler.jsonc | dist | 공개 읽기 전용 workers.dev |
 | lukemap-production | wrangler.production.jsonc | dist-production | workers.dev, preview URL, routes, cron 모두 비활성 |
-| 웹 전환 예정 | wrangler.web.jsonc | dist-web | 루트 Custom Domain 1개, 예약 0개 |
-| 예약 인계 예정 | wrangler.live.jsonc | dist-live | 루트 유지, 예약 4개 |
+| 웹 운영 중 | wrangler.web.jsonc | dist-web | 루트와 www 라우트 2개, 예약 0개 |
+| 예약 인계 예정 | wrangler.live.jsonc | dist-live | 두 라우트 유지, 예약 4개 |
 | 로컬 모의 시험 | 후보 설정에 오프라인 전용 이름·단계 적용 | dist-offline | 외부 요청 모의 처리, 배포 금지 |
 
 Node 24에서 비밀 파일 없는 독립 작업 폴더를 사용한다. `npm run test:cf:offline`은 가상 공개 변수로 빌드하고 Miniflare에서 인증·지도·쇼핑·블로그·검색·통계를 검사한다. `npm test`는 세션 분할·삭제 및 잘못된 배포 설정에 대한 회귀 검사도 포함한다.
@@ -79,6 +79,6 @@ node scripts/smoke-worker.mjs
 
 1. 시험 환경에서 새 배포의 로그, CPU 한도 초과, 요청량, 포스터 및 검색 결과를 점검한다. 별도 테스트 DB와 테스트 계정으로 로그인, 세션 갱신, 관리자 및 쓰기 기능을 확인한다. 현재 공개 미리보기의 쓰기 차단을 풀지 않는다.
 2. 별도 운영 Worker는 외부 공개를 막은 상태에서 준비한다. 운영용 비밀값은 Cloudflare Secrets에만 등록한다. OAuth 콜백, CSP, 검색 인증, www 리디렉션과 기존 도메인의 동작을 비교한다. 시험용 LUKEMAP_STAGE 값을 운영 설정으로 재사용하지 않는다.
-3. 운영 도메인 변경 전에 루트와 www의 기존 레코드 유형, 값, 프록시 상태를 기록한다. 승인 후 루트만 전환하고 www의 기존 308, Google 인증 TXT, 네임서버 및 다른 서비스는 유지한다. 장애 시 Worker의 루트 연결을 해제하고 관리형 레코드 제거를 확인한 뒤 기존 루트 레코드와 프록시 상태를 복원한다. Vercel은 복구 검증까지 보존한다.
+3. 두 호스트의 CNAME 대상과 TTL Auto를 보존하고 DNS only에서 Proxied로 변경했다. Worker가 두 라우트의 요청을 처리하고 www는 경로와 쿼리를 보존해 대표 HTTPS 주소로 308 응답한다. Google 인증 TXT와 네임서버는 유지한다. 장애 시 먼저 정상 웹 버전으로 복구한다. Vercel 복귀는 기존 대상에서 두 호스트의 정상 응답과 리디렉션을 확인한 뒤에만 두 레코드를 DNS only로 되돌린다. 전파가 끝날 때까지 Worker 라우트를 유지한다.
 4. 웹 전환 후 별도로 예약 작업을 인계한다. worker/schedules.mjs의 네 UTC 식은 기존 아홉 실행 시각과 대응한다. Vercel 실행 종료와 스케줄 중단, 중복 실행 방지, 작업별 시간 한도를 확인한다. 그 뒤에만 운영 Worker에서 CRON_SECRET, LUKEMAP_STAGE=production, CRON_OWNER=cloudflare 및 트리거를 적용한다. 복구할 때는 Cloudflare 쪽을 먼저 중단한다.
 5. 룩픽 여섯 슬롯의 실제 갱신 결과, 블로그 동기화, 날씨 저장, 통계 집계까지 확인한 뒤 Vercel 유지 범위를 결정한다. AdSense 설정은 별도 작업으로 진행한다.
