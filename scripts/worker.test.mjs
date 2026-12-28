@@ -4,7 +4,88 @@ import { readFile } from "node:fs/promises";
 import { schedules, cronPath, currentShopSlot } from "../worker/schedules.mjs";
 import { productionRequest } from "../worker/ingress.mjs";
 import { verifyWorker, workerFiles } from "./worker-config.mjs";
-import { landingRenderer, landingUrl } from "../worker/public-pages.mjs";
+import { eventUrl, landingRenderer, landingUrl, renderEvent } from "../worker/public-pages.mjs";
+import { robotsRules } from "../src/lib/crawler-policy.mjs";
+
+const eventPath = "https://lukearound.com/korea?event=61f4ba16-cf8a-424d-8bea-4e20b727acf1";
+const publicEvent = eventPath + "&lang=ko";
+
+test("event detail stays crawlable while private routes and UI filters remain excluded", () => {
+  const rules = robotsRules(true);
+  const general = rules.slice(0, rules.indexOf(""));
+  assert.ok(general.includes("Allow: /"));
+  assert.ok(!general.some(line => line.includes("event=") || line === "Disallow: /"));
+  for (const name of ["bounds", "sort", "view", "page", "q", "from", "to", "swipe"]) {
+    for (const sep of ["?", "&"]) assert.ok(general.includes("Disallow: /*" + sep + name + "="));
+  }
+  assert.deepEqual(robotsRules(false), ["User-agent: *", "Disallow: /"]);
+  const request = (agent, url = publicEvent) => productionRequest(new Request(url, { headers: { "user-agent": agent } }),
+    { NEXT_PUBLIC_SITE_URL: "https://lukearound.com", LUKEMAP_PHASE: "live" });
+  for (const agent of ["GPTBot", "ClaudeBot", "meta-externalagent", "SemrushBot", "AhrefsBot"]) {
+    assert.ok(rules.includes("User-agent: " + agent));
+    const denied = request("Mozilla/5.0 (compatible; " + agent.toLowerCase() + "/1.0)");
+    assert.equal(denied.status, 403);
+    assert.equal(denied.headers.get("cache-control"), "no-store");
+    assert.ok(request(agent, "https://lukearound.com/robots.txt") instanceof Request);
+  }
+  for (const agent of ["Googlebot", "Yeti", "Bingbot", "AdsBot-Google", "Mediapartners-Google",
+    "facebookexternalhit", "KakaoTalk", "OAI-SearchBot", "ChatGPT-User", "Claude-SearchBot", "Mozilla/5.0"]) {
+    assert.ok(request(agent) instanceof Request);
+  }
+});
+
+test("event cache accepts only anonymous canonical documents", () => {
+  const eligible = (url, init) => eventUrl(new Request(url, init), ["/korea"]);
+  assert.equal(eligible(eventPath).href, publicEvent);
+  assert.equal(eligible(publicEvent).href, publicEvent);
+  for (const path of [publicEvent + "&page=2", publicEvent + "&lang=en", eventPath + "&lang=fr",
+    publicEvent.replace("korea", "admin"), publicEvent.replace("lukearound.com", "example.com"),
+    publicEvent.replace("61f4ba16", "bad")]) assert.equal(eligible(path), undefined);
+  for (const name of ["cookie", "authorization", "rsc", "next-url", "x-festiva-locale", "range",
+    "if-none-match", "x-vinext-interception-id", "purpose"]) {
+    assert.equal(eligible(publicEvent, { headers: { [name]: "1" } }), undefined);
+  }
+  assert.equal(eligible(publicEvent, { method: "HEAD" }), undefined);
+  assert.equal(eligible(publicEvent, { headers: { accept: "text/x-component" } }), undefined);
+});
+
+test("edge cache isolates locale, event and build, rejects private, expired and incomplete HTML", async () => {
+  const saved = new Map();
+  const cache = {
+    async match(key) { return saved.get(key.url)?.clone(); },
+    async put(key, value) {
+      assert.equal(value.headers.get("cache-control"), "public, max-age=120");
+      saved.set(key.url, value);
+    },
+  };
+  const html = '<html lang="ko"><link rel="canonical" href="' + publicEvent.replace("&", "&amp;") +
+    '"><meta name="robots" content="index, follow"><main id="main">\\"initialAccount\\":null,\\"initialIds\\":[]</main></html>';
+  const get = async (body, headers, url = publicEvent, build = "one") => {
+    const tasks = [];
+    const result = await renderEvent(new URL(url), req => {
+      assert.equal(req.url, url);
+      assert.deepEqual([...req.headers.keys()], ["accept"]);
+      return new Response(body, { headers: { "content-type": "text/html", ...headers } });
+    }, task => tasks.push(task), cache, build);
+    const text = await result.text();
+    await Promise.all(tasks);
+    return [result, text];
+  };
+  for (const body of [html.replace("index,", "noindex,"), html.replace("null", "{}"),
+    html.replace("[]", "[1]"), html.replace("</html>", ""), html.replace("61f4ba16", "deadbeef")]) await get(body);
+  await get(html, { "set-cookie": "login=1" });
+  await get(html, { "x-robots-tag": "noindex" });
+  assert.equal(saved.size, 0);
+  assert.equal((await get(html))[0].headers.get("x-lukemap-cache"), "MISS");
+  const [hit, text] = await get("not reached");
+  assert.equal(text, html);
+  assert.equal(hit.headers.get("x-lukemap-cache"), "HIT");
+  assert.match(hit.headers.get("cache-control"), /no-store/);
+  for (const [url, build] of [[publicEvent.replace("=ko", "=en"), "one"],
+    [publicEvent.replace("61f4ba16", "deadbeef"), "one"], [publicEvent, "two"]]) {
+    assert.equal((await get(html, {}, url, build))[0].headers.get("x-lukemap-cache"), "MISS");
+  }
+});
 
 test("only exact anonymous document requests can reuse a public rendering", () => {
   const origin = "https://lukearound.com";

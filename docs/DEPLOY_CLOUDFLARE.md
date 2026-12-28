@@ -4,6 +4,15 @@
 
 ## 현재 운영 단계
 
+### 행사 검색과 크롤러 관리 (2026-12-28)
+
+- `src/lib/crawler-policy.mjs`에서 공개 행사 식별자인 `?event=` 및 `&event=`를 허용한다. 지도 범위, 검색, 정렬 등 중복 주소와 비공개 경로는 계속 제외한다. 이전 작업 기록의 `event`도 단순 필터라는 설명은 잘못됐다.
+- GPTBot, ClaudeBot, meta-externalagent, SemrushBot, AhrefsBot은 robots.txt에서 제외하고 Worker에서 렌더링 전에 403으로 응답한다. robots.txt 자체는 읽을 수 있다. User-Agent 기반 분류는 인증 수단이 아니며 Worker 호출은 발생한다. 검색과 공유 미리보기까지 일괄 차단하지 않는다.
+- 익명 행사 HTML만 데이터센터별 Cache API에 120초 보관한다. 배포 빌드, 국가 경로, 행사 ID, 언어를 키에 포함한다. 쿠키·로그인·범위 요청·RSC·미리보기는 제외한다. 긴급 비공개 전환은 해당 만료 시간까지 캐시가 남을 수 있다.
+- 배포 후 robots.txt의 일반 그룹과 사이트맵 행사 URL을 대조하고, 같은 익명 행사 응답의 `X-LukeMap-Cache`가 MISS에서 HIT로 바뀌는지 확인한다. 쿠키를 보낸 요청에는 해당 헤더가 없어야 한다. 검색 도구의 재수집 요청은 색인 완료와 구분한다.
+
+### 예약 작업
+
 예약 인계 버전은 `lukemap-production`의 `9c01effd-de9e-43d1-bb6b-1c94b34185cd` (git-97d7571)이다. 2026-12-24 16시 25분 KST 배포 시 설정은 LUKEMAP_PHASE=live, CRON_OWNER=cloudflare다. 운영 재배포는 `npm run build:cf:live`, `node scripts/check-worker.mjs live`, `npx wrangler deploy --dry-run --keep-vars --config dist-live/server/wrangler.json` 순으로 검사한 뒤 같은 설정 파일로 진행한다. 배포 후 라우트 2개, 트리거 4개, Secret 8개, 루트와 www를 대조한다. `web`을 배포하면 예약이 사라지고 `production`은 라우트까지 해제한다.
 
 | 작업 | 한국 시간 | 확인할 증거 |

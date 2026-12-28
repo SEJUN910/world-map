@@ -31,6 +31,7 @@ export default defineConfig(({ mode }) => {
     },
     resolve: { alias: { sharp: fileURLToPath(new URL("./worker/no-sharp.mjs", import.meta.url)) } },
     define: {
+      __EVENT_CACHE_BUILD__: JSON.stringify(Date.now().toString(36)),
       "process.env.NEXT_PUBLIC_CF_WORKER": JSON.stringify("1"),
       "process.env.LUKEMAP_STAGE": JSON.stringify(productionWorker ? "production" : "preview"),
     },

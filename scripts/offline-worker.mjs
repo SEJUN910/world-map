@@ -66,6 +66,13 @@ async function local(path, init = {}) {
   return { status: r.status, body, location: r.headers.get("location"), headers: r.headers };
 }
 try {
+  const policy = await local("/robots.txt", { headers: { "user-agent": "GPTBot" } });
+  const general = policy.body.split(/\n\n/)[0];
+  test("public event crawl allowed, map variations excluded", policy.status === 200 &&
+    general.includes("Allow: /") && !general.includes("event=") && general.includes("/*&bounds=") &&
+    policy.body.includes("User-agent: GPTBot"));
+  const denied = await local("/church/history", { headers: { "user-agent": "SemrushBot/7" } });
+  test("unwanted crawler stopped before rendering", denied.status === 403 && denied.body === "");
   const seo = await local("/church/history");
   test("SEO tags", seo.status === 200 && ["google-site-verification", "offline-google", "naver-site-verification", "offline-naver"].every(v => seo.body.includes(v)));
   test("server placeholders absent from public HTML", ![opts.NOTION_TOKEN, opts.ANALYTICS_WRITE_KEY, opts.GEOAPIFY_API_KEY].some(v => seo.body.includes(v)));

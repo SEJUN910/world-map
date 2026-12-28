@@ -1,3 +1,5 @@
+import { blockedCrawler } from "../src/lib/crawler-policy.mjs";
+
 // The build and the runtime bindings must agree. A dashboard edit must
 // never turn the public test build into a writable application.
 export function productionRequest(request, env) {
@@ -13,6 +15,10 @@ export function productionRequest(request, env) {
   if (url.origin !== "https://lukearound.com" || env.NEXT_PUBLIC_SITE_URL !== url.origin ||
       /^\/api\/cron(?:\/|$)/i.test(url.pathname)) {
     return new Response(null, { status: 404, headers: { "Cache-Control": "no-store" } });
+  }
+  // Stop before SSR, subrequests and cache lookup. Allow reading the policy itself.
+  if (url.pathname !== "/robots.txt" && blockedCrawler(request.headers.get("user-agent"))) {
+    return new Response(null, { status: 403, headers: { "Cache-Control": "no-store" } });
   }
   const headers = new Headers(request.headers);
   headers.set("host", url.host);

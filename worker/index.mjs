@@ -2,7 +2,8 @@ import app from "vinext/server/fetch-handler";
 import { WorkerEntrypoint } from "cloudflare:workers";
 import { cronPath, currentShopSlot } from "./schedules.mjs";
 import { productionRequest } from "./ingress.mjs";
-import { landingRenderer, landingUrl } from "./public-pages.mjs";
+import { eventUrl, landingRenderer, landingUrl, renderEvent } from "./public-pages.mjs";
+import { COUNTRY_PATHS } from "../src/lib/countries.ts";
 
 const renderLanding = landingRenderer();
 
@@ -63,6 +64,10 @@ export default {
     if (!preview) {
       const incoming = productionRequest(request, env);
       if (incoming instanceof Response) return incoming;
+      // Decide eligibility before replacing any incoming credentials or headers.
+      const event = eventUrl(request, COUNTRY_PATHS);
+      if (event) return renderEvent(event, clean => app.fetch(clean, env, ctx),
+        work => ctx.waitUntil(work), caches.default, __EVENT_CACHE_BUILD__);
       request = incoming;
     }
     // Sitemap contents are public and independent of the visitor. Never vary

@@ -1,4 +1,5 @@
 import { siteUrl, searchIndexingEnabled } from "@/lib/site";
+import { robotsRules } from "@/lib/crawler-policy.mjs";
 
 // A route instead of app/robots.ts so it can carry Daum's ownership line, a comment the
 // metadata API cannot write. DAUM_WEBMASTER_PIN is the value Daum webmaster tools shows,
@@ -9,12 +10,7 @@ function daumLine(pin = process.env.DAUM_WEBMASTER_PIN) {
   return /^[\w:+/=.-]{1,200}$/.test(value) ? `#DaumWebMasterTool:${value}\n` : "";
 }
 export function GET() {
-  const rules = searchIndexingEnabled
-    ? ["Allow: /", "Disallow: /me/", "Disallow: /admin", "Disallow: /api/", "Disallow: /auth/",
-      // Map and list variations that are not separate pages (they carry noindex anyway): crawling
-      // every bounds, sort, view, page and search combination only burns server time.
-      ...["bounds", "sort", "view", "swipe", "page", "q", "from", "to", "event"].flatMap((name) => [`Disallow: /*?${name}=`, `Disallow: /*&${name}=`])]
-    : ["Disallow: /"];
-  const body = `${searchIndexingEnabled ? daumLine() : ""}User-Agent: *\n${rules.join("\n")}\n\nSitemap: ${siteUrl}/sitemap.xml\n`;
+  const rules = robotsRules(searchIndexingEnabled);
+  const body = `${searchIndexingEnabled ? daumLine() : ""}${rules.join("\n")}\n\nSitemap: ${siteUrl}/sitemap.xml\n`;
   return new Response(body, { headers: { "Content-Type": "text/plain; charset=utf-8", "Cache-Control": "public, s-maxage=3600" } });
 }
