@@ -4,7 +4,7 @@ import { readFile } from "node:fs/promises";
 import { schedules, cronPath, currentShopSlot } from "../worker/schedules.mjs";
 import { productionRequest } from "../worker/ingress.mjs";
 import { verifyWorker, workerFiles } from "./worker-config.mjs";
-import { eventUrl, landingRenderer, landingUrl, renderEvent } from "../worker/public-pages.mjs";
+import { eventUrl, historyUrl, landingRenderer, landingUrl, renderPublicPage } from "../worker/public-pages.mjs";
 import { robotsRules } from "../src/lib/crawler-policy.mjs";
 
 const eventPath = "https://lukearound.com/korea?event=61f4ba16-cf8a-424d-8bea-4e20b727acf1";
@@ -49,12 +49,34 @@ test("event cache accepts only anonymous canonical documents", () => {
   assert.equal(eligible(publicEvent, { headers: { accept: "text/x-component" } }), undefined);
 });
 
+test("history cache requires a published, unambiguous anonymous article URL", () => {
+  const paths = new Set(["/church/korea"]);
+  const path = "https://lukearound.com/church/korea";
+  const check = (url, init) => historyUrl(new Request(url, init), paths);
+  for (const lang of ["ko", "en", "zh-TW"]) {
+    const url = path + "?lang=" + lang;
+    assert.equal(check(url)?.href, url);
+  }
+  for (const query of ["", "?lang=fr", "?lang=en&lang=ko", "?tab=churches&lang=ko", "?lang=en&at=1,2",
+    "?lang=ko&preview=1", "?lang=en&_rsc=q", "?lang=ko&__page_build=a", "/?lang=ko"]) {
+    assert.equal(check(path + query), undefined);
+  }
+  const url = path + "?lang=ko";
+  for (const part of ["history", "vatican-city", "unknown"]) assert.equal(check(url.replace("korea", part)), undefined);
+  assert.equal(check(url.replace("lukearound.com", "www.lukearound.com")), undefined);
+  assert.equal(check(url, { method: "POST" }), undefined);
+  for (const name of ["cookie", "authorization", "rsc", "next-url", "x-festiva-locale", "range", "if-none-match", "purpose"]) {
+    assert.equal(check(url, { headers: { [name]: "1" } }), undefined);
+  }
+});
+
 test("edge cache isolates locale, event and build, rejects private, expired and incomplete HTML", async () => {
   const saved = new Map();
   const cache = {
     async match(key) { return saved.get(key.url)?.clone(); },
     async put(key, value) {
-      assert.equal(value.headers.get("cache-control"), "public, max-age=120");
+      const age = key.url.includes("/church/") ? 86400 : 120;
+      assert.equal(value.headers.get("cache-control"), "public, max-age=" + age);
       saved.set(key.url, value);
     },
   };
@@ -62,7 +84,7 @@ test("edge cache isolates locale, event and build, rejects private, expired and 
     '"><meta name="robots" content="index, follow"><main id="main">\\"initialAccount\\":null,\\"initialIds\\":[]</main></html>';
   const get = async (body, headers, url = publicEvent, build = "one") => {
     const tasks = [];
-    const result = await renderEvent(new URL(url), req => {
+    const result = await renderPublicPage(new URL(url), req => {
       assert.equal(req.url, url);
       assert.deepEqual([...req.headers.keys()], ["accept"]);
       return new Response(body, { headers: { "content-type": "text/html", ...headers } });
@@ -75,7 +97,25 @@ test("edge cache isolates locale, event and build, rejects private, expired and 
     html.replace("[]", "[1]"), html.replace("</html>", ""), html.replace("61f4ba16", "deadbeef")]) await get(body);
   await get(html, { "set-cookie": "login=1" });
   await get(html, { "x-robots-tag": "noindex" });
+  const path = "https://lukearound.com/church/korea?lang=ko";
+  const article = html.replace(publicEvent.replace("&", "&amp;"), path).replace("</main>",
+    '<article class="church-history"><span class="church-timeline__year"></span><li id="church-source-1"></li></article></main>');
+  for (const marker of ["church-history", "church-timeline__year", "church-source-", "</html>", "initialAccount"]) {
+    await get(article.replace(marker, ""), {}, path);
+  }
+  await get(article, { "set-cookie": "login=1" }, path);
+  await get(article, { "x-robots-tag": "noindex" }, path);
   assert.equal(saved.size, 0);
+  assert.equal((await get(article, {}, path))[0].headers.get("x-lukemap-cache"), "MISS");
+  const [historyHit, historyHtml] = await get("not reached", {}, path);
+  assert.equal(historyHit.headers.get("x-lukemap-cache"), "HIT");
+  assert.match(historyHit.headers.get("cache-control"), /private, no-store/);
+  assert.equal(historyHtml, article);
+  for (const other of [path.replace("=ko", "=en"), path.replace("korea", "japan")]) {
+    assert.equal((await get(article, {}, other))[0].headers.get("x-lukemap-cache"), "MISS");
+  }
+  assert.equal((await get(article, {}, path, "two"))[0].headers.get("x-lukemap-cache"), "MISS");
+  assert.equal(saved.size, 2);
   assert.equal((await get(html))[0].headers.get("x-lukemap-cache"), "MISS");
   const [hit, text] = await get("not reached");
   assert.equal(text, html);

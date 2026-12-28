@@ -1,4 +1,5 @@
 import assert from "node:assert/strict";
+import { readFileSync } from "node:fs";
 import { Response } from "miniflare";
 import { fixtureWorker, ref } from "./fixture-worker.mjs";
 const admin = "00000000-0000-4000-8000-000000000001";
@@ -109,6 +110,43 @@ try {
       !repeat.headers.has("set-cookie") && !filtered.headers.has("x-lukemap-cache") &&
       filtered.body.includes('<html lang="en"'));
   }
+  const sitemap = await local("/sitemap.xml");
+  const historyEntries = new Map();
+  for (const block of sitemap.body.match(/<url>[\s\S]*?<\/url>/g) ?? []) {
+    const url = block.match(/<loc>([^<]+)<\/loc>/)?.[1];
+    if (!url?.startsWith(origin + "/church")) continue;
+    assert.ok(!historyEntries.has(url), "duplicate history URL");
+    historyEntries.set(url, block);
+  }
+  const countries = JSON.parse(readFileSync(new URL("../content/church-history/countries.json", import.meta.url)));
+  const published = new Map([["/church", null], ["/church/history", null]]);
+  for (const { iso, slug } of countries) {
+    try {
+      const file = JSON.parse(readFileSync(new URL("../content/church-history/" + iso + ".json", import.meta.url)));
+      if (file.status === "published") published.set("/church/" + slug, file.updated);
+    } catch (error) {
+      if (error.code !== "ENOENT") throw error;
+    }
+  }
+  const languages = ["ko", "en", "zh-TW"];
+  test("sitemap includes each published translation and reciprocal alternates", sitemap.status === 200 &&
+    historyEntries.size === published.size * languages.length && [...published].every(([path, updated]) =>
+      languages.every(lang => {
+        const base = origin + path + "?lang=";
+        const block = historyEntries.get(base + lang);
+        return block && (!updated || block.includes("<lastmod>" + updated)) &&
+          [...languages, "x-default"].every(code =>
+            block.includes('hreflang="' + code + '" href="' + base + (code === "x-default" ? "ko" : code) + '"'));
+      })));
+  for (const path of ["/church/korea?lang=ko", "/church/korea?lang=en", "/church/japan?lang=zh-TW"]) {
+    const initial = await local(path);
+    const repeat = await local(path);
+    test("anonymous article cache " + path,
+      initial.headers.get("x-lukemap-cache") === "MISS" && repeat.headers.get("x-lukemap-cache") === "HIT" &&
+      repeat.body === initial.body && repeat.body.includes('<link rel="canonical" href="' + origin + path + '"') &&
+      repeat.body.includes('<article class="church-history"') && !repeat.headers.has("set-cookie") &&
+      /no-store/.test(repeat.headers.get("cache-control")));
+  }
   const view = await local("/community/shop?tab=all");
   test("public shop with fixture product", view.status === 200 && view.body.includes(product) && view.body.includes("https://link.coupang.com/a/local-only"));
   const post = await local("/api/analytics", { method: "POST", headers: { "content-type": "application/json", origin, "user-agent": "Mozilla/5.0" },
@@ -126,6 +164,11 @@ try {
   test("mock OAuth session and return path", login.location === origin + "/korea" && !!cookie);
   if (cookie) {
     const member = await local("/church/history", { headers: { cookie } });
+    const memberArticle = await local("/church/korea?lang=ko", { headers: { cookie } });
+    const guestArticle = await local("/church/korea?lang=ko");
+    test("authenticated article bypasses a warm guest cache",
+      !memberArticle.headers.has("x-lukemap-cache") && memberArticle.body.includes(admin) &&
+      guestArticle.headers.get("x-lukemap-cache") === "HIT" && !guestArticle.body.includes(admin));
     const guest = await local("/church/history");
     test("shared timeline data never reuses a signed-in page for a guest",
       !member.headers.has("x-lukemap-cache") && member.body.includes(admin) && !guest.body.includes(admin) &&

@@ -2,10 +2,11 @@ import app from "vinext/server/fetch-handler";
 import { WorkerEntrypoint } from "cloudflare:workers";
 import { cronPath, currentShopSlot } from "./schedules.mjs";
 import { productionRequest } from "./ingress.mjs";
-import { eventUrl, landingRenderer, landingUrl, renderEvent } from "./public-pages.mjs";
+import { eventUrl, historyUrl, landingRenderer, landingUrl, renderPublicPage } from "./public-pages.mjs";
 import { COUNTRY_PATHS } from "../src/lib/countries.ts";
 
 const renderLanding = landingRenderer();
+const publishedHistory = new Set(__HISTORY_PATHS__);
 
 const phase = import.meta.env.MODE.startsWith("cf-") ? import.meta.env.MODE.slice(3) : "preview";
 const target = phase === "preview" ? "preview" : "production";
@@ -65,16 +66,16 @@ export default {
       const incoming = productionRequest(request, env);
       if (incoming instanceof Response) return incoming;
       // Decide eligibility before replacing any incoming credentials or headers.
-      const event = eventUrl(request, COUNTRY_PATHS);
-      if (event) return renderEvent(event, clean => app.fetch(clean, env, ctx),
-        work => ctx.waitUntil(work), caches.default, __EVENT_CACHE_BUILD__);
+      const page = path.startsWith("/church/") ? historyUrl(request, publishedHistory) : eventUrl(request, COUNTRY_PATHS);
+      if (page) return renderPublicPage(page, clean => app.fetch(clean, env, ctx),
+        work => ctx.waitUntil(work), caches.default, __PAGE_CACHE_BUILD__);
       request = incoming;
     }
     // Sitemap contents are public and independent of the visitor. Never vary
     // this cached response by a browser's cookies or other incoming headers.
     if (path === "/sitemap.xml" && request.method === "GET") {
       const canonical = new Request(new URL(path, request.url));
-      const cacheKey = new URL("?format=2", canonical.url).href;
+      const cacheKey = new URL("?format=3", canonical.url).href;
       const hit = await caches.default.match(cacheKey);
       if (hit) return hit;
       const result = await app.fetch(canonical, env, ctx);

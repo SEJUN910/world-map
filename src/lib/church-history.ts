@@ -78,6 +78,12 @@ export function churchHistory(iso: string, locale: Locale, preview = false): Chu
 /** Published: shown, and listed in the sitemap. */
 export function historyPublished(iso: string) { return raw(iso)?.status === "published"; }
 
+// The sitemap needs only the date, not all localized events, images and sources.
+export function historyUpdated(iso: string) {
+  const file = raw(iso);
+  return file?.status === "published" ? file.updated : undefined;
+}
+
 /** Countries with a published history, in list order. */
 export function historyIsos() { return COUNTRIES.map((country) => country.iso).filter(historyPublished); }
 

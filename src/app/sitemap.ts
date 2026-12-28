@@ -7,7 +7,8 @@ import { COUNTRY_CODES, COUNTRY_PATHS, countries, isCountryCode } from "@/lib/co
 import { regionPath, sitemapEntry, sitemapTopics, topicFilters, TOPIC_MIN_EVENTS, type PageTopic } from "@/lib/seo";
 import type { CountryCode } from "@/lib/countries";
 import { CHURCH_HOME } from "@/lib/churches";
-import { churchCountryPath, churchHistory, historyIsos } from "@/lib/church-history";
+import { churchCountryPath, historyUpdated, historyIsos } from "@/lib/church-history";
+import { locales } from "@/lib/i18n";
 import { blogPosts } from "@/lib/blog-data";
 import { postPath } from "@/lib/blog";
 import { SHOP_GUIDES, guideItemPath, guidePath, reviewedGuidePicks } from "@/lib/shop-guides";
@@ -16,14 +17,18 @@ import { shopItems, shopRows } from "@/lib/shop-data";
 type TopicTarget = { country: CountryCode; region: string; district?: string; path: string; topic: PageTopic | null };
 export const dynamic = "force-dynamic";
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
-  // LukeMap Church: its home, the world timeline, and each country with a published history (the indexed page).
-  const churchPages = [CHURCH_HOME, "/church/history", ...historyIsos().map(churchCountryPath)];
-  // A country's history page says when its file was last updated.
-  const churchUpdated = new Map(historyIsos().map((iso) => [churchCountryPath(iso), churchHistory(iso, "ko")?.updated]));
-  const entries: MetadataRoute.Sitemap = ["/", ...COUNTRY_PATHS, "/dart", ...churchPages, "/community", "/community/shop"].map((path) => {
-    const updated = churchUpdated.get(path);
-    return updated ? { ...sitemapEntry(path), lastModified: updated } : sitemapEntry(path);
-  });
+  const entries: MetadataRoute.Sitemap = ["/", ...COUNTRY_PATHS, "/dart", "/community", "/community/shop"].map(path => sitemapEntry(path));
+  // Each translation has its own canonical URL. Repeat the same reciprocal
+  // alternates on every entry, without creating a duplicate x-default <loc>.
+  function addChurch(path: string, lastModified?: string) {
+    const { alternates } = sitemapEntry(path);
+    for (const locale of locales) {
+      entries.push({ url: alternates.languages[locale], alternates, lastModified });
+    }
+  }
+  addChurch(CHURCH_HOME);
+  addChurch("/church/history");
+  for (const iso of historyIsos()) addChurch(churchCountryPath(iso), historyUpdated(iso));
   // 룩픽 블로그: the list once there is a post, and every post.
   // Avoid caching an incomplete sitemap during a shop or blog outage.
   const posts = await blogPosts();

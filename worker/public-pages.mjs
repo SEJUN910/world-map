@@ -41,6 +41,13 @@ export function eventUrl(request, countryPaths) {
   return url;
 }
 
+export function historyUrl(request, published) {
+  const url = new URL(request.url);
+  if (url.origin !== "https://lukearound.com" || !published.has(url.pathname) ||
+      !/^\?lang=(ko|en|zh-TW)$/.test(url.search) || url.hash || !guestDocument(request)) return;
+  return url;
+}
+
 function cacheableHtml(result) {
   return result.status === 200 && result.body && result.headers.get("content-type")?.startsWith("text/html") &&
     !result.headers.has("set-cookie") && !result.headers.has("content-encoding") &&
@@ -55,9 +62,10 @@ function privateResponse(result, state) {
   return response;
 }
 
-export async function renderEvent(url, fetchPage, waitUntil, cache, build) {
+export async function renderPublicPage(url, fetchPage, waitUntil, cache, build) {
+  const history = url.pathname.startsWith("/church/");
   // Scope the internal key to one build so HTML never references retired JS chunks.
-  const key = new Request(url.href + "&__event_build=" + build);
+  const key = new Request(url.href + "&__page_build=" + build);
   const hit = await cache.match(key).catch(() => undefined);
   if (hit) return privateResponse(hit, "HIT");
   const result = await fetchPage(new Request(url, { headers: { accept: "text/html" } }));
@@ -66,12 +74,15 @@ export async function renderEvent(url, fetchPage, waitUntil, cache, build) {
   waitUntil(response.clone().arrayBuffer().then(bytes => {
     if (bytes.byteLength > maxBytes) return;
     const html = new TextDecoder().decode(bytes);
+    if (history && (!html.includes('<article class="church-history"') ||
+        !html.includes('class="church-timeline__year"') || !html.includes('id="church-source-'))) return;
     if (!completeGuestPage(html, url.searchParams.get("lang")) ||
         !html.includes('<link rel="canonical" href="' + url.href.replaceAll("&", "&amp;") + '"') ||
         !html.includes('<meta name="robots" content="index, follow"')) return;
     const headers = new Headers(response.headers);
     for (const name of ["transfer-encoding", "content-length", "connection", "date", "server-timing", "cf-ray", "x-lukemap-cache"]) headers.delete(name);
-    headers.set("Cache-Control", "public, max-age=120");
+    // History content ships with the build. Live event data changes independently.
+    headers.set("Cache-Control", history ? "public, max-age=86400" : "public, max-age=120");
     return cache.put(key, new Response(bytes, { headers }));
   }).catch(() => { /* A partial stream or cache failure must not break the page. */ }));
   return response;

@@ -4,6 +4,14 @@
 
 ## 현재 운영 단계
 
+### 교회사 검색과 익명 캐시 (2026-12-28)
+
+- 전체 주소 검사는 `npm run test:cf:offline` 성공 후 `node scripts/check-history-cache.mjs`로 실행한다. 로컬 사이트맵의 국가별 URL만 순회한다.
+- 국가별 공개 원문과 교회 홈·세계 연표의 한국어, 영어, 번체 주소가 각각 사이트맵에 한 번씩 나온다. 각 항목은 자기 자신과 나머지 번역, 한국어 기본 주소를 연결한다. [Google 다국어 사이트맵 안내](https://developers.google.com/search/docs/specialty/international/localized-versions?hl=ko)를 참고한다. 국가별 수정일은 원문 파일의 날짜를 쓴다. 사이트맵 포함은 검색 색인 완료를 뜻하지 않는다.
+- 공개 국가 목록은 빌드할 때 결정한다. 국가별 본문은 `?lang=ko`, `?lang=en`, `?lang=zh-TW`만 허용한다. 추가 매개변수, 지도, 미리보기, 쿠키와 인증 요청은 캐시를 거치지 않는다. 깨끗한 GET으로 만든 익명 HTML만 대상으로 하며 본문·연표·출처·언어·대표 URL·검색 허용 및 빈 사용자 상태를 확인한다. [Workers Cache API](https://developers.cloudflare.com/workers/runtime-apis/cache/)에서 데이터센터별로 최대 24시간 보관한다. 빌드마다 키가 바뀌고 브라우저에는 private, no-store로 응답한다. 첫 요청, 다른 데이터센터 또는 캐시 퇴출 후에는 렌더링 비용이 든다. 실행 중에 HTML에 쓰이는 환경변수만 바꾼 경우에는 새 빌드로 교체해야 캐시가 즉시 갱신된다.
+- 격리 검사는 `npm run test:cf:offline`을 쓴다. 배포 후 표본 하나를 같은 위치에서 두 번 요청해 본문, 언어, 대표 주소와 X-LukeMap-Cache를 확인한다. 다른 언어나 로그인 응답이 섞이거나 본문이 누락되면 직전 정상 버전으로 롤백한다. 운영에서 588개를 일괄 호출하지 않는다.
+- 12월 28일 Vercel에서 기존 호스트가 402 DEPLOYMENT_DISABLED를 반환했다. 한도 해제 후 `https://lukemap.vercel.app/church/malawi?lang=ko`와 `https://lukemap.vercel.app/church/brunei?lang=en`이 경로와 lang을 유지한 채 대표 도메인으로 301 또는 308 이동하고 최종 본문이 200인지 확인한다. Vercel Cron은 계속 중지한다. 기존 호스트의 응답은 새 도메인 Worker에서 바꿀 수 없다. 이후 Search Console에서 표본의 Google 선택 대표 주소를 재확인한다.
+
 ### 행사 검색과 크롤러 관리 (2026-12-28)
 
 - `src/lib/crawler-policy.mjs`에서 공개 행사 식별자인 `?event=` 및 `&event=`를 허용한다. 지도 범위, 검색, 정렬 등 중복 주소와 비공개 경로는 계속 제외한다. 이전 작업 기록의 `event`도 단순 필터라는 설명은 잘못됐다.
