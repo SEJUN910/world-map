@@ -1,6 +1,6 @@
 "use client";
 import { useId, useState } from "react";
-import { eventDate, todayInCountry, type FestivalEvent } from "@/lib/events";
+import { eventDate, individualDates, todayInCountry, type FestivalEvent } from "@/lib/events";
 import { eventShareUrl } from "@/lib/saved-events";
 import { calendarPlan, directionsLinks, googleCalendarUrl, icsFile } from "@/lib/event-actions";
 import { useTranslations } from "./language-provider";
@@ -14,11 +14,16 @@ export function EventDetailActions({ event }: { event: FestivalEvent }) {
   const id = useId();
   const [open, setOpen] = useState<"" | "directions" | "calendar">("");
   const links = directionsLinks(event, locale);
-  const plan = calendarPlan(event, todayInCountry(event.countryCode || "kr"));
+  const today = todayInCountry(event.countryCode || "kr");
+  const basePlan = calendarPlan(event, today);
+  const dates = individualDates(event)?.filter(day => day >= today);
+  const plan = dates?.length && basePlan.kind !== "none"
+    ? { kind: "pick" as const, min: dates[0], max: dates[dates.length - 1] } : basePlan;
   const [day, setDay] = useState(plan.kind === "pick" ? plan.min : "");
   if (!links.length && plan.kind === "none") return null;
 
-  const range = plan.kind === "range" ? { start: plan.start, end: plan.end } : plan.kind === "pick" && day >= plan.min && day <= plan.max ? { start: day, end: day } : null;
+  const range = plan.kind === "range" ? { start: plan.start, end: plan.end }
+    : plan.kind === "pick" && day >= plan.min && day <= plan.max && (!dates || dates.includes(day)) ? { start: day, end: day } : null;
   const shareUrl = () => eventShareUrl(window.location.origin, event, locale);
   const details = (url: string) => [`${t("일정")}: ${t(eventDate(event))}`, url, event.officialUrl ? `${t("공식 안내 ↗")} ${event.officialUrl}` : ""].filter(Boolean).join("\n");
   function download() {
@@ -47,7 +52,9 @@ export function EventDetailActions({ event }: { event: FestivalEvent }) {
     </div>}
     {open === "calendar" && plan.kind !== "none" && <div id={`${id}-calendar`} className="detail-actions__panel">
       {plan.kind === "pick" && <label className="detail-actions__day">{t("방문할 날")}
-        <input type="date" value={day} min={plan.min} max={plan.max} required onChange={(change) => setDay(change.target.value)} />
+        {dates ? <select value={day} onChange={change => setDay(change.target.value)}>
+          {dates.map(date => <option key={date}>{date}</option>)}
+        </select> : <input type="date" value={day} min={plan.min} max={plan.max} required onChange={(change) => setDay(change.target.value)} />}
       </label>}
       {range
         ? <>

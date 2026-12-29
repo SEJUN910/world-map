@@ -1,5 +1,6 @@
 import { cache } from "react";
 import { FestivalCalendar } from "@/components/festival-calendar";
+import { GuideLink } from "@/components/reading-guide";
 import { notFound } from "next/navigation";
 import { countries, COUNTRY_CODES, countryByPath, type CountryCode } from "@/lib/countries";
 import { publicClient } from "@/lib/event-repository";
@@ -75,12 +76,13 @@ export default async function CalendarPage(props: Props) {
       {COUNTRY_CODES.map(key => <a key={key} aria-current={code === key ? "page" : undefined}
         href={localizedPath("/festivals" + countries[key].path, locale)}>{t(countries[key].name)}</a>)}
     </nav>
+    <GuideLink parent={path} locale={locale} />
     {!count && <p>{t("조건에 맞는 기록이 없어요.")}</p>}
     {count > 0 && <FestivalCalendar key={code} locale={locale} groups={Array.from(groups, ([month, rows]) => ({
       month, rows: rows.map(row => ({
         title: row.title, region: row.region,
         href: localizedPath(eventPath({ countryCode: code, id: row.id }), locale),
-        date: [t(eventDate({ startDate: row.start_date, endDate: row.end_date, dateApproximate: row.date_approximate })),
+        date: [t(eventDate({ id: row.id, startDate: row.start_date, endDate: row.end_date, dateApproximate: row.date_approximate })),
           row.date_approximate && t("날짜 발표 전"),
           row.event_status === "cancelled" && t("취소된 행사입니다."),
           row.event_status === "postponed" && t("연기된 행사입니다.")].filter(Boolean).join(" · "),

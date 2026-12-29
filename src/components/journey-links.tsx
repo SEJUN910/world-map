@@ -1,6 +1,7 @@
 import { mapEntries, paulGuide, stopHash } from "@/lib/journey-index";
 import type { Locale } from "@/lib/i18n";
 import { localizedPath } from "@/lib/seo";
+import { GuideLink } from "./reading-guide";
 
 export function JourneyLinks({ locale, current, maps = mapEntries }: { locale: Locale; current?: string; maps?: typeof mapEntries }) {
   const compare = current !== "paul" && maps.some(j => j.slug.startsWith("paul-"));
@@ -11,6 +12,7 @@ export function JourneyLinks({ locale, current, maps = mapEntries }: { locale: L
       {maps.filter(j => j.slug !== current).map(j =>
         <a key={j.slug} href={localizedPath(j.path, locale)}>{j.name[locale]} →</a>)}
     </div>
+    {maps.some(j => j.slug === "korea") && <GuideLink parent="/church/journeys" locale={locale} />}
   </section>;
 }
 
@@ -24,5 +26,6 @@ export function RelatedMaps({ locale, events }: { locale: Locale; events: string
         {stop.name[locale]} ↗
       </a>)}</div>
     </div>;
-  })}</>;
+  })}{events.some(id => id === "kr-incheon-ewha" || id === "kr-manchuria-bible") &&
+    <GuideLink parent="/church/journeys" locale={locale} />}</>;
 }

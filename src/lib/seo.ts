@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { locales, type Locale } from "./i18n";
 import { siteUrl, searchIndexingEnabled } from "./site";
 import { countries } from "./countries";
-import { eventDate, eventPath, type FestivalEvent } from "./events";
+import { eventDate, eventPath, individualDates, type FestivalEvent } from "./events";
 import type { CountryCode } from "./countries";
 import type { Translator } from "./i18n";
 import { emptyDiscoveryFilters, type DiscoveryFilters } from "./discovery-filters";
@@ -105,7 +105,7 @@ export function eventStructuredData(event: FestivalEvent, locale: Locale) {
   // A major festival shown by its usual months has no real dates to publish yet.
   if (!event.startDate || !event.address || event.dateApproximate) return null;
   const url = absoluteUrl(localizedPath(eventPath(event), locale));
-  return { "@context": "https://schema.org", "@type": "Event", "@id": `${url}#event`, name: event.title, description: event.description?.trim() || eventDescription(event), url,
+  const data = { "@context": "https://schema.org", "@type": "Event", "@id": `${url}#event`, name: event.title, description: event.description?.trim() || eventDescription(event), url,
     startDate: event.startDate, ...(event.endDate ? { endDate: event.endDate } : {}),
     eventStatus: `https://schema.org/${event.eventStatus === "cancelled" ? "EventCancelled" : event.eventStatus === "postponed" ? "EventPostponed" : "EventScheduled"}`,
     eventAttendanceMode: "https://schema.org/OfflineEventAttendanceMode",
@@ -116,6 +116,7 @@ export function eventStructuredData(event: FestivalEvent, locale: Locale) {
     ...(organizerName(event.organizer) ? { organizer: { "@type": "Organization", name: organizerName(event.organizer) } } : {}),
     ...eventOffers(event.priceInfo, countries[event.countryCode || "kr"].currency, event.officialUrl || url),
   };
+  return individualDates(event)?.map(date => ({ ...data, "@id": url + "#event-" + date, startDate: date, endDate: date })) ?? data;
 }
 
 /** The feed's organizer line as one name: tags and phone numbers out, at most 200 characters. */

@@ -56,6 +56,8 @@ test("canonical language/event/page URLs stay distinct and share reciprocal alte
 test("structured event data is honest, stable and safe inside script tags", () => {
   const event={id:"e",title:"<script>title</script>",description:"Description",countryCode:"tw",address:"Taipei, Taiwan",venue:"City Hall",region:"Taipei",latitude:25,longitude:121,startDate:"2026-12-31",endDate:"2027-01-01",eventStatus:"scheduled",poster:"https://expired.example/?token=secret"};
   const data=eventStructuredData(event,"en");
+  const nights = eventStructuredData({ ...event, id: "16e39386-4728-4232-a890-d3bc0c2370c8", startDate: "2027-02-20", endDate: "2027-02-27" }, "en");
+  assert.deepEqual(nights.map(n => [n.startDate, n.endDate]), [["2027-02-20","2027-02-20"],["2027-02-27","2027-02-27"]]);
   assert.equal(data.url,"https://festiva.test/taiwan?event=e&lang=en");
   assert.equal(data.image,"https://festiva.test/images/events/e");assert.equal(data.offers,undefined);assert.equal(data.organizer,undefined);
   assert.equal(eventStructuredData({...event,startDate:null},"en"),null);

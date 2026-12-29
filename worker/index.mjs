@@ -7,7 +7,7 @@ import { COUNTRY_PATHS } from "../src/lib/countries.ts";
 
 const renderLanding = landingRenderer();
 const publishedHistory = new Set(__HISTORY_PATHS__);
-const calendars = new Set(COUNTRY_PATHS.map(path => "/festivals" + path));
+const calendars = new Set([...COUNTRY_PATHS.map(path => "/festivals" + path), ...__FESTIVAL_GUIDES__]);
 
 const phase = import.meta.env.MODE.startsWith("cf-") ? import.meta.env.MODE.slice(3) : "preview";
 const target = phase === "preview" ? "preview" : "production";
@@ -77,7 +77,7 @@ export default {
     // this cached response by a browser's cookies or other incoming headers.
     if (path === "/sitemap.xml" && request.method === "GET") {
       const canonical = new Request(new URL(path, request.url));
-      const cacheKey = new URL("?format=8", canonical.url).href;
+      const cacheKey = new URL("?format=9", canonical.url).href;
       const hit = await caches.default.match(cacheKey);
       if (hit) return hit;
       const result = await app.fetch(canonical, env, ctx);

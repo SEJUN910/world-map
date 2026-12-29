@@ -8,6 +8,7 @@ import { regionPath, sitemapEntry, sitemapTopics, topicFilters, TOPIC_MIN_EVENTS
 import type { CountryCode } from "@/lib/countries";
 import { CHURCH_HOME } from "@/lib/churches";
 import journeys from "../../content/church-history/journeys.json";
+import readingGuides from "../../content/reading-guides.json";
 import { paulGuide } from "@/lib/journey-index";
 import { churchCountryPath, historyUpdated, historyIsos, historyStories, historyPeople } from "@/lib/church-history";
 import { locales } from "@/lib/i18n";
@@ -23,19 +24,20 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const calendars = new Set<string>();
   // Each translation has its own canonical URL. Repeat the same reciprocal
   // alternates on every entry, without creating a duplicate x-default <loc>.
-  function addChurch(path: string, lastModified?: string) {
+  function addTranslations(path: string, lastModified?: string) {
     const { alternates } = sitemapEntry(path);
     for (const locale of locales) {
       entries.push({ url: alternates.languages[locale], alternates, lastModified });
     }
   }
-  addChurch(CHURCH_HOME);
-  addChurch("/church/history");
-  addChurch(paulGuide.path, paulGuide.updated);
-  for (const journey of journeys) addChurch("/church/journeys/" + journey.slug, journey.updated);
-  for (const iso of historyIsos()) addChurch(churchCountryPath(iso), historyUpdated(iso));
-  for (const story of historyStories()) addChurch(story.path, story.updated);
-  for (const person of historyPeople) addChurch(person.path, person.updated);
+  addTranslations(CHURCH_HOME);
+  addTranslations("/church/history");
+  addTranslations(paulGuide.path, paulGuide.updated);
+  for (const guide of readingGuides) addTranslations(guide.path, guide.updated);
+  for (const journey of journeys) addTranslations("/church/journeys/" + journey.slug, journey.updated);
+  for (const iso of historyIsos()) addTranslations(churchCountryPath(iso), historyUpdated(iso));
+  for (const story of historyStories()) addTranslations(story.path, story.updated);
+  for (const person of historyPeople) addTranslations(person.path, person.updated);
   // 룩픽 블로그: the list once there is a post, and every post.
   // Avoid caching an incomplete sitemap during a shop or blog outage.
   const posts = await blogPosts();

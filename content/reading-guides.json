@@ -1,0 +1,355 @@
+[
+  {
+    "path": "/festivals/hongkong/concerts-2027",
+    "updated": "2026-12-29",
+    "title": {
+      "ko": "2027 홍콩 콘서트 일정과 공연장 가이드",
+      "en": "Hong Kong concerts in 2027, January and March dates and venues",
+      "zh-TW": "2027 香港音樂會指南：1 月與 3 月演出時間及場地"
+    },
+    "intro": {
+      "ko": "오케스트라와 오르간, 첼로, K팝까지. 홍콩에서 열리는 공연 다섯 편을 날짜와 공연장별로 비교해 보세요. 시각은 모두 홍콩 현지 기준입니다.",
+      "en": "Compare five concerts in Hong Kong, from a solo organ recital to orchestral K-pop. All times are local to Hong Kong.",
+      "zh-TW": "從管風琴獨奏到交響樂團演繹韓流歌曲，按日期與場地比較五場精選演出。以下均為香港時間。"
+    },
+    "tip": {
+      "ko": "홍콩문화센터와 홍콩대회당에는 모두 콘서트홀이 있습니다. 지도에서 Concert Hall만 검색하면 장소를 혼동하기 쉬우니 건물 이름까지 확인하세요. 예매 전에 주최 측에서 회차와 잔여 좌석을 확인하세요.",
+      "en": "Hong Kong Cultural Centre and Hong Kong City Hall both have a Concert Hall. Search for the building name when planning your journey. Check the presenter’s latest times and ticket availability before booking.",
+      "zh-TW": "香港文化中心與香港大會堂都有音樂廳。規劃交通時請輸入完整建築物名稱，訂票前再向主辦單位確認場次及餘票。"
+    },
+    "sections": [
+      {
+        "when": "2027.01.03 · 15:00",
+        "heading": {
+          "ko": "홍콩청년교향악단 정기연주회",
+          "en": "Hong Kong Youth Symphony Orchestra annual concert",
+          "zh-TW": "香港青年交響樂團周年音樂會"
+        },
+        "summary": {
+          "ko": "홍콩문화센터 콘서트홀에서 열리는 오후 공연입니다. 단원 출신인 토비 찬이 모차르트 바순 협주곡을 연주합니다. 저녁 일정이 있다면 이 회차를 먼저 살펴보세요.",
+          "en": "An afternoon at the Hong Kong Cultural Centre Concert Hall. Orchestra alumnus Toby Chan returns as the soloist in Mozart’s bassoon concerto. This is the early start among the January picks.",
+          "zh-TW": "香港文化中心音樂廳的午場由樂團舊生Toby Chan擔任巴松管獨奏，演奏莫扎特的巴松管協奏曲。若晚上另有安排，可先考慮這場。"
+        },
+        "sources": {
+          "Music Office": "https://www.lcsd.gov.hk/en/mo/activities/traineesevents/musicnconcert/2027YSO.html"
+        },
+        "event": "9d8a32d5-075d-4bde-acf2-059470f30fd7"
+      },
+      {
+        "when": "2027.01.08 · 20:00",
+        "heading": {
+          "ko": "뱅상 뒤부아 오르간 독주회",
+          "en": "Vincent Dubois organ recital",
+          "zh-TW": "Vincent Dubois 管風琴獨奏會"
+        },
+        "summary": {
+          "ko": "같은 홍콩문화센터 콘서트홀에서 이번에는 오르간 한 대가 중심에 섭니다. 바흐의 파사칼리아와 푸가, 생상스의 죽음의 무곡에서 음색이 어떻게 달라지는지 들어보세요.",
+          "en": "The same Hong Kong Cultural Centre Concert Hall hosts a solo organist. Listen for the change in tone between Bach’s Passacaglia and Fugue and Saint-Saëns’s Danse macabre.",
+          "zh-TW": "同樣在香港文化中心音樂廳，這次主角是管風琴。可留意巴赫的帕薩卡利亞與賦格和聖桑《骷髏之舞》之間的音色變化。"
+        },
+        "sources": {
+          "LCSD": "https://www.lcsd.gov.hk/clpss/en/search/culture/DetailForm.do?id=190465"
+        },
+        "event": "39998d40-8695-4590-ae74-c62f03a907f2"
+      },
+      {
+        "when": "2027.01.14 · 14:15 / 19:15",
+        "heading": {
+          "ko": "춘절 맞이 콘서트",
+          "en": "Fare the Horse, Welcome the Sheep",
+          "zh-TW": "迎春音樂會"
+        },
+        "summary": {
+          "ko": "췬완 타운홀 문화활동홀에서 같은 날 두 차례 열립니다. 홍콩 여가문화서비스국은 무료 행사로 분류합니다. 입장 방법은 주최 측 안내를 확인하세요.",
+          "en": "Two performances at the Cultural Activities Hall in Tsuen Wan Town Hall. LCSD lists this event as free. Check admission arrangements with the presenter, The Sound of Galaxy.",
+          "zh-TW": "荃灣大會堂文娛廳同日有下午及晚上兩場。康文署列為免費活動，入場方式請向主辦單位確認。"
+        },
+        "sources": {
+          "LCSD": "https://www.lcsd.gov.hk/clpss/en/search/culture/DetailForm.do?id=190557"
+        },
+        "event": "043747c7-610e-42b0-a98a-8097417f557e"
+      },
+      {
+        "when": "2027.03.08 · 20:15",
+        "heading": {
+          "ko": "스티븐 이설리스 첼로 리사이틀",
+          "en": "Steven Isserlis cello recital",
+          "zh-TW": "Steven Isserlis 大提琴獨奏會"
+        },
+        "summary": {
+          "ko": "홍콩예술제 프로그램입니다. 이 공연은 홍콩대회당 콘서트홀에서 열립니다. 1월의 홍콩문화센터 공연과 건물이 다릅니다.",
+          "en": "Part of the Hong Kong Arts Festival. This recital takes place at Hong Kong City Hall Concert Hall. Note the later start and the change of venue from the January organ recital.",
+          "zh-TW": "香港藝術節節目，場地為香港大會堂音樂廳。這場比一月的管風琴獨奏會晚十五分鐘開場，兩場的地點也不同。"
+        },
+        "sources": {
+          "Hong Kong Arts Festival": "https://www.hk.artsfestival.org/en/programme/Steven-Isserlis-Cello-Recital"
+        },
+        "event": "11369d61-0898-4f6c-a47f-2574c6022b8a"
+      },
+      {
+        "when": "2027.03.12–14",
+        "heading": {
+          "ko": "한경아르떼필하모닉 × SM 클래식스",
+          "en": "Hankyung arte Philharmonic × SM Classics",
+          "zh-TW": "韓經愛樂樂團 × SM Classics"
+        },
+        "summary": {
+          "ko": "홍콩문화센터 콘서트홀에서 K팝을 오케스트라로 만나보세요. 12일과 13일은 저녁 8시, 14일은 오후 3시 공연입니다. 일요일에는 시작 시간이 다릅니다.",
+          "en": "Orchestral K-pop at Hong Kong Cultural Centre Concert Hall. Friday 12 and Saturday 13 March start at 20:00. The Sunday 14 March performance moves to 15:00.",
+          "zh-TW": "在香港文化中心音樂廳聽交響樂團演繹 K-pop。3 月 12、13 日晚上八時開場，3 月 14 日星期日則改為下午三時。"
+        },
+        "sources": {
+          "Hong Kong Arts Festival": "https://www.hk.artsfestival.org/en/programme/Hankyung-arte-Philharmonic-X-SM-Classics-K-pop-Concert"
+        },
+        "event": "d5149322-8930-4655-a5e2-83fffaf222b5"
+      }
+    ]
+  },
+  {
+    "path": "/festivals/taiwan/lanterns-2027",
+    "updated": "2026-12-29",
+    "title": {
+      "ko": "2027 대만 등불축제 일정 비교 · 먀오리, 핑시, 옌수이",
+      "en": "Taiwan Lantern Festival 2027: Miaoli, Pingxi and Yanshui dates",
+      "zh-TW": "2027 台灣燈會、平溪天燈節與鹽水蜂炮日期比較"
+    },
+    "intro": {
+      "ko": "2월 20일에는 대만 세 지역의 정월대보름 행사가 겹칩니다. 천등을 날리는 핑시와 등불 작품을 전시하는 먀오리, 폭죽으로 유명한 옌수이의 일정 차이를 정리했습니다.",
+      "en": "Three festivals coincide on 20 February. Compare the sky lanterns of Pingxi, the light installations in Miaoli and the firecracker tradition of Yanshui before choosing where to spend the evening.",
+      "zh-TW": "2 月 20 日有三個地方同時慶元宵。想看平溪天燈、苗栗燈藝，還是台南鹽水蜂炮？先比較三地的日期與活動形式，再安排當晚的行程。"
+    },
+    "tip": {
+      "ko": "20일 저녁을 옌수이에서 보낸다면 핑시는 27일, 먀오리는 3월 초로 나눌 수 있습니다. 특별 교통편과 입장 방식은 출발 전 각 지자체의 회차별 공지를 확인하세요.",
+      "en": "One way to spread the trip out is to visit Yanshui on 20 February, Pingxi on 27 February and Miaoli in early March. Check local notices for session details, entry and special transport.",
+      "zh-TW": "若 2 月 20 日想留在鹽水，可把平溪排在 27 日，再於 3 月初前往苗栗。出發前請查閱地方政府公布的各場次、入場及接駁資訊。"
+    },
+    "sections": [
+      {
+        "when": "2027.02.19–20",
+        "heading": {
+          "ko": "타이난 옌수이 벌집폭죽축제",
+          "en": "Yanshui Beehive Fireworks, Tainan",
+          "zh-TW": "台南鹽水蜂炮"
+        },
+        "summary": {
+          "ko": "타이난 옌수이 우먀오를 중심으로 열리는 민속행사입니다. 폭죽 소리와 불꽃이 행사의 중심입니다. 조용히 조명 작품을 둘러볼 계획이라면 아래 먀오리 전시 일정을 살펴보세요.",
+          "en": "The celebrations center on Yanshui’s Wu Temple in Tainan. Firecrackers and their sound are central to the tradition. For an evening looking at illuminated artwork, consider the Miaoli exhibition instead.",
+          "zh-TW": "這場民俗活動以台南鹽水武廟為中心，蜂炮的聲響與火光是活動重點。若想以欣賞燈藝作品為主，可參考下方的苗栗展期。"
+        },
+        "sources": {
+          "交通部觀光署": "https://www.tad.gov.tw/m1.aspx?lid=081961&sNo=0001019"
+        },
+        "event": "a2b755ce-70b7-40e8-a1b8-afc50fedbe58"
+      },
+      {
+        "when": "2027.02.20 · 2027.02.27",
+        "heading": {
+          "ko": "신베이 핑시 천등제",
+          "en": "Pingxi Sky Lantern Festival, New Taipei",
+          "zh-TW": "新北市平溪天燈節"
+        },
+        "summary": {
+          "ko": "관광서에 공지된 행사일은 두 토요일입니다. 21일부터 26일까지 매일 천등 행사가 열리는 일정으로 잡으면 안 됩니다. 회차별 집결지와 참가 방법을 따로 확인하세요.",
+          "en": "The Tourism Administration lists two Saturdays. There is no daily festival release listed for 21–26 February. Confirm the meeting point and registration instructions for the Saturday you choose.",
+          "zh-TW": "觀光署列出兩個星期六的場次。2 月 21 日至 26 日沒有列為連續施放日，請按選定場次確認集合地點及報名方式。"
+        },
+        "sources": {
+          "交通部觀光署": "https://www.tad.gov.tw/m1.aspx?lid=081958&sNo=0001019"
+        },
+        "event": "16e39386-4728-4232-a890-d3bc0c2370c8"
+      },
+      {
+        "when": "2027.02.20–03.07",
+        "heading": {
+          "ko": "먀오리 대만 등불축제",
+          "en": "Taiwan Lantern Festival, Miaoli",
+          "zh-TW": "苗栗台灣燈會"
+        },
+        "summary": {
+          "ko": "2027년 개최지는 먀오리현입니다. 12월 교통부 발표에 따르면 허우룽의 고속철도 역세권이 주 무대입니다. 핑시 행사일을 놓쳤다면 3월 7일까지 이어지는 등불 전시를 여행 일정에 넣을 수 있습니다.",
+          "en": "Miaoli County hosts the national festival in 2027. The ministry’s December announcement places the displays in the high-speed rail district in Houlong. Its run through 7 March gives you another week after the second Pingxi date.",
+          "zh-TW": "2027 年由苗栗縣主辦，交通部十二月公告指出展出地點在後龍高鐵特區。展期至 3 月 7 日，即使錯過第二場平溪天燈節，還有一週可安排賞燈。"
+        },
+        "sources": {
+          "交通部觀光署": "https://www.tad.gov.tw/m1.aspx?lid=081962&sNo=0001019",
+          "交通部 · 2026.12.11": "https://www.motc.gov.tw/ch/app/data/view?id=14&module=news&serno=b55a5319-4f5c-4f4c-9fd5-176a939749c0"
+        },
+        "event": "b669ae4d-df30-4c76-a03f-ce45997c256b"
+      }
+    ]
+  },
+  {
+    "path": "/church/journeys/korean-bible",
+    "updated": "2026-12-29",
+    "title": {
+      "ko": "한글 성경은 어떻게 조선에 들어왔을까? 선양에서 제물포까지",
+      "en": "How the Korean Bible reached Korea, from Shenyang to Jemulpo",
+      "zh-TW": "韓文聖經如何傳入朝鮮？從瀋陽到濟物浦"
+    },
+    "intro": {
+      "ko": "1885년 제물포에 도착한 언더우드의 짐 속에는 한글 마가복음이 있었습니다. 조선에 들어가기 전에 누가 이 책을 만들었을까요? 만주와 일본에서 각각 출발한 두 번역의 역사를 따라갑니다.",
+      "en": "When Horace Underwood arrived at Jemulpo in 1885, he carried a copy of Mark in Korean. Who had made it before his arrival? Two translation projects, one in Manchuria and one in Japan, help explain the story.",
+      "zh-TW": "1885 年安德伍德抵達濟物浦時，行李中已有一本韓文馬可福音。他到來以前，是誰完成了這本書？從滿洲和日本兩條翻譯脈絡尋找答案。"
+    },
+    "tip": {
+      "ko": "선양의 누가복음과 요한복음, 요코하마의 마가복음, 이후의 신약전서는 수록 범위가 다릅니다. 한글 성경의 시작을 이야기할 때 어느 복음서인지, 한 권의 번역인지 신약 전체인지를 구분하면 연도가 달라지는 까닭이 보입니다.",
+      "en": "A single Gospel and a complete New Testament mark different milestones. When accounts give different dates for the first Korean translations, check which books were printed, where, and by whom.",
+      "zh-TW": "單卷福音書與整部新約代表不同的里程碑。讀到韓文聖經起源的不同年份時，可以先查明當時印行的是哪幾卷、出版地點與翻譯者。"
+    },
+    "sections": [
+      {
+        "when": "1878",
+        "heading": {
+          "ko": "의주에서 만주로 간 홍삼 상인",
+          "en": "A ginseng trader crosses the border",
+          "zh-TW": "從義州到滿洲的紅蔘商人"
+        },
+        "summary": {
+          "ko": "서상륜은 의주와 만주를 오가며 홍삼을 팔았습니다. 만주에서 병을 앓고 회복한 뒤 성경 번역에 참여했습니다. 한문과 한글을 읽는 데다 나무 활자를 새길 줄 알았던 그에게는 원고를 읽고 책으로 만드는 두 가지 기술이 있었습니다.",
+          "en": "Seo Sang-ryun traded red ginseng between Uiju and Manchuria. After recovering from illness in Manchuria, he joined the translation work. His ability to read classical Chinese and Korean and carve wooden type connected the work of preparing a manuscript with the craft of printing it.",
+          "zh-TW": "徐相崙往返義州與滿洲販售紅蔘。在滿洲病癒後，他投入聖經翻譯。他既通漢文和韓文，又能雕刻木活字，從整理譯稿到印刷皆能參與。"
+        },
+        "sources": {
+          "한국민족문화대백과사전 · 서상륜": "https://encykorea.aks.ac.kr/Article/E0027845"
+        },
+        "links": [
+          {
+            "name": {
+              "ko": "서상륜",
+              "en": "Seo Sang-ryun",
+              "zh-TW": "徐相崙"
+            },
+            "path": "/church/people/seo-sang-ryun"
+          },
+          {
+            "name": {
+              "ko": "만주 성경 번역",
+              "en": "Translation in Manchuria",
+              "zh-TW": "滿洲的翻譯工作"
+            },
+            "path": "/church/history/kr-manchuria-bible"
+          }
+        ]
+      },
+      {
+        "when": "1882",
+        "heading": {
+          "ko": "선양에서 찍은 두 복음서",
+          "en": "Two Gospels in Shenyang",
+          "zh-TW": "瀋陽印製的兩卷福音書"
+        },
+        "summary": {
+          "ko": "존 로스와 함께 일한 한국인 번역자들은 한문 성경을 읽고 조선말 초고를 만들었습니다. 선교사들은 그리스어 본문과 주석을 대조하며 표현을 조율했습니다. 식자공 김청송의 손을 거쳐 선양 문광서원에서 누가복음과 요한복음이 각각 인쇄됐습니다.",
+          "en": "Korean translators working with John Ross drafted Korean text from a Chinese Bible. Missionaries checked the Greek and consulted commentaries to refine the wording. In Shenyang, typesetter Kim Cheong-song helped bring Luke and John into print as separate volumes.",
+          "zh-TW": "與羅約翰合作的韓國譯者先依漢文聖經擬出韓文初稿，宣教士再參照希臘文及註釋調整用詞。排字工 Kim Cheong-song 協助瀋陽文光書院分別印行路加福音和約翰福音。"
+        },
+        "sources": {
+          "한국민족문화대백과사전 · 예수성교전서": "https://encykorea.aks.ac.kr/Article/E0037972"
+        },
+        "links": [
+          {
+            "name": {
+              "ko": "존 로스",
+              "en": "John Ross",
+              "zh-TW": "羅約翰"
+            },
+            "path": "/church/people/john-ross"
+          },
+          {
+            "name": {
+              "ko": "선양 지도",
+              "en": "Shenyang map",
+              "zh-TW": "瀋陽地圖"
+            },
+            "path": "/church/journeys/korea#map-1"
+          }
+        ]
+      },
+      {
+        "when": "1885",
+        "heading": {
+          "ko": "요코하마에서 제물포로 건너온 마가복음",
+          "en": "Mark travels from Yokohama to Jemulpo",
+          "zh-TW": "從橫濱到濟物浦的馬可福音"
+        },
+        "summary": {
+          "ko": "일본에 머물던 이수정은 미국성서공회 루미스의 요청으로 마가복음을 번역했습니다. 요코하마에서 초판 1천 부를 찍은 이 번역서가 바로 언더우드가 조선에 들고 온 책입니다. 만주에서 이미 번역이 진행되는 동안 일본에서도 같은 독자를 위한 작업이 이어졌습니다.",
+          "en": "In Japan, Yi Su-jeong took up a request from H. Loomis of the American Bible Society to translate Mark. A thousand copies were printed in Yokohama. It was this edition that Underwood brought to Korea, while work on the Manchurian translation continued.",
+          "zh-TW": "在日本的李樹廷應美國聖經公會盧米斯之邀翻譯馬可福音。橫濱首印一千冊，安德伍德帶到朝鮮的正是這個版本。此時滿洲的翻譯工作也仍在進行。"
+        },
+        "sources": {
+          "한국민족문화대백과사전 · 신약마가전복음서언해": "https://encykorea.aks.ac.kr/Article/E0033188",
+          "대한성서공회": "https://www.bskorea.or.kr/bbs/content.php?co_id=subpage2_3_3_1_2"
+        },
+        "links": [
+          {
+            "name": {
+              "ko": "이수정",
+              "en": "Yi Su-jeong",
+              "zh-TW": "李樹廷"
+            },
+            "path": "/church/people/yi-su-jeong"
+          },
+          {
+            "name": {
+              "ko": "언더우드",
+              "en": "Horace Underwood",
+              "zh-TW": "安德伍德"
+            },
+            "path": "/church/people/horace-underwood"
+          },
+          {
+            "name": {
+              "ko": "요코하마 지도",
+              "en": "Yokohama map",
+              "zh-TW": "橫濱地圖"
+            },
+            "path": "/church/journeys/korea#map-2"
+          },
+          {
+            "name": {
+              "ko": "제물포 지도",
+              "en": "Jemulpo map",
+              "zh-TW": "濟物浦地圖"
+            },
+            "path": "/church/journeys/korea#map-3"
+          }
+        ]
+      },
+      {
+        "when": "1887",
+        "heading": {
+          "ko": "신약 27권을 한데 묶은 예수성교전서",
+          "en": "The 27 books of the New Testament",
+          "zh-TW": "收錄新約二十七卷的譯本"
+        },
+        "summary": {
+          "ko": "만주의 작업은 1887년 신약 27권을 담은 《예수성교전서》로 이어졌습니다. 번역에는 서북 지방의 말투와 한문식 표현이 함께 남았습니다. 한글로 인쇄한 글을 누가 쉽게 읽을 수 있었을지, 번역자들이 일한 지역과 함께 생각해 볼 대목입니다.",
+          "en": "The work in Manchuria led to the publication of all 27 New Testament books in 1887. The text retained northwestern Korean dialect and expressions shaped by classical Chinese. Both offer clues to the translators’ setting and the vocabulary readers elsewhere might have found unfamiliar.",
+          "zh-TW": "滿洲的翻譯工作在 1887 年結出成果，出版收錄全部二十七卷新約的《耶穌聖教全書》。譯文保留朝鮮西北方言與漢文句式，讓人看見翻譯工作的地域背景，也反映其他地區讀者可能遇到的閱讀困難。"
+        },
+        "sources": {
+          "한국민족문화대백과사전 · 예수성교전서": "https://encykorea.aks.ac.kr/Article/E0037972"
+        },
+        "links": [
+          {
+            "name": {
+              "ko": "한국 교회사 연표",
+              "en": "Korean church timeline",
+              "zh-TW": "韓國教會年表"
+            },
+            "path": "/church/korea"
+          },
+          {
+            "name": {
+              "ko": "제물포에서 정동까지",
+              "en": "From Jemulpo to Jeong-dong",
+              "zh-TW": "從濟物浦到貞洞"
+            },
+            "path": "/church/history/kr-incheon-ewha"
+          }
+        ]
+      }
+    ]
+  }
+]

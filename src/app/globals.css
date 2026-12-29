@@ -3293,6 +3293,23 @@ body:has(.site-header) .site-tools { top: auto; bottom: 16px; }
 .reader-page h2 { margin: 30px 0 6px; font-size: 20px; line-height: 1.55; }
 .reader-page p { margin: 5px 0 12px; }
 .reader-page a { color: #14635f; text-underline-offset: 4px; }
+.guide-link, .journey-links .guide-link { display: flex; align-items: center; justify-content: space-between; gap: 16px; background: #edf4fa; color: #214863; padding: 16px 18px; margin: 14px 0; border-radius: 10px; text-decoration: none; line-height: 1.55; }
+.guide-link:hover strong { text-decoration: underline; }
+.reading-guide__nav { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; margin-bottom: 30px; font-size: 14px; }
+.reading-guide .church-history { padding: 0; }
+.reading-guide header small, .reading-guide__sources { color: #486475; font-size: 14px; }
+.reading-guide__index { display: grid; gap: 1px; margin: 16px 0; }
+.reading-guide__index a { display: grid; gap: 14px; grid-template-columns: 200px 1fr; color: #183f54; padding: 10px 0; border-bottom: 1px solid #dce6ec; text-decoration: none; }
+.reading-guide__index a:hover strong { text-decoration: underline; }
+.reading-guide__index span { font-variant-numeric: tabular-nums; font-size: 14px; color: #166657; }
+.reading-guide aside { padding: 17px 20px; border-left: 3px solid #227467; background: #f0f6f4; font-size: 15px; }
+.reading-guide__entry { padding: 30px 0; border-bottom: 1px solid #dce6ec; scroll-margin-top: 68px; }
+.reading-guide__entry .church-timeline__year { font-size: 15px; color: #19695c; font-weight: 700; }
+.reading-guide .reading-guide__entry h2 { margin: 6px 0 10px; color: #1a374d; font-size: 22px; }
+.reading-guide__links, .reading-guide__sources { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 14px; margin-top: 13px; }
+.reading-guide__links a { font-weight: 600; }
+.reading-guide footer { padding: 22px 0; }
+@media (max-width: 620px) { .reading-guide__index a { grid-template-columns: 1fr; gap: 1px; } }
 .reader-page header > a { font-size: 14px; }
 .calendar-countries { display: flex; flex-wrap: wrap; gap: 7px; margin: 22px 0; }
 .calendar-countries a { font-size: 14px; padding: 5px 12px; text-decoration: none; background: #f0f5f6; border-radius: 22px; }

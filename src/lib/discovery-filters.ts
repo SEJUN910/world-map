@@ -1,4 +1,4 @@
-import { todayInCountry } from "./events";
+import { pingxi2027, todayInCountry } from "./events";
 import type { CountryCode } from "./countries";
 import { isEventCategory, type EventCategory } from "./event-categories";
 import { isEventTag, type EventTag } from "./event-tags";
@@ -63,6 +63,12 @@ export function discoveryParams(filters: DiscoveryFilters) {
 // Both the paginated catalog and full marker query must apply the same filters.
 export function applyDiscoveryFilters<T extends { lte(column: string, value: string | number): T; gte(column: string, value: string | number): T; or(value: string): T; eq(column: string, value: string): T; contains(column: string, value: string[]): T }>(request: T, filters: DiscoveryFilters, country: CountryCode): T {
   const range = discoveryDateRange(filters, country);
+  if (range && country === "tw") {
+    const { id, days: [first, last] } = pingxi2027;
+    if (first < range.from && (range.to < last || (filters.when === "ending" && range.from < last))) {
+      request = request.or(`id.neq.${id},start_date.neq.${first},end_date.neq.${last},end_date.is.null`);
+    }
+  }
   // Ending soon: already started, last day within the range. A one-day event without an end
   // date ends on its start day (as everywhere else), so it matches on that day.
   if (range && filters.when === "ending") request = request.or(`and(start_date.lte.${range.from},end_date.gte.${range.from},end_date.lte.${range.to}),and(end_date.is.null,start_date.eq.${range.from})`);

@@ -3,6 +3,7 @@ import { fileURLToPath } from "node:url";
 import vinext from "vinext";
 import { cloudflare } from "@cloudflare/vite-plugin";
 import journeys from "./content/church-history/journeys.json";
+import readingGuides from "./content/reading-guides.json";
 import { paulGuide } from "./src/lib/journey-index";
 import { churchCountryPath, historyIsos, historyStories, historyPeople } from "./src/lib/church-history";
 
@@ -35,8 +36,10 @@ export default defineConfig(({ mode }) => {
     resolve: { alias: { sharp: fileURLToPath(new URL("./worker/no-sharp.mjs", import.meta.url)) } },
     define: {
       __PAGE_CACHE_BUILD__: JSON.stringify(Date.now().toString(36)),
+      __FESTIVAL_GUIDES__: JSON.stringify(readingGuides.map(g => g.path).filter(p => p.startsWith("/festivals/"))),
       // Keep the history corpus out of the Worker entrypoint's cold-start path.
       __HISTORY_PATHS__: JSON.stringify([...historyIsos().map(churchCountryPath), ...historyStories().map(story => story.path),
+        ...readingGuides.map(g => g.path).filter(p => p.startsWith("/church/")),
         ...historyPeople.map(person => person.path), paulGuide.path, ...journeys.map(journey => "/church/journeys/" + journey.slug)]),
       "process.env.NEXT_PUBLIC_CF_WORKER": JSON.stringify("1"),
       "process.env.LUKEMAP_STAGE": JSON.stringify(productionWorker ? "production" : "preview"),

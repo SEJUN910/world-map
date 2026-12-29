@@ -6,7 +6,16 @@ const compile = source => `data:text/javascript;base64,${Buffer.from(ts.transpil
 const file = name => readFile(new URL(`../src/lib/${name}.ts`, import.meta.url), "utf8");
 const countries = compile(await file("countries"));
 const eventsUrl = compile((await file("events")).replace('"./countries"', JSON.stringify(countries)));
-const { eventBadge } = await import(eventsUrl);
+const { eventBadge, eventDate, pingxi2027 } = await import(eventsUrl);
+test("two Pingxi dates do not imply a continuous festival", () => {
+  const event = { id: pingxi2027.id, startDate: "2027-02-20", endDate: "2027-02-27" };
+  assert.equal(eventDate(event), "2027.02.20 · 2027.02.27");
+  assert.equal(eventBadge(event, "2027-02-23").values.days, 4);
+  assert.equal(eventBadge(event, "2027-02-20").tone, "live");
+  assert.equal(eventBadge(event, "2027-02-28").tone, "ended");
+  assert.equal(eventDate({ ...event, id: "another" }), "2027.02.20 — 2027.02.27");
+  assert.equal(eventDate({ ...event, endDate: "2027-02-21" }), "2027.02.20 — 2027.02.21");
+});
 const { normalizeSort, normalizeView, viewParams } = await import(compile((await file("discovery-filters")).replace('"./event-categories"', JSON.stringify(compile(await file("event-categories")))).replace('"./event-tags"', JSON.stringify(compile(await file("event-tags")))).replace('"./event-themes"', JSON.stringify(compile(await file("event-themes")))).replace('"./events"', JSON.stringify(eventsUrl))));
 const badge = (startDate, endDate, eventStatus = "scheduled") => {
   const result = eventBadge({ startDate, endDate, eventStatus }, "2026-11-23");

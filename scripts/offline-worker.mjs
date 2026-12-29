@@ -177,6 +177,22 @@ try {
   const countries = JSON.parse(readFileSync(new URL("../content/church-history/countries.json", import.meta.url)));
   const stories = JSON.parse(readFileSync(new URL("../content/church-history/stories.json", import.meta.url)));
   const published = new Map([["/church", null], ["/church/history", null]]);
+  const guides = JSON.parse(readFileSync(new URL("../content/reading-guides.json", import.meta.url)));
+  for (const guide of guides) {
+    if (guide.path.startsWith("/church/")) published.set(guide.path, guide.updated);
+    for (const lang of ["ko", "en", "zh-TW"]) {
+      const url = guide.path + "?lang=" + lang;
+      const first = await local(url);
+      const repeat = await local(url);
+      test("reading guide " + url, first.status === 200 && first.body.includes('href="' + origin + url + '"') &&
+        sitemap.body.includes("<loc>" + origin + url + "</loc>") && first.body.includes('content="index, follow"') &&
+        repeat.headers.get("x-lukemap-cache") === "HIT" && !repeat.headers.has("set-cookie") &&
+        guide.sections.every((s, i) => first.body.includes('id="stop-' + i + '"') &&
+          (!s.event || first.body.includes("?event=" + s.event + "&amp;lang=" + lang))));
+    }
+  }
+  const mismatched = await local("/festivals/taiwan/concerts-2027?lang=en");
+  test("a guide under the wrong country returns 404", mismatched.status === 404 && !mismatched.headers.has("x-lukemap-cache"));
   published.set("/church/journeys/paul", "2026-12-29");
   const journeys = JSON.parse(readFileSync(new URL("../content/church-history/journeys.json", import.meta.url)));
   for (const journey of journeys) published.set("/church/journeys/" + journey.slug, journey.updated);
