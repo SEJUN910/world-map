@@ -55,7 +55,7 @@ export function audit(people = read("people"), stories = read("stories"), year =
   for (const s of stories) {
     const key = s.country + "-" + s.id;
     const file = events.get(key);
-    check(file?.events.some(e => e.id === s.id), "missing event " + key);
+    check(file?.events.filter(e => (e.id ?? String(e.from)) === s.id).length === 1, "missing or ambiguous event " + key);
     check(s.refs.every(id => file?.sources.some(ref => ref.id === id)), "citation " + key);
     for (const field of ["lead", "context", "impact", "people"]) localized(s[field], key + "/" + field);
     check(s.related.every(id => id !== key && features.has(id)), "related " + key);

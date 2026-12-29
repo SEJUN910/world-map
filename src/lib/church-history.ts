@@ -58,14 +58,14 @@ function localize(file: RawFile, locale: Locale): ChurchHistory {
     const id = event.id ?? (occurrence === 1 ? event.from : event.from + "-" + occurrence);
     const key = file.country + "-" + id;
     const links = peopleByEvent.get(key);
-    return { anchor: "event-" + key, people: links?.map(p => ({ name: p.name[locale], path: p.path })) };
+    return { anchor: "event-" + key, people: links?.map(p => ({ name: p.name[locale], path: p.path })),
+      storyPath: file.status === "published" ? stories.get(key)?.path ?? null : null };
   };
   return {
     country: file.country, locale, status: file.status === "published" ? "published" : "draft", updated: file.updated, firstYear: file.firstYear ?? null,
     title: pick(file.title, locale), summary: pick(file.summary, locale), overview: pick(file.overview, locale),
     events: file.events.map((event) => ({
       ...anchor(event),
-      storyPath: file.status === "published" && event.id ? stories.get(file.country + "-" + event.id)?.path ?? null : null,
       place: event.place ? { name: pick(event.place.name, locale), latitude: event.place.latitude, longitude: event.place.longitude } : null,
       year: event.year, from: event.from, to: event.to ?? null, tags: tags(event.tags), title: pick(event.title, locale), text: pick(event.text, locale), sources: event.sources,
       // Only credited Commons photos are shown.
@@ -106,9 +106,11 @@ export function historyIsos() { return COUNTRIES.map((country) => country.iso).f
 // timeline row, a translated title, an array index or an unpublished history.
 const stories = new Map(STORIES.flatMap(story => {
   const file = raw(story.country);
-  if (file?.status !== "published" || !BY_ISO.has(story.country) || !file.events.some(e => e.id === story.id)) return [];
+  // Legacy timelines already use the year as their anchor. Only accept unique matches.
+  if (file?.status !== "published" || !BY_ISO.has(story.country) ||
+      file.events.filter(e => (e.id ?? String(e.from)) === story.id).length !== 1) return [];
   const slug = story.country + "-" + story.id;
-  return [[slug, { ...story, path: "/church/history/" + slug, updated: file.updated }] as const];
+  return [[slug, { ...story, path: "/church/history/" + slug, updated: story.updated && story.updated > file.updated ? story.updated : file.updated }] as const];
 }));
 export function historyStories() { return [...stories.values()]; }
 
@@ -148,7 +150,7 @@ export function historyPerson(slug: string, locale: Locale) {
 function storyLink(slug: string, locale: Locale) {
   const story = stories.get(slug);
   if (!story) return null;
-  const event = raw(story.country)?.events.find(item => item.id === story.id);
+  const event = raw(story.country)?.events.find(item => (item.id ?? String(item.from)) === story.id);
   return event ? { path: story.path, country: countryName(story.country, locale), title: pick(event.title, locale), year: event.year } : null;
 }
 
@@ -163,7 +165,9 @@ export function historyStory(slug: string, locale: Locale) {
     path: story.path, iso: story.country, country: countryName(story.country, locale),
     updated: story.updated, event, lead: story.lead[locale], people: story.people[locale],
     context: story.context[locale], impact: story.impact[locale], map: story.map,
-    sources: history.sources.filter(s => ids.has(s.id)),
+    sources: [...history.sources.filter(s => ids.has(s.id)), ...(peopleByEvent.get(slug) ?? []).flatMap((p, i) =>
+      history.sources.some(s => ids.has(s.id) && s.url === p.source.url) ? [] :
+        [{ id: "bio-" + i, title: p.source.title, publisher: p.name[locale], url: p.source.url }])],
     related: story.related.map(key => storyLink(key, locale)).filter(link => link !== null),
   };
 }

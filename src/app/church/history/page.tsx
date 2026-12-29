@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { JourneyLinks } from "@/components/journey-links";
 import Link from "next/link";
 import { ShopGuideLink } from "@/components/shop-guide-link";
 import { BrandSwitch } from "@/components/brand-switch";
@@ -97,6 +98,7 @@ export default async function WorldHistoryPage({ searchParams }: Props) {
       <p>{t("{countries}개 나라의 개신교 역사 {events}건을 연도순으로 모았어요. 세기·주제·대륙으로 골라 보세요.", { countries: countries.length, events: all.length })}</p>
     </section>
 
+    {features.length > 0 && <JourneyLinks locale={locale} />}
     {features.length > 0 && <details className="story-index">
       <summary>{t("주요 사건 {n}선", { n: features.length })}</summary>
       <div>{features.map(event => <a key={event.anchor} href={localizedPath(event.storyPath!, locale)}>
@@ -106,7 +108,7 @@ export default async function WorldHistoryPage({ searchParams }: Props) {
     {people.length > 0 && <details className="story-index" id="people" open={!!needle}>
       <summary>{t("인물로 읽는 교회사 ({n}명)", { n: people.length })}</summary>
       <div>{people.map(person => <a key={person.slug} href={localizedPath(person.path, locale)}>
-        <span>{person.years} · {person.city}</span>{person.name[locale]}
+        <span>{person.approximateBirth && "c. "}{person.years} · {person.city}</span>{person.name[locale]}
       </a>)}</div>
     </details>}
     <form className="church-world__search" action="/church/history" method="get" role="search">

@@ -780,6 +780,7 @@ export const messages: [string, string, string][] = [
   ["이어 읽을 사건", "Related events", "延伸閱讀"],
   ["인물로 읽는 교회사 ({n}명)", "Church history in {n} lives", "從 {n} 位人物讀教會史"],
   ["역사 인물", "People in history", "歷史人物"],
+  ["{year}년경", "c. {year}", "約 {year} 年"],
   ["함께 읽을 인물", "Related lives", "相關人物"],
   ["생애와 활동", "Life and work", "生平與事工"],
   ["광고", "Advertisements", "廣告"],

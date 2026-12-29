@@ -3298,6 +3298,35 @@ body:has(.site-header) .site-tools { top: auto; bottom: 16px; }
 .calendar-countries a { font-size: 14px; padding: 5px 12px; text-decoration: none; background: #f0f5f6; border-radius: 22px; }
 .calendar-countries a:hover { background: #dbece8; }
 .calendar-countries a[aria-current] { background: #185e59; color: white; }
+.journey-links, .trip-picks { margin: 26px 0; text-align: left; }
+.journey-links h2, .trip-picks h2 { font-size: 19px; color: #173851; margin: 0 0 12px; }
+.journey-links > div, .trip-picks > div { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(220px,100%),1fr)); gap: 9px; }
+.journey-links a, .trip-picks a { display: grid; align-content: start; gap: 6px; background: #f0f6f4; border-radius: 10px; padding: 15px; font-weight: 600; text-decoration: none; line-height: 1.5; color: #183e42; overflow-wrap: anywhere; }
+.journey-links a:hover, .trip-picks a:hover { background: #dfefea; text-decoration: underline; }
+.trip-picks small { font-size: 13px; color: #236b65; }
+.calendar-filters, .journey-controls { display: grid; gap: 10px; align-items: end; grid-template-columns: 1fr 1fr auto; margin: 20px 0 10px; }
+.calendar-filters label { display: grid; gap: 6px; font-size: 14px; color: #405865; font-weight: 600; min-width: 0; }
+.calendar-filters select, .journey-controls select, .calendar-filters button, .journey-controls button { border: 1px solid #bcced1; font-size: 15px; height: 44px; border-radius: 8px; padding: 0 10px; color: #163847; background: white; min-width: 0; cursor: pointer; }
+.calendar-filters button, .journey-controls button { background: #18675d; border: 0; color: white; }
+.journey-controls { grid-template-columns: auto minmax(0,1fr) auto; margin: 12px 0; }
+.journey-controls button:disabled { background: #e6edef; color: #577078; cursor: default; }
+.journey-canvas { height: clamp(310px, 52vh, 540px); border-radius: 14px; background: #e6eff4; }
+.journey-canvas .journey-pin { background: #185c58; color: white; border: 2px solid white; font: bold 14px system-ui; width: 32px; height: 32px; border-radius: 50%; padding: 0; box-shadow: 0 1px 5px #112d4466; cursor: pointer; }
+.journey-canvas .journey-pin[aria-pressed=true], .journey-canvas .journey-pin:hover { z-index: 1; background: #ae451d; }
+.journey-note { color: #496376; font-size: 14px; line-height: 1.6; }
+.journey-stops { padding-left: 28px; }
+.journey-stops li { border-top: 1px solid #d4dfe1; padding: 20px 0 20px 8px; scroll-margin-top: 80px; }
+.journey-stops li::marker { font-weight: bold; color: #18675d; }
+.journey-stops li h2 { margin: 7px 0; }
+.journey-stops p, .journey-map p { line-height: 1.7; margin: 8px 0 14px; }
+.journey-stops li > div { display: flex; flex-wrap: wrap; column-gap: 14px; font-size: 14px; line-height: 2; color: #3d5b69; }
+.journey-stops a, .journey-note a { color: #12665e; text-decoration: underline; text-underline-offset: 3px; }
+@media (max-width: 520px) {
+  .calendar-filters { grid-template-columns: repeat(2,minmax(0,1fr)); }
+  .calendar-filters button { grid-column: 1 / -1; }
+  .journey-controls { gap: 5px; }
+  .journey-controls button { font-size: 13px; padding: 0 6px; }
+}
 .calendar-month summary { border-top: 1px solid #d1dfe7; cursor: pointer; font-weight: 700; font-size: 18px; padding: 14px 4px; font-variant-numeric: tabular-nums; }
 .calendar-month small { margin-left: 8px; color: #506979; font-size: 14px; font-weight: 500; }
 .calendar-month > a { display: grid; grid-template-columns: minmax(140px, 1fr) minmax(0, 2fr) 120px; gap: 15px; border-top: 1px solid #e7ecf2; padding: 16px 4px; align-items: baseline; line-height: 1.5; text-decoration: none; }

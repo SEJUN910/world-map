@@ -1,0 +1,898 @@
+[
+  {
+    "slug": "jesus",
+    "updated": "2026-12-29",
+    "name": {
+      "ko": "예수님의 생애와 사역 지도",
+      "en": "The life and ministry of Jesus",
+      "zh-TW": "耶穌生平與傳道地圖"
+    },
+    "intro": {
+      "ko": "누가복음이 전하는 탄생과 성장에서 출발해 마가복음의 갈릴리 사역과 예루살렘 입성까지 따라갑니다.",
+      "en": "Begin with Luke’s account of the birth and childhood of Jesus, then follow Mark through Galilee to Jerusalem.",
+      "zh-TW": "從路加記述的降生與童年出發，循馬可的記載，從加利利走到耶路撒冷。"
+    },
+    "stops": [
+      {
+        "lng": 35.204,
+        "lat": 31.705,
+        "source": "luke/2",
+        "ref": "2:1–7",
+        "name": {
+          "ko": "베들레헴",
+          "en": "Bethlehem",
+          "zh-TW": "伯利恆"
+        },
+        "text": {
+          "ko": "누가는 요셉과 마리아가 다윗의 도시로 향한 사연으로 탄생 이야기를 연다.",
+          "en": "Luke places the birth in the city of David, where Joseph and Mary travel for registration.",
+          "zh-TW": "路加記述約瑟與馬利亞前往大衛的城登記，並在此迎來耶穌降生。"
+        }
+      },
+      {
+        "lng": 35.3,
+        "lat": 32.7,
+        "source": "luke/2",
+        "ref": "2:39–40",
+        "name": {
+          "ko": "나사렛",
+          "en": "Nazareth",
+          "zh-TW": "拿撒勒"
+        },
+        "text": {
+          "ko": "가족이 돌아온 갈릴리의 마을에서 어린 예수의 성장이 짧게 서술된다.",
+          "en": "Luke briefly describes Jesus growing up in the Galilean town to which the family returns.",
+          "zh-TW": "路加簡述一家人返回加利利的家鄉後，耶穌如何成長。"
+        }
+      },
+      {
+        "lng": 35.575,
+        "lat": 32.881,
+        "source": "mark/1",
+        "ref": "1:21–34",
+        "name": {
+          "ko": "가버나움",
+          "en": "Capernaum",
+          "zh-TW": "迦百農"
+        },
+        "text": {
+          "ko": "마가는 안식일의 회당에서 시몬과 안드레의 집으로 장면을 옮긴다.",
+          "en": "Mark moves from the synagogue on the Sabbath to the home of Simon and Andrew.",
+          "zh-TW": "馬可將場景從安息日的會堂移至西門與安得烈的家。"
+        }
+      },
+      {
+        "lng": 35.694,
+        "lat": 33.249,
+        "source": "mark/8",
+        "ref": "8:27–30",
+        "name": {
+          "ko": "가이사랴 빌립보 일대",
+          "en": "Caesarea Philippi region",
+          "zh-TW": "凱撒利亞腓立比一帶"
+        },
+        "text": {
+          "ko": "주변 마을로 가는 길에 예수는 제자들에게 자신을 누구라고 생각하는지 묻는다.",
+          "en": "On the way to the surrounding villages Jesus asks the disciples who they think he is.",
+          "zh-TW": "走向附近村莊時，耶穌詢問門徒如何看待他的身分。"
+        }
+      },
+      {
+        "lng": 35.45,
+        "lat": 31.86,
+        "source": "mark/10",
+        "ref": "10:46–52",
+        "name": {
+          "ko": "여리고",
+          "en": "Jericho",
+          "zh-TW": "耶利哥"
+        },
+        "text": {
+          "ko": "여리고를 떠나는 길목에서 바디매오가 예수를 부른다.",
+          "en": "Bartimaeus calls out as Jesus leaves Jericho.",
+          "zh-TW": "耶穌離開耶利哥時，巴底買出聲呼喚他。"
+        }
+      },
+      {
+        "lng": 35.233,
+        "lat": 31.778,
+        "source": "mark/11",
+        "ref": "11:1–11",
+        "name": {
+          "ko": "예루살렘",
+          "en": "Jerusalem",
+          "zh-TW": "耶路撒冷"
+        },
+        "text": {
+          "ko": "감람산 가까이에서 시작한 입성 장면은 성전에서 마무리된다.",
+          "en": "The entry begins near the Mount of Olives and ends at the temple.",
+          "zh-TW": "進城的敘事始於橄欖山附近，最後來到聖殿。"
+        }
+      }
+    ]
+  },
+  {
+    "slug": "paul-1",
+    "updated": "2026-12-29",
+    "name": {
+      "ko": "바울의 1차 전도여행",
+      "en": "Paul’s first missionary journey",
+      "zh-TW": "保羅第一次宣教旅程"
+    },
+    "intro": {
+      "ko": "바나바와 바울은 키프로스를 지나 소아시아 내륙으로 들어갔다가 세운 공동체들을 다시 찾습니다.",
+      "en": "Barnabas and Paul cross Cyprus, travel inland and return to the communities they helped establish.",
+      "zh-TW": "巴拿巴與保羅橫越塞浦路斯，進入小亞細亞內陸，再回訪新成立的群體。"
+    },
+    "stops": [
+      {
+        "lng": 36.16,
+        "lat": 36.2,
+        "source": "acts/13",
+        "ref": "13:1–4",
+        "name": {
+          "ko": "수리아 안디옥",
+          "en": "Antioch in Syria",
+          "zh-TW": "敘利亞安提阿"
+        },
+        "text": {
+          "ko": "공동체가 두 사람을 파송한다. 여행의 출발과 귀환 지점이다.",
+          "en": "The community sends out the two travellers. They will return here.",
+          "zh-TW": "群體差派兩人，這裡也是歸程終點。"
+        }
+      },
+      {
+        "lng": 33.9,
+        "lat": 35.18,
+        "source": "acts/13",
+        "ref": "13:4–5",
+        "name": {
+          "ko": "살라미",
+          "en": "Salamis",
+          "zh-TW": "撒拉米"
+        },
+        "text": {
+          "ko": "셀루기아에서 배를 타고 섬 동쪽에 도착한다.",
+          "en": "They sail from Seleucia to the east of Cyprus.",
+          "zh-TW": "兩人從西流基出海，抵達塞浦路斯東部。"
+        }
+      },
+      {
+        "lng": 32.41,
+        "lat": 34.76,
+        "source": "acts/13",
+        "ref": "13:6–12",
+        "name": {
+          "ko": "바보",
+          "en": "Paphos",
+          "zh-TW": "帕弗"
+        },
+        "text": {
+          "ko": "섬을 가로질러 로마 총독을 만난다.",
+          "en": "Crossing the island, they meet the Roman proconsul.",
+          "zh-TW": "橫跨全島後，他們與羅馬方伯相遇。"
+        }
+      },
+      {
+        "lng": 30.85,
+        "lat": 36.96,
+        "source": "acts/13",
+        "ref": "13:13",
+        "name": {
+          "ko": "버가",
+          "en": "Perga",
+          "zh-TW": "別加"
+        },
+        "text": {
+          "ko": "밤빌리아에 도착하자 요한은 일행을 떠난다.",
+          "en": "John leaves the party on reaching Pamphylia.",
+          "zh-TW": "抵達旁非利亞後，約翰離隊。"
+        }
+      },
+      {
+        "lng": 31.19,
+        "lat": 38.3,
+        "source": "acts/13",
+        "ref": "13:14–52",
+        "name": {
+          "ko": "비시디아 안디옥",
+          "en": "Pisidian Antioch",
+          "zh-TW": "彼西底安提阿"
+        },
+        "text": {
+          "ko": "출발지와 이름이 같은 내륙 도시의 회당에서 바울이 설교한다.",
+          "en": "Paul speaks in the synagogue of a second Antioch, far inland.",
+          "zh-TW": "這座內陸城市與出發地同名，保羅在會堂講道。"
+        }
+      },
+      {
+        "lng": 32.49,
+        "lat": 37.87,
+        "source": "acts/14",
+        "ref": "14:1–7",
+        "name": {
+          "ko": "이고니온",
+          "en": "Iconium",
+          "zh-TW": "以哥念"
+        },
+        "text": {
+          "ko": "메시지를 들은 도시 사람들의 반응이 갈린다.",
+          "en": "The message divides the city.",
+          "zh-TW": "城中居民對所聽的信息反應不一。"
+        }
+      },
+      {
+        "lng": 32.35,
+        "lat": 37.57,
+        "source": "acts/14",
+        "ref": "14:8–20",
+        "name": {
+          "ko": "루스드라",
+          "en": "Lystra",
+          "zh-TW": "路司得"
+        },
+        "text": {
+          "ko": "치유를 본 군중은 두 여행자를 그리스 신들로 여긴다.",
+          "en": "A crowd interprets a healing through stories of Greek gods.",
+          "zh-TW": "群眾目睹醫治後，把兩位旅人當成希臘神祇。"
+        }
+      },
+      {
+        "lng": 33.36,
+        "lat": 37.35,
+        "source": "acts/14",
+        "ref": "14:20–28",
+        "name": {
+          "ko": "더베 일대",
+          "en": "Derbe area",
+          "zh-TW": "特庇一帶"
+        },
+        "text": {
+          "ko": "이곳에서 방향을 돌려 앞서 들른 도시들을 거쳐 수리아 안디옥으로 돌아간다.",
+          "en": "The return takes them through earlier stops and back to Syrian Antioch.",
+          "zh-TW": "從此折返，重訪沿途城市，最後回到敘利亞安提阿。"
+        }
+      }
+    ]
+  },
+  {
+    "slug": "paul-2",
+    "updated": "2026-12-29",
+    "name": {
+      "ko": "바울의 2차 전도여행",
+      "en": "Paul’s second missionary journey",
+      "zh-TW": "保羅第二次宣教旅程"
+    },
+    "intro": {
+      "ko": "실라와 떠난 바울이 에게해를 건너 마케도니아에서 아가야까지 이동하는 주요 장면입니다.",
+      "en": "Follow Paul and Silas across the Aegean into Macedonia and south to Achaia.",
+      "zh-TW": "隨保羅與西拉渡過愛琴海，經馬其頓南下亞該亞。"
+    },
+    "stops": [
+      {
+        "lng": 36.16,
+        "lat": 36.2,
+        "source": "acts/15",
+        "ref": "15:36–41",
+        "name": {
+          "ko": "수리아 안디옥",
+          "en": "Antioch in Syria",
+          "zh-TW": "敘利亞安提阿"
+        },
+        "text": {
+          "ko": "이전 여정의 공동체를 다시 찾으려는 계획에서 출발한다.",
+          "en": "The plan begins with a proposal to revisit earlier communities.",
+          "zh-TW": "旅程始於回訪各地信徒的提議。"
+        }
+      },
+      {
+        "lng": 32.35,
+        "lat": 37.57,
+        "source": "acts/16",
+        "ref": "16:1–5",
+        "name": {
+          "ko": "루스드라",
+          "en": "Lystra",
+          "zh-TW": "路司得"
+        },
+        "text": {
+          "ko": "디모데가 바울의 여정에 합류한다.",
+          "en": "Timothy joins Paul’s journey.",
+          "zh-TW": "提摩太加入旅程。"
+        }
+      },
+      {
+        "lng": 26.16,
+        "lat": 39.75,
+        "source": "acts/16",
+        "ref": "16:8–11",
+        "name": {
+          "ko": "드로아",
+          "en": "Troas",
+          "zh-TW": "特羅亞"
+        },
+        "text": {
+          "ko": "마케도니아로 건너가기로 한 항구다.",
+          "en": "At this port the party decides to cross to Macedonia.",
+          "zh-TW": "一行人在這座港口決定前往馬其頓。"
+        }
+      },
+      {
+        "lng": 24.285,
+        "lat": 41.014,
+        "source": "acts/16",
+        "ref": "16:11–40",
+        "name": {
+          "ko": "빌립보",
+          "en": "Philippi",
+          "zh-TW": "腓立比"
+        },
+        "text": {
+          "ko": "강가의 기도처에서 루디아를 만난다.",
+          "en": "By the river they meet Lydia at a place of prayer.",
+          "zh-TW": "在河邊的禱告處遇見呂底亞。"
+        }
+      },
+      {
+        "lng": 22.94,
+        "lat": 40.64,
+        "source": "acts/17",
+        "ref": "17:1–9",
+        "name": {
+          "ko": "데살로니가",
+          "en": "Thessalonica",
+          "zh-TW": "帖撒羅尼迦"
+        },
+        "text": {
+          "ko": "회당에서 시작한 논쟁은 야손의 집을 둘러싼 소동으로 이어진다.",
+          "en": "Debate in the synagogue leads to a disturbance at Jason’s house.",
+          "zh-TW": "會堂的辯論延伸至耶孫家門前的騷動。"
+        }
+      },
+      {
+        "lng": 23.724,
+        "lat": 37.972,
+        "source": "acts/17",
+        "ref": "17:16–34",
+        "name": {
+          "ko": "아테네",
+          "en": "Athens",
+          "zh-TW": "雅典"
+        },
+        "text": {
+          "ko": "시장에서 시작된 대화가 아레오바고 연설로 이어진다.",
+          "en": "Marketplace conversations lead to the Areopagus speech.",
+          "zh-TW": "市集裡的對話引向亞略巴古的演說。"
+        }
+      },
+      {
+        "lng": 22.88,
+        "lat": 37.906,
+        "source": "acts/18",
+        "ref": "18:1–18",
+        "name": {
+          "ko": "고린도",
+          "en": "Corinth",
+          "zh-TW": "哥林多"
+        },
+        "text": {
+          "ko": "바울은 같은 생업을 가진 아굴라와 브리스길라를 만난다.",
+          "en": "Paul meets Aquila and Priscilla, who share his trade.",
+          "zh-TW": "保羅遇到同行的亞居拉和百基拉。"
+        }
+      },
+      {
+        "lng": 27.34,
+        "lat": 37.94,
+        "source": "acts/18",
+        "ref": "18:18–22",
+        "name": {
+          "ko": "에베소",
+          "en": "Ephesus",
+          "zh-TW": "以弗所"
+        },
+        "text": {
+          "ko": "잠시 머문 뒤 배로 가이사랴를 거쳐 안디옥으로 돌아간다.",
+          "en": "A brief visit precedes the voyage to Caesarea and return to Antioch.",
+          "zh-TW": "短暫停留後乘船到凱撒利亞，再回到安提阿。"
+        }
+      }
+    ]
+  },
+  {
+    "slug": "paul-3",
+    "updated": "2026-12-29",
+    "name": {
+      "ko": "바울의 3차 전도여행",
+      "en": "Paul’s third missionary journey",
+      "zh-TW": "保羅第三次宣教旅程"
+    },
+    "intro": {
+      "ko": "에베소에 오래 머문 시기부터 마케도니아와 그리스를 거쳐 예루살렘으로 돌아가는 구간을 읽습니다.",
+      "en": "Trace the long stay in Ephesus and the return to Jerusalem by way of Macedonia and Greece.",
+      "zh-TW": "從長住以弗所開始，經馬其頓與希臘，沿著歸途走向耶路撒冷。"
+    },
+    "stops": [
+      {
+        "lng": 36.16,
+        "lat": 36.2,
+        "source": "acts/18",
+        "ref": "18:22–23",
+        "name": {
+          "ko": "수리아 안디옥",
+          "en": "Antioch in Syria",
+          "zh-TW": "敘利亞安提阿"
+        },
+        "text": {
+          "ko": "안디옥을 떠나 갈라디아와 브루기아를 두루 다닌다.",
+          "en": "Paul leaves Antioch to travel through Galatia and Phrygia.",
+          "zh-TW": "保羅離開安提阿，走遍加拉太和弗呂家。"
+        }
+      },
+      {
+        "lng": 27.34,
+        "lat": 37.94,
+        "source": "acts/19",
+        "ref": "19:1–41",
+        "name": {
+          "ko": "에베소",
+          "en": "Ephesus",
+          "zh-TW": "以弗所"
+        },
+        "text": {
+          "ko": "두란노 강당에서 가르친 일과 은장색들의 소동이 같은 장에 기록된다.",
+          "en": "The hall of Tyrannus and a silversmiths’ protest feature in the same chapter.",
+          "zh-TW": "推喇奴學房的教導與銀匠引發的騷動同載於這一章。"
+        }
+      },
+      {
+        "lng": 24.285,
+        "lat": 41.014,
+        "source": "acts/20",
+        "ref": "20:1–6",
+        "name": {
+          "ko": "빌립보",
+          "en": "Philippi",
+          "zh-TW": "腓立比"
+        },
+        "text": {
+          "ko": "그리스에서 마케도니아로 되돌아온 뒤 빌립보에서 출항한다.",
+          "en": "After returning from Greece through Macedonia, the party sails from Philippi.",
+          "zh-TW": "經希臘返回馬其頓後，一行人從腓立比啟程。"
+        }
+      },
+      {
+        "lng": 26.16,
+        "lat": 39.75,
+        "source": "acts/20",
+        "ref": "20:6–12",
+        "name": {
+          "ko": "드로아",
+          "en": "Troas",
+          "zh-TW": "特羅亞"
+        },
+        "text": {
+          "ko": "일주일 머무는 동안 밤늦게 이어진 모임이 기록된다.",
+          "en": "A late gathering takes place during a week in Troas.",
+          "zh-TW": "在此停留一週，聚會持續到深夜。"
+        }
+      },
+      {
+        "lng": 27.278,
+        "lat": 37.53,
+        "source": "acts/20",
+        "ref": "20:15–38",
+        "name": {
+          "ko": "밀레도",
+          "en": "Miletus",
+          "zh-TW": "米利都"
+        },
+        "text": {
+          "ko": "에베소 장로들을 불러 작별 인사를 나눈다.",
+          "en": "Paul calls the elders of Ephesus here to say farewell.",
+          "zh-TW": "保羅請以弗所長老前來道別。"
+        }
+      },
+      {
+        "lng": 35.195,
+        "lat": 33.27,
+        "source": "acts/21",
+        "ref": "21:1–6",
+        "name": {
+          "ko": "두로",
+          "en": "Tyre",
+          "zh-TW": "推羅"
+        },
+        "text": {
+          "ko": "배가 화물을 내리는 동안 제자들과 시간을 보낸다.",
+          "en": "The travellers stay with disciples while the ship unloads.",
+          "zh-TW": "船卸貨時，旅人與當地門徒相聚。"
+        }
+      },
+      {
+        "lng": 34.89,
+        "lat": 32.5,
+        "source": "acts/21",
+        "ref": "21:8–14",
+        "name": {
+          "ko": "가이사랴",
+          "en": "Caesarea Maritima",
+          "zh-TW": "凱撒利亞"
+        },
+        "text": {
+          "ko": "빌립의 집에 머물며 예루살렘행을 두고 대화한다.",
+          "en": "At Philip’s house they discuss the journey to Jerusalem.",
+          "zh-TW": "在腓利家討論前往耶路撒冷的行程。"
+        }
+      },
+      {
+        "lng": 35.233,
+        "lat": 31.778,
+        "source": "acts/21",
+        "ref": "21:15–19",
+        "name": {
+          "ko": "예루살렘",
+          "en": "Jerusalem",
+          "zh-TW": "耶路撒冷"
+        },
+        "text": {
+          "ko": "야고보와 장로들을 만나 여행 중의 일을 전한다.",
+          "en": "Paul meets James and the elders to report on his work.",
+          "zh-TW": "保羅與雅各和長老會面，報告旅途中的工作。"
+        }
+      }
+    ]
+  },
+  {
+    "slug": "korea",
+    "updated": "2026-12-29",
+    "name": {
+      "ko": "한국 개신교의 시작과 발자취",
+      "en": "Early Protestant sites in Korea and beyond",
+      "zh-TW": "韓國新教的起源與足跡"
+    },
+    "intro": {
+      "ko": "한글 성경을 먼저 찍어 낸 두 도시에서 출발해 제물포항과 학교, 병원, 만세운동 현장을 찾아갑니다.",
+      "en": "Follow Korean Bible printing across borders to the port of Jemulpo, a hospital, a school and an independence rally.",
+      "zh-TW": "從兩座印製韓文聖經的城市出發，走訪濟物浦港、醫院、學校與獨立運動現場。"
+    },
+    "stops": [
+      {
+        "lng": 123.43,
+        "lat": 41.8,
+        "source": "kr-manchuria-bible",
+        "ref": "1882–1887",
+        "name": {
+          "ko": "선양",
+          "en": "Shenyang",
+          "zh-TW": "瀋陽"
+        },
+        "text": {
+          "ko": "존 로스와 한국인 동역자들이 옮긴 성경이 만주에서 한글 활자로 인쇄됐다.",
+          "en": "John Ross and his Korean collaborators saw their translations printed in Korean type in Manchuria.",
+          "zh-TW": "羅約翰與韓國同工合譯的經文在滿洲以韓文活字印行。"
+        }
+      },
+      {
+        "lng": 139.64,
+        "lat": 35.45,
+        "source": "kr-incheon-ewha",
+        "ref": "1885",
+        "name": {
+          "ko": "요코하마",
+          "en": "Yokohama",
+          "zh-TW": "橫濱"
+        },
+        "text": {
+          "ko": "이수정이 번역한 마가복음이 조선에 들어갈 선교사들보다 먼저 준비됐다.",
+          "en": "Yi Su-jeong’s Korean translation of Mark was in print before the missionaries sailed for Korea.",
+          "zh-TW": "李樹廷翻譯的韓文馬可福音在宣教士赴朝鮮前已經印好。"
+        }
+      },
+      {
+        "lng": 126.619,
+        "lat": 37.472,
+        "source": "kr-incheon-ewha",
+        "ref": "1885",
+        "name": {
+          "ko": "인천 제물포항",
+          "en": "Jemulpo, Incheon",
+          "zh-TW": "仁川濟物浦港"
+        },
+        "text": {
+          "ko": "부활절에 언더우드와 아펜젤러 부부가 이 항구를 통해 들어왔다.",
+          "en": "Underwood and the Appenzellers arrived through this port on Easter Sunday.",
+          "zh-TW": "安德伍德與亞篇薛羅夫婦於復活節從此港登岸。"
+        }
+      },
+      {
+        "lng": 126.985,
+        "lat": 37.578,
+        "source": "kr-allen",
+        "ref": "1885",
+        "name": {
+          "ko": "서울 재동",
+          "en": "Jae-dong, Seoul",
+          "zh-TW": "首爾齋洞"
+        },
+        "text": {
+          "ko": "알렌의 제안으로 문을 연 광혜원은 곧 제중원으로 이름을 바꿨다.",
+          "en": "The hospital opened at Allen’s suggestion soon changed its name from Gwanghyewon to Jejungwon.",
+          "zh-TW": "應安連建議成立的廣惠院很快改名為濟眾院。"
+        }
+      },
+      {
+        "lng": 126.971,
+        "lat": 37.565,
+        "source": "kr-incheon-ewha",
+        "ref": "1886",
+        "name": {
+          "ko": "서울 정동",
+          "en": "Jeong-dong, Seoul",
+          "zh-TW": "首爾貞洞"
+        },
+        "text": {
+          "ko": "메리 스크랜튼이 여학생을 가르치기 시작한 정동은 이화학당의 출발점이다.",
+          "en": "Mary Scranton began teaching girls in Jeong-dong, the first home of Ewha.",
+          "zh-TW": "斯克蘭頓夫人在貞洞開始教導女孩，這裡成為梨花學堂的起點。"
+        }
+      },
+      {
+        "lng": 125.75,
+        "lat": 39.02,
+        "source": "kr-pyongyang-revival",
+        "ref": "1907",
+        "name": {
+          "ko": "평양 장대현교회",
+          "en": "Jangdaehyeon Church, Pyongyang",
+          "zh-TW": "平壤章臺峴教會"
+        },
+        "text": {
+          "ko": "겨울 사경회에서 길선주 등의 공개 고백이 이어졌다.",
+          "en": "Gil Seon-ju and others made public confessions at a winter Bible meeting.",
+          "zh-TW": "吉善宙等人在冬季查經聚會中公開認罪。"
+        }
+      },
+      {
+        "lng": 127.3,
+        "lat": 36.76,
+        "source": "kr-march-first",
+        "ref": "1919",
+        "name": {
+          "ko": "천안 아우내장터",
+          "en": "Aunae Market, Cheonan",
+          "zh-TW": "天安並川市場"
+        },
+        "text": {
+          "ko": "유관순은 이웃들과 함께 장날에 만세운동을 벌였다.",
+          "en": "Yu Gwan-sun joined her neighbors in an independence rally on market day.",
+          "zh-TW": "柳寬順與鄉親在趕集日一起呼喊獨立萬歲。"
+        }
+      },
+      {
+        "lng": 127.63,
+        "lat": 34.84,
+        "source": "kr-shrine-resistance",
+        "ref": "1939–1940",
+        "name": {
+          "ko": "여수 애양원",
+          "en": "Aeyangwon, Yeosu",
+          "zh-TW": "麗水愛養院"
+        },
+        "text": {
+          "ko": "애양원에서 목회하던 손양원은 신사참배를 거부해 구금됐다.",
+          "en": "Son Yang-won ministered at Aeyangwon before his imprisonment for refusing shrine worship.",
+          "zh-TW": "孫良源在愛養院牧會，因拒絕參拜神社被囚。"
+        }
+      }
+    ]
+  },
+  {
+    "slug": "reformation",
+    "updated": "2026-12-29",
+    "name": {
+      "ko": "도시로 읽는 종교개혁 전후 500년",
+      "en": "Five centuries around the Reformation",
+      "zh-TW": "從城市看宗教改革前後五百年"
+    },
+    "intro": {
+      "ko": "프라하 강단에서 비텐베르크의 논쟁을 거쳐 바르멘 선언까지, 교회와 권력의 관계를 묻는 도시들입니다.",
+      "en": "From a Prague pulpit to the Barmen Declaration, explore how churches challenged authority across five centuries.",
+      "zh-TW": "從布拉格的講壇到巴門宣言，探討五個世紀中教會如何面對權力。"
+    },
+    "stops": [
+      {
+        "lng": 14.419,
+        "lat": 50.084,
+        "source": "cz-1415",
+        "ref": "1415",
+        "name": {
+          "ko": "프라하",
+          "en": "Prague",
+          "zh-TW": "布拉格"
+        },
+        "text": {
+          "ko": "베들레헴 예배당에서 설교했던 얀 후스는 콘스탄츠 공의회에서 유죄 판결을 받았다.",
+          "en": "Jan Hus preached at Bethlehem Chapel before his condemnation at the Council of Constance.",
+          "zh-TW": "胡斯曾在伯利恆禮拜堂講道，後在康士坦斯大公會議被定罪。"
+        }
+      },
+      {
+        "lng": 12.65,
+        "lat": 51.866,
+        "source": "de-theses",
+        "ref": "1517",
+        "name": {
+          "ko": "비텐베르크",
+          "en": "Wittenberg",
+          "zh-TW": "威登堡"
+        },
+        "text": {
+          "ko": "면벌부를 둘러싼 루터의 논제가 인쇄를 통해 대학 밖으로 퍼졌다.",
+          "en": "Printing carried Luther’s theses on indulgences far beyond the university.",
+          "zh-TW": "印刷術使路德對贖罪券的論綱傳到大學以外。"
+        }
+      },
+      {
+        "lng": 8.36,
+        "lat": 49.63,
+        "source": "de-worms",
+        "ref": "1521",
+        "name": {
+          "ko": "보름스",
+          "en": "Worms",
+          "zh-TW": "沃爾姆斯"
+        },
+        "text": {
+          "ko": "제국의회에서 루터는 자신의 책에 쓴 내용을 철회할 것인지 질문받았다.",
+          "en": "The imperial diet asked Luther to retract his writings.",
+          "zh-TW": "帝國議會要求路德撤回著作中的主張。"
+        }
+      },
+      {
+        "lng": 6.146,
+        "lat": 46.2,
+        "source": "ch-1535",
+        "ref": "1535–1536",
+        "name": {
+          "ko": "제네바",
+          "en": "Geneva",
+          "zh-TW": "日內瓦"
+        },
+        "text": {
+          "ko": "파렐의 설교와 시의회의 결정에 이어 칼뱅이 합류했다.",
+          "en": "Calvin joined Farel after the city began adopting reforms.",
+          "zh-TW": "法雷爾傳道、市議會推動改革後，加爾文也加入其中。"
+        }
+      },
+      {
+        "lng": -3.19,
+        "lat": 55.95,
+        "source": "gb-1559",
+        "ref": "1559–1560",
+        "name": {
+          "ko": "에든버러",
+          "en": "Edinburgh",
+          "zh-TW": "愛丁堡"
+        },
+        "text": {
+          "ko": "녹스가 귀국한 뒤 스코틀랜드 의회가 새 신앙고백을 채택했다.",
+          "en": "After Knox returned, the Scottish Parliament adopted a new confession of faith.",
+          "zh-TW": "諾克斯返國後，蘇格蘭議會通過新的信仰告白。"
+        }
+      },
+      {
+        "lng": 7.2,
+        "lat": 51.27,
+        "source": "de-barmen",
+        "ref": "1934",
+        "name": {
+          "ko": "부퍼탈 바르멘",
+          "en": "Barmen, Wuppertal",
+          "zh-TW": "伍珀塔爾巴門"
+        },
+        "text": {
+          "ko": "교회 대표들이 나치 정권의 교회 통제에 맞서 선언문을 채택했다.",
+          "en": "Church delegates adopted a declaration resisting Nazi control over the church.",
+          "zh-TW": "教會代表通過宣言，抵制納粹政權控制教會。"
+        }
+      }
+    ]
+  },
+  {
+    "slug": "traditions",
+    "updated": "2026-12-29",
+    "name": {
+      "ko": "개신교 교파는 어떻게 갈라졌을까?",
+      "en": "How did Protestant traditions diverge?",
+      "zh-TW": "新教各宗派如何分流？"
+    },
+    "intro": {
+      "ko": "신앙고백과 세례, 성찬, 설교 방식이 다섯 전통에 남긴 흔적을 살핍니다. 연도는 각 전통의 주요 사건을 가리킵니다.",
+      "en": "Compare five traditions through confessions, baptism, communion and preaching. Dates mark selected milestones.",
+      "zh-TW": "從信仰告白、洗禮、聖餐和講道看五個傳統的差異。年份標示各傳統的重要事件。"
+    },
+    "stops": [
+      {
+        "lng": 10.9,
+        "lat": 48.37,
+        "source": "de-speyer",
+        "ref": "1530",
+        "name": {
+          "ko": "아우크스부르크 · 루터교",
+          "en": "Augsburg · Lutheran",
+          "zh-TW": "奧格斯堡 · 路德宗"
+        },
+        "text": {
+          "ko": "멜란히톤이 기초한 신앙고백을 제국의회에 제출해 믿음의 내용을 설명했다.",
+          "en": "The confession drafted by Melanchthon set out Lutheran beliefs before the imperial diet.",
+          "zh-TW": "墨蘭頓起草的信仰告白向帝國議會闡述了路德宗信仰。"
+        }
+      },
+      {
+        "lng": 5.47,
+        "lat": 53.1,
+        "source": "nl-1536",
+        "ref": "1536",
+        "name": {
+          "ko": "비트마르숨 · 메노나이트",
+          "en": "Witmarsum · Mennonite",
+          "zh-TW": "維特馬爾瑟姆 · 門諾會"
+        },
+        "text": {
+          "ko": "메노 시몬스는 사제직을 떠나 스스로 신앙을 고백하고 세례받는 공동체에 합류했다.",
+          "en": "Menno Simons left the priesthood and joined communities practicing believers’ baptism.",
+          "zh-TW": "門諾·西門斯離開神職，加入主張信徒自願受洗的群體。"
+        }
+      },
+      {
+        "lng": 8.54,
+        "lat": 47.37,
+        "source": "ch-1549",
+        "ref": "1549",
+        "name": {
+          "ko": "취리히 · 개혁교회",
+          "en": "Zurich · Reformed",
+          "zh-TW": "蘇黎世 · 改革宗"
+        },
+        "text": {
+          "ko": "불링거와 칼뱅은 취리히와 제네바의 성찬 이해를 조율해 합의문을 냈다.",
+          "en": "Bullinger and Calvin brought Zurich and Geneva to a shared statement on the Lord’s Supper.",
+          "zh-TW": "布靈格與加爾文促成蘇黎世和日內瓦就聖餐達成共識。"
+        }
+      },
+      {
+        "lng": -71.41,
+        "lat": 41.82,
+        "source": "us-1638",
+        "ref": "1638–1639",
+        "name": {
+          "ko": "프로비던스 · 침례교",
+          "en": "Providence · Baptist",
+          "zh-TW": "普羅維登斯 · 浸信會"
+        },
+        "text": {
+          "ko": "로저 윌리엄스와 동료들이 북미 초기 침례교 공동체를 이루었다.",
+          "en": "Roger Williams and his companions formed an early North American Baptist congregation.",
+          "zh-TW": "羅傑·威廉斯與同伴組成北美早期的浸信會群體。"
+        }
+      },
+      {
+        "lng": -2.59,
+        "lat": 51.45,
+        "source": "gb-1738",
+        "ref": "1739",
+        "name": {
+          "ko": "브리스틀 · 감리교",
+          "en": "Bristol · Methodist",
+          "zh-TW": "布里斯托 · 循道宗"
+        },
+        "text": {
+          "ko": "존 웨슬리의 야외 설교는 예배당 밖의 노동자들에게 닿았다.",
+          "en": "John Wesley’s outdoor preaching reached workers beyond the church doors.",
+          "zh-TW": "約翰·衛斯理透過戶外講道接觸教堂外的工人。"
+        }
+      }
+    ]
+  }
+]

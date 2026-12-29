@@ -650,5 +650,1026 @@
       "en": "The Haus der Geschichte records about 20,000 demonstrators on 2 October. A week later that number had more than tripled. The map marks the meeting place. The figure of 70,000 counts demonstrators in the streets across Leipzig.",
       "zh-TW": "德國歷史之家基金會記載，10月2日約有兩萬人參與示威。一週後人數已超過三倍。地圖標出的是聚會的教堂，七萬人則是走上萊比錫街頭的示威人數。"
     }
+  },
+  {
+    "country": "gb",
+    "id": "1526",
+    "related": [
+      "de-luther-bible",
+      "kr-manchuria-bible"
+    ],
+    "map": "Worms",
+    "people": {
+      "ko": "윌리엄 틴들",
+      "en": "William Tyndale",
+      "zh-TW": "丁道爾"
+    },
+    "lead": {
+      "ko": "영어 신약성경은 왜 독일에서 인쇄됐을까?",
+      "en": "Why was an English New Testament printed in Germany?",
+      "zh-TW": "英文新約為何在德國印刷？"
+    },
+    "context": {
+      "ko": "잉글랜드에서 허가받지 않은 성경 번역은 단속 대상이었다. 그리스어 신약을 영어로 옮기던 틴들은 인쇄할 곳부터 찾아야 했다.",
+      "en": "Controls on unauthorized translations meant that Tyndale, working from Greek, needed a printer beyond England’s reach.",
+      "zh-TW": "英格蘭管制未獲准的譯本，從希臘文翻譯新約的丁道爾得先到海外找印刷所。"
+    },
+    "impact": {
+      "ko": "작은 판형은 바다를 건너기에 알맞았다. 남은 책의 수가 적다는 사실에는 단속과 압수의 역사도 담겨 있다.",
+      "en": "The small format helped copies travel by sea. The few survivors also bear witness to searches and confiscations.",
+      "zh-TW": "小開本便於渡海。現存本的稀少也見證了當年的搜查與沒收。"
+    },
+    "updated": "2026-12-29",
+    "refs": [
+      1,
+      2,
+      8
+    ]
+  },
+  {
+    "country": "gb",
+    "id": "1559",
+    "related": [
+      "ch-1535",
+      "ch-1549"
+    ],
+    "map": "Edinburgh",
+    "people": {
+      "ko": "존 녹스",
+      "en": "John Knox",
+      "zh-TW": "約翰諾克斯"
+    },
+    "lead": {
+      "ko": "스코틀랜드의 예배 방식은 누가 정했을까?",
+      "en": "Who could decide how Scotland worshipped?",
+      "zh-TW": "誰決定蘇格蘭的禮拜方式？"
+    },
+    "context": {
+      "ko": "프랑스어권 제네바에서 영어로 예배하던 피난민들에게 예배 순서는 공동체를 다시 세우는 일이었다. 귀국한 녹스는 그 경험을 갖고 있었다.",
+      "en": "In French-speaking Geneva, arranging worship in English helped exiles rebuild a community. Knox carried that experience home.",
+      "zh-TW": "在法語城市日內瓦，安排英語禮拜能幫助流亡者重建群體。諾克斯將這段經歷帶回家鄉。"
+    },
+    "impact": {
+      "ko": "의회가 정한 큰 틀을 마을마다 실천하려면 성경을 가르치고 회중을 돌볼 사람을 길러야 했다.",
+      "en": "Putting parliament’s decisions into practice meant training people who could teach and care for congregations in each parish.",
+      "zh-TW": "要在各地落實議會決定，還得培養能教導聖經、照顧會眾的人。"
+    },
+    "updated": "2026-12-29",
+    "refs": [
+      4,
+      5
+    ]
+  },
+  {
+    "country": "gb",
+    "id": "1787",
+    "related": [
+      "us-1955",
+      "za-1968"
+    ],
+    "map": "Westminster, London",
+    "people": {
+      "ko": "윌리엄 윌버포스",
+      "en": "William Wilberforce",
+      "zh-TW": "威廉威伯福斯"
+    },
+    "lead": {
+      "ko": "노예무역 금지와 노예제 폐지는 몇 년 차이였을까?",
+      "en": "How far apart were the bans on trade and slavery?",
+      "zh-TW": "禁止販奴與廢除奴隸制度相隔多久？"
+    },
+    "context": {
+      "ko": "노예무역 반대자들은 항구와 농장에서 일어나는 일을 영국 유권자에게 알렸다. 청원과 증언은 의회가 다룰 자료가 됐다.",
+      "en": "Campaigners brought accounts of ports and plantations before the British public. Petitions and testimony gave Parliament evidence to debate.",
+      "zh-TW": "反販奴人士讓英國民眾看見港口與種植園的情況，請願和證言也成為議會辯論的依據。"
+    },
+    "impact": {
+      "ko": "1807년의 법은 무역을 겨냥했다. 영국 식민지 대부분의 노예제 폐지를 정한 법이 통과된 것은 26년 뒤인 1833년이었다.",
+      "en": "The 1807 law targeted the trade. Legislation to abolish slavery across most British colonies followed 26 years later, in 1833.",
+      "zh-TW": "1807 年的法律針對貿易。直到 26 年後的 1833 年，議會才通過廢除大部分英國殖民地奴隸制度的法律。"
+    },
+    "updated": "2026-12-29",
+    "refs": [
+      16,
+      17,
+      18
+    ]
+  },
+  {
+    "country": "gb",
+    "id": "1792",
+    "related": [
+      "in-1793",
+      "de-herrnhut"
+    ],
+    "map": "Kettering, England",
+    "people": {
+      "ko": "윌리엄 캐리",
+      "en": "William Carey",
+      "zh-TW": "威廉克理"
+    },
+    "lead": {
+      "ko": "해외로 떠나는 한 사람을 누가 뒷받침했을까?",
+      "en": "Who supported a missionary leaving for another continent?",
+      "zh-TW": "誰支持遠行海外的宣教士？"
+    },
+    "context": {
+      "ko": "캐리는 해외 선교에 필요한 수단을 묻는 글을 썼다. 여행비와 생활비, 소식을 주고받는 일은 혼자 감당하기 어려운 문제였다.",
+      "en": "Carey asked in print how missions could be organized. Funding passage and living costs and keeping in touch demanded a network.",
+      "zh-TW": "克理撰文探討海外宣教所需的條件。旅費、生活費與通訊都需要眾人協力。"
+    },
+    "impact": {
+      "ko": "케터링에서 맺은 약속이 실제로 어떻게 작동했는지는 이듬해 벵골로 떠난 캐리의 삶에서 이어진다.",
+      "en": "The next chapter of the Kettering agreement unfolded in Bengal, where Carey arrived the following year.",
+      "zh-TW": "凱特林商議的計畫如何落實，可以從翌年抵達孟加拉的克理身上繼續追尋。"
+    },
+    "updated": "2026-12-29",
+    "refs": [
+      19,
+      20,
+      21
+    ]
+  },
+  {
+    "country": "in",
+    "id": "1793",
+    "related": [
+      "gb-1792",
+      "cn-1823"
+    ],
+    "map": "Serampore",
+    "people": {
+      "ko": "윌리엄 캐리",
+      "en": "William Carey",
+      "zh-TW": "威廉克理"
+    },
+    "lead": {
+      "ko": "세람포르의 선교사들이 인쇄소를 함께 운영한 이유는?",
+      "en": "Why did the Serampore team run a press?",
+      "zh-TW": "塞蘭坡的同工為何一起經營印刷所？"
+    },
+    "context": {
+      "ko": "벵골어 문장을 번역해도 그 글자를 찍을 활자와 종이, 교정자가 필요했다. 강을 따라 이어진 벵골의 도시들은 이 작업의 무대였다.",
+      "en": "A Bengali manuscript needed type, paper and proofreaders before it could circulate. The river towns of Bengal provided a setting for this work.",
+      "zh-TW": "孟加拉文譯稿還需要活字、紙張和校對者才能流通，沿河城鎮提供了工作的場所。"
+    },
+    "impact": {
+      "ko": "캐리와 마시먼, 워드의 분업을 따라가면 번역본마다 교사와 현지 언어 전문가와 인쇄공이 만나는 과정을 볼 수 있다.",
+      "en": "Carey, Marshman and Ward divided responsibilities. Each edition depended on teachers, local language experts and printers working together.",
+      "zh-TW": "克理、馬士曼和華德分工合作。每個版本都連結教師、本地語言專家與印刷工。"
+    },
+    "updated": "2026-12-29",
+    "refs": [
+      4,
+      5
+    ]
+  },
+  {
+    "country": "cn",
+    "id": "1865",
+    "related": [
+      "cn-1807",
+      "gb-1792"
+    ],
+    "map": "Brighton, England",
+    "people": {
+      "ko": "허드슨 테일러",
+      "en": "Hudson Taylor",
+      "zh-TW": "戴德生"
+    },
+    "lead": {
+      "ko": "영국 해변에서 시작된 계획은 왜 중국 내륙을 향했을까?",
+      "en": "Why did a plan formed on an English beach look inland in China?",
+      "zh-TW": "英國海邊的計畫為何指向中國內地？"
+    },
+    "context": {
+      "ko": "외국 선교사들이 활동하기 쉬운 개항장과 내륙 지방 사이에는 큰 거리와 언어의 차이가 있었다.",
+      "en": "Distance and differences of speech separated the treaty ports familiar to foreign missionaries from inland communities.",
+      "zh-TW": "外國宣教士熟悉的通商口岸與內陸聚落之間，隔著長途旅程與語言差異。"
+    },
+    "impact": {
+      "ko": "중국식 복장을 택한 일은 내륙에서 누구의 집에 머물며 어떤 말로 대화할 것인가라는 일상의 고민과 이어졌다.",
+      "en": "Choosing Chinese dress was part of a wider set of decisions about lodging, speech and everyday encounters on the road.",
+      "zh-TW": "選擇中式衣著，也牽涉到沿途如何借宿、溝通與接觸居民等日常問題。"
+    },
+    "updated": "2026-12-29",
+    "refs": [
+      10,
+      6
+    ]
+  },
+  {
+    "country": "cn",
+    "id": "1807",
+    "related": [
+      "cn-1823",
+      "cn-1865"
+    ],
+    "map": "Guangzhou",
+    "people": {
+      "ko": "로버트 모리슨",
+      "en": "Robert Morrison",
+      "zh-TW": "馬禮遜"
+    },
+    "lead": {
+      "ko": "선교사가 무역회사 통역을 맡은 까닭은?",
+      "en": "Why did a missionary work for a trading company?",
+      "zh-TW": "宣教士為何在貿易公司擔任翻譯？"
+    },
+    "context": {
+      "ko": "청대 광저우의 대외 무역에는 외국인이 머물 수 있는 곳과 활동 범위에 제한이 따랐다.",
+      "en": "Foreign commerce at Canton under the Qing came with restrictions on where outsiders could live and work.",
+      "zh-TW": "清代廣州的對外貿易制度限制外國人的居住地與活動範圍。"
+    },
+    "impact": {
+      "ko": "통역과 사전 편찬, 성경 번역이 한 사람의 일정에 겹쳤다. 인쇄를 위해서는 다시 다른 항구의 도움이 필요했다.",
+      "en": "Interpreting, dictionary making and Bible translation shared one working day. Printing the complete text would involve another port.",
+      "zh-TW": "口譯、編字典和譯經交織於同一人的工作中。全書付印還得借助另一座港口。"
+    },
+    "updated": "2026-12-29",
+    "refs": [
+      1,
+      2,
+      3
+    ]
+  },
+  {
+    "country": "cn",
+    "id": "1823",
+    "related": [
+      "cn-1807",
+      "in-1793"
+    ],
+    "map": "Malacca, Malaysia",
+    "people": {
+      "ko": "로버트 모리슨",
+      "en": "Robert Morrison",
+      "zh-TW": "馬禮遜"
+    },
+    "lead": {
+      "ko": "중국어 성경을 말라카에서 찍은 이유는?",
+      "en": "Why print a Chinese Bible in Malacca?",
+      "zh-TW": "中文聖經為何在馬六甲印刷？"
+    },
+    "context": {
+      "ko": "번역자들이 활동한 광저우와 밀른이 일한 말라카는 바닷길로 이어져 있었다. 두 도시는 인쇄 여건도 달랐다.",
+      "en": "Canton and Malacca, where Milne worked, were linked by sea. Their conditions for printing differed.",
+      "zh-TW": "廣州與米憐工作的馬六甲有海路相通，兩地的印刷條件也不同。"
+    },
+    "impact": {
+      "ko": "같은 시기 인도 세람포르에서도 중국어 성경이 나왔다. ‘최초’라는 표현은 번역을 마친 해와 인쇄한 해에 따라 달라진다.",
+      "en": "A Chinese Bible also appeared at Serampore. Claims of priority depend on whether one dates the completed manuscript or the printed edition.",
+      "zh-TW": "同時期塞蘭坡也出版中文聖經。「最早」要看比較的是完稿年份還是印刷年份。"
+    },
+    "updated": "2026-12-29",
+    "refs": [
+      3,
+      4,
+      5
+    ]
+  },
+  {
+    "country": "in",
+    "id": "1706",
+    "related": [
+      "in-1793",
+      "de-herrnhut"
+    ],
+    "map": "Tharangambadi",
+    "people": {
+      "ko": "바르톨로메우스 지겐발크",
+      "en": "Bartholomäus Ziegenbalg",
+      "zh-TW": "齊根巴爾格"
+    },
+    "lead": {
+      "ko": "독일에서 공부한 두 사람이 왜 덴마크 무역항에 도착했을까?",
+      "en": "Why did two German missionaries land at a Danish port?",
+      "zh-TW": "兩位德國宣教士為何在丹麥商港登岸？"
+    },
+    "context": {
+      "ko": "덴마크 왕실은 파송할 사람을 찾았고 독일 할레의 경건주의자들은 인재를 추천했다. 남인도에서 두 집단의 계획이 만났다.",
+      "en": "The Danish court sought recruits and Pietists in Halle proposed candidates. Their plans converged on the coast of southern India.",
+      "zh-TW": "丹麥王室尋找人選，德國哈勒的敬虔派提出推薦，雙方的計畫在南印度海岸交會。"
+    },
+    "impact": {
+      "ko": "현지 독자에게 다가가는 첫 과제는 타밀어였다. 언어 학습은 몇 년 뒤 타밀어 신약 번역으로 이어졌다.",
+      "en": "To reach local readers, the newcomers first had to learn Tamil. Within a few years that study produced a Tamil New Testament.",
+      "zh-TW": "為了接觸當地讀者，新來者先學泰米爾語。數年後，學習成果化為泰米爾文新約。"
+    },
+    "updated": "2026-12-29",
+    "refs": [
+      1,
+      2
+    ]
+  },
+  {
+    "country": "in",
+    "id": "1902",
+    "related": [
+      "kr-allen",
+      "in-1905"
+    ],
+    "map": "Vellore",
+    "people": {
+      "ko": "아이다 스커더",
+      "en": "Ida Scudder",
+      "zh-TW": "艾達史卡德"
+    },
+    "lead": {
+      "ko": "벨로르의 병원은 왜 마을로 진료실을 옮겼을까?",
+      "en": "Why did a hospital in Vellore take its clinics on the road?",
+      "zh-TW": "韋洛爾的醫院為何將診間搬上道路？"
+    },
+    "context": {
+      "ko": "여성 환자가 집을 떠나 병원까지 오는 일과 여성 의사를 만나는 일은 서로 다른 두 가지 어려움이었다.",
+      "en": "For women seeking treatment, travelling to a hospital and finding a woman doctor presented separate obstacles.",
+      "zh-TW": "婦女要到醫院看病和找到女醫師，是兩道不同的難關。"
+    },
+    "impact": {
+      "ko": "순회 진료가 거리를 줄였다면 의학 교육은 여성 의료인을 늘리는 긴 과정의 시작이었다.",
+      "en": "Travelling clinics shortened the distance to care. Medical training began the longer work of increasing the number of women physicians.",
+      "zh-TW": "巡迴診療縮短就醫距離，醫學教育則展開了長期培育女醫師的工作。"
+    },
+    "updated": "2026-12-29",
+    "refs": [
+      13
+    ]
+  },
+  {
+    "country": "in",
+    "id": "1905",
+    "related": [
+      "kr-pyongyang-revival",
+      "us-1730"
+    ],
+    "map": "Kedgaon, Maharashtra",
+    "people": {
+      "ko": "판디타 라마바이",
+      "en": "Pandita Ramabai",
+      "zh-TW": "潘迪塔拉瑪拜"
+    },
+    "lead": {
+      "ko": "인도 동북부와 서부에서 전해진 부흥 소식은 어떻게 달랐을까?",
+      "en": "How did accounts of revival differ across India?",
+      "zh-TW": "印度東北與西部的復興記述有何差異？"
+    },
+    "context": {
+      "ko": "카시 언덕에는 웨일스 장로교 선교망이 있었다. 서쪽 케드가온에는 기근을 겪은 여성과 소녀들이 묵티 공동체에서 생활했다.",
+      "en": "Welsh Presbyterians had links to the Khasi Hills. Far to the west, women and girls affected by famine lived together at Mukti.",
+      "zh-TW": "卡西山區與威爾斯長老教會往來。西方的穆克蒂則住著受饑荒影響的婦女與女孩。"
+    },
+    "impact": {
+      "ko": "동북부에서는 총회를 오간 대표들이 소식을 전했고 묵티의 기록에는 공동기도 중의 경험이 두드러진다.",
+      "en": "Delegates carried news between congregations in the northeast. Accounts from Mukti emphasize experiences during shared prayer.",
+      "zh-TW": "東北部靠往返教會大會的代表傳遞消息，穆克蒂的記載則著重集體禱告的經驗。"
+    },
+    "updated": "2026-12-29",
+    "refs": [
+      7,
+      8,
+      11
+    ]
+  },
+  {
+    "country": "kr",
+    "id": "allen",
+    "related": [
+      "kr-incheon-ewha",
+      "in-1902"
+    ],
+    "map": "Seoul",
+    "people": {
+      "ko": "호러스 뉴턴 알렌",
+      "en": "Horace Newton Allen",
+      "zh-TW": "安連"
+    },
+    "lead": {
+      "ko": "광혜원과 제중원은 서로 다른 병원이었을까?",
+      "en": "Were Gwanghyewon and Jejungwon separate hospitals?",
+      "zh-TW": "廣惠院與濟眾院是兩所醫院嗎？"
+    },
+    "context": {
+      "ko": "갑신정변 직후 민영익을 돌본 알렌의 치료가 조선 왕실에 알려졌다. 한 환자의 치료 경험이 정부와 의사가 병원 설립을 논의하는 계기가 됐다.",
+      "en": "The court learned of Allen’s treatment of Min after the coup. The experience of one patient opened discussion of a government hospital.",
+      "zh-TW": "政變後，朝廷得知安連救治閔泳翊的經過，一次診療因而促成官辦醫院的討論。"
+    },
+    "impact": {
+      "ko": "두 이름은 한 기관이 문을 연 직후 이름을 바꾼 흔적이다. 정부가 마련한 시설과 선교 의사의 진료가 여기서 만났다.",
+      "en": "The names record an early change of title at one institution where government facilities met missionary medical work.",
+      "zh-TW": "兩個名稱記錄了同一所醫院開辦後的改名，政府設備與宣教醫師的工作在這裡交會。"
+    },
+    "updated": "2026-12-29",
+    "refs": [
+      4
+    ]
+  },
+  {
+    "country": "kr",
+    "id": "shrine-resistance",
+    "related": [
+      "kr-shrine-vote",
+      "de-confessing-church"
+    ],
+    "map": "Pyongyang",
+    "people": {
+      "ko": "주기철",
+      "en": "Ju Gi-cheol",
+      "zh-TW": "朱基徹"
+    },
+    "lead": {
+      "ko": "총회의 결의 뒤에도 거부 운동이 이어진 이유는?",
+      "en": "Why did opposition continue after the general assembly vote?",
+      "zh-TW": "總會決議後為何仍有人抵制？"
+    },
+    "context": {
+      "ko": "식민 당국은 참배를 국가 의례로 설명했다. 일부 신자에게 절하는 동작은 예배의 대상과 직결된 문제였다.",
+      "en": "Colonial officials described bowing at shrines as a civic rite. For some Christians it raised the question of whom they worshipped.",
+      "zh-TW": "殖民當局稱參拜為國家儀禮。對部分信徒而言，鞠躬牽涉敬拜的對象。"
+    },
+    "impact": {
+      "ko": "해방은 수감된 이들에게 서로 다르게 찾아왔다. 손양원은 공동체로 돌아왔고 주기철은 해방을 보지 못했다.",
+      "en": "Liberation found the prisoners in different circumstances. Son returned to his community. Ju had died in prison.",
+      "zh-TW": "光復時眾人的境遇不同。孫良源重返教會，朱基徹已在獄中去世。"
+    },
+    "updated": "2026-12-29",
+    "refs": [
+      9,
+      10
+    ]
+  },
+  {
+    "country": "tw",
+    "id": "1865",
+    "related": [
+      "tw-1872",
+      "kr-allen"
+    ],
+    "map": "Tainan",
+    "people": {
+      "ko": "제임스 레이들로 맥스웰",
+      "en": "James Laidlaw Maxwell",
+      "zh-TW": "馬雅各"
+    },
+    "lead": {
+      "ko": "대만 장로교회가 진료소 개설일을 기억하는 이유는?",
+      "en": "Why remember the day a clinic opened?",
+      "zh-TW": "教會為何紀念醫館開張的日子？"
+    },
+    "context": {
+      "ko": "대만 남부에 도착한 맥스웰은 당시 행정 중심지인 대만부에서 환자를 맞을 공간부터 구했다.",
+      "en": "Arriving in southern Taiwan, Maxwell looked for a place to receive patients in the administrative centre of Taiwan-fu.",
+      "zh-TW": "馬雅各來到南臺灣，先在行政中心臺灣府尋找能接待病人的地方。"
+    },
+    "impact": {
+      "ko": "남부의 출발점인 타이난과 7년 뒤 북부의 거점이 된 단수이를 함께 보면 두 선교망의 지리가 드러난다.",
+      "en": "Pair Tainan with Tamsui, a northern base seven years later, to see the geography of two mission networks.",
+      "zh-TW": "將臺南與七年後成為北部據點的淡水對照，便能看見南北兩個宣教網絡。"
+    },
+    "updated": "2026-12-29",
+    "refs": [
+      3,
+      15
+    ]
+  },
+  {
+    "country": "tw",
+    "id": "1872",
+    "related": [
+      "tw-1865",
+      "tw-1885"
+    ],
+    "map": "Tamsui",
+    "people": {
+      "ko": "조지 레슬리 매케이",
+      "en": "George Leslie Mackay",
+      "zh-TW": "馬偕"
+    },
+    "lead": {
+      "ko": "단수이에서 시작한 순회 교육은 어떻게 학교가 됐을까?",
+      "en": "How did teaching on the road lead to a school in Tamsui?",
+      "zh-TW": "從淡水出發的巡迴教學如何發展成學校？"
+    },
+    "context": {
+      "ko": "남부에서는 이미 선교가 진행되고 있었다. 캐나다에서 건너온 매케이는 북부 항구를 거점으로 삼았다.",
+      "en": "Mission work was already under way in the south. Mackay chose a northern port as his base.",
+      "zh-TW": "南部的宣教工作已經展開。從加拿大來的馬偕則以北部港口為據點。"
+    },
+    "impact": {
+      "ko": "마을을 함께 다니던 학생들에게 1882년에는 옥스퍼드 학당이라는 교실이 생겼다. 그 이름은 후원금을 모은 캐나다 지역에서 왔다.",
+      "en": "In 1882 Oxford College gave travelling students a classroom. Its name acknowledged the Canadian county that raised funds.",
+      "zh-TW": "1882 年，牛津學堂為巡迴學習的學生提供了教室。校名紀念加拿大捐款的家鄉。"
+    },
+    "updated": "2026-12-29",
+    "refs": [
+      4,
+      5
+    ]
+  },
+  {
+    "country": "tw",
+    "id": "1885",
+    "related": [
+      "tw-1872",
+      "jp-bible-translation"
+    ],
+    "map": "Tainan",
+    "people": {
+      "ko": "토머스 바클레이",
+      "en": "Thomas Barclay",
+      "zh-TW": "巴克禮"
+    },
+    "lead": {
+      "ko": "교회 신문에서 대만의 사회사를 읽을 수 있는 까닭은?",
+      "en": "What can a church paper tell us about Taiwan’s social history?",
+      "zh-TW": "教會報紙如何留下臺灣社會史？"
+    },
+    "context": {
+      "ko": "백화자는 로마자로 대만어의 소리를 적는다. 이 표기를 익힌 독자들은 평소 쓰는 말을 인쇄된 지면에서 만날 수 있었다.",
+      "en": "Pe̍h-ōe-jī uses Roman letters for Taiwanese sounds. Readers familiar with it could see everyday speech on a printed page.",
+      "zh-TW": "白話字以羅馬字記錄臺語的聲音，熟悉這套文字的人可以在紙上讀到日常用語。"
+    },
+    "impact": {
+      "ko": "학교 설립과 전쟁을 전한 옛 기사는 독자가 어떤 사건을 자기 언어로 접했는지 보여 주는 사료가 됐다.",
+      "en": "Reports of schools and wars now document which public events readers encountered in their own language.",
+      "zh-TW": "當年報導設校和戰事的文章，如今是讀者如何用自己的語言接觸時事的史料。"
+    },
+    "updated": "2026-12-29",
+    "refs": [
+      6,
+      17
+    ]
+  },
+  {
+    "country": "cz",
+    "id": "1415",
+    "related": [
+      "de-theses",
+      "cz-1627"
+    ],
+    "map": "Konstanz",
+    "people": {
+      "ko": "얀 후스",
+      "en": "Jan Hus",
+      "zh-TW": "胡斯"
+    },
+    "lead": {
+      "ko": "프라하의 설교자는 왜 콘스탄츠로 갔을까?",
+      "en": "Why did a Prague preacher travel to Constance?",
+      "zh-TW": "布拉格的講道人為何前往康斯坦茲？"
+    },
+    "context": {
+      "ko": "서방 교회가 여러 교황으로 갈라진 시기에 열린 공의회는 교회 일치와 이단 문제를 함께 다뤘다.",
+      "en": "With rival claimants to the papacy, the council addressed both church unity and accusations of heresy.",
+      "zh-TW": "在多位教宗競立的時期，大公會議同時處理教會合一與異端指控。"
+    },
+    "impact": {
+      "ko": "후스가 죽은 뒤 보헤미아에서는 평신도도 성찬의 잔을 받아야 한다는 요구가 개혁의 상징으로 떠올랐다.",
+      "en": "After Hus died, the demand that laypeople also receive the communion cup became a symbol of reform in Bohemia.",
+      "zh-TW": "胡斯死後，平信徒也應領聖餐杯的主張成了波希米亞改革的象徵。"
+    },
+    "updated": "2026-12-29",
+    "refs": [
+      9,
+      1
+    ]
+  },
+  {
+    "country": "cz",
+    "id": "1627",
+    "related": [
+      "cz-1415",
+      "de-herrnhut"
+    ],
+    "map": "Leszno",
+    "people": {
+      "ko": "얀 아모스 코메니우스",
+      "en": "John Amos Comenius",
+      "zh-TW": "康米紐斯"
+    },
+    "lead": {
+      "ko": "고향을 잃은 공동체는 아이들에게 무엇을 가르쳤을까?",
+      "en": "What could an exiled community teach its children?",
+      "zh-TW": "離鄉的群體如何教育孩子？"
+    },
+    "context": {
+      "ko": "빌라호라 전투 이후 합스부르크의 재가톨릭화가 진행되면서 형제단은 예배와 교육을 이어갈 곳을 찾아야 했다.",
+      "en": "After the Battle of White Mountain, Habsburg recatholicization forced the Brethren to seek places to worship and teach.",
+      "zh-TW": "白山戰役後，哈布斯堡推動恢復天主教，弟兄會必須另尋禮拜與教學之地。"
+    },
+    "impact": {
+      "ko": "코메니우스의 그림 교재는 사물과 언어를 함께 익히는 방식을 보여 준다. 교과서는 국경을 넘어 옮길 수 있는 교실이었다.",
+      "en": "Comenius paired objects with words in illustrated lessons. A book could carry that classroom across borders.",
+      "zh-TW": "康米紐斯的圖文教材讓學生同時認識事物與語言，一冊書也能將課堂帶過國界。"
+    },
+    "updated": "2026-12-29",
+    "refs": [
+      10,
+      1
+    ]
+  },
+  {
+    "country": "nl",
+    "id": "1536",
+    "related": [
+      "us-1638",
+      "ch-1535"
+    ],
+    "map": "Witmarsum",
+    "people": {
+      "ko": "메노 시몬스",
+      "en": "Menno Simons",
+      "zh-TW": "門諾西門斯"
+    },
+    "lead": {
+      "ko": "메노는 왜 사제직을 떠나 순회 생활을 택했을까?",
+      "en": "Why did Menno leave parish life for the road?",
+      "zh-TW": "門諾為何離開神職走上巡迴之路？"
+    },
+    "context": {
+      "ko": "유아세례를 둘러싼 성경 해석의 차이에 뮌스터 계열의 무장 충돌이 겹쳤다. 재세례파 안에서도 폭력을 둘러싼 입장이 갈렸다.",
+      "en": "Disputes over infant baptism coincided with armed conflict linked to Münster. Anabaptists themselves differed over violence.",
+      "zh-TW": "嬰兒洗禮的釋經爭議與明斯特派武裝衝突交錯，重洗派內部對暴力也有分歧。"
+    },
+    "impact": {
+      "ko": "메노가 돌본 비폭력 공동체들은 탄압 속에서 서로의 소식을 편지와 방문으로 이어 갔다.",
+      "en": "Under persecution, the nonviolent communities Menno served kept in touch through letters and visits.",
+      "zh-TW": "門諾照顧的非暴力群體在迫害中靠書信與探訪維持聯絡。"
+    },
+    "updated": "2026-12-29",
+    "refs": [
+      18,
+      19
+    ]
+  },
+  {
+    "country": "nl",
+    "id": "1879",
+    "related": [
+      "ch-1535",
+      "jp-doshisha"
+    ],
+    "map": "Amsterdam",
+    "people": {
+      "ko": "아브라함 카위퍼",
+      "en": "Abraham Kuyper",
+      "zh-TW": "凱波爾"
+    },
+    "lead": {
+      "ko": "네덜란드의 종교적 ‘기둥’은 일상에서 어떻게 보였을까?",
+      "en": "What did Dutch pillarization look like in daily life?",
+      "zh-TW": "荷蘭的社會支柱化如何體現在日常生活中？"
+    },
+    "context": {
+      "ko": "누가 학교를 세우고 교육비를 낼 것인가는 종교와 정치가 만나는 문제였다. 신문은 같은 입장의 독자들을 연결했다.",
+      "en": "Who should establish schools and pay for them brought religion into politics. Newspapers connected readers who shared a position.",
+      "zh-TW": "誰來辦學與付費，讓宗教進入政治討論。報紙又連結立場相近的讀者。"
+    },
+    "impact": {
+      "ko": "1880년 설립된 자유대학교는 개신교인이 만든 독자적 기관의 한 사례다. 같은 사회 안에서 교육과 언론의 경로가 나뉘었다.",
+      "en": "The university founded in 1880 exemplified Protestant institution building. Education and news could follow distinct networks within one society.",
+      "zh-TW": "1880 年創立的自由大學是新教社群自辦機構的一例。同一社會裡，教育與新聞各循不同網絡。"
+    },
+    "updated": "2026-12-29",
+    "refs": [
+      26,
+      27
+    ]
+  },
+  {
+    "country": "fr",
+    "id": "1598",
+    "related": [
+      "gb-1559",
+      "us-1638"
+    ],
+    "map": "Nantes",
+    "people": {
+      "ko": "앙리 4세",
+      "en": "Henry IV of France",
+      "zh-TW": "亨利四世"
+    },
+    "lead": {
+      "ko": "낭트 칙령 뒤 파리에서 개신교 예배를 드릴 수 있었을까?",
+      "en": "Could Protestants worship in Paris after the edict?",
+      "zh-TW": "南特詔令後新教徒可以在巴黎禮拜嗎？"
+    },
+    "context": {
+      "ko": "프랑스 종교전쟁이 길어지면서 새 국왕은 서로 다른 신앙을 지닌 신민들이 함께 살 조건을 제시해야 했다.",
+      "en": "After decades of religious warfare the king needed terms under which subjects of different faiths could live together.",
+      "zh-TW": "宗教戰爭持續數十年，國王必須為不同信仰的臣民訂立共處條件。"
+    },
+    "impact": {
+      "ko": "믿음을 가질 자유와 공개적으로 모일 수 있는 장소는 달랐다. 1685년 칙령이 폐지되면서 예배를 위한 제한적 보호마저 사라졌다.",
+      "en": "Freedom of conscience did not mean freedom to gather everywhere. Revocation in 1685 removed even the limited guarantees for worship.",
+      "zh-TW": "良心自由未必意味著能在各處聚會。1685 年詔令廢止，有限的禮拜保障也消失了。"
+    },
+    "updated": "2026-12-29",
+    "refs": [
+      4
+    ]
+  },
+  {
+    "country": "ch",
+    "id": "1535",
+    "related": [
+      "gb-1559",
+      "ch-1549"
+    ],
+    "map": "Geneva",
+    "people": {
+      "ko": "기욤 파렐",
+      "en": "Guillaume Farel",
+      "zh-TW": "法惹勒"
+    },
+    "lead": {
+      "ko": "제네바가 추방했던 개혁자를 다시 부른 뒤 무엇이 바뀌었을까?",
+      "en": "What changed when Geneva recalled its exiled reformer?",
+      "zh-TW": "日內瓦召回被逐的改革者後有何改變？"
+    },
+    "context": {
+      "ko": "파렐이 이미 설교하던 제네바에 칼뱅이 합류했다. 도시의 개혁을 결정한 시점은 자료에 따라 다른 사건을 기준으로 삼는다.",
+      "en": "Calvin joined Farel in a city where reform was already under way. Accounts use different milestones to date Geneva’s decision.",
+      "zh-TW": "加爾文來到法惹勒已經傳道的城市。不同記述採用不同事件來界定日內瓦的改革起點。"
+    },
+    "impact": {
+      "ko": "귀환 뒤의 교회 규정은 가르침과 구제 등 구체적인 책임을 나눴다. 이 도시는 훗날 스코틀랜드 망명자들의 배움터가 됐다.",
+      "en": "The new ordinances assigned duties such as teaching and relief. Geneva later became a place of learning for Scottish exiles.",
+      "zh-TW": "新教規劃分教導和救濟等職責。日內瓦後來也成為蘇格蘭流亡者學習的地方。"
+    },
+    "updated": "2026-12-29",
+    "refs": [
+      6,
+      2
+    ]
+  },
+  {
+    "country": "ch",
+    "id": "1549",
+    "related": [
+      "ch-1535",
+      "de-speyer"
+    ],
+    "map": "Zurich",
+    "people": {
+      "ko": "하인리히 불링거",
+      "en": "Heinrich Bullinger",
+      "zh-TW": "布靈格"
+    },
+    "lead": {
+      "ko": "취리히와 제네바의 개혁자들이 한 문서에 서명한 이유는?",
+      "en": "Why did reformers from Zurich and Geneva sign a common text?",
+      "zh-TW": "蘇黎世與日內瓦的改革者為何共同簽署文件？"
+    },
+    "context": {
+      "ko": "종교개혁에 동의한 이들도 성찬에서 빵과 포도주가 무엇을 의미하는지를 다르게 설명했다.",
+      "en": "Even supporters of reform differed over how to explain bread and wine in the Lord’s Supper.",
+      "zh-TW": "支持改革的人對聖餐中餅與酒的意義仍有不同解釋。"
+    },
+    "impact": {
+      "ko": "한 가지 쟁점에 합의한 과정은 뒤에 더 넓은 신앙 내용을 정리한 스위스 신앙고백과 구별해서 읽을 필요가 있다.",
+      "en": "The agreement concerned one disputed practice. The later Helvetic Confession addressed a much wider range of beliefs.",
+      "zh-TW": "這次共識針對一項爭議，後來的瑞士信仰告白則涵蓋更廣的信仰內容。"
+    },
+    "updated": "2026-12-29",
+    "refs": [
+      1,
+      7,
+      11
+    ]
+  },
+  {
+    "country": "de",
+    "id": "confessing-church",
+    "related": [
+      "de-barmen",
+      "kr-shrine-resistance"
+    ],
+    "map": "Berlin",
+    "people": {
+      "ko": "마르틴 니묄러",
+      "en": "Martin Niemöller",
+      "zh-TW": "馬丁尼莫拉"
+    },
+    "lead": {
+      "ko": "고백교회 목회자들은 어디까지 저항했을까?",
+      "en": "How far did resistance among Confessing Church pastors go?",
+      "zh-TW": "認信教會的牧者抵抗到了哪一步？"
+    },
+    "context": {
+      "ko": "목사긴급동맹은 유대계 목회자의 배제에 맞서 조직됐다. 교회에 대한 국가 통제를 거부한 목회자들의 정치적 출발점은 서로 달랐다.",
+      "en": "The Pastors’ Emergency League opposed the exclusion of clergy of Jewish descent. Those who resisted state control of the churches had different political backgrounds.",
+      "zh-TW": "牧師緊急同盟反對排斥猶太裔教牧。抵制國家控制教會的牧者有不同政治背景。"
+    },
+    "impact": {
+      "ko": "니묄러는 전후에 침묵의 책임을 돌아봤다. 그의 회고는 교회 조직을 지키는 일과 박해받는 이웃을 지키는 일 사이의 간격을 묻게 한다.",
+      "en": "After the war Niemöller reflected on silence. His account asks how defending an institution differed from defending persecuted neighbours.",
+      "zh-TW": "戰後尼莫拉反省沉默的責任，讓人思考保護教會機構和保護受迫害鄰舍之間的距離。"
+    },
+    "updated": "2026-12-29",
+    "refs": [
+      16,
+      17,
+      18
+    ]
+  },
+  {
+    "country": "us",
+    "id": "1955",
+    "related": [
+      "gb-1787",
+      "za-1968"
+    ],
+    "map": "Montgomery, Alabama",
+    "people": {
+      "ko": "마틴 루서 킹 주니어",
+      "en": "Martin Luther King Jr.",
+      "zh-TW": "馬丁路德金恩"
+    },
+    "lead": {
+      "ko": "버스를 타지 않는 운동에서 교회는 어떤 일을 했을까?",
+      "en": "What did churches do during a bus boycott?",
+      "zh-TW": "抵制公車時教會做了什麼？"
+    },
+    "context": {
+      "ko": "로자 파크스가 체포된 뒤 몽고메리 주민들은 버스를 이용하지 않고도 일터에 갈 방법과 소식을 모을 장소가 필요했다.",
+      "en": "After Rosa Parks was arrested, Montgomery residents needed ways to get to work and places to share news while avoiding buses.",
+      "zh-TW": "羅莎帕克斯被捕後，蒙哥馬利居民需要不用公車的通勤方式，也需要交換消息的地方。"
+    },
+    "impact": {
+      "ko": "도시 하나에서 익힌 조직 경험은 남부 여러 도시의 교회와 활동가가 공동으로 행동하는 데 쓰였다.",
+      "en": "Experience gained in one city helped churches and campaigners organize across the South.",
+      "zh-TW": "一座城市累積的經驗幫助南方各城的教會與行動者合作。"
+    },
+    "updated": "2026-12-29",
+    "refs": [
+      11
+    ]
+  },
+  {
+    "country": "us",
+    "id": "1638",
+    "related": [
+      "nl-1536",
+      "fr-1598"
+    ],
+    "map": "Providence, Rhode Island",
+    "people": {
+      "ko": "로저 윌리엄스",
+      "en": "Roger Williams",
+      "zh-TW": "羅傑威廉斯"
+    },
+    "lead": {
+      "ko": "작은 예배 모임이 ‘첫 교회’로 기록되는 시점은 언제일까?",
+      "en": "When does a small gathering become a first church?",
+      "zh-TW": "小型聚會從何時算是第一間教會？"
+    },
+    "context": {
+      "ko": "윌리엄스와 동료들은 매사추세츠를 떠나 프로비던스에 정착한 뒤 이미 함께 예배하고 있었다.",
+      "en": "Williams and his companions were worshipping together after settling in Providence, before they organized a Baptist congregation.",
+      "zh-TW": "威廉斯與同伴移居普羅維登斯後，在組織浸信會之前已一同禮拜。"
+    },
+    "impact": {
+      "ko": "처음 모인 날과 침례를 받고 조직한 시점을 구분하면 설립 연도에 관한 서로 다른 설명을 이해하기 쉽다.",
+      "en": "Separating the first gathering from baptism and formal organization helps explain differing foundation dates.",
+      "zh-TW": "分清首次聚會、受浸和正式組織的時間，就容易理解不同的創立年份。"
+    },
+    "updated": "2026-12-29",
+    "refs": [
+      3,
+      4
+    ]
+  },
+  {
+    "country": "us",
+    "id": "1730",
+    "related": [
+      "gb-1738",
+      "in-1905"
+    ],
+    "map": "Northampton, Massachusetts",
+    "people": {
+      "ko": "조너선 에드워즈",
+      "en": "Jonathan Edwards",
+      "zh-TW": "愛德華滋"
+    },
+    "lead": {
+      "ko": "서로 떨어진 식민지 마을은 어떻게 부흥 소식을 나눴을까?",
+      "en": "How did news of revival travel between colonial towns?",
+      "zh-TW": "殖民地各城鎮如何傳遞復興消息？"
+    },
+    "context": {
+      "ko": "에드워즈는 한 마을에 머물러 회중의 변화를 기록했다. 휫필드는 여러 도시에서 설교하며 청중을 직접 만났다.",
+      "en": "Edwards recorded changes in a single town. Whitefield reached successive audiences by preaching from town to town.",
+      "zh-TW": "愛德華滋記錄一座城鎮裡會眾的改變，懷特菲則巡迴各地向人群講道。"
+    },
+    "impact": {
+      "ko": "인쇄물은 설교자가 떠난 뒤에도 남았다. 한 지역의 간증이 바다 건너 독자들의 토론거리가 된 배경이다.",
+      "en": "Printed reports outlasted a preacher’s visit. Local testimony could become a subject of debate across the Atlantic.",
+      "zh-TW": "講員離開後印刷品仍然流傳，使地方見證成了大西洋彼岸的討論題材。"
+    },
+    "updated": "2026-12-29",
+    "refs": [
+      5
+    ]
+  },
+  {
+    "country": "gb",
+    "id": "1738",
+    "related": [
+      "us-1730",
+      "de-herrnhut"
+    ],
+    "map": "Bristol, England",
+    "people": {
+      "ko": "찰스 웨슬리",
+      "en": "Charles Wesley",
+      "zh-TW": "查理衛斯理"
+    },
+    "lead": {
+      "ko": "야외 설교가 끝나면 사람들은 어디에서 다시 만났을까?",
+      "en": "Where did listeners meet after the outdoor sermon?",
+      "zh-TW": "露天講道結束後，聽眾在哪裡再相聚？"
+    },
+    "context": {
+      "ko": "옥스퍼드에서 형제와 친구들이 규칙적으로 성경을 읽고 기도하던 습관은 감리교라는 별명에 흔적을 남겼다.",
+      "en": "The methodical habits of the Wesley brothers and their Oxford friends gave rise to the nickname Methodist.",
+      "zh-TW": "衛斯理兄弟和牛津友人有規律的讀經禱告習慣，留下了循道者的稱呼。"
+    },
+    "impact": {
+      "ko": "정기적인 소모임과 함께 부르는 찬송은 순회 설교자가 다른 도시로 떠난 뒤에도 이어질 수 있었다.",
+      "en": "Regular small meetings and congregational singing could continue after the travelling preacher had left for another town.",
+      "zh-TW": "巡迴講員前往別城以後，小組聚會和共同歌唱仍能持續。"
+    },
+    "updated": "2026-12-29",
+    "refs": [
+      14,
+      15
+    ]
+  },
+  {
+    "country": "za",
+    "id": "1968",
+    "related": [
+      "us-1955",
+      "de-barmen"
+    ],
+    "map": "Johannesburg",
+    "people": {
+      "ko": "데즈먼드 투투",
+      "en": "Desmond Tutu",
+      "zh-TW": "屠圖"
+    },
+    "lead": {
+      "ko": "인종분리에 대한 반대는 어떻게 교회들의 공동 문서가 됐을까?",
+      "en": "How did opposition to apartheid become a joint church statement?",
+      "zh-TW": "反對種族隔離如何成為眾教會的共同聲明？"
+    },
+    "context": {
+      "ko": "남아공의 교회 안에서도 인종에 따라 예배와 조직이 갈라졌다. 분리 정책을 비판하는 일에는 교회 자신의 관행도 걸려 있었다.",
+      "en": "Racial divisions shaped worship and church structures in South Africa. Criticizing segregation also put churches’ own practices under scrutiny.",
+      "zh-TW": "南非教會的禮拜和組織也受種族分隔影響。批判隔離政策也意味著檢視教會自己的做法。"
+    },
+    "impact": {
+      "ko": "뒤에 사무총장을 맡은 투투의 활동을 따라가면 공동 성명이 국제사회에 전해지는 과정을 볼 수 있다.",
+      "en": "The work of a later general secretary, Desmond Tutu, shows how this opposition reached an international audience.",
+      "zh-TW": "從後來擔任總幹事的屠圖身上，可以看見反隔離立場如何傳向國際社會。"
+    },
+    "updated": "2026-12-29",
+    "refs": [
+      10
+    ]
+  },
+  {
+    "country": "kr",
+    "id": "billy-graham",
+    "related": [
+      "kr-yoido",
+      "kr-pyongyang-revival"
+    ],
+    "map": "Yeouido, Seoul",
+    "people": {
+      "ko": "빌리 그레이엄",
+      "en": "Billy Graham",
+      "zh-TW": "葛理翰"
+    },
+    "lead": {
+      "ko": "여의도 집회의 하루 참석자와 누적 참석자는 어떻게 다를까?",
+      "en": "How does a one-day crowd compare with total attendance in Seoul?",
+      "zh-TW": "汝矣島單日人數與累計出席有何不同？"
+    },
+    "context": {
+      "ko": "여러 날 열린 대규모 옥외 집회에서는 같은 사람이 여러 번 참석할 수 있다. 신문과 주최 측의 수치를 읽을 때는 집계 기간부터 확인해야 한다.",
+      "en": "At a multi-day outdoor gathering the same person may attend repeatedly. The reporting period matters when reading crowd estimates.",
+      "zh-TW": "多日戶外聚會可能有人重複出席，閱讀人數估計時應先確認統計期間。"
+    },
+    "impact": {
+      "ko": "마지막 날의 추산 인원과 닷새 동안의 연인원은 서로 다른 질문에 답한다. 두 수치 모두 새로 교인이 된 사람의 수를 알려주지는 않는다.",
+      "en": "The final-day estimate and the five-day total measure different things. Neither tells us how many people subsequently joined a church.",
+      "zh-TW": "最後一天的估計與五天累計衡量不同事物，兩者都無法說明日後加入教會的人數。"
+    },
+    "updated": "2026-12-29",
+    "refs": [
+      15
+    ]
   }
 ]

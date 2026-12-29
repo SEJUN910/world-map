@@ -154,6 +154,7 @@ try {
     const first = await local(path);
     const repeat = await local(path);
     test("calendar to event " + lang, first.status === 200 && first.body.includes('href="' + encoded + '"') &&
+      first.body.includes('class="calendar-filters"') && first.body.includes('class="trip-picks"') &&
       sitemap.body.includes(origin + encoded) && sitemap.body.includes(origin + path) &&
       !repeat.headers.has("set-cookie") && repeat.headers.get("x-lukemap-cache") === "HIT");
     const event = await local(details);
@@ -176,6 +177,8 @@ try {
   const countries = JSON.parse(readFileSync(new URL("../content/church-history/countries.json", import.meta.url)));
   const stories = JSON.parse(readFileSync(new URL("../content/church-history/stories.json", import.meta.url)));
   const published = new Map([["/church", null], ["/church/history", null]]);
+  const journeys = JSON.parse(readFileSync(new URL("../content/church-history/journeys.json", import.meta.url)));
+  for (const journey of journeys) published.set("/church/journeys/" + journey.slug, journey.updated);
   const people = JSON.parse(readFileSync(new URL("../content/church-history/people.json", import.meta.url)));
   for (const person of people) published.set("/church/people/" + person.slug, person.updated);
   for (const { iso, slug } of countries) {
@@ -184,7 +187,7 @@ try {
       if (file.status !== "published") continue;
       published.set("/church/" + slug, file.updated);
       for (const story of stories.filter(entry => entry.country === iso)) {
-        published.set("/church/history/" + iso + "-" + story.id, file.updated);
+        published.set("/church/history/" + iso + "-" + story.id, story.updated > file.updated ? story.updated : file.updated);
       }
     } catch (error) {
       if (error.code !== "ENOENT") throw error;
@@ -212,6 +215,7 @@ try {
   test("unpublished event detail returns 404 and bypasses the guest cache",
     unlisted.status === 404 && !unlisted.headers.has("x-lukemap-cache"));
   for (const path of ["/church/korea?lang=ko", "/church/korea?lang=en", "/church/japan?lang=zh-TW",
+    "/church/journeys/jesus?lang=ko", "/church/journeys/korea?lang=zh-TW", "/church/journeys/paul-3?lang=en",
     "/church/history/kr-pyongyang-revival?lang=ko", "/church/history/de-theses?lang=en", "/church/history/jp-doshisha?lang=zh-TW"]) {
     const initial = await local(path);
     const repeat = await local(path);

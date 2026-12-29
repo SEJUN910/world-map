@@ -1,4 +1,5 @@
 import { cache } from "react";
+import { FestivalCalendar } from "@/components/festival-calendar";
 import { notFound } from "next/navigation";
 import { countries, COUNTRY_CODES, countryByPath, type CountryCode } from "@/lib/countries";
 import { publicClient } from "@/lib/event-repository";
@@ -40,19 +41,19 @@ const calendar = cache(async (code: CountryCode) => {
     }
     if (data.length < size) break;
   }
-  return { groups, count: seen.size };
+  return { groups, count: seen.size, today };
 });
 
 async function view({ params }: Props) {
   const [route, locale, t] = await Promise.all([params, getLocale(), getTranslations()]);
   const code = countryByPath("/" + route.country);
   if (!code) notFound();
-  const { groups, count } = await calendar(code);
+  const { groups, count, today } = await calendar(code);
   const country = t(countries[code].name);
   const path = "/festivals" + countries[code].path;
   const title = t("{country} 축제·행사 일정", { country });
   const description = t("{country}에서 열리는 축제와 행사를 시작 월별로 모았습니다. 날짜와 지역을 비교하고 행사명을 눌러 장소와 상세 정보를 확인하세요.", { country });
-  return { code, locale, t, country, path, title, description, groups, count };
+  return { code, locale, t, country, path, title, description, groups, count, today };
 }
 
 export async function generateMetadata(props: Props) {
@@ -61,7 +62,7 @@ export async function generateMetadata(props: Props) {
 }
 
 export default async function CalendarPage(props: Props) {
-  const { code, locale, t, country, path, title, description, groups, count } = await view(props);
+  const { code, locale, t, country, path, title, description, groups, count, today } = await view(props);
   return <main id="main" className="reader-page">
     <StructuredData value={breadcrumbJsonLd([{ name: brandName(locale), path: "/" },
       { name: country, path: countries[code].path }, { name: title, path }], locale)} />
@@ -75,18 +76,17 @@ export default async function CalendarPage(props: Props) {
         href={localizedPath("/festivals" + countries[key].path, locale)}>{t(countries[key].name)}</a>)}
     </nav>
     {!count && <p>{t("조건에 맞는 기록이 없어요.")}</p>}
-    {Array.from(groups, ([month, rows], index) =>
-      <details className="calendar-month" key={month} open={index === 0}>
-        <summary>{month === "undated" ? t("일정 미정") : month.replace("-", ".")} <small>{t("{count}건", { count: rows.length })}</small></summary>
-        {rows.map(row => <a key={row.id} href={localizedPath(eventPath({ countryCode: code, id: row.id }), locale)}>
-          <span>{t(eventDate({ startDate: row.start_date, endDate: row.end_date, dateApproximate: row.date_approximate }))}
-            {row.date_approximate && <> · {t("날짜 발표 전")}</>}
-            {row.event_status === "cancelled" && <> · {t("취소된 행사입니다.")}</>}
-            {row.event_status === "postponed" && <> · {t("연기된 행사입니다.")}</>}
-          </span>
-          <strong>{row.title}</strong>
-          <span>{row.region}</span>
-        </a>)}
-      </details>)}
+    {count > 0 && <FestivalCalendar key={code} locale={locale} groups={Array.from(groups, ([month, rows]) => ({
+      month, rows: rows.map(row => ({
+        title: row.title, region: row.region,
+        href: localizedPath(eventPath({ countryCode: code, id: row.id }), locale),
+        date: [t(eventDate({ startDate: row.start_date, endDate: row.end_date, dateApproximate: row.date_approximate })),
+          row.date_approximate && t("날짜 발표 전"),
+          row.event_status === "cancelled" && t("취소된 행사입니다."),
+          row.event_status === "postponed" && t("연기된 행사입니다.")].filter(Boolean).join(" · "),
+        suggest: !!row.start_date && (row.end_date ?? row.start_date) >= today &&
+          !row.date_approximate && row.event_status === "scheduled",
+      })),
+    }))} />}
   </main>;
 }

@@ -21,6 +21,26 @@ try {
   for (const lang of ["ko", "en", "zh-TW"]) {
     world.set(lang, (await get(origin + "/church/history?lang=" + lang)).body);
   }
+  const journeys = JSON.parse(readFileSync(new URL("../content/church-history/journeys.json", import.meta.url)));
+  for (const journey of journeys) {
+    for (const lang of world.keys()) {
+      const path = "/church/journeys/" + journey.slug + "?lang=" + lang;
+      const url = origin + path;
+      assert.ok(xml.includes("<loc>" + url + "</loc>") && world.get(lang).includes('href="' + path + '"'), path);
+      const first = await get(url);
+      const { headers, body } = await get(url);
+      assert.equal(first.headers.get("x-lukemap-cache"), "MISS", path);
+      assert.equal(headers.get("x-lukemap-cache"), "HIT", path);
+      assert.ok(first.body === body && !headers.has("set-cookie"), path);
+      assert.ok(body.includes('<link rel="canonical" href="' + url + '"'), path);
+      assert.ok(body.includes('<meta name="robots" content="index, follow"'), path);
+      for (const { source } of journey.stops) {
+        const href = source.includes("/") ? "https://bible.usccb.org/bible/" + source : "/church/history/" + source + "?lang=" + lang;
+        assert.ok(body.includes('href="' + href + '"'), href);
+      }
+    }
+  }
+  console.log("Offline journeys verified:", journeys.length * world.size);
   for (const story of stories) {
     const slug = story.country + "-" + story.id;
     const country = countries.find(item => item.iso === story.country).slug;

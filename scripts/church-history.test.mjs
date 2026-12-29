@@ -4,11 +4,31 @@ import assert from "node:assert/strict";
 import { readdirSync, readFileSync } from "node:fs";
 import { CONTINENTS, TAGS, freeLicense, historyProblems, uncreditedImages } from "./church-history-lib.mjs";
 
+test("journeys have unique paths, translated stops and existing destinations", () => {
+  const load = name => JSON.parse(readFileSync(new URL("../content/church-history/" + name + ".json", import.meta.url)));
+  const stories = new Set(load("stories").map(s => s.country + "-" + s.id));
+  const journeys = load("journeys");
+  assert.equal(new Set(journeys.map(j => j.slug)).size, journeys.length);
+  for (const j of journeys) {
+    assert.ok(j.stops.length >= 3);
+    for (const stop of j.stops) {
+      assert.ok(Math.abs(stop.lng) <= 180 && Math.abs(stop.lat) <= 90);
+      if (j.stops[0].source.includes("/")) {
+        assert.match(stop.source, /^(acts|mark|luke)\/\d+$/);
+        assert.equal(stop.source.split("/")[1], stop.ref.split(":")[0]);
+      } else assert.ok(stories.has(stop.source), stop.source);
+      for (const lang of ["ko", "en", "zh-TW"]) {
+        for (const field of [j.name, j.intro, stop.name, stop.text]) assert.ok(field[lang]?.trim());
+      }
+    }
+  }
+});
+
 const text = (value) => ({ ko: value, en: value, "zh-TW": value });
 test("curated people and articles link to published, sourced events in three languages", () => {
   const report = audit();
   assert.deepEqual(report.failures, []);
-  assert.ok(report.profiles >= 20 && report.stories >= 20);
+  assert.ok(report.profiles >= 50 && report.stories >= 50);
   const profiles = JSON.parse(readFileSync(new URL("../content/church-history/people.json", import.meta.url)));
   const person = profiles[0];
   person.events = ["zz-fake"];
@@ -44,7 +64,7 @@ test("curated features link to published events, complete translations and cited
     const slug = story.country + "-" + story.id;
     const country = read(story.country);
     assert.equal(country.status, "published", slug);
-    const event = country.events.find(row => row.id === story.id);
+    const event = country.events.find(row => (row.id ?? String(row.from)) === story.id);
     assert.ok(event, slug);
     assert.ok(story.refs.length && story.refs.every(id => country.sources.some(source => source.id === id)), slug);
     assert.ok(new Set(story.related).size >= 2 && story.related.every(key => key !== slug && slugs.has(key)), slug);

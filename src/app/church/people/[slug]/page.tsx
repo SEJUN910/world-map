@@ -15,7 +15,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const person = historyPerson(slug, locale);
   if (!person) return { robots: { index: false, follow: false } };
   return pageMetadata({
-    title: person.name + " (" + person.years + ") | " + churchBrand(locale),
+    title: person.name + " (" + (person.approximateBirth ? "c. " : "") + person.years + ") | " + churchBrand(locale),
     description: person.lead, path: person.path, locale, brand: churchBrand(locale),
     image: "/og" + churchCountryPath(person.events[0].iso) + "?lang=" + locale,
   });
@@ -34,7 +34,7 @@ export default async function PersonPage({ params }: Props) {
     <StructuredData value={breadcrumbJsonLd(trail, locale)} />
     <StructuredData value={{ "@context": "https://schema.org", "@type": "WebPage", name, url,
       description: lead, inLanguage: locale, dateModified: person.updated,
-      mainEntity: { "@type": "Person", name, birthDate, deathDate, url },
+      mainEntity: { "@type": "Person", name, birthDate: person.approximateBirth ? undefined : birthDate, deathDate, url },
       citation: sources.map(source => source.url) }} />
     <header className="home-masthead church-home__masthead"><BrandSwitch current="church" /></header>
     <nav className="church-crumbs" aria-label={t("위치")}>
@@ -43,7 +43,7 @@ export default async function PersonPage({ params }: Props) {
     </nav>
     <article className="church-history" lang={locale}>
       <header className="story-intro">
-        <div className="story-kicker"><span className="church-timeline__year">{years}</span> / {events[0].country}</div>
+        <div className="story-kicker"><span className="church-timeline__year">{person.approximateBirth ? t("{year}년경", { year: birthDate }) + "–" + deathDate : years}</span> / {events[0].country}</div>
         <h1>{name}</h1>
         <p>{lead}</p>
       </header>

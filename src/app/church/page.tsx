@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { unstable_cache } from "next/cache";
+import { JourneyLinks } from "@/components/journey-links";
 import { BrandSwitch } from "@/components/brand-switch";
 import { ChurchGlobe } from "@/components/church-globe";
 import type { GlobeCountry } from "@/lib/church-globe";
@@ -74,6 +75,7 @@ export default async function ChurchHome() {
       <p>{t("{countries}개 나라의 개신교 역사를 연도·주제·대륙으로 모아 봐요.", { countries: histories.length })}</p>
       <Link className="list-view__chip" href={localizedPath("/church/history", locale)}>{t("연표 보기")} →</Link>
     </section>
+    <JourneyLinks locale={locale} />
     <section className="church-home__picks">
       <h2>{SHOP_SEASONS_TITLE[locale]}</h2>
       <p>{SHOP_SEASONS_NOTE[locale]}</p>
