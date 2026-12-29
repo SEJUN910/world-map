@@ -36,7 +36,7 @@ type RawImage = { file: string; alt: Localized<string>; src?: string; page?: str
 type RawFile = {
   country: string; status: string; updated: string; firstYear: number | null;
   title: Localized<string>; summary: Localized<string>; overview: Localized<string[]>;
-  events: { year: string; from: number; to?: number; tags: string[]; title: Localized<string>; text: Localized<string>; sources: number[]; image?: RawImage }[];
+  events: { id?: string; place?: { name: Localized<string>; latitude: number; longitude: number }; year: string; from: number; to?: number; tags: string[]; title: Localized<string>; text: Localized<string>; sources: number[]; image?: RawImage }[];
   issues: { asOf: string; tags: string[]; title: Localized<string>; text: Localized<string>; sources: number[] }[];
   sources: { id: number; title: string | Localized<string>; publisher: string | Localized<string>; url: string; accessed: string }[];
 };
@@ -48,10 +48,20 @@ const pick = <T,>(value: Localized<T> | T, locale: Locale): T =>
 const tags = (list: string[]) => list.filter(isHistoryTag);
 
 function localize(file: RawFile, locale: Locale): ChurchHistory {
+  // Assign before filtering or sorting so every language and both timelines agree.
+  const years = new Map<number, number>();
+  const anchor = (event: RawFile["events"][number]) => {
+    const occurrence = (years.get(event.from) ?? 0) + 1;
+    years.set(event.from, occurrence);
+    const id = event.id ?? (occurrence === 1 ? event.from : event.from + "-" + occurrence);
+    return "event-" + file.country + "-" + id;
+  };
   return {
     country: file.country, locale, status: file.status === "published" ? "published" : "draft", updated: file.updated, firstYear: file.firstYear ?? null,
     title: pick(file.title, locale), summary: pick(file.summary, locale), overview: pick(file.overview, locale),
     events: file.events.map((event) => ({
+      anchor: anchor(event),
+      place: event.place ? { name: pick(event.place.name, locale), latitude: event.place.latitude, longitude: event.place.longitude } : null,
       year: event.year, from: event.from, to: event.to ?? null, tags: tags(event.tags), title: pick(event.title, locale), text: pick(event.text, locale), sources: event.sources,
       // Only credited Commons photos are shown.
       image: event.image?.src && event.image.page && event.image.author && event.image.license && /^https:\/\/(upload|thumb)\.wikimedia\.org\//.test(event.image.src) && COMMONS_PAGE.test(event.image.page)

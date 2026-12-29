@@ -72,9 +72,10 @@ export default async function WorldHistoryPage({ searchParams }: Props) {
     // Events spanning centuries belong under the chosen century when filtered.
     const value = century ?? centuryOf(event.from);
     const heading = index === 0 || (!century && value !== centuryOf(shown[index - 1].from));
+    const country = byIso.get(event.country)!.link;
     return {
       heading: heading ? centuryLabel(value) : null,
-      country: byIso.get(event.country)!.link,
+      country: { ...country, href: country.href + "#" + event.anchor },
       year: event.year, title: event.title, text: event.text, image: event.image,
       tags: event.tags.map(name => tagLinks.get(name)!),
     };

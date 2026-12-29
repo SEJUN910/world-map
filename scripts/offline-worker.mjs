@@ -88,6 +88,22 @@ try {
     timeline(english).includes("lang=en") && timeline(chinese).includes("lang=zh-TW") &&
     !timeline(english).includes("lang=zh-TW") && !timeline(chinese).includes("lang=en"));
   const second = await local("/church/history?page=2");
+  const links = [
+    ["korea", "ko", "여의도순복음교회", "yoido", "/church/korea?tab=churches&amp;at=37.53095,126.92332&amp;lang=ko"],
+    ["japan", "en", "Ballagh", "yokohama-kaigan", "https://www.openstreetmap.org/?mlat=35.446941&amp;mlon=139.643861"],
+    ["germany", "zh-TW", "萊比錫", "leipzig", "https://www.openstreetmap.org/?mlat=51.34026&amp;mlon=12.37856"],
+  ];
+  for (const [country, locale, query, id, destination] of links) {
+    const results = await local("/church/history?lang=" + locale + "&q=" + encodeURIComponent(query));
+    const path = "/church/" + country + "?lang=" + locale;
+    const target = timeline(results).match(new RegExp('href="' + path.replace("?", "\\?") + '#(event-[a-z]{2}-' + id + ')"'))?.[1];
+    // Use an explicit bypass so the subsequent cold-cache test remains meaningful.
+    const article = await local(path, { headers: { "cache-control": "no-cache" } });
+    const markup = article.body.split("<article")[1]?.split("</article>")[0] ?? "";
+    test("filtered world timeline deep-links to mapped article " + country,
+      !!target && markup.includes('id="' + target + '"') && markup.includes('href="#' + target + '"') &&
+      markup.includes('href="' + destination) && markup.includes('id="history-contents"'));
+  }
   const empty = await local("/church/history?q=offlineUniqueSearchString");
   const century = await local("/church/history?century=16");
   test("timeline pagination, search and century filters stay request-local",

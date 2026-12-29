@@ -63,8 +63,21 @@ export function historyProblems(file, iso) {
   };
 
   if (!Array.isArray(file.events) || !file.events.length) at("events", "missing");
+  const eventIds = new Set();
   for (const [index, event] of (file.events || []).entries()) {
     const where = `events[${index}]`;
+    if (event?.id !== undefined) {
+      if (typeof event.id !== "string" || !/^[a-z][a-z0-9-]{0,63}$/.test(event.id) || eventIds.has(event.id))
+        at(where + ".id", "use a unique lowercase slug starting with a letter");
+      eventIds.add(event.id);
+    }
+    if (event?.place !== undefined) {
+      const place = event.place;
+      localized(place?.name, where + ".place.name", 120);
+      for (const [field, max] of [["latitude", 90], ["longitude", 180]]) {
+        if (!Number.isFinite(place?.[field]) || Math.abs(place[field]) > max) at(where + ".place." + field, "invalid coordinate");
+      }
+    }
     if (!isText(event?.year, 30)) at(`${where}.year`, "missing");
     if (!Number.isInteger(event?.from) || event.from < 1000 || event.from > thisYear) at(`${where}.from`, "a year");
     if (event?.to !== undefined && !(Number.isInteger(event.to) && event.to > event.from && event.to <= thisYear + 1)) at(`${where}.to`, "a later year");

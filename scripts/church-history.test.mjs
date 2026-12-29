@@ -23,6 +23,22 @@ test("church history: a complete file passes", () => {
   assert.deepEqual(historyProblems(file(), "us"), []);
 });
 
+test("history event IDs and mapped places must be unambiguous across languages", () => {
+  const sample = file();
+  const place = { name: text("Chapel"), latitude: 35, longitude: 139 };
+  Object.assign(sample.events[0], { id: "chapel", place });
+  assert.deepEqual(historyProblems(sample, "us"), []);
+  sample.events[1].id = "chapel";
+  assert.match(historyProblems(sample, "us").join(), /events\[1\]\.id/);
+  sample.events[1].id = "1607";
+  place.latitude = 91; place.longitude = -200;
+  delete place.name.en;
+  const problems = historyProblems(sample, "us").join();
+  for (const field of ["events[1].id", "place.latitude", "place.longitude", "place.name.en"]) {
+    assert.ok(problems.includes(field), field);
+  }
+});
+
 test("church history: missing languages, unknown tags, broken citations and years are caught", () => {
   const broken = file({
     title: { ko: "t", en: "t" },

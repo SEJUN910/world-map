@@ -20,9 +20,9 @@ export function TimelineRows({ rows }: { rows: TimelineRow[] }) {
         {row.heading && <h2 className="church-world__century">{row.heading}</h2>}
         <div className="church-world__head">
           <span className="church-timeline__year">{row.year}</span>
-          <Link prefetch={false} className="church-world__country" href={row.country.href}>{row.country.name}</Link>
+          <a className="church-world__country" href={row.country.href}>{row.country.name} ↗</a>
         </div>
-        <strong>{row.title}</strong> <span>{row.text}</span>
+        <strong><a className="church-world__event" href={row.country.href}>{row.title}</a></strong> <span>{row.text}</span>
         <span className="church-timeline__tags">{row.tags.map(tag =>
           <Link prefetch={false} key={tag.href} href={tag.href}>#{tag.name}</Link>
         )}</span>

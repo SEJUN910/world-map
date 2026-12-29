@@ -762,6 +762,7 @@ export const messages: [string, string, string][] = [
   ["남미", "South America", "南美"],
   ["오세아니아", "Oceania", "大洋洲"],
   ["세계 개신교 연표 보기", "See the world Protestant timeline", "查看世界基督新教年表"],
+  ["연표 목차", "Jump to an event", "年表目錄"],
   ["위키미디어 공용", "Wikimedia Commons", "維基共享資源"],
   ["{country} 개신교 역사", "Protestant history of {country}", "{country}基督新教歷史"],
   ["세계 개신교 연표", "World Protestant timeline", "世界基督新教年表"],

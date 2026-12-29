@@ -3154,22 +3154,41 @@ body:has(.site-header) .site-tools { top: auto; bottom: 16px; }
 .church-map__failed { position: absolute; inset: 0; z-index: 2; place-content: center; background: #fff; }
 
 /* History tab. */
-.church-history { padding: 16px 16px 28px; color: #333; font-size: 14px; line-height: 1.7; }
+.church-history { container-type: inline-size; padding: 16px 16px 28px; color: #303642; font-size: 16px; line-height: 1.78; overflow-wrap: anywhere; }
+.church-history:lang(ko) { word-break: keep-all; }
+.church-history :is(li, h3, details) { scroll-margin-top: 72px; }
+.church-toc { margin: 22px 0 0; background: #f4f7fc; border: 1px solid #dce6f4; border-radius: 12px; }
+.church-toc summary { cursor: pointer; padding: 11px 16px; color: #214c91; font-size: 15px; font-weight: 700; }
+.church-toc summary span { display: inline-block; padding: 0 8px; margin-left: 4px; border-radius: 14px; color: #375785; background: #e0eafb; font-size: 13px; }
+.church-toc nav { padding: 0 16px 8px; }
+.church-toc a { display: flex; align-items: baseline; padding: 10px 0; border-top: 1px solid #dce6f4; color: #203b60; font-size: 14px; text-decoration: none; }
+.church-toc a span { flex: 0 0 6.4em; font-size: 13px; color: #2159aa; font-variant-numeric: tabular-nums; }
+.church-history__back { color: #1f5fd1; font-size: 14px; }
+.church-place a { display: inline-flex; align-items: center; gap: 6px; margin-top: 8px; padding: 8px 10px; border-radius: 8px; background: #eaf5f1; color: #175f51; font-size: 14px; font-weight: 600; text-decoration: none; }
+.church-place svg { flex-shrink: 0; }
+.church-world__event, .church-timeline strong a { color: inherit; text-decoration: none; }
+.church-world__event:hover, .church-timeline strong a:hover, .church-place a:hover, .church-toc a:hover { text-decoration: underline; text-underline-offset: 3px; }
 .church-history h2 { margin: 0 0 10px; color: #111; font-size: 17px; font-weight: 700; }
 .church-history__title { margin: 0 0 12px; color: #111; font-size: clamp(22px, 3.4vw, 28px); font-weight: 800; letter-spacing: -0.02em; }
-.church-history h3 { margin: 26px 0 10px; padding-top: 14px; border-top: 1px solid #ececec; color: #111; font-size: 15px; font-weight: 700; }
+.church-history h3 { margin: 26px 0 10px; padding-top: 14px; border-top: 1px solid #ececec; color: #111; font-size: 18px; font-weight: 700; }
 .church-history p { margin: 0 0 10px; }
 .church-history__draft { padding: 8px 12px; border: 1px solid #f1d28a; border-radius: 8px; background: #fff8e6; color: #6b4e00; font-size: 12.5px; }
-.church-history__cite { margin-left: 2px; color: #1f5fd1; font-size: 11px; text-decoration: none; vertical-align: super; }
-.church-timeline { display: grid; gap: 12px; margin: 0; padding: 0; list-style: none; }
-.church-timeline li { display: grid; grid-template-columns: 74px 1fr; gap: 10px; }
-.church-timeline__year { color: #1f5fd1; font-size: 13px; font-weight: 700; font-variant-numeric: tabular-nums; }
-.church-timeline strong { color: #111; }
+.church-history__cite { padding: 3px; color: #1f5fd1; font-size: 13px; text-decoration: none; vertical-align: super; }
+.church-timeline { display: grid; margin: 0; padding: 0; list-style: none; }
+.church-timeline li { display: grid; grid-template-columns: 92px minmax(0,1fr); gap: 12px; padding: 20px 0; border-bottom: 1px solid #e5eaf1; }
+.church-timeline li:target { background: #f2f7ff; box-shadow: inset 3px 0 #366dcc; padding-inline: 12px; border-radius: 5px; }
+.church-timeline__year { color: #1f5fd1; font-size: 14px; font-weight: 700; font-variant-numeric: tabular-nums; }
+.church-timeline strong { display: block; color: #171f2d; line-height: 1.5; margin-bottom: 6px; font-size: 17px; }
+@container (max-width: 530px) {
+  .church-timeline li { grid-template-columns: minmax(0, 1fr); gap: 3px; }
+  .church-toc a { flex-direction: column; }
+  .church-toc a span { flex-basis: auto; }
+}
 .church-issues { display: grid; gap: 14px; margin: 0; padding: 0; list-style: none; }
 .church-issues strong { color: #111; }
 .church-issues__as-of { margin-left: 4px; padding: 1px 7px; border-radius: 9px; background: #f0f0f0; color: #666; font-size: 11.5px; }
 .church-issues p { margin: 4px 0 0; }
-.church-sources { margin: 0; padding-left: 22px; color: #555; font-size: 12.5px; line-height: 1.55; }
+.church-sources { margin: 0; padding-left: 26px; color: #555; font-size: 14px; line-height: 1.65; }
 .church-sources li { margin-bottom: 5px; }
 .church-sources a { color: #1f5fd1; }
 .church-sources li:target { background: #fff3c4; }
@@ -3229,7 +3248,7 @@ body:has(.site-header) .site-tools { top: auto; bottom: 16px; }
 .church-timeline__tags a:hover { color: #1f5fd1; text-decoration: underline; }
 .church-photo { margin: 10px 0 2px; max-width: 360px; }
 .church-photo img { display: block; width: auto; max-width: 100%; height: auto; max-height: 260px; border-radius: 8px; }
-.church-photo figcaption { margin-top: 4px; color: #777; font-size: 11px; line-height: 1.45; }
+.church-photo figcaption { margin-top: 6px; color: #5e6570; font-size: 13px; line-height: 1.55; }
 .church-photo figcaption a { color: #555; }
 .church-history__world { margin: 14px 0 0; font-size: 13px; }
 .church-history__world a, .church-crumbs a { color: #1f5fd1; text-decoration: none; }
@@ -3242,7 +3261,7 @@ body:has(.site-header) .site-tools { top: auto; bottom: 16px; }
 .church-world__filter-label { min-width: 42px; color: #888; font-size: 12px; font-weight: 600; }
 .church-world__count { margin: 0 0 6px; color: #666; font-size: 13px; }
 .church-world__empty { color: #666; font-size: 14px; }
-.church-world__list { display: grid; gap: 0; max-width: 820px; margin: 0; padding: 0; list-style: none; color: #333; font-size: 14px; line-height: 1.65; }
+.church-world__list { display: grid; gap: 0; max-width: 820px; margin: 0; padding: 0; list-style: none; color: #333; font-size: 16px; line-height: 1.75; overflow-wrap: anywhere; }
 .church-world__item { padding: 12px 0; border-top: 1px solid #f0f0f0; }
 .church-world__item strong { color: #111; }
 .church-world__century { margin: 18px 0 8px; color: #111; font-size: 18px; font-weight: 800; }

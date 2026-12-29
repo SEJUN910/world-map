@@ -20,6 +20,7 @@ their continents and page addresses is `content/church-history/countries.json`.
   "overview": { "ko": ["…", "…"], "en": ["…", "…"], "zh-TW": ["…", "…"] },  // 2–3 paragraphs
   "events": [
     {
+      "id": "great-awakening",      // optional permanent slug, unique per country across all languages
       "year": "1734–1743",          // as shown: "1885", "1903–1907"
       "from": 1734, "to": 1743,     // numbers for sorting and filters; "to" only for a range
       "tags": ["revival"],          // 1–3 from the tag list below
@@ -64,6 +65,12 @@ their continents and page addresses is `content/church-history/countries.json`.
 | `statistics` | 통계 | numbers of believers, churches, missionaries |
 
 ## Writing rules
+
+- Keep an event's existing `id` when editing dates or translations. Without an explicit
+  slug the page uses the start year and occurrence within that year. Prefer stable slugs
+  for new entries. Optional `place` takes a localized `name`, numeric `latitude` and
+  `longitude`. Cite the location and identify the building or site the pin represents.
+  Only mark public, verifiable places. Do not infer a precise location from a city name.
 
 - Protestant history: Lutheran, Reformed/Presbyterian, Anglican, Methodist, Baptist, Holiness,
   Pentecostal/charismatic, independent evangelical and African-initiated churches. Catholic and

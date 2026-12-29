@@ -18,6 +18,7 @@ try {
     .filter(url => /^\/church\/[a-z0-9-]+$/.test(url.pathname) && url.pathname !== "/church/history");
   assert.ok(urls.length > 0);
   const groups = new Map();
+  const anchors = new Map();
   for (const url of urls) {
     assert.equal(url.origin, origin);
     assert.match(url.search, /^\?lang=(ko|en|zh-TW)$/);
@@ -37,6 +38,13 @@ try {
     assert.ok(second.body.includes('<article class="church-history"'));
     assert.ok(second.body.includes('class="church-timeline__year"'));
     assert.ok(second.body.includes('id="church-source-'));
+    const ids = [...second.body.matchAll(/<li id="(event-[a-z]{2}-[a-z0-9-]+)"/g)].map(m => m[1]);
+    assert.ok(ids.length > 0, url.href);
+    assert.equal(new Set(ids).size, ids.length, url.href);
+    assert.equal(ids.length, (second.body.match(/class="church-timeline__year"/g) ?? []).length);
+    if (anchors.has(url.pathname)) assert.deepEqual(ids, anchors.get(url.pathname), url.href);
+    anchors.set(url.pathname, ids);
+    for (const id of ids) assert.ok(second.body.includes('href="#' + id + '"'), id);
   }
   for (const [path, langs] of groups) assert.equal(langs.size, 3, path);
   console.log("Offline MISS → HIT verified for", urls.length, "articles in", groups.size, "countries");

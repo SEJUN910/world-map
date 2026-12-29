@@ -1,7 +1,7 @@
 {
   "country": "jp",
   "status": "published",
-  "updated": "2026-12-08",
+  "updated": "2026-12-29",
   "firstYear": 1859,
   "title": {
     "ko": "일본 개신교 역사",
@@ -9,9 +9,9 @@
     "zh-TW": "日本基督新教歷史"
   },
   "summary": {
-    "ko": "1859년 첫 선교사 입국과 1872년 요코하마의 첫 교회부터 전시 일본기독교단과 전쟁 책임 고백, 인구 1% 안팎의 작은 교회가 마주한 오늘의 과제까지 일본 개신교의 흐름을 정리했습니다.",
-    "en": "Japanese Protestant history: the 1859 missionaries, the first church in Yokohama in 1872, the wartime Kyodan and its 1967 confession, and today's small, ageing church.",
-    "zh-TW": "從1859年首批宣教士抵達、1872年橫濱第一間教會，到戰時的日本基督教團與戰爭責任告白，以及信徒約占人口1%的教會今日面對的課題，整理日本基督新教的發展。"
+    "ko": "개항 직후 요코하마의 작은 돌 예배당에 모인 사람들은 1872년 일본기독공회를 세웠다. 이 교회에서 출발해 학교와 번역 활동, 전시 교단 통합과 전후의 전쟁 책임 고백을 살펴본다.",
+    "en": "In 1872 a congregation took shape in a small stone chapel in Yokohama. Its story leads into the history of Protestant schools, Bible translation, wartime church union and the postwar reckoning with war responsibility.",
+    "zh-TW": "1872年，橫濱一座小石造禮拜堂裡的信徒成立了日本基督公會。從這裡看日本新教的辦學與聖經翻譯、戰時教會合併，以及戰後對戰爭責任的反省。"
   },
   "overview": {
     "ko": [
@@ -32,6 +32,7 @@
   },
   "events": [
     {
+      "id": "first-missions",
       "year": "1859",
       "from": 1859,
       "tags": [
@@ -54,25 +55,29 @@
       ]
     },
     {
+      "id": "yokohama-kaigan",
       "year": "1872",
       "from": 1872,
       "tags": [
         "founding"
       ],
       "title": {
-        "ko": "요코하마에 세워진 첫 개신교회",
-        "en": "Japan's first Protestant church in Yokohama",
-        "zh-TW": "橫濱成立第一間基督新教教會"
+        "ko": "요코하마의 작은 돌 예배당에서 시작한 일본기독공회",
+        "en": "A congregation in Yokohama’s stone chapel",
+        "zh-TW": "從橫濱小石造禮拜堂起步的日本基督公會"
       },
       "text": {
-        "ko": "1872년 3월 10일(음력 2월 2일) 요코하마에서 일본 최초의 개신교회인 일본기독공회가 세워졌다. 미국 네덜란드개혁교회 선교사 J. H. 발라와 그에게 세례를 받은 일본인 11명이 세웠으며(일본기독교단 자료는 그해 세례를 받은 청년 9명을 기초로 든다), 어느 외국 교파에도 속하지 않은 교회로 출발했다. 1875년 새 예배당을 지으면서 지금의 요코하마 해안교회로 이름을 바꿨다.",
-        "en": "On 10 March 1872 (the 2nd day of the 2nd month in the old calendar), Japan's first Protestant church, the Nihon Kirisuto Kōkai, was formed in Yokohama. It was founded by the Reformed Church missionary James H. Ballagh and eleven Japanese he had baptised (the Kyodan's account speaks of nine young men baptised that year), and it belonged to no foreign denomination. In 1875 it built a new sanctuary and took its present name, Yokohama Kaigan Church.",
-        "zh-TW": "1872年3月10日（舊曆2月2日），日本第一間基督新教教會「日本基督公會」在橫濱成立。創立者是美國歸正教會宣教士巴拉（James H. Ballagh）和受他施洗的11位日本人（日本基督教團的資料則提到當年受洗的9位青年），教會不隸屬任何外國宗派。1875年建造新禮拜堂時，改名為今天的橫濱海岸教會。"
+        "ko": "1872년 3월 10일 요코하마의 작은 돌 예배당에서 외국 교파에 소속되지 않은 일본기독공회가 출발했다. 요코하마 해안교회는 선교사 제임스 발라와 일본인 11명을 창립자로 기록한다. 일본기독교단이 기록한 9명은 그해 세례를 받은 청년들이다. 1875년에 세운 예배당은 관동대지진으로 무너졌고 지금의 예배당은 1933년에 지었다.",
+        "en": "On 10 March 1872, the Nihon Kirisuto Kōkai began in a small stone chapel in Yokohama, independent of any overseas denomination. Yokohama Kaigan Church names James Ballagh and eleven Japanese founders. The Kyodan’s figure of nine refers to young people baptized that year. The Great Kantō Earthquake destroyed the sanctuary built in 1875. The present building dates from 1933.",
+        "zh-TW": "1872年3月10日，日本基督公會在橫濱的小石造禮拜堂成立，並未隸屬任何外國宗派。橫濱海岸教會記載，創立者為宣教士巴拉與11位日本人。日本基督教團記錄的9人則是當年受洗的青年。1875年建造的禮拜堂在關東大地震中倒塌，今日的禮拜堂建於1933年。"
       },
       "sources": [
         1,
+        2,
         5,
-        2
+        25,
+        26,
+        27
       ],
       "image": {
         "file": "File:Yokohama Kaigan Church.jpg",
@@ -87,9 +92,19 @@
         "height": 441,
         "author": "日本基督教会",
         "license": "Public domain"
+      },
+      "place": {
+        "name": {
+          "ko": "요코하마 해안교회",
+          "en": "Yokohama Kaigan Church",
+          "zh-TW": "橫濱海岸教會"
+        },
+        "latitude": 35.446941,
+        "longitude": 139.643861
       }
     },
     {
+      "id": "ban-lifted",
       "year": "1873",
       "from": 1873,
       "tags": [
@@ -112,6 +127,7 @@
       ]
     },
     {
+      "id": "doshisha",
       "year": "1875",
       "from": 1875,
       "tags": [
@@ -148,6 +164,7 @@
       }
     },
     {
+      "id": "bible-translation",
       "year": "1880–1887",
       "from": 1880,
       "to": 1887,
@@ -183,6 +200,7 @@
       }
     },
     {
+      "id": "anglican-church",
       "year": "1887",
       "from": 1887,
       "tags": [
@@ -203,6 +221,7 @@
       ]
     },
     {
+      "id": "uchimura",
       "year": "1891–1903",
       "from": 1891,
       "to": 1903,
@@ -239,6 +258,7 @@
       }
     },
     {
+      "id": "kagawa",
       "year": "1909–1921",
       "from": 1909,
       "to": 1921,
@@ -262,6 +282,7 @@
       ]
     },
     {
+      "id": "kyodan",
       "year": "1939–1941",
       "from": 1939,
       "to": 1941,
@@ -286,6 +307,7 @@
       ]
     },
     {
+      "id": "holiness",
       "year": "1942–1945",
       "from": 1942,
       "to": 1945,
@@ -310,6 +332,7 @@
       ]
     },
     {
+      "id": "postwar",
       "year": "1945–1950",
       "from": 1945,
       "to": 1950,
@@ -333,6 +356,7 @@
       ]
     },
     {
+      "id": "war-responsibility",
       "year": "1967",
       "from": 1967,
       "tags": [
@@ -603,6 +627,27 @@
       "publisher": "キリスト教学校教育同盟 (2025-04-15)",
       "url": "https://k-doumei.or.jp/wp-content/themes/k-doumei/images/publications/backnumber/np2025-4.pdf",
       "accessed": "2026-12-08"
+    },
+    {
+      "id": 25,
+      "title": "History of Yokohama Kaigan Church",
+      "publisher": "Yokohama Kaigan Church",
+      "url": "https://www.kaiganchurch.or.jp/history-of-yokohama-kaigan-church/",
+      "accessed": "2026-12-29"
+    },
+    {
+      "id": 26,
+      "title": "プロフィール · 横浜海岸教会の歴史",
+      "publisher": "横浜海岸教会",
+      "url": "https://www.kaiganchurch.or.jp/プロフィール/",
+      "accessed": "2026-12-29"
+    },
+    {
+      "id": 27,
+      "title": "海岸教会（140000030900）",
+      "publisher": "日本歴史地名大系 · Geoshape",
+      "url": "https://geoshape.ex.nii.ac.jp/nrct-poi/resource/14/140000030900.html",
+      "accessed": "2026-12-29"
     }
   ]
 }
