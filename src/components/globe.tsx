@@ -1,4 +1,5 @@
 "use client";
+import { SiteLinks } from "./site-links";
 import Link from "next/link";
 import { useTranslations } from "@/components/language-provider";
 import { CHURCH_HOME } from "@/lib/churches";
@@ -81,6 +82,7 @@ export function Globe({ points }: { points: EventMapPoint[] }) {
         />
       </div>
       <div className="home-church-corner"><TripFinder />{church}</div>
+      <div className="home-site-links"><SiteLinks /></div>
       {/* Phones: what this is, one tap to a country, and a labelled add button. */}
       <section className="home-dock" aria-label={t("나라 선택")}>
         <h2>{t("지도로 만나는 우리 동네 행사")}</h2>
@@ -94,6 +96,7 @@ export function Globe({ points }: { points: EventMapPoint[] }) {
         {/* Two side by side, so the globe keeps its height. */}
         <div className="home-dock__links"><TripFinder className="home-trip--dock" />{church}</div>
         <EventCreateButton className="button home-dock__add">{t("＋ 행사 올리기")}</EventCreateButton>
+        <SiteLinks />
       </section>
     </>
   );

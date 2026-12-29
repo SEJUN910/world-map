@@ -8,6 +8,7 @@ const image = "https://file.notion.so/local-test-only";
 const blog = "a".repeat(32);
 const product = "OfflineFixtureProduct";
 const shop = "OfflineFixtureItem";
+const festival = {id:"d7132e3d-492e-4d8f-986f-a76bcef5aa20",title:"Winter & Spring",region:"Seoul",region_code:"seoul",country_code:"kr",source_name:"fixture",start_date:"2099-01-20",end_date:"2099-01-21",date_approximate:false,venue:"Theatre",address:"Test street",description:"A winter concert.",event_status:"scheduled",publication_status:"published",category:"other",tags:[],longitude:127,latitude:37,updated_at:"2026-12-28T01:00:00Z"};
 // All identifiers, credentials and service responses below are fictional.
 const opts = {
   ADMIN_USER_ID: admin, ANALYTICS_WRITE_KEY: "local-placeholder-analytics",
@@ -44,6 +45,13 @@ async function mock(req) {
       return json([{ item_key: "local-item", results: [{ id: "123", name: product, price: 15000, url: "https://link.coupang.com/a/local-only" }], pinned_product_id: null, fetched_at: "2026-12-22T00:00:00Z" }]);
     if (path === "/rest/v1/blog_posts")
       return json([{ notion_id: blog }]);
+    if (path === "/rest/v1/events" && url.searchParams.get("publication_status") === "eq.published") {
+      const select = url.searchParams.get("select") || "";
+      if (url.searchParams.get("id") === "eq." + festival.id) return json([festival]);
+      if (select.startsWith("id,country_code,region_code,region,updated_at") ||
+          (select.startsWith("id,title,region,start_date") && url.searchParams.get("country_code") === "eq.kr" &&
+          url.searchParams.get("or")?.includes("end_date.gte."))) return json([festival]);
+    }
     if (path.startsWith("/rest/v1/"))
       return json([]);
   }
@@ -132,6 +140,32 @@ try {
       filtered.body.includes('<html lang="en"'));
   }
   const sitemap = await local("/sitemap.xml");
+  for (const lang of ["ko", "en", "zh-TW"]) {
+    for (const page of ["about", "contact", "privacy"]) {
+      const path = "/" + page + "?lang=" + lang;
+      const info = await local(path);
+      test("localized information " + path, info.status === 200 && info.body.includes('href="mailto:sejun910@gmail.com') &&
+        info.body.includes('<link rel="canonical" href="' + origin + path + '"') && info.body.includes('<html lang="' + lang + '"') &&
+        sitemap.body.includes(origin + path) && !info.body.includes("adsbygoogle.js"));
+    }
+    const path = "/festivals/korea?lang=" + lang;
+    const details = "/korea?event=" + festival.id + "&lang=" + lang;
+    const encoded = details.replace("&", "&amp;");
+    const first = await local(path);
+    const repeat = await local(path);
+    test("calendar to event " + lang, first.status === 200 && first.body.includes('href="' + encoded + '"') &&
+      sitemap.body.includes(origin + encoded) && sitemap.body.includes(origin + path) &&
+      !repeat.headers.has("set-cookie") && repeat.headers.get("x-lukemap-cache") === "HIT");
+    const event = await local(details);
+    test("event has canonical, structured data and calendar link " + lang, event.status === 200 &&
+      event.body.includes('rel="canonical" href="' + origin + encoded + '"') && event.body.includes('href="' + path + '"') &&
+      event.body.includes('"@type":"Event"') && event.body.includes('content="index, follow"') &&
+      event.body.includes("2099.01") && !event.body.includes("__next_error__"));
+  }
+  const unknownCalendar = await local("/festivals/nonexistent?lang=ko");
+  test("unknown calendar not cached", unknownCalendar.status === 404 && !unknownCalendar.headers.has("x-lukemap-cache"));
+  const privateCalendar = await local("/festivals/korea?lang=ko", { headers: { cookie: "festiva-language=en" } });
+  test("cookie bypasses calendar cache", !privateCalendar.headers.has("x-lukemap-cache"));
   const historyEntries = new Map();
   for (const block of sitemap.body.match(/<url>[\s\S]*?<\/url>/g) ?? []) {
     const url = block.match(/<loc>([^<]+)<\/loc>/)?.[1];

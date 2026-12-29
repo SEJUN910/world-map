@@ -15,7 +15,7 @@ const FULL_ZOOM = 7;
 const MAX_POSTERS = 36;
 
 export function EventMapPosters({ map, points, onOpenGroup, onHoverGroup, onLeaveGroup, onSelectEvent, selectedEventId, onEventHighlight, highlightedId }: { map: MapLibreMap; points: EventMapPoint[]; onOpenGroup: (group: MapPosterGroup) => void; onHoverGroup: (group: MapPosterGroup, position: [number, number]) => void; onLeaveGroup: () => void; onSelectEvent?: (event: FestivalEvent) => void; selectedEventId?: string; onEventHighlight?: (id: string | null) => void; highlightedId?: string | null }) {
-  const { t } = useTranslations();
+  const { t, locale } = useTranslations();
   const root = useRef<HTMLDivElement>(null);
   const elements = useRef(new Map<string, HTMLAnchorElement>());
   // event null = asked for but not returned (ended or unpublished): not asked again until it expires.
@@ -296,7 +296,7 @@ export function EventMapPosters({ map, points, onOpenGroup, onHoverGroup, onLeav
             onBlur={() => { onLeaveGroup(); onEventHighlight?.(null); }}
             data-grouped={(groups.current.get(event.id)?.count || 0) > 1 || undefined}
             data-event-id={event.id}
-            className={`map-poster${selectedEventId === event.id ? " is-selected" : ""}${highlightedId === event.id ? " is-highlighted" : ""}`} href={eventPath(event)} aria-label={(groups.current.get(event.id)?.count || 0) > 1 ? t("{count}개 행사 목록 보기", { count: groups.current.get(event.id)!.count }) : `${event.title}, ${t(eventDate(event))}`}
+            className={`map-poster${selectedEventId === event.id ? " is-selected" : ""}${highlightedId === event.id ? " is-highlighted" : ""}`} href={eventPath(event, locale)} aria-label={(groups.current.get(event.id)?.count || 0) > 1 ? t("{count}개 행사 목록 보기", { count: groups.current.get(event.id)!.count }) : `${event.title}, ${t(eventDate(event))}`}
             onClick={(click) => {
               if (click.button !== 0 || click.metaKey || click.ctrlKey || click.shiftKey || click.altKey) return;
               click.preventDefault();

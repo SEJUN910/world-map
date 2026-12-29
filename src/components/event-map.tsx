@@ -596,7 +596,7 @@ export function EventMap({ points, point, onPick, fitToPoints = false, country =
             for (const id of ids) {
               const item = document.createElement("li");
               const link = document.createElement("a");
-              link.href = eventPath({ id, countryCode: byId.get(id)?.countryCode });
+              link.href = eventPath({ id, countryCode: byId.get(id)?.countryCode }, locale);
               link.textContent = byId.get(id)!.title;
               link.addEventListener("click", (click) => {
                 if (click.button !== 0 || click.metaKey || click.ctrlKey || click.shiftKey || click.altKey) return;
@@ -665,7 +665,7 @@ export function EventMap({ points, point, onPick, fitToPoints = false, country =
               if (!properties?.id || seen.has(String(properties.id))) continue;
               seen.add(String(properties.id));
               const link = document.createElement("a");
-              link.href = eventPath({ id: String(properties.id), countryCode: isCountryCode(properties.countryCode) ? properties.countryCode : "kr" });
+              link.href = eventPath({ id: String(properties.id), countryCode: isCountryCode(properties.countryCode) ? properties.countryCode : "kr" }, locale);
               link.textContent = String(properties.title);
               link.addEventListener("click", (click) => {
                 if (click.button !== 0 || click.metaKey || click.ctrlKey || click.shiftKey || click.altKey) return;

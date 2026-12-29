@@ -18,6 +18,7 @@ type TopicTarget = { country: CountryCode; region: string; district?: string; pa
 export const dynamic = "force-dynamic";
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const entries: MetadataRoute.Sitemap = ["/", ...COUNTRY_PATHS, "/dart", "/community", "/community/shop"].map(path => sitemapEntry(path));
+  const calendars = new Set<string>();
   // Each translation has its own canonical URL. Repeat the same reciprocal
   // alternates on every entry, without creating a duplicate x-default <loc>.
   function addChurch(path: string, lastModified?: string) {
@@ -62,6 +63,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       if (event.source_name === null || current) topics.add(country, event);
       if (event.end_date !== null && !current) continue;
       const path = countries[country].path;
+      calendars.add("/festivals" + path);
       entries.push({ ...sitemapEntry(path, { event: event.id }), lastModified: event.updated_at });
       if (event.country_code === "kr" && event.region.trim()) {
         const path = regionPath(event.region_code);
@@ -87,6 +89,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       entries.push(sitemapEntry(target.path, target.topic ? discoveryParams(topicFilters(target.topic)) : {}));
     }
   }
+  for (const path of ["/about", "/privacy", "/contact", ...calendars]) entries.push(sitemapEntry(path));
   if (entries.length > 50000) throw Error("Sitemap requires partitioning");
   return entries;
 }

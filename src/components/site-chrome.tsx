@@ -8,6 +8,7 @@ import { Header } from "@/components/header";
 import { AnalyticsTracker } from "./analytics-tracker";
 import { SiteTools } from "./site-tools";
 import { TrafficCounter } from "./traffic-counter";
+import { SiteLinks } from "./site-links";
 
 export function SiteChrome({ children }: { children: React.ReactNode }) {
   const { t } = useTranslations();
@@ -28,6 +29,7 @@ export function SiteChrome({ children }: { children: React.ReactNode }) {
       {!isAtlas && !isGame && !isAdmin && !isCommunity && <SiteTools language={pathname === "/" || isChurch} />}
       {!isHome && <Header />}
       {children}
+      {!isHome && !isAdmin && <SiteLinks />}
       {!isHome && (
         <footer className="site-footer">
           <span className="footer-brand">LukeMap ✳</span>

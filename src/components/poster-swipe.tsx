@@ -285,7 +285,7 @@ export function PosterSwipe({ country, query, place, byRegion, onClose }: {
             <div className="poster-swipe__actions">
               {i === index ? <CardHeart event={event} /> : <span className="heart-toggle" aria-hidden="true">♥ <span>{(event.hearts ?? 0).toLocaleString(locale)}</span></span>}
               {i === index && <ShareEventButton event={event} />}
-              <Link prefetch={false} className="poster-swipe__more" href={eventPath(event)} tabIndex={i === index ? undefined : -1} onClick={(click) => {
+              <Link prefetch={false} className="poster-swipe__more" href={eventPath(event, locale)} tabIndex={i === index ? undefined : -1} onClick={(click) => {
                 if (click.button !== 0 || click.metaKey || click.ctrlKey || click.shiftKey || click.altKey) return;
                 click.preventDefault();
                 opener.current = click.currentTarget;

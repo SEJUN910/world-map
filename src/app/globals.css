@@ -3278,6 +3278,48 @@ body:has(.site-header) .site-tools { top: auto; bottom: 16px; }
 .history-ad { margin: 36px auto; max-width: 760px; text-align: center; color: #566773; font-size: 12px; }
 .history-ad > span { display: block; margin-bottom: 12px; }
 .history-ad:has(ins:not([data-requested])), .history-ad:has(ins[data-ad-status="unfilled"]) { display: none; }
+.site-links { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 2px 18px; font-size: 13px; line-height: 1.5; padding: 12px; }
+.site-links a { color: #365475; text-decoration: none; padding: 6px 0; }
+.site-links a:hover, .site-links a:focus-visible { text-decoration: underline; text-underline-offset: 4px; }
+.home-site-links { position: absolute; inset: auto 50% 24px auto; transform: translateX(50%); width: max-content; max-width: calc(100vw - 460px); z-index: 3; }
+.home-site-links .site-links { background: #fffffff2; padding: 3px 17px; border-radius: 18px; border: 1px solid #dbe5ee; }
+.brand-switch__menu[hidden] { display: none; }
+.brand-switch__menu .site-links { border-top: 1px solid #e4eaef; margin-top: 6px; padding: 6px 0 0; justify-content: flex-start; gap: 0; }
+.brand-switch__menu .site-links a { font-size: 12px; padding: 8px 10px; }
+.brand-switch__menu { max-height: 72dvh; overflow-y: auto; }
+.reader-page { max-width: 880px; margin: 0 auto; padding: 46px 22px 36px; font-size: 16px; color: #213c52; line-height: 1.8; overflow-wrap: anywhere; word-break: keep-all; }
+.reader-page header { padding-bottom: 22px; border-bottom: 2px solid #244d68; }
+.reader-page h1 { margin: 14px 0 10px; color: #122e46; font-size: clamp(26px, 4vw, 38px); line-height: 1.32; letter-spacing: -.035em; }
+.reader-page h2 { margin: 30px 0 6px; font-size: 20px; line-height: 1.55; }
+.reader-page p { margin: 5px 0 12px; }
+.reader-page a { color: #14635f; text-underline-offset: 4px; }
+.reader-page header > a { font-size: 14px; }
+.calendar-countries { display: flex; flex-wrap: wrap; gap: 7px; margin: 22px 0; }
+.calendar-countries a { font-size: 14px; padding: 5px 12px; text-decoration: none; background: #f0f5f6; border-radius: 22px; }
+.calendar-countries a:hover { background: #dbece8; }
+.calendar-countries a[aria-current] { background: #185e59; color: white; }
+.calendar-month summary { border-top: 1px solid #d1dfe7; cursor: pointer; font-weight: 700; font-size: 18px; padding: 14px 4px; font-variant-numeric: tabular-nums; }
+.calendar-month small { margin-left: 8px; color: #506979; font-size: 14px; font-weight: 500; }
+.calendar-month > a { display: grid; grid-template-columns: minmax(140px, 1fr) minmax(0, 2fr) 120px; gap: 15px; border-top: 1px solid #e7ecf2; padding: 16px 4px; align-items: baseline; line-height: 1.5; text-decoration: none; }
+.calendar-month > a:hover { background: #f4f9fa; }
+.calendar-month span { color: #486175; font-size: 13px; font-variant-numeric: tabular-nums; }
+.calendar-month span:last-child { text-align: right; }
+@media (min-width: 701px) and (max-width: 1160px) {
+  .home-site-links { left: 375px; right: 92px; max-width: none; width: auto; transform: none; }
+  .home-site-links .site-links { gap: 0 12px; }
+}
+@media (max-width: 700px) {
+  .minimal-home { display: grid; gap: 0; align-items: stretch; grid-template-columns: minmax(0, 1fr); grid-template-rows: minmax(0, 1fr) auto; padding-top: calc(62px + env(safe-area-inset-top)); }
+  .minimal-home .home-globe { position: relative; grid-row: 1; inset: auto; min-height: 0; }
+  .minimal-home .home-dock { position: relative; grid-row: 2; inset: auto; min-width: 0; }
+  .home-site-links { display: none; }
+  .home-dock .site-links { padding: 0; gap: 0 12px; font-size: 11px; }
+  .minimal-home .home-dock { max-height: 64dvh; overflow-y: auto; }
+  .reader-page { padding: 32px 18px; }
+  .calendar-month > a { grid-template-columns: 1fr auto; gap: 6px; }
+  .calendar-month strong { grid-column: 1 / -1; grid-row: 2; }
+  .calendar-month span:last-child { max-width: 120px; }
+}
 .story-aside .church-photo { margin: 0 0 20px; }
 .story-aside .church-photo img { max-height: 320px; }
 .story-aside dl { margin: 0; padding: 16px 18px; background: #f0f6f5; border-left: 3px solid #378678; }

@@ -23,7 +23,7 @@ export function EventListItem({ event, selected = false, highlighted = false, on
   /** "Near me" distance, already formatted ("850m"). */
   distance?: string;
 }) {
-  const { t } = useTranslations();
+  const { t, locale } = useTranslations();
   const link = useRef<HTMLAnchorElement>(null);
   const [open, setOpen] = useState(false);
   const badge = eventBadge(event, todayInCountry(event.countryCode || "kr"));
@@ -31,7 +31,7 @@ export function EventListItem({ event, selected = false, highlighted = false, on
   const showOnMap = onShowOnMap && ((target: FestivalEvent) => { setOpen(false); onShowOnMap(target); });
   return <article className={`event-row${selected ? " is-selected" : ""}${highlighted ? " is-highlighted" : ""}`} data-event-id={event.id}
     onMouseEnter={onHover && (() => onHover(event.id))} onMouseLeave={onHover && (() => onHover(null))}>
-    <Link ref={link} prefetch={false} href={eventPath(event)} className="event-row__body" onClick={(click) => {
+    <Link ref={link} prefetch={false} href={eventPath(event, locale)} className="event-row__body" onClick={(click) => {
       if (click.button !== 0 || click.metaKey || click.ctrlKey || click.shiftKey || click.altKey) return;
       click.preventDefault();
       onOpen?.(event);

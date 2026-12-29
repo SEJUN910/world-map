@@ -8,7 +8,7 @@ import { EventPosterDialog } from "./event-poster-dialog";
 import { SaveEventButton } from "./saved-events";
 import { fallBackToOriginal, posterSrc } from "@/lib/poster-image";
 export function EventCard({ event, highlighted, onHover, onShowOnMap }: { event: FestivalEvent; highlighted?: boolean; onHover?: (id: string | null) => void; onShowOnMap?: (event: FestivalEvent) => void }) {
-  const { t } = useTranslations();
+  const { t, locale } = useTranslations();
   const link = useRef<HTMLAnchorElement>(null);
   const [open, setOpen] = useState(false);
   return (
@@ -18,7 +18,7 @@ export function EventCard({ event, highlighted, onHover, onShowOnMap }: { event:
       onMouseEnter={() => onHover?.(event.id)}
       onMouseLeave={() => onHover?.(null)}
     >
-      <Link ref={link} prefetch={false} href={eventPath(event)} aria-label={`${event.title}, ${event.region}, ${t(eventDate(event))}`} onClick={(click) => {
+      <Link ref={link} prefetch={false} href={eventPath(event, locale)} aria-label={`${event.title}, ${event.region}, ${t(eventDate(event))}`} onClick={(click) => {
         if (click.defaultPrevented || click.button !== 0 || click.metaKey || click.ctrlKey || click.shiftKey || click.altKey) return;
         click.preventDefault();
         setOpen(true);

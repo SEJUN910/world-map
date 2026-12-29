@@ -170,7 +170,11 @@ async function context(country: CountryCode, params: ExplorerParams, routePath?:
   const topic = pageTopic(value.filters, value.query);
   const place = region && district ? `${region.name} ${district}` : region?.name;
   const heading = explorerHeading(t, country, place, value.filters, value.query);
-  const title = data.initialEvent?.title || heading + (value.page > 1 ? ` · ${t("{page}페이지", { page: value.page })}` : "");
+  const detail = data.initialEvent;
+  const month = detail?.startDate?.slice(0, 7).replace("-", ".");
+  const title = detail ? [detail.title, detail.region && !detail.title.includes(detail.region) ? detail.region : "",
+    month && !detail.title.includes(month) ? month : ""].filter(Boolean).join(" · ")
+    : heading + (value.page > 1 ? ` · ${t("{page}페이지", { page: value.page })}` : "");
   const description = data.initialEvent ? eventDescription(data.initialEvent)
     : topic ? t("{title} {count}개를 지도에서 확인하세요. 포스터, 일정, 장소를 한눈에 볼 수 있어요.", { title: heading, count: data.result.total.toLocaleString(locale) })
     : t("{place}의 축제와 행사를 지도에서 찾아보세요. 포스터, 일정, 장소와 행사 소개를 확인하고 가까운 행사를 발견하세요.", { place: place || t(countries[country].name) });
@@ -194,7 +198,10 @@ export async function ExplorerPage({ country, params, routePath, districtRoute =
   const { data } = ctx;
   return <main id="main" className="country-entrance">
     <StructuredData value={data.initialEvent ? eventStructuredData(data.initialEvent, ctx.locale) : collectionStructuredData(ctx.title, ctx.path, data.result.events, ctx.locale, ctx.page, ctx.values)} />
-    <StructuredData value={breadcrumbData(country, ctx.locale, ctx.region && ctx.path.startsWith("/regions/") ? [{ name: ctx.region.name, path: regionPath(ctx.region.code) }, ...(ctx.district ? [{ name: ctx.district, path: ctx.path }] : [])] : [])} />
+    <StructuredData value={breadcrumbData(country, ctx.locale, data.initialEvent ? [
+      { name: ctx.t("{country} 축제·행사 일정", { country: ctx.t(countries[country].name) }), path: "/festivals" + ctx.path },
+      { name: data.initialEvent.title, path: localizedPath(ctx.path, ctx.locale, ctx.values) },
+    ] : ctx.region && ctx.path.startsWith("/regions/") ? [{ name: ctx.region.name, path: regionPath(ctx.region.code) }, ...(ctx.district ? [{ name: ctx.district, path: ctx.path }] : [])] : [])} />
     <Explorer country={country} regions={data.regions} key={country} filters={ctx.filters} events={data.result.events} initialEvent={data.initialEvent} mapPoints={data.mapPoints} total={data.result.total} initialRegion={data.initialEvent ? "" : ctx.region?.code || params.region || ""} districts={data.initialEvent ? [] : data.districts} initialDistrict={data.initialEvent ? "" : ctx.district} initialQuery={data.initialEvent ? "" : ctx.query} page={data.initialEvent ? 1 : ctx.page} initialView={data.initialEvent ? "map" : ctx.view} sort={data.initialEvent ? DEFAULT_SORT : ctx.sort} tagChips={data.tagChips} featured={data.featured} zeroResult={data.zeroResult} chipCounts={data.chipCounts} quickCounts={data.quickCounts} seasons={seasonThemesOn(todayInCountry(country))} weekendShort={data.weekendShort} areaSummary={data.areaSummary} nowPicks={data.nowPicks} hot={data.hot} recentComments={data.recentComments} majors={data.majors} relatedGuide={country === "kr" && ctx.locale === "ko" && !data.initialEvent && !routePath && ctx.page === 1 && !ctx.query && !ctx.region && !ctx.district && ctx.sort === DEFAULT_SORT ? <ShopGuideLink context="korea" /> : undefined} />
   </main>;
 }

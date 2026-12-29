@@ -1,4 +1,5 @@
 import type { RichDocument } from "./rich-text";
+import type { Locale } from "./i18n";
 import { countries, type CountryCode } from "./countries";
 import type { EventCategory } from "./event-categories";
 
@@ -58,8 +59,8 @@ export function todayInCountry(country: CountryCode = "kr") {
   return formatter.format(new Date());
 }
 export function todayInSeoul() { return todayInCountry("kr"); }
-export function eventPath(event: Pick<FestivalEvent, "id" | "countryCode">) {
-  return `${countries[event.countryCode || "kr"].path}?event=${encodeURIComponent(event.id)}`;
+export function eventPath(event: Pick<FestivalEvent, "id" | "countryCode">, locale?: Locale) {
+  return `${countries[event.countryCode || "kr"].path}?event=${encodeURIComponent(event.id)}` + (locale ? "&lang=" + locale : "");
 }
 export function decodeRouteSegment(value: string) {
   try {

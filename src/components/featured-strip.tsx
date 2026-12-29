@@ -16,7 +16,7 @@ type Badge = { key: string; values?: Record<string, string | number> };
 export function PicksStrip({ title, items, via, onShowOnMap }: {
   title: string; items: { event: FestivalEvent; badges?: Badge[] }[]; via?: EventVia; onShowOnMap?: (event: FestivalEvent) => void;
 }) {
-  const { t } = useTranslations();
+  const { t, locale } = useTranslations();
   const [open, setOpen] = useState<FestivalEvent | null>(null);
   const opener = useRef<HTMLAnchorElement | null>(null);
   const heading = useId();
@@ -49,7 +49,7 @@ export function PicksStrip({ title, items, via, onShowOnMap }: {
     {!ends.end && <button type="button" className="featured-strip__nav is-next" aria-label={t("다음 행사")} onClick={() => page(1)}><span aria-hidden="true">›</span></button>}
     <ul ref={list} onScroll={measure}>
       {items.map(({ event, badges }) => <li key={event.id}>
-        <Link prefetch={false} href={eventPath(event)} onClick={(click) => {
+        <Link prefetch={false} href={eventPath(event, locale)} onClick={(click) => {
           if (click.button !== 0 || click.metaKey || click.ctrlKey || click.shiftKey || click.altKey) return;
           click.preventDefault();
           opener.current = click.currentTarget;
@@ -106,7 +106,7 @@ function useOpenEvent(onShowOnMap?: (event: FestivalEvent) => void, via?: EventV
 
 /** "실시간 HOT": ranked by the last 72 hours (the database returns nothing below 3 events). */
 function HotList({ items, onShowOnMap }: { items: HotEvent[]; onShowOnMap?: (event: FestivalEvent) => void }) {
-  const { t } = useTranslations();
+  const { t, locale } = useTranslations();
   const heading = useId();
   const [all, setAll] = useState(false);
   const { onClick, dialog } = useOpenEvent(onShowOnMap, "popular");
@@ -118,7 +118,7 @@ function HotList({ items, onShowOnMap }: { items: HotEvent[]; onShowOnMap?: (eve
     </div>
     <ol>
       {(all ? items : items.slice(0, 5)).map(({ event, views }, index) => <li key={event.id}>
-        <Link prefetch={false} href={eventPath(event)} onClick={onClick(event)}>
+        <Link prefetch={false} href={eventPath(event, locale)} onClick={onClick(event)}>
           <span className={`hot-list__rank${index < 3 ? " is-top" : ""}`}>{index + 1}</span>
           <span className="hot-list__thumb">{event.poster && <img src={posterSrc(event.poster, "thumb")} {...fallBackToOriginal(event.poster)} alt="" width={36} height={48} loading="lazy" />}</span>
           <span className="hot-list__text">
@@ -146,7 +146,7 @@ function timeAgo(at: string, now: number) {
 
 /** "최근 댓글": the country's newest visible comments; a row opens its event. */
 function RecentCommentsList({ items, onShowOnMap }: { items: RecentComment[]; onShowOnMap?: (event: FestivalEvent) => void }) {
-  const { t } = useTranslations();
+  const { t, locale } = useTranslations();
   const heading = useId();
   const { onClick, dialog } = useOpenEvent(onShowOnMap);
   if (!items.length) return null;
@@ -155,7 +155,7 @@ function RecentCommentsList({ items, onShowOnMap }: { items: RecentComment[]; on
     <h2 id={heading}><span aria-hidden="true">💬</span>{t("최근 댓글")}</h2>
     <ul>
       {items.map((comment) => { const ago = timeAgo(comment.at, now); return <li key={comment.id}>
-        <Link prefetch={false} href={eventPath(comment.event)} onClick={onClick(comment.event)}>
+        <Link prefetch={false} href={eventPath(comment.event, locale)} onClick={onClick(comment.event)}>
           <span className="recent-comments__meta"><strong>{comment.name}</strong> · <time dateTime={comment.at} suppressHydrationWarning>{t(ago.key, ago.values)}</time></span>
           <span className="recent-comments__body">{comment.body}</span>
           <span className="recent-comments__event" lang={comment.event.sourceName === "paris_qfap" ? "fr" : undefined}>{comment.event.title}</span>

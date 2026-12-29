@@ -92,7 +92,7 @@ export function topicFilters(topic: PageTopic): DiscoveryFilters {
 export const TOPIC_MIN_EVENTS = 3;
 
 /** Search snippet: when and where first ("2026.12.23 — 2026.12.25 · 청주한국공예관 · 충청북도"), then the description. */
-export function eventDescription(event: Pick<FestivalEvent, "title" | "description" | "venue" | "region" | "address" | "startDate" | "endDate">, max = 160) {
+export function eventDescription(event: Pick<FestivalEvent, "title" | "description" | "venue" | "region" | "address" | "startDate" | "endDate" | "dateApproximate">, max = 160) {
   const clean = (value: string | null | undefined) => (value || "").replace(/\s+/g, " ").trim();
   const place = [...new Set([clean(event.venue), clean(event.region)].filter(Boolean))];
   const lead = [event.startDate ? eventDate(event) : "", ...place].filter(Boolean).join(" · ");
@@ -105,7 +105,7 @@ export function eventStructuredData(event: FestivalEvent, locale: Locale) {
   // A major festival shown by its usual months has no real dates to publish yet.
   if (!event.startDate || !event.address || event.dateApproximate) return null;
   const url = absoluteUrl(localizedPath(eventPath(event), locale));
-  return { "@context": "https://schema.org", "@type": "Event", "@id": `${url}#event`, name: event.title, description: event.description, url,
+  return { "@context": "https://schema.org", "@type": "Event", "@id": `${url}#event`, name: event.title, description: event.description?.trim() || eventDescription(event), url,
     startDate: event.startDate, ...(event.endDate ? { endDate: event.endDate } : {}),
     eventStatus: `https://schema.org/${event.eventStatus === "cancelled" ? "EventCancelled" : event.eventStatus === "postponed" ? "EventPostponed" : "EventScheduled"}`,
     eventAttendanceMode: "https://schema.org/OfflineEventAttendanceMode",

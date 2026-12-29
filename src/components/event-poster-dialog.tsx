@@ -8,6 +8,7 @@ import { sendAnalytics, sendOutbound, type EventVia } from "@/lib/analytics-clie
 import { eventDate, todayInCountry, type FestivalEvent } from "@/lib/events";
 import Link from "next/link";
 import { localizedPath, regionPath } from "@/lib/seo";
+import { countries } from "@/lib/countries";
 import { ReportEvent } from "./event-controls";
 import { useRouter } from "next/navigation";
 import { RichTextView } from "./rich-text-view";
@@ -80,13 +81,14 @@ export function EventPosterDialog({ event, opener, onDismiss, initiallyOpen = fa
               {event.sourceImageCredit && <p className="poster-modal__credit">{t("사진:")} {event.sourceImageCredit}</p>}
             </div>
             <div className="poster-modal__info">
-              <p className="poster-modal__eyebrow">{event.region} <span aria-hidden="true">✳</span></p>
+              <p className="poster-modal__eyebrow"><a href={localizedPath("/festivals" + countries[event.countryCode || "kr"].path, locale)}>
+                {t("{country} 축제·행사 일정", { country: t(countries[event.countryCode || "kr"].name) })}</a> · {event.region}</p>
               <Title id={`poster-title-${event.id}`} lang={textLang}>{event.title}</Title>
               {event.eventStatus && event.eventStatus !== "scheduled" && (
                 <p className="poster-modal__status">{event.eventStatus === "cancelled" ? t("취소된 행사입니다.") : t("연기된 행사입니다.")}</p>
               )}
               <dl className="poster-modal__facts">
-                <div><dt>{t("일정")}</dt><dd>{t(eventDate(event))}</dd></div>
+                <div><dt>{t("일정")}</dt><dd>{t(eventDate(event))}{event.dateApproximate && <> · {t("날짜 발표 전")}</>}</dd></div>
                 {(event.venue || event.address) && <div><dt>{t("장소")}</dt><dd>{event.venue}{event.address && <small>{event.address}</small>}</dd></div>}
                 {event.region && <div><dt>{t("지역")}</dt><dd>{event.region}
                   {/* District page link while the event is listed (ended events drop out of the district list). */}
