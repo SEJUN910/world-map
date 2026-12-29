@@ -135,11 +135,16 @@ try {
     historyEntries.set(url, block);
   }
   const countries = JSON.parse(readFileSync(new URL("../content/church-history/countries.json", import.meta.url)));
+  const stories = JSON.parse(readFileSync(new URL("../content/church-history/stories.json", import.meta.url)));
   const published = new Map([["/church", null], ["/church/history", null]]);
   for (const { iso, slug } of countries) {
     try {
       const file = JSON.parse(readFileSync(new URL("../content/church-history/" + iso + ".json", import.meta.url)));
-      if (file.status === "published") published.set("/church/" + slug, file.updated);
+      if (file.status !== "published") continue;
+      published.set("/church/" + slug, file.updated);
+      for (const story of stories.filter(entry => entry.country === iso)) {
+        published.set("/church/history/" + iso + "-" + story.id, file.updated);
+      }
     } catch (error) {
       if (error.code !== "ENOENT") throw error;
     }
@@ -154,7 +159,11 @@ try {
           [...languages, "x-default"].every(code =>
             block.includes('hreflang="' + code + '" href="' + base + (code === "x-default" ? "ko" : code) + '"'));
       })));
-  for (const path of ["/church/korea?lang=ko", "/church/korea?lang=en", "/church/japan?lang=zh-TW"]) {
+  const unlisted = await local("/church/history/kr-census?lang=ko");
+  test("unpublished event detail returns 404 and bypasses the guest cache",
+    unlisted.status === 404 && !unlisted.headers.has("x-lukemap-cache"));
+  for (const path of ["/church/korea?lang=ko", "/church/korea?lang=en", "/church/japan?lang=zh-TW",
+    "/church/history/kr-pyongyang-revival?lang=ko", "/church/history/de-theses?lang=en", "/church/history/jp-doshisha?lang=zh-TW"]) {
     const initial = await local(path);
     const repeat = await local(path);
     test("anonymous article cache " + path,

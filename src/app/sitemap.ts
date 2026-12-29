@@ -7,7 +7,7 @@ import { COUNTRY_CODES, COUNTRY_PATHS, countries, isCountryCode } from "@/lib/co
 import { regionPath, sitemapEntry, sitemapTopics, topicFilters, TOPIC_MIN_EVENTS, type PageTopic } from "@/lib/seo";
 import type { CountryCode } from "@/lib/countries";
 import { CHURCH_HOME } from "@/lib/churches";
-import { churchCountryPath, historyUpdated, historyIsos } from "@/lib/church-history";
+import { churchCountryPath, historyUpdated, historyIsos, historyStories } from "@/lib/church-history";
 import { locales } from "@/lib/i18n";
 import { blogPosts } from "@/lib/blog-data";
 import { postPath } from "@/lib/blog";
@@ -29,6 +29,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   addChurch(CHURCH_HOME);
   addChurch("/church/history");
   for (const iso of historyIsos()) addChurch(churchCountryPath(iso), historyUpdated(iso));
+  for (const story of historyStories()) addChurch(story.path, story.updated);
   // 룩픽 블로그: the list once there is a post, and every post.
   // Avoid caching an incomplete sitemap during a shop or blog outage.
   const posts = await blogPosts();

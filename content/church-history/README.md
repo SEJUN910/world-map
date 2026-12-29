@@ -64,6 +64,21 @@ their continents and page addresses is `content/church-history/countries.json`.
 | `politics` | 정치·법 | church and state, laws, wars, independence |
 | `statistics` | 통계 | numbers of believers, churches, missionaries |
 
+## Selected event features
+
+`stories.json` is the publication list for `/church/history/<iso>-<event-id>`.
+Choose an event with a stable ID in a published country file. Keep the country
+entry as the source of the date, title, timeline account, photo and place.
+Write original `lead`, `people`, `context` and `impact` fields in all three
+languages. Cite sources from that country's numbered bibliography in `refs`.
+Connect at least two other published features in `related` using their slugs.
+For a broad location without verified coordinates, `map` is an optional area
+search term. Omit it when a geographic link would mislead readers.
+
+Check the source material before adding a feature. Changes require a new build.
+Run `npm test`, `npm run test:cf:offline` and then `node scripts/check-history-cache.mjs`
+to verify the sitemap, publication boundaries, language links and cached HTML.
+
 ## Writing rules
 
 - Keep an event's existing `id` when editing dates or translations. Without an explicit

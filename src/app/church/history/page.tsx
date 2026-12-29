@@ -68,6 +68,7 @@ export default async function WorldHistoryPage({ searchParams }: Props) {
   const centuryLabel = (value: number) => t("{n}세기", { n: locale === "en" ? ordinal(value) : value });
   const tagLinks = new Map(HISTORY_TAGS.map(name => [name, { name: t(HISTORY_TAG_LABELS[name]), href: link({ tag: name }) }]));
   const countryLinks = countries.filter(item => !continent || item.continent === continent).map(item => item.link);
+  const features = !tag && !continent && !century && !words && page === 1 ? all.filter(event => event.storyPath) : [];
   const rows = shown.map((event, index) => {
     // Events spanning centuries belong under the chosen century when filtered.
     const value = century ?? centuryOf(event.from);
@@ -76,6 +77,7 @@ export default async function WorldHistoryPage({ searchParams }: Props) {
     return {
       heading: heading ? centuryLabel(value) : null,
       country: { ...country, href: country.href + "#" + event.anchor },
+      story: event.storyPath ? { href: localizedPath(event.storyPath, locale), name: t("사건 해설 읽기") } : null,
       year: event.year, title: event.title, text: event.text, image: event.image,
       tags: event.tags.map(name => tagLinks.get(name)!),
     };
@@ -92,6 +94,12 @@ export default async function WorldHistoryPage({ searchParams }: Props) {
       <p>{t("{countries}개 나라의 개신교 역사 {events}건을 연도순으로 모았어요. 세기·주제·대륙으로 골라 보세요.", { countries: countries.length, events: all.length })}</p>
     </section>
 
+    {features.length > 0 && <details className="story-index">
+      <summary>{t("주요 사건 {n}선", { n: features.length })}</summary>
+      <div>{features.map(event => <a key={event.anchor} href={localizedPath(event.storyPath!, locale)}>
+        <span>{event.year} · {byIso.get(event.country)!.link.name}</span>{event.title}
+      </a>)}</div>
+    </details>}
     <form className="church-world__search" action="/church/history" method="get" role="search">
       {tag && <input type="hidden" name="tag" value={tag} />}
       {continent && <input type="hidden" name="continent" value={continent} />}

@@ -44,9 +44,9 @@
         "zh-TW": "路德的《九十五條論綱》"
       },
       "text": {
-        "ko": "1517년 10월 31일 비텐베르크의 수도사이자 신학 교수 마르틴 루터가 면벌부 판매를 비판하는 95개조 논제를 내놓고, 같은 날 관할 대주교에게 편지를 보내 면벌부 판매의 폐해를 알렸다. 논제는 인문주의자들을 통해 빠르게 퍼졌다. 성 교회 문에 논제를 붙였다는 이야기는 루터가 죽은 뒤 멜란히톤이 처음 전한 것으로, 실제로 있었는지는 학자들 사이에 의견이 갈린다.",
-        "en": "On 31 October 1517 Martin Luther, a monk and theology professor in Wittenberg, put forward 95 theses criticising the sale of indulgences, and on the same day wrote to his archbishop about the abuses. Humanists spread the theses quickly. The story that he posted them on the door of the Castle Church was first told by Melanchthon after Luther's death, and historians still disagree on whether it happened.",
-        "zh-TW": "1517年10月31日，威登堡的修士兼神學教授馬丁·路德提出批評贖罪券販售的九十五條論綱，並在同一天寫信給所屬的總主教，指出贖罪券販售的弊端。論綱經人文主義者之手迅速流傳。至於他把論綱貼在城堡教堂大門上的說法，最早是路德死後由墨蘭頓傳出，是否確有其事，學者至今看法不一。"
+        "ko": "1517년 10월 31일 비텐베르크의 수도사이자 신학 교수 마르틴 루터가 면벌부 판매를 비판하는 95개조 논제를 내놓고, 같은 날 관할 대주교에게 편지를 보내 면벌부 판매의 폐해를 알렸다. 논제는 인문주의자들을 통해 빠르게 퍼졌다. 루터가 직접 성교회 문에 논제를 붙였는지를 두고는 학자들 사이에 의견이 갈린다.",
+        "en": "On 31 October 1517 Martin Luther, a monk and theology professor in Wittenberg, put forward 95 theses criticising the sale of indulgences, and on the same day wrote to his archbishop about the abuses. Humanists spread the theses quickly. Historians disagree over whether Luther himself posted the theses on the door of the Castle Church.",
+        "zh-TW": "1517年10月31日，威登堡的修士兼神學教授馬丁·路德提出批評贖罪券販售的九十五條論綱，並在同一天寫信給所屬的總主教，指出贖罪券販售的弊端。論綱經人文主義者之手迅速流傳。路德是否親手將論綱貼在城堡教堂的門上，學界至今仍有爭議。"
       },
       "sources": [
         1,
@@ -241,7 +241,8 @@
         "zh-TW": "1722年，為躲避摩拉維亞反宗教改革而逃到薩克森的新教難民，在欽岑多夫伯爵（Nikolaus Ludwig von Zinzendorf）的領地上建立了赫恩胡特村。他們組成的摩拉維亞弟兄會於1732年首次差派宣教士前往加勒比海，如今在40多個國家擁有超過120萬名信徒。2024年，赫恩胡特與其他國家的摩拉維亞聚落一同列入聯合國教科文組織世界遺產。"
       },
       "sources": [
-        11
+        11,
+        32
       ],
       "image": {
         "file": "File:Kirchensaal Herrnhut.jpg",
@@ -323,7 +324,8 @@
         "zh-TW": "在納粹黨協助下成立的「德意志基督徒」運動，在1933年7月的教會選舉中贏得約七成選票，同年9月路德維希·穆勒成為帝國主教。為此，尼莫拉（Martin Niemöller）創立牧師緊急聯盟，到1934年1月已有超過7,000名牧師（約37%）加入。1934年5月29至31日，來自路德宗、改革宗與聯合教會的138名代表在烏帕塔-巴門的格馬克教堂集會，通過以卡爾·巴特草稿為基礎的巴門神學宣言，成為認信教會的奠基文件。"
       },
       "sources": [
-        15
+        15,
+        33
       ],
       "image": {
         "file": "File:Gemarker Kirche Wuppertal-Barmen.jpg",
@@ -767,6 +769,20 @@
       "title": "St. Nicholas Church (Q694286)",
       "publisher": "Wikidata",
       "url": "https://www.wikidata.org/wiki/Q694286",
+      "accessed": "2026-12-29"
+    },
+    {
+      "id": 32,
+      "title": "Moravian Church Settlements",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/decisions/?id_decision=8620",
+      "accessed": "2026-12-29"
+    },
+    {
+      "id": 33,
+      "title": "Barmer Theologische Erklärung",
+      "publisher": "Evangelische Kirche in Deutschland",
+      "url": "https://www.ekd.de/barmer-theologische-erklarung-thesen-11296.htm",
       "accessed": "2026-12-29"
     }
   ]

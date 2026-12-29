@@ -54,8 +54,9 @@ export function ChurchHistoryView({ history, worldLink, mapPath, headingLevel = 
       {events.map((item) => <li key={item.anchor} id={item.anchor} tabIndex={-1}>
         <span className="church-timeline__year">{item.year}</span>
         <div>
-          <strong><a href={"#" + item.anchor}>{item.title}</a></strong>
+          <strong><a href={item.storyPath ? item.storyPath + "?lang=" + history.locale : "#" + item.anchor}>{item.title}</a></strong>
           <span>{item.text}</span> {cite(item.sources)}
+          {item.storyPath && <a className="story-more" href={item.storyPath + "?lang=" + history.locale}>{t("사건 해설 읽기")} →</a>}
           {item.place && <div className="church-place">
             <a href={mapPath
               ? mapPath + "?tab=churches&at=" + item.place.latitude + "," + item.place.longitude + "&lang=" + history.locale

@@ -2,6 +2,7 @@
 // content/church-history/<iso>.json, every language inside (shape: content/church-history/README.md);
 // scripts/church-history-check.mjs checks them and lists the ones that pass in church-history-files.ts.
 import COUNTRY_LIST from "../../content/church-history/countries.json";
+import STORIES from "../../content/church-history/stories.json";
 import { HISTORY_FILES } from "./church-history-files";
 import { CHURCH_COUNTRIES, type ChurchCountry } from "./churches";
 import type { Locale } from "./i18n";
@@ -61,6 +62,7 @@ function localize(file: RawFile, locale: Locale): ChurchHistory {
     title: pick(file.title, locale), summary: pick(file.summary, locale), overview: pick(file.overview, locale),
     events: file.events.map((event) => ({
       anchor: anchor(event),
+      storyPath: file.status === "published" && event.id ? stories.get(file.country + "-" + event.id)?.path ?? null : null,
       place: event.place ? { name: pick(event.place.name, locale), latitude: event.place.latitude, longitude: event.place.longitude } : null,
       year: event.year, from: event.from, to: event.to ?? null, tags: tags(event.tags), title: pick(event.title, locale), text: pick(event.text, locale), sources: event.sources,
       // Only credited Commons photos are shown.
@@ -96,6 +98,39 @@ export function historyUpdated(iso: string) {
 
 /** Countries with a published history, in list order. */
 export function historyIsos() { return COUNTRIES.map((country) => country.iso).filter(historyPublished); }
+
+// Only curated features get a URL. Never derive a public page from an arbitrary
+// timeline row, a translated title, an array index or an unpublished history.
+const stories = new Map(STORIES.flatMap(story => {
+  const file = raw(story.country);
+  if (file?.status !== "published" || !BY_ISO.has(story.country) || !file.events.some(e => e.id === story.id)) return [];
+  const slug = story.country + "-" + story.id;
+  return [[slug, { ...story, path: "/church/history/" + slug, updated: file.updated }] as const];
+}));
+export function historyStories() { return [...stories.values()]; }
+
+function storyLink(slug: string, locale: Locale) {
+  const story = stories.get(slug);
+  if (!story) return null;
+  const event = raw(story.country)?.events.find(item => item.id === story.id);
+  return event ? { path: story.path, country: countryName(story.country, locale), title: pick(event.title, locale), year: event.year } : null;
+}
+
+export function historyStory(slug: string, locale: Locale) {
+  const story = stories.get(slug);
+  if (!story) return null;
+  const history = churchHistory(story.country, locale);
+  const event = history?.events.find(item => item.storyPath === story.path);
+  if (!history || !event) return null;
+  const ids = new Set([...event.sources, ...story.refs]);
+  return {
+    path: story.path, iso: story.country, country: countryName(story.country, locale),
+    updated: story.updated, event, lead: story.lead[locale], people: story.people[locale],
+    context: story.context[locale], impact: story.impact[locale], map: story.map,
+    sources: history.sources.filter(s => ids.has(s.id)),
+    related: story.related.map(key => storyLink(key, locale)).filter(link => link !== null),
+  };
+}
 
 export type WorldEvent = HistoryEvent & { country: string };
 /** Every published event in the reader's language, oldest first. */

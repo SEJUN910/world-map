@@ -19,6 +19,28 @@ const file = (change = {}) => ({
   ...change,
 });
 
+test("curated features link to published events, complete translations and cited sources", () => {
+  const read = name => JSON.parse(readFileSync(new URL("../content/church-history/" + name + ".json", import.meta.url)));
+  const stories = read("stories");
+  const slugs = new Set(stories.map(row => row.country + "-" + row.id));
+  assert.equal(slugs.size, stories.length);
+  for (const story of stories) {
+    const slug = story.country + "-" + story.id;
+    const country = read(story.country);
+    assert.equal(country.status, "published", slug);
+    const event = country.events.find(row => row.id === story.id);
+    assert.ok(event, slug);
+    assert.ok(story.refs.length && story.refs.every(id => country.sources.some(source => source.id === id)), slug);
+    assert.ok(new Set(story.related).size >= 2 && story.related.every(key => key !== slug && slugs.has(key)), slug);
+    for (const lang of ["ko", "en", "zh-TW"]) {
+      for (const key of ["people", "lead", "context", "impact"]) {
+        assert.ok(story[key][lang]?.trim(), slug + "/" + key + "/" + lang);
+      }
+      assert.equal(new Set([story.context[lang], story.impact[lang], event.text[lang]]).size, 3, slug);
+    }
+  }
+});
+
 test("church history: a complete file passes", () => {
   assert.deepEqual(historyProblems(file(), "us"), []);
 });

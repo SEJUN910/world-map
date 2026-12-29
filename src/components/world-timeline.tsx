@@ -8,6 +8,7 @@ type PublicLink = { name: string; href: string };
 type TimelineRow = Pick<HistoryEvent, "year" | "title" | "text" | "image"> & {
   heading: string | null;
   country: PublicLink;
+  story: PublicLink | null;
   tags: PublicLink[];
 };
 
@@ -22,7 +23,8 @@ export function TimelineRows({ rows }: { rows: TimelineRow[] }) {
           <span className="church-timeline__year">{row.year}</span>
           <a className="church-world__country" href={row.country.href}>{row.country.name} ↗</a>
         </div>
-        <strong><a className="church-world__event" href={row.country.href}>{row.title}</a></strong> <span>{row.text}</span>
+        <strong><a className="church-world__event" href={row.story?.href ?? row.country.href}>{row.title}</a></strong> <span>{row.text}</span>
+        {row.story && <a className="story-more" href={row.story.href}>{row.story.name} →</a>}
         <span className="church-timeline__tags">{row.tags.map(tag =>
           <Link prefetch={false} key={tag.href} href={tag.href}>#{tag.name}</Link>
         )}</span>

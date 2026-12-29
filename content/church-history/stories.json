@@ -1,0 +1,654 @@
+[
+  {
+    "country": "kr",
+    "id": "manchuria-bible",
+    "related": [
+      "kr-incheon-ewha",
+      "jp-bible-translation"
+    ],
+    "refs": [
+      31,
+      32
+    ],
+    "map": "Shenyang, Liaoning, China",
+    "people": {
+      "ko": "존 로스 · 이응찬 · 서상륜",
+      "en": "John Ross · Yi Eung-chan · Seo Sang-ryun",
+      "zh-TW": "羅約翰・李應贊・徐相崙"
+    },
+    "lead": {
+      "ko": "만주를 오가던 홍삼 상인은 어떻게 한글 성경을 만드는 사람이 됐을까?",
+      "en": "How did a ginseng trader crossing the border into Manchuria come to make a Korean Bible?",
+      "zh-TW": "一名往返滿洲的人參商人，怎麼成了韓文聖經的譯者？"
+    },
+    "context": {
+      "ko": "의주와 만주를 오가던 서상륜은 1878년 로스를 만나 조선말을 가르치고 번역에 참여했다. 한문과 한글을 모두 읽고 나무 활자까지 깎을 수 있는 사람이었다. 새 문장을 고르는 일과 그 문장을 종이에 찍어 내는 일이 한 사람의 손에서 만났다.",
+      "en": "Seo Sang-ryun traded ginseng between Uiju and Manchuria. In 1878 he met Ross and became his language teacher and fellow translator. Seo could read both literary Chinese and Korean and carve wooden type. He could help choose the words and then put them on paper.",
+      "zh-TW": "徐相崙來往義州與滿洲販賣紅參。1878年他結識羅約翰，教他朝鮮語，也參與翻譯。徐相崙通曉漢文與韓文，還會刻木活字。從斟酌用字到把文字印上紙，他都能親自動手。"
+    },
+    "impact": {
+      "ko": "1882년 서상륜은 성경을 들고 독자를 찾아가는 권서가 됐다. 이때 유통할 수 있었던 것은 누가복음 같은 낱권이었다. 신약 전권이 한 책으로 묶이기까지 아직 5년이 남아 있었다.",
+      "en": "In 1882 Seo became a colporteur, taking Scripture to readers. He could distribute individual books such as Luke. Another five years would pass before a reader could hold the entire New Testament in Korean.",
+      "zh-TW": "1882年，徐相崙成為走訪各地的售經員。當時他能帶給讀者的是《路加福音》這類單行本。再過五年，讀者才拿得到整部韓文新約。"
+    }
+  },
+  {
+    "country": "kr",
+    "id": "incheon-ewha",
+    "related": [
+      "kr-manchuria-bible",
+      "jp-doshisha"
+    ],
+    "refs": [
+      1
+    ],
+    "map": "Jeong-dong, Jung-gu, Seoul",
+    "people": {
+      "ko": "이수정 · 언더우드 · 메리 스크랜튼",
+      "en": "Yi Su-jeong · Horace Underwood · Mary Scranton",
+      "zh-TW": "李樹廷・安德伍・瑪麗・斯克蘭頓"
+    },
+    "lead": {
+      "ko": "1885년 인천에 들어온 선교사의 짐 속에는 한국인이 먼저 번역한 책이 있었다.",
+      "en": "In 1885 a missionary stepped ashore at Incheon carrying a book a Korean translator had already prepared.",
+      "zh-TW": "1885年，一位宣教士在仁川上岸，行囊裡已有一本由朝鮮人譯好的書。"
+    },
+    "context": {
+      "ko": "인천에서 이야기를 시작하면 그 책의 출발지를 놓치기 쉽다. 이수정은 일본에서 마가복음을 번역했다. 미국성서공회가 요코하마에서 찍은 초판은 1천 부였다. 같은 시기 만주에서는 또 다른 한글 성경 번역이 진행 중이었다.",
+      "en": "Start at the dock and it is easy to miss where the book came from. Yi Su-jeong translated Mark in Japan. The American Bible Society printed 1,000 copies in Yokohama. A separate Korean translation project was already under way in Manchuria.",
+      "zh-TW": "若從仁川碼頭講起，很容易忽略這本書的來處。李樹廷在日本翻譯《馬可福音》，美國聖經公會在橫濱印了一千冊。同一時期，滿洲也有人著手翻譯韓文聖經。"
+    },
+    "impact": {
+      "ko": "정동의 수업과 이화학당의 이름은 한 해 차이를 두고 등장한다. 학교 연혁이 창립일을 1886년으로 잡는 까닭은 고종이 교명을 내리기 전부터 수업이 열렸기 때문이다. 번역과 교육 모두 시작 시점을 알려 주는 단서가 서로 다르다.",
+      "en": "Ewha dates its founding to the first lesson in 1886. The royal name came the following year. A school can have pupils before it has a name, just as a translated text can reach a port before a mission has established itself there.",
+      "zh-TW": "梨花把1886年第一次上課的日子定為創校日，隔年才獲高宗賜名。學校先有學生，才有校名。譯本也在宣教士落腳以前，就已經印好。"
+    }
+  },
+  {
+    "country": "kr",
+    "id": "pyongyang-revival",
+    "related": [
+      "kr-march-first",
+      "kr-manchuria-bible"
+    ],
+    "refs": [
+      7
+    ],
+    "map": "Pyongyang, North Korea",
+    "people": {
+      "ko": "로버트 하디 · 길선주",
+      "en": "Robert Hardie · Gil Seon-ju",
+      "zh-TW": "羅伯特・哈迪・吉善宙"
+    },
+    "lead": {
+      "ko": "평양의 한 겨울 집회가 ‘1907년 대부흥’으로 기억되기까지 네 해의 준비가 있었다.",
+      "en": "Why does a movement that began in Wonsan in 1903 bear the name of Pyongyang and the year 1907?",
+      "zh-TW": "一場1903年從元山開始的運動，為何以平壤和1907年聞名？"
+    },
+    "context": {
+      "ko": "사경회는 여러 사람이 모여 성경을 공부하는 자리였다. 원산에서 하디가 자신의 잘못을 공개적으로 이야기한 뒤 움직임은 다른 지역으로 이어졌다. 1905년 선교 단체들이 연합 조직을 꾸렸고 이듬해부터 교파를 넘나드는 부흥회를 열었다.",
+      "en": "A Bible conference brought people together to study Scripture. After Hardie spoke publicly about his own failings in Wonsan, a network of missions helped carry the practice further. A council formed in 1905 and joint revival meetings crossed denominational lines in 1906.",
+      "zh-TW": "查經會原是眾人一起研讀聖經的聚會。哈迪在元山公開承認自己的過失後，宣教團體組成的網絡把這種做法帶到各地。1905年成立聯合組織，隔年開始跨宗派舉辦奮興會。"
+    },
+    "impact": {
+      "ko": "장대현교회 집회 뒤 길선주는 여러 지역을 순회하며 부흥회를 이끌었다. 원산에서 시작한 모임과 평양 이후의 순회 활동을 함께 보면, 집회를 이끄는 역할이 어떻게 한국인 지도자에게 이어졌는지 보인다.",
+      "en": "Gil went on to lead revival meetings across the country. Following the route from Wonsan to Pyongyang and then out again reveals a shift in leadership as a Korean preacher took the movement on the road.",
+      "zh-TW": "長大峴教會聚會後，吉善宙巡迴各地帶領奮興會。沿著元山、平壤再到各地的路線，可以看見朝鮮傳道人如何接手帶領這場運動。"
+    }
+  },
+  {
+    "country": "kr",
+    "id": "march-first",
+    "related": [
+      "kr-pyongyang-revival",
+      "kr-shrine-vote"
+    ],
+    "refs": [
+      33,
+      34
+    ],
+    "map": "Tapgol Park, Seoul",
+    "people": {
+      "ko": "이승훈 · 손병희 · 한용운",
+      "en": "Yi Seung-hun · Son Byeong-hui · Han Yong-un",
+      "zh-TW": "李昇薰・孫秉熙・韓龍雲"
+    },
+    "lead": {
+      "ko": "독립선언서에 이름을 올린 33명과 태화관에 모인 29명은 왜 숫자가 다를까?",
+      "en": "Why did 33 people sign the declaration but only 29 gather at Taehwagwan?",
+      "zh-TW": "為何獨立宣言書有33位署名者，到泰華館的卻是29人？"
+    },
+    "context": {
+      "ko": "선언서는 여러 종교의 협력으로 인쇄되고 배포됐다. 개신교의 이승훈, 천도교의 손병희, 불교의 한용운이 같은 문서에 이름을 올렸다. 인쇄는 천도교가 운영한 보성사가 맡았다.",
+      "en": "Leaders from several religions worked together to publish the declaration. Protestant Yi Seung-hun, Cheondogyo leader Son Byeong-hui and Buddhist monk Han Yong-un signed the same document. The Cheondogyo printing house Boseongsa produced it.",
+      "zh-TW": "不同宗教的領袖合作出版宣言。新教的李昇薰、天道教的孫秉熙和佛教的韓龍雲在同一份文件上署名，由天道教經營的普成社印刷。"
+    },
+    "impact": {
+      "ko": "3월 1일 길선주 등 네 사람은 지방에 있었다. 다른 대표들이 태화관에 모인 사이 탑골공원에서는 기다리던 학생들 앞에 한 청년이 나서 선언서를 읽었다. 이 두 장소를 구분하면 서명자 명단에 드러나지 않는 학생과 시민의 역할도 보인다.",
+      "en": "Four signatories, including Gil Seon-ju, were away from Seoul on 1 March. While the others gathered at Taehwagwan, a young man read the declaration to students waiting at Tapgol Park. The two venues bring participants beyond the list of signatories into view.",
+      "zh-TW": "3月1日，吉善宙等四人身在外地。其他代表在泰華館集會時，一名青年在塔谷公園向等候的學生朗讀宣言。對照這兩處場地，便能看見署名名單以外的學生和市民。"
+    }
+  },
+  {
+    "country": "kr",
+    "id": "shrine-vote",
+    "related": [
+      "jp-kyodan",
+      "de-barmen"
+    ],
+    "refs": [
+      9
+    ],
+    "map": "Pyongyang, North Korea",
+    "people": {
+      "ko": "기독교계 학교장 · 장로회 총대",
+      "en": "Christian school principals · Presbyterian delegates",
+      "zh-TW": "基督教學校校長・長老會代表"
+    },
+    "lead": {
+      "ko": "1938년 평양의 표결에 앞서 교장들은 참배와 폐교 사이에서 선택을 강요받았다.",
+      "en": "Before the 1938 vote in Pyongyang, school principals faced a choice between shrine visits and closure.",
+      "zh-TW": "1938年平壤表決以前，校長們已被迫在參拜神社和關閉學校之間選擇。"
+    },
+    "context": {
+      "ko": "조선총독부가 신사참배를 요구하면서 기독교계 학교에서는 학생들을 신사에 데려갈 수 있느냐는 문제가 불거졌다. 1935년 평양의 학교장들이 거부한 뒤 당국은 학교의 존립을 압박 수단으로 삼았다.",
+      "en": "The colonial government’s shrine policy raised a practical question for Christian schools. Could principals take pupils to a shrine in good conscience? After principals in Pyongyang refused in 1935, the authorities threatened the schools with closure.",
+      "zh-TW": "朝鮮總督府要求參拜神社，基督教學校面臨能否帶學生前往的難題。1935年平壤的校長拒絕後，當局以關閉學校施壓。"
+    },
+    "impact": {
+      "ko": "경찰은 개별 교회에서 지역 노회와 전국 총회까지 압박 범위를 넓혔다. 결의 뒤에도 참배를 거부한 신자들은 투옥되거나 교회가 문을 닫는 일을 겪었다. 총회의 결정과 개별 신자의 행동이 엇갈린 시기였다.",
+      "en": "Police pressure spread from congregations to regional presbyteries and the national assembly. Refusal continued after the vote. Some worshippers went to prison and some churches closed, revealing the distance between the assembly’s decision and local practice.",
+      "zh-TW": "警方從地方教會一路施壓到區會和全國總會。表決後，仍有信徒拒絕參拜而入獄，也有教會被迫關閉。總會的決定與地方信徒的行動並不一致。"
+    }
+  },
+  {
+    "country": "kr",
+    "id": "yoido",
+    "related": [
+      "kr-overseas-mission",
+      "de-herrnhut"
+    ],
+    "refs": [
+      14
+    ],
+    "people": {
+      "ko": "조용기 · 최자실",
+      "en": "Cho Yong-gi · Choi Ja-shil",
+      "zh-TW": "趙鏞基・崔子實"
+    },
+    "lead": {
+      "ko": "교회 이름에 ‘여의도’가 들어간 때는 새 예배당이 완공되고 11년 뒤였다.",
+      "en": "Eleven years passed between the completion of the sanctuary on Yeouido and the adoption of its present name.",
+      "zh-TW": "禮拜堂在汝矣島落成後，又過了11年，教會才採用今天的名稱。"
+    },
+    "context": {
+      "ko": "처음 모인 곳은 한강의 여의도에서 북쪽으로 떨어진 대조동이었다. 1961년 서대문으로 자리를 옮겼을 때 교인 수는 약 400명이었다. 이듬해에는 순복음중앙교회라는 이름을 사용했다.",
+      "en": "The congregation first gathered in Daejo-dong, north of the island of Yeouido. By the move to Seodaemun in 1961, it numbered about 400. The following year it took the name Full Gospel Central Church.",
+      "zh-TW": "信徒最初聚集在汝矣島以北的大棗洞。1961年遷往西大門時，約有400名信徒。隔年改名為純福音中央教會。"
+    },
+    "impact": {
+      "ko": "1969년에 시작한 여의도 건축 공사는 4년이 걸렸다. 한국민족문화대백과사전은 완공 당시 신도 수를 1만 8천 명으로 기록한다. 지도에 표시된 곳은 이 세 번째 시기의 예배당이 자리한 곳이다.",
+      "en": "Construction on Yeouido began in 1969 and took four years. The Encyclopedia of Korean Culture reports 18,000 members by completion. The map marks the congregation’s third location, so it helps to read the dates before looking for its origins there.",
+      "zh-TW": "汝矣島的工程始於1969年，歷時四年。《韓國民族文化大百科》記載，完工時信徒已有一萬八千人。地圖所標的是這段歷史中第三個階段的聚會地點。"
+    }
+  },
+  {
+    "country": "kr",
+    "id": "overseas-mission",
+    "related": [
+      "kr-yoido",
+      "jp-first-missions"
+    ],
+    "refs": [
+      28,
+      29
+    ],
+    "people": {
+      "ko": "나일선 · 한국선교연구원",
+      "en": "Marlin Nelson · KRIM",
+      "zh-TW": "馬林・尼爾森・韓國宣教研究院"
+    },
+    "lead": {
+      "ko": "한국의 해외 선교가 얼마나 늘었는지 보려면 먼저 누가 어느 시점에 세었는지 살펴야 한다.",
+      "en": "Who counted Korean missionaries abroad, and which years can we compare directly?",
+      "zh-TW": "韓國海外宣教士的人數由誰統計？哪些年份可以直接比較？"
+    },
+    "context": {
+      "ko": "처음과 마지막 숫자만 놓고 보면 조사 주체가 바뀐 사실이 가려진다. 1979년은 나일선의 조사다. 같은 기관이 낸 수치를 비교하려면 한국선교연구원이 조사한 1990년 말과 2000년 말을 짝지어 볼 수 있다.",
+      "en": "A comparison of the endpoints conceals a change of researcher. Nelson carried out the 1979 survey. For two observations from the same institute, compare KRIM’s year-end counts for 1990 and 2000.",
+      "zh-TW": "只看起點和終點，會忽略調查者的改變。1979年的調查由尼爾森進行。若要比較同一機構的兩次統計，可以對照韓國宣教研究院1990年與2000年底的數字。"
+    },
+    "impact": {
+      "ko": "연구원의 두 집계 사이에는 6,458명의 차이가 있다. 두 시점에 활동한 선교사의 규모를 보여 주는 숫자다. 그동안 귀국한 사람과 새로 떠난 사람을 구분하려면 별도의 파송·귀국 기록이 필요하다.",
+      "en": "The two KRIM counts differ by 6,458. That gap measures the change in the number serving at two points in time. To count every new departure over the decade, one would also need records of those who returned.",
+      "zh-TW": "兩次統計相差6,458人，反映兩個時間點在外服事的人數變化。要知道十年間一共新派出多少人，還得另外查閱差派與返國紀錄。"
+    }
+  },
+  {
+    "country": "jp",
+    "id": "first-missions",
+    "related": [
+      "jp-yokohama-kaigan",
+      "jp-bible-translation"
+    ],
+    "refs": [
+      2,
+      8
+    ],
+    "map": "Nagasaki, Japan",
+    "people": {
+      "ko": "존 리긴스 · 채닝 윌리엄스 · 제임스 헵번",
+      "en": "John Liggins · Channing Williams · James Hepburn",
+      "zh-TW": "李京斯・威廉斯・赫本"
+    },
+    "lead": {
+      "ko": "1859년 항구는 열렸지만 기독교 금지 방침을 적은 팻말은 거리에 남아 있었다.",
+      "en": "Japan opened treaty ports in 1859 while notices forbidding Christianity still stood in the streets.",
+      "zh-TW": "1859年日本開放通商口岸時，禁止基督教的告示牌仍立在街頭。"
+    },
+    "context": {
+      "ko": "일본 개신교의 시작을 어디에 두느냐는 지도를 어디까지 펼치느냐에 따라 달라진다. 1859년보다 13년 앞서 베텔하임은 당시 류큐 왕국에 도착했다. 그는 오키나와에서 의료 활동을 하며 성경을 현지 언어로 옮겼다.",
+      "en": "The starting date depends on the geography. Thirteen years before the 1859 arrivals, Bernard Bettelheim reached what was then the Ryukyu Kingdom. He practiced medicine in Okinawa and worked on a translation of Scripture into the local language.",
+      "zh-TW": "若把地圖向南延伸，就會看見另一個起點。早在1859年的宣教士抵達前13年，貝德令便來到當時的琉球王國。他在沖繩行醫，也將聖經譯成當地語言。"
+    },
+    "impact": {
+      "ko": "금지 고찰이 철거된 해는 1873년이다. 요코하마에서 일본인들이 교회를 세운 것은 그보다 한 해 앞선 1872년이었다. 외국인의 입항, 신앙 공동체의 결성, 정부 방침의 변화가 서로 다른 속도로 진행됐다.",
+      "en": "The notices came down in 1873. A Japanese congregation had already formed in Yokohama the previous year. The opening of ports, the formation of a local church and a change in government policy each followed its own timetable.",
+      "zh-TW": "禁教告示牌於1873年撤除。就在前一年，日本信徒已在橫濱成立教會。開港、地方信仰群體的形成和政府政策的轉變，各有自己的時間表。"
+    }
+  },
+  {
+    "country": "jp",
+    "id": "yokohama-kaigan",
+    "related": [
+      "jp-first-missions",
+      "kr-incheon-ewha"
+    ],
+    "refs": [
+      25,
+      26
+    ],
+    "people": {
+      "ko": "제임스 발라 · 일본인 창립자 11명",
+      "en": "James Ballagh · Eleven Japanese founders",
+      "zh-TW": "巴拉・十一位日本創立者"
+    },
+    "lead": {
+      "ko": "같은 터에서 찍은 사진이라도 어느 해의 예배당을 보고 있는지에 따라 읽어야 할 이야기가 달라진다.",
+      "en": "One site in Yokohama holds the history of three chapels. Which one appears in the old photograph?",
+      "zh-TW": "橫濱同一處土地上先後有三座禮拜堂。老照片拍到的是哪一座？"
+    },
+    "context": {
+      "ko": "1868년 외국인 거류지 167번지에 선교사들이 돌로 작은 예배당을 지었다. 처음에는 외국인들의 예배 장소였다. 1871년 말에는 일본인 몇 사람이 매일 이곳에 모여 기도하기 시작했다.",
+      "en": "In 1868 missionaries built a small stone chapel on lot 167 of the foreign settlement. Residents from overseas used it for worship. By late 1871 a few Japanese participants were meeting here daily to pray.",
+      "zh-TW": "1868年，宣教士在外國人居留地167號蓋起一座小石造禮拜堂，起初供外僑禮拜。到了1871年底，幾位日本人開始每天在此聚集禱告。"
+    },
+    "impact": {
+      "ko": "사진의 연도인 1922년을 기준으로 보면 1875년에 지은 예배당이 서 있던 시기다. 이듬해인 1923년 대지진으로 건물이 사라졌다. 지금 지도에서 찾을 수 있는 건물은 지진이 난 지 10년 뒤 같은 터에 들어섰다.",
+      "en": "The photograph dates to 1922, when the 1875 sanctuary still stood. The earthquake destroyed it the following year. A visitor following the map today sees the building completed on the same site ten years after the earthquake.",
+      "zh-TW": "照片的年代是1922年，當時1875年興建的禮拜堂仍在。隔年的大地震摧毀了建築。今天按地圖前往，看到的是震後十年在原址落成的新堂。"
+    }
+  },
+  {
+    "country": "jp",
+    "id": "doshisha",
+    "related": [
+      "kr-incheon-ewha",
+      "jp-bible-translation"
+    ],
+    "refs": [
+      28,
+      7
+    ],
+    "map": "Teramachi, Kyoto, Japan",
+    "people": {
+      "ko": "니지마 조 · J. D. 데이비스",
+      "en": "Joseph Neesima · J. D. Davis",
+      "zh-TW": "新島襄・戴維斯"
+    },
+    "lead": {
+      "ko": "오늘날 도시샤대학이 시작된 교토의 교실에는 학생 여덟 명과 교사 두 명이 있었다.",
+      "en": "The school that became Doshisha University began in Kyoto with eight students and two teachers.",
+      "zh-TW": "今日的同志社大學，從京都一間有八名學生和兩位老師的教室起步。"
+    },
+    "context": {
+      "ko": "니지마 조는 미국에서 조지프 니시마라는 이름을 썼다. 그가 일본을 떠난 1864년에는 해외로 나가는 일 자체가 금지돼 있었다. 귀국 뒤 자신이 받은 교육을 다른 사람과 나눌 방법으로 택한 것이 학교 설립이었다.",
+      "en": "In the United States, Niijima Jō was known as Joseph Neesima. He left Japan in 1864 when unauthorized travel abroad was forbidden. On returning, he chose to open a school where others could share in the education he had received.",
+      "zh-TW": "新島襄在美國使用 Joseph Neesima 這個名字。他於1864年離開日本，當時私自出國仍屬違法。返國後，他選擇透過辦學，把自己所受的教育帶給更多人。"
+    },
+    "impact": {
+      "ko": "대학 연혁은 첫 수업을 맡은 두 사람으로 니지마와 선교사 데이비스를 함께 적는다. 교토 데라마치의 작은 영학교를 도쿄의 릿쿄학교와 나란히 보면 개항 이후 학교가 여러 도시에서 생겨난 모습을 볼 수 있다.",
+      "en": "The university chronology identifies Neesima and the missionary Davis as the first two teachers. Pair the small academy in Kyoto’s Teramachi district with Rikkyo in Tokyo to see how Protestant education took root in several cities after the ports opened.",
+      "zh-TW": "校史並列新島襄和宣教士戴維斯兩位創校教師。把京都寺町這所小小的英學校與東京的立教學校放在一起看，可以看出開港後新教教育如何在不同城市扎根。"
+    }
+  },
+  {
+    "country": "jp",
+    "id": "bible-translation",
+    "related": [
+      "kr-manchuria-bible",
+      "de-luther-bible"
+    ],
+    "refs": [
+      8
+    ],
+    "map": "Yokohama, Japan",
+    "people": {
+      "ko": "제임스 헵번 · 오쿠노 마사쓰나 · 다카하시 고로",
+      "en": "James Hepburn · Okuno Masatsuna · Takahashi Gorō",
+      "zh-TW": "赫本・奧野昌綱・高橋五郎"
+    },
+    "lead": {
+      "ko": "헵번의 수첩에 적힌 일상어는 사전과 성경, 학교 건물까지 이어지는 이야기를 남겼다.",
+      "en": "A missionary’s notebook of everyday words links a dictionary, a Bible translation and a school building.",
+      "zh-TW": "一本記錄日常用語的筆記簿，串起辭典、聖經翻譯和一座校舍。"
+    },
+    "context": {
+      "ko": "의사 헵번은 눈에 띄는 물건을 가리키고 일본어로 무엇이라고 부르는지 물어 수첩에 적었다. 그가 사전을 만들기 위해 모은 일상어와 성경 원문을 읽기 위해 익힌 그리스어·히브리어가 번역 작업에서 만났다.",
+      "en": "Hepburn, a physician, asked people what they called the objects around him and wrote the answers down. Translating Scripture drew both on this everyday vocabulary and on the Greek and Hebrew he had studied as a student.",
+      "zh-TW": "行醫的赫本常指著身邊的物品，請人說出日語名稱，再記進筆記簿。翻譯聖經時，他既用到日常詞彙，也用到求學時學過的希臘文和希伯來文。"
+    },
+    "impact": {
+      "ko": "일본인 번역 동료로 오쿠노 마사쓰나와 다카하시 고로가 참여했다. 사전에도 뜻밖의 뒷이야기가 있다. 헵번은 1886년 사전 제3판의 판권을 팔아 메이지가쿠인에 기부했고, 그 돈으로 첫 헵번관을 지었다.",
+      "en": "The translation team included Japanese collaborators Okuno Masatsuna and Takahashi Gorō. The dictionary had a second life in education. In 1886 Hepburn sold the rights to its third edition and donated the proceeds to Meiji Gakuin, which used them to build its first Hepburn Hall.",
+      "zh-TW": "日本譯者奧野昌綱和高橋五郎也參與了翻譯。辭典又與教育結下另一段緣分。1886年赫本出售第三版版權，將所得捐給明治學院，興建了第一座赫本館。"
+    }
+  },
+  {
+    "country": "jp",
+    "id": "kyodan",
+    "related": [
+      "jp-war-responsibility",
+      "kr-shrine-vote"
+    ],
+    "refs": [
+      1,
+      13,
+      18
+    ],
+    "map": "Fujimicho Church, Tokyo, Japan",
+    "people": {
+      "ko": "도미타 미쓰루 · 일본 개신교 교파들",
+      "en": "Tomita Mitsuru · Japanese Protestant denominations",
+      "zh-TW": "富田滿・日本新教各宗派"
+    },
+    "lead": {
+      "ko": "전시 일본의 교회 통합에는 오래된 연합 논의와 정부의 전쟁 동원 정책이 함께 작용했다.",
+      "en": "Two forces converged in Japan’s wartime church union, a long debate over Christian unity and government mobilization for war.",
+      "zh-TW": "日本戰時教會的合併，交織著長年的教會合一討論與政府的戰爭動員政策。"
+    },
+    "context": {
+      "ko": "메이지 시대부터 교파의 경계를 넘어 하나의 교회를 만들자는 논의가 이어졌다. 전시 정부가 종교단체에 통합과 협력을 요구하자 교회 지도자들은 그 요구를 연합을 추진할 계기로 삼았다. 교단은 훗날 이 선택을 직접 돌아봤다.",
+      "en": "Talk of forming one church across denominational lines went back to the Meiji era. When the wartime government demanded consolidation and cooperation, church leaders used that demand to advance union. The denomination later examined its own role in that decision.",
+      "zh-TW": "早在明治時期，跨宗派組成單一教會的討論就已展開。戰時政府要求宗教團體合併並配合國策，教會領袖也藉此推動合一。教團日後重新檢視了自身的選擇。"
+    },
+    "impact": {
+      "ko": "도쿄 후지미초교회에서 열린 창립총회는 1941년 6월 24일과 25일 이틀간 이어졌다. 당시 연합의 목적과 그 결과에 대한 평가는 1967년 교단의 전쟁 책임 고백에서 다시 만날 수 있다.",
+      "en": "The founding assembly met at Fujimicho Church in Tokyo on 24 and 25 June 1941. The church’s 1967 confession returns to what its leaders hoped to achieve by joining together and what their actions meant during the war.",
+      "zh-TW": "創立總會於1941年6月24日和25日在東京富士見町教會舉行。教團在1967年的戰爭責任告白中，重新審視合併的初衷及其戰時後果。"
+    }
+  },
+  {
+    "country": "jp",
+    "id": "war-responsibility",
+    "related": [
+      "jp-kyodan",
+      "de-barmen"
+    ],
+    "refs": [
+      18
+    ],
+    "map": "Tokyo, Japan",
+    "people": {
+      "ko": "스즈키 마사히사 · 일본기독교단",
+      "en": "Suzuki Masahisa · United Church of Christ in Japan",
+      "zh-TW": "鈴木正久・日本基督教團"
+    },
+    "lead": {
+      "ko": "교단 창립 25주년을 기념하는 자리에서 ‘앞으로의 교회’를 묻던 논의가 과거의 전쟁 책임으로 향했다.",
+      "en": "At its twenty-fifth anniversary, a church asking about its future began to confront its wartime past.",
+      "zh-TW": "教團成立二十五週年之際，關於未來的提問引向了對戰時責任的反省。"
+    },
+    "context": {
+      "ko": "1966년 10월 일본기독교단 제14회 총회는 교단의 앞날을 주제로 삼았다. 그 이듬해 발표한 고백문은 1941년 통합을 요구했던 전시 정부의 정책과 이를 받아들인 교회 지도자들의 선택을 나란히 기록했다.",
+      "en": "The Kyodan’s fourteenth assembly in October 1966 considered the church’s future. Its confession the following spring paired an account of government demands for union in 1941 with an account of the choices made by church leaders.",
+      "zh-TW": "1966年10月，日本基督教團第十四屆總會討論教團的未來。次年春天發表的告白，並列記述了1941年政府要求合併的政策與教會領袖的選擇。"
+    },
+    "impact": {
+      "ko": "문서에서 책임을 지는 주어는 교단 자신이다. 성명 발표와 승전을 위한 기도를 구체적으로 언급한 뒤, 용서를 구하는 대상에 아시아 각국의 사람들과 교회를 명시했다. 창립 당시의 교단 연혁과 함께 읽으면 같은 통합을 두 시점에서 비교할 수 있다.",
+      "en": "The church speaks in its own name. It identifies its public statements and prayers for victory, then explicitly addresses the peoples and churches of Asia in its request for forgiveness. Reading this alongside the founding record reveals two perspectives on the same union.",
+      "zh-TW": "教團在文中以自身為承擔責任的主體，明列曾發表的聲明和為勝戰所作的祈禱，並特別向亞洲各國人民及教會求得寬恕。對照創立沿革，可以從兩個時間點理解同一次合併。"
+    }
+  },
+  {
+    "country": "de",
+    "id": "theses",
+    "related": [
+      "de-worms",
+      "de-luther-bible"
+    ],
+    "refs": [
+      1,
+      2
+    ],
+    "map": "Schlosskirche Wittenberg, Germany",
+    "people": {
+      "ko": "마르틴 루터 · 알브레히트 대주교",
+      "en": "Martin Luther · Archbishop Albrecht",
+      "zh-TW": "馬丁路德・阿爾布雷希特總主教"
+    },
+    "lead": {
+      "ko": "1517년 10월 31일 루터가 보낸 편지와 후대에 전해진 망치 이야기는 어떤 점에서 다를까?",
+      "en": "What separates the letter Luther sent on 31 October 1517 from the later story of a hammer at the church door?",
+      "zh-TW": "路德在1517年10月31日寄出的信，與後世流傳的釘論綱故事有何不同？"
+    },
+    "context": {
+      "ko": "비텐베르크 대학에서 논제는 토론을 제안하는 형식이었다. 대학 규정에는 이런 글을 교회 문에 게시하는 일을 대학 관리가 맡도록 돼 있었다. 게시 자체가 당시에는 낯선 행동이 아니었다는 뜻이다.",
+      "en": "At Wittenberg, theses were an invitation to academic debate. University rules assigned an official the task of posting such notices on church doors. A notice on a door would have been an ordinary part of university life.",
+      "zh-TW": "在威登堡大學，論綱是邀請學者辯論的形式。校規把在教堂門上張貼這類文告的工作交給校務人員。當時在教堂門上看見論綱，是大學生活的一部分。"
+    },
+    "impact": {
+      "ko": "루터의 동료 게오르크 뢰러도 게시를 언급한 메모를 남겼지만 그가 비텐베르크에 온 해는 1522년이었다. 대주교에게 보낸 글은 당시의 행적을 알려 주고, 뒤늦은 메모는 사람들이 그 일을 어떻게 전했는지 보여 준다.",
+      "en": "Luther’s associate Georg Rörer left a note about a posting, but he arrived in Wittenberg in 1522. The letter to the archbishop documents an action taken in 1517. The later note tells us how a story about that day circulated.",
+      "zh-TW": "路德的同事格奧爾格・勒勒留下提及張貼論綱的筆記，但他到1522年才來到威登堡。給總主教的信記錄了當年的行動，後來的筆記則讓我們看見人們如何傳述那一天。"
+    }
+  },
+  {
+    "country": "de",
+    "id": "worms",
+    "related": [
+      "de-theses",
+      "de-speyer"
+    ],
+    "refs": [
+      2,
+      3
+    ],
+    "map": "Worms, Germany",
+    "people": {
+      "ko": "마르틴 루터 · 카를 5세",
+      "en": "Martin Luther · Charles V",
+      "zh-TW": "馬丁路德・查理五世"
+    },
+    "lead": {
+      "ko": "교황에게 이미 파문된 루터가 다시 황제 앞에서 자신의 책에 답해야 했던 이유는 무엇일까?",
+      "en": "Why did Luther have to answer for his books before the emperor after the pope had already excommunicated him?",
+      "zh-TW": "教宗已將路德逐出教會，他為何還要在皇帝面前為自己的著作答辯？"
+    },
+    "context": {
+      "ko": "파문은 교회 안에서 루터의 지위를 바꿨다. 제국의회에서 문제가 된 것은 그의 저술이 황제가 다스리는 영역에서 계속 유통될 수 있느냐였다. 인쇄소를 통해 논쟁이 여러 도시로 퍼지면서 책을 읽고 옮기는 사람도 결정의 영향을 받게 됐다.",
+      "en": "Excommunication changed Luther’s standing in the church. The imperial question reached the circulation of his books. Printing had carried the dispute from one city to another, giving readers and distributors a stake in the decision at Worms.",
+      "zh-TW": "絕罰改變了路德在教會內的身分。帝國議會面對的問題還包括他的作品能否在帝國境內流通。印刷讓爭論跨越城市，讀者和傳播書籍的人也受決定影響。"
+    },
+    "impact": {
+      "ko": "보름스 칙령의 효력은 이후에도 논쟁거리였다. 8년 뒤 슈파이어에서 여러 제후가 칙령 집행을 둘러싼 결정에 항의했다. 루터 한 사람의 답변에서 출발한 논쟁이 지역을 다스리는 이들의 권한 문제로 번진 셈이다.",
+      "en": "The edict remained contested. Eight years later princes at Speyer protested a decision about enforcing it. The dispute over one author’s answer had become a dispute over the authority of territorial rulers.",
+      "zh-TW": "敕令的執行持續引發爭議。八年後，幾位諸侯在施派爾抗議有關執行敕令的決議。圍繞一位作者答辯的爭論，延伸成地方統治者的權限問題。"
+    }
+  },
+  {
+    "country": "de",
+    "id": "luther-bible",
+    "related": [
+      "jp-bible-translation",
+      "de-worms"
+    ],
+    "refs": [
+      4,
+      5
+    ],
+    "map": "Wartburg, Eisenach, Germany",
+    "people": {
+      "ko": "마르틴 루터 · 한스 루프트",
+      "en": "Martin Luther · Hans Lufft",
+      "zh-TW": "馬丁路德・漢斯・盧夫特"
+    },
+    "lead": {
+      "ko": "루터 이전에도 독일어 성경은 인쇄됐다. 그렇다면 1522년의 번역은 왜 널리 읽혔을까?",
+      "en": "German Bibles were in print before Luther. What helped his 1522 translation find so many readers?",
+      "zh-TW": "在路德之前已有德文聖經印行。為何他在1522年出版的譯本如此廣受閱讀？"
+    },
+    "context": {
+      "ko": "지역마다 쓰는 말이 달랐던 독일 땅에서 루터는 여러 지역에 통하던 작센의 관청 문어를 바탕으로 삼았다. 문장 표현을 고를 때는 집과 거리, 시장에서 사람들이 실제로 쓰는 말을 들으라고 했다.",
+      "en": "Across a landscape of dialects, Luther drew on the written language of the Saxon chancery, understood in many regions. For the turns of phrase that made a sentence sound natural, he urged translators to listen to the language of homes, streets and markets.",
+      "zh-TW": "德語區方言眾多，路德採用各地都較能理解的薩克森官署書面語為基礎。斟酌語句時，他主張譯者留心家庭、街道和市集裡人們真正使用的話語。"
+    },
+    "impact": {
+      "ko": "‘11주’라는 기간은 신약을 옮긴 작업에 해당한다. 동료들과 편지를 주고받으며 만든 이 번역은 계속 수정됐고, 구약까지 포함한 전권이 나오기까지는 신약 초판 뒤로도 12년이 더 걸렸다.",
+      "en": "The often cited eleven weeks refer to work on the New Testament. Luther corresponded with colleagues as he translated and kept revising. A complete volume including the Old Testament appeared twelve years after the first New Testament edition.",
+      "zh-TW": "常聽到的「十一週」指的是翻譯新約所花的時間。路德翻譯時與同事通信討論，之後也不斷修訂。從新約初版到包含舊約的全本問世，還隔了十二年。"
+    }
+  },
+  {
+    "country": "de",
+    "id": "speyer",
+    "related": [
+      "de-worms",
+      "de-barmen"
+    ],
+    "refs": [
+      2,
+      6
+    ],
+    "map": "Augsburg, Germany",
+    "people": {
+      "ko": "필리프 멜란히톤 · 카를 5세",
+      "en": "Philipp Melanchthon · Charles V",
+      "zh-TW": "菲利普・墨蘭頓・查理五世"
+    },
+    "lead": {
+      "ko": "슈파이어에서 제후들이 반대한 것은 무엇이며, 이듬해 아우크스부르크에서는 무엇을 믿는다고 밝혔을까?",
+      "en": "What did the princes oppose at Speyer, and what did they profess a year later at Augsburg?",
+      "zh-TW": "諸侯在施派爾反對什麼？隔年又在奧格斯堡表明了怎樣的信仰？"
+    },
+    "context": {
+      "ko": "1521년 보름스 칙령은 루터의 책이 퍼지는 일을 막으려 했다. 그러나 그를 지지하는 지역들이 생기면서 칙령을 어떻게 시행할지가 쟁점이 됐다. 1529년 항의는 이 문제를 다룬 정치적 문서였다.",
+      "en": "The Edict of Worms had sought to halt the circulation of Luther’s books in 1521. Enforcement became contentious as territories supported reform. The 1529 protest addressed that practical problem of government.",
+      "zh-TW": "1521年的沃爾姆斯敕令試圖阻止路德的書籍流傳。隨著一些地區支持改革，如何執行敕令成為難題。1529年的抗議針對的正是這個治理問題。"
+    },
+    "impact": {
+      "ko": "아우크스부르크에서는 항의에 참여한 이들이 무엇을 가르치는지 조항별로 밝히는 일이 중요해졌다. 멜란히톤이 정리한 고백문은 제국의회가 끝난 뒤에도 루터교회가 자신들의 신앙을 설명하는 기준으로 남았다.",
+      "en": "At Augsburg the reformers had to explain what their churches taught, article by article. Long after the imperial assembly dispersed, Lutheran churches continued to use Melanchthon’s text as a statement of their faith.",
+      "zh-TW": "到了奧格斯堡，改革者需要逐條說明教會的教導。帝國議會閉幕後，墨蘭頓整理的文本仍是信義宗教會闡明信仰的依據。"
+    }
+  },
+  {
+    "country": "de",
+    "id": "herrnhut",
+    "related": [
+      "kr-overseas-mission",
+      "de-leipzig"
+    ],
+    "refs": [
+      11,
+      32
+    ],
+    "map": "Herrnhut, Saxony, Germany",
+    "people": {
+      "ko": "친첸도르프 백작 · 모라비아 피난민",
+      "en": "Count Zinzendorf · Moravian refugees",
+      "zh-TW": "辛生鐸夫伯爵・摩拉維亞難民"
+    },
+    "lead": {
+      "ko": "피난민이 세운 작센의 마을과 덴마크·북아일랜드·미국의 정착지가 하나의 세계유산으로 묶인 까닭은 무엇일까?",
+      "en": "Why does a Saxon village built by refugees share a World Heritage listing with settlements in Denmark, Northern Ireland and the United States?",
+      "zh-TW": "薩克森一座由難民建立的村落，為何會與丹麥、北愛爾蘭和美國的聚落同列一項世界遺產？"
+    },
+    "context": {
+      "ko": "모라비아에서 온 피난민들은 1722년 친첸도르프가 내준 땅에 첫 건물을 세웠다. 오늘 마을 중심에서 볼 수 있는 예배당은 그보다 한 세대 뒤인 1756~1757년에 지어졌다. 마을이 시작된 해와 지금 남은 건물의 연대에는 차이가 있다.",
+      "en": "The refugees put up their first building in 1722 on land offered by Zinzendorf. The meeting hall at the heart of the town today dates from 1756–57. The surviving architecture records a later stage in the growth of the settlement.",
+      "zh-TW": "難民於1722年在辛生鐸夫提供的土地上蓋起第一棟建築。今天位於聚落中心的禮拜堂建於1756至1757年，反映的是村落發展的下一個階段。"
+    },
+    "impact": {
+      "ko": "유네스코는 헤른후트와 크리스티안스펠, 그레이스힐, 베들레헴에서 공동체의 이상을 도시 공간에 옮긴 공통된 계획 원칙에 주목했다. 건물 하나를 넘어 마을 전체의 배치에서 교회의 역사를 읽는 사례다.",
+      "en": "UNESCO drew attention to the planning principles shared by Herrnhut, Christiansfeld, Gracehill and Bethlehem. The layout of each settlement expressed ideals of community life. The street plan itself is a source for church history.",
+      "zh-TW": "聯合國教科文組織指出，赫恩胡特、克里斯蒂安斯費爾德、格雷斯希爾和伯利恆的聚落規劃有共同原則。居民把共同生活的理想落實在空間裡，整座村莊的布局也成了教會史的史料。"
+    }
+  },
+  {
+    "country": "de",
+    "id": "barmen",
+    "related": [
+      "jp-war-responsibility",
+      "de-leipzig"
+    ],
+    "refs": [
+      15,
+      16,
+      33
+    ],
+    "map": "Gemarker Kirche, Wuppertal, Germany",
+    "people": {
+      "ko": "카를 바르트 · 마르틴 니묄러",
+      "en": "Karl Barth · Martin Niemöller",
+      "zh-TW": "卡爾・巴特・馬丁・尼莫拉"
+    },
+    "lead": {
+      "ko": "1934년 바르멘에 모인 대표들은 국가가 교회에 어디까지 명령할 수 있는지 물었다.",
+      "en": "In Barmen in 1934, church delegates asked how far the state’s authority over the church could extend.",
+      "zh-TW": "1934年聚集在巴門的代表面對一個問題，國家對教會的權力界線在哪裡？"
+    },
+    "context": {
+      "ko": "나치의 집권과 함께 독일 개신교 내부에서도 국가의 정치 노선을 교회에 적용하려는 세력이 힘을 얻었다. 서로 다른 신앙고백을 가진 교회들이 공동 문서를 작성하려면 먼저 교회의 가르침을 판단하는 기준에 합의해야 했다.",
+      "en": "As the Nazis took power, a movement within German Protestantism sought to bring church life into line with state policy. Delegates from distinct confessional traditions needed common ground on what could govern the church’s teaching.",
+      "zh-TW": "納粹上台後，德國新教內部也有勢力試圖讓教會配合國家政策。不同信仰傳統的代表要合寫一份文件，必須先就判斷教會教導的依據達成共識。"
+    },
+    "impact": {
+      "ko": "선언의 다섯째 조항은 국가가 정의와 평화를 돌볼 책임을 인정하면서도 삶 전체를 지배하는 권력이 되는 것을 거부했다. 고백교회 안에서 정치적 저항에 나선 인물도 있었지만, 구성원 모두가 같은 정치적 입장을 취한 것은 아니었다.",
+      "en": "The fifth thesis assigned the state a responsibility for justice and peace while rejecting any claim to govern the whole of life. Some members of the Confessing Church joined political resistance. The movement as a whole held no single political position.",
+      "zh-TW": "第五條承認國家維護公義與和平的責任，同時拒絕國家支配全部生活的主張。認信教會中有人投身政治抵抗，但成員並沒有一致的政治立場。"
+    }
+  },
+  {
+    "country": "de",
+    "id": "leipzig",
+    "related": [
+      "de-barmen",
+      "kr-march-first"
+    ],
+    "refs": [
+      29,
+      30
+    ],
+    "people": {
+      "ko": "니콜라이 교회 공동체 · 라이프치히 시민",
+      "en": "St Nicholas congregation · Leipzig residents",
+      "zh-TW": "聖尼古拉教堂會眾・萊比錫市民"
+    },
+    "lead": {
+      "ko": "월요일 오후 5시, 라이프치히의 교회 안에서 시작한 모임은 어떻게 거리의 행진으로 이어졌을까?",
+      "en": "How did a weekly gathering at five on Monday afternoons lead from a Leipzig church into the streets?",
+      "zh-TW": "星期一下午五點，萊比錫教堂裡的聚會如何走上街頭？"
+    },
+    "context": {
+      "ko": "동독에서 평화와 환경, 인권을 고민하던 사람들이 정기적으로 만난 곳 가운데 하나가 니콜라이 교회였다. 매주 같은 시간에 열린 기도회가 끝나면 사람들이 교회 앞 광장에서 서로의 요구를 듣고 함께 행동할 수 있었다.",
+      "en": "St Nicholas was a regular meeting place for people working on peace, environmental issues and human rights in East Germany. A weekly gathering at a known hour meant people could stay on the square after prayers and hear one another’s demands.",
+      "zh-TW": "聖尼古拉教堂是東德關心和平、環境與人權的人定期聚會的場所之一。每週固定時間的祈禱會結束後，人們可以留在教堂前的廣場，聆聽彼此的訴求。"
+    },
+    "impact": {
+      "ko": "독일 역사재단(Haus der Geschichte)의 기록에 따르면 10월 2일 시위 참가자는 약 2만 명이었다. 일주일 뒤에는 그 수가 세 배를 넘었다. 지도에서 가리키는 곳은 사람들이 모이던 교회이며, 7만 명은 거리로 나온 시위대의 규모다.",
+      "en": "The Haus der Geschichte records about 20,000 demonstrators on 2 October. A week later that number had more than tripled. The map marks the meeting place. The figure of 70,000 counts demonstrators in the streets across Leipzig.",
+      "zh-TW": "德國歷史之家基金會記載，10月2日約有兩萬人參與示威。一週後人數已超過三倍。地圖標出的是聚會的教堂，七萬人則是走上萊比錫街頭的示威人數。"
+    }
+  }
+]

@@ -1,4 +1,5 @@
 import assert from "node:assert/strict";
+import { readFileSync } from "node:fs";
 import { Response } from "miniflare";
 import { fixtureWorker } from "./fixture-worker.mjs";
 
@@ -13,6 +14,38 @@ async function get(url) {
 
 try {
   const xml = (await get(origin + "/sitemap.xml")).body;
+  const stories = JSON.parse(readFileSync(new URL("../content/church-history/stories.json", import.meta.url)));
+  const countries = JSON.parse(readFileSync(new URL("../content/church-history/countries.json", import.meta.url)));
+  const world = new Map();
+  for (const lang of ["ko", "en", "zh-TW"]) {
+    world.set(lang, (await get(origin + "/church/history?lang=" + lang)).body);
+  }
+  for (const story of stories) {
+    const slug = story.country + "-" + story.id;
+    const country = countries.find(item => item.iso === story.country).slug;
+    for (const lang of ["ko", "en", "zh-TW"]) {
+      const path = "/church/history/" + slug + "?lang=" + lang;
+      const url = origin + path;
+      assert.ok(xml.includes("<loc>" + url + "</loc>"), url);
+      assert.ok(world.get(lang).includes('href="' + path + '"'), path);
+      const first = await get(url);
+      const second = await get(url);
+      assert.equal(first.headers.get("x-lukemap-cache"), "MISS", path);
+      assert.equal(second.headers.get("x-lukemap-cache"), "HIT", path);
+      assert.ok(first.body === second.body && !second.headers.has("set-cookie"), path);
+      assert.match(second.headers.get("cache-control"), /private, no-store/);
+      const { body } = second;
+      assert.ok(body.includes('<html lang="' + lang + '"') && body.includes('<link rel="canonical" href="' + url + '"'), path);
+      assert.ok(body.includes('<meta name="robots" content="index, follow"') && body.includes('id="church-source-'), path);
+      assert.ok(body.includes('href="/church/' + country + '?lang=' + lang + '#event-' + slug + '"'), path);
+      for (const other of story.related) assert.ok(body.includes('href="/church/history/' + other + '?lang=' + lang + '"'), path);
+      const blocks = [...body.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)].map(m => JSON.parse(m[1]));
+      const article = blocks.find(block => block["@type"] === "Article");
+      assert.ok(article?.url === url && article.inLanguage === lang && article.description === story.lead[lang] && article.citation.length, path);
+      assert.ok(blocks.some(block => block["@type"] === "BreadcrumbList"), path);
+    }
+  }
+  console.log("Offline feature pages verified:", stories.length * 3);
   const urls = [...xml.matchAll(/<loc>([^<]+)<\/loc>/g)]
     .map(match => new URL(match[1]))
     .filter(url => /^\/church\/[a-z0-9-]+$/.test(url.pathname) && url.pathname !== "/church/history");
@@ -44,6 +77,10 @@ try {
     assert.equal(ids.length, (second.body.match(/class="church-timeline__year"/g) ?? []).length);
     if (anchors.has(url.pathname)) assert.deepEqual(ids, anchors.get(url.pathname), url.href);
     anchors.set(url.pathname, ids);
+    for (const story of stories) {
+      const slug = story.country + "-" + story.id;
+      if (ids.includes("event-" + slug)) assert.ok(second.body.includes('href="/church/history/' + slug + '?lang=' + lang + '"'), slug);
+    }
     for (const id of ids) assert.ok(second.body.includes('href="#' + id + '"'), id);
   }
   for (const [path, langs] of groups) assert.equal(langs.size, 3, path);

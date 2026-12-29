@@ -146,7 +146,8 @@
       "sources": [
         7,
         3,
-        8
+        8,
+        28
       ],
       "image": {
         "file": "File:Niijima Jo.jpg",
@@ -647,6 +648,13 @@
       "title": "海岸教会（140000030900）",
       "publisher": "日本歴史地名大系 · Geoshape",
       "url": "https://geoshape.ex.nii.ac.jp/nrct-poi/resource/14/140000030900.html",
+      "accessed": "2026-12-29"
+    },
+    {
+      "id": 28,
+      "title": "Chronology · 1875–1876",
+      "publisher": "Doshisha University",
+      "url": "https://www.doshisha.ac.jp/en/information/chronology/index.html",
       "accessed": "2026-12-29"
     }
   ]

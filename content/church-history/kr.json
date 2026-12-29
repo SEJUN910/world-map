@@ -54,7 +54,9 @@
         "zh-TW": "蘇格蘭宣教士羅約翰與麥金泰爾（John McIntyre）在滿洲奉天（今瀋陽）與李應贊等韓國人一同翻譯聖經。1882年起以路加福音為首陸續出版單卷，1887年出版完整的新約《예수셩교젼셔》。"
       },
       "sources": [
-        1
+        1,
+        31,
+        32
       ]
     },
     {
@@ -181,7 +183,9 @@
         "zh-TW": "簽署獨立宣言的33位民族代表全是宗教領袖，其中16位是基督教（新教）領袖，另有天道教15位、佛教2位。"
       },
       "sources": [
-        8
+        8,
+        33,
+        34
       ]
     },
     {
@@ -838,6 +842,34 @@
       "title": "Yoido Full Gospel Church · Seoul",
       "publisher": "OpenStreetMap contributors",
       "url": "https://www.openstreetmap.org/way/682325405",
+      "accessed": "2026-12-29"
+    },
+    {
+      "id": 31,
+      "title": "서상륜",
+      "publisher": "한국민족문화대백과사전",
+      "url": "https://encykorea.aks.ac.kr/Article/E0027845",
+      "accessed": "2026-12-29"
+    },
+    {
+      "id": 32,
+      "title": "개신교",
+      "publisher": "한국민족문화대백과사전",
+      "url": "https://encykorea.aks.ac.kr/Article/E0008157",
+      "accessed": "2026-12-29"
+    },
+    {
+      "id": 33,
+      "title": "3·1운동",
+      "publisher": "한국민족문화대백과사전",
+      "url": "https://encykorea.aks.ac.kr/Article/E0026772",
+      "accessed": "2026-12-29"
+    },
+    {
+      "id": 34,
+      "title": "3·1독립선언서",
+      "publisher": "한국민족문화대백과사전",
+      "url": "https://encykorea.aks.ac.kr/Article/E0026764",
       "accessed": "2026-12-29"
     }
   ]

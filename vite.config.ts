@@ -2,7 +2,7 @@ import { defineConfig, loadEnv } from "vite";
 import { fileURLToPath } from "node:url";
 import vinext from "vinext";
 import { cloudflare } from "@cloudflare/vite-plugin";
-import { churchCountryPath, historyIsos } from "./src/lib/church-history";
+import { churchCountryPath, historyIsos, historyStories } from "./src/lib/church-history";
 
 export default defineConfig(({ mode }) => {
   const phase = mode.startsWith("cf-") ? mode.slice(3) : "preview";
@@ -34,7 +34,7 @@ export default defineConfig(({ mode }) => {
     define: {
       __PAGE_CACHE_BUILD__: JSON.stringify(Date.now().toString(36)),
       // Keep the history corpus out of the Worker entrypoint's cold-start path.
-      __HISTORY_PATHS__: JSON.stringify(historyIsos().map(churchCountryPath)),
+      __HISTORY_PATHS__: JSON.stringify([...historyIsos().map(churchCountryPath), ...historyStories().map(story => story.path)]),
       "process.env.NEXT_PUBLIC_CF_WORKER": JSON.stringify("1"),
       "process.env.LUKEMAP_STAGE": JSON.stringify(productionWorker ? "production" : "preview"),
     },
