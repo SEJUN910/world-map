@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { JourneyLinks } from "@/components/journey-links";
+import { findMaps } from "@/lib/journey-index";
 import Link from "next/link";
 import { ShopGuideLink } from "@/components/shop-guide-link";
 import { BrandSwitch } from "@/components/brand-switch";
@@ -56,6 +57,7 @@ export default async function WorldHistoryPage({ searchParams }: Props) {
 
   const { events: all, centuries, countries, byIso } = worldTimeline(locale);
   const needle = words.toLocaleLowerCase(locale);
+  const mapMatches = needle && !tag && !continent && !century && asked === 1 ? findMaps(needle) : [];
   const people = !tag && !continent && !century && asked === 1 ? historyPeople.filter(person =>
     !needle || Object.values(person.name).some(name => name.toLocaleLowerCase(locale).includes(needle))) : [];
   const personEvents = new Set(needle ? people.flatMap(person => person.events) : []);
@@ -99,6 +101,7 @@ export default async function WorldHistoryPage({ searchParams }: Props) {
     </section>
 
     {features.length > 0 && <JourneyLinks locale={locale} />}
+    {mapMatches.length > 0 && <JourneyLinks locale={locale} maps={mapMatches} />}
     {features.length > 0 && <details className="story-index">
       <summary>{t("주요 사건 {n}선", { n: features.length })}</summary>
       <div>{features.map(event => <a key={event.anchor} href={localizedPath(event.storyPath!, locale)}>
@@ -126,8 +129,8 @@ export default async function WorldHistoryPage({ searchParams }: Props) {
       <FilterRow label={t("대륙")} items={[[t("전체"), link({ continent: undefined }), !continent], ...CONTINENTS.map((name) => [t(CONTINENT_LABELS[name]), link({ continent: name }), continent === name] as const)]} />
     </div>
 
-    <p className="church-world__count" role="status">{t("{count}건", { count: matches.length.toLocaleString(locale) })}</p>
-    {matches.length === 0 ? <p className="church-world__empty">{t("조건에 맞는 기록이 없어요.")}</p> : <TimelineRows rows={rows} />}
+    <p className="church-world__count" role="status">{t("연표")} · {t("{count}건", { count: matches.length.toLocaleString(locale) })}</p>
+    {matches.length ? <TimelineRows rows={rows} /> : !mapMatches.length && !people.length && <p className="church-world__empty">{t("조건에 맞는 기록이 없어요.")}</p>}
     {pages > 1 && <nav className="church-world__pages" aria-label={t("페이지")}>
       {page > 1 && <Link className="list-view__chip" href={link({ page: page - 1 })}>← {t("이전")}</Link>}
       <span>{page} / {pages}</span>

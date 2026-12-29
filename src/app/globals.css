@@ -3298,6 +3298,19 @@ body:has(.site-header) .site-tools { top: auto; bottom: 16px; }
 .calendar-countries a { font-size: 14px; padding: 5px 12px; text-decoration: none; background: #f0f5f6; border-radius: 22px; }
 .calendar-countries a:hover { background: #dbece8; }
 .calendar-countries a[aria-current] { background: #185e59; color: white; }
+.journey-map { scroll-margin-top: 64px; }
+.church-history .journey-context, .journey-compare { display: grid; gap: 5px; margin: 18px 0; border-left: 3px solid #25776a; background: #eff7f4; padding: 14px 18px; color: #215a54; text-decoration: none; line-height: 1.65; font-size: 15px; }
+.journey-context > div, .paul-chapters { display: flex; flex-wrap: wrap; gap: 8px 18px; }
+.journey-context span { color: #334e5c; }
+.journey-context a, a.journey-context:hover strong, .journey-compare:hover, .paul-routes a, .paul-return a, .paul-chapters a { color: #13695f; text-decoration: underline; text-underline-offset: 3px; }
+.paul-routes { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit,minmax(min(255px,100%),1fr)); margin: 24px 0 38px; }
+.paul-routes section { padding: 18px; background: #f2f7f6; border-radius: 12px; }
+.paul-routes h2 { margin: 6px 0 12px; }
+.paul-routes ol { margin: 12px 0 0; padding-left: 24px; border-top: 1px solid #ccdeda; padding-top: 10px; line-height: 2; }
+.paul-routes li::marker { color: #586f7c; font-size: 13px; }
+.paul-return > div { border-top: 1px solid #dde5e8; padding: 14px 0; }
+.paul-return h3 { font-size: 17px; margin: 8px 0; color: #173851; }
+.paul-return p, .paul-routes p { font-size: 15px; margin: 8px 0; line-height: 1.75; }
 .journey-links, .trip-picks { margin: 26px 0; text-align: left; }
 .journey-links h2, .trip-picks h2 { font-size: 19px; color: #173851; margin: 0 0 12px; }
 .journey-links > div, .trip-picks > div { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(220px,100%),1fr)); gap: 9px; }

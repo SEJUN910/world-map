@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
+import { RelatedMaps } from "@/components/journey-links";
 import { BrandSwitch } from "@/components/brand-switch";
 import { HistoryPhoto } from "@/components/church-history-view";
 import { HistoryAd } from "@/components/history-ad";
@@ -90,6 +91,7 @@ export default async function HistoryStoryPage({ params }: Props) {
           <section><h2>{t("사건의 배경")}</h2><p>{story.context}</p></section>
           <section><h2>{t("사건의 전개")}</h2><p>{event.text}</p></section>
           <section><h2>{t("이후의 변화")}</h2><p>{story.impact}</p></section>
+          <RelatedMaps events={[slug]} locale={locale} />
           <a className="story-return" href={timeline}>← {t("국가별 연표로 돌아가기")}</a>
         </div>
       </div>

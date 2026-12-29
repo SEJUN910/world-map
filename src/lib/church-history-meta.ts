@@ -26,6 +26,7 @@ export type HistoryEvent = { anchor: string; people?: { path: string; name: stri
 export type HistoryIssue = { asOf: string; tags: HistoryTag[]; title: string; text: string; sources: number[] };
 /** One country's history in one language. */
 export type ChurchHistory = {
+  journey?: { path: string; hash: string; place: string; name: string; text: string };
   country: string; locale: Locale; status: "draft" | "published"; updated: string; firstYear: number | null;
   title: string; summary: string; overview: string[]; events: HistoryEvent[]; issues: HistoryIssue[]; sources: HistorySource[];
 };

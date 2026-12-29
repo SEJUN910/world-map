@@ -4,6 +4,7 @@ import { BrandSwitch } from "@/components/brand-switch";
 import { StructuredData } from "@/components/structured-data";
 import { JourneyLinks } from "@/components/journey-links";
 import { JourneyMap } from "@/components/journey-map";
+import { paulGuide, stopHash } from "@/lib/journey-index";
 import { historyPeople } from "@/lib/church-history";
 import { CHURCH_HOME, churchBrand } from "@/lib/churches";
 import { getLocale, getTranslations } from "@/lib/i18n/server";
@@ -21,7 +22,8 @@ async function read({ params }: Props) {
 
 export async function generateMetadata(props: Props) {
   const { journey, locale, path, title } = await read(props);
-  return pageMetadata({ title: title + " | " + churchBrand(locale), description: journey.intro[locale], locale, path, brand: churchBrand(locale) });
+  const label = journey.slug.startsWith("paul-") ? { ko: " 지도", en: " map", "zh-TW": "地圖" }[locale] : "";
+  return pageMetadata({ title: title + label + " | " + churchBrand(locale), description: journey.intro[locale], locale, path, brand: churchBrand(locale) });
 }
 
 export default async function JourneyPage(props: Props) {
@@ -43,6 +45,9 @@ export default async function JourneyPage(props: Props) {
     </nav>
     <article className="church-history" lang={locale}>
       <header className="story-intro"><h1>{title}</h1><p>{journey.intro[locale]}</p></header>
+      {journey.slug.startsWith("paul-") && <a className="journey-compare" href={localizedPath(paulGuide.path, locale)}>
+        {paulGuide.name[locale]} →
+      </a>}
       <JourneyMap key={journey.slug} points={points} locale={locale} connect={bible} />
       <p className="journey-note">{tr("현대 지도에 대략적인 위치를 표시했습니다.", "Locations are approximate on a modern map.", "現代地圖上的位置僅供參考。")}
         {bible && <> {tr("점선은 본문 순서이며 실제 이동 경로와 다를 수 있습니다.", "Dashed lines show narrative order. Actual paths may differ.", "虛線顯示經文順序，實際路線可能不同。")} <a href="https://www.openbible.info/geo/">OpenBible Geocoding</a></>}
@@ -53,7 +58,8 @@ export default async function JourneyPage(props: Props) {
         return <li key={i} id={"church-source-" + i}>
           <span className="church-timeline__year">{point.ref}</span>
           <h2>{point.name}</h2><p>{point.text}</p>
-          <div><a href={url}>{bible ? tr("성경 본문 (영문)", "Read in USCCB", "經文（英文）") : t("사건 해설 읽기")}</a>
+          <div><a href={stopHash(i)}>{t("지도에서 보기")}</a>
+            <a href={url}>{bible ? tr("성경 본문 (영문)", "Read in USCCB", "經文（英文）") : t("사건 해설 읽기")}</a>
             <a href={"https://www.openstreetmap.org/?mlat=" + point.lat + "&mlon=" + point.lng + "#map=12/" + point.lat + "/" + point.lng}>OpenStreetMap</a>
           </div>
           {!bible && <div>{tr("관련 인물", "Related people", "相關人物")}

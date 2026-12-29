@@ -5,6 +5,7 @@ import COUNTRY_LIST from "../../content/church-history/countries.json";
 import STORIES from "../../content/church-history/stories.json";
 import PEOPLE from "../../content/church-history/people.json";
 import { HISTORY_FILES } from "./church-history-files";
+import { countryMap } from "./journey-index";
 import { CHURCH_COUNTRIES, type ChurchCountry } from "./churches";
 import type { Locale } from "./i18n";
 import { isContinent, isHistoryTag, type ChurchHistory, type Continent, type HistoryEvent } from "./church-history-meta";
@@ -63,6 +64,7 @@ function localize(file: RawFile, locale: Locale): ChurchHistory {
   };
   return {
     country: file.country, locale, status: file.status === "published" ? "published" : "draft", updated: file.updated, firstYear: file.firstYear ?? null,
+    journey: file.status === "published" ? countryMap(file.country, locale) : undefined,
     title: pick(file.title, locale), summary: pick(file.summary, locale), overview: pick(file.overview, locale),
     events: file.events.map((event) => ({
       ...anchor(event),

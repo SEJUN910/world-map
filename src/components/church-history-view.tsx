@@ -23,10 +23,14 @@ export function ChurchHistoryView({ history, worldLink, mapPath, headingLevel = 
   const cite = (ids: number[]) => ids.filter((id) => known.has(id)).map((id) => <a key={id} className="church-history__cite" href={`#church-source-${id}`} aria-label={t("출처 {n}", { n: id })}>[{id}]</a>);
   const used = HISTORY_TAGS.filter((name) => history.events.some((event) => event.tags.includes(name)));
   const events = tag ? history.events.filter((event) => event.tags.includes(tag)) : history.events;
+  const map = history.journey;
   return <article className="church-history" lang={history.locale}>
     {history.status !== "published" && <p className="church-history__draft" role="note">{t("검수 전 초안이에요. 운영자가 확인한 뒤 공개돼요.")}</p>}
     {headingLevel === 1 ? <h1 className="church-history__title">{history.title}</h1> : <h2>{history.title}</h2>}
     {history.overview.map((paragraph, index) => <p key={index}>{paragraph}</p>)}
+    {map && <a className="journey-context" href={map.path + "?lang=" + history.locale + map.hash}>
+      <strong>{map.place} · {map.name} →</strong><span>{map.text}</span>
+    </a>}
 
     <details className="church-toc" id="history-contents">
       <summary>{t("연표 목차")} <span>{history.events.length}</span></summary>

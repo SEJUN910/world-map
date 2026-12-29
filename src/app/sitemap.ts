@@ -8,6 +8,7 @@ import { regionPath, sitemapEntry, sitemapTopics, topicFilters, TOPIC_MIN_EVENTS
 import type { CountryCode } from "@/lib/countries";
 import { CHURCH_HOME } from "@/lib/churches";
 import journeys from "../../content/church-history/journeys.json";
+import { paulGuide } from "@/lib/journey-index";
 import { churchCountryPath, historyUpdated, historyIsos, historyStories, historyPeople } from "@/lib/church-history";
 import { locales } from "@/lib/i18n";
 import { blogPosts } from "@/lib/blog-data";
@@ -30,6 +31,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   }
   addChurch(CHURCH_HOME);
   addChurch("/church/history");
+  addChurch(paulGuide.path, paulGuide.updated);
   for (const journey of journeys) addChurch("/church/journeys/" + journey.slug, journey.updated);
   for (const iso of historyIsos()) addChurch(churchCountryPath(iso), historyUpdated(iso));
   for (const story of historyStories()) addChurch(story.path, story.updated);

@@ -10,6 +10,25 @@ export function JourneyMap({ points, locale, connect }: { points: Point[]; local
   const container = useRef<HTMLDivElement>(null);
   const focus = useRef<(index: number) => void>(() => {});
   const [selected, select] = useState(-1);
+  function choose(index: number) {
+    const hash = index < 0 ? "" : "#map-" + (index + 1);
+    window.history.replaceState(window.history.state, "", location.pathname + location.search + hash);
+    if (selected === index) focus.current(index);
+    else select(index);
+  }
+  const chooseRef = useRef(choose);
+  useEffect(() => { chooseRef.current = choose; });
+  useEffect(() => {
+    function readStop() {
+      const index = Number(/^#map-([1-9]\d*)$/.exec(location.hash)?.[1]) - 1;
+      if (!(index >= 0 && index < points.length)) return;
+      select(index);
+      container.current?.parentElement?.scrollIntoView({ block: "start" });
+    }
+    readStop();
+    window.addEventListener("hashchange", readStop);
+    return () => window.removeEventListener("hashchange", readStop);
+  }, [points]);
   const [failed, setFailed] = useState(false);
   const tr = (ko: string, en: string, zh: string) => ({ ko, en, "zh-TW": zh })[locale];
   useEffect(() => {
@@ -51,7 +70,7 @@ export function JourneyMap({ points, locale, connect }: { points: Point[]; local
         button.textContent = String(i + 1);
         button.title = points[i].name;
         button.setAttribute("aria-label", (i + 1) + ". " + points[i].name);
-        button.onclick = () => select(i);
+        button.onclick = () => chooseRef.current(i);
         markers.push(new lib.Marker({ element: button }).setLngLat(pos).addTo(view));
       });
       focus.current = i => {
@@ -73,15 +92,16 @@ export function JourneyMap({ points, locale, connect }: { points: Point[]; local
   const point = points[selected];
   const label = tr("전체 지도", "Overview", "全圖");
   return <div className="journey-map">
+    {points.map((_, i) => <span key={i} id={"map-" + (i + 1)} className="journey-target" />)}
     <div ref={container} hidden={failed} className="journey-canvas" />
     {failed && <p>{tr("지도를 열지 못했어요. 아래에서 장소별 기록을 읽을 수 있어요.", "Map unavailable. Read the stops below.", "地圖無法載入，請閱讀下方各站內容。")}</p>}
     <div className="journey-controls">
-      <button disabled={selected <= 0} onClick={() => select(selected - 1)}>← {tr("이전", "Back", "上一站")}</button>
-      <select aria-label={tr("장소 선택", "Choose a stop", "選擇地點")} value={selected} onChange={e => select(Number(e.target.value))}>
+      <button disabled={selected <= 0} onClick={() => choose(selected - 1)}>← {tr("이전", "Back", "上一站")}</button>
+      <select aria-label={tr("장소 선택", "Choose a stop", "選擇地點")} value={selected} onChange={e => choose(Number(e.target.value))}>
         <option value="-1">{label}</option>
         {points.map((p, i) => <option key={i} value={i}>{i + 1}. {p.name}</option>)}
       </select>
-      <button onClick={() => select(selected === points.length - 1 ? -1 : selected + 1)}>
+      <button onClick={() => choose(selected === points.length - 1 ? -1 : selected + 1)}>
         {selected === points.length - 1 ? label : tr("다음", "Next", "下一站")} →</button>
     </div>
     <div aria-live="polite">{point && <p><b>{point.ref}</b> · {point.text}</p>}</div>

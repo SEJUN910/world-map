@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
+import { RelatedMaps } from "@/components/journey-links";
 import { BrandSwitch } from "@/components/brand-switch";
 import { StructuredData } from "@/components/structured-data";
 import { churchCountryPath, historyPerson } from "@/lib/church-history";
@@ -61,6 +62,7 @@ export default async function PersonPage({ params }: Props) {
         </aside>
         <div className="story-body">
           <section><h2>{t("생애와 활동")}</h2><p>{body}</p></section>
+          <RelatedMaps events={events.map(({ event }) => event.anchor.slice(6))} locale={locale} />
           <section>
             <h2>{t("시대 배경과 관련 사건")}</h2>
             {events.map(({ iso, country, event }) => <div key={event.anchor} className="life-event">

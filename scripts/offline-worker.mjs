@@ -177,6 +177,7 @@ try {
   const countries = JSON.parse(readFileSync(new URL("../content/church-history/countries.json", import.meta.url)));
   const stories = JSON.parse(readFileSync(new URL("../content/church-history/stories.json", import.meta.url)));
   const published = new Map([["/church", null], ["/church/history", null]]);
+  published.set("/church/journeys/paul", "2026-12-29");
   const journeys = JSON.parse(readFileSync(new URL("../content/church-history/journeys.json", import.meta.url)));
   for (const journey of journeys) published.set("/church/journeys/" + journey.slug, journey.updated);
   const people = JSON.parse(readFileSync(new URL("../content/church-history/people.json", import.meta.url)));
@@ -210,6 +211,18 @@ try {
   test("person search crosses languages and links to the Korean biography and events",
     personSearch.body.includes('href="/church/people/son-yang-won?lang=ko"') && personSearch.body.includes('#event-kr-korean-war'));
   const profile = await local("/church/people/martin-luther?lang=ko");
+  for (const [lang, term, expected] of [["ko", "바울 전도여행", 3], ["en", "Ephesus", 2], ["zh-TW", "以弗所", 2]]) {
+    const hit = await local("/church/history?lang=" + lang + "&q=" + encodeURIComponent(term));
+    test("journey search " + lang, (hit.body.match(/href="\/church\/journeys\/paul-\d\?lang=/g) ?? []).length === expected &&
+      hit.body.includes('href="/church/journeys/paul?lang=' + lang + '"') && !hit.body.includes('class="church-world__empty"'));
+    const url = "/church/journeys/paul?lang=" + lang;
+    const guide = await local(url);
+    const cached = await local(url);
+    test("comparison guide " + lang, guide.status === 200 && guide.body.includes('rel="canonical" href="' + origin + url + '"') &&
+      cached.headers.get("x-lukemap-cache") === "HIT" && [1, 2, 3].every(n =>
+        guide.body.includes('href="/church/journeys/paul-' + n + '?lang=' + lang + '#map-1"')) &&
+      guide.body.includes('id="church-source-21"'));
+  }
   test("no ad script or blank slot before activation", !profile.body.includes('class="adsbygoogle"') &&
     !profile.body.includes("pagead2.googlesyndication.com/pagead/js/adsbygoogle.js"));
   test("unpublished event detail returns 404 and bypasses the guest cache",

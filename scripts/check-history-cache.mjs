@@ -38,6 +38,7 @@ try {
         const href = source.includes("/") ? "https://bible.usccb.org/bible/" + source : "/church/history/" + source + "?lang=" + lang;
         assert.ok(body.includes('href="' + href + '"'), href);
       }
+      journey.stops.forEach((_, i) => assert.ok(body.includes('id="map-' + (i + 1) + '"'), path));
     }
   }
   console.log("Offline journeys verified:", journeys.length * world.size);
@@ -111,6 +112,8 @@ try {
     groups.set(url.pathname, langs.add(lang));
     const first = await get(url.href);
     const second = await get(url.href);
+    const route = { "/church/japan": "korea", "/church/korea": "korea", "/church/germany": "reformation" }[url.pathname];
+    if (route) assert.ok(second.body.includes('href="/church/journeys/' + route + '?lang=' + lang + '#map-'), url.href);
     assert.equal(first.headers.get("x-lukemap-cache"), "MISS", url.href);
     assert.equal(second.headers.get("x-lukemap-cache"), "HIT", url.href);
     assert.ok(first.body === second.body, url.href);
