@@ -1,9 +1,25 @@
 import test from "node:test";
+import { audit } from "./history-audit.mjs";
 import assert from "node:assert/strict";
 import { readdirSync, readFileSync } from "node:fs";
 import { CONTINENTS, TAGS, freeLicense, historyProblems, uncreditedImages } from "./church-history-lib.mjs";
 
 const text = (value) => ({ ko: value, en: value, "zh-TW": value });
+test("curated people and articles link to published, sourced events in three languages", () => {
+  const report = audit();
+  assert.deepEqual(report.failures, []);
+  assert.ok(report.profiles >= 20 && report.stories >= 20);
+  const profiles = JSON.parse(readFileSync(new URL("../content/church-history/people.json", import.meta.url)));
+  const person = profiles[0];
+  person.events = ["zz-fake"];
+  person.related = [person.slug];
+  person.source.url = "javascript:void(0)";
+  person.body.en = "";
+  const { failures } = audit(profiles);
+  for (const issue of ["event ", "related ", "citation or place ", person.slug + "/body/en"]) {
+    assert.ok(failures.some(f => f.startsWith(issue)), issue);
+  }
+});
 const file = (change = {}) => ({
   country: "us", status: "published", updated: "2026-12-08", firstYear: 1607,
   title: text("t"), summary: text("s"), overview: { ko: ["p"], en: ["p"], "zh-TW": ["p"] },

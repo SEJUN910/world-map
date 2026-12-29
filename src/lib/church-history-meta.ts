@@ -22,7 +22,7 @@ export function isContinent(value: unknown): value is Continent { return typeof 
 export type HistorySource = { id: number; title: string; publisher: string; url: string; accessed: string };
 export type HistoryImage = { src: string; page: string; author: string; license: string; licenseUrl: string | null; alt: string; width: number | null; height: number | null };
 export type HistoryPlace = { name: string; latitude: number; longitude: number };
-export type HistoryEvent = { anchor: string; storyPath: string | null; place: HistoryPlace | null; year: string; from: number; to: number | null; tags: HistoryTag[]; title: string; text: string; sources: number[]; image: HistoryImage | null };
+export type HistoryEvent = { anchor: string; people?: { path: string; name: string }[]; storyPath: string | null; place: HistoryPlace | null; year: string; from: number; to: number | null; tags: HistoryTag[]; title: string; text: string; sources: number[]; image: HistoryImage | null };
 export type HistoryIssue = { asOf: string; tags: HistoryTag[]; title: string; text: string; sources: number[] };
 /** One country's history in one language. */
 export type ChurchHistory = {

@@ -17,6 +17,7 @@ try {
   const stories = JSON.parse(readFileSync(new URL("../content/church-history/stories.json", import.meta.url)));
   const countries = JSON.parse(readFileSync(new URL("../content/church-history/countries.json", import.meta.url)));
   const world = new Map();
+  const people = JSON.parse(readFileSync(new URL("../content/church-history/people.json", import.meta.url)));
   for (const lang of ["ko", "en", "zh-TW"]) {
     world.set(lang, (await get(origin + "/church/history?lang=" + lang)).body);
   }
@@ -35,6 +36,9 @@ try {
       assert.ok(first.body === second.body && !second.headers.has("set-cookie"), path);
       assert.match(second.headers.get("cache-control"), /private, no-store/);
       const { body } = second;
+      for (const person of people.filter(p => p.events.includes(slug))) {
+        assert.ok(body.includes('href="/church/people/' + person.slug + '?lang=' + lang + '"'), slug);
+      }
       assert.ok(body.includes('<html lang="' + lang + '"') && body.includes('<link rel="canonical" href="' + url + '"'), path);
       assert.ok(body.includes('<meta name="robots" content="index, follow"') && body.includes('id="church-source-'), path);
       assert.ok(body.includes('href="/church/' + country + '?lang=' + lang + '#event-' + slug + '"'), path);
@@ -46,6 +50,32 @@ try {
     }
   }
   console.log("Offline feature pages verified:", stories.length * 3);
+  for (const person of people) {
+    for (const lang of world.keys()) {
+      const path = "/church/people/" + person.slug + "?lang=" + lang;
+      const url = origin + path;
+      assert.ok(xml.includes("<loc>" + url + "</loc>") && world.get(lang).includes('href="' + path + '"'), path);
+      const first = await get(url);
+      const { headers, body } = await get(url);
+      assert.equal(first.headers.get("x-lukemap-cache"), "MISS", path);
+      assert.equal(headers.get("x-lukemap-cache"), "HIT", path);
+      assert.ok(first.body === body && !headers.has("set-cookie"), path);
+      assert.match(headers.get("cache-control"), /private, no-store/);
+      assert.ok(body.includes('<html lang="' + lang + '"') && body.includes('<link rel="canonical" href="' + url + '"'), path);
+      assert.ok(body.includes('<meta name="robots" content="index, follow"') && body.includes('id="church-source-'), path);
+      const nodes = [...body.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)].map(m => JSON.parse(m[1]));
+      const page = nodes.find(node => node.mainEntity?.["@type"] === "Person");
+      assert.ok(page?.url === url && page.mainEntity.name === person.name[lang] && page.citation.includes(person.source.url), path);
+      assert.ok(body.includes("https://www.google.com/maps/search/"), path);
+      for (const key of person.events) {
+        const country = countries.find(c => c.iso === key.slice(0, 2)).slug;
+        assert.ok(body.includes('href="/church/' + country + '?lang=' + lang + '#event-' + key + '"'), path);
+        if (stories.some(s => s.country + "-" + s.id === key)) assert.ok(body.includes('href="/church/history/' + key + '?lang=' + lang + '"'), path);
+      }
+      for (const slug of person.related) assert.ok(body.includes('href="/church/people/' + slug + '?lang=' + lang + '"'), path);
+    }
+  }
+  console.log("Offline profiles verified:", people.length * world.size);
   const urls = [...xml.matchAll(/<loc>([^<]+)<\/loc>/g)]
     .map(match => new URL(match[1]))
     .filter(url => /^\/church\/[a-z0-9-]+$/.test(url.pathname) && url.pathname !== "/church/history");
@@ -77,6 +107,11 @@ try {
     assert.equal(ids.length, (second.body.match(/class="church-timeline__year"/g) ?? []).length);
     if (anchors.has(url.pathname)) assert.deepEqual(ids, anchors.get(url.pathname), url.href);
     anchors.set(url.pathname, ids);
+    for (const person of people) {
+      if (person.events.some(key => ids.includes("event-" + key))) {
+        assert.ok(second.body.includes('href="/church/people/' + person.slug + '?lang=' + lang + '"'), url.href);
+      }
+    }
     for (const story of stories) {
       const slug = story.country + "-" + story.id;
       if (ids.includes("event-" + slug)) assert.ok(second.body.includes('href="/church/history/' + slug + '?lang=' + lang + '"'), slug);

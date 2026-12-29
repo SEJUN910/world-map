@@ -1,0 +1,399 @@
+{
+  "ro": [
+    "wiki-only ro-1544",
+    "wiki-only ro-1568",
+    "wiki-only ro-1648",
+    "wiki-only ro-1856",
+    "wiki-only ro-1912",
+    "wiki-only ro-1921",
+    "wiki-only ro-1922",
+    "wiki-only ro-1940"
+  ],
+  "jm": [
+    "wiki-only jm-1655",
+    "wiki-only jm-1814",
+    "wiki-only jm-1831",
+    "wiki-only jm-1834",
+    "wiki-only jm-1835",
+    "wiki-only jm-1843",
+    "wiki-only jm-1865"
+  ],
+  "nr": [
+    "wiki-only nr-1889",
+    "wiki-only nr-1899",
+    "wiki-only nr-1907",
+    "wiki-only nr-1915",
+    "wiki-only nr-1943",
+    "latest issue 2021"
+  ],
+  "mx": [
+    "wiki-only mx-1827",
+    "wiki-only mx-1854",
+    "wiki-only mx-1864",
+    "wiki-only mx-1914-2",
+    "compare dates mx-1994",
+    "latest issue 2020"
+  ],
+  "tw": [
+    "wiki-only tw-1624",
+    "wiki-only tw-1895",
+    "wiki-only tw-1912",
+    "wiki-only tw-1949",
+    "wiki-only tw-1955",
+    "wiki-only tw-1987"
+  ],
+  "vu": [
+    "wiki-only vu-1848",
+    "wiki-only vu-1849",
+    "wiki-only vu-1858",
+    "wiki-only vu-1861",
+    "wiki-only vu-1941",
+    "wiki-only vu-1975"
+  ],
+  "il": [
+    "wiki-only il-1841",
+    "wiki-only il-1860",
+    "wiki-only il-1861",
+    "wiki-only il-1871",
+    "wiki-only il-1911",
+    "compare dates il-1956"
+  ],
+  "au": [
+    "wiki-only au-1788",
+    "compare dates au-1838",
+    "wiki-only au-1909",
+    "latest issue 2021"
+  ],
+  "bi": [
+    "wiki-only bi-1928",
+    "wiki-only bi-1935",
+    "wiki-only bi-1977",
+    "wiki-only bi-1992"
+  ],
+  "ir": [
+    "wiki-only ir-1811",
+    "wiki-only ir-1846",
+    "wiki-only ir-1869",
+    "wiki-only ir-1912"
+  ],
+  "pl": [
+    "wiki-only pl-1525",
+    "wiki-only pl-1550",
+    "wiki-only pl-1565",
+    "wiki-only pl-1658"
+  ],
+  "cz": [
+    "wiki-only cz-1457",
+    "wiki-only cz-1722",
+    "wiki-only cz-1861",
+    "compare dates cz-1918"
+  ],
+  "fr": [
+    "wiki-only fr-1562",
+    "wiki-only fr-1789",
+    "compare dates fr-1905",
+    "wiki-only fr-2013"
+  ],
+  "sn": [
+    "wiki-only sn-1913",
+    "compare dates sn-1972",
+    "compare dates sn-1974",
+    "wiki-only sn-2004"
+  ],
+  "kr": [
+    "wiki-only kr-sorae",
+    "wiki-only kr-allen",
+    "wiki-only kr-korean-war"
+  ],
+  "lt": [
+    "wiki-only lt-1540",
+    "wiki-only lt-1579",
+    "wiki-only lt-1841"
+  ],
+  "sk": [
+    "wiki-only sk-1636",
+    "wiki-only sk-1843",
+    "wiki-only sk-1936"
+  ],
+  "ss": [
+    "wiki-only ss-1949",
+    "wiki-only ss-1989",
+    "wiki-only ss-2017"
+  ],
+  "tg": [
+    "wiki-only tg-1847",
+    "wiki-only tg-1861",
+    "wiki-only tg-1890"
+  ],
+  "bg": [
+    "compare dates bg-1857",
+    "compare dates bg-1860",
+    "compare dates bg-1864",
+    "compare dates bg-1926"
+  ],
+  "kg": [
+    "wiki-only kg-1907",
+    "compare dates kg-1960",
+    "wiki-only kg-1998"
+  ],
+  "tz": [
+    "wiki-only tz-1864",
+    "compare dates tz-1864",
+    "compare dates tz-1939"
+  ],
+  "ws": [
+    "wiki-only ws-1980",
+    "latest issue 2021"
+  ],
+  "at": [
+    "compare dates at-1568",
+    "compare dates at-1576",
+    "compare dates at-1731"
+  ],
+  "bb": [
+    "compare dates bb-1969",
+    "latest issue 2021"
+  ],
+  "cf": [
+    "wiki-only cf-1923",
+    "wiki-only cf-1963"
+  ],
+  "eg": [
+    "wiki-only eg-1825",
+    "wiki-only eg-2013"
+  ],
+  "fi": [
+    "compare dates fi-1543",
+    "compare dates fi-1642",
+    "compare dates fi-1844"
+  ],
+  "fm": [
+    "compare dates fm-1927",
+    "latest issue 2011"
+  ],
+  "gb": [
+    "wiki-only gb-1643",
+    "wiki-only gb-1920"
+  ],
+  "hk": [
+    "wiki-only hk-1944",
+    "wiki-only hk-1998"
+  ],
+  "hu": [
+    "wiki-only hu-1568",
+    "wiki-only hu-2009"
+  ],
+  "id": [
+    "wiki-only id-1817",
+    "wiki-only id-1945"
+  ],
+  "my": [
+    "wiki-only my-1641",
+    "wiki-only my-1816"
+  ],
+  "nl": [
+    "wiki-only nl-1525",
+    "wiki-only nl-1879"
+  ],
+  "tv": [
+    "compare dates tv-1865",
+    "latest issue 2020"
+  ],
+  "bz": [
+    "wiki-only bz-1883",
+    "compare dates bz-1922"
+  ],
+  "iq": [
+    "wiki-only iq-1883",
+    "compare dates iq-1924"
+  ],
+  "it": [
+    "wiki-only it-1607",
+    "compare dates it-1607"
+  ],
+  "mg": [
+    "compare dates mg-1818",
+    "wiki-only mg-1861"
+  ],
+  "bs": [
+    "compare dates bs-1893",
+    "compare dates bs-1972"
+  ],
+  "cg": [
+    "latest issue 2021"
+  ],
+  "cr": [
+    "latest issue 2021"
+  ],
+  "cv": [
+    "latest issue 2020"
+  ],
+  "dz": [
+    "compare dates dz-2000",
+    "compare dates dz-2017"
+  ],
+  "gm": [
+    "latest issue 2021"
+  ],
+  "gy": [
+    "compare dates gy-1956",
+    "compare dates gy-1967"
+  ],
+  "kn": [
+    "latest issue 2018"
+  ],
+  "lc": [
+    "compare dates lc-1809",
+    "compare dates lc-1878"
+  ],
+  "ma": [
+    "compare dates ma-1892",
+    "compare dates ma-1958"
+  ],
+  "mz": [
+    "compare dates mz-1964",
+    "compare dates mz-1972"
+  ],
+  "sc": [
+    "latest issue 2020"
+  ],
+  "st": [
+    "latest issue 2019"
+  ],
+  "sv": [
+    "compare dates sv-1954",
+    "compare dates sv-1980"
+  ],
+  "af": [
+    "wiki-only af-1818"
+  ],
+  "ch": [
+    "wiki-only ch-1528"
+  ],
+  "cu": [
+    "wiki-only cu-1871"
+  ],
+  "de": [
+    "wiki-only de-prussian-union"
+  ],
+  "dj": [
+    "wiki-only dj-1962"
+  ],
+  "dk": [
+    "wiki-only dk-2012"
+  ],
+  "dm": [
+    "wiki-only dm-1842"
+  ],
+  "ee": [
+    "wiki-only ee-1845"
+  ],
+  "kw": [
+    "wiki-only kw-1919"
+  ],
+  "kz": [
+    "wiki-only kz-1818"
+  ],
+  "lb": [
+    "wiki-only lb-1826"
+  ],
+  "lk": [
+    "wiki-only lk-1812"
+  ],
+  "lr": [
+    "wiki-only lr-1847"
+  ],
+  "mo": [
+    "wiki-only mo-1941"
+  ],
+  "mw": [
+    "wiki-only mw-1861"
+  ],
+  "ps": [
+    "wiki-only ps-1855"
+  ],
+  "pt": [
+    "wiki-only pt-1913"
+  ],
+  "sb": [
+    "wiki-only sb-1967"
+  ],
+  "sy": [
+    "wiki-only sy-1915"
+  ],
+  "tm": [
+    "wiki-only tm-1880"
+  ],
+  "za": [
+    "wiki-only za-1652"
+  ],
+  "ao": [
+    "compare dates ao-1963"
+  ],
+  "bf": [
+    "compare dates bf-1961"
+  ],
+  "bo": [
+    "compare dates bo-1895"
+  ],
+  "br": [
+    "compare dates br-1910"
+  ],
+  "ca": [
+    "compare dates ca-1759"
+  ],
+  "cy": [
+    "compare dates cy-1927"
+  ],
+  "er": [
+    "compare dates er-1870"
+  ],
+  "gq": [
+    "compare dates gq-1843"
+  ],
+  "hn": [
+    "compare dates hn-1839"
+  ],
+  "ht": [
+    "compare dates ht-1943"
+  ],
+  "ie": [
+    "compare dates ie-1911"
+  ],
+  "in": [
+    "compare dates in-1860"
+  ],
+  "ke": [
+    "compare dates ke-1937"
+  ],
+  "mk": [
+    "compare dates mk-1873"
+  ],
+  "mv": [
+    "compare dates mv-1994"
+  ],
+  "na": [
+    "compare dates na-1972"
+  ],
+  "pg": [
+    "compare dates pg-1956"
+  ],
+  "pw": [
+    "compare dates pw-1906"
+  ],
+  "ru": [
+    "compare dates ru-1576"
+  ],
+  "sd": [
+    "compare dates sd-2023"
+  ],
+  "td": [
+    "compare dates td-1930"
+  ],
+  "tt": [
+    "compare dates tt-1815"
+  ],
+  "ye": [
+    "compare dates ye-1964"
+  ]
+}

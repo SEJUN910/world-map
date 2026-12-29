@@ -3268,6 +3268,16 @@ body:has(.site-header) .site-tools { top: auto; bottom: 16px; }
 .story-intro h1 { font-size: clamp(26px,4.4vw,40px); color: #172f47; line-height: 1.32; margin: 10px 0 14px; letter-spacing: -.035em; text-wrap: balance; }
 .history-story .story-intro p { max-width: 73ch; margin: 0; font-size: clamp(17px,2.4vw,20px); line-height: 1.65; color: #44596a; }
 .story-columns { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2.2fr); gap: 44px; align-items: start; }
+.history-people { display: flex; gap: 6px; flex-wrap: wrap; padding: 5px 0; }
+.history-people a { background: #e2f1ec; padding: 7px 11px; border-radius: 12px; font-size: 14px; line-height: 1.55; color: #145746; text-decoration: none; }
+.history-people a:hover { text-decoration: underline; }
+.story-body .life-event { border-left: 2px solid #abccc5; padding-left: 18px; margin: 22px 0; }
+.life-event h3 { font-size: 16px; line-height: 1.55; margin: 6px 0; }
+.life-event a { color: #175a63; text-underline-offset: 4px; }
+.story-sources li { overflow-wrap: anywhere; }
+.history-ad { margin: 36px auto; max-width: 760px; text-align: center; color: #566773; font-size: 12px; }
+.history-ad > span { display: block; margin-bottom: 12px; }
+.history-ad:has(ins:not([data-requested])), .history-ad:has(ins[data-ad-status="unfilled"]) { display: none; }
 .story-aside .church-photo { margin: 0 0 20px; }
 .story-aside .church-photo img { max-height: 320px; }
 .story-aside dl { margin: 0; padding: 16px 18px; background: #f0f6f5; border-left: 3px solid #378678; }

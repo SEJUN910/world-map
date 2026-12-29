@@ -5,6 +5,18 @@ import ts from "typescript";
 const compile = (source) => `data:text/javascript;base64,${Buffer.from(ts.transpileModule(source, { compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2022 } }).outputText).toString("base64")}`;
 const { buildCsp, originOf } = await import(compile(await readFile(new URL("../src/lib/csp.ts", import.meta.url), "utf8")));
 
+test("publisher verification never enables ads and only reviewed features have a slot", async () => {
+  const { sellerRecord, historyAd } = await import(compile(await readFile(new URL("../src/lib/adsense.ts", import.meta.url), "utf8")));
+  const cfg = { publisher: "ca-pub-1234567890123456", slot: "0123456789", approved: true, consentReady: true, cspReady: true };
+  assert.equal(sellerRecord({}), null);
+  assert.equal(sellerRecord({ publisher: cfg.publisher + "\nother" }), null);
+  assert.equal(sellerRecord(cfg), "google.com, pub-1234567890123456, DIRECT, f08c47fec0942fa0\n");
+  for (const key of Object.keys(cfg)) assert.equal(historyAd("jp-doshisha", { ...cfg, [key]: undefined }), null);
+  assert.deepEqual(historyAd("jp-doshisha", cfg), { client: cfg.publisher, slot: cfg.slot });
+  for (const slug of ["de-barmen", "kr-shrine-vote", "admin", "unknown"]) assert.equal(historyAd(slug, cfg), null);
+  assert.ok(!buildCsp().includes("googlesyndication"));
+});
+
 const directive = (csp, name) => {
   const found = csp.split("; ").find((part) => part.startsWith(`${name} `));
   assert.ok(found, `${name} missing`);

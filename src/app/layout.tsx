@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { SiteChrome } from "@/components/site-chrome";
-import { siteUrl } from "@/lib/site";
+import { searchIndexingEnabled, siteUrl } from "@/lib/site";
+import { adSettings, publisherId } from "@/lib/adsense";
 import "./globals.css";
 import "maplibre-gl/dist/maplibre-gl.css";
 import { LanguageProvider } from "@/components/language-provider";
@@ -12,8 +13,10 @@ import { getSavedEventIds } from "@/lib/event-repository";
 export async function generateMetadata(): Promise<Metadata> {
   const t = await getTranslations();
   const locale = await getLocale();
+  const publisher = searchIndexingEnabled && publisherId(adSettings);
   return {
   applicationName: "LukeMap",
+  other: publisher ? { "google-adsense-account": publisher } : undefined,
   verification: { google: process.env.GOOGLE_SITE_VERIFICATION || undefined, other: process.env.NAVER_SITE_VERIFICATION ? { "naver-site-verification": process.env.NAVER_SITE_VERIFICATION } : undefined },
   metadataBase: new URL(siteUrl),
   title: {

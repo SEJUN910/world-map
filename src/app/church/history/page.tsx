@@ -6,7 +6,7 @@ import { TimelineCountries, TimelineRows } from "@/components/world-timeline";
 import { centuryOf, worldTimeline } from "@/lib/world-timeline";
 import {
   CONTINENT_LABELS, CONTINENTS, HISTORY_TAG_LABELS, HISTORY_TAGS,
-  isContinent, isHistoryTag,
+  historyPeople, isContinent, isHistoryTag,
 } from "@/lib/church-history";
 import { CHURCH_HOME, churchBrand } from "@/lib/churches";
 import { getLocale, getTranslations } from "@/lib/i18n/server";
@@ -55,10 +55,13 @@ export default async function WorldHistoryPage({ searchParams }: Props) {
 
   const { events: all, centuries, countries, byIso } = worldTimeline(locale);
   const needle = words.toLocaleLowerCase(locale);
+  const people = !tag && !continent && !century && asked === 1 ? historyPeople.filter(person =>
+    !needle || Object.values(person.name).some(name => name.toLocaleLowerCase(locale).includes(needle))) : [];
+  const personEvents = new Set(needle ? people.flatMap(person => person.events) : []);
   const matches = all.filter((event) => (!tag || event.tags.includes(tag))
     && (!continent || byIso.get(event.country)?.continent === continent)
     && (!century || centuryOf(event.from) <= century && centuryOf(event.to ?? event.from) >= century)
-    && (!needle || `${event.title} ${event.text} ${byIso.get(event.country)!.link.name}`.toLocaleLowerCase(locale).includes(needle)));
+    && (!needle || personEvents.has(event.anchor.slice(6)) || `${event.title} ${event.text} ${byIso.get(event.country)!.link.name}`.toLocaleLowerCase(locale).includes(needle)));
   const pages = Math.max(1, Math.ceil(matches.length / PAGE));
   const page = Math.min(asked, pages);
   const shown = matches.slice((page - 1) * PAGE, page * PAGE);
@@ -98,6 +101,12 @@ export default async function WorldHistoryPage({ searchParams }: Props) {
       <summary>{t("주요 사건 {n}선", { n: features.length })}</summary>
       <div>{features.map(event => <a key={event.anchor} href={localizedPath(event.storyPath!, locale)}>
         <span>{event.year} · {byIso.get(event.country)!.link.name}</span>{event.title}
+      </a>)}</div>
+    </details>}
+    {people.length > 0 && <details className="story-index" id="people" open={!!needle}>
+      <summary>{t("인물로 읽는 교회사 ({n}명)", { n: people.length })}</summary>
+      <div>{people.map(person => <a key={person.slug} href={localizedPath(person.path, locale)}>
+        <span>{person.years} · {person.city}</span>{person.name[locale]}
       </a>)}</div>
     </details>}
     <form className="church-world__search" action="/church/history" method="get" role="search">

@@ -3,6 +3,7 @@
 // scripts/church-history-check.mjs checks them and lists the ones that pass in church-history-files.ts.
 import COUNTRY_LIST from "../../content/church-history/countries.json";
 import STORIES from "../../content/church-history/stories.json";
+import PEOPLE from "../../content/church-history/people.json";
 import { HISTORY_FILES } from "./church-history-files";
 import { CHURCH_COUNTRIES, type ChurchCountry } from "./churches";
 import type { Locale } from "./i18n";
@@ -55,13 +56,15 @@ function localize(file: RawFile, locale: Locale): ChurchHistory {
     const occurrence = (years.get(event.from) ?? 0) + 1;
     years.set(event.from, occurrence);
     const id = event.id ?? (occurrence === 1 ? event.from : event.from + "-" + occurrence);
-    return "event-" + file.country + "-" + id;
+    const key = file.country + "-" + id;
+    const links = peopleByEvent.get(key);
+    return { anchor: "event-" + key, people: links?.map(p => ({ name: p.name[locale], path: p.path })) };
   };
   return {
     country: file.country, locale, status: file.status === "published" ? "published" : "draft", updated: file.updated, firstYear: file.firstYear ?? null,
     title: pick(file.title, locale), summary: pick(file.summary, locale), overview: pick(file.overview, locale),
     events: file.events.map((event) => ({
-      anchor: anchor(event),
+      ...anchor(event),
       storyPath: file.status === "published" && event.id ? stories.get(file.country + "-" + event.id)?.path ?? null : null,
       place: event.place ? { name: pick(event.place.name, locale), latitude: event.place.latitude, longitude: event.place.longitude } : null,
       year: event.year, from: event.from, to: event.to ?? null, tags: tags(event.tags), title: pick(event.title, locale), text: pick(event.text, locale), sources: event.sources,
@@ -108,6 +111,39 @@ const stories = new Map(STORIES.flatMap(story => {
   return [[slug, { ...story, path: "/church/history/" + slug, updated: file.updated }] as const];
 }));
 export function historyStories() { return [...stories.values()]; }
+
+export const historyPeople = PEOPLE.map(person => ({
+  ...person, path: "/church/people/" + person.slug,
+})).sort((a, b) => a.years.localeCompare(b.years));
+const peopleByEvent = new Map<string, typeof historyPeople>();
+for (const person of historyPeople) {
+  for (const key of person.events) {
+    const list = peopleByEvent.get(key) ?? [];
+    list.push(person);
+    peopleByEvent.set(key, list);
+  }
+}
+
+export function historyPerson(slug: string, locale: Locale) {
+  const person = historyPeople.find(entry => entry.slug === slug);
+  if (!person) return null;
+  const events = person.events.flatMap(key => {
+    const iso = key.slice(0, 2);
+    const history = churchHistory(iso, locale);
+    const event = history?.events.find(item => item.anchor === "event-" + key);
+    if (!history || !event) return [];
+    return [{ iso, country: countryName(iso, locale), event,
+      sources: history.sources.filter(s => event.sources.includes(s.id)) }];
+  });
+  if (!events.length) return null;
+  const sources = new Map(events.flatMap(e => e.sources.map(s => [s.url, s.title + " · " + s.publisher] as const)));
+  sources.delete(person.source.url);
+  return {
+    ...person, name: person.name[locale], lead: person.lead[locale], body: person.body[locale], events,
+    related: historyPeople.filter(entry => person.related.includes(entry.slug)),
+    sources: [person.source, ...Array.from(sources, ([url, title]) => ({ url, title }))],
+  };
+}
 
 function storyLink(slug: string, locale: Locale) {
   const story = stories.get(slug);

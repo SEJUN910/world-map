@@ -75,6 +75,11 @@ try {
   const denied = await local("/church/history", { headers: { "user-agent": "SemrushBot/7" } });
   test("unwanted crawler stopped before rendering", denied.status === 403 && denied.body === "");
   const seo = await local("/church/history");
+  const seller = await local("/ads.txt");
+  test("AdSense seller matches the verification metadata without loading ads", seller.status === 200 &&
+    seller.body.trim() === "google.com, pub-6123419005308593, DIRECT, f08c47fec0942fa0" &&
+    seo.body.includes('name="google-adsense-account" content="ca-pub-6123419005308593"') &&
+    !seo.body.includes("pagead2.googlesyndication.com/pagead/js/adsbygoogle.js"));
   test("SEO tags", seo.status === 200 && ["google-site-verification", "offline-google", "naver-site-verification", "offline-naver"].every(v => seo.body.includes(v)));
   test("server placeholders absent from public HTML", ![opts.NOTION_TOKEN, opts.ANALYTICS_WRITE_KEY, opts.GEOAPIFY_API_KEY].some(v => seo.body.includes(v)));
   const timeline = r => r.body.match(/<main id="main" class="church-home church-world">[\s\S]*?<\/main>/)?.[0] ?? "";
@@ -137,6 +142,8 @@ try {
   const countries = JSON.parse(readFileSync(new URL("../content/church-history/countries.json", import.meta.url)));
   const stories = JSON.parse(readFileSync(new URL("../content/church-history/stories.json", import.meta.url)));
   const published = new Map([["/church", null], ["/church/history", null]]);
+  const people = JSON.parse(readFileSync(new URL("../content/church-history/people.json", import.meta.url)));
+  for (const person of people) published.set("/church/people/" + person.slug, person.updated);
   for (const { iso, slug } of countries) {
     try {
       const file = JSON.parse(readFileSync(new URL("../content/church-history/" + iso + ".json", import.meta.url)));
@@ -160,6 +167,14 @@ try {
             block.includes('hreflang="' + code + '" href="' + base + (code === "x-default" ? "ko" : code) + '"'));
       })));
   const unlisted = await local("/church/history/kr-census?lang=ko");
+  const unknownPerson = await local("/church/people/unlisted?lang=ko");
+  test("unpublished biography is not cached", unknownPerson.status === 404 && !unknownPerson.headers.has("x-lukemap-cache"));
+  const personSearch = await local("/church/history?q=Son%20Yang-won&lang=ko");
+  test("person search crosses languages and links to the Korean biography and events",
+    personSearch.body.includes('href="/church/people/son-yang-won?lang=ko"') && personSearch.body.includes('#event-kr-korean-war'));
+  const profile = await local("/church/people/martin-luther?lang=ko");
+  test("no ad script or blank slot before activation", !profile.body.includes('class="adsbygoogle"') &&
+    !profile.body.includes("pagead2.googlesyndication.com/pagead/js/adsbygoogle.js"));
   test("unpublished event detail returns 404 and bypasses the guest cache",
     unlisted.status === 404 && !unlisted.headers.has("x-lukemap-cache"));
   for (const path of ["/church/korea?lang=ko", "/church/korea?lang=en", "/church/japan?lang=zh-TW",

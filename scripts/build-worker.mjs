@@ -3,9 +3,13 @@ import { execFileSync } from "node:child_process";
 import { fileURLToPath } from "node:url";
 import { createRequire } from "node:module";
 import { verifyWorker, workerFiles } from "./worker-config.mjs";
+import { audit } from "./history-audit.mjs";
 
 process.chdir(fileURLToPath(new URL("../", import.meta.url)));
 const phase = process.argv[2];
+const report = audit();
+if (report.failures.length) throw new Error("Church history audit failed\n" + report.failures.join("\n"));
+console.log("History audit passed", report.events, "events,", report.profiles, "people,", report.stories, "features");
 const { source } = workerFiles(phase);
 const offline = phase === "offline";
 verifyWorker(offline ? "production" : phase, JSON.parse(readFileSync(source, "utf8")));

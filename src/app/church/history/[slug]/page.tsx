@@ -2,6 +2,8 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { BrandSwitch } from "@/components/brand-switch";
 import { HistoryPhoto } from "@/components/church-history-view";
+import { HistoryAd } from "@/components/history-ad";
+import { adSettings, historyAd } from "@/lib/adsense";
 import { StructuredData } from "@/components/structured-data";
 import { churchCountryPath, hasChurchMap, historyStory } from "@/lib/church-history";
 import { CHURCH_HOME, churchBrand } from "@/lib/churches";
@@ -51,6 +53,7 @@ export default async function HistoryStoryPage({ params }: Props) {
   const countryPath = churchCountryPath(story.iso);
   const timeline = localizedPath(countryPath, locale) + "#" + event.anchor;
   const location = mapLink(story, locale);
+  const ad = historyAd(slug, adSettings);
   const trail = [
     { name: brand, path: CHURCH_HOME }, { name: t("세계 개신교 연표"), path: "/church/history" },
     { name: country, path: countryPath }, { name: event.title, path },
@@ -75,6 +78,8 @@ export default async function HistoryStoryPage({ params }: Props) {
           {event.image && <HistoryPhoto image={event.image} />}
           <dl>
             <dt>{t("인물과 단체")}</dt><dd>{story.people}</dd>
+            {event.people?.length && <dd className="history-people">{event.people.map(p =>
+              <a key={p.path} href={localizedPath(p.path, locale)}>{p.name} →</a>)}</dd>}
             {location && <><dt>{event.place ? t("지도에서 보기") : t("관련 지역 찾기")}</dt>
               <dd><a href={location} target={location.startsWith("https:") ? "_blank" : undefined} rel="noopener noreferrer">
                 {event.place?.name ?? story.map} ↗
@@ -88,6 +93,7 @@ export default async function HistoryStoryPage({ params }: Props) {
           <a className="story-return" href={timeline}>← {t("국가별 연표로 돌아가기")}</a>
         </div>
       </div>
+      {ad && <HistoryAd key={slug} {...ad} label={t("광고")} />}
       <section className="story-reading">
         <h2>{t("이어 읽을 사건")}</h2>
         <div>{story.related.map(link => <a key={link.path} href={localizedPath(link.path, locale)}>

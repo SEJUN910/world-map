@@ -57,6 +57,8 @@ export function ChurchHistoryView({ history, worldLink, mapPath, headingLevel = 
           <strong><a href={item.storyPath ? item.storyPath + "?lang=" + history.locale : "#" + item.anchor}>{item.title}</a></strong>
           <span>{item.text}</span> {cite(item.sources)}
           {item.storyPath && <a className="story-more" href={item.storyPath + "?lang=" + history.locale}>{t("사건 해설 읽기")} →</a>}
+          {item.people?.length && <span className="history-people">{item.people.map(p =>
+            <a key={p.path} href={p.path + "?lang=" + history.locale}>{p.name}</a>)}</span>}
           {item.place && <div className="church-place">
             <a href={mapPath
               ? mapPath + "?tab=churches&at=" + item.place.latitude + "," + item.place.longitude + "&lang=" + history.locale
