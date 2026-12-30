@@ -1,5 +1,5 @@
 import { notFound } from "next/navigation";
-import content from "../../content/reading-guides.json";
+import { guides, guideDateLabel, type Guide, type GuideSection, type Copy } from "@/lib/reading-guides";
 import { BrandSwitch } from "@/components/brand-switch";
 import { StructuredData } from "@/components/structured-data";
 import { CHURCH_HOME, churchBrand } from "@/lib/churches";
@@ -9,19 +9,6 @@ import type { Locale } from "@/lib/i18n";
 import { getLocale, getTranslations } from "@/lib/i18n/server";
 import { absoluteUrl, brandName, breadcrumbJsonLd, localizedPath, pageMetadata } from "@/lib/seo";
 
-type Copy = Record<Locale, string>;
-type GuideSection = {
-  heading: Copy; summary: Copy; when: string | Copy; pending?: boolean;
-  sources: Record<string, string | undefined>; event?: string; eventCountry?: string;
-  places?: Copy[]; links?: { name: Copy; path: string }[];
-};
-type Guide = {
-  path: string; updated: string; title: Copy; intro: Copy; tip: Copy; alsoIn?: string[];
-  peopleIndex?: boolean; aliases?: string[];
-  holyWeek?: { name: Copy; western: string; orthodox: string }[];
-  sections: GuideSection[];
-};
-const guides: Guide[] = content;
 const findGuide = (path: string) => guides.find(g => g.path === path);
 const normalize = (s: string) => s.normalize("NFKC").toLowerCase().replace(/\s+/g, "");
 const churchIndex = guides.filter(g => g.path.startsWith("/church/")).map(guide => ({
@@ -120,9 +107,7 @@ export async function ReadingGuide({ path }: { path: string }) {
   const title = guide.title[locale];
   const intro = guide.intro[locale];
   const root = church ? { name: churchBrand(locale), path: CHURCH_HOME } : { name: brandName(locale), path: "/" };
-  const dateLabel = (section: GuideSection) => section.pending
-    ? tr("2027 일정 미확인", "2027 dates unconfirmed", "2027 日期待確認")
-    : typeof section.when === "string" ? section.when : section.when[locale];
+  const dateLabel = (section: GuideSection) => guideDateLabel(section, locale);
   const route = guide.sections.some(s => s.places);
   const day = guide.holyWeek && new Intl.DateTimeFormat(locale, { month: "short", day: "numeric", timeZone: "UTC" });
   const citations = Array.from(new Set(guide.sections.flatMap(section => Object.values(section.sources)).filter(Boolean)));
@@ -181,6 +166,10 @@ export async function ReadingGuide({ path }: { path: string }) {
         {guide.peopleIndex && <a className="guide-return" href="#guide-index">↑ {tr("제자 명단", "List of disciples", "門徒名單")}</a>}
       </section>)}
       <footer>
+        <a href={localizedPath(church ? "/church/journeys" : "/festivals", locale)}>
+          {church ? tr("성경 지도와 교회사 검색", "Explore Bible maps and church history", "查找聖經地圖與教會歷史")
+            : tr("날짜와 지역으로 축제 특집 찾기", "Find guides by date and destination", "依日期及地區查找節慶專題")} →
+        </a>
         {guide.alsoIn?.map(path => {
           const country = countryByPath(path.slice("/festivals".length));
           return country && <a key={path} href={localizedPath(path, locale)}>{t("{country} 축제·행사 일정", { country: t(countries[country].name) })} →</a>;

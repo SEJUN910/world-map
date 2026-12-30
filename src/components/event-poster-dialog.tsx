@@ -1,5 +1,6 @@
 "use client";
 import { EventDetailActions } from "./event-detail-actions";
+import { EventGuideLinks } from "./event-guide-links";
 import { FestivalDateEditor } from "./festival-date-editor";
 import { useTranslations } from "@/components/language-provider";
 
@@ -96,6 +97,7 @@ export function EventPosterDialog({ event, opener, onDismiss, initiallyOpen = fa
                 </dd></div>}
               </dl>
               <FestivalDateEditor key={`dates-${event.id}`} event={event} />
+              <EventGuideLinks id={event.id} />
               <EventDetailActions key={event.id} event={event} />
               {/* Korea, Taiwan, France: the closest churches within 10 km (for a trip's Sunday). */}
               <NearbyChurches key={`churches-${event.id}`} country={event.countryCode} latitude={event.latitude} longitude={event.longitude} />

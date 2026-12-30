@@ -20,7 +20,8 @@ export default async function PaulGuide() {
   const [locale, t] = await Promise.all([getLocale(), getTranslations()]);
   const tr = (ko: string, en: string, zh: string) => ({ ko, en, "zh-TW": zh })[locale];
   const title = name[locale];
-  const crumbs = [{ name: churchBrand(locale), path: CHURCH_HOME }, { name: t("세계 개신교 연표"), path: "/church/history" }];
+  const crumbs = [{ name: churchBrand(locale), path: CHURCH_HOME }, { name: t("세계 개신교 연표"), path: "/church/history" },
+    { name: tr("성경 지도", "Bible maps", "聖經地圖"), path: "/church/journeys" }];
   const book = tr("사도행전", "Acts", "使徒行傳");
   const readings = [
     { range: "13:1–14:28", text: tr(

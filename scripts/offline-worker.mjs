@@ -176,7 +176,7 @@ try {
   }
   const countries = JSON.parse(readFileSync(new URL("../content/church-history/countries.json", import.meta.url)));
   const stories = JSON.parse(readFileSync(new URL("../content/church-history/stories.json", import.meta.url)));
-  const published = new Map([["/church", null], ["/church/history", null]]);
+  const published = new Map([["/church", null], ["/church/history", null], ["/church/journeys", null]]);
   const guides = JSON.parse(readFileSync(new URL("../content/reading-guides.json", import.meta.url)));
   for (const guide of guides) {
     if (guide.path.startsWith("/church/")) published.set(guide.path, guide.updated);
@@ -245,6 +245,32 @@ try {
   test("a guide under the wrong country returns 404", mismatched.status === 404 && !mismatched.headers.has("x-lukemap-cache"));
   published.set("/church/journeys/paul", "2026-12-29");
   const journeys = JSON.parse(readFileSync(new URL("../content/church-history/journeys.json", import.meta.url)));
+  for (const church of [true, false]) {
+    const root = church ? "/church/journeys" : "/festivals";
+    const entries = guides.filter(g => g.path.startsWith(root + "/")).map(g => g.path);
+    if (church) entries.push(root + "/paul", ...journeys.map(j => root + "/" + j.slug));
+    for (const lang of ["ko", "en", "zh-TW"]) {
+      const url = root + "?lang=" + lang;
+      const page = await local(url);
+      const again = await local(url);
+      const body = page.body.split('class="guide-index__results"')[1]?.split("</main>")[0] ?? "";
+      const list = Array.from(page.body.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g), m => JSON.parse(m[1]))
+        .find(schema => schema["@type"] === "ItemList");
+      test("guide directory sitemap and cache " + url, page.status === 200 &&
+        page.body.includes('rel="canonical" href="' + origin + url + '"') && page.body.includes('content="index, follow"') &&
+        sitemap.body.includes("<loc>" + origin + url + "</loc>") && again.headers.get("x-lukemap-cache") === "HIT" &&
+        !again.headers.has("set-cookie"));
+      test("directory links and structured data " + url, list?.numberOfItems === entries.length &&
+        entries.every(path => body.includes('href="' + path + '?lang=' + lang + '"') &&
+          list.itemListElement.some(item => item.url === origin + path + "?lang=" + lang)) &&
+        guides.filter(g => g.path.startsWith(root + "/")).every(g => g.sections.every((s, i) =>
+          body.includes('href="' + g.path + '?lang=' + lang + '#stop-' + i + '"'))) &&
+        (!church || journeys.every(j => j.stops.every((s, i) =>
+          body.includes('href="' + root + "/" + j.slug + '?lang=' + lang + '#map-' + (i+1) + '"')))));
+    }
+    const privateIndex = await local(root + "?lang=ko", { headers: { cookie: "festiva-language=en" } });
+    test("private directory bypasses cache " + root, !privateIndex.headers.has("x-lukemap-cache"));
+  }
   for (const journey of journeys) published.set("/church/journeys/" + journey.slug, journey.updated);
   const exodus = journeys.find(j => j.slug === "exodus");
   for (const [slug, ...terms] of [
@@ -260,6 +286,13 @@ try {
       const page = await local(path);
       const repeat = await local(path);
       const article = page.body.split("</article>")[0];
+      if (slug === "abraham") {
+        test("same-place map links " + lang, ["jacob", "joseph", "david"].every(name => {
+          const other = journeys.find(j => j.slug === name);
+          const hebron = other.stops.findIndex(s => s.geo === journey.stops.at(-1).geo);
+          return hebron >= 0 && article.includes('href="/church/journeys/' + name + '?lang=' + lang + '#map-' + (hebron + 1) + '"');
+        }));
+      }
       test("map search, indexing and cache " + path, page.status === 200 && search.body.includes('href="' + path + '"') &&
         sitemap.body.includes("<loc>" + origin + path + "</loc>") && page.body.includes('href="' + origin + path + '"') &&
         page.body.includes('content="index, follow"') && repeat.headers.get("x-lukemap-cache") === "HIT");

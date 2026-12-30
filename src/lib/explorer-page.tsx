@@ -5,6 +5,8 @@ import { cache } from "react";
 import { unstable_cache } from "next/cache";
 import { notFound, redirect } from "next/navigation";
 import { Explorer } from "@/components/explorer";
+import { EventGuideProvider } from "@/components/event-guide-links";
+import { eventGuideLinks } from "./reading-guides";
 import { StructuredData } from "@/components/structured-data";
 import { listEvents, listEventMapPoints, getRegions, getPublicEvent, countEvents, searchSuggestion, listRecommendedEvents, getCategoryCounts, getThemeCounts, listNowPicks, listHotEvents, listRecentComments, listMajorFestivals, getMapPosterEvents, getDistricts, type HotEvent, type RecentComment } from "./event-repository";
 import { buildAreaSummary, type AreaGroup } from "./area-summary";
@@ -202,6 +204,8 @@ export async function ExplorerPage({ country, params, routePath, districtRoute =
       { name: ctx.t("{country} 축제·행사 일정", { country: ctx.t(countries[country].name) }), path: "/festivals" + ctx.path },
       { name: data.initialEvent.title, path: localizedPath(ctx.path, ctx.locale, ctx.values) },
     ] : ctx.region && ctx.path.startsWith("/regions/") ? [{ name: ctx.region.name, path: regionPath(ctx.region.code) }, ...(ctx.district ? [{ name: ctx.district, path: ctx.path }] : [])] : [])} />
+    <EventGuideProvider links={eventGuideLinks(country, ctx.locale)}>
     <Explorer country={country} regions={data.regions} key={country} filters={ctx.filters} events={data.result.events} initialEvent={data.initialEvent} mapPoints={data.mapPoints} total={data.result.total} initialRegion={data.initialEvent ? "" : ctx.region?.code || params.region || ""} districts={data.initialEvent ? [] : data.districts} initialDistrict={data.initialEvent ? "" : ctx.district} initialQuery={data.initialEvent ? "" : ctx.query} page={data.initialEvent ? 1 : ctx.page} initialView={data.initialEvent ? "map" : ctx.view} sort={data.initialEvent ? DEFAULT_SORT : ctx.sort} tagChips={data.tagChips} featured={data.featured} zeroResult={data.zeroResult} chipCounts={data.chipCounts} quickCounts={data.quickCounts} seasons={seasonThemesOn(todayInCountry(country))} weekendShort={data.weekendShort} areaSummary={data.areaSummary} nowPicks={data.nowPicks} hot={data.hot} recentComments={data.recentComments} majors={data.majors} relatedGuide={country === "kr" && ctx.locale === "ko" && !data.initialEvent && !routePath && ctx.page === 1 && !ctx.query && !ctx.region && !ctx.district && ctx.sort === DEFAULT_SORT ? <ShopGuideLink context="korea" /> : undefined} />
+    </EventGuideProvider>
   </main>;
 }

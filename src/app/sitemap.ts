@@ -32,6 +32,8 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   }
   addTranslations(CHURCH_HOME);
   addTranslations("/church/history");
+  addTranslations("/church/journeys");
+  addTranslations("/festivals");
   addTranslations(paulGuide.path, paulGuide.updated);
   for (const guide of readingGuides) addTranslations(guide.path, guide.updated);
   for (const journey of journeys) addTranslations("/church/journeys/" + journey.slug, journey.updated);

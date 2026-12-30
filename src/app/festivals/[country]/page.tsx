@@ -73,6 +73,7 @@ export default async function CalendarPage(props: Props) {
       <p>{description}</p>
     </header>
     <nav className="calendar-countries" aria-label={t("나라별 일정")}>
+      <a href={localizedPath("/festivals", locale)}>{{ ko: "축제 특집 검색", en: "Find festival guides", "zh-TW": "搜尋節慶專題" }[locale]} →</a>
       {COUNTRY_CODES.map(key => <a key={key} aria-current={code === key ? "page" : undefined}
         href={localizedPath("/festivals" + countries[key].path, locale)}>{t(countries[key].name)}</a>)}
     </nav>

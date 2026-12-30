@@ -6,8 +6,8 @@ import { eventUrl, historyUrl, landingRenderer, landingUrl, renderPublicPage } f
 import { COUNTRY_PATHS } from "../src/lib/countries.ts";
 
 const renderLanding = landingRenderer();
-const publishedHistory = new Set(__HISTORY_PATHS__);
-const calendars = new Set([...COUNTRY_PATHS.map(path => "/festivals" + path), ...__FESTIVAL_GUIDES__]);
+const publishedHistory = new Set(["/church/journeys", ...__HISTORY_PATHS__]);
+const calendars = new Set(["/festivals", ...COUNTRY_PATHS.map(path => "/festivals" + path), ...__FESTIVAL_GUIDES__]);
 
 const phase = import.meta.env.MODE.startsWith("cf-") ? import.meta.env.MODE.slice(3) : "preview";
 const target = phase === "preview" ? "preview" : "production";
@@ -68,7 +68,7 @@ export default {
       if (incoming instanceof Response) return incoming;
       // Decide eligibility before replacing any incoming credentials or headers.
       const page = path.startsWith("/church/") ? historyUrl(request, publishedHistory)
-        : path.startsWith("/festivals/") ? historyUrl(request, calendars) : eventUrl(request, COUNTRY_PATHS);
+        : calendars.has(path) ? historyUrl(request, calendars) : eventUrl(request, COUNTRY_PATHS);
       if (page) return renderPublicPage(page, clean => app.fetch(clean, env, ctx),
         work => ctx.waitUntil(work), caches.default, __PAGE_CACHE_BUILD__);
       request = incoming;
@@ -77,7 +77,7 @@ export default {
     // this cached response by a browser's cookies or other incoming headers.
     if (path === "/sitemap.xml" && request.method === "GET") {
       const canonical = new Request(new URL(path, request.url));
-      const cacheKey = new URL("?format=14", canonical.url).href;
+      const cacheKey = new URL("?format=15", canonical.url).href;
       const hit = await caches.default.match(cacheKey);
       if (hit) return hit;
       const result = await app.fetch(canonical, env, ctx);

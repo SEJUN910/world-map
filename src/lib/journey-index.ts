@@ -21,10 +21,42 @@ export const stopHash = (index: number) => "#map-" + (index + 1);
 export const mapEntries = journeys.map(j => ({ ...j, path: mapPath(j.slug) }));
 export const oldTestament = ["abraham", "jacob", "joseph", "exodus", "david"];
 
+export function stopReference(stop: { source: string; ref: string }, locale: Locale) {
+  const tr = (ko: string, en: string, zh: string) => ({ ko, en, "zh-TW": zh })[locale];
+  const books: Record<string, string> = {
+    genesis: tr("창세기", "Genesis", "創世記"),
+    "1samuel": tr("사무엘상", "1 Samuel", "撒母耳記上"), "2samuel": tr("사무엘하", "2 Samuel", "撒母耳記下"),
+    acts: tr("사도행전", "Acts", "使徒行傳"), mark: tr("마가복음", "Mark", "馬可福音"), luke: tr("누가복음", "Luke", "路加福音"),
+    exodus: tr("출애굽기", "Exodus", "出埃及記"), numbers: tr("민수기", "Numbers", "民數記"),
+    deuteronomy: tr("신명기", "Deuteronomy", "申命記"),
+  };
+  return stop.source.includes("/") ? books[stop.source.split("/")[0]] + " " + stop.ref : stop.ref;
+}
+
+// Only explicitly shared locations are linked. Nearby coordinates can refer
+// to different sites, and some scenes have no coordinates at all.
+const sharedPlaces: Record<string, string> = {
+  "베들레헴": "a112427", "예루살렘": "a15257a",
+  "수리아 안디옥": "syrian-antioch", "루스드라": "lystra", "빌립보": "philippi",
+  "드로아": "troas", "에베소": "ephesus",
+};
+function placeId(stop: typeof mapEntries[number]["stops"][number]) {
+  return "geo" in stop && stop.geo ? stop.geo.split("/ancient/")[1]?.split("/")[0] : sharedPlaces[stop.name.ko];
+}
+export function relatedStops(slug: string, stop: typeof mapEntries[number]["stops"][number]) {
+  const place = placeId(stop);
+  if (!place) return [];
+  return mapEntries.flatMap(entry => {
+    if (entry.slug === slug) return [];
+    const index = entry.stops.findIndex(other => placeId(other) === place);
+    return index < 0 ? [] : [{ entry, index }];
+  });
+}
+
 function normalize(text: string) {
   return text.normalize("NFKC").toLowerCase().replace(/[\s’'·-]/gu, "");
 }
-const topics: Record<string, string> = {
+export const topics: Record<string, string> = {
   abraham: "아브라함 아브람 사래 롯 이집트 애굽 네게브 Abraham Abram Sarai Egypt 亞伯拉罕 亞伯蘭 撒萊 埃及",
   jacob: "야곱 이스라엘 라헬 에서 얍복강 사닥다리 씨름 Jacob Israel Rachel Esau Jabbok 雅各 以色列 拉結 以掃 雅博",
   joseph: "요셉 이집트 애굽 바로 총리 고센 Joseph Egypt Pharaoh Goshen 約瑟 埃及 法老 歌珊",

@@ -4,7 +4,7 @@ import { BrandSwitch } from "@/components/brand-switch";
 import { StructuredData } from "@/components/structured-data";
 import { JourneyLinks } from "@/components/journey-links";
 import { JourneyMap } from "@/components/journey-map";
-import { paulGuide, stopHash } from "@/lib/journey-index";
+import { paulGuide, relatedStops, stopHash, stopReference } from "@/lib/journey-index";
 import { historyPeople } from "@/lib/church-history";
 import { CHURCH_HOME, churchBrand } from "@/lib/churches";
 import { getLocale, getTranslations } from "@/lib/i18n/server";
@@ -29,18 +29,11 @@ export async function generateMetadata(props: Props) {
 export default async function JourneyPage(props: Props) {
   const { journey, locale, t, path, title } = await read(props);
   const tr = (ko: string, en: string, zh: string) => ({ ko, en, "zh-TW": zh })[locale];
-  const books: Record<string, string> = {
-    genesis: tr("창세기", "Genesis", "創世記"),
-    "1samuel": tr("사무엘상", "1 Samuel", "撒母耳記上"), "2samuel": tr("사무엘하", "2 Samuel", "撒母耳記下"),
-    acts: tr("사도행전", "Acts", "使徒行傳"), mark: tr("마가복음", "Mark", "馬可福音"), luke: tr("누가복음", "Luke", "路加福音"),
-    exodus: tr("출애굽기", "Exodus", "出埃及記"), numbers: tr("민수기", "Numbers", "民數記"),
-    deuteronomy: tr("신명기", "Deuteronomy", "申命記"),
-  };
   const bible = journey.stops[0].source.includes("/");
   const partial = journey.stops.some(s => s.lng === null);
   const points = journey.stops.map(stop => ({
     lng: stop.lng, lat: stop.lat, name: stop.name[locale], text: stop.text[locale],
-    ref: bible ? books[stop.source.split("/")[0]] + " " + stop.ref : stop.ref,
+    ref: stopReference(stop, locale),
   }));
   const crumbs = [{ name: churchBrand(locale), path: CHURCH_HOME }, { name: t("세계 개신교 연표"), path: "/church/history" }];
   return <main id="main" className="church-home history-story">
@@ -62,6 +55,7 @@ export default async function JourneyPage(props: Props) {
       <ol className="journey-stops">{points.map((point, i) => {
         const stop = journey.stops[i];
         const { source } = stop;
+        const visits = bible ? relatedStops(journey.slug, stop) : [];
         const url = bible ? "https://bible.usccb.org/bible/" + source : localizedPath("/church/history/" + source, locale);
         return <li key={i} id={"church-source-" + i}>
           <span className="church-timeline__year">{point.ref}</span>
@@ -74,6 +68,12 @@ export default async function JourneyPage(props: Props) {
             {"geo" in stop && stop.geo && <a href={stop.geo}>{tr("후보지 비교", "Compare proposed sites", "比較候選地點")} · OpenBible</a>}
             {!partial && <a href={"https://www.openstreetmap.org/?mlat=" + point.lat + "&mlon=" + point.lng + "#map=12/" + point.lat + "/" + point.lng}>OpenStreetMap</a>}
           </div>
+          {visits.length > 0 && <nav className="journey-visits" aria-label={tr("같은 장소의 다른 이야기", "Other stories here", "同地的其他故事")}>
+            <strong>{tr("같은 장소의 다른 이야기", "Other stories here", "同地的其他故事")}</strong>
+            {visits.map(({ entry, index }) => <a key={entry.slug} href={localizedPath(entry.path, locale) + stopHash(index)}>
+              {entry.name[locale]} · {stopReference(entry.stops[index], locale)} →
+            </a>)}
+          </nav>}
           {!bible && <div>{tr("관련 인물", "Related people", "相關人物")}
             {historyPeople.filter(person => person.events.includes(source)).map(p =>
               <a key={p.slug} href={localizedPath(p.path, locale)}>{p.name[locale]}</a>)}</div>}

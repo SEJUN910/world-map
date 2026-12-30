@@ -16,6 +16,9 @@ export function JourneyLinks({ locale, current, maps: results }: { locale: Local
   ];
   return <section className="journey-links">
     <h2>{{ ko: "지도로 읽는 성경과 교회사", en: "Bible and church history maps", "zh-TW": "聖經與教會歷史地圖" }[locale]}</h2>
+    <a className="guide-link" href={localizedPath("/church/journeys", locale)}>
+      <strong>{{ ko: "인물이나 장소로 찾기", en: "Search by person or place", "zh-TW": "搜尋人物或地點" }[locale]}</strong> →
+    </a>
     {groups.filter(g => g.entries.length).map(group => <div key={group.title.en}>
       <h3>{group.title[locale]}</h3>
       {group.entries.map(j => <a key={j.path} href={localizedPath(j.path, locale)}>{j.name[locale]} →</a>)}

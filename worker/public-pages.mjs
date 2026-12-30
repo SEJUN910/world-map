@@ -74,7 +74,9 @@ export async function renderPublicPage(url, fetchPage, waitUntil, cache, build) 
   waitUntil(response.clone().arrayBuffer().then(bytes => {
     if (bytes.byteLength > maxBytes) return;
     const html = new TextDecoder().decode(bytes);
-    if (history && (!html.includes('<article class="church-history"') ||
+    if (url.pathname === "/church/journeys" || url.pathname === "/festivals") {
+      if (!html.includes('class="guide-index__results"') || !html.includes('"@type":"ItemList"')) return;
+    } else if (history && (!html.includes('<article class="church-history"') ||
         !html.includes('class="church-timeline__year"') || !html.includes('id="church-source-'))) return;
     if (!completeGuestPage(html, url.searchParams.get("lang")) ||
         !html.includes('<link rel="canonical" href="' + url.href.replaceAll("&", "&amp;") + '"') ||
