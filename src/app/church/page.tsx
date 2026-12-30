@@ -75,6 +75,9 @@ export default async function ChurchHome() {
       <p>{t("{countries}개 나라의 개신교 역사를 연도·주제·대륙으로 모아 봐요.", { countries: histories.length })}</p>
       <Link className="list-view__chip" href={localizedPath("/church/history", locale)}>{t("연표 보기")} →</Link>
     </section>
+    <a className="guide-link" href={localizedPath("/church/people", locale)}>
+      <strong>{{ ko: "교회사 인물과 시대별 사건", en: "People and events by century", "zh-TW": "按世紀探索人物與事件" }[locale]}</strong> →
+    </a>
     <JourneyLinks locale={locale} />
     <section className="church-home__picks">
       <h2>{SHOP_SEASONS_TITLE[locale]}</h2>

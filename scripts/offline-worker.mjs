@@ -18,6 +18,17 @@ const opts = {
 const user = { id: admin, app_metadata: { provider: "google", role: "admin" }, user_metadata: { full_name: "Fixture" }, is_anonymous: false };
 const counts = new Map();
 const pending = [];
+const guides = JSON.parse(readFileSync(new URL("../content/reading-guides.json", import.meta.url)));
+const calendarRows = guides.flatMap(g => g.sections.flatMap(s => {
+  if (!s.event) return [];
+  const code = s.eventCountry || { korea: "kr", hongkong: "hk", taiwan: "tw" }[g.path.split("/")[2]];
+  const [start, last] = s.pending ? ["2027.05.01"] : s.when.split(/–| · /);
+  const end = last && !last.includes(":") ? start.slice(0, -last.length) + last : start;
+  return [{ id: s.event, country_code: code, start_date: start.replaceAll(".", "-"), end_date: end.replaceAll(".", "-"),
+    event_status: "scheduled", date_approximate: !!s.pending }];
+}));
+let guideReads = 0;
+let calendarMode = "normal";
 const json = data => new Response(JSON.stringify(data), { headers: { "content-type": "application/json" } });
 // No network fallback. Miniflare directs every subrequest to this handler.
 async function mock(req) {
@@ -48,6 +59,14 @@ async function mock(req) {
     if (path === "/rest/v1/events" && url.searchParams.get("publication_status") === "eq.published") {
       const select = url.searchParams.get("select") || "";
       if (url.searchParams.get("id") === "eq." + festival.id) return json([festival]);
+      if (select === "id,country_code,event_status,start_date,end_date,date_approximate" && url.searchParams.get("id")?.startsWith("in.(")) {
+        guideReads++;
+        if (calendarMode === "missing") return json([]);
+        const rows = calendarRows.filter(r => url.searchParams.get("id").includes(r.id));
+        return json(calendarMode === "normal" ? rows : rows.map((row, i) =>
+          i === 0 ? { ...row, event_status: "cancelled" } : i === 1 ? { ...row, event_status: "postponed" }
+          : i === 2 ? { ...row, start_date: "2027-02-13", end_date: "2027-02-14" } : row));
+      }
       if (select.startsWith("id,country_code,region_code,region,updated_at") ||
           (select.startsWith("id,title,region,start_date") && url.searchParams.get("country_code") === "eq.kr" &&
           url.searchParams.get("or")?.includes("end_date.gte."))) return json([festival]);
@@ -176,8 +195,18 @@ try {
   }
   const countries = JSON.parse(readFileSync(new URL("../content/church-history/countries.json", import.meta.url)));
   const stories = JSON.parse(readFileSync(new URL("../content/church-history/stories.json", import.meta.url)));
-  const published = new Map([["/church", null], ["/church/history", null], ["/church/journeys", null]]);
-  const guides = JSON.parse(readFileSync(new URL("../content/reading-guides.json", import.meta.url)));
+  const published = new Map([["/church", null], ["/church/history", null], ["/church/journeys", null], ["/church/people", null]]);
+  const hkGuide = "/festivals/hongkong/concerts-2027?lang=en";
+  calendarMode = "changes";
+  const changed = await local(hkGuide, { headers: { "cache-control": "no-cache" } });
+  test("guide detects cancellation, postponement and date replacement", changed.body.includes('data-schedule="cancelled"') &&
+    changed.body.includes('data-schedule="postponed"') && changed.body.includes("2027.02.13–2027.02.14") &&
+    !changed.body.includes("2027.01.14 · 14:15"));
+  calendarMode = "missing";
+  const missing = await local(hkGuide, { headers: { "cache-control": "no-cache" } });
+  test("removed listing hides link and points to organiser", missing.body.includes("Check with organiser") &&
+    !missing.body.includes('href="/hongkong?event=') && missing.body.includes('class="reading-guide__sources"'));
+  calendarMode = "normal";
   for (const guide of guides) {
     if (guide.path.startsWith("/church/")) published.set(guide.path, guide.updated);
     for (const lang of ["ko", "en", "zh-TW"]) {
@@ -251,8 +280,10 @@ try {
     if (church) entries.push(root + "/paul", ...journeys.map(j => root + "/" + j.slug));
     for (const lang of ["ko", "en", "zh-TW"]) {
       const url = root + "?lang=" + lang;
+      const before = guideReads;
       const page = await local(url);
       const again = await local(url);
+      test("one calendar read for festival listings only " + url, guideReads - before === (church ? 0 : 1));
       const body = page.body.split('class="guide-index__results"')[1]?.split("</main>")[0] ?? "";
       const list = Array.from(page.body.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g), m => JSON.parse(m[1]))
         .find(schema => schema["@type"] === "ItemList");
@@ -320,6 +351,20 @@ try {
         article.includes('href="https://bible.usccb.org/bible/' + s.source + '"') && article.includes(s.name[lang])));
   }
   const people = JSON.parse(readFileSync(new URL("../content/church-history/people.json", import.meta.url)));
+  for (const lang of ["ko", "en", "zh-TW"]) {
+    const path = "/church/people?lang=" + lang;
+    const first = await local(path);
+    const second = await local(path);
+    test("people directory cached, indexed and fully linked " + lang, first.status === 200 &&
+      first.body.includes('rel="canonical" href="' + origin + path + '"') && second.headers.get("x-lukemap-cache") === "HIT" &&
+      first.body.includes('content="index, follow"') && people.every(p => {
+        const href = 'href="/church/people/' + p.slug + '?lang=' + lang;
+        return first.body.includes(href + '"') && p.events.every(key => first.body.includes(href + '#life-' + key + '"'));
+      }));
+    const luther = people.find(p => p.slug === "martin-luther");
+    const bio = await local("/church/people/martin-luther?lang=" + lang);
+    test("biography event anchors " + lang, luther.events.every(key => bio.body.includes('id="life-' + key + '"')));
+  }
   for (const person of people) published.set("/church/people/" + person.slug, person.updated);
   for (const { iso, slug } of countries) {
     try {

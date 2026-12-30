@@ -2,6 +2,8 @@ import content from "../../content/reading-guides.json";
 import { countryByPath, isCountryCode, type CountryCode } from "./countries";
 import type { Locale } from "./i18n";
 import { localizedPath } from "./seo";
+import { todayInCountry } from "./events";
+import { guideDates } from "./guide-search";
 
 export type Copy = Record<Locale, string>;
 export type GuideSection = {
@@ -28,6 +30,14 @@ export function guideDateLabel(section: GuideSection, locale: Locale) {
 }
 
 const festivals = guides.filter(g => g.path.startsWith("/festivals/"));
+export function destinationGuide(country: CountryCode, locale: Locale) {
+  if (country !== "hk" && country !== "tw") return null;
+  const today = todayInCountry(country);
+  const guide = festivals.find(g => g.sections.some(s =>
+    guideCountry(g, s) === country && !s.pending && guideDates(s.when).some(([, end]) => end >= today)));
+  return guide ? { title: guide.title[locale], href: localizedPath(guide.path, locale) } : null;
+}
+
 export function eventGuideLinks(country: CountryCode, locale: Locale) {
   // Send only the small reverse index for this map, never the articles.
   return festivals.flatMap(guide => guide.sections.flatMap((section, index) =>

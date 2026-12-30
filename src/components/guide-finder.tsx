@@ -34,9 +34,11 @@ export function GuideFinder({ cards, groups, locale, church }: {
             <select value={filter.status} onChange={e => setFilter({ ...filter, status: e.target.value,
               date: e.target.value === "dated" ? filter.date : "" })}>
               <option value="">{tr("전체 일정", "All dates", "所有日期")}</option>
+              <option value="live">{tr("진행 중", "On now", "進行中")}</option>
               <option value="dated">{tr("날짜 발표", "Dates listed", "日期已公布")}</option>
               <option value="tentative">{tr("시기만 안내", "Tentative", "暫定")}</option>
               <option value="pending">{tr("일정 미확인", "Unconfirmed", "日期待確認")}</option>
+              <option value="inactive">{tr("종료·취소·연기·재확인", "Ended or on hold", "結束或異動")}</option>
             </select>
           </label>
         </>}
@@ -58,7 +60,7 @@ export function GuideFinder({ cards, groups, locale, church }: {
     </div>
     {!count && <p className="guide-search__empty">{tr("조건에 맞는 항목이 없어요. 검색어를 줄이거나 필터를 초기화해 보세요.",
       "No matches. Try a shorter search or reset the filters.", "找不到符合的項目，請縮短關鍵字或重設篩選條件。")}</p>}
-    <div className="guide-index__results">{results.map(card => <article key={card.href}>
+    <div className="guide-index__results" data-calendar-incomplete={cards.some(c => c.items.some(i => i.state === "unavailable")) || undefined}>{results.map(card => <article key={card.href}>
       <h2><a href={card.href}>{card.title} <span aria-hidden="true">↗</span></a></h2>
       <details key={active ? "filtered" : "all"} open={active}>
         <summary><span>{card.items.length}</span>{active ? tr("검색 결과", "Matches", "搜尋結果")

@@ -8,6 +8,51 @@ const js = ts.transpileModule(read("src/lib/guide-search.ts"), {
   compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2022 },
 }).outputText;
 const { guideDates, filterGuides } = await import("data:text/javascript;base64," + Buffer.from(js).toString("base64"));
+const schedule = ts.transpileModule(read("src/lib/guide-schedule.ts"), {
+  compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2022 },
+}).outputText.replace('"./guide-search"', '"data:text/javascript;base64,' + Buffer.from(js).toString("base64") + '"');
+const { resolveSchedule } = await import("data:text/javascript;base64," + Buffer.from(schedule).toString("base64"));
+const row = { id: "kr1", country_code: "kr", start_date: "2027-01-08", end_date: "2027-01-24", event_status: "scheduled", date_approximate: false };
+const guide = { when: "2027.01.08–01.24", linked: true, country: "kr", year: "2027", today: "2027-01-24", listing: row };
+
+test("guide keeps editorial dates until a change and ends after the last local date", () => {
+  assert.equal(resolveSchedule(guide).state, "live");
+  assert.equal(resolveSchedule(guide).replacement, undefined);
+  assert.equal(resolveSchedule({ ...guide, linked: false, today: "2027-01-25" }).state, "ended");
+  const updated = resolveSchedule({ ...guide, listing: { ...row, end_date: "2027-02-02" } });
+  assert.equal(updated.state, "updated");
+  assert.equal(updated.inProgress, true);
+  assert.deepEqual(updated.dates, [["2027-01-08", "2027-02-02"]]);
+  const announced = resolveSchedule({ ...guide, pending: true, when: "" });
+  assert.equal(announced.state, "announced");
+  assert.equal(announced.pending, false);
+  assert.equal(announced.replacement, "2027.01.08–2027.01.24");
+});
+
+test("unknown, cancelled, postponed, approximate and other editions cannot be treated as visits", () => {
+  for (const [listing, state] of [[undefined, "unavailable"], [{ ...row, country_code: "tw" }, "unavailable"],
+    [{ ...row, start_date: "2028-01-01", end_date: "2028-01-12" }, "unavailable"],
+    [{ ...row, event_status: "cancelled" }, "cancelled"], [{ ...row, event_status: "postponed" }, "postponed"]]) {
+    const result = resolveSchedule({ ...guide, listing });
+    assert.equal(result.state, state);
+    assert.deepEqual(result.dates, []);
+  }
+  const approximate = resolveSchedule({ ...guide, listing: { ...row, date_approximate: true } });
+  assert.equal(approximate.pending, true);
+  assert.deepEqual(approximate.dates, []);
+  const cards = [{ title: "festival", items: [{ name: "ended", ...resolveSchedule({ ...guide, today: "2027-01-25" }) }] }];
+  const options = { group: "", query: "", date: "", status: "inactive" };
+  assert.equal(filterGuides(cards, options).length, 1);
+  assert.equal(filterGuides(cards, { ...options, status: "dated", date: "2027-01-10" }).length, 0);
+});
+
+test("distinct performance days remain separate and never turn into a continuous week", () => {
+  const listing = { ...row, days: [row.start_date, row.end_date] };
+  const split = { ...guide, listing, today: "2027-01-16", when: "2027.01.08 · 2027.01.24" };
+  assert.equal(resolveSchedule(split).inProgress, false);
+  assert.equal(resolveSchedule(split).dates.length, 2);
+  assert.equal(resolveSchedule({ ...split, listing: row }).state, "unavailable");
+});
 
 test("date windows support split sessions and shortened ranges", () => {
   assert.deepEqual(guideDates("2027.03.12–14"), [["2027-03-12", "2027-03-14"]]);

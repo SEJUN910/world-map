@@ -40,7 +40,7 @@ export default async function PersonPage({ params }: Props) {
     <header className="home-masthead church-home__masthead"><BrandSwitch current="church" /></header>
     <nav className="church-crumbs" aria-label={t("위치")}>
       {trail.slice(0, 2).map(item => <span key={item.path}><a href={localizedPath(item.path, locale)}>{item.name}</a> › </span>)}
-      <span aria-current="page">{t("역사 인물")}</span>
+      <a href={localizedPath("/church/people", locale)}>{t("역사 인물")}</a> › <span aria-current="page">{name}</span>
     </nav>
     <article className="church-history" lang={locale}>
       <header className="story-intro">
@@ -65,7 +65,7 @@ export default async function PersonPage({ params }: Props) {
           <RelatedMaps events={events.map(({ event }) => event.anchor.slice(6))} locale={locale} />
           <section>
             <h2>{t("시대 배경과 관련 사건")}</h2>
-            {events.map(({ iso, country, event }) => <div key={event.anchor} className="life-event">
+            {events.map(({ iso, country, event }) => <div key={event.anchor} id={"life-" + event.anchor.slice(6)} className="life-event">
               <a href={localizedPath(churchCountryPath(iso), locale) + "#" + event.anchor}>{country} · {event.year} ↗</a>
               <h3>{event.title}</h3><p>{event.text}</p>
               {event.storyPath && <a className="story-more" href={localizedPath(event.storyPath, locale)}>{t("사건 해설 읽기")} →</a>}

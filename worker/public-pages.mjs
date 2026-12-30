@@ -74,17 +74,20 @@ export async function renderPublicPage(url, fetchPage, waitUntil, cache, build) 
   waitUntil(response.clone().arrayBuffer().then(bytes => {
     if (bytes.byteLength > maxBytes) return;
     const html = new TextDecoder().decode(bytes);
-    if (url.pathname === "/church/journeys" || url.pathname === "/festivals") {
+    if (url.pathname === "/church/people") {
+      if (!html.includes('class="people-results"') || !html.includes('"@type":"ItemList"')) return;
+    } else if (url.pathname === "/church/journeys" || url.pathname === "/festivals") {
       if (!html.includes('class="guide-index__results"') || !html.includes('"@type":"ItemList"')) return;
     } else if (history && (!html.includes('<article class="church-history"') ||
         !html.includes('class="church-timeline__year"') || !html.includes('id="church-source-'))) return;
+    const incomplete = html.includes('data-schedule="unavailable"') || html.includes('data-calendar-incomplete="true"');
     if (!completeGuestPage(html, url.searchParams.get("lang")) ||
         !html.includes('<link rel="canonical" href="' + url.href.replaceAll("&", "&amp;") + '"') ||
         !html.includes('<meta name="robots" content="index, follow"')) return;
     const headers = new Headers(response.headers);
     for (const name of ["transfer-encoding", "content-length", "connection", "date", "server-timing", "cf-ray", "x-lukemap-cache"]) headers.delete(name);
     // History content ships with the build. Live event data changes independently.
-    headers.set("Cache-Control", history ? "public, max-age=86400" : "public, max-age=120");
+    headers.set("Cache-Control", history ? "public, max-age=86400" : incomplete ? "public, max-age=30" : "public, max-age=120");
     return cache.put(key, new Response(bytes, { headers }));
   }).catch(() => { /* A partial stream or cache failure must not break the page. */ }));
   return response;

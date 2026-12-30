@@ -1,15 +1,15 @@
 [
   {
     "path": "/festivals/hongkong/concerts-2027",
-    "updated": "2026-12-29",
+    "updated": "2026-12-30",
     "title": {
       "ko": "2027 홍콩 콘서트 일정과 공연장 가이드",
-      "en": "Hong Kong concerts in 2027, January and March dates and venues",
+      "en": "Concerts in Hong Kong 2027 · January and March dates and venues",
       "zh-TW": "2027 香港音樂會指南：1 月與 3 月演出時間及場地"
     },
     "intro": {
       "ko": "오케스트라와 오르간, 첼로, K팝까지. 홍콩에서 열리는 공연 다섯 편을 날짜와 공연장별로 비교해 보세요. 시각은 모두 홍콩 현지 기준입니다.",
-      "en": "Compare five concerts in Hong Kong, from a solo organ recital to orchestral K-pop. All times are local to Hong Kong.",
+      "en": "Compare five Hong Kong concerts in January and March 2027, including Steven Isserlis and SM Classics. Find local showtimes, venues and links to the organisers.",
       "zh-TW": "從管風琴獨奏到交響樂團演繹韓流歌曲，按日期與場地比較五場精選演出。以下均為香港時間。"
     },
     "tip": {
@@ -1658,6 +1658,7 @@
       {
         "when": "",
         "pending": true,
+        "event": "36ed883c-6c95-4103-a9ec-b55b8a73966d",
         "heading": {
           "ko": "충남 보령 · 대천해수욕장 머드축제",
           "en": "Boryeong · Mud Festival at Daecheon Beach",
@@ -1688,6 +1689,7 @@
       {
         "when": "",
         "pending": true,
+        "event": "ef64ef92-1a08-41b3-a203-c656623ae83c",
         "heading": {
           "ko": "전남 장흥 · 탐진강 물축제",
           "en": "Jangheung · Water Festival on the Tamjin River",
@@ -2202,6 +2204,7 @@
       {
         "when": "",
         "pending": true,
+        "event": "5282241f-2587-4d1c-aa19-549bacdcbabf",
         "heading": {
           "ko": "한화와 함께하는 서울세계불꽃축제",
           "en": "Seoul International Fireworks Festival",
@@ -2226,6 +2229,7 @@
       {
         "when": "",
         "pending": true,
+        "event": "15db01f2-e7dc-4ea5-a98c-22971bac102c",
         "heading": {
           "ko": "부산불꽃축제",
           "en": "Busan Fireworks Festival",

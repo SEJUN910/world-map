@@ -6,8 +6,9 @@ import { countries, COUNTRY_CODES } from "@/lib/countries";
 import type { Locale } from "@/lib/i18n";
 import { getLocale, getTranslations } from "@/lib/i18n/server";
 import { mapEntries, mapPath, oldTestament, paulGuide, paulRoutes, stopHash, stopReference, topics } from "@/lib/journey-index";
-import { guideCountry, guideDateLabel, guides } from "@/lib/reading-guides";
-import { guideDates, type GuideCard } from "@/lib/guide-search";
+import { guideCountry, guides } from "@/lib/reading-guides";
+import { festivalSchedules, scheduleLabel } from "@/lib/festival-schedules";
+import type { GuideCard } from "@/lib/guide-search";
 import { absoluteUrl, brandName, breadcrumbJsonLd, localizedPath, pageMetadata } from "@/lib/seo";
 
 function intro(church: boolean, locale: Locale) {
@@ -45,16 +46,19 @@ function journeyCards(locale: Locale): GuideCard[] {
   });
 }
 
-function readingCards(church: boolean, locale: Locale): GuideCard[] {
-  return guides.filter(g => g.path.startsWith(church ? "/church/" : "/festivals/")).map(guide => {
+async function readingCards(church: boolean, locale: Locale): Promise<GuideCard[]> {
+  const selected = guides.filter(g => g.path.startsWith(church ? "/church/" : "/festivals/"));
+  const schedules = await festivalSchedules(selected);
+  return selected.map(guide => {
     const href = localizedPath(guide.path, locale);
     return {
       title: guide.title[locale], href, terms: guide.aliases?.join(" "),
       items: guide.sections.map((section, i) => ({
-        name: section.heading[locale], label: guideDateLabel(section, locale), href: href + "#stop-" + i,
+        name: section.heading[locale], label: scheduleLabel(section, locale, schedules.get(section)), href: href + "#stop-" + i,
         group: church ? "reading" : guideCountry(guide, section) ?? "",
         terms: [section.heading.ko, ...(section.places ?? []).map(p => p[locale])].join(" "),
-        dates: church || section.pending ? undefined : guideDates(section.when), pending: section.pending,
+        dates: schedules.get(section)?.dates, pending: schedules.get(section)?.pending, state: schedules.get(section)?.state,
+        inProgress: schedules.get(section)?.inProgress,
       })),
     };
   });
@@ -64,7 +68,7 @@ export async function GuideIndex({ church }: { church: boolean }) {
   const [locale, t] = await Promise.all([getLocale(), getTranslations()]);
   const tr = (ko: string, en: string, zh: string) => ({ ko, en, "zh-TW": zh })[locale];
   const { title, path, home, brand, description } = intro(church, locale);
-  const cards = readingCards(church, locale);
+  const cards = await readingCards(church, locale);
   if (church) {
     cards.unshift(...journeyCards(locale), {
       title: paulGuide.name[locale], href: localizedPath(paulGuide.path, locale),
@@ -72,7 +76,7 @@ export async function GuideIndex({ church }: { church: boolean }) {
         href: localizedPath(mapPath(route.slug), locale), label: stopReference(route.stops[0], locale) })),
     });
   } else {
-    const first = (card: GuideCard) => card.items.flatMap(item => item.dates?.map(d => d[0]) ?? []).sort()[0] ?? "9999";
+    const first = (card: GuideCard) => card.items.flatMap(item => item.state === "ended" ? [] : item.dates?.map(d => d[0]) ?? []).sort()[0] ?? "9999";
     cards.sort((a, b) => first(a).localeCompare(first(b)));
   }
   const groups = church ? {
@@ -93,6 +97,9 @@ export async function GuideIndex({ church }: { church: boolean }) {
         : <a href="#calendars">{calendar} ↓</a>}
     </div>
     <header><a href={localizedPath(home, locale)}>← {brand}</a><h1>{title}</h1><p>{description}</p></header>
+    {church && <a className="guide-link" href={localizedPath("/church/people", locale)}>
+      <strong>{tr("시대별 교회사 인물 찾기", "People in church history by century", "按世紀查找教會人物")}</strong> →
+    </a>}
     <GuideFinder cards={cards} groups={groups} church={church} locale={locale} />
     {!church && <section id="calendars"><h2>{calendar}</h2><nav className="calendar-countries" aria-label={calendar}>
       {COUNTRY_CODES.map(code => <a key={code} href={localizedPath("/festivals" + countries[code].path, locale)}>

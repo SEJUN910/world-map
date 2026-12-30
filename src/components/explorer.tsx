@@ -15,6 +15,7 @@ import { EventListItem } from "./event-list-item";
 import { EventMap, type MapFocusTarget } from "./event-map";
 import { MinimalMasthead } from "./minimal-masthead";
 import { LinkedEventDialog } from "./event-poster-dialog";
+import { EventGuideLinks } from "./event-guide-links";
 import { TrafficCounter } from "./traffic-counter";
 import { SiteTools } from "./site-tools";
 import { MobileMenu } from "./mobile-menu";
@@ -458,6 +459,7 @@ export function Explorer({ country = "kr", events, mapPoints: encodedMarkers, to
           </nav>}
           </>}
           {!selectedIds && !selectedId && !filtered && page === 1 && sort === DEFAULT_SORT && relatedGuide}
+          {!selectedId && !initialEvent && page === 1 && <EventGuideLinks />}
           <SourceNotice country={country} />
           <TrafficCounter inline />
         </div>

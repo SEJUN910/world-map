@@ -26,7 +26,7 @@ export function guideDates(when: unknown): DateRange[] {
 
 export type GuideItem = {
   name: string; href: string; label: string; group: string; terms?: string;
-  dates?: DateRange[]; pending?: boolean;
+  dates?: DateRange[]; pending?: boolean; state?: string; inProgress?: boolean;
 };
 export type GuideCard = {
   title: string; href: string; terms?: string; items: GuideItem[];
@@ -49,6 +49,10 @@ export function filterGuides(cards: GuideCard[], filter: GuideFilter) {
     const specific = words.filter(word => !heading.includes(word) || details.some(text => text.includes(word)));
     const items = card.items.filter((item, i) => {
       if (filter.group && item.group !== filter.group) return false;
+      const inactive = ["ended", "cancelled", "postponed", "unavailable"].includes(item.state ?? "");
+      if (filter.status === "inactive" && !inactive) return false;
+      if (filter.status === "live" && !item.inProgress) return false;
+      if (inactive && (filter.date || (filter.status && filter.status !== "inactive"))) return false;
       if (filter.date && !item.dates?.some(([start, end]) => start <= filter.date && filter.date <= end)) return false;
       if (filter.status === "dated" && !item.dates?.length) return false;
       if (filter.status === "tentative" && (item.pending || item.dates?.length)) return false;

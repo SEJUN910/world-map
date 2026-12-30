@@ -3325,6 +3325,16 @@ body:has(.site-header) .site-tools { top: auto; bottom: 16px; }
 .guide-index__results li a:hover { text-decoration: underline; }
 .guide-index__results li small { color: #445e72; font-weight: 400; font-variant-numeric: tabular-nums; }
 .guide-index #calendars { scroll-margin: 70px; }
+.people-results { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 310px), 1fr)); gap: 12px; padding-top: 18px; }
+.people-results article { border: 1px solid #d7e4e7; border-radius: 12px; padding: 16px; }
+.people-results small { display: block; color: #496678; font-variant-numeric: tabular-nums; }
+.people-results h2 { margin: 2px 0 10px; font-size: 19px; }
+.people-results h2 a { color: #183d55; }
+.people-results ul { list-style: none; margin: 0; padding: 0; }
+.people-results li a { display: block; border-top: 1px solid #e1ebee; font-size: 15px; padding: 9px 0; text-decoration: none; line-height: 1.5; }
+.people-results li a:hover { text-decoration: underline; }
+.life-event { scroll-margin-top: 76px; }
+.life-event:target { background: #eaf6f2; outline: 5px solid #eaf6f2; }
 @media (max-width: 540px) {
   .guide-search { padding: 12px; }
   .guide-search__fields { gap: 8px; }
@@ -3369,6 +3379,10 @@ body:has(.site-header) .site-tools { top: auto; bottom: 16px; }
 .reading-guide__links a { font-weight: 600; }
 .reading-guide footer { display: grid; gap: 10px; padding: 22px 0; }
 .reading-guide .guide-pending { font-size: 14px; color: #875018; font-weight: 700; }
+.reading-guide__entry:is([data-schedule=cancelled],[data-schedule=postponed],[data-schedule=unavailable]) .church-timeline__year { color: #9a351c; }
+.reading-guide__entry[data-schedule=ended] .church-timeline__year { color: #5c6978; }
+.reading-guide__entry details summary { cursor: pointer; color: #466173; }
+.guide-search__fields label:last-child:not(:first-child) { flex-basis: 184px; }
 .reading-guide .guide-places { list-style: none; display: flex; flex-wrap: wrap; gap: 8px; margin: 14px 0 20px; padding: 0; }
 .reading-guide .guide-places li { margin: 0; padding: 0; }
 .reading-guide .guide-places a { display: inline-flex; align-items: center; gap: 8px; border-radius: 9px; padding: 8px 12px; line-height: 1.6; min-height: 42px; background: #edf5f2; color: #145a51; text-decoration: none; font-size: 15px; }

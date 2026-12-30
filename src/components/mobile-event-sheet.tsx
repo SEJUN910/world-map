@@ -1,4 +1,5 @@
 "use client";
+import { EventGuideLinks } from "./event-guide-links";
 import type { ReactNode } from "react";
 import { useCallback, useEffect, useRef, useState } from "react";
 import { Sheet, type SheetRef } from "react-modal-sheet";
@@ -236,6 +237,7 @@ export function MobileEventSheet(props: Props) {
             </>}
           </nav>}
           {snap === LIST && !selectedIds && !narrowed && !filters.category && page === 1 && relatedGuide}
+          {page === 1 && <EventGuideLinks />}
           <SourceNotice country={country} />
           <TrafficCounter inline />
         </Sheet.Content>

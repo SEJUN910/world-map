@@ -103,6 +103,9 @@ export default async function WorldHistoryPage({ searchParams }: Props) {
       <p>{t("{countries}개 나라의 개신교 역사 {events}건을 연도순으로 모았어요. 세기·주제·대륙으로 골라 보세요.", { countries: countries.length, events: all.length })}</p>
     </section>
 
+    <a className="guide-link" href={localizedPath("/church/people", locale)}>
+      <strong>{{ ko: "시대와 지역으로 교회사 인물 찾기", en: "Find people by era and place", "zh-TW": "依年代與地區查找教會人物" }[locale]}</strong> →
+    </a>
     {features.length > 0 && <JourneyLinks locale={locale} />}
     {mapMatches.length > 0 && <JourneyLinks locale={locale} maps={mapMatches} />}
     {guideMatches.length > 0 && <GuideResults matches={guideMatches} locale={locale} />}

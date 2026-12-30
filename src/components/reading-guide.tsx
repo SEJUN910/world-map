@@ -1,5 +1,6 @@
 import { notFound } from "next/navigation";
-import { guides, guideDateLabel, type Guide, type GuideSection, type Copy } from "@/lib/reading-guides";
+import { guides, type Guide, type GuideSection, type Copy } from "@/lib/reading-guides";
+import { festivalSchedules, scheduleLabel } from "@/lib/festival-schedules";
 import { BrandSwitch } from "@/components/brand-switch";
 import { StructuredData } from "@/components/structured-data";
 import { CHURCH_HOME, churchBrand } from "@/lib/churches";
@@ -107,7 +108,15 @@ export async function ReadingGuide({ path }: { path: string }) {
   const title = guide.title[locale];
   const intro = guide.intro[locale];
   const root = church ? { name: churchBrand(locale), path: CHURCH_HOME } : { name: brandName(locale), path: "/" };
-  const dateLabel = (section: GuideSection) => guideDateLabel(section, locale);
+  const schedules = await festivalSchedules([guide]);
+  const dateLabel = (section: GuideSection) => scheduleLabel(section, locale, schedules.get(section));
+  const pending = (section: GuideSection) => schedules.has(section) ? schedules.get(section)?.pending : section.pending;
+  const previousNotes = (section: GuideSection) => {
+    const schedule = schedules.get(section);
+    return schedule && (schedule.replacement || ["cancelled", "postponed", "unavailable"].includes(schedule.state ?? "")
+      || (schedule.pending && !section.pending));
+  };
+  const changed = guide.sections.some(previousNotes);
   const route = guide.sections.some(s => s.places);
   const day = guide.holyWeek && new Intl.DateTimeFormat(locale, { month: "short", day: "numeric", timeZone: "UTC" });
   const citations = Array.from(new Set(guide.sections.flatMap(section => Object.values(section.sources)).filter(Boolean)));
@@ -141,12 +150,15 @@ export async function ReadingGuide({ path }: { path: string }) {
       <nav className="reading-guide__index" id="guide-index" data-people={guide.peopleIndex || undefined}
         aria-label={tr("목차", "Contents", "目錄")}>
         {guide.sections.map((section, i) => <a key={i} href={"#stop-" + i}>
-          <span className={section.pending ? "guide-pending" : undefined}>{dateLabel(section)}</span><strong>{section.heading[locale]}</strong>
+          <span className={pending(section) ? "guide-pending" : undefined}>{dateLabel(section)}</span><strong>{section.heading[locale]}</strong>
         </a>)}
       </nav>
-      <aside>{guide.tip[locale]}</aside>
-      {guide.sections.map((section, i) => <section className="reading-guide__entry" key={i} id={"stop-" + i}>
-        <span className={section.pending ? "guide-pending" : "church-timeline__year"}>{dateLabel(section)}</span>
+      <aside>{changed ? tr("행사 달력의 일정이 원고 작성 당시와 다르거나 지금 확인되지 않는 항목이 있습니다. 방문 전 해당 행사의 출처에서 날짜와 시간을 확인하세요.",
+        "Some dates have changed or could not be verified. Check the organiser’s notice for dates and times before travelling.",
+        "部分活動日期已變更或目前無法確認。出發前請查閱主辦方公告，確認日期及時間。") : guide.tip[locale]}</aside>
+      {guide.sections.map((section, i) => <section className="reading-guide__entry" key={i} id={"stop-" + i}
+        data-schedule={schedules.get(section)?.state}>
+        <span className={pending(section) ? "guide-pending" : "church-timeline__year"}>{dateLabel(section)}</span>
         <h2>{section.heading[locale]}</h2>
         {section.places && <ol className="guide-places" aria-label={tr("장소별 지도", "Place maps", "地點地圖")}>
           {section.places.map((place, n) => <li key={place.ko}>
@@ -155,9 +167,11 @@ export async function ReadingGuide({ path }: { path: string }) {
             </a>
           </li>)}
         </ol>}
-        <p>{section.summary[locale]}</p>
+        {previousNotes(section)
+          ? <details><summary>{tr("이전 안내 보기", "Previous guide notes", "查看原有介紹")}</summary><p>{section.summary[locale]}</p></details>
+          : <p>{section.summary[locale]}</p>}
         <div className="reading-guide__links">
-          {code && section.event && <a href={eventPath({ id: section.event, countryCode: isCountryCode(section.eventCountry) ? section.eventCountry : code }, locale)}>{tr("행사 상세와 지도", "Event details and map", "活動詳情與地圖")} →</a>}
+          {code && section.event && !schedules.get(section)?.hideLink && <a href={eventPath({ id: section.event, countryCode: isCountryCode(section.eventCountry) ? section.eventCountry : code }, locale)}>{tr("행사 상세와 지도", "Event details and map", "活動詳情與地圖")} →</a>}
           {section.links?.map(item => <a key={item.path} href={linkTo(item.path, locale)}>{item.name[locale]} →</a>)}
         </div>
         <div className="reading-guide__sources" id={"church-source-" + i}>
