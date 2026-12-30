@@ -3301,6 +3301,13 @@ body:has(.site-header) .site-tools { top: auto; bottom: 16px; }
 .reading-guide__index { display: grid; gap: 1px; margin: 16px 0; }
 .reading-guide__index a { display: grid; gap: 14px; grid-template-columns: 200px 1fr; color: #183f54; padding: 10px 0; border-bottom: 1px solid #dce6ec; text-decoration: none; }
 .reading-guide__index a:hover strong { text-decoration: underline; }
+.guide-calendar { width: 100%; border-collapse: collapse; margin: 24px 0; font-size: clamp(14px, 2vw, 16px); }
+.guide-calendar caption { text-align: left; font-weight: 700; margin-bottom: 10px; color: #1a374d; }
+.guide-calendar :is(td, th) { padding: 10px 6px; text-align: center; vertical-align: middle; border-bottom: 1px solid #dce6ec; }
+.guide-calendar th:first-child { text-align: left; }
+.guide-calendar thead { color: #355567; background: #f0f5f6; }
+.guide-calendar time { font-variant-numeric: tabular-nums; white-space: nowrap; }
+.guide-calendar tbody tr:last-child { background: #e6f4ee; color: #145a51; font-weight: 700; }
 .reading-guide__index span { font-variant-numeric: tabular-nums; font-size: 14px; color: #166657; }
 .reading-guide aside { padding: 17px 20px; border-left: 3px solid #227467; background: #f0f6f4; font-size: 15px; }
 .reading-guide__entry { padding: 30px 0; border-bottom: 1px solid #dce6ec; scroll-margin-top: 68px; }

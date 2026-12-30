@@ -77,7 +77,7 @@ export default {
     // this cached response by a browser's cookies or other incoming headers.
     if (path === "/sitemap.xml" && request.method === "GET") {
       const canonical = new Request(new URL(path, request.url));
-      const cacheKey = new URL("?format=10", canonical.url).href;
+      const cacheKey = new URL("?format=11", canonical.url).href;
       const hit = await caches.default.match(cacheKey);
       if (hit) return hit;
       const result = await app.fetch(canonical, env, ctx);

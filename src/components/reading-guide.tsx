@@ -11,18 +11,35 @@ import { absoluteUrl, brandName, breadcrumbJsonLd, localizedPath, pageMetadata }
 
 type Copy = Record<Locale, string>;
 type GuideSection = {
-  heading: Copy; summary: Copy; when: string; pending?: boolean;
+  heading: Copy; summary: Copy; when: string | Copy; pending?: boolean;
   sources: Record<string, string | undefined>; event?: string; eventCountry?: string;
   places?: Copy[]; links?: { name: Copy; path: string }[];
 };
 type Guide = {
   path: string; updated: string; title: Copy; intro: Copy; tip: Copy; alsoIn?: string[];
+  holyWeek?: { name: Copy; western: string; orthodox: string }[];
   sections: GuideSection[];
 };
 const guides: Guide[] = content;
 const findGuide = (path: string) => guides.find(g => g.path === path);
+const normalize = (s: string) => s.normalize("NFKC").toLowerCase().replace(/\s+/g, "");
+const churchIndex = guides.filter(g => g.path.startsWith("/church/")).map(guide => ({
+  guide, text: [guide.title, guide.intro, ...guide.sections.map(s => s.heading),
+    ...(guide.holyWeek ?? []).map(row => row.name)].flatMap(copy => Object.values(copy)).map(normalize),
+}));
+
+export function findChurchGuides(query: string) {
+  const words = query.trim().split(/\s+/).map(normalize).filter(Boolean);
+  return words.length ? churchIndex.filter(({ text }) => words.every(w => text.some(t => t.includes(w))))
+    .map(({ guide }) => guide) : [];
+}
+
 export function GuideLink({ parent, locale, except }: { parent: string; locale: Locale; except?: string }) {
   const matches = guides.filter(g => g.path !== except && (g.path.startsWith(parent + "/") || g.alsoIn?.includes(parent)));
+  return <GuideResults matches={matches} locale={locale} />;
+}
+
+export function GuideResults({ matches, locale }: { matches: Guide[]; locale: Locale }) {
   return <>{matches.map(guide => <a key={guide.path} className="guide-link" href={localizedPath(guide.path, locale)}>
     <strong>{guide.title[locale]}</strong><span aria-hidden="true">→</span>
   </a>)}</>;
@@ -57,8 +74,10 @@ export async function ReadingGuide({ path }: { path: string }) {
   const intro = guide.intro[locale];
   const root = church ? { name: churchBrand(locale), path: CHURCH_HOME } : { name: brandName(locale), path: "/" };
   const dateLabel = (section: GuideSection) => section.pending
-    ? tr("2027 일정 미확인", "2027 dates unconfirmed", "2027 日期待確認") : section.when;
-  const route = church && guide.sections.some(s => s.places);
+    ? tr("2027 일정 미확인", "2027 dates unconfirmed", "2027 日期待確認")
+    : typeof section.when === "string" ? section.when : section.when[locale];
+  const route = guide.sections.some(s => s.places);
+  const day = guide.holyWeek && new Intl.DateTimeFormat(locale, { month: "short", day: "numeric", timeZone: "UTC" });
   const citations = Array.from(new Set(guide.sections.flatMap(section => Object.values(section.sources)).filter(Boolean)));
   return <main id="main" className="reader-page reading-guide">
     <StructuredData value={breadcrumbJsonLd([root, parent, { name: title, path }], locale)} />
@@ -73,6 +92,20 @@ export async function ReadingGuide({ path }: { path: string }) {
         <small>{tr("자료 확인", "Sources reviewed", "資料查核")} · <time dateTime={guide.updated}>{guide.updated}</time></small>
         <h1>{title}</h1><p>{intro}</p>
       </header>
+      {guide.holyWeek && <table className="guide-calendar">
+        <caption>{tr("2027년 고난주간과 부활절", "Holy Week and Easter 2027", "2027 年聖週與復活節")}</caption>
+        <thead><tr>
+          <th scope="col">{tr("절기", "Observance", "節日")}</th>
+          <th scope="col">{tr("서방 교회", "Western", "西方教會")}</th>
+          <th scope="col">{tr("미국 정교회", "Orthodox", "美國正教會")} (OCA)</th>
+        </tr></thead>
+        <tbody>{guide.holyWeek.map(row => <tr key={row.western}>
+          <th scope="row">{row.name[locale]}</th>
+          {[row.western, row.orthodox].map((date, index) => <td key={index}>
+            <time dateTime={date}>{day?.format(new Date(date))}</time>
+          </td>)}
+        </tr>)}</tbody>
+      </table>}
       <nav className="reading-guide__index" aria-label={tr("목차", "Contents", "目錄")}>
         {guide.sections.map((section, i) => <a key={i} href={"#stop-" + i}>
           <span className={section.pending ? "guide-pending" : undefined}>{dateLabel(section)}</span><strong>{section.heading[locale]}</strong>
@@ -105,6 +138,7 @@ export async function ReadingGuide({ path }: { path: string }) {
         })}
         <a href={localizedPath(parent.path, locale)}>← {parent.name}</a>
         {church && <GuideLink parent="/church/journeys" locale={locale} except={path} />}
+        {code && <GuideLink parent={parent.path} locale={locale} except={path} />}
       </footer>
     </article>
   </main>;

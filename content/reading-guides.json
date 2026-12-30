@@ -764,5 +764,367 @@
       "/festivals/japan",
       "/festivals/taiwan"
     ]
+  },
+  {
+    "path": "/church/journeys/easter",
+    "updated": "2026-12-30",
+    "title": {
+      "ko": "2027년 부활절은 왜 두 날짜일까? 고난주간과 부활절의 역사",
+      "en": "Why Easter falls on two dates in 2027 · Holy Week and its history",
+      "zh-TW": "2027 年復活節為何有兩個日期？從聖週讀復活節的歷史"
+    },
+    "intro": {
+      "ko": "2027년 부활절은 서방 교회에서 3월 28일, 미국 정교회(OCA) 달력에서는 5월 2일입니다. 두 날짜가 다섯 주나 벌어지는 이유는 무엇일까요? 요한복음의 예루살렘 이야기부터 교회가 보름을 계산한 방법까지 따라가 봅니다.",
+      "en": "In 2027, Western Christians celebrate Easter on March 28. The Orthodox Church in America (OCA) marks Pascha on May 2, five Sundays later. Follow the story from Jerusalem in John’s Gospel to the tables churches use to reckon the moon.",
+      "zh-TW": "2027 年西方教會在 3 月 28 日慶祝復活節，美國正教會（OCA）的逾越節則在 5 月 2 日，兩者相隔五週。從《約翰福音》裡的耶路撒冷出發，看看教會如何推算滿月。"
+    },
+    "holyWeek": [
+      {
+        "name": {
+          "ko": "종려주일",
+          "en": "Palm Sunday",
+          "zh-TW": "棕枝主日"
+        },
+        "western": "2027-03-21",
+        "orthodox": "2027-04-25"
+      },
+      {
+        "name": {
+          "ko": "성금요일",
+          "en": "Good Friday",
+          "zh-TW": "受難日"
+        },
+        "western": "2027-03-26",
+        "orthodox": "2027-04-30"
+      },
+      {
+        "name": {
+          "ko": "부활주일",
+          "en": "Easter Sunday",
+          "zh-TW": "復活主日"
+        },
+        "western": "2027-03-28",
+        "orthodox": "2027-05-02"
+      }
+    ],
+    "tip": {
+      "ko": "두 달력에서 종려주일부터 부활주일까지의 간격은 꼭 일주일입니다. 먼저 방문할 교회의 부활주일을 찾고, 거기서 일주일을 거슬러 올라가면 고난주간 일정을 잡기 쉽습니다. 예배 시간은 각 교회 공지를 확인하세요.",
+      "en": "In both calendars Palm Sunday is exactly one week before Easter. Find the Easter date observed by the church you plan to visit and count back seven days to plan Holy Week. Check the parish notice for service times.",
+      "zh-TW": "兩份日曆的棕枝主日都在復活主日前一週。先查打算造訪的教會在哪一天守復活節，再往前推七天，就能安排聖週行程。禮拜時刻請看當地教會公告。"
+    },
+    "sections": [
+      {
+        "when": "2027",
+        "heading": {
+          "ko": "달력에서 다섯 주 차이를 읽는 법",
+          "en": "Reading the five-week gap",
+          "zh-TW": "在日曆上讀出五週的差距"
+        },
+        "summary": {
+          "ko": "미국 가톨릭 주교회의 달력에서 3월 28일을 짚고, 그다음 일요일부터 세어 보세요. 4월 4일, 11일, 18일, 25일을 지나 다섯 번째 일요일이 5월 2일입니다. 서방 교회가 부활절을 지낸 지 네 주가 되는 4월 25일에 미국 정교회는 예루살렘 입성을 기념합니다.",
+          "en": "Start at March 28 in the US Catholic calendar. The next Sundays are April 4, 11, 18 and 25, then May 2. On the fourth of those Sundays, nearly a month after Western Easter, the OCA commemorates the entry into Jerusalem.",
+          "zh-TW": "從美國天主教主教團日曆上的 3 月 28 日往後數，接下來的主日依序是 4 月 4、11、18、25 日，然後才是 5 月 2 日。西方教會過完復活節四週後的 4 月 25 日，美國正教會才紀念耶穌進入耶路撒冷。"
+        },
+        "sources": {
+          "USCCB · 2027": "https://www.usccb.org/resources/2027cal.pdf#page=6",
+          "OCA · Pascha": "https://www.oca.org/fs/paschal-cycle",
+          "OCA · 4/30": "https://www.oca.org/readings/daily/2027/04/30"
+        }
+      },
+      {
+        "when": {
+          "ko": "예루살렘",
+          "en": "Jerusalem",
+          "zh-TW": "耶路撒冷"
+        },
+        "heading": {
+          "ko": "종려나무 가지에서 빈 무덤까지",
+          "en": "From palm branches to an empty tomb",
+          "zh-TW": "從棕樹枝到空墓"
+        },
+        "summary": {
+          "ko": "요한복음 12장에서 사람들은 종려나무 가지를 들고 예루살렘으로 들어오는 예수를 맞이합니다. 19장 끝에서는 아리마대 요셉과 니고데모가 정원에 있는 무덤에 예수를 모십니다. 20장을 읽을 때는 막달라 마리아의 말에 귀를 기울여 보세요. 돌이 옮겨진 것을 보고 제자들을 찾아간 그가, 다시 제자들에게 돌아와 이번에는 누구를 만났다고 전하는지 비교해 보세요.",
+          "en": "In John 12 a crowd greets Jesus with palms as he approaches Jerusalem. At the end of chapter 19, Joseph of Arimathea and Nicodemus lay him in a garden tomb. In chapter 20, listen for Mary Magdalene’s two reports to the disciples. Compare what she says after seeing the displaced stone with what she tells them after hearing Jesus call her name.",
+          "zh-TW": "《約翰福音》12 章記載眾人拿著棕樹枝，迎接耶穌進入耶路撒冷。19 章末，亞利馬太的約瑟和尼哥德慕把耶穌安葬在園中的墳墓。讀第 20 章時，留意抹大拉的馬利亞兩次向門徒報信。她看見石頭挪開時說了什麼？聽見耶穌叫她的名字後，又帶回什麼消息？"
+        },
+        "sources": {
+          "John 12": "https://bible.usccb.org/bible/john/12",
+          "John 19": "https://bible.usccb.org/bible/john/19",
+          "John 20": "https://bible.usccb.org/bible/john/20"
+        },
+        "links": [
+          {
+            "path": "/church/journeys/jesus#map-6",
+            "name": {
+              "ko": "예수의 여정 지도에서 예루살렘 보기",
+              "en": "Find Jerusalem on the map of Jesus’ life",
+              "zh-TW": "在耶穌行程地圖上看耶路撒冷"
+            }
+          }
+        ]
+      },
+      {
+        "when": "325",
+        "heading": {
+          "ko": "니케아에서 함께 지킬 주일을 논의하다",
+          "en": "Why a common Sunday mattered at Nicaea",
+          "zh-TW": "尼西亞會議為何要商定共同的主日"
+        },
+        "summary": {
+          "ko": "초기 그리스도인들은 부활을 기념할 날을 정할 때 서로 다른 관습을 따랐습니다. 325년 니케아 공의회는 여러 지역 교회가 같은 주일에 부활을 기념하도록 뜻을 모았습니다. 오늘날 달력에 날짜를 찍으려면 여기서 한 걸음 더 나아가 춘분과 보름을 어느 날로 셀지 정해야 합니다.",
+          "en": "Early Christian communities followed different customs when choosing a day to celebrate the resurrection. In 325 the Council of Nicaea sought a shared Sunday for churches in different regions. Turning that aim into a date on a calendar still requires a way to identify the equinox and the full moon.",
+          "zh-TW": "早期各地基督徒用不同習俗決定慶祝復活的日子。325 年的尼西亞會議希望各地教會在同一個主日慶祝。要把這項共識寫進日曆，還得決定如何判定春分與滿月。"
+        },
+        "sources": {
+          "WCC · Easter": "https://oikoumene.org/resources/documents/frequently-asked-questions-about-the-date-of-easter",
+          "USNO": "https://aa.usno.navy.mil/faq/easter"
+        }
+      },
+      {
+        "when": "1582",
+        "heading": {
+          "ko": "달을 보고도 부활절을 바로 알 수 없는 이유",
+          "en": "Why looking at the moon can mislead",
+          "zh-TW": "為什麼看月亮也算不準復活節"
+        },
+        "summary": {
+          "ko": "서방 교회는 3월 21일을 춘분으로 정하고 그날이나 그 이후 처음 오는 교회력 보름의 다음 일요일을 택합니다. 표에 적힌 보름이 일요일이면 한 주를 더 기다립니다. 1582년 그레고리력 개혁으로 달의 주기를 계산하는 표도 바뀌었습니다. 많은 정교회는 부활절 계산에 율리우스력과 전통적인 달의 표를 사용해, 두 달력이 기준으로 삼는 보름부터 다를 수 있습니다.",
+          "en": "Western tables fix the equinox on March 21 and select the Sunday after the first ecclesiastical full moon on or after that date. A Sunday full moon means waiting another week. The Gregorian reform of 1582 revised the lunar tables. Many Orthodox churches still reckon Pascha using the Julian calendar and traditional lunar tables, so the two calculations can select different full moons.",
+          "zh-TW": "西方教會以 3 月 21 日為春分，找出當天或之後第一次教會曆的滿月，再取隨後的主日。若滿月恰逢主日，就要再等一週。1582 年格里曆改革也更新了月相表。許多正教會仍用儒略曆與傳統月相表推算，因此雙方選定的滿月可能不同。"
+        },
+        "sources": {
+          "USNO · Easter": "https://aa.usno.navy.mil/faq/easter",
+          "WCC": "https://oikoumene.org/resources/documents/frequently-asked-questions-about-the-date-of-easter"
+        }
+      },
+      {
+        "when": "1997",
+        "heading": {
+          "ko": "예루살렘을 기준으로 삼자는 알레포의 제안",
+          "en": "A proposal from Aleppo looks to Jerusalem",
+          "zh-TW": "阿勒坡會議提議以耶路撒冷為準"
+        },
+        "summary": {
+          "ko": "1997년 시리아 알레포에 모인 교회 대표들은 춘분과 보름을 천문학적으로 계산하고 예루살렘의 자오선을 기준으로 날짜를 정하자고 제안했습니다. 보름이 드는 순간은 하나여도 지역에 따라 자정을 지났을 수 있기 때문입니다. 2027년 달력 두 장을 나란히 놓으면 이 제안이 아직 모든 교회의 공통 관행으로 자리 잡지 않았음을 알 수 있습니다.",
+          "en": "In 1997 a consultation in Aleppo, Syria, proposed using astronomical calculations of the equinox and full moon with the meridian of Jerusalem as a common reference. A single instant can fall on different sides of midnight in different places. The two calendars for 2027 show that the proposal has yet to become universal practice.",
+          "zh-TW": "1997 年，教會代表在敘利亞阿勒坡提議用天文資料推算春分和滿月，以耶路撒冷的子午線為共同基準。同一個瞬間，有的地方已經過了午夜，有的地方還沒。對照 2027 年的兩份日曆，就能看出各教會尚未普遍採用這個方案。"
+        },
+        "sources": {
+          "WCC · Aleppo": "https://www.oikoumene.org/resources/documents/towards-a-common-date-for-easter"
+        },
+        "links": [
+          {
+            "path": "/church/journeys/korea-pilgrimage#stop-0",
+            "name": {
+              "ko": "1885년 부활절에 제물포에 도착한 선교사들",
+              "en": "Meet the missionaries who landed at Jemulpo on Easter in 1885",
+              "zh-TW": "1885 年復活節在濟物浦登岸的宣教士"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "path": "/festivals/korea/spring-2027",
+    "updated": "2026-12-30",
+    "title": {
+      "ko": "2027 전국 봄축제 여행 코스 6선 · 논산 딸기부터 태안 튤립까지",
+      "en": "Six spring festival trips in Korea for 2027, from strawberries to tulips",
+      "zh-TW": "2027 韓國春季慶典六條路線，從論山草莓到泰安鬱金香"
+    },
+    "intro": {
+      "ko": "지하철로 가볍게 떠나고 싶다면 고양, 아이와 농업 체험을 하고 싶다면 논산을 골라 보세요. 남쪽의 매화와 산수유, 제주의 유채꽃, 서해안의 튤립까지 지역마다 두 지점을 묶었습니다. 장소 이름을 누르면 지도에서 위치를 확인할 수 있어요.",
+      "en": "Try Goyang by subway or take children to explore farming in Nonsan. In the south, choose plum blossoms or yellow cornelian cherry flowers. For a coastal trip, pair Jeju’s canola fields or Taean’s tulips with a second stop. Tap a place to find it on a map.",
+      "zh-TW": "想搭地鐵出遊可選高陽，想帶孩子體驗農事可選論山。南部有梅花和山茱萸，濟州有油菜花，西海岸還有鬱金香。每條路線都串起兩個地點，點地名就能查地圖。"
+    },
+    "tip": {
+      "ko": "날짜를 먼저 정해야 한다면 논산의 공지 일정을 참고하세요. 태안은 4월 초 개장 예고만 나왔습니다. 나머지 네 곳은 지난 행사 자료로 만든 여행 코스입니다. 예약 전 각 항목 아래의 주최 측 공지와 개화 소식을 따로 확인하세요.",
+      "en": "For fixed travel dates, start with Nonsan’s published schedule. Taean has announced an early April opening window. The other four routes draw on earlier editions. Check the organizer’s dates and local bloom reports separately before booking.",
+      "zh-TW": "行程日期已固定，可先看論山公布的展期。泰安目前只預告 4 月初開園。其餘四條路線依歷屆資料規劃。訂房前請分別確認主辦單位公告與當地花況。"
+    },
+    "sections": [
+      {
+        "when": "2027.02.26–03.21",
+        "heading": {
+          "ko": "충남 논산 · 세계딸기산업엑스포",
+          "en": "Nonsan · World Strawberry Industry Expo",
+          "zh-TW": "忠南論山・世界草莓產業博覽會"
+        },
+        "places": [
+          {
+            "ko": "논산시민가족공원",
+            "en": "Nonsan Citizens’ Family Park",
+            "zh-TW": "論山市民家庭公園"
+          },
+          {
+            "ko": "논산 딸기향농촌테마공원",
+            "en": "Strawberry Rural Theme Park",
+            "zh-TW": "草莓香農村主題公園"
+          }
+        ],
+        "summary": {
+          "ko": "논산시민가족공원에서 주제관과 글로벌관을 먼저 돌아보세요. 한국에서 딸기 재배가 어떻게 달라졌는지 살핀 뒤 다른 나라의 딸기와 비교하기 좋습니다. 스마트팜 체험은 별도 행사장인 딸기향농촌테마공원에서 진행할 계획입니다. 체험을 우선한다면 회차와 신청 방법을 확인한 뒤 두 장소의 순서를 바꾸세요.",
+          "en": "Start at the main and global pavilions in Citizens’ Family Park. Trace changes in Korean strawberry farming, then compare varieties from other countries. Smart farm activities are planned at a separate site, the rural theme park. If a session is your priority, check the booking arrangements and visit that site first.",
+          "zh-TW": "先逛市民家庭公園的主題館和全球館，看看韓國草莓栽培的變化，再比較各國草莓。智慧農場體驗預計設於另一個會場草莓香農村主題公園。若以體驗為主，請先查場次和報名方式，再決定兩地順序。"
+        },
+        "sources": {
+          "논산시": "https://www.nonsan.go.kr/korean/html/sub03/030605.html",
+          "충남관광": "https://tour.chungnam.go.kr/prog/fstvl/kor/sub02_02_02/view.do?fstvlNo=273"
+        }
+      },
+      {
+        "when": "",
+        "pending": true,
+        "heading": {
+          "ko": "전남 광양 · 매화축제와 매화문화관",
+          "en": "Gwangyang · Plum blossoms and the plum culture center",
+          "zh-TW": "全南光陽・梅花節與梅花文化館"
+        },
+        "places": [
+          {
+            "ko": "광양매화마을",
+            "en": "Gwangyang Maehwa Village",
+            "zh-TW": "光陽梅花村"
+          },
+          {
+            "ko": "광양매화문화관",
+            "en": "Plum Culture Center",
+            "zh-TW": "光陽梅花文化館"
+          }
+        ],
+        "summary": {
+          "ko": "마을에서는 비탈길을 조금씩 오르며 아래쪽 매화밭을 내려다보세요. 꽃을 본 뒤 문화관에 들르면 매실이 지역 특산물이 된 이야기가 이어집니다. 지난 축제에는 둔치주차장과 행사장 사이에 셔틀이 있었습니다. 2027년 노선이 발표되면 돌아오는 막차부터 확인하고 언덕에서 내려올 시간을 정하세요.",
+          "en": "Walk partway up the slope and look back over the flowering trees. At the culture center, follow the fruit’s story as a local crop. A previous festival ran a shuttle from the riverside parking area. When new routes appear, work back from the last return trip to decide when to head downhill.",
+          "zh-TW": "沿村裡的坡道慢慢往上走，回頭俯瞰梅林。再進文化館了解梅子如何成為當地特產。往年有接駁車往返河灘停車場與會場。等新路線公布後，先查回程末班車，再決定下山時間。"
+        },
+        "sources": {
+          "광양시 · 문화관": "https://gwangyang.go.kr/tour/gallery.es?act=view&bid=0008&list_no=11038&mid=a30102010000",
+          "광양시 · 셔틀": "https://gwangyang.go.kr/tour/menu.es?mid=a31205020500"
+        }
+      },
+      {
+        "when": "",
+        "pending": true,
+        "heading": {
+          "ko": "전남 구례 · 산수유꽃축제와 상위마을",
+          "en": "Gurye · Sansuyu flowers and Sangwi Village",
+          "zh-TW": "全南求禮・山茱萸花節與上位村"
+        },
+        "places": [
+          {
+            "ko": "구례 산수유문화관",
+            "en": "Gurye Sansuyu Culture Center",
+            "zh-TW": "求禮山茱萸文化館"
+          },
+          {
+            "ko": "구례 산동면 상위마을",
+            "en": "Sangwi Village, Sandong",
+            "zh-TW": "山洞面上位村"
+          }
+        ],
+        "summary": {
+          "ko": "축제 프로그램을 보고 싶다면 산수유문화관을 첫 목적지로 잡으세요. 노란 꽃과 시골집이 함께 보이는 풍경을 찾는다면 상위마을에 시간을 더 배분하는 편이 좋습니다. 상위교를 건넌 뒤 물길을 따라 오르면 계곡이, 마을로 들어가면 돌담 사이로 핀 꽃이 보입니다. 주민이 사는 집은 길에서만 감상해 주세요.",
+          "en": "Start by the culture center for festival activities. Leave more time for Sangwi if you want village views. Beyond Sangwi Bridge, follow the stream for a valley walk or turn into the village for yellow flowers against stone walls. Enjoy the gardens from public paths.",
+          "zh-TW": "想參加活動可先到山茱萸文化館。若想拍黃花與農舍，多留一點時間給上位村。過上位橋後沿溪上行可看溪谷，轉進村裡則能欣賞石牆邊的花。請留在公共道路上欣賞民宅庭院。"
+        },
+        "sources": {
+          "한국관광공사": "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=a95aff12-82ef-4c28-9ce8-9e84477fa6ce"
+        }
+      },
+      {
+        "when": "",
+        "pending": true,
+        "heading": {
+          "ko": "제주 서귀포 · 가시리 유채꽃축제",
+          "en": "Seogwipo · Canola fields in Gasi-ri",
+          "zh-TW": "濟州西歸浦・加時里油菜花節"
+        },
+        "places": [
+          {
+            "ko": "서귀포 조랑말체험공원",
+            "en": "Jeju Horse Park",
+            "zh-TW": "濟州小馬體驗公園"
+          },
+          {
+            "ko": "제주 가시리 조랑말박물관",
+            "en": "Pony Museum in Gasi-ri",
+            "zh-TW": "加時里小馬博物館"
+          }
+        ],
+        "summary": {
+          "ko": "2026년 행사가 열린 조랑말체험공원에서는 꽃밭과 박물관을 한 장소에서 둘러볼 수 있습니다. 바람이 잔잔할 때 꽃밭을 먼저 걷고 공원 안 박물관에서 가시리의 말 사육 역사를 만나 보세요. 두 번째 지도 핀은 공원 안에 있으므로 다른 마을로 차를 옮길 필요가 없습니다. 박물관 운영일과 입장료는 방문 전에 확인하세요.",
+          "en": "At the 2026 festival site, the fields and museum share a park. Walk among the flowers while the wind is calm, then explore Gasi-ri’s horse breeding history. The second map pin is inside the park, so you can leave the car where it is. Check museum hours and admission before the trip.",
+          "zh-TW": "2026 年的會場將花田與博物館串在同一座公園內。趁風小時先看花，再到館內認識加時里的養馬歷史。第二個地圖標記就在園內，無須再開車。出發前請查博物館開放日與票價。"
+        },
+        "sources": {
+          "Visit Jeju · 2026": "https://www.visitjeju.net/kr/detail/view?contentsid=CNTS_300000000014187",
+          "Visit Jeju · 가시리": "https://www.visitjeju.net/kr/detail/view?contentsid=CONT_000000000500588&menuId=DOM_000001718004000000"
+        }
+      },
+      {
+        "when": {
+          "ko": "2027년 4월 초 개장 예정",
+          "en": "Early April 2027 · planned",
+          "zh-TW": "預計 2027 年 4 月初開園"
+        },
+        "heading": {
+          "ko": "충남 태안 · 세계튤립꽃박람회와 마검포항",
+          "en": "Taean · Tulips and Mageompo Port",
+          "zh-TW": "忠南泰安・世界鬱金香花博覽會與磨劍浦港"
+        },
+        "places": [
+          {
+            "ko": "태안 네이처월드 마검포길 200",
+            "en": "Nature World, 200 Mageompo-gil",
+            "zh-TW": "自然世界・磨劍浦路 200 號"
+          },
+          {
+            "ko": "태안 마검포항",
+            "en": "Mageompo Port",
+            "zh-TW": "磨劍浦港"
+          }
+        ],
+        "summary": {
+          "ko": "주최 측이 안내한 2027년 행사장은 남면 마검포길 200 네이처월드입니다. 튤립을 본 뒤 같은 길의 마검포항으로 이동하면 작은 어선이 드나드는 포구를 만납니다. 5월 초에는 별도 이름의 봄꽃정원이 예고돼 있어요. 튤립이 목적이라면 두 행사의 경계가 되는 날짜와 개화 상태를 다시 확인하세요.",
+          "en": "The organizer lists Nature World at 200 Mageompo-gil in Nam-myeon for 2027. After the tulips, head along the same road to the small fishing port. A spring flower garden is planned for early May. If tulips are the reason for your trip, check the changeover date and bloom report.",
+          "zh-TW": "主辦單位公布的 2027 年場地是南面磨劍浦路 200 號的自然世界。賞花後沿同一條路到漁港看小船進出。5 月初另有春花庭園，若專程來看鬱金香，請先確認兩展的交接日期和花況。"
+        },
+        "sources": {
+          "코리아플라워파크": "https://www.koreaflowerpark.com/page/sub1_1",
+          "태안군": "https://www.taean.go.kr/prog/tursmCn/tour/sub02_03/view.do?cntno=49"
+        }
+      },
+      {
+        "when": "",
+        "pending": true,
+        "heading": {
+          "ko": "경기 고양 · 국제꽃박람회와 일산호수공원",
+          "en": "Goyang · Flower show and Ilsan Lake Park",
+          "zh-TW": "京畿高陽・國際花卉博覽會與一山湖水公園"
+        },
+        "places": [
+          {
+            "ko": "정발산역 1번 출구",
+            "en": "Jeongbalsan Station, Exit 1",
+            "zh-TW": "鼎鉢山站 1 號出口"
+          },
+          {
+            "ko": "고양 일산호수공원",
+            "en": "Ilsan Lake Park",
+            "zh-TW": "一山湖水公園"
+          }
+        ],
+        "summary": {
+          "ko": "2026년 박람회 안내 기준으로 지하철 3호선 정발산역 1번 출구에서 공원 방향으로 약 10분 걸립니다. 공원 입구부터 전시장까지는 이동 시간을 더 잡으세요. 비가 오는 날이라면 실내 전시 일정을 먼저 보고, 날이 개면 호숫가로 나오는 순서를 추천합니다. 2027년 입구와 재입장 조건은 새 관람 안내를 확인하세요.",
+          "en": "The 2026 directions allow about ten minutes from Exit 1 of Jeongbalsan Station on Line 3 to the park. Allow extra time to reach the exhibition. On a rainy day, look for indoor displays first and save the lake for a break in the weather. Check the new guide for entrances and reentry rules.",
+          "zh-TW": "依 2026 年交通指南，從地鐵 3 號線鼎鉢山站 1 號出口步行到公園約十分鐘。從公園入口到展場還要預留時間。雨天可先逛室內展，等雨停再去湖邊。入口位置與再次入場規定請看新公告。"
+        },
+        "sources": {
+          "고양국제꽃박람회 · 2026": "https://flower.or.kr/main/?mc_code=1011",
+          "고양국제꽃박람회 · 교통": "https://flower.or.kr/main/?mc_code=1013"
+        }
+      }
+    ]
   }
 ]

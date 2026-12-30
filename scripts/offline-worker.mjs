@@ -186,6 +186,18 @@ try {
       const repeat = await local(url);
       const destinations = { jp: "japan", tw: "taiwan", kr: "korea" };
       const guideHtml = first.body.split("</article>")[0];
+      if (guide.holyWeek) {
+        const days = ["2027-03-21", "2027-04-25", "2027-03-26", "2027-04-30", "2027-03-28", "2027-05-02"];
+        const dates = Array.from(guideHtml.matchAll(/<time datetime="(2027-[^"]+)"/gi), match => match[1]);
+        test("Holy Week date pairs " + lang, dates.join() === days.join());
+      }
+      if (guide.path.endsWith("/spring-2027")) {
+        test("spring dates, tentative opening and map stops " + lang,
+          guideHtml.includes("2027.02.26–03.21") && guideHtml.includes(guide.sections[4].when[lang]) &&
+          guideHtml.split('class="guide-pending"').length === 9 &&
+          guideHtml.split("https://www.google.com/maps/search/").length === 13 &&
+          guideHtml.includes('href="/festivals/korea/cherry-blossoms-2027?lang=' + lang + '"'));
+      }
       test("reading guide " + url, first.status === 200 && first.body.includes('href="' + origin + url + '"') &&
         sitemap.body.includes("<loc>" + origin + url + "</loc>") && first.body.includes('content="index, follow"') &&
         repeat.headers.get("x-lukemap-cache") === "HIT" && !repeat.headers.has("set-cookie") &&
@@ -230,6 +242,12 @@ try {
   const unlisted = await local("/church/history/kr-census?lang=ko");
   const unknownPerson = await local("/church/people/unlisted?lang=ko");
   test("unpublished biography is not cached", unknownPerson.status === 404 && !unknownPerson.headers.has("x-lukemap-cache"));
+  for (const [lang, term] of [["ko", "고난주간"], ["en", "Easter 2027"], ["zh-TW", "復活節"]]) {
+    const search = await local("/church/history?q=" + encodeURIComponent(term) + "&lang=" + lang);
+    test("search finds Easter without duplicate results " + lang,
+      search.body.split('href="/church/journeys/easter?lang=' + lang + '"').length === 2 &&
+      search.body.includes('content="noindex'));
+  }
   const personSearch = await local("/church/history?q=Son%20Yang-won&lang=ko");
   test("person search crosses languages and links to the Korean biography and events",
     personSearch.body.includes('href="/church/people/son-yang-won?lang=ko"') && personSearch.body.includes('#event-kr-korean-war'));
