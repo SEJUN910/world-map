@@ -894,5 +894,138 @@
         }
       }
     ]
+  },
+  {
+    "slug": "exodus",
+    "updated": "2026-12-30",
+    "name": {
+      "ko": "모세의 출애굽 여정 지도 · 라암셋에서 느보산까지",
+      "en": "Map of the Exodus · Moses from Rameses to Mount Nebo",
+      "zh-TW": "摩西出埃及路線圖・從蘭塞到尼波山"
+    },
+    "intro": {
+      "ko": "모세와 이스라엘 백성의 여정을 일곱 장면으로 읽습니다. 출애굽기의 사건을 따라가다가 민수기 33장의 야영지 목록을 펼쳐 보세요. 같은 길을 걷는 사람들의 이야기가 지명 몇 줄로 압축됩니다.",
+      "en": "Follow Moses and the Israelites through seven scenes. After reading the stories in Exodus, turn to the list of camps in Numbers 33. Notice how a few place names capture whole chapters of life on the move.",
+      "zh-TW": "循著七個場景，跟摩西和以色列人一起走。讀完《出埃及記》的故事，再翻到《民數記》第 33 章的營地清單，看看幾個地名如何濃縮了好幾章旅途的經歷。"
+    },
+    "stops": [
+      {
+        "lng": 31.834,
+        "lat": 30.799,
+        "source": "exodus/12",
+        "ref": "12:37–39",
+        "geo": "https://www.openbible.info/geo/ancient/a079b21/rameses",
+        "name": {
+          "ko": "라암셋 · 숙곳으로 출발",
+          "en": "Rameses · Leaving for Succoth",
+          "zh-TW": "蘭塞・前往疏割"
+        },
+        "text": {
+          "ko": "이스라엘 백성은 라암셋을 떠나 숙곳으로 향합니다. 출애굽기는 미처 부풀지 못한 반죽으로 구운 무교병을 이야기하며 얼마나 서둘러 떠났는지 보여 줍니다. 지도는 라암셋의 후보지 중 하나인 나일강 삼각주 동쪽 칸티르 일대를 가리킵니다.",
+          "en": "The Israelites set out from Rameses for Succoth. The bread they bake from dough that had no time to rise conveys the haste of their departure. The marker shows the area of Qantir in the eastern Nile Delta, one proposed location for Rameses.",
+          "zh-TW": "以色列人從蘭塞出發前往疏割。麵團還來不及發酵就烤成了無酵餅，讓人感受到出發時的匆忙。地圖標出尼羅河三角洲東部的坎提爾一帶，是蘭塞的候選地點之一。"
+        }
+      },
+      {
+        "lng": null,
+        "lat": null,
+        "source": "exodus/14",
+        "ref": "14:19–31",
+        "noteSource": "exodus/15",
+        "name": {
+          "ko": "홍해를 건너다",
+          "en": "The crossing of the sea",
+          "zh-TW": "過紅海"
+        },
+        "text": {
+          "ko": "출애굽기 14장은 모세가 바다 위로 손을 내밀고 밤새 동풍이 분 뒤 백성이 마른 땅을 밟으며 건너는 장면을 묘사합니다. 다음 장의 노래에 등장하는 히브리어 ‘얌 수프’는 ‘갈대 바다’로도 풀이됩니다. 오늘날 어느 지점에서 건넜는지는 분명하지 않습니다.",
+          "en": "In Exodus 14 Moses stretches out his hand over the sea. An east wind blows through the night and the people cross on dry ground. The Hebrew name Yam Suph in the song that follows is also rendered Sea of Reeds. The crossing site remains uncertain.",
+          "zh-TW": "《出埃及記》14 章描述摩西向海伸手，東風吹了一夜，百姓從乾地上走過。下一章詩歌中的希伯來地名 Yam Suph 也可譯為蘆葦海。渡海的確切位置仍有爭議。"
+        }
+      },
+      {
+        "lng": null,
+        "lat": null,
+        "source": "exodus/16",
+        "ref": "16:1–5, 21–26, 31",
+        "name": {
+          "ko": "신 광야 · 아침마다 거둔 만나",
+          "en": "Wilderness of Sin · Gathering manna",
+          "zh-TW": "汛的曠野・清晨收取嗎哪"
+        },
+        "text": {
+          "ko": "본문은 엘림과 시내산 사이에 신 광야가 있다고 설명합니다. 사람들은 아침마다 먹을 만큼 만나를 거두고 안식일을 앞둔 여섯째 날에는 두 배를 거둡니다. 뒤에 나오는 가데스의 ‘신 광야’와 한글 표기는 같지만, 영문 성경에서는 이곳을 Sin, 가데스 쪽을 Zin으로 구분합니다.",
+          "en": "Exodus places this wilderness between Elim and Sinai. People gather enough manna for the day each morning and twice as much on the sixth day before the Sabbath. Look closely at the spelling. This is the wilderness of Sin, while the later camp at Kadesh lies in the wilderness of Zin.",
+          "zh-TW": "這裡位於以琳和西奈山之間。百姓每天早晨收取當天所需的嗎哪，第六天則收雙份，為安息日做準備。留意地名的差別，這裡是汛的曠野（Sin），後來加低斯所在的則是尋的曠野（Zin）。"
+        }
+      },
+      {
+        "lng": 33.973,
+        "lat": 28.54,
+        "source": "exodus/19",
+        "ref": "19:1–8, 16–20",
+        "geo": "https://www.openbible.info/geo/ancient/abfba2a/mount-sinai",
+        "name": {
+          "ko": "시내산 · 산 아래에서 맺는 언약",
+          "en": "Mount Sinai · A covenant at the mountain",
+          "zh-TW": "西奈山・山下的約"
+        },
+        "text": {
+          "ko": "이집트를 나온 셋째 달, 백성은 산 앞에 진을 치고 모세는 산으로 올라갑니다. 모세가 장로들에게 하나님의 말씀을 전하고 백성의 대답을 다시 가지고 올라가는 움직임을 따라가 보세요. 지도는 전통적으로 시내산으로 여겨 온 시나이반도 남부의 제벨 무사를 표시합니다. 다른 후보지도 있습니다.",
+          "en": "In the third month after leaving Egypt the people camp before the mountain. Follow Moses as he takes God’s words to the elders and carries the people’s answer back. The marker shows Jebel Musa in the southern Sinai Peninsula, a traditional identification among several proposed sites.",
+          "zh-TW": "出埃及後第三個月，百姓在山前紮營。留意摩西如何把上帝的話帶給長老，又將百姓的回答帶回山上。地圖標出西奈半島南部的摩西山（Jebel Musa），這是傳統說法之一，另有其他候選地點。"
+        }
+      },
+      {
+        "lng": 34.422,
+        "lat": 30.648,
+        "source": "numbers/20",
+        "ref": "20:1–13",
+        "geo": "https://www.openbible.info/geo/ancient/ac2cef0",
+        "name": {
+          "ko": "가데스 · 미리암과 므리바의 물",
+          "en": "Kadesh · Miriam and the waters of Meribah",
+          "zh-TW": "加低斯・米利暗與米利巴水"
+        },
+        "text": {
+          "ko": "민수기 20장은 가데스에서 미리암이 죽어 묻힌 이야기로 시작합니다. 이어 물이 없어 다투던 사람들이 모세가 지팡이로 바위를 두 번 친 뒤 물을 얻습니다. 지도는 가데스 바네아의 후보지로 자주 거론되는 아인 엘쿠데이라트 일대를 표시합니다.",
+          "en": "Numbers 20 begins with Miriam’s death and burial at Kadesh. A dispute over water follows. Moses strikes the rock twice with his staff and water pours out. The marker shows the vicinity of Ain el Qudeirat, a frequently proposed site for Kadesh-barnea.",
+          "zh-TW": "《民數記》20 章一開始記載米利暗在加低斯去世並安葬。接著百姓因缺水而爭吵，摩西用杖擊打磐石兩次，水便湧出。地圖標出常被認為是加低斯巴尼亞的 Ain el Qudeirat 一帶。"
+        }
+      },
+      {
+        "lng": null,
+        "lat": null,
+        "source": "numbers/33",
+        "ref": "33:48–49",
+        "name": {
+          "ko": "모압 평지 · 요단강 건너 여리고",
+          "en": "Plains of Moab · Opposite Jericho",
+          "zh-TW": "摩押平原・隔約旦河望耶利哥"
+        },
+        "text": {
+          "ko": "민수기 33장에서 반복되는 ‘떠나고 진을 치는’ 여정의 마지막에 요단강이 등장합니다. 백성은 여리고 건너편, 벧여시못에서 아벨싯딤까지 이어지는 강가에 진을 칩니다. 본문이 두 지명 사이의 넓은 지역을 가리키므로 한 점으로 표시하지 않았습니다.",
+          "en": "The repeated departures and encampments of Numbers 33 end beside the Jordan, opposite Jericho. The camp stretches from Beth-jeshimoth to Abel-shittim. The text describes a stretch of riverbank between two places, so this scene has no single marker.",
+          "zh-TW": "《民數記》33 章反覆記錄起行與安營，最後抵達耶利哥對面的約旦河邊。營地從伯耶施末延伸至亞伯什亭。經文描述的是兩地之間的一段河岸，因此沒有標成單一地點。"
+        }
+      },
+      {
+        "lng": 35.75,
+        "lat": 31.767,
+        "source": "deuteronomy/34",
+        "ref": "34:1–9",
+        "geo": "https://www.openbible.info/geo/ancient/aefaa2d",
+        "name": {
+          "ko": "느보산 · 모세가 바라본 땅",
+          "en": "Mount Nebo · The land Moses saw",
+          "zh-TW": "尼波山・摩西所見的土地"
+        },
+        "text": {
+          "ko": "모세는 모압 평지에서 느보산으로 올라가 여리고 맞은편에서 약속의 땅을 바라봅니다. 신명기는 모세가 모압 땅에서 죽은 뒤 여호수아가 백성을 이끄는 장면으로 이어집니다. 지도는 오늘날 요르단의 자발 알나바 일대를 가리킵니다. 모세의 무덤 위치는 본문에서도 알 수 없다고 전합니다.",
+          "en": "From the plains of Moab Moses climbs Mount Nebo and looks across toward the promised land. Deuteronomy then recounts his death in Moab and Joshua’s leadership. The marker shows the Jabal al Naba area in modern Jordan. The text says that the location of Moses’ grave is unknown.",
+          "zh-TW": "摩西從摩押平原登上尼波山，在耶利哥對面望向應許之地。《申命記》接著記述摩西在摩押去世，由約書亞帶領百姓。地圖標出今日約旦境內的 Jabal al Naba 一帶。經文也說無人知道摩西墳墓的位置。"
+        }
+      }
+    ]
   }
 ]

@@ -5,7 +5,7 @@ import type { Map as GlMap, Marker } from "maplibre-gl";
 import type { Locale } from "@/lib/i18n";
 import { BASEMAP_GLYPHS, BASEMAP_SOURCE, basemapLayers, basemapSource, LOCAL_IDEOGRAPH_FONTS } from "@/lib/map-style";
 
-type Point = { lng: number; lat: number; name: string; text: string; ref: string };
+type Point = { lng: number | null; lat: number | null; name: string; text: string; ref: string };
 export function JourneyMap({ points, locale, connect }: { points: Point[]; locale: Locale; connect: boolean }) {
   const container = useRef<HTMLDivElement>(null);
   const focus = useRef<(index: number) => void>(() => {});
@@ -34,13 +34,16 @@ export function JourneyMap({ points, locale, connect }: { points: Point[]; local
   useEffect(() => {
     let map: GlMap | undefined;
     let disposed = false;
-    const markers: Marker[] = [];
+    const markers = new Map<number, Marker>();
     void import("maplibre-gl").then(lib => {
       if (!container.current || disposed) return;
       lib.setWorkerUrl(new URL("maplibre-gl/dist/maplibre-gl-worker.mjs", import.meta.url).toString());
-      const coords = points.map(({ lng, lat }): [number, number] => [lng, lat]);
+      // Keep narrative indices stable for pins, the selector and deep links.
+      const coords = points.map(({ lng, lat }): [number, number] | null =>
+        lng === null || lat === null ? null : [lng, lat]);
       const bounds = new lib.LngLatBounds();
-      coords.forEach(point => bounds.extend(point));
+      const plotted = coords.filter(point => point !== null);
+      plotted.forEach(point => bounds.extend(point));
       const view = map = new lib.Map({
         container: container.current, scrollZoom: false, bounds, fitBoundsOptions: { padding: 44 },
         localIdeographFontFamily: LOCAL_IDEOGRAPH_FONTS,
@@ -57,13 +60,14 @@ export function JourneyMap({ points, locale, connect }: { points: Point[]; local
         },
       });
       view.addControl(new lib.NavigationControl({ showCompass: false }));
-      if (connect) view.once("load", () => {
+      if (connect && plotted.length === points.length) view.once("load", () => {
         if (disposed) return;
-        view.addSource("route", { type: "geojson", data: { type: "Feature", properties: {}, geometry: { type: "LineString", coordinates: coords } } });
+        view.addSource("route", { type: "geojson", data: { type: "Feature", properties: {}, geometry: { type: "LineString", coordinates: plotted } } });
         view.addLayer({ id: "journey", source: "route", type: "line",
           paint: { "line-color": "#a74822", "line-width": 2.5, "line-dasharray": [2, 2] } });
       });
       coords.forEach((pos, i) => {
+        if (!pos) return;
         const button = document.createElement("button");
         button.type = "button";
         button.className = "journey-pin";
@@ -71,12 +75,13 @@ export function JourneyMap({ points, locale, connect }: { points: Point[]; local
         button.title = points[i].name;
         button.setAttribute("aria-label", (i + 1) + ". " + points[i].name);
         button.onclick = () => chooseRef.current(i);
-        markers.push(new lib.Marker({ element: button }).setLngLat(pos).addTo(view));
+        markers.set(i, new lib.Marker({ element: button }).setLngLat(pos).addTo(view));
       });
       focus.current = i => {
         markers.forEach((marker, n) => marker.getElement().setAttribute("aria-pressed", String(i === n)));
-        if (i < 0) view.fitBounds(bounds, { padding: 44, duration: 400 });
-        else view.easeTo({ center: coords[i], zoom: Math.max(7, view.getZoom()), duration: 450 });
+        const center = coords[i];
+        if (!center) view.fitBounds(bounds, { padding: 44, duration: 400 });
+        else view.easeTo({ center, zoom: Math.max(7, view.getZoom()), duration: 450 });
       };
       focus.current(currentIndex.current);
     }).catch(() => { if (!disposed) setFailed(true); });
@@ -91,8 +96,19 @@ export function JourneyMap({ points, locale, connect }: { points: Point[]; local
   useEffect(() => { currentIndex.current = selected; focus.current(selected); }, [selected]);
   const point = points[selected];
   const label = tr("전체 지도", "Overview", "全圖");
+  const partial = points.some(p => p.lng === null);
+  const site = tr("후보 지역", "Proposed area", "候選地區");
+  const unplaced = tr("위치 미표시", "No marker", "未標位置");
   return <div className="journey-map">
     {points.map((_, i) => <span key={i} id={"map-" + (i + 1)} className="journey-target" />)}
+    {partial && <div className="journey-scenes">
+      <p>{tr("번호는 성경에 나오는 순서입니다. 색이 채워진 번호만 지도에 후보 지역을 표시합니다.",
+        "Numbers follow the biblical account. Only filled numbers mark proposed areas on the map.",
+        "編號依經文順序排列，只有實心編號在地圖上標出候選地區。")}</p>
+      <div>{points.map((p, i) => <button type="button" key={i} data-unplaced={p.lng === null || undefined}
+        aria-pressed={selected === i} onClick={() => choose(i)} title={p.name}
+        aria-label={String(i + 1) + ". " + p.name + " · " + (p.lng === null ? unplaced : site)}>{i + 1}</button>)}</div>
+    </div>}
     <div ref={container} hidden={failed} className="journey-canvas" />
     {failed && <p>{tr("지도를 열지 못했어요. 아래에서 장소별 기록을 읽을 수 있어요.", "Map unavailable. Read the stops below.", "地圖無法載入，請閱讀下方各站內容。")}</p>}
     <div className="journey-controls">
@@ -104,6 +120,6 @@ export function JourneyMap({ points, locale, connect }: { points: Point[]; local
       <button onClick={() => choose(selected === points.length - 1 ? -1 : selected + 1)}>
         {selected === points.length - 1 ? label : tr("다음", "Next", "下一站")} →</button>
     </div>
-    <div aria-live="polite">{point && <p><b>{point.ref}</b> · {point.text}</p>}</div>
+    <div aria-live="polite">{point && <p><b>{point.ref}</b>{partial && <> · {point.lng === null ? unplaced : site}<br /></>}{!partial && " · "}{point.text}</p>}</div>
   </div>;
 }

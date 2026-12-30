@@ -29,8 +29,13 @@ export async function generateMetadata(props: Props) {
 export default async function JourneyPage(props: Props) {
   const { journey, locale, t, path, title } = await read(props);
   const tr = (ko: string, en: string, zh: string) => ({ ko, en, "zh-TW": zh })[locale];
-  const books: Record<string, string> = { acts: tr("사도행전", "Acts", "使徒行傳"), mark: tr("마가복음", "Mark", "馬可福音"), luke: tr("누가복음", "Luke", "路加福音") };
+  const books: Record<string, string> = {
+    acts: tr("사도행전", "Acts", "使徒行傳"), mark: tr("마가복음", "Mark", "馬可福音"), luke: tr("누가복음", "Luke", "路加福音"),
+    exodus: tr("출애굽기", "Exodus", "出埃及記"), numbers: tr("민수기", "Numbers", "民數記"),
+    deuteronomy: tr("신명기", "Deuteronomy", "申命記"),
+  };
   const bible = journey.stops[0].source.includes("/");
+  const partial = journey.stops.some(s => s.lng === null);
   const points = journey.stops.map(stop => ({
     lng: stop.lng, lat: stop.lat, name: stop.name[locale], text: stop.text[locale],
     ref: bible ? books[stop.source.split("/")[0]] + " " + stop.ref : stop.ref,
@@ -48,19 +53,24 @@ export default async function JourneyPage(props: Props) {
       {journey.slug.startsWith("paul-") && <a className="journey-compare" href={localizedPath(paulGuide.path, locale)}>
         {paulGuide.name[locale]} →
       </a>}
-      <JourneyMap key={journey.slug} points={points} locale={locale} connect={bible} />
-      <p className="journey-note">{tr("현대 지도에 대략적인 위치를 표시했습니다.", "Locations are approximate on a modern map.", "現代地圖上的位置僅供參考。")}
+      <JourneyMap key={journey.slug} points={points} locale={locale} connect={bible && !partial} />
+      {!partial && <p className="journey-note">{tr("현대 지도에 대략적인 위치를 표시했습니다.", "Locations are approximate on a modern map.", "現代地圖上的位置僅供參考。")}
         {bible && <> {tr("점선은 본문 순서이며 실제 이동 경로와 다를 수 있습니다.", "Dashed lines show narrative order. Actual paths may differ.", "虛線顯示經文順序，實際路線可能不同。")} <a href="https://www.openbible.info/geo/">OpenBible Geocoding</a></>}
-      </p>
+      </p>}
       <ol className="journey-stops">{points.map((point, i) => {
-        const { source } = journey.stops[i];
+        const stop = journey.stops[i];
+        const { source } = stop;
         const url = bible ? "https://bible.usccb.org/bible/" + source : localizedPath("/church/history/" + source, locale);
         return <li key={i} id={"church-source-" + i}>
           <span className="church-timeline__year">{point.ref}</span>
           <h2>{point.name}</h2><p>{point.text}</p>
-          <div><a href={stopHash(i)}>{t("지도에서 보기")}</a>
+          <div><a href={stopHash(i)}>{point.lng === null ? tr("장면 보기", "View scene", "查看場景") : t("지도에서 보기")}</a>
             <a href={url}>{bible ? tr("성경 본문 (영문)", "Read in USCCB", "經文（英文）") : t("사건 해설 읽기")}</a>
-            <a href={"https://www.openstreetmap.org/?mlat=" + point.lat + "&mlon=" + point.lng + "#map=12/" + point.lat + "/" + point.lng}>OpenStreetMap</a>
+            {"noteSource" in stop && stop.noteSource && <a href={"https://bible.usccb.org/bible/" + stop.noteSource}>
+              {tr("홍해 지명 주석 (15:4)", "Note on the Red Sea (15:4)", "紅海地名註解（15:4）")}
+            </a>}
+            {"geo" in stop && stop.geo && <a href={stop.geo}>{tr("후보지 비교", "Compare proposed sites", "比較候選地點")} · OpenBible</a>}
+            {!partial && <a href={"https://www.openstreetmap.org/?mlat=" + point.lat + "&mlon=" + point.lng + "#map=12/" + point.lat + "/" + point.lng}>OpenStreetMap</a>}
           </div>
           {!bible && <div>{tr("관련 인물", "Related people", "相關人物")}
             {historyPeople.filter(person => person.events.includes(source)).map(p =>

@@ -1561,5 +1561,203 @@
         }
       }
     ]
+  },
+  {
+    "path": "/festivals/korea/summer-water-2027",
+    "updated": "2026-12-30",
+    "title": {
+      "ko": "2027 여름 물놀이·해변 축제 7선 · 워터밤부터 부산바다축제까지",
+      "en": "Seven summer water and beach festivals in Korea for 2027",
+      "zh-TW": "2027 韓國夏日玩水與海灘慶典七選"
+    },
+    "intro": {
+      "ko": "친구들과 물을 맞으며 공연을 볼까요, 아이와 강변에서 물싸움을 해 볼까요? 고양·제주·보령·장흥·울산·부산에서 즐길 여름 행사를 골랐습니다. 날짜가 나온 행사와 지난 축제를 참고해 여행을 구상할 곳을 구분했습니다.",
+      "en": "A concert in the spray, a riverside water fight or a sunset show on the sand? Compare seven summer events from Goyang to Jeju. Check which dates have been published and which ideas come from past editions.",
+      "zh-TW": "想和朋友邊玩水邊聽音樂，還是帶孩子到河邊打水仗？從高陽到濟州，精選七場夏季活動，並標出哪些已有日期，哪些可參考往年的玩法。"
+    },
+    "tip": {
+      "ko": "일행에 어린이가 있다면 장흥 물축제의 가족 체험이나 울산의 배 경주 관람을 먼저 살펴보세요. 워터밤 서울은 19세 이상 관람가입니다. ‘2027 일정 미확인’으로 표시된 네 곳의 지도는 지난 행사장 기준입니다. 출발 전 새 일정과 체험 접수일을 따로 확인하세요.",
+      "en": "Traveling with children? Look into Jangheung’s family activities or watch the boat competition in Ulsan. Waterbomb Seoul is for ages 19 and up. The four entries marked unconfirmed show previous venues. Check both festival dates and activity registration before traveling.",
+      "zh-TW": "親子同行可先留意長興的家庭體驗或蔚山的造船比賽。首爾 WATERBOMB 限 19 歲以上入場。四場日期待確認的活動標示的是往年場地，出發前請分別查詢最新日期與體驗報名時間。"
+    },
+    "sections": [
+      {
+        "when": "2027.07.24–07.25",
+        "heading": {
+          "ko": "고양 킨텍스 · 워터밤 서울 19세 이상",
+          "en": "Goyang · Waterbomb Seoul, ages 19+",
+          "zh-TW": "高陽 KINTEX・首爾 WATERBOMB，限 19 歲以上"
+        },
+        "places": [
+          {
+            "ko": "고양 킨텍스",
+            "en": "KINTEX, Goyang",
+            "zh-TW": "高陽 KINTEX"
+          }
+        ],
+        "summary": {
+          "ko": "행사 이름은 서울이지만 공식 안내에 나온 무대는 경기도 고양시 킨텍스 야외 글로벌 스테이지입니다. 친구와 만날 때는 행사장 배치도가 나온 뒤 같은 출입구를 약속하세요. 주최 측은 2008년 12월 31일까지 출생한 관객만 입장할 수 있다고 안내합니다. 예매 전 신분증 기준도 확인하세요.",
+          "en": "The festival name says Seoul, but the Outdoor Global Stage is at KINTEX in Goyang, Gyeonggi Province. Once the venue plan appears, agree on a specific gate to meet friends. The organizer admits guests born on or before December 31, 2008. Check accepted ID before booking.",
+          "zh-TW": "活動名為首爾，戶外全球舞台卻在京畿道高陽市的 KINTEX。場地圖公布後，和朋友約好同一個入口。主辦單位規定僅限 2008 年 12 月 31 日或以前出生者入場，購票前請確認可用的身分證件。"
+        },
+        "sources": {
+          "WATERBOMB · 2027": "https://www.waterbombfestival.com/ticket-seoul",
+          "WATERBOMB · FAQ": "https://www.waterbombfestival.com/faq-1"
+        }
+      },
+      {
+        "when": {
+          "ko": "8월 6~8일 예정",
+          "en": "Aug 6–8 · planned",
+          "zh-TW": "預計 8 月 6 至 8 日"
+        },
+        "heading": {
+          "ko": "제주 성산 · 제8회 섬의 날",
+          "en": "Jeju · Island Day in Seongsan",
+          "zh-TW": "濟州城山・第八屆島嶼日"
+        },
+        "places": [
+          {
+            "ko": "제주 성산일출봉",
+            "en": "Seongsan Ilchulbong",
+            "zh-TW": "城山日出峰"
+          }
+        ],
+        "summary": {
+          "ko": "제주가 2027년 개최지로 선정됐고, 성산일출봉 일대와 우도 등 주변 섬을 잇는 행사가 추진되고 있습니다. 당일치기라면 성산을 중심으로 일정을 짜고, 섬을 추가할 때는 그 섬의 프로그램 운영일과 돌아오는 배 시간을 먼저 맞춰 보세요. 지도는 성산 쪽 위치만 안내합니다.",
+          "en": "Jeju will host the event. Plans link the Seongsan Ilchulbong area with nearby islands including Udo. For a day trip, start with Seongsan. Before adding an island, match its activity schedule to a return sailing. The map points to the Seongsan area only.",
+          "zh-TW": "濟州已獲選為主辦地，計畫串聯城山日出峰與牛島等周邊島嶼。一日遊可先以城山為主。若想加一座島，先核對島上活動日與回程船班。地圖僅標示城山一帶。"
+        },
+        "sources": {
+          "행정안전부": "https://www.mois.go.kr/frt/bbs/type010/commonSelectBoardArticle.do?bbsId=BBSMSTR_000000000008&nttId=127458",
+          "한라일보": "https://www.ihalla.com/article.php?aid=1786600884789276044",
+          "채널제주": "https://www.channeljeju.com/news/articleView.html?idxno=203921"
+        }
+      },
+      {
+        "when": {
+          "ko": "7~9월 중 약 4일 예정",
+          "en": "About 4 days · Jul–Sep",
+          "zh-TW": "預計 7 至 9 月間約四天"
+        },
+        "heading": {
+          "ko": "제주 · 제19회 전국해양스포츠제전",
+          "en": "Jeju · 19th National Marine Sports Festival",
+          "zh-TW": "濟州・第十九屆全國海洋運動盛典"
+        },
+        "summary": {
+          "ko": "해양수산부가 예고한 행사 기간은 7~9월 사이 약 나흘입니다. 요트와 카누 등 경기를 보러 가는 사람과 직접 체험하고 싶은 사람은 확인할 내용이 다릅니다. 관람하려면 종목별 경기장을, 참가하려면 일반인 프로그램 접수 공지를 확인하세요. 이동 거리를 줄이려면 세부 경기장을 확인한 뒤 숙소를 고르세요.",
+          "en": "The ministry plans about four days between July and September. If you want to watch sailing or canoeing, check the venue for each sport. If you want to take part, look for public registration. Check the exact location before choosing accommodation.",
+          "zh-TW": "主辦部門預計在 7 至 9 月間舉行約四天。想看帆船或輕艇賽事，可查各項比賽場地。想親自下場，請留意一般民眾的報名公告。建議確認活動地點後再訂住宿。"
+        },
+        "sources": {
+          "해양수산부": "https://www.mof.go.kr/doc/ko/selectDoc.do?bbsSeq=10&docSeq=64218&menuSeq=971",
+          "KDI": "https://eiec.kdi.re.kr/policy/materialView.do?num=275097"
+        }
+      },
+      {
+        "when": "",
+        "pending": true,
+        "heading": {
+          "ko": "충남 보령 · 대천해수욕장 머드축제",
+          "en": "Boryeong · Mud Festival at Daecheon Beach",
+          "zh-TW": "忠南保寧・大川海水浴場泥漿節"
+        },
+        "places": [
+          {
+            "ko": "보령 머드엑스포광장",
+            "en": "Mud Expo Square",
+            "zh-TW": "保寧泥漿博覽會廣場"
+          },
+          {
+            "ko": "보령 대천해수욕장",
+            "en": "Daecheon Beach",
+            "zh-TW": "大川海水浴場"
+          }
+        ],
+        "summary": {
+          "ko": "머드 체험이 목적이라면 해변보다 머드엑스포광장을 먼저 찾아보세요. 2026년에는 축제 기간 중에도 안전 점검으로 일반 체험존이 하루 쉬었습니다. 새 공지가 나오면 방문하려는 날의 체험존 운영 여부부터 확인하고, 물놀이 뒤 옷을 갈아입을 시간을 남겨 두세요.",
+          "en": "For the mud activities, start at Mud Expo Square. In 2026 the general experience zone closed for a day of inspections while the festival continued. Check that the zone is open on your chosen day and allow time to change before walking along the beach.",
+          "zh-TW": "想玩泥漿可先到泥漿博覽會廣場。2026 年一般體驗區曾在節慶期間因檢查暫停一天。等新公告發布，先確認體驗區當天有開放，再預留換衣服和到海邊散步的時間。"
+        },
+        "sources": {
+          "보령머드축제 · 2026": "https://www.mudfestival.or.kr/festival/event/read?level=2&menuNo=31&seqNo=208",
+          "보령축제관광재단": "https://www.mudfestival.or.kr/festival/view"
+        }
+      },
+      {
+        "when": "",
+        "pending": true,
+        "heading": {
+          "ko": "전남 장흥 · 탐진강 물축제",
+          "en": "Jangheung · Water Festival on the Tamjin River",
+          "zh-TW": "全南長興・耽津江玩水節"
+        },
+        "places": [
+          {
+            "ko": "장흥 탐진강 수변공원",
+            "en": "Tamjin Riverside Park, Jangheung",
+            "zh-TW": "長興耽津江河濱公園"
+          }
+        ],
+        "summary": {
+          "ko": "2026년 정남진 장흥 물축제에서는 살수대첩 거리 퍼레이드와 대규모 물싸움, 수상 줄다리기가 열렸습니다. 퍼레이드를 보려는 가족은 출발 지점과 진행 방향을, 직접 물싸움에 참여할 일행은 집결 시각을 찾아보세요. 한 장소만 정해 만난다면 이동하는 행렬보다 눈에 띄는 고정 시설이 좋습니다.",
+          "en": "In 2026 Jangheung hosted a street parade, a mass water fight and tug-of-war on the water. For the parade, check the starting point and direction. For the water fight, look for the assembly time. Agree on a fixed landmark to meet up again once the crowd moves.",
+          "zh-TW": "2026 年長興水節有街頭遊行、大型水仗和水上拔河。看遊行先查起點與前進方向，想打水仗則要看集合時間。人群移動後，選一處固定地標比較容易重新會合。"
+        },
+        "sources": {
+          "한국관광공사": "https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?cmsCntntsId=767114",
+          "제19회 행사 안내": "https://www.pc.go.kr/portal/participation/participation-openplace/participation-openplace-all?articleSeq=329423"
+        }
+      },
+      {
+        "when": "",
+        "pending": true,
+        "heading": {
+          "ko": "울산 동구 · 일산해수욕장 조선해양축제",
+          "en": "Ulsan · Shipbuilding festival at Ilsan Beach",
+          "zh-TW": "蔚山東區・日山海水浴場造船海洋節"
+        },
+        "places": [
+          {
+            "ko": "울산 동구 일산해수욕장",
+            "en": "Ilsan Beach, Ulsan",
+            "zh-TW": "蔚山日山海水浴場"
+          }
+        ],
+        "summary": {
+          "ko": "‘기발한 배 콘테스트’에서는 참가자들이 재활용품으로 만든 배를 바다에 띄웁니다. 아이와 함께라면 물에 띄우기 전 어떤 배가 잘 뜰지 골라 보고 실제로 움직일 때 비교해 보세요. 직접 배를 만들려면 관람 일정에 앞서 팀 모집 공지부터 찾아야 합니다.",
+          "en": "In the creative boat contest, teams launch boats they have built from recycled materials. Ask children to predict which designs will float well, then compare what happens on the water. If you want to build a boat, look for team registration before making your spectator plans.",
+          "zh-TW": "創意造船賽讓隊伍把回收材料做成的船放到海上。下水前，和孩子猜猜哪艘船最穩，再比較實際航行的情況。想親手造船，要提早留意隊伍招募公告。"
+        },
+        "sources": {
+          "한국관광공사 · 2026": "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=71ac3f10-baa4-47bf-aeb2-7b4cb3f263c9"
+        }
+      },
+      {
+        "when": "",
+        "pending": true,
+        "heading": {
+          "ko": "부산 사하구 · 다대포 부산바다축제",
+          "en": "Busan · Sea Festival at Dadaepo Beach",
+          "zh-TW": "釜山沙下區・多大浦海洋節"
+        },
+        "places": [
+          {
+            "ko": "부산 다대포해수욕장",
+            "en": "Dadaepo Beach, Busan",
+            "zh-TW": "釜山多大浦海水浴場"
+          }
+        ],
+        "summary": {
+          "ko": "낮에는 모래사장에서 쉬고 저녁에는 노을과 공연을 함께 보고 싶다면 다대포를 눈여겨보세요. 2026년 개막일에는 해수욕장 입장 인원을 제한하고 인근 공영주차장 일부를 통제했습니다. 다음 행사에서는 보고 싶은 공연의 시작 시각과 그날 교통 공지를 한 번에 확인하세요.",
+          "en": "Consider Dadaepo for an afternoon on the sand followed by sunset and live music. On opening day in 2026 the city limited beach attendance and restricted access to several public parking lots. Check the traffic notice for your chosen concert date alongside the show time.",
+          "zh-TW": "想在沙灘休息後看晚霞與現場演出，可留意多大浦。2026 年開幕當天曾限制海灘入場人數，並管制部分公共停車場。安排下一次行程時，請把演出時間和當日交通公告一起看。"
+        },
+        "sources": {
+          "부산광역시 · 2026": "https://www.busan.go.kr/nbnews/1746389"
+        }
+      }
+    ]
   }
 ]

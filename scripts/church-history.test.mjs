@@ -12,9 +12,17 @@ test("journeys have unique paths, translated stops and existing destinations", (
   for (const j of journeys) {
     assert.ok(j.stops.length >= 3);
     for (const stop of j.stops) {
-      assert.ok(Math.abs(stop.lng) <= 180 && Math.abs(stop.lat) <= 90);
+      if (stop.lng === null || stop.lat === null) {
+        assert.equal(j.slug, "exodus");
+        assert.deepEqual([stop.lng, stop.lat], [null, null]);
+        assert.ok(!stop.geo);
+      } else {
+        assert.ok(Number.isFinite(stop.lng) && Math.abs(stop.lng) <= 180);
+        assert.ok(Number.isFinite(stop.lat) && Math.abs(stop.lat) <= 90);
+        if (j.slug === "exodus") assert.match(stop.geo, /^https:\/\/www\.openbible\.info\/geo\/ancient\//);
+      }
       if (j.stops[0].source.includes("/")) {
-        assert.match(stop.source, /^(acts|mark|luke)\/\d+$/);
+        assert.match(stop.source, /^(acts|mark|luke|exodus|numbers|deuteronomy)\/\d+$/);
         assert.equal(stop.source.split("/")[1], stop.ref.split(":")[0]);
       } else assert.ok(stories.has(stop.source), stop.source);
       for (const lang of ["ko", "en", "zh-TW"]) {
@@ -22,6 +30,14 @@ test("journeys have unique paths, translated stops and existing destinations", (
       }
     }
   }
+});
+
+test("Exodus only plots the four proposed sites in narrative order", () => {
+  const routes = JSON.parse(readFileSync(new URL("../content/church-history/journeys.json", import.meta.url)));
+  const stops = routes.find(j => j.slug === "exodus").stops;
+  assert.deepEqual(stops.map(s => s.lng === null ? null : s.source),
+    ["exodus/12", null, null, "exodus/19", "numbers/20", null, "deuteronomy/34"]);
+  assert.equal(stops[1].noteSource, "exodus/15");
 });
 
 const text = (value) => ({ ko: value, en: value, "zh-TW": value });

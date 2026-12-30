@@ -204,6 +204,13 @@ try {
           guideHtml.split("https://www.google.com/maps/search/").length === 8 &&
           guideHtml.includes('href="/festivals/korea/spring-2027?lang=' + lang + '"'));
       }
+      if (guide.path.endsWith("/summer-water-2027")) {
+        test("summer events distinguish announced, approximate and unconfirmed dates " + lang,
+          guideHtml.includes("2027.07.24–07.25") && guideHtml.includes(guide.sections[1].when[lang]) &&
+          guideHtml.includes(guide.sections[2].when[lang]) && guideHtml.split('class="guide-pending"').length === 9 &&
+          guideHtml.split("https://www.google.com/maps/search/").length === 8 &&
+          guideHtml.includes('href="/festivals/korea/childrens-day-2027?lang=' + lang + '"'));
+      }
       if (guide.path.endsWith("/spring-2027")) {
         test("spring dates, tentative opening and map stops " + lang,
           guideHtml.includes("2027.02.26–03.21") && guideHtml.includes(guide.sections[4].when[lang]) &&
@@ -228,6 +235,22 @@ try {
   published.set("/church/journeys/paul", "2026-12-29");
   const journeys = JSON.parse(readFileSync(new URL("../content/church-history/journeys.json", import.meta.url)));
   for (const journey of journeys) published.set("/church/journeys/" + journey.slug, journey.updated);
+  const exodus = journeys.find(j => j.slug === "exodus");
+  for (const [lang, term, chapter] of [["ko", "모세 홍해", "출애굽기"], ["en", "Moses Sinai", "Exodus"], ["zh-TW", "摩西 聖經地圖", "出埃及記"]]) {
+    const path = "/church/journeys/exodus?lang=" + lang;
+    const search = await local("/church/history?q=" + encodeURIComponent(term) + "&lang=" + lang);
+    const first = await local(path);
+    const repeat = await local(path);
+    const article = first.body.split("</article>")[0];
+    test("Exodus map search and indexing " + lang, first.status === 200 && search.body.includes('href="' + path + '"') &&
+      sitemap.body.includes("<loc>" + origin + path + "</loc>") && first.body.includes('href="' + origin + path + '"') &&
+      first.body.includes('content="index, follow"') && repeat.headers.get("x-lukemap-cache") === "HIT");
+    test("Exodus unplaced scenes and geography references " + lang, article.includes(chapter + " 12:37") &&
+      !article.includes("openstreetmap.org/?mlat=") && article.split("data-unplaced=").length === 4 &&
+      article.split("https://www.openbible.info/geo/ancient/").length === 5 &&
+      exodus.stops.every((s, i) => article.includes('id="map-' + (i + 1) + '"') &&
+        article.includes('href="https://bible.usccb.org/bible/' + s.source + '"') && article.includes(s.name[lang])));
+  }
   const people = JSON.parse(readFileSync(new URL("../content/church-history/people.json", import.meta.url)));
   for (const person of people) published.set("/church/people/" + person.slug, person.updated);
   for (const { iso, slug } of countries) {

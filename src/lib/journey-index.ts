@@ -27,8 +27,9 @@ const index = mapEntries.map(j => {
   const names = j.stops.flatMap(s => [...Object.values(s.name), s.ref]);
   const topic = j.slug.startsWith("paul-") ? "사도행전 바울전도여행 Acts Paul 保羅 使徒行傳" :
     j.slug === "jesus" ? "예수님 복음서 가버나움 Jesus Gospels 耶穌 福音書" :
+    j.slug === "exodus" ? "모세 오경 출애굽기 민수기 신명기 이집트 애굽 광야 홍해 시내산 출애굽경로 Moses Exodus Egypt Sinai Numbers Deuteronomy Red Sea 摩西 出埃及記 紅海 民數記 申命記 西奈山" :
     j.slug === "korea" ? "한국교회사 한국기독교 한국선교사 한국개신교" : "";
-  const type = j.stops[0].source.startsWith("acts/") || j.slug === "jesus" ? "성경지도 Bible map 聖經地圖" : "";
+  const type = j.stops[0].source.includes("/") ? "성경지도 Bible map 聖經地圖" : "";
   return { entry: j, terms: [topic, type, ...names, ...Object.values(j.name), ...Object.values(j.intro)].map(normalize) };
 });
 export function findMaps(query: string) {
