@@ -43,8 +43,46 @@ export function findChurchGuides(query: string) {
     }) : [];
 }
 
+const koreaTopics: { label: Copy; items: Record<string, Copy> }[] = [
+  { label: { ko: "겨울", en: "Winter", "zh-TW": "冬季" }, items: {
+    "winter-ice-2027": { ko: "눈·얼음", en: "Snow & ice", "zh-TW": "冰雪節" },
+    "winter-lights-2027": { ko: "빛축제", en: "Winter lights", "zh-TW": "冬季燈節" },
+  } },
+  { label: { ko: "봄", en: "Spring", "zh-TW": "春季" }, items: {
+    "cherry-blossoms-2027": { ko: "벚꽃", en: "Cherry blossoms", "zh-TW": "櫻花" },
+    "spring-2027": { ko: "봄 여행", en: "Spring trips", "zh-TW": "春遊" },
+    "childrens-day-2027": { ko: "어린이날", en: "Children’s Day", "zh-TW": "兒童節" },
+  } },
+  { label: { ko: "여름·가을", en: "Summer & fall", "zh-TW": "夏秋" }, items: {
+    "summer-water-2027": { ko: "물놀이·해변", en: "Water & beaches", "zh-TW": "戲水與海灘" },
+    "autumn-flowers-2027": { ko: "가을꽃", en: "Autumn flowers", "zh-TW": "秋花" },
+  } },
+  { label: { ko: "야경", en: "At night", "zh-TW": "夜景" }, items: {
+    "fireworks-2027": { ko: "전국 불꽃축제", en: "Fireworks", "zh-TW": "煙火節" },
+  } },
+];
+
 export function GuideLink({ parent, locale, except }: { parent: string; locale: Locale; except?: string }) {
   const matches = guides.filter(g => g.path !== except && (g.path.startsWith(parent + "/") || g.alsoIn?.includes(parent)));
+  if (parent === "/festivals/korea") {
+    const heading = { ko: "2027 한국 축제 특집", en: "Korea festival guides 2027", "zh-TW": "2027 韓國慶典專題" }[locale];
+    const byPath = new Map(matches.map(g => [g.path, g]));
+    return <>
+      <nav className="festival-topics" aria-label={heading}>
+        <strong>{heading}</strong>
+        <div>{koreaTopics.map(group => {
+          const entries = Object.entries(group.items).flatMap(([slug, title]) => {
+            const guide = byPath.get(parent + "/" + slug);
+            return guide ? [<a key={slug} href={linkTo(guide.path, locale)} title={guide.title[locale]}>{title[locale]}</a>] : [];
+          });
+          return entries.length > 0 && <div key={group.label.en}>
+            <span>{group.label[locale]}</span>{entries}
+          </div>;
+        })}</div>
+      </nav>
+      <GuideResults locale={locale} matches={matches.filter(g => !koreaTopics.some(group => g.path.slice(parent.length + 1) in group.items))} />
+    </>;
+  }
   return <GuideResults matches={matches} locale={locale} />;
 }
 

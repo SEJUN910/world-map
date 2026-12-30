@@ -77,11 +77,44 @@ export function JourneyMap({ points, locale, connect }: { points: Point[]; local
         button.onclick = () => chooseRef.current(i);
         markers.set(i, new lib.Marker({ element: button }).setLngLat(pos).addTo(view));
       });
+      // Keep densely grouped stop numbers readable at overview zoom. A leader
+      // points back to the real coordinate, which never changes for navigation.
+      function layoutPins() {
+        const { clientWidth: width, clientHeight: height } = view.getContainer();
+        const placed: { x: number; y: number }[] = [];
+        const active = currentIndex.current;
+        const ordered = [...markers].sort(([a], [b]) => Number(b === active) - Number(a === active));
+        for (const [, marker] of ordered) {
+          const pos = view.project(marker.getLngLat());
+          const fits = (x: number, y: number) => x >= 20 && y >= 20 && x <= width - 20 && y <= height - 20 &&
+            !(x > width - 60 && y < 90) && placed.every(p => Math.hypot(p.x - x, p.y - y) >= 37);
+          let dx = 0, dy = 0;
+          if (pos.x >= 0 && pos.x <= width && pos.y >= 0 && pos.y <= height && !fits(pos.x, pos.y)) {
+            outer: for (const radius of [40, 62, 84]) {
+              for (let n = 0; n < 12; n++) {
+                const x = Math.round(radius * Math.cos(n * Math.PI / 6));
+                const y = Math.round(radius * Math.sin(n * Math.PI / 6));
+                if (!fits(pos.x + x, pos.y + y)) continue;
+                dx = x;
+                dy = y;
+                break outer;
+              }
+            }
+          }
+          placed.push({ x: pos.x + dx, y: pos.y + dy });
+          marker.setOffset([dx, dy]);
+          const style = marker.getElement().style;
+          style.setProperty("--leader", Math.max(0, Math.hypot(dx, dy) - 16) + "px");
+          style.setProperty("--direction", Math.atan2(-dy, -dx) + "rad");
+        }
+      }
+      layoutPins();
+      view.on("moveend", layoutPins);
       focus.current = i => {
         markers.forEach((marker, n) => marker.getElement().setAttribute("aria-pressed", String(i === n)));
         const center = coords[i];
         if (!center) view.fitBounds(bounds, { padding: 44, duration: 400 });
-        else view.easeTo({ center, zoom: Math.max(7, view.getZoom()), duration: 450 });
+        else view.easeTo({ center, zoom: Math.max(8, view.getZoom()), duration: 450 });
       };
       focus.current(currentIndex.current);
     }).catch(() => { if (!disposed) setFailed(true); });

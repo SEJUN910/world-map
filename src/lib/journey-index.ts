@@ -19,10 +19,17 @@ export const paulRoutes = journeys.filter(j => /^paul-[123]$/.test(j.slug));
 export const mapPath = (slug: string) => "/church/journeys/" + slug;
 export const stopHash = (index: number) => "#map-" + (index + 1);
 export const mapEntries = journeys.map(j => ({ ...j, path: mapPath(j.slug) }));
+export const oldTestament = ["abraham", "jacob", "joseph", "exodus", "david"];
 
 function normalize(text: string) {
   return text.normalize("NFKC").toLowerCase().replace(/[\s’'·-]/gu, "");
 }
+const topics: Record<string, string> = {
+  abraham: "아브라함 아브람 사래 롯 이집트 애굽 네게브 Abraham Abram Sarai Egypt 亞伯拉罕 亞伯蘭 撒萊 埃及",
+  jacob: "야곱 이스라엘 라헬 에서 얍복강 사닥다리 씨름 Jacob Israel Rachel Esau Jabbok 雅各 以色列 拉結 以掃 雅博",
+  joseph: "요셉 이집트 애굽 바로 총리 고센 Joseph Egypt Pharaoh Goshen 約瑟 埃及 法老 歌珊",
+  david: "다윗 골리앗 사무엘상 사무엘하 다윗성 David Goliath 1 Samuel 2 Samuel 大衛 歌利亞 撒母耳記上 撒母耳記下",
+};
 const index = mapEntries.map(j => {
   const names = j.stops.flatMap(s => [...Object.values(s.name), s.ref]);
   const topic = j.slug.startsWith("paul-") ? "사도행전 바울전도여행 Acts Paul 保羅 使徒行傳" :
@@ -30,7 +37,9 @@ const index = mapEntries.map(j => {
     j.slug === "exodus" ? "모세 오경 출애굽기 민수기 신명기 이집트 애굽 광야 홍해 시내산 출애굽경로 Moses Exodus Egypt Sinai Numbers Deuteronomy Red Sea 摩西 出埃及記 紅海 民數記 申命記 西奈山" :
     j.slug === "korea" ? "한국교회사 한국기독교 한국선교사 한국개신교" : "";
   const type = j.stops[0].source.includes("/") ? "성경지도 Bible map 聖經地圖" : "";
-  return { entry: j, terms: [topic, type, ...names, ...Object.values(j.name), ...Object.values(j.intro)].map(normalize) };
+  const book = j.stops[0].source.startsWith("genesis/") ? "창세기 Genesis 創世記" : "";
+  const testament = type && (oldTestament.includes(j.slug) ? "구약성경 Old Testament 舊約聖經" : "신약성경 New Testament 新約聖經");
+  return { entry: j, terms: [topic, topics[j.slug] ?? "", book, testament, type, ...names, ...Object.values(j.name), ...Object.values(j.intro)].map(normalize) };
 });
 export function findMaps(query: string) {
   const words = query.trim().split(/\s+/).map(normalize).filter(Boolean);

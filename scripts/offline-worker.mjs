@@ -186,6 +186,17 @@ try {
       const repeat = await local(url);
       const destinations = { jp: "japan", tw: "taiwan", kr: "korea" };
       const guideHtml = first.body.split("</article>")[0];
+      if (guide.path.startsWith("/festivals/korea/")) {
+        const nav = guideHtml.split('<nav class="festival-topics"')[1]?.split("</nav>")[0] ?? "";
+        test("Korean topic navigation " + url, guides.filter(g => g.path.startsWith("/festivals/korea/"))
+          .every(g => nav.split('href="' + g.path + '?lang=' + lang + '"').length === (g === guide ? 1 : 2)));
+      }
+      const pending = { "fireworks-2027": 4, "autumn-flowers-2027": 3, "winter-ice-2027": 0, "winter-lights-2027": 0 }[guide.path.split("/").at(-1)];
+      if (pending !== undefined) {
+        test("dates and citations " + url, guideHtml.split('class="guide-pending"').length === 1 + 2 * pending &&
+          guide.sections.every(s => (s.pending ? !s.when : guideHtml.includes(typeof s.when === "string" ? s.when : s.when[lang])) &&
+            Object.values(s.sources).some(url => guideHtml.includes('href="' + url.replaceAll("&", "&amp;") + '"'))));
+      }
       if (guide.holyWeek) {
         const days = ["2027-03-21", "2027-04-25", "2027-03-26", "2027-04-30", "2027-03-28", "2027-05-02"];
         const dates = Array.from(guideHtml.matchAll(/<time datetime="(2027-[^"]+)"/gi), match => match[1]);
@@ -236,6 +247,30 @@ try {
   const journeys = JSON.parse(readFileSync(new URL("../content/church-history/journeys.json", import.meta.url)));
   for (const journey of journeys) published.set("/church/journeys/" + journey.slug, journey.updated);
   const exodus = journeys.find(j => j.slug === "exodus");
+  for (const [slug, ...terms] of [
+    ["abraham", "아브람 우르", "Abraham Ur", "亞伯拉罕 吾珥"],
+    ["jacob", "야곱 얍복강", "Jacob Jabbok", "雅各 雅博"],
+    ["joseph", "창세기 요셉", "Joseph Egypt", "約瑟 埃及"],
+    ["david", "다윗 골리앗", "David Goliath", "大衛 歌利亞"],
+  ]) {
+    const journey = journeys.find(j => j.slug === slug);
+    for (const [i, lang] of ["ko", "en", "zh-TW"].entries()) {
+      const path = "/church/journeys/" + slug + "?lang=" + lang;
+      const search = await local("/church/history?q=" + encodeURIComponent(terms[i]) + "&lang=" + lang);
+      const page = await local(path);
+      const repeat = await local(path);
+      const article = page.body.split("</article>")[0];
+      test("map search, indexing and cache " + path, page.status === 200 && search.body.includes('href="' + path + '"') &&
+        sitemap.body.includes("<loc>" + origin + path + "</loc>") && page.body.includes('href="' + origin + path + '"') &&
+        page.body.includes('content="index, follow"') && repeat.headers.get("x-lukemap-cache") === "HIT");
+      const books = { genesis: ["창세기", "Genesis", "創世記"], "1samuel": ["사무엘상", "1 Samuel", "撒母耳記上"],
+        "2samuel": ["사무엘하", "2 Samuel", "撒母耳記下"] };
+      test("chapters and proposed locations " + path, journey.stops.every((s, n) =>
+        article.includes(books[s.source.split("/")[0]][i] + " " + s.ref) && article.includes('id="map-' + (n + 1) + '"') &&
+        article.includes('href="https://bible.usccb.org/bible/' + s.source + '"') &&
+        (s.geo ? article.includes('href="' + s.geo + '"') : article.includes("data-unplaced="))));
+    }
+  }
   for (const [lang, term, chapter] of [["ko", "모세 홍해", "출애굽기"], ["en", "Moses Sinai", "Exodus"], ["zh-TW", "摩西 聖經地圖", "出埃及記"]]) {
     const path = "/church/journeys/exodus?lang=" + lang;
     const search = await local("/church/history?q=" + encodeURIComponent(term) + "&lang=" + lang);

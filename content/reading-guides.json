@@ -1759,5 +1759,542 @@
         }
       }
     ]
+  },
+  {
+    "path": "/festivals/korea/winter-ice-2027",
+    "updated": "2026-12-30",
+    "title": {
+      "ko": "2027 강원도 눈·얼음 축제 5곳 · 송어·산천어 낚시와 눈 조각 지도",
+      "en": "Five snow and ice festivals in Gangwon in 2027 · Fishing and snow sculptures",
+      "zh-TW": "2027 江原道五大冰雪節｜鱒魚、山川魚冰釣與雪雕地圖"
+    },
+    "intro": {
+      "ko": "1월 초에는 홍천·평창·화천에서 겨울 낚시가 시작되고, 1월 말에는 대관령과 태백에 눈 조각이 더해집니다. 낚시와 눈 구경을 모두 원한다면 네 행사가 겹치는 1월 30일과 31일을 살펴보세요.",
+      "en": "Fishing starts in early January in Hongcheon, Pyeongchang and Hwacheon. Snow events in Daegwallyeong and Taebaek follow later that month. For a choice of both, four festivals overlap on 30 and 31 January.",
+      "zh-TW": "一月初洪川、平昌、華川陸續開放冬釣，月底大關嶺和太白也迎來雪祭。想兼顧釣魚和賞雪，1 月 30、31 日有四項活動同時舉行。"
+    },
+    "tip": {
+      "ko": "축제 기간 중에도 얼음 상태에 따라 낚시터 운영이 달라집니다. 아침에 개장 공지를 확인하고, 얼음낚시를 쉬는 날에는 실내 낚시나 눈 전시를 골라 보세요.",
+      "en": "Ice fishing depends on conditions each day. Check the morning opening notice and keep an indoor fishing area or snow exhibition in mind as a backup.",
+      "zh-TW": "冰釣場開放情況會隨冰況調整。當天早上先查公告，若暫停冰釣，可改選室內釣場或雪雕展。"
+    },
+    "sections": [
+      {
+        "when": "2027.01.08–01.24",
+        "heading": {
+          "ko": "홍천강 꽁꽁축제",
+          "en": "Hongcheongang Winter Festival",
+          "zh-TW": "洪川江冰凍節"
+        },
+        "places": [
+          {
+            "ko": "강원 홍천강변주차장",
+            "en": "Hongcheon Riverside Parking Lot",
+            "zh-TW": "洪川江畔停車場"
+          }
+        ],
+        "summary": {
+          "ko": "홍천의 인삼 송어를 만나는 방법이 다양합니다. 강 위의 부교에서 낚싯대를 드리우거나 가족 실내 낚시터로 들어갈 수 있어, 아이와 함께라면 두 곳의 운영 시간을 먼저 비교해 보세요.",
+          "en": "Try catching Hongcheon’s ginseng-fed trout from a floating pontoon or at the indoor family fishing area. Compare the hours of these two options if you’re bringing children.",
+          "zh-TW": "想釣洪川人蔘鱒魚，可選江面浮橋或室內親子釣場。帶孩子出遊時可先比較兩處的開放時段。"
+        },
+        "sources": {
+          "홍천군": "https://www.hongcheon.go.kr/www/selectEminwonNewsView.do?key=283&news_epct_no=21847&ofr_pageSize=10&pageIndex=1&pageUnit=10&searchCnd=all"
+        },
+        "event": "0397f1cb-b995-4603-8aa8-c3f836f6e28b"
+      },
+      {
+        "when": "2027.01.08–02.09",
+        "heading": {
+          "ko": "평창송어축제",
+          "en": "Pyeongchang Trout Festival",
+          "zh-TW": "平昌鱒魚節"
+        },
+        "places": [
+          {
+            "ko": "평창군 진부면 오대천 평창송어축제장",
+            "en": "Odaecheon, Jinbu, Pyeongchang",
+            "zh-TW": "平昌郡珍富面五臺川"
+          }
+        ],
+        "summary": {
+          "ko": "오대천에서 텐트 안에 자리를 잡고 싶다면 미리 예약하세요. 온라인 예약 대상은 텐트낚시입니다. 마지막 날인 2월 9일은 오후 2시에 마감하므로 오전에 들르는 편이 좋습니다.",
+          "en": "Book ahead to fish under canvas on Odaecheon. Only tent fishing can be booked online. Visit in the morning on 9 February, when the festival closes at 14:00.",
+          "zh-TW": "想在五臺川帳篷內釣魚可先預約，線上只開放帳篷釣魚。最後一天 2 月 9 日下午兩點結束，適合上午前往。"
+        },
+        "sources": {
+          "평창송어축제위원회": "https://festival700.or.kr/"
+        },
+        "event": "686934a4-fedb-414b-a17f-fa23faa06814"
+      },
+      {
+        "when": "2027.01.09–01.31",
+        "heading": {
+          "ko": "얼음나라화천 산천어축제",
+          "en": "Hwacheon Sancheoneo Ice Festival",
+          "zh-TW": "冰雪王國華川山川魚節"
+        },
+        "places": [
+          {
+            "ko": "강원 화천천 산천어축제장",
+            "en": "Hwacheoncheon Festival Grounds",
+            "zh-TW": "華川川山川魚節會場"
+          }
+        ],
+        "summary": {
+          "ko": "화천천에서는 얼음 구멍에 낚싯줄을 내려 산천어를 기다리거나 물속에서 맨손 잡기에 도전할 수 있습니다. 맨손 잡기를 생각 중이라면 회차별 접수 시간을 먼저 확인하세요.",
+          "en": "Lower a line through the ice on Hwacheoncheon or step into the water to catch mountain trout by hand. Check sign-up times for the individual hand-fishing sessions before planning your day.",
+          "zh-TW": "可在華川川的冰洞下竿等山川魚上鉤，也可以下水徒手抓魚。想體驗徒手抓魚，請先查各場次的報名時間。"
+        },
+        "sources": {
+          "한국관광공사": "https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?fstvlCntntsId=02a1c2ab-bce7-404a-9c8f-4eb4ac69acb3"
+        },
+        "event": "496fd9e1-af0b-47e8-8c6d-7066de538ee8"
+      },
+      {
+        "when": "2027.01.29–02.09",
+        "heading": {
+          "ko": "대관령눈꽃축제",
+          "en": "Daegwallyeong Snow Festival",
+          "zh-TW": "大關嶺雪花節"
+        },
+        "places": [
+          {
+            "ko": "평창군 대관령면 송천 대관령눈꽃축제장",
+            "en": "Songcheon, Daegwallyeong, Pyeongchang",
+            "zh-TW": "平昌郡大關嶺面松川"
+          }
+        ],
+        "summary": {
+          "ko": "양을 주제로 꾸민 눈벽을 지나 미니 올림픽과 눈썰매를 즐기는 코스입니다. 평창 송어축제와 같은 군에 있지만 이곳은 대관령면 송천이므로 길찾기에서 목적지를 구분하세요.",
+          "en": "Look for sheep on the snow walls, then try the mini Olympics and sledding. This site is on Songcheon in Daegwallyeong. The trout festival is in the same county but on a different stream in Jinbu.",
+          "zh-TW": "沿著綿羊主題雪牆走，還能體驗迷你奧運和雪橇。這裡位於大關嶺面松川，與同在平昌郡的珍富面鱒魚節分屬不同溪流。"
+        },
+        "sources": {
+          "한국관광공사": "https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?cmsCntntsId=391883"
+        },
+        "event": "11fdd375-b69e-47b3-9514-76e247a66ce4"
+      },
+      {
+        "when": "2027.01.30–02.09",
+        "heading": {
+          "ko": "태백산 눈축제",
+          "en": "Taebaeksan Snow Festival",
+          "zh-TW": "太白山雪祭"
+        },
+        "places": [
+          {
+            "ko": "태백산국립공원 당골광장",
+            "en": "Danggol Plaza, Taebaeksan National Park",
+            "zh-TW": "太白山國立公園堂谷廣場"
+          }
+        ],
+        "summary": {
+          "ko": "대형 눈 조각이 목적이라면 태백산국립공원 당골 일대에서 시작하세요. 산 정상까지 오르는 등산 일정과 눈 조각을 돌아보는 일정을 구분하면 머무를 시간을 잡기 쉽습니다.",
+          "en": "Start around Danggol in Taebaeksan National Park for the giant snow sculptures. Budget separately for a summit hike if you want to include one after visiting the exhibition.",
+          "zh-TW": "想看大型雪雕，可從太白山國立公園堂谷一帶開始。若還想登頂，請把看展和登山的時間分開安排。"
+        },
+        "sources": {
+          "태백시": "https://www.taebaek.go.kr/www/selectBbsNttView.do?bbsNo=31&integrDeptCode=&key=359&nttNo=189152&pageIndex=1&searchCnd=SJ&searchCtgry=&searchKrwd="
+        }
+      }
+    ]
+  },
+  {
+    "path": "/festivals/korea/winter-lights-2027",
+    "updated": "2026-12-30",
+    "title": {
+      "ko": "2026–2027 겨울 빛축제 5곳 · 서울·가평·부산 야경 산책 지도",
+      "en": "Five winter light walks in Seoul, Gapyeong and Busan, 2026–27",
+      "zh-TW": "2026–2027 韓國五大冬季燈節｜首爾、加平與釜山夜遊地圖"
+    },
+    "intro": {
+      "ko": "1월 초에는 다섯 곳 모두 불이 켜집니다. 2월 초라면 부산 온천천과 가평 수목원, 3월 초라면 가평을 눈여겨보세요. 마지막 관람일이 빠른 순서로 정리했습니다.",
+      "en": "All five walks are lit in early January. By early February the choices narrow to Oncheoncheon in Busan and the garden in Gapyeong. The garden runs into March. The earliest closing dates come first.",
+      "zh-TW": "一月初五處都能賞燈。二月初還有釜山溫泉川和加平的樹木園，三月初仍能到加平。以下依閉幕日先後排列。"
+    },
+    "tip": {
+      "ko": "부산 세 곳은 해변과 도심 상가, 하천으로 나뉩니다. 숙소와 가까운 곳 하나를 골라 불이 켜지기 전에 산책을 시작하면 해질 무렵부터 볼 수 있어요.",
+      "en": "Busan’s three walks take you to a beach, a shopping street or a stream. Pick one near your accommodation and arrive before the lights come on for a walk at dusk.",
+      "zh-TW": "釜山三處分別在海邊、商店街和溪畔。挑一處靠近住宿地點的路線，亮燈前抵達就能從黃昏開始散步。"
+    },
+    "sections": [
+      {
+        "when": "2026.11.28–2027.01.10",
+        "heading": {
+          "ko": "부산 해운대 빛축제",
+          "en": "Haeundae Light Festival, Busan",
+          "zh-TW": "釜山海雲臺燈節"
+        },
+        "places": [
+          {
+            "ko": "부산 해운대 구남로",
+            "en": "Gunam-ro, Haeundae",
+            "zh-TW": "海雲臺龜南路"
+          },
+          {
+            "ko": "해운대해수욕장",
+            "en": "Haeundae Beach",
+            "zh-TW": "海雲臺海水浴場"
+          }
+        ],
+        "summary": {
+          "ko": "구남로를 따라 바다 쪽으로 걸으면 거리의 조명 뒤로 백사장이 펼쳐집니다. 해변에서 일몰을 먼저 보고 싶다면 두 장소를 거꾸로 걸어 해운대역 쪽에서 마쳐 보세요.",
+          "en": "Walk down Gunam-ro toward the sea to move from street lights to sand. For sunset first, reverse the walk and finish near Haeundae Station.",
+          "zh-TW": "沿龜南路往海邊走，街燈盡頭就是沙灘。想先看夕陽，可以反向走，最後回到海雲臺站附近。"
+        },
+        "sources": {
+          "Busan Metropolitan City": "https://www.busan.go.kr/eng/bsevents/1762645"
+        },
+        "event": "0ab7e33d-9bf7-42ec-949e-c479222d4538"
+      },
+      {
+        "when": "2026.12.11–2027.01.31",
+        "heading": {
+          "ko": "서울빛초롱축제",
+          "en": "Seoul Lantern Festival",
+          "zh-TW": "首爾燈節"
+        },
+        "places": [
+          {
+            "ko": "서울 청계광장",
+            "en": "Cheonggye Plaza, Seoul",
+            "zh-TW": "首爾清溪廣場"
+          },
+          {
+            "ko": "청계천 삼일교",
+            "en": "Samilgyo Bridge, Cheonggyecheon",
+            "zh-TW": "清溪川三一橋"
+          }
+        ],
+        "summary": {
+          "ko": "매일 18시부터 23시까지 청계광장과 삼일교 사이에 등이 켜집니다. 물가에서는 수면에 비친 빛을, 다리 위에서는 다음 구간으로 이어지는 등불의 배열을 살펴보세요.",
+          "en": "Lanterns glow between Cheonggye Plaza and Samilgyo Bridge daily from 18:00 to 23:00. Look for reflections from the stream path, then take in the sequence of lanterns from a bridge.",
+          "zh-TW": "每日 18 時至 23 時，清溪廣場到三一橋之間點燈。在溪邊欣賞水面倒影，再從橋上看燈飾一路延伸的排列。"
+        },
+        "sources": {
+          "서울특별시": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=983&hl=ko-KR"
+        },
+        "event": "98f2d156-54e4-4fec-8839-c8958773ebd9"
+      },
+      {
+        "when": "2026.12.04–2027.01.31",
+        "heading": {
+          "ko": "부산 광복로 겨울빛 트리축제",
+          "en": "Gwangbok-ro Winter Lights and Tree Festival, Busan",
+          "zh-TW": "釜山光復路冬季燈樹節"
+        },
+        "places": [
+          {
+            "ko": "부산 중구 광복로",
+            "en": "Gwangbok-ro, Jung-gu, Busan",
+            "zh-TW": "釜山中區光復路"
+          }
+        ],
+        "summary": {
+          "ko": "저녁 식사와 거리 공연을 곁들이기 좋은 도심 코스입니다. 광복로 트리 조명 아래에서 부산 음악가들의 공연을 보고 싶다면 방문일의 버스킹 시간표를 따로 찾아보세요.",
+          "en": "Pair an evening meal in the shopping district with the lights on Gwangbok-ro. Check the busking programme for your date if you want to hear local musicians under the trees.",
+          "zh-TW": "適合在商圈用完晚餐後散步。想在光復路的燈樹下聽釜山音樂人表演，可先查當天的街頭演出時段。"
+        },
+        "sources": {
+          "한국관광공사": "https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?cmsCntntsId=3576410"
+        },
+        "event": "69129349-7bd1-413f-99dd-2f49fac32fae"
+      },
+      {
+        "when": "2026.12.18–2027.02.10",
+        "heading": {
+          "ko": "부산 온천천 빛축제",
+          "en": "Oncheoncheon Light Festival, Busan",
+          "zh-TW": "釜山溫泉川燈節"
+        },
+        "places": [
+          {
+            "ko": "부산 동래역 4번출구",
+            "en": "Dongnae Station Exit 4, Busan",
+            "zh-TW": "釜山東萊站 4 號出口"
+          },
+          {
+            "ko": "부산 수안초등학교",
+            "en": "Suan Elementary School, Busan",
+            "zh-TW": "釜山壽安國小"
+          }
+        ],
+        "summary": {
+          "ko": "동래역 4번 출구 아래 하천변에서 수안초등학교 앞까지 이어집니다. 광복로 행사가 끝난 2월에도 부산에서 지하철로 찾아갈 수 있는 빛 산책 코스입니다.",
+          "en": "Follow the stream from below Exit 4 of Dongnae Station to the stretch opposite Suan Elementary School. This metro-accessible walk continues into February after the Gwangbok-ro lights close.",
+          "zh-TW": "從東萊站 4 號出口下方沿溪走到壽安國小前。二月光復路燈節落幕後，仍可搭地鐵到這裡賞燈。"
+        },
+        "sources": {
+          "한국관광공사": "https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?cmsCntntsId=3434800"
+        },
+        "event": "519ef68d-1e01-4f8a-890e-56a7775fcd6d"
+      },
+      {
+        "when": "2026.12.04–2027.03.14",
+        "heading": {
+          "ko": "가평 아침고요수목원 오색별빛정원전",
+          "en": "Lighting Festival at the Garden of Morning Calm, Gapyeong",
+          "zh-TW": "加平晨靜樹木園五色星光庭園展"
+        },
+        "places": [
+          {
+            "ko": "가평 아침고요수목원",
+            "en": "The Garden of Morning Calm, Gapyeong",
+            "zh-TW": "加平晨靜樹木園"
+          }
+        ],
+        "summary": {
+          "ko": "정원 길을 따라 나무의 윤곽과 화단의 곡선이 빛으로 드러납니다. 해가 긴 3월에 찾는다면 당일 점등 시각과 돌아오는 교통편을 함께 맞춰 보세요.",
+          "en": "Lights trace tree silhouettes and winding flower beds along garden paths. As the days lengthen in March, compare the lighting time for your date with the last ride back.",
+          "zh-TW": "燈光沿園路勾勒樹形和花圃曲線。三月白晝變長，記得把當日亮燈時間和回程末班車一起考量。"
+        },
+        "sources": {
+          "VISITKOREA": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?menuSn=351&vcontsId=77816"
+        }
+      }
+    ]
+  },
+  {
+    "path": "/festivals/korea/autumn-flowers-2027",
+    "updated": "2026-12-30",
+    "title": {
+      "ko": "2027 가을꽃 축제 지도 · 태안 꽃정원부터 하동 코스모스와 남도 국화까지",
+      "en": "Korea’s autumn flower festivals in 2027 · Gardens, fields and chrysanthemums",
+      "zh-TW": "2027 韓國秋季花節地圖｜泰安花園、河東波斯菊與南部菊展"
+    },
+    "intro": {
+      "ko": "꽃밭 사이를 걸을지, 국화 한 포기를 오래 들여다볼지에 따라 목적지가 달라집니다. 서해안의 태안에서 남해안의 마산까지 네 곳의 가을 풍경과 일정 발표 상황을 모았습니다.",
+      "en": "Would you rather walk through fields of flowers or study a single chrysanthemum trained into a miniature tree? Compare four stops from Taean to Masan and see which dates have been announced.",
+      "zh-TW": "想在花田散步，還是細看一盆塑成小樹的菊花？從西海岸泰安到南海岸馬山，比較四處秋景和目前的公告進度。"
+    },
+    "tip": {
+      "ko": "개장일과 꽃이 가장 풍성한 날은 다를 수 있어요. 꽃밭을 보러 간다면 출발 전 주최 측의 최근 사진을, 전시 작품을 보러 간다면 행사장 배치도를 확인하세요.",
+      "en": "Opening day and peak bloom can fall weeks apart. For fields, check recent photos from the organisers. For exhibitions, look for the display plan.",
+      "zh-TW": "開幕日和盛花期可能有落差。想看花田可先查主辦單位近期照片，欣賞造景作品則先看展區圖。"
+    },
+    "sections": [
+      {
+        "when": {
+          "ko": "2027년 9월 말 개장 예정",
+          "en": "Opening planned for late September 2027",
+          "zh-TW": "預計 2027 年 9 月下旬開幕"
+        },
+        "heading": {
+          "ko": "태안 가을꽃박람회",
+          "en": "Taean Autumn Flower Show",
+          "zh-TW": "泰安秋季花卉博覽會"
+        },
+        "places": [
+          {
+            "ko": "충남 태안군 남면 마검포길 200 네이처월드",
+            "en": "Nature World, 200 Mageompo-gil, Taean",
+            "zh-TW": "泰安郡南面馬劍浦路 200 號 Nature World"
+          }
+        ],
+        "summary": {
+          "ko": "주최 측은 9월 말 개장을 예고했습니다. 봄 튤립 행사와 가을꽃박람회 안내가 한 페이지에 있어요. 가을 항목에서 정확한 날짜와 남면 네이처월드 주소를 함께 확인하세요.",
+          "en": "The organiser plans a late September opening. Spring tulips and autumn flowers share a listings page. Look under the autumn show for the final dates and the Nature World address in Nam-myeon.",
+          "zh-TW": "主辦方預告九月下旬開幕。春季鬱金香和秋花列在同一頁，請在秋季欄確認最終日期及南面 Nature World 的地址。"
+        },
+        "sources": {
+          "코리아플라워파크": "https://www.koreaflowerpark.com/page/sub1_1"
+        }
+      },
+      {
+        "when": "",
+        "pending": true,
+        "heading": {
+          "ko": "하동 북천 코스모스·메밀꽃축제",
+          "en": "Hadong Bukcheon Cosmos and Buckwheat Festival",
+          "zh-TW": "河東北川波斯菊與蕎麥花節"
+        },
+        "places": [
+          {
+            "ko": "경남 하동군 북천면 경서대로 2253-9",
+            "en": "2253-9 Gyeongseo-daero, Bukcheon, Hadong",
+            "zh-TW": "河東郡北川面慶西大路 2253-9 號"
+          }
+        ],
+        "summary": {
+          "ko": "직전마을에서 꽃밭 길을 걷는 코스입니다. 흰 메밀꽃과 분홍 코스모스를 한눈에 보고 싶다면 입구에서 각 밭의 개화 상태를 먼저 살펴보세요. 같은 마을에서 봄에는 꽃양귀비 축제도 엽니다.",
+          "en": "The paths run through Jikjeon village fields. Check both plots near the entrance for a chance to see white buckwheat and pink cosmos together. The village also has a spring poppy festival.",
+          "zh-TW": "路線穿過稷田村的花田。想同時看見雪白蕎麥花和粉紅波斯菊，可先在入口查看兩片田的花況。村裡春天也辦虞美人花節。"
+        },
+        "sources": {
+          "한국관광공사 · 2026": "https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?fstvlCntntsId=3d76c452-c3c6-4959-94e9-07200623c75d"
+        }
+      },
+      {
+        "when": "",
+        "pending": true,
+        "heading": {
+          "ko": "함평 대한민국 국향대전",
+          "en": "Hampyeong Grand Chrysanthemum Festival",
+          "zh-TW": "咸平大韓民國菊香大展"
+        },
+        "places": [
+          {
+            "ko": "함평엑스포공원",
+            "en": "Hampyeong Expo Park",
+            "zh-TW": "咸平世博公園"
+          }
+        ],
+        "summary": {
+          "ko": "2026년 함평엑스포공원에서는 대형 국화 조형물과 국화 분재를 함께 볼 수 있었습니다. 멀리서 작품의 윤곽을 본 뒤 작은 화분 앞에서 줄기와 가지를 어떻게 길렀는지 비교해 보세요.",
+          "en": "Hampyeong Expo Park paired large floral sculptures with chrysanthemum bonsai in 2026. Step back to trace a sculpture’s outline, then get close to a pot to see how the stems were trained.",
+          "zh-TW": "2026 年咸平世博公園同時展出大型菊花造景和小巧盆栽。先退幾步看作品輪廓，再走到盆前觀察枝幹如何塑形。"
+        },
+        "sources": {
+          "VISITKOREA · 2026": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=96804"
+        }
+      },
+      {
+        "when": "",
+        "pending": true,
+        "heading": {
+          "ko": "창원 마산가고파국화축제",
+          "en": "Masan Gagopa Chrysanthemum Festival, Changwon",
+          "zh-TW": "昌原馬山菊花節"
+        },
+        "places": [
+          {
+            "ko": "창원 3·15해양누리공원",
+            "en": "3·15 Marine Nuri Park, Changwon",
+            "zh-TW": "昌原 3·15 海洋公園"
+          },
+          {
+            "ko": "창원 합포수변공원",
+            "en": "Happo Waterfront Park, Changwon",
+            "zh-TW": "昌原合浦水岸公園"
+          }
+        ],
+        "summary": {
+          "ko": "바다를 배경으로 국화를 보고 싶다면 마산만 일대를 살펴보세요. 2026년 행사는 두 수변 공원과 해양신도시에 걸쳐 열렸습니다. 시간이 짧다면 원하는 전시가 있는 공원 한 곳을 출발점으로 고르세요.",
+          "en": "For chrysanthemums against a bay, look to Masan. The 2026 festival spanned two waterfront parks and the Marine New City site. On a short visit, start at the park hosting the display you most want to see.",
+          "zh-TW": "想以海灣為背景賞菊，可看馬山灣一帶。2026 年會場橫跨兩座水岸公園與海洋新都市。時間有限時，先找出最想看的展品在哪座公園。"
+        },
+        "sources": {
+          "한국관광공사 · 2026": "https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?cmsCntntsId=637693"
+        }
+      }
+    ]
+  },
+  {
+    "path": "/festivals/korea/fireworks-2027",
+    "updated": "2026-12-30",
+    "title": {
+      "ko": "2027 전국 불꽃축제 지도와 일정 확인법 · 서울·부산·포항·여수",
+      "en": "Where to watch fireworks in Korea in 2027 · Four waterfronts",
+      "zh-TW": "2027 韓國煙火節地圖與場次查詢指南｜首爾、釜山、浦項、麗水"
+    },
+    "intro": {
+      "ko": "한강의 강변, 다리가 보이는 해변, 여러 공연장이 있는 항구 중 어디에서 보고 싶으세요? 네 도시의 지난 관람 구역을 지도에 담고, 올해 공지에서 찾아볼 항목을 짚었습니다.",
+      "en": "Riverbank, beach with a bridge or a port with several stages? Compare viewing areas from past editions and see what to look for in each city’s 2027 notice.",
+      "zh-TW": "想在江岸、能看見大橋的沙灘，還是有多座舞台的港口看煙火？地圖標出四座城市過去的觀賞區，也列出查閱 2027 年公告的重點。"
+    },
+    "tip": {
+      "ko": "아래 지도는 지난 행사장입니다. 2027년 날짜와 관람 구역이 발표되면 불꽃 발사 시각과 귀가할 역의 출입 통제부터 확인하세요.",
+      "en": "The maps show previous venues. Once the 2027 dates and viewing zones are posted, check the firing time and any restrictions at your station for the trip home.",
+      "zh-TW": "下方地圖為往屆場地。2027 年日期與觀賞區公布後，先查施放時間和回程車站的進出管制。"
+    },
+    "sections": [
+      {
+        "when": "",
+        "pending": true,
+        "heading": {
+          "ko": "한화와 함께하는 서울세계불꽃축제",
+          "en": "Seoul International Fireworks Festival",
+          "zh-TW": "首爾世界煙火節"
+        },
+        "places": [
+          {
+            "ko": "여의도 한강공원",
+            "en": "Yeouido Hangang Park",
+            "zh-TW": "汝矣島漢江公園"
+          }
+        ],
+        "summary": {
+          "ko": "여의도 한강공원을 기준으로 강의 어느 쪽에서 볼지 먼저 정해 보세요. 한화의 다음 축제 예고에는 2027년이 나옵니다. 날짜가 정해지면 관람 구역도 같은 공지에서 확인하고, 숙소는 공연 후 다리를 건너지 않아도 되는 쪽을 찾아보세요.",
+          "en": "Start with Yeouido Hangang Park and choose a bank of the Han River. Hanwha’s teaser names 2027. Check the viewing zones when the full dates arrive and consider staying on the same bank so you can walk back without crossing a bridge.",
+          "zh-TW": "先以汝矣島漢江公園為中心，決定在哪一岸觀賞。韓華已預告 2027 年再見。完整日期公布時請再查觀賞區，住宿可選在同一岸，散場後就不用過橋。"
+        },
+        "sources": {
+          "한화 · 서울세계불꽃축제": "https://www.hanwhafireworks.com/"
+        }
+      },
+      {
+        "when": "",
+        "pending": true,
+        "heading": {
+          "ko": "부산불꽃축제",
+          "en": "Busan Fireworks Festival",
+          "zh-TW": "釜山煙火節"
+        },
+        "places": [
+          {
+            "ko": "광안리해수욕장",
+            "en": "Gwangalli Beach",
+            "zh-TW": "廣安里海水浴場"
+          }
+        ],
+        "summary": {
+          "ko": "광안대교를 정면으로 담으려면 광안리 쪽을 먼저 살펴보세요. 2026년에는 이기대와 해운대 앞바다도 연출에 포함됐습니다. 다음 배치도가 나오면 다리와 불꽃이 겹쳐 보이는 방향을 비교해 보세요.",
+          "en": "Look at Gwangalli for a head-on view of Gwangan Bridge. The 2026 display also used the waters off Igidae and Haeundae. Compare the new launch plan with the angle of the bridge before picking a spot.",
+          "zh-TW": "想正面拍攝廣安大橋，可先看廣安里。2026 年演出也涵蓋二妓臺及海雲臺外海。等新配置圖出來後，再比較大橋與煙火同框的角度。"
+        },
+        "sources": {
+          "부산문화관광축제조직위원회": "https://www.bfo.or.kr/event/56"
+        }
+      },
+      {
+        "when": "",
+        "pending": true,
+        "heading": {
+          "ko": "포항국제불빛축제",
+          "en": "Pohang International Fireworks Festival",
+          "zh-TW": "浦項國際煙火節"
+        },
+        "places": [
+          {
+            "ko": "포항 영일대해수욕장",
+            "en": "Yeongildae Beach, Pohang",
+            "zh-TW": "浦項迎日臺海水浴場"
+          }
+        ],
+        "summary": {
+          "ko": "2026년에는 영일대와 송도, 포항구항을 잇는 사흘 일정 중 마지막 날에 국제불꽃쇼가 열렸습니다. 하루만 간다면 프로그램표에서 국제불꽃쇼 행을 먼저 찾고 그날의 관람 구역을 확인하세요.",
+          "en": "In 2026, the international display fell on the last of three days of events around Yeongildae, Songdo and the old port. For a day trip, find the international show in the programme first, then check the viewing area for that evening.",
+          "zh-TW": "2026 年活動橫跨迎日臺、松島和浦項舊港，國際煙火秀安排在三天中的最後一天。一日遊可先找節目表中的國際煙火秀，再查當晚觀賞區。"
+        },
+        "sources": {
+          "포항문화재단 · 2026": "https://phcf.or.kr/phcf/festival_detail/view.do?festivalId=FST_LIGHT_2026_001&tab=program"
+        }
+      },
+      {
+        "when": "",
+        "pending": true,
+        "heading": {
+          "ko": "여수밤바다 불꽃축제",
+          "en": "Yeosu Night Sea Fireworks Festival",
+          "zh-TW": "麗水夜海煙火節"
+        },
+        "places": [
+          {
+            "ko": "여수세계박람회장",
+            "en": "Yeosu Expo site",
+            "zh-TW": "麗水世界博覽會場"
+          }
+        ],
+        "summary": {
+          "ko": "2026년에는 여수세계박람회장 앞바다를 무대로 불꽃 공연을 여러 부로 나눠 선보였습니다. 돌아오는 열차를 고를 때는 첫 불꽃 시각부터 마지막 순서가 끝나는 시각까지 펼쳐 보세요.",
+          "en": "The 2026 show took place offshore from the Expo site in several parts. Before choosing a return train, read past the first launch time to the end of the final segment.",
+          "zh-TW": "2026 年煙火在麗水世博會場前方海面分段演出。預訂回程火車時，請從首發時間一路看到最後一段的結束時間。"
+        },
+        "sources": {
+          "여수시 · 여수밤바다 불꽃축제": "https://www.yeosu.go.kr/ysff/guide"
+        }
+      }
+    ]
   }
 ]

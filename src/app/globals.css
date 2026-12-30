@@ -3295,6 +3295,12 @@ body:has(.site-header) .site-tools { top: auto; bottom: 16px; }
 .reader-page a { color: #14635f; text-underline-offset: 4px; }
 .guide-link, .journey-links .guide-link { display: flex; align-items: center; justify-content: space-between; gap: 16px; background: #edf4fa; color: #214863; padding: 16px 18px; margin: 14px 0; border-radius: 10px; text-decoration: none; line-height: 1.55; }
 .guide-link:hover strong { text-decoration: underline; }
+.festival-topics { margin: 16px 0 24px; padding: 16px; background: #f1f6f6; color: #173851; border-radius: 12px; text-align: left; }
+.festival-topics > div { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 265px), 1fr)); gap: 10px 20px; margin-top: 12px; }
+.festival-topics > div > div { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; font-size: 14px; }
+.festival-topics span { min-width: 4em; color: #35605e; font-weight: 600; }
+.festival-topics a { display: inline-flex; align-items: center; padding: 6px 10px; min-height: 36px; border-radius: 8px; background: white; color: #175751; box-shadow: inset 0 0 0 1px #c8deda; text-decoration: none; }
+.festival-topics a:hover, .festival-topics a:focus-visible { background: #d8efea; text-decoration: underline; }
 .reading-guide__nav { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; margin-bottom: 30px; font-size: 14px; }
 .reading-guide .church-history { padding: 0; }
 .reading-guide header small, .reading-guide__sources { color: #486475; font-size: 14px; }
@@ -3358,6 +3364,8 @@ body:has(.site-header) .site-tools { top: auto; bottom: 16px; }
 .journey-links, .trip-picks { margin: 26px 0; text-align: left; }
 .journey-links h2, .trip-picks h2 { font-size: 19px; color: #173851; margin: 0 0 12px; }
 .journey-links > div, .trip-picks > div { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(220px,100%),1fr)); gap: 9px; }
+.journey-links h3 { grid-column: 1 / -1; font-size: 15px; margin: 8px 0 0; color: #35605e; }
+.journey-links > div + div { margin-top: 10px; }
 .journey-links a, .trip-picks a { display: grid; align-content: start; gap: 6px; background: #f0f6f4; border-radius: 10px; padding: 15px; font-weight: 600; text-decoration: none; line-height: 1.5; color: #183e42; overflow-wrap: anywhere; }
 .journey-links a:hover, .trip-picks a:hover { background: #dfefea; text-decoration: underline; }
 .trip-picks small { font-size: 13px; color: #236b65; }
@@ -3370,6 +3378,7 @@ body:has(.site-header) .site-tools { top: auto; bottom: 16px; }
 .journey-canvas { height: clamp(310px, 52vh, 540px); border-radius: 14px; background: #e6eff4; }
 .journey-canvas .journey-pin { background: #185c58; color: white; border: 2px solid white; font: bold 14px system-ui; width: 32px; height: 32px; border-radius: 50%; padding: 0; box-shadow: 0 1px 5px #112d4466; cursor: pointer; }
 .journey-canvas .journey-pin[aria-pressed=true], .journey-canvas .journey-pin:hover { z-index: 1; background: #ae451d; }
+.journey-canvas .journey-pin::after { content: ""; position: absolute; left: 50%; top: calc(50% - 1px); width: var(--leader, 0); height: 2px; background: #285f5b; transform-origin: left center; transform: rotate(var(--direction, 0rad)) translateX(16px); pointer-events: none; }
 .journey-note { color: #496376; font-size: 14px; line-height: 1.6; }
 .journey-stops { padding-left: 28px; }
 .journey-stops li { border-top: 1px solid #d4dfe1; padding: 20px 0 20px 8px; scroll-margin-top: 80px; }

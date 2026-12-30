@@ -30,6 +30,8 @@ export default async function JourneyPage(props: Props) {
   const { journey, locale, t, path, title } = await read(props);
   const tr = (ko: string, en: string, zh: string) => ({ ko, en, "zh-TW": zh })[locale];
   const books: Record<string, string> = {
+    genesis: tr("창세기", "Genesis", "創世記"),
+    "1samuel": tr("사무엘상", "1 Samuel", "撒母耳記上"), "2samuel": tr("사무엘하", "2 Samuel", "撒母耳記下"),
     acts: tr("사도행전", "Acts", "使徒行傳"), mark: tr("마가복음", "Mark", "馬可福音"), luke: tr("누가복음", "Luke", "路加福音"),
     exodus: tr("출애굽기", "Exodus", "出埃及記"), numbers: tr("민수기", "Numbers", "民數記"),
     deuteronomy: tr("신명기", "Deuteronomy", "申命記"),

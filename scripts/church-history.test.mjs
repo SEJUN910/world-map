@@ -13,16 +13,18 @@ test("journeys have unique paths, translated stops and existing destinations", (
     assert.ok(j.stops.length >= 3);
     for (const stop of j.stops) {
       if (stop.lng === null || stop.lat === null) {
-        assert.equal(j.slug, "exodus");
+        assert.ok(["exodus", "abraham", "joseph"].includes(j.slug));
         assert.deepEqual([stop.lng, stop.lat], [null, null]);
         assert.ok(!stop.geo);
       } else {
         assert.ok(Number.isFinite(stop.lng) && Math.abs(stop.lng) <= 180);
         assert.ok(Number.isFinite(stop.lat) && Math.abs(stop.lat) <= 90);
-        if (j.slug === "exodus") assert.match(stop.geo, /^https:\/\/www\.openbible\.info\/geo\/ancient\//);
+        if (["exodus", "abraham", "jacob", "joseph", "david"].includes(j.slug)) {
+          assert.match(stop.geo, /^https:\/\/www\.openbible\.info\/geo\/ancient\/[a-z0-9]+(?:\/[a-z-]+)?$/);
+        }
       }
       if (j.stops[0].source.includes("/")) {
-        assert.match(stop.source, /^(acts|mark|luke|exodus|numbers|deuteronomy)\/\d+$/);
+        assert.match(stop.source, /^(acts|mark|luke|exodus|numbers|deuteronomy|genesis|1samuel|2samuel)\/\d+$/);
         assert.equal(stop.source.split("/")[1], stop.ref.split(":")[0]);
       } else assert.ok(stories.has(stop.source), stop.source);
       for (const lang of ["ko", "en", "zh-TW"]) {

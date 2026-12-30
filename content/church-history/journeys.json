@@ -1027,5 +1027,457 @@
         }
       }
     ]
+  },
+  {
+    "slug": "abraham",
+    "updated": "2026-12-30",
+    "name": {
+      "ko": "아브라함의 이동 경로 지도 · 우르에서 헤브론까지",
+      "en": "Abraham’s journey map from Ur to Hebron",
+      "zh-TW": "亞伯拉罕旅程地圖｜從吾珥到希伯崙"
+    },
+    "intro": {
+      "ko": "창세기 11–13장의 첫 여정에는 두 번의 출발이 있습니다. 우르에서 가족을 이끈 사람은 데라이고, 하란에서는 아브람이 길을 나섭니다. 훗날 아브라함으로 불리는 그가 장막을 치고 제단을 쌓은 곳을 따라가 봅니다.",
+      "en": "Genesis 11–13 opens with two departures. Terah leads the family out of Ur. At Haran, Abram takes the lead. Follow the tents and altars of the man later called Abraham.",
+      "zh-TW": "創世記 11 至 13 章記載兩次啟程。他拉帶家人離開吾珥，到了哈蘭，換亞伯蘭帶隊出發。跟著帳棚與祭壇，認識這位後來改名亞伯拉罕的人。"
+    },
+    "stops": [
+      {
+        "lng": 46.104,
+        "lat": 30.962,
+        "source": "genesis/11",
+        "ref": "11:27–32",
+        "geo": "https://www.openbible.info/geo/ancient/a6cf75c",
+        "name": {
+          "ko": "갈대아 우르",
+          "en": "Ur of the Chaldeans",
+          "zh-TW": "迦勒底的吾珥"
+        },
+        "text": {
+          "ko": "데라는 아들 아브람과 며느리 사래, 손자 롯을 데리고 가나안을 향합니다. 지도는 우르의 후보지 중 오늘날 이라크 남부의 유적을 표시합니다.",
+          "en": "Terah sets out for Canaan with his son Abram, Abram’s wife Sarai and his grandson Lot. The marker shows one proposed site for Ur in southern Iraq.",
+          "zh-TW": "他拉帶著兒子亞伯蘭、媳婦撒萊和孫子羅得前往迦南。圖釘標出吾珥的一處候選遺址，位於今日伊拉克南部。"
+        }
+      },
+      {
+        "lng": 39.033,
+        "lat": 36.864,
+        "source": "genesis/12",
+        "ref": "12:1–5",
+        "geo": "https://www.openbible.info/geo/ancient/a6d9af3",
+        "name": {
+          "ko": "하란에서 다시 출발하다",
+          "en": "Leaving Haran",
+          "zh-TW": "從哈蘭再出發"
+        },
+        "text": {
+          "ko": "데라의 가족은 하란에 머물렀습니다. 하나님이 보여 줄 땅으로 가라는 부름을 받은 아브람은 일흔다섯 살에 사래와 롯을 데리고 하란을 떠납니다.",
+          "en": "Terah’s household had settled at Haran. Called to go to a land God will show him, Abram leaves with Sarai and Lot at the age of seventy-five.",
+          "zh-TW": "他拉一家在哈蘭定居。亞伯蘭蒙召往上帝所指示的地方去，七十五歲時帶著撒萊和羅得離開哈蘭。"
+        }
+      },
+      {
+        "lng": 35.282,
+        "lat": 32.214,
+        "source": "genesis/12",
+        "ref": "12:6–7",
+        "geo": "https://www.openbible.info/geo/ancient/adf74d4",
+        "name": {
+          "ko": "세겜의 모레 상수리나무",
+          "en": "The oak of Moreh at Shechem",
+          "zh-TW": "示劍的摩利橡樹"
+        },
+        "text": {
+          "ko": "가나안에 들어온 아브람이 세겜의 모레 상수리나무에 이릅니다. 그의 자손에게 이 땅을 주겠다는 약속이 나오는 곳에 첫 제단이 등장합니다.",
+          "en": "In Canaan, Abram reaches the oak of Moreh at Shechem. The first altar in his story appears where God promises the land to his descendants.",
+          "zh-TW": "進入迦南後，亞伯蘭來到示劍的摩利橡樹。上帝應許將這地賜給他的後裔，他的故事中也首次出現祭壇。"
+        }
+      },
+      {
+        "lng": 35.241,
+        "lat": 31.923,
+        "source": "genesis/12",
+        "ref": "12:8–9",
+        "geo": "https://www.openbible.info/geo/ancient/a64f355",
+        "name": {
+          "ko": "벧엘과 아이 사이 산지",
+          "en": "Hill country between Bethel and Ai",
+          "zh-TW": "伯特利和艾之間的山地"
+        },
+        "text": {
+          "ko": "장막 서쪽은 벧엘, 동쪽은 아이였습니다. 아브람은 여기서도 제단을 쌓고 남쪽 네게브로 옮겨 갑니다. 지도에는 방향을 짚을 수 있도록 벧엘을 표시했습니다.",
+          "en": "Bethel lay west of the tent and Ai to its east. Abram builds another altar before moving south toward the Negeb. The pin marks Bethel as a landmark.",
+          "zh-TW": "帳棚西側是伯特利，東側是艾。亞伯蘭又築了一座壇，再往南地移動。圖中以伯特利作為方位參照。"
+        }
+      },
+      {
+        "lng": null,
+        "lat": null,
+        "source": "genesis/12",
+        "ref": "12:10",
+        "name": {
+          "ko": "기근을 피해 애굽으로",
+          "en": "Famine and a stay in Egypt",
+          "zh-TW": "因饑荒前往埃及"
+        },
+        "text": {
+          "ko": "땅에 심한 기근이 들자 아브람은 한동안 머물기 위해 애굽으로 내려갑니다. 이 대목에는 어느 도시로 갔는지 나오지 않아 장면으로만 남겼습니다.",
+          "en": "A severe famine brings Abram to Egypt for a temporary stay. The passage names no city, so this scene has no pin.",
+          "zh-TW": "當地發生嚴重饑荒，亞伯蘭前往埃及寄居。這段經文未提及城市，因此只保留場景。"
+        }
+      },
+      {
+        "lng": 35.102,
+        "lat": 31.525,
+        "source": "genesis/13",
+        "ref": "13:14–18",
+        "geo": "https://www.openbible.info/geo/ancient/a85151a",
+        "name": {
+          "ko": "헤브론의 마므레",
+          "en": "Mamre at Hebron",
+          "zh-TW": "希伯崙的幔利"
+        },
+        "text": {
+          "ko": "가나안으로 돌아온 뒤 롯과 갈라선 아브람은 헤브론의 마므레 상수리나무 곁으로 장막을 옮깁니다. 세겜에서처럼 땅에 대한 약속에 이어 다시 제단 이야기가 나옵니다.",
+          "en": "Back in Canaan, Abram parts from Lot and pitches his tent by the oaks of Mamre at Hebron. As at Shechem, a promise of land is followed by the building of an altar.",
+          "zh-TW": "回到迦南與羅得分開後，亞伯蘭搬到希伯崙幔利的橡樹旁。與示劍一樣，土地的應許之後又出現築壇的記載。"
+        }
+      }
+    ]
+  },
+  {
+    "slug": "jacob",
+    "updated": "2026-12-30",
+    "name": {
+      "ko": "야곱의 여정 지도 · 브엘세바에서 하란을 거쳐 헤브론까지",
+      "en": "Jacob’s journey map from Beersheba to Haran and back to Canaan",
+      "zh-TW": "雅各旅程地圖｜從別是巴經哈蘭返回迦南"
+    },
+    "intro": {
+      "ko": "떠나는 길에는 벧엘에서 돌을 베고 잠들고, 돌아오는 길에는 얍복강에서 날이 새도록 씨름합니다. 야곱의 두 밤을 중심으로 창세기 28–35장의 여섯 장면을 따라갑니다.",
+      "en": "On the way out Jacob sleeps by a stone at Bethel. On the way home he wrestles until dawn by the Jabbok. These two nights frame six scenes from Genesis 28–35.",
+      "zh-TW": "離家時雅各在伯特利枕石而眠，回程時在雅博渡口摔跤直到天明。以這兩個夜晚為線索，走過創世記 28 至 35 章的六個場景。"
+    },
+    "stops": [
+      {
+        "lng": 34.841,
+        "lat": 31.245,
+        "source": "genesis/28",
+        "ref": "28:10",
+        "geo": "https://www.openbible.info/geo/ancient/a075d61",
+        "name": {
+          "ko": "브엘세바",
+          "en": "Beersheba",
+          "zh-TW": "別是巴"
+        },
+        "text": {
+          "ko": "야곱은 브엘세바를 떠나 하란으로 향합니다. 할아버지 아브라함이 하란에서 가나안으로 들어온 길을 떠올리며 두 지도의 방향을 비교해 보세요.",
+          "en": "Jacob leaves Beersheba for Haran. Compare his direction with that of his grandfather Abraham, who left Haran for Canaan.",
+          "zh-TW": "雅各離開別是巴前往哈蘭。對照祖父亞伯拉罕從哈蘭進入迦南的地圖，看看兩人行進的方向。"
+        }
+      },
+      {
+        "lng": 35.241,
+        "lat": 31.923,
+        "source": "genesis/28",
+        "ref": "28:11–19",
+        "geo": "https://www.openbible.info/geo/ancient/a64f355",
+        "name": {
+          "ko": "벧엘의 꿈",
+          "en": "The dream at Bethel",
+          "zh-TW": "伯特利的夢"
+        },
+        "text": {
+          "ko": "해가 져서 멈춘 곳에서 야곱은 하늘까지 닿은 사닥다리와 천사들을 꿈에서 봅니다. 아침에는 머리맡에 두었던 돌을 기둥으로 세우고 그곳을 벧엘이라 부릅니다.",
+          "en": "At sunset Jacob stops and dreams of a stairway reaching heaven with angels ascending and descending. In the morning he sets up the stone from beside his head as a pillar and names the place Bethel.",
+          "zh-TW": "日落時雅各停下，夢見天梯和上下往來的天使。清晨他把枕邊的石頭立作柱子，給那地方起名伯特利。"
+        }
+      },
+      {
+        "lng": 39.033,
+        "lat": 36.864,
+        "source": "genesis/29",
+        "ref": "29:1–12",
+        "geo": "https://www.openbible.info/geo/ancient/a6d9af3",
+        "name": {
+          "ko": "하란의 목자들과 우물",
+          "en": "A well and the shepherds of Haran",
+          "zh-TW": "水井與哈蘭的牧人"
+        },
+        "text": {
+          "ko": "우물가에서 만난 목자들이 하란에서 왔다고 대답합니다. 라헬이 아버지 라반의 양 떼를 몰고 오자 야곱은 우물 입구의 돌을 굴려 냅니다. 지도는 하란 일대를 가리킵니다.",
+          "en": "Shepherds at a well tell Jacob they come from Haran. When Rachel arrives with her father Laban’s sheep, Jacob rolls the stone from the well. The pin gives the general area of Haran.",
+          "zh-TW": "井旁的牧人說自己來自哈蘭。拉結趕著父親拉班的羊群來到，雅各便移開井口的石頭。地圖標出哈蘭一帶。"
+        }
+      },
+      {
+        "lng": 35.692,
+        "lat": 32.187,
+        "source": "genesis/32",
+        "ref": "32:23–32",
+        "geo": "https://www.openbible.info/geo/ancient/a8a9ff9",
+        "name": {
+          "ko": "얍복강 나루와 브니엘",
+          "en": "The Jabbok crossing and Peniel",
+          "zh-TW": "雅博渡口與毗努伊勒"
+        },
+        "text": {
+          "ko": "돌아오는 길에 가족을 먼저 건너보낸 야곱은 홀로 남아 한 사람과 씨름합니다. 날이 밝을 무렵 야곱은 이스라엘이라는 이름을 얻고, 그 땅에 브니엘이라는 이름을 붙입니다.",
+          "en": "On the return journey Jacob sends his family across and wrestles alone with a man until dawn. He receives the name Israel and calls the place Peniel.",
+          "zh-TW": "回程時雅各讓家人先過河，獨自留下來與一人摔跤直到黎明。他得到以色列這個名字，又給那地方起名毗努伊勒。"
+        }
+      },
+      {
+        "lng": 35.282,
+        "lat": 32.214,
+        "source": "genesis/33",
+        "ref": "33:18–20",
+        "geo": "https://www.openbible.info/geo/ancient/adf74d4",
+        "name": {
+          "ko": "세겜 성 앞",
+          "en": "Outside Shechem",
+          "zh-TW": "示劍城外"
+        },
+        "text": {
+          "ko": "형 에서와 만난 뒤 야곱은 가나안의 세겜에 무사히 도착합니다. 성 앞에서 장막을 쳤던 땅을 사서 그곳에 제단을 쌓습니다.",
+          "en": "After meeting his brother Esau, Jacob arrives safely at Shechem in Canaan. He buys the plot where he pitched his tent outside the city and builds an altar.",
+          "zh-TW": "與哥哥以掃重逢後，雅各平安來到迦南的示劍。他買下城外搭帳棚的地，並在那裡築壇。"
+        }
+      },
+      {
+        "lng": 35.102,
+        "lat": 31.525,
+        "source": "genesis/35",
+        "ref": "35:27–29",
+        "geo": "https://www.openbible.info/geo/ancient/a85151a",
+        "name": {
+          "ko": "아버지 이삭이 있는 헤브론",
+          "en": "With Isaac at Hebron",
+          "zh-TW": "在希伯崙與以撒相聚"
+        },
+        "text": {
+          "ko": "야곱은 마므레에 있는 아버지 이삭에게 돌아옵니다. 본문은 이곳을 아브라함과 이삭이 머물던 헤브론으로 소개하며, 이삭의 장례에서 에서와 야곱을 다시 함께 기록합니다.",
+          "en": "Jacob reaches his father Isaac at Mamre. The story identifies the place with Hebron, where Abraham and Isaac had lived, and brings Esau and Jacob together again to bury Isaac.",
+          "zh-TW": "雅各回到幔利的父親以撒身邊。經文指出這裡就是亞伯拉罕與以撒寄居過的希伯崙，也記下以掃與雅各一同安葬父親。"
+        }
+      }
+    ]
+  },
+  {
+    "slug": "joseph",
+    "updated": "2026-12-30",
+    "name": {
+      "ko": "요셉의 이동 경로 지도 · 헤브론에서 애굽 고센까지",
+      "en": "Joseph’s journey map from Hebron to Goshen in Egypt",
+      "zh-TW": "約瑟旅程地圖｜從希伯崙到埃及歌珊"
+    },
+    "intro": {
+      "ko": "형들의 소식을 알아오라는 아버지의 심부름은 고센에서 부자가 다시 만날 때까지 이어지는 긴 이별의 시작이 됩니다. 창세기 37–46장에서 요셉이 길을 묻고, 팔려 가고, 곡식을 모으는 여섯 장면을 읽어 보세요.",
+      "en": "An errand to check on his brothers begins a separation that ends when Joseph meets his father in Goshen. Follow six scenes from Genesis 37–46, from asking directions to storing grain in Egypt.",
+      "zh-TW": "替父親探望兄長的差事，成了父子長久分離的開端，直到兩人在歌珊重逢。跟著創世記 37 至 46 章的六個場景，從途中問路讀到在埃及儲糧。"
+    },
+    "stops": [
+      {
+        "lng": 35.102,
+        "lat": 31.525,
+        "source": "genesis/37",
+        "ref": "37:12–14",
+        "geo": "https://www.openbible.info/geo/ancient/a85151a",
+        "name": {
+          "ko": "헤브론 골짜기",
+          "en": "The valley of Hebron",
+          "zh-TW": "希伯崙谷"
+        },
+        "text": {
+          "ko": "야곱은 세겜에서 양을 치는 아들들과 양 떼가 무사한지 알고 싶어 합니다. 요셉은 소식을 전하러 돌아오라는 부탁을 받고 헤브론 골짜기를 떠납니다.",
+          "en": "Jacob wants news of his sons and flocks at Shechem. He sends Joseph from the valley of Hebron to see how they are and bring word back.",
+          "zh-TW": "雅各想知道在示劍放羊的兒子和羊群是否平安，便差約瑟從希伯崙谷出發，探望後回來報信。"
+        }
+      },
+      {
+        "lng": 35.282,
+        "lat": 32.214,
+        "source": "genesis/37",
+        "ref": "37:15–17",
+        "geo": "https://www.openbible.info/geo/ancient/adf74d4",
+        "name": {
+          "ko": "세겜 들판",
+          "en": "Fields near Shechem",
+          "zh-TW": "示劍附近的田野"
+        },
+        "text": {
+          "ko": "들에서 헤매는 요셉에게 한 사람이 무엇을 찾느냐고 묻습니다. 형들이 도단으로 가자는 말을 들었다는 그의 대답으로 요셉의 목적지가 바뀝니다.",
+          "en": "A man finds Joseph wandering in a field and asks what he is looking for. He has overheard the brothers speaking of Dothan, giving Joseph a new destination.",
+          "zh-TW": "一個人遇見在田間徘徊的約瑟，問他在找什麼。那人曾聽到兄長們說要往多坍去，約瑟於是轉往那裡。"
+        }
+      },
+      {
+        "lng": 35.24,
+        "lat": 32.414,
+        "source": "genesis/37",
+        "ref": "37:17–28",
+        "geo": "https://www.openbible.info/geo/ancient/ab635e4",
+        "name": {
+          "ko": "도단과 빈 구덩이",
+          "en": "Dothan and the empty pit",
+          "zh-TW": "多坍與空坑"
+        },
+        "text": {
+          "ko": "도단에서 형들은 요셉의 옷을 벗기고 물이 없는 구덩이에 던집니다. 마침 길르앗에서 애굽으로 향하던 상인들이 등장하면서 요셉이 팔려 가는 이야기가 이어집니다.",
+          "en": "At Dothan the brothers strip Joseph of his robe and put him in a dry pit. Traders on the way from Gilead to Egypt enter the story, and Joseph is sold.",
+          "zh-TW": "在多坍，兄長們剝去約瑟的外衣，把他丟進沒有水的坑裡。此時從基列前往埃及的商隊出現，約瑟被賣了。"
+        }
+      },
+      {
+        "lng": null,
+        "lat": null,
+        "source": "genesis/39",
+        "ref": "39:1–6",
+        "name": {
+          "ko": "애굽 보디발의 집",
+          "en": "Potiphar’s house in Egypt",
+          "zh-TW": "埃及波提乏家"
+        },
+        "text": {
+          "ko": "바로의 신하 보디발이 애굽에 끌려온 요셉을 삽니다. 집안일을 맡은 요셉에게 보디발은 자신의 재산까지 맡깁니다. 집의 소재지는 본문에 나오지 않습니다.",
+          "en": "Potiphar, an officer of Pharaoh, buys Joseph in Egypt. He entrusts his household and property to Joseph. The passage gives no location for the house.",
+          "zh-TW": "法老的臣僕波提乏買下被帶到埃及的約瑟，後來將家務與財物都交給他管理。經文沒有交代這所住宅的位置。"
+        }
+      },
+      {
+        "lng": null,
+        "lat": null,
+        "source": "genesis/41",
+        "ref": "41:46–57",
+        "name": {
+          "ko": "애굽 여러 성의 곡식 창고",
+          "en": "Grain stores across Egypt",
+          "zh-TW": "埃及各城的糧倉"
+        },
+        "text": {
+          "ko": "서른 살에 바로 앞에 선 요셉이 애굽 전역을 다니며 풍년의 곡식을 거둡니다. 각 성에 인근 밭의 곡식을 모았다는 장면이라 한 지점으로 표시하지 않았습니다.",
+          "en": "At thirty Joseph enters Pharaoh’s service and travels through Egypt during years of plenty. Each city stores grain from the surrounding fields, so the scene spans many places.",
+          "zh-TW": "約瑟三十歲時開始服事法老，豐年期間走遍埃及。各城收藏周圍田地出產的穀物，這段記載橫跨多個地方。"
+        }
+      },
+      {
+        "lng": 31.834,
+        "lat": 30.799,
+        "source": "genesis/46",
+        "ref": "46:28–30",
+        "geo": "https://www.openbible.info/geo/ancient/a60f092",
+        "name": {
+          "ko": "고센에서 아버지와 재회하다",
+          "en": "Reunion in Goshen",
+          "zh-TW": "在歌珊與父親重逢"
+        },
+        "text": {
+          "ko": "야곱이 유다를 앞서 보내자 요셉은 수레를 준비해 고센으로 갑니다. 형들을 찾아 집을 나섰던 아들이 이제 아버지를 마중하고 목을 끌어안은 채 오래 웁니다. 표시는 고센의 후보 지역입니다.",
+          "en": "Jacob sends Judah ahead. Joseph prepares his chariot and goes to Goshen, where he embraces his father and weeps for a long time. The marker indicates a proposed area for Goshen.",
+          "zh-TW": "雅各差猶大先行，約瑟備車到歌珊迎接父親。當年出門尋找兄長的兒子如今抱著父親的頸項哭了許久。圖釘標出歌珊的候選區域。"
+        }
+      }
+    ]
+  },
+  {
+    "slug": "david",
+    "updated": "2026-12-30",
+    "name": {
+      "ko": "다윗의 생애 지도 · 베들레헴에서 예루살렘까지",
+      "en": "Map of David’s life from Bethlehem to Jerusalem",
+      "zh-TW": "大衛生平地圖｜從伯利恆到耶路撒冷"
+    },
+    "intro": {
+      "ko": "사무엘이 베들레헴에서 다윗에게 기름을 붓고, 훗날 헤브론에서 유다 사람들과 이스라엘 장로들이 차례로 그를 왕으로 세웁니다. 이 세 장면 사이에 골리앗을 만난 골짜기와 피신했던 동굴이 있습니다.",
+      "en": "Samuel anoints David at Bethlehem. Later, the people of Judah and then the elders of Israel anoint him at Hebron. Between these scenes lie the valley where he faced Goliath and a cave where he sought refuge.",
+      "zh-TW": "撒母耳在伯利恆膏立大衛，後來猶大人和以色列長老先後在希伯崙膏他為王。其間，大衛曾在山谷迎戰歌利亞，也曾躲進山洞避難。"
+    },
+    "stops": [
+      {
+        "lng": 35.208,
+        "lat": 31.704,
+        "source": "1samuel/16",
+        "ref": "16:1–13",
+        "geo": "https://www.openbible.info/geo/ancient/a112427",
+        "name": {
+          "ko": "베들레헴과 이새의 집",
+          "en": "Jesse’s family at Bethlehem",
+          "zh-TW": "伯利恆的耶西一家"
+        },
+        "text": {
+          "ko": "사무엘 앞에 이새의 아들들이 차례로 섭니다. 들에서 양을 지키던 막내 다윗이 불려 오자 사무엘은 형들이 보는 앞에서 그에게 기름을 붓습니다.",
+          "en": "Jesse’s sons pass before Samuel. David, the youngest, is brought in from watching the sheep, and Samuel anoints him in front of his brothers.",
+          "zh-TW": "耶西的兒子們依次來到撒母耳面前。最小的兒子大衛從牧場被叫回來，撒母耳就在眾兄長面前膏立他。"
+        }
+      },
+      {
+        "lng": 34.998,
+        "lat": 31.675,
+        "source": "1samuel/17",
+        "ref": "17:1–3, 40–50",
+        "geo": "https://www.openbible.info/geo/ancient/ab183f8",
+        "name": {
+          "ko": "엘라 골짜기와 골리앗",
+          "en": "Goliath in the Valley of Elah",
+          "zh-TW": "以拉谷與歌利亞"
+        },
+        "text": {
+          "ko": "두 군대가 골짜기를 사이에 두고 양쪽 산에 섭니다. 다윗은 시냇가에서 매끄러운 돌 다섯 개를 골라 담은 뒤 물매로 돌 하나를 날려 골리앗을 쓰러뜨립니다.",
+          "en": "The armies face each other on hills across a valley. David selects five smooth stones from the stream and brings down Goliath with one stone from his sling.",
+          "zh-TW": "兩軍隔谷分立在山坡上。大衛從溪裡挑了五顆光滑的石子，用甩石機弦射出其中一顆，擊倒歌利亞。"
+        }
+      },
+      {
+        "lng": 35.002,
+        "lat": 31.652,
+        "source": "1samuel/22",
+        "ref": "22:1–2",
+        "geo": "https://www.openbible.info/geo/ancient/af82614",
+        "name": {
+          "ko": "아둘람 굴",
+          "en": "The cave of Adullam",
+          "zh-TW": "亞杜蘭洞"
+        },
+        "text": {
+          "ko": "다윗이 아둘람 굴로 피하자 가족과 빚에 시달리거나 어려움을 겪는 사람들이 모여듭니다. 다윗은 약 400명을 이끄는 사람이 됩니다. 지도에는 아둘람 일대를 표시했습니다.",
+          "en": "David takes refuge in a cave. His family joins him, along with people in distress or in debt. David becomes the leader of about four hundred. The marker shows the area of Adullam.",
+          "zh-TW": "大衛逃到山洞，家人和陷入困境、負債的人都來投靠他。他成了約四百人的領袖。圖中標示亞杜蘭一帶。"
+        }
+      },
+      {
+        "lng": 35.102,
+        "lat": 31.525,
+        "source": "2samuel/2",
+        "ref": "2:1–4",
+        "geo": "https://www.openbible.info/geo/ancient/a85151a",
+        "name": {
+          "ko": "헤브론에서 유다의 왕이 되다",
+          "en": "King of Judah at Hebron",
+          "zh-TW": "在希伯崙作猶大王"
+        },
+        "text": {
+          "ko": "다윗이 어디로 올라갈지 묻자 헤브론이라는 답을 받습니다. 다윗과 부하들이 가족과 함께 그 일대에 정착하고, 유다 사람들이 와서 그를 유다의 왕으로 세웁니다.",
+          "en": "When David asks where to go, the answer is Hebron. He and his men settle in the area with their families. The people of Judah come and anoint him king over Judah.",
+          "zh-TW": "大衛求問該往何處去，得到的回答是希伯崙。他和部下帶著家人在當地安頓，猶大人前來膏立他作猶大王。"
+        }
+      },
+      {
+        "lng": 35.234,
+        "lat": 31.777,
+        "source": "2samuel/5",
+        "ref": "5:1–10",
+        "geo": "https://www.openbible.info/geo/ancient/a15257a",
+        "name": {
+          "ko": "예루살렘과 다윗성",
+          "en": "Jerusalem and the City of David",
+          "zh-TW": "耶路撒冷與大衛城"
+        },
+        "text": {
+          "ko": "이스라엘 장로들이 헤브론에서 다윗을 온 이스라엘의 왕으로 세웁니다. 이어 다윗은 예루살렘으로 가서 시온 산성을 점령하고 그곳에 살며 다윗성이라 부릅니다.",
+          "en": "The elders of Israel anoint David king over all Israel at Hebron. He then goes to Jerusalem, captures the stronghold of Zion and takes up residence there, calling it the City of David.",
+          "zh-TW": "以色列長老在希伯崙膏立大衛作全以色列的王。隨後他前往耶路撒冷，攻取錫安的保障，住在其中並稱之為大衛城。"
+        }
+      }
+    ]
   }
 ]
