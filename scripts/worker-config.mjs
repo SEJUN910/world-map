@@ -2,6 +2,20 @@ import assert from "node:assert/strict";
 import { resolve } from "node:path";
 import { schedules } from "../worker/schedules.mjs";
 
+// A catch-all immutable rule also sticks to 404s during a rolling deployment.
+// Only list scripts and styles present in this release. Leave any overflow to
+// normal revalidation instead of exceeding the 100-rule _headers limit.
+export function staticHeaders(generated, files) {
+  const cache = "  Cache-Control: public, max-age=31536000, immutable";
+  const rules = generated.replaceAll("\r\n", "\n").split("\n").filter(line => line && !line.startsWith("#"));
+  assert.deepEqual(rules, ["/_next/static/*", cache], "Review updated vinext headers before replacing them");
+  const paths = files.map(name => name.replaceAll("\\", "/"))
+    .filter(name => /^[\w./-]+\.(?:m?js|css)$/.test(name)).sort();
+  assert.ok(paths.some(name => name.endsWith(".js")) && paths.some(name => name.endsWith(".css")));
+  const fonts = ["media/gowun-*", "media/PretendardVariable.subset.*"];
+  return [...fonts, ...paths].slice(0, 100).map(name => "/_next/static/" + name + "\n" + cache + "\n").join("");
+}
+
 export function workerFiles(phase) {
   assert.ok(["preview", "production", "web", "live", "offline"].includes(phase), "Unknown Worker phase");
   const folder = phase === "preview" ? "dist" : "dist-" + phase;

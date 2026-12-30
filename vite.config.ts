@@ -45,6 +45,13 @@ export default defineConfig(({ mode }) => {
       "process.env.LUKEMAP_STAGE": JSON.stringify(productionWorker ? "production" : "preview"),
     },
     plugins: [
+      // Rotate client URLs once to recover browsers holding immutable script
+      // 404s from the old wildcard rule. Keep the salt stable across releases.
+      {
+        name: "lukemap-client-cache-version",
+        applyToEnvironment: environment => environment.name === "client",
+        augmentChunkHash: () => "exact-asset-headers-v1",
+      },
       vinext(),
       cloudflare({
         configPath: productionWorker ? `wrangler.${offline ? "production" : phase}.jsonc` : "wrangler.jsonc",

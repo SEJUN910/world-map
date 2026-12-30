@@ -3,12 +3,25 @@ import assert from "node:assert/strict";
 import { readFile } from "node:fs/promises";
 import { schedules, cronPath, currentShopSlot } from "../worker/schedules.mjs";
 import { productionRequest } from "../worker/ingress.mjs";
-import { verifyWorker, workerFiles } from "./worker-config.mjs";
+import { staticHeaders, verifyWorker, workerFiles } from "./worker-config.mjs";
 import { eventUrl, historyUrl, landingRenderer, landingUrl, renderPublicPage } from "../worker/public-pages.mjs";
 import { robotsRules } from "../src/lib/crawler-policy.mjs";
 
 const eventPath = "https://lukearound.com/korea?event=61f4ba16-cf8a-424d-8bea-4e20b727acf1";
 const publicEvent = eventPath + "&lang=ko";
+
+test("only deployed chunks and styles receive immutable headers across releases", () => {
+  const base = "/_next/static/*\n  Cache-Control: public, max-age=31536000, immutable\n";
+  const files = ["chunks\\current.js", "css/base.css", "media/map.mjs", "chunks"];
+  const headers = staticHeaders(base, files);
+  for (const file of ["chunks/current.js", "css/base.css", "media/map.mjs"]) {
+    assert.ok(headers.includes("/_next/static/" + file + "\n  Cache-Control: public, max-age=31536000, immutable"));
+  }
+  assert.doesNotMatch(headers, /\/_next\/static\/(?:(?:chunks|css)\/)?\*/);
+  assert.throws(() => staticHeaders(base + "/extra\n  X-Test: yes\n", files));
+  const large = staticHeaders(base, [...files, ...Array.from({ length: 120 }, (_, i) => "chunks/" + i + ".js")]);
+  assert.equal(large.match(/Cache-Control/g).length, 100);
+});
 
 test("event detail stays crawlable while private routes and UI filters remain excluded", () => {
   const rules = robotsRules(true);
