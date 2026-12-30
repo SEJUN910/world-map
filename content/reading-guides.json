@@ -1126,5 +1126,440 @@
         }
       }
     ]
+  },
+  {
+    "path": "/church/journeys/twelve-disciples",
+    "updated": "2026-12-30",
+    "peopleIndex": true,
+    "title": {
+      "ko": "예수님의 12제자 이름과 이야기 · 성경에서 만나는 열두 사도",
+      "en": "The twelve disciples of Jesus · Names and stories in the Gospels",
+      "zh-TW": "耶穌的十二門徒是誰？從福音書認識十二使徒"
+    },
+    "intro": {
+      "ko": "야고보가 두 사람이라면 어느 쪽이 요한의 형제일까요? 마태복음 10장에 나오는 12사도를 순서대로 소개합니다. 이름을 누르면 형제 관계와 별명, 그 사람이 등장하는 성경 구절을 함께 볼 수 있어요.",
+      "en": "Which of the two disciples named James was John’s brother? Explore the Twelve in the order Matthew lists them in chapter 10. Select a name to see family ties, nicknames and the passages where each person appears.",
+      "zh-TW": "兩個雅各，哪一個是約翰的兄弟？這裡依《馬太福音》第 10 章的順序介紹十二使徒。點選名字，就能查看手足關係、別名及相關經文。"
+    },
+    "tip": {
+      "ko": "명단을 비교하려면 마태복음 10장 2~4절과 누가복음 6장 14~16절을 펼쳐 보세요. 마태는 도마를 마태보다 앞에, 누가는 마태를 도마보다 앞에 적습니다. 다대오와 야고보의 아들 유다를 어떻게 읽는지는 10번에서, 맛디아가 언제 합류했는지는 12번에서 다룹니다.",
+      "en": "Compare Matthew 10:2–4 with Luke 6:14–16. Thomas comes before Matthew in one list and after him in the other. See entry 10 for Thaddaeus and Judas son of James, and entry 12 for when Matthias joined the group.",
+      "zh-TW": "對照《馬太福音》10:2–4 和《路加福音》6:14–16，多馬和馬太的先後次序互換了。第 10 項說明達太和雅各的兒子猶大的關係，第 12 項則交代馬提亞何時加入。"
+    },
+    "sections": [
+      {
+        "when": "01",
+        "heading": {
+          "ko": "시몬 베드로",
+          "en": "Simon Peter",
+          "zh-TW": "西門彼得"
+        },
+        "summary": {
+          "ko": "마태복음의 첫 이름에는 시몬과 베드로가 나란히 나옵니다. 갈릴리 호수에서 형제 안드레와 그물을 던지던 어부입니다. 요한복음은 시몬이 예수를 처음 만난 자리에서 아람어 이름 게바를 받았다고 전합니다. 게바와 베드로는 같은 사람을 가리킵니다.",
+          "en": "Matthew opens the list with two names for one fisherman. Simon casts a net with his brother Andrew on the Sea of Galilee. John tells how Jesus gives Simon the Aramaic name Cephas at their first meeting and explains it for readers as Peter.",
+          "zh-TW": "馬太的名單開頭就有同一位漁夫的兩個名字。西門與兄弟安得烈在加利利海撒網。約翰記述，耶穌初見西門時為他起了亞蘭文名字磯法，並解釋這就是彼得。"
+        },
+        "sources": {
+          "Mt 10:2–4": "https://bible.usccb.org/bible/matthew/10",
+          "Mt 4:18–20": "https://bible.usccb.org/bible/matthew/4",
+          "Jn 1:40–42": "https://bible.usccb.org/bible/john/1"
+        }
+      },
+      {
+        "when": "02",
+        "heading": {
+          "ko": "안드레",
+          "en": "Andrew",
+          "zh-TW": "安得烈"
+        },
+        "summary": {
+          "ko": "요한복음에서 안드레는 예수를 만난 뒤 형제 시몬을 찾아가 예수에게 데려옵니다. 6장에서는 보리떡 다섯 개와 물고기 두 마리를 가진 아이를 발견합니다. 두 장면에서 안드레가 누구를 눈여겨보고 누구에게 소개하는지 따라가 보세요.",
+          "en": "After meeting Jesus, Andrew finds his brother Simon and brings him to Jesus. Later he notices a boy carrying five barley loaves and two fish. Read the two encounters together and notice whom Andrew brings to Jesus’ attention each time.",
+          "zh-TW": "安得烈遇見耶穌後，找到兄弟西門，帶他去見耶穌。到了第 6 章，他又注意到一個帶著五個大麥餅和兩條魚的孩子。對照這兩幕，看看安得烈每次向耶穌介紹了誰。"
+        },
+        "sources": {
+          "Jn 1:40–42": "https://bible.usccb.org/bible/john/1",
+          "Jn 6:8–9": "https://bible.usccb.org/bible/john/6"
+        }
+      },
+      {
+        "when": "03",
+        "heading": {
+          "ko": "세베대의 아들 야고보",
+          "en": "James son of Zebedee",
+          "zh-TW": "西庇太的兒子雅各"
+        },
+        "summary": {
+          "ko": "예수가 부를 때 야고보는 아버지 세베대, 형제 요한과 배에서 그물을 손질하고 있었습니다. 사도행전 12장에서 헤롯이 칼로 죽인 야고보를 찾을 때도 ‘요한의 형제’라는 설명이 두 야고보를 구별하는 단서입니다.",
+          "en": "When Jesus calls James, he is mending nets in the boat with his father Zebedee and his brother John. Acts 12 identifies the James whom Herod had killed by the sword through the same family tie to John.",
+          "zh-TW": "耶穌呼召雅各時，他正在船上與父親西庇太和兄弟約翰補網。《使徒行傳》12 章記述希律用刀殺了雅各，也用他與約翰的手足關係辨明是哪一位雅各。"
+        },
+        "sources": {
+          "Mt 4:21–22": "https://bible.usccb.org/bible/matthew/4",
+          "Acts 12:1–2": "https://bible.usccb.org/bible/acts/12"
+        }
+      },
+      {
+        "when": "04",
+        "heading": {
+          "ko": "요한",
+          "en": "John",
+          "zh-TW": "約翰"
+        },
+        "summary": {
+          "ko": "마가복음에서 예수는 세베대의 아들 야고보와 요한에게 보아너게라는 별명을 붙입니다. 마가는 이 말을 천둥의 아들들이라는 뜻으로 풀이합니다. 사도행전 3장에서는 요한이 베드로와 함께 기도하러 성전에 올라가다가 미문 앞에서 구걸하던 사람을 만납니다.",
+          "en": "Mark records a nickname Jesus gives John and his brother James. He explains Boanerges as sons of thunder. In Acts 3 John walks with Peter to the temple for prayer, where they meet a man asking for alms at the Beautiful Gate.",
+          "zh-TW": "馬可記下耶穌給約翰和兄弟雅各起的別名半尼其，意思是雷子。《使徒行傳》3 章中，約翰與彼得上聖殿禱告，在美門前遇到一位求賙濟的人。"
+        },
+        "sources": {
+          "Mk 3:16–17": "https://bible.usccb.org/bible/mark/3",
+          "Acts 3:1–10": "https://bible.usccb.org/bible/acts/3"
+        },
+        "links": [
+          {
+            "name": {
+              "ko": "예수의 여정 지도에서 예루살렘 보기",
+              "en": "Find Jerusalem on the map",
+              "zh-TW": "在地圖上找耶路撒冷"
+            },
+            "path": "/church/journeys/jesus#map-6"
+          }
+        ]
+      },
+      {
+        "when": "05",
+        "heading": {
+          "ko": "빌립",
+          "en": "Philip",
+          "zh-TW": "腓力"
+        },
+        "summary": {
+          "ko": "요한복음은 빌립의 고향을 안드레와 베드로의 동네인 벳새다로 소개합니다. 나다나엘이 나사렛을 두고 의문을 제기하자 빌립은 직접 와서 살펴보라고 권합니다. 6장에서 예수가 무리의 빵을 어디서 살지 묻는 상대도 빌립입니다.",
+          "en": "John places Philip in Bethsaida, the town of Andrew and Peter. When Nathanael questions what could come from Nazareth, Philip invites him to see for himself. Later Jesus turns to Philip with a question about buying bread for a crowd.",
+          "zh-TW": "約翰說腓力來自伯賽大，與安得烈、彼得同鄉。拿但業對拿撒勒提出疑問時，腓力邀他親自來看看。後來耶穌問該到哪裡買餅給眾人吃，問的也是腓力。"
+        },
+        "sources": {
+          "Jn 1:43–46": "https://bible.usccb.org/bible/john/1",
+          "Jn 6:5–7": "https://bible.usccb.org/bible/john/6"
+        }
+      },
+      {
+        "when": "06",
+        "heading": {
+          "ko": "바돌로매와 나다나엘",
+          "en": "Bartholomew and Nathanael",
+          "zh-TW": "巴多羅買與拿但業"
+        },
+        "summary": {
+          "ko": "마태복음과 마가복음에서 빌립 다음에 나오는 이름은 바돌로매입니다. 요한복음에서 빌립이 찾아간 사람은 나다나엘입니다. 교회 전통에서는 둘을 같은 인물로 보기도 합니다. 복음서 본문에는 두 이름을 직접 연결하는 구절이 없어 이 해석에는 여지가 남습니다.",
+          "en": "Matthew and Mark list Bartholomew immediately after Philip. In John, Philip seeks out Nathanael. A traditional reading identifies Nathanael with Bartholomew. The Gospels leave that identification open because they never explicitly connect the two names.",
+          "zh-TW": "馬太和馬可都把巴多羅買列在腓力之後。約翰記載腓力去找的人叫拿但業。教會傳統中有人認為兩者是同一人，但福音書沒有直接把這兩個名字連起來，因此仍有討論空間。"
+        },
+        "sources": {
+          "Mt 10:3": "https://bible.usccb.org/bible/matthew/10",
+          "Mk 3:18": "https://bible.usccb.org/bible/mark/3",
+          "Jn 1:45–49": "https://bible.usccb.org/bible/john/1",
+          "Vatican · 2006": "https://www.vatican.va/content/benedict-xvi/en/audiences/2006/documents/hf_ben-xvi_aud_20061004.html"
+        }
+      },
+      {
+        "when": "07",
+        "heading": {
+          "ko": "도마",
+          "en": "Thomas",
+          "zh-TW": "多馬"
+        },
+        "summary": {
+          "ko": "도마는 부활한 예수가 제자들을 처음 찾아왔을 때 자리에 없었습니다. 동료들의 말을 듣고 손과 옆구리의 상처를 확인하고 싶다고 합니다. 다시 모인 자리에서 예수가 상처를 보여 주자 도마는 예수를 자신의 주님이자 하나님으로 고백합니다.",
+          "en": "Thomas is absent when the risen Jesus first visits the gathered disciples. Hearing their report, he wants to see the wounds in Jesus’ hands and side. When Jesus returns and offers to show him, Thomas addresses him as his Lord and God.",
+          "zh-TW": "復活的耶穌第一次來到聚集的門徒中間時，多馬不在場。他聽了同伴的敘述，想確認耶穌手上和肋旁的傷。耶穌再次來到，邀他察看，多馬便稱耶穌為自己的主和神。"
+        },
+        "sources": {
+          "Jn 20:24–29": "https://bible.usccb.org/bible/john/20"
+        },
+        "links": [
+          {
+            "path": "/church/journeys/easter#stop-1",
+            "name": {
+              "ko": "요한복음 20장 앞부분의 빈 무덤 이야기",
+              "en": "Read about the empty tomb earlier in John 20",
+              "zh-TW": "讀約翰福音第 20 章開頭的空墓故事"
+            }
+          }
+        ]
+      },
+      {
+        "when": "08",
+        "heading": {
+          "ko": "세리 마태",
+          "en": "Matthew the tax collector",
+          "zh-TW": "稅吏馬太"
+        },
+        "summary": {
+          "ko": "마태복음 9장에는 세관에 앉아 있던 마태가 예수의 부름을 듣고 일어나 따라가는 짧은 장면이 나옵니다. 이어지는 식사 자리에는 다른 세리들도 모입니다. 다음 장의 명단에서 마태 이름 곁에 붙은 직업이 앞 장의 두 장면을 이어 줍니다.",
+          "en": "In Matthew 9 Jesus calls Matthew while he is sitting at the tax booth. Matthew gets up and follows him. More tax collectors appear at the meal that follows. His job title in the next chapter’s list recalls both scenes.",
+          "zh-TW": "《馬太福音》9 章裡，耶穌呼召坐在稅關的馬太，他就起身跟從。接下來的飯桌上還有其他稅吏。下一章名單裡馬太的職業，把前面兩幕串了起來。"
+        },
+        "sources": {
+          "Mt 9:9–13": "https://bible.usccb.org/bible/matthew/9",
+          "Mt 10:3": "https://bible.usccb.org/bible/matthew/10"
+        }
+      },
+      {
+        "when": "09",
+        "heading": {
+          "ko": "알패오의 아들 야고보",
+          "en": "James son of Alphaeus",
+          "zh-TW": "亞勒腓的兒子雅各"
+        },
+        "summary": {
+          "ko": "마태·마가·누가는 모두 이 야고보를 아버지 알패오의 이름으로 구별합니다. 세 명단에서 앞뒤 순서가 바뀌는 사람들을 살펴보세요. 흥미롭게도 이 야고보는 세 곳에서 모두 아홉 번째로 등장합니다.",
+          "en": "Matthew, Mark and Luke distinguish this James by naming his father Alphaeus. Compare the names around him in the three lists. Several neighbors trade places, yet James son of Alphaeus comes ninth in all three.",
+          "zh-TW": "馬太、馬可和路加都用父親亞勒腓的名字來區分這位雅各。對照三份名單，前後幾位門徒的位置有所變動，亞勒腓的兒子雅各卻都排在第九。"
+        },
+        "sources": {
+          "Mt 10:2–4": "https://bible.usccb.org/bible/matthew/10",
+          "Mk 3:16–19": "https://bible.usccb.org/bible/mark/3",
+          "Lk 6:14–16": "https://bible.usccb.org/bible/luke/6"
+        }
+      },
+      {
+        "when": "10",
+        "heading": {
+          "ko": "다대오와 야고보의 아들 유다",
+          "en": "Thaddaeus and Judas son of James",
+          "zh-TW": "達太與雅各的兒子猶大"
+        },
+        "summary": {
+          "ko": "마태와 마가의 명단에는 다대오가 있습니다. 누가는 열심당원 시몬 다음에 야고보의 아들 유다를 적고, 그 뒤에 가룟 유다를 따로 적습니다. 두 명단을 함께 읽어 온 전통에서 다대오와 야고보의 아들 유다를 한 사람으로 보는 해석이 나왔습니다.",
+          "en": "Matthew and Mark include Thaddaeus. Luke lists Judas son of James after Simon the Zealot and then names Judas Iscariot separately. One traditional way of reading the lists together identifies Thaddaeus with Judas son of James.",
+          "zh-TW": "馬太和馬可列出達太。路加在奮銳黨的西門之後列出雅各的兒子猶大，接著另列加略人猶大。教會傳統中有一種讀法，把達太與雅各的兒子猶大視為同一人。"
+        },
+        "sources": {
+          "Mt 10:3": "https://bible.usccb.org/bible/matthew/10",
+          "Mk 3:18": "https://bible.usccb.org/bible/mark/3",
+          "Lk 6:15–16": "https://bible.usccb.org/bible/luke/6",
+          "Vatican · 2006": "https://www.vatican.va/content/benedict-xvi/en/audiences/2006/documents/hf_ben-xvi_aud_20061011.html"
+        }
+      },
+      {
+        "when": "11",
+        "heading": {
+          "ko": "열심당원 시몬",
+          "en": "Simon the Zealot",
+          "zh-TW": "奮銳黨的西門"
+        },
+        "summary": {
+          "ko": "명단의 첫 시몬은 베드로이고, 끝에서 두 번째 시몬은 마태복음에서 가나나인으로 불립니다. 이 표현은 열심을 뜻하는 아람어와 연결됩니다. 누가복음의 열심당원이라는 호칭과 나란히 읽으면 두 시몬을 구별하기 쉽습니다. 별명만으로 구체적인 정치 활동을 알기는 어렵습니다.",
+          "en": "The first Simon in Matthew is Peter. The second, near the end, is called the Cananean. The title comes from an Aramaic expression for zeal. Compare Luke’s title, the Zealot, to tell the two Simons apart. The nickname alone tells us little about specific political activities.",
+          "zh-TW": "馬太名單開頭的西門是彼得，倒數第二位則稱為迦拿尼人西門。這個稱號與亞蘭文表達熱忱的詞有關。對照路加所用的奮銳黨稱號，就能分清兩位西門。單憑稱號很難判斷他參與過哪些政治活動。"
+        },
+        "sources": {
+          "Mt 10:4": "https://bible.usccb.org/bible/matthew/10",
+          "Lk 6:15": "https://bible.usccb.org/bible/luke/6",
+          "Vatican · 2006": "https://www.vatican.va/content/benedict-xvi/en/audiences/2006/documents/hf_ben-xvi_aud_20061011.html"
+        }
+      },
+      {
+        "when": "12",
+        "heading": {
+          "ko": "가룟 유다와 그 뒤를 이은 맛디아",
+          "en": "Judas Iscariot and his successor Matthias",
+          "zh-TW": "加略人猶大與接替他的馬提亞"
+        },
+        "summary": {
+          "ko": "마태복음은 예수를 넘겨준 가룟 유다를 열두 번째로 적습니다. 사도행전 1장에서는 예루살렘에 모인 열한 명의 이름부터 확인해 보세요. 이어 공동체는 요셉과 맛디아를 후보로 세우고 기도한 뒤 제비를 뽑습니다. 맛디아가 열한 사도와 함께하게 된 것은 이때입니다.",
+          "en": "Matthew’s list ends with Judas Iscariot, who handed Jesus over. In Acts 1 count the eleven names of those who gather in Jerusalem. The community puts forward Joseph and Matthias, prays and casts lots. At this point Matthias joins the eleven apostles.",
+          "zh-TW": "馬太名單的最後一位是出賣耶穌的加略人猶大。先數一數《使徒行傳》1 章聚集在耶路撒冷的十一個名字。接著眾人推舉約瑟和馬提亞，禱告後抽籤。馬提亞在這時加入十一位使徒。"
+        },
+        "sources": {
+          "Mt 10:4": "https://bible.usccb.org/bible/matthew/10",
+          "Acts 1:13–26": "https://bible.usccb.org/bible/acts/1"
+        }
+      }
+    ],
+    "aliases": [
+      "열두 제자",
+      "십이제자",
+      "십이사도",
+      "12 disciples",
+      "12 apostles",
+      "twelve apostles",
+      "十二宗徒"
+    ]
+  },
+  {
+    "path": "/festivals/korea/childrens-day-2027",
+    "updated": "2026-12-30",
+    "title": {
+      "ko": "2027 어린이날 어디 갈까? 아이와 가볼 만한 가족 축제 6곳",
+      "en": "Children’s Day 2027 in Korea · Six family outings for May",
+      "zh-TW": "2027 韓國兒童節去哪裡？五月親子活動六選"
+    },
+    "intro": {
+      "ko": "2027년 5월 5일은 수요일입니다. 어린이날에 그림책을 좋아하는 아이와 간다면 남이섬, 짧게 정원 산책을 하고 싶다면 서울 남산을 눈여겨보세요. 체험과 공연을 좋아하는 가족을 위해 서울 광진구·연천·광주·부산의 지난 행사도 함께 살펴봤습니다.",
+      "en": "Children’s Day in Korea falls on Wednesday, May 5, 2027. Consider Nami Island for picture books or Namsan for a short garden walk. For families who prefer workshops and shows, explore four past events in Gwangjin, Yeoncheon, Gwangju and Busan as ideas for May.",
+      "zh-TW": "2027 年韓國兒童節是 5 月 5 日星期三。喜歡繪本的孩子可以考慮南怡島，想輕鬆散步可留意首爾南山。喜歡動手做或看表演的家庭，也可以參考首爾廣津區、漣川、光州和釜山過去的活動。"
+    },
+    "tip": {
+      "ko": "남이섬은 5월 5일이 축제 기간에 포함됩니다. 서울시는 남산 박람회 기간을 ‘예정’으로 안내합니다. 아래의 ‘2027 일정 미확인’ 네 곳은 2026년 행사장 위치를 표시했으니 새 공지에서 날짜와 장소를 확인한 뒤 이동하세요.",
+      "en": "Nami Island’s published dates include May 5. Seoul labels its garden show dates as tentative. For the four events with unconfirmed dates, the map links point to the 2026 venues. Check the new dates and locations before traveling.",
+      "zh-TW": "南怡島公告的展期包含 5 月 5 日。首爾市將南山花園博覽會的日期標為暫定。其餘四場日期待確認，地圖標示的是 2026 年場地，出發前請先核對新公告的時間與地點。"
+    },
+    "sections": [
+      {
+        "when": "2027.04.23–05.16",
+        "heading": {
+          "ko": "춘천 남이섬 · 세계책나라축제",
+          "en": "Chuncheon · Nami Island International Children’s Book Festival",
+          "zh-TW": "春川南怡島・世界童書節"
+        },
+        "places": [
+          {
+            "ko": "가평 남이섬 선착장",
+            "en": "Nami Island Wharf, Gapyeong",
+            "zh-TW": "加平南怡島碼頭"
+          },
+          {
+            "ko": "춘천 남이섬",
+            "en": "Nami Island, Chuncheon",
+            "zh-TW": "春川南怡島"
+          }
+        ],
+        "summary": {
+          "ko": "배를 타고 들어가는 가족은 내비게이션에 경기도 가평의 선착장을 먼저 찍으세요. 축제장인 섬의 주소는 강원도 춘천입니다. 2027년 주제는 ‘한조각 평화’, 주빈국은 아랍에미리트입니다. 아이와 함께 글자를 가리고 그림만 보고 이야기의 결말을 상상해 보세요. 기념행사는 어린이날 이틀 뒤인 5월 7일로 예정돼 있습니다.",
+          "en": "If you are taking the ferry, navigate to the wharf in Gapyeong. The island itself is in Chuncheon. The 2027 theme is A Piece of Peace, with the United Arab Emirates as guest of honor. Try covering the words in a picture book and guessing the ending together. The commemorative event is planned for May 7, two days after Children’s Day.",
+          "zh-TW": "搭船的家庭請先把導航設在京畿道加平的碼頭，島上的會場則屬江原道春川。2027 年主題為「一片和平」，主賓國是阿拉伯聯合大公國。不妨遮住繪本文字，和孩子看圖猜結局。紀念活動預定於兒童節後兩天的 5 月 7 日舉行。"
+        },
+        "sources": {
+          "남이섬 · 2027": "https://www.namisum.com/36/?bmode=view&idx=177048184",
+          "남이섬 · 교통": "https://www.namisum.com/35/?bmode=view&idx=5556109&t=board",
+          "한국천문연구원 · 5월": "https://www.kasi.re.kr/file/1795418647258_1.pdf#page=17"
+        }
+      },
+      {
+        "when": {
+          "ko": "5월 1일~10월 27일 예정",
+          "en": "May 1–Oct 27 · tentative",
+          "zh-TW": "5 月 1 日至 10 月 27 日暫定"
+        },
+        "heading": {
+          "ko": "서울 남산 · 서울국제정원박람회",
+          "en": "Seoul · International Garden Show at Namsan",
+          "zh-TW": "首爾南山・首爾國際花園博覽會"
+        },
+        "places": [
+          {
+            "ko": "남산 백범광장",
+            "en": "Baekbeom Square, Namsan",
+            "zh-TW": "南山白凡廣場"
+          }
+        ],
+        "summary": {
+          "ko": "서울시가 소개한 남산의 다섯 거점 중 백범광장이 메인 정원입니다. 어린아이와 짧게 들른다면 광장 주변에서 서로 모양이 다른 잎 세 개를 눈으로 찾아보세요. 산책 뒤에도 여유가 있을 때 다음 정원을 고르면 됩니다. 어린이날 전용 체험과 운영 시간은 박람회 전체 일정과 별도로 확인하세요.",
+          "en": "Of the five areas in Seoul’s plan, Baekbeom Square hosts the main garden. For a short visit, challenge children to spot three different leaf shapes there. Decide whether to visit another garden after the first walk. Check separately for opening hours and activities specific to May 5.",
+          "zh-TW": "首爾市規劃了五個展區，主花園位於白凡廣場。帶幼兒短暫停留時，可以先在廣場附近找出三種形狀不同的葉子，再看體力決定是否走到下一座花園。開放時間和兒童節限定體驗需另行確認。"
+        },
+        "sources": {
+          "서울특별시 · 2027": "https://www.seoul.go.kr/festa/garden/y2027/introduce/introduce2027"
+        }
+      },
+      {
+        "when": "",
+        "pending": true,
+        "heading": {
+          "ko": "서울 광진구 · 서울상상나라 어린이날",
+          "en": "Gwangjin, Seoul · Seoul Children’s Museum",
+          "zh-TW": "首爾廣津區・首爾想像樂園兒童節"
+        },
+        "places": [
+          {
+            "ko": "서울상상나라",
+            "en": "Seoul Children’s Museum",
+            "zh-TW": "首爾想像樂園"
+          }
+        ],
+        "summary": {
+          "ko": "실내에서 만들기와 요리를 좋아하는 아이에게 어울립니다. 2026년에는 입장권이나 연간회원권을 가진 어린이가 참여할 수 있었고, 일부 체험은 현장에서 번호표를 받거나 따로 결제했습니다. 새 프로그램이 나오면 아이가 고른 체험의 대상 연령과 신청 방식을 입장권 예약 전에 먼저 보세요.",
+          "en": "A good lead for children who enjoy indoor crafts or cooking. In 2026, activities required admission or an annual pass. Some also had a separate fee or handed out queue tickets on site. Check age limits and how to claim a spot in your child’s preferred activity before booking admission.",
+          "zh-TW": "適合喜歡室內手作或烹飪的孩子。2026 年需持門票或年票參加，部分活動另行收費或在現場發放號碼牌。新節目公布後，先確認孩子喜歡的項目有哪些年齡與報名限制，再預約入館。"
+        },
+        "sources": {
+          "서울문화포털 · 2026": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=157673&menuNo=200008"
+        }
+      },
+      {
+        "when": "",
+        "pending": true,
+        "heading": {
+          "ko": "경기 연천 · 구석기축제",
+          "en": "Yeoncheon · Paleolithic Festival",
+          "zh-TW": "京畿漣川・舊石器慶典"
+        },
+        "places": [
+          {
+            "ko": "연천 전곡리 유적",
+            "en": "Jeongok-ri Prehistoric Site",
+            "zh-TW": "漣川全谷里遺址"
+          }
+        ],
+        "summary": {
+          "ko": "2026년에는 5월 2일부터 5일까지 전곡리 유적에서 열렸습니다. 이곳에서 발견된 주먹도끼를 화제로 삼아 보세요. 도구의 어느 쪽을 손에 쥐고 어느 쪽을 썼을지 아이가 먼저 그림으로 그려 보면, 유적에서 살펴볼 부분이 생깁니다. 2027년 체험별 운영일은 새 안내가 필요합니다.",
+          "en": "The May 2–5, 2026 edition took place at Jeongok-ri. Before visiting, ask children to draw a hand axe like the ones found here and mark which part they would hold. Bring the sketch along and look for clues at the site. Dates for individual activities in 2027 remain unconfirmed.",
+          "zh-TW": "2026 年活動於 5 月 2 日至 5 日在全谷里遺址舉辦。出發前，可以請孩子畫出這裡出土的手斧，猜猜哪一端握在手裡、哪一端用來工作，再帶著圖到現場找線索。2027 年各項體驗的日期仍待公告。"
+        },
+        "sources": {
+          "연천구석기축제 · 2026": "https://festival.yeoncheon.go.kr/festival/contents.do?key=4049"
+        }
+      },
+      {
+        "when": "",
+        "pending": true,
+        "heading": {
+          "ko": "광주 동구 · 국립아시아문화전당 하우펀",
+          "en": "Gwangju · HOW FUN at the Asia Culture Center",
+          "zh-TW": "光州東區・國立亞洲文化殿堂 HOW FUN"
+        },
+        "places": [
+          {
+            "ko": "광주 국립아시아문화전당 어린이문화원",
+            "en": "ACC Children, Gwangju",
+            "zh-TW": "光州國立亞洲文化殿堂兒童文化院"
+          }
+        ],
+        "summary": {
+          "ko": "전시와 만들기 체험을 함께 좋아한다면 하우펀의 어린이문화원 일정을 살펴보세요. 2026년에는 5월 2일과 3일, 5일에 축제가 열렸고 그사이 월요일에는 쉬었습니다. 날짜가 여러 날에 걸쳐 있어도 중간에 쉬는 날이 있는지 확인하고, 체험 한 가지를 중심으로 전시 관람을 붙여 보세요.",
+          "en": "Try HOW FUN if your child likes to make things after visiting an exhibition. In 2026 the festival ran on May 2, 3 and 5, with a break on Monday. Check for days off within the advertised period, then plan an exhibition visit around one workshop.",
+          "zh-TW": "喜歡看展又愛動手做的孩子可留意 HOW FUN。2026 年只在 5 月 2、3、5 日舉辦，中間的星期一休息。先確認活動期間有沒有休館日，再以一場工作坊為主，搭配看展。"
+        },
+        "sources": {
+          "ACC · 2026": "https://www.acc.go.kr/webzine/index.do?article=1053&lang=ko"
+        }
+      },
+      {
+        "when": "",
+        "pending": true,
+        "heading": {
+          "ko": "부산 해운대 · 어린이날 큰잔치",
+          "en": "Haeundae, Busan · Children’s Day Festival",
+          "zh-TW": "釜山海雲臺・兒童節慶典"
+        },
+        "places": [
+          {
+            "ko": "부산 영화의전당",
+            "en": "Busan Cinema Center",
+            "zh-TW": "釜山電影殿堂"
+          }
+        ],
+        "summary": {
+          "ko": "부산시는 2026년 영화의전당에서 댄스와 매직 버블쇼, 스탬프 투어 등을 열었습니다. 일부 공연과 체험은 미리 예약해야 했습니다. 다음 일정이 나오면 보고 싶은 공연 한 편을 먼저 고르고, 대기 시간에 짧게 들를 수 있는 체험을 가까운 곳에서 찾아보세요.",
+          "en": "The 2026 program at Busan Cinema Center included dance, a bubble show and a stamp trail. Some performances and activities required advance booking. When the next program appears, pick one show and look for a short activity nearby to fill the wait.",
+          "zh-TW": "2026 年釜山電影殿堂有舞蹈、魔幻泡泡秀和集章活動，部分演出與體驗需提前預約。等新節目公布後，可先選一場最想看的表演，再挑附近能在等候時參加的短體驗。"
+        },
+        "sources": {
+          "부산광역시 · 2026": "https://www.busan.go.kr/nbnews/1727626"
+        }
+      }
+    ]
   }
 ]

@@ -191,6 +191,19 @@ try {
         const dates = Array.from(guideHtml.matchAll(/<time datetime="(2027-[^"]+)"/gi), match => match[1]);
         test("Holy Week date pairs " + lang, dates.join() === days.join());
       }
+      if (guide.path.endsWith("/twelve-disciples")) {
+        test("twelve entries, contents and return links " + lang, guide.sections.length === 12 &&
+          guideHtml.includes('id="guide-index"') && guideHtml.split('href="#guide-index"').length === 13 &&
+          guide.sections.every((section, i) => guideHtml.includes('href="#stop-' + i + '"') &&
+            guideHtml.includes(section.heading[lang]) && Object.keys(section.sources).length > 0));
+      }
+      if (guide.path.endsWith("/childrens-day-2027")) {
+        test("Children's Day dates, prior venues and links " + lang,
+          guideHtml.includes("2027.04.23–05.16") && guideHtml.includes(guide.sections[1].when[lang]) &&
+          guideHtml.split('class="guide-pending"').length === 9 &&
+          guideHtml.split("https://www.google.com/maps/search/").length === 8 &&
+          guideHtml.includes('href="/festivals/korea/spring-2027?lang=' + lang + '"'));
+      }
       if (guide.path.endsWith("/spring-2027")) {
         test("spring dates, tentative opening and map stops " + lang,
           guideHtml.includes("2027.02.26–03.21") && guideHtml.includes(guide.sections[4].when[lang]) &&
@@ -247,6 +260,11 @@ try {
     test("search finds Easter without duplicate results " + lang,
       search.body.split('href="/church/journeys/easter?lang=' + lang + '"').length === 2 &&
       search.body.includes('content="noindex'));
+  }
+  for (const [lang, term, hash] of [["ko", "바돌로매", "#stop-5"], ["ko", "야고보", ""],
+    ["en", "Matthew", "#stop-7"], ["zh-TW", "多馬", "#stop-6"], ["ko", "열두 제자", ""]]) {
+    const search = await local("/church/history?q=" + encodeURIComponent(term) + "&lang=" + lang);
+    test("disciple search " + term, search.body.includes('href="/church/journeys/twelve-disciples?lang=' + lang + hash + '"'));
   }
   const personSearch = await local("/church/history?q=Son%20Yang-won&lang=ko");
   test("person search crosses languages and links to the Korean biography and events",

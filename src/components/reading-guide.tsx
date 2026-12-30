@@ -17,6 +17,7 @@ type GuideSection = {
 };
 type Guide = {
   path: string; updated: string; title: Copy; intro: Copy; tip: Copy; alsoIn?: string[];
+  peopleIndex?: boolean; aliases?: string[];
   holyWeek?: { name: Copy; western: string; orthodox: string }[];
   sections: GuideSection[];
 };
@@ -25,13 +26,21 @@ const findGuide = (path: string) => guides.find(g => g.path === path);
 const normalize = (s: string) => s.normalize("NFKC").toLowerCase().replace(/\s+/g, "");
 const churchIndex = guides.filter(g => g.path.startsWith("/church/")).map(guide => ({
   guide, text: [guide.title, guide.intro, ...guide.sections.map(s => s.heading),
-    ...(guide.holyWeek ?? []).map(row => row.name)].flatMap(copy => Object.values(copy)).map(normalize),
+    ...(guide.holyWeek ?? []).map(row => row.name)].flatMap(copy => Object.values(copy))
+    .concat(guide.aliases ?? []).map(normalize),
 }));
 
 export function findChurchGuides(query: string) {
   const words = query.trim().split(/\s+/).map(normalize).filter(Boolean);
   return words.length ? churchIndex.filter(({ text }) => words.every(w => text.some(t => t.includes(w))))
-    .map(({ guide }) => guide) : [];
+    .map(({ guide }) => {
+      if (!guide.peopleIndex) return guide;
+      // Ambiguous names such as James should take readers to the full list.
+      const matches = guide.sections.filter(s => Object.values(s.heading)
+        .some(name => words.every(w => normalize(name).includes(w))));
+      if (matches.length !== 1) return guide;
+      return { ...guide, path: guide.path + "#stop-" + guide.sections.indexOf(matches[0]) };
+    }) : [];
 }
 
 export function GuideLink({ parent, locale, except }: { parent: string; locale: Locale; except?: string }) {
@@ -40,7 +49,7 @@ export function GuideLink({ parent, locale, except }: { parent: string; locale: 
 }
 
 export function GuideResults({ matches, locale }: { matches: Guide[]; locale: Locale }) {
-  return <>{matches.map(guide => <a key={guide.path} className="guide-link" href={localizedPath(guide.path, locale)}>
+  return <>{matches.map(guide => <a key={guide.path} className="guide-link" href={linkTo(guide.path, locale)}>
     <strong>{guide.title[locale]}</strong><span aria-hidden="true">→</span>
   </a>)}</>;
 }
@@ -106,7 +115,8 @@ export async function ReadingGuide({ path }: { path: string }) {
           </td>)}
         </tr>)}</tbody>
       </table>}
-      <nav className="reading-guide__index" aria-label={tr("목차", "Contents", "目錄")}>
+      <nav className="reading-guide__index" id="guide-index" data-people={guide.peopleIndex || undefined}
+        aria-label={tr("목차", "Contents", "目錄")}>
         {guide.sections.map((section, i) => <a key={i} href={"#stop-" + i}>
           <span className={section.pending ? "guide-pending" : undefined}>{dateLabel(section)}</span><strong>{section.heading[locale]}</strong>
         </a>)}
@@ -130,6 +140,7 @@ export async function ReadingGuide({ path }: { path: string }) {
         <div className="reading-guide__sources" id={"church-source-" + i}>
           {t("출처")}{Object.entries(section.sources).map(([name, href]) => <a key={name} href={href}>{name} ↗</a>)}
         </div>
+        {guide.peopleIndex && <a className="guide-return" href="#guide-index">↑ {tr("제자 명단", "List of disciples", "門徒名單")}</a>}
       </section>)}
       <footer>
         {guide.alsoIn?.map(path => {

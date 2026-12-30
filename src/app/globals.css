@@ -3301,6 +3301,15 @@ body:has(.site-header) .site-tools { top: auto; bottom: 16px; }
 .reading-guide__index { display: grid; gap: 1px; margin: 16px 0; }
 .reading-guide__index a { display: grid; gap: 14px; grid-template-columns: 200px 1fr; color: #183f54; padding: 10px 0; border-bottom: 1px solid #dce6ec; text-decoration: none; }
 .reading-guide__index a:hover strong { text-decoration: underline; }
+.reading-guide__index[data-people] { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; scroll-margin-top: 68px; }
+.reading-guide__index[data-people] a { grid-template-columns: auto 1fr; align-items: center; gap: 9px; padding: 10px 12px; border: 1px solid #d6e5e2; border-radius: 9px; font-size: 15px; line-height: 1.45; }
+.reading-guide__index[data-people] a:hover { background: #edf5f2; }
+.reading-guide__index[data-people] strong { overflow-wrap: anywhere; }
+.reading-guide .guide-return { display: inline-block; margin-top: 10px; padding: 10px 0; font-size: 14px; color: #166657; }
+@media (max-width: 720px) {
+  .reading-guide__index[data-people] { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .reading-guide__index[data-people] a { padding: 9px 8px; gap: 6px; font-size: 14px; }
+}
 .guide-calendar { width: 100%; border-collapse: collapse; margin: 24px 0; font-size: clamp(14px, 2vw, 16px); }
 .guide-calendar caption { text-align: left; font-weight: 700; margin-bottom: 10px; color: #1a374d; }
 .guide-calendar :is(td, th) { padding: 10px 6px; text-align: center; vertical-align: middle; border-bottom: 1px solid #dce6ec; }
