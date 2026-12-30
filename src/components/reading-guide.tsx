@@ -1,20 +1,31 @@
 import { notFound } from "next/navigation";
-import guides from "../../content/reading-guides.json";
+import content from "../../content/reading-guides.json";
 import { BrandSwitch } from "@/components/brand-switch";
 import { StructuredData } from "@/components/structured-data";
 import { CHURCH_HOME, churchBrand } from "@/lib/churches";
-import { countries, countryByPath } from "@/lib/countries";
+import { countries, countryByPath, isCountryCode } from "@/lib/countries";
 import { eventPath } from "@/lib/events";
 import type { Locale } from "@/lib/i18n";
 import { getLocale, getTranslations } from "@/lib/i18n/server";
 import { absoluteUrl, brandName, breadcrumbJsonLd, localizedPath, pageMetadata } from "@/lib/seo";
 
+type Copy = Record<Locale, string>;
+type GuideSection = {
+  heading: Copy; summary: Copy; when: string; pending?: boolean;
+  sources: Record<string, string | undefined>; event?: string; eventCountry?: string;
+  places?: Copy[]; links?: { name: Copy; path: string }[];
+};
+type Guide = {
+  path: string; updated: string; title: Copy; intro: Copy; tip: Copy; alsoIn?: string[];
+  sections: GuideSection[];
+};
+const guides: Guide[] = content;
 const findGuide = (path: string) => guides.find(g => g.path === path);
-export function GuideLink({ parent, locale }: { parent: string; locale: Locale }) {
-  const guide = guides.find(g => g.path.startsWith(parent + "/"));
-  return guide ? <a className="guide-link" href={localizedPath(guide.path, locale)}>
+export function GuideLink({ parent, locale, except }: { parent: string; locale: Locale; except?: string }) {
+  const matches = guides.filter(g => g.path !== except && (g.path.startsWith(parent + "/") || g.alsoIn?.includes(parent)));
+  return <>{matches.map(guide => <a key={guide.path} className="guide-link" href={localizedPath(guide.path, locale)}>
     <strong>{guide.title[locale]}</strong><span aria-hidden="true">→</span>
-  </a> : null;
+  </a>)}</>;
 }
 
 export async function readingMetadata(path: string) {
@@ -45,6 +56,9 @@ export async function ReadingGuide({ path }: { path: string }) {
   const title = guide.title[locale];
   const intro = guide.intro[locale];
   const root = church ? { name: churchBrand(locale), path: CHURCH_HOME } : { name: brandName(locale), path: "/" };
+  const dateLabel = (section: GuideSection) => section.pending
+    ? tr("2027 일정 미확인", "2027 dates unconfirmed", "2027 日期待確認") : section.when;
+  const route = church && guide.sections.some(s => s.places);
   const citations = Array.from(new Set(guide.sections.flatMap(section => Object.values(section.sources)).filter(Boolean)));
   return <main id="main" className="reader-page reading-guide">
     <StructuredData value={breadcrumbJsonLd([root, parent, { name: title, path }], locale)} />
@@ -61,22 +75,37 @@ export async function ReadingGuide({ path }: { path: string }) {
       </header>
       <nav className="reading-guide__index" aria-label={tr("목차", "Contents", "目錄")}>
         {guide.sections.map((section, i) => <a key={i} href={"#stop-" + i}>
-          <span>{section.when}</span><strong>{section.heading[locale]}</strong>
+          <span className={section.pending ? "guide-pending" : undefined}>{dateLabel(section)}</span><strong>{section.heading[locale]}</strong>
         </a>)}
       </nav>
       <aside>{guide.tip[locale]}</aside>
       {guide.sections.map((section, i) => <section className="reading-guide__entry" key={i} id={"stop-" + i}>
-        <span className="church-timeline__year">{section.when}</span>
-        <h2>{section.heading[locale]}</h2><p>{section.summary[locale]}</p>
+        <span className={section.pending ? "guide-pending" : "church-timeline__year"}>{dateLabel(section)}</span>
+        <h2>{section.heading[locale]}</h2>
+        {section.places && <ol className="guide-places" aria-label={tr("장소별 지도", "Place maps", "地點地圖")}>
+          {section.places.map((place, n) => <li key={place.ko}>
+            <a href={"https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent(place.ko)} target="_blank" rel="noopener noreferrer">
+              {route && <b aria-hidden="true">{n + 1}</b>}{place[locale]} ↗
+            </a>
+          </li>)}
+        </ol>}
+        <p>{section.summary[locale]}</p>
         <div className="reading-guide__links">
-          {code && "event" in section && <a href={eventPath({ id: section.event, countryCode: code }, locale)}>{tr("행사 상세와 지도", "Event details and map", "活動詳情與地圖")} →</a>}
-          {"links" in section && section.links.map(item => <a key={item.path} href={linkTo(item.path, locale)}>{item.name[locale]} →</a>)}
+          {code && section.event && <a href={eventPath({ id: section.event, countryCode: isCountryCode(section.eventCountry) ? section.eventCountry : code }, locale)}>{tr("행사 상세와 지도", "Event details and map", "活動詳情與地圖")} →</a>}
+          {section.links?.map(item => <a key={item.path} href={linkTo(item.path, locale)}>{item.name[locale]} →</a>)}
         </div>
         <div className="reading-guide__sources" id={"church-source-" + i}>
           {t("출처")}{Object.entries(section.sources).map(([name, href]) => <a key={name} href={href}>{name} ↗</a>)}
         </div>
       </section>)}
-      <footer><a href={localizedPath(parent.path, locale)}>← {parent.name}</a></footer>
+      <footer>
+        {guide.alsoIn?.map(path => {
+          const country = countryByPath(path.slice("/festivals".length));
+          return country && <a key={path} href={localizedPath(path, locale)}>{t("{country} 축제·행사 일정", { country: t(countries[country].name) })} →</a>;
+        })}
+        <a href={localizedPath(parent.path, locale)}>← {parent.name}</a>
+        {church && <GuideLink parent="/church/journeys" locale={locale} except={path} />}
+      </footer>
     </article>
   </main>;
 }

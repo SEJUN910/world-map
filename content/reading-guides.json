@@ -351,5 +351,418 @@
         ]
       }
     ]
+  },
+  {
+    "path": "/church/journeys/korea-pilgrimage",
+    "updated": "2026-12-30",
+    "title": {
+      "ko": "한국 기독교 성지순례 코스 4선 · 인천, 서울 정동과 양화진, 대구",
+      "en": "Four Christian pilgrimage walks in Korea, from Incheon to Daegu",
+      "zh-TW": "韓國基督宗教朝聖散步路線四選：仁川、首爾貞洞與楊花津、大邱"
+    },
+    "intro": {
+      "ko": "선교사들이 내린 항구에서 출발할까요, 학생들이 독립운동에 나선 계단을 걸어볼까요? 네 코스는 각각 따로 걸을 수 있습니다. 장소 이름을 누르면 해당 지점을 지도에서 찾을 수 있어요.",
+      "en": "Start at the port where missionaries arrived, or take the steps once used by students joining the independence movement. Each walk stands on its own. Select a place name to find it on the map.",
+      "zh-TW": "想從宣教士登岸的港口出發，還是走上學生參加獨立運動時走過的階梯？四條路線可以分開走，點選地名即可在地圖上查找。"
+    },
+    "tip": {
+      "ko": "서울 두 코스를 하루에 걷는다면 오전에 양화진을 예약하고 오후에 정동으로 이동하는 화~금요일을 추천합니다. 공휴일과 특별 휴관일은 따로 확인하세요. 예배당과 학교는 외관 관람을 기본으로 하고, 예배나 수업이 진행 중이면 안으로 들어가지 마세요.",
+      "en": "For both Seoul walks on one day, try a Tuesday through Friday. Reserve a morning visit at Yanghwajin and continue to Jeong-dong in the afternoon. Check holiday closures first. Plan to view churches and schools from outside, especially during worship or classes.",
+      "zh-TW": "若想一天走完兩條首爾路線，建議週二至週五上午預約楊花津，下午前往貞洞。先確認假日及臨時休館公告。教堂與學校以外觀參觀為主，禮拜或上課時請勿進入。"
+    },
+    "sections": [
+      {
+        "when": "01",
+        "heading": {
+          "ko": "인천 개항장 · 기념탑에서 내리교회로",
+          "en": "Incheon’s open port and Naeri Church",
+          "zh-TW": "仁川開港場，從紀念塔走到內里教會"
+        },
+        "summary": {
+          "ko": "1885년 부활절에 제물포에 도착한 아펜젤러와 언더우드의 발자취를 따라갑니다. 항구 곁 기념탑에서 종 모양을 이루는 세 기둥을 찾아보세요. 다음은 내리교회입니다. 1892년 이곳에 영화학당이 세워지면서 교회가 지역 교육의 장으로도 쓰였습니다.",
+          "en": "Follow the story of Appenzeller and Underwood, who arrived at Jemulpo on Easter Sunday in 1885. Look for the three pillars that meet to form a bell at the waterfront monument. Continue to Naeri Church, where the opening of Yeonghwa School in 1892 gave the congregation a role in local education.",
+          "zh-TW": "1885 年復活節，亞篇薛羅與安德伍德在濟物浦登岸。先到港邊紀念塔，找找三根塔柱交會而成的鐘形輪廓。再走到內里教會，1892 年這裡設立永化學堂，教會也成為地方教育的據點。"
+        },
+        "sources": {
+          "인천투어 · 순례길": "https://itour.incheon.go.kr/thmtour/thmtour/detail.do?cotId=ITA21121513141401123",
+          "인천투어 · 내리교회": "https://itour.incheon.go.kr/ssst/ssst/detail.do?cotId=ITD21122817094748864"
+        },
+        "links": [
+          {
+            "name": {
+              "ko": "제물포 입항 이야기",
+              "en": "Arrival at Jemulpo",
+              "zh-TW": "抵達濟物浦"
+            },
+            "path": "/church/history/kr-incheon-ewha"
+          },
+          {
+            "name": {
+              "ko": "한글 성경의 여정",
+              "en": "The Korean Bible’s journey",
+              "zh-TW": "韓文聖經的旅程"
+            },
+            "path": "/church/journeys/korean-bible"
+          }
+        ],
+        "places": [
+          {
+            "ko": "인천 한국기독교100주년기념탑",
+            "en": "Korean Christianity Centennial Monument, Incheon",
+            "zh-TW": "仁川韓國基督教百週年紀念塔"
+          },
+          {
+            "ko": "인천 내리교회",
+            "en": "Naeri Church",
+            "zh-TW": "仁川內里教會"
+          }
+        ]
+      },
+      {
+        "when": "02",
+        "heading": {
+          "ko": "서울 정동 · 교실과 예배당을 잇는 길",
+          "en": "Jeong-dong, Seoul · From classroom to chapel",
+          "zh-TW": "首爾貞洞，從教室走到禮拜堂"
+        },
+        "summary": {
+          "ko": "덕수궁 돌담길에서 배재학당역사박물관으로 갑니다. 1916년에 지은 동관에서 옛 책걸상이 놓인 교실을 본 뒤 정동제일교회로 걸어가 보세요. 박물관은 화~토요일 10시부터 17시까지 열며 마지막 입장은 16시 30분입니다. 10명 이상은 미리 온라인으로 예약하고 전시실에서는 사진을 찍지 마세요.",
+          "en": "Follow the Deoksugung stone wall to the Pai Chai History Museum. See the classroom with period desks in the 1916 east wing, then walk on to Chungdong First Methodist Church. The museum opens Tuesday to Saturday from 10:00 to 17:00, with last entry at 16:30. Groups of ten or more must book online in advance. Photography is prohibited inside.",
+          "zh-TW": "沿德壽宮石牆走到培材學堂歷史博物館，先看看 1916 年東館內重現的舊式課桌椅，再步行到貞洞第一教會。博物館週二至週六 10:00 至 17:00 開放，16:30 停止入場。十人以上需事先上網預約，館內禁止攝影。"
+        },
+        "sources": {
+          "서울시 · 정동길": "https://mediahub.seoul.go.kr/archives/2019537",
+          "배재학당역사박물관": "https://appenzeller.pcu.ac.kr/appenzeller/contents/298"
+        },
+        "links": [
+          {
+            "name": {
+              "ko": "아펜젤러",
+              "en": "Henry Appenzeller",
+              "zh-TW": "亞篇薛羅"
+            },
+            "path": "/church/people/henry-appenzeller"
+          },
+          {
+            "name": {
+              "ko": "메리 스크랜튼",
+              "en": "Mary Scranton",
+              "zh-TW": "斯克蘭頓夫人"
+            },
+            "path": "/church/people/mary-scranton"
+          }
+        ],
+        "places": [
+          {
+            "ko": "덕수궁 돌담길",
+            "en": "Deoksugung Stone Wall Walk",
+            "zh-TW": "德壽宮石牆路"
+          },
+          {
+            "ko": "배재학당역사박물관",
+            "en": "Pai Chai History Museum",
+            "zh-TW": "培材學堂歷史博物館"
+          },
+          {
+            "ko": "정동제일교회",
+            "en": "Chungdong First Methodist Church",
+            "zh-TW": "貞洞第一教會"
+          }
+        ]
+      },
+      {
+        "when": "03",
+        "heading": {
+          "ko": "서울 양화진 · 개신교 선교사 묘원과 천주교 순교성지",
+          "en": "Yanghwajin, Seoul · Two traditions of remembrance",
+          "zh-TW": "首爾楊花津，新教宣教士墓園與天主教殉道聖地"
+        },
+        "summary": {
+          "ko": "합정역 7번 출구에서 양화진외국인선교사묘원으로 갑니다. 묘원 해설과 양화진홀 관람은 전날 18시까지 예약해야 합니다. 특히 토요일 10~15시에는 안내 예약자만 입장할 수 있습니다. 다음은 절두산순교성지입니다. 한국천주교순교자박물관은 병인박해의 기억을 전하며 월요일에는 쉽니다.",
+          "en": "Leave Hapjeong Station at Exit 7 for Yanghwajin Foreign Missionary Cemetery. Reserve a guided visit and access to Yanghwajin Hall by 18:00 the previous day. On Saturdays from 10:00 to 15:00 only visitors with a tour reservation may enter. Continue to Jeoldusan Martyrs’ Shrine, where the Catholic museum recalls the persecution of 1866. The museum closes on Mondays.",
+          "zh-TW": "從合井站 7 號出口前往楊花津外國宣教士墓園。墓園導覽及楊花津館參觀須在前一天 18:00 前預約，週六 10:00 至 15:00 只限已預約導覽者入場。再到切頭山殉道聖地，韓國天主教殉道者博物館記錄了丙寅迫害的歷史，週一休館。"
+        },
+        "sources": {
+          "양화진 · 방문 안내": "https://www.yanghwajin.net/guide/guide.php",
+          "양화진 · 오시는 길": "https://www.yanghwajin.net/yanghwajin/location.php",
+          "서울시 · 절두산": "https://mediahub.seoul.go.kr/archives/2014571",
+          "한국관광공사 · 박물관": "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=dc248716-30b7-44bc-abe7-fd5b30738c81"
+        },
+        "links": [
+          {
+            "name": {
+              "ko": "언더우드",
+              "en": "Horace Underwood",
+              "zh-TW": "安德伍德"
+            },
+            "path": "/church/people/horace-underwood"
+          }
+        ],
+        "places": [
+          {
+            "ko": "합정역 7번 출구",
+            "en": "Hapjeong Station, Exit 7",
+            "zh-TW": "合井站 7 號出口"
+          },
+          {
+            "ko": "양화진외국인선교사묘원",
+            "en": "Yanghwajin Foreign Missionary Cemetery",
+            "zh-TW": "楊花津外國宣教士墓園"
+          },
+          {
+            "ko": "절두산순교성지",
+            "en": "Jeoldusan Martyrs’ Shrine",
+            "zh-TW": "切頭山殉道聖地"
+          }
+        ]
+      },
+      {
+        "when": "04",
+        "heading": {
+          "ko": "대구 청라언덕 · 선교사 주택과 3·1만세운동길",
+          "en": "Daegu · Mission houses and the March First Movement steps",
+          "zh-TW": "大邱青蘿山丘，宣教士住宅與三一萬歲運動路"
+        },
+        "summary": {
+          "ko": "청라언덕의 스윗즈·챔니스·블레어 주택에서 지붕과 창문의 차이를 살펴보세요. 제일교회와 선교사 주택 사이의 계단 약 90개를 내려가면 길 건너 계산성당이 보입니다. 1919년 3월 8일 대구 학생들은 감시를 피해 이 길을 따라 만세운동에 나섰습니다. 계단이 부담스럽다면 언덕과 성당을 각각 지도에서 찾아 이동하세요.",
+          "en": "Compare the roofs and windows of the three former missionary homes on Cheongna Hill. Descend the roughly 90 steps between the mission houses and First Church to see Gyesan Cathedral across the road. On 8 March 1919, students used this passage to join demonstrations out of sight of the authorities. If stairs are difficult, plan separate visits to the hill and the cathedral.",
+          "zh-TW": "在青蘿山丘比較三棟宣教士住宅的屋頂和窗戶。沿第一教會與住宅間約九十級階梯而下，馬路對面就是桂山聖堂。1919 年 3 月 8 日，大邱學生為避開監視，循這條路參加萬歲運動。若不便走樓梯，可以在地圖上分別查找山丘和聖堂。"
+        },
+        "sources": {
+          "한국관광공사 · 청라언덕": "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=6dd5a55c-21e7-483b-a964-5d3586038da3",
+          "한국관광공사 · 3·1만세운동길": "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=2de199c6-77a5-4cca-8fbb-fb42bdb13441",
+          "한국관광공사 · 계산성당": "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=51778de6-edb9-4c63-b556-4621c0b88ce6"
+        },
+        "links": [
+          {
+            "name": {
+              "ko": "3·1운동과 한국 교회",
+              "en": "Churches and the March First Movement",
+              "zh-TW": "三一運動與韓國教會"
+            },
+            "path": "/church/history/kr-march-first"
+          }
+        ],
+        "places": [
+          {
+            "ko": "대구 청라언덕",
+            "en": "Cheongna Hill, Daegu",
+            "zh-TW": "大邱青蘿山丘"
+          },
+          {
+            "ko": "대구 3.1만세운동길",
+            "en": "March First Movement Road",
+            "zh-TW": "大邱三一萬歲運動路"
+          },
+          {
+            "ko": "대구 계산성당",
+            "en": "Gyesan Cathedral",
+            "zh-TW": "大邱桂山聖堂"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "path": "/festivals/korea/cherry-blossoms-2027",
+    "updated": "2026-12-30",
+    "title": {
+      "ko": "2027 벚꽃축제 일정과 여행지 8곳 · 한국, 오키나와, 대만",
+      "en": "2027 cherry blossom festivals in Korea, Okinawa and Taiwan",
+      "zh-TW": "2027 賞櫻行程與櫻花祭日期，韓國、沖繩、台灣八個景點"
+    },
+    "intro": {
+      "ko": "진해와 서울 세 곳은 2027년 행사일을 공식 안내에서 아직 확인하지 못했습니다. 날짜를 먼저 정해야 한다면 1월 오키나와와 1~3월 대만에서 발표된 다섯 행사를 비교해 보세요.",
+      "en": "Dates for the three Korean festivals in Jinhae and Seoul were unconfirmed at the time of review. For a trip with fixed dates, compare five published schedules in Okinawa and Taiwan from January to March.",
+      "zh-TW": "查核時尚未確認鎮海與首爾三場活動的 2027 年正式日期。若需先敲定行程，可比較沖繩與台灣一月至三月已公布的五場活動。"
+    },
+    "tip": {
+      "ko": "행사 기간과 만개 시기는 다릅니다. 꽃을 보러 간다면 출발 직전 현지 개화 소식을, 공연이나 야간 조명을 보러 간다면 방문일의 세부 프로그램을 확인하세요. 한국의 지난 행사 일정은 올해 날짜로 옮겨 쓰지 않았습니다.",
+      "en": "Festival dates do not predict peak bloom. Look for local flowering reports just before you travel. For performances or evening lights, check the programme for your chosen day. Previous Korean festival dates are for reference only.",
+      "zh-TW": "活動日期與滿開時間可能不同。出發前先看當地花況，若想看表演或夜櫻點燈，再查當日節目。韓國往年的活動日期僅供參考。"
+    },
+    "sections": [
+      {
+        "when": "",
+        "heading": {
+          "ko": "경남 창원 · 진해군항제",
+          "en": "Changwon, Korea · Jinhae Gunhangje",
+          "zh-TW": "韓國昌原，鎮海軍港節"
+        },
+        "summary": {
+          "ko": "물길을 따라 걸으며 다리 위에서 벚꽃을 보려면 여좌천 로망스다리로, 철길을 배경으로 사진을 남기려면 경화역 벚꽃길로 가세요. 두 곳을 이동할 교통편은 새 군항제 공지가 올라온 뒤 정하는 편이 좋습니다.",
+          "en": "Start at Romance Bridge for blossoms along Yeojwacheon Stream, or at Gyeonghwa Station for a view framed by railway tracks. Check the new festival transport notice before planning the connection between them.",
+          "zh-TW": "喜歡沿溪散步可選余佐川羅曼史橋，想拍鐵道與櫻花可選慶和站櫻花路。兩地之間的交通請等新一屆軍港節公告後再安排。"
+        },
+        "sources": {
+          "한국관광공사 · 군항제": "https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?cmsCntntsId=523079",
+          "한국관광공사 · 여좌천": "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=4d66d3c8-3358-498c-9f58-099ec4f2dd2c",
+          "한국관광공사 · 경화역": "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=1940d573-bf48-44c2-acff-28cf92880463"
+        },
+        "event": "f8d763aa-384f-4c71-a4f1-f622406cc4c9",
+        "pending": true,
+        "places": [
+          {
+            "ko": "진해 여좌천 로망스다리",
+            "en": "Yeojwacheon Romance Bridge",
+            "zh-TW": "余佐川羅曼史橋"
+          },
+          {
+            "ko": "진해 경화역 벚꽃길",
+            "en": "Gyeonghwa Station",
+            "zh-TW": "慶和站櫻花路"
+          }
+        ]
+      },
+      {
+        "when": "",
+        "heading": {
+          "ko": "서울 영등포 · 여의도 봄꽃축제",
+          "en": "Seoul · Yeouido Spring Flower Festival",
+          "zh-TW": "首爾，汝矣島春花節"
+        },
+        "summary": {
+          "ko": "여의도에서 벚꽃길을 먼저 걷고 싶다면 국회 뒤편 여의서로를 지도에 저장하세요. 한강공원 전체를 약속 장소로 잡기보다 일행과 같은 출발 지점을 고르기 좋습니다. 2026년 무대 위치와 운영 시간은 다음 행사 때 달라질 수 있습니다.",
+          "en": "Save Yeouiseo-ro behind the National Assembly for the blossom walk. A meeting point on that street is easier to agree on than the entire riverside park. Stage locations and hours may change from the 2026 edition.",
+          "zh-TW": "賞櫻散步可先在地圖標記國會後方的汝矣西路。比起整座漢江公園，約在路上同一個地點更容易會合。2026 年舞台位置與時間可能調整。"
+        },
+        "sources": {
+          "영등포문화재단 · 2026": "https://ydpcf.or.kr/artexhibit/view.do?id=534"
+        },
+        "pending": true,
+        "places": [
+          {
+            "ko": "서울 여의서로 국회의사당",
+            "en": "Yeouiseo-ro, National Assembly",
+            "zh-TW": "國會汝矣西路"
+          }
+        ]
+      },
+      {
+        "when": "",
+        "heading": {
+          "ko": "서울 송파 · 석촌호수 호수벚꽃축제",
+          "en": "Seoul · Seokchon Lake Cherry Blossom Festival",
+          "zh-TW": "首爾，石村湖櫻花節"
+        },
+        "summary": {
+          "ko": "호숫가를 걷는 것이 목적이라면 동호와 서호 중 출발할 쪽부터 정하세요. 지난 축제의 수변무대와 장터는 동호에 있었습니다. 공연을 보려면 송파구가 새로 발표하는 무대 위치와 시간을 확인하세요.",
+          "en": "Choose the eastern or western lake as your starting point. The previous festival put its waterside stage and market by the eastern lake. For a performance, check Songpa’s next announcement for the stage and showtime.",
+          "zh-TW": "沿湖散步可先約好從東湖或西湖出發。上屆水岸舞台與市集設在東湖，若要看演出，請再確認松坡區最新公布的場地與時間。"
+        },
+        "sources": {
+          "송파구 · 2026": "https://www.songpa.go.kr/culture/detailInfo.do?key=3794&resrceCd=CT0155-1000031"
+        },
+        "pending": true,
+        "places": [
+          {
+            "ko": "석촌호수 동호",
+            "en": "Seokchon East Lake",
+            "zh-TW": "石村湖東湖"
+          },
+          {
+            "ko": "석촌호수 서호",
+            "en": "Seokchon West Lake",
+            "zh-TW": "石村湖西湖"
+          }
+        ]
+      },
+      {
+        "when": "2027.01.16–01.31",
+        "heading": {
+          "ko": "오키나와 · 모토부 야에다케 벚꽃축제",
+          "en": "Okinawa · Motobu Yaedake Cherry Blossom Festival",
+          "zh-TW": "沖繩，本部八重岳櫻花祭"
+        },
+        "summary": {
+          "ko": "산길을 따라 짙은 분홍빛 벚꽃을 만나는 코스입니다. 모토부정은 모토부 산업지원센터와 야에다케 사쿠라노모리 공원 사이 셔틀 운행을 안내했습니다. 방문일의 시간표를 확인하세요.",
+          "en": "Look for deep pink blossoms on the mountain road. Motobu has announced a shuttle between the town’s industrial support center and Yaedake Sakura no Mori Park. Check departures for your visit.",
+          "zh-TW": "沿山路欣賞深粉紅色的寒緋櫻。本部町已公布產業支援中心與八重岳櫻之森公園之間的接駁安排，出發前請確認當日班次。"
+        },
+        "sources": {
+          "本部町": "https://www.town.motobu.okinawa.jp/doc/2026111700026/"
+        },
+        "event": "a6003884-e692-4af3-a485-9c938de6c956",
+        "eventCountry": "jp"
+      },
+      {
+        "when": "2027.01.30–01.31",
+        "heading": {
+          "ko": "오키나와 · 나고 벚꽃축제",
+          "en": "Okinawa · Nago Cherry Blossom Festival",
+          "zh-TW": "沖繩，名護櫻花祭"
+        },
+        "summary": {
+          "ko": "나고의 행사는 이틀 동안 열립니다. 모토부의 마지막 주말과 겹치므로 두 곳을 보고 싶다면 하루씩 나눠 보세요. 오키나와 북부에서 볼 수 있는 한비앵은 짙은 분홍색 꽃이 아래를 향해 피는 것이 특징입니다.",
+          "en": "Nago’s two days coincide with Motobu’s final weekend. With both days free, consider one festival each day. The local kanhizakura cherry has deep pink flowers that hang down from the branches.",
+          "zh-TW": "名護的兩天活動正好與本部最後一個週末重疊，可考慮一天走一地。沖繩北部的寒緋櫻花朵向下，顏色偏深粉紅。"
+        },
+        "sources": {
+          "やんばる観光": "https://yambaru-tour.net/news/22751/"
+        },
+        "event": "e5a0f4f6-7e2b-4b3d-a33b-172108802e0b",
+        "eventCountry": "jp"
+      },
+      {
+        "when": "2027.01.21–03.01",
+        "heading": {
+          "ko": "대만 난터우 · 국립지난국제대 벚꽃 시즌",
+          "en": "Nantou, Taiwan · National Chi Nan University",
+          "zh-TW": "南投，暨大櫻花季"
+        },
+        "summary": {
+          "ko": "푸리의 대학 캠퍼스를 걷는 코스입니다. 르웨탄 일대 벚꽃 시즌 전체 기간보다 교내 행사 일정이 먼저 끝납니다. 3월 초 방문한다면 장소별 종료일을 비교하세요.",
+          "en": "This is a campus walk in Puli. Its published season ends before the wider Sun Moon Lake cherry blossom programme. If you visit in early March, compare the end dates by location.",
+          "zh-TW": "這一站是埔里的大學校園。暨大的賞櫻活動比日月潭整體櫻花季提早結束，三月初出發時要分別查看各地的結束日。"
+        },
+        "sources": {
+          "交通部觀光署": "https://www.tad.gov.tw/m1.aspx?lid=082066&sNo=0001019",
+          "日月潭國家風景區": "https://www.sunmoonlake.gov.tw/Events/Activitys?a=24&id=1"
+        },
+        "event": "720c5de1-4fbc-41b5-ae86-518bf084acc0",
+        "eventCountry": "tw"
+      },
+      {
+        "when": "2027.01.30–03.07",
+        "heading": {
+          "ko": "대만 난터우 · 구족문화촌 벚꽃축제",
+          "en": "Nantou, Taiwan · Formosan Aboriginal Culture Village",
+          "zh-TW": "南投，九族櫻花祭"
+        },
+        "summary": {
+          "ko": "르웨탄 근처 위츠향에서 열립니다. 낮에는 여러 품종의 꽃을 살펴보고 저녁에는 조명 아래의 풍경을 볼 수 있는 곳입니다. 야간 관람을 계획한다면 그날의 점등 시간과 돌아올 교통편을 같이 확인하세요.",
+          "en": "Near Sun Moon Lake in Yuchi, the village combines several cherry varieties with evening lighting. If you stay for the lights, check the lighting schedule and your return transport for that day.",
+          "zh-TW": "魚池鄉的九族文化村可看不同品種的櫻花，也有夜櫻燈景。若想留到晚上，請一起確認當天點燈時間及回程交通。"
+        },
+        "sources": {
+          "交通部觀光署": "https://www.tad.gov.tw/m1.aspx?lid=082069&sNo=0001019"
+        },
+        "event": "332ea403-633d-4c0c-a577-a5dc6e28935e",
+        "eventCountry": "tw"
+      },
+      {
+        "when": "2027.02.13–03.01",
+        "heading": {
+          "ko": "대만 타이중 · 우링농장 벚꽃 시즌",
+          "en": "Taichung, Taiwan · Wuling Farm cherry season",
+          "zh-TW": "台中，武陵農場櫻花季"
+        },
+        "summary": {
+          "ko": "농장이 공지한 벚꽃 시즌 입장 통제 기간입니다. 일반 관람일의 교통편을 그대로 적용하기 전에 농장 특별 안내에서 방문 유형에 맞는 입장 방법을 확인하세요.",
+          "en": "These are the farm’s published access control dates. Check the farm’s seasonal instructions for your type of visit before relying on ordinary transport or admission arrangements.",
+          "zh-TW": "這段日期是農場公告的櫻花季管制期。請先依自己的入園方式查看農場專區說明，再安排交通，避免直接套用平日的入園辦法。"
+        },
+        "sources": {
+          "武陵農場": "https://whotel.wuling-farm.com.tw/sakura/index.php",
+          "交通部觀光署": "https://www.tad.gov.tw/m1.aspx?lid=082072&sNo=0001019"
+        },
+        "event": "21db4f0b-78f1-4aa5-ad7b-c7e74a9d696d",
+        "eventCountry": "tw"
+      }
+    ],
+    "alsoIn": [
+      "/festivals/japan",
+      "/festivals/taiwan"
+    ]
   }
 ]

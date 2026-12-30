@@ -184,14 +184,21 @@ try {
       const url = guide.path + "?lang=" + lang;
       const first = await local(url);
       const repeat = await local(url);
+      const destinations = { jp: "japan", tw: "taiwan", kr: "korea" };
+      const guideHtml = first.body.split("</article>")[0];
       test("reading guide " + url, first.status === 200 && first.body.includes('href="' + origin + url + '"') &&
         sitemap.body.includes("<loc>" + origin + url + "</loc>") && first.body.includes('content="index, follow"') &&
         repeat.headers.get("x-lukemap-cache") === "HIT" && !repeat.headers.has("set-cookie") &&
         guide.sections.every((s, i) => first.body.includes('id="stop-' + i + '"') &&
-          (!s.event || first.body.includes("?event=" + s.event + "&amp;lang=" + lang))));
+          (!s.event || guideHtml.includes('href="/' + (s.eventCountry ? destinations[s.eventCountry] : guide.path.split("/")[2]) + "?event=" + s.event + "&amp;lang=" + lang)) &&
+          (!s.places || s.places.every(p => guideHtml.includes(encodeURIComponent(p.ko)))) &&
+          (!s.pending || guideHtml.includes({ ko: "2027 일정 미확인", en: "2027 dates unconfirmed", "zh-TW": "2027 日期待確認" }[lang]))));
     }
   }
   const mismatched = await local("/festivals/taiwan/concerts-2027?lang=en");
+  const koreaMaps = await local("/church/journeys/korea?lang=en");
+  test("all Korean guides remain reachable", guides.filter(g => g.path.startsWith("/church/"))
+    .every(g => koreaMaps.body.includes('href="' + g.path + '?lang=en"')));
   test("a guide under the wrong country returns 404", mismatched.status === 404 && !mismatched.headers.has("x-lukemap-cache"));
   published.set("/church/journeys/paul", "2026-12-29");
   const journeys = JSON.parse(readFileSync(new URL("../content/church-history/journeys.json", import.meta.url)));

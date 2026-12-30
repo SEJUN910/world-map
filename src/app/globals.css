@@ -3308,7 +3308,13 @@ body:has(.site-header) .site-tools { top: auto; bottom: 16px; }
 .reading-guide .reading-guide__entry h2 { margin: 6px 0 10px; color: #1a374d; font-size: 22px; }
 .reading-guide__links, .reading-guide__sources { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 14px; margin-top: 13px; }
 .reading-guide__links a { font-weight: 600; }
-.reading-guide footer { padding: 22px 0; }
+.reading-guide footer { display: grid; gap: 10px; padding: 22px 0; }
+.reading-guide .guide-pending { font-size: 14px; color: #875018; font-weight: 700; }
+.reading-guide .guide-places { list-style: none; display: flex; flex-wrap: wrap; gap: 8px; margin: 14px 0 20px; padding: 0; }
+.reading-guide .guide-places li { margin: 0; padding: 0; }
+.reading-guide .guide-places a { display: inline-flex; align-items: center; gap: 8px; border-radius: 9px; padding: 8px 12px; line-height: 1.6; min-height: 42px; background: #edf5f2; color: #145a51; text-decoration: none; font-size: 15px; }
+.reading-guide .guide-places a:hover { text-decoration: underline; background: #dfefea; }
+.reading-guide .guide-places b { flex: none; display: grid; place-items: center; width: 22px; height: 22px; border-radius: 50%; background: #216b60; color: white; font-size: 13px; }
 @media (max-width: 620px) { .reading-guide__index a { grid-template-columns: 1fr; gap: 1px; } }
 .reader-page header > a { font-size: 14px; }
 .calendar-countries { display: flex; flex-wrap: wrap; gap: 7px; margin: 22px 0; }
