@@ -158,3 +158,14 @@ test("play analytics tracks only exact public pages and allowlisted anonymous ac
   assert.equal(analyticsInput.safeParse({...payload, filterValue:"birthday-1990-01-01"}).success, false);
   assert.equal(analyticsInput.safeParse({...payload, path:"/korea"}).success, false);
 });
+
+test("trip finder permits only fixed anonymous completion and directions signals", async () => {
+  const { playSignal, validPlaySignal }=await import(pathModule);
+  const path="/play/trip-finder";
+  assert.equal(playSignal(path,"directions",""),"trip-finder-directions");
+  assert.equal(playSignal(path,null,"/korea"),"trip-finder-festival");
+  assert.equal(validPlaySignal(path,"trip-finder-complete"),true);
+  assert.equal(validPlaySignal(path,"trip-finder-directions"),true);
+  assert.equal(validPlaySignal(path,"trip-finder-free"),false);
+  assert.equal(validPlaySignal("/play/country-quiz","country-quiz-complete"),false);
+});

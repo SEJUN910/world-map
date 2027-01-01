@@ -6,9 +6,9 @@ import { PlayAnalyticsBridge } from "@/components/play-analytics-bridge";
 import "./play.css";
 
 const privacyNotice = {
-  ko: { text: "도구 시작, 공유 시도, 관련 페이지 이동 여부만 고정된 종류로 통계에 기록합니다. 날짜, 답변, 점수는 통계에 기록하지 않으며, 축제 검색 시 선택한 월·일과 국가는 요청 처리에만 사용합니다.", link: "개인정보처리방침" },
-  en: { text: "Analytics record fixed categories for starting a tool, attempting to share and following related links. Dates, answers and scores are not recorded in analytics. The selected month, day and country are used only to process a festival lookup.", link: "Privacy policy" },
-  "zh-TW": { text: "統計僅記錄開始工具、嘗試分享及前往相關頁面的固定類別，不記錄日期、答案或分數。選擇的月、日及國家僅用於處理節慶查詢。", link: "隱私權政策" },
+  ko: { text: "도구 시작, 추천 완료, 공유·길찾기 시도, 관련 페이지 이동 여부만 고정된 종류로 통계에 기록합니다. 날짜, 답변, 점수는 통계에 기록하지 않으며, 축제·여행 추천 조건은 요청 처리에만 사용하며 통계에 기록하지 않습니다.", link: "개인정보처리방침" },
+  en: { text: "Analytics record fixed categories for starting a tool, completing a recommendation, attempting to share or open directions and following related links. Dates, answers and scores are not recorded in analytics. Festival and travel recommendation choices are used only to process the request, not recorded for analytics.", link: "Privacy policy" },
+  "zh-TW": { text: "統計僅記錄開始工具、完成推薦、嘗試分享或開啟路線及前往相關頁面的固定類別，不記錄日期、答案或分數。節慶及旅行推薦條件僅用於處理當次查詢，不記入統計。", link: "隱私權政策" },
 };
 
 export default async function PlayLayout({ children }: { children: ReactNode }) {

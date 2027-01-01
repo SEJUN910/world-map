@@ -482,7 +482,7 @@ try {
       allowed.body.includes("수동 수집이 꺼져 있어요") && !allowed.body.includes('name="shopRequest"'));
   }
   // Acquisition surfaces must be public, crawlable, localized and lightweight.
-  const playRoutes = ["/play", "/play/birthday-festivals", "/play/weekend-pick", "/play/country-quiz", "/play/bible-quiz", "/play/today-in-history"];
+  const playRoutes = ["/play", "/play/birthday-festivals", "/play/weekend-pick", "/play/country-quiz", "/play/bible-quiz", "/play/today-in-history", "/play/trip-finder"];
   const eventReadsBeforePlay = counts.get("events") || 0;
   for (const lang of ["ko", "en", "zh-TW"]) {
     for (const path of playRoutes) {
