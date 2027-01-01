@@ -3649,3 +3649,8 @@ body:has(.site-header) .site-tools { top: auto; bottom: 16px; }
 .lookpick-guide-link summary { width: fit-content; padding-block: .25rem; cursor: pointer; }
 .lookpick-guide-link :is(small, details a) { display: block; margin-block: .3rem; overflow-wrap: anywhere; }
 .lookpick-guide-link details a { color: inherit; text-decoration: underline; }
+
+/* A compact playground entry, keeping the existing home map and dock layout. */
+.home-dock__heading { display:flex; align-items:center; justify-content:space-between; gap:8px; }
+.home-play-entry { display:inline-flex; align-items:center; min-height:36px; padding:7px 10px; border:1px solid #c6d8ed; border-radius:10px; background:#eaf3ff; color:#214e84; font-weight:700; font-size:12px; text-decoration:none; white-space:nowrap; flex-shrink:0; }
+.home-play-entry:hover, .home-play-entry:focus-visible { outline-offset:3px; background:#d6e8ff; }

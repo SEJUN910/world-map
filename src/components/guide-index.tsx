@@ -100,6 +100,9 @@ export async function GuideIndex({ church }: { church: boolean }) {
     {church && <a className="guide-link" href={localizedPath("/church/people", locale)}>
       <strong>{tr("시대별 교회사 인물 찾기", "People in church history by century", "按世紀查找教會人物")}</strong> →
     </a>}
+    <a className="guide-link" href={localizedPath(church ? "/play/bible-quiz" : "/play", locale)}>
+      <strong>{church ? tr("성경 지도 퀴즈 한 판", "Try the Bible map quiz", "挑戰聖經地圖問答") : tr("1분 놀이터에서 축제 찾기", "Find festivals in the Play hub", "在遊樂場探索節慶")}</strong> →
+    </a>
     <GuideFinder cards={cards} groups={groups} church={church} locale={locale} />
     {!church && <section id="calendars"><h2>{calendar}</h2><nav className="calendar-countries" aria-label={calendar}>
       {COUNTRY_CODES.map(code => <a key={code} href={localizedPath("/festivals" + countries[code].path, locale)}>

@@ -481,6 +481,22 @@ try {
     test("Cloudflare shop is read-only for manual collection",
       allowed.body.includes("수동 수집이 꺼져 있어요") && !allowed.body.includes('name="shopRequest"'));
   }
+  // Acquisition surfaces must be public, crawlable, localized and lightweight.
+  const playRoutes = ["/play", "/play/birthday-festivals", "/play/weekend-pick", "/play/country-quiz", "/play/bible-quiz", "/play/today-in-history"];
+  const eventReadsBeforePlay = counts.get("events") || 0;
+  for (const lang of ["ko", "en", "zh-TW"]) {
+    for (const path of playRoutes) {
+      const page = await local(path + "?lang=" + lang);
+      const canonical = origin + path + "?lang=" + lang;
+      test("play public page and canonical " + path + " " + lang,
+        page.status === 200 && /<h1[ >]/.test(page.body) && page.body.includes('href="' + canonical + '"') &&
+        sitemap.body.includes("<loc>" + canonical + "</loc>") &&
+        ["ko", "en", "zh-TW"].every(code => page.body.includes(origin + path + "?lang=" + code)));
+      if (path === "/play") test("play hub links all tools " + lang,
+        playRoutes.slice(1).every(route => page.body.includes('href="' + route + "?lang=" + lang + '"')));
+    }
+  }
+  test("play initial renders don't fetch event pool", (counts.get("events") || 0) === eventReadsBeforePlay);
   test("no unexpected destinations", pending.length === 0);
 }
 finally {

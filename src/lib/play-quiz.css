@@ -1,0 +1,25 @@
+.play-quiz { max-width: 720px; margin: 1rem auto; }
+.play-quiz-progress { background: #e2e8f0; height: 8px; border-radius: 99px; overflow: hidden; margin-bottom: 1rem; }
+.play-quiz-progress span { display: block; height: 100%; background: #276be8; border-radius: inherit; transition: width .2s ease; }
+.play-quiz .play-kicker { font-variant-numeric: tabular-nums; }
+.play-quiz-question { margin: .75rem 0 1rem; line-height: 1.5; font-size: clamp(1.15rem, 3vw, 1.5rem); }
+.play-quiz-scene { line-height:1.65; margin:0 0 .75rem; }
+.play-quiz-ref { color: #475569; font-size: .875rem; }
+.play-quiz-choices { display: grid; gap: .65rem; grid-template-columns: repeat(2, minmax(0,1fr)); }
+.play-quiz-choice { display:flex; gap:.65rem; align-items:center; text-align:left; min-height:56px; border:1px solid #cbd5e1; padding:.8rem; border-radius:12px; background:#fff; color:#0f172a; overflow-wrap:anywhere; font:inherit; cursor:pointer; }
+.play-quiz-choice span { display:grid; place-items:center; border-radius:8px; background:#f1f5f9; width:2rem; height:2rem; flex:none; font-weight:700; }
+.play-quiz-choice:focus-visible { outline:3px solid #2563eb; outline-offset:2px; }
+.play-quiz-choice:not([aria-disabled="true"]):hover { border-color:#2563eb; background:#eff6ff; }
+.play-quiz-choice[data-state="correct"] { border-color:#15803d; background:#dcfce7; color:#14532d; font-weight:700; }
+.play-quiz-choice[data-state="wrong"] { border-color:#b91c1c; background:#fee2e2; color:#7f1d1d; text-decoration:line-through; }
+.play-quiz-feedback { margin-top:1rem; background:#f8fafc; padding:1rem; border-radius:12px; line-height:1.6; }
+.play-quiz-feedback .play-button { display:block; margin-top:1rem; width:100%; }
+.play-quiz-score { font-size:3.5rem; color:#1d4ed8; font-weight:800; font-variant-numeric:tabular-nums; }
+.play-quiz-score small { font-size:1.5rem; color:#475569; }
+.play-quiz-markers,.play-quiz-actions { display:flex; flex-wrap:wrap; gap:.5rem; justify-content:center; margin:1rem 0; }
+.play-quiz-markers span { display:grid; place-items:center; width:2rem;height:2rem;border-radius:7px; background:#e2e8f0;color:#334155; font-weight:800; }
+.play-quiz-markers span[data-correct=true] { background:#15803d;color:#fff; }
+.play-quiz-review { display:grid; gap:.55rem; text-align:left; }
+.play-quiz textarea { width:100%; min-height:5rem; }
+@media(max-width:480px) { .play-quiz-choices {grid-template-columns:1fr;} }
+@media(prefers-reduced-motion:reduce) { .play-quiz-progress span {transition:none;} }

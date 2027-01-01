@@ -1,14 +1,15 @@
 import { z } from "zod";
 import { COUNTRY_CODES, COUNTRY_PATHS } from "./countries";
+import { PLAY_PATHS, validPlaySignal } from "./analytics-path";
 
 // What the browser may send. Every kind is a strict shape; the server adds the
 // visitor country and device class itself and never trusts the client for them.
 const base = {
   id: z.uuid(),
-  path: z.enum(["/", ...COUNTRY_PATHS, "/regions", "/dart", "/church", "/community"]), country: z.enum(COUNTRY_CODES).nullable(),
+  path: z.enum(["/", ...COUNTRY_PATHS, "/regions", "/dart", "/church", "/community", "/festivals", ...PLAY_PATHS]), country: z.enum(COUNTRY_CODES).nullable(),
   locale: z.enum(["ko", "en", "zh-TW"]), referrer: z.string().max(253).regex(/^$|^[a-zA-Z0-9.-]+$/),
 };
-export const FILTER_KEYS = ["when", "category", "tag", "theme", "sort", "view"] as const;
+export const FILTER_KEYS = ["when", "category", "tag", "theme", "sort", "view", "play"] as const;
 export type FilterKey = typeof FILTER_KEYS[number];
 export const LINK_TYPES = ["official", "directions", "calendar_google", "calendar_ics", "source"] as const;
 export type LinkType = typeof LINK_TYPES[number];
@@ -19,7 +20,11 @@ export const analyticsInput = z.discriminatedUnion("kind", [
   z.object({ ...base, kind: z.literal("search"), eventId: z.null(), query: z.string().min(1).max(100), resultCount: z.number().int().min(0).max(1_000_000) }).strict(),
   z.object({ ...base, kind: z.literal("filter"), eventId: z.null(), filterKey: z.enum(FILTER_KEYS), filterValue: z.string().regex(/^[a-z0-9_-]{1,40}$/) }).strict(),
   z.object({ ...base, kind: z.literal("outbound"), eventId: z.uuid(), linkType: z.enum(LINK_TYPES), linkService: z.string().regex(/^[a-z0-9_-]{1,20}$/).nullable() }).strict(),
-]);
+]).superRefine((value, ctx) => {
+  if (value.kind === "filter" && value.filterKey === "play" && !validPlaySignal(value.path, value.filterValue)) {
+    ctx.addIssue({ code: "custom", message: "Invalid play signal" });
+  }
+});
 export type AnalyticsInput = z.infer<typeof analyticsInput>;
 
 // Search terms are stored only in a normalized, bounded form, and not at all

@@ -1,0 +1,16 @@
+.festival-play-form { display: grid; gap: 1rem; }
+.festival-play-date-input { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: .75rem; }
+.festival-play-form label { display: grid; gap: .35rem; font-weight: 600; min-width: 0; }
+.festival-play-form select { width: 100%; min-height: 44px; border: 1px solid #cbd5e1; border-radius: .7rem; padding: .55rem .8rem; background: #fff; color: #15283b; font: inherit; }
+.festival-play-form button { min-height: 44px; }
+.festival-play-form button:disabled { opacity: .7; cursor: wait; }
+.festival-play-note { font-size: .9rem; line-height: 1.65; margin: .8rem 0 0; }
+.festival-play-results { display: grid; gap: 1rem; margin-top: 1.7rem; }
+.festival-play-grid { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit,minmax(min(100%,220px),1fr)); }
+.festival-play-card { overflow-wrap: anywhere; text-align: start; }
+.festival-play-card h3 { margin-top: .45rem; }
+.festival-play-tag { display: inline-block; border-radius: 99px; font-size: .8rem; background: #e9f4ff; color: #204d76; padding: .3rem .75rem; font-weight: 700; }
+.festival-play-date { font-weight: 700; font-variant-numeric: tabular-nums; }
+.festival-play-links { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: .85rem; }
+.festival-play-links a { min-height: 44px; display: inline-flex; align-items: center; }
+.festival-play-share { justify-self: start; }

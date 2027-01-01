@@ -1,0 +1,13 @@
+.shell { max-width: 850px; margin-inline: auto; }
+.controls { display: grid; gap: 1rem; }
+.picker { display: flex; align-items: center; flex-wrap: wrap; gap: .6rem; }
+.picker label { font-weight: 700; }
+.picker input,.manualUrl { font: inherit; color: inherit; background: transparent; padding: .6rem; border: 1px solid currentColor; border-radius: .5rem; min-width: 0; }
+.actions,.nav { display: flex; flex-wrap: wrap; align-items: center; gap: .7rem 1rem; }
+.card { margin: 1rem 0; overflow-wrap: anywhere; }
+.eventDate { font-weight: 700; color: inherit; letter-spacing: .02em; display: inline-block; }
+.source,.note { font-size: .875rem; line-height: 1.6; }
+.source a { text-decoration: underline; text-underline-offset: .2em; }
+.manualUrl { display: block; width: 100%; max-width: 60ch; }
+.shell button:focus-visible,.shell a:focus-visible,.shell input:focus-visible { outline: 3px solid #0a9396; outline-offset: 3px; }
+@media (max-width: 480px) { .picker label { flex-basis: 100%; } .picker input { flex: 1 1 140px; } }
