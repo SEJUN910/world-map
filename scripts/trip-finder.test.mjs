@@ -13,7 +13,7 @@ async function load(name){
   }
   const url="data:text/javascript;base64,"+Buffer.from(js).toString("base64");modules.set(name,url);return url;
 }
-const {parseTripInput,tripRange,isExplicitFree,rankTrips,tripDirections,suggestedVisitDate,interestMatches}=await import(await load("trip-finder"));
+const {parseTripInput,tripRange,isExplicitFree,rankTrips,tripDirections,tripDateMatch,interestMatches}=await import(await load("trip-finder"));
 const base={country:"kr",zone:"",period:"weekend",from:"2027-01-01",to:"2027-01-03",interests:["outdoors"],companion:"family",budget:"prefer-free",transport:"transit",locale:"ko"};
 const event=(extra={})=>({id:"fixture",title:"산천어 얼음축제",country:"kr",region:"강원",regionCode:"강원특별자치도",venue:"Fixture",address:"Fixture",latitude:38.1,longitude:127.7,startDate:"2027-01-02",endDate:"2027-01-03",approximate:false,status:"scheduled",category:"festival",tags:["nature","kids"],price:"무료",official:"https://example.com/event",source:null,...extra});
 const range={from:"2027-01-02",to:"2027-01-03"};
@@ -33,12 +33,25 @@ test("free requires explicit whole-listing fee; no inference from absent price o
   for(const p of [null,"","무료 (일부 유료)","아동 무료","payant","$75","무료 체험 / 유료 입장"])assert.equal(isExplicitFree(p),false);
 });
 test("only real scheduled dates, including separate-day events",()=>{
-  assert.equal(suggestedVisitDate(event(),range.from,range.to),"2027-01-02");
-  assert.equal(suggestedVisitDate(event({status:"cancelled"}),range.from,range.to),null);
-  assert.equal(suggestedVisitDate(event({approximate:true}),range.from,range.to),null);
+  assert.deepEqual(tripDateMatch(event(),range.from,range.to),{kind:"overlap",...range});
+  assert.deepEqual(tripDateMatch(event({endDate:null}),range.from,range.to),{kind:"listed",dates:["2027-01-02"]});
+  assert.equal(tripDateMatch(event({status:"cancelled"}),range.from,range.to),null);
+  assert.equal(tripDateMatch(event({approximate:true}),range.from,range.to),null);
   const pingxi=event({id:"16e39386-4728-4232-a890-d3bc0c2370c8",country:"tw",startDate:"2027-02-20",endDate:"2027-02-27"});
-  assert.equal(suggestedVisitDate(pingxi,"2027-02-22","2027-02-26"),null);
-  assert.equal(suggestedVisitDate(pingxi,"2027-02-21","2027-02-27"),"2027-02-27");
+  assert.equal(tripDateMatch(pingxi,"2027-02-22","2027-02-26"),null);
+  assert.deepEqual(tripDateMatch(pingxi,"2027-02-21","2027-02-27"),{kind:"listed",dates:["2027-02-27"]});
+  assert.deepEqual(tripDateMatch(pingxi,"2027-02-20","2027-02-27"),{kind:"listed",dates:["2027-02-20","2027-02-27"]});
+});
+test("multi-day museum listing overlapping a closed Monday never suggests Monday as a listed operating day",()=>{
+  // Synthetic museum exhibition: the official visitor guide shows ordinary Monday closures.
+  // https://museum.seoul.go.kr/www/guide/vis/infomation.jsp
+  const museum=event({id:"closed-monday-fixture",title:"박물관 전시",category:"exhibition",startDate:"2026-12-18",endDate:"2027-03-28"});
+  const monday={from:"2027-01-04",to:"2027-01-04"};
+  const [result]=rankTrips([museum],base,monday);
+  assert.deepEqual(result.dateMatch,{kind:"overlap",...monday});
+  assert.equal("visitDate" in result,false);
+  assert.deepEqual(tripDateMatch(museum,"2027-01-03","2027-01-05"),{kind:"overlap",from:"2027-01-03",to:"2027-01-05"});
+  assert.deepEqual(tripDateMatch(museum,"2027-03-27","2027-03-29"),{kind:"overlap",from:"2027-03-27",to:"2027-03-28"});
 });
 test("ranking honors interest, companion clues, free preference, country and region; fallbacks explicitly have no matches",()=>{
   const food=event({id:"food",title:"전통시장 먹거리",tags:["food"],price:"무료"});

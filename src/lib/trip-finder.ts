@@ -72,13 +72,20 @@ export function isExplicitFree(price:string|null) {
   if (!price) return false;
   return ["무료","입장 무료","입장무료","무료입장","free","free admission","free activities","gratuit","gratuite","免費","免門票","無料","入場無料"].includes(price.trim().toLocaleLowerCase());
 }
-export function suggestedVisitDate(event:TripCandidate, from:string,to:string):string|null {
+// A date range is not an opening calendar. Only one-day listings and explicitly
+// enumerated sessions give specific listed dates; never choose a day from a range.
+export type TripDateMatch = {kind:"listed";dates:string[]} | {kind:"overlap";from:string;to:string};
+export function tripDateMatch(event:TripCandidate, from:string,to:string):TripDateMatch|null {
   if (event.status!=="scheduled" || event.approximate || !validDate(event.startDate)) return null;
   const discrete=individualDates({id:event.id,startDate:event.startDate,endDate:event.endDate,dateApproximate:event.approximate});
   if (!overlapsDates(from,to,event.startDate,event.endDate,discrete)) return null;
-  return discrete?.find(d=>d>=from&&d<=to) ?? (event.startDate>from?event.startDate:from);
+  if (discrete) return {kind:"listed",dates:discrete.filter(d=>d>=from&&d<=to)};
+  const end=event.endDate??event.startDate;
+  if (end===event.startDate) return {kind:"listed",dates:[event.startDate]};
+  return {kind:"overlap",from:event.startDate>from?event.startDate:from,to:end<to?end:to};
 }
-export type TripRecommendation = Omit<TripCandidate,"official"|"source"> & { visitDate:string; dateLabel:string; matches:TripInterest[]; companionHint:boolean; free:boolean; href:string; sourceHref:string; hasOfficial:boolean; directionOptions:{label:string;href:string}[] };
+const firstMatchingDate=(date:TripDateMatch)=>date.kind==="listed"?date.dates[0]:date.from;
+export type TripRecommendation = Omit<TripCandidate,"official"|"source"> & { dateMatch:TripDateMatch; dateLabel:string; matches:TripInterest[]; companionHint:boolean; free:boolean; href:string; sourceHref:string; hasOfficial:boolean; directionOptions:{label:string;href:string}[] };
 export function tripDirections(event:TripCandidate, transport:TripTransport, locale:Locale) {
   if (!Number.isFinite(event.latitude)||!Number.isFinite(event.longitude)||Math.abs(event.latitude)>90||Math.abs(event.longitude)>180||(event.latitude===0&&event.longitude===0)) return [];
   const links=directionsLinks({title:event.title,venue:event.venue,address:event.address,latitude:event.latitude,longitude:event.longitude,countryCode:event.country},locale);
@@ -91,17 +98,17 @@ export function tripDirections(event:TripCandidate, transport:TripTransport, loc
 export function rankTrips(events:readonly TripCandidate[],input:TripInput,range:{from:string;to:string},limit=3):TripRecommendation[] {
   const scored=events.flatMap(event=>{
     if (event.country!==input.country || (input.zone && !(TRIP_ZONES[input.zone] as readonly string[]).includes(event.regionCode))) return [];
-    const visitDate=suggestedVisitDate(event,range.from,range.to);
+    const dateMatch=tripDateMatch(event,range.from,range.to);
     const official=safeEventLink(event.official), sourceHref=official??safeEventLink(event.source);
-    if (!visitDate||!sourceHref) return [];
+    if (!dateMatch||!sourceHref) return [];
     const free=isExplicitFree(event.price);
     if (input.budget==="free"&&!free) return [];
     const matches=interestMatches(event,input.interests), companionHint=companionMatch(event,input.companion);
     const score=matches.length*10 + (companionHint?4:0) + (input.budget==="prefer-free"&&free?6:0) + (official?1:0);
     const {official:_official,source:_source,...publicFields}=event;
-    const recommendation:TripRecommendation={...publicFields,visitDate,dateLabel:eventDate({id:event.id,startDate:event.startDate,endDate:event.endDate,dateApproximate:event.approximate}),matches,companionHint,free,href:eventPath({id:event.id,countryCode:event.country},input.locale),sourceHref,hasOfficial:!!official,directionOptions:tripDirections(event,input.transport,input.locale)};
+    const recommendation:TripRecommendation={...publicFields,dateMatch,dateLabel:eventDate({id:event.id,startDate:event.startDate,endDate:event.endDate,dateApproximate:event.approximate}),matches,companionHint,free,href:eventPath({id:event.id,countryCode:event.country},input.locale),sourceHref,hasOfficial:!!official,directionOptions:tripDirections(event,input.transport,input.locale)};
     return [{recommendation,score}];
-  }).sort((a,b)=> b.score-a.score || a.recommendation.visitDate.localeCompare(b.recommendation.visitDate) || a.recommendation.id.localeCompare(b.recommendation.id));
+  }).sort((a,b)=> b.score-a.score || firstMatchingDate(a.recommendation.dateMatch).localeCompare(firstMatchingDate(b.recommendation.dateMatch)) || a.recommendation.id.localeCompare(b.recommendation.id));
   // Keep strong preference matches first, then diversify tied results by venue/region.
   const results:TripRecommendation[]=[]; const seen=new Set<string>();
   while(scored.length&&results.length<limit){
