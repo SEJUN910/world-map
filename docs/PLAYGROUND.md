@@ -24,7 +24,7 @@
 
 ## 구현
 
-- `/play`: 여섯 개의 카드(신규 5페이지, 기존 지도 다트), 링크와 검색용 한·영·중 설명.
+- `/play`: 여행 추천을 앞에 두고, 나머지 여섯 도구(신규 5페이지, 기존 지도 다트)와 국가 행사 지도 바로가기, 검색용 한·영·중 설명을 제공한다.
 - `/play/birthday-festivals`: 현재 기준으로 다음 월/일에 해당하는 날짜만 계산하고, 공개·정상 개최 상태·확정 일정에 해당하는 DB 행사 검색. 연속 행사 기간과 분리된 일정 확인, 최대 60 후보 제한을 명시. 실제 운영·예약은 출처 확인.
 - `/play/weekend-pick`: 선택 국가에서 해당 주말 행사 뽑기, 재뽑기, 지도와 출처 연결. 빈 결과와 서버 실패를 구별.
 - `/play/country-quiz`, `/play/bible-quiz`: 날짜 기준 결정적 5문제, 즉시 해설, 지도 이동, 공유, 다시 도전. 데이터·답변의 전송/저장 없이 기기 내부 계산.
@@ -61,6 +61,12 @@
 
 ### Travel finder UI revision (2027-01-02)
 - Dedicated Play-only masthead keeps the map/home entry, saved events, account and language available without floating over questions. The globe home and other site chrome are unchanged.
-- Play hub foregrounds the travel finder and keeps six other discovery cards. Two-column mobile questions, compact subsequent headings, and normal-flow buttons avoid repeated long scrolling. Custom dates and very small/accessibility viewports may still scroll.
-- Ranked cards show registered image/credit, category, place, date overlap or listed dates, admission and map/organizer/directions first. The full schedule, address and route checklist expand on demand. An explicitly labeled category illustration replaces missing or failed media; never generate a fake photo. Media is requested only for the top three published IDs and failure is non-blocking. Existing public poster route serves the original image.
+- Play hub initially foregrounded the travel finder and kept six other discovery cards. Two-column mobile questions, compact subsequent headings, and normal-flow buttons avoid repeated long scrolling. Custom dates and very small/accessibility viewports may still scroll.
+- Ranked cards show registered image/credit, category, place, date overlap or listed dates, admission and map/organizer/directions first. The full schedule, address and route checklist expand on demand. An explicitly labeled placeholder replaces missing or failed media; never generate a fake photo. Media is requested only for the top three published IDs and failure is non-blocking. Existing public poster route serves the original image.
 - No change to ranking, analytics payloads, publication policy, home route or database schema.
+
+
+### Design-system application (2027-01-02, second revision)
+- Replaced the decorative billboard and repeated promotional card deck with one travel action, three functional country map links and topic-grouped directory rows. The map outlines are derived from the existing Natural Earth country geometries in public/assets (not extra network assets; separately fitted, not a shared scale).
+- Rebuilt the travel finder as a compact task form. Progress is localized within the focus target, the visual bar is decorative, form groups have accessible names, selected date windows are shown as query dates, and the interest cap has visible feedback. Removed repeated emoji, English kicker, decorative map graphic and unsupported one-minute estimate.
+- More useful result hierarchy: registered image/credit or compact missing-image text, title/place, date/fee, official source, directions and secondary visit details. No change to ranking, query bounds, analytics, home page, production data, or the operating-date caveats.
