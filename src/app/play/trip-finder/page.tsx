@@ -4,6 +4,7 @@ import { todayInCountry } from "@/lib/events";
 import Link from "next/link";
 import { TripFinder } from "./trip-finder-client";
 import { c } from "./copy";
+import { createTripQuizDeck } from "@/lib/trip-quiz-bank";
 export const dynamic="force-dynamic";
 const path="/play/trip-finder";
 export async function generateMetadata(){
@@ -13,7 +14,7 @@ export async function generateMetadata(){
 export default async function Page(){
   const locale=await getLocale();
   return <main id="main" className="play-shell trip-shell" lang={locale}>
-    <TripFinder locale={locale} today={todayInCountry("kr")}/>
+    <TripFinder locale={locale} today={todayInCountry("kr")} initialDeck={createTripQuizDeck()}/>
     <Link className="trip-return-link" href={localizedPath("/play",locale)}>{({ko:"다른 놀이 둘러보기",en:"Explore more tools","zh-TW":"探索更多工具"})[locale]}</Link>
   </main>;
 }

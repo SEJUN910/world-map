@@ -6,11 +6,12 @@ import { TRIP_ZONES, TRIP_PERIODS, tripRange, type TripInput } from "@/lib/trip-
 import { todayInCountry } from "@/lib/events";
 import { sendFilter } from "@/lib/analytics-client";
 import { recommendTrips, type TripResult, type TripCardResult } from "./actions";
-import { c, option, quizCopy, mood } from "./copy";
+import { c, option } from "./copy";
+import { createTripQuizDeck, tripScenario, tripMood, type TripQuizDeck } from "@/lib/trip-quiz-bank";
 import { TRIP_QUIZ_CHOICES, applyTripQuizAnswer, type QuizAnswers, type QuizChoice } from "@/lib/trip-quiz";
 import "./trip-finder.css";
 
-type Props={locale:Locale;today:string};
+type Props={locale:Locale;today:string;initialDeck:TripQuizDeck};
 const categoryKey=(category:string)=>category==="festival"?"categoryFestival":category==="exhibition"?"categoryExhibition":category==="performance"?"categoryPerformance":"categoryOther";
 function TripPoster({item,locale}:{item:TripCardResult;locale:Locale}){
   const [failed,setFailed]=useState(false);
@@ -21,11 +22,12 @@ function TripPoster({item,locale}:{item:TripCardResult;locale:Locale}){
 function TripHeader({locale}:{locale:Locale}){
   return <header className="trip-header"><h1>{c.title[locale]}</h1></header>;
 }
-export function TripFinder({locale,today}:Props){
-  const t=<K extends Exclude<keyof typeof c,"steps">>(key:K)=>c[key][locale];
+export function TripFinder({locale,today,initialDeck}:Props){
+  const t=<K extends keyof typeof c>(key:K)=>c[key][locale];
   const [input,setInput]=useState<TripInput>({country:"kr",zone:"",period:"weekend",from:today,to:today,interests:["anything"],companion:"friends",budget:"prefer-free",transport:"any",locale});
   const [step,setStep]=useState(0), [result,setResult]=useState<TripResult|null>(null), [pending,startTransition]=useTransition();
   const [answers,setAnswers]=useState<QuizAnswers>({});
+  const [deck,setDeck]=useState(initialDeck);
   const [contextOpen,setContextOpen]=useState(false);
   const [shareStatus,setShareStatus]=useState(""),[manual,setManual]=useState("");
   const [leavingChoice,setLeavingChoice]=useState<QuizChoice|null>(null);
@@ -119,11 +121,11 @@ export function TripFinder({locale,today}:Props){
       <details className="trip-detail"><summary>{t("details")}</summary><dl className="trip-facts"><div><dt>{t("dates")}</dt><dd>{r.dateLabel}</dd></div>{r.address&&<div><dt>{t("address")}</dt><dd>{r.address}</dd></div>}</dl><p>{t(input.transport==="transit"?"transitPlan":input.transport==="car"?"carPlan":"anyPlan")}</p><p>{t("routeHelp")}</p></details>
     </article>;
   }
-  const reset=()=>{setResult(null);setContextOpen(false);setStep(0);};
+  const reset=()=>{setResult(null);setContextOpen(false);setStep(0);setAnswers({});setDeck(createTripQuizDeck(deck));setInput(old=>({...old,interests:["anything"],companion:"friends",budget:"prefer-free",transport:"any"}));};
   const editContext=()=>{setResult(null);setStep(TRIP_QUIZ_CHOICES.length-1);setContextOpen(true);};
   const summary=[translate(locale,countries[input.country].name),input.zone?option[input.zone][locale]:null,option[input.companion][locale],...input.interests.map(value=>option[value][locale]),option[input.budget][locale],option[input.transport==="any"?"anyTransport":input.transport][locale]].filter(Boolean);
   if(result?.status==="ok")return <><TripHeader locale={locale}/><section className="trip-results" aria-labelledby="trip-result-heading">
-    <div className="trip-result-head"><div className="trip-result-heading"><p className="trip-result-dates"><time dateTime={result.range.from}>{result.range.from}</time> – <time dateTime={result.range.to}>{result.range.to}</time></p><p className="trip-mood-label">{t("styleLabel")}</p><h2 ref={heading} tabIndex={-1} id="trip-result-heading">{mood[input.interests[0]][locale]}</h2></div><div className="trip-result-meta"><span>{t("resultCount").replace("{count}",String(result.items.length))}</span><button className="play-link" onClick={editContext}>{t("editShort")}</button></div><details className="trip-summary-details"><summary>{t("context")}</summary><p className="trip-summary">{summary.join(" · ")}</p></details></div>
+    <div className="trip-result-head"><div className="trip-result-heading"><p className="trip-result-dates"><time dateTime={result.range.from}>{result.range.from}</time> – <time dateTime={result.range.to}>{result.range.to}</time></p><p className="trip-mood-label">{t("styleLabel")}</p><h2 ref={heading} tabIndex={-1} id="trip-result-heading">{tripMood(input.interests,locale)}</h2></div><div className="trip-result-meta"><span>{t("resultCount").replace("{count}",String(result.items.length))}</span><button className="play-link" onClick={editContext}>{t("editShort")}</button></div><details className="trip-summary-details"><summary>{t("context")}</summary><p className="trip-summary">{summary.join(" · ")}</p></details></div>
     {result.items.length?<><h3 className="trip-result-section-title">{t("result")}</h3>{result.items.map(recommendation)}</>:<div className="play-panel"><p role="status">{t("empty")}</p></div>}
     {result.limited&&<p>{t("limited")}</p>}
     {!!result.items.length&&<section className="play-panel"><h3>{t("before")}</h3><ul className="trip-checks"><li>{t("check1")}</li><li>{t("check2")}</li></ul></section>}
@@ -131,16 +133,16 @@ export function TripFinder({locale,today}:Props){
     {shareStatus&&<p role="status">{shareStatus}</p>}{manual&&<input readOnly aria-label={t("share")} value={manual} onFocus={e=>e.target.select()}/>}
     <p className="trip-small">{t("disclaimer")}</p>
   </section></>;
-  const answerLabels=quizCopy[step] as Record<string,Record<Locale,string>>;
+  const scenario=tripScenario(step,deck);
   return <div className="trip-conversation">
     <h1 className="trip-sr-only">{t("title")}</h1>
     {contextControls()}
     <section className="trip-survey" aria-labelledby="trip-step-heading">
       <div className="trip-stage" key={step} data-leaving={leavingChoice!==null}>
         <div className="trip-progress-dots" aria-hidden="true">{TRIP_QUIZ_CHOICES.map((_,i)=><span key={i} data-state={i<step?"done":i===step?"current":"upcoming"}/>)}</div>
-        <h2 id="trip-step-heading" ref={heading} tabIndex={-1}><span className="trip-sr-only">{t("progress").replace("{current}",String(step+1)).replace("{total}",String(c.steps.length))}: </span>{c.steps[step][locale]}</h2>
+        <h2 id="trip-step-heading" ref={heading} tabIndex={-1}><span className="trip-sr-only">{t("progress").replace("{current}",String(step+1)).replace("{total}",String(TRIP_QUIZ_CHOICES.length))}: </span>{scenario.prompt[locale]}</h2>
         <div className="trip-quiz-answers" role="group" aria-labelledby="trip-step-heading">
-          {TRIP_QUIZ_CHOICES[step].map(value=><button className="trip-answer" type="button" key={value} data-value={value} aria-pressed={(leavingChoice??answers[step])===value} disabled={busy} onClick={()=>answer(value)}>{answerLabels[value][locale]}</button>)}
+          {TRIP_QUIZ_CHOICES[step].map(value=><button className="trip-answer" type="button" key={value} data-value={value} aria-pressed={(leavingChoice??answers[step])===value} disabled={busy} onClick={()=>answer(value)}>{scenario.choices[value]?.[locale]??option[value][locale]}</button>)}
         </div>
       </div>
       {pending&&<p className="trip-status" role="status">{t("loading")}</p>}

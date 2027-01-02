@@ -5,13 +5,6 @@ export const c={
   title:tr("나의 여행 취향 테스트","What is your travel style?","你的旅行偏好測驗"),
   intro:tr("다섯 질문에서 마음에 드는 답을 골라 보세요. 실제 행사를 추천해요.","Pick what feels right in five situations. Discover real events for your trip.","回答五個情境問題，探索符合偏好的實際活動。"),
   progress:tr("질문 {current} / {total}","Question {current} of {total}","第 {current} 題，共 {total} 題"),
-  steps:[
-    tr("하루가 비었다!\n어디부터 갈까?", "A day off!\nWhere first?", "難得有空！\n先去哪裡？"),
-    tr("한 곳 더!\n뭘 해볼까?", "One more stop!\nWhat to do?", "再玩一站！\n想做什麼？"),
-    tr("누구랑 갈까?", "Who’s coming?", "和誰一起去？"),
-    tr("입장료는 어때?", "What about admission?", "門票費用呢？"),
-    tr("출발! 어떻게 갈까?", "Ready! How to go?", "出發！怎麼去？"),
-  ],
   country:tr("여행할 나라·지역","Destination country/region","目的地國家／地區"),zone:tr("희망 지역","Preferred area","偏好地區"),
   period:tr("여행 기간","When","旅遊時間"),from:tr("시작 날짜","From","開始日期"),to:tr("종료 날짜","To","結束日期"),
   dateHelp:tr("직접 선택은 오늘부터 1년 이내, 최대 31일입니다. 날짜는 여행지 현지 기준이에요.","Choose up to 31 days within the next year. Dates are local to your destination.","可選未來一年內最多 31 天，以目的地當地日期為準。"),
@@ -24,7 +17,7 @@ export const c={
   lastHint:tr("답을 고르면 추천 결과가 나와요.","Choose an answer to see your trips.","選擇答案後即可查看推薦。"),
   styleLabel:tr("오늘의 여행 취향","Your travel mood","今天的旅行偏好"),
   next:tr("다음","Next","下一步"),back:tr("이전","Back","上一步"),submit:tr("내 여행 추천 보기","Find my trips","查看推薦旅行"),
-  edit:tr("취향 다시 고르기","Change preferences","修改偏好"),loading:tr("실제 행사 일정을 확인하고 있어요…","Checking real event dates…","正在確認實際活動日期…"),
+  edit:tr("다시 해보기","Play again","再玩一次"),loading:tr("실제 행사 일정을 확인하고 있어요…","Checking real event dates…","正在確認實際活動日期…"),
   invalid:tr("날짜와 선택 조건을 다시 확인해 주세요.","Please check your dates and choices.","請重新確認日期與選項。"),
   error:tr("행사 정보를 불러오지 못했어요. 다시 시도해 주세요.","We couldn't load events. Please try again.","無法載入活動資料，請重試。"),
   empty:tr("이 조건에서 확인된 행사가 없어요. 날짜·지역·요금 조건을 바꿔 보세요.","No verified events in these conditions. Try different dates, areas or price preferences.","目前沒有符合條件的已確認活動，請調整日期、地區或費用。"),
@@ -71,46 +64,4 @@ export const option={
   family:tr("아이와 가족","Family with children","親子家庭"),couple:tr("연인·부부","Couple","伴侶"),friends:tr("친구와 함께","Friends","朋友"),solo:tr("혼자","Solo","獨自"),
   free:tr("무료로 표시된 행사만","Only events listed as free","僅刊載免費活動"),"prefer-free":tr("무료 행사 우선","Prefer free events","優先免費活動"),any:tr("상관없어요 (유료·요금 미확인 포함)","Any admission price (including unknown)","不限費用（含未知票價）"),
   transit:tr("대중교통","Public transport","大眾運輸"),car:tr("자동차","Car","汽車"),anyTransport:tr("이동수단 상관없음","Any transport","不限交通方式"),
-};
-
-// Four human-readable alternatives (three where the actual constraints are three).
-// These labels intentionally describe ordinary situations rather than a personality diagnosis.
-export const quizCopy = [
-  {
-    outdoors:tr("숲·공원 산책", "Forest & park", "森林公園"),
-    food:tr("시장 먹거리", "Food market", "市集美食"),
-    culture:tr("역사 골목 탐방", "Historic streets", "歷史老街"),
-    anything:tr("발길 닿는 대로", "Surprise me", "隨心出發"),
-  },
-  {
-    art:tr("전시·미술관", "Art exhibition", "藝文展覽"),
-    music:tr("공연·음악", "Live music", "音樂表演"),
-    night:tr("야경·빛축제", "Night lights", "夜景燈會"),
-    anything:tr("즉흥 여행", "Spontaneous", "隨興探索"),
-  },
-  {
-    family:tr("아이와 가족", "With family", "親子家庭"),
-    couple:tr("둘만의 데이트", "A date", "兩人約會"),
-    friends:tr("친구들과", "With friends", "和朋友"),
-    solo:tr("나 혼자", "Solo", "獨自出遊"),
-  },
-  {
-    free:tr("무료만", "Free only", "只選免費"),
-    "prefer-free":tr("무료 우선", "Free preferred", "免費優先"),
-    any:tr("상관없음(미확인 포함)", "Any (incl. unknown)", "不限（含未知）"),
-  },
-  {
-    transit:tr("대중교통", "Transit", "大眾運輸"),
-    car:tr("자동차", "Car", "開車"),
-    any:tr("상관없음", "Any way", "不限方式"),
-  },
-] as const;
-export const mood = {
-  outdoors:tr("바람 따라 산책하는 날","A day in the fresh air","跟著微風散步"),
-  food:tr("맛있는 골목을 찾는 날","A taste of the local streets","尋找好吃的小巷"),
-  culture:tr("이야기 있는 길을 걷는 날","A day of stories and old streets","走進有故事的地方"),
-  art:tr("전시 보며 쉬어가는 날","A day with art","用展覽療癒的一天"),
-  music:tr("공연을 따라 떠나는 날","A day of live music","跟著表演出遊"),
-  night:tr("불빛이 예쁜 곳을 찾는 날","A day that ends in city lights","尋找美麗夜景"),
-  anything:tr("발길 닿는 대로 떠나는 날","An unplanned adventure","隨著心情出發"),
 };

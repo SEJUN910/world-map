@@ -109,12 +109,21 @@ export function rankTrips(events:readonly TripCandidate[],input:TripInput,range:
     const recommendation:TripRecommendation={...publicFields,dateMatch,dateLabel:eventDate({id:event.id,startDate:event.startDate,endDate:event.endDate,dateApproximate:event.approximate}),matches,companionHint,free,href:eventPath({id:event.id,countryCode:event.country},input.locale),sourceHref,hasOfficial:!!official,directionOptions:tripDirections(event,input.transport,input.locale)};
     return [{recommendation,score}];
   }).sort((a,b)=> b.score-a.score || firstMatchingDate(a.recommendation.dateMatch).localeCompare(firstMatchingDate(b.recommendation.dateMatch)) || a.recommendation.id.localeCompare(b.recommendation.id));
-  // Keep strong preference matches first, then diversify tied results by venue/region.
+  // Relevance stays strictly first. Among equal scores, represent an as-yet
+  // uncovered selected interest, then another region and event category.
   const results:TripRecommendation[]=[]; const seen=new Set<string>();
   while(scored.length&&results.length<limit){
     const top=scored[0].score;
-    const index=scored.findIndex(v=>v.score===top&&!results.some(r=>r.regionCode===v.recommendation.regionCode));
-    const {recommendation:r}=scored.splice(index<0?0:index,1)[0];
+    const covered=new Set(results.flatMap(r=>r.matches));
+    const regions=new Set(results.map(r=>r.regionCode));
+    const categories=new Set(results.map(r=>r.category));
+    const novelty=(r:TripRecommendation)=>r.matches.filter(match=>!covered.has(match)).length*4+(!regions.has(r.regionCode)?2:0)+(!categories.has(r.category)?1:0);
+    let index=0,best=-1;
+    for(let i=0;i<scored.length&&scored[i].score===top;i++){
+      const value=novelty(scored[i].recommendation);
+      if(value>best){best=value;index=i;}
+    }
+    const {recommendation:r}=scored.splice(index,1)[0];
     const key=r.title.trim().toLocaleLowerCase()+"|"+r.venue.trim().toLocaleLowerCase();
     if(seen.has(key))continue;
     seen.add(key);results.push(r);
