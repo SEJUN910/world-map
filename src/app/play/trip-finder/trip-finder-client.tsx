@@ -15,7 +15,7 @@ import { travelGuides, TRAVEL_GUIDE_PATHS } from "@/lib/travel-guides";
 import { TRIP_QUIZ_CHOICES, applyTripQuizAnswer, type QuizAnswers, type QuizChoice } from "@/lib/trip-quiz";
 import "./trip-finder.css";
 
-type Props={locale:Locale;today:string;initialDeck:TripQuizDeck;friendMood?:TripMoodId};
+type Props={locale:Locale;today:string;initialDeck:TripQuizDeck;initialContext:Pick<TripInput,"country"|"zone">;friendMood?:TripMoodId};
 const categoryKey=(category:string)=>category==="festival"?"categoryFestival":category==="exhibition"?"categoryExhibition":category==="performance"?"categoryPerformance":"categoryOther";
 function TripPoster({item,locale}:{item:TripCardResult;locale:Locale}){
   const [failed,setFailed]=useState(false);
@@ -26,9 +26,9 @@ function TripPoster({item,locale}:{item:TripCardResult;locale:Locale}){
 function TripHeader({locale}:{locale:Locale}){
   return <header className="trip-header"><h1>{c.title[locale]}</h1></header>;
 }
-export function TripFinder({locale,today,initialDeck,friendMood}:Props){
+export function TripFinder({locale,today,initialDeck,initialContext,friendMood}:Props){
   const t=<K extends keyof typeof c>(key:K)=>c[key][locale];
-  const [input,setInput]=useState<TripInput>({country:"kr",zone:"",period:"weekend",from:today,to:today,interests:["anything"],companion:"friends",budget:"prefer-free",transport:"any",locale});
+  const [input,setInput]=useState<TripInput>({...initialContext,period:"weekend",from:today,to:today,interests:["anything"],companion:"friends",budget:"prefer-free",transport:"any",locale});
   const [step,setStep]=useState(0), [result,setResult]=useState<TripResult|null>(null), [pending,startTransition]=useTransition();
   const [answers,setAnswers]=useState<QuizAnswers>({});
   const [deck,setDeck]=useState(initialDeck);

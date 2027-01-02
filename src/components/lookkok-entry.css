@@ -1,0 +1,21 @@
+/* One branded navigation control, not a floating promo or modal. */
+.lookkok-entry{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:6px 11px 6px 7px;background:#234e39;color:#fff;text-decoration:none;border:1px solid #234e39;border-radius:12px;line-height:1.15;font-family:inherit;text-align:left;box-shadow:0 2px 6px #19392a25;flex:none;white-space:nowrap}
+.lookkok-entry:hover{background:#173b2a}.lookkok-entry:focus-visible{outline:3px solid #8cae43;outline-offset:3px}
+.lookkok-entry__mark{display:grid;place-items:center;width:34px;height:34px;border-radius:9px;background:#2f654c;flex:none}
+.lookkok-entry__words{display:grid;gap:2px;min-width:0}
+.lookkok-entry__words strong{font-size:17px;font-weight:800;letter-spacing:-.045em}
+.lookkok-entry__words small{font-size:10px;font-weight:500;color:#ecf4e2}
+.lookkok-entry__arrow{margin-left:4px;font-size:17px;color:#d7ed9a}
+.lookkok-entry--home{width:100%;padding:8px 12px;min-height:60px}
+.lookkok-entry--home .lookkok-entry__arrow{margin-left:auto}
+.lookkok-entry--home .lookkok-entry__words small{font-size:12px}
+.lookkok-entry--home-compact,.lookkok-entry--map-compact{min-height:44px;gap:5px;padding:4px 8px 4px 5px;border-radius:22px}
+.lookkok-entry--home-compact .lookkok-entry__mark,.lookkok-entry--map-compact .lookkok-entry__mark{width:32px;height:32px;border-radius:50%}
+.lookkok-entry--home-compact .lookkok-entry__words strong,.lookkok-entry--map-compact .lookkok-entry__words strong{font-size:15px}
+.lookkok-entry--home-compact .lookkok-entry__words small,.lookkok-entry--map-compact .lookkok-entry__words small{font-size:9px}
+.lookkok-entry--home-compact .lookkok-entry__arrow,.lookkok-entry--map-compact .lookkok-entry__arrow{display:none}
+.lookkok-entry--map{min-height:44px;padding:4px 9px 4px 5px;gap:5px}
+.lookkok-entry--map .lookkok-entry__mark{width:32px;height:32px}
+.lookkok-entry--map .lookkok-entry__words strong{font-size:15px}
+.lookkok-entry--map .lookkok-entry__words small{font-size:10px}
+@media(max-width:1100px) and (min-width:701px){.lookkok-entry--map .lookkok-entry__arrow,.lookkok-entry--map .lookkok-entry__words small{display:none}}

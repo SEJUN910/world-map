@@ -5,8 +5,8 @@ import { useTranslations } from "./language-provider";
 export function SiteLinks() {
   const { t, locale } = useTranslations();
   return <nav className="site-links" aria-label={t("루크맵 소개")}>
-    <a href={localizedPath("/play/trip-finder", locale)}>{{ ko: "여행 취향 테스트", en: "Find my trip", "zh-TW": "旅行偏好測驗" }[locale]}</a>
-    <a href={localizedPath("/play", locale)}>{{ ko: "여행 발견", en: "Discover trips", "zh-TW": "旅行探索" }[locale]}</a>
+    <a href={localizedPath("/play/trip-finder", locale)}>{{ ko: "룩콕 시작", en: "Start LookKok", "zh-TW": "開始 LookKok" }[locale]}</a>
+    <a href={localizedPath("/play", locale)}>{{ ko: "룩콕", en: "LookKok", "zh-TW": "LookKok" }[locale]}</a>
     <a href={localizedPath("/festivals", locale)}>{{ ko: "축제 특집", en: "Festival guides", "zh-TW": "節慶專題" }[locale]}</a>
     <a href={localizedPath("/church/journeys", locale)}>{{ ko: "성경 지도", en: "Bible maps", "zh-TW": "聖經地圖" }[locale]}</a>
     <a href={localizedPath("/festivals/korea", locale)}>{t("축제 일정")}</a>

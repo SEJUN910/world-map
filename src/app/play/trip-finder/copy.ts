@@ -2,7 +2,7 @@ import type { Locale } from "@/lib/i18n";
 type T = Record<Locale,string>;
 const tr=(ko:string,en:string,zh:string):T=>({ko,en,"zh-TW":zh});
 export const c={
-  title:tr("나의 여행 취향 테스트","What is your travel style?","你的旅行偏好測驗"),
+  title:tr("룩콕","LookKok","LookKok"),
   intro:tr("다섯 질문에서 마음에 드는 답을 골라 보세요. 실제 행사를 추천해요.","Pick what feels right in five situations. Discover real events for your trip.","回答五個情境問題，探索符合偏好的實際活動。"),
   progress:tr("질문 {current} / {total}","Question {current} of {total}","第 {current} 題，共 {total} 題"),
   country:tr("여행할 나라·지역","Destination country/region","目的地國家／地區"),zone:tr("희망 지역","Preferred area","偏好地區"),

@@ -9,13 +9,13 @@ import { travelGuides,TRAVEL_GUIDE_PATHS } from "@/lib/travel-guides";
 type Words=Record<Locale,string>;
 const tr=(ko:string,en:string,zh:string):Words=>({ko,en,"zh-TW":zh});
 const c={
-  title:tr("여행 발견 · 나에게 맞는 여행지와 주말 나들이","Discover trips · Travel preferences and weekend ideas","旅行探索・尋找適合你的旅行與週末好去處"),
-  name:tr("여행 발견","Discover trips","旅行探索"),
+  title:tr("룩콕 · 나에게 맞는 여행지와 주말 나들이","LookKok · Travel preferences and weekend ideas","LookKok・尋找適合你的旅行與週末好去處"),
+  name:tr("룩콕","LookKok","LookKok"),
   desc:tr("여행 취향 테스트로 나에게 맞는 축제·전시·공연을 찾고 국내 여행지와 주말 나들이를 둘러보세요.","Find real festivals, exhibitions and performances that suit your travel preferences, and browse weekend outings in Korea.","透過旅行偏好測驗探索適合你的節慶、展覽與表演，並尋找韓國週末好去處。"),
   headline:tr("어디로 떠나볼까요?","Where shall we go?","今天去哪裡？"),
-  test:tr("나의 여행 취향 테스트","My travel style test","我的旅行偏好測驗"),
+  test:tr("나에게 딱 맞는 여행지는?","Where is your perfect trip?","哪裡最適合你旅行？"),
   testDesc:tr("다섯 질문으로 나에게 맞는 여행지를 찾아요.","Five questions to find places that suit you.","五個問題，尋找適合你的旅行地點。"),
-  start:tr("테스트 시작하기","Find my trip","開始測驗"),
+  start:tr("룩콕 시작하기","Start LookKok","開始 LookKok"),
   ideas:tr("가볼 만한 곳","Places to visit","值得一遊的地方"),
   domestic:tr("다가오는 30일의 축제·전시·공연","Festivals, art and performances over the next 30 days","未來30天的節慶、展覽與表演"),
   family:tr("가족·어린이 행사와 준비할 것","Family events and a practical checklist","家庭活動及出發前檢查清單"),

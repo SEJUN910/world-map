@@ -12,6 +12,7 @@ import { EventMap, type EventMapPoint } from "./event-map";
 import { CountryRequestDialog } from "./country-request-dialog";
 import { EventCreateButton } from "./event-create-button";
 import { TripFinder } from "./trip-finder";
+import { LookKokEntry } from "./lookkok-entry";
 
 // Value of the last option in the country select; it opens the request dialog instead of navigating.
 const REQUEST_OPTION = "__request__";
@@ -81,11 +82,11 @@ export function Globe({ points }: { points: EventMapPoint[] }) {
           onCountryClick={go}
         />
       </div>
-      <div className="home-church-corner"><Link className="home-quiz-entry" href={localizedPath("/play/trip-finder",locale)}><span><strong>{{ko:"여행 취향 테스트",en:"Travel style test","zh-TW":"旅行偏好測驗"}[locale]}</strong><small>{{ko:"나에게 맞는 여행지 찾기",en:"Find places that suit you","zh-TW":"尋找適合你的旅行地點"}[locale]}</small></span><span aria-hidden="true">→</span></Link><TripFinder />{church}</div>
+      <div className="home-church-corner"><LookKokEntry locale={locale} variant="home" className="home-quiz-entry"/><TripFinder />{church}</div>
       <div className="home-site-links"><SiteLinks /></div>
       {/* Phones: what this is, one tap to a country, and a labelled add button. */}
       <section className="home-dock" aria-label={t("나라 선택")}>
-        <div className="home-dock__heading"><h2>{t("지도로 만나는 우리 동네 행사")}</h2><Link className="home-play-entry" href={localizedPath("/play/trip-finder",locale)}>{{ko:"여행 취향 테스트",en:"Travel style test", "zh-TW":"旅行偏好測驗"}[locale]}</Link></div>
+        <div className="home-dock__heading"><h2>{t("지도로 만나는 우리 동네 행사")}</h2><LookKokEntry locale={locale} variant="home-compact" className="home-play-entry"/></div>
         <p>{t("작은 동네 행사부터 지역 축제까지")}</p>
         <div className="home-dock__countries">
           {COUNTRY_CODES.map((code) => <button key={code} type="button" disabled={!!navigating} onClick={() => go(code)}>

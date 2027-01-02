@@ -3,7 +3,7 @@ import json, os, sys
 from pathlib import Path
 from PIL import Image, ImageDraw, ImageFont
 
-ROOT=Path(__file__).resolve().parents[1]/'public/assets/play/trip-share/v1'
+ROOT=Path(__file__).resolve().parents[1]/'public/assets/play/trip-share/v2'
 FONT_DIR=Path(os.environ.get('LUKEMAP_CARD_FONT_DIR','/usr/share/fonts/opentype/noto'))
 SANS='NotoSansCJK-Regular.ttc'; BOLD='NotoSansCJK-Bold.ttc'
 INDEX={'ko':1,'en':0,'zh-TW':3}
