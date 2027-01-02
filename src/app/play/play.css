@@ -100,3 +100,12 @@
 }
 @media(max-width:355px){.play-masthead__section{display:none}}
 @media(prefers-reduced-motion:reduce){.play-button,.play-link{transition:none;}}
+
+/* Keep the short, visible assurance and policy link. Full analytics detail is
+   available via a native disclosure; it no longer crowds the game screen. */
+.play-privacy-notice{display:flex;flex-wrap:wrap;align-items:flex-start;gap:2px 15px;margin-top:12px}
+.play-privacy-notice details{min-width:0;flex:1 1 240px}
+.play-privacy-notice summary{cursor:pointer;width:fit-content;min-height:44px;line-height:22px;padding:11px 0;text-underline-offset:3px}
+.play-privacy-notice summary:focus-visible{outline:2px solid var(--atlas-focus,#0b73d5);outline-offset:3px}
+.play-privacy-notice details p{margin:0 0 12px}
+.play-privacy-notice>a{display:inline-flex;align-items:center;min-height:44px;text-underline-offset:3px;flex:none}

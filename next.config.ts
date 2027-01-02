@@ -1,4 +1,5 @@
 import type { NextConfig } from "next";
+import { HTML_LIMITED_BOT_UA_RE } from "next/dist/shared/lib/router/utils/html-bots";
 import { buildCsp } from "./src/lib/csp";
 import { RESIZABLE_POSTER_HOSTS } from "./src/lib/poster-hosts";
 import { siteUrl } from "./src/lib/site";
@@ -22,6 +23,8 @@ const movedFromLegacy = new URL(siteUrl).host !== LEGACY_HOST && siteUrl.startsW
 
 const config: NextConfig = {
   poweredByHeader: false,
+  // Preserve Next’s default HTML-limited bots and include Kakao’s link scraper.
+  htmlLimitedBots: new RegExp(`${HTML_LIMITED_BOT_UA_RE.source}|KakaoTalk|KakaoScrap|kakao-scrap`, "i"),
   // An isolated verification build does not overwrite the running dev server.
   distDir: process.env.FESTIVA_BUILD_DIR || ".next",
   experimental: { serverActions: { bodySizeLimit: "4mb" } },

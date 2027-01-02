@@ -37,11 +37,9 @@ import type { FilterKey } from "@/lib/analytics";
 import type { ZeroResult } from "@/lib/zero-result";
 import { ZeroResultHelp } from "./zero-result-help";
 import { NowStrips } from "./featured-strip";
-import { DartIcon, SwipeIcon } from "./swipe-icon";
 import type { NowPick } from "@/lib/weather";
 import { APPROXIMATE_METERS, NO_DISTANCE_METERS, countryAt, formatDistance, handOffPosition, nearbyEvents, takeHandedOffPosition, zoomForAccuracy, type Position } from "@/lib/nearby";
 const MobileEventSheet = dynamic(() => import("./mobile-event-sheet").then(module => module.MobileEventSheet), { ssr: false });
-const PosterSwipe = dynamic(() => import("./poster-swipe").then(module => module.PosterSwipe), { ssr: false });
 
 export function Explorer({ country = "kr", events, mapPoints: encodedMarkers, total, regions, initialRegion = "", initialQuery = "", page = 1, initialEvent = null, filters = emptyDiscoveryFilters, initialView = "map", sort = DEFAULT_SORT, tagChips = [], featured = [], zeroResult = null, chipCounts = null, quickCounts = null, seasons = [], weekendShort = null, areaSummary = null, nowPicks = [], hot = [], recentComments = [], majors = [], districts = [], initialDistrict = "", relatedGuide }: {
   country?: CountryCode; events: FestivalEvent[]; mapPoints: string; total: number;
@@ -104,37 +102,6 @@ export function Explorer({ country = "kr", events, mapPoints: encodedMarkers, to
   // The URL is the source of truth: back/forward and replaceState both update it.
   const urlView = normalizeView(useSearchParams().get("view"));
   useEffect(() => { viewRef.current = urlView; setView(urlView); }, [urlView]);
-  // "포스터 넘겨보기" (.omc/plans/poster-swipe.md): ?swipe=1 is the deck, so it can be shared, and
-  // opening it is a history entry, so the phone's back button closes it.
-  const urlSwipe = useSearchParams().get("swipe") === "1";
-  const [swipeOpen, setSwipeOpen] = useState(false);
-  const swipeOpener = useRef<HTMLButtonElement | null>(null);
-  const swipePushed = useRef(false);
-  useEffect(() => {
-    setSwipeOpen(urlSwipe);
-    if (!urlSwipe) swipePushed.current = false;
-  }, [urlSwipe]);
-  // Closing returns focus to the button that opened it.
-  const swipeWasOpen = useRef(false);
-  useEffect(() => {
-    if (swipeWasOpen.current && !swipeOpen) swipeOpener.current?.focus({ preventScroll: true });
-    swipeWasOpen.current = swipeOpen;
-  }, [swipeOpen]);
-  const toggleSwipe = useCallback((open: boolean) => {
-    const url = new URL(window.location.href);
-    if (open) {
-      url.searchParams.set("swipe", "1");
-      window.history.pushState(null, "", `${url.pathname}${url.search}${url.hash}`);
-      swipePushed.current = true;
-    } else if (swipePushed.current) {
-      window.history.back();
-      return;
-    } else {
-      url.searchParams.delete("swipe");
-      window.history.replaceState(null, "", `${url.pathname}${url.search}${url.hash}`);
-    }
-    setSwipeOpen(open);
-  }, []);
   useEffect(() => { setQuery(initialQuery); }, [initialQuery]);
   // Analytics: a search result page (query + result count) and each applied
   // non-default filter/sort/view value. Defaults are never sent.
@@ -330,16 +297,6 @@ export function Explorer({ country = "kr", events, mapPoints: encodedMarkers, to
   // The page's one <h1>, the same words as its <title> ("서울특별시의 축제와 행사", "대한민국 축제").
   const regionName = regions.find(item => item.code === initialRegion)?.name;
   const placeName = regionName && initialDistrict ? `${regionName} ${initialDistrict}` : regionName;
-  // The deck takes the page's own conditions (place, search, filters).
-  const swipeQuery = new URLSearchParams({ ...discoveryParams(filters), ...(initialRegion ? { region: initialRegion } : {}), ...(initialRegion && initialDistrict ? { district: initialDistrict } : {}), ...(initialQuery ? { q: initialQuery } : {}) }).toString();
-  // "지도 다트 던지기" with this page's country, 시·도, category and weekend choice.
-  const dartHref = localizedPath("/dart", locale, { country: country === "kr" ? undefined : country, region: country === "kr" ? initialRegion || undefined : undefined, category: filters.category && filters.category !== "other" ? filters.category : undefined, when: filters.when === "weekend" ? "weekend" : undefined });
-  const openSwipe = (button: HTMLButtonElement) => { swipeOpener.current = button; toggleSwipe(true); };
-  // "넘겨보기" and "다트": top right, beside saved/account (desktop) or at the end of the chips row (phone).
-  const playButtons = (compact: boolean) => <>
-    {total > 0 && <button type="button" className="swipe-open" title={t("포스터를 한 장씩 넘겨보기")} aria-label={compact ? t("포스터 넘겨보기") : undefined} onClick={(click) => openSwipe(click.currentTarget)}><SwipeIcon />{!compact && <span className="atlas-play__label">{t("넘겨보기")}</span>}</button>}
-    <Link prefetch={false} className="dart-open" href={dartHref} title={t("지도 다트 던지기")} aria-label={compact ? t("지도 다트 던지기") : undefined}><DartIcon />{!compact && <span className="atlas-play__label">{t("다트")}</span>}</Link>
-  </>;
   const pageHeading = explorerHeading(t, country, placeName, filters, initialQuery);
   // "동네별로 보기" on a 시·도 or 시·군·구 page. Links keep only the topic filters (category, theme,
   // this weekend), so crawlers are not led through every filter × district; counts are the
@@ -411,7 +368,7 @@ export function Explorer({ country = "kr", events, mapPoints: encodedMarkers, to
           </form>
           <MobileMenu country={country} onCreate={() => createOpener.current?.querySelector("a")?.click()} />
           </div>
-          <div className="atlas-top__chips"><CategoryChips value={filters.category} counts={chipCounts?.categories} disabled={pending} onChange={category => apply(initialRegion, initialQuery, { ...filters, category, tag: "" })} /><div className="atlas-top__play">{playButtons(true)}</div></div>
+          <div className="atlas-top__chips"><CategoryChips value={filters.category} counts={chipCounts?.categories} disabled={pending} onChange={category => apply(initialRegion, initialQuery, { ...filters, category, tag: "" })} /></div>
         </div>
         {/* The one "post an event" dialog on phones: opened from the menu or by ?create=1. */}
         <span ref={createOpener}><EventCreateButton openFromQuery className="atlas-create-opener" /></span>
@@ -494,8 +451,7 @@ export function Explorer({ country = "kr", events, mapPoints: encodedMarkers, to
         distanceOf={nearbyActive && nearby!.distances ? (id) => nearby!.distances!.get(id) : undefined} onSelectionClear={() => { setSelectedIds(null); setSelectedId(""); }}
         onApply={apply} pageHref={pageHref} onHeight={onHeight}
         view={view} onViewChange={changeView} sort={sort} onSort={applySort} onShowOnMap={showOnMap} />
-    </> : <div className="atlas-play">{playButtons(false)}<SiteTools atlas /></div>}
-    {swipeOpen && <PosterSwipe country={country} query={swipeQuery} place={placeName || t(countries[country].name)} byRegion={!initialRegion} onClose={() => toggleSwipe(false)} />}
+    </> : <div className="atlas-play"><SiteTools atlas /></div>}
   </div>;
 }
 

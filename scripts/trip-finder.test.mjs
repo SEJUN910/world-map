@@ -108,3 +108,104 @@ test("every quiz answer combination is compatible with the existing recommendati
   walk(0,{input:base,answers:{}});
   assert.equal(tested,576);
 });
+
+test("the 25 localized scenarios preserve exact semantic preference keys",async()=>{
+  const {TRIP_QUIZ_BANK,tripScenario}=await import(await load("trip-quiz-bank"));
+  const {TRIP_QUIZ_CHOICES}=await import(await load("trip-quiz"));
+  assert.deepEqual(TRIP_QUIZ_BANK.map(bank=>bank.length),[5,5,5,5,5]);
+  for(const locale of ["ko","en","zh-TW"]){
+    const prompts=new Set();
+    for(let step=0;step<5;step++)for(let index=0;index<5;index++){
+      const deck=[0,0,0,0,0];deck[step]=index;
+      const scenario=tripScenario(step,deck);
+      assert.ok(scenario.prompt[locale].trim());
+      prompts.add(scenario.prompt[locale]);
+      assert.deepEqual(Object.keys(scenario.choices).sort(),[...TRIP_QUIZ_CHOICES[step]].sort());
+      for(const value of TRIP_QUIZ_CHOICES[step])assert.ok(scenario.choices[value][locale].trim());
+    }
+    assert.equal(prompts.size,25);
+  }
+  assert.equal(tripScenario(0,[99]).prompt.ko,TRIP_QUIZ_BANK[0][0].prompt.ko);
+});
+
+test("all 3,125 question decks are reachable and a replay changes every question",async()=>{
+  const {createTripQuizDeck,TRIP_QUIZ_BANK,tripScenario}=await import(await load("trip-quiz-bank"));
+  const decks=new Set();
+  for(let i=0;i<3125;i++){
+    const indexes=Array.from({length:5},(_,step)=>Math.floor(i/5**step)%5);
+    let pos=0;
+    const deck=createTripQuizDeck(undefined,()=> (indexes[pos++]+.5)/5);
+    assert.deepEqual(deck,indexes);
+    decks.add(deck.join(","));
+    for(let step=0;step<5;step++)assert.equal(tripScenario(step,deck),TRIP_QUIZ_BANK[step][deck[step]]);
+    for(const fun of [()=>0,()=>.999]){
+      const replay=createTripQuizDeck(deck,fun);
+      assert.equal(replay.length,5);
+      replay.forEach((v,step)=>{assert.notEqual(v,deck[step]);assert.ok(v>=0&&v<5)});
+    }
+  }
+  assert.equal(decks.size,3125);
+});
+
+test("all 16 interest combinations produce distinct localized moods without changing ranking input",async()=>{
+  const {tripMood}=await import(await load("trip-share"));
+  const {quizInterests,TRIP_QUIZ_CHOICES}=await import(await load("trip-quiz"));
+  for(const locale of ["ko","en","zh-TW"]){
+    const moods=new Set();
+    for(const first of TRIP_QUIZ_CHOICES[0])for(const second of TRIP_QUIZ_CHOICES[1]){
+      const interests=quizInterests({0:first,1:second});
+      const title=tripMood(interests,locale);
+      assert.ok(title.trim());assert.equal(tripMood([...interests].reverse(),locale),title);
+      moods.add(title);
+      assert.ok(parseTripInput({...base,interests}));
+    }
+    assert.equal(moods.size,16);
+  }
+});
+
+test("equal-relevance trip matches cover both chosen interests before repeating one",()=>{
+  const nature=(id,regionCode="서울특별시")=>event({id,title:`자연 산책 ${id}`,venue:`Venue ${id}`,tags:["nature"],category:"festival",regionCode});
+  const art=event({id:"z",title:"미술 전시",venue:"Gallery",category:"exhibition",tags:["painting"],regionCode:"경기도"});
+  const input={...base,interests:["outdoors","art"],companion:"solo"};
+  const ranked=rankTrips([nature("a"),nature("b"),nature("c"),art],input,range);
+  assert.equal(ranked[0].id,"a");assert.equal(ranked[1].id,"z");
+  assert.deepEqual(ranked[0].matches,["outdoors"]);assert.deepEqual(ranked[1].matches,["art"]);
+  // Stronger matches retain priority even if a weaker candidate covers a different interest.
+  const both=id=>event({id,title:`자연 미술전 ${id}`,venue:`Both ${id}`,tags:["nature","painting"],category:"exhibition"});
+  assert.deepEqual(rankTrips([art,both("a"),both("b"),both("c")],input,range).map(r=>r.id),["a","b","c"]);
+  assert.ok(rankTrips([nature("a"),{...art,price:null}],{...input,budget:"free"},range).every(r=>r.price==="무료"));
+});
+
+test("share URL only contains allowlisted public mood and explicit event ID; assets exist for all locales",async()=>{
+  const {TRIP_MOOD_IDS,tripMoodId,tripMoodTitle,tripSharePath,tripShareImage,isTripMoodId}=await import(await load("trip-share"));
+  const {analyticsPath}=await import(await load("analytics-path"));
+  const id="d7132e3d-492e-4d8f-986f-a76bcef5aa20";
+  assert.equal(TRIP_MOOD_IDS.length,16);
+  assert.equal(tripMoodId(["outdoors","art"]),"outdoors-art");
+  assert.equal(isTripMoodId("outdoors-art"),true);assert.equal(isTripMoodId("__proto__"),false);
+  for(const mood of TRIP_MOOD_IDS)for(const locale of ["ko","en","zh-TW"]){
+    assert.ok(tripMoodTitle(mood,locale).trim());
+    const path=tripSharePath(mood,locale,id);const url=new URL(path,"https://lukearound.com");
+    assert.deepEqual([...url.searchParams.keys()], ["lang","event"]);
+    assert.equal(url.searchParams.get("event"),id);
+    assert.equal(analyticsPath(url.pathname),null,"shared mood or event identifiers must never be included in analytics paths");
+    assert.equal(new URL(tripSharePath(mood,locale,"bad?private=1"),"https://lukearound.com").searchParams.has("event"),false);
+    const bytes=await readFile(new URL("../public"+tripShareImage(mood,locale),import.meta.url));
+    assert.equal(bytes[0],0xff);assert.equal(bytes[1],0xd8);assert.ok(bytes.length<200000);
+  }
+});
+
+test("editorial guides only pick public-candidate scheduled date overlaps; family pages exclude unrelated fallbacks",async()=>{
+  const {travelGuideInput,travelGuidePicks,TRAVEL_GUIDE_PATHS}=await import(await load("travel-guides"));
+  const today="2027-01-01";
+  const family=event({id:"family",title:"어린이 인형극"});
+  const ordinary=event({id:"ordinary",title:"성인 전시",tags:[],venue:"Gallery"});
+  const cancelled=event({id:"cancelled",status:"cancelled"});
+  const future=event({id:"future",startDate:"2027-01-20",endDate:"2027-01-20",venue:"Future"});
+  const past=event({id:"past",startDate:"2026-12-31",endDate:"2026-12-31"});
+  assert.equal(travelGuideInput(TRAVEL_GUIDE_PATHS[0],today,"ko").period,"month");
+  assert.equal(travelGuideInput(TRAVEL_GUIDE_PATHS[1],today,"ko").period,"weekend");
+  assert.deepEqual(travelGuidePicks(TRAVEL_GUIDE_PATHS[1],[ordinary,family,cancelled,future,past],today,"ko").map(r=>r.id),["family"]);
+  assert.deepEqual(new Set(travelGuidePicks(TRAVEL_GUIDE_PATHS[0],[ordinary,family,cancelled,future,past],today,"ko").map(r=>r.id)),new Set(["ordinary","family","future"]));
+  assert.deepEqual(travelGuidePicks(TRAVEL_GUIDE_PATHS[1],[ordinary],today,"ko"),[]);
+});

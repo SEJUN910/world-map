@@ -14,3 +14,22 @@
 .festival-play-links { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: .85rem; }
 .festival-play-links a { min-height: 44px; display: inline-flex; align-items: center; }
 .festival-play-share { justify-self: start; }
+/* One focused random destination draw; no persistent random feed or dart controls. */
+.play-zone:has(.play-random){background:#fafbf9;--play-ink:#202a25;--play-muted:#526259;--play-blue:#315e3d;font-family:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,"Noto Sans KR",Arial,sans-serif}
+.play-random{max-width:640px;padding:24px 18px 36px;text-align:center}
+.play-random-back{margin:0 0 33px;text-align:left;font-size:13px}.play-random-back a{color:var(--play-muted);text-underline-offset:3px}
+.play-random header h1{font-size:clamp(32px,7vw,45px);margin:0 0 8px;font-weight:700;letter-spacing:-.04em}
+.play-random header p{font-size:16px;margin:0 0 25px}
+.play-random .festival-play-panel{max-width:380px;margin:0 auto;padding:0;border:0;background:transparent}
+.play-random .festival-play-form{gap:12px;text-align:left}.play-random .festival-play-form label{font-size:14px}
+.play-random .festival-play-form select{min-height:48px;border-color:#8b9d8f;border-radius:9px}
+.play-random .festival-play-form .play-button{border-radius:999px;min-height:52px}
+.play-random .festival-play-note{font-size:12px}
+.play-random .festival-play-results{max-width:500px;margin:22px auto 0}
+.play-random .festival-play-results h2{font-size:20px;margin:0}
+.play-random .festival-play-card{background:white;border:1px solid #bdcec0;border-radius:12px;margin:0;animation:random-arrive .24s ease both}
+.play-random .festival-play-card h3{font-size:24px;line-height:1.4;word-break:keep-all;overflow-wrap:anywhere}
+.play-random .festival-play-tag{background:#edf4ea;color:#315e3d}
+.play-random>nav{justify-content:center}
+@keyframes random-arrive{from{opacity:0;transform:translateY(7px)}to{opacity:1;transform:translateY(0)}}
+@media(prefers-reduced-motion:reduce){.play-random .festival-play-card{animation:none}}
