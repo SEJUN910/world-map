@@ -61,6 +61,7 @@ export function FestivalPlay({ mode, locale, initialMonth, initialDay }: { mode:
       <div className="festival-play-links">
         <a className="play-link" href={item.href}>{t.map} →</a>
         <a className="play-link" href={item.source} target="_blank" rel="noreferrer noopener">{item.official?t.sourceOfficial:t.source} ↗</a>
+        {mode==="weekend"&&<a className="play-link" href={countries[item.country].path+"?lang="+locale}>{t.explore} →</a>}
       </div>
     </article>;
   }
@@ -76,7 +77,7 @@ export function FestivalPlay({ mode, locale, initialMonth, initialDay }: { mode:
           {mode === "birthday" && <option value="">{t.allCountries}</option>}
           {COUNTRY_CODES.map(code=><option value={code} key={code}>{translate(locale,countries[code].name)}</option>)}
         </select></label>
-        <button type="submit" className="play-button" data-play-action="start" disabled={pending}>{pending?t.loading:mode==="birthday"?t.birthdayStart:t.weekendStart} ✦</button>
+        <button type="submit" className="play-button" data-play-action="start" disabled={pending}>{pending?t.loading:mode==="birthday"?t.birthdayStart:t.weekendStart}</button>
       </form>
       <p className="festival-play-note">{mode==="birthday"?t.birthdayNote:t.weekendNote}</p>
     </section>

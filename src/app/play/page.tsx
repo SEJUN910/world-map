@@ -9,9 +9,8 @@ type Words = Record<Locale,string>;
 type Tool = { path: string; title: Words; description: Words };
 const tools: Tool[] = [
   {path:"/play/trip-finder",title:{ko:"내 취향에 맞는 여행지 찾기",en:"Find your kind of trip","zh-TW":"找出適合你的旅行"},description:{ko:"5개 상황에서 마음 가는 답을 골라 실제 행사와 길찾기를 발견해요.",en:"Answer five quick questions to discover real events and directions.","zh-TW":"回答五個情境問題，探索實際活動與前往方式。"}},
-  {path:"/play/weekend-pick",title:{ko:"이번 주말 어디 갈까?",en:"Where to go this weekend?","zh-TW":"這個週末去哪裡？"},description:{ko:"주말 행사 중 한 곳을 무작위로 골라요.",en:"Draw an event scheduled for this weekend.","zh-TW":"從週末活動中隨機抽取一處。"}},
+  {path:"/play/weekend-pick",title:{ko:"주말 여행지 랜덤 뽑기",en:"Where to go this weekend?","zh-TW":"這個週末去哪裡？"},description:{ko:"한 번 뽑고 실제 행사 지도에서 둘러봐요.",en:"Draw an event scheduled for this weekend.","zh-TW":"從週末活動中隨機抽取一處。"}},
   {path:"/play/birthday-festivals",title:{ko:"내 생일에 열리는 축제",en:"Festivals on your birthday","zh-TW":"生日當天的節慶"},description:{ko:"생일을 기준으로 세계의 행사 일정을 찾아요.",en:"Explore event dates around the world by birthday.","zh-TW":"依生日探索世界各地的活動日程。"}},
-  {path:"/dart",title:{ko:"지도 다트",en:"Map dart","zh-TW":"地圖飛鏢"},description:{ko:"무작위 지역과 주변 축제를 발견해요.",en:"Discover a random region and festivals nearby.","zh-TW":"探索隨機地區與附近的節慶。"}},
   {path:"/play/country-quiz",title:{ko:"도시 이름으로 나라 맞히기",en:"Guess the country by city","zh-TW":"看城市猜國家"},description:{ko:"다섯 도시의 이름으로 지리를 맞혀 보세요.",en:"Test your geography knowledge with five cities.","zh-TW":"透過五個城市挑戰地理知識。"}},
   {path:"/play/bible-quiz",title:{ko:"성경 속 장소·인물 퀴즈",en:"Bible places & journeys quiz","zh-TW":"聖經地名與人物問答"},description:{ko:"퀴즈를 풀고 지도에서 여정을 살펴봐요.",en:"Try the quiz, then explore the related journeys.","zh-TW":"回答問題，再探索地圖上的相關旅程。"}},
   {path:"/play/today-in-history",title:{ko:"오늘의 역사",en:"Today in history","zh-TW":"歷史上的今天"},description:{ko:"날짜와 장소로 역사의 이야기를 찾아요.",en:"Explore documented history by date and place.","zh-TW":"依日期與地點探索有來源的歷史。"}},
@@ -51,7 +50,7 @@ export default async function PlayHome() {
       </nav>
     </section>
     <div className="play-directory">
-      {([{title:p.travel,items:tools.slice(1,4)},{title:p.history,items:tools.slice(4)}]).map(group=><section key={group.title} className="play-directory__group"><h2>{group.title}</h2>
+      {([{title:p.travel,items:tools.slice(1,3)},{title:p.history,items:tools.slice(3)}]).map(group=><section key={group.title} className="play-directory__group"><h2>{group.title}</h2>
         <ul>{group.items.map(tool=><li key={tool.path}><Link href={localizedPath(tool.path,locale)}><div><h3>{tool.title[locale]}</h3><p>{tool.description[locale]}</p></div><span aria-hidden="true">›</span></Link></li>)}</ul>
       </section>)}
     </div>

@@ -497,6 +497,29 @@ try {
     }
   }
   test("play initial renders don't fetch event pool", (counts.get("events") || 0) === eventReadsBeforePlay);
+  // Social scrapers get a fully rendered card with absolute image URL and CTA.
+  for (const lang of ["ko", "en", "zh-TW"]) {
+    const path="/play/trip-finder/share/outdoors-art?lang="+lang;
+    const page=await local(path,{headers:{"user-agent":"kakaotalk-scrap/1.0"}});
+    const head=page.body.match(/<head[ >][\s\S]*?<\/head>/)?.[0]??"";
+    test("share card crawler OG in head "+lang,page.status===200&&head.includes('property="og:image"')&&head.includes(origin+"/assets/play/trip-share/v1/"+lang+"/outdoors-art.jpg")&&head.includes('property="og:title"')&&head.includes("noindex")&&page.body.includes('/play/trip-finder?lang='+lang)&&!sitemap.body.includes("/play/trip-finder/share/"));
+    // The intercepted synthetic worker intentionally has no ASSETS binding;
+    // verify exact files are copied to the Worker asset directory instead.
+    const cardPath="assets/play/trip-share/v1/"+lang+"/outdoors-art.jpg";
+    const built=readFileSync(new URL("../dist-offline/client/"+cardPath,import.meta.url));
+    const source=readFileSync(new URL("../public/"+cardPath,import.meta.url));
+    test("share card copied to Worker assets "+lang,built.equals(source)&&built[0]===0xff&&built[1]===0xd8);
+  }
+  test("mood-only share page never queries event records",(counts.get("events")||0)===eventReadsBeforePlay);
+  const withEvent=await local("/play/trip-finder/share/outdoors-art?lang=ko&event="+festival.id,{headers:{"user-agent":"kakaotalk-scrap/1.0"}});
+  test("public destination in share link",withEvent.status===200&&withEvent.body.includes("Winter &amp; Spring")&&withEvent.body.includes(festival.id)&&withEvent.body.includes("함께 공유된 추천 여행지"));
+  const removed=await local("/play/trip-finder/share/outdoors-art?lang=ko&event=00000000-0000-4000-8000-000000000099");
+  test("removed destination falls back to mood and invitation",removed.status===200&&removed.body.includes("공유된 행사는 현재 확인할 수 없어요")&&!removed.body.includes("Winter &amp; Spring"));
+  test("unknown share mood returns 404",(await local("/play/trip-finder/share/unknown?lang=ko")).status===404);
+  const oldGame=await local("/dart?lang=ko");
+  test("retired dart redirects to the playground and leaves the sitemap",[301,308].includes(oldGame.status)&&oldGame.location.includes("/play?lang=ko")&&!sitemap.body.includes("/dart?lang="));
+  const oldFeed=await local("/korea?lang=ko&swipe=1");
+  test("country map no longer offers dart or swipe controls",oldFeed.status===200&&!oldFeed.body.includes('class="swipe-open"')&&!oldFeed.body.includes('class="dart-open"')&&!oldFeed.body.includes('class="poster-swipe"'));
   test("no unexpected destinations", pending.length === 0);
 }
 finally {

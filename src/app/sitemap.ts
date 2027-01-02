@@ -21,7 +21,7 @@ import { shopItems, shopRows } from "@/lib/shop-data";
 type TopicTarget = { country: CountryCode; region: string; district?: string; path: string; topic: PageTopic | null };
 export const dynamic = "force-dynamic";
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
-  const entries: MetadataRoute.Sitemap = ["/", ...COUNTRY_PATHS, "/dart", "/community", "/community/shop"].map(path => sitemapEntry(path));
+  const entries: MetadataRoute.Sitemap = ["/", ...COUNTRY_PATHS, "/community", "/community/shop"].map(path => sitemapEntry(path));
   const calendars = new Set<string>();
   // Each translation has its own canonical URL. Repeat the same reciprocal
   // alternates on every entry, without creating a duplicate x-default <loc>.

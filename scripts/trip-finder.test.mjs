@@ -148,7 +148,7 @@ test("all 3,125 question decks are reachable and a replay changes every question
 });
 
 test("all 16 interest combinations produce distinct localized moods without changing ranking input",async()=>{
-  const {tripMood}=await import(await load("trip-quiz-bank"));
+  const {tripMood}=await import(await load("trip-share"));
   const {quizInterests,TRIP_QUIZ_CHOICES}=await import(await load("trip-quiz"));
   for(const locale of ["ko","en","zh-TW"]){
     const moods=new Set();
@@ -174,4 +174,23 @@ test("equal-relevance trip matches cover both chosen interests before repeating 
   const both=id=>event({id,title:`자연 미술전 ${id}`,venue:`Both ${id}`,tags:["nature","painting"],category:"exhibition"});
   assert.deepEqual(rankTrips([art,both("a"),both("b"),both("c")],input,range).map(r=>r.id),["a","b","c"]);
   assert.ok(rankTrips([nature("a"),{...art,price:null}],{...input,budget:"free"},range).every(r=>r.price==="무료"));
+});
+
+test("share URL only contains allowlisted public mood and explicit event ID; assets exist for all locales",async()=>{
+  const {TRIP_MOOD_IDS,tripMoodId,tripMoodTitle,tripSharePath,tripShareImage,isTripMoodId}=await import(await load("trip-share"));
+  const {analyticsPath}=await import(await load("analytics-path"));
+  const id="d7132e3d-492e-4d8f-986f-a76bcef5aa20";
+  assert.equal(TRIP_MOOD_IDS.length,16);
+  assert.equal(tripMoodId(["outdoors","art"]),"outdoors-art");
+  assert.equal(isTripMoodId("outdoors-art"),true);assert.equal(isTripMoodId("__proto__"),false);
+  for(const mood of TRIP_MOOD_IDS)for(const locale of ["ko","en","zh-TW"]){
+    assert.ok(tripMoodTitle(mood,locale).trim());
+    const path=tripSharePath(mood,locale,id);const url=new URL(path,"https://lukearound.com");
+    assert.deepEqual([...url.searchParams.keys()], ["lang","event"]);
+    assert.equal(url.searchParams.get("event"),id);
+    assert.equal(analyticsPath(url.pathname),null,"shared mood or event identifiers must never be included in analytics paths");
+    assert.equal(new URL(tripSharePath(mood,locale,"bad?private=1"),"https://lukearound.com").searchParams.has("event"),false);
+    const bytes=await readFile(new URL("../public"+tripShareImage(mood,locale),import.meta.url));
+    assert.equal(bytes[0],0xff);assert.equal(bytes[1],0xd8);assert.ok(bytes.length<200000);
+  }
 });

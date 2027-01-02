@@ -168,3 +168,24 @@
 @media(max-height:620px){.trip-survey{padding-top:24px;min-height:0}.trip-navigation{margin-top:10px}}
 @media(max-width:355px){.trip-shell{padding-inline:13px}.trip-answer{font-size:15px;padding-inline:14px}.trip-stage h2{font-size:29px}}
 @media(prefers-reduced-motion:reduce){.trip-stage,.trip-stage[data-leaving=true],.trip-results{animation:none!important;opacity:1;transform:none}.trip-answer{transition:none}.trip-answer:hover,.trip-answer:active{transform:none}}
+/* A prominent invitation to share, with one public mood-only link. */
+.trip-share-controls{margin:9px auto 2px;max-width:440px}
+.trip-share-actions{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;align-items:center}
+.trip-share-actions .play-button,.trip-share-actions .play-link{min-height:48px;border-radius:999px!important;padding:10px 19px;font-size:15px}
+.trip-share-card{margin:3px auto 0;font-size:13px;line-height:1.5;color:var(--play-muted)}
+.trip-share-card summary{min-height:44px;display:list-item;padding:10px 3px;cursor:pointer;width:fit-content;margin:auto}
+.trip-share-card summary:focus-visible{outline:2px solid var(--atlas-focus);outline-offset:3px}
+.trip-share-card p{margin:4px 0 8px}
+.trip-share-card img{display:block;width:100%;height:auto;border:1px solid var(--play-line);border-radius:8px;margin:0 0 10px}
+.trip-share-status{margin:4px 0;font-size:13px;color:var(--play-blue)}
+.trip-share-url{width:100%;min-height:44px;padding:8px;border:1px solid var(--atlas-control);border-radius:5px;font-size:14px}
+.trip-share-destination{margin:9px auto 2px;font-size:13px;line-height:1.45;max-width:34ch;word-break:keep-all;overflow-wrap:anywhere}
+.trip-share-card>button{margin-bottom:10px;min-height:44px;font-size:13px}
+.trip-card[data-featured=true]{background:#fff;border:1px solid #c6d3c7;border-radius:12px;padding:18px 16px;margin-bottom:12px}
+.trip-card[data-featured=true] .trip-card-top{color:var(--play-blue)}
+@media(max-width:540px){.trip-card[data-featured=true]{padding:13px 12px}.trip-card[data-featured=true] .trip-card-overview{grid-template-columns:100px minmax(0,1fr);gap:11px}}
+@media(max-width:355px){.trip-card[data-featured=true] .trip-card-overview{grid-template-columns:76px minmax(0,1fr)}}
+.trip-share-preview-destination{background:var(--play-blue);color:#fff;text-align:left;margin:-13px 0 12px;padding:11px 15px;border-radius:0 0 8px 8px;display:grid;gap:4px;overflow-wrap:anywhere}
+.trip-share-preview-destination strong{font-size:16px}.trip-share-preview-destination span{font-size:12px;color:#e4eee4}
+.trip-share-card>.play-button,.trip-share-card>.play-link{min-height:44px;margin:3px;font-size:13px}
+.trip-browse-link{display:inline-flex;align-items:center;min-height:44px;color:var(--play-blue);font-size:14px;text-decoration:underline;text-underline-offset:3px;font-weight:600}

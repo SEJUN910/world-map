@@ -1,5 +1,4 @@
 import type { Locale } from "./i18n";
-import type { TripInterest } from "./trip-finder";
 import { TRIP_QUIZ_CHOICES, type QuizChoice } from "./trip-quiz";
 
 type Words=Record<Locale,string>;
@@ -60,21 +59,4 @@ export function tripScenario(step:number,deck:TripQuizDeck):{prompt:Words;choice
   const bank=TRIP_QUIZ_BANK[step];
   if(!bank)throw new RangeError("Unknown trip quiz step");
   return bank[deck[step]]??bank[0];
-}
-
-const singleMood:Record<TripInterest,Words>={
-  outdoors:tr("바람 따라 산책하는 날","A day in the fresh air","跟著微風散步"),food:tr("맛있는 골목을 찾는 날","A taste of the local streets","尋找好吃的小巷"),culture:tr("이야기 있는 길을 걷는 날","A day of stories and old streets","走進有故事的地方"),art:tr("전시 보며 쉬어가는 날","A day with art","用展覽療癒的一天"),music:tr("공연을 따라 떠나는 날","A day of live music","跟著表演出遊"),night:tr("불빛이 예쁜 곳을 찾는 날","A day that ends in city lights","尋找美麗夜景"),anything:tr("발길 닿는 대로 떠나는 날","An unplanned adventure","隨著心情出發"),
-};
-const pairMood:Record<"outdoors"|"food"|"culture",Record<"art"|"music"|"night",Words>>={
-  outdoors:{art:tr("자연과 예술로 채우는 하루","A day of nature and art","自然與藝術的一天"),music:tr("바람과 음악을 따라","Following the breeze and music","跟著微風與音樂"),night:tr("초록빛에서 별빛까지","From greenery to starlight","從綠意到星光")},
-  food:{art:tr("맛과 예술을 발견하는 날","A day of flavor and art","品味美食與藝術"),music:tr("맛있는 한 끼와 좋은 음악","Good food and live music","美食與好音樂"),night:tr("밤거리의 맛과 불빛","Night streets, flavors and lights","夜街的美食與燈光")},
-  culture:{art:tr("역사와 예술 사이로","Between history and art","走進歷史與藝術"),music:tr("옛 이야기와 무대가 있는 날","Old stories and live performances","歷史故事與精彩表演"),night:tr("오래된 골목, 반짝이는 밤","Old streets, bright nights","古老街巷，閃耀夜晚")},
-};
-// The title expresses the two actual interests, not a psychological diagnosis
-// or a promise that a matching event is currently available.
-export function tripMood(interests:readonly TripInterest[],locale:Locale):string{
-  const early=interests.find(x=>x==="outdoors"||x==="food"||x==="culture");
-  const late=interests.find(x=>x==="art"||x==="music"||x==="night");
-  if(early&&late)return pairMood[early][late][locale];
-  return singleMood[early??late??"anything"][locale];
 }

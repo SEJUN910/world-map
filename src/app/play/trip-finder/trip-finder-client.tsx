@@ -4,10 +4,13 @@ import { countries, COUNTRY_CODES, type CountryCode } from "@/lib/countries";
 import { translate, type Locale } from "@/lib/i18n";
 import { TRIP_ZONES, TRIP_PERIODS, tripRange, type TripInput } from "@/lib/trip-finder";
 import { todayInCountry } from "@/lib/events";
+import { localizedPath, regionPath } from "@/lib/seo";
 import { sendFilter } from "@/lib/analytics-client";
 import { recommendTrips, type TripResult, type TripCardResult } from "./actions";
 import { c, option } from "./copy";
-import { createTripQuizDeck, tripScenario, tripMood, type TripQuizDeck } from "@/lib/trip-quiz-bank";
+import { createTripQuizDeck, tripScenario, type TripQuizDeck } from "@/lib/trip-quiz-bank";
+import { tripMood, tripMoodId, tripShareCopy } from "@/lib/trip-share";
+import { TripShareControls } from "./share-controls";
 import { TRIP_QUIZ_CHOICES, applyTripQuizAnswer, type QuizAnswers, type QuizChoice } from "@/lib/trip-quiz";
 import "./trip-finder.css";
 
@@ -29,7 +32,6 @@ export function TripFinder({locale,today,initialDeck}:Props){
   const [answers,setAnswers]=useState<QuizAnswers>({});
   const [deck,setDeck]=useState(initialDeck);
   const [contextOpen,setContextOpen]=useState(false);
-  const [shareStatus,setShareStatus]=useState(""),[manual,setManual]=useState("");
   const [leavingChoice,setLeavingChoice]=useState<QuizChoice|null>(null);
   const locked=useRef(false);
   const advanceTimer=useRef<number|null>(null);
@@ -45,7 +47,6 @@ export function TripFinder({locale,today,initialDeck}:Props){
     if(!tripRange(nextInput,todayInCountry(nextInput.country))){
       setContextOpen(true);setResult({status:"invalid"});return;
     }
-    setShareStatus("");setManual("");
     startTransition(async()=>{
       try{
         const response=await recommendTrips({...nextInput,locale});
@@ -76,13 +77,6 @@ export function TripFinder({locale,today,initialDeck}:Props){
       locked.current=false;
     },140);
   }
-  async function share(){
-    const url=new URL(location.pathname,location.origin);url.searchParams.set("lang",locale);
-    setManual("");setShareStatus("");
-    try{if(navigator.share){await navigator.share({title:t("title"),url:url.href});return;}}catch(e){if(e instanceof DOMException&&e.name==="AbortError")return;}
-    try{await navigator.clipboard.writeText(url.href);setShareStatus(t("copy"));}
-    catch{setShareStatus(t("copyFail"));setManual(url.href);}
-  }
   function contextControls(){
     return <aside className="trip-context" aria-label={t("context")}>
       <div className="trip-context-line"><span><strong>{translate(locale,countries[input.country].name)}{input.zone?" · "+option[input.zone][locale]:""}</strong> <span>· {option[input.period][locale]}</span></span><button type="button" className="trip-context-toggle" aria-label={`${t("context")} ${contextOpen?t("contextDone"):t("contextToggle")}`} aria-expanded={contextOpen} aria-controls="trip-context-fields" disabled={busy} onClick={()=>setContextOpen(open=>!open)}>{contextOpen?t("contextDone"):t("contextToggle")}</button></div>
@@ -101,7 +95,7 @@ export function TripFinder({locale,today,initialDeck}:Props){
   }
   function recommendation(r:TripCardResult,index:number){
     const exact=r.matches.length>0;
-    return <article className="trip-card" key={r.id}>
+    return <article className="trip-card" data-featured={index===0} key={r.id}>
       <div className="trip-card-overview">
         <TripPoster key={r.id+"|"+r.poster} item={r} locale={locale}/>
         <div className="trip-card-identity">
@@ -118,6 +112,7 @@ export function TripFinder({locale,today,initialDeck}:Props){
       <section className="trip-route" aria-label={t("directions")}><h4>{t("directions")} <span>{option[input.transport==="any"?"anyTransport":input.transport][locale]}</span></h4>
         <div className="trip-links">{r.directionOptions.length?r.directionOptions.map(d=><a data-play-action="directions" className="play-link" key={d.label} href={d.href} target="_blank" rel="noopener noreferrer">{d.label==="google"?"Google Maps":d.label==="naver"?({ko:"네이버 지도",en:"Naver Map","zh-TW":"Naver 地圖"}[locale]):({ko:"카카오맵",en:"Kakao Map","zh-TW":"Kakao 地圖"}[locale])} ↗</a>):<p>{t("routeMissing")}</p>}</div>
       </section>
+      {index===0&&<a className="trip-browse-link" href={localizedPath(r.country==="kr"&&r.regionCode?regionPath(r.regionCode):countries[r.country].path,locale)}>{tripShareCopy.browse[locale]} →</a>}
       <details className="trip-detail"><summary>{t("details")}</summary><dl className="trip-facts"><div><dt>{t("dates")}</dt><dd>{r.dateLabel}</dd></div>{r.address&&<div><dt>{t("address")}</dt><dd>{r.address}</dd></div>}</dl><p>{t(input.transport==="transit"?"transitPlan":input.transport==="car"?"carPlan":"anyPlan")}</p><p>{t("routeHelp")}</p></details>
     </article>;
   }
@@ -125,12 +120,11 @@ export function TripFinder({locale,today,initialDeck}:Props){
   const editContext=()=>{setResult(null);setStep(TRIP_QUIZ_CHOICES.length-1);setContextOpen(true);};
   const summary=[translate(locale,countries[input.country].name),input.zone?option[input.zone][locale]:null,option[input.companion][locale],...input.interests.map(value=>option[value][locale]),option[input.budget][locale],option[input.transport==="any"?"anyTransport":input.transport][locale]].filter(Boolean);
   if(result?.status==="ok")return <><TripHeader locale={locale}/><section className="trip-results" aria-labelledby="trip-result-heading">
-    <div className="trip-result-head"><div className="trip-result-heading"><p className="trip-result-dates"><time dateTime={result.range.from}>{result.range.from}</time> – <time dateTime={result.range.to}>{result.range.to}</time></p><p className="trip-mood-label">{t("styleLabel")}</p><h2 ref={heading} tabIndex={-1} id="trip-result-heading">{tripMood(input.interests,locale)}</h2></div><div className="trip-result-meta"><span>{t("resultCount").replace("{count}",String(result.items.length))}</span><button className="play-link" onClick={editContext}>{t("editShort")}</button></div><details className="trip-summary-details"><summary>{t("context")}</summary><p className="trip-summary">{summary.join(" · ")}</p></details></div>
-    {result.items.length?<><h3 className="trip-result-section-title">{t("result")}</h3>{result.items.map(recommendation)}</>:<div className="play-panel"><p role="status">{t("empty")}</p></div>}
+    <div className="trip-result-head"><div className="trip-result-heading"><p className="trip-result-dates"><time dateTime={result.range.from}>{result.range.from}</time> – <time dateTime={result.range.to}>{result.range.to}</time></p><p className="trip-mood-label">{t("styleLabel")}</p><h2 ref={heading} tabIndex={-1} id="trip-result-heading">{tripMood(input.interests,locale)}</h2></div><div className="trip-result-meta"><span>{t("resultCount").replace("{count}",String(result.items.length))}</span><button className="play-link" onClick={editContext}>{t("editShort")}</button></div><details className="trip-summary-details"><summary>{t("context")}</summary><p className="trip-summary">{summary.join(" · ")}</p></details><TripShareControls key={tripMoodId(input.interests)+":"+(result.items[0]?.id??"")} id={tripMoodId(input.interests)} locale={locale} destination={result.items[0]?{id:result.items[0].id,title:result.items[0].title,region:result.items[0].region,venue:result.items[0].venue}:undefined}/></div>
+    {result.items.length?<><h3 className="trip-result-section-title">{tripShareCopy.destination[locale]}</h3>{result.items.map(recommendation)}</>:<div className="play-panel"><p role="status">{t("empty")}</p></div>}
     {result.limited&&<p>{t("limited")}</p>}
     {!!result.items.length&&<section className="play-panel"><h3>{t("before")}</h3><ul className="trip-checks"><li>{t("check1")}</li><li>{t("check2")}</li></ul></section>}
-    <div className="trip-links"><button className="play-button" onClick={reset}>{t("edit")}</button><a className="play-link" href={countries[input.country].path+"?lang="+locale}>{t("more")} →</a><button className="play-link" data-play-action="share" onClick={share}>{t("share")}</button></div>
-    {shareStatus&&<p role="status">{shareStatus}</p>}{manual&&<input readOnly aria-label={t("share")} value={manual} onFocus={e=>e.target.select()}/>}
+    <div className="trip-links"><button className="play-button" onClick={reset}>{t("edit")}</button><a className="play-link" href={countries[input.country].path+"?lang="+locale}>{t("more")} →</a></div>
     <p className="trip-small">{t("disclaimer")}</p>
   </section></>;
   const scenario=tripScenario(step,deck);

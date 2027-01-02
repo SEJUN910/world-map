@@ -15,8 +15,8 @@ export async function generateMetadata() {
 export default async function Page() {
   const locale = await getLocale(), t = festivalPlayCopy[locale];
   const [,month,day] = todayInCountry("kr").split("-").map(Number);
-  return <main className="play-shell" id="main" lang={locale}>
-    <p className="play-kicker"><a href={localizedPath("/play",locale)}>← {t.hub}</a></p>
+  return <main className="play-shell play-random" id="main" lang={locale}>
+    <p className="play-random-back"><a href={localizedPath("/play",locale)}>‹ {t.hub}</a></p>
     <header><h1>{t.weekendTitle}</h1><p>{t.weekendDescription}</p></header>
     <FestivalPlay mode={mode} locale={locale} initialMonth={month} initialDay={day}/>
     <nav aria-label={t.guide} className="festival-play-links">

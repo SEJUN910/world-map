@@ -1,0 +1,20 @@
+.play-zone:has(.shared-trip){background:#fafbf9;color:#202a25;--play-ink:#202a25;--play-muted:#526259;--play-blue:#315e3d;font-family:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR",Arial,sans-serif}
+.shared-trip{display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:clamp(370px,70svh,620px);max-width:730px;text-align:center;padding:40px 20px 50px}
+.shared-trip .shared-trip-eyebrow{font-size:15px;color:var(--play-blue);font-weight:650;margin:0 0 12px}
+.shared-trip h1{font-size:clamp(32px,7vw,54px);font-weight:700;line-height:1.23;letter-spacing:-.04em;margin:0 0 16px;word-break:keep-all;overflow-wrap:anywhere}
+.shared-trip .shared-trip-intro{font-size:16px;margin:0 0 24px;line-height:1.5;max-width:32ch;word-break:keep-all;overflow-wrap:anywhere}
+.shared-trip .shared-trip-start{font-weight:650;border-radius:999px;min-height:52px;font-size:17px;padding:12px 26px}
+.shared-trip .shared-trip-start:hover{background:#244a2e}
+.shared-trip .shared-trip-note{font-size:12px;margin:22px auto 0;max-width:40ch;line-height:1.5}
+.shared-destination{width:min(100%,500px);text-align:left;background:#fff;border:1px solid #c7d5c8;border-radius:14px;padding:16px;margin:8px auto 24px}
+.shared-destination .shared-destination-label{font-size:13px;color:var(--play-blue);font-weight:650;margin:0 0 11px}
+.shared-destination-main{display:flex;align-items:flex-start;gap:13px;min-width:0}
+.shared-destination-main figure{width:100px;flex:none;margin:0}.shared-destination-main img{width:100%;height:auto;object-fit:contain;background:#eef2ed;border-radius:6px}.shared-destination-main figcaption{font-size:10px;overflow-wrap:anywhere;color:var(--play-muted)}
+.shared-destination-main>div{min-width:0;flex:1}
+.shared-destination-main h2{font-size:20px;line-height:1.35;margin:0 0 5px;word-break:keep-all;overflow-wrap:anywhere}
+.shared-destination-main p{font-size:14px;line-height:1.5;margin:0 0 7px;overflow-wrap:anywhere}
+.shared-destination-main .shared-destination-date{font-size:13px;font-variant-numeric:tabular-nums}
+.shared-destination-main .play-link{font-size:13px;padding:8px 12px;border-radius:7px}
+.shared-destination .shared-destination-note{font-size:12px;margin:12px 0 0;line-height:1.5}
+@media(max-width:355px){.shared-destination{padding:12px}.shared-destination-main figure{width:76px}.shared-destination-main h2{font-size:18px}}
+.shared-poster-missing{min-height:86px;background:#eef2ed;border-radius:6px;display:grid;place-items:center;padding:7px;line-height:1.4;color:var(--play-muted);font-size:11px;word-break:keep-all;text-align:center}
