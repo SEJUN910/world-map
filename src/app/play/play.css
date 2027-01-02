@@ -47,3 +47,44 @@
 @media(prefers-reduced-motion:reduce){.play-tile,.play-button,.play-link{transition:none;}}
 .play-privacy-notice { max-width:1100px; margin:24px auto 0; padding:14px 20px 24px; color:var(--play-muted,#526578); font-size:12px; line-height:1.6; }
 .play-privacy-notice a { color:inherit; text-decoration:underline; }
+
+/* The play pages use their own low-distraction header. Account, saved events and
+   language remain accessible without floating over answers or navigation. */
+.play-masthead{background:#fff;border-bottom:1px solid #e2e9ec}
+.play-masthead__inner{max-width:1120px;margin:0 auto;display:flex;align-items:center;gap:14px;min-height:64px;padding:7px clamp(14px,4vw,42px)}
+.play-wordmark{display:inline-flex;align-items:center;gap:4px;white-space:nowrap;font-size:25px;font-weight:800;letter-spacing:-1.7px;color:#183253;text-decoration:none;flex:none}
+.play-wordmark span{color:#73a34a;font-size:23px}
+.play-masthead__section{border-left:1px solid #d7e2e6;padding-left:12px;font-size:13px;font-weight:650;color:#315b57;white-space:nowrap;text-decoration:none}
+.play-masthead__inner .site-tools{position:static;inset:auto;margin-left:auto;flex-shrink:0;box-shadow:none;border:0;background:transparent;padding:0;gap:2px;color:#426078}
+.play-masthead__inner .site-tools .account-control,.play-masthead__inner .site-tools .language-select select{min-height:44px}
+.play-masthead__inner .site-tools .language-select select{max-width:100px}
+.play-masthead a:focus-visible,.play-masthead select:focus-visible{outline:3px solid #0b73d5;outline-offset:3px}
+.play-hero__meta{display:block;margin-top:12px;color:#e1eef7;font-size:12px}
+.play-hero .play-hero__start{min-height:48px}
+.play-hub .play-hero{background:linear-gradient(126deg,#173659 20%,#1e4d63 100%)}
+@media(max-width:540px){
+  .play-masthead__inner{min-height:58px;gap:8px;padding:6px 12px}
+  .play-wordmark{font-size:22px;letter-spacing:-1.2px}.play-wordmark span{font-size:20px}
+  .play-masthead__section{font-size:12px;padding-left:8px}
+  .play-masthead__inner .site-tools .language-select select{max-width:70px;font-size:12px;padding:0}
+  .play-hub{padding-top:14px}
+  .play-hub .play-hero{padding:22px 18px 20px;grid-template-columns:minmax(0,1fr) 88px;gap:4px;align-items:start;border-radius:20px}
+  .play-hub .play-hero__art{height:auto;width:100%;align-self:center}
+  .play-hub .play-hero h1{font-size:clamp(25px,7.6vw,34px);margin:8px 0 10px}
+  .play-hub .play-hero p{font-size:13px;white-space:normal;margin:0 0 14px}
+  .play-hub .play-hero__start{font-size:14px;padding:10px 12px;width:max-content;max-width:100%}
+  .play-hub .play-list-heading{margin:22px 0 12px;font-size:22px}
+  .play-hub .play-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+  .play-hub .play-tile{padding:13px;min-height:190px;border-radius:16px}
+  .play-hub .play-tile__top{align-items:flex-start;flex-wrap:wrap;gap:5px}
+  .play-hub .play-tile__icon{width:43px;height:43px;border-radius:12px}
+  .play-hub .play-tile__icon svg{width:29px;height:29px}
+  .play-hub .play-tag{font-size:10px;padding:3px 6px}
+  .play-hub .play-tile h3{font-size:16px;line-height:1.4;margin:8px 0 6px;word-break:keep-all}
+  .play-hub .play-tile p{font-size:12px;line-height:1.5;padding-right:0;margin:0 0 18px}
+  .play-hub .play-tile__go{font-size:20px;right:12px;bottom:8px}
+}
+@media(max-width:355px){
+  .play-masthead__section{display:none}
+  .play-hub .play-hero{grid-template-columns:1fr 58px}
+}

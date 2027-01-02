@@ -26,3 +26,16 @@ async function readPool(country:CountryCode,zone:TripZone,from:string,to:string)
   return {items,limited:results.some(rows=>rows.length>LIMIT_PER_CATEGORY)};
 }
 export const tripPool=unstable_cache(readPool,["trip-finder-pool-v1"],{revalidate:300});
+
+// Fetch media only for ranked results. Missing images or a failed media query
+// must never block recommendations. The existing public event image route
+// checks publication status and serves the original without cropping.
+export async function tripPosters(ids:string[]) {
+  if(!ids.length) return new Map<string,string|null>();
+  const {data,error}=await publicClient().from("events")
+    .select("id,source_image_url,source_image_credit,event_images(storage_path)")
+    .in("id",ids.slice(0,3)).eq("publication_status","published")
+    .abortSignal(AbortSignal.timeout(2200));
+  if(error) return new Map<string,string|null>();
+  return new Map((data??[]).filter(row=>!!row.source_image_url || (Array.isArray(row.event_images) ? row.event_images.length>0 : !!row.event_images)).map(row=>[row.id,row.source_image_credit] as const));
+}

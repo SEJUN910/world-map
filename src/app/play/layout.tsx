@@ -3,6 +3,7 @@ import Link from "next/link";
 import { getLocale } from "@/lib/i18n/server";
 import { localizedPath } from "@/lib/seo";
 import { PlayAnalyticsBridge } from "@/components/play-analytics-bridge";
+import { SiteTools } from "@/components/site-tools";
 import "./play.css";
 
 const privacyNotice = {
@@ -14,5 +15,7 @@ const privacyNotice = {
 export default async function PlayLayout({ children }: { children: ReactNode }) {
   const locale = await getLocale();
   const notice = privacyNotice[locale];
-  return <div className="play-zone"><PlayAnalyticsBridge />{children}<p className="play-privacy-notice">{notice.text} <Link href={localizedPath("/privacy", locale)}>{notice.link}</Link></p></div>;
+  const label = {ko:"놀이터",en:"Play", "zh-TW":"遊樂場"}[locale];
+  const home = {ko:"루크맵 홈",en:"LukeMap home","zh-TW":"LukeMap 首頁"}[locale];
+  return <div className="play-zone"><PlayAnalyticsBridge /><header className="play-masthead"><div className="play-masthead__inner"><Link href={localizedPath("/",locale)} className="play-wordmark" aria-label={home}>LukeMap<span>✳</span></Link><Link className="play-masthead__section" href={localizedPath("/play",locale)}>{label}</Link><SiteTools language /></div></header>{children}<p className="play-privacy-notice">{notice.text} <Link href={localizedPath("/privacy", locale)}>{notice.link}</Link></p></div>;
 }

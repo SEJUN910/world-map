@@ -15,6 +15,7 @@ export function SiteChrome({ children }: { children: React.ReactNode }) {
   const pathname = usePathname();
   const isAtlas = !!countryByPath(pathname) || pathname.startsWith("/regions/");
   const isGame = pathname === "/dart";
+  const isPlay = pathname === "/play" || pathname.startsWith("/play/");
   // LukeMap Church: its own pages (no LukeMap header or footer), with account and language.
   const isChurch = isChurchPath(pathname);
   // 루크 커뮤니티: its own header, and no floating saved/account buttons over it.
@@ -26,8 +27,8 @@ export function SiteChrome({ children }: { children: React.ReactNode }) {
     <>
       <AnalyticsTracker />
       {pathname === "/" && <TrafficCounter />}
-      {!isAtlas && !isGame && !isAdmin && !isCommunity && <SiteTools language={pathname === "/" || isChurch} />}
-      {!isHome && <Header />}
+      {!isAtlas && !isGame && !isAdmin && !isCommunity && !isPlay && <SiteTools language={pathname === "/" || isChurch} />}
+      {!isHome && !isPlay && <Header />}
       {children}
       {!isHome && !isAdmin && <SiteLinks />}
       {!isHome && (

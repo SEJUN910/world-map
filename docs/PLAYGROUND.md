@@ -58,3 +58,9 @@
 - 검색 유입 및 재방문은 출시 후 데이터로 검증한다. 일단 행동 지표를 관측해 여행 추천 기능의 검색·실사용 가치를 판단하며, 일반 퀴즈 문제은행 확장은 보류한다.
 
 - 검증: 235개 단위/회귀 테스트, Next production build, Cloudflare offline 260개 검증. 별도 테스트용 데이터와 실제 Chromium 모바일 390px에서 5단계 입력, 무료/지역/일정 필터, 결과와 길찾기 링크, 선택 행사 지도 이동, 공유 링크 복사, 수정·빈 결과·영어 키보드/번체중문 렌더를 확인했다. 운영 데이터 쓰기 및 실제 유료 교통 안내 조회는 하지 않았다.
+
+### Travel finder UI revision (2027-01-02)
+- Dedicated Play-only masthead keeps the map/home entry, saved events, account and language available without floating over questions. The globe home and other site chrome are unchanged.
+- Play hub foregrounds the travel finder and keeps six other discovery cards. Two-column mobile questions, compact subsequent headings, and normal-flow buttons avoid repeated long scrolling. Custom dates and very small/accessibility viewports may still scroll.
+- Ranked cards show registered image/credit, category, place, date overlap or listed dates, admission and map/organizer/directions first. The full schedule, address and route checklist expand on demand. An explicitly labeled category illustration replaces missing or failed media; never generate a fake photo. Media is requested only for the top three published IDs and failure is non-blocking. Existing public poster route serves the original image.
+- No change to ranking, analytics payloads, publication policy, home route or database schema.

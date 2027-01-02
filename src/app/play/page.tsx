@@ -17,9 +17,9 @@ const cards: Card[] = [
   {path:"/dart",icon:"target",theme:"stone",title:{ko:"지도에 다트를 던져봐!",en:"Throw a map dart", "zh-TW":"地圖飛鏢大挑戰"},description:{ko:"지도에 다트를 던져 새로운 지역의 행사와 축제를 찾아요.",en:"Throw a dart and explore nearby festivals and events.","zh-TW":"投擲飛鏢，探索附近的節慶與活動。"},tag:{ko:"지도 게임",en:"Map game","zh-TW":"地圖遊戲"}},
 ];
 const copy = {
-  ko:{title:"루크맵 놀이터 — 1분 세계 축제·성경 지도 퀴즈",desc:"내 생일 축제 찾기, 주말 여행지 뽑기, 세계 지리·성경 지도 퀴즈와 역사 달력. 짧게 놀고 지도로 더 깊게 탐험하세요.",eyebrow:"LUKE MAP · PLAY",h1:"세상이 궁금해지는\n딱 1분의 놀이",intro:"퀴즈 한 판, 날짜 하나, 랜덤 여행지 한 곳.\n놀다가 발견한 새로운 장소를 루크맵에서 만나보세요.",list:"일곱 가지 작은 탐험",start:"내 여행지 추천받기",discover:"더 멀리 탐험할까요?",festival:"세계 축제·공연 가이드",church:"성경 지도·교회사",note:"가입 없이 바로 즐길 수 있어요. 날짜·답변·점수는 분석용으로 수집하지 않습니다. 실제 행사 정보는 주최 측 안내를 다시 확인하세요."},
-  en:{title:"LukeMap Play — 1-minute festival and Bible map games",desc:"Find birthday festivals, draw weekend outings, try daily geography and Bible quizzes or explore history. Play for a minute, then discover the map.",eyebrow:"LUKE MAP · PLAY",h1:"One minute.\nA world to discover.",intro:"One quiz, one date, one surprise destination.\nFollow your curiosity from a game to a real map.",list:"Seven little adventures",start:"Find my trip",discover:"Ready to explore further?",festival:"Festival & concert guides",church:"Bible maps & church history",note:"No sign-in required. Dates, answers and scores are not collected for analytics. Check official organizer details before attending an event."},
-  "zh-TW":{title:"LukeMap 遊樂場 — 一分鐘世界節慶與聖經地圖問答",desc:"查找生日節慶、抽取週末出遊地點、挑戰地理與聖經問答，探索歷史上的今天。輕鬆玩一分鐘，再深入探索地圖。",eyebrow:"LUKE MAP · PLAY",h1:"一分鐘，\n探索更大的世界。",intro:"一次問答、一個日期、一處驚喜目的地。\n從遊戲出發，在地圖上繼續探索。",list:"七個小小探險",start:"找我的旅行",discover:"想探索更遠的地方？",festival:"世界節慶與演出指南",church:"聖經地圖與教會歷史",note:"無需登入。分析系統不收集日期、答案或分數。出發前請確認主辦單位的最新資訊。"},
+  ko:{title:"루크맵 놀이터 — 1분 세계 축제·성경 지도 퀴즈",desc:"내 생일 축제 찾기, 주말 여행지 뽑기, 세계 지리·성경 지도 퀴즈와 역사 달력. 짧게 놀고 지도로 더 깊게 탐험하세요.",eyebrow:"LUKE MAP · PLAY",h1:"이번 주말,\n어디로 갈까요?",intro:"취향대로 여행지를 찾고, 작은 놀이로 새로운 세상을 발견하세요.",list:"다른 작은 탐험",start:"내 여행지 추천받기",discover:"더 멀리 탐험할까요?",festival:"세계 축제·공연 가이드",church:"성경 지도·교회사",note:"가입 없이 바로 즐길 수 있어요. 날짜·답변·점수는 분석용으로 수집하지 않습니다. 실제 행사 정보는 주최 측 안내를 다시 확인하세요."},
+  en:{title:"LukeMap Play — 1-minute festival and Bible map games",desc:"Find birthday festivals, draw weekend outings, try daily geography and Bible quizzes or explore history. Play for a minute, then discover the map.",eyebrow:"LUKE MAP · PLAY",h1:"Where will you go\nthis weekend?",intro:"Find trips that fit you, then discover more of the world through play.",list:"More little adventures",start:"Find my trip",discover:"Ready to explore further?",festival:"Festival & concert guides",church:"Bible maps & church history",note:"No sign-in required. Dates, answers and scores are not collected for analytics. Check official organizer details before attending an event."},
+  "zh-TW":{title:"LukeMap 遊樂場 — 一分鐘世界節慶與聖經地圖問答",desc:"查找生日節慶、抽取週末出遊地點、挑戰地理與聖經問答，探索歷史上的今天。輕鬆玩一分鐘，再深入探索地圖。",eyebrow:"LUKE MAP · PLAY",h1:"這個週末，\n想去哪裡？",intro:"找到符合偏好的旅遊地點，透過遊戲探索世界。",list:"更多小小探險",start:"找我的旅行",discover:"想探索更遠的地方？",festival:"世界節慶與演出指南",church:"聖經地圖與教會歷史",note:"無需登入。分析系統不收集日期、答案或分數。出發前請確認主辦單位的最新資訊。"},
 } as const;
 
 function Glyph({name}:{name:string}) {
@@ -41,9 +41,9 @@ export default async function PlayHome() {
   const locale = await getLocale(); const p = copy[locale];
   return <main className="play-shell play-hub" id="main" lang={locale}>
     <StructuredData value={breadcrumbJsonLd([{name:"LukeMap",path:"/"},{name:p.title,path:"/play"}],locale)} />
-    <StructuredData value={{"@context":"https://schema.org","@type":"ItemList",name:p.list,numberOfItems:cards.length,itemListElement:cards.map((card,i)=>({"@type":"ListItem",position:i+1,name:card.title[locale],url:absoluteUrl(localizedPath(card.path,locale))}))}} />
+    <StructuredData value={{"@context":"https://schema.org","@type":"ItemList",name:p.title,numberOfItems:cards.length,itemListElement:cards.map((card,i)=>({"@type":"ListItem",position:i+1,name:card.title[locale],url:absoluteUrl(localizedPath(card.path,locale))}))}} />
     <section className="play-hero">
-      <div className="play-hero__copy"><span className="play-kicker">{p.eyebrow}</span><h1>{p.h1}</h1><p>{p.intro}</p><a href={localizedPath("/play/trip-finder",locale)} className="play-button play-hero__start">{p.start} <span aria-hidden="true">→</span></a></div>
+      <div className="play-hero__copy"><span className="play-kicker">{p.eyebrow}</span><h1>{p.h1}</h1><p>{p.intro}</p><a href={localizedPath("/play/trip-finder",locale)} className="play-button play-hero__start">{p.start} <span aria-hidden="true">→</span></a><span className="play-hero__meta">{{ko:"5가지 질문 · 로그인 없이",en:"5 questions · no sign-in","zh-TW":"5 個問題 · 無需登入"}[locale]}</span></div>
       <svg className="play-hero__art" viewBox="0 0 360 260" fill="none" aria-hidden="true">
         <circle cx="183" cy="130" r="101" stroke="#a5ccf4" strokeWidth="1.3" opacity=".56"/><ellipse cx="183" cy="130" rx="49" ry="101" stroke="#a5ccf4" strokeWidth="1.3" opacity=".56"/><ellipse cx="183" cy="130" rx="101" ry="46" stroke="#a5ccf4" strokeWidth="1.3" opacity=".56"/><path d="M82 130h202M111 58l145 145M111 203 256 58" stroke="#79a5d3" opacity=".3"/><ellipse cx="183" cy="130" rx="144" ry="67" transform="rotate(-32 183 130)" stroke="#f7ce88" strokeWidth="2" strokeDasharray="3 8"/>
         <g transform="translate(75 42) rotate(-12)"><rect width="64" height="64" rx="17" fill="#f8c976"/><path d="M16 30h32v20H16zM16 21h32m-24-5v10m16-10v10" stroke="#173659" strokeWidth="2.6" strokeLinecap="round"/><circle cx="25" cy="38" r="2.3" fill="#173659"/><circle cx="39" cy="38" r="2.3" fill="#173659"/></g>
@@ -53,7 +53,7 @@ export default async function PlayHome() {
       </svg>
     </section>
     <section id="play-games" aria-labelledby="play-games-title"><h2 id="play-games-title" className="play-list-heading">{p.list}</h2>
-      <div className="play-grid">{cards.map(card=><Link key={card.path} className="play-tile" data-theme={card.theme} href={localizedPath(card.path,locale)}>
+      <div className="play-grid">{cards.slice(1).map(card=><Link key={card.path} className="play-tile" data-theme={card.theme} href={localizedPath(card.path,locale)}>
         <div className="play-tile__top"><span className="play-tile__icon"><Glyph name={card.icon}/></span><span className="play-tag">{card.tag[locale]}</span></div>
         <h3>{card.title[locale]}</h3><p>{card.description[locale]}</p><span className="play-tile__go" aria-hidden="true">↗</span>
       </Link>)}</div>
