@@ -11,7 +11,7 @@ export const festivalPlayCopy = {
     empty: "아직 이 날짜에 확인된 행사가 없어요. 일정이 공개되면 결과가 달라질 수 있어요.", results: "찾은 행사", weekendResult: "이번 주말의 선택!",
     sourceOfficial: "공식 안내", source: "출처 확인", map: "지도에서 자세히 보기", again: "다른 행사 뽑기", onlyOne: "검색된 후보가 한 곳뿐이에요.",
     poolNotice: "공개 일정과 확인 가능한 출처가 있는 행사 중 최대 60개 후보를 조회합니다. 실제 운영·예약 여부는 주최 측에 확인하세요.",
-    explore: "축제 지도 전체 둘러보기", hub: "여행 발견", share: "이 도구 공유하기", shared: "도구 주소를 복사했어요.", shareFailed: "주소 복사를 완료하지 못했어요.",
+    explore: "축제 지도 전체 둘러보기", hub: "룩콕", share: "이 도구 공유하기", shared: "도구 주소를 복사했어요.", shareFailed: "주소 복사를 완료하지 못했어요.",
     birthdayLabel: "생일 축제 찾기", weekendLabel: "주말 축제 뽑기", guide: "축제·공연 여행 가이드"
   },
   en: {
@@ -24,7 +24,7 @@ export const festivalPlayCopy = {
     empty: "There are no confirmed events in these results yet. New schedules may be announced later.", results: "Matching events", weekendResult: "Your weekend pick!",
     sourceOfficial: "Official information", source: "Check source", map: "Explore on the map", again: "Draw another event", onlyOne: "Only one event was found in the shortlist.",
     poolNotice: "Searches up to 60 candidates with published schedules and source links. Confirm current plans and reservations with organisers.",
-    explore: "Explore the festival map", hub: "Discover trips", share: "Share this tool", shared: "Tool link copied.", shareFailed: "Couldn't copy the link.",
+    explore: "Explore the festival map", hub: "LookKok", share: "Share this tool", shared: "Tool link copied.", shareFailed: "Couldn't copy the link.",
     birthdayLabel: "Birthday festival finder", weekendLabel: "Weekend festival picker", guide: "Festival & concert guides"
   },
   "zh-TW": {
@@ -37,7 +37,7 @@ export const festivalPlayCopy = {
     empty: "目前結果中沒有已確認的活動。新日程公布後，結果可能改變。", results: "符合的活動", weekendResult: "你的週末選擇！",
     sourceOfficial: "官方資訊", source: "查看來源", map: "在地圖上探索", again: "再抽一次", onlyOne: "目前只有一個候選活動。",
     poolNotice: "查詢最多 60 個有公布日程與來源連結的候選活動；實際營運及預約資訊請向主辦方確認。",
-    explore: "瀏覽節慶地圖", hub: "更多好玩工具", share: "分享這個工具", shared: "已複製工具連結。", shareFailed: "無法複製連結。",
+    explore: "瀏覽節慶地圖", hub: "LookKok", share: "分享這個工具", shared: "已複製工具連結。", shareFailed: "無法複製連結。",
     birthdayLabel: "生日節慶搜尋", weekendLabel: "週末節慶抽籤", guide: "節慶及音樂會指南"
   },
 } satisfies Record<Locale,Record<string,string>>;

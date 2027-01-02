@@ -36,11 +36,11 @@ export function tripSharePath(id:TripMoodId,locale:Locale,event?:string){
   if(isEventId(event))params.set("event",event);
   return `/play/trip-finder/share/${id}?${params}`;
 }
-export function tripShareImage(id:TripMoodId,locale:Locale){return `/assets/play/trip-share/v1/${locale}/${id}.jpg`;}
+export function tripShareImage(id:TripMoodId,locale:Locale){return `/assets/play/trip-share/v2/${locale}/${id}.jpg`;}
 export const tripShareCopy={
-  title:tr("나의 여행 취향","My travel mood","我的旅行偏好"),
+  title:tr("룩콕 · 나의 여행 취향","LookKok · My travel mood","LookKok・我的旅行偏好"),
   invite:tr("5문항으로 나만의 여행 취향과 실제 행사를 발견해 보세요.","Five quick questions to find your travel mood and real events.","回答五個問題，探索你的旅行偏好與實際活動。"),
-  try:tr("나도 해보기","Find my travel mood","我也來試試"),
+  try:tr("룩콕 해보기","Try LookKok","試試 LookKok"),
   compare:tr("친구와 내 여행 취향 비교","Compare our travel moods","比較我們的旅行偏好"),
   friend:tr("친구의 여행 취향","Friend’s travel mood","朋友的旅行偏好"),
   same:tr("우리 취향이 같네요!","We got the same mood!","我們的旅行偏好相同！"),

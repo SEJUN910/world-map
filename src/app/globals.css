@@ -3660,3 +3660,15 @@ body:has(.site-header) .site-tools { top: auto; bottom: 16px; }
 .home-dock__heading .home-play-entry{min-height:44px;background:#315e3d;border-color:#315e3d;color:#fff;font-weight:650}
 .home-dock__heading .home-play-entry:hover{background:#244a2e}
 @media(max-width:350px){.home-dock__heading{align-items:flex-start;flex-wrap:wrap}.home-dock__heading .home-play-entry{width:100%;justify-content:center}}
+/* The mobile entry occupies the former empty end of the chip row; the map remains draggable. */
+.atlas-top__lookkok{display:none}
+@media(max-width:700px){
+  :root,.country-page--atlas{--atlas-mobile-header-height:calc(118px + env(safe-area-inset-top))}
+  .atlas-top__lookkok{display:flex;flex:0 0 auto;margin-right:12px;pointer-events:auto}
+  .atlas-top__chips .category-chips{min-width:0;flex:1;align-self:center;padding-bottom:0}
+}
+.home-dock__heading .lookkok-entry{width:auto;min-height:44px;padding:4px 8px 4px 5px;border-radius:22px}
+.home-church-corner .lookkok-entry{background:#234e39;border-color:#234e39;color:#fff}
+.home-church-corner .lookkok-entry:hover{background:#173b2a}
+.home-dock__heading .lookkok-entry:hover{background:#173b2a}
+@media(max-width:350px){.home-dock__heading .lookkok-entry{width:auto;justify-content:flex-start}.home-dock__heading{flex-wrap:nowrap;align-items:center}}

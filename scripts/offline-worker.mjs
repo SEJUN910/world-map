@@ -489,9 +489,16 @@ try {
   const playRoutes = ["/play", "/play/birthday-festivals", "/play/weekend-pick", "/play/country-quiz", "/play/bible-quiz", "/play/today-in-history", "/play/trip-finder"];
   for(const lang of ["ko","en","zh-TW"]){
     const home=await local("/?lang="+lang);
-    test("home mobile and desktop link directly to travel test "+lang,home.status===200&&["home-play-entry","home-quiz-entry"].every(cls=>(home.body.match(/<a[^>]+>/g)||[]).some(tag=>tag.includes('class="'+cls+'"')&&tag.includes('href="/play/trip-finder?lang='+lang+'"')))&&home.body.includes('href="/play?lang='+lang+'"'));
+    test("home mobile and desktop link directly to travel test "+lang,home.status===200&&["home-play-entry","home-quiz-entry"].every(cls=>(home.body.match(/<a[^>]+>/g)||[]).some(tag=>new RegExp('class="[^"]*\\b'+cls+'\\b[^"]*"').test(tag)&&tag.includes('href="/play/trip-finder?lang='+lang+'"')))&&home.body.includes('href="/play?lang='+lang+'"'));
     const church=await local("/church/journeys?lang="+lang),festivalGuide=await local("/festivals?lang="+lang);
     test("history and quizzes remain reachable from relevant guide "+lang,church.status===200&&church.body.includes('/play/bible-quiz?lang='+lang)&&church.body.includes('/play/today-in-history?lang='+lang)&&festivalGuide.status===200&&festivalGuide.body.includes('/play/country-quiz?lang='+lang));
+  }
+  for(const lang of ["ko","en","zh-TW"]){
+    const map=await local("/taiwan?lang="+lang);
+    const entry=(map.body.match(/<a[^>]+>/g)||[]).find(tag=>tag.includes("lookkok-entry--map")&&tag.includes("country=tw")&&tag.includes("/play/trip-finder"));
+    test("country map branded entry forwards only country "+lang,map.status===200&&!!entry&&entry.includes("lang="+lang)&&!entry.includes("lat=")&&!entry.includes("bounds="));
+    const contextual=await local("/play/trip-finder?country=tw&lang="+lang,{headers:{"user-agent":"Googlebot"}});
+    test("map handoff is noindex with plain canonical "+lang,contextual.status===200&&contextual.body.includes("noindex")&&contextual.body.includes(origin+"/play/trip-finder?lang="+lang)&&!sitemap.body.includes("trip-finder?country="));
   }
   const eventReadsBeforePlay = counts.get("events") || 0;
   for (const lang of ["ko", "en", "zh-TW"]) {
@@ -516,10 +523,10 @@ try {
     const path="/play/trip-finder/share/outdoors-art?lang="+lang;
     const page=await local(path,{headers:{"user-agent":"kakaotalk-scrap/1.0"}});
     const head=page.body.match(/<head[ >][\s\S]*?<\/head>/)?.[0]??"";
-    test("share card crawler OG in head "+lang,page.status===200&&head.includes('property="og:image"')&&head.includes(origin+"/assets/play/trip-share/v1/"+lang+"/outdoors-art.jpg")&&head.includes('property="og:title"')&&head.includes("noindex")&&page.body.includes('/play/trip-finder?with=outdoors-art')&&page.body.includes('lang='+lang)&&!sitemap.body.includes("/play/trip-finder/share/"));
+    test("share card crawler OG in head "+lang,page.status===200&&head.includes('property="og:image"')&&head.includes(origin+"/assets/play/trip-share/v2/"+lang+"/outdoors-art.jpg")&&head.includes('property="og:title"')&&head.includes("noindex")&&page.body.includes('/play/trip-finder?with=outdoors-art')&&page.body.includes('lang='+lang)&&!sitemap.body.includes("/play/trip-finder/share/"));
     // The intercepted synthetic worker intentionally has no ASSETS binding;
     // verify exact files are copied to the Worker asset directory instead.
-    const cardPath="assets/play/trip-share/v1/"+lang+"/outdoors-art.jpg";
+    const cardPath="assets/play/trip-share/v2/"+lang+"/outdoors-art.jpg";
     const built=readFileSync(new URL("../dist-offline/client/"+cardPath,import.meta.url));
     const source=readFileSync(new URL("../public/"+cardPath,import.meta.url));
     test("share card copied to Worker assets "+lang,built.equals(source)&&built[0]===0xff&&built[1]===0xd8);

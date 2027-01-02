@@ -26,6 +26,20 @@ export type TripBudget = Choice<typeof TRIP_BUDGETS>;
 export type TripTransport = Choice<typeof TRIP_TRANSPORTS>;
 export type TripPeriod = Choice<typeof TRIP_PERIODS>;
 export type TripZone = keyof typeof TRIP_ZONES | "";
+// Map handoff carries only a supported public country and broad Korean zone.
+// No coordinates, search text, user location or specific district appears in the link.
+const REGION_SLUGS:Record<Exclude<TripZone,"">,readonly string[]>={metro:["seoul","gyeonggi","incheon"],gangwon:["gangwon"],chungcheong:["chungnam","chungbuk","daejeon","sejong"],yeongnam:["busan","daegu","ulsan","gyeongbuk","gyeongnam"],honam:["gwangju","jeonnam","jeonbuk"],jeju:["jeju"]};
+export function tripZoneForRegion(code:string,name?:string):TripZone {
+  const values=[code,name??""];
+  for(const zone of Object.keys(TRIP_ZONES) as Exclude<TripZone,"">[]){
+    if(values.some(v=>(TRIP_ZONES[zone] as readonly string[]).includes(v)||REGION_SLUGS[zone].includes(v.toLowerCase())))return zone;
+  }
+  return "";
+}
+export function tripMapContext(country:unknown,zone:unknown):{country:CountryCode;zone:TripZone}{
+  const valid=isCountryCode(country)?country:"kr";
+  return {country:valid,zone:valid==="kr"&&isCountryCode(country)&&typeof zone==="string"&&Object.hasOwn(TRIP_ZONES,zone)?zone as TripZone:""};
+}
 export type TripInput = { country: CountryCode; zone: TripZone; period: TripPeriod; from: string; to: string; interests: TripInterest[]; companion: TripCompanion; budget: TripBudget; transport: TripTransport; locale: Locale };
 const includes = <T extends readonly string[]>(values:T, x:unknown): x is T[number] => typeof x === "string" && values.includes(x);
 const isoDay = (d: string, n: number) => new Date(Date.parse(d+"T00:00:00Z") + n * 86400000).toISOString().slice(0,10);

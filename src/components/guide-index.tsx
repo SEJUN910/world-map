@@ -101,9 +101,9 @@ export async function GuideIndex({ church }: { church: boolean }) {
       <strong>{tr("시대별 교회사 인물 찾기", "People in church history by century", "按世紀查找教會人物")}</strong> →
     </a>}
     <a className="guide-link" href={localizedPath(church ? "/play/bible-quiz" : "/play", locale)}>
-      <strong>{church ? tr("성경 지도 퀴즈 한 판", "Try the Bible map quiz", "挑戰聖經地圖問答") : tr("여행 발견 · 주말 나들이", "Discover trips and weekend outings", "旅行探索與週末好去處")}</strong> →
+      <strong>{church ? tr("성경 지도 퀴즈 한 판", "Try the Bible map quiz", "挑戰聖經地圖問答") : tr("룩콕 · 주말 나들이", "LookKok · weekend outings", "LookKok · 週末好去處")}</strong> →
     </a>
-    {!church && <a className="guide-link" href={localizedPath("/play/trip-finder", locale)}><strong>{tr("내 취향에 맞는 여행지 추천받기","Find a trip that suits your interests","尋找符合偏好的旅行")}</strong> →</a>}
+    {!church && <a className="guide-link" href={localizedPath("/play/trip-finder", locale)}><strong>{tr("룩콕으로 나에게 맞는 여행지 찾기","Find your trip with LookKok","用 LookKok 尋找旅行地點")}</strong> →</a>}
     <a className="guide-link" href={localizedPath(church?"/play/today-in-history":"/play/country-quiz",locale)}><strong>{church?tr("오늘의 역사","Today in history","歷史上的今天"):tr("세계 도시 맞히기","World city quiz","世界城市問答")}</strong> →</a>
     <GuideFinder cards={cards} groups={groups} church={church} locale={locale} />
     {!church && <section id="calendars"><h2>{calendar}</h2><nav className="calendar-countries" aria-label={calendar}>

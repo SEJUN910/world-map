@@ -27,6 +27,8 @@ import type { HotEvent, RecentComment } from "@/lib/event-repository";
 import { EventCreateButton } from "./event-create-button";
 import { useMobileAtlas } from "./mobile-atlas-controls";
 import { CountrySwitch } from "./country-switch";
+import { LookKokEntry } from "./lookkok-entry";
+import { tripZoneForRegion } from "@/lib/trip-finder";
 import { SourceNotice } from "./source-notice";
 import { CategoryChips } from "./category-chips";
 import { TagChips } from "./tag-chips";
@@ -296,6 +298,7 @@ export function Explorer({ country = "kr", events, mapPoints: encodedMarkers, to
   const options = [...regions];
   // The page's one <h1>, the same words as its <title> ("서울특별시의 축제와 행사", "대한민국 축제").
   const regionName = regions.find(item => item.code === initialRegion)?.name;
+  const tripZone=country==="kr"?tripZoneForRegion(initialRegion,regionName):"";
   const placeName = regionName && initialDistrict ? `${regionName} ${initialDistrict}` : regionName;
   const pageHeading = explorerHeading(t, country, placeName, filters, initialQuery);
   // "동네별로 보기" on a 시·도 or 시·군·구 page. Links keep only the topic filters (category, theme,
@@ -368,7 +371,7 @@ export function Explorer({ country = "kr", events, mapPoints: encodedMarkers, to
           </form>
           <MobileMenu country={country} onCreate={() => createOpener.current?.querySelector("a")?.click()} />
           </div>
-          <div className="atlas-top__chips"><CategoryChips value={filters.category} counts={chipCounts?.categories} disabled={pending} onChange={category => apply(initialRegion, initialQuery, { ...filters, category, tag: "" })} /></div>
+          <div className="atlas-top__chips"><CategoryChips value={filters.category} counts={chipCounts?.categories} disabled={pending} onChange={category => apply(initialRegion, initialQuery, { ...filters, category, tag: "" })} /><div className="atlas-top__lookkok"><LookKokEntry locale={locale} country={country} zone={tripZone} variant="map-compact"/></div></div>
         </div>
         {/* The one "post an event" dialog on phones: opened from the menu or by ?create=1. */}
         <span ref={createOpener}><EventCreateButton openFromQuery className="atlas-create-opener" /></span>
@@ -451,7 +454,7 @@ export function Explorer({ country = "kr", events, mapPoints: encodedMarkers, to
         distanceOf={nearbyActive && nearby!.distances ? (id) => nearby!.distances!.get(id) : undefined} onSelectionClear={() => { setSelectedIds(null); setSelectedId(""); }}
         onApply={apply} pageHref={pageHref} onHeight={onHeight}
         view={view} onViewChange={changeView} sort={sort} onSort={applySort} onShowOnMap={showOnMap} />
-    </> : <div className="atlas-play"><SiteTools atlas /></div>}
+    </> : <div className="atlas-play"><LookKokEntry locale={locale} country={country} zone={tripZone} variant="map"/><SiteTools atlas /></div>}
   </div>;
 }
 

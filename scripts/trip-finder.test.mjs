@@ -209,3 +209,15 @@ test("editorial guides only pick public-candidate scheduled date overlaps; famil
   assert.deepEqual(new Set(travelGuidePicks(TRAVEL_GUIDE_PATHS[0],[ordinary,family,cancelled,future,past],today,"ko").map(r=>r.id)),new Set(["ordinary","family","future"]));
   assert.deepEqual(travelGuidePicks(TRAVEL_GUIDE_PATHS[1],[ordinary],today,"ko"),[]);
 });
+
+test("LookKok map handoff accepts only supported country and broad zone, never exact location",async()=>{
+  const {tripZoneForRegion,tripMapContext}=await import(await load("trip-finder"));
+  assert.equal(tripZoneForRegion("서울특별시"),"metro");
+  assert.equal(tripZoneForRegion("seoul","서울"),"metro");
+  assert.equal(tripZoneForRegion("제주특별자치도"),"jeju");
+  assert.equal(tripZoneForRegion("unknown"),"");
+  assert.deepEqual(tripMapContext("tw","metro"),{country:"tw",zone:""});
+  assert.deepEqual(tripMapContext("kr","metro"),{country:"kr",zone:"metro"});
+  assert.deepEqual(tripMapContext("wrong","metro"),{country:"kr",zone:""});
+  assert.deepEqual(tripMapContext(["kr"],"__proto__"),{country:"kr",zone:""});
+});
