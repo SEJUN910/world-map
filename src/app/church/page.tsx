@@ -78,6 +78,7 @@ export default async function ChurchHome() {
     <a className="guide-link" href={localizedPath("/church/people", locale)}>
       <strong>{{ ko: "교회사 인물과 시대별 사건", en: "People and events by century", "zh-TW": "按世紀探索人物與事件" }[locale]}</strong> →
     </a>
+    <a className="guide-link" href={localizedPath("/play/bible-quiz", locale)}><strong>{{ko:"1분 성경 지도 퀴즈",en:"One-minute Bible map quiz","zh-TW":"一分鐘聖經地圖問答"}[locale]}</strong> →</a>
     <JourneyLinks locale={locale} />
     <section className="church-home__picks">
       <h2>{SHOP_SEASONS_TITLE[locale]}</h2>

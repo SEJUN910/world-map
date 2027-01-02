@@ -10,7 +10,7 @@ const countriesModule = compile(await readFile(new URL("../src/lib/countries.ts"
 const withCountries = (code) => code.replace('"./countries"', JSON.stringify(countriesModule));
 const pathModule = compile(withCountries(await readFile(new URL("../src/lib/analytics-path.ts", import.meta.url), "utf8")));
 const source = await readFile(new URL("../src/lib/analytics.ts", import.meta.url), "utf8");
-const { analyticsInput, analyticsPath, isLocalHost, normalizeSearchQuery, deviceFromUserAgent, visitorCountryFromHeader, analyticsRetentionDays } = await import(compile(withCountries(source).replace('"./analytics-path"', JSON.stringify(pathModule)).replace('"zod"', JSON.stringify(pathToFileURL(require.resolve("zod")).href))));
+const { analyticsInput, analyticsPath, isLocalHost, normalizeSearchQuery, deviceFromUserAgent, visitorCountryFromHeader, analyticsRetentionDays } = await import(compile(withCountries(source).replaceAll('"./analytics-path"', JSON.stringify(pathModule)).replace('"zod"', JSON.stringify(pathToFileURL(require.resolve("zod")).href))));
 const { publicTraffic } = await import(compile(await readFile(new URL("../src/lib/traffic.ts", import.meta.url), "utf8")));
 
 test("public traffic exposes only three valid counters, preserving genuine zero totals", () => {
@@ -40,7 +40,7 @@ test("client avoids refresh/language/reopen inflation and honors tracking opt-ou
   globalThis.location = { pathname: "/taiwan", host: "festiva.test" };
   globalThis.fetch = async (_url, options) => { calls.push(JSON.parse(options.body)); return { ok: true }; };
   const source = await readFile(new URL("../src/lib/analytics-client.ts", import.meta.url), "utf8");
-  const { sendAnalytics, leaveAnalyticsPage, sendFilter, sendSearch, sendOutbound } = await import(compile(withCountries(source).replace('"./analytics-path"', JSON.stringify(pathModule))));
+  const { sendAnalytics, leaveAnalyticsPage, sendFilter, sendSearch, sendOutbound } = await import(compile(withCountries(source).replaceAll('"./analytics-path"', JSON.stringify(pathModule))));
   for (const agent of ["Mozilla/5.0 meta-webindexer/1.1", "Meta-ExternalAgent/1.1", "seranking-backlinks"]) {
     navigator.userAgent = agent;
     sendAnalytics("page_view", "ko");
@@ -106,7 +106,7 @@ test("client sends each search, filter value and link once and honors opt-out", 
   globalThis.location = { pathname: "/korea", host: "festiva.test" };
   globalThis.fetch = async (_url, options) => { calls.push(JSON.parse(options.body)); return { ok: true }; };
   const source = await readFile(new URL("../src/lib/analytics-client.ts", import.meta.url), "utf8");
-  const { sendSearch, sendFilter, sendOutbound } = await import(compile(withCountries(source).replace('"./analytics-path"', JSON.stringify(pathModule)) + "\n// fresh module state"));
+  const { sendSearch, sendFilter, sendOutbound } = await import(compile(withCountries(source).replaceAll('"./analytics-path"', JSON.stringify(pathModule)) + "\n// fresh module state"));
   sendSearch("ko", "축제", 3); sendSearch("ko", "축제", 3); sendSearch("ko", "  ", 3);
   sendFilter("ko", "category", "festival"); sendFilter("ko", "category", "festival"); sendFilter("ko", "tag", "Not Valid");
   const id = crypto.randomUUID();
@@ -138,4 +138,34 @@ test("event views may also come from the now / popular strips", () => {
   const view = { id: crypto.randomUUID(), path: "/korea", country: "kr", locale: "ko", referrer: "", kind: "event_view", eventId: crypto.randomUUID() };
   for (const via of ["now", "popular", "suggestion", "swipe", "dart"]) assert.equal(analyticsInput.safeParse({ ...view, via }).success, true, via);
   assert.equal(analyticsInput.safeParse({ ...view, via: "ads" }).success, false);
+});
+
+test("play analytics tracks only exact public pages and allowlisted anonymous actions", async () => {
+  const { playSignal, validPlaySignal, PLAY_PATHS } = await import(pathModule);
+  for (const path of PLAY_PATHS) assert.equal(analyticsPath(path), path);
+  assert.equal(analyticsPath("/play/private"), null);
+  assert.equal(analyticsPath("/festivals/korea/winter-ice-2027"), "/festivals");
+  const path = "/play/birthday-festivals";
+  assert.equal(playSignal(path, "start", ""), "birthday-festivals-start");
+  assert.equal(playSignal(path, null, "/korea"), "birthday-festivals-festival");
+  assert.equal(playSignal(path, null, "/church/journeys/paul"), "birthday-festivals-church");
+  assert.equal(playSignal(path, null, "/admin"), null);
+  assert.equal(playSignal(path, null, "/play"), null);
+  assert.equal(validPlaySignal(path, "birthday-festivals-start"), true);
+  assert.equal(validPlaySignal(path, "birthday-1990-01-01"), false);
+  const payload = { id: crypto.randomUUID(), kind: "filter", eventId: null, path, country: null, locale: "ko", referrer: "", filterKey: "play", filterValue: "birthday-festivals-start" };
+  assert.equal(analyticsInput.safeParse(payload).success, true);
+  assert.equal(analyticsInput.safeParse({...payload, filterValue:"birthday-1990-01-01"}).success, false);
+  assert.equal(analyticsInput.safeParse({...payload, path:"/korea"}).success, false);
+});
+
+test("trip finder permits only fixed anonymous completion and directions signals", async () => {
+  const { playSignal, validPlaySignal }=await import(pathModule);
+  const path="/play/trip-finder";
+  assert.equal(playSignal(path,"directions",""),"trip-finder-directions");
+  assert.equal(playSignal(path,null,"/korea"),"trip-finder-festival");
+  assert.equal(validPlaySignal(path,"trip-finder-complete"),true);
+  assert.equal(validPlaySignal(path,"trip-finder-directions"),true);
+  assert.equal(validPlaySignal(path,"trip-finder-free"),false);
+  assert.equal(validPlaySignal("/play/country-quiz","country-quiz-complete"),false);
 });

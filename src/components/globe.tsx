@@ -85,7 +85,7 @@ export function Globe({ points }: { points: EventMapPoint[] }) {
       <div className="home-site-links"><SiteLinks /></div>
       {/* Phones: what this is, one tap to a country, and a labelled add button. */}
       <section className="home-dock" aria-label={t("나라 선택")}>
-        <h2>{t("지도로 만나는 우리 동네 행사")}</h2>
+        <div className="home-dock__heading"><h2>{t("지도로 만나는 우리 동네 행사")}</h2><Link className="home-play-entry" href={localizedPath("/play",locale)}>{{ko:"✦ 1분 놀이터",en:"✦ Play", "zh-TW":"✦ 遊樂場"}[locale]}</Link></div>
         <p>{t("작은 동네 행사부터 지역 축제까지")}</p>
         <div className="home-dock__countries">
           {COUNTRY_CODES.map((code) => <button key={code} type="button" disabled={!!navigating} onClick={() => go(code)}>
