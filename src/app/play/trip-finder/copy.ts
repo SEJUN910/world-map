@@ -2,22 +2,33 @@ import type { Locale } from "@/lib/i18n";
 type T = Record<Locale,string>;
 const tr=(ko:string,en:string,zh:string):T=>({ko,en,"zh-TW":zh});
 export const c={
-  title:tr("나에게 맞는 여행지 찾기","Find your kind of trip","找出適合你的旅行"),
-  intro:tr("날짜와 취향에 맞는 실제 행사와 이동 경로를 찾아보세요.","Find up to three real festivals, performances or exhibitions and directions.","依日期和偏好，推薦最多三處實際活動與前往方式。"),
-  progress:tr("{total}단계 중 {current}단계","{current} of {total}","第 {current} 步，共 {total} 步"),
-  steps:[tr("어디로, 언제 떠날까요?","Where and when?","想去哪裡、何時出發？"),tr("무엇을 하고 싶나요?","What sounds fun?","你想做什麼？"),tr("누구와 함께 가나요?","Who is coming?","和誰一起旅行？"),tr("어떤 비용 조건이 좋아요?","What's your price preference?","偏好哪種費用？"),tr("어떻게 이동할까요?","How will you get there?","想怎麼前往？")],
+  title:tr("나의 여행 취향 테스트","What is your travel style?","你的旅行偏好測驗"),
+  intro:tr("다섯 질문에서 마음에 드는 답을 골라 보세요. 실제 행사를 추천해요.","Pick what feels right in five situations. Discover real events for your trip.","回答五個情境問題，探索符合偏好的實際活動。"),
+  progress:tr("{total}문항 중 {current}번","{current} of {total}","第 {current} 步，共 {total} 步"),
+  steps:[
+    tr("모처럼 하루가 비었다!\n어디로 발걸음을 옮길까?", "A whole day to yourself!\nWhere would you go first?", "難得空出一天！\n你最想先去哪裡？"),
+    tr("조금 더 놀 시간이 생겼다.\n뭘 해볼까?", "There is time for one more stop.\nWhat would you do?", "還有時間多逛一站。\n你想做什麼？"),
+    tr("이 여행,\n누구랑 가면 더 좋을까?", "Who would you love\nto take along?", "這趟旅行，\n想和誰一起去？"),
+    tr("입장료가 있는 곳을 발견했다.\n나는 어떻게 할까?", "You find an event with an admission fee.\nWhat would you prefer?", "發現一個需要門票的活動。\n你會怎麼選？"),
+    tr("드디어 떠나는 날!\n어떻게 갈까?", "It is time to leave!\nHow will you get there?", "終於要出發了！\n你想怎麼前往？"),
+  ],
   country:tr("여행할 나라·지역","Destination country/region","目的地國家／地區"),zone:tr("희망 지역","Preferred area","偏好地區"),
   period:tr("여행 기간","When","旅遊時間"),from:tr("시작 날짜","From","開始日期"),to:tr("종료 날짜","To","結束日期"),
   dateHelp:tr("직접 선택은 오늘부터 1년 이내, 최대 31일입니다. 날짜는 여행지 현지 기준이에요.","Choose up to 31 days within the next year. Dates are local to your destination.","可選未來一年內最多 31 天，以目的地當地日期為準。"),
-  pickTwo:tr("최대 두 가지 선택할 수 있어요.","Choose up to two interests.","最多選擇兩項。"),
-  interestCount:tr("{count}/2개 선택","{count}/2 selected","已選 {count}/2 項"),
   searchRange:tr("조회 기간","Search dates","搜尋日期"),
+  context:tr("추천 지역·날짜","Where & when","推薦地區與日期"),
+  contextToggle:tr("바꾸기","Change","修改"),
+  contextDone:tr("이대로 진행","Use these dates","使用這些條件"),
+  contextDefault:tr("기본 추천은 한국 전체 · 이번 주말이에요.","By default, we look across South Korea this weekend.","預設探索韓國全境的本週末活動。"),
+  answerHint:tr("마음에 드는 답 하나만 골라 주세요.","Pick the one that feels right.","選一個最符合心意的答案。"),
+  lastHint:tr("답을 고르면 추천 결과가 나와요.","Choose an answer to see your trips.","選擇答案後即可查看推薦。"),
+  styleLabel:tr("오늘의 여행 취향","Your travel mood","今天的旅行偏好"),
   next:tr("다음","Next","下一步"),back:tr("이전","Back","上一步"),submit:tr("내 여행 추천 보기","Find my trips","查看推薦旅行"),
   edit:tr("취향 다시 고르기","Change preferences","修改偏好"),loading:tr("실제 행사 일정을 확인하고 있어요…","Checking real event dates…","正在確認實際活動日期…"),
   invalid:tr("날짜와 선택 조건을 다시 확인해 주세요.","Please check your dates and choices.","請重新確認日期與選項。"),
   error:tr("행사 정보를 불러오지 못했어요. 다시 시도해 주세요.","We couldn't load events. Please try again.","無法載入活動資料，請重試。"),
   empty:tr("이 조건에서 확인된 행사가 없어요. 날짜·지역·요금 조건을 바꿔 보세요.","No verified events in these conditions. Try different dates, areas or price preferences.","目前沒有符合條件的已確認活動，請調整日期、地區或費用。"),
-  result:tr("취향에 맞는 여행 후보","Your trip recommendations","為你推薦的旅行"),
+  result:tr("이런 곳 어때요?","Places to suit your mood","這些地方如何？"),
   resultCount:tr("추천 행사 {count}개","{count} matching events","推薦活動 {count} 項"),
   editShort:tr("조건 변경","Edit","修改"),
   noPhoto:tr("등록 이미지 없음","No listing image","無刊載圖片"),
@@ -60,4 +71,46 @@ export const option={
   family:tr("아이와 가족","Family with children","親子家庭"),couple:tr("연인·부부","Couple","伴侶"),friends:tr("친구와 함께","Friends","朋友"),solo:tr("혼자","Solo","獨自"),
   free:tr("무료로 표시된 행사만","Only events listed as free","僅刊載免費活動"),"prefer-free":tr("무료 행사 우선","Prefer free events","優先免費活動"),any:tr("상관없어요 (유료·요금 미확인 포함)","Any admission price (including unknown)","不限費用（含未知票價）"),
   transit:tr("대중교통","Public transport","大眾運輸"),car:tr("자동차","Car","汽車"),anyTransport:tr("이동수단 상관없음","Any transport","不限交通方式"),
+};
+
+// Four human-readable alternatives (three where the actual constraints are three).
+// These labels intentionally describe ordinary situations rather than a personality diagnosis.
+export const quizCopy = [
+  {
+    outdoors:tr("바람 쐬러 숲이나 공원으로", "Fresh air in a forest or park", "去森林或公園透透氣"),
+    food:tr("맛있는 거 먹으러 시장 골목으로", "A market street for something delicious", "去市場小巷找好吃的"),
+    culture:tr("오래된 골목이나 역사 속 명소로", "Old streets and places with stories", "去老街或有故事的景點"),
+    anything:tr("일단 나가고, 발길 닿는 대로!", "Head out and see where the day takes me", "先出門，走到哪算哪！"),
+  },
+  {
+    art:tr("마음에 드는 전시를 천천히 관람", "Take my time at an art exhibition", "慢慢欣賞喜歡的展覽"),
+    music:tr("공연이나 신나는 음악 한 곡", "Catch a show or hear live music", "看表演或聽現場音樂"),
+    night:tr("해 질 때까지 놀다가 야경 구경", "Stay until sunset and see the lights", "玩到日落再欣賞夜景"),
+    anything:tr("딱히 정하지 않고 즉흥적으로", "Keep it spontaneous", "不用特別安排，隨興就好"),
+  },
+  {
+    family:tr("아이랑 가족이 함께 즐기는 하루", "A day out the whole family can enjoy", "和孩子一家人一起玩"),
+    couple:tr("둘이서 오붓하게 데이트", "A date with just the two of us", "兩個人的甜蜜約會"),
+    friends:tr("친구랑 떠들며 신나게", "A fun day out with friends", "和朋友熱鬧地出遊"),
+    solo:tr("혼자 내 속도대로", "On my own, at my own pace", "獨自按自己的步調"),
+  },
+  {
+    free:tr("이번엔 입장 무료인 곳만 갈래", "Only events listed as free this time", "這次只去刊載免費的活動"),
+    "prefer-free":tr("무료가 좋지만, 유료도 괜찮아", "Free is great, but paid is fine too", "免費最好，付費也可以"),
+    any:tr("마음에 들면 입장료는 상관없어 (미확인 포함)", "Any price is fine, including unknown", "喜歡就好，含未知票價"),
+  },
+  {
+    transit:tr("기차나 버스 타고 가볍게", "Hop on a train or bus", "搭火車或公車輕鬆出發"),
+    car:tr("차 타고 편하게 드라이브", "Take a drive in the car", "開車舒服地出遊"),
+    any:tr("그때 가장 편한 방법으로", "Whatever is most convenient", "到時選最方便的方式"),
+  },
+] as const;
+export const mood = {
+  outdoors:tr("바람 따라 산책하는 날","A day in the fresh air","跟著微風散步"),
+  food:tr("맛있는 골목을 찾는 날","A taste of the local streets","尋找好吃的小巷"),
+  culture:tr("이야기 있는 길을 걷는 날","A day of stories and old streets","走進有故事的地方"),
+  art:tr("전시 보며 쉬어가는 날","A day with art","用展覽療癒的一天"),
+  music:tr("공연을 따라 떠나는 날","A day of live music","跟著表演出遊"),
+  night:tr("불빛이 예쁜 곳을 찾는 날","A day that ends in city lights","尋找美麗夜景"),
+  anything:tr("발길 닿는 대로 떠나는 날","An unplanned adventure","隨著心情出發"),
 };

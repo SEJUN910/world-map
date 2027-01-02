@@ -14,7 +14,6 @@ export default async function Page(){
   const locale=await getLocale();
   return <main id="main" className="play-shell trip-shell" lang={locale}>
     <TripFinder locale={locale} today={todayInCountry("kr")}/>
-    <p className="trip-small">{c.disclaimer[locale]}</p>
     <Link className="trip-return-link" href={localizedPath("/play",locale)}>{({ko:"다른 놀이 둘러보기",en:"Explore more tools","zh-TW":"探索更多工具"})[locale]}</Link>
   </main>;
 }

@@ -2,11 +2,12 @@
 import { useState, useTransition, useRef, useEffect } from "react";
 import { countries, COUNTRY_CODES, type CountryCode } from "@/lib/countries";
 import { translate, type Locale } from "@/lib/i18n";
-import { TRIP_ZONES, TRIP_INTERESTS, TRIP_COMPANIONS, TRIP_BUDGETS, TRIP_TRANSPORTS, TRIP_PERIODS, tripRange, type TripInput, type TripInterest } from "@/lib/trip-finder";
+import { TRIP_ZONES, TRIP_PERIODS, tripRange, type TripInput } from "@/lib/trip-finder";
 import { todayInCountry } from "@/lib/events";
 import { sendFilter } from "@/lib/analytics-client";
 import { recommendTrips, type TripResult, type TripCardResult } from "./actions";
-import { c, option } from "./copy";
+import { c, option, quizCopy, mood } from "./copy";
+import { TRIP_QUIZ_CHOICES, applyTripQuizAnswer, type QuizAnswers, type QuizChoice } from "@/lib/trip-quiz";
 import "./trip-finder.css";
 
 type Props={locale:Locale;today:string};
@@ -24,32 +25,37 @@ export function TripFinder({locale,today}:Props){
   const t=<K extends Exclude<keyof typeof c,"steps">>(key:K)=>c[key][locale];
   const [input,setInput]=useState<TripInput>({country:"kr",zone:"",period:"weekend",from:today,to:today,interests:["anything"],companion:"friends",budget:"prefer-free",transport:"any",locale});
   const [step,setStep]=useState(0), [result,setResult]=useState<TripResult|null>(null), [pending,startTransition]=useTransition();
+  const [answers,setAnswers]=useState<QuizAnswers>({});
+  const [contextOpen,setContextOpen]=useState(false);
   const [shareStatus,setShareStatus]=useState(""),[manual,setManual]=useState("");
   const heading=useRef<HTMLHeadingElement>(null);
   const mounted=useRef(false);
   useEffect(()=>{if(mounted.current){heading.current?.focus({preventScroll:true});window.scrollTo({top:0,behavior:"instant"});}else mounted.current=true;},[step,result]);
   function update<K extends keyof TripInput>(key:K,value:TripInput[K]){setInput(old=>({...old,[key]:value}));}
-  function pickInterest(value:TripInterest){
-    setInput(old=>{
-      let items=old.interests.filter(i=>i!=="anything");
-      if(value==="anything")items=[];
-      else if(items.includes(value))items=items.filter(i=>i!==value);
-      else if(items.length<2)items.push(value);
-      return {...old,interests:items.length?items:["anything"]};
-    });
-  }
   const selectedRange=tripRange(input,todayInCountry(input.country));
   const dateRangeValid=!!selectedRange;
-  const currentValid=step!==0||dateRangeValid;
-  function submit(){
+  function submit(nextInput:TripInput){
+    if(!tripRange(nextInput,todayInCountry(nextInput.country))){
+      setContextOpen(true);setResult({status:"invalid"});return;
+    }
     setShareStatus("");setManual("");
     startTransition(async()=>{
       try{
-        const response=await recommendTrips({...input,locale});
+        const response=await recommendTrips({...nextInput,locale});
         setResult(response);
         if(response.status==="ok"&&response.items.length)sendFilter(locale,"play","trip-finder-complete");
       }catch{setResult({status:"error"});}
     });
+  }
+  function answer(value:QuizChoice){
+    if(pending)return;
+    const next=applyTripQuizAnswer(input,answers,step,value);
+    if(!next)return;
+    setInput(next.input);setAnswers(next.answers);setResult(null);
+    if(step===0)sendFilter(locale,"play","trip-finder-start");
+    if(step<TRIP_QUIZ_CHOICES.length-1){
+      setContextOpen(false);setStep(step+1);
+    }else submit(next.input);
   }
   async function share(){
     const url=new URL(location.pathname,location.origin);url.searchParams.set("lang",locale);
@@ -58,11 +64,21 @@ export function TripFinder({locale,today}:Props){
     try{await navigator.clipboard.writeText(url.href);setShareStatus(t("copy"));}
     catch{setShareStatus(t("copyFail"));setManual(url.href);}
   }
-  function choices<K extends "period"|"companion"|"budget"|"transport">(key:K,values:readonly TripInput[K][]){
-    return <div className="trip-options">{values.map(value=><label key={value} className="trip-option" data-selected={input[key]===value}>
-      <input type="radio" name={key} value={value} checked={input[key]===value} onChange={()=>update(key,value)} disabled={pending}/>
-      <span>{option[value==="any"&&key==="transport"?"anyTransport":value][locale]}</span>
-    </label>)}</div>;
+  function contextControls(){
+    return <aside className="trip-context" aria-label={t("context")}>
+      <div className="trip-context-line"><span><strong>{translate(locale,countries[input.country].name)}{input.zone?" · "+option[input.zone][locale]:""}</strong> <span>· {option[input.period][locale]}</span></span><button type="button" className="trip-context-toggle" aria-label={`${t("context")} ${contextOpen?t("contextDone"):t("contextToggle")}`} aria-expanded={contextOpen} aria-controls="trip-context-fields" disabled={pending} onClick={()=>setContextOpen(open=>!open)}>{contextOpen?t("contextDone"):t("contextToggle")}</button></div>
+      <div id="trip-context-fields" hidden={!contextOpen}>
+        <fieldset className="trip-fieldset" disabled={pending}>
+          <legend className="trip-label">{t("context")}</legend>
+          <div className="trip-location-grid"><label className="trip-label">{t("country")}<select value={input.country} onChange={e=>setInput(old=>({...old,country:e.target.value as CountryCode,zone:""}))}>{COUNTRY_CODES.map(code=><option key={code} value={code}>{translate(locale,countries[code].name)}</option>)}</select></label>
+          {input.country==="kr"&&<label className="trip-label">{t("zone")}<select value={input.zone} onChange={e=>update("zone",e.target.value as TripInput["zone"])}><option value="">{option.all[locale]}</option>{Object.keys(TRIP_ZONES).map(z=><option key={z} value={z}>{option[z as keyof typeof TRIP_ZONES][locale]}</option>)}</select></label>}</div>
+          <fieldset className="trip-fieldset"><legend className="trip-label">{t("period")}</legend><div className="trip-options">{TRIP_PERIODS.map(value=><label key={value} className="trip-option" data-selected={input.period===value}><input type="radio" name="period" value={value} checked={input.period===value} onChange={()=>update("period",value)}/><span>{option[value][locale]}</span></label>)}</div></fieldset>
+          {input.period==="custom"&&<div className="trip-date-grid"><label className="trip-label">{t("from")}<input type="date" required value={input.from} onChange={e=>setInput(old=>({...old,from:e.target.value,to:old.to<e.target.value?e.target.value:old.to}))}/></label><label className="trip-label">{t("to")}<input type="date" required min={input.from} value={input.to} onChange={e=>update("to",e.target.value)}/></label><p className="trip-small">{t("dateHelp")}</p></div>}
+          {selectedRange&&<p className="trip-period-preview" role="status">{t("searchRange")}: <time dateTime={selectedRange.from}>{selectedRange.from}</time>{selectedRange.from!==selectedRange.to&&<> – <time dateTime={selectedRange.to}>{selectedRange.to}</time></>}</p>}
+          {!dateRangeValid&&<p role="alert">{t("invalid")}</p>}
+        </fieldset>
+      </div>
+    </aside>;
   }
   function recommendation(r:TripCardResult,index:number){
     const exact=r.matches.length>0;
@@ -86,38 +102,32 @@ export function TripFinder({locale,today}:Props){
       <details className="trip-detail"><summary>{t("details")}</summary><dl className="trip-facts"><div><dt>{t("dates")}</dt><dd>{r.dateLabel}</dd></div>{r.address&&<div><dt>{t("address")}</dt><dd>{r.address}</dd></div>}</dl><p>{t(input.transport==="transit"?"transitPlan":input.transport==="car"?"carPlan":"anyPlan")}</p><p>{t("routeHelp")}</p></details>
     </article>;
   }
-  const reset=()=>{setResult(null);setStep(0);};
+  const reset=()=>{setResult(null);setContextOpen(false);setStep(0);};
+  const editContext=()=>{setResult(null);setStep(TRIP_QUIZ_CHOICES.length-1);setContextOpen(true);};
   const summary=[translate(locale,countries[input.country].name),input.zone?option[input.zone][locale]:null,option[input.companion][locale],...input.interests.map(value=>option[value][locale]),option[input.budget][locale],option[input.transport==="any"?"anyTransport":input.transport][locale]].filter(Boolean);
   if(result?.status==="ok")return <><TripHeader locale={locale} compact/><section className="trip-results" aria-labelledby="trip-result-heading">
-    <div className="trip-result-head"><p className="trip-result-dates"><time dateTime={result.range.from}>{result.range.from}</time> – <time dateTime={result.range.to}>{result.range.to}</time></p><h2 ref={heading} tabIndex={-1} id="trip-result-heading">{t("result")}</h2><div className="trip-result-meta"><span>{t("resultCount").replace("{count}",String(result.items.length))}</span><button className="play-link" onClick={reset}>{t("editShort")}</button></div><p className="trip-summary">{summary.join(" · ")}</p></div>
-    {result.items.length?result.items.map(recommendation):<div className="play-panel"><p role="status">{t("empty")}</p></div>}
+    <div className="trip-result-head"><p className="trip-result-dates"><time dateTime={result.range.from}>{result.range.from}</time> – <time dateTime={result.range.to}>{result.range.to}</time></p><p className="trip-mood-label">{t("styleLabel")}</p><h2 ref={heading} tabIndex={-1} id="trip-result-heading">{mood[input.interests[0]][locale]}</h2><div className="trip-result-meta"><span>{t("resultCount").replace("{count}",String(result.items.length))}</span><button className="play-link" onClick={editContext}>{t("editShort")}</button></div><p className="trip-summary">{summary.join(" · ")}</p></div>
+    {result.items.length?<><h3 className="trip-result-section-title">{t("result")}</h3>{result.items.map(recommendation)}</>:<div className="play-panel"><p role="status">{t("empty")}</p></div>}
     {result.limited&&<p>{t("limited")}</p>}
     {!!result.items.length&&<section className="play-panel"><h3>{t("before")}</h3><ul className="trip-checks"><li>{t("check1")}</li><li>{t("check2")}</li></ul></section>}
     <div className="trip-links"><button className="play-button" onClick={reset}>{t("edit")}</button><a className="play-link" href={countries[input.country].path+"?lang="+locale}>{t("more")} →</a><button className="play-link" data-play-action="share" onClick={share}>{t("share")}</button></div>
     {shareStatus&&<p role="status">{shareStatus}</p>}{manual&&<input readOnly aria-label={t("share")} value={manual} onFocus={e=>e.target.select()}/>}
+    <p className="trip-small">{t("disclaimer")}</p>
   </section></>;
-  return <><TripHeader locale={locale} compact={step>0}/><section className="trip-survey" aria-labelledby="trip-step-heading">
-    <div className="trip-progress" aria-hidden="true">{c.steps.map((_,i)=><span key={i} data-done={i<=step}/>)}</div>
-    <h2 id="trip-step-heading" ref={heading} tabIndex={-1}><span className="trip-step-count">{t("progress").replace("{current}",String(step+1)).replace("{total}",String(c.steps.length))}</span><span>{c.steps[step][locale]}</span></h2>
-    <form onSubmit={e=>{e.preventDefault();if(pending||!currentValid)return;if(step<4){if(step===0)sendFilter(locale,"play","trip-finder-start");setStep(step+1);setResult(null);}else submit();}}>
-      <fieldset disabled={pending} className="trip-fieldset" aria-labelledby="trip-step-heading" aria-describedby={step===1?"trip-interest-hint":undefined}>
-        {step===0&&<>
-          <div className="trip-location-grid"><label className="trip-label">{t("country")}<select value={input.country} onChange={e=>setInput(old=>({...old,country:e.target.value as CountryCode,zone:""}))}>{COUNTRY_CODES.map(code=><option key={code} value={code}>{translate(locale,countries[code].name)}</option>)}</select></label>
-          {input.country==="kr"&&<label className="trip-label">{t("zone")}<select value={input.zone} onChange={e=>update("zone",e.target.value as TripInput["zone"])}><option value="">{option.all[locale]}</option>{Object.keys(TRIP_ZONES).map(z=><option key={z} value={z}>{option[z as keyof typeof TRIP_ZONES][locale]}</option>)}</select></label>}</div>
-          <fieldset className="trip-fieldset"><legend className="trip-label">{t("period")}</legend>{choices("period",TRIP_PERIODS)}{input.period!=="custom"&&selectedRange&&<p className="trip-period-preview" role="status"><span>{t("searchRange")}: </span><time dateTime={selectedRange.from}>{selectedRange.from}</time>{selectedRange.from!==selectedRange.to&&<> – <time dateTime={selectedRange.to}>{selectedRange.to}</time></>}</p>}</fieldset>
-          {input.period==="custom"&&<div className="trip-date-grid"><label className="trip-label">{t("from")}<input type="date" required value={input.from} onChange={e=>setInput(old=>({...old,from:e.target.value,to:old.to<e.target.value?e.target.value:old.to}))}/></label><label className="trip-label">{t("to")}<input type="date" required min={input.from} value={input.to} onChange={e=>update("to",e.target.value)}/></label><p className="trip-small">{t("dateHelp")}</p></div>}
-        </>}
-        {step===1&&<><p className="trip-step-hint" id="trip-interest-hint">{t("pickTwo")} <span className="trip-interest-count" aria-live="polite">{t("interestCount").replace("{count}",String(input.interests.filter(i=>i!=="anything").length))}</span></p><div className="trip-options trip-options--interests">{TRIP_INTERESTS.map(value=><label className="trip-option" key={value} data-selected={input.interests.includes(value)}>
-          <input type="checkbox" checked={input.interests.includes(value)} disabled={pending||(value!=="anything"&&input.interests.length>=2&&!input.interests.includes(value))} onChange={()=>pickInterest(value)}/><span>{option[value][locale]}</span></label>)}</div></>}
-        {step===2&&choices("companion",TRIP_COMPANIONS)}
-        {step===3&&choices("budget",TRIP_BUDGETS)}
-        {step===4&&choices("transport",TRIP_TRANSPORTS)}
-      </fieldset>
-      {step===0&&!dateRangeValid&&<p role="alert">{t("invalid")}</p>}
+  const answerLabels=quizCopy[step] as Record<string,Record<Locale,string>>;
+  return <><TripHeader locale={locale} compact={step>0}/>
+    {contextControls()}
+    <section className="trip-survey" aria-labelledby="trip-step-heading">
+      <div className="trip-progress" aria-hidden="true">{c.steps.map((_,i)=><span key={i} data-done={i<=step}/>)}</div>
+      <h2 id="trip-step-heading" ref={heading} tabIndex={-1}><span className="trip-step-count">{t("progress").replace("{current}",String(step+1)).replace("{total}",String(c.steps.length))}</span><span>{c.steps[step][locale]}</span></h2>
+      <p className="trip-answer-hint">{step===TRIP_QUIZ_CHOICES.length-1?t("lastHint"):t("answerHint")}</p>
+      <div className="trip-quiz-answers" role="group" aria-labelledby="trip-step-heading">
+        {TRIP_QUIZ_CHOICES[step].map((value,index)=><button className="trip-answer" type="button" key={value} data-value={value} aria-pressed={answers[step]===value} disabled={pending} onClick={()=>answer(value)}><span className="trip-answer-letter" aria-hidden="true">{String.fromCharCode(65+index)}.</span><span>{answerLabels[value][locale]}</span><span className="trip-answer-chevron" aria-hidden="true">›</span></button>)}
+      </div>
       {pending&&<p role="status">{t("loading")}</p>}
-      {result&&<p role="alert">{t(result.status==="error"?"error":"invalid")}</p>}
-      <div className="trip-navigation">{step>0&&<button className="play-link" type="button" disabled={pending} onClick={()=>{setStep(step-1);setResult(null);}}>{t("back")}</button>}
-        <button className="play-button" type="submit" disabled={pending||!currentValid}>{step===4?t("submit"):t("next")}</button></div>
-    </form>
-  </section></>;
+      {result?.status==="error"&&<p role="alert">{t("error")}</p>}
+      {result?.status==="invalid"&&!contextOpen&&<p role="alert">{t("invalid")}</p>}
+      {step>0&&<div className="trip-navigation"><button className="trip-back" type="button" disabled={pending} onClick={()=>{setStep(step-1);setResult(null);setContextOpen(false);}}>‹ {t("back")}</button></div>}
+    </section>
+  </>;
 }

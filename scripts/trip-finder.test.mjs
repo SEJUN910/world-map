@@ -73,3 +73,38 @@ test("travel mode gives genuine map destinations, no invented journey times, and
   assert.equal(tripDirections(event({country:"tw"}),"car","en").length,1);
   assert.equal(tripDirections(event({latitude:0,longitude:0}),"any","ko").length,0);
 });
+
+test("five situation choices map to real bounded preferences and replacing an earlier answer does not accumulate interests",async()=>{
+  const {TRIP_QUIZ_CHOICES,applyTripQuizAnswer,quizInterests}=await import(await load("trip-quiz"));
+  assert.deepEqual(TRIP_QUIZ_CHOICES.map(items=>items.length),[4,4,4,3,3]);
+  let state={input:base,answers:{}};
+  for(const [question,value] of ["culture","art","family","prefer-free","transit"].entries()){
+    state=applyTripQuizAnswer(state.input,state.answers,question,value);
+    assert.ok(state);
+  }
+  assert.deepEqual(state.input.interests,["culture","art"]);
+  assert.equal(state.input.companion,"family");assert.equal(state.input.transport,"transit");
+  assert.equal(state.input.budget,"prefer-free");
+  assert.ok(parseTripInput(state.input));
+  assert.equal(state.input.country,base.country);assert.equal(state.input.period,base.period);
+  state=applyTripQuizAnswer(state.input,state.answers,0,"food");
+  assert.deepEqual(state.input.interests,["food","art"]);
+  state=applyTripQuizAnswer(state.input,state.answers,1,"anything");
+  assert.deepEqual(state.input.interests,["food"]);
+  state=applyTripQuizAnswer(state.input,state.answers,0,"anything");
+  assert.deepEqual(state.input.interests,["anything"]);
+  assert.deepEqual(quizInterests({0:"car",1:"family"}),["anything"]);
+  assert.equal(applyTripQuizAnswer(base,{},0,"car"),null);
+  assert.equal(applyTripQuizAnswer(base,{},5,"any"),null);
+});
+
+test("every quiz answer combination is compatible with the existing recommendation schema",async()=>{
+  const {TRIP_QUIZ_CHOICES,applyTripQuizAnswer}=await import(await load("trip-quiz"));
+  let tested=0;
+  function walk(question,state){
+    if(question===TRIP_QUIZ_CHOICES.length){assert.ok(parseTripInput(state.input));tested++;return;}
+    for(const value of TRIP_QUIZ_CHOICES[question])walk(question+1,applyTripQuizAnswer(state.input,state.answers,question,value));
+  }
+  walk(0,{input:base,answers:{}});
+  assert.equal(tested,576);
+});

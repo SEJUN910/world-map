@@ -17,14 +17,14 @@ const tools: Tool[] = [
   {path:"/play/today-in-history",title:{ko:"오늘의 역사",en:"Today in history","zh-TW":"歷史上的今天"},description:{ko:"날짜와 장소로 역사의 이야기를 찾아요.",en:"Explore documented history by date and place.","zh-TW":"依日期與地點探索有來源的歷史。"}},
 ];
 const copy = {
-  ko:{title:"루크맵 놀이터 — 여행지 추천·세계 축제·성경 지도 퀴즈",desc:"취향에 맞는 여행지를 추천받고, 생일 축제와 주말 행사, 세계 지리·성경 지도 퀴즈와 역사 달력을 살펴보세요.",h1:"어디로 떠날까요?",intro:"날짜와 취향을 고르면 실제 축제·공연·전시 중에서 가볼 만한 곳을 찾아드려요.",start:"여행지 추천받기",meta:"5가지 질문 · 가입 없이",travel:"가볼 곳 더 찾기",history:"지도와 이야기",discover:"직접 지도에서 탐색",festival:"세계 축제·공연",church:"성경 지도·교회사",nav:"국가별 행사 지도"},
-  en:{title:"LukeMap Play — trip finder, festivals and Bible map quizzes",desc:"Find trips for your preferences, birthday festivals, weekend outings, geography and Bible quizzes, and history by date.",h1:"Where will you go?",intro:"Choose dates and interests to find real festivals, performances and exhibitions worth visiting.",start:"Find my trip",meta:"5 questions · no sign-in",travel:"More ways to find places",history:"Maps and stories",discover:"Explore the maps",festival:"Festivals & concerts",church:"Bible maps & church history",nav:"Event maps by country"},
-  "zh-TW":{title:"LukeMap 遊樂場 — 旅行推薦、世界節慶與聖經地圖問答",desc:"依偏好尋找旅行地點、生日節慶、週末活動、地理與聖經問答，以及歷史上的今天。",h1:"想去哪裡？",intro:"選擇日期與偏好，從實際節慶、表演及展覽中找出值得造訪的地點。",start:"尋找旅行地點",meta:"5 個問題 · 無需登入",travel:"探索更多去處",history:"地圖與故事",discover:"直接探索地圖",festival:"世界節慶與演出",church:"聖經地圖與教會歷史",nav:"各國活動地圖"},
+  ko:{title:"루크맵 놀이터 — 여행지 추천·세계 축제·성경 지도 퀴즈",desc:"취향에 맞는 여행지를 추천받고, 생일 축제와 주말 행사, 세계 지리·성경 지도 퀴즈와 역사 달력을 살펴보세요.",h1:"나의 여행 취향은?",intro:"산책이 좋을까, 시장이 좋을까? 다섯 질문에 답하고 이번 여행에서 가볼 곳을 찾아보세요.",start:"여행 취향 테스트 시작",meta:"5문항 · 로그인 없이",travel:"가볼 곳 더 찾기",history:"지도와 이야기",discover:"직접 지도에서 탐색",festival:"세계 축제·공연",church:"성경 지도·교회사",nav:"지도에서 바로 찾기",mapCredit:"Natural Earth · 지역 선택용 지도"},
+  en:{title:"LukeMap Play — trip finder, festivals and Bible map quizzes",desc:"Find trips for your preferences, birthday festivals, weekend outings, geography and Bible quizzes, and history by date.",h1:"What’s your travel style?",intro:"A walk in the park or a busy market? Answer five questions and find real events to visit.",start:"Start the travel quiz",meta:"5 questions · no sign-in",travel:"More ways to find places",history:"Maps and stories",discover:"Explore the maps",festival:"Festivals & concerts",church:"Bible maps & church history",nav:"Explore the map",mapCredit:"Natural Earth · overview for selecting a destination"},
+  "zh-TW":{title:"LukeMap 遊樂場 — 旅行推薦、世界節慶與聖經地圖問答",desc:"依偏好尋找旅行地點、生日節慶、週末活動、地理與聖經問答，以及歷史上的今天。",h1:"你的旅行偏好是什麼？",intro:"想散步，還是逛市場？回答五個問題，探索實際值得造訪的活動。",start:"開始旅行偏好測驗",meta:"5 個問題 · 無需登入",travel:"探索更多去處",history:"地圖與故事",discover:"直接探索地圖",festival:"世界節慶與演出",church:"聖經地圖與教會歷史",nav:"從地圖直接探索",mapCredit:"Natural Earth · 地區選擇示意圖"},
 } as const;
 const quickPlaces = [
-  {path:"/korea",name:{ko:"한국",en:"South Korea","zh-TW":"韓國"}},
-  {path:"/japan",name:{ko:"일본",en:"Japan","zh-TW":"日本"}},
-  {path:"/taiwan",name:{ko:"대만",en:"Taiwan","zh-TW":"台灣"}},
+  {path:"/korea",code:"kr",name:{ko:"한국",en:"South Korea","zh-TW":"韓國"}},
+  {path:"/japan",code:"jp",name:{ko:"일본",en:"Japan","zh-TW":"日本"}},
+  {path:"/taiwan",code:"tw",name:{ko:"대만",en:"Taiwan","zh-TW":"台灣"}},
 ];
 export async function generateMetadata(): Promise<Metadata> {
   const locale = await getLocale();
@@ -43,7 +43,11 @@ export default async function PlayHome() {
       </div>
       <nav className="play-places" aria-label={p.nav}>
         <h2>{p.nav}</h2>
-        {quickPlaces.map(place=><Link key={place.path} href={localizedPath(place.path,locale)}><img src={`/assets/play${place.path}.svg`} alt="" width="72" height="56"/><span>{place.name[locale]}</span><span aria-hidden="true" className="play-places__arrow">›</span></Link>)}
+        <div className="play-atlas-map">
+          <img className="play-atlas-map__image" src="/assets/play/east-asia.svg" alt="" width="720" height="490"/>
+          {quickPlaces.map(place=><Link key={place.path} data-country={place.code} href={localizedPath(place.path,locale)}><span>{place.name[locale]}</span><span aria-hidden="true">›</span></Link>)}
+        </div>
+        <p className="play-map-credit">{p.mapCredit}</p>
       </nav>
     </section>
     <div className="play-directory">

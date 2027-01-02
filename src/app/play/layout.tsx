@@ -4,6 +4,7 @@ import { getLocale } from "@/lib/i18n/server";
 import { localizedPath } from "@/lib/seo";
 import { PlayAnalyticsBridge } from "@/components/play-analytics-bridge";
 import { SiteTools } from "@/components/site-tools";
+import "pretendard/dist/web/variable/pretendardvariable-dynamic-subset.css";
 import "./play.css";
 
 const privacyNotice = {

@@ -96,3 +96,59 @@
 }
 @media(max-width:355px){.trip-location-grid,.trip-date-grid{grid-template-columns:1fr}.trip-card-overview{grid-template-columns:76px minmax(0,1fr);gap:9px}.trip-primary-links{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){.trip-option{transition:none}}
+
+/* A lightweight five-question travel quiz, not a multi-field search form. */
+.trip-shell{--trip-control-line:var(--atlas-control);max-width:680px;padding-top:clamp(20px,4vw,40px)}
+.trip-header{margin-bottom:12px}
+.trip-header h1,.trip-header[data-compact=true] h1{font-size:21px;font-weight:600;letter-spacing:-.02em;margin:0}
+.trip-header .trip-intro{margin-top:5px;font-size:14px}
+.trip-context{margin:14px 0 22px;border-bottom:1px solid var(--play-line);padding-bottom:4px}
+.trip-context-line{display:flex;justify-content:space-between;align-items:center;gap:12px;font-size:14px;color:var(--play-muted);line-height:1.45}
+.trip-context-line strong{color:var(--play-ink);font-weight:600}
+.trip-context-toggle,.trip-back{font:inherit;font-weight:600;color:var(--play-blue);background:transparent;border:0;padding:8px 4px;min-height:44px;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+.trip-context-toggle{flex-shrink:0}
+.trip-context-toggle[disabled],.trip-back[disabled]{opacity:.6;cursor:not-allowed}
+#trip-context-fields:not([hidden]){padding:8px 0 14px}
+#trip-context-fields>fieldset>legend{font-size:13px;color:var(--play-muted);font-weight:500}
+.trip-survey{border:0;padding:0;background:#fff;border-radius:0;margin:0 0 24px}
+.trip-progress{gap:3px;height:3px;margin:0 0 18px}
+.trip-progress span{height:3px;border-radius:0;background:var(--play-line)}
+.trip-progress span[data-done=true]{background:var(--play-blue)}
+.trip-survey h2{font-size:clamp(25px,5vw,36px);font-weight:650;line-height:1.33;margin:0 0 8px;word-break:keep-all}
+.trip-survey h2>span:last-child{white-space:pre-line}
+.trip-survey h2 .trip-step-count{font-weight:600;color:var(--play-blue);font-size:13px;margin-bottom:11px}
+.trip-answer-hint{font-size:14px;margin:0 0 18px}
+.trip-quiz-answers{border-top:1px solid var(--play-line)}
+.trip-answer{width:100%;min-height:66px;display:grid;grid-template-columns:26px minmax(0,1fr) 15px;gap:13px;align-items:center;text-align:left;color:var(--play-ink);background:#fff;border:0;border-bottom:1px solid var(--play-line);padding:13px 4px;font:inherit;font-size:17px;line-height:1.45;cursor:pointer;word-break:keep-all;overflow-wrap:anywhere}
+.trip-answer-letter{font-weight:650;font-size:18px;color:var(--play-blue)}
+.trip-answer-chevron{font-size:23px;color:var(--play-muted);text-align:center}
+.trip-answer[aria-pressed=true]{background:var(--atlas-hover)}
+@media(hover:hover){.trip-answer:hover{background:var(--atlas-surface)}}
+.trip-answer[aria-pressed=true]{box-shadow:inset 3px 0 0 var(--play-blue)}
+.trip-answer:disabled{opacity:.65;cursor:wait}
+.trip-answer:focus-visible{position:relative;z-index:1}
+.trip-navigation{border:0;padding:0;margin:12px 0 0;justify-content:flex-start}
+.trip-option{font-weight:500;border-color:var(--atlas-control);border-radius:4px}
+.trip-option[data-selected=true]{background:var(--atlas-hover);border-color:var(--play-blue);box-shadow:inset 0 0 0 1px var(--play-blue)}
+.trip-option:hover{background:var(--atlas-surface)}
+.trip-label select,.trip-label input[type=date]{border-radius:4px}
+.trip-result-head .trip-mood-label{font-size:13px;font-weight:600;color:var(--play-blue);margin:14px 0 6px}
+.trip-result-head h2{font-weight:650;font-size:clamp(26px,5vw,38px);margin-bottom:8px}
+.trip-result-section-title{font-size:19px;font-weight:600;margin:22px 0 8px}
+.trip-card{padding:20px 0;background:#fff}
+.trip-card h3{font-weight:650}
+.trip-poster,.trip-poster img{background:var(--atlas-surface)}
+.trip-card .trip-match{color:var(--play-blue)}
+.trip-route .play-link,.trip-detail summary{color:var(--play-blue)}
+.trip-survey h2:focus-visible,.trip-result-head h2:focus-visible,.trip-detail summary:focus-visible{outline-color:var(--atlas-focus)}
+.trip-return-link{font-weight:550}
+@media(max-width:540px){
+  .trip-shell{padding:19px 20px 26px}
+  .trip-header{margin-bottom:10px}
+  .trip-context{margin:10px 0 20px}
+  .trip-survey{padding:0;margin-bottom:18px}
+  .trip-survey h2{font-size:clamp(24px,6vw,30px);margin-bottom:7px}
+  .trip-answer-hint{margin-bottom:15px}
+  .trip-answer{font-size:16px;min-height:64px;gap:8px;grid-template-columns:23px minmax(0,1fr) 12px;padding:12px 3px}
+  .trip-card{padding:18px 0}
+}
