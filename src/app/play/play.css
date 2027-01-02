@@ -100,3 +100,32 @@
 }
 @media(max-width:355px){.play-masthead__section{display:none}}
 @media(prefers-reduced-motion:reduce){.play-button,.play-link{transition:none;}}
+
+/* The main playground invites a quick game then returns visitors to the real
+   map. Only the game entrance uses the pocket-adventure treatment. */
+.play-hub .play-quest-ticket{background:#23483b;border:2px solid #263b35;border-radius:14px;box-shadow:0 5px 0 #182f28;color:#fffcf0;padding:clamp(19px,3vw,29px);position:relative;overflow:hidden;isolation:isolate}
+.play-quest-ticket::after{content:"";position:absolute;z-index:-1;width:230px;height:230px;right:-145px;bottom:-140px;border:1px solid #426456;border-radius:50%;box-shadow:0 0 0 17px #23483b,0 0 0 18px #426456,0 0 0 36px #23483b,0 0 0 37px #426456;pointer-events:none}
+.play-quest-ticket__top{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-bottom:15px}
+.play-quest-ticket .quest-trail{display:flex;position:relative;justify-content:space-between;align-items:center;flex:1;gap:6px;max-width:220px;margin:0;min-width:0}
+.play-quest-ticket .quest-trail::before{content:"";position:absolute;left:12px;right:12px;border-top:2px dashed #a5bba8;z-index:0}
+.play-quest-ticket .quest-trail-stop{display:grid;place-items:center;position:relative;width:26px;height:26px;border:2px solid #a5bba8;border-radius:50%;background:#23483b;color:#eaf2df;font-size:12px;font-weight:800;line-height:1;flex:none}
+.play-quest-ticket .quest-trail-stop[data-state="current"]{background:#ffe19a;color:#263b35;border-color:#ffe19a}
+.play-quest-ticket__seal{width:54px;height:54px;flex:none;display:grid;place-items:center;border:1px solid #ffe19a;background:#ffe19a;border-radius:50%;transform:rotate(-7deg)}
+.play-quest-ticket__seal .quest-icon{width:45px;height:45px;display:block}
+.play-hub .play-quest-ticket h1{color:#fffcf0;font-weight:800;font-size:clamp(30px,4vw,40px);line-height:1.16;margin-bottom:9px}
+.play-hub .play-quest-ticket p{color:#dbe9da;font-size:16px;margin:0 0 20px}
+.play-zone:has(.play-hub) .play-quest-ticket .play-button{background:#ffe19a;color:#263b35;border:2px solid #182f28;border-radius:8px;box-shadow:0 4px 0 #182f28;font-weight:800;min-height:50px;padding:10px 19px;transition:transform .12s,box-shadow .12s,background .12s}
+.play-zone:has(.play-hub) .play-quest-ticket .play-button:hover{background:#fff0c3;transform:translateY(-1px);box-shadow:0 5px 0 #182f28}
+.play-zone:has(.play-hub) .play-quest-ticket .play-button:focus-visible{outline-color:#fff4d9}
+.play-quest-ticket .play-intro__meta{color:#dbe9da;margin-top:12px}
+@media(max-width:540px){.play-hub .play-quest-ticket{padding:17px 16px 19px;border-radius:12px}.play-quest-ticket__top{margin-bottom:13px}.play-quest-ticket__seal{width:43px;height:43px}.play-quest-ticket__seal .quest-icon{width:36px;height:36px}.play-quest-ticket .quest-trail{max-width:190px}.play-quest-ticket .quest-trail-stop{width:23px;height:23px;font-size:11px}.play-hub .play-quest-ticket h1{font-size:30px}.play-hub .play-quest-ticket p{font-size:15px}}
+@media(max-width:355px){.play-quest-ticket__top{gap:9px}.play-quest-ticket__seal{width:36px;height:36px}.play-quest-ticket__seal .quest-icon{width:29px;height:29px}.play-quest-ticket .quest-trail-stop{width:20px;height:20px;font-size:10px}}
+@media(prefers-reduced-motion:reduce){.play-zone:has(.play-hub) .play-quest-ticket .play-button:hover{transform:none}.play-zone:has(.play-hub) .play-quest-ticket .play-button{transition:none}}
+/* Keep the short, visible assurance and policy link. Full analytics detail is
+   available via a native disclosure; it no longer crowds the game screen. */
+.play-privacy-notice{display:flex;flex-wrap:wrap;align-items:flex-start;gap:2px 15px;margin-top:12px}
+.play-privacy-notice details{min-width:0;flex:1 1 240px}
+.play-privacy-notice summary{cursor:pointer;width:fit-content;min-height:44px;line-height:22px;padding:11px 0;text-underline-offset:3px}
+.play-privacy-notice summary:focus-visible{outline:2px solid var(--atlas-focus,#0b73d5);outline-offset:3px}
+.play-privacy-notice details p{margin:0 0 12px}
+.play-privacy-notice>a{display:inline-flex;align-items:center;min-height:44px;text-underline-offset:3px;flex:none}

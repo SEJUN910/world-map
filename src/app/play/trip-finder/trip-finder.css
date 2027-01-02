@@ -152,3 +152,120 @@
   .trip-answer{font-size:16px;min-height:64px;gap:8px;grid-template-columns:23px minmax(0,1fr) 12px;padding:12px 3px}
   .trip-card{padding:18px 0}
 }
+
+/* Travel quest: a pocket adventure game, not a survey. A single illustrated
+   board, five trail stops, and physical choice tiles. All states use words or
+   shapes as well as colour; animation is cosmetic and is reduced on request. */
+.play-zone:has(.trip-shell){background:#f8f5eb;--play-ink:#263b35;--play-muted:#465c52;--play-blue:#234d3d;--play-line:#c4c5ac;--atlas-control:#64796d;--atlas-focus:#0b6a81;--quest-paper:#fffcf0;--quest-ink:#263b35;--quest-board:#23483b;--quest-gold:#ffe19a;--quest-muted:#dbe9da;}
+.trip-shell{max-width:680px;padding-top:22px}
+.trip-header{display:flex;justify-content:space-between;align-items:center;gap:14px;margin:0 0 10px}
+.trip-header h1,.trip-header[data-compact=true] h1{font-size:clamp(20px,4vw,24px);font-weight:800;letter-spacing:-.04em}
+.trip-header .trip-intro{color:var(--play-muted);font-size:14px;line-height:1.45;margin-top:4px;max-width:36rem}
+.trip-context{margin:9px 0 17px;border-bottom:0;padding:0}
+.trip-context-line{padding:0 12px;background:#e8ebda;border:1px solid #899789;border-radius:7px;gap:10px;font-size:13px}
+.trip-context-toggle{font-weight:750}
+#trip-context-fields:not([hidden]){padding:10px 12px 15px;margin-top:5px;background:var(--quest-paper);border:1px solid var(--atlas-control);border-radius:7px}
+.trip-survey{background:transparent;margin-bottom:12px}
+.quest-board{padding:18px 22px 20px;position:relative;overflow:hidden;isolation:isolate;color:var(--quest-paper);background:var(--quest-board);border:2px solid var(--quest-ink);border-radius:14px;box-shadow:0 4px 0 #182f28}
+.quest-board::after{content:"";position:absolute;z-index:-1;width:230px;height:230px;right:-116px;bottom:-114px;border:1px solid #426456;border-radius:50%;box-shadow:0 0 0 17px #23483b,0 0 0 18px #426456,0 0 0 36px #23483b,0 0 0 37px #426456,0 0 0 56px #23483b,0 0 0 57px #426456;pointer-events:none}
+.quest-trail{display:flex;position:relative;justify-content:space-between;align-items:center;gap:3px;margin:0 0 15px;max-width:310px}
+.quest-trail::before{content:"";position:absolute;width:calc(100% - 24px);left:12px;height:0;border-top:2px dashed #9db8a5;z-index:0}
+.quest-trail-stop{display:grid;place-items:center;position:relative;width:31px;height:31px;border:2px solid #a5bba8;border-radius:50%;background:var(--quest-board);color:#eaf2df;font-size:14px;font-weight:800;font-variant-numeric:tabular-nums;line-height:1}
+.quest-trail-stop[data-state="current"]{background:var(--quest-gold);color:#203b30;border-color:var(--quest-gold);box-shadow:0 0 0 3px var(--quest-board),0 0 0 4px var(--quest-gold)}
+.quest-trail-stop[data-state="done"]{background:#a8cf9e;border-color:#a8cf9e;color:#203b30}
+.quest-board h2{color:var(--quest-paper);font-size:clamp(25px,4.9vw,34px);font-weight:800;line-height:1.27;margin:0 0 7px;letter-spacing:-.035em!important}
+.quest-board h2 .trip-step-count{color:var(--quest-gold);font-size:12px;font-weight:750;margin:0 0 9px;letter-spacing:.045em}
+.quest-board .trip-answer-hint{margin:0;color:var(--quest-muted);font-size:13px;line-height:1.4}
+.trip-quiz-answers{margin-top:16px;border:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;animation:quest-enter .2s both}
+.trip-answer{position:relative;display:grid;grid-template-columns:1fr auto;grid-template-rows:auto 1fr;align-content:start;align-items:start;justify-items:start;gap:3px 6px;min-height:128px;padding:12px 15px 13px;background:var(--quest-paper);border:2px solid var(--quest-ink);border-radius:10px;box-shadow:0 4px 0 #304c3e;color:var(--quest-ink);font-size:17px;font-weight:700;line-height:1.35;transition:transform .12s,box-shadow .12s,background .12s;text-align:left}
+.trip-answer-letter{position:absolute;top:9px;left:9px;display:grid;place-items:center;width:25px;height:25px;border:1px solid #788d7b;border-radius:4px;color:var(--quest-ink);background:#e6e8d7;font-size:14px;font-weight:800;line-height:1}
+.quest-icon{width:48px;height:48px;display:block;flex:none}
+.trip-answer .quest-icon{grid-column:1/-1;justify-self:center;width:53px;height:53px}
+.trip-answer-text{grid-row:2;grid-column:1;align-self:center;min-width:0;overflow-wrap:anywhere;word-break:keep-all}
+.trip-answer-chevron{grid-row:2;grid-column:2;align-self:center;font-size:21px;font-weight:600;color:var(--quest-ink);line-height:1}
+.trip-answer:last-child:nth-child(odd){grid-column:1/-1;min-height:80px;display:grid;grid-template-columns:55px minmax(0,1fr) 16px;grid-template-rows:auto;gap:14px;align-items:center;padding-left:43px}
+.trip-answer:last-child:nth-child(odd) .quest-icon{grid-column:1;grid-row:1;justify-self:start;width:48px;height:48px}
+.trip-answer:last-child:nth-child(odd) .trip-answer-text{grid-column:2;grid-row:1}
+.trip-answer:last-child:nth-child(odd) .trip-answer-chevron{grid-column:3;grid-row:1}
+.trip-answer[aria-pressed=true]{background:var(--quest-gold);box-shadow:0 4px 0 #304c3e;outline:2px solid var(--quest-ink);outline-offset:-5px}
+@media(hover:hover){.trip-answer:hover{background:#fff0c3;transform:translateY(-2px);box-shadow:0 6px 0 #304c3e}}
+.trip-answer:not(:disabled):active{transform:translateY(3px);box-shadow:0 1px 0 #304c3e}
+.trip-answer:disabled{opacity:.75;cursor:wait}
+.trip-navigation{margin-top:15px;justify-content:flex-start}
+.trip-back{background:#e9ecdf;border:1px solid #819385;border-radius:7px;padding:8px 14px;text-decoration:none;font-weight:700}
+.trip-survey>p[role]{margin:14px 0 4px;padding:9px 12px;background:#fff9e0;border-left:3px solid var(--quest-ink);font-size:14px;font-weight:650}
+.trip-result-head{padding:20px 22px 16px;border:2px solid var(--quest-ink);border-radius:14px;background:var(--quest-board);color:var(--quest-paper);box-shadow:0 4px 0 #182f28;margin:12px 0 20px}
+.trip-result-head .quest-trail{margin-bottom:16px}
+.quest-result-heading{display:grid;grid-template-columns:minmax(0,1fr) 82px;gap:10px;align-items:center}
+.quest-result-icon{width:82px;height:82px;display:grid;place-items:center;background:var(--quest-gold);border:2px solid #f9ebce;border-radius:50%;transform:rotate(-7deg)}
+.quest-result-icon .quest-icon{width:65px;height:65px}
+.trip-result-head h2{color:var(--quest-paper);font-weight:800;font-size:clamp(26px,5vw,34px);margin:3px 0 8px;word-break:keep-all;overflow-wrap:anywhere}
+.trip-result-head .trip-mood-label{color:var(--quest-gold);font-weight:750;margin:7px 0 5px}
+.trip-result-head .trip-result-dates,.trip-result-head .trip-summary,.trip-result-meta{color:var(--quest-muted)}
+.trip-result-head .trip-summary{margin:5px 0 0;line-height:1.5}
+.trip-result-meta .play-link{background:var(--quest-gold)!important;color:var(--quest-ink)!important;border-color:var(--quest-ink)!important;font-weight:700!important}
+.trip-results .trip-card{background:var(--quest-paper);border:1px solid #899789;border-radius:10px;padding:16px;margin:0 0 14px;box-shadow:0 3px 0 #d7d9c7}
+.trip-results .trip-card:last-of-type{border-bottom:1px solid #899789}
+.trip-results .trip-card-top{font-weight:750;color:var(--quest-ink)}
+.trip-results .trip-result-section-title{font-weight:800;margin:23px 0 12px}
+.trip-results .trip-primary-links .play-button{box-shadow:0 3px 0 #182f28;font-weight:700}
+.trip-results .trip-poster,.trip-results .trip-poster img{background:#e8ebda}
+.trip-result-head h2:focus-visible,.quest-board h2:focus-visible{outline-color:var(--quest-gold)}
+@keyframes quest-enter{from{opacity:.25;transform:translateY(5px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:540px){
+  .trip-shell{padding:14px 14px 18px}
+  .trip-header{gap:8px;margin-bottom:8px}
+    .trip-header .trip-intro{font-size:13px}
+  .trip-context{margin:8px 0 13px}
+  .quest-board{padding:14px 16px 16px;border-radius:12px}
+  .quest-trail{max-width:240px;margin-bottom:12px}
+  .quest-trail-stop{width:27px;height:27px;font-size:12px}
+  .quest-board h2{font-size:clamp(24px,6vw,28px);margin:0 0 6px}
+  .quest-board h2 .trip-step-count{margin-bottom:7px}
+  .trip-quiz-answers{gap:10px;margin-top:13px}
+  .trip-answer{min-height:118px;padding:10px 10px 10px;gap:2px 3px;font-size:15px}
+  .trip-answer .quest-icon{width:44px;height:44px}
+  .trip-answer-letter{top:7px;left:7px;width:22px;height:22px;font-size:12px}
+  .trip-answer:last-child:nth-child(odd){min-height:74px;padding-left:34px;grid-template-columns:43px minmax(0,1fr) 11px;gap:8px}
+  .trip-answer:last-child:nth-child(odd) .quest-icon{width:40px;height:40px}
+  .trip-result-head{padding:16px 14px 12px}
+  .quest-result-heading{grid-template-columns:minmax(0,1fr) 64px}
+  .quest-result-icon{width:64px;height:64px}.quest-result-icon .quest-icon{width:49px;height:49px}
+  .trip-results .trip-card{padding:14px 11px}
+}
+@media(max-width:355px){.trip-shell{padding-inline:11px}.trip-answer{font-size:14px;padding-inline:8px}.quest-board{padding-inline:13px}.trip-answer:last-child:nth-child(odd){padding-left:31px;grid-template-columns:38px minmax(0,1fr) 10px}}
+@media(prefers-reduced-motion:reduce){.trip-quiz-answers{animation:none}.trip-answer{transition:none}.trip-answer:hover,.trip-answer:active{transform:none}}
+/* Distinguish the four option positions with warm, quiet tints rather than
+   random neon. The letter tile and label always identify the answer. */
+.trip-answer:nth-child(1){--quest-card:#edf4db;--quest-icon-field:#cbdcb6}
+.trip-answer:nth-child(2){--quest-card:#fff0d4;--quest-icon-field:#f4d59b}
+.trip-answer:nth-child(3){--quest-card:#f9e6d8;--quest-icon-field:#eac4ad}
+.trip-answer:nth-child(4){--quest-card:#e6f0f0;--quest-icon-field:#badadd}
+.trip-answer{background:var(--quest-card)}
+.trip-answer .quest-icon{background:var(--quest-icon-field);border-radius:50%;padding:4px;width:58px;height:58px}
+.trip-answer-letter{background:var(--quest-icon-field)}
+.trip-answer[aria-pressed=true]{background:var(--quest-gold)}
+@media(hover:hover){.trip-answer:hover{background:#fff6d9}}
+.trip-poster__fallback span{word-break:keep-all;text-align:center}
+@media(max-width:540px){.trip-answer .quest-icon{width:48px;height:48px;padding:3px}.trip-answer:last-child:nth-child(odd) .quest-icon{width:40px;height:40px}}
+.play-zone:has(.trip-shell) .trip-result-head :is(button,a):focus-visible{outline-color:var(--quest-gold)}
+/* Less copy, larger artwork, no duplicate instruction. The numeric trail is
+   the visual progress indicator; the equivalent title remains for AT. */
+.quest-sr-only{position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip:rect(0,0,0,0)!important;white-space:nowrap!important;border:0!important}
+.trip-header{margin-bottom:7px}
+.trip-header h1{font-size:20px;font-weight:750}
+.quest-board{padding-block:17px 19px}
+.quest-board h2{margin:0;font-size:clamp(28px,5.5vw,36px);line-height:1.25}
+.trip-quiz-answers{margin-top:14px}
+.trip-answer{font-size:18px;min-height:135px;grid-template-rows:1fr auto;align-items:center;gap:5px;text-align:center;justify-items:center;padding-bottom:14px}
+.trip-answer .quest-icon{width:64px;height:64px;padding:4px}
+.trip-answer-text{grid-column:1/-1;grid-row:2;justify-self:center;text-align:center}
+.trip-answer-chevron{display:none}
+.trip-answer[aria-pressed=true] .trip-answer-letter::after{content:"✓";position:absolute;left:calc(100% + 5px);color:var(--quest-ink);font-weight:800}
+.trip-answer:last-child:nth-child(odd){grid-template-columns:55px minmax(0,1fr);padding-right:17px}
+.trip-answer:last-child:nth-child(odd) .trip-answer-text{justify-self:start;text-align:left}
+.quest-summary{color:var(--quest-muted);font-size:13px;margin:6px 0 0}
+.quest-summary summary{cursor:pointer;display:list-item;min-height:44px;padding:10px 0;line-height:24px;width:fit-content;text-decoration:underline;text-underline-offset:3px}
+.quest-summary summary:focus-visible{outline:3px solid var(--quest-gold);outline-offset:3px}
+@media(max-width:540px){.trip-shell{padding:13px 14px 16px}.trip-header h1{font-size:18px}.quest-board{padding:15px 15px 19px}.quest-trail{margin-bottom:13px}.quest-board h2{font-size:clamp(26px,6.9vw,31px)}.trip-answer{min-height:121px;font-size:17px;padding:10px 8px;gap:7px}.trip-answer .quest-icon{width:55px;height:55px}.trip-answer:last-child:nth-child(odd){grid-template-columns:43px minmax(0,1fr);padding-left:34px;gap:9px}.trip-answer:last-child:nth-child(odd) .quest-icon{width:43px;height:43px}}
+@media(max-width:355px){.trip-answer{font-size:16px}.trip-answer:last-child:nth-child(odd){grid-template-columns:39px minmax(0,1fr)}}

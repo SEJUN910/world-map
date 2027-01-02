@@ -8,6 +8,7 @@ import { sendFilter } from "@/lib/analytics-client";
 import { recommendTrips, type TripResult, type TripCardResult } from "./actions";
 import { c, option, quizCopy, mood } from "./copy";
 import { TRIP_QUIZ_CHOICES, applyTripQuizAnswer, type QuizAnswers, type QuizChoice } from "@/lib/trip-quiz";
+import { QuestIcon, QuestTrail } from "./quest-art";
 import "./trip-finder.css";
 
 type Props={locale:Locale;today:string};
@@ -18,8 +19,8 @@ function TripPoster({item,locale}:{item:TripCardResult;locale:Locale}){
     {item.poster&&!failed?<><img src={item.poster} alt="" width={240} height={320} loading="lazy" decoding="async" referrerPolicy="no-referrer" onError={()=>setFailed(true)}/>{item.credit&&<figcaption>{c.credit[locale]}: {item.credit}</figcaption>}</>:<div className="trip-poster__fallback"><span>{c.noPhoto[locale]}</span></div>}
   </figure>;
 }
-function TripHeader({locale,compact}:{locale:Locale;compact:boolean}){
-  return <header className="trip-header" data-compact={compact}><h1>{c.title[locale]}</h1>{!compact&&<p className="trip-intro">{c.intro[locale]}</p>}</header>;
+function TripHeader({locale}:{locale:Locale}){
+  return <header className="trip-header"><h1>{c.title[locale]}</h1></header>;
 }
 export function TripFinder({locale,today}:Props){
   const t=<K extends Exclude<keyof typeof c,"steps">>(key:K)=>c[key][locale];
@@ -105,8 +106,8 @@ export function TripFinder({locale,today}:Props){
   const reset=()=>{setResult(null);setContextOpen(false);setStep(0);};
   const editContext=()=>{setResult(null);setStep(TRIP_QUIZ_CHOICES.length-1);setContextOpen(true);};
   const summary=[translate(locale,countries[input.country].name),input.zone?option[input.zone][locale]:null,option[input.companion][locale],...input.interests.map(value=>option[value][locale]),option[input.budget][locale],option[input.transport==="any"?"anyTransport":input.transport][locale]].filter(Boolean);
-  if(result?.status==="ok")return <><TripHeader locale={locale} compact/><section className="trip-results" aria-labelledby="trip-result-heading">
-    <div className="trip-result-head"><p className="trip-result-dates"><time dateTime={result.range.from}>{result.range.from}</time> – <time dateTime={result.range.to}>{result.range.to}</time></p><p className="trip-mood-label">{t("styleLabel")}</p><h2 ref={heading} tabIndex={-1} id="trip-result-heading">{mood[input.interests[0]][locale]}</h2><div className="trip-result-meta"><span>{t("resultCount").replace("{count}",String(result.items.length))}</span><button className="play-link" onClick={editContext}>{t("editShort")}</button></div><p className="trip-summary">{summary.join(" · ")}</p></div>
+  if(result?.status==="ok")return <><TripHeader locale={locale}/><section className="trip-results" aria-labelledby="trip-result-heading">
+    <div className="trip-result-head"><QuestTrail step={5} finished/><div className="quest-result-heading"><div><p className="trip-result-dates"><time dateTime={result.range.from}>{result.range.from}</time> – <time dateTime={result.range.to}>{result.range.to}</time></p><p className="trip-mood-label">{t("styleLabel")}</p><h2 ref={heading} tabIndex={-1} id="trip-result-heading">{mood[input.interests[0]][locale]}</h2></div><div className="quest-result-icon"><QuestIcon choice={input.interests[0]}/></div></div><div className="trip-result-meta"><span>{t("resultCount").replace("{count}",String(result.items.length))}</span><button className="play-link" onClick={editContext}>{t("editShort")}</button></div><details className="quest-summary"><summary>{t("context")}</summary><p className="trip-summary">{summary.join(" · ")}</p></details></div>
     {result.items.length?<><h3 className="trip-result-section-title">{t("result")}</h3>{result.items.map(recommendation)}</>:<div className="play-panel"><p role="status">{t("empty")}</p></div>}
     {result.limited&&<p>{t("limited")}</p>}
     {!!result.items.length&&<section className="play-panel"><h3>{t("before")}</h3><ul className="trip-checks"><li>{t("check1")}</li><li>{t("check2")}</li></ul></section>}
@@ -115,14 +116,15 @@ export function TripFinder({locale,today}:Props){
     <p className="trip-small">{t("disclaimer")}</p>
   </section></>;
   const answerLabels=quizCopy[step] as Record<string,Record<Locale,string>>;
-  return <><TripHeader locale={locale} compact={step>0}/>
+  return <><TripHeader locale={locale}/>
     {contextControls()}
     <section className="trip-survey" aria-labelledby="trip-step-heading">
-      <div className="trip-progress" aria-hidden="true">{c.steps.map((_,i)=><span key={i} data-done={i<=step}/>)}</div>
-      <h2 id="trip-step-heading" ref={heading} tabIndex={-1}><span className="trip-step-count">{t("progress").replace("{current}",String(step+1)).replace("{total}",String(c.steps.length))}</span><span>{c.steps[step][locale]}</span></h2>
-      <p className="trip-answer-hint">{step===TRIP_QUIZ_CHOICES.length-1?t("lastHint"):t("answerHint")}</p>
-      <div className="trip-quiz-answers" role="group" aria-labelledby="trip-step-heading">
-        {TRIP_QUIZ_CHOICES[step].map((value,index)=><button className="trip-answer" type="button" key={value} data-value={value} aria-pressed={answers[step]===value} disabled={pending} onClick={()=>answer(value)}><span className="trip-answer-letter" aria-hidden="true">{String.fromCharCode(65+index)}.</span><span>{answerLabels[value][locale]}</span><span className="trip-answer-chevron" aria-hidden="true">›</span></button>)}
+      <div className="quest-board">
+      <QuestTrail step={step}/>
+      <h2 id="trip-step-heading" ref={heading} tabIndex={-1}><span className="trip-step-count quest-sr-only">{t("progress").replace("{current}",String(step+1)).replace("{total}",String(c.steps.length))}</span><span>{c.steps[step][locale]}</span></h2>
+      </div>
+      <div key={step} className="trip-quiz-answers" role="group" aria-labelledby="trip-step-heading">
+        {TRIP_QUIZ_CHOICES[step].map((value,index)=><button className="trip-answer" type="button" key={value} data-value={value} aria-pressed={answers[step]===value} disabled={pending} onClick={()=>answer(value)}><span className="trip-answer-letter" aria-hidden="true">{String.fromCharCode(65+index)}</span><QuestIcon choice={value} step={step}/><span className="trip-answer-text">{answerLabels[value][locale]}</span><span className="trip-answer-chevron" aria-hidden="true">{answers[step]===value?"✓":"›"}</span></button>)}
       </div>
       {pending&&<p role="status">{t("loading")}</p>}
       {result?.status==="error"&&<p role="alert">{t("error")}</p>}
