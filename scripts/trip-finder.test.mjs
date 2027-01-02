@@ -221,3 +221,21 @@ test("LookKok map handoff accepts only supported country and broad zone, never e
   assert.deepEqual(tripMapContext("wrong","metro"),{country:"kr",zone:""});
   assert.deepEqual(tripMapContext(["kr"],"__proto__"),{country:"kr",zone:""});
 });
+
+test("recommendation input requires all five preferences and explicitly chosen valid dates",async()=>{
+  const {TRIP_QUIZ_CHOICES,completeTripQuiz,applyTripQuizAnswer}=await import(await load("trip-quiz"));
+  const {period:_period,from:_from,to:_to,...preferences}=base;
+  let state={input:preferences,answers:{}};
+  for(let i=0;i<5;i++){
+    state=applyTripQuizAnswer(state.input,state.answers,i,TRIP_QUIZ_CHOICES[i][0]);
+    assert.equal("period" in state.input,false,"no date is injected by an answer");
+    assert.equal(completeTripQuiz(state.input,state.answers,null,"2027-01-01"),null);
+    if(i<4)assert.equal(completeTripQuiz(state.input,state.answers,range,"2027-01-01"),null);
+  }
+  const selected={from:"2027-01-09",to:"2027-01-10"};
+  const result=completeTripQuiz(state.input,state.answers,selected,"2027-01-02");
+  assert.equal(result.period,"custom");
+  assert.deepEqual(tripRange(result,"2027-01-03"),selected,"the exact displayed range is carried across local midnight");
+  assert.equal(completeTripQuiz(state.input,state.answers,{from:"2026-12-31",to:"2027-01-09"},"2027-01-01"),null);
+  assert.equal(completeTripQuiz(state.input,state.answers,{from:"2027-01-09",to:"2027-02-10"},"2027-01-01"),null);
+});

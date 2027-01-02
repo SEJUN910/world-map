@@ -14,7 +14,7 @@ const c={
   desc:tr("여행 취향 테스트로 나에게 맞는 축제·전시·공연을 찾고 국내 여행지와 주말 나들이를 둘러보세요.","Find real festivals, exhibitions and performances that suit your travel preferences, and browse weekend outings in Korea.","透過旅行偏好測驗探索適合你的節慶、展覽與表演，並尋找韓國週末好去處。"),
   headline:tr("어디로 떠나볼까요?","Where shall we go?","今天去哪裡？"),
   test:tr("나에게 딱 맞는 여행지는?","Where is your perfect trip?","哪裡最適合你旅行？"),
-  testDesc:tr("다섯 질문으로 나에게 맞는 여행지를 찾아요.","Five questions to find places that suit you.","五個問題，尋找適合你的旅行地點。"),
+  testDesc:tr("다섯 질문과 여행 날짜를 골라보세요.","Five questions, then choose your travel dates.","回答五個問題，再選擇旅行日期。"),
   start:tr("룩콕 시작하기","Start LookKok","開始 LookKok"),
   ideas:tr("가볼 만한 곳","Places to visit","值得一遊的地方"),
   domestic:tr("다가오는 30일의 축제·전시·공연","Festivals, art and performances over the next 30 days","未來30天的節慶、展覽與表演"),

@@ -39,7 +39,7 @@ export function tripSharePath(id:TripMoodId,locale:Locale,event?:string){
 export function tripShareImage(id:TripMoodId,locale:Locale){return `/assets/play/trip-share/v2/${locale}/${id}.jpg`;}
 export const tripShareCopy={
   title:tr("룩콕 · 나의 여행 취향","LookKok · My travel mood","LookKok・我的旅行偏好"),
-  invite:tr("5문항으로 나만의 여행 취향과 실제 행사를 발견해 보세요.","Five quick questions to find your travel mood and real events.","回答五個問題，探索你的旅行偏好與實際活動。"),
+  invite:tr("5문항에 답하고 여행 날짜를 골라 실제 행사를 찾아보세요.","Find your travel mood in five questions, then select dates for real events.","回答五個問題，再選擇旅行日期找出實際活動。"),
   try:tr("룩콕 해보기","Try LookKok","試試 LookKok"),
   compare:tr("친구와 내 여행 취향 비교","Compare our travel moods","比較我們的旅行偏好"),
   friend:tr("친구의 여행 취향","Friend’s travel mood","朋友的旅行偏好"),
