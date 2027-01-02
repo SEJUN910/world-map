@@ -8,7 +8,6 @@ import { sendFilter } from "@/lib/analytics-client";
 import { recommendTrips, type TripResult, type TripCardResult } from "./actions";
 import { c, option, quizCopy, mood } from "./copy";
 import { TRIP_QUIZ_CHOICES, applyTripQuizAnswer, type QuizAnswers, type QuizChoice } from "@/lib/trip-quiz";
-import { QuestIcon, QuestTrail } from "./quest-art";
 import "./trip-finder.css";
 
 type Props={locale:Locale;today:string};
@@ -29,6 +28,11 @@ export function TripFinder({locale,today}:Props){
   const [answers,setAnswers]=useState<QuizAnswers>({});
   const [contextOpen,setContextOpen]=useState(false);
   const [shareStatus,setShareStatus]=useState(""),[manual,setManual]=useState("");
+  const [leavingChoice,setLeavingChoice]=useState<QuizChoice|null>(null);
+  const locked=useRef(false);
+  const advanceTimer=useRef<number|null>(null);
+  useEffect(()=>()=>{if(advanceTimer.current!==null)window.clearTimeout(advanceTimer.current);},[]);
+  const busy=pending||leavingChoice!==null;
   const heading=useRef<HTMLHeadingElement>(null);
   const mounted=useRef(false);
   useEffect(()=>{if(mounted.current){heading.current?.focus({preventScroll:true});window.scrollTo({top:0,behavior:"instant"});}else mounted.current=true;},[step,result]);
@@ -48,7 +52,7 @@ export function TripFinder({locale,today}:Props){
       }catch{setResult({status:"error"});}
     });
   }
-  function answer(value:QuizChoice){
+  function commitAnswer(value:QuizChoice){
     if(pending)return;
     const next=applyTripQuizAnswer(input,answers,step,value);
     if(!next)return;
@@ -57,6 +61,18 @@ export function TripFinder({locale,today}:Props){
     if(step<TRIP_QUIZ_CHOICES.length-1){
       setContextOpen(false);setStep(step+1);
     }else submit(next.input);
+  }
+  function answer(value:QuizChoice){
+    if(busy||locked.current)return;
+    if(step===TRIP_QUIZ_CHOICES.length-1||window.matchMedia("(prefers-reduced-motion: reduce)").matches){commitAnswer(value);return;}
+    locked.current=true;
+    setLeavingChoice(value);
+    advanceTimer.current=window.setTimeout(()=>{
+      advanceTimer.current=null;
+      commitAnswer(value);
+      setLeavingChoice(null);
+      locked.current=false;
+    },140);
   }
   async function share(){
     const url=new URL(location.pathname,location.origin);url.searchParams.set("lang",locale);
@@ -67,9 +83,9 @@ export function TripFinder({locale,today}:Props){
   }
   function contextControls(){
     return <aside className="trip-context" aria-label={t("context")}>
-      <div className="trip-context-line"><span><strong>{translate(locale,countries[input.country].name)}{input.zone?" · "+option[input.zone][locale]:""}</strong> <span>· {option[input.period][locale]}</span></span><button type="button" className="trip-context-toggle" aria-label={`${t("context")} ${contextOpen?t("contextDone"):t("contextToggle")}`} aria-expanded={contextOpen} aria-controls="trip-context-fields" disabled={pending} onClick={()=>setContextOpen(open=>!open)}>{contextOpen?t("contextDone"):t("contextToggle")}</button></div>
+      <div className="trip-context-line"><span><strong>{translate(locale,countries[input.country].name)}{input.zone?" · "+option[input.zone][locale]:""}</strong> <span>· {option[input.period][locale]}</span></span><button type="button" className="trip-context-toggle" aria-label={`${t("context")} ${contextOpen?t("contextDone"):t("contextToggle")}`} aria-expanded={contextOpen} aria-controls="trip-context-fields" disabled={busy} onClick={()=>setContextOpen(open=>!open)}>{contextOpen?t("contextDone"):t("contextToggle")}</button></div>
       <div id="trip-context-fields" hidden={!contextOpen}>
-        <fieldset className="trip-fieldset" disabled={pending}>
+        <fieldset className="trip-fieldset" disabled={busy}>
           <legend className="trip-label">{t("context")}</legend>
           <div className="trip-location-grid"><label className="trip-label">{t("country")}<select value={input.country} onChange={e=>setInput(old=>({...old,country:e.target.value as CountryCode,zone:""}))}>{COUNTRY_CODES.map(code=><option key={code} value={code}>{translate(locale,countries[code].name)}</option>)}</select></label>
           {input.country==="kr"&&<label className="trip-label">{t("zone")}<select value={input.zone} onChange={e=>update("zone",e.target.value as TripInput["zone"])}><option value="">{option.all[locale]}</option>{Object.keys(TRIP_ZONES).map(z=><option key={z} value={z}>{option[z as keyof typeof TRIP_ZONES][locale]}</option>)}</select></label>}</div>
@@ -107,7 +123,7 @@ export function TripFinder({locale,today}:Props){
   const editContext=()=>{setResult(null);setStep(TRIP_QUIZ_CHOICES.length-1);setContextOpen(true);};
   const summary=[translate(locale,countries[input.country].name),input.zone?option[input.zone][locale]:null,option[input.companion][locale],...input.interests.map(value=>option[value][locale]),option[input.budget][locale],option[input.transport==="any"?"anyTransport":input.transport][locale]].filter(Boolean);
   if(result?.status==="ok")return <><TripHeader locale={locale}/><section className="trip-results" aria-labelledby="trip-result-heading">
-    <div className="trip-result-head"><QuestTrail step={5} finished/><div className="quest-result-heading"><div><p className="trip-result-dates"><time dateTime={result.range.from}>{result.range.from}</time> – <time dateTime={result.range.to}>{result.range.to}</time></p><p className="trip-mood-label">{t("styleLabel")}</p><h2 ref={heading} tabIndex={-1} id="trip-result-heading">{mood[input.interests[0]][locale]}</h2></div><div className="quest-result-icon"><QuestIcon choice={input.interests[0]}/></div></div><div className="trip-result-meta"><span>{t("resultCount").replace("{count}",String(result.items.length))}</span><button className="play-link" onClick={editContext}>{t("editShort")}</button></div><details className="quest-summary"><summary>{t("context")}</summary><p className="trip-summary">{summary.join(" · ")}</p></details></div>
+    <div className="trip-result-head"><div className="trip-result-heading"><p className="trip-result-dates"><time dateTime={result.range.from}>{result.range.from}</time> – <time dateTime={result.range.to}>{result.range.to}</time></p><p className="trip-mood-label">{t("styleLabel")}</p><h2 ref={heading} tabIndex={-1} id="trip-result-heading">{mood[input.interests[0]][locale]}</h2></div><div className="trip-result-meta"><span>{t("resultCount").replace("{count}",String(result.items.length))}</span><button className="play-link" onClick={editContext}>{t("editShort")}</button></div><details className="trip-summary-details"><summary>{t("context")}</summary><p className="trip-summary">{summary.join(" · ")}</p></details></div>
     {result.items.length?<><h3 className="trip-result-section-title">{t("result")}</h3>{result.items.map(recommendation)}</>:<div className="play-panel"><p role="status">{t("empty")}</p></div>}
     {result.limited&&<p>{t("limited")}</p>}
     {!!result.items.length&&<section className="play-panel"><h3>{t("before")}</h3><ul className="trip-checks"><li>{t("check1")}</li><li>{t("check2")}</li></ul></section>}
@@ -116,20 +132,21 @@ export function TripFinder({locale,today}:Props){
     <p className="trip-small">{t("disclaimer")}</p>
   </section></>;
   const answerLabels=quizCopy[step] as Record<string,Record<Locale,string>>;
-  return <><TripHeader locale={locale}/>
+  return <div className="trip-conversation">
+    <h1 className="trip-sr-only">{t("title")}</h1>
     {contextControls()}
     <section className="trip-survey" aria-labelledby="trip-step-heading">
-      <div className="quest-board">
-      <QuestTrail step={step}/>
-      <h2 id="trip-step-heading" ref={heading} tabIndex={-1}><span className="trip-step-count quest-sr-only">{t("progress").replace("{current}",String(step+1)).replace("{total}",String(c.steps.length))}</span><span>{c.steps[step][locale]}</span></h2>
+      <div className="trip-stage" key={step} data-leaving={leavingChoice!==null}>
+        <div className="trip-progress-dots" aria-hidden="true">{TRIP_QUIZ_CHOICES.map((_,i)=><span key={i} data-state={i<step?"done":i===step?"current":"upcoming"}/>)}</div>
+        <h2 id="trip-step-heading" ref={heading} tabIndex={-1}><span className="trip-sr-only">{t("progress").replace("{current}",String(step+1)).replace("{total}",String(c.steps.length))}: </span>{c.steps[step][locale]}</h2>
+        <div className="trip-quiz-answers" role="group" aria-labelledby="trip-step-heading">
+          {TRIP_QUIZ_CHOICES[step].map(value=><button className="trip-answer" type="button" key={value} data-value={value} aria-pressed={(leavingChoice??answers[step])===value} disabled={busy} onClick={()=>answer(value)}>{answerLabels[value][locale]}</button>)}
+        </div>
       </div>
-      <div key={step} className="trip-quiz-answers" role="group" aria-labelledby="trip-step-heading">
-        {TRIP_QUIZ_CHOICES[step].map((value,index)=><button className="trip-answer" type="button" key={value} data-value={value} aria-pressed={answers[step]===value} disabled={pending} onClick={()=>answer(value)}><span className="trip-answer-letter" aria-hidden="true">{String.fromCharCode(65+index)}</span><QuestIcon choice={value} step={step}/><span className="trip-answer-text">{answerLabels[value][locale]}</span><span className="trip-answer-chevron" aria-hidden="true">{answers[step]===value?"✓":"›"}</span></button>)}
-      </div>
-      {pending&&<p role="status">{t("loading")}</p>}
-      {result?.status==="error"&&<p role="alert">{t("error")}</p>}
-      {result?.status==="invalid"&&!contextOpen&&<p role="alert">{t("invalid")}</p>}
-      {step>0&&<div className="trip-navigation"><button className="trip-back" type="button" disabled={pending} onClick={()=>{setStep(step-1);setResult(null);setContextOpen(false);}}>‹ {t("back")}</button></div>}
+      {pending&&<p className="trip-status" role="status">{t("loading")}</p>}
+      {result?.status==="error"&&<p className="trip-status" role="alert">{t("error")}</p>}
+      {result?.status==="invalid"&&!contextOpen&&<p className="trip-status" role="alert">{t("invalid")}</p>}
+      <div className="trip-navigation">{step>0&&<button className="trip-back" type="button" disabled={busy} onClick={()=>{setStep(step-1);setResult(null);setContextOpen(false);}}>‹ {t("back")}</button>}</div>
     </section>
-  </>;
+  </div>;
 }

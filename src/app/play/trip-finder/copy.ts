@@ -4,7 +4,7 @@ const tr=(ko:string,en:string,zh:string):T=>({ko,en,"zh-TW":zh});
 export const c={
   title:tr("나의 여행 취향 테스트","What is your travel style?","你的旅行偏好測驗"),
   intro:tr("다섯 질문에서 마음에 드는 답을 골라 보세요. 실제 행사를 추천해요.","Pick what feels right in five situations. Discover real events for your trip.","回答五個情境問題，探索符合偏好的實際活動。"),
-  progress:tr("탐험 {current} / {total}","Stage {current} of {total}","探索第 {current} 步，共 {total} 步"),
+  progress:tr("질문 {current} / {total}","Question {current} of {total}","第 {current} 題，共 {total} 題"),
   steps:[
     tr("하루가 비었다!\n어디부터 갈까?", "A day off!\nWhere first?", "難得有空！\n先去哪裡？"),
     tr("한 곳 더!\n뭘 해볼까?", "One more stop!\nWhat to do?", "再玩一站！\n想做什麼？"),
