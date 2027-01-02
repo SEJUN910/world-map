@@ -4,6 +4,7 @@ import { getLocale } from "@/lib/i18n/server";
 import { localizedPath } from "@/lib/seo";
 import { PlayAnalyticsBridge } from "@/components/play-analytics-bridge";
 import { SiteTools } from "@/components/site-tools";
+import { PlaySectionLink } from "./section-link";
 import "pretendard/dist/web/variable/pretendardvariable-dynamic-subset.css";
 import "./play.css";
 
@@ -16,7 +17,6 @@ const privacyNotice = {
 export default async function PlayLayout({ children }: { children: ReactNode }) {
   const locale = await getLocale();
   const notice = privacyNotice[locale];
-  const label = {ko:"놀이터",en:"Play", "zh-TW":"遊樂場"}[locale];
   const home = {ko:"루크맵 홈",en:"LukeMap home","zh-TW":"LukeMap 首頁"}[locale];
-  return <div className="play-zone"><PlayAnalyticsBridge /><header className="play-masthead"><div className="play-masthead__inner"><Link href={localizedPath("/",locale)} className="play-wordmark" aria-label={home}>LukeMap<span>✳</span></Link><Link className="play-masthead__section" href={localizedPath("/play",locale)}>{label}</Link><SiteTools language /></div></header>{children}<div className="play-privacy-notice"><details><summary>{notice.summary}</summary><p>{notice.text}</p></details><Link href={localizedPath("/privacy", locale)}>{notice.link}</Link></div></div>;
+  return <div className="play-zone"><PlayAnalyticsBridge /><header className="play-masthead"><div className="play-masthead__inner"><Link href={localizedPath("/",locale)} className="play-wordmark" aria-label={home}>LukeMap<span>✳</span></Link><PlaySectionLink locale={locale}/><SiteTools language /></div></header>{children}<div className="play-privacy-notice"><details><summary>{notice.summary}</summary><p>{notice.text}</p></details><Link href={localizedPath("/privacy", locale)}>{notice.link}</Link></div></div>;
 }

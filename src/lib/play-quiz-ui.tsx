@@ -67,7 +67,7 @@ export function QuizGame({ questions, day, locale, kind }: { questions: QuizQues
       {sharing !== "idle" && <p role="status">{tr(sharing === "copied" ? "copied" : "shareFail")}</p>}
       {sharing === "error" && <textarea readOnly aria-label={tr("share")} value={shareText + "\n" + (typeof window === "undefined" ? "" : window.location.href)} />}
       <ol className="play-quiz-review">{questions.map(question => <li key={question.id}><a href={withLocale(question.destination,locale)}>{question.answer.label[locale]} →</a></li>)}</ol>
-      <a className="play-link" href={withLocale("/play",locale)}>{tr("hub")}</a>
+      <a className="play-link" href={withLocale(kind==="bible"?"/church/journeys":"/festivals",locale)}>{tr(kind==="bible"?"journey":"map").replace(" →","")} →</a>
     </section> : <section className="play-panel" key={q.id}>
       <div className="play-quiz-progress" aria-label={`${step + 1}/${questions.length}`}><span style={{ width: (step + 1) / questions.length * 100 + "%" }} /></div>
       <p className="play-kicker">{day} · {step + 1} / {questions.length}</p>

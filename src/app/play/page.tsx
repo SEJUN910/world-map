@@ -1,60 +1,54 @@
 import type { Metadata } from "next";
 import { getLocale } from "@/lib/i18n/server";
 import type { Locale } from "@/lib/i18n";
-import { absoluteUrl, breadcrumbJsonLd, localizedPath, pageMetadata } from "@/lib/seo";
+import { absoluteUrl,breadcrumbJsonLd,localizedPath,pageMetadata } from "@/lib/seo";
 import { StructuredData } from "@/components/structured-data";
 import Link from "next/link";
-import { travelGuides, TRAVEL_GUIDE_PATHS } from "@/lib/travel-guides";
+import { travelGuides,TRAVEL_GUIDE_PATHS } from "@/lib/travel-guides";
 
-type Words = Record<Locale,string>;
-type Tool = { path: string; title: Words; description: Words };
-const tools: Tool[] = [
-  {path:"/play/trip-finder",title:{ko:"내 취향에 맞는 여행지 찾기",en:"Find your kind of trip","zh-TW":"找出適合你的旅行"},description:{ko:"5개 상황에서 마음 가는 답을 골라 실제 행사와 길찾기를 발견해요.",en:"Answer five quick questions to discover real events and directions.","zh-TW":"回答五個情境問題，探索實際活動與前往方式。"}},
-  {path:"/play/weekend-pick",title:{ko:"주말 여행지 랜덤 뽑기",en:"Where to go this weekend?","zh-TW":"這個週末去哪裡？"},description:{ko:"한 번 뽑고 실제 행사 지도에서 둘러봐요.",en:"Draw an event scheduled for this weekend.","zh-TW":"從週末活動中隨機抽取一處。"}},
-  {path:"/play/birthday-festivals",title:{ko:"내 생일에 열리는 축제",en:"Festivals on your birthday","zh-TW":"生日當天的節慶"},description:{ko:"생일을 기준으로 세계의 행사 일정을 찾아요.",en:"Explore event dates around the world by birthday.","zh-TW":"依生日探索世界各地的活動日程。"}},
-  {path:"/play/country-quiz",title:{ko:"도시 이름으로 나라 맞히기",en:"Guess the country by city","zh-TW":"看城市猜國家"},description:{ko:"다섯 도시의 이름으로 지리를 맞혀 보세요.",en:"Test your geography knowledge with five cities.","zh-TW":"透過五個城市挑戰地理知識。"}},
-  {path:"/play/bible-quiz",title:{ko:"성경 속 장소·인물 퀴즈",en:"Bible places & journeys quiz","zh-TW":"聖經地名與人物問答"},description:{ko:"퀴즈를 풀고 지도에서 여정을 살펴봐요.",en:"Try the quiz, then explore the related journeys.","zh-TW":"回答問題，再探索地圖上的相關旅程。"}},
-  {path:"/play/today-in-history",title:{ko:"오늘의 역사",en:"Today in history","zh-TW":"歷史上的今天"},description:{ko:"날짜와 장소로 역사의 이야기를 찾아요.",en:"Explore documented history by date and place.","zh-TW":"依日期與地點探索有來源的歷史。"}},
+type Words=Record<Locale,string>;
+const tr=(ko:string,en:string,zh:string):Words=>({ko,en,"zh-TW":zh});
+const c={
+  title:tr("여행 발견 · 나에게 맞는 여행지와 주말 나들이","Discover trips · Travel preferences and weekend ideas","旅行探索・尋找適合你的旅行與週末好去處"),
+  name:tr("여행 발견","Discover trips","旅行探索"),
+  desc:tr("여행 취향 테스트로 나에게 맞는 축제·전시·공연을 찾고 국내 여행지와 주말 나들이를 둘러보세요.","Find real festivals, exhibitions and performances that suit your travel preferences, and browse weekend outings in Korea.","透過旅行偏好測驗探索適合你的節慶、展覽與表演，並尋找韓國週末好去處。"),
+  headline:tr("어디로 떠나볼까요?","Where shall we go?","今天去哪裡？"),
+  test:tr("나의 여행 취향 테스트","My travel style test","我的旅行偏好測驗"),
+  testDesc:tr("다섯 질문으로 나에게 맞는 여행지를 찾아요.","Five questions to find places that suit you.","五個問題，尋找適合你的旅行地點。"),
+  start:tr("테스트 시작하기","Find my trip","開始測驗"),
+  ideas:tr("가볼 만한 곳","Places to visit","值得一遊的地方"),
+  domestic:tr("다가오는 30일의 축제·전시·공연","Festivals, art and performances over the next 30 days","未來30天的節慶、展覽與表演"),
+  family:tr("가족·어린이 행사와 준비할 것","Family events and a practical checklist","家庭活動及出發前檢查清單"),
+  explore:tr("가볍게 찾아보기","A little inspiration","輕鬆找靈感"),
+  random:tr("주말 여행지 한 장 뽑기","Draw a weekend destination","抽一個週末好去處"),
+  randomDesc:tr("이번 주말 실제 행사 중 한 곳을 뽑아요.","Draw one real event this weekend.","從本週末的實際活動抽出一處。"),
+  birthday:tr("내 생일에 열리는 축제","Festivals on your birthday","生日當天的節慶"),
+  birthdayDesc:tr("생일 날짜의 축제를 찾아요.","Find festivals around your birthday.","探索生日當天的節慶。"),
+  map:tr("전체 축제·행사 지도","All festival and event maps","完整節慶與活動地圖"),
+};
+const travelLinks=[
+  {path:"/play/trip-finder",title:c.test,description:c.testDesc},
+  {path:TRAVEL_GUIDE_PATHS[0],title:travelGuides[TRAVEL_GUIDE_PATHS[0]].short,description:c.domestic},
+  {path:TRAVEL_GUIDE_PATHS[1],title:travelGuides[TRAVEL_GUIDE_PATHS[1]].short,description:c.family},
+  {path:"/play/weekend-pick",title:c.random,description:c.randomDesc},
+  {path:"/play/birthday-festivals",title:c.birthday,description:c.birthdayDesc},
 ];
-const copy = {
-  ko:{title:"루크맵 놀이터 — 여행지 추천·세계 축제·성경 지도 퀴즈",desc:"취향에 맞는 여행지를 추천받고, 생일 축제와 주말 행사, 세계 지리·성경 지도 퀴즈와 역사 달력을 살펴보세요.",h1:"나의 여행 취향은?",intro:"5문항으로 나에게 맞는 여행 발견!",start:"시작하기",meta:"로그인 없이",travel:"가볼 곳 더 찾기",history:"지도와 이야기",discover:"직접 지도에서 탐색",festival:"세계 축제·공연",church:"성경 지도·교회사",nav:"지도에서 바로 찾기",mapCredit:"Natural Earth · 지역 선택용 지도"},
-  en:{title:"LukeMap Play — trip finder, festivals and Bible map quizzes",desc:"Find trips for your preferences, birthday festivals, weekend outings, geography and Bible quizzes, and history by date.",h1:"What’s your travel style?",intro:"Five quick choices. Real places to visit.",start:"Start",meta:"No sign-in",travel:"More ways to find places",history:"Maps and stories",discover:"Explore the maps",festival:"Festivals & concerts",church:"Bible maps & church history",nav:"Explore the map",mapCredit:"Natural Earth · overview for selecting a destination"},
-  "zh-TW":{title:"LukeMap 遊樂場 — 旅行推薦、世界節慶與聖經地圖問答",desc:"依偏好尋找旅行地點、生日節慶、週末活動、地理與聖經問答，以及歷史上的今天。",h1:"你的旅行偏好是什麼？",intro:"五個選擇，探索實際景點。",start:"開始",meta:"無需登入",travel:"探索更多去處",history:"地圖與故事",discover:"直接探索地圖",festival:"世界節慶與演出",church:"聖經地圖與教會歷史",nav:"從地圖直接探索",mapCredit:"Natural Earth · 地區選擇示意圖"},
-} as const;
-const quickPlaces = [
-  {path:"/korea",code:"kr",name:{ko:"한국",en:"South Korea","zh-TW":"韓國"}},
-  {path:"/japan",code:"jp",name:{ko:"일본",en:"Japan","zh-TW":"日本"}},
-  {path:"/taiwan",code:"tw",name:{ko:"대만",en:"Taiwan","zh-TW":"台灣"}},
-];
-export async function generateMetadata(): Promise<Metadata> {
-  const locale = await getLocale();
-  return pageMetadata({title:copy[locale].title,description:copy[locale].desc,path:"/play",locale});
+export async function generateMetadata():Promise<Metadata>{
+  const locale=await getLocale();
+  return pageMetadata({title:c.title[locale],description:c.desc[locale],path:"/play",locale});
 }
-export default async function PlayHome() {
-  const locale = await getLocale(); const p = copy[locale];
-  return <main className="play-shell play-hub" id="main" lang={locale}>
-    <StructuredData value={breadcrumbJsonLd([{name:"LukeMap",path:"/"},{name:p.title,path:"/play"}],locale)} />
-    <StructuredData value={{"@context":"https://schema.org","@type":"ItemList",name:p.title,numberOfItems:tools.length+TRAVEL_GUIDE_PATHS.length,itemListElement:[...tools,...TRAVEL_GUIDE_PATHS.map(path=>({path,title:travelGuides[path].short}))].map((card,i)=>({"@type":"ListItem",position:i+1,name:card.title[locale],url:absoluteUrl(localizedPath(card.path,locale))}))}} />
-    <section className="play-intro">
-      <div className="play-intro__main">
-        <h1>{p.h1}</h1><p>{p.intro}</p>
-        <Link href={localizedPath("/play/trip-finder",locale)} className="play-button play-intro__start">{p.start}</Link>
-        <span className="play-intro__meta">{p.meta}</span>
-      </div>
-      <nav className="play-places" aria-label={p.nav}>
-        <h2>{p.nav}</h2>
-        <div className="play-atlas-map">
-          <img className="play-atlas-map__image" src="/assets/play/east-asia.svg" alt="" width="720" height="490"/>
-          {quickPlaces.map(place=><Link key={place.path} data-country={place.code} href={localizedPath(place.path,locale)}><span>{place.name[locale]}</span><span aria-hidden="true">›</span></Link>)}
-        </div>
-        <p className="play-map-credit">{p.mapCredit}</p>
-      </nav>
+export default async function TravelDiscovery(){
+  const locale=await getLocale();
+  const groups=[{title:c.ideas,items:travelLinks.slice(1,3)},{title:c.explore,items:travelLinks.slice(3)}];
+  return <main className="play-shell play-hub travel-discovery" id="main" lang={locale}>
+    <StructuredData value={breadcrumbJsonLd([{name:"LukeMap",path:"/"},{name:c.name[locale],path:"/play"}],locale)}/>
+    <StructuredData value={{"@context":"https://schema.org","@type":"ItemList",name:c.name[locale],numberOfItems:travelLinks.length,itemListElement:travelLinks.map((item,i)=>({"@type":"ListItem",position:i+1,name:item.title[locale],url:absoluteUrl(localizedPath(item.path,locale))}))}}/>
+    <header className="discovery-heading"><h1>{c.name[locale]}</h1><p>{c.headline[locale]}</p></header>
+    <section className="discovery-feature" aria-labelledby="discovery-feature-title">
+      <div><h2 id="discovery-feature-title">{c.test[locale]}</h2><p>{c.testDesc[locale]}</p></div>
+      <Link className="play-button" href={localizedPath("/play/trip-finder",locale)}>{c.start[locale]} <span aria-hidden="true">→</span></Link>
     </section>
-    <div className="play-directory">
-      {([{title:p.travel,items:[...tools.slice(1,3),...TRAVEL_GUIDE_PATHS.map(path=>({path,title:travelGuides[path].short,description:travelGuides[path].description}))]},{title:p.history,items:tools.slice(3)}]).map(group=><section key={group.title} className="play-directory__group"><h2>{group.title}</h2>
-        <ul>{group.items.map(tool=><li key={tool.path}><Link href={localizedPath(tool.path,locale)}><div><h3>{tool.title[locale]}</h3><p>{tool.description[locale]}</p></div><span aria-hidden="true">›</span></Link></li>)}</ul>
-      </section>)}
-    </div>
-    <section className="play-hub__more"><h2>{p.discover}</h2><div><Link className="play-link" href={localizedPath("/festivals",locale)}>{p.festival}</Link><Link className="play-link" href={localizedPath("/church/journeys",locale)}>{p.church}</Link></div></section>
+    {groups.map(group=><section key={group.title[locale]} className="discovery-section"><h2>{group.title[locale]}</h2><ul>{group.items.map(item=><li key={item.path}><Link href={localizedPath(item.path,locale)}><div><h3>{item.title[locale]}</h3><p>{item.description[locale]}</p></div><span aria-hidden="true">→</span></Link></li>)}</ul></section>)}
+    <Link className="discovery-map-link" href={localizedPath("/festivals",locale)}>{c.map[locale]} →</Link>
   </main>;
 }

@@ -11,7 +11,7 @@ export const festivalPlayCopy = {
     empty: "아직 이 날짜에 확인된 행사가 없어요. 일정이 공개되면 결과가 달라질 수 있어요.", results: "찾은 행사", weekendResult: "이번 주말의 선택!",
     sourceOfficial: "공식 안내", source: "출처 확인", map: "지도에서 자세히 보기", again: "다른 행사 뽑기", onlyOne: "검색된 후보가 한 곳뿐이에요.",
     poolNotice: "공개 일정과 확인 가능한 출처가 있는 행사 중 최대 60개 후보를 조회합니다. 실제 운영·예약 여부는 주최 측에 확인하세요.",
-    explore: "축제 지도 전체 둘러보기", hub: "다른 놀이터 보기", share: "이 도구 공유하기", shared: "도구 주소를 복사했어요.", shareFailed: "주소 복사를 완료하지 못했어요.",
+    explore: "축제 지도 전체 둘러보기", hub: "여행 발견", share: "이 도구 공유하기", shared: "도구 주소를 복사했어요.", shareFailed: "주소 복사를 완료하지 못했어요.",
     birthdayLabel: "생일 축제 찾기", weekendLabel: "주말 축제 뽑기", guide: "축제·공연 여행 가이드"
   },
   en: {
@@ -24,7 +24,7 @@ export const festivalPlayCopy = {
     empty: "There are no confirmed events in these results yet. New schedules may be announced later.", results: "Matching events", weekendResult: "Your weekend pick!",
     sourceOfficial: "Official information", source: "Check source", map: "Explore on the map", again: "Draw another event", onlyOne: "Only one event was found in the shortlist.",
     poolNotice: "Searches up to 60 candidates with published schedules and source links. Confirm current plans and reservations with organisers.",
-    explore: "Explore the festival map", hub: "More playful tools", share: "Share this tool", shared: "Tool link copied.", shareFailed: "Couldn't copy the link.",
+    explore: "Explore the festival map", hub: "Discover trips", share: "Share this tool", shared: "Tool link copied.", shareFailed: "Couldn't copy the link.",
     birthdayLabel: "Birthday festival finder", weekendLabel: "Weekend festival picker", guide: "Festival & concert guides"
   },
   "zh-TW": {
