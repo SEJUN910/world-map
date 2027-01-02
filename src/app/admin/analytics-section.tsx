@@ -38,10 +38,10 @@ const pct = (part: number, whole: number) => whole > 0 ? `${(part / whole * 100)
 
 const DEVICE_LABELS: Record<string, string> = { mobile: "모바일", tablet: "태블릿", desktop: "PC" };
 const LOCALE_LABELS: Record<string, string> = { ko: "한국어", en: "English", "zh-TW": "繁體中文" };
-const FILTER_LABELS: Record<string, string> = { when: "기간", category: "카테고리", tag: "태그", theme: "테마", sort: "정렬", view: "보기", play: "놀이터 행동" };
+const FILTER_LABELS: Record<string, string> = { when: "기간", category: "카테고리", tag: "태그", theme: "테마", sort: "정렬", view: "보기", play: "여행·퀴즈 행동" };
 const LINK_LABELS: Record<string, string> = { official: "공식 안내", directions: "길찾기", calendar_google: "Google 캘린더", calendar_ics: "일정 파일(.ics)", source: "출처" };
 const SERVICE_LABELS: Record<string, string> = { naver: "네이버 지도", kakao: "카카오맵", google: "Google 지도" };
-const PAGE_LABELS: Record<string, string> = { "/": "첫 화면", "/regions": "지역 페이지", "/dart": "다트 게임", "/church": "루크맵 처치 (교회 전체)", "/festivals": "축제 가이드", "/play":"놀이터 홈", "/play/birthday-festivals":"생일 축제 찾기", "/play/weekend-pick":"주말 랜덤 뽑기", "/play/country-quiz":"세계 나라 퀴즈", "/play/bible-quiz":"성경 지도 퀴즈", "/play/today-in-history":"오늘의 역사", "/play/trip-finder":"여행 취향 추천" };
+const PAGE_LABELS: Record<string, string> = { "/": "첫 화면", "/regions": "지역 페이지", "/dart": "다트 게임", "/church": "루크맵 처치 (교회 전체)", "/festivals": "축제 가이드", "/play":"여행 발견", "/play/birthday-festivals":"생일 축제 찾기", "/play/weekend-pick":"주말 랜덤 뽑기", "/play/country-quiz":"세계 나라 퀴즈", "/play/bible-quiz":"성경 지도 퀴즈", "/play/today-in-history":"오늘의 역사", "/play/trip-finder":"여행 취향 추천" };
 function pageLabel(path: string) { const code = countryByPath(path); return code ? `${countries[code].name} 축제 지도` : PAGE_LABELS[path] ?? path; }
 
 function Empty() { return <p style={muted}>아직 데이터 없음</p>; }
@@ -164,7 +164,7 @@ export function AnalyticsSection({ summary, pages, failed, period }: { summary: 
         </Block>
       </div>
 
-      <Block title="놀이터 유입과 행동" note="조회수와 각 행동별 세션 수 · 클릭은 시도 기준">
+      <Block title="여행·퀴즈 유입과 행동" note="조회수와 각 행동별 세션 수 · 클릭은 시도 기준">
         <div style={{ overflowX: "auto" }}><table style={table}>
           <thead><tr style={head}><th style={cell}>페이지</th><th style={cell}>조회</th><th style={cell}>시작</th><th style={cell}>공유 시도</th><th style={cell}>축제 연결</th><th style={cell}>교회 연결</th><th style={cell}>추천 완료</th><th style={cell}>길찾기 클릭</th></tr></thead>
           <tbody>{["trip-finder","birthday-festivals","weekend-pick","country-quiz","bible-quiz","today-in-history"].map(slug => {

@@ -3654,3 +3654,9 @@ body:has(.site-header) .site-tools { top: auto; bottom: 16px; }
 .home-dock__heading { display:flex; align-items:center; justify-content:space-between; gap:8px; }
 .home-play-entry { display:inline-flex; align-items:center; min-height:36px; padding:7px 10px; border:1px solid #c6d8ed; border-radius:10px; background:#eaf3ff; color:#214e84; font-weight:700; font-size:12px; text-decoration:none; white-space:nowrap; flex-shrink:0; }
 .home-play-entry:hover, .home-play-entry:focus-visible { outline-offset:3px; background:#d6e8ff; }
+.home-quiz-entry{display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:52px;background:#315e3d;color:#fff;text-decoration:none;padding:9px 13px;border:1px solid #315e3d;border-radius:12px;line-height:1.35}
+.home-quiz-entry>span:first-child{display:grid;gap:2px}.home-quiz-entry strong{font-size:14px;font-weight:700}.home-quiz-entry small{font-size:12px;color:#e5eee4}.home-quiz-entry:hover{background:#244a2e}.home-quiz-entry:focus-visible{outline:3px solid #1f5fd1;outline-offset:3px}
+.home-dock__heading h2{min-width:0;word-break:keep-all}
+.home-dock__heading .home-play-entry{min-height:44px;background:#315e3d;border-color:#315e3d;color:#fff;font-weight:650}
+.home-dock__heading .home-play-entry:hover{background:#244a2e}
+@media(max-width:350px){.home-dock__heading{align-items:flex-start;flex-wrap:wrap}.home-dock__heading .home-play-entry{width:100%;justify-content:center}}

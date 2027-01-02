@@ -487,6 +487,12 @@ try {
   }
   // Acquisition surfaces must be public, crawlable, localized and lightweight.
   const playRoutes = ["/play", "/play/birthday-festivals", "/play/weekend-pick", "/play/country-quiz", "/play/bible-quiz", "/play/today-in-history", "/play/trip-finder"];
+  for(const lang of ["ko","en","zh-TW"]){
+    const home=await local("/?lang="+lang);
+    test("home mobile and desktop link directly to travel test "+lang,home.status===200&&["home-play-entry","home-quiz-entry"].every(cls=>(home.body.match(/<a[^>]+>/g)||[]).some(tag=>tag.includes('class="'+cls+'"')&&tag.includes('href="/play/trip-finder?lang='+lang+'"')))&&home.body.includes('href="/play?lang='+lang+'"'));
+    const church=await local("/church/journeys?lang="+lang),festivalGuide=await local("/festivals?lang="+lang);
+    test("history and quizzes remain reachable from relevant guide "+lang,church.status===200&&church.body.includes('/play/bible-quiz?lang='+lang)&&church.body.includes('/play/today-in-history?lang='+lang)&&festivalGuide.status===200&&festivalGuide.body.includes('/play/country-quiz?lang='+lang));
+  }
   const eventReadsBeforePlay = counts.get("events") || 0;
   for (const lang of ["ko", "en", "zh-TW"]) {
     for (const path of playRoutes) {
@@ -496,8 +502,12 @@ try {
         page.status === 200 && /<h1[ >]/.test(page.body) && page.body.includes('href="' + canonical + '"') &&
         sitemap.body.includes("<loc>" + canonical + "</loc>") &&
         ["ko", "en", "zh-TW"].every(code => page.body.includes(origin + path + "?lang=" + code)));
-      if (path === "/play") test("play hub links all tools " + lang,
-        playRoutes.slice(1).every(route => page.body.includes('href="' + route + "?lang=" + lang + '"')));
+      if (path === "/play") {
+        const main=page.body.match(/<main[ >][\s\S]*?<\/main>/)?.[0]??"";
+        test("travel discovery links only travel tools "+lang,
+          ["/play/trip-finder","/play/birthday-festivals","/play/weekend-pick","/play/travel-ideas","/play/family-weekend"].every(route=>main.includes('href="'+route+"?lang="+lang+'"')) &&
+          ["/play/country-quiz","/play/bible-quiz","/play/today-in-history"].every(route=>!main.includes(route+"?lang="+lang)));
+      }
     }
   }
   test("play initial renders don't fetch event pool", (counts.get("events") || 0) === eventReadsBeforePlay);

@@ -18,6 +18,6 @@ export default async function Page({searchParams}:Props){
   const locale=await getLocale();
   return <main id="main" className="play-shell trip-shell" lang={locale}>
     <TripFinder locale={locale} today={todayInCountry("kr")} initialDeck={createTripQuizDeck()} friendMood={isTripMoodId(friend)?friend:undefined}/>
-    <Link className="trip-return-link" href={localizedPath("/play",locale)}>{({ko:"다른 놀이 둘러보기",en:"Explore more tools","zh-TW":"探索更多工具"})[locale]}</Link>
+    <Link className="trip-return-link" href={localizedPath("/play",locale)}>{({ko:"여행 발견",en:"Discover trips","zh-TW":"旅行探索"})[locale]}</Link>
   </main>;
 }

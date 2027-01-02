@@ -24,7 +24,7 @@ export default async function HistoryPage() {
     <p className={styles.note}>{t.note}</p>
     <nav className={styles.nav} aria-label={t.all}>
       <a className="play-link" href={`/church/history?lang=${locale}`}>{t.all} →</a>
-      <a className="play-link" href={`/play?lang=${locale}`}>{t.play} →</a>
+      <a className="play-link" href={`/church/journeys?lang=${locale}`}>{{ko:"성경 지도",en:"Bible maps","zh-TW":"聖經地圖"}[locale]} →</a>
     </nav>
   </main>;
 }
