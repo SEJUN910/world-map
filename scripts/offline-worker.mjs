@@ -59,6 +59,10 @@ async function mock(req) {
     if (path === "/rest/v1/events" && url.searchParams.get("publication_status") === "eq.published") {
       const select = url.searchParams.get("select") || "";
       if (url.searchParams.get("id") === "eq." + festival.id) return json([festival]);
+      if(select.startsWith("id,title,country_code,region,region_code,venue,address,latitude") && url.searchParams.get("category")==="eq.festival"){
+        const day=url.searchParams.get("start_date")?.slice(4);
+        return json([{...festival,title:"Family weekend fixture 가족 행사",tags:["kids"],category:"festival",start_date:day,end_date:day,price_info:"무료",official_url:"https://example.com/test"}]);
+      }
       if (select === "id,country_code,event_status,start_date,end_date,date_approximate" && url.searchParams.get("id")?.startsWith("in.(")) {
         guideReads++;
         if (calendarMode === "missing") return json([]);
@@ -502,7 +506,7 @@ try {
     const path="/play/trip-finder/share/outdoors-art?lang="+lang;
     const page=await local(path,{headers:{"user-agent":"kakaotalk-scrap/1.0"}});
     const head=page.body.match(/<head[ >][\s\S]*?<\/head>/)?.[0]??"";
-    test("share card crawler OG in head "+lang,page.status===200&&head.includes('property="og:image"')&&head.includes(origin+"/assets/play/trip-share/v1/"+lang+"/outdoors-art.jpg")&&head.includes('property="og:title"')&&head.includes("noindex")&&page.body.includes('/play/trip-finder?lang='+lang)&&!sitemap.body.includes("/play/trip-finder/share/"));
+    test("share card crawler OG in head "+lang,page.status===200&&head.includes('property="og:image"')&&head.includes(origin+"/assets/play/trip-share/v1/"+lang+"/outdoors-art.jpg")&&head.includes('property="og:title"')&&head.includes("noindex")&&page.body.includes('/play/trip-finder?with=outdoors-art')&&page.body.includes('lang='+lang)&&!sitemap.body.includes("/play/trip-finder/share/"));
     // The intercepted synthetic worker intentionally has no ASSETS binding;
     // verify exact files are copied to the Worker asset directory instead.
     const cardPath="assets/play/trip-share/v1/"+lang+"/outdoors-art.jpg";
@@ -511,6 +515,16 @@ try {
     test("share card copied to Worker assets "+lang,built.equals(source)&&built[0]===0xff&&built[1]===0xd8);
   }
   test("mood-only share page never queries event records",(counts.get("events")||0)===eventReadsBeforePlay);
+  for (const lang of ["ko","en","zh-TW"]) {
+    const hub=await local("/play?lang="+lang);
+    for(const path of ["/play/travel-ideas","/play/family-weekend"]){
+      const page=await local(path+"?lang="+lang);
+      const canonical=origin+path+"?lang="+lang;
+      test("indexed editorial guide with SSR event and crawlable links "+path+" "+lang,page.status===200&&page.body.includes("Family weekend fixture")&&page.body.includes("/play/trip-finder?lang="+lang)&&page.body.includes(festival.id)&&page.body.includes(canonical)&&sitemap.body.includes("<loc>"+canonical+"</loc>")&&hub.body.includes(path+"?lang="+lang));
+    }
+    const challenge=await local("/play/trip-finder?with=outdoors-art&lang="+lang,{headers:{"user-agent":"Googlebot"}});
+    test("friend quiz query noindex, plain canonical "+lang,challenge.status===200&&challenge.body.includes("noindex")&&challenge.body.includes(origin+"/play/trip-finder?lang="+lang)&&!sitemap.body.includes("with=outdoors-art"));
+  }
   const withEvent=await local("/play/trip-finder/share/outdoors-art?lang=ko&event="+festival.id,{headers:{"user-agent":"kakaotalk-scrap/1.0"}});
   test("public destination in share link",withEvent.status===200&&withEvent.body.includes("Winter &amp; Spring")&&withEvent.body.includes(festival.id)&&withEvent.body.includes("함께 공유된 추천 여행지"));
   const removed=await local("/play/trip-finder/share/outdoors-art?lang=ko&event=00000000-0000-4000-8000-000000000099");

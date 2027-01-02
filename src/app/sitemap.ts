@@ -13,6 +13,7 @@ import { paulGuide } from "@/lib/journey-index";
 import { churchCountryPath, historyUpdated, historyIsos, historyStories, historyPeople } from "@/lib/church-history";
 import { locales } from "@/lib/i18n";
 import { PLAY_PATHS } from "@/lib/analytics-path";
+import { TRAVEL_GUIDE_PATHS } from "@/lib/travel-guides";
 import { blogPosts } from "@/lib/blog-data";
 import { postPath } from "@/lib/blog";
 import { SHOP_GUIDES, guideItemPath, guidePath, reviewedGuidePicks } from "@/lib/shop-guides";
@@ -36,7 +37,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   addTranslations("/church/journeys");
   addTranslations("/church/people");
   addTranslations("/festivals");
-  for (const path of PLAY_PATHS) addTranslations(path);
+  for (const path of [...PLAY_PATHS,...TRAVEL_GUIDE_PATHS]) addTranslations(path);
   addTranslations(paulGuide.path, paulGuide.updated);
   for (const guide of readingGuides) addTranslations(guide.path, guide.updated);
   for (const journey of journeys) addTranslations("/church/journeys/" + journey.slug, journey.updated);

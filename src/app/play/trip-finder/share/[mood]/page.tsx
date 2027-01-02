@@ -42,7 +42,7 @@ export default async function SharedTripMood({params,searchParams}:Props){
       <div><h2>{destination.title}</h2><p>{destination.region}{destination.venue&&destination.venue!==destination.region?` · ${destination.venue}`:""}</p><p className="shared-destination-date"><time dateTime={destination.startDate}>{destination.startDate}</time>{destination.endDate&&destination.endDate!==destination.startDate&&<> – <time dateTime={destination.endDate}>{destination.endDate}</time></>}</p><Link className="play-link" href={eventPath(destination,locale)}>{c.destinationLink[locale]} →</Link> <Link className="play-link" href={localizedPath(destination.countryCode==="kr"&&destination.regionCode?regionPath(destination.regionCode):countries[destination.countryCode].path,locale)}>{c.browse[locale]} →</Link></div>
     </div><p className="shared-destination-note">{c.destinationNotice[locale]}</p></article>:requested?<p className="shared-trip-note">{c.unavailable[locale]}</p>:null}
     <p className="shared-trip-intro">{c.invite[locale]}</p>
-    <Link className="play-button shared-trip-start" href={localizedPath("/play/trip-finder",locale)}>{c.try[locale]} →</Link>
+    <Link className="play-button shared-trip-start" href={localizedPath("/play/trip-finder",locale,{with:mood})}>{c.compare[locale]} →</Link>
     <p className="shared-trip-note">{c.disclaimer[locale]}</p>
   </main>;
 }

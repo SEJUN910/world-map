@@ -9,12 +9,13 @@ import { sendFilter } from "@/lib/analytics-client";
 import { recommendTrips, type TripResult, type TripCardResult } from "./actions";
 import { c, option } from "./copy";
 import { createTripQuizDeck, tripScenario, type TripQuizDeck } from "@/lib/trip-quiz-bank";
-import { tripMood, tripMoodId, tripShareCopy } from "@/lib/trip-share";
+import { tripMood, tripMoodId, tripMoodTitle, type TripMoodId, tripShareCopy } from "@/lib/trip-share";
 import { TripShareControls } from "./share-controls";
+import { travelGuides, TRAVEL_GUIDE_PATHS } from "@/lib/travel-guides";
 import { TRIP_QUIZ_CHOICES, applyTripQuizAnswer, type QuizAnswers, type QuizChoice } from "@/lib/trip-quiz";
 import "./trip-finder.css";
 
-type Props={locale:Locale;today:string;initialDeck:TripQuizDeck};
+type Props={locale:Locale;today:string;initialDeck:TripQuizDeck;friendMood?:TripMoodId};
 const categoryKey=(category:string)=>category==="festival"?"categoryFestival":category==="exhibition"?"categoryExhibition":category==="performance"?"categoryPerformance":"categoryOther";
 function TripPoster({item,locale}:{item:TripCardResult;locale:Locale}){
   const [failed,setFailed]=useState(false);
@@ -25,7 +26,7 @@ function TripPoster({item,locale}:{item:TripCardResult;locale:Locale}){
 function TripHeader({locale}:{locale:Locale}){
   return <header className="trip-header"><h1>{c.title[locale]}</h1></header>;
 }
-export function TripFinder({locale,today,initialDeck}:Props){
+export function TripFinder({locale,today,initialDeck,friendMood}:Props){
   const t=<K extends keyof typeof c>(key:K)=>c[key][locale];
   const [input,setInput]=useState<TripInput>({country:"kr",zone:"",period:"weekend",from:today,to:today,interests:["anything"],companion:"friends",budget:"prefer-free",transport:"any",locale});
   const [step,setStep]=useState(0), [result,setResult]=useState<TripResult|null>(null), [pending,startTransition]=useTransition();
@@ -120,12 +121,12 @@ export function TripFinder({locale,today,initialDeck}:Props){
   const editContext=()=>{setResult(null);setStep(TRIP_QUIZ_CHOICES.length-1);setContextOpen(true);};
   const summary=[translate(locale,countries[input.country].name),input.zone?option[input.zone][locale]:null,option[input.companion][locale],...input.interests.map(value=>option[value][locale]),option[input.budget][locale],option[input.transport==="any"?"anyTransport":input.transport][locale]].filter(Boolean);
   if(result?.status==="ok")return <><TripHeader locale={locale}/><section className="trip-results" aria-labelledby="trip-result-heading">
-    <div className="trip-result-head"><div className="trip-result-heading"><p className="trip-result-dates"><time dateTime={result.range.from}>{result.range.from}</time> – <time dateTime={result.range.to}>{result.range.to}</time></p><p className="trip-mood-label">{t("styleLabel")}</p><h2 ref={heading} tabIndex={-1} id="trip-result-heading">{tripMood(input.interests,locale)}</h2></div><div className="trip-result-meta"><span>{t("resultCount").replace("{count}",String(result.items.length))}</span><button className="play-link" onClick={editContext}>{t("editShort")}</button></div><details className="trip-summary-details"><summary>{t("context")}</summary><p className="trip-summary">{summary.join(" · ")}</p></details><TripShareControls key={tripMoodId(input.interests)+":"+(result.items[0]?.id??"")} id={tripMoodId(input.interests)} locale={locale} destination={result.items[0]?{id:result.items[0].id,title:result.items[0].title,region:result.items[0].region,venue:result.items[0].venue}:undefined}/></div>
+    <div className="trip-result-head"><div className="trip-result-heading"><p className="trip-result-dates"><time dateTime={result.range.from}>{result.range.from}</time> – <time dateTime={result.range.to}>{result.range.to}</time></p><p className="trip-mood-label">{t("styleLabel")}</p><h2 ref={heading} tabIndex={-1} id="trip-result-heading">{tripMood(input.interests,locale)}</h2></div><div className="trip-result-meta"><span>{t("resultCount").replace("{count}",String(result.items.length))}</span><button className="play-link" onClick={editContext}>{t("editShort")}</button></div><details className="trip-summary-details"><summary>{t("context")}</summary><p className="trip-summary">{summary.join(" · ")}</p></details>{friendMood&&<aside className="trip-friend"><p>{tripShareCopy.friend[locale]}: <strong>{tripMoodTitle(friendMood,locale)}</strong></p><p>{tripShareCopy[friendMood===tripMoodId(input.interests)?"same":"different"][locale]}</p></aside>}<TripShareControls key={tripMoodId(input.interests)+":"+(result.items[0]?.id??"")} id={tripMoodId(input.interests)} locale={locale} destination={result.items[0]?{id:result.items[0].id,title:result.items[0].title,region:result.items[0].region,venue:result.items[0].venue}:undefined}/></div>
     {result.items.length?<><h3 className="trip-result-section-title">{tripShareCopy.destination[locale]}</h3>{result.items.map(recommendation)}</>:<div className="play-panel"><p role="status">{t("empty")}</p></div>}
     {result.limited&&<p>{t("limited")}</p>}
     {!!result.items.length&&<section className="play-panel"><h3>{t("before")}</h3><ul className="trip-checks"><li>{t("check1")}</li><li>{t("check2")}</li></ul></section>}
     <div className="trip-links"><button className="play-button" onClick={reset}>{t("edit")}</button><a className="play-link" href={countries[input.country].path+"?lang="+locale}>{t("more")} →</a></div>
-    <p className="trip-small">{t("disclaimer")}</p>
+    <nav className="trip-guide-links">{TRAVEL_GUIDE_PATHS.map(path=><a key={path} href={localizedPath(path,locale)}>{travelGuides[path].short[locale]} →</a>)}</nav><p className="trip-small">{t("disclaimer")}</p>
   </section></>;
   const scenario=tripScenario(step,deck);
   return <div className="trip-conversation">

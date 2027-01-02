@@ -4,6 +4,7 @@ import type { Locale } from "@/lib/i18n";
 import { absoluteUrl, breadcrumbJsonLd, localizedPath, pageMetadata } from "@/lib/seo";
 import { StructuredData } from "@/components/structured-data";
 import Link from "next/link";
+import { travelGuides, TRAVEL_GUIDE_PATHS } from "@/lib/travel-guides";
 
 type Words = Record<Locale,string>;
 type Tool = { path: string; title: Words; description: Words };
@@ -33,7 +34,7 @@ export default async function PlayHome() {
   const locale = await getLocale(); const p = copy[locale];
   return <main className="play-shell play-hub" id="main" lang={locale}>
     <StructuredData value={breadcrumbJsonLd([{name:"LukeMap",path:"/"},{name:p.title,path:"/play"}],locale)} />
-    <StructuredData value={{"@context":"https://schema.org","@type":"ItemList",name:p.title,numberOfItems:tools.length,itemListElement:tools.map((card,i)=>({"@type":"ListItem",position:i+1,name:card.title[locale],url:absoluteUrl(localizedPath(card.path,locale))}))}} />
+    <StructuredData value={{"@context":"https://schema.org","@type":"ItemList",name:p.title,numberOfItems:tools.length+TRAVEL_GUIDE_PATHS.length,itemListElement:[...tools,...TRAVEL_GUIDE_PATHS.map(path=>({path,title:travelGuides[path].short}))].map((card,i)=>({"@type":"ListItem",position:i+1,name:card.title[locale],url:absoluteUrl(localizedPath(card.path,locale))}))}} />
     <section className="play-intro">
       <div className="play-intro__main">
         <h1>{p.h1}</h1><p>{p.intro}</p>
@@ -50,7 +51,7 @@ export default async function PlayHome() {
       </nav>
     </section>
     <div className="play-directory">
-      {([{title:p.travel,items:tools.slice(1,3)},{title:p.history,items:tools.slice(3)}]).map(group=><section key={group.title} className="play-directory__group"><h2>{group.title}</h2>
+      {([{title:p.travel,items:[...tools.slice(1,3),...TRAVEL_GUIDE_PATHS.map(path=>({path,title:travelGuides[path].short,description:travelGuides[path].description}))]},{title:p.history,items:tools.slice(3)}]).map(group=><section key={group.title} className="play-directory__group"><h2>{group.title}</h2>
         <ul>{group.items.map(tool=><li key={tool.path}><Link href={localizedPath(tool.path,locale)}><div><h3>{tool.title[locale]}</h3><p>{tool.description[locale]}</p></div><span aria-hidden="true">›</span></Link></li>)}</ul>
       </section>)}
     </div>

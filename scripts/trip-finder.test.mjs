@@ -194,3 +194,18 @@ test("share URL only contains allowlisted public mood and explicit event ID; ass
     assert.equal(bytes[0],0xff);assert.equal(bytes[1],0xd8);assert.ok(bytes.length<200000);
   }
 });
+
+test("editorial guides only pick public-candidate scheduled date overlaps; family pages exclude unrelated fallbacks",async()=>{
+  const {travelGuideInput,travelGuidePicks,TRAVEL_GUIDE_PATHS}=await import(await load("travel-guides"));
+  const today="2027-01-01";
+  const family=event({id:"family",title:"어린이 인형극"});
+  const ordinary=event({id:"ordinary",title:"성인 전시",tags:[],venue:"Gallery"});
+  const cancelled=event({id:"cancelled",status:"cancelled"});
+  const future=event({id:"future",startDate:"2027-01-20",endDate:"2027-01-20",venue:"Future"});
+  const past=event({id:"past",startDate:"2026-12-31",endDate:"2026-12-31"});
+  assert.equal(travelGuideInput(TRAVEL_GUIDE_PATHS[0],today,"ko").period,"month");
+  assert.equal(travelGuideInput(TRAVEL_GUIDE_PATHS[1],today,"ko").period,"weekend");
+  assert.deepEqual(travelGuidePicks(TRAVEL_GUIDE_PATHS[1],[ordinary,family,cancelled,future,past],today,"ko").map(r=>r.id),["family"]);
+  assert.deepEqual(new Set(travelGuidePicks(TRAVEL_GUIDE_PATHS[0],[ordinary,family,cancelled,future,past],today,"ko").map(r=>r.id)),new Set(["ordinary","family","future"]));
+  assert.deepEqual(travelGuidePicks(TRAVEL_GUIDE_PATHS[1],[ordinary],today,"ko"),[]);
+});

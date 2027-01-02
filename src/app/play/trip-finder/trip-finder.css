@@ -189,3 +189,7 @@
 .trip-share-preview-destination strong{font-size:16px}.trip-share-preview-destination span{font-size:12px;color:#e4eee4}
 .trip-share-card>.play-button,.trip-share-card>.play-link{min-height:44px;margin:3px;font-size:13px}
 .trip-browse-link{display:inline-flex;align-items:center;min-height:44px;color:var(--play-blue);font-size:14px;text-decoration:underline;text-underline-offset:3px;font-weight:600}
+.trip-friend{border-left:3px solid var(--play-blue);padding:8px 14px;margin:14px 0;background:#f1f5ef}
+.trip-friend p{font-size:14px;margin:4px 0}
+.trip-guide-links{display:flex;flex-wrap:wrap;gap:10px 18px;margin:20px 0}
+.trip-guide-links a{display:inline-flex;align-items:center;min-height:44px;color:var(--play-blue);font-weight:600}

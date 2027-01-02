@@ -18,7 +18,7 @@ export function TripShareControls({id,locale,destination}:{id:TripMoodId;locale:
   }
   async function share(moodOnly=false){
     if(busy)return;
-    const data={title:`${copy.title[locale]} · ${title}`,text:destination&&!moodOnly?`${copy.destination[locale]}: ${destination.title}　 ${copy.invite[locale]}`:copy.invite[locale],url:link(moodOnly)};
+    const data={title:`${copy.title[locale]} · ${title}`,text:destination&&!moodOnly?`${copy.destination[locale]}: ${destination.title}　 ${copy.challenge[locale]}`:copy.challenge[locale],url:link(moodOnly)};
     setStatus("");setManual("");
     if(typeof navigator.share==="function"&&(!navigator.canShare||navigator.canShare(data))){
       setBusy(true);
